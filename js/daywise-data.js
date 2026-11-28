@@ -481,8 +481,8 @@ window.FA_DAYWISE = {
       "day": "Day 37",
       "collection": 3170,
       "shows": 45,
-      "occupancy": 14.8,
-      "tickets": 813
+      "occupancy": 15.9,
+      "tickets": 875
     }
   ],
   "1400940": [
@@ -2005,8 +2005,8 @@ window.FA_DAYWISE = {
       "day": "Day 45",
       "collection": 1057,
       "shows": 22,
-      "occupancy": 16.2,
-      "tickets": 390
+      "occupancy": 16.7,
+      "tickets": 403
     }
   ],
   "1269325": [
@@ -2499,8 +2499,8 @@ window.FA_DAYWISE = {
       "day": "Day 58",
       "collection": 1057,
       "shows": 16,
-      "occupancy": 16.8,
-      "tickets": 316
+      "occupancy": 16.9,
+      "tickets": 319
     }
   ],
   "1497970": [

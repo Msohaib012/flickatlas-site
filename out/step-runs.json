@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-27T21:51:07Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": {
-     "candidates": 335,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Highlights: Kanika Mann Becomes New Captain; Gullu & Scout's Decision Changes The Game",
-      "Gaurav Khanna Reveals How He Handles Shraddha Arya's 'Child Inside Her' On Dil Ki Bewafaiyaan Set",
-      "Gunmaaster G9: BC Aunty Aka Snehil Dixit Mehra: 'I'm Excited For Audiences To Watch Sudha Bua'- EXCLUSIVE",
-      "Bigg Boss 20 UPDATE: Arishfa-Uditi Question Gullu's Game, He Hits Back With A Savage Reply: 3 Show Phele...",
-      "Tu Hi Re Dil Mein: 5 Reasons Fans Love Aman Sachdeva's ZEE TV Show Starring Abrar Qazi, Priyanshi Yadav",
-      "Dunesday Has Denis Villeneuve ‘Praying’ For Dune: Part 3's Success, But What Do The Numbers Say?",
-      "Now That The Elizabeth Holmes Doc Is Streaming, The Directors’ Original Plea Is As Important As Ever",
-      "David Fincher Is Known For An Insane Number Of Takes. The Sweet Way Brad Pitt Dealt With It On Cliff Booth",
-      "I Didn’t Expect Hexed To Leave Me With A Question Involving Disney Princesses",
-      "Focker In-Law Has A 32% From Critics. Why I Think You Should Ignore That",
-      "Chris Hemsworth’s Latest Workout Video Has Fans Saying ‘Doom Is Not Ready’ For Thor",
-      "Batman’s Greatest Trilogy Is Officially 90% Off",
-      "Forget The Lord of the Rings, These 4 Books Do Epic Fantasy Much Better",
-      "Warner Bros. Latest Misfire Officially Removed From Over 1,000 Theaters",
-      "The Hunger Games Movies Are Officially Being Eliminated From Free Streaming",
-      "Reese Witherspoon’s Forgotten 8-Part Miniseries Is a Near-Perfect Binge",
-      "Netflix's 8-Part Horror Thriller Is the Perfect Binge for 'Haunting of Hill House' Fans",
-      "David Fincher and Brad Pitt Are Officially Eyeing a Brand-New Movie Genre for Their Next Team-Up",
-      "Will Smith’s Superhero Movie Sequel Gets a Major Update Fans Will Love",
-      "Amanda Seyfried’s Fantasy Movie Is a Bigger Streaming Hit Than Netflix’s New World War II Epic"
-     ],
-     "updated": [],
-     "count": 325,
-     "detail": "335 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-27T22:51:40Z",
     "run_id": "46079034649",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "329 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:51:50Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 295,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Meet Manni L. Perez, actress who spent a decade bringing GTA 6's Lucia to life",
+      "I’ll Never Forget How Rings Of Power Went THERE With Sauron (And Neither Will The Internet)",
+      "I’ve Been Waiting For Ocean’s 14 Updates, So I’m Glad Two More Franchise Vets Are Down To Return",
+      "If Survivor Is Making Me Watch 2-Hour Episodes, I Need A Few Specific Changes",
+      "10 Modern Thriller Movies That Are 10/10 Masterpieces",
+      "‘Emily in Paris’ Season 6 Officially Premieres Next Month",
+      "Clint Eastwood’s Revenge Western Officially Lands on Prime Video",
+      "Mark Wahlberg’s ‘Reacher’-Style Detective Franchise Officially Gets a New Release",
+      "Netflix's 12-Part Horror Rom-Com Is Too Good To Miss for 'Ghosts' Fans",
+      "The 10 Most Action-Packed War Movies of All Time, Ranked",
+      "Forget 'The Last of Us,' Netflix's 6-Part Near-Perfect Survival Thriller Is Your Next Binge",
+      "Lee Child Reveals Why He Doesn’t Mind ‘Reacher’ Fans Writing Their Own Fanfiction",
+      "Star Wars Officially Returns to Theaters in 6 Months With New Release",
+      "Audiences Officially Deliver Their Verdict on Robert De Niro's New 105-Minute Sequel",
+      "John Wayne’s Greatest Movie Got a Secret Remake With Jimmy Stewart 5 Years Later",
+      "Sydney Sweeney's New Sci-Fi Blockbuster Franchise Returns With Action-Packed Movie Trailer",
+      "'The X-Files' Creator Is Officially Bringing Back a Cult '90s Series That Ended Too Soon",
+      "Goodbye 'The Pitt,' Netflix's 23-Part Drama Is Officially Taking Over Streaming With Nearly 1 Billion Views",
+      "Mark Wahlberg's R-Rated 133-Minute Real-Life Action Thriller Officially Becomes Free Streaming Hit",
+      "8 Greatest HBO Shows With 4 or More Seasons, Ranked"
+     ],
+     "updated": [],
+     "count": 251,
+     "detail": "258 stories, 0 duplicates removed, 37 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-11-27T22:54:38Z",
-    "run_id": "46079181254",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:52:32Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi Faces a Hostage Crisis in Mysskin's Action Thriller Train",
+      "New Trailer Drops for Mobile Suit Gundam SEED Freedom Zero Ahead of Sydney Sweeney Netflix Project",
+      "Hanuman Ansh Hero Shobhinaw Satyaa Speaks On 453 Crore Box Office Success And Producer Disputes",
+      "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-27T21:51:39Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": {
-     "candidates": 450,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 447, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,35 +1901,27 @@
      "detail": "now 457, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-28T20:52:32Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 460,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 457, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-27T22:01:43Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1evl0v4",
-      "17a9flz",
-      "oktv2p",
-      "1nk6sk9",
-      "hujbo6",
-      "fnif5a",
-      "cevcrb",
-      "bdw24p"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2389,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-27T22:52:06Z",
-    "run_id": "46079034649",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-28T20:59:40Z",
+    "run_id": "46188482824",
     "status": "success",
     "checked": {
-     "candidates": 765,
-     "detail": "695 collected staging rows from readers; 262 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 732 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2822,27 @@
      "detail": "+0 new rows, 6 updated rows, 739 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-28T20:59:37Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 771,
+     "detail": "700 collected staging rows from readers; 262 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 737 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,27 +3079,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-27T22:54:39Z",
-    "run_id": "46079181254",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3644,19 +3622,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:59:39Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "New Trailer Drops for Mobile Suit Gundam SEED Freedom Zero Ahead of Sydney Sweeney Netflix Project",
+      "Hanuman Ansh Hero Shobhinaw Satyaa Speaks On 453 Crore Box Office Success And Producer Disputes",
+      "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter",
+      "Vijay Sethupathi Faces a Hostage Crisis in Mysskin's Action Thriller Train"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3932,19 +3923,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4265,31 +4256,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-27T21:51:38Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 325 still unprocessed; today by category: movies 13/6, tv_dramas 17/4, episodes 1/2, box_office 11/6, celebrities_events 13/5, upcoming_releases 7/4, ott_streaming 10/4, trailers 3/3, awards 3/2, music_ost 5/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Episode 83 Highlights: Kanika Mann Wins Captaincy After Gullu and Scout's Verdict",
-      "The Remarried Empress Reaches Its Dramatic Conclusion in Episodes 9-10",
-      "Ben Stiller Praises Ariana Grande in Focker-in-Law and Open to a Fifth Film",
-      "Gaurav Khanna Shares Fun Behind-the-Scenes Secret About Shraddha Arya on Dil Ki Bewafaiyaan Set"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4795,26 +4774,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:52:31Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 251 still unprocessed; today by category: movies 14/6, tv_dramas 10/4, episodes 2/2, box_office 13/6, celebrities_events 18/5, upcoming_releases 7/4, ott_streaming 11/4, trailers 4/3, awards 5/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi Faces a Hostage Crisis in Mysskin's Action Thriller Train",
+      "New Trailer Drops for Mobile Suit Gundam SEED Freedom Zero Ahead of Sydney Sweeney Netflix Project",
+      "Hanuman Ansh Hero Shobhinaw Satyaa Speaks On 453 Crore Box Office Success And Producer Disputes",
+      "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-27T21:52:54Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": {
-     "candidates": 62,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5121,24 +5105,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 373,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5483,24 +5462,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 410,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5840,19 +5819,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6102,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6349,19 +6333,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6645,19 +6629,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6898,19 +6882,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7140,19 +7124,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7401,6 +7385,16 @@
     "category": "Trending News",
     "run_at": "2026-11-28T20:27:51Z",
     "run_id": "46183255518",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7942,16 +7936,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-27T22:52:16Z",
     "run_id": "46079034649",
     "status": "skipped",
@@ -8188,19 +8172,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-27T22:01:53Z",
-    "run_id": "46072872064",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8430,8 +8414,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-28T20:59:50Z",
+    "run_id": "46188482824",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-28T20:27:51Z"
+ "updated_at": "2026-11-28T20:59:50Z"
 }

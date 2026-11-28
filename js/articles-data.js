@@ -277726,5 +277726,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 17:30:12 GMT"
+  },
+  "1lodd9d": {
+    "id": "1lodd9d",
+    "type": "news",
+    "headline": "Vijay Sethupathi Faces a Hostage Crisis in Mysskin's Action Thriller Train",
+    "dek": "The makers of the upcoming action film Train have released its official trailer, showcasing Vijay Sethupathi racing against time to rescue passengers from a hijacked vehicle.",
+    "body": [
+      {
+        "h": "The Trailer Release",
+        "p": [
+          "Producer Kalaippuli S Thanu released the promotional video on Friday, giving audiences their first substantial look at the upcoming project. The footage introduces a tense environment centered around a passenger carriage under threat.",
+          "The preview establishes a breathless tone as Vijay Sethupathi's protagonist plunges into a dangerous rescue mission against a rapidly ticking clock."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "While plot specifics remain largely under wraps, the narrative revolves around a vehicle takeover holding numerous travelers hostage. The unfolding emergency forces the central hero to undertake a perilous operation to ensure the safety of those trapped inside.",
+          "The dramatic focus centers squarely on the enclosed environment of the transport, creating a pressure-cooker atmosphere filled with escalating danger."
+        ]
+      },
+      {
+        "h": "Cast and Antagonists",
+        "p": [
+          "Although explicit details regarding specific hero and villain alignments have not been officially confirmed, the preview provides strong hints about opposing forces. Nasser appears to step into a primary antagonist role, potentially serving as the mastermind orchestrating the crisis.",
+          "The extensive ensemble backing the leads features prominent names like Shruti Haasan, Yugi Sethu, Narain, KS Ravikumar, Sampath Raj, and Kalaiyarasan alongside a large supporting roster."
+        ]
+      },
+      {
+        "h": "Behind the Camera",
+        "p": [
+          "Filmmaker Mysskin is shouldering massive creative responsibilities for the production by handling the writing, directing, and musical composition simultaneously. His multifaceted involvement highlights his distinct artistic vision for the project.",
+          "The technical department comprises cinematographer Fowzia Fathima, editors Sri Watson and Shaban, and art director Mohana Mahendran, with Kalaippuli S Thanu backing the film under the V Creations banner."
+        ]
+      },
+      {
+        "h": "Past Collaborations",
+        "p": [
+          "This upcoming feature marks the first time Mysskin directs Vijay Sethupathi as the leading man. Their previous professional intersection occurred on Super Deluxe, where Mysskin contributed as a writer and actor.",
+          "Their current reunion shifts their dynamic into new creative territory, pairing the filmmaker's signature style with the actor's intense screen presence."
+        ]
+      },
+      {
+        "h": "Industry Response and Release Plans",
+        "p": [
+          "The preview has already generated enthusiastic industry chatter, with director Karthik Subbaraj publicly praising the footage as kick-ass while wishing the crew immense success. Promotional materials have proudly branded the project as the definitive action thriller of the year.",
+          "Following various postponements, the theatrical rollout is officially scheduled for December 4, bringing the long-awaited production to the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The promotional trailer for the upcoming action film Train has been unveiled, highlighting Vijay Sethupathi navigating a high-stakes hostage rescue mission. Written, directed, and musically scored by Mysskin, the project features an extensive cast including Nasser and Shruti Haasan, and is scheduled to debut in cinemas on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Nov 28, 2026",
+      "Producer is Kalaippuli S Thanu",
+      "Written and directed by Mysskin",
+      "Lead actor is Vijay Sethupathi",
+      "Theatrical release is set for December 4",
+      "Banner is V Creations",
+      "Cinematographer is Fowzia Fathima",
+      "Editors are Sri Watson and Shaban",
+      "Art director is Mohana Mahendran"
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Mysskin",
+        "Kalaippuli S Thanu",
+        "Nasser",
+        "Shruti Haasan",
+        "Yugi Sethu",
+        "Narain",
+        "KS Ravikumar",
+        "Sampath Raj",
+        "Kalaiyarasan",
+        "Karthik Subbaraj",
+        "Fowzia Fathima",
+        "Sri Watson",
+        "Shaban",
+        "Mohana Mahendran"
+      ],
+      "titles": [
+        "Train",
+        "Super Deluxe"
+      ]
+    },
+    "keywords": [
+      "Train film trailer",
+      "Vijay Sethupathi Train",
+      "Mysskin Train movie",
+      "Kalaippuli S Thanu",
+      "Train theatrical release"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/train12179586266117958626471795862673.jpg",
+        "caption": "Vijay Sethupathi Faces a Hostage Crisis in Mysskin's Action Thriller Train",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-28T16:16:15+05:30"
+  },
+  "3zp18e": {
+    "id": "3zp18e",
+    "type": "news",
+    "headline": "New Trailer Drops for Mobile Suit Gundam SEED Freedom Zero Ahead of Sydney Sweeney Netflix Project",
+    "dek": "An official trailer has been revealed for Mobile Suit Gundam SEED Freedom Zero, arriving before the upcoming live-action Netflix adaptation starring Sydney Sweeney.",
+    "body": [
+      {
+        "h": "Sydney Sweeney Joins Iconic Sci-Fi Legacy",
+        "p": [
+          "Actress Sydney Sweeney is preparing to step into a massive universe of giant mechs and interstellar conflict through a high-profile live-action adaptation on Netflix. Known previously for her standout performances in Euphoria and The White Lotus, the star is linking up with a storied franchise that has continuously reinvented itself over nearly fifty years.",
+          "While the live-action movie is slated for a 2027 release window, followers of the overarching property do not have to wait until that project drops to witness the franchise's next big theatrical arrival."
+        ]
+      },
+      {
+        "h": "Decades of Mecha Evolution",
+        "p": [
+          "Originating back in 1979 under creator Yoshiyuki Tomino, Mobile Suit Gundam quickly expanded past simple war tragedies into an enormous multimedia phenomenon. Over the decades, the intellectual property has branched into various distinct universes, ranging from fan favorites like Mobile Suit Gundam Wing to modern entries such as The Witch from Mercury.",
+          "The upcoming live-action undertaking featuring Sydney Sweeney will ground itself squarely within Tomino's initial continuity. Meanwhile, a completely different corner of the franchise is gearing up for its own cinematic return, complete with a fresh promotional trailer."
+        ]
+      },
+      {
+        "h": "The Rise of the SEED Universe",
+        "p": [
+          "First broadcast in 2002, Mobile Suit Gundam SEED revitalized the property as a 50-episode anime designed to honor roots while capturing a fresh audience. Featuring familiar mecha models and ideological conflicts blended with modern aesthetic choices, it cemented itself as a deeply enduring alternate universe.",
+          "The initial series eventually led into the successor project SEED Destiny, which completed its broadcast run in 2005. Though plans for a follow-up feature film remained stalled for years, the vision finally materialized in 2024."
+        ]
+      },
+      {
+        "h": "Box Office Triumph and the Interquel",
+        "p": [
+          "The 2024 film release achieved massive box office success, surpassing 1983's Mobile Suit Gundam III: Encounters in Space to become the highest-earning movie in the history of the intellectual property. Riding this wave of financial triumph, Bandai Namco chose to push forward with a brand-new interquel project.",
+          "Titled Mobile Suit Gundam SEED Freedom Zero, this animated feature bridges the gap directly between the events of SEED Destiny and the 2024 film. An official trailer has just been released to give audiences their very first look at the production."
+        ]
+      },
+      {
+        "h": "Plot Focus on Shinn Asuka and Friends",
+        "p": [
+          "The narrative follows protagonist Shinn Asuka as he struggles to find his footing and aids allies in recovering a stolen Gundam shortly after surviving the intense conclusion of the second series. The newly released trailer highlights Shinn alongside his love interest, Lunamaria Hawke, navigating hazardous battlefields.",
+          "Meanwhile, fellow universe regular Cagalli Athha works hard to unite disparate human factions by founding the peacekeeping organization known as COMPASS. These developments offer a welcome shift for enthusiasts who felt previous film entries sidelined characters like Shinn in favor of traditional leads Kira Yamato and Athrun Zala."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Release Dates",
+        "p": [
+          "The theatrical rollout for Mobile Suit Gundam SEED Freedom Zero is scheduled to kick off in Japan on January 15, 2027. Following that domestic premiere, North American enthusiasts will get their chance to experience the film in theaters during February."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A fresh trailer has debuted for Mobile Suit Gundam SEED Freedom Zero, an animated interquel arriving ahead of Sydney Sweeney's upcoming live-action Netflix adaptation. The film bridges the gap between SEED Destiny and the record-breaking 2024 movie, setting its sights on a Japanese theatrical release in January 2027 followed by North American screenings in February."
+        ]
+      }
+    ],
+    "facts": [
+      "Sydney Sweeney is starring in a live-action Netflix adaptation set in the Gundam universe scheduled for 2027.",
+      "Mobile Suit Gundam debuted in 1979 and was created by Yoshiyuki Tomino.",
+      "Mobile Suit Gundam SEED premiered as a 50-episode anime in 2002.",
+      "Mobile Suit Gundam SEED Destiny ran until 2005.",
+      "The franchise film released in 2024 became the IP's highest-grossing film ever, surpassing Mobile Suit Gundam III: Encounters in Space.",
+      "Mobile Suit Gundam SEED Freedom Zero opens in Japanese theaters on January 15, 2027, and in North America in February."
+    ],
+    "entities": {
+      "people": [
+        "Sydney Sweeney",
+        "Yoshiyuki Tomino",
+        "Shinn Asuka",
+        "Lunamaria Hawke",
+        "Cagalli Athha",
+        "Kira Yamato",
+        "Athrun Zala"
+      ],
+      "titles": [
+        "Mobile Suit Gundam",
+        "Euphoria",
+        "The White Lotus",
+        "Mobile Suit Gundam Wing",
+        "The Witch from Mercury",
+        "Mobile Suit Gundam SEED Freedom Zero",
+        "Mobile Suit Gundam SEED",
+        "SEED Destiny",
+        "Mobile Suit Gundam SEED Freedom",
+        "Mobile Suit Gundam III: Encounters in Space"
+      ]
+    },
+    "keywords": [
+      "Mobile Suit Gundam SEED Freedom Zero",
+      "Sydney Sweeney Gundam movie",
+      "Mobile Suit Gundam SEED Freedom",
+      "Shinn Asuka Lunamaria Hawke"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/sydney-sweeney-the-housemaid-streaming-success-hbo-max-r-rated-thriller.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "New Trailer Drops for Mobile Suit Gundam SEED Freedom Zero Ahead of Sydney Sweeney Netflix Project",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 19:59:37 GMT"
+  },
+  "sqg7u0": {
+    "id": "sqg7u0",
+    "type": "news",
+    "headline": "Hanuman Ansh Hero Shobhinaw Satyaa Speaks On 453 Crore Box Office Success And Producer Disputes",
+    "dek": "Lead actor Shobhinaw Satyaa reflects on the massive financial milestone of Hanuman Ansh, producer friction over credits, and its arrival on digital streaming platforms.",
+    "body": [
+      {
+        "h": "Introduction to the Blockbuster Run",
+        "p": [
+          "The low-budget spiritual drama Hanuman Ansh has emerged as one of the most commercially successful ventures in recent cinematic history. Made on a modest investment, the film defied expectations to rake in massive worldwide earnings.",
+          "As the project transitions to its digital phase, its unprecedented financial triumph continues to generate significant industry discussion and media attention."
+        ]
+      },
+      {
+        "h": "Budget Versus Collections",
+        "p": [
+          "Produced with a limited capital of 2 crore rupees, Hanuman Ansh went on to accumulate a staggering box office collection exceeding 453 crore rupees globally.",
+          "This extraordinary return on investment surpassed all early projections, establishing the film as a monumental commercial phenomenon."
+        ]
+      },
+      {
+        "h": "Lead Actor Stance on Money",
+        "p": [
+          "Addressing the overwhelming financial achievements, principal actor Shobhinaw Satyaa asserted that accumulating wealth was never the primary objective for the team.",
+          "He emphasized that commercial gain did not drive their creative efforts during the making of the picture and remains secondary to its spiritual impact."
+        ]
+      },
+      {
+        "h": "Behind the Scenes Producer Tensions",
+        "p": [
+          "Despite the celebratory atmosphere surrounding the box office numbers, reports emerged regarding internal disagreements among the film's producers.",
+          "Friction reportedly arose concerning publicity credit, marketing decisions, and how individual contributors were being recognized during the promotional phase."
+        ]
+      },
+      {
+        "h": "Management Structure and Rights",
+        "p": [
+          "To address internal discord, Swambhu Media Network issued an official statement outlining responsibilities, granting director Vishal Chaturvedi and producer Namrata Singh operational charge over public relations and marketing.",
+          "However, the formal rights for the feature remain jointly held by all four producers: Namrata Singh, Vishal Chaturvedi, Ragini Sona, and Anupriya Nagar, requiring unanimous approval for major decisions."
+        ]
+      },
+      {
+        "h": "Streaming Platform Premieres",
+        "p": [
+          "Following its theatrical run, Hanuman Ansh made its digital debut on SonyLIV in Hindi on November 27.",
+          "This rollout expanded further as the feature became accessible to audiences on Netflix in additional languages starting November 29."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Shobhinaw Satyaa discussed the journey of Hanuman Ansh, emphasizing that financial gain was never the primary goal despite the film earning 453 crore rupees globally on a 2 crore budget. He also addressed internal producer disagreements regarding publicity credits and the formation of a unified team approach as the movie transitions to SonyLIV and Netflix."
+        ]
+      }
+    ],
+    "facts": [
+      "Budget: 2 crore rupees",
+      "Worldwide box office collection: 453 crore rupees",
+      "Release date on SonyLIV: November 27",
+      "Release date on Netflix: November 29",
+      "Producers: Namrata Singh, Vishal Chaturvedi, Ragini Sona, Anupriya Nagar",
+      "Director: Vishal Chaturvedi",
+      "Actor: Shobhinaw Satyaa"
+    ],
+    "entities": {
+      "people": [
+        "Shobhinaw Satyaa",
+        "Vishal Chaturvedi",
+        "Namrata Singh",
+        "Ragini Sona",
+        "Anupriya Nagar"
+      ],
+      "titles": [
+        "Hanuman Ansh"
+      ]
+    },
+    "keywords": [
+      "Hanuman Ansh",
+      "Shobhinaw Satyaa",
+      "Hanuman Ansh box office collection",
+      "Vishal Chaturvedi"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0aeeda93f01-hanuman-ansh-actor-shobhinaw-satyaa-281017365-16x9.jpg",
+        "caption": "Hanuman Ansh Hero Shobhinaw Satyaa Speaks On 453 Crore Box Office Success And Producer Disputes",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-11-28T20:52:31Z"
+  },
+  "byuahj": {
+    "id": "byuahj",
+    "type": "news",
+    "headline": "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter",
+    "dek": "The Star Wars franchise is returning to the big screen with an original feature directed by Shawn Levy and starring Ryan Gosling.",
+    "body": [
+      {
+        "h": "The Return to the Big Screen",
+        "p": [
+          "The Star Wars universe is gearing up for its official return to theaters, bringing a brand new cinematic entry to audiences. This upcoming release follows a period where the iconic sci-fi franchise focused heavily on streaming platforms and television expansions. Fans have eagerly awaited a major theatrical spectacle since the last mainline feature concluded the previous saga arc.",
+          "The transition back to cinemas marks a significant strategy shift for the studio as they look to recapture the massive box office momentum that defined earlier decades of the space opera franchise. With a fresh theatrical release on the horizon, anticipation among moviegoers continues to build steadily."
+        ]
+      },
+      {
+        "h": "Recent Franchise Landscape",
+        "p": [
+          "Earlier in the year, the cinematic landscape saw the release of The Mandalorian and Grogu, which served as the franchise's first feature film appearance since The Rise of Skywalker in 2019. Although it initially had a quieter run in traditional theaters, the film found a massive streaming audience upon arriving on Disney Plus, where it consistently ranks among the most-watched titles globally.",
+          "In addition to feature films, the television space has experienced strong engagement. Prior to the aforementioned cinematic release, viewers turned to the animated series Maul — Shadow Lord. Disney demonstrated absolute confidence in the animated project by granting it a second-season renewal before a single episode debuted, though details regarding its premiere date remain unannounced."
+        ]
+      },
+      {
+        "h": "Introducing Star Wars: Starfighter",
+        "p": [
+          "The next major theatrical chapter is officially titled Star Wars: Starfighter, scheduled to launch on May 28, 2027. This upcoming sci-fi epic will arrive almost exactly one year after the theatrical run of The Mandalorian and Grogu, giving the franchise another opportunity to dominate the box office.",
+          "At the helm of the production is director Shawn Levy, known for his work on Deadpool & Wolverine. Meanwhile, the screenplay for this original cinematic installment was penned by writer Jonathan Tropper."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Characters",
+        "p": [
+          "The upcoming film boasts a high-profile ensemble cast led by Ryan Gosling, who recently headlined another major sci-fi release titled Project Hail Mary. Gosling is confirmed to portray a character named Kade Auberon within the new universe.",
+          "Supporting Gosling is a talented and expansive roster of actors, including Aaron Pierre, Amy Adams, Daniel Ings, Matt Smith, and Mia Goth. This diverse group brings considerable prestige to the project, heightening expectations for the ensemble's on-screen dynamic."
+        ]
+      },
+      {
+        "h": "Plot Details and Speculation",
+        "p": [
+          "Studio executives are keeping specific plot details strictly under wraps, but it has been confirmed that Starfighter will tell an original story featuring entirely new characters. The narrative is entirely unconnected to past events and previous entries within the franchise timeline.",
+          "Despite assurances that the story stands completely on its own, a portion of the fanbase continues to speculate about potential hidden connections to older projects or upcoming endeavors like Rey’s New Jedi Order movie. Regardless of these theories, official confirmation remains limited to the standalone nature of the narrative."
+        ]
+      },
+      {
+        "h": "Future Collaborations",
+        "p": [
+          "Beyond their work in a galaxy far, far away, the creative partnership between the director and the leading actor will continue shortly thereafter. Shawn Levy and Ryan Gosling are slated to reunite one year after Starfighter to work on a brand new Ghost Rider movie set within the Marvel Cinematic Universe.",
+          "That upcoming superhero feature is also expected to feature actor Connor Storrie, creating a notable bridge between major blockbuster franchises for the core creative team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Star Wars franchise is heading back to theaters with Star Wars: Starfighter, directed by Shawn Levy and starring Ryan Gosling as Kade Auberon. Scheduled for release on May 28, 2027, the film features an ensemble cast including Aaron Pierre, Amy Adams, Daniel Ings, Matt Smith, and Mia Goth, and will tell an original story unconnected to previous projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter is scheduled to launch on May 28, 2027.",
+      "Shawn Levy is the director of Star Wars: Starfighter.",
+      "Ryan Gosling stars in the film as a character named Kade Auberon.",
+      "Jonathan Tropper penned the script for Star Wars: Starfighter.",
+      "The supporting cast includes Aaron Pierre, Amy Adams, Daniel Ings, Matt Smith, and Mia Goth.",
+      "The Mandalorian and Grogu was released in theaters earlier, marking the first feature film since The Rise of Skywalker in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Adam Blevins",
+        "Shawn Levy",
+        "Ryan Gosling",
+        "Aaron Pierre",
+        "Amy Adams",
+        "Daniel Ings",
+        "Matt Smith",
+        "Mia Goth",
+        "Jonathan Tropper",
+        "Connor Storrie",
+        "Samuel L. Jackson",
+        "Harrison Ford"
+      ],
+      "titles": [
+        "The Mandalorian and Grogu",
+        "The Rise of Skywalker",
+        "Maul — Shadow Lord",
+        "Star Wars: Starfighter",
+        "Deadpool Wolverine",
+        "Project Hail Mary",
+        "Lanterns",
+        "Man of Steel",
+        "A Knight of the Seven Kingdoms",
+        "House of the Dragon",
+        "Pearl",
+        "Your Friends Neighbors",
+        "Attack of the Clones",
+        "Return of the Jedi",
+        "The Book of Boba Fett",
+        "Ghost Rider",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars",
+      "Star Wars Starfighter release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/star-wars-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 19:00:12 GMT"
   }
 };
