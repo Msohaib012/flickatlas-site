@@ -278554,5 +278554,360 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 20:14:00 +0000"
+  },
+  "xxs67f": {
+    "id": "xxs67f",
+    "type": "news",
+    "headline": "Shah Rukh Khan Lights Up Meta's House of Instagram in Mumbai with Star Power",
+    "dek": "The Bollywood icon took center stage at Meta's annual creator gathering in Mumbai, where he launched a new track from his upcoming movie King, recited poetry, and shared candid insights with filmmaker Karan Johar.",
+    "body": [
+      {
+        "h": "Superstar Headlines Meta's Annual Creator Gathering",
+        "p": [
+          "Bollywood icon Shah Rukh Khan served as the primary attraction at Meta's House of Instagram 2026 event hosted in Mumbai. The high-profile gathering convened more than 700 digital content creators from various parts of the country, blending social media culture with cinematic glamour.",
+          "The actor's presence elevated the scale of the annual convention, shifting the spotlight onto the intersection of mainstream entertainment and digital content creation. Attendees filled the venue, eager to catch a glimpse of the superstar as he took to the stage to interact with the audience."
+        ]
+      },
+      {
+        "h": "Unveiling the King Version of Daddy Cool",
+        "p": [
+          "A major highlight of the evening was the official launch of a new musical track titled Daddy Cool (King Version) originating from the actor's forthcoming film. The energetic number marks a significant onscreen reunion between Shah Rukh Khan and Kareena Kapoor Khan after a gap of fifteen years.",
+          "The two prominent stars previously shared screen space in the 2011 release Ra.One. Their latest collaboration brings them back together for a dance sequence in the upcoming project, generating excitement among fans across social media platforms."
+        ]
+      },
+      {
+        "h": "Poetic Interlude and Iconic Gestures",
+        "p": [
+          "During an impromptu segment on stage, the actor showcased his appreciation for contemporary literature by reciting a piece titled Ankhen, authored by noted spoken word artist Nayab Midha. Demonstrating his familiarity with the work, he recited the verses line by line to the captivated audience.",
+          "Adding to the memorable moments of the night, Khan also obliged the crowd by striking his signature arms-wide-open pose. Fans immediately raised their mobile phones to record the gesture, turning the stage appearance into a celebration of his enduring cinematic persona."
+        ]
+      },
+      {
+        "h": "Candid Conversation With Karan Johar",
+        "p": [
+          "The evening featured an engaging dialogue between Shah Rukh Khan and filmmaker Karan Johar, providing a personal window into the actor's everyday life. During their chat, Khan mentioned how his youngest son, AbRam, frequently introduces him to modern Gen Z expressions such as aura farming.",
+          "The conversation also touched upon deeper themes, including the nature of heartbreak and the importance of generosity. The actor encouraged the assembled digital creators to incorporate giving as a core component of their creative pursuits."
+        ]
+      },
+      {
+        "h": "Reflecting on Fandom and Kingdom of Love",
+        "p": [
+          "While discussing his long-standing bond with admirers, the superstar reflected on the deep-rooted affection he receives from the public. Rather than viewing his supporters through a conventional lens, he remarked that he possesses a kingdom of love instead of a standard fan base.",
+          "This philosophy underlined his ongoing commitment to forging meaningful, lasting connections with his audience, reinforcing a relationship that has spanned decades of cinematic history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan attended Meta's House of Instagram event in Mumbai on November 27, 2026, where he unveiled a new song from his upcoming film King and interacted with hundreds of creators. Alongside conversing with Karan Johar and reciting poetry, the actor celebrated his enduring connection with fans."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan attended Meta's House of Instagram 2026 in Mumbai on November 27, 2026.",
+      "The event brought together more than 700 content creators from across the country.",
+      "Shah Rukh Khan unveiled the song Daddy Cool (King Version) from his upcoming film King.",
+      "The song marks a reunion between Shah Rukh Khan and Kareena Kapoor Khan 15 years after Ra.One in 2011.",
+      "Shah Rukh Khan recited the poem Ankhen by Nayab Midha.",
+      "Karan Johar engaged in a conversation with Shah Rukh Khan on stage.",
+      "Shah Rukh Khan's youngest son is named AbRam."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Karan Johar",
+        "Kareena Kapoor Khan",
+        "Nayab Midha",
+        "AbRam",
+        "Rohit Panikker",
+        "Tom Hanks",
+        "Aamir Khan",
+        "Ayushmann",
+        "Sharvari"
+      ],
+      "titles": [
+        "King",
+        "Daddy Cool",
+        "Ra.One",
+        "Ankhen",
+        "Laal Singh Chaddha",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan House of Instagram",
+      "Daddy Cool King Version song",
+      "King movie Shah Rukh Khan Kareena Kapoor",
+      "Shah Rukh Khan Karan Johar Meta event"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/king21795864474.jpg",
+        "caption": "Shah Rukh Khan Lights Up Meta's House of Instagram in Mumbai with Star Power",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-28T16:48:10+05:30"
+  },
+  "1hf7p0n": {
+    "id": "1hf7p0n",
+    "type": "news",
+    "headline": "Gunmaaster G9 Day 2 Box Office: Emraan Hashmi Starrer Inches Closer To Rs 10 Crore Milestone",
+    "dek": "Emraan Hashmi's action thriller Gunmaaster G9 witnessed an upward trend on its second day at the box office, registering a 19.2 per cent jump and moving closer to the Rs 10 crore India net milestone.",
+    "body": [
+      {
+        "h": "Initial Performance And Day 2 Upward Trend",
+        "p": [
+          "Emraan Hashmi's action thriller Gunmaaster G9 is showing signs of improvement at the box office. After opening its theatrical run on a modest note, the action thriller witnessed an upward trend on its second day, registering a noticeable jump in India net collections.",
+          "The film has now moved closer to the Rs 10 crore milestone, giving it some positive momentum heading into its first weekend. With Saturday and Sunday expected to play a crucial role in determining its theatrical prospects, the big question is whether Gunmaaster G9 can capitalise on the weekend advantage and draw more moviegoers to theatres."
+        ]
+      },
+      {
+        "h": "Breakdown Of Earnings And Show Metrics",
+        "p": [
+          "As per Sacnilk, the action thriller collected a net of Rs 4.35 crore in India on Day 2, registering a 19.2 per cent jump compared to its opening-day earnings. With this, the film's total India net collection has reached Rs 8 crore.",
+          "The film recorded its Day 2 collections across 7,591 shows, averaging Rs 5,730 per show. Its India gross collection currently stands at Rs 9.50 crore while the overseas market contributed Rs 50 lakh on the second day, taking the film's total overseas gross to Rs 80 lakh and its worldwide gross collection to Rs 10.30 crore."
+        ]
+      },
+      {
+        "h": "Weekend Projections And Growth Potential",
+        "p": [
+          "With a noticeable improvement on Day 2, Gunmaaster G9 has moved closer to the Rs 10 crore India net milestone. The first weekend will be crucial for the film as it looks to build on the momentum and attract a larger audience over Saturday and Sunday.",
+          "The key question now is whether Emraan Hashmi's action thriller can sustain its upward trajectory and register another significant jump over the weekend. A strong showing on Saturday and Sunday could give the film a much-needed boost and strengthen its position at the box office."
+        ]
+      },
+      {
+        "h": "Plot And Character Overview",
+        "p": [
+          "Directed by Aditya Datt, Gunmaaster G9 is a 2026 Hindi action thriller starring Emraan Hashmi as Eeshwar, a former gangster and hitman who leaves behind his violent past to lead a peaceful life on a dairy farm with his family.",
+          "However, his attempts at a fresh start are disrupted when a ruthless syndicate led by Desu threatens his loved ones, forcing him to return to his dangerous ways."
+        ]
+      },
+      {
+        "h": "Star Cast And Release Date",
+        "p": [
+          "Alongside the lead actor, the film also features Genelia Deshmukh, Aparshakti Khurana, Avneet Kaur and Inayat Verma in pivotal roles.",
+          "The film was officially released in cinemas on November 27, 2026, setting the stage for its current theatrical run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's action thriller Gunmaaster G9 saw a 19.2 per cent jump in its India net collection on Day 2, bringing its total India net collection to Rs 8 crore. Directed by Aditya Datt and released on November 27, 2026, the film is now eyeing the Rs 10 crore milestone as it enters its first weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 released in cinemas on November 27, 2026.",
+      "The film collected a net of Rs 4.35 crore in India on Day 2.",
+      "Day 2 collections represented a 19.2 per cent jump compared to opening-day earnings.",
+      "The total India net collection reached Rs 8 crore by Day 2.",
+      "Day 2 collections were recorded across 7,591 shows, averaging Rs 5,730 per show.",
+      "India gross collection stands at Rs 9.50 crore.",
+      "Overseas market contributed Rs 50 lakh on the second day, taking total overseas gross to Rs 80 lakh.",
+      "Worldwide gross collection reached Rs 10.30 crore.",
+      "The film is directed by Aditya Datt.",
+      "The film stars Emraan Hashmi as Eeshwar, alongside Genelia Deshmukh, Aparshakti Khurana, Avneet Kaur, and Inayat Verma."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Aditya Datt",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Avneet Kaur",
+        "Inayat Verma",
+        "Eeshwar",
+        "Desu"
+      ],
+      "titles": [
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Emraan Hashmi Gunmaaster G9",
+      "Gunmaaster G9 Day 2 collection",
+      "Gunmaaster G9 movie release"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156580940,thumbsize-288036,width-1280,height-720,resizemode-75/156580940.jpg",
+        "caption": "Gunmaaster G9 Day 2 Box Office: Emraan Hashmi Starrer Inches Closer To Rs 10 Crore Milestone",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-28T22:52:13Z"
+  },
+  "o2v057": {
+    "id": "o2v057",
+    "type": "news",
+    "headline": "Will Trent Dominates Streaming Charts After Landing on Netflix",
+    "dek": "The Ramón Rodríguez crime drama pulled in massive viewership numbers on Netflix, giving ABC a major promotional boost ahead of its upcoming season.",
+    "body": [
+      {
+        "h": "The Netflix Effect Takes Hold of Will Trent",
+        "p": [
+          "The phenomenon of broadcast television shows finding a massive second wave of popularity on Netflix is well documented across the entertainment industry. Following in the footsteps of previous network hits, the crime drama Will Trent has officially entered this lucrative ecosystem. Thanks to a strategic licensing agreement between Disney and Netflix, the series has managed to capture an entirely fresh audience beyond its traditional home.",
+          "The timing of this digital expansion could not be more advantageous for the network. By introducing the back catalog to a massive subscriber base just two months before new television episodes air, the platform essentially functions as a powerful marketing engine. This mirrors previous distribution victories where older broadcast libraries experienced unexpected surges in popularity."
+        ]
+      },
+      {
+        "h": "Impressive Nielsen Streaming Numbers",
+        "p": [
+          "During the week of November 9 to 15, the series pulled in an impressive 574 million minutes viewed, according to Nielsen's acquired-series chart data. This viewership volume secured the program the No. 8 spot among all acquired titles on streaming services during that specific tracking period. Notably, it managed to edge out long-running favorites while landing just behind established animated fixtures.",
+          "The sudden surge in viewership arrived almost immediately after the first four seasons became available on the platform on November 3. Comprising 59 hour-long episodes, this initial drop gave viewers plenty of content to binge, helping the procedural quickly climb the charts and secure a spot in the overall top ten alongside other popular broadcast acquisitions."
+        ]
+      },
+      {
+        "h": "Background of the Karin Slaughter Adaptation",
+        "p": [
+          "The narrative foundation of the show stems from the bestselling novels written by author Karin Slaughter. The television adaptation centers on a special agent working for the Georgia Bureau of Investigation who utilizes an unusually sharp observational mind to close difficult cases. Shaped by a rough upbringing in Atlanta's foster system and severe dyslexia, the protagonist possesses a unique perspective that allows him to solve crimes at an unmatched rate.",
+          "Throughout its broadcast run, the show has relied on a familiar procedural framework elevated by a distinctive lead performance. This winning combination has successfully kept the program among the most-watched dramas on its original network for four consecutive seasons, establishing a loyal fanbase that is now expanding exponentially through digital platforms."
+        ]
+      },
+      {
+        "h": "The Disney and Netflix Licensing Strategy",
+        "p": [
+          "The inclusion of the crime series was part of a broader nonexclusive Disney pact that also introduced other popular intellectual properties and Pixar titles to the streaming service. Industry analysts view this distribution move as increasingly shrewd, particularly given how well network shows translate to subscription video-on-demand algorithms. Because the platform continuously surfaces these older seasons to users, acquired procedurals tend to build momentum steadily over several weeks.",
+          "For the studio behind the production, leveraging a competitor's immense subscriber base to drive awareness has proven to be a highly effective modern playbook. By making earlier seasons easily accessible, they successfully onboard new viewers who might never have tuned in during the original broadcast windows on traditional television."
+        ]
+      },
+      {
+        "h": "Context Within the Wider Streaming Landscape",
+        "p": [
+          "The competitive streaming charts for that November week highlighted just how dominant broadcast and cable libraries continue to be on digital platforms. Alongside the success of the Ramón Rodríguez vehicle, another broadcast stalwart titled The Neighborhood also cracked the overall top ten by posting 584 million minutes viewed. Meanwhile, other powerhouse library titles continued to pull in billions of minutes, demonstrating the immense consumer appetite for long-running episodic television.",
+          "While reaching the absolute peak of the streaming charts remains an elite achievement reserved for rare breakout hits, a top-ten debut against massive series catalogs indicates strong underlying demand. The broad reach of these platforms ensures that legacy network properties can find new life and sustained cultural relevance long after their initial broadcast windows close."
+        ]
+      },
+      {
+        "h": "Anticipation for Season Five on ABC",
+        "p": [
+          "The streaming milestone provides the network with plenty of cause for celebration ahead of the show's return. The network previously renewed the hit drama for a fifth season, scheduling the upcoming episodes to premiere on January 5, 2027, in a premium Tuesday primetime slot. This strategic scheduling positions the series to capitalize fully on the expanded viewer base cultivated during its digital run.",
+          "Industry observers anticipate that the incoming audience tuning into the January premiere will be meaningfully larger than the cohort that concluded the previous season in May. By effectively utilizing digital platforms as a discovery funnel, the creative team has successfully positioned the property for its strongest television season yet."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The crime drama Will Trent secured 574 million minutes viewed on Netflix during its debut week following a licensing deal between Disney and the streaming platform. This digital exposure provides a significant promotional boost for the series ahead of its fifth-season premiere on ABC scheduled for January 5, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Will Trent pulled in 574 million minutes viewed during the week of November 9 to 15.",
+      "The show landed on Netflix on November 3.",
+      "The first four seasons comprise 59 hour-long episodes.",
+      "The series is scheduled to return for a fifth season on January 5, 2027.",
+      "The Neighborhood posted 584 million minutes viewed the same week."
+    ],
+    "entities": {
+      "people": [
+        "Ramón Rodríguez",
+        "Karin Slaughter"
+      ],
+      "titles": [
+        "Will Trent",
+        "The Neighborhood",
+        "Suits",
+        "Percy Jackson",
+        "Bob's Burgers",
+        "Family Guy",
+        "Grey's Anatomy",
+        "From"
+      ]
+    },
+    "keywords": [
+      "Will Trent",
+      "Ramón Rodríguez",
+      "Karin Slaughter",
+      "Netflix streaming numbers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/will-trent.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Will Trent Dominates Streaming Charts After Landing on Netflix",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 20:55:33 GMT"
+  },
+  "1juzhd4": {
+    "id": "1juzhd4",
+    "type": "news",
+    "headline": "Sai Pallavi Breaks Silence on Backlash Over Her Portrayal of Sita in Ramayana",
+    "dek": "Actor Sai Pallavi addresses the intense online trolling and casting controversies surrounding her role as Sita in Namit Malhotra's record-breaking film Ramayana.",
+    "body": [
+      {
+        "h": "Addressing the Backlash",
+        "p": [
+          "Actor Sai Pallavi has finally spoken out about the severe criticism and online trolling she faced for essaying the role of Mata Sita in the blockbuster film Ramayana. While the mythological epic has been shattering box office records, its creative choices and casting decisions have drawn sharp reactions from various corners. Viewers and critics expressed mixed feelings about the interpretation of the character, leading to widespread debates online.",
+          "The controversy primarily centered on two aspects: Sai Pallavi's casting as Sita and the depiction of the character as a warrior. While Valmiki's Ramayana does not feature Sita in a warrior avatar, the filmmakers drew inspiration from multiple texts, including the Adbhuta Ramayana, which presents a fiercer version of the deity. This fusion of sources provoked significant debate among audiences and film fraternity members alike."
+        ]
+      },
+      {
+        "h": "Criticism from Industry Figures",
+        "p": [
+          "Several notable names from the entertainment industry voiced their reservations regarding the film's portrayal and casting. Veteran actors like Mukesh Khanna and Deepika Chikhliya questioned the decision to depict Mata Sita in a warrior-like persona. At the same time, Tanishaa Mukerji raised objections to Sai Pallavi playing the role, stating that while the actor is exceptionally talented, she did not fit the traditional image of Sita.",
+          "Despite the chorus of dissenting voices, the film forged ahead, capturing massive public attention. The debate highlighted the deep cultural attachment audiences hold toward mythological figures, making any creative deviation a subject of intense public scrutiny and emotional discussion across social media platforms."
+        ]
+      },
+      {
+        "h": "Sai Pallavi's Perspective on Trolling",
+        "p": [
+          "Opening up about the online negativity during an appearance on Barkha Dutt's YouTube channel Mojo Story, Sai Pallavi shared how she navigates public scrutiny. She noted that she is well aware of the discussions surrounding her appearance and what critics believe the character's aesthetic should be. However, she emphasized the importance of emotional resilience when facing harsh commentary.",
+          "The actor asserted that if external opinions shake someone to their core, it points to a need for inner strength. Expressing full confidence in herself, she stated that public opinions remain just opinions. According to her, building personal fortitude allows an individual to either confront the world head-on or simply ignore the noise."
+        ]
+      },
+      {
+        "h": "Box Office Triumph and Records",
+        "p": [
+          "While the creative choices sparked controversy, Namit Malhotra's Ramayana has achieved monumental financial success at the global box office. Within 23 days of its theatrical run, the epic accumulated approximately 1790 crores worldwide, positioning itself to comfortably cross the 1800-crore milestone by its 24th day.",
+          "The film's theatrical journey continues to expand beyond domestic markets. Plans are underway to release the movie in several Asian countries next year, including China, Japan, Russia, and South Korea, leaving industry observers keenly watching its final lifetime collection."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Sai Pallavi has publicly responded to the heavy criticism and casting controversies surrounding her portrayal of Sita as a warrior in Namit Malhotra's film Ramayana. Despite industry pushback from figures like Mukesh Khanna and Tanishaa Mukerji over the creative liberties taken with the epic, the movie has achieved staggering box office success, nearing the 1800-crore mark globally."
+        ]
+      }
+    ],
+    "facts": [
+      "Sai Pallavi appeared on Barkha Dutt's YouTube channel Mojo Story to discuss the trolling.",
+      "The film Ramayana was produced by Namit Malhotra.",
+      "Mukesh Khanna and Deepika Chikhliya questioned the warrior portrayal of Sita.",
+      "Tanishaa Mukerji questioned Sai Pallavi's casting as Sita.",
+      "Ramayana earned approximately 1790 crores worldwide in 23 days."
+    ],
+    "entities": {
+      "people": [
+        "Sai Pallavi",
+        "Namit Malhotra",
+        "Barkha Dutt",
+        "Mukesh Khanna",
+        "Deepika Chikhliya",
+        "Tanishaa Mukerji"
+      ],
+      "titles": [
+        "Ramayana",
+        "Valmiki Ramayana",
+        "Adbhuta Ramayana"
+      ]
+    },
+    "keywords": [
+      "Sai Pallavi Ramayana",
+      "Sai Pallavi Sita trolling",
+      "Ramayana box office collection",
+      "Namit Malhotra Ramayana film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0ae8734b810-sai-pallavi-284257811-16x9.jpg",
+        "caption": "Sai Pallavi Breaks Silence on Backlash Over Her Portrayal of Sita in Ramayana",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-11-28T22:52:13Z"
   }
 };

@@ -25,11 +25,11 @@
    "detail": "validated 219 rows; 1 staging files changed"
   },
   "moviemint_boxoffice": {
-   "last_attempt_at": "2026-11-27T21:57:55Z",
-   "last_run": "2026-11-27T21:57:55Z",
+   "last_attempt_at": "2026-11-28T22:57:17Z",
+   "last_run": "2026-11-28T22:57:17Z",
    "last_status": "failed",
    "last_success": "2026-11-10T08:58:18Z",
-   "consecutive_failures": 17,
+   "consecutive_failures": 18,
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
@@ -41,11 +41,11 @@
    "detail": "invalid release_dates response for 1816491"
   },
   "wp_boxoffice": {
-   "last_attempt_at": "2026-11-28T15:59:12Z",
-   "last_run": "2026-11-28T15:59:12Z",
+   "last_attempt_at": "2026-11-28T22:52:17Z",
+   "last_run": "2026-11-28T22:52:17Z",
    "last_status": "failed",
    "last_success": "2026-11-13T12:53:06Z",
-   "consecutive_failures": 55,
+   "consecutive_failures": 56,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
@@ -57,11 +57,11 @@
    "detail": "validated 101 rows; 0 staging files changed"
   },
   "filmibeat_boxoffice": {
-   "last_attempt_at": "2026-11-28T15:59:14Z",
-   "last_run": "2026-11-28T15:59:14Z",
+   "last_attempt_at": "2026-11-28T22:57:20Z",
+   "last_run": "2026-11-28T22:57:20Z",
    "last_status": "failed",
    "last_success": "2026-11-12T06:55:58Z",
-   "consecutive_failures": 60,
+   "consecutive_failures": 61,
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-11-28T20:59:37Z"
+ "updated_at": "2026-11-28T22:57:20Z"
 }
