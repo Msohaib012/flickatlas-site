@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-11-28T20:59:49Z",
+  "generated": "2026-11-28T22:01:11Z",
   "realtime": {
-    "active_users": 1
+    "active_users": 0
   },
   "today": {
     "users": 0,
@@ -11,10 +11,10 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 235,
-    "pageviews": 301,
-    "sessions": 243,
-    "avg_session_seconds": 22.5
+    "users": 238,
+    "pageviews": 304,
+    "sessions": 246,
+    "avg_session_seconds": 22.3
   },
   "top_pages": [
     {
@@ -32,8 +32,8 @@
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 12,
-      "avg_time_seconds": 3.7
+      "views": 13,
+      "avg_time_seconds": 3.8
     },
     {
       "path": "/movie",
@@ -55,6 +55,12 @@
     },
     {
       "path": "/movie",
+      "title": "A Dog's Perfect Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+      "views": 3,
+      "avg_time_seconds": 4.8
+    },
+    {
+      "path": "/movie",
       "title": "Bhooth Bangla (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
       "views": 3,
       "avg_time_seconds": 12.8
@@ -70,20 +76,14 @@
       "title": "Resident Evil (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
       "views": 3,
       "avg_time_seconds": 6.1
-    },
-    {
-      "path": "/movie",
-      "title": "Sisu: Road to Revenge (2025) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 3,
-      "avg_time_seconds": 16.6
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 227,
-      "users": 223
+      "sessions": 230,
+      "users": 226
     },
     {
       "source": "google",
@@ -127,7 +127,7 @@
     },
     {
       "country": "China",
-      "users": 17
+      "users": 19
     },
     {
       "country": "India",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 200
+      "users": 201
     },
     {
       "device": "mobile",
-      "users": 35
+      "users": 37
     }
   ],
   "per_post": {}

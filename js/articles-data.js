@@ -278136,5 +278136,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 19:00:12 GMT"
+  },
+  "dqbhay": {
+    "id": "dqbhay",
+    "type": "news",
+    "headline": "Ramayana Box Office: Ranbir Kapoor and Yash Film Cross Rs 1,000 Crore Milestone Across Languages",
+    "dek": "The mythological epic Ramayana enters its fourth theatrical week with a cumulative reported collection surpassing Rs 1,000 crore, fueled by strong Hindi and South Indian market performances.",
+    "body": [
+      {
+        "h": "Reaching the Rs 1,000 Crore Milestone",
+        "p": [
+          "The theatrical run of Ramayana has officially crossed the coveted Rs 1,000 crore mark at the Indian box office, establishing itself as one of the standout cinematic successes of 2026. Entering its fourth week in theaters, the movie continues to draw crowds despite a reduction in screen counts.",
+          "Even with competition from newer Friday releases like Yeh Prem Mol Liya and Gunmaaster G9 on November 27, the epic successfully maintained its strong footing. The Hindi version alone added Rs 5 crore on Friday in Week 4, driving its overall reported collection to Rs 786.76 crore."
+        ]
+      },
+      {
+        "h": "Release Background and Cast",
+        "p": [
+          "Ramayana: Part 1 made its theatrical debut in India on November 5, bringing a grand visual retelling of the timeless mythological epic to the big screen. The narrative centers on the journey of Lord Rama and the historic battle between good and evil.",
+          "The ambitious production features a prominent cast, with Ranbir Kapoor starring as Rama, Yash taking on the role of Ravana, and Sai Pallavi appearing as Sita. Meanwhile, the makers have already looked ahead, scheduling Ramayana: Part 2 for release during Diwali 2028."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "While the Hindi market forms the core of the film's financial success, the regional South Indian language versions have played a vital role in pushing the cumulative earnings past the milestone. Together, the Kannada, Telugu, Tamil, and Malayalam versions contributed Rs 237.75 crore in their first three weeks.",
+          "Combined with the Hindi net collections, the reported cumulative total reaches Rs 1,024.51 crore across different reporting windows. Across the four South Indian markets, Week 1 brought in a combined Rs 134.30 crore, followed by Rs 73.65 crore in Week 2, and Rs 29.80 crore in Week 3."
+        ]
+      },
+      {
+        "h": "Kannada Version Leads Regional Markets",
+        "p": [
+          "Among all South Indian language versions, the Kannada adaptation emerged as the highest earner, accumulating Rs 83.52 crore net over three weeks. The state witnessed a thunderous opening, contributing Rs 53.43 crore in the first week alone.",
+          "Following the massive opening week, the Kannada version maintained steady momentum with an additional Rs 22.03 crore in Week 2 and Rs 8.06 crore during Week 3, cementing its dominance in Karnataka."
+        ]
+      },
+      {
+        "h": "Telugu and Tamil Contributions",
+        "p": [
+          "The Telugu version secured the second position among regional markets, netting Rs 60.72 crore across three weeks. Although its numbers dipped following a strong Rs 43.50 crore opening week, it added Rs 14.06 crore in Week 2 and Rs 3.16 crore in Week 3.",
+          "Meanwhile, the Tamil version delivered steady figures throughout its run, totaling Rs 46.72 crore net in three weeks. It collected Rs 20.83 crore in its first week, Rs 18.32 crore in its second week, and Rs 7.57 crore in its third week."
+        ]
+      },
+      {
+        "h": "Malayalam Version and Market Comparison",
+        "p": [
+          "The Malayalam version of Ramayana closely matched and slightly surpassed the Tamil figures in cumulative reports, ending its three-week run with Rs 46.79 crore net. After opening with Rs 16.54 crore, it grew in its second week to Rs 19.24 crore and held firm with Rs 11.01 crore in Week 3.",
+          "In terms of broader trade comparisons, the film's Rs 1,024.51 crore combined reported tally places it in a similar ballpark to Dhurandhar 2: The Revenge, which recorded Rs 1,023.77 crore net in India by Day 19, though both figures stem from different reporting windows."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has officially crossed the Rs 1,000 crore mark at the Indian box office during its fourth week in theaters. Driven by a massive Hindi contribution and strong regional performances across Kannada, Telugu, Tamil, and Malayalam markets, the Ranbir Kapoor and Yash-starrer highlights the wide-ranging theatrical appeal of the mythological adaptation."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana crossed Rs 1,000 crore at the Indian box office in three weeks.",
+      "The film entered its fourth week in theaters in late November 2026.",
+      "The Hindi version collected Rs 786.76 crore.",
+      "The South Indian versions contributed a combined Rs 237.75 crore in their first three weeks.",
+      "The cumulative reported total stands at Rs 1,024.51 crore.",
+      "Yeh Prem Mol Liya and Gunmaaster G9 released on November 27, 2026.",
+      "The Hindi version collected Rs 5 crore on Friday in Week 4.",
+      "Ramayana: Part 1 released in India on November 5, 2026.",
+      "The Kannada version earned Rs 83.52 crore net in three weeks, with a first-week collection of Rs 53.43 crore, Week 2 of Rs 22.03 crore, and Week 3 of Rs 8.06 crore.",
+      "The Telugu version earned Rs 60.72 crore net in three weeks, with Week 1 at Rs 43.50 crore, Week 2 at Rs 14.06 crore, and Week 3 at Rs 3.16 crore.",
+      "The Tamil version earned Rs 46.72 crore net in three weeks, with Week 1 at Rs 20.83 crore, Week 2 at Rs 18.32 crore, and Week 3 at Rs 7.57 crore.",
+      "The Malayalam version earned Rs 46.79 crore net in three weeks, with Week 1 at Rs 16.54 crore, Week 2 at Rs 19.24 crore, and Week 3 at Rs 11.01 crore.",
+      "Combined South Indian collections across four versions were Rs 134.30 crore in Week 1, Rs 73.65 crore in Week 2, and Rs 29.80 crore in Week 3.",
+      "Dhurandhar 2: The Revenge collected Rs 1,023.77 crore net in India by Day 19.",
+      "Ramayana: Part 2 is scheduled for release during Diwali 2028."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Taran Adarsh",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Ramayana: Part 1",
+        "Ramayana: Part 2",
+        "Dhurandhar 2: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Hindi and South collection",
+      "Ramayana Rs 1000 crore milestone"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156579886,thumbsize-741784,width-1280,height-720,resizemode-75/156579886.jpg",
+        "caption": "Ramayana Box Office: Ranbir Kapoor and Yash Film Cross Rs 1,000 Crore Milestone Across Languages",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-28T21:51:09Z"
+  },
+  "1hk2uqe": {
+    "id": "1hk2uqe",
+    "type": "news",
+    "headline": "Cameroon's 'House of the Wind' Wins Top Honor at the Marrakech Film Festival",
+    "dek": "Auguste Bernard Kouemo Yanghu's acclaimed debut feature secured the prestigious Étoile d’Or at the 23rd edition of the Moroccan festival, which celebrated a record-breaking year with nearly 50,000 attendees.",
+    "body": [
+      {
+        "h": "The Festival's Grand Triumph",
+        "p": [
+          "The recent edition of the Marrakech Film Festival concluded with a major victory for international cinema as Auguste Bernard Kouemo Yanghu's debut feature claimed the grand prize. Titled 'House of the Wind', the motion picture earned the festival's highest honor, the Étoile d’Or.",
+          "The winning film tells the narrative of an elderly woman who constructs a dwelling in hopes of drawing her children back from Europe, only to find her perspective shifted by an unexpected bond with a neighbor. The leading role is brought to life by Josette Kwanya, whose performance anchors the moving exploration of aging and isolation."
+        ]
+      },
+      {
+        "h": "Praise From the Jury",
+        "p": [
+          "The international jury responsible for selecting the winner was led by Academy Award-winning French actress Marion Cotillard. The panel reached a unanimous decision regarding the top award, expressing deep admiration for the film's gentle tone and precise direction.",
+          "Cotillard highlighted that the narrative centers on those who remain behind rather than those who depart. She commended the production for celebrating human connection and small acts of kindness through simple and graceful storytelling."
+        ]
+      },
+      {
+        "h": "Additional Competition Winners",
+        "p": [
+          "Several other notable international titles received recognition during the awards ceremony. Mexican filmmaker Fernanda Tovar secured a jury prize for 'Sad Girlz', a summer-set feature examining teenagers processing a traumatic experience.",
+          "A special mention went to 'Ben’Imana', directed by Marie-Clémentine Dusabejambo, which explores themes of reconciliation and forgiveness within the context of post-genocide Rwanda."
+        ]
+      },
+      {
+        "h": "Directing and Acting Honors",
+        "p": [
+          "The accolade for best director was presented to Rafiki Fariala for 'Congo Boy'. The coming-of-age drama follows a young refugee in a conflict-ridden country striving to fulfill his musical aspirations.",
+          "In the acting categories, the best actress distinction was shared jointly by Maria Nakouzi and Rym Mroue for their work in the Lebanese heist thriller 'Furies'. Meanwhile, the best actor award was given to Béonard Monteau for his portrayal in Gessica Généus' biblical reimagining, 'Marie Madeleine'."
+        ]
+      },
+      {
+        "h": "A Star-Studded Jury Panel",
+        "p": [
+          "Marion Cotillard was joined on the nine-member judging panel by a diverse group of prominent global filmmakers and actors. The esteemed roster included Emma Mackey, Vicky Krieps, Claes Bang, Gilles Lellouche, Kaouther Ben Hania, Andrew Haigh, Ramata-Toulaye Sy, and Saïd Hamich Benlarbi.",
+          "This collective brought extensive international perspective to the evaluation process, reviewing a competitive slate of diverse global storytelling."
+        ]
+      },
+      {
+        "h": "Record Attendance and Festival Growth",
+        "p": [
+          "Festival coordinator Ali Hajji reflected on the event's success following the conclusion of the 23rd edition. He pointed to a growing maturity in the event's artistic direction and its strengthening bond with local audiences.",
+          "The festival achieved a milestone in turnout, drawing close to 50,000 moviegoers and building upon previous records. Hajji emphasized that the true measure of success lies in the audience's willingness to engage with unfamiliar films by emerging creators."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Auguste Bernard Kouemo Yanghu's debut feature 'House of the Wind' won the Étoile d’Or at the Marrakech Film Festival, as announced by a jury led by Marion Cotillard. The event also honored films such as 'Sad Girlz', 'Congo Boy', 'Furies', and 'Marie Madeleine' during a record-breaking year for attendance."
+        ]
+      }
+    ],
+    "facts": [
+      "House of the Wind won the Étoile d’Or at the Marrakech Film Festival.",
+      "Auguste Bernard Kouemo Yanghu directed House of the Wind.",
+      "Josette Kwanya stars in House of the Wind as an elderly woman.",
+      "Marion Cotillard led the Marrakech Film Festival jury.",
+      "Fernanda Tovar directed Sad Girlz.",
+      "Marie-Clémentine Dusabejambo directed Ben’Imana.",
+      "Rafiki Fariala won best director for Congo Boy.",
+      "Maria Nakouzi and Rym Mroue won best actress for Furies.",
+      "Béonard Monteau won best actor for Marie Madeleine.",
+      "The 23rd edition of the Marrakech Film Festival drew close to 50,000 attendees."
+    ],
+    "entities": {
+      "people": [
+        "Auguste Bernard Kouemo Yanghu",
+        "Josette Kwanya",
+        "Marion Cotillard",
+        "Fernanda Tovar",
+        "Marie-Clémentine Dusabejambo",
+        "Rafiki Fariala",
+        "Bradley Fiomona",
+        "Murtada Elfadl",
+        "Maria Nakouzi",
+        "Rym Mroue",
+        "Rami Kodeih",
+        "Béonard Monteau",
+        "Gessica Généus",
+        "Emma Mackey",
+        "Vicky Krieps",
+        "Claes Bang",
+        "Ruben Östlund",
+        "Gilles Lellouche",
+        "Kaouther Ben Hania",
+        "Andrew Haigh",
+        "Ramata-Toulaye Sy",
+        "Saïd Hamich Benlarbi",
+        "Ali Hajji"
+      ],
+      "titles": [
+        "House of the Wind",
+        "La Vie en Rose",
+        "Sad Girlz",
+        "Ben’Imana",
+        "Congo Boy",
+        "We, Students!",
+        "Furies",
+        "Marie Madeleine",
+        "Sex Education",
+        "Barbie",
+        "Phantom Thread",
+        "The Square",
+        "Beating Hearts",
+        "The Voice of Hind Rajab",
+        "All of Us Strangers",
+        "Banel Adama",
+        "Return to Bollene"
+      ]
+    },
+    "keywords": [
+      "House of the Wind film",
+      "Marrakech Film Festival awards",
+      "Auguste Bernard Kouemo Yanghu",
+      "Marion Cotillard Marrakech jury"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/House-of-the-Wind.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Cameroon's 'House of the Wind' Wins Top Honor at the Marrakech Film Festival",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 20:45:04 +0000"
+  },
+  "11bajf0": {
+    "id": "11bajf0",
+    "type": "news",
+    "headline": "IFFI 2026 Concludes With Starry Ceremony in Goa as Kantara Chapter 1 and Made In India Take Top Honours",
+    "dek": "The 57th edition of the International Film Festival wrapped up in Goa with Portuguese film Aqui winning the Golden Peacock and honors going to Rishab Shetty, Made In India, and Hanuman Ansh.",
+    "body": [
+      {
+        "h": "The Conclusion of the 57th Edition",
+        "p": [
+          "The 57th edition of the International Film Festival officially wrapped up its nine-day cinematic celebration in Goa. The grand closing ceremony took place at the Dr Shyama Prasad Mukherjee Indoor Stadium, drawing stars, filmmakers, and industry insiders to celebrate global and domestic cinema.",
+          "The festival concluded on November 28, bringing together diverse cultures through the universal language of film under the guidance of festival director Ashutosh Gowariker. The final day featured prominent screenings, setting a celebratory tone for the awards distribution."
+        ]
+      },
+      {
+        "h": "Closing and Screening Highlights",
+        "p": [
+          "Singaporean filmmaker Anthony Chen served a prominent role at the event as his project We Are All Strangers was showcased as the official closing film of the festival.",
+          "Additionally, Aditya Dhar's directorial venture Dhurandhar: The Revenge was screened for audiences on the final day, adding further star power and excitement to the festival's concluding schedule."
+        ]
+      },
+      {
+        "h": "Golden Peacock and Top International Honors",
+        "p": [
+          "The highest prize of the event, the Golden Peacock for Best Film, was awarded to the Portuguese production Aqui, directed by Tiago Guedes.",
+          "Other international winners included Volker Schlöndorff, who secured the Best Director award for the German film Visitation, and Maya O'Rourke, who was named Best Actress for her performance in the Chilean film The Meltdown."
+        ]
+      },
+      {
+        "h": "Recognition for Kantara and Special Mentions",
+        "p": [
+          "Rishab Shetty triumphed in the Best Actor category, earning the Silver Peacock for his acclaimed work in the Kannada blockbuster Kantara: A Legend – Chapter 1.",
+          "In addition to Shetty's individual win, the same Kannada film received a special mention from the jury, highlighting its lasting impact during the festival."
+        ]
+      },
+      {
+        "h": "Celebrating Debut Features and Indian Cinema",
+        "p": [
+          "In the debut categories, the French feature The Golden Age took home the prize for Best Debut Feature Film of a Director, credited to Bérenger Thouin.",
+          "Meanwhile, Dr Vishal Chaturvedi earned recognition in the Indian Feature Film category, winning Best Debut Director for the devotional project Hanuman Ansh."
+        ]
+      },
+      {
+        "h": "Streaming Triumph for Made In India",
+        "p": [
+          "The MX Original period drama Made In India: A Titan Story triumphed in the Best Web Series OTT category. The show drew praise for its factual grounding and narrative ambition.",
+          "Director Robbie Grewal expressed gratitude for how deeply the series resonated with audiences and critics, while actor Jim Sarbh reflected on the unique experience of portraying Xerxes Desai and capturing a journey of determination."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 57th edition of the International Film Festival concluded in Goa on November 28 with a closing ceremony honoring notable domestic and international titles. Portuguese film Aqui won the Golden Peacock, while Rishab Shetty and other prominent creators secured top awards across film and streaming categories."
+        ]
+      }
+    ],
+    "facts": [
+      "The 57th edition of the International Film Festival ended on November 28, 2026.",
+      "The closing ceremony took place at the Dr Shyama Prasad Mukherjee Indoor Stadium in Goa.",
+      "Portuguese film Aqui directed by Tiago Guedes won the Golden Peacock for Best Film.",
+      "Rishab Shetty won the Silver Peacock for Best Actor for Kantara: A Legend – Chapter 1.",
+      "Maya O’Rourke received the Best Actress award for The Meltdown.",
+      "Volker Schlöndorff won Best Director for Visitation.",
+      "Dr Vishal Chaturvedi won Best Debut Director in the Indian Feature Film category for Hanuman Ansh.",
+      "Made in India: A Titan Story won Best Web Series OTT."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Chen",
+        "Aditya Dhar",
+        "Ashutosh Gowariker",
+        "Tiago Guedes",
+        "Rishab Shetty",
+        "Maya O’Rourke",
+        "Volker Schlöndorff",
+        "Lorenzo Ferro",
+        "Lucas A. Vignale",
+        "Bérenger Thouin",
+        "Dr Vishal Chaturvedi",
+        "Robbie Grewal",
+        "Jim Sarbh",
+        "Xerxes Desai"
+      ],
+      "titles": [
+        "Hanuman Ansh",
+        "Kantara: A Legend Chapter 1",
+        "Made In India A Titan Story",
+        "Aqui",
+        "We Are All Strangers",
+        "Dhurandhar: The Revenge",
+        "The Meltdown",
+        "Visitation",
+        "The River Train",
+        "The Golden Age"
+      ]
+    },
+    "keywords": [
+      "IFFI 2026 winners list",
+      "Kantara Chapter 1 IFFI award",
+      "Made In India Titan Story web series",
+      "Hanuman Ansh Vishal Chaturvedi"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156580570,thumbsize-1323523,width-1280,height-720,resizemode-75/156580570.jpg",
+        "caption": "IFFI 2026 Concludes With Starry Ceremony in Goa as Kantara Chapter 1 and Made In India Take Top Honours",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-28T21:51:09Z"
+  },
+  "17rkicu": {
+    "id": "17rkicu",
+    "type": "news",
+    "headline": "RIIZE Member Sungchan Sparks Viral Online Debate Over Public Nose-Picking Habit",
+    "dek": "Footage capturing RIIZE member Sungchan picking his nose at a luxury brand store has ignited intense discussion across Korean online communities, dividing netizens over the embarrassing caught-on-camera moment.",
+    "body": [
+      {
+        "h": "An Unexpected K-Pop Controversy",
+        "p": [
+          "In the fast-paced world of K-pop, scandals usually revolve around singing, dancing, or dating lives. However, RIIZE member Sungchan recently found himself at the center of an entirely different kind of public attention due to an awkward personal habit.",
+          "Rather than a professional misstep, the discussion focused on footage showing the singer engaging in nose-picking while out in public, surprising fans and casual observers alike."
+        ]
+      },
+      {
+        "h": "The Viral Forum Post",
+        "p": [
+          "The conversation kicked off on November 28 when a post titled Male Idol Spotted Picking His Nose At A Luxury Brand Store Today was published on the popular Korean online community theqoo.",
+          "The original post featured multiple clips showing Sungchan openly picking his nose, prompting the uploader to humorously remark that the idol was going at it so enthusiastically he might give himself a nosebleed."
+        ]
+      },
+      {
+        "h": "Netizen Reactions and the Ick Factor",
+        "p": [
+          "While some viewers found the situation mildly amusing, other netizens were considerably less entertained by what they witnessed on screen.",
+          "Frustration grew when some individuals pointed out a previous instance where Sungchan allegedly touched other people's clothing shortly after the act, leading critics to label the behavior a major turnoff."
+        ]
+      },
+      {
+        "h": "Community Division and Heavy Discourse",
+        "p": [
+          "The footage quickly gained massive traction, pulling in over 124,000 views and racking up more than 1,100 comments as users debated the appropriateness of the idol's actions.",
+          "Many participants expressed shock that a mundane habit could spark such an extensive and heated debate online, while others felt it was simply unbefitting behavior for a public figure."
+        ]
+      },
+      {
+        "h": "Defending the Idol",
+        "p": [
+          "Amidst the heavy criticism, several voices stepped forward to defend Sungchan against the overwhelming wave of negative commentary.",
+          "These supporters questioned whether filming someone engaging in an embarrassing yet completely ordinary human behavior and subjecting them to widespread public ridicule was fair or warranted."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On November 28, a theqoo post featuring RIIZE member Sungchan picking his nose at a luxury brand store went viral with over 124,000 views and 1,100 comments. The footage divided netizens, with some expressing disappointment over the public habit while others defended him against harsh online ridicule."
+        ]
+      }
+    ],
+    "facts": [
+      "Sungchan is a member of the group RIIZE.",
+      "The viral post was published on November 28.",
+      "The post appeared on the Korean online community theqoo.",
+      "The post received over 124,000 views and 1,100 comments."
+    ],
+    "entities": {
+      "people": [
+        "Sungchan"
+      ],
+      "titles": [
+        "RIIZE"
+      ]
+    },
+    "keywords": [
+      "Sungchan RIIZE",
+      "Sungchan nose picking",
+      "RIIZE theqoo viral",
+      "Sungchan luxury brand store"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/11/Screenshot-2026-11-28-at-12.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798578000&amp;KeyName=kb&amp;Signature=ttTB2Lgms4OeLR9JKLEfjiuSJr0=",
+        "caption": "RIIZE Member Sungchan Sparks Viral Online Debate Over Public Nose-Picking Habit",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 20:14:00 +0000"
   }
 };
