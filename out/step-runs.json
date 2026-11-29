@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T12:51:44Z",
-    "run_id": "46146641992",
-    "status": "success",
-    "checked": {
-     "candidates": 347,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Gunmaaster G9 Budget, Box Office Target: Here’s How Much Gunmaster G9 Should Earn To Become Clean HIT - EXCL",
-      "MTV Roadies 21 Episode 14 Release Time Today: When Will Roadies Rebirth Journey New Ep Air On MTV? Schedule",
-      "Hum Aapke Hain Koun: Was Madhuri Dixit Paid More Than Salman Khan? Sooraj Barjatya Reveals Truth",
-      "Eetha CBFC Rating, Runtime: Shraddha Kapoor's Film Length Revealed; Is It Too Long For Viewers? Censor DEETS",
-      "Dexter: Was James Doakes Actually A Hero? We Might Have Been Rooting For The Wrong Man All Along",
-      "King Box Office: Where Will It Rank Among Shah Rukh Khan’s Biggest Openers In India?",
-      "Yeh Prem Mol Liya Ending Explained: Did Sharvari’s Poorva Solanki Finally Win The 5 Crore Case Against Her FIL, Thanks To Ayushmann Khurrana’s Prem?",
-      "Box Office: Ramayana Helps Ranbir Kapoor & Yash Enter The Elite 3000 Crore Club Alongside Ranveer Singh Post-COVID!",
-      "Mysskin claims 'Train' has better fight scenes than 'Murattu Kaalai'",
-      "SRK reveals son AbRam introduced him to Gen-Z words like 'aura-farming' and 'mogging'",
-      "Ramesh Khanna addresses health concerns after his viral",
-      "Aditya Dhar says he is a 'Yami PAGLU' in birthday post for Yami Gautam: 'You are my home'",
-      "Namit Malhotra defends Yash's Ravana amid glorification debate: 'If God himself gave him those boons'",
-      "CBFC clearance: Board clears Salman's film without cuts",
-      "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' locks release date",
-      "Hours after Jojo Siwa-Chris Hughes’ breakup news goes viral, singer’s mother shares cryptic post",
-      "AR Rahman says Rockstar producer did not like the music of Imtiaz Ali film, did not pay for 8 months after release",
-      "Shahid Kapoor says era of 'manufactured stardom' is over, authenticity matters",
-      "Sooraj Barjatya recalls losing his cool, throwing mic at Abhishek Bachchan and Kareena Kapoor during Main Prem Ki Diwani Hoon shoot",
-      "Ramayana worldwide box office collection day 23: Ranbir Kapoor, Yash-starrer surpasses Baahubali 2 lifetime, becomes 3rd highest grossing Indian film"
-     ],
-     "updated": [],
-     "count": 326,
-     "detail": "331 stories, 1 duplicates removed, 16 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T13:51:49Z",
     "run_id": "46151611587",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "263 stories, 0 duplicates removed, 3 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T12:52:25Z",
-    "run_id": "46146641992",
+    "run_at": "2026-11-29T10:51:47Z",
+    "run_id": "46254276410",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 253,
+     "detail": "RSS/Atom items across 137 sources; 8 source(s) errored"
     },
     "changed": {
      "added": [
-      "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' Locks Christmas Release Date After CBFC Certification",
-      "Matthew Gray Gubler Stars as Albert Einstein's Great-Grandson in CBS Series Einstein",
-      "MTV Roadies 21 Episode 14 Release Time And Details",
-      "Box Office Milestone: Ramayana Propels Ranbir Kapoor and Yash Into the Elite 3000 Crore Club"
+      "Bigg Boss 20 Weekend Ka Vaar (Ep 85) Release Time Today: Salman Blasts Scout OP; Who Will Exit From Sun Ep?",
+      "Bigg Boss 20: Love Gill's Mom Arrives In Mumbai Amid Her Eviction Rumours; Will She Confront Scout? - WATCH",
+      "100 Days Of Deception Episode 16 Release Time Today: When & Where Will Last Ep Premiere? Finale Schedule Out",
+      "Jo Bachay Hain Sang Samait Lo Row: Fawad-Mahira-Hania’s Series REMOVED From Netflix's Upcoming India Slate",
+      "Box Office: Sai Pallavi Surpasses Rashmika Mandanna’s 1700 Crore+ Total To Become Highest-Grossing Indian Actress In A Calendar Year!",
+      "'Ramayana' day 25 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 3 box office (LIVE)",
+      "Suriya, Nazriya, and Naslen starrer 'Scene' OTT release date confirmed",
+      "Fawad and Mahira's Pakistani show from India slate",
+      "Soundarya Rajinikanth welcomes Kaviya Maran as the newest member of the family, wishes her and Anirudh Ravichander a lifetime of love and happiness",
+      "From Dangal to Ramayana: Indian cinema's biggest box office flex belongs to Nitesh Tiwari as he claims top 2 spots",
+      "Shraddha Kapoor's praise leaves Eetha co-star Akshara Singh teary-eyed",
+      "‘Ahsoka’ Officially Returns to the Star Wars Universe With New January Release",
+      "Clint Eastwood’s Acclaimed WWII Masterpiece Is Officially Streaming for Free",
+      "Pokémon Legends Hoenn Looks Like The Prequel Of My Dreams",
+      "‘Jumbo’ Studio Founder Angga Dwimas Sasongko Warns of ‘Very Bad Signal’ as Indonesian Film Stocks Trail 38% Market Slide: ‘There Is No Silver Bullet’",
+      "Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market",
+      "The Daily SpoilerTV Community Open Discussion Thread - 29th November 2026",
+      "Yeh koi waqt hai ghar aane ka 😡 | Mera Ghar",
+      "Naveen Is My All-Time Favourite #daniaanwer #darenijaat",
+      "Aamna aagayi 😍❤️ | Rutba | Best Scene | ARY Digital Drama"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 232,
+     "detail": "243 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T10:52:30Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Take That Claims 10th U.K. No. 1 Album with Dreamers",
+      "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
+      "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
+      "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T12:52:25Z",
-    "run_id": "46146641992",
-    "status": "success",
-    "checked": {
-     "candidates": 456,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 453, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T12:55:07Z",
-    "run_id": "46146641992",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T10:52:30Z",
+    "run_id": "46254276410",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2407,27 +2390,29 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T11:06:29Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "jkgei7",
+      "e7y50d"
+     ],
+     "updated": [],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:55:05Z",
-    "run_id": "46146641992",
-    "status": "success",
-    "checked": {
-     "candidates": 769,
-     "detail": "700 collected staging rows from readers; 262 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 8,
-     "detail": "+2 new rows, 6 updated rows, 735 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2841,19 +2826,27 @@
      "detail": "+0 new rows, 5 updated rows, 748 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T11:06:08Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 779,
+     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3090,32 +3083,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:55:06Z",
-    "run_id": "46146641992",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Matthew Gray Gubler Stars as Albert Einstein's Great-Grandson in CBS Series Einstein",
-      "MTV Roadies 21 Episode 14 Release Time And Details",
-      "Box Office Milestone: Ramayana Propels Ranbir Kapoor and Yash Into the Elite 3000 Crore Club",
-      "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' Locks Christmas Release Date After CBFC Certification"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3646,19 +3626,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T11:06:28Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Take That Claims 10th U.K. No. 1 Album with Dreamers",
+      "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
+      "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
+      "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3934,19 +3927,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4266,31 +4259,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:52:24Z",
-    "run_id": "46146641992",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 326 still unprocessed; today by category: movies 10/6, tv_dramas 6/4, episodes 2/2, box_office 7/6, celebrities_events 12/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' Locks Christmas Release Date After CBFC Certification",
-      "Matthew Gray Gubler Stars as Albert Einstein's Great-Grandson in CBS Series Einstein",
-      "MTV Roadies 21 Episode 14 Release Time And Details",
-      "Box Office Milestone: Ramayana Propels Ranbir Kapoor and Yash Into the Elite 3000 Crore Club"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4791,19 +4772,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T10:52:29Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 232 still unprocessed; today by category: movies 6/6, tv_dramas 7/4, episodes 1/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 0/3, awards 3/2, music_ost 3/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Take That Claims 10th U.K. No. 1 Album with Dreamers",
+      "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
+      "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
+      "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5110,24 +5103,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T10:53:46Z",
+    "run_id": "46254276410",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 389,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5467,24 +5462,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 16,
+     "count": 450,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5829,24 +5824,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 76,
+     "count": 26,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6091,19 +6086,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6338,19 +6333,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6635,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6888,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7130,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7395,31 +7390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-27T11:52:16Z",
-    "run_id": "45993738763",
-    "status": "success",
-    "checked": {
-     "candidates": 619,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 606"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7928,19 +7911,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-29T10:52:48Z",
+    "run_id": "46254276410",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8180,19 +8175,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-28T12:55:18Z",
-    "run_id": "46146641992",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8422,8 +8417,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T11:06:36Z",
+    "run_id": "46254276410",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-29T09:57:34Z"
+ "updated_at": "2026-11-29T11:06:36Z"
 }

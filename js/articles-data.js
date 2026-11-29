@@ -283150,5 +283150,455 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T01:00:03-08:00"
+  },
+  "1bjjxtd": {
+    "id": "1bjjxtd",
+    "type": "news",
+    "headline": "Take That Claims 10th U.K. No. 1 Album with Dreamers",
+    "dek": "The British pop trio has achieved a major chart milestone, securing the best opening week for a group with their tenth studio album.",
+    "body": [
+      {
+        "h": "Reaching Double Figures",
+        "p": [
+          "British pop group Take That has secured their tenth number one album on the U.K. Official Albums Chart. The milestone accomplishment also marks the strongest opening week for any group on the charts.",
+          "The trio, consisting of Gary Barlow, Mark Owen, and Howard Donaldson, has now officially hit double figures for U.K. chart achievements."
+        ]
+      },
+      {
+        "h": "Prestigious Chart Company",
+        "p": [
+          "With this latest achievement, Take That is now tied with several legendary music acts who also boast ten chart-topping albums each.",
+          "Artists sharing this esteemed record alongside the trio include Michael Jackson, Elton John, ABBA, Queen, and Coldplay."
+        ]
+      },
+      {
+        "h": "Studio Albums and Compilations",
+        "p": [
+          "Dreamers serves as the tenth studio album released by the group. Out of their ten studio efforts, eight have successfully climbed to the number one spot.",
+          "Their previous chart-topping studio records include Everything Changes, Nobody Else, Beautiful World, The Circus, Progress, III, and This Life. Additionally, two compilation albums, Greatest Hits and Odyssey, have also reached the summit."
+        ]
+      },
+      {
+        "h": "Opening Week Sales Strength",
+        "p": [
+          "The album pulled in an impressive 85,931 chart units during its debut week. This performance represents the second best-selling opening week by any U.K. act.",
+          "Their strong debut figures trail only behind Harry Styles and his release Kiss All The Time. Disco, Occasionally."
+        ]
+      },
+      {
+        "h": "Industry Leadership Perspectives",
+        "p": [
+          "Lucy Dann, managing director at Island EMI Label Group, spoke about the group's historic milestone. She highlighted that securing a tenth U.K. number one is an incredible achievement in their award-winning career.",
+          "Dann also praised Dreamers as a joyful album and noted that topping the charts marks a phenomenal conclusion to a busy year for the band."
+        ]
+      },
+      {
+        "h": "Surrounding Chart Placements",
+        "p": [
+          "As Take That claimed the top position, several other notable artists populated the upper ranks of the album chart.",
+          "Olivia Rodrigo placed at number two, followed by Olivia Dean at number three, and Michael Jackson's greatest hits collection at number four. Noah Kahan rounded out the top five."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Take That has earned their 10th U.K. No. 1 album with Dreamers, recording the best opening week by a group with 85,931 chart units. The trio is now tied with major music acts like Michael Jackson, Elton John, ABBA, Queen, and Coldplay.",
+          "Industry executives praised the milestone as a fitting end to a successful year for the band following previous tours and documentaries."
+        ]
+      }
+    ],
+    "facts": [
+      "Take That earned its 10th No. 1 on the U.K. Official Albums Chart on November 27, 2026.",
+      "The trio consists of Gary Barlow, Mark Owen, and Howard Donaldson.",
+      "Take That is tied with Michael Jackson, Elton John, ABBA, Queen, and Coldplay on 10 chart-toppers each.",
+      "Robbie Williams is the all-time leader with 16.",
+      "Dreamers is their 10th studio album.",
+      "Their opening week generated 85,931 chart units.",
+      "Olivia Rodrigo finished at No. 2, Olivia Dean at No. 3, Michael Jackson at No. 4, and Noah Kahan at No. 5."
+    ],
+    "entities": {
+      "people": [
+        "Gary Barlow",
+        "Mark Owen",
+        "Howard Donaldson",
+        "Michael Jackson",
+        "Elton John",
+        "ABBA",
+        "Queen",
+        "Coldplay",
+        "Robbie Williams",
+        "Harry Styles",
+        "Lucy Dann",
+        "Alex Sayers",
+        "Olivia Rodrigo",
+        "Olivia Dean",
+        "Noah Kahan"
+      ],
+      "titles": [
+        "Dreamers",
+        "Everything Changes",
+        "Nobody Else",
+        "Beautiful World",
+        "The Circus",
+        "Progress",
+        "III",
+        "This Life",
+        "Greatest Hits",
+        "Odyssey",
+        "Kiss All The Time. Disco, Occasionally.",
+        "The Essentials",
+        "The Great Divide"
+      ]
+    },
+    "keywords": [
+      "Take That Dreamers album",
+      "Take That UK Number One",
+      "Dreamers album chart units",
+      "Gary Barlow Mark Owen Howard Donaldson"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/11/Take-That-Carsten-Windhorst-billboard-1800.jpg?w=1024",
+        "caption": "Take That Claims 10th U.K. No. 1 Album with Dreamers",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 10:36:11 +0000"
+  },
+  "1hzou6x": {
+    "id": "1hzou6x",
+    "type": "news",
+    "headline": "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
+    "dek": "The highly anticipated finale of the Korean drama 100 Days Of Deception starring Kim You-jung and Park Jin-young is scheduled to stream online today on Netflix.",
+    "body": [
+      {
+        "h": "Finale Premiere Today",
+        "p": [
+          "The much-awaited finale of the Korean drama 100 Days Of Deception is scheduled to premiere online today, November 29. K-drama fans can stream the final chapter to see how the gripping story concludes.",
+          "As the series reaches its ultimate episode, viewers are eager to witness the resolution of major plot arcs and uncover the truth behind the central deception."
+        ]
+      },
+      {
+        "h": "India Release Schedule and Platform",
+        "p": [
+          "Audiences in India can watch Episode 16 of 100 Days Of Deception on Netflix. The final episode is set to drop online today at 5:40 PM IST.",
+          "The streaming availability on Netflix ensures that fans across the country can catch the dramatic conclusion simultaneously with online schedules."
+        ]
+      },
+      {
+        "h": "Plot and Setting Background",
+        "p": [
+          "The historical drama is set during the era of Japanese-occupied Gyeongseong under Japanese colonial rule. It blends elements of espionage, romance, and the Korean independence movement.",
+          "The storyline establishes a tense and dangerous atmosphere where trust is scarce and the political stakes are constantly rising."
+        ]
+      },
+      {
+        "h": "Character Missions and Identities",
+        "p": [
+          "The protagonist Lee Ga-gyeong is a skilled pickpocket who undertakes a dangerous undercover assignment for the Korean independence army. She infiltrates the Japanese Government-General of Joseon by assuming the identity of Geum Seo-hui.",
+          "With only a 100-day window to accomplish her mission, she must protect her real identity while navigating high-risk circumstances."
+        ]
+      },
+      {
+        "h": "Key Characters and Dynamics",
+        "p": [
+          "Kim You-jung stars as Lee Ga-gyeong, also known by her undercover persona Geum Seo-hui. Park Jin-young plays Kim Tae-ung, a Korean-born interpreter operating under the Japanese identity Sato Hideo within the same office.",
+          "As Ga-gyeong and Tae-ung grow closer, her mission becomes complicated by developing personal feelings alongside growing political suspicions."
+        ]
+      },
+      {
+        "h": "Expectations for the Final Chapter",
+        "p": [
+          "The concluding episode is anticipated to tie up loose narrative threads and reveal answers to remaining questions. Danger is closing in around the main characters as the 100-day limit comes to an end.",
+          "Viewers will find out whether the protagonist successfully balances her responsibility to the independence movement with her personal loyalties."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The finale of the Korean drama 100 Days Of Deception premieres on Netflix today, November 29, at 5:40 PM IST for viewers in India. The final episode concludes the historical espionage story starring Kim You-jung and Park Jin-young."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode 16 is the finale of 100 Days Of Deception.",
+      "The release date is today, November 29.",
+      "The release time in India is 5:40 PM IST.",
+      "The streaming platform is Netflix.",
+      "Kim You-jung plays Lee Ga-gyeong / Geum Seo-hui.",
+      "Park Jin-young plays Kim Tae-ung / Sato Hideo."
+    ],
+    "entities": {
+      "people": [
+        "Kim You-jung",
+        "Park Jin-young"
+      ],
+      "titles": [
+        "100 Days Of Deception"
+      ]
+    },
+    "keywords": [
+      "100 Days Of Deception Episode 16",
+      "100 Days Of Deception Netflix release time",
+      "Kim You-jung 100 Days Of Deception",
+      "Park Jin-young kdrama"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/100daysofdeceptionep4timed-82911795946915.jpg",
+        "caption": "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 15:41:00 +0530"
+  },
+  "i08wnh": {
+    "id": "i08wnh",
+    "type": "news",
+    "headline": "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
+    "dek": "Jamie Miller maintains his stronghold at the summit of the U.K. Official Singles Chart, while upcoming video game soundtrack tracks make massive waves.",
+    "body": [
+      {
+        "h": "The Reign of Babydoll",
+        "p": [
+          "Jamie Miller has successfully defended his crown at the top of the U.K. Official Singles Chart for the sixth consecutive week ending November 27. The track continues to dominate listener preference across the country.",
+          "The performer, who was born in Cardiff and raised in Los Angeles, is enjoying a massive wave of success that stands out prominently in the current musical landscape."
+        ]
+      },
+      {
+        "h": "Historical Chart Standing",
+        "p": [
+          "This extended six-week run represents the second-longest domination by any single artist throughout the entire year. The only track to perform better is the record-breaking collaboration between Sam Fender and Olivia Dean titled Rein Me In.",
+          "Additionally, this achievement marks a historic milestone for Welsh musical talent. Babydoll has officially become the longest-reigning No. 1 single by a Welsh artist in fifty-six years, matching the legacy established by Dave Edmunds in 1970."
+        ]
+      },
+      {
+        "h": "Runner-Up and Competitors",
+        "p": [
+          "While Miller commands the top spot, other tracks continue to hold their ground fiercely on the charts. Ashe remains a formidable presence, successfully maintaining the second position with Stop the Wedding!"
+        ]
+      },
+      {
+        "h": "Video Game Soundtrack Success",
+        "p": [
+          "The music landscape is currently heavily influenced by upcoming video game media, particularly music tied to the GTA VI soundtrack album. The French electronic duo Justice has achieved a brand new career-best placement with their breakout song Flower In a Hurricane.",
+          "That particular track benefits from high-profile collaborations featuring Tame Impala and SZA, pushing the song up to the third position. The full musical score for the game is officially scheduled for release on December 10."
+        ]
+      },
+      {
+        "h": "New Entries and Viral Resurgences",
+        "p": [
+          "Dua Lipa has secured the highest new entry of the week on the charts with her contribution titled Go Easy. Meanwhile, Carly Rae Jepsen is experiencing an incredible viral resurgence thanks to a prominent role in the game.",
+          "Jepsen's track Run Away With Me climbed all the way to the twenty-eighth position, easily surpassing its original peak position of fifty-eight from back in 2015."
+        ]
+      },
+      {
+        "h": "Additional Soundtrack Tracks and Seasonal Favorites",
+        "p": [
+          "Several other cuts from the soundtrack are performing exceptionally well during their opening week on the charts. These include Travis Scott with Burn This S**t Down, Justice with Starting From Zero, Tove Lo with Blood In Your Eyes, and Morgan Wallen with Last Thing You Need.",
+          "On the festive side of the charts, holiday tracks are already making significant upward movements. Wham climbed five places to reach the seventh spot with Last Christmas, while Mariah Carey moved up ten spots to claim the eighth position with All I Want For Christmas Is You."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jamie Miller secured a sixth consecutive week at No. 1 on the U.K. Official Singles Chart with Babydoll, marking a historic fifty-six-year milestone for a Welsh artist. Meanwhile, music tied to the GTA VI soundtrack made massive gains on the charts, led by Justice and bolstered by viral resurgences and early holiday tracks."
+        ]
+      }
+    ],
+    "facts": [
+      "Jamie Miller's Babydoll is No. 1 for a sixth consecutive week on the U.K. Official Singles Chart on Nov. 27.",
+      "Sam Fender and Olivia Dean's Rein Me In earned 23 weeks at No. 1 earlier in the year.",
+      "Dave Edmunds's I Hear You Knocking achieved the same run in 1970.",
+      "Ashe's Stop the Wedding! is at No. 2.",
+      "Justice's Flower In a Hurricane featuring Tame Impala and SZA is at No. 3.",
+      "The GTA VI score is due out on Dec. 10.",
+      "Dua Lipa's Go Easy is the highest new entry at No. 21.",
+      "Carly Rae Jepsen's Run Away With Me is up to No. 28, surpassing its 2015 peak of No. 58.",
+      "Travis Scott's Burn This S**t Down is at No. 39.",
+      "Justice's Starting From Zero is at No. 44.",
+      "Tove Lo's Blood In Your Eyes is at No. 47.",
+      "Morgan Wallen's Last Thing You Need is at No. 64.",
+      "Wham's Last Christmas is at No. 7.",
+      "Mariah Carey's All I Want For Christmas Is You is at No. 8."
+    ],
+    "entities": {
+      "people": [
+        "Jamie Miller",
+        "Matthew Langois",
+        "Sam Fender",
+        "Olivia Dean",
+        "Dave Edmunds",
+        "Ashe",
+        "Tame Impala",
+        "SZA",
+        "Dua Lipa",
+        "Carly Rae Jepsen",
+        "Travis Scott",
+        "Tove Lo",
+        "Morgan Wallen",
+        "Wham",
+        "Mariah Carey",
+        "Dolly Parton",
+        "Kelly Osbourne",
+        "Sid Wilson",
+        "Mike Love",
+        "John Farnham"
+      ],
+      "titles": [
+        "Babydoll",
+        "Rein Me In",
+        "I Hear You Knocking",
+        "Stop the Wedding!",
+        "Flower In a Hurricane",
+        "GTA VI",
+        "Go Easy",
+        "Run Away With Me",
+        "Burn This S**t Down",
+        "Starting From Zero",
+        "Blood In Your Eyes",
+        "Last Thing You Need",
+        "Last Christmas",
+        "All I Want For Christmas Is You",
+        "Jolene",
+        "Good Vibrations"
+      ]
+    },
+    "keywords": [
+      "Jamie Miller Babydoll",
+      "Babydoll U.K. No. 1",
+      "GTA VI soundtrack music",
+      "Justice Flower In a Hurricane"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/10/Jamie-Miller-Matthew-Langlois-Billboard-1800.jpg?w=1024",
+        "caption": "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 10:36:34 +0000"
+  },
+  "z7yaa8": {
+    "id": "z7yaa8",
+    "type": "news",
+    "headline": "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History",
+    "dek": "Director Nitesh Tiwari achieves a historic milestone as Ramayana: Part 1 surpasses Dhurandhar: The Revenge to become the second-highest-grossing Indian film of all time, standing right behind his own previous blockbuster Dangal.",
+    "body": [
+      {
+        "h": "A Historic Box Office Milestone",
+        "p": [
+          "Director Nitesh Tiwari has secured a unique and dominant position in the history of Indian cinema by claiming the top two spots on the all-time highest-grossing films list. His latest directorial venture has successfully climbed the charts to become the second-highest-grossing Indian movie ever made. With this achievement, Tiwari now holds the rare distinction of competing only against his own past records at the box office."
+        ]
+      },
+      {
+        "h": "The Journey of Ramayana: Part 1",
+        "p": [
+          "Ramayana: Part 1 has achieved a massive worldwide gross collection of ₹ 1814 crore within 24 days of its theatrical release. This impressive run allowed the epic feature to edge past the lifetime collection of Dhurandhar: The Revenge, which previously held the second position with ₹ 1813 crore. The film originally premiered at the Academy Museum in October before making its official theatrical debut on November 5 for Diwali.",
+          "Starring Ranbir Kapoor, Sai Pallavi, and Yash in leading roles, the big-budget production is co-produced by Namit Malhotra and Yash. The narrative momentum and strong weekend turnouts suggest that the film may continue its upward trajectory at the box office in the coming weeks."
+        ]
+      },
+      {
+        "h": "Challenging the Untouchable Dangal",
+        "p": [
+          "Despite the phenomenal success of Ramayana: Part 1, the all-time record remains held by Nitesh Tiwari's own 2016 biographical sports drama Dangal. Starring Aamir Khan, Dangal made history a decade ago by crossing the unprecedented ₹ 2000 crore threshold, a milestone bolstered by its 2017 release in China. Its lifetime collection stands at an untouchable ₹ 2070 crore.",
+          "While numerous blockbusters over the past decade—such as Baahubali 2: The Conclusion, RRR, Pushpa 2: The Rule, KGF: Chapter 2, Jawan, Pathaan, and Kalki 2898 AD—crossed the ₹ 1000 crore mark, none managed to touch Dangal's ultimate benchmark until Ramayana came close."
+        ]
+      },
+      {
+        "h": "Clear Runway Ahead at the Box Office",
+        "p": [
+          "Ramayana: Part 1 enjoys a favorable theatrical window with virtually no major box office competition standing in its way for several weeks. The film faces no significant theatrical rivals until the release of Salman Khan’s Maatrubhumi on December 3, followed by Shah Rukh Khan’s King on December 24. This clear schedule provides the epic with an optimal environment to sustain its box office momentum.",
+          "Industry observers are closely watching whether the film can bridge the gap and surpass the ₹ 2000 crore barrier. Even if it falls short of dethroning Dangal, Tiwari's achievement of commanding the top two spots in Indian cinema remains an unprecedented flex."
+        ]
+      },
+      {
+        "h": "Directors with Multiple Chart-Topping Hits",
+        "p": [
+          "Before the era of ₹ 1000 crore blockbusters reconfigured the all-time charts, several notable filmmakers managed to secure multiple positions in the top ten highest-grossing lists simultaneously. S.S. Rajamouli famously held three spots at once with Baahubali, Baahubali 2: The Beginning, and RRR. Similarly, Rajkumar Hirani placed multiple films on the charts with 3 Idiots, PK, and Sanju.",
+          "Other directors who historically placed two films in top tiers include Kabir Khan with Ek Tha Tiger and Bajrangi Bhaijaan, Siddharth Anand with War and Pathaan, and Vijay Krishna Acharya with Dhoom 3 and Thugs of Hindostan. However, Nitesh Tiwari's current feat of holding the top two positions with two distinct milestones stands out distinctively."
+        ]
+      },
+      {
+        "h": "Looking Forward to the Sequel",
+        "p": [
+          "The massive commercial reception of the first installment has cemented high anticipation for the continuation of the franchise. Makers have already scheduled a sequel for release in 2028, ensuring that the epic storytelling will expand further in the near future.",
+          "With stellar performances from its lead cast, heavy production backing, and phenomenal global earnings, the franchise has firmly established a new benchmark for fantasy and epic cinema in India."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari has claimed the top two spots in Indian cinema history as Ramayana: Part 1 surpassed Dhurandhar: The Revenge with a 24-day worldwide collection of ₹ 1814 crore. While Dangal continues to hold the all-time record at ₹ 2070 crore after a decade, Ramayana's strong theatrical run leaves it with a clear window before upcoming December releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 grossed ₹ 1814 crore in 24 days",
+      "Dhurandhar: The Revenge earned a lifetime collection of ₹ 1813 crore",
+      "Dangal has a lifetime collection of ₹ 2070 crore",
+      "Ramayana released in theatres on November 5 for Diwali after an October premiere at the Academy Museum",
+      "A sequel to Ramayana is scheduled for release in 2028"
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Aamir Khan",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Namit Malhotra",
+        "Salman Khan",
+        "Shah Rukh Khan",
+        "S.S. Rajamouli",
+        "Rajkumar Hirani",
+        "Kabir Khan",
+        "Siddharth Anand",
+        "Vijay Krishna Acharya",
+        "Aditya Dhar",
+        "Atlee",
+        "Nag Ashwin",
+        "Sukumar",
+        "Prashanth Neel"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Dhurandhar: The Revenge",
+        "Dangal",
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Pushpa 2: The Rule",
+        "KGF: Chapter 2",
+        "Jawan",
+        "Pathaan",
+        "Kalki 2898 AD",
+        "Maatrubhumi",
+        "King",
+        "Baahubali",
+        "Baahubali 2: The Beginning",
+        "3 Idiots",
+        "PK",
+        "Sanju",
+        "Ek Tha Tiger",
+        "Bajrangi Bhaijaan",
+        "War",
+        "Dhoom 3",
+        "Thugs of Hindostan"
+      ]
+    },
+    "keywords": [
+      "Nitesh Tiwari",
+      "Ramayana Part 1",
+      "Dangal box office",
+      "Dhurandhar The Revenge"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Nitesh_Tiwari_1795942364526_vLFH_1795942364700_HKXe_69bd7607-36ea-40b7-8297-80b80157d230_kUHv.jpg",
+        "caption": "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 15:46:23 +0530"
   }
 };
