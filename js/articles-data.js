@@ -286486,5 +286486,572 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "Sun, 29 Nov 2026 16:14:07 +0000"
+  },
+  "1vlq595": {
+    "id": "1vlq595",
+    "type": "news",
+    "headline": "Zehar-e-Mohabbat Episode 30 — Watch Online on HUM TV",
+    "dek": "Zehar-e-Mohabbat episode 30 aired on 2026-11-29 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Zehar-e-Mohabbat Episode 30 aired on 2026-11-29 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=oivOvzzSLkM"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Aatif aur Malaika ki financial mushkilat aur un ki khandaani zindagi ka zikr hai. Arham aur Malaika dono Aatif ki madad karne ki koshish karte hain. Aatif apni shop chalane ki dobara koshish karta hai, jabke Malaika boutique par kaam par jaane ka faisla karti hai taake woh Aatif ki madad kar sake. \n\nDoosri taraf, Aftab aur Malaika ke darmiyan kuch tension dikhayi deti hai jab Aftab Malaika ki madad karne ke liye check jama karwata hai, lekin baad mein Aatif aur Aftab ke beech office mein ek garam behas hoti hai jahan Aatif Aftab ko Malaika ke qareeb jaane se mana karta hai. \n\nEpisode ke aakhri hissay mein, Arham aur Malaika ki baat-cheet hoti hai jahan woh apni purani yaadon aur mohabbat ko yaad karte hain. Malaika ko lagta hai ke woh apne faislon par sharminda hai, lekin Arham usey samjhata hai ke mohabbat mein kabhi kabhi ghaltiyan ho jati hain. Episode ek pur-sukoon aur jazbati scene par khatam hota hai jahan dono ek doosre ke sath waqt guzaar rahe hote hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Zehar-e-Mohabbat Episode 30 aired on 2026-11-29.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=oivOvzzSLkM",
+      "YouTube views: 15,608.",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Zehar-e-Mohabbat"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/oivOvzzSLkM/hqdefault.jpg",
+        "caption": "Zehar-e-Mohabbat Episode 30",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-29T17:00:36Z"
+  },
+  "k22yw8": {
+    "id": "k22yw8",
+    "type": "news",
+    "headline": "Bano Episode 46 — Watch Online on Geo TV",
+    "dek": "Bano episode 46 aired on 2026-11-29 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 46 aired on 2026-11-29 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=LuwSQPs6M4o"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bano ghar chod kar jane ki zid karti hai kyunke woh Murtaza ke sath nahi rehna chahti. Sharjeel aur Shahryar is bare mein baat karte hain, aur Sharjeel sab ko samjhata hai ke Bano ko yeh faisla kyu lena para. Tuba bhi is mamle mein shamil hoti hai aur Bano ke haq mein bolti hai. Baad mein, Bano ke ghar wale pareshan hote hain jab unko pata chalta hai ke Bano aur Sharjeel wahan nahi hain. Episode ke end mein, Bano aur Sharjeel ek dusre ke sath wapas aate hain aur yeh saaf ho jata hai ke woh dono ab sath hain, jabke ghar wale is faisle se hairan aur pareshan hote hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 46 aired on 2026-11-29.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=LuwSQPs6M4o",
+      "YouTube views: 145,946.",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/LuwSQPs6M4o/hqdefault.jpg",
+        "caption": "Bano Episode 46",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-11-29T17:00:07Z"
+  },
+  "1lm87ta": {
+    "id": "1lm87ta",
+    "type": "news",
+    "headline": "Mohabbat Mukhtasir Episode 10 — Watch Online on HUM TV",
+    "dek": "Mohabbat Mukhtasir episode 10 aired on 2026-11-29 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mohabbat Mukhtasir Episode 10 aired on 2026-11-29 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=N7fdPP5XqUk"
+        ]
+      },
+      {
+        "h": "About Mohabbat Mukhtasir",
+        "p": [
+          "Some stories are written by fate, while others are shaped by love, sacrifice, and the choices we make. ❤️✨\n\nPresenting Mohabbat Mukhtasir, a captivating drama serial that explores the complexities of relationships, the power of emotions, and the unexpected turns of life."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Meesha aur Maham phone par baat karte hain. Maham Meesha se poochhti hai ke woh upset kyun hai, jis par Meesha batati hai ke uski ammi Sukkur mein sukhar wali bua se milne gayin hain. Maham ka khayal hai ke Meesha ki ammi baba ki rooh ki sukoon ke liye unki madad karti hain, jabke Meesha ka manna hai ke in sab cheezon se baba ko insaaf nahi mil sakta. Doosri taraf, meez pe rakhi hui ghadi ko lekar Shamas aur uska beta aik doosre se baat karte hain, jahan beta kehta hai ke yeh ghadi antique shop se li hai. Shamas ghadi dekh kar pareshan ho jata hai aur bete ko batata hai ke is tarah ke halat mein usey kabhi sukoon nahi milega. Phir, Meesha ki ammi Salma Sukkur jail mein apne shohar se milti hain jo jail ke peeche qaid hai. Dono purane dino ko yaad karte hain aur aapas mein jazbati guftagu karte hain. Salma jab wapas ghar aati hai toh Meesha aur baqi ghar wale usse milte hain. Ek aur scene mein Maham aur Shehryar cafe mein milte hain jahan Shehryar Meesha ko samjhata hai ke usey apni ammi ki majboori samajhni chahiye aur uspar gussa nahi karna chahiye. Episode ke aakhir mein Meesha apni ammi se baat karte hue poochti hai ke usne uss ladke se baghair ijazat saamaan kyun bhijwaya."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohabbat Mukhtasir Episode 10 aired on 2026-11-29.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=N7fdPP5XqUk",
+      "YouTube views: 127,249.",
+      "TMDB: Mohabbat Mukhtasir (id 337079).",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Mohabbat Mukhtasir"
+      ],
+      "people": [
+        "Usama Khan",
+        "Syeda Madiha Imam",
+        "Atiqa Odho",
+        "Alyy Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
+        "caption": "Mohabbat Mukhtasir Episode 10",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-29T16:00:38Z"
+  },
+  "hf0dyt": {
+    "id": "hf0dyt",
+    "type": "news",
+    "headline": "Nashtar Episode 38 — Watch Online on Geo TV",
+    "dek": "Nashtar episode 38 aired on 2026-11-29 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Nashtar Episode 38 aired on 2026-11-29 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=4myAWtPKoGA"
+        ]
+      },
+      {
+        "h": "About Nashtar",
+        "p": [
+          "Shah Dawood, the arrogant heir to a powerful landowning family, clashes with Bareera Aijaz, a principled university student who refuses to bow to his authority. Forced into an unexpected marriage, their constant battles gradually give way to respect and love. But when Tamseel, Shah’s longtime admirer, refuses to accept Bareera, their fragile relationship is put to the ultimate test. Can Shah and Bareera overcome jealousy, family pressure, and their differences to find lasting love?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Shahnaz aur Tamseel ki shadi ka scene dikhaya jata hai jahan Shahnaz ki khamosh aur udaas aankhein aur Tamseel ka ghamand dekha ja sakta hai. Dawood (jo ek formal coat suit mein hai) apni biwi ke sath wahan maujood hota hai aur unke sath kuch talkh guftagu hoti hai jahan Dawood unki shadi par mukhtalif baatein karta hai aur Taseel ki khushi ka mazaak udata hai. Shahnaz shadi ke dauran chup chap baithi rehti hai jabki dusri taraf uski ma ki tabiyat kharab ho jati hai jo bimar bistar par hoti hain. Sirat aur Rafi wahan maujood hote hain aur Rafi ke sath kuch tanaazay aur baatein hoti hain jo purane rishton par sawal uthati hain. Episode ke aakhir mein Tamseel shadi ke baad Shahnaz ke sath akele mein baat karta hai jahan woh usko yeh batata hai ke usne yeh shadi sirf apnay nafe aur faide ke liye ki hai aur iska maqsad shahnaz ko barbad karna aur Dawood ko saza dena hai. Shahnaz khamoshi se yeh sab sunti rehti hai aur episode ek ghamgeen aur tense cliffhanger par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Nashtar Episode 38 aired on 2026-11-29.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=4myAWtPKoGA",
+      "YouTube views: 625,865.",
+      "TMDB: Nashtar (id 332312).",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Nashtar"
+      ],
+      "people": [
+        "Danish Taimoor",
+        "Anmol Baloch",
+        "Naeema Butt"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/4myAWtPKoGA/hqdefault.jpg",
+        "caption": "Nashtar Episode 38",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-11-29T16:00:29Z"
+  },
+  "1p6burh": {
+    "id": "1p6burh",
+    "type": "news",
+    "headline": "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
+    "dek": "For viewers seeking a comforting small-town escape akin to Gilmore Girls, Netflix offers a compelling romance series filled with community warmth and heartfelt drama.",
+    "body": [
+      {
+        "h": "Finding the Ultimate Autumn Comfort Watch",
+        "p": [
+          "As the weather cools and viewers search for cozy indoor entertainment, streaming platforms become home to comforting television favorites. For enthusiasts of comforting shows who find themselves rewatching classic small-town series year after year, finding a fresh alternative can prove challenging.",
+          "Netflix provides an ideal seasonal substitute that captures the cozy atmosphere and emotional warmth of older television staples. This series combines low-stress storytelling with heartfelt romance, delivering a comforting viewing experience."
+        ]
+      },
+      {
+        "h": "Entering the World of Remote Northern California",
+        "p": [
+          "The narrative centers on Mel Monroe, a medical professional who answers a job advertisement to serve as a midwife and nurse practitioner in a secluded Northern California locality. Seeking to leave behind a painful past and escape personal trauma, she anticipates a peaceful fresh start.",
+          "Upon arrival, however, the protagonist discovers that rustic community living presents unexpected complications. Despite these challenges, the environment offers a low-stress setting reminiscent of traditional heartfelt romance dramas."
+        ]
+      },
+      {
+        "h": "The Central Romance of Mel and Jack",
+        "p": [
+          "From the outset, the protagonist finds herself drawn into an emotional and romantic connection with Jack Sheridan, who serves as her primary introduction to the local community. Operating the town bar, he functions as a familiar gathering place and confidante for residents.",
+          "Over time, their bond deepens into a profound romance that forms the emotional core of the program. While both characters carry personal burdens from their pasts, they eventually find their way to each other."
+        ]
+      },
+      {
+        "h": "Parallels to Classic Television Romance",
+        "p": [
+          "The central dynamic between the main characters bears striking similarities to legendary television love stories of the past, particularly the famous pairing of Luke and Lorelai. Both male leads operate local establishments where townsfolk congregate to share gossip and unwind.",
+          "Beneath tough exteriors, both men reveal deeply affectionate natures. Although the couple in the Netflix series reaches milestones like the altar much faster than their predecessors, their journey echoes the familiar theme of overcoming adversity for love."
+        ]
+      },
+      {
+        "h": "Embracing Support and Community Drama",
+        "p": [
+          "Beyond the primary romance, the show thrives on a rich ensemble of endearing and complex supporting players. The tight-knit community is dedicated to mutual support, fearlessly tackling serious themes such as personal trauma, illness, and grief.",
+          "Rather than relying on flat archetypes, the residents feature layered personalities and unique dynamics. Experienced community figures like Hope McCrae and Doc Mullins bring a rich history to the town, while loyal friends like Preach provide steadfast support."
+        ]
+      },
+      {
+        "h": "A Nuanced Ensemble of Residents",
+        "p": [
+          "The community dynamic is further enriched by various troublemakers and colorful personalities who eventually display redeemable qualities. This layered ensemble ensures the narrative remains engaging across multiple seasons.",
+          "Ultimately, the series balances its central relationship with broader community struggles, making it a staple viewing choice for fans of heartfelt small-town television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix series Virgin River offers audiences a cozy autumnal viewing experience comparable to classic comfort shows like Gilmore Girls. The program follows Mel Monroe and Jack Sheridan as they navigate romance and small-town community life alongside a diverse supporting cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Virgin River is available on Netflix",
+      "Mel Monroe is played by Alexandra Breckenridge",
+      "Jack Sheridan is played by Martin Henderson",
+      "Hope McCrae is played by Annette O'Toole",
+      "Doc Mullins is played by Tim Matheson",
+      "Preach is played by Colin Lawrence",
+      "Charmaine is played by Lauren Hammersley",
+      "Lizzie is played by Sarah Dugdale"
+    ],
+    "entities": {
+      "people": [
+        "Alexandra Breckenridge",
+        "Martin Henderson",
+        "Scott Patterson",
+        "Lauren Graham",
+        "Annette O'Toole",
+        "Tim Matheson",
+        "Colin Lawrence",
+        "Lauren Hammersley",
+        "Sarah Dugdale"
+      ],
+      "titles": [
+        "Gilmore Girls",
+        "Virgin River"
+      ]
+    },
+    "keywords": [
+      "Virgin River Netflix",
+      "Mel and Jack Virgin River",
+      "Gilmore Girls alternative Netflix",
+      "Virgin River cast characters"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/gilmore-girls.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 16:54:13 GMT"
+  },
+  "n01dwl": {
+    "id": "n01dwl",
+    "type": "news",
+    "headline": "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
+    "dek": "On Alaya F's birthday, we look back at her diverse film choices, from her debut in Jawaani Jaaneman to her standout performances in Freddy, U-Turn, Almost Pyaar with DJ Mohabbat, and Srikanth.",
+    "body": [
+      {
+        "h": "Celebrating A Birthday Milestone",
+        "p": [
+          "As actor Alaya F celebrates her birthday, her career trajectory stands out for its deliberate focus on varied storytelling and character-driven choices. Since stepping into Hindi cinema, she has consistently avoided being typecast by experimenting across multiple genres.",
+          "Born on November 28, 1997, the actor has built a filmography that encompasses everything from comedy-drama and psychological thrillers to biographical projects, marking her as a versatile presence in modern Bollywood."
+        ]
+      },
+      {
+        "h": "Making a Splash With Jawaani Jaaneman",
+        "p": [
+          "Alaya F officially entered the film industry in 2020 with the comedy-drama Jawaani Jaaneman. Instead of taking on a traditional romantic introduction, she chose to play Tia, a pregnant 21-year-old journeying from Amsterdam to London to find her biological father.",
+          "This unconventional first role received significant critical acclaim and ultimately earned her the Filmfare Award for Best Female Debut, setting a strong foundation for her career."
+        ]
+      },
+      {
+        "h": "Stepping Into Shadows in Freddy",
+        "p": [
+          "Demonstrating her willingness to take risks early on, the actor shifted gears in 2022 to star in the psychological thriller Freddy. She took on the challenging persona of Kainaaz, a multi-layered character featuring distinct grey shades.",
+          "Navigating intense psychological tension and shifting emotional dynamics in this project allowed her to showcase a marked expansion in her dramatic range beyond her debut."
+        ]
+      },
+      {
+        "h": "Navigating Mysteries in U-Turn",
+        "p": [
+          "The year 2023 brought two contrasting projects, beginning with the supernatural thriller U-Turn. In this film, she portrayed a news intern who unexpectedly becomes the primary suspect in a series of murders while pursuing an investigation.",
+          "The role required her to carry a high-stakes narrative filled with suspense, testing her ability to lead a tense, plot-driven mystery."
+        ]
+      },
+      {
+        "h": "Exploring Modern Romance",
+        "p": [
+          "Also in 2023, Alaya F collaborated with filmmaker Anurag Kashyap for the musical romantic drama Almost Pyaar with DJ Mohabbat. This project allowed her to explore contemporary societal themes and modern romantic relationships.",
+          "Her involvement in the film highlighted her readiness to work with distinct directorial voices and contribute to unconventional storytelling formats."
+        ]
+      },
+      {
+        "h": "Grounding Herself in Srikanth",
+        "p": [
+          "In the 2024 biographical drama Srikanth, she took on the role of Veera Swathi, serving as the romantic partner to the title character played by Rajkummar Rao.",
+          "Her performance relied on emotional restraint and warmth, proving her capability to anchor grounded, content-driven cinema alongside mainstream projects."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On the occasion of Alaya F's birthday, this retrospective highlights the various films that have shaped her Bollywood journey since her 2020 debut. From Jawaani Jaaneman to Srikanth, her career reflects a deliberate choice of diverse roles across multiple genres."
+        ]
+      }
+    ],
+    "facts": [
+      "Alaya F was born on November 11, 1997.",
+      "She made her big-screen debut in 2020 with Jawaani Jaaneman.",
+      "She won the Filmfare Award for Best Female Debut for Jawaani Jaaneman.",
+      "She starred in the psychological thriller Freddy in 2022.",
+      "She appeared in U-Turn and Almost Pyaar with DJ Mohabbat in 2023.",
+      "She played Veera Swathi in the 2024 biographical drama Srikanth."
+    ],
+    "entities": {
+      "people": [
+        "Alaya F",
+        "Anurag Kashyap",
+        "Rajkummar Rao"
+      ],
+      "titles": [
+        "Jawaani Jaaneman",
+        "Freddy",
+        "U-Turn",
+        "Almost Pyaar with DJ Mohabbat",
+        "Srikanth"
+      ]
+    },
+    "keywords": [
+      "Alaya F birthday special",
+      "Alaya F Bollywood journey",
+      "Jawaani Jaaneman Alaya F",
+      "Srikanth film Alaya F"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/28/8001-alaya-f.png",
+        "caption": "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T17:57:22Z"
+  },
+  "j3g9db": {
+    "id": "j3g9db",
+    "type": "news",
+    "headline": "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
+    "dek": "The Hunger Games franchise returns to lead the holiday box office frame with an impressive multi-million dollar haul as other major titles hold their ground.",
+    "body": [
+      {
+        "h": "Holiday Weekend Triumph",
+        "p": [
+          "The theatrical marketplace experienced a notable surge over the holiday period as major tentpole features competed for audience attention. Leading the charge was the latest installment in a powerhouse dystopian franchise, drawing massive crowds to cinemas nationwide. Industry watchers closely monitored the holiday frame to gauge consumer enthusiasm during one of the most lucrative times of the year for movie theaters.",
+          "Ticket sales soared as families and franchise fans turned out in high numbers. The commanding performance of the leading title proved that major cinematic adaptations still hold tremendous drawing power on the big screen, comfortably outpacing the rest of the holiday competition during the five-day stretch."
+        ]
+      },
+      {
+        "h": "Box Office Numbers And Earnings",
+        "p": [
+          "At the center of the holiday box office victory was The Hunger Games: Sunrise On The Reaping, which pulled in a massive $83 million over the extended five-day Thanksgiving period. This included a solid $56 million generated strictly across the standard three-day weekend frame.",
+          "These figures solidified the film's position at the number one spot on the charts, demonstrating strong momentum following its initial debut. While studios had varying fortunes across the broader marketplace, this particular franchise entry easily carried the holiday weekend box office load."
+        ]
+      },
+      {
+        "h": "Broader Domestic Box Office Milestones",
+        "p": [
+          "Beyond the holiday frame itself, the wider theatrical landscape reached an encouraging financial milestone. As of the final weekend of November, the overall 2026 domestic box office climbed to a cumulative total of $8.971 billion.",
+          "This impressive figure officially surpasses the $8.907 billion generated during the entire year of 2023. Industry analysts noted that 2023 had previously held the record for the highest domestic box office total of the decade, following the prolonged theatrical shutdowns caused by the 2020 pandemic."
+        ]
+      },
+      {
+        "h": "Holiday Frame Comparisons",
+        "p": [
+          "Despite the positive year-to-date totals, the specific Thanksgiving holiday frame itself did not completely match expectations when compared to previous years. The combined holiday weekend earnings fell short of the $290.3 million grossed during the 2025 Thanksgiving frame.",
+          "Analysts pointed out that some studios miscalculated the opening potential of their major tentpole releases. Additionally, other production houses failed to recognize strategic scheduling opportunities available earlier in the calendar year."
+        ]
+      },
+      {
+        "h": "Competing Titles And Holdovers",
+        "p": [
+          "While the top spot was firmly secured, other films in the marketplace attempted to hold their ground against the holiday juggernaut. Among the notable holdovers were features like Focker-in-Law and Hexed, which maintained audience interest despite competing against a massive dystopian blockbuster.",
+          "These counter-programming options targeted distinct demographics, ranging from comedy enthusiasts to fans of magical tales, allowing them to carve out a steady, if modest, space in the crowded holiday theatrical lineup."
+        ]
+      },
+      {
+        "h": "Industry Significance",
+        "p": [
+          "The performance of the box office charts over this late-November stretch offers vital insights into current audience viewing habits. While franchise fatigue is a frequent topic of debate among critics, proven intellectual properties continue to deliver reliable financial returns when holiday scheduling aligns correctly.",
+          "At the same time, the slight dip in overall holiday frame revenue compared to the previous year serves as a reminder that strategic distribution and accurate demand forecasting remain crucial for studio success in a recovering theatrical ecosystem."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Hunger Games: Sunrise On The Reaping secured the top spot at the Thanksgiving box office with an $83 million five-day haul. This strong performance contributed to the broader 2026 domestic box office reaching $8.971 billion, surpassing 2023 levels, even though the holiday frame itself failed to match the previous year's total."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2026 domestic box office reached $8.971 billion as of Sunday, November 29, 2026.",
+      "The 2026 total surpassed the 2023 total of $8.907 billion.",
+      "The 2025 Thanksgiving frame generated $290.3 million.",
+      "The Hunger Games: Sunrise On The Reaping earned $83 million over the five-day Thanksgiving period.",
+      "The Hunger Games: Sunrise On The Reaping earned $56 million over the three-day weekend."
+    ],
+    "entities": {
+      "titles": [
+        "The Hunger Games: Sunrise On The Reaping",
+        "Focker-in-Law",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "The Hunger Games Sunrise On The Reaping",
+      "Thanksgiving box office 2026",
+      "The Hunger Games box office",
+      "Focker in Law Hexed box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/11/28191441/JosephZadaHungerGamesSunriseontheReaping.jpg",
+        "caption": "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 17:22:36 +0000"
+  },
+  "o2d6zw": {
+    "id": "o2d6zw",
+    "type": "news",
+    "headline": "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months",
+    "dek": "Oscar-winning composer AR Rahman shares that the producer of Rockstar held back his payment for eight months because he disliked the music, yet Rahman continued funding the musicians and travel expenses out of his own pocket.",
+    "body": [
+      {
+        "h": "A Surprising Financial Struggle Behind a Musical Masterpiece",
+        "p": [
+          "The critically acclaimed romantic drama Rockstar remains widely admired for its unforgettable soundtrack and powerful performances. However, during a recent public appearance at the Dehradun Literature Festival, renowned composer AR Rahman shared an untold behind-the-scenes difficulty involving his compensation for the project.",
+          "The celebrated musician revealed that the producer of the film chose to withhold his fee entirely for roughly eight months. This decision stemmed from the producer expressing dissatisfaction with the musical direction and stating that he simply did not like the tunes being created."
+        ]
+      },
+      {
+        "h": "Absorbing Production Costs Out of Pocket",
+        "p": [
+          "Despite working without receiving any financial remuneration for the venture, Rahman maintained his professional commitment to the art. He continued to pay the various musicians who contributed to the recording sessions and managed his own travel expenses throughout this stressful duration.",
+          "Rather than escalating the issue or creating friction, the composer chose to absorb these expenses independently. He carried the financial burden quietly without seeking outside intervention or complaining about the withheld earnings."
+        ]
+      },
+      {
+        "h": "Keeping the Dispute Hidden from the Director",
+        "p": [
+          "Remarkably, Rahman chose to keep the payment dispute completely confidential from the film's director, Imtiaz Ali. He shared the stage with the filmmaker at the literary event when he recalled that he did not breathe a word about not getting paid a single penny.",
+          "The composer explained that he preferred to shield the creative process from administrative conflict. It was only after a lengthy wait that the financial matter was finally resolved when he received a payment cheque eight months following the theatrical premiere."
+        ]
+      },
+      {
+        "h": "An Iconic Soundtrack Despite the Hurdles",
+        "p": [
+          "The friction during production did not prevent the album from achieving monumental success. Released in September 2011, the fourteen-track compilation transformed into one of the most celebrated musical works in the composer's decorated career.",
+          "The memorable tracks brought together a unique fusion of Sufi elements, energetic Punjabi folk, rock music, and deep romantic melodies. The poetic lyricism was crafted by Irshad Kamil, further elevating the cultural footprint of the project."
+        ]
+      },
+      {
+        "h": "A Rocky Start to a Fruitful Collaboration",
+        "p": [
+          "During their joint appearance, the composer and director also reflected on how their professional relationship nearly began with a misunderstanding. The filmmaker initially suspected that the musician had little interest in the project and was merely offering polite rejections.",
+          "In truth, the composer had already quietly completed two songs and mapped out three distinct musical concepts before they directly communicated about the venture. This hidden groundwork eventually blossomed into a lasting creative alliance."
+        ]
+      },
+      {
+        "h": "A Longstanding Partnership in Cinema",
+        "p": [
+          "Over the course of many years, the duo has forged a powerful collaborative bond that extends far beyond their initial venture. Their joint film credits include notable cinematic works such as Highway, Tamasha, Amar Singh Chamkila, and Main Vaapas Aaunga.",
+          "Through these successive projects, they established a reputation for distinct storytelling paired with evocative musical arrangements, cementing their status as a formidable creative pairing in the film industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "AR Rahman disclosed at the Dehradun Literature Festival that the producer of Rockstar withheld his payment for eight months because he disliked the music. Despite receiving no compensation during this period, the composer continued to pay the musicians and cover his travel costs without informing director Imtiaz Ali before eventually receiving his cheque."
+        ]
+      }
+    ],
+    "facts": [
+      "AR Rahman revealed the producer withheld his payment for Rockstar for eight months.",
+      "The revelation was made at the Dehradun Literature Festival.",
+      "AR Rahman appeared alongside filmmaker Imtiaz Ali at the festival.",
+      "The producer stated he did not like the music.",
+      "AR Rahman continued paying the musicians and covering travel expenses out of his own pocket.",
+      "AR Rahman did not inform Imtiaz Ali about the lack of payment at the time.",
+      "AR Rahman eventually received a cheque eight months after the film's release.",
+      "Rockstar was released in September 2011.",
+      "The 14-track album featured Sufi influences, Punjabi folk, rock, and romantic melodies.",
+      "The lyrics for Rockstar were penned by Irshad Kamil.",
+      "Imtiaz Ali initially thought AR Rahman was not interested in composing for the film.",
+      "AR Rahman had already worked on two songs and developed three musical ideas before communicating with the filmmaker.",
+      "AR Rahman and Imtiaz Ali have collaborated on Rockstar, Highway, Tamasha, Amar Singh Chamkila, and Main Vaapas Aaunga."
+    ],
+    "entities": {
+      "people": [
+        "AR Rahman",
+        "Srijita Sen",
+        "Imtiaz Ali",
+        "Irshad Kamil",
+        "Yami Gautam",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Rockstar",
+        "Highway",
+        "Tamasha",
+        "Amar Singh Chamkila",
+        "Main Vaapas Aaunga",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "AR Rahman Rockstar",
+      "Imtiaz Ali Rockstar",
+      "AR Rahman payment withheld",
+      "Dehradun Literature Festival AR Rahman"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/rockstar1795937301.jpg",
+        "caption": "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-29T13:04:58+05:30"
   }
 };

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T19:51:06Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 329,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan’s 'King' Event Faces Inclusion BACKLASH As Disabled Creator Asks: \"Hum Insaan Nahi Hai?\"",
-      "WTF Is This…: Avneet Kaur's Gunmaaster G9 Song Sparks Outrage; Netizens Drag Peddi Into Objectification Debate",
-      "Iron Man Vs Thor Vs Captain America At Worldwide Box Office: Which Avenger From The MCU’s Original Trinity Earned The Most With His First Solo Film?",
-      "Resident Evil Worldwide Box Office: Edges Closer To Surpassing Quentin Tarantino’s All-Time Top Grosser!",
-      "yami gautam turns 38 aditya dhar pens heartfelt birthday note for wife 87432.html",
-      "vijay sethupathi reacts after tom hanks praises maharaja 87431.html",
-      "shah rukh khan brings the star power to metas house of instagram in mumbai 87430.html",
-      "cosmic samson review a superhero with speed but not enough direction 87429.html",
-      "train trailer vijay sethupathi takes on a high stakes mission in mysskins action thriller 87428.html",
-      "Gunmaaster G9 box office collection day 2: Emraan Hashmi, Genelia D''s action thriller witnesses growth but still lags behind Yeh Prem Mol Liya",
-      "Ramayana box office collection day 24: Ranbir Kapoor and Yash-starrer shows no sign of slowing down even after crossing  ₹1000 crore",
-      "Yeh Prem Mol Liya box office collection day 2: Ayushmann Khurrana and Sharvari's film shows growth, collects  ₹9 crore in 2 days",
-      "Mirzapur 2 movie being chased by A-list star: Source",
-      "aishwarya rai abhishek bachchan twin on night out shaina nc post aaradhya bachchan missing fans reacts inside photos tmovb 2708479 2026 11 28",
-      "dhurandhar director aditya dhar calls himself yami paglu birthday wish yami gautam tmovj 2709078 2026 11 28",
-      "ranjeet daughter divyanka bedi married groom apoorv mathur wore grandmother in law necklace wedding inside photos tmovf 2708458 2026 11 28",
-      "hanuman ansh shobhinaw satyaa box office collection 453 crore money not motto ott release tmovj dskc 2709112 2026 11 28",
-      "javed akhtar questions womens reservation link with delimitation exercise government intent tmovj dskc 2709134 2026 11 28",
-      "javed akhtar reaction salman khan teri sexy beauty song controversy tmovg dskc 2709111 2026 11 28",
-      "made in india a titan story wins best web series ott award 2026 at 57th iffi tmovg dskc 2709191 2026 11 28"
-     ],
-     "updated": [],
-     "count": 318,
-     "detail": "329 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T20:51:50Z",
     "run_id": "46188482824",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "268 stories, 1 duplicates removed, 8 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T19:51:58Z",
-    "run_id": "46183255518",
+    "run_at": "2026-11-29T17:51:46Z",
+    "run_id": "46291837526",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 270,
+     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Made in India A Titan Story Wins Best Web Series OTT Award 2026 at 57th IFFI",
-      "Taylor Sheridan Crime Drama Hits Half a Billion Streaming Minutes",
-      "Shah Rukh Khan's King Event Faces Backlash From Disabled Creator Over Exclusion",
-      "Marvel Officially Announces Predator vs. Punisher Comic Book Series"
+      "It’s Another Big Yikes For An Original Animated Disney Movie At The Box Office",
+      "DWTS’ Ezra Frech Shares An Uplifting Take On Losing His Prosthetic During The Finale",
+      "Al Pacino and Robert De Niro’s Crime Masterpiece Is Officially Streaming for Free",
+      "Forget ‘House of the Dragon,’ This Netflix Series Is Still One of Matt Smith’s Best Performances",
+      "6 Books From 2015 That Are 10/10 Masterpieces",
+      "Every Best Director Winner of the 2010s, Ranked",
+      "Sam Rockwell’s New Netflix Sci-Fi Mystery Movie Officially Debuts in Theaters",
+      "‘Stranger Things’ Star’s Racing Movie Is Officially Leaving HBO Max",
+      "Netflix’s 74-Episode 'Gilmore Girls' Replacement Is a Perfect Binge",
+      "Chris Hemsworth & Dakota Johnson’s Underrated Thriller & More HBO Max Releases This Week",
+      "Alan Ritchson & Arnold Schwarzenegger’s New Movie & More Prime Video Releases This Week",
+      "Watch: Kraftwerk's 'Autobahn' Extra Trippy 70s Animated Music Video",
+      "Brad Pitt's Near-Perfect Action Thriller Officially Exits 3,300+ Theaters",
+      "Anne Hathaway’s (Very) R-Rated Thriller Exits 3,500+ Theaters After Landing Brutal RT Score",
+      "HBO's 'Harry Potter' Reboot Is Officially Changing One of the Franchise's Most Iconic Lines",
+      "Jenna Ortega's New Post-Apocalyptic Sci-Fi Movie Gets Major Update Ahead of 2027 Filming",
+      "17 Years Later, Ridley Scott’s 7-Part Legal Thriller Is The Perfect 'Lincoln Lawyer' Replacement",
+      "8 Most Universally Loved 1980s Sci-Fis Of All Time",
+      "7 The Last Of Us Characters Who Will Have Much Bigger Roles In Season 3",
+      "The Elder Scrolls 6: Sentinel Gets Official Update From Todd Howard"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 255,
+     "detail": "261 stories, 1 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T17:57:22Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
+      "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
+      "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
+      "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T20:52:32Z",
-    "run_id": "46188482824",
-    "status": "success",
-    "checked": {
-     "candidates": 460,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 457, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T17:57:22Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 475, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T20:27:42Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "6u44x6",
-      "1ao14lx",
-      "8kltp4",
-      "1u9c3e3",
-      "14aeaci",
-      "d9n5lc",
-      "1j6ovug",
-      "68q2pw"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2400,27 +2374,33 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T18:10:12Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "zvb726",
+      "1wyb7qz",
+      "1cskhgw",
+      "yrj5to",
+      "14iupiz",
+      "14aeaci"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T20:00:50Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 771,
-     "detail": "700 collected staging rows from readers; 262 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 739 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2834,26 +2814,27 @@
      "detail": "+0 new rows, 8 updated rows, 745 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T20:27:39Z",
-    "run_id": "46183255518",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T18:09:38Z",
+    "run_id": "46291837526",
     "status": "success",
     "checked": {
-     "candidates": 1363,
-     "detail": "released movies without a review; Tavily searches: 1458"
+     "candidates": 779,
+     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3083,32 +3064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T20:27:41Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Made in India A Titan Story Wins Best Web Series OTT Award 2026 at 57th IFFI",
-      "Taylor Sheridan Crime Drama Hits Half a Billion Streaming Minutes",
-      "Shah Rukh Khan's King Event Faces Backlash From Disabled Creator Over Exclusion",
-      "Marvel Officially Announces Predator vs. Punisher Comic Book Series"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3634,26 +3602,36 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T18:10:11Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
+      "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
+      "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
+      "Zehar-e-Mohabbat Episode 30 — Watch Online on HUM TV",
+      "Bano Episode 46 — Watch Online on Geo TV",
+      "Mohabbat Mukhtasir Episode 10 — Watch Online on HUM TV",
+      "Nashtar Episode 38 — Watch Online on Geo TV",
+      "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T19:51:09Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3903,19 +3881,36 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T17:56:52Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [
+      "Zehar-e-Mohabbat Ep 30",
+      "Bano Ep 46",
+      "Mohabbat Mukhtasir Ep 10",
+      "Nashtar Ep 38"
+     ],
+     "updated": [
+      "Nashtar Ep 38",
+      "Bano Ep 46",
+      "Mohabbat Mukhtasir Ep 10",
+      "Zehar-e-Mohabbat Ep 30"
+     ],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4190,31 +4185,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T19:51:57Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 318 still unprocessed; today by category: movies 14/6, tv_dramas 10/4, episodes 2/2, box_office 12/6, celebrities_events 18/5, upcoming_releases 6/4, ott_streaming 11/4, trailers 2/3, awards 5/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Made in India A Titan Story Wins Best Web Series OTT Award 2026 at 57th IFFI",
-      "Taylor Sheridan Crime Drama Hits Half a Billion Streaming Minutes",
-      "Shah Rukh Khan's King Event Faces Backlash From Disabled Creator Over Exclusion",
-      "Marvel Officially Announces Predator vs. Punisher Comic Book Series"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4715,26 +4698,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T17:57:21Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 255 still unprocessed; today by category: movies 6/6, tv_dramas 12/4, episodes 1/2, box_office 16/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 12/4, trailers 1/3, awards 4/2, music_ost 3/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
+      "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
+      "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
+      "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T19:53:06Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5041,24 +5029,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T17:58:52Z",
+    "run_id": "46291837526",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 408,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5398,24 +5388,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 46,
+     "count": 567,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5760,19 +5750,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 42,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6017,19 +6012,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6264,19 +6259,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6561,19 +6556,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6814,19 +6809,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7056,19 +7051,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7321,31 +7316,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-27T19:51:58Z",
-    "run_id": "46059494358",
-    "status": "success",
-    "checked": {
-     "candidates": 619,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 606"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7854,19 +7837,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-29T17:57:42Z",
+    "run_id": "46291837526",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8101,19 +8096,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-28T20:27:51Z",
-    "run_id": "46183255518",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8343,8 +8338,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T18:10:20Z",
+    "run_id": "46291837526",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-29T16:59:50Z"
+ "updated_at": "2026-11-29T18:10:20Z"
 }
