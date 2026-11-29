@@ -285589,5 +285589,506 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T14:51:37Z"
+  },
+  "1fz0f2h": {
+    "id": "1fz0f2h",
+    "type": "news",
+    "headline": "Mera Ghar Episode 13 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 13 aired on 2026-11-29 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 13 aired on 2026-11-29 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=BYuqP6PQ9vI"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Faahad aur Hania ki engagement ki taiyari shuru hoti hai. Hania apne ghar walon ko batati hai ke kal sab uske ghar dinner par ayenge. Lekin agle din Hania ke ghar waly uske paas nahi aate kyunki wo Faahad ke ghar chale jate hain. Yeh dekh kar Hania pareshan aur udaas ho jati hai. Uska bhai usko samjhata hai ke sab theek ho jayega aur uski gari repair ke liye bhej di jati hai.\n\nDosri taraf, Hania ki dadi, jo uski sabse bari support hain, jab yeh sunti hain ke Hania aur Faahad ke beech koi masla chal raha hai, toh wo bohot ghabra jati hain aur behosh hone lagti hain. Faahad unhe sambhalne ki koshish karta hai aur unse maafi mangta hai, par dadi ki tabiyat aur kharab ho jati hai. Dadi ke dill ko bohot chot lagti hai jab unhe pata chalta hai ke Hania ko akele chhor diya gaya hai. Episode ke aakhir mein dadi behosh ho jati hain aur Faahad unhe sambhalne ki koshish mein laga rehta hai, jab ke Hania akeli apne kamre mein baithi hoti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 13 aired on 2026-11-29.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=BYuqP6PQ9vI",
+      "YouTube views: 1,881.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/BYuqP6PQ9vI/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 13",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-11-29T15:00:22Z"
+  },
+  "1g54thl": {
+    "id": "1g54thl",
+    "type": "news",
+    "headline": "Khushi Episode 78 — Watch Online on HUM TV",
+    "dek": "Khushi episode 78 aired on 2026-11-29 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 78 aired on 2026-11-29 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=k8RNpGJaw5k"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Khushi aur uske ghar walon ke darmiyan hone wali baatein dikhayi gayi hain. Aammar aur Humna phone par baat karte hain jahan Aammar Humna ko Khushi ke peeche padne se mana karta hai aur kehta hai ke woh use nahi bhool sakta, jabke Humna use samjhati hai ke woh Khushi ko bhool jaye kyunki Tayi Ammi ko shak ho sakta hai. Humna ki Ammi Aammar se naraz hoti hain aur use ghar se chale jaane ko kehti hain kyunki uski wajah se ghar ka sukoon khatam ho gaya hai. Woh Aammar ko yaad dilati hain ke Khushi ne kitna kuch sahaa hai. \n\nDusri taraf, Khushi aur Saim aapas mein baat karte hain jahan Saim Khushi se apni mohabbat ka izhar karta hai aur kehta hai ke woh apni zindagi mein sab kuch pa chuka hai kyunki Khushi uske sath hai. Episode ke aakhir mein Khushi aur Saim ek sath chai peete hain aur aapas mein hansi mazaak karte hain, aur episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 78 aired on 2026-11-29.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=k8RNpGJaw5k",
+      "YouTube views: 211,766.",
+      "Episode summary added 2026-11-29."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/k8RNpGJaw5k/hqdefault.jpg",
+        "caption": "Khushi Episode 78",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-29T15:00:15Z"
+  },
+  "zvb726": {
+    "id": "zvb726",
+    "type": "news",
+    "headline": "YouTuber Bhuvan Bam faces FIR over alleged obscene act at Gujarat university event",
+    "dek": "Actor-YouTuber Bhuvan Bam has been booked over an alleged obscene remark and act at Parul University during a comedy show.",
+    "body": [
+      {
+        "h": "The Incident at Parul University",
+        "p": [
+          "Actor and prominent YouTuber Bhuvan Bam has found himself in legal trouble after being booked for an alleged obscene remark and objectionable performance. The incident occurred during a comedy show hosted at Parul University, located in Gujarat's Vadodara district.",
+          "A video capturing portions of the performance quickly circulated across various social media platforms, sparking intense criticism and ultimately leading law enforcement to initiate a formal investigation into the matter."
+        ]
+      },
+      {
+        "h": "Details of the FIR and Charges",
+        "p": [
+          "According to reports from PTI, local police registered a formal FIR against Bhuvan Bam. The charge has been filed under Section 296 of the Bharatiya Nyaya Sanhita, which is the legal provision addressing punishments for obscene acts and songs.",
+          "The allegations center around specific moments from the event, notably his interaction with fellow actor Sanjeeda Shaikh and an inappropriate act involving a water bottle on stage."
+        ]
+      },
+      {
+        "h": "Event Background and Complainant's Stance",
+        "p": [
+          "The comedy show, titled Lavari, was organised by the private university on its campus situated in Limda village of Waghodia taluka. The programme took place between 5:30 pm and 7:30 pm in front of an audience of students and guests.",
+          "Mahendrapratap Singh, the security head of the university, filed the formal complaint at the Waghodia police station. He stated that while permission was granted for the event on the condition that institutional dignity be maintained, university authorities neither knew about nor consented to the controversial remarks and acts."
+        ]
+      },
+      {
+        "h": "Police Investigation Underway",
+        "p": [
+          "Following the complaint lodged on Sunday, law enforcement officials have stepped up their inquiries. Vadodara Rural Superintendent of Police Sushil Agrawal confirmed that an FIR has been registered and further investigations are actively ongoing.",
+          "Authorities are currently examining the viral footage and gathering statements from witnesses present at the university campus during the time of the performance."
+        ]
+      },
+      {
+        "h": "Background of Bhuvan Bam",
+        "p": [
+          "Bhuvan Bam initially gained widespread recognition through his popular YouTube channel BB Ki Vines, where he humorously portrayed multiple characters. Over the years, he transitioned successfully into mainstream acting and digital series.",
+          "His notable acting credits include digital shows such as Dhindora, Taaza Khabar, Rafta Rafta, and The Revolutionaries, alongside the short film Plus Minus."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "YouTuber Bhuvan Bam has been booked under Section 296 of the Bharatiya Nyaya Sanhita following an FIR filed by Parul University's security head. The case stems from alleged obscene remarks and acts involving a water bottle during a comedy show named Lavari on November 25, prompting an ongoing police investigation led by Vadodara Rural Superintendent of Police Sushil Agrawal."
+        ]
+      }
+    ],
+    "facts": [
+      "Bhuvan Bam was booked over an alleged obscene remark and act at Parul University.",
+      "The event took place on November 25, 2026.",
+      "The FIR was registered under Section 296 of the Bharatiya Nyaya Sanhita.",
+      "The comedy show was titled Lavari and held at the university campus in Limda village of Waghodia taluka.",
+      "The complaint was filed by Mahendrapratap Singh, the university's security head.",
+      "The complaint was lodged on Sunday at Waghodia police station.",
+      "Vadodara Rural Superintendent of Police is Sushil Agrawal.",
+      "Sanjeeda Shaikh was present at the event."
+    ],
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh",
+        "Mahendrapratap Singh",
+        "Sushil Agrawal"
+      ],
+      "titles": [
+        "BB Ki Vines",
+        "Dhindora",
+        "Taaza Khabar",
+        "Rafta Rafta",
+        "The Revolutionaries",
+        "Plus Minus"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam FIR",
+      "Bhuvan Bam Parul University",
+      "Bhuvan Bam comedy show Lavari",
+      "Bhuvan Bam Vadodara police"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/bhuvan-bam-292356186-16x9_0.jpg?VersionId=ZZLjjKJfnIpOzuEjEQPRlPM_Dr.rHOXO",
+        "caption": "YouTuber Bhuvan Bam faces FIR over alleged obscene act at Gujarat university event",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:58:42 +0530"
+  },
+  "1j0kfmd": {
+    "id": "1j0kfmd",
+    "type": "news",
+    "headline": "Disney+ And Hulu Schedule Highlights Upcoming Releases For Early December 2026",
+    "dek": "Discover the full slate of new television shows, movies, podcasts, and holiday specials coming to Disney+ and Hulu during the week of November 30 to December 6, 2026.",
+    "body": [
+      {
+        "h": "Introduction To The Week Of Releases",
+        "p": [
+          "The streaming calendar for Disney+ and Hulu is packed with exciting additions covering the week from November 30 through December 6, 2026. Audiences can look forward to a diverse array of fresh content, ranging from high-profile fantasy series episodes to holiday specials and weekly podcast installments.",
+          "The weekly schedule caters to various viewing preferences by incorporating children's programming, live-streamed awards events, and critically acclaimed library titles. Subscribers will find plenty of options to keep them entertained as the winter holiday season ramps up."
+        ]
+      },
+      {
+        "h": "Percy Jackson And The Olympians Season 3 Progresses",
+        "p": [
+          "A major highlight of the weekly streaming lineup is the continued rollout of new episodes for Percy Jackson and the Olympians Season 3. Viewers have been closely following the ongoing adventures of the quest team as they navigate perilous obstacles during Annabeth's rescue mission.",
+          "The current season has captured widespread attention due to its thrilling narrative turns and the introduction of notable new cast members. Specifically, the involvement of Kate McKinnon as Aphrodite and Ming-Na Wen as Hera has generated significant buzz among dedicated fans."
+        ]
+      },
+      {
+        "h": "Holiday Specials And Festive Programming",
+        "p": [
+          "With December arriving, the platforms are leaning heavily into seasonal entertainment with dedicated holiday specials. Viewers can tune in to broadcasts like The Wonderful World of Disney: Holiday Spectacular, CMA Country Christmas, and Dancing with The Holidays.",
+          "Additionally, platforms are releasing festive treats such as a Phineas and Ferb holiday special episode and Marvel’s Spidey and his Amazing Friends Season 5 holiday special episode. These additions aim to bring seasonal cheer directly to households."
+        ]
+      },
+      {
+        "h": "Podcasts And Talk Formats Expand",
+        "p": [
+          "Audio and talk content maintains a strong presence throughout the weekly schedule across Disney+ and Hulu. Regular podcast listeners can access fresh episodes from popular programs like Handsome, Mother Knows Murder, and Pod Meets World.",
+          "Further expansion includes recurring updates from Best Friends, Clues, Hey Jonas!, Perfect Person, and various football-centric audio series. Fans of conversational programs also have new installments of Las Culturistas with Matt Rogers and Bowen Yang to look forward to."
+        ]
+      },
+      {
+        "h": "Family And Children’s Entertainment",
+        "p": [
+          "Younger audiences and families receive multiple new additions to the streaming library during the first week of December. Highlights include the premiere of Diary of a Wimpy Kid Christmas: The Getaway and new episodes of Marvel’s Iron Man and his Awesome Friends Season 1.",
+          "The lineup is further enriched by fresh content from The Melon Patch Season 1, Disney Storytime Season 1, and ongoing short-form adventures in Chibi Tiny Tales Season 8."
+        ]
+      },
+      {
+        "h": "Special Events And Library Additions",
+        "p": [
+          "Special live events and notable library titles round out the extensive schedule for early December. The Asia Artist Awards 2026 are scheduled to stream live, giving global fans front-row virtual access to the festivities.",
+          "Hulu subscribers also gain access to classic and recent library films, including the 1995 feature While You Were Sleeping, alongside titles like The Alto Knights and The Ballad of Wallis Island."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney+ and Hulu have announced their comprehensive content schedule for the week of November 30 to December 6, 2026. The lineup features new episodes of Kate McKinnon's hit series Percy Jackson and the Olympians Season 3, alongside numerous holiday specials, podcasts, and family releases."
+        ]
+      }
+    ],
+    "facts": [
+      "The streaming release window spans from November 30 to December 6, 2026.",
+      "Kate McKinnon stars as Aphrodite in Percy Jackson and the Olympians Season 3.",
+      "Ming-Na Wen stars as Hera in Percy Jackson and the Olympians Season 3.",
+      "The Asia Artist Awards 2026 stream live on Disney+ on December 5 and December 6.",
+      "Diary of a Wimpy Kid Christmas: The Getaway premieres on Disney+ on December 4."
+    ],
+    "entities": {
+      "people": [
+        "Kate McKinnon",
+        "Ming-Na Wen",
+        "Matt Rogers",
+        "Bowen Yang",
+        "Wayne Rooney",
+        "Ego Nwodim"
+      ],
+      "titles": [
+        "Percy Jackson and the Olympians",
+        "Percy Jackson and the Olympians Season 3",
+        "Handsome",
+        "Mother Knows Murder",
+        "Pod Meets World",
+        "Best Friends",
+        "Clues",
+        "Hey Jonas!",
+        "Marvel’s Iron Man and his Awesome Friends",
+        "The Melon Patch",
+        "Perfect Person",
+        "Stick to Football",
+        "Stick to United with Wayne Rooney",
+        "StraightioLab",
+        "Thanks Dad with Ego Nwodim",
+        "We’re Here to Help",
+        "While You Were Sleeping",
+        "The Wonderful World of Disney: Holiday Spectacular",
+        "CMA Country Christmas",
+        "Dancing with The Holidays",
+        "Disney Storytime",
+        "Las Culturistas with Matt Rogers and Bowen Yang",
+        "Merry Berry Love",
+        "Phineas and Ferb",
+        "Style Wars",
+        "Countdown to Avengers: Doomsday Official Podcast",
+        "Marvel’s Spidey and his Amazing Friends",
+        "Diary of a Wimpy Kid Christmas: The Getaway",
+        "Percy Jackson and the Olympians Official Podcast",
+        "The Perfect Lie",
+        "Asia Artist Awards 2026",
+        "Chibi Tiny Tales: Shorts",
+        "Ozzy Fox",
+        "The Alto Knights",
+        "The Ballad of Wallis Island",
+        "The Mess Around"
+      ]
+    },
+    "keywords": [
+      "Percy Jackson and the Olympians",
+      "Kate McKinnon",
+      "Disney plus releases",
+      "Asia Artist Awards 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Kate-McKinnon-1.jpg?resize=1200,630",
+        "caption": "Disney+ And Hulu Schedule Highlights Upcoming Releases For Early December 2026",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 15:30:00 +0000"
+  },
+  "i6qost": {
+    "id": "i6qost",
+    "type": "news",
+    "headline": "Vivek Oberoi Values Children's Reactions Above Ramayana's Massive Box Office Earnings",
+    "dek": "Actor Vivek Oberoi shares his thoughts on the cultural triumph of Nitesh Tiwari's Ramayana, stating that winning the hearts of young audiences outweighs the film's extraordinary financial milestones.",
+    "body": [
+      {
+        "h": "Beyond Monetary Success",
+        "p": [
+          "While the mythological epic Ramayana continues to shatter records at the ticket counters, actor Vivek Oberoi believes that the true measure of the project lies far beyond mere financial statistics. Portraying the character of Vidyuthjiva in the film, the actor expressed that traditional metrics of success fail to capture the real triumph of bringing an ancient epic back into the public consciousness. For him, the deep engagement of the audience holds infinitely more weight than hundreds of crores in box office collections."
+        ]
+      },
+      {
+        "h": "Special Screening for Cancer-Battling Children",
+        "p": [
+          "The actor shared his perspective during an interaction with reporters at a special Mumbai event on Saturday. The occasion centered around a special screening of Ramayana organized specifically for children battling cancer, highlighting the emotional resonance the narrative holds. Interacting with young viewers and their families provided an unforgettable experience that reinforced the cultural value of the storytelling."
+        ]
+      },
+      {
+        "h": "Connecting With the Next Generation",
+        "p": [
+          "Oberoi elaborated on how profoundly the film has connected with children in his own personal circle, including his kids, his sister's children, and his friends' families. He noted that hearing positive feedback from these young minds felt like a genuine public service. Introducing foundational cultural stories to a demographic growing up in a digital age represents one of the most vital contributions a cinematic project can offer."
+        ]
+      },
+      {
+        "h": "Nostalgia and Multi-Generational Appeal",
+        "p": [
+          "Reflecting on his own childhood, the actor recalled gathering every Sunday with his family to watch Ramanand Sagar's iconic television adaptation from 1987. He feels that Nitesh Tiwari's directorial venture has successfully recreated that exact spirit of collective family viewing across contemporary households. The cinematic experience has managed to bridge generational gaps effortlessly, drawing in crowds ranging from five-year-olds to grandparents aged 80 to 85 years old."
+        ]
+      },
+      {
+        "h": "Taking on a Compact Role",
+        "p": [
+          "Despite having limited screen time in the sprawling narrative, Oberoi embraced the opportunity without hesitation. When producer Namit Malhotra approached him about stepping into the shoes of Vidyuthjiva, who is married to Shurpanakha played by Rakul Preet Singh, the actor viewed his involvement as a humble contribution to a much grander endeavor. The film boasts a massive ensemble cast featuring Ranbir Kapoor as Rama, Sai Pallavi as Sita, Yash as Ravana, and Sunny Deol as Hanuman."
+        ]
+      },
+      {
+        "h": "Box Office Records and Milestones",
+        "p": [
+          "Commercially, the epic fantasy has enjoyed a phenomenal theatrical run, crossing significant financial milestones over twenty-four days. Reports indicate that the worldwide gross has surged past Rs 1,814 crore, driven by a domestic net collection of Rs 1,015.20 crore alongside robust overseas earnings exceeding Rs 602 crore. Having surpassed major titles like Baahubali 2: The Conclusion and Dhurandhar 2: The Revenge, the feature stands as the second-highest-grossing Indian film globally, trailing only Aamir Khan's Dangal. Furthermore, built on a substantial budget exceeding Rs 2,000 crore, it holds the distinction of being the first non-sequel to cross the Rs 1,000 crore net domestic mark, with a second installment already slated for a Diwali 2028 release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Vivek Oberoi expressed that the joyful reactions of children to the epic Ramayana matter more than the film's massive box office earnings exceeding Rs 1800 crore. Speaking at a special screening for young cancer patients, he highlighted the film's broad generational appeal and his pride in playing the small role of Vidyuthjiva."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana crossed Rs 1814 crore worldwide in 24 days",
+      "Domestic net collection stands at Rs 1015.20 crore",
+      "Domestic gross earnings exceed Rs 1212 crore",
+      "Overseas earnings are over Rs 602 crore",
+      "Budget of the film is reported to be over Rs 2000 crore",
+      "Second installment is scheduled for release in Diwali 2028"
+    ],
+    "entities": {
+      "people": [
+        "Vivek Oberoi",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Rakul Preet Singh",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Aamir Khan",
+        "Ramanand Sagar"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayan",
+        "Baahubali 2: The Conclusion",
+        "Dhurandhar 2: The Revenge",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Vivek Oberoi Ramayana",
+      "Ramayana collection Rs 1800 crore",
+      "Nitesh Tiwari Ramayana cast"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136270439,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vivek Oberoi Values Children's Reactions Above Ramayana's Massive Box Office Earnings",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T21:01:58+05:30"
+  },
+  "qvw208": {
+    "id": "qvw208",
+    "type": "news",
+    "headline": "Akshara Singh Defends Co-Star Shraddha Kapoor Over Chhath Puja Controversy in Patna",
+    "dek": "Actor Akshara Singh stepped in to defend her Eetha co-star Shraddha Kapoor when pressed about the Maharashtra Chhath Puja row during a promotional event in Patna.",
+    "body": [
+      {
+        "h": "Promotional Tour in Patna",
+        "p": [
+          "Actors Shraddha Kapoor and Akshara Singh recently traveled to Patna, Bihar, to promote their upcoming cinematic project titled Eetha. During their public appearance at the Regent Cinema hall, the leading ladies interacted with local media and fans.",
+          "The promotional stop aimed to build anticipation for the movie release, but the press engagement quickly shifted toward a volatile regional controversy involving cultural sentiments and political discourse in Maharashtra."
+        ]
+      },
+      {
+        "h": "The Controversial Inquiry",
+        "p": [
+          "While addressing the press, Shraddha Kapoor was directly questioned by reporters regarding the recent Chhath Puja row that erupted in Maharashtra. The unexpected query placed the lead actor in a difficult position regarding a sensitive socio-political issue.",
+          "Rather than allowing Shraddha to bear the brunt of the politically charged question, her co-star Akshara Singh immediately intervened to shield her from the line of questioning."
+        ]
+      },
+      {
+        "h": "Akshara Singh Steps In",
+        "p": [
+          "Akshara took over the microphone to firmly express that performers and actors should not be dragged into every regional controversy. She highlighted that artists are dedicated to creating films and performing their craft rather than tracking political disputes.",
+          "Emphasizing her own Bihari roots, Akshara asserted that targeting a single actor is unfair and does not represent the viewpoint of an entire community. Her passionate defense drew loud cheers and appreciation from the audience present in the hall."
+        ]
+      },
+      {
+        "h": "Shraddha's Reaction and Character",
+        "p": [
+          "Following Akshara's sharp and protective response, Shraddha Kapoor smiled proudly at her co-star, acknowledging the timely support. The camaraderie between the two actors became a major talking point of the promotional event.",
+          "In Eetha, Shraddha portrays the legendary Marathi Lavani and Tamasha performer Vithabai Narayangaonkar, while Akshara essays the role of a Lavani dancer and Tamasha performer named Ratna."
+        ]
+      },
+      {
+        "h": "Rigorous Preparation for Eetha",
+        "p": [
+          "The film has generated substantial buzz due to the intense physical training Shraddha underwent to master traditional dance forms. Choreographer Vaibhavi Merchant and director Laxman Utekar previously praised her immense dedication during the song launch of Ji Ji Re Ji in Pune.",
+          "Reports revealed that Shraddha practiced rigorously with heavy ghungroos for extended hours, even suffering a muscle tear on the second day of the song shoot that forced a temporary halt in production."
+        ]
+      },
+      {
+        "h": "Broader Context of the Controversy",
+        "p": [
+          "The Chhath Puja controversy gained momentum following a separate incident involving derogatory remarks made against Bihari women, the Chhath festival, and the sindoor tradition during a comedy performance.",
+          "Delhi Police subsequently registered an FIR at Saket Police Station against stand-up comedian Yash Maheshwari in connection with the controversial statements made during his show in South Delhi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Akshara Singh defended her Eetha co-star Shraddha Kapoor in Patna when reporters questioned Shraddha about the Maharashtra Chhath Puja row. Akshara stated that artists cannot be held responsible for every controversy and should not be unfairly targeted.",
+          "The film, which features Shraddha as Vithabai Narayangaonkar alongside a stellar cast, is scheduled for a theatrical release on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Akshara Singh defended Shraddha Kapoor at a Patna press event on November 29, 2026.",
+      "Eetha is scheduled to release in theatres on December 4.",
+      "Delhi Police registered an FIR against stand-up comedian Yash Maheshwari at Saket Police Station.",
+      "Shraddha Kapoor gained 10-12 kg for her role in Eetha and rehearsed with 8 kg ghungroos."
+    ],
+    "entities": {
+      "people": [
+        "Akshara Singh",
+        "Shraddha Kapoor",
+        "Vaibhavi Merchant",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Yash Maheshwari",
+        "Vithabai Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha",
+        "Ji Ji Re Ji"
+      ]
+    },
+    "keywords": [
+      "Akshara Singh",
+      "Shraddha Kapoor",
+      "Eetha film",
+      "Chhath Puja row",
+      "Patna press event"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/shraddha_1795964741568_XlPl_1795964741775_LJr9_fab53c5e-5546-4cc7-a0e2-747cb185af07_b5zz.JPG",
+        "caption": "Akshara Singh Defends Co-Star Shraddha Kapoor Over Chhath Puja Controversy in Patna",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:45:04 +0530"
   }
 };
