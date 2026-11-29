@@ -47,6 +47,30 @@ window.FA_OTT = {
     {
       "date": "2026-11-27",
       "date_kind": "release",
+      "id": 1811599,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
+      "id": 1480665,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
       "id": 1828828,
       "providers": [
         {
@@ -65,7 +89,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-27",
       "date_kind": "digital",
       "id": 1506401,
@@ -121,6 +144,18 @@ window.FA_OTT = {
         {
           "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
           "name": "Paramount Plus Essential"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-26",
+      "date_kind": "release",
+      "id": 1715686,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
         }
       ],
       "type": "movie"
@@ -1022,6 +1057,10 @@ window.FA_OTT = {
       "id": 1665375,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -1092,6 +1131,10 @@ window.FA_OTT = {
         {
           "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
           "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
         }
       ],
       "type": "movie"
@@ -3436,6 +3479,10 @@ window.FA_OTT = {
           "name": "Philo"
         },
         {
+          "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+          "name": "MGM Plus Roku Premium Channel"
+        },
+        {
           "logo_path": "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
           "name": "MGM Plus"
         }
@@ -5223,11 +5270,11 @@ window.FA_OTT = {
       "id": 911430,
       "providers": [
         {
-          "logo_path": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         },
         {
-          "logo_path": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+          "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
         }
       ],
@@ -5574,6 +5621,10 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 226102,
       "providers": [
+        {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
         {
           "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
           "name": "Hulu"
@@ -5953,6 +6004,10 @@ window.FA_OTT = {
         {
           "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
           "name": "Crunchyroll Amazon Channel"
+        },
+        {
+          "logo_path": "/xOwnnrPOQc4bcXVM6joev4nXJRY.png",
+          "name": "Animax Amazon Channel"
         }
       ],
       "type": "tv"

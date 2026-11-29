@@ -279720,5 +279720,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T05:32:44+05:30"
+  },
+  "hp76nb": {
+    "id": "hp76nb",
+    "type": "news",
+    "headline": "'Ramayana: Part 1' Box Office Day 24: Ranbir Kapoor and Yash Starrer Nears Rs 1,815 Crore Worldwide",
+    "dek": "Nitesh Tiwari's mythological epic continues a strong theatrical run, recording a notable jump on its 24th day and fueling discussions around its massive production budget.",
+    "body": [
+      {
+        "h": "Strong Box Office Jump on Day 24",
+        "p": [
+          "The mythological epic 'Ramayana: Part 1' witnessed a remarkable 73.4% surge in its domestic collections on its twenty-fourth day in cinemas. Released initially on November 5, the film continues to pull substantial crowds across multiple regions and languages.",
+          "On Saturday, the feature brought in Rs 14.65 crore in net collections within India across 7,028 operating shows. This strong single-day performance successfully pushed its cumulative worldwide gross near the staggering milestone of Rs 1,814.55 crore."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance and Domestic Share",
+        "p": [
+          "The Hindi version remained the primary driver of the film's commercial success, contributing Rs 9.50 crore from 5,252 shows on Saturday. Other regional versions also added steady numbers, with Tamil screenings bringing in Rs 1.90 crore and Malayalam contributing Rs 1.60 crore.",
+          "Additionally, Kannada screenings added Rs 1.40 crore, while the Telugu version contributed Rs 25 lakh. Overall, the domestic market accounts for roughly 66.8% of the global gross, leaving the remaining share to international territories."
+        ]
+      },
+      {
+        "h": "Cumulative Earnings Across Four Weeks",
+        "p": [
+          "The journey of the film over four weeks demonstrates a gradual normalization following a massive opening. During its first eight days, the project collected Rs 564.60 crore net and Rs 675.05 crore gross before seeing a 47% decline in its second week.",
+          "The third week generated an additional Rs 128.35 crore net, and the first two days of the fourth week added Rs 23.10 crore net. Cumulatively, the film's India net collection has now reached Rs 1,015.20 crore, with total domestic gross standing at Rs 1,212.55 crore."
+        ]
+      },
+      {
+        "h": "International Contribution and Occupancy Rates",
+        "p": [
+          "Beyond domestic borders, the overseas market contributed Rs 7 crore on Day 24 alone, elevating the international gross total to an impressive Rs 602 crore. This highlights the widespread appeal of the mythological project across global territories.",
+          "Audience occupancy rates remained healthy across formats. The Hindi 3D version recorded an overall occupancy of 41.25%, peaking notably during evening and night screenings, while Tamil 3D and Kannada 3D formats registered strong overall occupancies of 59.39% and 54.77% respectively."
+        ]
+      },
+      {
+        "h": "Addressing the Massive Production Budget",
+        "p": [
+          "Despite soaring box-office figures, the film has faced considerable public scrutiny regarding its financial viability. The ambitious two-part 'Ramayana' project carries a reported combined budget of Rs 4,000 crore, positioning it as the most expensive film venture in the country.",
+          "Critics and industry observers have frequently questioned whether the massive expenditure can be recovered through theatrical earnings alone, casting early doubts on the profitability of the first instalment."
+        ]
+      },
+      {
+        "h": "Producer Namit Malhotra Defends Financial Standing",
+        "p": [
+          "Producer Namit Malhotra firmly rejected claims that the venture has resulted in financial losses. In a recent statement, he emphasized that the project has indeed made profits, attributing the success to audience support and divine blessings.",
+          "Malhotra also spoke about the strategy for the upcoming sequel, noting that Part 2 is planned for a Diwali 2028 release. He argued that critics questioning the budget often lack a true understanding of the commercial mechanics behind large-scale filmmaking."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's 'Ramayana: Part 1' achieved a 73.4% domestic collection increase on its twenty-fourth day, pushing its worldwide gross close to Rs 1,815 crore. While questions persist regarding its reported Rs 4,000 crore combined budget for both parts, producer Namit Malhotra has asserted that the film has generated profits rather than losses."
+        ]
+      }
+    ],
+    "facts": [
+      "The film was released on November 5, 2026.",
+      "On Day 24, the film earned Rs 14.65 crore in India net collections across 7,028 shows.",
+      "The worldwide gross reached Rs 1,814.55 crore.",
+      "The combined budget for the two-part project is reportedly Rs 4,000 crore.",
+      "Part 2 is planned for a Diwali 2028 release."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Nitesh Tiwari",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana: Rise of a legend"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 box office",
+      "Ramayana Rise of a legend collection",
+      "Ranbir Kapoor Yash Ramayana",
+      "Namit Malhotra Ramayana budget"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136257815,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Ramayana: Part 1' Box Office Day 24: Ranbir Kapoor and Yash Starrer Nears Rs 1,815 Crore Worldwide",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T06:03:33+05:30"
+  },
+  "adpxre": {
+    "id": "adpxre",
+    "type": "news",
+    "headline": "The Remarried Empress Achieves Global No. 1 Status Across 53 Countries Following Final Episodes",
+    "dek": "Even after dropping its final episodes, the hit streaming series maintains its top spot globally and surges in webtoon readership.",
+    "body": [
+      {
+        "h": "Global Dominance Post-Finale",
+        "p": [
+          "The streaming landscape has witnessed a remarkable milestone as a popular digital series maintains its supreme position globally long after concluding its run. According to data provided by FlixPatrol, the production secured the primary position on the global television charts for the streaming platform on its twenty-fifth day since debut.",
+          "This persistent momentum proves that audience engagement has not waned following the conclusion. Viewers continue to flock to the platform, ensuring the title remains a dominant force internationally."
+        ]
+      },
+      {
+        "h": "Record-Breaking International Reach",
+        "p": [
+          "Following the rollout of its final two installments, numbered nine and ten, on November 25, 2026, the series achieved an unprecedented milestone. Two days later, on November 27, 2026, the programme registered its peak viewing metrics since its initial premiere.",
+          "The project successfully claimed the top ranking across fifty-three distinct nations. This widespread international appeal spanned multiple continents, encompassing major Asian territories such as Japan and Taiwan, several European nations including France, Poland, Spain, and Hungary, alongside Latin American markets like Brazil and Mexico."
+        ]
+      },
+      {
+        "h": "Late Viewers and Viral Growth",
+        "p": [
+          "The ongoing surge in popularity can be attributed to delayed viewing habits among audiences. Many new fans are discovering the project belatedly, heavily influenced by viral memes and reaction videos circulating across digital platforms.",
+          "This wave of online content has successfully converted casual scrollers into dedicated viewers, fueling a secondary growth phase for the streaming release."
+        ]
+      },
+      {
+        "h": "Webtoon Source Material Boom",
+        "p": [
+          "The television adaptation's triumph has directly impacted its underlying source material. The original webtoon, which boasts approximately three billion cumulative reads globally, experienced a massive thirty-five-fold increase in readership compared to the period before the show premiered.",
+          "This demonstrates a powerful synergy between digital publishing and streaming media, with fans eager to explore the narrative in its original illustrated format."
+        ]
+      },
+      {
+        "h": "Cast and Production Leadership",
+        "p": [
+          "Helmed by director Jo Soo Won, the production features a high-profile ensemble cast. Shin Min Ah stars as Navier, the exemplary empress of the Eastern Empire, whose husband, Emperor Sovieshu—portrayed by Joo Ji Hoon—becomes infatuated with a runaway slave named Rashta, played by Lee Se Young.",
+          "When the emperor demands a dissolution of their marriage, Navier agrees on a single stipulation: permission to wed Heinrey, the prince of the Western Kingdom, who is played by Lee Jong Suk."
+        ]
+      },
+      {
+        "h": "Complete Availability",
+        "p": [
+          "All ten episodes of the hit series are currently available for streaming. Fans can watch the complete narrative arc exclusively on Disney+.",
+          "The availability of the entire library in one place has further encouraged the binge-watching culture that propelled the show to its current international heights."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The streaming series achieved global number one status across fifty-three countries following the release of its final episodes on Disney+. The production also triggered a massive thirty-five-fold surge in readership for its original webtoon source material."
+        ]
+      }
+    ],
+    "facts": [
+      "The Remarried Empress hit No. 1 in 53 countries on November 27, 2026.",
+      "Episodes 9 and 10 were released on November 25, 2026.",
+      "The original webtoon has about 3 billion cumulative views worldwide.",
+      "The series is directed by Jo Soo Won.",
+      "Shin Min Ah stars as Navier.",
+      "Joo Ji Hoon plays Emperor Sovieshu.",
+      "Lee Se Young plays Rashta.",
+      "Lee Jong Suk plays Prince Heinrey."
+    ],
+    "entities": {
+      "people": [
+        "Jo Soo Won",
+        "Shin Min Ah",
+        "Joo Ji Hoon",
+        "Lee Se Young",
+        "Lee Jong Suk"
+      ],
+      "titles": [
+        "The Remarried Empress"
+      ]
+    },
+    "keywords": [
+      "The Remarried Empress",
+      "Shin Min Ah The Remarried Empress",
+      "Disney+ The Remarried Empress",
+      "Jo Soo Won director"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Pee5Jy_2d.jpg",
+        "caption": "The Remarried Empress Achieves Global No. 1 Status Across 53 Countries Following Final Episodes",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 02:41:19 +0000"
+  },
+  "10nroro": {
+    "id": "10nroro",
+    "type": "news",
+    "headline": "Understanding The Crucial Difference Between Anchor Beings And Nexus Beings Ahead Of Avengers Doomsday",
+    "dek": "As the Marvel Cinematic Universe approaches Avengers Doomsday, exploring the distinct roles of anchor beings and nexus beings sheds light on how characters like Wolverine and the Scarlet Witch are tied to the multiverse.",
+    "body": [
+      {
+        "h": "Introduction To Complex Multiverse Concepts",
+        "p": [
+          "Long-time Marvel enthusiasts have continuously navigated intricate multiverse rules, branching timelines, and incursions long before the anticipation for Avengers Doomsday truly escalated. The expansive cinematic universe has steadily built a complex framework of laws governing various realities. However, among all the rules introduced so far, two specific concepts demand careful examination ahead of the upcoming film.",
+          "Understanding anchor beings and nexus beings provides essential context regarding the survival of a universe. With Doctor Doom attempting to seize control of realms, these concepts help explain his specific motivations and how characters like Wanda fit into his ultimate plans."
+        ]
+      },
+      {
+        "h": "Defining Anchor Beings Through Wolverine",
+        "p": [
+          "The 2024 film Deadpool & Wolverine officially established the concept of anchor beings within the cinematic lore. An anchor being is defined as an individual whose fundamental existence is directly tied to the stability and survival of their universe, meaning their death ultimately causes their entire home reality to perish.",
+          "In that particular movie, Mr. Paradox explained that Logan, also known as Wolverine, served as the anchor being for Earth-10005. When the version of Logan from the 2017 film died, his native timeline began a slow process of decay, prompting Paradox to attempt accelerating the destruction."
+        ]
+      },
+      {
+        "h": "The Limitations Of Anchor Beings",
+        "p": [
+          "While anchor beings hold monumental weight regarding the literal existence of a universe, they typically do not possess inherent abilities to manipulate reality or alter probabilities on a grand scale. Wolverine's importance is tied purely to his existence rather than cosmic powers.",
+          "This distinct limitation creates a sharp contrast with another classification of powerful entities in the Marvel mythos. Where anchor beings merely anchor reality by existing, nexus beings wield the active capacity to change the very course of probability."
+        ]
+      },
+      {
+        "h": "Nexus Beings And The Scarlet Witch",
+        "p": [
+          "In the broader Marvel continuity, a nexus being is identified as an individual who holds the potential to alter reality and sway probability itself. Within comic book storylines, particularly in events like House of M, Wanda's status as a nexus being is prominently displayed when she crafts alternative realities and strips mutants of their powers.",
+          "With Wanda's nexus status previously teased in the cinematic universe and the VisionQuest finale signaling her return as the Scarlet Witch, speculation naturally arises about her potential actions in Avengers Doomsday."
+        ]
+      },
+      {
+        "h": "Doctor Doom's Grand Design",
+        "p": [
+          "The post-credits sequence of VisionQuest featured Doctor Doom reawakening Wanda while delivering a direct warning that her power would soon belong to him. This ominous declaration points directly toward her classification as a nexus being.",
+          "Drawing parallels to the 2015 comic books where Doctor Doom harnessed the power of the Molecule Man to forge the Battleworld, the cinematic narrative could easily position the Scarlet Witch in a similar foundational role for reshaping reality."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ahead of Avengers Doomsday, distinguishing between anchor beings like Wolverine and nexus beings like the Scarlet Witch clarifies the underlying rules of the Marvel multiverse. Doctor Doom's interest in Wanda following the VisionQuest finale suggests her immense reality-altering capabilities could play a pivotal role in the upcoming cinematic conflicts."
+        ]
+      }
+    ],
+    "facts": [
+      "Deadpool & Wolverine was released in 2024.",
+      "Wolverine is the anchor being of Earth-10005 according to Mr. Paradox.",
+      "The film Logan was released in 2017.",
+      "Wolverine's death in Logan initiated the slow death of his timeline.",
+      "Doctor Doom tells Wanda 'Your power will be mine' in the post-credits scene of VisionQuest.",
+      "In 2015 Marvel comics, Doctor Doom got his powers from the Molecule Man and created the Battleworld."
+    ],
+    "entities": {
+      "people": [
+        "Wolverine",
+        "Logan",
+        "Mr. Paradox",
+        "Wanda",
+        "Scarlet Witch",
+        "Doctor Doom",
+        "Molecule Man"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Deadpool & Wolverine",
+        "Logan",
+        "House of M",
+        "VisionQuest"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Scarlet Witch",
+      "Wolverine",
+      "Doctor Doom",
+      "VisionQuest"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/avengers-doomsday-what-is-the-difference-between-nexus-beings-and-anchor-beings-scarlet-witch-wolverine-are-connected-to-two-very-different-multiverse-concepts-01.jpg",
+        "caption": "Understanding The Crucial Difference Between Anchor Beings And Nexus Beings Ahead Of Avengers Doomsday",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 00:57:34 +0000"
+  },
+  "1ucpgao": {
+    "id": "1ucpgao",
+    "type": "news",
+    "headline": "ATEEZ Dominates November Rising Singer Brand Reputation Rankings",
+    "dek": "The Korean Business Research Institute unveils the latest brand reputation rankings for emerging musical artists, highlighting significant surges for several notable performers.",
+    "body": [
+      {
+        "h": "Understanding the Brand Reputation Rankings",
+        "p": [
+          "The evaluation of rising musical acts is calculated by the Korean Business Research Institute utilizing comprehensive digital metrics. Analysts assess consumer participation, media coverage, interaction volumes, and overall community awareness indexes.",
+          "The data window for the November assessment spanned precisely from October 26 to November 26, capturing shifting public interest and media engagement across South Korea's entertainment landscape."
+        ]
+      },
+      {
+        "h": "ATEEZ Claims the Top Position",
+        "p": [
+          "Claiming the number one spot on the list, ATEEZ achieved an impressive brand reputation index of 4,077,774. This performance reflects an 18.05 percent increase compared to their previous score in October.",
+          "The group continues to maintain a strong presence across media platforms, further reinforced by individual member activities such as acting appearances in television dramas."
+        ]
+      },
+      {
+        "h": "Kang Hyeyeon Sees Massive Growth",
+        "p": [
+          "BESTie member Kang Hyeyeon recorded a dramatic surge, climbing into second place with a staggering 566.03 percent increase in her brand reputation index.",
+          "This exponential growth brought her total November score to 2,219,812, marking one of the most notable jumps within the newly released rankings."
+        ]
+      },
+      {
+        "h": "Top Five Artists Round Out the List",
+        "p": [
+          "Securing the third position, Kim Yong Bin maintained a stable standing with a total brand reputation index of 2,163,734.",
+          "Seongri followed closely behind in fourth place with a score of 2,028,875, while Jang Han Byul completed the top five tier with an index of 1,675,684 for November."
+        ]
+      },
+      {
+        "h": "Expanded Top Thirty Roster",
+        "p": [
+          "Beyond the leading performers, the extended top thirty rankings featured a diverse mix of prominent idol groups and soloists. Among them were Park Ji Hyeon, Stray Kids, aespa, KiiiKiii, ILLIT, and NMIXX.",
+          "Other notable names appearing further down the comprehensive roster included Yena, NCT, BIBI, 10CM, ENHYPEN, Hearts2Hearts, WOODZ, MAMAMOO member Hwasa, Roy Kim, and BABYMONSTER."
+        ]
+      },
+      {
+        "h": "Additional Artists Featured in November Data",
+        "p": [
+          "The remainder of the thirty spots highlighted talents such as Jeon Yu Jin, Jo Yuri, Yang Ji Eun, RIIZE, XLOV, and DAY6.",
+          "Completing the broad industry overview were Car, the garden, BTOB member Changsub, and Son Bin Ah, demonstrating the extensive scope of current consumer interest in rising performers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Korean Business Research Institute announced the November rising singer brand reputation rankings, compiled from data gathered between October 26 and November 26. ATEEZ secured the top position with over four million points, followed by BESTie member Kang Hyeyeon, Kim Yong Bin, Seongri, and Jang Han Byul in the top five."
+        ]
+      }
+    ],
+    "facts": [
+      "The data for the November rankings was collected from October 26 to November 26.",
+      "ATEEZ ranked first with a brand reputation index of 4,077,774.",
+      "ATEEZ saw an 18.05 percent increase in their score since October.",
+      "BESTie's Kang Hyeyeon placed second with a brand reputation index of 2,219,812.",
+      "Kang Hyeyeon experienced a 566.03 percent increase in her score.",
+      "Kim Yong Bin ranked third with a brand reputation index of 2,163,734.",
+      "Seongri ranked fourth with a score of 2,028,875.",
+      "Jang Han Byul ranked fifth with a brand reputation index of 1,675,684."
+    ],
+    "entities": {
+      "people": [
+        "E Cha",
+        "Kang Hyeyeon",
+        "Kim Yong Bin",
+        "Seongri",
+        "Jang Han Byul",
+        "Park Ji Hyeon",
+        "Cho Seung Youn",
+        "Hwasa",
+        "Roy Kim",
+        "Jeon Yu Jin",
+        "Jo Yuri",
+        "Yang Ji Eun",
+        "Changsub",
+        "Son Bin Ah",
+        "Yunho",
+        "Seonghwa",
+        "San",
+        "Jongho"
+      ],
+      "titles": [
+        "ATEEZ",
+        "BESTie",
+        "Stray Kids",
+        "aespa",
+        "KiiiKiii",
+        "ILLIT",
+        "NMIXX",
+        "Yena",
+        "NCT",
+        "BIBI",
+        "10CM",
+        "ENHYPEN",
+        "Hearts2Hearts",
+        "WOODZ",
+        "MAMAMOO",
+        "BABYMONSTER",
+        "RIIZE",
+        "XLOV",
+        "DAY6",
+        "Car, the garden",
+        "BTOB",
+        "Imitation"
+      ]
+    },
+    "keywords": [
+      "ATEEZ brand reputation",
+      "Kang Hyeyeon ranking",
+      "November rising singer rankings",
+      "Korean Business Research Institute"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/29103722/ATEEZ-Kang-Hyeyeon-Kim-Yong-Bin.jpg",
+        "caption": "ATEEZ Dominates November Rising Singer Brand Reputation Rankings",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 00:38:00 +0000"
   }
 };

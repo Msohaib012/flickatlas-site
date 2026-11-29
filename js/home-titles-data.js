@@ -3394,13 +3394,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Apple TV",
-        "logo_path": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+        "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
         "region": "IN",
         "type": "flatrate"
       },
       {
         "name": "Apple TV Amazon Channel",
-        "logo_path": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+        "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -28068,7 +28068,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-14",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-13",
     "popularity": 1.1861
   },
@@ -30365,6 +30372,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
         "region": "IN",
         "type": "flatrate"
+      },
+      {
+        "name": "Animax Amazon Channel",
+        "logo_path": "/xOwnnrPOQc4bcXVM6joev4nXJRY.png",
+        "region": "IN",
+        "type": "flatrate"
       }
     ],
     "first_air_date": "1999-10-20",
@@ -30446,6 +30459,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -30526,6 +30545,12 @@ window.FA_PUBLISHED = {
       {
         "name": "Hallmark+ Apple TV channel",
         "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -30665,6 +30690,12 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       },
       {
+        "name": "MGM Plus Roku Premium Channel",
+        "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "MGM Plus",
         "logo_path": "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
         "region": "US",
@@ -30697,6 +30728,12 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-16",
     "status": "Returning Series",
     "providers": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Hulu",
         "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
@@ -41157,7 +41194,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-26",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-26",
     "popularity": 2.4832
   },
@@ -41955,7 +41999,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 3.6108
   },
@@ -43287,7 +43338,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-28",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 7.6807
   },
