@@ -1,45 +1,45 @@
 {
   "connected": true,
-  "generated": "2026-11-29T18:58:01Z",
+  "generated": "2026-11-29T20:24:53Z",
   "realtime": {
-    "active_users": 4
+    "active_users": 8
   },
   "today": {
-    "users": 86,
-    "pageviews": 104,
-    "sessions": 87,
-    "avg_session_seconds": 12.6
+    "users": 0,
+    "pageviews": 0,
+    "sessions": 0,
+    "avg_session_seconds": 0
   },
   "last7": {
-    "users": 323,
-    "pageviews": 408,
-    "sessions": 333,
-    "avg_session_seconds": 21.9
+    "users": 268,
+    "pageviews": 330,
+    "sessions": 278,
+    "avg_session_seconds": 23.9
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 94,
-      "avg_time_seconds": 16.1
+      "views": 50,
+      "avg_time_seconds": 17.7
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 33,
-      "avg_time_seconds": 4.2
+      "views": 31,
+      "avg_time_seconds": 4.9
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 19,
-      "avg_time_seconds": 12.8
+      "views": 17,
+      "avg_time_seconds": 14.3
     },
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 15,
-      "avg_time_seconds": 27.6
+      "views": 16,
+      "avg_time_seconds": 30.2
     },
     {
       "path": "/box-office/",
@@ -72,18 +72,18 @@
       "avg_time_seconds": 8.6
     },
     {
-      "path": "/movie",
-      "title": "Damned (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 4,
-      "avg_time_seconds": 16.6
+      "path": "/most-awaited/",
+      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
+      "views": 3,
+      "avg_time_seconds": 2.9
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 303,
-      "users": 297
+      "sessions": 249,
+      "users": 243
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 8,
-      "users": 8
+      "sessions": 7,
+      "users": 7
     },
     {
       "source": "facebook.com",
@@ -119,53 +119,53 @@
   "countries": [
     {
       "country": "United States",
-      "users": 102
+      "users": 92
     },
     {
       "country": "Brazil",
-      "users": 45
+      "users": 31
     },
     {
       "country": "India",
-      "users": 30
+      "users": 25
     },
     {
       "country": "China",
       "users": 19
     },
     {
-      "country": "Vietnam",
-      "users": 17
-    },
-    {
-      "country": "Mexico",
-      "users": 15
-    },
-    {
       "country": "Singapore",
-      "users": 15
+      "users": 16
+    },
+    {
+      "country": "Vietnam",
+      "users": 13
     },
     {
       "country": "Hong Kong",
       "users": 12
     },
     {
-      "country": "Colombia",
+      "country": "United Kingdom",
       "users": 10
     },
     {
-      "country": "United Kingdom",
-      "users": 10
+      "country": "Colombia",
+      "users": 8
+    },
+    {
+      "country": "Germany",
+      "users": 8
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 273
+      "users": 220
     },
     {
       "device": "mobile",
-      "users": 50
+      "users": 48
     }
   ],
   "per_post": {}

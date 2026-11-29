@@ -287429,5 +287429,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T18:52:01Z"
+  },
+  "53wpdr": {
+    "id": "53wpdr",
+    "type": "news",
+    "headline": "Ramayana OTT Rights Rumors Addressed by Producer Namit Malhotra",
+    "dek": "Producer Namit Malhotra has stepped forward to clarify speculation regarding the digital release of Ramayana: Part 1, debunking claims of a massive 450 crore deal.",
+    "body": [
+      {
+        "h": "Addressing the Rumors",
+        "p": [
+          "Recent reports began circulating across media outlets claiming that the highly anticipated mythological epic Ramayana: Part 1 had secured a massive digital distribution deal. According to these rumors, a prominent streaming platform allegedly acquired the film's OTT rights for an astronomical sum of 450 crore rupees. Such staggering figures quickly grabbed headlines and set off intense speculation among fans and industry insiders alike.",
+          "With conversation surrounding the project reaching a fever pitch, producer Namit Malhotra decided to address the chatter directly. He firmly dismissed the validity of these reports, clarifying that no such agreement has been reached with any streaming service. The producer's direct comments aimed to clear up the confusion and set the record straight for eager audiences waiting to know when they might watch the film at home."
+        ]
+      },
+      {
+        "h": "The Producer's Stance on Theatrical Priority",
+        "p": [
+          "Namit Malhotra emphasized that his primary objective for the project has always been to prioritize the traditional cinematic experience. He expressed a strong desire to give viewers ample time to immerse themselves in the scale, music, and striking visuals on the big screen. Rather than rushing to transition the movie to digital formats, the creative team wants the theatrical run to breathe and take center stage.",
+          "By choosing to hold off on immediate digital premieres, the makers hope to honor the grandeur of the feature. Malhotra noted that contemporary release norms often push films onto streaming platforms far too quickly after their theatrical debut. For this project, however, the strategy remains firmly rooted in encouraging audiences to head to cinema halls for as long as the run continues."
+        ]
+      },
+      {
+        "h": "No Agreement Signed with Any Platform",
+        "p": [
+          "Further elaborating on the status of negotiations, Malhotra confirmed that the digital distribution rights still rest entirely with the creators. He stated unequivocally that he has not committed the title to any digital service or finalized any contracts as of today. While casual discussions regarding a future digital premiere do take place behind the scenes, nothing concrete has been penned down.",
+          "This clarification serves as a direct rebuttal to specific claims that named JioHotstar as the buyer of the epic's streaming rights. The producer reiterated that neither an official home-viewing platform nor a specific release date has been locked in. Consequently, fans hoping for an early arrival of the title on their personal screens will have to exercise patience."
+        ]
+      },
+      {
+        "h": "A Patient Approach to Distribution",
+        "p": [
+          "The production team is in no particular hurry to ink a distribution agreement, signaling a willingness to wait for the right timeline. Malhotra made it clear that he would rather hold onto the distribution rights than rush into a partnership that cuts the theatrical window short. This deliberate pacing highlights a strategic choice to let the cinematic momentum play out fully before exploring television or internet broadcasts.",
+          "As a result, viewers should expect a considerable gap between the end of the theatrical run and the eventual home release. The producer reiterated that when the project eventually makes its way to digital screens, it will do so on terms that respect its theatrical journey. Until then, no official announcements regarding digital partnerships or premiere dates are expected to emerge."
+        ]
+      },
+      {
+        "h": "The Creative Team and Cast Behind the Epic",
+        "p": [
+          "Directed by Nitesh Tiwari, the mythological drama represents a massive undertaking for everyone involved in its creation. The project officially opened in theatres on November 5, 2026, drawing significant attention for its scale and mythological scope. Bringing the classic epic to life required a massive collaborative effort from artists, technicians, and filmmakers dedicated to honoring the source material.",
+          "The star-studded cast features prominent actors in pivotal mythological roles that have driven high fan interest since the project's inception. Ranbir Kapoor steps into the role of Lord Rama, while Sai Pallavi portrays Goddess Sita. Additionally, the ensemble features Ravie Dubey as Lakshman and Yash taking on the formidable character of Ravana."
+        ]
+      },
+      {
+        "h": "Box Office Success and Cultural Impact",
+        "p": [
+          "The film's strong theatrical performance provides crucial context for why the makers are in no rush to move toward digital distribution. Audiences have turned out in droves to experience the grand storytelling, contributing to an impressive box office run that has dominated entertainment headlines. This overwhelming public response underscores the enduring appeal of the epic narrative on the big screen.",
+          "With ticket sales remaining robust, the focus naturally stays on celebrating the cinematic achievement in theatres rather than pivoting prematurely to home viewing. The cultural resonance of the casting and direction has transformed the release into a major cinematic event of the year. The creators' commitment to preserving this big-screen exclusivity reflects a deep appreciation for the traditional moviegoing ritual."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Namit Malhotra has refuted rumors that the OTT rights for 'Ramayana: Part 1' have been sold to a leading platform for 450 crore rupees. He clarified that no digital agreement has been finalized and emphasized that the team wants audiences to continue enjoying the Nitesh Tiwari directorial exclusively in theatres."
+        ]
+      }
+    ],
+    "facts": [
+      "Namit Malhotra is the producer of 'Ramayana: Part 1'.",
+      "Rumors claimed the OTT rights were acquired for Rs 450 crore.",
+      "The film was directed by Nitesh Tiwari.",
+      "The theatrical release date was November 5, 2026.",
+      "The cast includes Ranbir Kapoor, Sai Pallavi, Ravie Dubey, and Yash."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Ravie Dubey",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT rights",
+      "Namit Malhotra Ramayana",
+      "Ramayana Part 1 streaming",
+      "Nitesh Tiwari Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136275234,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ramayana OTT Rights Rumors Addressed by Producer Namit Malhotra",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T01:05:34+05:30"
+  },
+  "7mfqmd": {
+    "id": "7mfqmd",
+    "type": "news",
+    "headline": "Percy Jackson and the Olympians Season 3 Reaches Midway Point With New Episodes",
+    "dek": "Disney's hit fantasy series continues its third season as episodes three and four officially arrive on streaming platforms, adapting Rick Riordan's beloved third book.",
+    "body": [
+      {
+        "h": "The Journey Into The Titan's Curse",
+        "p": [
+          "It took nearly two decades for Rick Riordan's third novel in the Percy Jackson and the Olympians series, The Titan's Curse, to make the jump to the screen. The source material brings forward some of the most celebrated figures in the entire literary franchise, including the di Angelo siblings, while significantly elevating the prominence of the Greek deities in Percy's dangerous quests.",
+          "Furthermore, this installment marks the turning point where life as a demigod begins introducing genuinely devastating consequences. With Annabeth currently missing and a heavy prophecy looming over their heads, the stakes have grown far beyond youthful rivalries at Camp Half-Blood."
+        ]
+      },
+      {
+        "h": "Midway Through Season 3",
+        "p": [
+          "Episodes three and fourth of Percy Jackson and the Olympians Season 3 are officially available to stream on both Disney+ and Hulu as of Friday, November 27. Titled respectively \"I Learn How to Grow Zombies\" and \"We Visit the Junkyard of the Gods,\" these fresh chapters push the eight-episode season directly to its halfway mark.",
+          "As the narrative unfolds, Percy and his fellow demigod companions persist in their relentless search for Annabeth. Along the way, they make the alarming discovery that an unknown entity is actively hunting them as well."
+        ]
+      },
+      {
+        "h": "New Faces and Big Three Dynamics",
+        "p": [
+          "Following a second season spent largely attempting to resurrect Thalia Grace, played by Tamara Smart, protagonist Percy Jackson finds himself dealing with yet another child belonging to the Big Three. Unfortunately, Percy and this new arrival hold radically opposing viewpoints on how best to tackle their shared complications.",
+          "The third season also introduces several major cast additions to bring Riordan's sprawling five-book saga to life. Dafne Keen steps into the role of Artemis, Saara Chaudry portrays Zoë Nightshade, Levi Chrisopulos plays Nico di Angelo, and Olive Abercrombie appears as Bianca di Angelo."
+        ]
+      },
+      {
+        "h": "Accelerated Holiday Release Schedule",
+        "p": [
+          "Disney has opted for a considerably condensed distribution schedule for this third outing. While Season 2 ran its course from December 2025 straight through January 2026, Season 3 will conclude in its entirety just in time for the holiday season.",
+          "The remaining four episodes follow a weekly rollout, with \"I Have a Dam Problem\" and \"I Wrestle Santa's Evil Twin\" scheduled for December 4, followed by \"I Put on a Few Million Extra Pounds\" and \"The Gods Vote How to Kill Us\" on December 11."
+        ]
+      },
+      {
+        "h": "Expanding the World and Legacy",
+        "p": [
+          "The incorporation of the Hunters of Artemis alongside the escalating danger posed by Kronos sets up monumental developments for the overarching television adaptation. Longtime followers of the literary universe finally get to witness these key characters brought into live-action.",
+          "Because the older cinematic adaptation concluded back in 2013 with Percy Jackson: Sea of Monsters, several prominent demigods from the books never previously made the leap beyond the printed page, making their current screen appearances a long-overdue milestone."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Percy Jackson and the Olympians Season 3 has reached its halfway point with the release of episodes three and four on Disney+ and Hulu. The latest chapters adapt elements from The Titan's Curse while introducing new cast members like Dafne Keen and Levi Chrisopulos ahead of the season's conclusion in December."
+        ]
+      }
+    ],
+    "facts": [
+      "Percy Jackson and the Olympians Season 3 episodes 3 and 4 released on November 27, 2026",
+      "Episodes 3 and 4 are titled \"I Learn How to Grow Zombies\" and \"We Visit the Junkyard of the Gods\"",
+      "Dafne Keen stars as Artemis",
+      "Saara Chaudry plays Zoë Nightshade",
+      "Levi Chrisopulos plays Nico di Angelo",
+      "Olive Abercrombie plays Bianca di Angelo",
+      "Tamara Smart plays Thalia Grace",
+      "Walker Scobell plays Percy Jackson",
+      "Leah Sava Jeffries plays Annabeth Chase",
+      "The previous movie franchise ended in 2013 with Percy Jackson: Sea of Monsters"
+    ],
+    "entities": {
+      "people": [
+        "Hannah Hunt",
+        "Rick Riordan",
+        "Tamara Smart",
+        "Percy",
+        "Walker Scobell",
+        "Annabeth",
+        "Leah Sava Jeffries",
+        "Dafne Keen",
+        "Saara Chaudry",
+        "Zoë Nightshade",
+        "Levi Chrisopulos",
+        "Nico di Angelo",
+        "Olive Abercrombie",
+        "Bianca di Angelo",
+        "Thalia Grace",
+        "Jonathan E. Steinberg",
+        "Dan Shotz",
+        "Craig Silverstein",
+        "James Bobin",
+        "Anders Engström",
+        "Jason Ensler",
+        "Catriona McKenzie",
+        "Sarah Watson",
+        "Tamara Becher",
+        "Daphne Olive",
+        "Shae Worthy"
+      ],
+      "titles": [
+        "Percy Jackson and the Olympians",
+        "Percy Jackson: Sea of Monsters",
+        "The Titan's Curse",
+        "The Rings of Power",
+        "One Piece",
+        "The Witcher"
+      ]
+    },
+    "keywords": [
+      "Percy Jackson Season 3",
+      "Percy Jackson and the Olympians Disney plus",
+      "Dafne Keen Artemis Percy Jackson",
+      "Rick Riordan The Titans Curse"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/178553_1342_c74fd1df.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Percy Jackson and the Olympians Season 3 Reaches Midway Point With New Episodes",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 19:00:12 GMT"
+  },
+  "n7nby5": {
+    "id": "n7nby5",
+    "type": "news",
+    "headline": "Report Suggests 371 Lok Sabha Members Set to Support Modi Administration's Delimitation Bill",
+    "dek": "An emerging assessment indicates that a substantial majority of 371 Lok Sabha parliamentarians will likely endorse the forthcoming legislative measure.",
+    "body": [
+      {
+        "h": "Projected Support in Parliament",
+        "p": [
+          "Recent evaluations indicate that approximately 371 members of the Lok Sabha are prepared to vote in favour of the administration's legislative proposal. This projected backing highlights a strong numerical advantage for the government as it moves forward with the policy.",
+          "The figures suggest that key discussions among various political factions are shifting the balance toward acceptance of the legislative text."
+        ]
+      },
+      {
+        "h": "High-Level Strategic Consultations",
+        "p": [
+          "Ahead of the formal presentation of the legislative measure in the lower house, the Prime Minister convened significant strategy sessions with senior administration figures and party leaders. These closed-door discussions focused on ensuring maximum alignment and coordination among allied representatives.",
+          "Participants evaluated the numerical strength in the chamber and finalized floor management tactics to facilitate a smooth legislative process during the upcoming parliamentary proceedings."
+        ]
+      },
+      {
+        "h": "Key Political Figures and Leadership Roles",
+        "p": [
+          "The political landscape surrounding the policy involves major figures from both the ruling establishment and opposition benches. Prominent among them is the Leader of the Opposition in the Lok Sabha, alongside the Prime Minister and senior cabinet ministers.",
+          "These leaders continue to shape the parliamentary debate as parties formulate their final stances on the proposed redrawing of electoral boundaries."
+        ]
+      },
+      {
+        "h": "Timing and Publication Details",
+        "p": [
+          "The assessment regarding the 371 supporting parliamentarians was published in late November 2026. The initial report went live on the afternoon of November 29, 2026, with minor updates following shortly thereafter.",
+          "Journalistic coverage of the development has drawn considerable attention from observers tracking national legislative affairs and parliamentary counts."
+        ]
+      },
+      {
+        "h": "Broader Parliamentary Context",
+        "p": [
+          "The legislative item has emerged as a central point of discussion among national political parties, prompting intensive lobbying and internal party meetings. Observers note that the impending introduction of the measure marks a crucial milestone for the current administration's legislative agenda.",
+          "As parties assess the implications of the boundary readjustment exercise, floor coordination has taken precedence across the political spectrum."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An analytical report indicates that 371 Lok Sabha members are expected to back the administration's Delimitation Bill in parliament. Ahead of its introduction, top leaders held strategic meetings to coordinate support, while key figures across political lines monitored the developments closely."
+        ]
+      }
+    ],
+    "facts": [
+      "371 Lok Sabha MPs are likely to back the Modi government's Delimitation Bill.",
+      "The report was published on November 29, 2026, at 17:05 IST and updated at 17:08 IST.",
+      "Subhrajit Roy authored the report.",
+      "Key figures mentioned include Prime Minister Narendra Modi, Amit Shah, and Rahul Gandhi."
+    ],
+    "entities": {
+      "people": [
+        "Subhrajit Roy",
+        "Rahul Gandhi",
+        "Narendra Modi",
+        "Amit Shah"
+      ],
+      "titles": [
+        "Delimitation Bill"
+      ]
+    },
+    "keywords": [
+      "Delimitation Bill",
+      "Rahul Gandhi",
+      "PM Modi",
+      "Lok Sabha MPs Modi government"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8064-1280-x-720-17.jpg",
+        "caption": "Report Suggests 371 Lok Sabha Members Set to Support Modi Administration's Delimitation Bill",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T19:52:33Z"
+  },
+  "1dwl9pl": {
+    "id": "1dwl9pl",
+    "type": "news",
+    "headline": "Mike Love, Legendary Co-Founder of The Beach Boys, Passes Away at 85",
+    "dek": "Tributes pour in from family, friends, and collaborators following the death of the iconic Californian musician after a battle with illness.",
+    "body": [
+      {
+        "h": "Passing of a Music Legend",
+        "p": [
+          "Mike Love, the iconic singer and founding member of the legendary 1960s rock and roll band The Beach Boys, has died at the age of 85. His passing on Saturday marked the end of an era for classic American pop and rock music, leaving behind a monumental legacy that spanned decades of sunny harmonies and cultural influence.",
+          "His death was officially confirmed by representative Katie Altman, who noted that the beloved musician passed away peacefully while surrounded by his family. Altman praised him as a true American cultural icon whose distinct talent and artistry served as an enduring source of inspiration for successive generations of musicians."
+        ]
+      },
+      {
+        "h": "Family and Personal Tributes",
+        "p": [
+          "In the wake of the news, tributes quickly flooded social media from those who knew him best. His son, Mike Jr., shared a poignant message on Instagram referencing one of the band's most cherished tracks, writing, 'God only knows…. How much I love you dad.'",
+          "Family members and close associates highlighted not only his massive contributions to the recording industry, but also the genuine warmth and happiness he consistently brought to his loved ones and the countless listeners who grew up listening to his timeless vocals."
+        ]
+      },
+      {
+        "h": "Remembrances From the Entertainment World",
+        "p": [
+          "Actor and musician John Stamos, who has famously performed alongside The Beach Boys since 1985, shared an emotional reaction to the loss. Stamos admitted that the devastating news brought him to tears, noting that the depth of his sorrow directly mirrored the immense joy the legendary singer had brought into his life.",
+          "Stamos had previously spoken out in October regarding the veteran singer's escalating medical battles, preparing fans for the difficulties the artist was facing during his final months."
+        ]
+      },
+      {
+        "h": "Resilience Through Recent Health Struggles",
+        "p": [
+          "Despite confronting severe health challenges in his later years, the singer maintained an unwavering dedication to his craft and his audience. Earlier in the year, he faced respiratory setbacks, recovering from both bronchitis and Covid in June.",
+          "Even when medical professionals strongly advised him to step back and prioritize his recovery, he remained deeply passionate about performing live and sharing his music with his loyal supporters."
+        ]
+      },
+      {
+        "h": "A Storied Legacy in Californian Rock",
+        "p": [
+          "As a primary creative force behind The Beach Boys, Mike Love helped define the quintessential sound of 1960s Californian youth culture. Alongside bandmates such as Brian, Dennis, and Carl Wilson, as well as Al Jardine, he helped shape harmonious anthems that permanently altered the landscape of popular music.",
+          "His distinct vocal delivery and stage presence remained a central pillar of the group's identity through decades of touring, recording sessions, and retrospective celebrations."
+        ]
+      },
+      {
+        "h": "Celebrating a Remarkable Career",
+        "p": [
+          "Throughout his long and illustrious career, the celebrated artist received numerous accolades and widespread admiration for keeping the spirit of classic American pop alive. Representatives and fans alike emphasized the sheer joy he felt every single time he stepped onto a stage.",
+          "His enduring influence ensures that the vibrant musical heritage of The Beach Boys will continue to resonate deeply with audiences across the globe for generations to come."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mike Love, the iconic singer and co-founder of The Beach Boys, has died at the age of 85 after battling illness. Tributes poured in from his son Mike Jr. and longtime collaborator John Stamos, celebrating his enduring legacy in American music despite his recent health challenges."
+        ]
+      }
+    ],
+    "facts": [
+      "Mike Love died at the age of 85 on Saturday.",
+      "Katie Altman is Mike Love's press representative.",
+      "Mike Love Jr. posted a tribute on Instagram.",
+      "John Stamos has performed with The Beach Boys since 1985.",
+      "Mike Love recovered from bronchitis and Covid in June."
+    ],
+    "entities": {
+      "people": [
+        "Mike Love",
+        "Mike Jr.",
+        "Katie Altman",
+        "John Stamos",
+        "Carl Wilson",
+        "Brian Wilson",
+        "Dennis Wilson",
+        "Al Jardine"
+      ],
+      "titles": [
+        "The Beach Boys"
+      ]
+    },
+    "keywords": [
+      "Mike Love",
+      "Beach Boys Mike Love",
+      "Mike Love dies",
+      "Mike Love Beach Boys age 85"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322387319-1d3c-e1795944127780.jpg?quality=90&strip=all&w=646",
+        "caption": "Mike Love, Legendary Co-Founder of The Beach Boys, Passes Away at 85",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T19:52:33Z"
   }
 };
