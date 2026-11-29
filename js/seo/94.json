@@ -1,6 +1,6 @@
 {
  "bucket": "94",
- "count": 79,
+ "count": 81,
  "titles": {
   "movie:1003494": {
    "d": "Women on Trial (2026): History/Drama film. Story: 1972. A landmark trial shakes France as young… See cast and release date 4 November 2026.",
@@ -1319,6 +1319,52 @@
    "t": "The Beautician and the Beast (1997) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1997"
   },
+  "movie:1791594": {
+   "d": "Mirror of the Evening (2026) is a film. Story: In the middle of the night in Hanoi, a grieving young… See cast and release date 6 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/aczwIepyWxFhGzUpethyTiV1v3i.jpg",
+   "industry": "world",
+   "k": "Mirror of the Evening, Mirror of the Evening movie, Mirror of the Evening cast, Mirror of the Evening story, Mirror of the Evening box office collection, Mirror of the Evening budget, Mirror of the Evening review, Mirror of the Evening rating, Mirror of the Evening release date, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Bạch Đăng Tùng"
+     },
+     {
+      "@type": "Person",
+      "name": "Karen S Yee"
+     },
+     {
+      "@type": "Person",
+      "name": "Nguyên Thį Nga"
+     }
+    ],
+    "description": "Mirror of the Evening (2026) is a film. Story: In the middle of the night in Hanoi, a grieving young… See cast and release date 6 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Bạch Đăng Tùng"
+     }
+    ],
+    "duration": "PT18M",
+    "image": "https://image.tmdb.org/t/p/w500/aczwIepyWxFhGzUpethyTiV1v3i.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1791594",
+    "name": "Mirror of the Evening",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1791594"
+   },
+   "modified": "",
+   "published": "2026-11-29",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Mirror of the Evening (2026)</h1>\n<p class=\"ssr-lead\">In the middle of the night in Hanoi, a grieving young man reunites with his estranged twin brother, who returns with stories from Australia. Meanwhile, their mother struggles to sleep as a train runs past her bedroom.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 December 2026</li><li>Runtime: 18 minutes</li><li>Director: Bạch Đăng Tùng</li><li>Original language: VI</li><li>Spoken languages: VI</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Bạch Đăng Tùng as Phong / Vũ</li><li>Karen S Yee as Vân</li><li>Nguyên Thį Nga as Vân (voice only)</li></ul>\n</article>",
+   "t": "Mirror of the Evening (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:180894": {
    "d": "Ninja: Shadow of a Tear (2013): Action/Crime film. Story: Fight everyone and trust no one: it's the code of… See cast and TMDB rating 6.8/10.",
    "img": "https://image.tmdb.org/t/p/w780/7Q67AjYx1EUC5lopy51wxgES6ap.jpg",
@@ -1523,6 +1569,63 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Here Among Strangers (2026)</h1>\n<p class=\"ssr-lead\">In a rapidly growing city, seventy-year-old farmer Sudhakar Bhujbal continues to cultivate his shrinking patch of land, rooted in a world that no longer sees him. As glass towers rise around his soil, he remains- tending the earth among strangers, a quiet figure of continuity against a skyline of relentless change</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 November 2026</li><li>Runtime: 13 minutes</li><li>Director: Mohak Gandhi</li><li>Original language: Hindi</li></ul>\n</article>",
    "t": "Here Among Strangers (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1843394": {
+   "d": "The Watch Dealer (2026): Documentary/Horror film. Story: In The Watch Dealer (2026), Dana Dawud constructs a… See cast and budget $10.",
+   "img": "https://image.tmdb.org/t/p/w500/1cvMKwGEifEnMQAXObC1UA5zSZE.jpg",
+   "industry": "world",
+   "k": "The Watch Dealer, The Watch Dealer movie, The Watch Dealer cast, The Watch Dealer story, The Watch Dealer box office collection, The Watch Dealer budget, The Watch Dealer review, The Watch Dealer rating, The Watch Dealer release date, The Watch Dealer Documentary, The Watch Dealer Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Luis Neer"
+     },
+     {
+      "@type": "Person",
+      "name": "Yeva Bazhen"
+     },
+     {
+      "@type": "Person",
+      "name": "Maria Lileonova"
+     },
+     {
+      "@type": "Person",
+      "name": "Maria Lileonova"
+     },
+     {
+      "@type": "Person",
+      "name": "Ricardo Meneses"
+     }
+    ],
+    "description": "The Watch Dealer (2026): Documentary/Horror film. Story: In The Watch Dealer (2026), Dana Dawud constructs a… See cast and budget $10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Dana Dawud"
+     }
+    ],
+    "duration": "PT30M",
+    "genre": [
+     "Documentary",
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/1cvMKwGEifEnMQAXObC1UA5zSZE.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1843394",
+    "name": "The Watch Dealer",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1843394"
+   },
+   "modified": "",
+   "published": "2026-11-29",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Watch Dealer (2026)</h1>\n<p class=\"ssr-lead\">In The Watch Dealer (2026), Dana Dawud constructs a meta-documentary theatre film that interweaves interviews conducted by Yeva Bazhen with an anonymous man known as “The Watch Dealer,” who has attended the Cannes Film Festival since the 1990s, situating his testimony within the festival’s history of cinematic transgression, controversy, and violence. Through reenactments drawn from Peter Weiss’s autobiography and Marat/Sade, archival interviews with Gaspar Noé following the 2002 premiere of Irreversible, and reflections from Monica Bellucci, the film explores revolution, revenge, collective and individual violence, and the possibilities of remaining human in history’s darkest moments.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 December 2026</li><li>Runtime: 30 minutes</li><li>Director: Dana Dawud</li><li>Genres: Documentary, Horror, Thriller, Romance</li><li>Tagline: Anthurium</li><li>Original language: English</li><li>Spoken languages: English, French</li><li>Budget: $10</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luis Neer as Luis Neer</li><li>Yeva Bazhen as Yeva Bazhen</li><li>Maria Lileonova as Peter Weiss</li><li>Maria Lileonova as Margit Beatrice Weiss</li><li>Ricardo Meneses as Frédéric Taddeï</li><li>Stepan Butovskiy as Gaspar Noé</li><li>The Watch Dealer as The Watch Dealer</li><li>Peter Vack as Clone</li><li>Kaiotei as Clone</li><li>its9am_imstoned_again as Bong Manifesto</li></ul>\n</article>",
+   "t": "The Watch Dealer (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1894": {

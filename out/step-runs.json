@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T08:51:50Z",
-    "run_id": "46127676368",
-    "status": "success",
-    "checked": {
-     "candidates": 330,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "BREAKING: Eetha passed by CBFC with U/A 16+ certificate; beats Saaho by JUST 22 seconds to become the LONGEST film of Shraddha Kapoor’s 16-year career",
-      "BREAKING: You CANNOT see everything in You Can See Everything; CBFC CENSORS 12 seconds nudity visual DESPITE ‘A’ certificate",
-      "From Gotham To MI6: Tom Hardy Emerges As A Potential James Bond Villain",
-      "Bronson Reed Death Reason: How WWE Superstar Died At 38? His Wife Is Pregnant With Their Second Child",
-      "Kundali Bhagya's Ssanjay Gaggnani's Wife Flaunts BABY BUMP As They Announce Pregnancy After 5 Yrs Of Marriage",
-      "Yeh Prem Mol Liya Box Office Day 1: 2nd Biggest Opening Of Sooraj Barjatya, 4th For Sharvari, 10th For Ayushmann Khurrana’s Career!",
-      "OM Box Office Collection Day 8: Dhanush Starrer Becomes Kollywood’s 7th Highest-Grossing Film Of 2026 In India",
-      "Hershey North America Box Office: Positive WOM Could Push Angel Studios’ New Biopic Past Opening Weekend Projections!",
-      "Gunmaaster G9: 5 Ways Genelia Deshmukh Reinvents Her On-Screen Image",
-      "Jailer 2 Box Office (Closing Collection): Kollywood’s Highest-Grossing Film Concludes Its Glorious Run After 6 Weeks!",
-      "Anirudh Ravichander resumes work after wedding with Kavya Maran",
-      "Basil Joseph says Indian cinema’s hero image makes superhero films challenging",
-      "Yami Gautam reveals how her love story with Aditya Dhar began",
-      "Vijay Sethupathi reacts to Tom Hanks' praise for 'Maharaja'",
-      "Ranveer Singh's 'Pralay' shoot shifts to secure Borivali studio",
-      "Young fan kisses Salman Khan in affectionate interaction - WATCH",
-      "Scarlett Johansson says motherhood changed her as a person",
-      "Ajith Kumar's 'Daredevil' adds Bollywood actor Tej Sapru to cast",
-      "Aditya Dhar calls himself ‘Yami Paglu’ in sweet birthday wish for wife Yami Gautam, says she makes him a better man",
-      "Namit Malhotra denies that Ravana was glorified in Ramayana Part 1; says people liked demon king due to Yash"
-     ],
-     "updated": [],
-     "count": 317,
-     "detail": "327 stories, 3 duplicates removed, 3 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T09:51:54Z",
     "run_id": "46132345290",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "206 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T08:52:12Z",
-    "run_id": "46127676368",
+    "run_at": "2026-11-29T06:51:36Z",
+    "run_id": "46235292312",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 256,
+     "detail": "RSS/Atom items across 137 sources; 11 source(s) errored"
     },
     "changed": {
      "added": [
-      "Namit Malhotra Defends Ravana Portrayal in Ramayana: Part 1",
-      "Take Charge of My Heart Review: A Quirky Rom-Com Exploring Electric Chemistry",
-      "Salman Khan wins hearts with an affectionate gesture towards a young fan at Mumbai airport",
-      "How The Iconic Urban Fantasy Series Charmed Built One Of Television's Most Enduring Lead Trios"
+      "Made in India – A Titan Story receives Best Web Series (OTT) honour at 57th International Film Festival of India",
+      "Gunmaaster G9 Box Office Collection Day 2: Emraan's Film Sees 19% Jump But Fails To Beat Yeh Prem Mol Liya",
+      "Fool In Love Episode 16 Release Timings: Ex-Lovers Turn Business Partners? Will Ing & Yok Finally Reconcile?",
+      "IFFI 2026 Winners List: Rishab Shetty Wins Big For Kantara; Hanuman Ansh Gets Debut Director Award",
+      "OM Worldwide Box Office Day 9: Becomes Dhanush’s 4th Highest-Grossing Film Of All Time",
+      "Focker In Law North America Box Office: Robert De Niro Starrer Delivers Biggest First Friday In Franchise History, Jumps 40.3% From Thanksgiving",
+      "Ramayana North America Box Office: Scripts History By Achieving A Major Milestone, Emerges As A Success In 23 Days",
+      "Mike Love passes away at the age of 85 years old",
+      "Mahesh Babu meets Telangana CM Revanth Reddy ahead of ‘Varanasi’ release",
+      "Kunchacko Boban was the original choice to play Murali in 'Classmates'",
+      "Bob Forrest reveals that Johnny Depp helped him when he was dealing with addiction",
+      "Shruti Haasan wants films where she holds the story",
+      "WATCH: 'Kaaval Mizhiye' from Mohanlal's 'Athimanoharam' unveiled",
+      "Rathna Kumar reveals reason for 'Meyaadha Maan 2'",
+      "Sukumar loses Allu Aravind’s Rs. 1 crore challenge after watching ‘Aakasamlo Oka Tara’",
+      "Yami playfully asks Aditya to marry her again",
+      "Nani promises to quit films if ‘Alias Rukmini’ fails to impress audiences",
+      "Ramayana worldwide box office collection: Ranbir Kapoor, Yash, Sai Pallavi's epic beats Dhurandhar 2's lifetime to become 2nd highest Indian grosser",
+      "Salman Khan lashes out at Scout OP for ‘character shaming’ Love Gill: ‘You have destroyed her reputation’",
+      "Vivek Oberoi roots for Salman Khan’s Maatrubhumi: ‘Hope it receives a lot of love’"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 241,
+     "detail": "251 stories, 2 duplicates removed, 5 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T06:53:19Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "The Beach Boys Co-Founder and Singer Mike Love Passes Away at Age 85",
+      "Why The Haunting of Hill House Remains an Exceptional Ten-Episode Run",
+      "Mohanlal and Meera Jasmine Star in Athimanoharam's First Lyrical Video",
+      "Top 8 Television Series to Watch If You Liked The End of Oak Street"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T08:52:12Z",
-    "run_id": "46127676368",
-    "status": "success",
-    "checked": {
-     "candidates": 456,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 453, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 460, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T08:54:13Z",
-    "run_id": "46127676368",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T06:53:19Z",
+    "run_id": "46235292312",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 475, coming 6"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2405,27 +2388,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T07:02:40Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "tx1a74",
+      "11etaq1",
+      "1e4pysf",
+      "15943hm",
+      "6m5bdy"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T08:54:11Z",
-    "run_id": "46127676368",
-    "status": "success",
-    "checked": {
-     "candidates": 769,
-     "detail": "698 collected staging rows from readers; 262 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 735 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2839,19 +2827,27 @@
      "detail": "+0 new rows, 5 updated rows, 746 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:02:29Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 779,
+     "detail": "701 collected staging rows from readers; 264 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 746 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3088,32 +3084,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T08:54:12Z",
-    "run_id": "46127676368",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Namit Malhotra Defends Ravana Portrayal in Ramayana: Part 1",
-      "Take Charge of My Heart Review: A Quirky Rom-Com Exploring Electric Chemistry",
-      "Salman Khan wins hearts with an affectionate gesture towards a young fan at Mumbai airport",
-      "How The Iconic Urban Fantasy Series Charmed Built One Of Television's Most Enduring Lead Trios"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3644,19 +3627,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:02:39Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Why The Haunting of Hill House Remains an Exceptional Ten-Episode Run",
+      "Top 8 Television Series to Watch If You Liked The End of Oak Street",
+      "The Beach Boys Co-Founder and Singer Mike Love Passes Away at Age 85",
+      "Mohanlal and Meera Jasmine Star in Athimanoharam's First Lyrical Video"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3932,19 +3928,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4219,31 +4215,64 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T08:52:11Z",
-    "run_id": "46127676368",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T06:52:15Z",
+    "run_id": "46235292312",
     "status": "success",
     "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 317 still unprocessed; today by category: movies 7/6, tv_dramas 4/4, episodes 1/2, box_office 6/6, celebrities_events 9/5, upcoming_releases 1/4, ott_streaming 4/4, trailers 0/3, awards 2/2, music_ost 1/2, viral 1/2"
+     "candidates": 519,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 44,
+      "pk_movies": 15
+     },
+     "picked": 20,
+     "skipped": 1,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Namit Malhotra Defends Ravana Portrayal in Ramayana: Part 1",
-      "Take Charge of My Heart Review: A Quirky Rom-Com Exploring Electric Chemistry",
-      "Salman Khan wins hearts with an affectionate gesture towards a young fan at Mumbai airport",
-      "How The Iconic Urban Fantasy Series Charmed Built One Of Television's Most Enduring Lead Trios"
+      "Samsara (1851570)",
+      "Avni Ki Kismat (1208778)",
+      "Takopi's Original Sin: Thank You, See You Tomorrow (1700953)",
+      "Borderline (1851607)",
+      "24 Türchen zu dir (1814271)",
+      "The Watch Dealer (1843394)",
+      "One with the Blood (1839699)",
+      "Eén Grote Familie: De Kerstfilm (1829158)",
+      "Twice Midnight (1827657)",
+      "PITS (1819915)",
+      "Le Pape en France, au cœur d’un voyage historique (1816846)",
+      "Mirror of the Evening (1791594)",
+      "Uptown Rascal (1783652)",
+      "An Angel in My Stocking (1773280)",
+      "PARTY ! (1721472)",
+      "Christmas by the Spoonful (1682440)",
+      "Belleville Beats (1602350)",
+      "The Magnificent Raiders of Dimension War One (797716)",
+      "The Social Reckoning (1281331)"
      ],
      "updated": [],
-     "count": 4
+     "count": 19
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4744,19 +4773,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T06:53:18Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 241 still unprocessed; today by category: movies 3/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 4/4, ott_streaming 5/4, trailers 0/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "The Beach Boys Co-Founder and Singer Mike Love Passes Away at Age 85",
+      "Why The Haunting of Hill House Remains an Exceptional Ten-Episode Run",
+      "Mohanlal and Meera Jasmine Star in Athimanoharam's First Lyrical Video",
+      "Top 8 Television Series to Watch If You Liked The End of Oak Street"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5063,24 +5104,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T06:54:27Z",
+    "run_id": "46235292312",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 372,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5420,24 +5463,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 399,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5777,19 +5820,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 42,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6034,22 +6082,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 82,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
     "run_at": "2026-11-28T09:56:38Z",
     "run_id": "46132345290",
     "status": "skipped",
@@ -6276,22 +6329,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-11-28T09:56:38Z",
     "run_id": "46132345290",
     "status": "skipped",
@@ -6518,19 +6576,74 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T06:52:45Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "The Eternal of Takada (1828903)",
+      "Adieu Simone (1824884)",
+      "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING (1824086)",
+      "The Wolf of Verdun (1822515)",
+      "Submission (1822090)",
+      "Unspoken (1821960)",
+      "Victor the Virus King (1820871)",
+      "Priyanka! What's My Name? (1820637)",
+      "Ultramarine Blue, Pearl White, and a Hint of Honey Yellow (1820396)",
+      "Nothing Hurts Forever (1819257)",
+      "Under the Rain (1818534)",
+      "DOMANI (1837182)",
+      "Hamerkop (1818432)",
+      "Fireman Ket and Death (1817427)",
+      "Calcomanía de poltrona (1814139)",
+      "Ephemeral: part 2 (1802883)",
+      "First Date Trial (1798641)",
+      "Emmy (1795163)",
+      "The Greatest Christmas Gift (1776670)",
+      "Eight Nights for Love (1773298)",
+      "Miles to Christmas (1773293)",
+      "Royal Ballet & Opera 2026/27: The Nutcracker (1702761)",
+      "When Worlds Collide (1648099)",
+      "Secrets (1616675)",
+      "The Place (1615697)",
+      "A Madman (1612038)",
+      "THE INTERVIEW FINALE (1820274)",
+      "Jeanfi Janssens - Tombé du ciel (1833166)",
+      "Demain La Havane (1832975)",
+      "Contra (1829240)",
+      "Gestation (1829062)",
+      "Giles Foreman (Ambassador for the Truth of What's Occurin') (1827049)",
+      "La Voz en La Estática (1823376)",
+      "And I Maintain (1822924)",
+      "Beneath the Skin (1821166)",
+      "いかさま隆二と裏切り純子 (1820865)",
+      "Gaslight (1819632)",
+      "Il Paradiso è un posto bellissimo (1818625)",
+      "Sguardi (1818380)",
+      "孤楼夜幽灵 (1817684)",
+      "Le Retour des Grands Prédateurs en Bretagne (1814527)",
+      "Disney Adventure: Charting a New Course (1810889)",
+      "Christmas Everyday: Married and Bright (1799512)",
+      "The Hangover Cure (1793000)",
+      "AndherPura Curse (337904)"
+     ],
+     "count": 45
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6771,19 +6884,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7013,19 +7126,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7278,31 +7391,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-27T07:52:16Z",
-    "run_id": "45961246022",
-    "status": "success",
-    "checked": {
-     "candidates": 619,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 606"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7811,19 +7912,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-29T06:53:35Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8058,19 +8171,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 274,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-28T08:54:20Z",
-    "run_id": "46127676368",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8300,8 +8418,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:02:50Z",
+    "run_id": "46235292312",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-29T05:52:25Z"
+ "updated_at": "2026-11-29T07:02:50Z"
 }

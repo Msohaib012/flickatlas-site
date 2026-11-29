@@ -281604,5 +281604,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T05:52:12Z"
+  },
+  "tx1a74": {
+    "id": "tx1a74",
+    "type": "news",
+    "headline": "The Beach Boys Co-Founder and Singer Mike Love Passes Away at Age 85",
+    "dek": "The legendary lyricist and frontman of The Beach Boys, who helped shape the iconic California surf-pop sound, has died at the age of 85 in Malibu, California.",
+    "body": [
+      {
+        "h": "Passing of an American Cultural Icon",
+        "p": [
+          "Mike Love, recognized globally as a primary lyricist and original founding member of the legendary band The Beach Boys, has died at the age of 85. Reports confirmed that the beloved musician passed away on November 28, 2026, in Malibu, California, while surrounded by his family.",
+          "Emergency responders, including paramedics and local sheriffs, had been dispatched to the scene in response to a medical emergency. His representative subsequently released a statement through PEOPLE, honoring his status as an American cultural icon and celebrating his immense musical contributions."
+        ]
+      },
+      {
+        "h": "Shaping the Sound of The Beach Boys",
+        "p": [
+          "Born in Los Angeles in 1941, Love launched the band alongside his cousins Brian Wilson, Dennis Wilson, and Carl Wilson, as well as their friend Al Jardine. Initially known as The Pendletones during the early 1960s before a promoter suggested the name change, the group quickly ascended to massive popularity.",
+          "As the frontman, Love played a vital role in establishing the group's signature vocal harmonies and defining the California pop and surf music genre. He was instrumental in writing many of their most enduring hits, including 'Surfin' USA,' 'Little Saint Nick,' 'I Get Around,' 'California Girls,' and 'Kokomo.'"
+        ]
+      },
+      {
+        "h": "Early Life and Career Path",
+        "p": [
+          "Before finding his calling in music, Love attempted to work at his father's enterprise, the Love Sheet Metal Company, which provided his family with greater financial stability compared to the Wilsons. When factory work ultimately failed to pan out, he transitioned to focusing on music full-time.",
+          "His dedication to the group spanned decades. From the 1990s onward, he held the official rights to tour under the iconic band name, preserving the group's live performance legacy for legions of fans across multiple generations."
+        ]
+      },
+      {
+        "h": "Solo Ventures and Memoirs",
+        "p": [
+          "Alongside his extensive work with the group, Love maintained a parallel career as a solo recording artist. He released several solo albums throughout his career, most notably 'Looking Back with Love' and 'Mike Love Not War.'",
+          "Expanding his creative output into literature, he also published his autobiography in 2016 titled 'Good Vibrations: My Life as a Beach Boy,' offering readers a comprehensive look inside his journey through the music industry."
+        ]
+      },
+      {
+        "h": "Tributes From Fellow Artists",
+        "p": [
+          "Following the public announcement of his passing, fans, internet users, and industry peers flooded social media platforms with heartfelt tributes and condolences. His close bandmate John Stamos shared an emotional memorial post on Instagram.",
+          "Stamos posted a hand-drawn portrait of the singer accompanied by a deeply moving caption expressing his grief. The tribute highlighted the profound sorrow that accompanies the loss of someone who brought immense joy throughout his life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mike Love, co-founder and lyricist of The Beach Boys, passed away at the age of 85 in Malibu, California, surrounded by his family. His representative and bandmates, including John Stamos, paid tribute to his legendary contributions to American music and his signature surf-pop legacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Mike Love passed away at age 85 on November 28, 2026.",
+      "His passing occurred in Malibu, California.",
+      "He was born in Los Angeles in 1941.",
+      "He co-founded The Beach Boys with Brian Wilson, Dennis Wilson, Carl Wilson, and Al Jardine.",
+      "He published his memoir 'Good Vibrations: My Life as a Beach Boy' in 2016."
+    ],
+    "entities": {
+      "people": [
+        "Mike Love",
+        "John Stamos",
+        "Brian Wilson",
+        "Dennis Wilson",
+        "Carl Wilson",
+        "Al Jardine"
+      ],
+      "titles": [
+        "The Beach Boys",
+        "Surfin' USA",
+        "Little Saint Nick",
+        "I Get Around",
+        "California Girls",
+        "Kokomo",
+        "Looking Back with Love",
+        "Mike Love Not War",
+        "Good Vibrations: My Life as a Beach Boy"
+      ]
+    },
+    "keywords": [
+      "Mike Love",
+      "The Beach Boys",
+      "Mike Love death",
+      "John Stamos tribute Mike Love"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136261256,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "The Beach Boys Co-Founder and Singer Mike Love Passes Away at Age 85",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T11:54:49+05:30"
+  },
+  "11etaq1": {
+    "id": "11etaq1",
+    "type": "news",
+    "headline": "Why The Haunting of Hill House Remains an Exceptional Ten-Episode Run",
+    "dek": "Even the least celebrated chapter of Mike Flanagan's horror masterpiece holds up better than the peak outings of numerous other television series.",
+    "body": [
+      {
+        "h": "Evaluating High Standards in Television",
+        "p": [
+          "A television project's overall acclaim can sometimes create an unusually harsh yardstick for judging its individual parts. When a series sets an exceptionally high bar, even minor dips in momentum stand out prominently to audiences and critics alike.",
+          "Historical examples of this dynamic span across decades of broadcasting. From shifting critical receptions on long-running network comedies to sophomore seasons that fail to match the initial impact of a groundbreaking debut, expectations heavily shape how a narrative is perceived."
+        ]
+      },
+      {
+        "h": "The Unprecedented Consistency of Miniseries",
+        "p": [
+          "This critical phenomenon often becomes even more apparent within finite miniseries formats. While classic historical dramas like I, Claudius managed to maintain their prestigious standing throughout their entire broadcast, contemporary streaming platforms also produce rare masterworks that sustain extraordinary quality across every chapter.",
+          "Among these modern achievements, Mike Flanagan's horror project on Netflix occupies a distinct space. Although the ten-episode undertaking features one chapter that receives a comparatively muted response, that specific installment still outperforms the entire runs of many competing television shows."
+        ]
+      },
+      {
+        "h": "Examining the Most Contested Chapter",
+        "p": [
+          "The third installment of the series, titled \"Touch,\" shifts its primary focus toward the character Theo, portrayed by Kate Siegel. Possessing the unsettling ability to absorb memories, motivations, and thoughts through physical contact, the troubled alcoholic member of the Crane family finds herself driven to investigate a disturbed child's domestic background.",
+          "Because of this premise, the narrative structurally resembles a backdoor pilot for a psychic detective program, drawing tonal parallels to darker procedural formats like Medium or Ghost Whisperer. This stylistic choice introduces a lurid quality that contrasts sharply with the broader family dynamics of the rest of the streaming hit."
+        ]
+      },
+      {
+        "h": "Balancing Procedural Elements with Grim Realism",
+        "p": [
+          "While the procedural framework of \"Touch\" diverges from the core ghost story, the execution remains remarkably chilling. Instead of leaning into escapist or exploitative tropes common to standard crime dramas, the narrative grounds itself deeply in the uncomfortable realities of domestic trauma and abuse.",
+          "By exploring these dark themes, the episode delivers some of the most unsettling moments within the show's already grim framework. Even though it feels somewhat detached from the surrounding narrative rhythm, it functions as a highly effective standalone horror piece."
+        ]
+      },
+      {
+        "h": "The Impeccable Standard Set by the Rest of the Series",
+        "p": [
+          "The main reason \"Touch\" earns the label of the show's weakest outing is simply that the surrounding episodes achieve an almost impossible level of excellence. The catalog features iconic installments like \"The Bent-Neck Lady\" and \"Screaming Meemies,\" both widely regarded as some of the most terrifying hours of television ever produced.",
+          "Other standout segments push technical and artistic boundaries even further. \"The Twin Thing\" showcases a powerhouse performance, while \"Two Storms\" remains a staggering achievement in practical filmmaking due to its continuous single-take execution."
+        ]
+      },
+      {
+        "h": "Weighing Standalone Potential Against Overall Excellence",
+        "p": [
+          "If \"Touch\" had aired independently as the launchpad for a supernatural detective drama centered on a reluctant psychic, it likely would have drawn widespread praise for its sensitive handling of dark subject matter. However, because it exists within a universally acclaimed masterpiece, it naturally occupies the bottom tier of the run.",
+          "Despite this relative placement, the chapter proves that the streaming platform's horror outing operates on a different tier altogether, ensuring that even its lowest point towers above standard genre television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Critics and fans often evaluate television series through the lens of their highest and lowest points, with shows like Twin Peaks and various long-running comedies experiencing shifts in reception over time. Within the realm of streaming horror, Mike Flanagan's ten-episode Netflix creation maintains such an extraordinary level of quality that its least favored chapter still surpasses most competing shows.",
+          "That specific installment, focusing on Kate Siegel's character Theo and her psychic abilities, introduces a procedural tone that jars slightly with the broader family drama, yet remains a terrifying and grounded piece of television in its own right."
+        ]
+      }
+    ],
+    "facts": [
+      "The Haunting of Hill House is a 10-episode Netflix drama released in 2018.",
+      "The series was created, written, and directed by Mike Flanagan.",
+      "Episode 3 of the series is titled \"Touch\".",
+      "Kate Siegel portrays the character Theo in the series."
+    ],
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "Mark Frost",
+        "David Lynch",
+        "Patrick Stewart",
+        "Mike Flanagan",
+        "Kate Siegel",
+        "Oliver Cohen-Jackson",
+        "Rebecca Klingel",
+        "Michiel Huisman",
+        "Elizabeth Reaser",
+        "Carrie White"
+      ],
+      "titles": [
+        "I, Claudius",
+        "The Haunting of Hill House",
+        "Twin Peaks",
+        "South Park",
+        "Medium",
+        "Ghost Whisperer",
+        "The Dark Tower"
+      ]
+    },
+    "keywords": [
+      "The Haunting of Hill House",
+      "Mike Flanagan Netflix show",
+      "The Haunting of Hill House Touch episode",
+      "Kate Siegel The Haunting of Hill House"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/mckenna-grace-in-the-haunting-of-hill-house.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why The Haunting of Hill House Remains an Exceptional Ten-Episode Run",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 06:01:18 GMT"
+  },
+  "1fl9n5t": {
+    "id": "1fl9n5t",
+    "type": "news",
+    "headline": "Mohanlal and Meera Jasmine Star in Athimanoharam's First Lyrical Video",
+    "dek": "The makers of the upcoming Malayalam film Athimanoharam have released the lyrical video for Kaaval Mizhiye, showcasing the lead pair alongside a touching tribute to late actor KPAC Lalitha.",
+    "body": [
+      {
+        "h": "Unveiling Kaaval Mizhiye",
+        "p": [
+          "The creative team behind the upcoming Malayalam film Athimanoharam has officially launched the lyrical video for the track Kaaval Mizhiye. This new release offers audiences an intimate look at the family dynamics embedded within the narrative.",
+          "Instead of focusing strictly on the police-drama aspects of the film, the newly released song highlights the personal relationships and warmth shared between the main characters."
+        ]
+      },
+      {
+        "h": "Starring Mohanlal and Meera Jasmine",
+        "p": [
+          "The lyrical video prominently features veteran actor Mohanlal alongside Meera Jasmine. The visuals capture their affectionate moments together as husband and wife, emphasizing their strong on-screen chemistry.",
+          "In the film, Mohanlal steps into the shoes of Sub-Inspector T.S. Lovelajan. The narrative blends elements of a police procedural with an emotional exploration of family bonds."
+        ]
+      },
+      {
+        "h": "Musical Composition and Credits",
+        "p": [
+          "The melodic track is composed by Jakes Bejoy, who gives the song a distinct Christian background and warm graphical treatment. The lyrics were penned by Vinayak Sasikumar.",
+          "To bring the composition to life, singers K.S. Harisankar and Christakala lent their voices, creating a soothing auditory experience that complements the tender visual presentation."
+        ]
+      },
+      {
+        "h": "Audience Reactions and Fan Puns",
+        "p": [
+          "Following the online release of Kaaval Mizhiye, viewers quickly took to the internet to share their excitement regarding the lead pairing. Many fans praised the collaboration between Mohanlal and Meera Jasmine.",
+          "Commenters flooded the comment section with positive remarks, calling the pairing a true classic combination and noting the wonderful overall vibes of the track."
+        ]
+      },
+      {
+        "h": "Tribute to Late Actor KPAC Lalitha",
+        "p": [
+          "A particularly emotional moment in the lyrical video occurs during a family album sequence. The sequence features a photograph of the late actor KPAC Lalitha.",
+          "This subtle placement deeply moved viewers, with many fans leaving comments expressing how much they miss the legendary actor and praising the thoughtful lyric placement."
+        ]
+      },
+      {
+        "h": "Director's Appeal on Publicity",
+        "p": [
+          "Amidst the song's launch, director Tharun Moorthy issued a public request to fans. He urged supporters to refrain from organizing unauthorized promotional activities without approval from the production team.",
+          "The filmmaker expressed concern regarding unofficial standees and publicity materials appearing ahead of schedule, noting that unauthorized use of the film's logo and his name could cause confusion among moviegoers."
+        ]
+      },
+      {
+        "h": "Release Details and Anticipation",
+        "p": [
+          "Directed by Tharun Moorthy and produced with Ashiq Usman, Athimanoharam is gearing up for its theatrical release. The team continues preparations as the launch date approaches.",
+          "Fans can expect the film to arrive in theatres on December 24, 2026, bringing this much-anticipated Malayalam police drama to the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The creators of Athimanoharam released the lyrical video for Kaaval Mizhiye, featuring Mohanlal and Meera Jasmine alongside a moving photograph of late actor KPAC Lalitha. While fans celebrated the lead pairing and musical composition by Jakes Bejoy, director Tharun Moorthy asked supporters to halt unauthorized promotional materials ahead of the film's theatrical debut on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Athimanoharam is scheduled to release in theatres on December 24, 2026.",
+      "Mohanlal plays Sub-Inspector T. S. Lovelajan in the film.",
+      "Kaaval Mizhiye is composed by Jakes Bejoy with lyrics by Vinayak Sasikumar.",
+      "K S Harisankar and Christakala sang Kaaval Mizhiye.",
+      "Tharun Moorthy is the director of Athimanoharam."
+    ],
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Meera Jasmine",
+        "KPAC Lalitha",
+        "Jakes Bejoy",
+        "Vinayak Sasikumar",
+        "K S Harisankar",
+        "Christakala",
+        "Tharun Moorthy",
+        "Ashiq Usman"
+      ],
+      "titles": [
+        "Athimanoharam",
+        "Kaaval Mizhiye"
+      ]
+    },
+    "keywords": [
+      "Athimanoharam film",
+      "Mohanlal Athimanoharam",
+      "Kaaval Mizhiye lyrical video",
+      "Tharun Moorthy film",
+      "Meera Jasmine Mohanlal"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136260547,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Mohanlal and Meera Jasmine Star in Athimanoharam's First Lyrical Video",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T11:15:20+05:30"
+  },
+  "13wzbx1": {
+    "id": "13wzbx1",
+    "type": "news",
+    "headline": "Top 8 Television Series to Watch If You Liked The End of Oak Street",
+    "dek": "Explore a curated list of eight remarkable television shows that share core narrative themes, survival dynamics, and creature-feature thrills with the sci-fi mystery film The End of Oak Street.",
+    "body": [
+      {
+        "h": "Introduction to The End of Oak Street Connections",
+        "p": [
+          "The End of Oak Street brought audiences a modern time-travel mystery interwoven with dinosaurs, boasting a star-studded cast and a significant Hollywood budget. While the creature feature leaned heavily into nostalgic 1980s science-fiction tropes, it also left viewers eager for more expansive explorations of similar concepts.",
+          "Fortunately, several television productions have tackled comparable narrative elements over the years. From time-travel survival dynamics to isolated communities battling unexpected terrors, these eight shows offer compelling alternatives for fans of the film."
+        ]
+      },
+      {
+        "h": "Terra Nova and Primeval",
+        "p": [
+          "Ranking high among similar plotting, Terra Nova features a family traveling through a time portal into the age of dinosaurs. Humans attempt to escape a dying future Earth, eventually leading an entire community to carve out a new existence in the ancient past.",
+          "Meanwhile, the British sci-fi series Primeval features temporal anomalies in the present day that release prehistoric beasts to terrorize local communities. This show captures the same pulpy creature-feature thrills and mysterious adventures found in the movie."
+        ]
+      },
+      {
+        "h": "La Brea and Genndy Tartakovsky's Primal",
+        "p": [
+          "La Brea mirrors the movie closely when a massive sinkhole drops buildings and residents into the year 10,000 B.C. The narrative explores strained relationships, a community banding together against primeval predators, and a driving central mystery.",
+          "On a different note, Genndy Tartakovsky's Primal abandons time travel to focus on a Neanderthal and a T-rex teaming up in a prehistoric world. Despite lacking temporal jumps, the animated series captures visceral, high-stakes action and brutality akin to the film."
+        ]
+      },
+      {
+        "h": "From and Under the Dome",
+        "p": [
+          "The horror series From emphasizes isolation and community survival when relative strangers become trapped in a small town terrorized by nocturnal monsters. This suburban claustrophobia connects well with the world established by director David Robert Mitchell.",
+          "Similarly, Under the Dome starts with a welcoming, quaint town that is suddenly cut off from the outside world by a massive physical barrier. While it lacks dinosaurs, the radical shift in circumstances creates severe safety concerns for the neighborhood residents."
+        ]
+      },
+      {
+        "h": "The Society and Falling Skies",
+        "p": [
+          "The Society focuses on a youth perspective when all wealthy parents mysteriously disappear, forcing young people to face basic survival needs and hidden dark truths. Although canceled after one season, it explores the depths of the human condition.",
+          "Finally, Falling Skies stars Noah Wyle in a sci-fi series about an alien attack and the human survivors fighting back. It mirrors the Amblin-style survival, emotional family dynamics, and intense creature-feature chaos seen in the film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A selection of eight television shows has been highlighted for audiences who enjoyed the dinosaur-themed time-travel mystery film The End of Oak Street. These series cover overlapping themes including prehistoric creatures, temporal anomalies, isolated communities, and intense survival narratives."
+        ]
+      }
+    ],
+    "facts": [
+      "The End of Oak Street was released on August 14, 2026.",
+      "The End of Oak Street has a runtime of 100 minutes.",
+      "David Robert Mitchell directed The End of Oak Street.",
+      "Primeval is a 2007 British sci-fi series.",
+      "Falling Skies is a 2011 series starring Noah Wyle."
+    ],
+    "entities": {
+      "people": [
+        "Ben Gibbons",
+        "David Robert Mitchell",
+        "Anne Hathaway",
+        "Denise Platt",
+        "Ewan McGregor",
+        "Greg Platt",
+        "Hannah Minghella",
+        "J.J. Abrams",
+        "Jon Cohen",
+        "Matt Jackson",
+        "Tommy Harper",
+        "Genndy Tartakovsky",
+        "Noah Wyle",
+        "Drew Roy",
+        "Maxim Knight",
+        "Connor Jessup",
+        "Kathryn Newton",
+        "Rachel Keller"
+      ],
+      "titles": [
+        "The End of Oak Street",
+        "Terra Nova",
+        "Primeval",
+        "La Brea",
+        "Primal",
+        "From",
+        "Under the Dome",
+        "The Society",
+        "Falling Skies",
+        "The Pitt"
+      ]
+    },
+    "keywords": [
+      "The End of Oak Street film",
+      "Terra Nova time travel show",
+      "La Brea sinkhole series",
+      "Falling Skies alien attack",
+      "David Robert Mitchell movie"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/anne-hathaway-as-denise-platt-in-the-end-of-oak-street.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Top 8 Television Series to Watch If You Liked The End of Oak Street",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 04:53:19 GMT"
   }
 };

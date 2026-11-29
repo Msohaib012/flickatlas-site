@@ -1,6 +1,6 @@
 {
  "bucket": "15",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:110415": {
    "d": "Snowpiercer (2013): Action/Science Fiction film. Story: In a future where a failed global-warming experiment… See cast, budget $39.2M, and TMDB rating 6.9/10.",
@@ -1642,6 +1642,67 @@
    "t": "The making of Vincent - Dreams, Monsters & Independent Film (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1819915": {
+   "d": "PITS (2026): Action/Drama film. See cast and release date 6 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/AndKd7kV5vuwbW8gxoG7uKAMSca.jpg",
+   "industry": "world",
+   "k": "PITS, PITS movie, PITS cast, PITS story, PITS box office collection, PITS budget, PITS review, PITS rating, PITS release date, PITS Action, PITS Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "José Di Salvatore"
+     },
+     {
+      "@type": "Person",
+      "name": "Miguel García Candela"
+     },
+     {
+      "@type": "Person",
+      "name": "David Lapaz"
+     },
+     {
+      "@type": "Person",
+      "name": "Boxeador #1"
+     },
+     {
+      "@type": "Person",
+      "name": "Marcos Herrera"
+     }
+    ],
+    "description": "PITS (2026): Action/Drama film. See cast and release date 6 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luca Caballero"
+     },
+     {
+      "@type": "Person",
+      "name": "Ami Salinas"
+     }
+    ],
+    "genre": [
+     "Action",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/AndKd7kV5vuwbW8gxoG7uKAMSca.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1819915",
+    "name": "PITS",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1819915"
+   },
+   "modified": "",
+   "published": "2026-11-29",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>PITS (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 December 2026</li><li>Director: Luca Caballero, Ami Salinas</li><li>Genres: Action, Drama</li><li>Original language: Spanish</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>José Di Salvatore as Manuel</li><li>Miguel García Candela as Entrevistador</li><li>David Lapaz as Manuel joven</li><li>Boxeador #1 as Amadeo Meyer</li><li>Marcos Herrera as Juan Cruz</li></ul>\n</article>",
+   "t": "PITS (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1822515": {
    "d": "The Wolf of Verdun (2026): Thriller film. Story: After an explosion strands two enemy soldiers during… See cast and budget $1.8k.",
    "img": "https://image.tmdb.org/t/p/w780/jwJncrMYjKENtKD7NbZRA830TW0.jpg",
@@ -1682,7 +1743,7 @@
    },
    "modified": "",
    "published": "2026-11-22",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Wolf of Verdun (2026)</h1>\n<p class=\"ssr-lead\">After an explosion strands two enemy soldiers during World War I, the arrival of a starving wolf forces the men to work together through the night - only for them to discover that the creature has haunted dying warriors throughout history.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 November 2026</li><li>Runtime: 15 minutes</li><li>Director: Craig Parker</li><li>Genres: Thriller</li><li>Tagline: Some enemies are older than war.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: ZA</li><li>Budget: $1.8k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sven Ruygrok as German Soldier</li><li>Marc Pleass as French Officer</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Wolf of Verdun (2026)</h1>\n<p class=\"ssr-lead\">After an explosion strands two enemy soldiers during World War I, the arrival of a starving wolf forces the men to work together through the night - only for them to discover that the creature has haunted dying warriors throughout history.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 November 2026</li><li>Runtime: 15 minutes</li><li>Director: Craig Parker</li><li>Genres: Thriller</li><li>Tagline: Some enemies are older than war.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: ZA</li><li>Budget: $1.8k</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sven Ruygrok as German Soldier</li><li>Marc Pleass as French Officer</li></ul>\n</article>",
    "t": "The Wolf of Verdun (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

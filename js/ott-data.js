@@ -2,10 +2,39 @@
 window.FA_OTT = {
   "coming": [
     {
+      "country": "CA",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1817427,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-02",
       "date_kind": "digital",
       "id": 1422041,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-02",
+      "date_kind": "digital",
+      "id": 1820637,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-03",
+      "date_kind": "digital",
+      "id": 1616675,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -33,6 +62,38 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "country": "US",
+      "date": "2026-11-29",
+      "date_kind": "digital",
+      "id": 1594516,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-11-29",
+      "date_kind": "digital",
+      "id": 1837182,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GT",
+      "date": "2026-11-29",
+      "date_kind": "digital",
+      "id": 1802883,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1810889,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-11-28",
       "date_kind": "release",
       "id": 1774011,
@@ -42,6 +103,75 @@ window.FA_OTT = {
           "name": "Pure Flix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1741419,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ID",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1828710,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1833166,
+      "providers": [
+        {
+          "logo_path": "/9o7nQnmlVE94XqPcMhVPGycatxU.png",
+          "name": "M6+"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1851570,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1821166,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1832975,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "KZ",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1826747,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-11-28",
+      "date_kind": "digital",
+      "id": 1846968,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -96,6 +226,32 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-11-27",
+      "date_kind": "digital",
+      "id": 1831438,
+      "providers": [
+        {
+          "logo_path": "/ruMrSFMJBMUpzjUL3dHD647qyEF.png",
+          "name": "Disney+"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-27",
+      "date_kind": "digital",
+      "id": 1831364,
+      "providers": [
+        {
+          "logo_path": "/sCJWqnuSssjoIvfiaERv2u5YPa6.png",
+          "name": "CANAL+"
         }
       ],
       "type": "movie"
@@ -186,6 +342,14 @@ window.FA_OTT = {
           "name": "Hallmark TV Amazon Channel"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-11-26",
+      "date_kind": "digital",
+      "id": 1822090,
+      "providers": [],
       "type": "movie"
     },
     {
