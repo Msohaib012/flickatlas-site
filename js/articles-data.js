@@ -287053,5 +287053,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T13:04:58+05:30"
+  },
+  "mroh2p": {
+    "id": "mroh2p",
+    "type": "news",
+    "headline": "Mike Love, Co-Founder Of The Beach Boys, Passes Away At 85",
+    "dek": "Legendary singer and co-founder of The Beach Boys, Mike Love, has died at the age of 85, leaving behind a massive musical legacy spanning over six decades.",
+    "body": [
+      {
+        "h": "Passing of a Legend",
+        "p": [
+          "The global music community is mourning the loss of Mike Love, the legendary singer and co-founder of The Beach Boys, who has died at the age of 85. His career as a prominent voice in American pop and rock music lasted for more than six decades.",
+          "Publicist Katie Altman remembered him as an American cultural icon who consistently brought joy to countless fans and fellow musicians throughout his long and influential career."
+        ]
+      },
+      {
+        "h": "Iconic Discography",
+        "p": [
+          "Mike Love co-founded The Beach Boys and lent his familiar voice to several tracks that eventually evolved into timeless classics of American popular music.",
+          "Among his best-known songs are popular hits like California Girls, Fun, Fun, Fun, and Kokomo, which cemented his status in the industry for generations."
+        ]
+      },
+      {
+        "h": "The 1968 Rishikesh Retreat",
+        "p": [
+          "In 1968, Mike Love traveled to India after receiving an invitation from Maharishi Mahesh Yogi to attend an advanced Transcendental Meditation course at his ashram in Rishikesh.",
+          "Expecting a quiet retreat, he was surprised to discover John Lennon, Paul McCartney, George Harrison, and Ringo Starr already there, alongside other notable figures like Mia Farrow, Prudence Farrow, and singer Donovan. The musicians spent roughly seven weeks together at the ashram."
+        ]
+      },
+      {
+        "h": "Influencing The Beatles",
+        "p": [
+          "During the retreat, Mike Love interacted closely with members of The Beatles, famously helping shape the bridge for their song Back in the U.S.S.R.",
+          "In a throwback interview, Love recalled hearing an early version of the track from Paul McCartney and suggesting references to girls across Russia, drawing inspiration from The Beach Boys' California Girls."
+        ]
+      },
+      {
+        "h": "Witnessing Dear Prudence",
+        "p": [
+          "While at the ashram, Mike Love also witnessed John Lennon writing the song Dear Prudence.",
+          "The track was directly inspired by Prudence Farrow, who had become so deeply absorbed in her meditation practice that she spent a vast majority of her time isolated in her room."
+        ]
+      },
+      {
+        "h": "Bond With George Harrison",
+        "p": [
+          "Among all members of The Beatles, Mike Love shared a particularly close bond with George Harrison due to their mutual interest in Indian music, food, and spirituality.",
+          "The pair even celebrated their shared birthdays together during the trip on March 15, 1968, with John Lennon, Paul McCartney, George Harrison, and Donovan gathering to sing for him."
+        ]
+      },
+      {
+        "h": "Tribute Song Pisces Brothers",
+        "p": [
+          "Years later, following the death of George Harrison, Mike Love wrote a heartfelt tribute titled Pisces Brothers to honor their enduring friendship.",
+          "The song specifically remembered their shared astrological birth sign and the profound time they spent together during their spiritual journey in Rishikesh."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Legendary singer and Beach Boys co-founder Mike Love has passed away at the age of 85. Fans and the music industry are remembering his six-decade career and his historic 1968 spiritual retreat in Rishikesh with The Beatles."
+        ]
+      }
+    ],
+    "facts": [
+      "Mike Love died at the age of 85",
+      "Mike Love co-founded The Beach Boys",
+      "Mike Love traveled to Rishikesh, India in 1968",
+      "The 1968 trip lasted around seven weeks",
+      "George Harrison and Mike Love shared a birthday on March 15, 1968"
+    ],
+    "entities": {
+      "people": [
+        "Mike Love",
+        "Katie Altman",
+        "Maharishi Mahesh Yogi",
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr",
+        "Mia Farrow",
+        "Prudence Farrow",
+        "Donovan",
+        "Imtiaz Ali",
+        "AR Rahman",
+        "Deepak Qazir Kejriwal"
+      ],
+      "titles": [
+        "California Girls",
+        "Fun, Fun, Fun",
+        "Kokomo",
+        "Back in the U.S.S.R.",
+        "Dear Prudence",
+        "Pisces Brothers",
+        "Rockstar",
+        "Metro... In Dino"
+      ]
+    },
+    "keywords": [
+      "Mike Love",
+      "The Beach Boys",
+      "Mike Love death",
+      "Mike Love Rishikesh"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/11/29161044/Miss-Malini-Wordpress-Images-2026-11-29T161015.372.jpg",
+        "caption": "Mike Love, Co-Founder Of The Beach Boys, Passes Away At 85",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-11-29T18:52:01Z"
+  },
+  "1vv1gey": {
+    "id": "1vv1gey",
+    "type": "news",
+    "headline": "World Bank Brief Highlights Massive Poverty Reduction In India Between 2011 And 2023",
+    "dek": "A recent report citing World Bank data reveals that nearly 496 million people in India climbed out of poverty over a twelve-year span, driven by rapid declines in both extreme and lower-middle-income poverty lines.",
+    "body": [
+      {
+        "h": "Introduction To The Poverty Decline",
+        "p": [
+          "A recent assessment highlights that an estimated 496 million individuals in India transitioned out of poverty between the years 2011 and 2023. Drawing from the World Bank's October 2026 Poverty and Equity Brief, the findings illustrate a remarkable shift across the nation over a twelve-year period.",
+          "During this extensive timeframe, the proportion of residents living underneath the lower-middle-income poverty threshold dropped significantly, moving from nearly six out of ten citizens down to fewer than two out of ten."
+        ]
+      },
+      {
+        "h": "Drop In Specific Poverty Thresholds",
+        "p": [
+          "Statistical evaluations demonstrate sharp declines across different economic indicators. The segment of the population existing below the lower-middle-income poverty boundary of $4.20 daily decreased from 57.7 percent in 2011 to 16.1 percent by 2023.",
+          "Simultaneously, extreme poverty metrics defined at $3 per day saw a dramatic reduction, descending from 27.1 percent down to 2.6 percent across the identical duration. Both evaluation benchmarks utilized 2021 purchasing power parity to account for cost variations across global markets."
+        ]
+      },
+      {
+        "h": "Multidimensional Poverty Perspectives",
+        "p": [
+          "Analysts emphasize that poverty evaluation extends beyond simple monetary income to encompass household access to education, electricity, clean water, and sanitation. Metrics from the Oxford Poverty and Human Development Initiative tracking multidimensional poverty in India recorded a drop from 53.8 percent in 2005-2006 to 16.4 percent in 2019-2021.",
+          "Furthermore, independent assessments by the World Bank placed multidimensional poverty at 15.5 percent for the 2022-2023 period. Although these datasets span varied timelines and methodologies, they uniformly signal substantial enhancements in living standards."
+        ]
+      },
+      {
+        "h": "Infrastructure And Rural Advances",
+        "p": [
+          "Infrastructure expansion played a pivotal role in these welfare gains, notably with electricity availability reaching 99 out of every 100 Indians by the year 2022. This electrification allowed households to keep food refrigerated, enabled children to study after sunset, and extended operational hours for small enterprises.",
+          "Both urban and rural populations experienced distinct improvements, with rural regions advancing at a faster pace to help bridge the welfare divide between countrysides and cities."
+        ]
+      },
+      {
+        "h": "Remaining Challenges In Basic Services",
+        "p": [
+          "Despite the broad economic progress, the data points out critical areas where developmental work remains unfinished. By 2022, roughly three out of ten people in India continued to lack access to sanitation facilities meeting limited-service standards.",
+          "Additionally, approximately 6.4 percent of the population remained without drinking water that satisfied these basic threshold criteria, marking clear areas for future public policy focus."
+        ]
+      },
+      {
+        "h": "Global Context And Significance",
+        "p": [
+          "The findings originally gained attention via digital publishing platforms such as Zimbabwe's Zim Now, which pointed out that the World Bank brief places India among nations experiencing the quickest poverty reduction over the preceding decade.",
+          "According to the documentation, India's trajectory exemplifies how sustained economic expansion can successfully convert into tangible upgrades for everyday civilian welfare."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A World Bank brief covering the years 2011 to 2023 indicates that 496 million people in India moved out of poverty as extreme and lower-middle-income poverty rates fell sharply. While widespread gains in electricity access and multidimensional welfare helped narrow urban-rural gaps, certain challenges involving basic sanitation and drinking water persist."
+        ]
+      }
+    ],
+    "facts": [
+      "496 million Indians moved out of poverty between 2011 and 2023",
+      "World Bank's October 2026 Poverty and Equity Brief",
+      "Lower-middle-income poverty line of $4.20 a day dropped from 57.7 per cent in 2011 to 16.1 per cent in 2023",
+      "Extreme poverty measured at $3 a day fell from 27.1 per cent to 2.6 per cent",
+      "Oxford Poverty and Human Development Initiative's multidimensional poverty measure declined from 53.8 per cent in 2005-06 to 16.4 per cent in 2019-21",
+      "World Bank put multidimensional poverty at 15.5 per cent in 2022-23",
+      "By 2022, 99 out of every 100 Indians had electricity",
+      "In 2022, nearly three in ten Indians lacked sanitation meeting limited-service standards, and 6.4 per cent lacked drinking water meeting such standards"
+    ],
+    "entities": {
+      "people": [
+        "Simran Akhouri"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "World Bank Poverty and Equity Brief",
+      "poverty reduction in India 2011 to 2023",
+      "Multidimensional poverty measure for India",
+      "Simran Akhouri Zee News English"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8067-1-85.jpg",
+        "caption": "World Bank Brief Highlights Massive Poverty Reduction In India Between 2011 And 2023",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T18:52:01Z"
+  },
+  "mhfjwg": {
+    "id": "mhfjwg",
+    "type": "news",
+    "headline": "Concertgoer Hospitalized After Falling From Balcony During Melbourne Music Event",
+    "dek": "A fan attending a musical performance in Australia required emergency medical treatment following a dangerous fall from a venue balcony while attempting to take a photograph.",
+    "body": [
+      {
+        "h": "The Incident at Marvel Stadium",
+        "p": [
+          "A night of live entertainment turned alarming when an audience member suffered a serious fall from an elevated viewing area. The incident occurred following the conclusion of a major musical performance held at Marvel Stadium.",
+          "Witnesses at the venue reported seeing the individual positioned precariously near the edge of the viewing platform moments before the accident happened. The unfolding event left surrounding spectators in a state of shock."
+        ]
+      },
+      {
+        "h": "Emergency Response and Medical Condition",
+        "p": [
+          "Local emergency medical services responded quickly to the scene of the accident. Ambulance personnel evaluated the injured individual before transferring her to a nearby medical facility for further care.",
+          "According to official statements from medical dispatchers, the patient sustained injuries affecting both upper and lower parts of her body. She was subsequently moved to a hospital via road ambulance and was listed in a stable condition."
+        ]
+      },
+      {
+        "h": "Eyewitness Accounts and Crowd Reaction",
+        "p": [
+          "Those standing near the section where the accident occurred described a scene of immediate panic and distress. Several people nearby had reportedly shouted warnings urging the individual to step down from the ledge prior to the plunge.",
+          "Other concert attendees recalled hearing loud cries from individuals situated on the floor level. The visual impact of the fall proved deeply distressing to multiple witnesses present in the immediate area."
+        ]
+      },
+      {
+        "h": "Ongoing Investigation Into Venue Safety",
+        "p": [
+          "Authorities have initiated a formal inquiry to determine the exact circumstances surrounding the fall. Investigators are reviewing available footage and gathering statements from people who were present at the stadium.",
+          "Questions regarding safety measures and crowd control protocols at major live music venues continue to be raised following the incident. Event organizers have not yet released detailed commentary regarding potential policy updates."
+        ]
+      },
+      {
+        "h": "Upcoming Schedule at the Venue",
+        "p": [
+          "Despite the incident, the entertainment venue remains scheduled to host further high-profile events later in the week. Performers linked to the ongoing tour are slated to return to the location shortly.",
+          "Venue staff and security teams are expected to implement heightened watchfulness during upcoming gatherings to prevent similar occurrences. Organizers continue to emphasize safety reminders for all ticket holders."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A concert attendee in her 30s was hospitalized in a stable condition after falling from a balcony while posing for a photo at a Melbourne stadium. Emergency responders treated her at the scene for upper and lower body injuries before transporting her to The Alfred hospital, while authorities launched an investigation into the incident."
+        ]
+      }
+    ],
+    "facts": [
+      "A woman in her 30s was hospitalized after falling from a balcony.",
+      "The incident occurred after Saturday night's Melbourne show at Marvel Stadium.",
+      "Ambulance Victoria paramedics treated the person at the scene.",
+      "The patient sustained upper and lower body injuries.",
+      "She was transported to The Alfred in a stable condition.",
+      "Harry Styles is set to return to Marvel Stadium on Wednesday night."
+    ],
+    "entities": {
+      "people": [
+        "Harry Styles",
+        "Bianca Vicino"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Harry Styles concert",
+      "Marvel Stadium Melbourne",
+      "Harry Styles Melbourne show",
+      "Ambulance Victoria"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/fe/16by9/2026/11/29/fe49b099514e49b398f8192a88089881_xl.jpg",
+        "caption": "Concertgoer Hospitalized After Falling From Balcony During Melbourne Music Event",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-11-29T09:43:58-08:00"
+  },
+  "pqwun6": {
+    "id": "pqwun6",
+    "type": "news",
+    "headline": "Veteran Actor Deepak Qazir Kejriwal Allegedly Attacked at CINTAA Mumbai Office",
+    "dek": "Metro... In Dino actor Deepak Qazir Kejriwal was allegedly beaten up by CINTAA members during an altercation at the association's Mumbai office, according to statements from fellow member Daisy Clements.",
+    "body": [
+      {
+        "h": "The Alleged Incident at the CINTAA Office",
+        "p": [
+          "Veteran actor Deepak Qazir Kejriwal was reportedly subjected to a physical assault by members of the Cine and TV Artistes' Association at their Mumbai office on November 26, 2026. The confrontation allegedly began after security or staff prevented the actor from entering the premises, prompting him to demand an explanation for being barred.",
+          "According to accounts from the scene, the verbal exchange quickly escalated into a violent altercation. The actor reportedly questioned why he was being stopped, but the disagreement devolved into a physical fight inside the building."
+        ]
+      },
+      {
+        "h": "Daisy Clements Names Alleged Attackers",
+        "p": [
+          "Daisy Clements, who holds a lifetime membership with the association, came forward to discuss the altercation in a recent conversation with Bollywood Chronicle. During the discussion, she explicitly named several individuals whom she claims took part in the physical violence against the veteran actor.",
+          "Clements alleged that Armaan Tahil, Brijesh, Ram, and Sapan Bhattacharya were directly involved in the incident. She stated that they physically struck Deepak Qazir Kejriwal with punches and kicks, leaving the performer injured."
+        ]
+      },
+      {
+        "h": "Health Concerns and Unconfirmed Reports",
+        "p": [
+          "In her remarks to the publication, Daisy Clements also raised concerns regarding the veteran performer's current medical condition. She stated that he is not well and mentioned a report that he is a cancer patient, expressing fear that such violence could happen to anyone within the building.",
+          "However, it is important to note that the claims regarding Deepak Qazir Kejriwal battling cancer remain unconfirmed. Neither the actor himself nor any members of his family have released statements addressing his health or the alleged assault."
+        ]
+      },
+      {
+        "h": "Background of the Performer",
+        "p": [
+          "Deepak Qazir Kejriwal is a recognized alumnus of the National School of Drama. Over his career, he has built a diverse resume spanning Hindi feature films, television serials, and web streaming projects.",
+          "Audiences and industry peers know him for his appearances in prominent titles including Kahaani Ghar Ghar Kii, Kasautii Zindagii Kay, Pardes, Asur, Scam 2003, and the upcoming project Metro... In Dino."
+        ]
+      },
+      {
+        "h": "Broader Internal Turmoil Within CINTAA",
+        "p": [
+          "This physical altercation unfolds against a backdrop of existing organizational discord and leadership disputes within the association. Earlier in August, 11 Executive Committee members chose to resign from their posts, with eight of those being elected officials who voiced strong objections to the administration's operations.",
+          "The resigning members previously cited grievances regarding unilateral decision-making by the leadership. Figures such as Upasana Singh and other dissenting voices openly accused Poonam Dhillon and Padmini Kolhapure of running the organization in an undemocratic manner, though both leaders denied those accusations."
+        ]
+      },
+      {
+        "h": "Lack of Official Response",
+        "p": [
+          "As the allegations continue to circulate across media platforms and social networks like X, the association has yet to issue a formal statement addressing the incident involving Deepak Qazir Kejriwal.",
+          "The newly emerged claims have thrust the organization's internal friction back into the spotlight, leaving the industry awaiting an official clarification from the governing body."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Deepak Qazir Kejriwal was allegedly assaulted by CINTAA members Armaan Tahil, Brijesh, Ram, and Sapan Bhattacharya at the association's Mumbai office on November 26, 2026. While lifetime member Daisy Clements detailed the physical altercation and raised unconfirmed concerns about the actor's health, neither the organization nor the actor's family has issued a response."
+        ]
+      }
+    ],
+    "facts": [
+      "The incident occurred on November 26, 2026.",
+      "The location of the alleged assault was the CINTAA office in Mumbai.",
+      "Daisy Clements spoke about the incident to Bollywood Chronicle.",
+      "The members named by Daisy Clements are Armaan Tahil, Brijesh, Ram, and Sapan Bhattacharya.",
+      "11 Executive Committee members resigned from CINTAA in August, eight of whom were elected members.",
+      "Deepak Qazir Kejriwal is an NSD alumnus known for Kahaani Ghar Ghar Kii, Kasautii Zindagii Kay, Pardes, Asur, Scam 2003, and Metro... In Dino."
+    ],
+    "entities": {
+      "people": [
+        "Deepak Qazir Kejriwal",
+        "Daisy Clements",
+        "Armaan Tahil",
+        "Brijesh",
+        "Ram",
+        "Sapan Bhattacharya",
+        "Deepak Parashad",
+        "Upasana Singh",
+        "Poonam Dhillion",
+        "Padmini Kolhapure"
+      ],
+      "titles": [
+        "Kahaani Ghar Ghar Kii",
+        "Kasautii Zindagii Kay",
+        "Pardes",
+        "Asur",
+        "Scam 2003",
+        "Metro... In Dino"
+      ]
+    },
+    "keywords": [
+      "Deepak Qazir Kejriwal",
+      "CINTAA office Mumbai",
+      "Daisy Clements",
+      "Armaan Tahil",
+      "Metro In Dino actor"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/11/29142533/Miss-Malini-Wordpress-Images-2026-11-29T142501.500.jpg",
+        "caption": "Veteran Actor Deepak Qazir Kejriwal Allegedly Attacked at CINTAA Mumbai Office",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-11-29T18:52:01Z"
   }
 };

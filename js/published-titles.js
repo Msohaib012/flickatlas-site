@@ -71881,5 +71881,730 @@ window.FA_PUBLISHED = {
         "kind": "buy"
       }
     ]
+  },
+  "1543476": {
+    "id": 1543476,
+    "type": "movie",
+    "title": "All About Weddings",
+    "poster_path": "/ytK57mv8mRh0eA8yXd1Ja7k00JR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set against the vibrant backdrop of a traditional Bengali wedding in Cooch Behar, Biye Fiye Niye is a witty, contemporary exploration of love, friendship, and the evolving institution of marriage. On the surface, it's the joyous celebration of Sromona, a young woman finally ready to marry Rohan, a charming Delhi-based groom. But as the guests—friends and family from both sides—gather in festive fervor, a complex web of relationships and secrets begins to unravel.",
+    "industry": "bollywood",
+    "popularity": 0.3935,
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2026-12-04",
+    "date_kind": "release",
+    "runtime": 96,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1852438": {
+    "id": 1852438,
+    "type": "movie",
+    "title": "Catching the Beetlejorse",
+    "poster_path": "/cjMPn7PkiPwYP1eeB8DKeVF3O4b.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An anthropomorphic horse in a striped suit grapples with the consequences of starting Covid.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 1000,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Music",
+      "Thriller",
+      "Mystery"
+    ],
+    "tagline": "BEETLEJORSE BEETLEJORSE BEETLEJORSE",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-06",
+    "date_kind": "release",
+    "runtime": 62,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1650345": {
+    "id": 1650345,
+    "type": "movie",
+    "title": "指尖谋杀",
+    "poster_path": "/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+    "backdrop_path": "/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "overview": "",
+    "industry": "world",
+    "popularity": 2.6812,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2026-11-28",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "274660": {
+    "id": 274660,
+    "type": "tv",
+    "title": "The Melody of Love",
+    "poster_path": "/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
+    "backdrop_path": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "Yue Yangyang, a legendary musician in hiding, and Shao Yi, an undercover music spirit, find themselves unlikely allies on a quest to gather sacred music spirits. As they navigate rivalries and uncover secrets, their journey unveils the legendary melodies of the divine score.",
+    "industry": "world",
+    "popularity": 9.305,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "PG13",
+    "first_air_date": "2026-11-29",
+    "networks": [
+      "Mango TV",
+      "Tencent Video"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 40,
+    "channel": "Mango TV",
+    "episode_run_time": [
+      45
+    ],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 40,
+        "air_date": "2026-11-29",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1628331": {
+    "id": 1628331,
+    "type": "movie",
+    "title": "67 Hours",
+    "poster_path": "/cuC6x5JYeHiVQlbdhKUq38hyYJt.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "From the Israeli-occupied Golan Heights, Laila sets out to cross the border into Syria to attend her father’s funeral. At one of the world’s most tightly controlled frontiers, grief collides with a system that traps her and her family in an endless state of waiting.",
+    "industry": "world",
+    "popularity": 0.2184,
+    "original_language": "en",
+    "origin_country": [
+      "IL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 10,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "Between grief and permission, time stands still.",
+    "status": "Planned",
+    "production_countries": [
+      "IL"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-02-04",
+    "date_kind": "release",
+    "runtime": 18,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1795677": {
+    "id": 1795677,
+    "type": "movie",
+    "title": "An English Christmas Wish",
+    "poster_path": "/1WNCK6EcF7mD9SsDXY2XtCVHuFq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "London fashion photographer Elise St. Lawrence reluctantly returns to her childhood estate in the Cotswolds to settle her estranged father's will. She's stunned to discover she must share the inheritance—and the family perfumery—with Matthew, her former best friend and first kiss who never forgave her for leaving without goodbye.",
+    "industry": "world",
+    "popularity": 2.2749,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-11-28",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1817736": {
+    "id": 1817736,
+    "type": "movie",
+    "title": "Dasher",
+    "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "industry": "world",
+    "popularity": 5.1888,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US",
+      "CA",
+      "IE"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "ALL",
+    "release_date": "2026-11-27",
+    "date_kind": "release",
+    "runtime": 44,
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1841173": {
+    "id": 1841173,
+    "type": "movie",
+    "title": "Marcos: Another World Is Possible",
+    "poster_path": "/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
+    "backdrop_path": "/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Covers the 1994 Zapatista Army of National Liberation (EZLN) uprising, the figure of Subcomandante Marcos, and ongoing resistance in Chiapas.",
+    "industry": "world",
+    "popularity": 3.9809,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "15",
+    "release_date": "2026-11-27",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "244447": {
+    "id": 244447,
+    "type": "tv",
+    "title": "The Hunting Wives",
+    "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+    "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+    "vote_average": 6.9,
+    "vote_count": 125,
+    "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+    "industry": "world",
+    "popularity": 68.5605,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "uZvZfqiAhdQ",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "Someone's going down.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2025-07-21",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 16,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2025-07-21",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 8,
+        "air_date": "2026-11-26",
+        "name": "Season 2"
+      }
+    ],
+    "created_by": [
+      "Rebecca Perry Cutter"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "218347": {
+    "id": 218347,
+    "type": "tv",
+    "title": "Sweetpea",
+    "poster_path": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+    "backdrop_path": "/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+    "vote_average": 7.5,
+    "vote_count": 325,
+    "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+    "industry": "world",
+    "popularity": 29.8756,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "7-Zb6aYhAsk",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "A killer comeback.",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2024-10-10",
+    "networks": [
+      "Sky Atlantic",
+      "Sky Showcase"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 12,
+    "channel": "Sky Atlantic",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2024-10-10",
+        "name": "Series 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 6,
+        "air_date": "2026-11-26",
+        "name": "Series 2"
+      }
+    ],
+    "created_by": [
+      "Kirstie Swain"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1841839": {
+    "id": 1841839,
+    "type": "movie",
+    "title": "Bewafaaiyaan",
+    "poster_path": "/lmcbEEY9e8vXPwMw5nZSDtcOAQw.jpg",
+    "backdrop_path": "/22iMmukORb2O5T4Zelv3cxRZ5BM.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sumit and Pooja’s married life begins to fall apart when Pooja’s desire for a more luxurious and independent life takes her away from her husband.",
+    "industry": "bollywood",
+    "popularity": 0.7501,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-10-10",
+    "date_kind": "festival",
+    "runtime": 103,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "343983": {
+    "id": 343983,
+    "type": "tv",
+    "title": "Bal Barbarik",
+    "poster_path": "/gbZU9rP1lm23su0oMjxpa4xslFy.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.4852,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Kids",
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "mr",
+      "pa",
+      "ta",
+      "te"
+    ],
+    "certification": "",
+    "first_air_date": "2026-11-14",
+    "networks": [
+      "ZEE5"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 13,
+    "channel": "ZEE5",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 13,
+        "air_date": "2026-11-14",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "338607": {
+    "id": 338607,
+    "type": "tv",
+    "title": "Dil Padosi",
+    "poster_path": "/hl9CVzOP0pRIxAVPZcEPjc0zVC0.jpg",
+    "backdrop_path": "/bTheC9mWArtDN6EhnbVYbWGXBP3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in a quiet Lucknow housing colony where life moves in predictable routines, Manjari and Mohak live a marriage that is stable but emotionally and physically hollow. Their carefully maintained normalcy shatters when Diya and Ronak, a bold, glamorous couple from a bigger city, move in next door. What begins as curiosity quickly evolves into a volatile exchange of attraction, ego, and temptation. Mohak finds himself dangerously drawn to Diya’s confidence and power, while Manjari awakens to her long-suppressed desires through Ronak’s attention and warmth. As two couples mirror and manipulate each other’s fantasies, the lines between ego, love, power, and liberation blur, until secrets explode in a scandal that forces each of them to confront the truth about themselves and the lives they thought they wanted.",
+    "industry": "world",
+    "popularity": 18.6378,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "A",
+    "first_air_date": "2026-10-15",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 6,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2026-10-15",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1808561": {
+    "id": 1808561,
+    "type": "movie",
+    "title": "The Friendship Files",
+    "poster_path": "/wWUlLMpkxvFZ93KtLiL5KcyGEOm.jpg",
+    "backdrop_path": "/Aky3abCWKIIUZSWrUrEYPdWDM5c.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "What happens when politics, big business, and public accountability intersect?  This documentary by Sabeer Bhatia examines questions and allegations surrounding Prime Minister Narendra Modi, industrialist Gautam Adani, and their reported connections. It invites viewers to explore the issues, examine the arguments, and think critically about the relationship between political power and corporate influence in India.  In a democracy, transparency, accountability, and independent scrutiny are essential. Public-interest questions deserve serious discussion, evidence-based analysis, and an open exchange of ideas.",
+    "industry": "bollywood",
+    "popularity": 0.34,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-29",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "tagline": "How Modi and Adani Stole India",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-10-10",
+    "date_kind": "release",
+    "runtime": 36,
+    "providers": [],
+    "providers_wtw": []
   }
 };

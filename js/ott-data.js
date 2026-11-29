@@ -189,6 +189,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-27",
       "date_kind": "release",
+      "id": 1817736,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
       "id": 1480665,
       "providers": [
         {
@@ -5337,6 +5349,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2025-07-21",
+      "date_kind": "release",
+      "id": 244447,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2025-07-18",
       "date_kind": "release",
       "id": 1241634,
@@ -5748,6 +5772,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2024-10-10",
+      "date_kind": "release",
+      "id": 218347,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "tv"

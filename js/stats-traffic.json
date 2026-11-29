@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-11-29T18:10:19Z",
+  "generated": "2026-11-29T18:58:01Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 4
   },
   "today": {
-    "users": 80,
-    "pageviews": 98,
-    "sessions": 81,
-    "avg_session_seconds": 12.7
+    "users": 86,
+    "pageviews": 104,
+    "sessions": 87,
+    "avg_session_seconds": 12.6
   },
   "last7": {
-    "users": 317,
-    "pageviews": 402,
-    "sessions": 327,
-    "avg_session_seconds": 22.1
+    "users": 323,
+    "pageviews": 408,
+    "sessions": 333,
+    "avg_session_seconds": 21.9
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 93,
-      "avg_time_seconds": 16.2
+      "views": 94,
+      "avg_time_seconds": 16.1
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 31,
+      "views": 33,
       "avg_time_seconds": 4.2
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 297,
-      "users": 291
+      "sessions": 303,
+      "users": 297
     },
     {
       "source": "google",
@@ -119,7 +119,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 100
+      "users": 102
     },
     {
       "country": "Brazil",
@@ -135,15 +135,15 @@
     },
     {
       "country": "Vietnam",
-      "users": 16
+      "users": 17
     },
     {
       "country": "Mexico",
-      "users": 14
+      "users": 15
     },
     {
       "country": "Singapore",
-      "users": 14
+      "users": 15
     },
     {
       "country": "Hong Kong",
@@ -154,18 +154,18 @@
       "users": 10
     },
     {
-      "country": "Bangladesh",
-      "users": 9
+      "country": "United Kingdom",
+      "users": 10
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 268
+      "users": 273
     },
     {
       "device": "mobile",
-      "users": 49
+      "users": 50
     }
   ],
   "per_post": {}
