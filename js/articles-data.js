@@ -279319,5 +279319,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 19:09:30 -0500"
+  },
+  "ld5fu": {
+    "id": "ld5fu",
+    "type": "news",
+    "headline": "Stella Parton Praises Soul Train Awards Tribute to Dolly Parton",
+    "dek": "Stella Parton shared enthusiastic praise on social media for the recent Soul Train Awards tribute performance featuring Mickey Guyton, Brittney Spencer, and Robert Randolph covering 'Jolene.'",
+    "body": [
+      {
+        "h": "The Soul Train Awards Tribute",
+        "p": [
+          "Artists Mickey Guyton and Brittney Spencer delivered a memorable cover of the classic track 'Jolene' during the 2026 Soul Train Awards. The ceremony was broadcast on television via BET and CBS on Friday night, November 27. The event had been pre-taped earlier in the month at Chicago's Harris Theater."
+        ]
+      },
+      {
+        "h": "Stella Parton's Public Reaction",
+        "p": [
+          "Dolly Parton's sister, Stella Parton, took to Facebook the morning after the broadcast to share her thoughts on the musical homage. She expressed deep appreciation for the performance, describing it as a true celebration filled with talent, beauty, and respect for her sister's legacy as both an artist and a human being.",
+          "In a separate comment on her social media post, Stella offered further compliments characterized by her straightforward style. She emphasized that tributes should always be executed with total dedication and wholehearted sincerity rather than feeling like an unwelcome task."
+        ]
+      },
+      {
+        "h": "Musical Accompaniment on Stage",
+        "p": [
+          "The soulful country duet between Guyton and Spencer featured accompaniment from pedal steel guitarist Robert Randolph. Randolph is an accomplished musician who has previously collaborated with Dolly Parton herself. His performance on the instrument added an extra layer of depth that inspired the room to sing along."
+        ]
+      },
+      {
+        "h": "Host Anthony Anderson's Remarks",
+        "p": [
+          "During the awards ceremony, host Anthony Anderson addressed the audience and spoke about Dolly Parton's historical commitment to the Black community. He highlighted how the late icon put proceeds from Whitney Houston's smash-hit cover of 'I Will Always Love You' right back into the community. Anderson also referenced Parton's past vocal support for Black Lives Matter."
+        ]
+      },
+      {
+        "h": "Remembering Dolly Parton",
+        "p": [
+          "The country music legend passed away on August 25 following a brief battle with cancer. In September, Stella Parton spoke with Gayle King on CBS Mornings about her final conversations with her sister. Stella shared that the last thing Dolly asked her for was prayer.",
+          "During that interview, Stella also discussed why the family chose not to publicize further medical details. She explained that it was private business, and while the singer did not explicitly tell them to withhold information, they respected her memory by keeping certain details private."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Stella Parton publicly praised the recent Soul Train Awards tribute featuring Mickey Guyton, Brittney Spencer, and Robert Randolph performing 'Jolene.' The broadcast also highlighted Dolly Parton's legacy of supporting the Black community and her passing on August 25 after a brief battle with cancer."
+        ]
+      }
+    ],
+    "facts": [
+      "Mickey Guyton and Brittney Spencer performed a cover of 'Jolene' at the 2026 Soul Train Awards.",
+      "The 2026 Soul Train Awards aired on BET and CBS on Friday night, Nov. 27.",
+      "The event was pre-taped at Chicago's Harris Theater earlier in November.",
+      "Robert Randolph accompanied the performance on pedal steel guitar.",
+      "Anthony Anderson hosted the Soul Train Awards.",
+      "Dolly Parton passed away on Aug. 25 after a brief battle with cancer.",
+      "Stella Parton spoke with CBS Mornings' Gayle King in September about her final conversations with Dolly."
+    ],
+    "entities": {
+      "people": [
+        "Dolly Parton",
+        "Stella Parton",
+        "Mickey Guyton",
+        "Brittney Spencer",
+        "Robert Randolph",
+        "Anthony Anderson",
+        "Whitney Houston",
+        "Gayle King"
+      ],
+      "titles": [
+        "Jolene",
+        "I Will Always Love You"
+      ]
+    },
+    "keywords": [
+      "Dolly Parton Jolene Soul Train Awards",
+      "Stella Parton Soul Train Awards",
+      "Mickey Guyton Brittney Spencer Jolene",
+      "Robert Randolph Soul Train Awards"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/11/dolly-parton-tribute-2026-soul-train-awards-billboard-1800.jpg?w=1024",
+        "caption": "Stella Parton Praises Soul Train Awards Tribute to Dolly Parton",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 23:14:52 +0000"
+  },
+  "140zl6e": {
+    "id": "140zl6e",
+    "type": "news",
+    "headline": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+    "dek": "The Tamil star expressed his surprise and happiness after learning that Hollywood icon Tom Hanks watched his 2024 film and lauded the young actor's performance.",
+    "body": [
+      {
+        "h": "Vijay Sethupathi Shares His Reaction",
+        "p": [
+          "Tamil actor Vijay Sethupathi has shared his astonishment after discovering that Hollywood star Tom Hanks watched and praised his 2024 film Maharaja. Speaking to reporters at the Chennai airport upon returning from the International Emmy Awards, where he served as a presenter, the actor admitted he was completely taken aback by the news.",
+          "As a self-professed admirer of the Forrest Gump actor, Sethupathi noted that receiving such validation from a global cinematic icon meant a great deal to him. He also expressed gratitude for the unique journey the film has continued to experience long after its initial release."
+        ]
+      },
+      {
+        "h": "The Connection Through Kavita Gupta",
+        "p": [
+          "The story of how the Hollywood legend discovered the Tamil thriller traces back to Kavita Gupta, a board member of the International Academy of Television Arts Sciences. Gupta revealed during an interaction that she had suggested three Indian films to Hanks when they met at an event hosted by the Los Angeles County Museum of Art earlier in the year.",
+          "When Gupta and Hanks crossed paths again at the LACMA Art + Film Gala on November 7, the Hollywood star brought up the film unprompted. He specifically highlighted the emotional weight of the narrative and the remarkable talent of the young actor in the movie."
+        ]
+      },
+      {
+        "h": "Tom Hanks Focuses on Sachana Namidass",
+        "p": [
+          "While discussing the movie, Hanks was particularly impressed by the performance of Sachana Namidass, who portrayed the daughter of Sethupathi's character in the story. Gupta recalled the Hollywood actor expressing his disbelief at the emotional intensity of the role, noting how deeply the young actor's portrayal of Jothi resonated with him.",
+          "Hanks reportedly remarked on the incredible acting displayed in the feature, emphasizing how the narrative's devastating twists and the emotional depth of the performances left a lasting impression on him."
+        ]
+      },
+      {
+        "h": "Sachana Namidass Expresses Disbelief",
+        "p": [
+          "Young actor Sachana Namidass also shared her reaction to the unexpected international recognition on her Instagram Stories. She described hearing about Tom Hanks talking about her performance and journey as feeling entirely surreal, akin to a dream.",
+          "She expressed her profound gratitude for the moment, acknowledging that some milestones in an actor's career are simply too special to properly put into words."
+        ]
+      },
+      {
+        "h": "International Emmys Experience",
+        "p": [
+          "Before addressing the Hollywood praise, Vijay Sethupathi reflected on his recent appearance at the International Emmy Awards in New York. The actor attended the prestigious ceremony as an official award presenter representing India on a global platform.",
+          "He admitted to reporters that receiving the invitation to present at the international gala was completely unexpected for him, making the entire experience significantly more memorable and special."
+        ]
+      },
+      {
+        "h": "Background of the 2024 Hit",
+        "p": [
+          "Released in 2024, Maharaja quickly established itself as one of the most widely discussed projects in Tamil cinema. Directed by Nithilan Saminathan, the film gained widespread acclaim for its unconventional storytelling, tightly constructed screenplay, and intricate narrative structure.",
+          "The plot revolves around a barber whose seemingly straightforward complaint sets off a gripping chain of intense events. The stellar performances by the cast helped the feature find enthusiastic audiences well beyond its original theatrical run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Sethupathi expressed surprise and joy after learning that Hollywood actor Tom Hanks praised his 2024 film Maharaja and the performance of young actor Sachana Namidass. The connection was made possible through Kavita Gupta, who recommended the Tamil thriller to Hanks at a Los Angeles arts gala."
+        ]
+      }
+    ],
+    "facts": [
+      "Vijay Sethupathi returned to Chennai after attending the International Emmy Awards as a presenter.",
+      "Tom Hanks praised the 2024 film Maharaja and Sachana Namidass's performance.",
+      "Kavita Gupta, a board member of the International Academy of Television Arts Sciences, recommended Maharaja to Tom Hanks.",
+      "Kavita Gupta and Tom Hanks met at the LACMA Art + Film Gala on November 7.",
+      "Maharaja was directed by Nithilan Saminathan and starred Vijay Sethupathi as a barber."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Tom Hanks",
+        "Sachana Namidass",
+        "Kavita Gupta",
+        "Nithilan Saminathan",
+        "Aamir Khan"
+      ],
+      "titles": [
+        "Maharaja",
+        "Forrest Gump",
+        "Laal Singh Chaddha",
+        "Train"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Maharaja",
+      "Tom Hanks Maharaja",
+      "Sachana Namidass",
+      "Nithilan Saminathan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/maharaja17958654241795865434.jpg",
+        "caption": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-28T17:03:55+05:30"
+  },
+  "2wnx5l": {
+    "id": "2wnx5l",
+    "type": "news",
+    "headline": "Apple TV's 24-Episode Sci-Fi Thriller Series Is A Masterclass In Immersive Worldbuilding",
+    "dek": "Discover the underrated dystopian sci-fi thriller series on Apple TV starring Jason Momoa, featuring immersive worldbuilding and unique action set pieces.",
+    "body": [
+      {
+        "h": "Introduction to Apple TV Sci-Fi",
+        "p": [
+          "Apple TV has firmly established itself as a premier destination for science fiction television, consistently delivering high-quality series across the genre. While platforms like Netflix have captured global attention with hits such as Stranger Things and Black Mirror, and Prime Video has found success with adaptations like Fallout, Apple TV's lineup stands out for its sustained excellence.",
+          "The streaming service offers a diverse array of subgenres ranging from alternate history and time travel to multiverse narratives and kaiju tales. Furthermore, these projects frequently feature major Hollywood stars, showcasing the platform's commitment to high production standards and ambitious storytelling."
+        ]
+      },
+      {
+        "h": "The Unique Premise of See",
+        "p": [
+          "Among the platform's science fiction catalog, the dystopian thriller series See offers a uniquely immersive viewing experience that deserves renewed attention. Set centuries after a 21st-century virus nearly decimated humanity, the show introduces a post-apocalyptic society where the vast majority of the population is completely blind.",
+          "In this reality, human civilization has had to rebuild without the sense of sight, treating vision itself as a myth or a heresy. The core narrative is set into motion when a pair of twins is born with the extraordinary ability to see, sparking intense conflict with the ruling powers."
+        ]
+      },
+      {
+        "h": "Jason Momoa and the Cast",
+        "p": [
+          "Leading the cast is Jason Momoa, who stars as Baba Voss, the fierce protector and leader of the Alkenny Tribe. Momoa, widely recognized for his prominent roles in franchise cinema and television, brings gritty leadership and physicality to the central character as he defends the gifted children.",
+          "The narrative escalates when the powerful Payan Kingdom targets the family for heresy due to the children's sight. Alongside Momoa, the series features acclaimed performers such as Dave Bautista and Alfre Woodard, rounding out a talented ensemble cast."
+        ]
+      },
+      {
+        "h": "Innovative Action and Sensory Combat",
+        "p": [
+          "Because the inhabitants of this world lack vision, the action sequences in the series are choreographed with a distinct approach. Combat relies heavily on heightened senses such as touch, sound, and smell, resulting in a specialized and creative fighting style.",
+          "This sensory-driven combat sets the show apart from traditional action programming. Momoa leverages his extensive background in action-heavy roles to anchor these intense, carefully constructed physical sequences throughout the run of the show."
+        ]
+      },
+      {
+        "h": "Creative Leadership Behind the Scenes",
+        "p": [
+          "The series was created by Steven Knight, a writer renowned for crafting dark and atmospheric television environments. Although Knight's previous works like Peaky Blinders are typically grounded in reality, his storytelling experience translates effectively into the specialized timeline of this sci-fi landscape.",
+          "Additionally, the dystopian atmosphere is shaped by director Francis Lawrence, a prominent filmmaker known for his work on The Hunger Games franchise. Lawrence directed the opening two episodes, helping establish the visual tone and immersive setting from the very beginning."
+        ]
+      },
+      {
+        "h": "Legacy and Run",
+        "p": [
+          "Spanning three seasons and a total of 24 episodes, the dystopian drama originally aired from 2019 to 2022. Despite its ambitious scope and distinctive concept, it remains viewed by many genre fans as an underrated entry in the streaming library.",
+          "For viewers exploring high-concept science fiction with detailed worldbuilding, the complete run provides a sustained narrative arc centered around survival, perception, and power."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple TV's dystopian sci-fi series See spans 24 episodes across three seasons and features an immersive setting where humanity has lost the ability to see due to a 21st-century virus. Starring Jason Momoa as tribe leader Baba Voss, the series combines creative sensory-based action choreography with a narrative exploring the conflict that arises when twins are born with the power of sight."
+        ]
+      }
+    ],
+    "facts": [
+      "The series See ran for 3 seasons and 24 episodes.",
+      "The show aired from 2019 to 2022.",
+      "The story is set centuries after a 21st-century virus ravaged the world.",
+      "Steven Knight created the series.",
+      "Francis Lawrence directed the first two episodes.",
+      "Jason Momoa stars as Baba Voss."
+    ],
+    "entities": {
+      "people": [
+        "Felipe Rangel",
+        "Kurt Russell",
+        "Wyatt Russell",
+        "Colin Farrell",
+        "Lee Pace",
+        "Jared Harris",
+        "Alexander Skarsgård",
+        "Jason Momoa",
+        "Dave Bautista",
+        "Alfre Woodard",
+        "Steven Knight",
+        "Francis Lawrence",
+        "Stephen King",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "Black Mirror",
+        "Stranger Things",
+        "Fallout",
+        "Game of Thrones",
+        "Aquaman",
+        "Lobo",
+        "Fast Furious",
+        "See",
+        "Silo",
+        "Peaky Blinders",
+        "House of Guinness",
+        "SAS: Rogue Heroes",
+        "The Hunger Games"
+      ]
+    },
+    "keywords": [
+      "See Apple TV series",
+      "Jason Momoa See show",
+      "Steven Knight See series",
+      "Apple TV sci-fi thrillers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/a-man-and-a-woman-walking-in-a-village-in-see.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Apple TV's 24-Episode Sci-Fi Thriller Series Is A Masterclass In Immersive Worldbuilding",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 00:45:18 GMT"
+  },
+  "1k6dtg8": {
+    "id": "1k6dtg8",
+    "type": "news",
+    "headline": "O.M Operation Mole Box Office Collection Day 9: Dhanush and Mammootty Starrer Pulls in Rs 3.33 Crore on Second Saturday",
+    "dek": "The multilingual action drama starring Dhanush, Mammootty, and Sai Pallavi saw a modest uptick in its domestic box office earnings on its ninth day, bringing its cumulative global total past the Rs 118 crore mark.",
+    "body": [
+      {
+        "h": "Second Saturday Growth and Earnings",
+        "p": [
+          "The multilingual feature 'O.M Operation Mole' experienced a welcome rise in ticket sales as it entered its second weekend. On its ninth day in theaters, the movie pulled in Rs 3.33 crore across domestic screens, marking a 34.8 percent increase compared to the previous day's figures. Despite this daily boost, the earnings remain noticeably lower than the staggering heights the feature achieved during its opening weekend.",
+          "Overall, the theatrical run has resonated with millions of cinemagoers, pushing total ticket sales past the six million mark by the end of Saturday. However, when measured against its very first Saturday in cinemas—which brought in a massive Rs 15.75 crore—the current weekend collection reflects an overall decline of nearly 79 percent."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "A closer look at the regional revenues shows that the Tamil version continues to drive the lion's share of ticket sales. On Saturday alone, Tamil screenings generated Rs 2.55 crore out of 1,801 shows, retaining the top spot among all language markets. Meanwhile, the Telugu version contributed Rs 75 lakh across 680 shows, while the Hindi language release brought in a modest Rs 3 lakh from 102 screenings.",
+          "Over the course of the theatrical run so far, Tamil collections have accumulated to Rs 53.70 crore, making up more than 71 percent of the total domestic business. The Telugu release follows closely as a strong secondary market with Rs 18.60 crore, while the Hindi dubbed version has contributed Rs 2.80 crore to the domestic ledger."
+        ]
+      },
+      {
+        "h": "Audience Occupancy Rates Across Regions",
+        "p": [
+          "Audience turnout varied across different languages throughout the day, with Tamil screenings boasting strong overall occupancy figures. Morning slots started steady at over 17 percent, but evening and night screenings surged significantly, peaking at nearly 46 percent occupancy by the end of the day.",
+          "The Telugu version maintained a steady pace throughout the daylight hours, recording general occupancy rates hovering around 20 to 22 percent. Its evening and night screenings also saw better crowds, closing out the day with a healthier 31 percent occupancy rate in multiplexes and single screens."
+        ]
+      },
+      {
+        "h": "State-Wise Contribution and Regional Figures",
+        "p": [
+          "Geographically, the state of Tamil Nadu naturally emerged as the primary financial engine for the movie on Saturday, contributing Rs 1.80 crore to the day's gross earnings. Neighboring Kerala followed as another key territory, adding Rs 80 lakh to the day's regional collections.",
+          "Other states also chipped in to support the domestic run. The combined markets of Andhra Pradesh and Telangana generated Rs 78 lakh on Saturday, while Karnataka added a further Rs 40 lakh. Remaining territories across India collectively pooled in the final Rs 7 lakh for the day's gross tally."
+        ]
+      },
+      {
+        "h": "Cumulative Domestic and International Totals",
+        "p": [
+          "The film's performance over its first week laid a solid foundation before entering this slower second week. During the opening seven days, the feature accumulated an India net collection of Rs 69.30 crore, translating to an opening-week domestic gross of Rs 80.35 crore. The first two days of the second week have added another Rs 5.80 crore in net earnings.",
+          "Combined with the latest weekend updates, the cumulative India net collection has now touched Rs 75.10 crore, with the domestic gross standing at Rs 87.05 crore. International markets have also added steady support, bringing in an extra Rs 50 lakh on Saturday alone to push the cumulative overseas gross to Rs 31.60 crore. When combined, the worldwide gross for the Dhanush and Mammootty starrer has officially reached Rs 118.65 crore."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The pan-Indian appeal of 'O.M Operation Mole' stems largely from its prominent lead cast, which brings together celebrated stars from multiple industries. Dhanush, Mammootty, and Sai Pallavi headline the project in major roles that have driven considerable fan engagement across southern and northern markets alike.",
+          "Supporting the main trio is a diverse ensemble cast featuring Sreeleela, veteran actor Naseeruddin Shah, Renu Desai, and Indrans. Industry trackers note that while official studio numbers may undergo minor updates as final reports arrive, current public and trade data offer a clear look at the film's box office journey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The multi-star cinematic venture 'O.M Operation Mole' reported an improvement on its second Saturday, earning Rs 3.33 crore domestically across all languages. Tamil Nadu and Kerala remained the primary drivers of this revenue, helping push the movie's cumulative worldwide gross past Rs 118 crore.",
+          "Despite showing a healthy 34.8 percent jump from the previous day, the current figures represent a substantial dip compared to its record-breaking opening weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "O.M Operation Mole earned Rs 3.33 cr on Saturday across 2,583 shows on Day 9.",
+      "The Tamil version collected Rs 2.55 cr from 1,801 shows on Saturday.",
+      "The Telugu version added Rs 75 lakh through 680 shows on Saturday.",
+      "The Hindi release generated Rs 3 lakh from 102 shows on Saturday.",
+      "India net collection has reached Rs 75.10 cr.",
+      "Domestic gross stands at Rs 87.05 cr.",
+      "Cumulative international gross reached Rs 31.60 cr.",
+      "Worldwide gross collection has reached Rs 118.65 cr.",
+      "Saturday recorded an estimated 277,239 ticket sales.",
+      "Total ticket sales across the theatrical run have reached 6,087,369.",
+      "First Saturday earnings were Rs 15.75 cr.",
+      "First week India net collections were Rs 69.30 cr.",
+      "Opening-week domestic gross stood at Rs 80.35 cr.",
+      "Second week first two days generated Rs 5.80 cr in net collections and Rs 6.70 cr in gross earnings.",
+      "Friday collection was Rs 2.47 cr.",
+      "Tamil cumulative net collection stands at Rs 53.70 cr.",
+      "Telugu cumulative net collection stands at Rs 18.60 cr.",
+      "Hindi cumulative net collection stands at Rs 2.80 cr.",
+      "Tamil recorded 38.89% overall occupancy on Day 9.",
+      "Telugu version registered 22.01% overall occupancy on Day 9.",
+      "State-wise domestic gross collections on Saturday reached Rs 3.85 cr.",
+      "Tamil Nadu accounted for Rs 1.80 cr on Saturday.",
+      "Kerala followed with Rs 80 lakh on Saturday.",
+      "Andhra Pradesh and Telangana together contributed Rs 78 lakh on Saturday.",
+      "Karnataka added Rs 40 lakh to the day's gross earnings."
+    ],
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Renu Desai",
+        "Indrans"
+      ],
+      "titles": [
+        "O.M Operation Mole"
+      ]
+    },
+    "keywords": [
+      "O.M Operation Mole box office",
+      "Dhanush Mammootty film collection",
+      "O.M Operation Mole Day 9",
+      "Operation Mole collections Kerala"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136257788,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "O.M Operation Mole Box Office Collection Day 9: Dhanush and Mammootty Starrer Pulls in Rs 3.33 Crore on Second Saturday",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T05:32:44+05:30"
   }
 };

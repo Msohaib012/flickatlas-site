@@ -108,6 +108,59 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-29T00:52:13Z"
   },
+  "2wnx5l": {
+    "id": "2wnx5l",
+    "type": "news",
+    "headline": "Apple TV's 24-Episode Sci-Fi Thriller Series Is A Masterclass In Immersive Worldbuilding",
+    "dek": "Discover the underrated dystopian sci-fi thriller series on Apple TV starring Jason Momoa, featuring immersive worldbuilding and unique action set pieces.",
+    "entities": {
+      "people": [
+        "Felipe Rangel",
+        "Kurt Russell",
+        "Wyatt Russell",
+        "Colin Farrell",
+        "Lee Pace",
+        "Jared Harris",
+        "Alexander Skarsgård",
+        "Jason Momoa",
+        "Dave Bautista",
+        "Alfre Woodard",
+        "Steven Knight",
+        "Francis Lawrence",
+        "Stephen King",
+        "J.K. Rowling"
+      ],
+      "titles": [
+        "Black Mirror",
+        "Stranger Things",
+        "Fallout",
+        "Game of Thrones",
+        "Aquaman",
+        "Lobo",
+        "Fast Furious",
+        "See",
+        "Silo",
+        "Peaky Blinders",
+        "House of Guinness",
+        "SAS: Rogue Heroes",
+        "The Hunger Games"
+      ]
+    },
+    "keywords": [
+      "See Apple TV series",
+      "Jason Momoa See show",
+      "Steven Knight See series",
+      "Apple TV sci-fi thrillers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/a-man-and-a-woman-walking-in-a-village-in-see.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Apple TV's 24-Episode Sci-Fi Thriller Series Is A Masterclass In Immersive Worldbuilding",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 00:45:18 GMT"
+  },
   "cemb9a": {
     "id": "cemb9a",
     "type": "news",
@@ -179,6 +232,76 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 19:09:30 -0500"
+  },
+  "1k6dtg8": {
+    "id": "1k6dtg8",
+    "type": "news",
+    "headline": "O.M Operation Mole Box Office Collection Day 9: Dhanush and Mammootty Starrer Pulls in Rs 3.33 Crore on Second Saturday",
+    "dek": "The multilingual action drama starring Dhanush, Mammootty, and Sai Pallavi saw a modest uptick in its domestic box office earnings on its ninth day, bringing its cumulative global total past the Rs 118 crore mark.",
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Renu Desai",
+        "Indrans"
+      ],
+      "titles": [
+        "O.M Operation Mole"
+      ]
+    },
+    "keywords": [
+      "O.M Operation Mole box office",
+      "Dhanush Mammootty film collection",
+      "O.M Operation Mole Day 9",
+      "Operation Mole collections Kerala"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136257788,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "O.M Operation Mole Box Office Collection Day 9: Dhanush and Mammootty Starrer Pulls in Rs 3.33 Crore on Second Saturday",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T05:32:44+05:30"
+  },
+  "ld5fu": {
+    "id": "ld5fu",
+    "type": "news",
+    "headline": "Stella Parton Praises Soul Train Awards Tribute to Dolly Parton",
+    "dek": "Stella Parton shared enthusiastic praise on social media for the recent Soul Train Awards tribute performance featuring Mickey Guyton, Brittney Spencer, and Robert Randolph covering 'Jolene.'",
+    "entities": {
+      "people": [
+        "Dolly Parton",
+        "Stella Parton",
+        "Mickey Guyton",
+        "Brittney Spencer",
+        "Robert Randolph",
+        "Anthony Anderson",
+        "Whitney Houston",
+        "Gayle King"
+      ],
+      "titles": [
+        "Jolene",
+        "I Will Always Love You"
+      ]
+    },
+    "keywords": [
+      "Dolly Parton Jolene Soul Train Awards",
+      "Stella Parton Soul Train Awards",
+      "Mickey Guyton Brittney Spencer Jolene",
+      "Robert Randolph Soul Train Awards"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/11/dolly-parton-tribute-2026-soul-train-awards-billboard-1800.jpg?w=1024",
+        "caption": "Stella Parton Praises Soul Train Awards Tribute to Dolly Parton",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 23:14:52 +0000"
   },
   "1hf7p0n": {
     "id": "1hf7p0n",
@@ -2299,6 +2422,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 11:46:05 +0000"
+  },
+  "140zl6e": {
+    "id": "140zl6e",
+    "type": "news",
+    "headline": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+    "dek": "The Tamil star expressed his surprise and happiness after learning that Hollywood icon Tom Hanks watched his 2024 film and lauded the young actor's performance.",
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Tom Hanks",
+        "Sachana Namidass",
+        "Kavita Gupta",
+        "Nithilan Saminathan",
+        "Aamir Khan"
+      ],
+      "titles": [
+        "Maharaja",
+        "Forrest Gump",
+        "Laal Singh Chaddha",
+        "Train"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Maharaja",
+      "Tom Hanks Maharaja",
+      "Sachana Namidass",
+      "Nithilan Saminathan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/maharaja17958654241795865434.jpg",
+        "caption": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-28T17:03:55+05:30"
   },
   "xxs67f": {
     "id": "xxs67f",
@@ -4717,198 +4876,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-27T20:52:29Z"
   },
-  "1evl0v4": {
-    "id": "1evl0v4",
+  "6ud4wl": {
+    "id": "6ud4wl",
     "type": "news",
-    "headline": "Ben Stiller Praises Ariana Grande in Focker-in-Law and Open to a Fifth Film",
-    "dek": "Ben Stiller opens up about working with Ariana Grande in Focker-in-Law, her standout performance, and whether a fifth movie in the franchise could happen.",
+    "headline": "Currys Black Friday Sale Discounts Premium Gaming Headsets to Under £50 for Switch 2 Owners",
+    "dek": "Major retailer Currys has launched a series of attractive Black Friday discounts, bringing several popular wired gaming headsets down below the £50 mark.",
     "entities": {
       "people": [
-        "Ben Stiller",
-        "Ariana Grande",
-        "Skyler Gisondo",
-        "Robert De Niro",
-        "Frank Scheck",
-        "John Legend",
-        "Beanie Feldstein",
-        "John Hamburg",
-        "Teri Polo",
-        "Eduardo Franco"
+        "Tom Bedford",
+        "Rosalie Newcombe"
       ],
       "titles": [
-        "Focker-in-Law",
-        "Meet the Parents",
-        "Little Fockers",
-        "Wicked",
-        "All of Me"
+        "Logitech G432",
+        "Turtle Beach Atlas 200",
+        "HyperX Cloud Alpha",
+        "HyperX Cloud III"
       ]
     },
     "keywords": [
-      "Focker-in-Law film",
-      "Ben Stiller Focker-in-Law",
-      "Ariana Grande Focker-in-Law",
-      "John Hamburg Focker-in-Law"
+      "Currys Black Friday gaming headset sales",
+      "Logitech G432 price cut Currys",
+      "HyperX Cloud Alpha Black Friday deal",
+      "Turtle Beach Atlas 200 headset"
     ],
     "images": [
       {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-2305798027-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
-        "caption": "Ben Stiller Praises Ariana Grande in Focker-in-Law and Open to a Fifth Film",
-        "source": "The Hollywood Reporter"
+        "url": "https://cdn.mos.cms.futurecdn.net/GQVbTWU5sxYVUhwXoccgXJ-2560-80.jpg",
+        "caption": "Currys Black Friday Sale Discounts Premium Gaming Headsets to Under £50 for Switch 2 Owners",
+        "source": "Total Film (GamesRadar)"
       }
     ],
-    "published": "Fri, 27 Nov 2026 20:26:09 +0000"
-  },
-  "1tpoqgj": {
-    "id": "1tpoqgj",
-    "type": "news",
-    "headline": "Nine To Six Episode 2 Recap: Public Breakup, Phone Tracker, and Demotion",
-    "dek": "Park Min Young's Kang Yi-ji faces intense personal and professional turmoil in the second episode of the SBS series, dealing with a viral confrontation, a messy termination of a relationship, and a sudden transfer.",
-    "entities": {
-      "people": [
-        "Park Min Young",
-        "Kang Yi-ji",
-        "Han Sun-woo",
-        "Yook Sung Jae",
-        "Kim Dong-seok",
-        "Bae Yoo-ram",
-        "Jung Tae-jun",
-        "Cheon Woo-jin",
-        "Lee Jung Eun",
-        "Cha Chung Hwa",
-        "Jung Ki-tae",
-        "Jo Bok-rae",
-        "Shin Ji-won",
-        "Joo Hyun-young",
-        "Lee Yong-woon",
-        "Nam Yoon-ho",
-        "Aneha Singh",
-        "Sougata Nandi"
-      ],
-      "titles": [
-        "Nine to Six",
-        "Love Is Blind",
-        "South Park",
-        "Rings of Power"
-      ]
-    },
-    "keywords": [
-      "Nine to Six Episode 2",
-      "Park Min Young Nine to Six",
-      "Kang Yi-ji Han Sun-woo",
-      "SBS Nine to Six drama"
-    ],
-    "images": [
-      {
-        "url": "https://vviptimes.com/wp-content/uploads/2026/11/image-2026-11-13T210520.244.webp",
-        "caption": "Nine To Six Episode 2 Recap: Public Breakup, Phone Tracker, and Demotion",
-        "source": "VVIP Times"
-      }
-    ],
-    "published": "Fri, 27 Nov 2026 20:24:55 +0000"
-  },
-  "1kbgfz9": {
-    "id": "1kbgfz9",
-    "type": "news",
-    "headline": "Exploring Exceptional Short-Run Netflix Series Worth Your Time",
-    "dek": "A look at standout television projects on Netflix featuring fewer than twenty total episodes that left a lasting impact despite their brief runs.",
-    "entities": {
-      "people": [
-        "Liam Gaughan",
-        "David Fincher",
-        "John Douglas",
-        "Holden Ford",
-        "Bill Tench",
-        "Jonathan Groff",
-        "Holy McCallany",
-        "Richard Madden",
-        "Robb Stark",
-        "Hamish Linklater",
-        "Mike Flanagan",
-        "Father Paul",
-        "Mark Wahlberg",
-        "Jesse Plemons",
-        "Sam Mendes",
-        "Billy Eichner",
-        "Dylan O'Brien",
-        "Luke Wilson",
-        "B.J. Novak",
-        "Dustin Henderson",
-        "Emily Cooper",
-        "Wednesday Addams",
-        "Seong Gi-hun",
-        "William Golding",
-        "Ralph",
-        "Simon",
-        "Piggy",
-        "Winston Sawyers",
-        "Ike Talbut",
-        "David McKenna"
-      ],
-      "titles": [
-        "Mindhunter",
-        "Game of Thrones",
-        "Bodyguard",
-        "Midnight Mass",
-        "Stranger Things",
-        "Emily in Paris",
-        "Wednesday",
-        "Squid Game",
-        "Lord of the Flies"
-      ]
-    },
-    "keywords": [
-      "Mindhunter Netflix series",
-      "Bodyguard Richard Madden",
-      "Midnight Mass Mike Flanagan",
-      "Netflix shows short episodes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/black-doves-keira-knightley-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Exploring Exceptional Short-Run Netflix Series Worth Your Time",
-        "source": "Collider"
-      }
-    ],
-    "published": "Fri, 27 Nov 2026 20:08:12 GMT"
-  },
-  "1ls28e": {
-    "id": "1ls28e",
-    "type": "news",
-    "headline": "The Remarried Empress Reaches Its Dramatic Conclusion in Episodes 9-10",
-    "dek": "As the fantasy series wraps up its run with Episodes 9 and 10, Navier secures her divorce, accepts Heinrey's proposal, and escapes the Eastern Empire.",
-    "entities": {
-      "people": [
-        "Navier",
-        "Heinrey",
-        "Sovieshu",
-        "Rashta",
-        "Lady Albani",
-        "Viscount Lotteshu",
-        "McKenna",
-        "Eliza",
-        "Kim Hong-Pa",
-        "Yoon Joo-sang",
-        "Nam Yoon-ho",
-        "DaebakGrits"
-      ],
-      "titles": [
-        "The Remarried Empress"
-      ]
-    },
-    "keywords": [
-      "The Remarried Empress",
-      "Navier Heinrey divorce",
-      "Sovieshu Rashta plot",
-      "The Remarried Empress final episodes"
-    ],
-    "images": [
-      {
-        "url": "https://dramabeans.com/wp-content/uploads/2026/11/RemarriedEmpress9-10_00.jpg",
-        "caption": "The Remarried Empress Reaches Its Dramatic Conclusion in Episodes 9-10",
-        "source": "Dramabeans"
-      }
-    ],
-    "published": "Fri, 27 Nov 2026 20:00:57 +0000"
+    "published": "Fri, 27 Nov 2026 17:15:04 +0000"
   },
   "u0kvup": {
     "id": "u0kvup",
@@ -5180,6 +5178,71 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-26T15:00:30Z"
   },
+  "1ktssxq": {
+    "id": "1ktssxq",
+    "type": "news",
+    "headline": "Avengers: Doomsday Trailer Breaks Records as Most Viewed Disney Preview Ever",
+    "dek": "The latest promotional clip for Marvel Studios' upcoming blockbuster has achieved an unprecedented viewership milestone, outperforming previous major releases.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Ian McKellen",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Alex Livinalli",
+        "Mabel Cadena",
+        "Tenoch Huerta Mejia"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool & Wolverine"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday trailer",
+      "Avengers Doomsday Disney record",
+      "Anthony and Joe Russo film",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/avengersdoomsday-94901795689340.jpg",
+        "caption": "Avengers: Doomsday Trailer Breaks Records as Most Viewed Disney Preview Ever",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 26 Nov 2026 16:14:30 +0530"
+  },
   "1ihedvj": {
     "id": "1ihedvj",
     "type": "news",
@@ -5245,42 +5308,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-25T15:00:10Z"
-  },
-  "1l4za10": {
-    "id": "1l4za10",
-    "type": "news",
-    "headline": "Jude Bellingham's Stunning Goal Leaves Rafael Nadal and Son in Awe as Real Madrid Thrash PSV 5-1",
-    "dek": "Tennis legend Rafael Nadal and his son Rafael Jr. were captured reacting in amazement to Jude Bellingham's brilliant volley during Real Madrid's dominant 5-1 Champions League victory over PSV Eindhoven.",
-    "entities": {
-      "people": [
-        "Jude Bellingham",
-        "Rafael Nadal",
-        "Rafael Jr.",
-        "Ivan Perisic",
-        "Federico Valverde",
-        "Carlos Esposito",
-        "Mery Perello",
-        "Kylian Mbappe",
-        "Arda Guler",
-        "Kodai Sano",
-        "Vinicius Jr."
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Jude Bellingham Real Madrid PSV",
-      "Rafael Nadal Real Madrid son",
-      "Real Madrid PSV 5-1 Champions League",
-      "Jude Bellingham stunning goal"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/25/7634-untitled-design-2026-11-25t101022872.jpg",
-        "caption": "Jude Bellingham's Stunning Goal Leaves Rafael Nadal and Son in Awe as Real Madrid Thrash PSV 5-1",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-11-25T06:53:01Z"
   },
   "1ypg7z1": {
     "id": "1ypg7z1",
@@ -5367,40 +5394,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-24T15:00:14Z"
-  },
-  "3ti1pf": {
-    "id": "3ti1pf",
-    "type": "news",
-    "headline": "Hugh Grant Horror Hit Heretic Is Leaving Hulu This December",
-    "dek": "Fans have only a limited time left to stream the religious horror film starring Hugh Grant before it departs Hulu.",
-    "entities": {
-      "people": [
-        "Hugh Grant",
-        "Scott Beck",
-        "Bryan Woods",
-        "Sophie Thatcher",
-        "Chloe East",
-        "Richard Curtis"
-      ],
-      "titles": [
-        "Heretic",
-        "Love Actually"
-      ]
-    },
-    "keywords": [
-      "Heretic Hulu leaving date",
-      "Hugh Grant Heretic movie",
-      "Heretic box office budget",
-      "Sophie Thatcher Chloe East Heretic"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/10/heretic-hugh-grant.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "Hugh Grant Horror Hit Heretic Is Leaving Hulu This December",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 24 Nov 2026 12:00:12 GMT"
   },
   "1q8blpb": {
     "id": "1q8blpb",
@@ -5507,6 +5500,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-23T15:00:06Z"
+  },
+  "i6fzr": {
+    "id": "i6fzr",
+    "type": "news",
+    "headline": "Top Black Friday 2026 Gaming Discounts: Live Tracking PS5, Nintendo Switch 2, and Xbox Offers",
+    "dek": "Retailers launch early Black Friday promotions for gamers across PS5, Nintendo Switch 2, Xbox, and PC tech ahead of Thanksgiving week.",
+    "entities": {
+      "people": [
+        "Tabitha Baker"
+      ],
+      "titles": [
+        "Mario Kart World",
+        "Ocarina of Time",
+        "Turtle Beach Airlite Fit",
+        "GameSir Super Nova",
+        "DualSense",
+        "Belkin Switch 2 Charging Case Pro",
+        "Nacon Revolution X Unlimited",
+        "SteelSeries Arctis Nova Pro Omni",
+        "GTA 6"
+      ]
+    },
+    "keywords": [
+      "Nintendo Switch 2 Mario Kart World bundle",
+      "PS5 Black Friday deals",
+      "Xbox controller sales",
+      "Legend of Zelda Ocarina of Time digital"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/2q53y7E3mN7WSvfUDwFJV9-2560-80.jpg",
+        "caption": "Top Black Friday 2026 Gaming Discounts: Live Tracking PS5, Nintendo Switch 2, and Xbox Offers",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 23 Nov 2026 10:46:19 +0000"
   },
   "f4chlg": {
     "id": "f4chlg",
