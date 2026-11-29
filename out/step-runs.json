@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T09:51:54Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 280,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "100 Days Of Deception Episode 15 Release Time Today: When & Where Will Ep 15 Premiere? What To Expect?",
-      "Clayface China Box Office: Beats Hexed On Day 1 Despite Disney’s Animation Getting More Screenings!",
-      "Is Robert Pattinson’s James Bond Going Back To His Womanizing Roots? Denis Villeneuve’s Comments Raise A Bigger Question About 007",
-      "Cosmic Samson Opening Day Kerala Box Office: Malayalam superhero film kicks off with Rs 75 lakh on Day 1",
-      "Hail Mary Kerala Box Office: Kunchacko Boban and Suraj Venjaramoodu starrer records 65 per cent jump on Day 2, grosses Rs 2 crore in two days",
-      "Ramayana Kerala Box Office: Ranbir Kapoor, Sai Pallavi and Yash starrer collects Rs 1.25 crore on 4th Friday, crosses Rs 75 crore mark",
-      "Aakasamlo Oka Tara (AOT) Box Office: Dulquer Salmaan's romantic drama records good hold on 2nd Friday, grosses Rs 34 crore in 8 days",
-      "Ramayana Part One Box Office: Ranbir Kapoor and Yash starrer holds well on 4th Friday, nets Rs 963 crore in 23 days",
-      "Director Anil Ravipudi announces animated film Ramayana as his ‘dream project’ amid Jr NTR collab",
-      "From 3 Idiots to Ramayana, Indian Cinema's North American Box Office Journey Reaches a Historic $30 Million Milestone",
-      "Karisma Kapoor shows her appearing to hurry away",
-      "Deva's last moments: Son Srikanth Deva recalls emotional hospital incident",
-      "William Shatner responds after John Carpenter accuses him of snubbing him",
-      "Aishwarya Rai and Abhishek Bachchan twin in traditionals, pose with Shaina NC at an event",
-      "Maheep Kapoor says she went mad after a pic of 10-year-old Shanaya was taken to question whether she could make it in the film industry",
-      "Logic will go out the window in King, says Shah Rukh Khan, promising to make a thinking film for the ‘woke’ people",
-      "Rs 453 cr at the box office, but ‘money was never our motto’: Hanuman Ansh’s Shobhinaw Satyaa",
-      "Sai Pallavi responds to scrutiny over her casting as Sita in Ramayana: ‘Shut the noise out’",
-      "Aditya Dhar is every bit the 'Yami Paglu', shares a romantic birthday post for her",
-      "Netflix’s 4-Part Heist Thriller Officially Revived on Streaming"
-     ],
-     "updated": [],
-     "count": 257,
-     "detail": "261 stories, 2 duplicates removed, 19 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T10:52:05Z",
     "run_id": "46137060920",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "251 stories, 2 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T09:52:48Z",
-    "run_id": "46132345290",
+    "run_at": "2026-11-29T07:51:09Z",
+    "run_id": "46239822669",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 241,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "BTS V Fanbase Transforms Bangkok Expressway Into Massive Welcome Billboard Ahead Of Concert",
-      "Actress Pooja Batra Mourns Loss of Her Father, Shares Emotional Instagram Tribute",
-      "Guy Ritchie's MobLand Takes Major Step Toward Season 3 With Production Already Underway",
-      "Shah Rukh Khan Suggests A Dramatic Filmy Bio For His Upcoming Character In King"
+      "Made in India – A Titan Story receives Best Web Series (OTT) honour at 57th International Film Festival of India",
+      "Gunmaaster G9 Box Office Collection Day 2: Emraan's Film Sees 19% Jump But Fails To Beat Yeh Prem Mol Liya",
+      "Fool In Love Episode 16 Release Timings: Ex-Lovers Turn Business Partners? Will Ing & Yok Finally Reconcile?",
+      "OM Worldwide Box Office Day 9: Becomes Dhanush’s 4th Highest-Grossing Film Of All Time",
+      "Focker In Law North America Box Office: Robert De Niro Starrer Delivers Biggest First Friday In Franchise History, Jumps 40.3% From Thanksgiving",
+      "Mahesh Babu meets Telangana CM Revanth Reddy ahead of ‘Varanasi’ release",
+      "Kunchacko Boban was the original choice to play Murali in 'Classmates'",
+      "Bob Forrest reveals that Johnny Depp helped him when he was dealing with addiction",
+      "Shruti Haasan wants films where she holds the story",
+      "Rathna Kumar reveals reason for 'Meyaadha Maan 2'",
+      "Sukumar loses Allu Aravind’s Rs. 1 crore challenge after watching ‘Aakasamlo Oka Tara’",
+      "Yami playfully asks Aditya to marry her again",
+      "Nani promises to quit films if ‘Alias Rukmini’ fails to impress audiences",
+      "Ramayana worldwide box office collection: Ranbir Kapoor, Yash, Sai Pallavi's epic beats Dhurandhar 2's lifetime to become 2nd highest Indian grosser",
+      "Salman Khan lashes out at Scout OP for ‘character shaming’ Love Gill: ‘You have destroyed her reputation’",
+      "Vivek Oberoi roots for Salman Khan’s Maatrubhumi: ‘Hope it receives a lot of love’",
+      "Salman Khan recalls father Salim Khan’s advice before Maine Pyar Kiya: ‘Only you can go against yourself’",
+      "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
+      "How Telugu Cinema in 2026 turned the fight for identity into a factory setting",
+      "40 Years Later, 'Platoon,' One of the Greatest War Movies of All Time Is Officially Returning to Streaming"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 206,
+     "detail": "241 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:52:21Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
+      "Fool In Love Episode 16 Release Timings and Streaming Details",
+      "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences",
+      "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T09:52:48Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 456,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 453, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,28 +1901,27 @@
      "detail": "now 475, coming 6"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T07:52:21Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": {
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 475, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T09:56:30Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1h8pldw"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2411,27 +2392,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T09:56:22Z",
-    "run_id": "46132345290",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T07:52:24Z",
+    "run_id": "46239822669",
     "status": "success",
     "checked": {
-     "candidates": 769,
-     "detail": "698 collected staging rows from readers; 262 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 736 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2845,19 +2825,27 @@
      "detail": "+0 new rows, 5 updated rows, 746 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:52:22Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": {
+     "candidates": 779,
+     "detail": "701 collected staging rows from readers; 264 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 746 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3094,32 +3082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T09:56:29Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "BTS V Fanbase Transforms Bangkok Expressway Into Massive Welcome Billboard Ahead Of Concert",
-      "Actress Pooja Batra Mourns Loss of Her Father, Shares Emotional Instagram Tribute",
-      "Guy Ritchie's MobLand Takes Major Step Toward Season 3 With Production Already Underway",
-      "Shah Rukh Khan Suggests A Dramatic Filmy Bio For His Upcoming Character In King"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3650,19 +3625,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:52:23Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles",
+      "Fool In Love Episode 16 Release Timings and Streaming Details",
+      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
+      "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3938,19 +3926,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4270,31 +4258,19 @@
      "count": 19
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T09:52:47Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 257 still unprocessed; today by category: movies 8/6, tv_dramas 5/4, episodes 1/2, box_office 6/6, celebrities_events 11/5, upcoming_releases 1/4, ott_streaming 4/4, trailers 0/3, awards 2/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "BTS V Fanbase Transforms Bangkok Expressway Into Massive Welcome Billboard Ahead Of Concert",
-      "Actress Pooja Batra Mourns Loss of Her Father, Shares Emotional Instagram Tribute",
-      "Guy Ritchie's MobLand Takes Major Step Toward Season 3 With Production Already Underway",
-      "Shah Rukh Khan Suggests A Dramatic Filmy Bio For His Upcoming Character In King"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4795,26 +4771,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:52:21Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 206 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 1/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 0/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
+      "Fool In Love Episode 16 Release Timings and Streaming Details",
+      "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences",
+      "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T09:53:56Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": {
-     "candidates": 65,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5121,24 +5102,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 374,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5478,24 +5454,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 370,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5835,19 +5811,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 20,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6097,19 +6078,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6344,19 +6325,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6641,19 +6622,19 @@
      "count": 45
     },
     "reason": null
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6894,19 +6875,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7136,19 +7117,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7397,6 +7378,16 @@
     "category": "Trending News",
     "run_at": "2026-11-29T07:02:50Z",
     "run_id": "46235292312",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7940,16 +7931,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-28T10:52:35Z",
     "run_id": "46137060920",
     "status": "skipped",
@@ -8186,19 +8167,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-28T09:56:38Z",
-    "run_id": "46132345290",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8428,8 +8409,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T07:52:31Z",
+    "run_id": "46239822669",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-29T07:02:50Z"
+ "updated_at": "2026-11-29T07:52:31Z"
 }

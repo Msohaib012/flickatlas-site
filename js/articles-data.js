@@ -282003,5 +282003,375 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 04:53:19 GMT"
+  },
+  "7exr8a": {
+    "id": "7exr8a",
+    "type": "news",
+    "headline": "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
+    "dek": "Tollywood superstar Mahesh Babu recently met Telangana Chief Minister Revanth Reddy in Hyderabad to share a courtesy visit prior to the global premiere of his upcoming movie Varanasi.",
+    "body": [
+      {
+        "h": "The Courtesy Meeting in Hyderabad",
+        "p": [
+          "Tollywood superstar Mahesh Babu recently scheduled a courtesy meeting with Telangana Chief Minister Revanth Reddy in Hyderabad. The actor paused his professional commitments to connect with the state leader ahead of his next major cinematic project.",
+          "Official communications and media reports captured the moments from this interaction, highlighting a warm exchange between the prominent actor and the political leader at the MCRHRD venue."
+        ]
+      },
+      {
+        "h": "Sharing Visuals on Social Media",
+        "p": [
+          "Photographs and video clips documenting the visit surfaced across social media platforms, drawing substantial attention from fans and cinephiles alike. The official digital handle of the CMO Telangana shared an image capturing the meeting.",
+          "Additional broadcast footage from agencies like ANI depicted the Chief Minister honouring the leading actor with a traditional shawl, while the actor greeted him by offering a floral bouquet."
+        ]
+      },
+      {
+        "h": "Post-Production Progress on Varanasi",
+        "p": [
+          "The meeting coincides with the final phases of production for the highly anticipated film Varanasi, which marks a major career collaboration between Mahesh Babu and acclaimed filmmaker SS Rajamouli.",
+          "Sources close to the production confirmed that principal photography has wrapped up completely. The project has officially transitioned into post-production, focusing heavily on intricate CGI work and sound re-recording."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "Varanasi boasts a prominent principal cast, featuring Mahesh Babu in the role of Rudra alongside Priyanka Chopra Jonas as Mandakini. Prithviraj Sukumaran is set to portray the primary antagonist, Kumbha.",
+          "Behind the camera, the film is backed by producers KL Narayana and SS Karthikeya. The screenplay is co-written by the director alongside his father V. V. Vijayendra Prasad, with musical arrangements scored by MM Keeravani."
+        ]
+      },
+      {
+        "h": "A Grand Scale Time-Travel Narrative",
+        "p": [
+          "The project is structured as a massive action-adventure enterprise built around a complex time-travel storyline. Characters will navigate various timelines as the Earth confronts a severe planetary threat posed by an asteroid named Shambhavi.",
+          "According to creative disclosures by the director, the narrative spans diverse geographical and historical settings, moving from Varanasi through Antarctica and Africa to Ancient Rome before looping back."
+        ]
+      },
+      {
+        "h": "Global Theatrical Launch Plans",
+        "p": [
+          "The makers have scheduled Varanasi for a grand worldwide theatrical release, with April 7, 2027, locked in as the official premiere date. The movie is being prepared for multi-language audiences.",
+          "Furthermore, the production has been specially formatted and shot to support an immersive IMAX cinematic release, aiming to maximize the visual impact of its global scale."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tollywood star Mahesh Babu paid a courtesy visit to Telangana Chief Minister Revanth Reddy in Hyderabad ahead of his forthcoming theatrical release. The meeting highlights ongoing promotions and milestones for his upcoming action-adventure film Varanasi directed by SS Rajamouli."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahesh Babu met Telangana Chief Minister Revanth Reddy in Hyderabad.",
+      "The meeting took place at the MCRHRD.",
+      "Varanasi is directed by SS Rajamouli.",
+      "The film stars Mahesh Babu, Priyanka Chopra Jonas, and Prithviraj Sukumaran.",
+      "Varanasi is scheduled for a worldwide theatrical release on April 7, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Revanth Reddy",
+        "SS Rajamouli",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran",
+        "KL Narayana",
+        "SS Karthikeya",
+        "V. V. Vijayendra Prasad",
+        "MM Keeravani"
+      ],
+      "titles": [
+        "Varanasi"
+      ]
+    },
+    "keywords": [
+      "Mahesh Babu Varanasi",
+      "Telangana CM Revanth Reddy",
+      "SS Rajamouli Varanasi movie",
+      "Varanasi release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136261188,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T11:52:16+05:30"
+  },
+  "z5yrd6": {
+    "id": "z5yrd6",
+    "type": "news",
+    "headline": "Fool In Love Episode 16 Release Timings and Streaming Details",
+    "dek": "Everything you need to know about the release date, timings, platforms, and spoilers for Fool In Love Episode 16.",
+    "body": [
+      {
+        "h": "Introduction to Episode 16",
+        "p": [
+          "The popular Thai BL series Fool In Love returns with Episode 16, bringing another wave of drama and intense emotions for its loyal fanbase. Starring Bank Artit and Copter Nuntapong, the show has consistently kept viewers hooked with its unfolding narrative.",
+          "The ongoing storyline focuses heavily on the complicated post-breakup dynamic between the main characters, Ing and Yok, leaving audiences eager to see how their intricate relationship develops in this latest instalment."
+        ]
+      },
+      {
+        "h": "Plot Spoilers and Business Rivalries",
+        "p": [
+          "Following a turbulent period marked by heartbreak, betrayal, and backstabbing, Ing has finally chosen to take control of his professional trajectory. He has established his own company and prepared to compete directly against Itt, determined to shield himself from further hurt.",
+          "Despite Ing's attempts to push him away, Yok remains entirely unfazed, showing persistent feelings and an obsession that refuses to fade. The previous episode concluded on a major cliffhanger as Yok unexpectedly re-entered Ing's life, this time as a new business partner."
+        ]
+      },
+      {
+        "h": "The Grandfather's House and Emotional Confrontations",
+        "p": [
+          "Preview clips indicate that Ing strongly urges Yok to walk away from the business partnership, but Yok firmly refuses. He makes it clear that his goal is to become someone Ing can genuinely depend on during difficult times.",
+          "The upcoming episode takes a more intimate and emotional turn when the former lovers end up staying together at their grandfather's house. With their grandfather stepping in as a mediator, Ing and Yok are given a prime opportunity to confront their deep, unresolved feelings."
+        ]
+      },
+      {
+        "h": "Potential Reconciliation Arc",
+        "p": [
+          "An emotional highlight from the preview shows Yok opening up to Ing before initiating a tender kiss, sparking massive discussion across social media platforms among dedicated fans.",
+          "Readers familiar with the original novel or existing spoiler clips may already anticipate what comes next, raising questions about whether this moment signals the true beginning of an Ing and Yok reconciliation arc."
+        ]
+      },
+      {
+        "h": "Release Date and Platform Availability",
+        "p": [
+          "Fool In Love Episode 16 is officially scheduled to premiere on Sunday, November 29, 2026. Fans can watch the series with English subtitles through the primary streaming platform iQIYI.",
+          "For alternative viewing options, viewers can also check Dailymotion, where fan-uploaded versions featuring English subtitles typically appear a few hours after the official broadcast concludes."
+        ]
+      },
+      {
+        "h": "Schedule and Regional Timings",
+        "p": [
+          "The new episode debuts at 8:00 PM ICT according to Thailand time standards on Sunday evening. Indian fans can catch the premiere starting from 6:30 PM IST.",
+          "Viewers utilizing iQIYI can access the content according to their regional time zones while ensuring they keep track of the evening premiere windows."
+        ]
+      },
+      {
+        "h": "How to Stream on iQIYI",
+        "p": [
+          "Subscribers holding an active iQIYI VIP membership can stream Episode 16 in high definition without incurring any extra charges for the individual instalment. Users simply need to launch the mobile application or website and log into their accounts.",
+          "After verifying an active VIP status, viewers can search for Fool In Love or Fool In Love First Fall, navigate to Episode 16, enable English subtitles via playback settings, or utilize download features for offline viewing where available."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fool In Love Episode 16 releases on Sunday, November 29, 2026, on iQIYI and Dailymotion with English subtitles. The new episode explores Yok returning as Ing's business partner and features an emotional confrontation at their grandfather's house."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode number is 16",
+      "Release date is Sunday, November 29, 2026",
+      "Release time is 8:00 PM ICT and 6:30 PM IST",
+      "Starring Bank Artit and Copter Nuntapong",
+      "Platforms include iQIYI and Dailymotion"
+    ],
+    "entities": {
+      "people": [
+        "Bank Artit",
+        "Copter Nuntapong",
+        "Ing",
+        "Yok",
+        "Itt"
+      ],
+      "titles": [
+        "Fool In Love",
+        "Fool In Love First Fall"
+      ]
+    },
+    "keywords": [
+      "Fool In Love Episode 16",
+      "Bank Artit Copter Nuntapong",
+      "Fool In Love Thai BL",
+      "Fool In Love iQIYI release time"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/feature-2026-11-27t133309-395-93011795766888.jpg",
+        "caption": "Fool In Love Episode 16 Release Timings and Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:00:14 +0530"
+  },
+  "58r33h": {
+    "id": "58r33h",
+    "type": "news",
+    "headline": "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences",
+    "dek": "Actor and producer Nani has made a bold declaration ahead of the theatrical release of 'Alias Rukmini', promising to step away from the film industry if viewers do not find the project truly beautiful.",
+    "body": [
+      {
+        "h": "A High-Stakes Promise at the Pre-Release Event",
+        "p": [
+          "Actor and producer Nani recently made headlines by delivering an extraordinary pledge concerning his upcoming presentation, the Telugu film 'Alias Rukmini'. During a high-profile pre-release event held ahead of the movie's premiere, Nani addressed the gathered crowd and shared his absolute confidence in the project.",
+          "Prompted by anchor Suma, who recalled a similar remark made during the promotional campaign for his earlier production venture 'Court: State vs. A Nobody', Nani took things a step further. He boldly declared that if audiences walk out of the theatre on December 4 without feeling they have experienced a truly beautiful cinematic work, he will permanently stop making films."
+        ]
+      },
+      {
+        "h": "Absolute Faith in the Final Cut",
+        "p": [
+          "Elaborating on his personal reaction to the completed feature, Nani emphasized that his conviction goes far beyond standard promotional hyperbole. He noted that even if he had no financial or production stake in the movie, his genuine reaction upon viewing it would have compelled him to reach out to the crew and offer his unconditional support.",
+          "Describing the project as the kind of film that instantly inspires enthusiastic social media praise and a desire to help spread the word, the actor expressed immense gratitude that he happens to be the producer fortunate enough to bring it to the big screen."
+        ]
+      },
+      {
+        "h": "Targeting Family Audiences and Shared Viewing",
+        "p": [
+          "Beyond his dramatic vow, Nani also outlined who he believes will connect most deeply with the storyline, specifically encouraging families to head to cinemas together. He humorously suggested that female moviegoers who bring their husbands along will walk away feeling validated, while husbands treating their wives can secure extra relationship points.",
+          "Addressing younger viewers, the actor remarked that while children over ten years old might not catch every intricate nuance, parents will undoubtedly leave the auditorium with the satisfying reassurance that they introduced their kids to a wholesome and well-crafted story."
+        ]
+      },
+      {
+        "h": "Spreading Positivity Amid Social Media Toxicity",
+        "p": [
+          "The actor also touched upon the broader cultural climate surrounding entertainment, pointing out how prevalent online hostility and negativity have become across contemporary social media platforms.",
+          "Against that backdrop, Nani positioned 'Alias Rukmini' as an antidote to online bitterness, stating his sincere desire that the project acts as a vehicle to spread genuine happiness and emotional warmth to everyone who buys a ticket."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Release Clash Context",
+        "p": [
+          "Directed by Murali Kanth Devasoth, 'Alias Rukmini' features actor Nithiin in the lead role alongside Bollywood actress Aafia Sayed, who is making her highly anticipated Telugu cinema debut with this feature.",
+          "The film is locked in for a theatrical debut on December 4, with special premiere screenings planned across multiple locations starting on the night of December 3. At the box office, it faces a direct theatrical clash with Naga Chaitanya’s competing release, 'Vrushakarma'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor and producer Nani declared at a pre-release event that he will quit making films if audiences do not find the Nithiin starrer 'Alias Rukmini' to be a beautiful movie. Directed by Murali Kanth Devasoth and co-starring Aafia Sayed, the film is scheduled to arrive in theatres on December 4, coinciding with a box office clash against Naga Chaitanya’s 'Vrushakarma'."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor and producer Nani is presenting the Telugu film 'Alias Rukmini'.",
+      "The film stars Nithiin and Bollywood actress Aafia Sayed.",
+      "Murali Kanth Devasoth is the director of the film.",
+      "The theatrical release date is set for December 4, with premieres starting on the night of December 3, 2026.",
+      "The film will clash at the box office with Naga Chaitanya's 'Vrushakarma'."
+    ],
+    "entities": {
+      "people": [
+        "Nani",
+        "Nithiin",
+        "Murali Kanth Devasoth",
+        "Suma",
+        "Aafia Sayed",
+        "Naga Chaitanya"
+      ],
+      "titles": [
+        "Alias Rukmini",
+        "Court: State vs. A Nobody",
+        "Hi Nanna",
+        "Vrushakarma"
+      ]
+    },
+    "keywords": [
+      "Alias Rukmini film",
+      "Nani Alias Rukmini",
+      "Nithiin Alias Rukmini movie",
+      "Alias Rukmini release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136260020,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T10:36:48+05:30"
+  },
+  "1csuad1": {
+    "id": "1csuad1",
+    "type": "news",
+    "headline": "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles",
+    "dek": "Senritsu Kanano of femme fatale, Akuma no Kiss, and ZOCX shared her personal history and details about her recent suicide attempt and hospitalization.",
+    "body": [
+      {
+        "h": "Introduction and Recent Updates",
+        "p": [
+          "J-Pop idol Senritsu Kanano, known for her work with groups such as femme fatale, Akuma no Kiss, and ZOCX, recently opened up about her past and her struggles with mental health. In September 2026, after she missed several events, the official account for ZOCX announced they were unable to reach her.",
+          "Kanano later revealed in a YouTube video published on November 17 that she had attempted suicide and spent the last two months in a mental health ward. She also released diary entries online that were originally meant to be published after her passing, detailing her life story and her reasons for ending her life."
+        ]
+      },
+      {
+        "h": "Childhood and Family Background",
+        "p": [
+          "According to Kanano, she suffered from suicidal ideation from around the age of three. Her parents divorced when she entered elementary school, and she recalled frequent fights between them, including instances of her mother chasing her father with a knife, punching holes in walls, and breaking chairs.",
+          "She also stated that her mother turned violent toward both her and her sister. During her time in grade school, Kanano experienced the onset of a panic disorder, had complicated feelings toward her sister, and engaged in multiple suicide attempts and acts of self-harm."
+        ]
+      },
+      {
+        "h": "Troubled Youth and Juvenile Detention",
+        "p": [
+          "At the age of 15, Kanano sold her virginity and continued selling sex after dropping out of high school. Following an instance where she ran away and was physically assaulted, she was taken to a juvenile detention center where she remained for a year and eight months.",
+          "Despite these severe challenges, music and the aspiration to become an idol served as an encouragement for her throughout her childhood, motivating her to pursue a career in the entertainment industry through a competition while she continued sex work."
+        ]
+      },
+      {
+        "h": "Health Complications and Career Beginnings",
+        "p": [
+          "During a hospital visit after falling ill, Kanano was informed that she had contracted syphilis. Shortly after, she discovered she was pregnant and subsequently underwent an abortion. Following these events, she quit sex work.",
+          "She went on to be active as a member of ZOC, an earlier rendition of ZOCX, and created the group femme fatale alongside her sister, Tonchiki Sakina."
+        ]
+      },
+      {
+        "h": "Relationships and Personal Turmoil",
+        "p": [
+          "After a tumultuous time in ZOC, Kanano married her manager, who was 30 years older than her, in a relationship she described as loving. She later cheated on her husband with a man named DJ Maru, whom she claimed turned violent when drinking.",
+          "This relationship led to a live-streamed suicide attempt. Kanano accused DJ Maru of abuse in 2024 and later reconciled with him."
+        ]
+      },
+      {
+        "h": "Publishing Diaries and Current Status",
+        "p": [
+          "Kanano's other diary entries reflect on her thoughts about living, newfound support from loved ones, and how her idol career and fans provided light through difficult times. Her attempt left her wheelchair-bound, though she has stated in her new video that she is doing better.",
+          "The publication of her diaries, which were originally intended to provide income for her family after her passing, now represents her resolve to live according to her own words."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "J-Pop idol Senritsu Kanano released a YouTube video and diary entries detailing her history of trauma, mental health struggles, and a recent suicide attempt that left her wheelchair-bound. Despite past challenges involving family violence, juvenile detention, and abusive relationships, Kanano stated she is currently doing better and expressed a renewed resolve to live."
+        ]
+      }
+    ],
+    "facts": [
+      "Senritsu Kanano is a J-Pop idol in femme fatale, Akuma no Kiss, and ZOCX.",
+      "In September 2026, ZOCX announced they were unable to reach Kanano after she missed several events.",
+      "Kanano published a YouTube video on November 17 revealing her suicide attempt and two-month stay in a mental health ward.",
+      "She suffered suicidal ideation since she was around three years old.",
+      "Kanano sold her virginity at 15 and dropped out of high school.",
+      "She spent a year and eight months in a juvenile detention center.",
+      "She contracted syphilis and had an abortion.",
+      "She married her manager, who was 30 years older than her.",
+      "She accused DJ Maru of abuse in 2024."
+    ],
+    "entities": {
+      "people": [
+        "Senritsu Kanano",
+        "Tonchiki Sakina",
+        "DJ Maru"
+      ],
+      "titles": [
+        "femme fatale",
+        "Akuma no Kiss",
+        "ZOCX",
+        "ZOC"
+      ]
+    },
+    "keywords": [
+      "Senritsu Kanano",
+      "ZOCX",
+      "femme fatale",
+      "Tonchiki Sakina"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/11/FEATURED-IMAGE-2026-11-29T002959.716.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798610400&amp;KeyName=kb&amp;Signature=qDK4uSZuMHFJWHZYq77jXR6LXQ0=",
+        "caption": "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 06:30:56 +0000"
   }
 };
