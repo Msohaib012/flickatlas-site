@@ -5036,40 +5036,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-27T15:00:02Z"
   },
-  "1j6ovug": {
-    "id": "1j6ovug",
-    "type": "news",
-    "headline": "Yeh Prem Mol Liya Public Review: Ayushmann Khurrana and Sharvari Win Hearts in Family Drama",
-    "dek": "Audiences share positive reactions on social media for Sooraj Barjatya's newest directorial venture, praising its green-flag romance and wholesome family themes.",
-    "entities": {
-      "people": [
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Sooraj Barjatya",
-        "Jiya Surana",
-        "Mohammad Naseem Tanvir Ali Khan"
-      ],
-      "titles": [
-        "Yeh Prem Mol Liya",
-        "Prem Ratan Dhan Payo"
-      ]
-    },
-    "keywords": [
-      "Yeh Prem Mol Liya",
-      "Ayushmann Khurrana",
-      "Sharvari",
-      "Sooraj Barjatya",
-      "Prem Ratan Dhan Payo"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/nov/yeh-prem-mol-liya1795789306.jpg",
-        "caption": "Yeh Prem Mol Liya Public Review: Ayushmann Khurrana and Sharvari Win Hearts in Family Drama",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-11-27T20:06:19+05:30"
-  },
   "68q2pw": {
     "id": "68q2pw",
     "type": "news",
@@ -5105,6 +5071,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-26T20:52:14Z"
+  },
+  "cfpyow": {
+    "id": "cfpyow",
+    "type": "news",
+    "headline": "Billy Evans Shares Emotional Thanksgiving Message for Elizabeth Holmes",
+    "dek": "Billy Evans published a heartfelt post on social media addressing Elizabeth Holmes during her prison sentence, marking their fourth Thanksgiving apart.",
+    "entities": {
+      "people": [
+        "Elizabeth Holmes",
+        "Billy Evans",
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Theranos"
+      ]
+    },
+    "keywords": [
+      "Elizabeth Holmes",
+      "Billy Evans",
+      "You Can See Everything",
+      "Theranos"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/1248465318.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Billy Evans Shares Emotional Thanksgiving Message for Elizabeth Holmes",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 26 Nov 2026 19:02:18 +0000"
   },
   "d70lqr": {
     "id": "d70lqr",
@@ -5165,41 +5163,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-26T15:00:30Z"
-  },
-  "131cenm": {
-    "id": "131cenm",
-    "type": "news",
-    "headline": "Manish Goel Reacts to Viral Professor Reels Following Bigg Boss 20 Clash With Qazi Touqeer",
-    "dek": "Television actor Manish Goel shares his amusing reaction to the internet obsession surrounding his viral dialogue from Bigg Boss 20, touching upon international edits, his unexpected exit, and his relationship with fellow contestant Qazi Touqeer.",
-    "entities": {
-      "people": [
-        "Manish Goel",
-        "Qazi Touqeer",
-        "Álvaro Morte",
-        "Salman Khan",
-        "Simran Khan"
-      ],
-      "titles": [
-        "Bigg Boss 20",
-        "Money Heist",
-        "Kasautii Zindagii Kay",
-        "Fame Gurukul"
-      ]
-    },
-    "keywords": [
-      "Manish Goel",
-      "Qazi Touqeer",
-      "Bigg Boss 20",
-      "Manish Goel professor reels"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156562524,thumbsize-495617,width-1280,height-720,resizemode-75/156562524.jpg",
-        "caption": "Manish Goel Reacts to Viral Professor Reels Following Bigg Boss 20 Clash With Qazi Touqeer",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-25T18:52:48Z"
   },
   "1ihedvj": {
     "id": "1ihedvj",
@@ -5488,46 +5451,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-23T16:00:21Z"
-  },
-  "8clv3i": {
-    "id": "8clv3i",
-    "type": "news",
-    "headline": "Chor Nikal Ke Bhaga 2 Set for December Premiere on Netflix with Yami Gautam Dhar and Sunny Kaushal",
-    "dek": "Netflix has officially greenlit the continuation of the hit 2023 heist thriller, bringing back its original lead actors alongside director Ajay Singh and producers Dinesh Vijan and Amar Kaushik.",
-    "entities": {
-      "people": [
-        "Yami Gautam Dhar",
-        "Sunny Kaushal",
-        "Ajay Singh",
-        "Dinesh Vijan",
-        "Amar Kaushik",
-        "Sharad Kelkar",
-        "Shreya Chaudhary",
-        "Neha Grover",
-        "Ankit Sethi",
-        "Parvez Shaikh"
-      ],
-      "titles": [
-        "Chor Nikal Ke Bhaga",
-        "Chor Nikal Ke Bhaga 2",
-        "Rana Naidu"
-      ]
-    },
-    "keywords": [
-      "Chor Nikal Ke Bhaga 2",
-      "Yami Gautam Dhar Sunny Kaushal",
-      "Ajay Singh Netflix film",
-      "Chor Nikal Ke Bhaga release date",
-      "Maddock Films Netflix sequel"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/11/Chor-Nikal-Ke-Bhaga-2-announced.jpeg",
-        "caption": "Chor Nikal Ke Bhaga 2 Set for December Premiere on Netflix with Yami Gautam Dhar and Sunny Kaushal",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Mon, 23 Nov 2026 17:13:26 +0200"
   },
   "1n1b5ye": {
     "id": "1n1b5ye",
