@@ -281268,5 +281268,341 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 09:22:51 +0530"
+  },
+  "1q2x8ac": {
+    "id": "1q2x8ac",
+    "type": "news",
+    "headline": "Yami Gautam Celebrates 38th Birthday With Husband Aditya Dhar And Asks Him To Marry Her Again",
+    "dek": "Actor Yami Gautam marked her 38th birthday on November 28, sharing glimpses of her quiet celebration with filmmaker husband Aditya Dhar, who penned a heartfelt note for her online.",
+    "body": [
+      {
+        "h": "Intimate Birthday Celebrations",
+        "p": [
+          "Actor Yami Gautam celebrated turning 38 on November 28 by spending an intimate day with her filmmaker husband, Aditya Dhar. The actor shared photos of the low-key gathering on social media, expressing deep gratitude for the blessings in her life.",
+          "In the pictures, Yami was seen wearing a long black coat, while Aditya wore a blue suit. Another photo captured the actor posing next to several large bouquets of flowers sent to her for the occasion."
+        ]
+      },
+      {
+        "h": "Aditya Dhar's Loving Tribute",
+        "p": [
+          "Aditya Dhar posted pictures of the couple from a previous vacation alongside a romantic message praising his wife. He described her as the most beautiful woman he knows and credited her smile with brightening his entire world.",
+          "The filmmaker commended Yami for being his home, his strongest supporter, and the person who encouraged him to become the man he is today. He also expressed amazement at how she balances nurturing their family with her various commitments."
+        ]
+      },
+      {
+        "h": "Playful Social Media Exchange",
+        "p": [
+          "In his birthday post, Aditya playfully referred to himself as a 'Yami paglu'. The comment prompted a lighthearted response from the actor in the comment section.",
+          "Yami replied to her husband by asking him to marry her again, accompanying her comment with puppy eyes, heart, and hugging emojis. She also re-shared her birthday post on her Instagram Stories, calling Aditya her husband, her world, and her love."
+        ]
+      },
+      {
+        "h": "Background And Relationship History",
+        "p": [
+          "Yami Gautam and Aditya Dhar first crossed paths on the set of their 2019 hit film Uri: The Surgical Strike. Their professional relationship blossomed into romance, leading to a traditional wedding ceremony in 2021 held in Mandi, Himachal Pradesh.",
+          "The couple's wedding was a private affair attended only by immediate family members, gaining attention for its traditional beauty and simplicity. They later welcomed their first child, a boy named Vedavid, in 2024."
+        ]
+      },
+      {
+        "h": "Professional Milestones",
+        "p": [
+          "Both actors and filmmakers have maintained active careers in the film industry following their marriage. Yami Gautam's most recent acting project was her role in Nayyi Navelli, which released earlier this year.",
+          "Meanwhile, Aditya Dhar has continued working behind the camera as a director, notably helming the successful Dhurandhar films."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Yami Gautam celebrated her 38th birthday on November 28 with her filmmaker husband Aditya Dhar, sharing photos of their intimate celebration online. Aditya posted a touching tribute praising her dedication to the family, prompting Yami to jokingly ask him to marry her again."
+        ]
+      }
+    ],
+    "facts": [
+      "Yami Gautam turned 38 on November 28.",
+      "Yami Gautam and Aditya Dhar have been married since 2021.",
+      "The couple met on the set of Uri: The Surgical Strike in 2019.",
+      "They got married in Mandi, Himachal Pradesh.",
+      "They welcomed their son, Vedavid, in 2024.",
+      "Yami starred in Nayyi Navelli."
+    ],
+    "entities": {
+      "people": [
+        "Yami Gautam",
+        "Aditya Dhar",
+        "Vedavid"
+      ],
+      "titles": [
+        "Uri: The Surgical Strike",
+        "Nayyi Navelli",
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "Yami Gautam",
+      "Aditya Dhar",
+      "Yami Gautam birthday",
+      "Yami Gautam husband"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Yami_Gautam_birthday_1795921969067_6tyu_1795921987919_Muv9_8f32a418-110a-4fb0-bca3-b80854793e81_gBhG.jpg",
+        "caption": "Yami Gautam Celebrates 38th Birthday With Husband Aditya Dhar And Asks Him To Marry Her Again",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 09:01:58 +0530"
+  },
+  "1h820yd": {
+    "id": "1h820yd",
+    "type": "news",
+    "headline": "Christine McGuinness Secures Trademark Victory Over US Sportswear Giant Alo Yoga for New Brand",
+    "dek": "Television personality Christine McGuinness has successfully won a legal battle against Los Angeles-based firm Alo Yoga over the trademark for her upcoming cosmetics and yoga gear range.",
+    "body": [
+      {
+        "h": "The Trademark Legal Battle",
+        "p": [
+          "Christine McGuinness has emerged victorious following a rigorous legal challenge from prominent US sportswear brand Alo Yoga. The dispute arose after the television personality filed papers with the Intellectual Property Office to trademark the term Goddess By Christine McGuinness.",
+          "Los Angeles-based Alo Yoga, which is reportedly valued at $10 billion, contested the application. The major firm currently uses the word Goddess to market a collection of tops priced at £58 and leggings costing £118, and attempted to block Christine from utilizing the term for her own merchandise."
+        ]
+      },
+      {
+        "h": "Scope of the New Range",
+        "p": [
+          "Official government documents revealed that the proposed brand will feature a wide array of female beauty products alongside activewear. The planned merchandise includes make-up, perfume, nail varnish, and various other cosmetic items.",
+          "Additionally, the apparel classes listed in the trademark filing cover clothing, footwear, headgear, exercise wear, sportswear, yoga shoes, shirts, socks, wristbands, and face masks."
+        ]
+      },
+      {
+        "h": "Government Ruling and Registration",
+        "p": [
+          "Lawyers at the UK government department ultimately ruled in favor of Christine McGuinness, officially rubberstamping her trademark application. Official records on the government website confirm that the trademark status is now registered.",
+          "The entry date for the trademark is recorded as 2 October 2026, with a scheduled renewal date of 8 April 2034. This grants the star more than 10 years of formal trademark protection for her new enterprise."
+        ]
+      },
+      {
+        "h": "Background on Alo Yoga",
+        "p": [
+          "The opposing company, Alo Yoga, commands a massive following in the global fashion and celebrity spheres. The Los Angeles sportswear label is frequently worn by high-profile international A-listers such as Kylie Jenner and Hailey Bieber.",
+          "Despite the brand's immense market value and legal opposition, government regulators permitted Christine to proceed with her trademark registration for the Goddess collection name."
+        ]
+      },
+      {
+        "h": "Previous Business Ventures",
+        "p": [
+          "This new venture follows previous commercial efforts by the television star, who previously launched an activewear brand titled VIBE By Christine in 2020. That initial fitness collection featured high-waisted leggings designed for tummy control and a scrunched backside.",
+          "Although the first collection offered sizes ranging from 6 to 18 and garnered early interest on social media platforms, the business ultimately faced poor sales. Company documents eventually showed that the firm was dissolved by bosses at Companies House."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Christine McGuinness has won a trademark dispute against the US sportswear firm Alo Yoga regarding the name Goddess for her upcoming beauty and activewear range. Government regulators ruled in her favor, securing trademark protection until April 2034 following her previous business ventures."
+        ]
+      }
+    ],
+    "facts": [
+      "Christine McGuinness filed papers with the Intellectual Property Office two years ago.",
+      "Alo Yoga is based in Los Angeles and is reportedly worth $10 billion.",
+      "Alo Yoga sells tops for £58 and leggings for £118.",
+      "The trademark registration date is 2 October 2026.",
+      "The trademark renewal date is 8 April 2034.",
+      "Christine McGuinness launched VIBE By Christine in 2020."
+    ],
+    "entities": {
+      "people": [
+        "Christine McGuinness",
+        "Kylie Jenner",
+        "Hailey Bieber",
+        "Paddy McGuinness"
+      ],
+      "titles": [
+        "The Real Housewives of Cheshire",
+        "VIBE By Christine"
+      ]
+    },
+    "keywords": [
+      "Christine McGuinness",
+      "Alo Yoga",
+      "Goddess By Christine McGuinness",
+      "VIBE By Christine"
+    ],
+    "images": [],
+    "published": "2026-11-29T05:52:12Z"
+  },
+  "1h8143m": {
+    "id": "1h8143m",
+    "type": "news",
+    "headline": "MAMAMOO's Solar Stuns Knowing Bros Cast With Bizarre Mukbang Choices",
+    "dek": "MAMAMOO member Solar revealed on Knowing Bros that her extreme food challenges, including cockroach ramen, are driven entirely by a desire for online views.",
+    "body": [
+      {
+        "h": "Appearance on Knowing Bros",
+        "p": [
+          "During the November 28th broadcast of the JTBC variety program Knowing Bros, several notable guests transferred to the fictional school. Among the transfer students were broadcaster Seo Kyung Seok, Jeong Jun Ha, comedian Kim Byung Man, and Solar from the popular girl group MAMAMOO.",
+          "The cast members quickly engaged with the guests, but it was Solar's revelations about her online content creation that immediately commanded everyone's attention and stirred up considerable astonishment in the studio."
+        ]
+      },
+      {
+        "h": "Exploring Bizarre Culinary Challenges",
+        "p": [
+          "Solar opened up about running her own personal YouTube channel, where she frequently tries unusual foods that most people rarely encounter. Her adventurous mukbang videos have featured items ranging from traditional pig ears to snake soup and even fried snake.",
+          "However, the item that truly shocked the cast and crew was her video featuring cockroach ramen. As a video clip of the extreme mukbang played for the studio audience, regular cast member Lee Mijoo voiced immediate concern and told her not to repeat such stunts."
+        ]
+      },
+      {
+        "h": "Context and Cast Reactions",
+        "p": [
+          "As the studio buzzed with disbelief over the unorthodox dish, Lee Sang Min provided some background context to the cast. He noted that the unusual ramen variety is an actual commercial product sold in Taiwan, where limited bowls are available each day.",
+          "Seo Jang Hoon expressed strong skepticism regarding the impact of such foods on digestion, questioning how anyone's stomach could possibly handle the strange ingredients without severe discomfort."
+        ]
+      },
+      {
+        "h": "Describing the Taste of Sea Cockroach",
+        "p": [
+          "Addressing the visual intimidation of the dish, Solar explained that the sea cockroach was quite large and initially difficult to consume because it appeared to be staring right back at her.",
+          "Despite the daunting visual presentation, she surprised everyone by sharing a positive review of the flavor. Solar compared the taste to lobster, noting that it was remarkably delicious and even superior to lobster once she took the first spoonful."
+        ]
+      },
+      {
+        "h": "A Monster Born From Capitalism",
+        "p": [
+          "When Kang Ho Dong pressed Solar to reveal whether her daring food challenges stemmed from genuine culinary curiosity or a quest for online traffic, she gave a candid response. She admitted that her motivation was overwhelmingly driven by a desire for views, quantifying the ratio as 99 to one.",
+          "Hearing her blunt honesty, Kim Shin Young humorously dubbed Solar a 'monster born from capitalism,' which sent the entire studio into a fit of laughter."
+        ]
+      },
+      {
+        "h": "Capitalizing on Viewer Curiosity",
+        "p": [
+          "Solar elaborated on her strategy for content creation, explaining that she actively searches for unusual items that might spark intense public curiosity. Her experiment with cockroach ramen ultimately blew up online due to its shocking visuals.",
+          "Her ambition to push past ordinary mukbang boundaries and embrace daring edible challenges brought plenty of amusement and laughter to the Knowing Bros episode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MAMAMOO member Solar appeared on the November 28th episode of Knowing Bros, shocking the cast by discussing her extreme YouTube mukbang challenges involving cockroach ramen and snake dishes. She candidly admitted that her pursuit of viral views heavily outweighed any natural curiosity, prompting Kim Shin Young to jokingly label her a monster born from capitalism."
+        ]
+      }
+    ],
+    "facts": [
+      "The episode of Knowing Bros aired on November 28th.",
+      "Guests on the episode included Seo Kyung Seok, Jeong Jun Ha, Kim Byung Man, and MAMAMOO's Solar.",
+      "Solar admitted her motivation for eating unusual foods was 99 percent desire for views and 1 percent curiosity.",
+      "Kim Shin Young called Solar a monster born from capitalism during the show."
+    ],
+    "entities": {
+      "people": [
+        "Solar",
+        "Seo Kyung Seok",
+        "Jeong Jun Ha",
+        "Kim Byung Man",
+        "Lee Mijoo",
+        "Lee Sang Min",
+        "Seo Jang Hoon",
+        "Kang Ho Dong",
+        "Kim Shin Young",
+        "Hwasa"
+      ],
+      "titles": [
+        "Knowing Bros",
+        "MAMAMOO"
+      ]
+    },
+    "keywords": [
+      "Solar Knowing Bros",
+      "MAMAMOO Solar cockroach ramen",
+      "Solar monster born from capitalism",
+      "Knowing Bros November 28"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/11/MAMAMOO-Solar-FI-1.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798599600&amp;KeyName=kb&amp;Signature=BLhNSFIXipE5XdMd2qfMmxNevC8=",
+        "caption": "MAMAMOO's Solar Stuns Knowing Bros Cast With Bizarre Mukbang Choices",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 04:16:09 +0000"
+  },
+  "1xxao2d": {
+    "id": "1xxao2d",
+    "type": "news",
+    "headline": "Bollywood Villain Ranjeet's Daughter Divyanka Bedi Ties the Knot with Apoorv Mathur",
+    "dek": "Veteran actor Ranjeet's daughter Divyanka Bedi recently tied the knot with her long-time partner and fitness entrepreneur Apoorv Mathur in a registered marriage ceremony.",
+    "body": [
+      {
+        "h": "Celebration in the Family",
+        "p": [
+          "A festive atmosphere has taken over the household of veteran Bollywood actor Ranjeet, renowned for portraying menacing villains on the silver screen. His daughter, Divyanka Bedi, has embarked on a new journey by tying the knot.",
+          "The newly married couple has been receiving a plethora of warm wishes and congratulatory messages from fans across various social media platforms following their nuptials."
+        ]
+      },
+      {
+        "h": "Long-Time Partnership",
+        "p": [
+          "Divyanka Bedi, who is 39 years old, married her long-time boyfriend and fitness entrepreneur Apoorv Mathur. The couple opted for a registered marriage to solemnize their relationship.",
+          "Before transitioning into a romantic relationship, Divyanka and Apoorv shared a long history as friends and business partners. Apoorv is the co-founder of 'The Space Fitness', a venture he manages alongside Divyanka."
+        ]
+      },
+      {
+        "h": "Star-Studded Attendance",
+        "p": [
+          "Photographs capturing the special moments from Divyanka and Apoorv's wedding have taken social media by storm. The celebrations witnessed the presence of several prominent personalities from the Bollywood film industry.",
+          "Well-known celebrities including Jackie Shroff and Soni Razdan graced the occasion to extend their heartfelt blessings to the newly wedded bride and groom."
+        ]
+      },
+      {
+        "h": "The Bride's Traditional Yet Modern Look",
+        "p": [
+          "For her wedding day, Divyanka donned a vibrant red Banarasi saree, paired with a contemporary tube blouse that added a modern twist to her classic ethnic ensemble.",
+          "She completed her bridal appearance with traditional golden jewelry, a maang tikka, traditional chooda, and kalire. Her look was accentuated by a messy bun, sindoor, dark-shaded lipstick, eyeliner, blusher, and mascara."
+        ]
+      },
+      {
+        "h": "The Groom's Attire and Jewelry Reports",
+        "p": [
+          "Groom Apoorv Mathur also captured considerable attention with his distinctive wedding attire. He wore a striking red indo-western outfit featuring a vibrant red kurta complemented by an intricately embroidered jacket.",
+          "According to various reports, a notable highlight of Apoorv's wedding look was his choice to wear an ancestral necklace belonging to the bride's grandmother. However, these claims remain unconfirmed as the couple has not officially verified this detail."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actor Ranjeet's daughter Divyanka Bedi married her long-time partner and fitness entrepreneur Apoorv Mathur in a registered ceremony attended by Bollywood stars like Jackie Shroff and Soni Razdan. The couple, who previously co-founded The Space Fitness as business partners, celebrated their wedding with traditional and modern attire that drew significant social media attention."
+        ]
+      }
+    ],
+    "facts": [
+      "Divyanka Bedi is 39 years old.",
+      "Apoorv Mathur is a fitness entrepreneur and co-founder of The Space Fitness.",
+      "The couple had a registered marriage.",
+      "Celebrities attending included Jackie Shroff and Soni Razdan.",
+      "The wedding date associated with the publication is November 28, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ranjeet",
+        "Divyanka Bedi",
+        "Apoorv Mathur",
+        "Jackie Shroff",
+        "Soni Razdan"
+      ],
+      "titles": [
+        "The Space Fitness"
+      ]
+    },
+    "keywords": [
+      "Divyanka Bedi wedding",
+      "Apoorv Mathur",
+      "Ranjeet daughter marriage",
+      "The Space Fitness"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202611/6b0a6671863cb-ranjeet-daughter-divyanka-bedi-wedding-inside-photos-282816309-16x9.jpg",
+        "caption": "Bollywood Villain Ranjeet's Daughter Divyanka Bedi Ties the Knot with Apoorv Mathur",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T05:52:12Z"
   }
 };
