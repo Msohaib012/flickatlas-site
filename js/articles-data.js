@@ -283600,5 +283600,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 15:46:23 +0530"
+  },
+  "1cskhgw": {
+    "id": "1cskhgw",
+    "type": "news",
+    "headline": "Salman Khan Congratulates Sooraj Barjatya on Yeh Prem Mol Liya: Original Prem's Message Leaves Fans Nostalgic",
+    "dek": "Salman Khan sent warm wishes to filmmaker Sooraj Barjatya for his new directorial Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari.",
+    "body": [
+      {
+        "h": "Salman Khan's Nostalgic Message",
+        "p": [
+          "Bollywood superstar Salman Khan recently took to Instagram to congratulate filmmaker Sooraj Barjatya on the release of his new film, Yeh Prem Mol Liya. Known widely as the original Prem of Hindi cinema, the actor shared the movie poster on his Instagram Stories and expressed his appreciation for the positive buzz surrounding the family drama.",
+          "Signing off with a heartwarming reference to his iconic character, Salman wrote a message that instantly transported 90s cinema lovers back to classic romantic dramas. His public show of support highlighted his enduring connection to the director and the legendary character that defined a major era of their careers."
+        ]
+      },
+      {
+        "h": "Details of the Social Media Post",
+        "p": [
+          "Late on November 28, Salman posted the film poster online alongside a personal note addressing the filmmaker affectionately. He wrote, \"Badhai ho Sooraj Babu. Hearing great things about Yeh Prem Mol Liya!!! Bahut saara prem from your prem,\" complete with a heart emoji.",
+          "The message quickly resonated with fans across social media platforms. Given that it has been quite some time since Salman was actively associated with a Barjatya project, the nostalgic throwback generated immense excitement among moviegoers."
+        ]
+      },
+      {
+        "h": "A Historic Actor-Director Association",
+        "p": [
+          "Salman Khan and Sooraj Barjatya share one of the longest and most successful collaborative partnerships in the history of Bollywood. Their professional journey together began in 1989 with the landmark film Maine Pyar Kiya, which propelled Salman to stardom as a romantic hero and introduced the beloved character of Prem.",
+          "Following this massive success, the duo reunited for several other iconic family entertainers, including Hum Aapke Hain Koun, Hum Saath-Saath Hain, and later Prem Ratan Dhan Payo in 2015. Through these films, the name Prem became completely synonymous with tradition, romance, family values, and emotional sincerity."
+        ]
+      },
+      {
+        "h": "Passing the Torch to Ayushmann Khurrana",
+        "p": [
+          "In Yeh Prem Mol Liya, Sooraj Barjatya has introduced a fresh face to the iconic cinematic universe by casting Ayushmann Khurrana in the lead role. Khurrana stars opposite Sharvari in this new romantic family entertainer, stepping into shoes previously worn by Salman.",
+          "Barjatya previously revealed that Salman was entirely supportive of this new casting choice. The director explained that his characters and scripts are dictated by the demands of the story rather than being custom-written for any single actor, making Salman's blessing for the film all the more meaningful."
+        ]
+      },
+      {
+        "h": "Cast and Premise of Yeh Prem Mol Liya",
+        "p": [
+          "Yeh Prem Mol Liya officially hit the silver screen on November 27, bringing Sooraj Barjatya back to his signature genre of family-focused cinema. The movie features a large ensemble cast, including Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Swanand Kirkire, Shruti Seth, Shaad Randhawa, Rajesh Kumar, and Girish Kulkarni.",
+          "The story centers on marriage, traditional household dynamics, and evolving expectations in modern relationships. It revolves around an unconventional arrangement where a newlywed bride chooses to remain with her parents, prompting both families to rethink their traditional perceptions of companionship and domestic life."
+        ]
+      },
+      {
+        "h": "Production Backing and Industry Context",
+        "p": [
+          "The family drama is produced by Rajshri Productions in association with Mahaveer Jain Films. By returning to the family entertainer space, Barjatya aims to capture the emotional depth and cultural values that have long been the hallmark of his directorial ventures.",
+          "With Salman Khan currently gearing up for his upcoming project Maatrubhumi, his public endorsement of Barjatya's latest work serves as a bridge between the classic era of Rajshri cinema and its modern contemporary evolution."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan congratulated filmmaker Sooraj Barjatya on Instagram for the release of Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari. The nostalgic message from Bollywood's original Prem resonated deeply with fans, celebrating a legendary actor-director partnership that spans decades."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan congratulated Sooraj Barjatya on Yeh Prem Mol Liya via Instagram on November 28, 2026.",
+      "Yeh Prem Mol Liya released on November 27, 2026.",
+      "The film stars Ayushmann Khurrana and Sharvari.",
+      "Salman Khan and Sooraj Barjatya first worked together in 1989 in Maine Pyar Kiya.",
+      "Other collaborations between Salman Khan and Sooraj Barjatya include Hum Aapke Hain Koun, Hum Saath-Saath Hain, and Prem Ratan Dhan Payo in 2015.",
+      "The supporting cast of Yeh Prem Mol Liya includes Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Swanand Kirkire, Shruti Seth, Shaad Randhawa, Rajesh Kumar, and Girish Kulkarni.",
+      "Yeh Prem Mol Liya is produced by Rajshri Productions in association with Mahaveer Jain Films."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Sooraj Barjatya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Swanand Kirkire",
+        "Shruti Seth",
+        "Shaad Randhawa",
+        "Rajesh Kumar",
+        "Girish Kulkarni",
+        "Mahaveer Jain"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Maatrubhumi",
+        "Maine Pyar Kiya",
+        "Hum Aapke Hain Koun",
+        "Hum Saath-Saath Hain",
+        "Prem Ratan Dhan Payo"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya film",
+      "Salman Khan Sooraj Barjatya",
+      "Ayushmann Khurrana Sharvari movie",
+      "Yeh Prem Mol Liya release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156581684,thumbsize-877981,width-1280,height-720,resizemode-75/156581684.jpg",
+        "caption": "Salman Khan Congratulates Sooraj Barjatya on Yeh Prem Mol Liya: Original Prem's Message Leaves Fans Nostalgic",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T11:51:48Z"
+  },
+  "2ihcpv": {
+    "id": "2ihcpv",
+    "type": "news",
+    "headline": "Ahsoka Season 2 and New Marvel Comic Expand Star Wars Lore",
+    "dek": "Dave Filoni expands the Star Wars universe with the simultaneous arrival of Ahsoka Season 2 on Disney+ and a tie-in comic book series detailing Ezra Bridger's missing chapter.",
+    "body": [
+      {
+        "h": "The Return of Ahsoka to Disney+",
+        "p": [
+          "The Star Wars universe is gearing up for a major expansion as Ahsoka prepares to return for its second season. Fans of the franchise have eagerly anticipated the continuation of the narrative, especially following the emotional reunions and high-stakes cliffhangers featured in the inaugural season.",
+          "The upcoming episodes promise to shed light on unresolved plot threads and provide deeper context for characters operating across distant galaxies. Disney+ will serve as the exclusive streaming home for the new season when it launches."
+        ]
+      },
+      {
+        "h": "Exploring the Missing Chapter of Ezra Bridger",
+        "p": [
+          "A major focal point for viewers will be uncovering how Ezra Bridger managed to escape from Grand Admiral Thrawn's flagship undetected. Following the conclusion of Star Wars Rebels, long-time fans wondered how Ezra navigated exile and eventually stepped out of a shuttle wearing stolen stormtrooper armor.",
+          "Considerable effort went into Thrawn's return from Peridea, making Ezra's clandestine departure a monumental undertaking. The new stories will finally explore this gap in the timeline, allowing audiences to see Ezra operating independently as a Jedi once more."
+        ]
+      },
+      {
+        "h": "Simultaneous Launch of the Escape From Thrawn Comic",
+        "p": [
+          "Complementing the television release, Marvel is launching a five-issue limited series titled Star Wars: Ahsoka – Escape From Thrawn. The premier issue is scheduled to hit shelves on the exact same day the second season debuts on streaming.",
+          "This strategic dual release ensures that followers of the franchise can experience overlapping storylines across different mediums simultaneously. The comic aims to bridge narrative gaps and offer unique perspectives on the unfolding galactic conflict."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Artistic Team",
+        "p": [
+          "Series creator Dave Filoni is heavily involved in shaping the narrative for the comic book companion, sharing writing duties with Rodney Barnes. Filoni's deep historical knowledge of these characters stems from his extensive work establishing Ezra and Thrawn's dynamic throughout Star Wars Rebels.",
+          "Visual storytelling for the limited series is handled by interior artist Andrea Di Vito, alongside main cover art created by Phil Noto. Their combined artistic talents bring the tension aboard the Chimaera to life."
+        ]
+      },
+      {
+        "h": "Navigating Perils Aboard the Chimaera",
+        "p": [
+          "The comic adventure follows Ezra navigating the dangerous corridors of the Chimaera while attempting to evade formidable adversaries. He must outsmart Captain Enoch, the Nightsisters, and Grand Admiral Thrawn himself to achieve freedom.",
+          "Subsequent issues will also delve into the mysterious cargo brought back from Peridea by the Great Mothers. Readers will discover the effects of Nightsister magic as Ezra investigates these dark secrets."
+        ]
+      },
+      {
+        "h": "Returning Cast and Character Dynamics",
+        "p": [
+          "A robust ensemble of actors is set to reprise their beloved roles for the upcoming television chapter. Rosario Dawson returns as the titular hero, accompanied by Eman Esfandi as Ezra Bridger and Lars Mikkelsen as the cunning Grand Admiral Thrawn.",
+          "Additional returning cast members include Natasha Liu Bordizzo as Sabine Wren, Mary Elizabeth Winstead as Hera Syndulla, and Hayden Christensen as Anakin Skywalker, ensuring strong continuity with past installments."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ahsoka Season 2 is set to premiere on Disney+ in January alongside Marvel's tie-in comic series, Star Wars: Ahsoka – Escape From Thrawn. Together, these releases explore Ezra Bridger's untold escape from Grand Admiral Thrawn's flagship with contributions from series creator Dave Filoni and a returning main cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Ahsoka Season 2 premieres on Disney+ in January 2027.",
+      "Marvel's Star Wars: Ahsoka – Escape From Thrawn #1 goes on sale January 20, 2027.",
+      "The comic is a five-issue limited series priced at $4.99.",
+      "Dave Filoni shares writing credits on the comic with Rodney Barnes.",
+      "Andrea Di Vito provides interior artwork and Phil Noto provides main cover art for the comic.",
+      "The second issue of the comic is scheduled for February 24, 2027.",
+      "Returning cast members include Rosario Dawson, Eman Esfandi, Lars Mikkelsen, Natasha Liu Bordizzo, Mary Elizabeth Winstead, and Hayden Christensen."
+    ],
+    "entities": {
+      "people": [
+        "Hannah Hunt",
+        "Ezra Bridger",
+        "Hera Syndulla",
+        "Grand Admiral Thrawn",
+        "Rosario Dawson",
+        "Eman Esfandi",
+        "Lars Mikkelsen",
+        "Dave Filoni",
+        "Rodney Barnes",
+        "Andrea Di Vito",
+        "Phil Noto",
+        "Captain Enoch",
+        "Natasha Liu Bordizzo",
+        "Mary Elizabeth Winstead",
+        "Hayden Christensen",
+        "Steph Green",
+        "Jennifer Getzinger",
+        "Peter Ramsey",
+        "Rick Famuyiwa",
+        "Ahsoka Tano",
+        "Sabine Wren",
+        "Anakin Skywalker"
+      ],
+      "titles": [
+        "Ahsoka",
+        "Star Wars Rebels",
+        "Star Wars: Ahsoka – Escape From Thrawn",
+        "Skeleton Crew",
+        "The Mandalorian",
+        "The Mandalorian and Grogu",
+        "Millennium Falcon",
+        "The Ghost",
+        "The Razor Crest",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Hexed",
+        "The Fox",
+        "Ink",
+        "How to Rob a Bank",
+        "In Waves",
+        "The Last Temptation of Becky",
+        "The Beast",
+        "Queen: Hungarian Rhapsody - Live in Budapest '86"
+      ]
+    },
+    "keywords": [
+      "Ahsoka Season 2",
+      "Escape From Thrawn comic",
+      "Ezra Bridger Star Wars",
+      "Dave Filoni Ahsoka"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/10/ahsoka-eman-esfandi.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Ahsoka Season 2 and New Marvel Comic Expand Star Wars Lore",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 10:40:12 GMT"
+  },
+  "16oj99x": {
+    "id": "16oj99x",
+    "type": "news",
+    "headline": "Jo Bachay Hain Sang Samait Lo Dropped From Netflix India Slate Amid Heavy Opposition",
+    "dek": "The high-profile Pakistani romantic drama featuring Fawad Khan and Mahira Khan has been removed from Netflix's upcoming releases in India following industry backlash and government reminders.",
+    "body": [
+      {
+        "h": "The Netflix India Row Unfolds",
+        "p": [
+          "The upcoming Pakistani series Jo Bachay Hain Sang Samait Lo has reportedly been pulled from Netflix's upcoming slate for Indian subscribers. Sources familiar with the situation informed media outlets that the high-profile title will not be available for viewing in India.",
+          "This sudden exclusion follows the debut of the show's trailer on November 24, which immediately triggered strong protests from various corners of the Indian film industry."
+        ]
+      },
+      {
+        "h": "Government Advisories and Security Concerns",
+        "p": [
+          "The controversy is directly tied to an advisory issued by the Ministry of Information and Broadcasting on May 8, 2025. This directive was established in the wake of the Pahalgam terror attack and subsequent military tensions between India and Pakistan.",
+          "The ministry specifically instructed all digital intermediaries, streaming services, and OTT platforms operating within India to halt the distribution of Pakistani-origin content, including films, web series, songs, and podcasts, citing national security."
+        ]
+      },
+      {
+        "h": "Platform Communication and Regulatory Pressure",
+        "p": [
+          "In light of the ongoing tensions, government officials have reminded Netflix to strictly adhere to the established directives. This follows a previous communication from June 2025, during which the streaming giant had assured authorities that Pakistani-origin films and series were not being provided to Indian subscribers.",
+          "The latest inclusion and subsequent removal of the series highlight the delicate balance platforms must maintain between global content delivery and regional regulatory compliance."
+        ]
+      },
+      {
+        "h": "Industry Backlash and Union Warnings",
+        "p": [
+          "Prominent industry bodies, including the All Indian Cine Workers Association and the Federation of Western India Cine Employees, actively stepped into the matter. Both organizations sought direct intervention from Prime Minister Narendra Modi.",
+          "Furthermore, the Federation of Western India Cine Employees issued a stern warning stating that its members would consider withdrawing from all Netflix productions in India starting December 5 if the platform proceeded with an Indian release of the series."
+        ]
+      },
+      {
+        "h": "Cast and Creative Background",
+        "p": [
+          "Jo Bachay Hain Sang Samait Lo adapts the bestselling Urdu novel written by author Farhat Ishtiaq. The romantic drama project is directed and produced by Momina Duraid and explores six distinct love stories spanning three generations.",
+          "The series generated immense anticipation due to its star-studded ensemble. Alongside lead actors Fawad Khan and Mahira Khan, the cast features notable names such as Hania Aamir, Ahad Raza Mir, Sanam Saeed, Iqra Aziz, and Hamza Ali Abbasi."
+        ]
+      },
+      {
+        "h": "Global Premiere Plans",
+        "p": [
+          "Marketed as Netflix's inaugural original Pakistani series, the show has been slated for a major global premiere on December 4, 2026. While international audiences will gain access on this date, the domestic outlook in India remains blocked.",
+          "The current situation places the project at a complex crossroads involving digital platform regulation, international diplomacy, and regional entertainment industry policies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has reportedly removed the Pakistani series Jo Bachay Hain Sang Samait Lo from its upcoming India slate after receiving industry protests and government reminders regarding cross-border content guidelines. The controversy stems from a May 2025 Ministry of Information and Broadcasting advisory citing national security, alongside strong pushback from film worker associations.",
+          "Despite the show maintaining its scheduled global premiere date of December 4, 2026, Indian subscribers will not have access to the title."
+        ]
+      }
+    ],
+    "facts": [
+      "Jo Bachay Hain Sang Samait Lo is a Pakistani series starring Fawad Khan and Mahira Khan.",
+      "The series was removed from Netflix's upcoming India slate following trailer release on November 24.",
+      "The Ministry of Information and Broadcasting issued an advisory on May 8, 2025, regarding Pakistani-origin content.",
+      "Netflix previously informed the government in June 2025 that it was not making Pakistani-origin films or series available to Indian subscribers.",
+      "The All Indian Cine Workers Association and the Federation of Western India Cine Employees sought Prime Minister Narendra Modi's intervention.",
+      "FWICE warned members may withdraw from Netflix productions in India from December 5.",
+      "The series is based on Farhat Ishtiaq's bestselling Urdu novel and directed and produced by Momina Duraid.",
+      "The global premiere is scheduled for December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Farhat Ishtiaq",
+        "Momina Duraid",
+        "Hania Aamir",
+        "Ahad Raza Mir",
+        "Sanam Saeed",
+        "Iqra Aziz",
+        "Hamza Ali Abbasi",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Fawad Khan Mahira Khan Netflix",
+      "Jo Bachay Hain Sang Samait Lo India release",
+      "Netflix Pakistani series controversy"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/jbhsslfeature-54981795945822.jpg",
+        "caption": "Jo Bachay Hain Sang Samait Lo Dropped From Netflix India Slate Amid Heavy Opposition",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 15:22:07 +0530"
+  },
+  "132dyg1": {
+    "id": "132dyg1",
+    "type": "news",
+    "headline": "Sai Pallavi Crowned Highest-Grossing Indian Actress in a Calendar Year",
+    "dek": "With a record-breaking box office run in 2026 led by the monumental success of Ramayana, Sai Pallavi has surpassed Rashmika Mandanna to claim a historic milestone.",
+    "body": [
+      {
+        "h": "An Incredible Turnaround for Sai Pallavi",
+        "p": [
+          "The year 2026 has witnessed a stunning career reversal for Sai Pallavi, who has ascended to the pinnacle of commercial success. Her cinematic journey through the year began on a deeply disappointing note, but subsequent releases completely transformed her box office standing.",
+          "Driven by massive ticket sales and enduring theatrical runs, her projects have accumulated a staggering worldwide total, cementing her status as a powerhouse lead performer in the Indian film industry."
+        ]
+      },
+      {
+        "h": "The 2026 Box Office Breakdown",
+        "p": [
+          "Sai Pallavi's total worldwide gross for the year stands at 1968.35 crore, compiled across three distinct theatrical releases. The trajectory started poorly with Ek Din, which managed a dismal 5.52 crore during its time on the big screen.",
+          "However, the tide turned dramatically with her subsequent offerings. Ramayana emerged as an unprecedented juggernaut, pulling in an astonishing 1842.13 crore in 24 days, while OM crossed the 100 crore milestone to reach 120.7 crore globally."
+        ]
+      },
+      {
+        "h": "Surpassing Rashmika Mandanna's Benchmark",
+        "p": [
+          "By crossing the 1900 crore threshold, Sai Pallavi officially broke the previous record held by Rashmika Mandanna for the highest worldwide gross by an Indian actress in a single calendar year. Mandanna had previously set the bar at 1764.85 crore in 2024, largely fueled by the massive box office triumph of Pushpa 2.",
+          "Sai Pallavi successfully surpassed that milestone by a significant margin of 203.5 crore, reshaping the upper echelons of contemporary Indian box office history."
+        ]
+      },
+      {
+        "h": "Ramayana Does the Heavy Lifting",
+        "p": [
+          "The sheer magnitude of Ramayana's financial success is highlighted by the fact that the film alone outperformed the entire previous record. Bringing in 1842.13 crore, the feature sits roughly 77 crore higher than Mandanna's entire 2024 tally on its own.",
+          "This exceptional feat meant that even without factoring in the earnings from OM, Sai Pallavi's participation in Ramayana was more than sufficient to claim the coveted record for the year."
+        ]
+      },
+      {
+        "h": "Ongoing Theatrical Momentum",
+        "p": [
+          "Both Ramayana and OM continue to screen in theatres, meaning the final ledger for 2026 is far from closed. Industry observers anticipate that her overall numbers will climb even higher before these titles complete their theatrical journeys.",
+          "This continuous stream of revenue pushes the new benchmark further out of reach for contemporaries, establishing a formidable high-water mark for female leads in commercial cinema."
+        ]
+      },
+      {
+        "h": "From a Slow Start to Record Books",
+        "p": [
+          "The transformation from a box-office setback to record-shattering glory underscores the unpredictable nature of the entertainment industry. Starting with a meager 5.52 crore from her first release, the actress rebounded beyond all expectations.",
+          "Concluding the calendar year at the absolute top of the industry charts, Sai Pallavi's 20th-century trajectory stands out as one of the most remarkable commercial recoveries in recent memory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sai Pallavi has become the highest-grossing Indian actress in a single calendar year for 2026, amassing a worldwide total of 1968.35 crore across three films. In doing so, she surpassed Rashmika Mandanna's previous 2024 record of 1764.85 crore, heavily propelled by the massive 1842.13 crore gross of Ramayana."
+        ]
+      }
+    ],
+    "facts": [
+      "Sai Pallavi's 2026 worldwide gross is 1968.35 crore",
+      "Ramayana collected 1842.13 crore in 24 days",
+      "OM amassed 120.7 crore worldwide",
+      "Ek Din earned 5.52 crore",
+      "Rashmika Mandanna's 2024 total was 1764.85 crore",
+      "Sai Pallavi surpassed the previous record by 203.5 crore"
+    ],
+    "entities": {
+      "people": [
+        "Sai Pallavi",
+        "Rashmika Mandanna"
+      ],
+      "titles": [
+        "Ek Din",
+        "Ramayana",
+        "OM",
+        "Pushpa 2"
+      ]
+    },
+    "keywords": [
+      "Sai Pallavi Ramayana collection",
+      "highest-grossing Indian actress 2026",
+      "Sai Pallavi OM box office",
+      "Rashmika Mandanna record"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/box-office-sai-pallavi-beats-rashmika-mandanna-to-become-highest-grossing-indian-actress-in-a-calendar-year-01.jpg",
+        "caption": "Sai Pallavi Crowned Highest-Grossing Indian Actress in a Calendar Year",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 10:13:03 +0000"
   }
 };
