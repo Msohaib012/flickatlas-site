@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-11-29T11:51:58Z",
+  "generated": "2026-11-29T12:40:49Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 6
   },
   "today": {
-    "users": 52,
-    "pageviews": 60,
-    "sessions": 52,
-    "avg_session_seconds": 10.0
+    "users": 53,
+    "pageviews": 61,
+    "sessions": 53,
+    "avg_session_seconds": 10.4
   },
   "last7": {
-    "users": 289,
-    "pageviews": 364,
-    "sessions": 298,
+    "users": 290,
+    "pageviews": 365,
+    "sessions": 299,
     "avg_session_seconds": 22.6
   },
   "top_pages": [
@@ -38,8 +38,8 @@
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 6,
-      "avg_time_seconds": 22.7
+      "views": 7,
+      "avg_time_seconds": 23.9
     },
     {
       "path": "/box-office/",
@@ -88,8 +88,8 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 14,
-      "users": 10
+      "sessions": 15,
+      "users": 11
     },
     {
       "source": "(not set)",
@@ -127,7 +127,7 @@
     },
     {
       "country": "India",
-      "users": 22
+      "users": 23
     },
     {
       "country": "China",
@@ -165,7 +165,7 @@
     },
     {
       "device": "mobile",
-      "users": 42
+      "users": 43
     }
   ],
   "per_post": {}

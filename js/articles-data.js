@@ -284018,5 +284018,382 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 10:13:03 +0000"
+  },
+  "xceoh9": {
+    "id": "xceoh9",
+    "type": "news",
+    "headline": "Malavika Mohanan's First Look in Pocket Novel Unveiled Ahead of Pongal 2027 Release",
+    "dek": "The creators of Pocket Novel have shared a striking first look of Malavika Mohanan alongside Vijay Sethupathi, building anticipation for the film's January 14, 2027, theatrical premiere.",
+    "body": [
+      {
+        "h": "First Look Unveiled",
+        "p": [
+          "The production team behind Pocket Novel has released a captivating promotional image highlighting Malavika Mohanan ahead of the film's scheduled debut. This visual tease immediately generated conversation across digital and social platforms.",
+          "In the newly revealed still, Mohanan is captured in a subdued, reflective pose with a warm light illuminating her expression against a dark background. The composition relies on emotional resonance rather than overt action, conveying a sense of internal conflict and mystery."
+        ]
+      },
+      {
+        "h": "A Return by Thiagarajan Kumararaja",
+        "p": [
+          "The newly published frame reflects the signature visual style of director Thiagarajan Kumararaja. Known for his critically acclaimed feature Super Deluxe, the filmmaker is celebrated for developing intricate characters and atmospheric storytelling.",
+          "Placing an actor like Mohanan into such a measured and textured environment elevates expectations for the narrative tone. The distinct aesthetic hints at the deeply character-driven nature of the upcoming project."
+        ]
+      },
+      {
+        "h": "First-Time Screen Pairing",
+        "p": [
+          "A major highlight of Pocket Novel is the unprecedented onscreen collaboration between Vijay Sethupathi and Malavika Mohanan. Although both performers previously featured in high-profile ventures such as Petta and Master, their respective roles never interacted in those films.",
+          "This upcoming project officially marks the first time the two actors will share screen space directly. Their casting has transformed the drama into one of the most anticipated cinematic events slated for early next year."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Pocket Novel is backed by TDKF, working alongside creative talents Thiagarajan Kumararaja and S.D. Ezhilmathy. The supporting ensemble features notable names including Raj B. Shetty and Kishore Kumar G.",
+          "The technical crew is equally distinguished, featuring musical compositions by G.V. Prakash Kumar and cinematography by Nirav Shah. Together, these industry veterans bring significant cinematic pedigree to the production."
+        ]
+      },
+      {
+        "h": "Release Strategy and Timing",
+        "p": [
+          "The film is officially slated for a worldwide theatrical rollout on January 14, 2027. The release date aligns with the festive Pongal celebrations, a prime window for major film premieres in the region.",
+          "With production units ramping up promotional material, the understated first look suggests that the creative team is banking on intrigue and artistic depth to draw audiences to theatres."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The producers of Pocket Novel have released a striking first look of Malavika Mohanan ahead of the film's January 14, 2027, Pongal release. Directed by Thiagarajan Kumararaja, the upcoming drama also stars Vijay Sethupathi, marking the first time the two actors share screen space."
+        ]
+      }
+    ],
+    "facts": [
+      "Pocket Novel releases in theatres worldwide on January 14, 2027.",
+      "The film is directed by Thiagarajan Kumararaja.",
+      "The cast includes Vijay Sethupathi, Malavika Mohanan, Raj B. Shetty, and Kishore Kumar G.",
+      "The film features music by G.V. Prakash Kumar and cinematography by Nirav Shah."
+    ],
+    "entities": {
+      "people": [
+        "Malavika Mohanan",
+        "Vijay Sethupathi",
+        "Thiagarajan Kumararaja",
+        "S.D. Ezhilmathy",
+        "Raj B. Shetty",
+        "Kishore Kumar G",
+        "G.V. Prakash Kumar",
+        "Nirav Shah"
+      ],
+      "titles": [
+        "Pocket Novel",
+        "Super Deluxe",
+        "Petta",
+        "Master"
+      ]
+    },
+    "keywords": [
+      "Pocket Novel",
+      "Malavika Mohanan",
+      "Vijay Sethupathi",
+      "Thiagarajan Kumararaja",
+      "Pocket Novel release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/28/7996-pocket-novel.png",
+        "caption": "Malavika Mohanan's First Look in Pocket Novel Unveiled Ahead of Pongal 2027 Release",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T12:27:37Z"
+  },
+  "o4urt9": {
+    "id": "o4urt9",
+    "type": "news",
+    "headline": "CBS Confirms 'Ghosts' Holiday Special with a Die Hard Twist",
+    "dek": "The hit comedy series is returning to CBS with a special holiday event featuring high stakes and action-packed moments.",
+    "body": [
+      {
+        "h": "The Return of a Network Favorite",
+        "p": [
+          "One of network television's major comedy hits was largely absent from the initial Fall 2026 broadcast lineup. When CBS first unveiled its schedule for the 2026-2027 television season, fans noticed that the sixth season of the popular supernatural sitcom was held back for a mid-season premiere.",
+          "Despite the delay in the regular episodic rollout, the show made a brief appearance late last month with a special one-hour Halloween episode. That seasonal outing brought major character moments, including Hetty reuniting with her estranged sister Margaret amidst spooky holiday chaos at the Woodstone estate."
+        ]
+      },
+      {
+        "h": "An Action-Packed Holiday Plot",
+        "p": [
+          "The wait for more new content is nearly over, as CBS has officially scheduled another one-hour holiday special to air next month. This upcoming Christmas broadcast will deliver a playful homage to the classic Bruce Willis action film Die Hard.",
+          "In the holiday-themed episode titled 'Died Hard,' Sam and Jay find themselves facing a familiar threat when their former assistant Freddie returns seeking revenge. Freddie teams up with a ghost trap repairman named Janis to take the invisible residents of the estate hostage, forcing Jay to channel his inner John McClane to defend his home and protect his friends."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Creative Team",
+        "p": [
+          "The festive special brings together a dedicated team of writers and directors to capture both the comedic tone and the new action-heavy elements of the narrative. Showrunners Joe Port and Joe Wiseman collaborated to write the first part of the holiday special.",
+          "Meanwhile, the second part of the story was penned by writer Emily Schmidt. Director Todd Biermann took charge behind the camera, helming both episodes to ensure visual and narrative continuity throughout the high-stakes event."
+        ]
+      },
+      {
+        "h": "Escalated Stakes and Peril",
+        "p": [
+          "Cast members have offered exciting glimpses into what viewers can expect from the upcoming Christmas storyline. Speaking with Collider Set Stories earlier in the year, actors Rebecca Wisocky and Asher Grodman teased a distinctly different tone for the holiday episodes.",
+          "Wisocky emphasized that the special features unprecedented levels of danger, noting that numerous characters face genuine peril and that the stakes are higher than ever before. She also highlighted the claustrophobic atmosphere and the chance for one of the ghosts to showcase a unique and entertaining special skill."
+        ]
+      },
+      {
+        "h": "Chaos and Solutions from Trevor",
+        "p": [
+          "In addition to general peril, the character of Trevor is expected to drive a significant portion of the narrative's momentum. According to actor Asher Grodman, Trevor will serve as a dual force throughout the two-parter.",
+          "Grodman described his character as being both an agent of clever solutions and absolute chaos. This unpredictable mix promises to keep the rest of the ensemble on their toes as they navigate the hostage crisis."
+        ]
+      },
+      {
+        "h": "Building on Season Six Momentum",
+        "p": [
+          "The upcoming Christmas special marks the final two episodes of the show's sixth season to air before the end of the year. It serves as a bridge keeping audiences engaged while the remainder of the season prepares for its broader mid-season rollout.",
+          "By blending the familiar sitcom dynamics with high-concept action parodies, the production team continues to experiment with the boundaries of the supernatural comedy format."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CBS has confirmed that Ghosts will return next month for a one-hour Christmas special parodying Die Hard. The special features a revenge plot by former assistant Freddie, with showrunners Joe Port and Joe Wiseman writing Part 1 and Emily Schmidt writing Part 2."
+        ]
+      }
+    ],
+    "facts": [
+      "Ghosts Season 6 was held back for a mid-season premiere on the 2026-2027 schedule.",
+      "A 1-hour Halloween special aired late last month featuring Hetty and Margaret.",
+      "The upcoming Christmas special is titled 'Died Hard.'",
+      "Freddie and Janis take the ghosts hostage in the holiday special.",
+      "Joe Port and Joe Wiseman wrote Part 1 of the special.",
+      "Emily Schmidt penned Part 2 of the special.",
+      "Todd Biermann directed both episodes."
+    ],
+    "entities": {
+      "people": [
+        "Samantha Coley",
+        "Chappell Roan",
+        "Sabrina Carpenter",
+        "Rebecca Wisocky",
+        "Maria Thayer",
+        "Bruce Willis",
+        "Sam",
+        "Jay",
+        "Freddie",
+        "Mike Lane",
+        "Janis",
+        "Peter New",
+        "John McClane",
+        "Joe Port",
+        "Joe Wiseman",
+        "Emily Schmidt",
+        "Todd Biermann",
+        "Asher Grodman",
+        "Trevor"
+      ],
+      "titles": [
+        "Ghosts",
+        "Die Hard",
+        "Died Hard"
+      ]
+    },
+    "keywords": [
+      "Ghosts CBS Christmas special",
+      "Ghosts Season 6 Died Hard",
+      "Rebecca Wisocky Ghosts",
+      "Joe Port Joe Wiseman Ghosts"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/copy-of-collider-template-2026-11-27t151741-520.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "CBS Confirms 'Ghosts' Holiday Special with a Die Hard Twist",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:00:12 GMT"
+  },
+  "1k10kro": {
+    "id": "1k10kro",
+    "type": "news",
+    "headline": "China's Viral Leopard Pan Baobao Taken Off Diet Due to Advanced Age",
+    "dek": "Pan Baobao, the viral Chinese leopard who captured internet fame for looking like a character from Zootopia, is no longer being restricted in his diet as zoo officials shift their focus to his senior health and comfort.",
+    "body": [
+      {
+        "h": "Introduction to the Viral Sensation",
+        "p": [
+          "An overweight leopard residing in a Chinese zoo, who previously captured global attention for his uncanny resemblance to a beloved animated character, is stepping away from his weight loss regimen. Zoo authorities in China have confirmed that the feline internet star will no longer be subjected to a strict diet as he navigates his senior years.",
+          "The animal, affectionately known as Pan Baobao, became an online phenomenon due to his resemblance to Officer Clawhauser, the chubby cheetah featured in the 2016 animated film Zootopia. His internet fame brought a substantial surge of visitors to his home facility."
+        ]
+      },
+      {
+        "h": "Background at Panzhihua Park Zoo",
+        "p": [
+          "Pan Baobao lives as a resident at the Panzhihua Park Zoo, located in China's southwestern Sichuan province. Following his sudden surge in online popularity, the facility experienced a notable increase in tourist footfall.",
+          "In response to his viral status and physical condition at the time, park management previously expanded his enclosure and placed the feline on a regulated diet to help him shed extra pounds."
+        ]
+      },
+      {
+        "h": "Shift in Zoo Policy and Senior Health",
+        "p": [
+          "Park officials have now abandoned the weight-reduction goal, citing the leopard's advanced age as the primary factor. A facility employee noted that Pan Baobao is estimated to be 18 or 19 years old, making it significantly more difficult for him to lose weight safely.",
+          "The updated management approach prioritizes his overall comfort and quality of life above all else. Furthermore, staff members explained that loose skin resulting from the natural aging process has contributed heavily to his traditionally chubby aesthetic."
+        ]
+      },
+      {
+        "h": "Risks of Continuing Weight Loss",
+        "p": [
+          "Zoo representatives warned that forcing the aging animal to continue losing weight could result in adverse health complications. Pushing a senior feline through rigorous diet protocols is no longer deemed beneficial or safe.",
+          "Instead, caretakers are concentrating on ensuring that his remaining years are lived comfortably without the stress of physical conditioning programs that do not align with his biological needs."
+        ]
+      },
+      {
+        "h": "Current Diet and Nutrition Plan",
+        "p": [
+          "Pan Baobao currently follows a specialized meal plan formulated by an attending veterinarian. His daily menu consists of approximately one pound of beef paired with a portion of chicken to keep him well-nourished.",
+          "Zoo personnel emphasized that the animal requires adequate food portions to remain satisfied and healthy, discarding the previous mandate of making him slim down purely for aesthetic expectations."
+        ]
+      },
+      {
+        "h": "Captive Lifespan and Legacy",
+        "p": [
+          "Leopards kept in captivity often surpass twenty years of age, placing Pan Baobao well within the senior bracket of his species. His journey from an ordinary zoo resident to a viral internet icon has cemented a unique legacy.",
+          "The transition from public spectacle to prioritized elder care highlights a compassionate shift in modern zoo management, ensuring that elderly animals receive tailored attention rather than succumbing to public pressure regarding their physical appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pan Baobao, a viral leopard at Panzhihua Park Zoo in China, is no longer on a weight loss diet because he has reached an advanced age of 18 or 19 years. Zoo officials shifted their focus to his overall health and comfort, noting that forcing weight loss could harm the senior animal and that loose skin contributed to his chubby appearance."
+        ]
+      }
+    ],
+    "facts": [
+      "Pan Baobao is an estimated 18 or 19-year-old leopard.",
+      "He lives at the Panzhihua Park Zoo in China's southwestern Sichuan province.",
+      "He went viral in early 2024 because of his resemblance to Officer Clawhauser from the 2016 animated film Zootopia.",
+      "His daily diet includes about one pound of beef and some chicken."
+    ],
+    "entities": {
+      "people": [
+        "Bhavya Sukheja"
+      ],
+      "titles": [
+        "Zootopia"
+      ]
+    },
+    "keywords": [
+      "Pan Baobao leopard",
+      "Panzhihua Park Zoo leopard",
+      "China viral leopard Zootopia",
+      "Pan Baobao diet old age"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/leopard_1795952973422_82j2_1795952980855_foMO_4dbe1b96-d606-4751-9466-e520d9c89e50_jecZ.jpg",
+        "caption": "China's Viral Leopard Pan Baobao Taken Off Diet Due to Advanced Age",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 17:26:47 +0530"
+  },
+  "r45lgx": {
+    "id": "r45lgx",
+    "type": "news",
+    "headline": "Cyber Monday Retro Deals Go Live With Deep Discounts On Vintage Gadgets And Gaming Gear",
+    "dek": "Retailers have rolled out major sales on retro gaming gear, vinyl records, instant film cameras, and classic audio equipment as Cyber Monday sales officially kick off.",
+    "body": [
+      {
+        "h": "The Shift From Black Friday To Cyber Monday",
+        "p": [
+          "As the massive shopping event transitions from initial Black Friday promotions into a second wave, retail shelves are filling up with discounts aimed at fans of classic tech. Shoppers looking to step away from modern streaming services and digital-only libraries have plenty of choices across multiple categories.",
+          "Industry tracker Tabitha Baker notes that many price cuts first seen during the previous week are holding steady. With stock levels remaining stable, buyers are finding good opportunities to pick up vintage-style electronics without paying full price."
+        ]
+      },
+      {
+        "h": "Deals On Vintage Film And Instant Photography",
+        "p": [
+          "Lovers of physical media and analog photography have several strong options to consider during the current holiday promotions. The Kodak Ektar H35 half-frame 35mm camera has dropped to a new low price of $50.99 at Amazon, offering an accessible entry point for beginners.",
+          "Additionally, instant photography fans can pick up the Polaroid Go Generation 3 bundle for under ninety dollars, while the Polaroid Now 3rd Generation I-Type Instant Camera package has fallen to $119.99 with included film."
+        ]
+      },
+      {
+        "h": "Portable Retro Gaming And Emulation Hardware",
+        "p": [
+          "Portable gaming enthusiasts can take advantage of various handheld systems and controllers designed for emulation. Anbernic retro handheld devices are available starting from $53 through online storefronts.",
+          "Mobile gaming controllers have also seen notable price reductions. The GameSir Pocket Taco mobile emulator controller is marked down to $27.99, while the GuliKit Elves 2 Pro wireless gamepad has dropped by 45 percent to a record-low price of $27.49."
+        ]
+      },
+      {
+        "h": "Arcade Cabinets And Nostalgic Home Entertainment",
+        "p": [
+          "For those wanting to recreate an arcade atmosphere at home, scaled-down cabinets are seeing rare price drops. The Numskull Quarter Arcades Bubble Bobble machine is currently discounted to $189.99 at Amazon, marking the best price seen for the collectible unit over the past twelve months.",
+          "Alongside gaming cabinets, music enthusiasts can browse various vinyl record deals and classic compact disc bundles across popular independent music retailers and major online platforms."
+        ]
+      },
+      {
+        "h": "Audio Gear And Wired Headphone Bargains",
+        "p": [
+          "The renewed interest in retro tech extends to traditional wired audio equipment, appealing to users who prefer to skip charging wireless earbuds. Budget-friendly wired headphones have dropped to competitive price points across major retailers.",
+          "Among the standout audio discounts is the Austrian Audio Hi-X20 wired headphone set, which is currently reduced to $110.13 from its usual price of $169, offering high-end performance at a reduced cost for music listeners."
+        ]
+      },
+      {
+        "h": "Regional Shopping Guide For US And UK Buyers",
+        "p": [
+          "Promotions differ slightly depending on geographic location, with unique bundles available for shoppers in both North America and the United Kingdom. US buyers have access to broad selections of retro handhelds starting at $53 and multi-buy vinyl deals.",
+          "Meanwhile, UK shoppers can take advantage of specialized CD and Blu-Ray promotions, with HMV offering multi-buy CD deals and Amazon UK discounting retro consoles starting from competitive price thresholds."
+        ]
+      },
+      {
+        "h": "Expectations For The Final Hours Of Sales",
+        "p": [
+          "While major electronic devices received their deepest cuts during the initial Black Friday kickoff, analysts suggest that the final hours of the shopping event may bring further price adjustments. Smaller accessories, cables, and cleaning supplies could see additional reductions before the sales conclude.",
+          "Shoppers are encouraged to monitor live updates and verify retailer stock availability as inventory continues to shift throughout the final stretch of the holiday shopping window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Retailers have launched a comprehensive slate of Cyber Monday discounts targeting retro gaming equipment, instant cameras, vinyl records, and wired headphones. Analysts are tracking steady price drops across major platforms for vintage-style gadgets and nostalgic entertainment gear."
+        ]
+      }
+    ],
+    "facts": [
+      "Kodak Ektar H35 half-frame 35mm camera is priced at $50.99 at Amazon.",
+      "Austrian Audio Hi-X20 headphones are priced at $110.13.",
+      "GameSir Pocket Taco controller is priced at $27.99 at Best Buy.",
+      "Polaroid Go Generation 3 bundle is priced at $89.99.",
+      "Numskull Quarter Arcades Bubble Bobble machine is priced at $189.99 at Amazon.",
+      "Polaroid Now 3rd Generation I-Type Instant Camera bundle is priced at $119.99 at Amazon.",
+      "GuliKit Elves 2 Pro gamepad is priced at $27.49 at Amazon."
+    ],
+    "entities": {
+      "people": [
+        "Tabitha Baker",
+        "Fay Watson",
+        "Phil Hayton",
+        "Todd Howard"
+      ],
+      "titles": [
+        "The Elder Scrolls 6: Sentinel",
+        "GTA 6"
+      ]
+    },
+    "keywords": [
+      "Cyber Monday retro deals",
+      "Kodak Ektar H35 camera sale",
+      "Austrian Audio HiX20 discount",
+      "Numskull Quarter Arcades Bubble Bobble"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/EogURbaus9o3dXdCuFAk4d-2560-80.jpg",
+        "caption": "Cyber Monday Retro Deals Go Live With Deep Discounts On Vintage Gadgets And Gaming Gear",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:15:10 +0000"
   }
 };
