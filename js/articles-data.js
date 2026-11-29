@@ -280500,5 +280500,375 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 02:01:18 GMT"
+  },
+  "if63r8": {
+    "id": "if63r8",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office Day 9: Dulquer Salmaan Starrer Crosses Rs 51 Crore Worldwide",
+    "dek": "Dulquer Salmaan's Aakasamlo Oka Tara saw a significant 60.7% surge in earnings on its ninth day, driving its cumulative worldwide gross past the Rs 51 crore mark.",
+    "body": [
+      {
+        "h": "Saturday Box Office Surge",
+        "p": [
+          "Dulquer Salmaan's latest Telugu release experienced a remarkable escalation in its theatrical performance on Saturday, November 28. The film brought in Rs 4.50 crore in domestic net collections during its ninth day in cinemas.",
+          "This figure marked a substantial 60.7% growth compared to the previous day's collection of Rs 2.80 crore, bringing the total domestic net accumulation to Rs 32.35 crore."
+        ]
+      },
+      {
+        "h": "Multi-Language Version Breakdown",
+        "p": [
+          "The Saturday earnings were distributed across screenings in Telugu, Tamil, and Malayalam versions throughout the country. The Telugu version led the contributions significantly, bringing in Rs 2.74 crore.",
+          "Meanwhile, the Tamil and Malayalam versions added Rs 94 lakh and Rs 82 lakh respectively. Together, these linguistic versions were screened across 2,275 locations nationwide, recording an average collection of Rs 19,780 per show according to industry trackers."
+        ]
+      },
+      {
+        "h": "Worldwide Gross and Cumulative Totals",
+        "p": [
+          "With the latest weekend numbers added, the movie's total domestic gross collection reached Rs 37.63 crore after nine days. Overseas markets contributed an additional Rs 14 crore, pushing the worldwide gross past the Rs 51 crore milestone to settle at Rs 51.63 crore.",
+          "During its opening week of seven days, the feature accumulated Rs 25.05 crore in domestic net earnings and Rs 29.08 crore in domestic gross. The initial two days of its second week added another Rs 7.30 crore to the domestic net total."
+        ]
+      },
+      {
+        "h": "Regional Dominance and Version Share",
+        "p": [
+          "The Telugu release has emerged as the strongest commercial pillar for the project, accumulating Rs 22.48 crore in net collections and accounting for roughly 69.5% of the domestic total.",
+          "The Malayalam version stands second with Rs 21.5% of the share from Rs 6.97 crore, while the Tamil version holds the remaining 9% with Rs 2.90 crore in net earnings."
+        ]
+      },
+      {
+        "h": "Theatre Occupancy Metrics",
+        "p": [
+          "Audience turnout remained strong across all languages on Saturday, with evening and night shows showing the highest engagement. The Telugu track recorded a 43.01% overall occupancy, peaking at 61.54% during night screenings.",
+          "Similarly, the Tamil version registered an overall occupancy of 45.64% with night shows reaching 55.67%, while the Malayalam version saw a 44.21% overall occupancy, touching 64.88% during late-night slots."
+        ]
+      },
+      {
+        "h": "Cast and Narrative Premise",
+        "p": [
+          "Helmed by a prominent cast, the movie features Dulquer Salmaan alongside Satvika Veeravalli, Shruti Haasan, and Ruhani Sharma. The project marks the acting debut of Satvika Veeravalli.",
+          "The story centres on Kalpana, a rural young woman whose aspiration is to become an astronaut. Dulquer Salmaan plays Krishna, a middle-class mechanic who supports her dreams, with their marriage forming a vital bridge for her continued journey toward space exploration."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's multi-language release Aakasamlo Oka Tara reported a 60.7% jump on its ninth Saturday, earning Rs 4.50 crore net domestically and pushing its worldwide gross past Rs 51 crore. The Telugu version contributed the largest share of the box office numbers while the film continues its theatrical run with strong evening occupancies."
+        ]
+      }
+    ],
+    "facts": [
+      "The film earned Rs 4.50 cr on Saturday, November 28, representing day 9.",
+      "Saturday earnings showed a 60.7% rise compared to the previous day's Rs 2.80 cr.",
+      "Total domestic net collection reached Rs 32.35 cr.",
+      "The Telugu version contributed Rs 2.74 cr, Tamil contributed Rs 94 lakh, and Malayalam contributed Rs 82 lakh.",
+      "The film played across 2,275 shows nationwide.",
+      "Worldwide gross collection reached Rs 51.63 cr, with overseas earnings at Rs 14 cr.",
+      "India gross collection reached Rs 37.63 cr after nine days.",
+      "First seven days brought in Rs 25.05 cr in domestic net collections.",
+      "First two days of the second week added Rs 7.30 cr to the India net total.",
+      "Telugu version accounts for 69.5% of total domestic earnings with Rs 22.48 cr.",
+      "Malayalam version earned Rs 6.97 cr and Tamil version added Rs 2.90 cr."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara box office",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara collection day 9",
+      "Aakasamlo Oka Tara worldwide gross"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136258757,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office Day 9: Dulquer Salmaan Starrer Crosses Rs 51 Crore Worldwide",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T08:32:39+05:30"
+  },
+  "1ternlh": {
+    "id": "1ternlh",
+    "type": "news",
+    "headline": "Batman: Arkham Officially Returns in January 2027 With New LEGO Collaboration",
+    "dek": "The acclaimed Batman: Arkham franchise is set to make an official comeback in 2027 through an exciting partnership between LEGO and Rocksteady Games, featuring an iconic vehicle build.",
+    "body": [
+      {
+        "h": "The Return of the Arkham Universe",
+        "p": [
+          "The celebrated Batman: Arkham franchise developed by Rocksteady Games remains widely regarded as one of the definitive portrayals of the caped crusader in interactive media. Despite concluding its primary run across multiple installments and spin-offs, passionate enthusiasts continue to celebrate the legacy of the saga.",
+          "While certainty regarding a brand-new interactive title directly from Rocksteady remains absent, enthusiasts can look forward to an official franchise resurgence arriving early in the year 2027."
+        ]
+      },
+      {
+        "h": "A Historic Partnership",
+        "p": [
+          "LEGO has previously produced numerous building sets and video games celebrating the DC Comics hero, including the recent release titled Legacy of the Dark Knight.",
+          "However, the upcoming product marks the very first time LEGO has directly collaborated with Rocksteady Games to produce merchandise specifically dedicated to the distinct aesthetic of the Arkham universe."
+        ]
+      },
+      {
+        "h": "Recreating the Arkham Knight Batmobile",
+        "p": [
+          "The newly unveiled product features a detailed, brick-based replica of the heavily armored, tank-like vehicle piloted by the protagonist in Arkham Knight.",
+          "Although the inclusion of the vehicle and its heavily focused driving mechanics sparked varied discussions among players regarding game pacing upon release, the iconic aesthetic of the machine remains a fan favorite."
+        ]
+      },
+      {
+        "h": "Set Specifications and Pricing",
+        "p": [
+          "Registered officially under set number 67009, the upcoming release is designed for builders ages nine and up and consists of a modest total of 317 pieces.",
+          "The product carries an accessible retail price point of $29.99, alongside functional suspension and a dedicated minifigure depicting the hero styled after his appearance in Arkham Knight."
+        ]
+      },
+      {
+        "h": "Digital Rewards and Connectivity",
+        "p": [
+          "Purchasing the physical set grants buyers access to a special bonus digital reward by redeeming a Golden Red Brick found via a QR code inside the packaging.",
+          "This reward applies a special golden visual effect to characters and vehicles within the game LEGO Batman: Legacy of the Dark Knight."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Batman: Arkham franchise is officially returning in January 2027 through a newly announced LEGO set created in collaboration with Rocksteady Games. The affordable 317-piece build recreates the iconic Batmobile from Arkham Knight and includes a matching minifigure along with digital rewards for Legacy of the Dark Knight."
+        ]
+      }
+    ],
+    "facts": [
+      "The Batman: Arkham series is set to return January 1, 2027.",
+      "The new LEGO set is officially numbered set number 67009.",
+      "The retail price of the set is $29.99.",
+      "The set consists of 317 pieces.",
+      "The product is designed for children ages nine and up."
+    ],
+    "entities": {
+      "people": [
+        "Ewan Moore"
+      ],
+      "titles": [
+        "Batman: Arkham",
+        "Arkham Knight",
+        "Legacy of the Dark Knight"
+      ]
+    },
+    "keywords": [
+      "Batman Arkham",
+      "LEGO Batman Arkham Knight Batmobile",
+      "Rocksteady Games LEGO set",
+      "LEGO Batman Legacy of the Dark Knight"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/batman-arkham-knight-nightwing.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Batman: Arkham Officially Returns in January 2027 With New LEGO Collaboration",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 03:01:18 GMT"
+  },
+  "qr46kn": {
+    "id": "qr46kn",
+    "type": "news",
+    "headline": "Kevin Pietersen Transforms Into a Phulera Native for Panchayat Season 5 Promo",
+    "dek": "Former England cricketer Kevin Pietersen embraces village life in a new promotional video for the upcoming fifth season of the Prime Video web series Panchayat.",
+    "body": [
+      {
+        "h": "A Surprising Rural Transformation",
+        "p": [
+          "Former England international cricketer Kevin Pietersen recently surprised fans by stepping into the fictional village of Phulera for a promotional campaign. Released ahead of the fifth season of the popular web series Panchayat, the promotional video features the renowned sportsman completely immersing himself in rural traditions.",
+          "Dressed in a traditional kurta and sporting a head cloth, Pietersen adopts local customs in a lighthearted two-minute clip. The sports star is seen sipping hot tea, sitting down on the ground in a typical village posture, and attempting various rustic activities while exploring the setting."
+        ]
+      },
+      {
+        "h": "Exploring the Famous Phulera Landmarks",
+        "p": [
+          "Throughout the promotional clip, the former cricketer guides viewers through some of the most recognizable sights from the show. He showcases the famous local water tank and highlights the iconic Panchayat office, which he describes as the most famous office in the world.",
+          "Embracing the regional vernacular, Pietersen engages with local residents and remarks that there is no destination quite like Phulera anywhere else on the globe, contrasting it with metropolitan cities like London and Sydney."
+        ]
+      },
+      {
+        "h": "Reels With Pintu Ki Mummy",
+        "p": [
+          "Before concluding his brief stay in the fictional village, the athlete makes sure to participate in some modern internet trends. He pauses his village tour to shoot social media Reels alongside Kranti Devi, affectionately referred to as 'Pintu ki mummy'.",
+          "The lighthearted interaction adds a fun layer to the promotional campaign, blending the charm of village life with contemporary digital culture as portrayed in the streaming series."
+        ]
+      },
+      {
+        "h": "Writer Chandan Kumar on Viral Moments",
+        "p": [
+          "Discussing the show's massive appeal, Panchayat writer Chandan Kumar noted that the creative team does not intentionally chase viral moments or memes. Instead, the widespread online popularity stems naturally from how deeply viewers connect with the characters.",
+          "Kumar explained that while humorous situations arise organically during the writing process, maintaining a steady narrative flow remains the top priority. The organic timing of dialogues and strong character dynamics are what ultimately drive memorable scenes."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team Behind Season 5",
+        "p": [
+          "Produced by The Viral Fever and directed by Deepak Kumar Mishra, the series is co-created by Mishra, Chandan Kumar, and Arunabh Kumar. The upcoming installment brings back its familiar ensemble cast for another chapter of village politics and daily drama.",
+          "Viewers can look forward to seeing familiar faces return to their respective roles, continuing the engaging narrative that has won over audiences across previous seasons."
+        ]
+      },
+      {
+        "h": "Electoral Shifts in Phulera",
+        "p": [
+          "The fifth season introduces significant changes to the village leadership following a competitive election. Sunita Rajwar’s character, Kranti Devi, steps in as the new Pradhan after securing a victory against Manju Devi, played by Neena Gupta.",
+          "This political shift sets the stage for fresh conflicts and comedic situations as the village administration transitions under new leadership."
+        ]
+      },
+      {
+        "h": "Streaming Premiere Details",
+        "p": [
+          "Fans waiting to see how the political rivalry and village life unfold will not have to wait much longer. The fifth season of Panchayat is scheduled to premiere globally on Prime Video on December 3.",
+          "The streaming release will bring back the beloved characters and continue the rural saga that has become a major phenomenon among digital audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Former England cricketer Kevin Pietersen stars in a new promotional video for the Prime Video web series Panchayat, embracing local village culture ahead of the show's return. Season 5 features Kranti Devi taking over as the new Pradhan following village elections and is set to premiere on December 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Pietersen is a former England international cricketer.",
+      "Panchayat Season 5 premieres on Prime Video on December 3.",
+      "Kranti Devi defeats Manju Devi in the village elections to become the new Pradhan.",
+      "The series is produced by The Viral Fever and directed by Deepak Kumar Mishra."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Pietersen",
+        "Chandan Kumar",
+        "Deepak Kumar Mishra",
+        "Arunabh Kumar",
+        "Jitendra Kumar",
+        "Raghubir Yadav",
+        "Neena Gupta",
+        "Sunita Rajwar",
+        "Faizal Malik",
+        "Chandan Roy",
+        "Sanvikaa",
+        "Durgesh Kumar",
+        "Ashok Pathak"
+      ],
+      "titles": [
+        "Panchayat"
+      ]
+    },
+    "keywords": [
+      "Kevin Pietersen Panchayat promo",
+      "Panchayat Season 5 release date",
+      "Prime Video Panchayat web series",
+      "Kranti Devi Manju Devi Panchayat"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Panchayat_1795919867172_Ruon_1795919867359_Kn65_f9430d10-4d7b-4659-b650-3d0215fb06cb_jd4V.png",
+        "caption": "Kevin Pietersen Transforms Into a Phulera Native for Panchayat Season 5 Promo",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 08:30:39 +0530"
+  },
+  "1lzkn6l": {
+    "id": "1lzkn6l",
+    "type": "news",
+    "headline": "Amelia Dimoldenberg Sheds Genuine Tears in Emotional Final Episode of Chicken Shop Date",
+    "dek": "The long-running YouTube interview series concludes with host Amelia Dimoldenberg dropping her trademark persona for a heartfelt conversation with relationship therapist Esther Perel.",
+    "body": [
+      {
+        "h": "The Conclusion of a YouTube Staple",
+        "p": [
+          "The popular digital interview series Chicken Shop Date has officially reached its end. Creator and host Amelia Dimoldenberg delivered an emotional final broadcast that concluded with her wiping away genuine tears on camera.",
+          "Rather than bringing on a high-profile musician or actor for the ultimate installment, the British host decided to take a completely different creative route. She invited renowned Belgian relationship therapist Esther Perel to sit down across the table for the final segment."
+        ]
+      },
+      {
+        "h": "Stepping Away From the Persona",
+        "p": [
+          "For this special closing conversation, Dimoldenberg chose to set aside the awkward, deadpan persona that fans have come to know over the years. Instead, she offered a deeply truthful and vulnerable look at her inner thoughts.",
+          "She explained to Perel that her decision to close the chapter on the show stems from a desire to find a romantic partner. She noted that she would ultimately love to meet someone outside the entertainment industry, admitting that dating a celebrity seems far too intense."
+        ]
+      },
+      {
+        "h": "A Conversation With the Show Itself",
+        "p": [
+          "Perel guided the host through a unique therapeutic exercise, asking her to imagine she was speaking directly to the web series itself. This prompt triggered an emotional monologue and a tearful farewell.",
+          "Dimoldenberg expressed profound gratitude for everything the project has given her. She acknowledged that the venture has allowed her to grow up significantly and experience immense joy throughout the years."
+        ]
+      },
+      {
+        "h": "Feeling Trapped in a Self-Made Cage",
+        "p": [
+          "During her heartfelt monologue, the creator used striking metaphors to describe her relationship with the digital program. She confessed that she recently began to feel confined within a framework of her own design.",
+          "Despite those feelings of entrapment, she also noted a sense of liberation in saying goodbye. Realizing that the format no longer needs to anchor her life permanently opened up the possibility of pursuing entirely new pathways."
+        ]
+      },
+      {
+        "h": "A Star-Studded History Since 2014",
+        "p": [
+          "Launched over a decade ago in 2014, the British production built its reputation on intentionally cringy interviews set inside local fried chicken shops. The formula turned ordinary lunch dates into viral cultural moments.",
+          "Over its extensive run, the program featured major global stars including Daniel Kaluuya, Ed Sheeran, Charli XCX, Phoebe Bridgers, Cher, Billie Eilish, and Sabrina Carpenter. Back in September, the host officially confirmed that this final batch of episodes would be her last."
+        ]
+      },
+      {
+        "h": "Viewing the Project As Her Personal Rom-Com",
+        "p": [
+          "Reflecting on the overarching narrative of the series, Dimoldenberg likened the entire experience to her very own romantic comedy. She expressed deep appreciation for the countless stories she was able to craft for her audience.",
+          "She thanked every viewer who followed her along the journey and found entertainment in the awkward dates. While the specific chapter is closing, she emphasized that the adventure will always remain a fundamental part of her identity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amelia Dimoldenberg concluded her long-running YouTube interview series Chicken Shop Date with an emotional final episode featuring therapist Esther Perel. The host shed genuine tears while explaining that she is ready to move on, leave her signature persona behind, and potentially find a partner outside of the celebrity world."
+        ]
+      }
+    ],
+    "facts": [
+      "The final episode of Chicken Shop Date aired on November 27, 2026.",
+      "Amelia Dimoldenberg's final guest on the show was Belgian relationship therapist Esther Perel.",
+      "The interview series originally launched in 2014.",
+      "The final season was announced in September."
+    ],
+    "entities": {
+      "people": [
+        "Amelia Dimoldenberg",
+        "Esther Perel",
+        "Daniel Kaluuya",
+        "Ed Sheeran",
+        "Charli XCX",
+        "Phoebe Bridgers",
+        "Cher",
+        "Billie Eilish",
+        "Sabrina Carpenter",
+        "Emily Zemler"
+      ],
+      "titles": [
+        "Chicken Shop Date"
+      ]
+    },
+    "keywords": [
+      "Chicken Shop Date",
+      "Amelia Dimoldenberg",
+      "Esther Perel",
+      "Chicken Shop Date final episode"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/11/chickenshop.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Amelia Dimoldenberg Sheds Genuine Tears in Emotional Final Episode of Chicken Shop Date",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-11-29T03:52:08Z"
   }
 };
