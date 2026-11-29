@@ -284832,5 +284832,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 11:30:12 GMT"
+  },
+  "xi53af": {
+    "id": "xi53af",
+    "type": "news",
+    "headline": "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to Rs 1000 crore mark",
+    "dek": "Ranbir Kapoor and Sai Pallavi starrer maintained a strong hold at the box office. The movie is on the track to Rs. 1000 crore nett mark in India.",
+    "body": [
+      {
+        "h": "Phenomenal Weekend Growth and Collection Surge",
+        "p": [
+          "The theatrical run of the epic motion picture saw a remarkable resurgence as it entered its fourth weekend. Exhibiting tremendous resilience, the film recorded an impressive growth rate of over seventy-five percent on its fourth Saturday compared to the previous day.",
+          "This notable spike pushed a substantial fourteen crore rupees into the cumulative domestic earnings. Major metropolitan hubs like Mumbai and Delhi-NCR served as the primary catalysts for this weekend expansion, effectively doubling their daily outputs to keep the momentum alive."
+        ]
+      },
+      {
+        "h": "Reaching Milestone Totals at the Indian Box Office",
+        "p": [
+          "With the latest weekend figures factored into the ledger, the overall domestic net collection for the feature has climbed to a staggering nine hundred seventy-six point seven five crore rupees.",
+          "A detailed breakdown of these impressive earnings highlights the widespread appeal of the project, with the original Hindi language version contributing seven hundred forty-two point two five crore rupees, while various regional dubbed versions accounted for two hundred thirty-four point five zero crore rupees."
+        ]
+      },
+      {
+        "h": "Pacing Toward the Historic One Thousand Crore Mark",
+        "p": [
+          "Industry analysts and trade trackers are closely monitoring the trajectory of the production as it moves steadily closer to an elite milestone. The cinematic venture is firmly on course to breach the coveted one thousand crore nett mark within its total theatrical lifespan in the home market.",
+          "Furthermore, the regional dubbed editions are individually surging toward a landmark milestone of two hundred fifty crore nett, showcasing robust traction across diverse linguistic territories throughout the country."
+        ]
+      },
+      {
+        "h": "Global Dominance and International Standings",
+        "p": [
+          "Beyond its domestic achievements, the project has already carved out a monumental legacy on the international stage. It has successfully established itself as the leading Indian box office grosser globally, excluding mainland China.",
+          "In the process of claiming this top spot, the mythological drama managed to outpace the lifetime international earnings of Dhurandhar 2, cementing its position as a massive commercial player overseas despite complex financial metrics at home."
+        ]
+      },
+      {
+        "h": "Stellar Cast and Crew Behind the Epic",
+        "p": [
+          "The grand scale and execution of the motion picture are spearheaded by director Nitesh Tiwari, who brought the classic narrative to life with extensive visual and technical depth. Prime Focus handled the primary production and technical post-work.",
+          "At the forefront of the sprawling ensemble cast are notable performers Ranbir Kapoor and Sai Pallavi, supported by Yash, whose collective star power has driven continuous footfalls to cinemas deep into the fourth week of release."
+        ]
+      },
+      {
+        "h": "Nuances of Financial Viability and 3D Reporting",
+        "p": [
+          "Despite achieving blockbuster and super blockbuster status through its sheer volume of ticket sales, industry observers note that the massive production overheads mean the title operates under heavy financial constraints, preventing it from being classified as a conventional profitable hit.",
+          "Additionally, the reported figures incorporate standard thirty-dimensional viewing charges. This reflects a shifting reporting norm within the exhibition sector, transitioning away from historical practices where such surcharges were routinely excluded from daily tracking tallies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Ranbir Kapoor and Sai Pallavi starrer directed by Nitesh Tiwari recorded a seventy-five percent growth on its fourth Saturday, adding fourteen crore rupees to reach a domestic total of nine hundred seventy-six point seven five crore rupees. With dubbed versions nearing a record two hundred fifty crore rupees, the film remains on track to hit the one thousand crore milestone while securing its status as a top global grosser."
+        ]
+      }
+    ],
+    "facts": [
+      "The film recorded a 75 per cent spike on its 4th Saturday.",
+      "The 4th Saturday collection added Rs. 14 crore to the tally.",
+      "The running cume reached Rs. 976.75 crore nett at the Indian box office.",
+      "Hindi version collection stands at Rs. 742.25 crore.",
+      "Dubbed versions collection stands at Rs. 234.50 crore.",
+      "The film is directed by Nitesh Tiwari.",
+      "Starring Ranbir Kapoor, Sai Pallavi, and Yash.",
+      "Week One collection was Rs. 553.50 crore.",
+      "Week Two collection was Rs. 282.25 crore.",
+      "Week Three collection was Rs. 119.00 crore.",
+      "4th Friday collection was Rs. 8.00 crore."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Nitesh Tiwari"
+      ],
+      "titles": [
+        "Ramayana: Part One",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part One",
+      "Ranbir Kapoor Ramayana box office",
+      "Ramayana collection 1000 crore",
+      "Nitesh Tiwari film"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-11/1013390239_ramayana-_10_.webp",
+        "caption": "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 13:20:58 +0530"
+  },
+  "1o2e88c": {
+    "id": "1o2e88c",
+    "type": "news",
+    "headline": "Shrek 5 Trailer Sparks Fan Outrage Over Character Redesigns and Animation Style",
+    "dek": "The latest teaser for the long-awaited sequel has ignited heated debates online, drawing criticism for its overhauled visual approach and character alterations.",
+    "body": [
+      {
+        "h": "The Return of the Ogre Franchise",
+        "p": [
+          "Audiences around the world have followed the beloved ogre franchise since DreamWorks released the original film in 2001. Following the release of Shrek Forever After in 2010, many believed they had seen the final adventures of the green hero, his wife Fiona, and their family.",
+          "However, plans were later set in motion to bring the beloved characters back to the big screen. Initially scheduled for a December premiere, the upcoming sequel faced delays that pushed its arrival to June of the following year, leaving eager followers waiting a bit longer."
+        ]
+      },
+      {
+        "h": "Visual Overhaul and New Aesthetics",
+        "p": [
+          "When the initial teaser material debuted online, viewers quickly zeroed in on the overhauled animation style. The main characters, including the titular hero and his partner, appeared significantly more rounded and cartoonish compared to their classic depictions from previous decades.",
+          "Beyond the altered body shapes, eagle-eyed observers noticed shifts in color palettes and distinct eye-color discrepancies. These unexpected visual tweaks promptly sparked widespread fan theories regarding the direction and plot of the upcoming storyline."
+        ]
+      },
+      {
+        "h": "Renewed Backlash Over Social Media Teaser",
+        "p": [
+          "Frustration flared up once again when a fresh teaser surfaced on social media platforms, featuring the core cast arriving at the swamp in an onion carriage. Rather than seeing the visual concerns addressed, followers continued to question the updated artistic direction.",
+          "Some online commentators expressed bewilderment by comparing the situation to past instances where studios adjusted character models following early feedback. The persistence of the rounder look in the latest promotional footage proved deeply disappointing to a vocal segment of the audience."
+        ]
+      },
+      {
+        "h": "Specific Criticisms Directed at Supporting Roles",
+        "p": [
+          "Particular ire was directed at secondary figures, with social media users lamenting the altered appearance of the three little pigs. One user posted a blunt exclamation regarding the changes made to the familiar farm animals.",
+          "Dragon also became a focal point of discussion due to a much more vibrant aesthetic paired with a noticeable reduction in scale detail. Some critics went as far as suggesting that artificial intelligence might have been utilized to generate parts of the updated look."
+        ]
+      },
+      {
+        "h": "Mixed Reactions and Optimism Among Viewers",
+        "p": [
+          "Despite the wave of online discontent, not everyone shared a negative view of the upcoming project. A portion of the community embraced the refreshed visuals, expressing excitement for the summer theatrical launch.",
+          "Supporters noted that while initial promotional clips relied heavily on meme-style humor, the shift toward a more serious narrative tone won them over. Many are willing to give the creative team a chance as long as the storytelling delivers."
+        ]
+      },
+      {
+        "h": "Cast Lineup and Notable Absences",
+        "p": [
+          "The upcoming instalment boasts an expanded ensemble tasked with bringing the narrative to life. Confirmed cast members include Mike Myers reprising his role as Shrek, Cameron Diaz returning as Fiona, and Eddie Murphy back as Donkey.",
+          "Additional actors attached to the project include Zendaya, Skyler Gisondo, and Marcello Hernández. However, fans immediately noticed the absence of Antonio Banderas in the available cast lists, leaving it uncertain whether the voice actor behind Puss in Boots will return or make a cameo appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly released teaser for the upcoming sequel has generated significant controversy among followers due to radical changes in character models and animation aesthetics. While the return of original voice talent has generated excitement, ongoing debates regarding visual choices and missing cast members continue to dominate online discussions ahead of its scheduled release."
+        ]
+      }
+    ],
+    "facts": [
+      "The first Shrek movie was released by DreamWorks in 2001.",
+      "Shrek Forever After was released in 2010.",
+      "The upcoming sequel was initially slated for December before being delayed to June.",
+      "Mike Myers returns as Shrek, Cameron Diaz as Fiona, and Eddie Murphy as Donkey.",
+      "Zendaya, Skyler Gisondo, and Marcello Hernández are part of the cast.",
+      "Antonio Banderas is currently not listed in the cast."
+    ],
+    "entities": {
+      "people": [
+        "Britt Jones",
+        "Mike Myers",
+        "Cameron Diaz",
+        "Eddie Murphy",
+        "Zendaya",
+        "Skyler Gisondo",
+        "Marcello Hernández",
+        "Antonio Banderas"
+      ],
+      "titles": [
+        "Shrek",
+        "Shrek 5",
+        "Shrek Forever After",
+        "Puss in Boots",
+        "Sonic"
+      ]
+    },
+    "keywords": [
+      "Shrek 5 trailer",
+      "Shrek 5 animation outrage",
+      "Mike Myers Shrek",
+      "Shrek 5 cast"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt6dd13ac133191f57/6b0c26b7418c8083a2495cc0/shrek-5-trailer-changes-characters.png",
+        "caption": "Shrek 5 Trailer Sparks Fan Outrage Over Character Redesigns and Animation Style",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-11-29T13:32:29.374Z"
+  },
+  "1wyb7qz": {
+    "id": "1wyb7qz",
+    "type": "news",
+    "headline": "Comedian Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct at Vadodara University Event",
+    "dek": "Popular YouTuber and comedian Bhuvan Bam has been booked by police following a complaint regarding objectionable statements and acts during a campus comedy show in Gujarat.",
+    "body": [
+      {
+        "h": "The Incident at Parul University",
+        "p": [
+          "A formal police case has been lodged against prominent YouTuber and comedian Bhuvan Bam. The complaint stems from a live comedy performance held at Parul University, situated in Gujarat's Vadodara district.",
+          "Authorities have initiated an investigation into the matter after receiving a formal complaint from the educational institution's security personnel regarding the stage antics witnessed during the live show."
+        ]
+      },
+      {
+        "h": "Details of the FIR and Charges",
+        "p": [
+          "The First Information Report was officially registered at the Waghodia police station. Law enforcement invoked Section 296 of the Bharatiya Nyaya Sanhita, which deals with punishment for obscene acts and songs.",
+          "Vadodara Rural Superintendent of Police Sushil Agrawal confirmed that an FIR has been filed against the content creator and that further legal inquiries are currently underway."
+        ]
+      },
+      {
+        "h": "Date and Venue Specifications",
+        "p": [
+          "The controversial event took place on November 25. The comedy program, titled 'Lavari', was hosted on the campus grounds located in Limda village of Waghodia taluka.",
+          "The university-organised event ran from 5:30 pm to 7:30 pm, drawing a large crowd of attending students and other members of the audience."
+        ]
+      },
+      {
+        "h": "Specific Allegations in the Complaint",
+        "p": [
+          "Mahendrapratap Singh, who serves as the security head for Parul University, filed the complaint. He alleged that the comedian made inappropriate and objectionable remarks while interacting with actor Sanjeeda Shaikh on stage.",
+          "Additionally, the police complaint detailed an incident involving a water bottle, alleging that the performer mimicked an act of urination in front of the assembled audience and fellow actors."
+        ]
+      },
+      {
+        "h": "University Stance and Protocol Breach",
+        "p": [
+          "According to the university's representatives, official permission for the event was granted under the strict condition that the dignity and proper discipline of the educational campus would be strictly maintained.",
+          "The administration maintained that they were neither informed about nor did they give any prior consent for the remarks and physical acts that ultimately triggered the police complaint."
+        ]
+      },
+      {
+        "h": "Social Media Backlash",
+        "p": [
+          "Footage capturing portions of the purported objectionable conduct quickly circulated across various social media platforms. The viral video drew sharp criticism from online viewers.",
+          "The widespread digital attention played a significant role in escalating the matter, prompting immediate internal actions by the university security team and subsequent police involvement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Comedian Bhuvan Bam has been booked in Gujarat following a complaint by a university security head regarding alleged obscene conduct and remarks during a campus event on November 25. The FIR cites Section 296 of the Bharatiya Nyaya Sanhita after a video of the incident sparked widespread social media criticism."
+        ]
+      }
+    ],
+    "facts": [
+      "Bhuvan Bam was booked in a police case over alleged obscene conduct.",
+      "The event took place at Parul University in Gujarat's Vadodara district on November 25, 2026.",
+      "The FIR was registered at Waghodia police station under Section 296 of the Bharatiya Nyaya Sanhita.",
+      "The complaint was filed by university security head Mahendrapratap Singh.",
+      "Actor Sanjeeda Shaikh was also present at the event titled 'Lavari'."
+    ],
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh",
+        "Mahendrapratap Singh",
+        "Sushil Agrawal"
+      ],
+      "titles": [
+        "Lavari"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam",
+      "Bhuvan Bam Vadodara",
+      "Parul University Bhuvan Bam",
+      "Lavari comedy show"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Bhuvan_Bam_1795957849260_8xLQ_1795957849440_eSDh_c192ee0e-cac9-4383-ad79-b2e07282ff17_VrEp.jpg",
+        "caption": "Comedian Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct at Vadodara University Event",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 18:46:07 +0530"
+  },
+  "1rqglrl": {
+    "id": "1rqglrl",
+    "type": "news",
+    "headline": "Prime Video Sci-Fi Comedy Upload Delivers Worldbuilding Masterclass Across 29 Episodes",
+    "dek": "Running for 29 episodes across four seasons, Greg Daniels' sci-fi comedy series Upload has quietly built one of television's most imaginative futuristic realities.",
+    "body": [
+      {
+        "h": "Introduction to a Sci-Fi Gem",
+        "p": [
+          "Prime Video has established itself as a prominent home for science fiction television, housing major titles such as The Expanse and Blade Runner 2099. Despite this strong lineup of genre hits, the streaming platform is also home to an underrated 29-episode series that deserves far more attention for its intricate design.",
+          "While many contemporary science fiction projects lean into bleak, high-stakes narratives, this particular show takes a different approach. It blends humor, romance, and mystery into a narrative spanning four seasons, offering viewers a uniquely fresh and surprising television experience."
+        ]
+      },
+      {
+        "h": "The Mind Behind the Masterpiece",
+        "p": [
+          "The series was created by Greg Daniels, a celebrated mind in television comedy known for developing acclaimed projects like the American version of The Office, Parks and Recreation, and The Paper. Daniels brings his signature comedic timing to the science fiction landscape.",
+          "However, looking past the show's comedic foundation reveals a true masterclass in fictional worldbuilding. Daniels and his creative team constructed a futuristic setting that holds its own against any dramatic sci-fi epic currently on television."
+        ]
+      },
+      {
+        "h": "Inside the Digital Afterlife of Lakeview",
+        "p": [
+          "Set in the year 2033, the narrative follows a society where dying humans can upload their consciousness into virtual afterlives. The story centers on Nathan Brown, a young programmer portrayed by Robbie Amell, whose mind is transferred to a luxurious digital resort known as Lakeview following a tragic accident.",
+          "In the early seasons, the series takes its time acquainting viewers with Lakeview's gorgeous green spaces, upscale hotel, and colorful residents. Each digital guest is assigned an Angel, a customer service representative from the owning corporation Horizen, who assists them during their stay."
+        ]
+      },
+      {
+        "h": "A Post-Capitalist Nightmare in Disguise",
+        "p": [
+          "Beneath its utopian veneer, Lakeview operates as a stark post-capitalist reality where only the wealthy can truly afford a comfortable eternity. Residents face severe consequences if their digital data runs out due to missed payments, resulting in characters being frozen in place.",
+          "The broader universe expands to include competing digital afterlives, underground rebels fighting corporate control, and a variety of futuristic conveniences. From self-driving cars and handphones to 3D-printed food, the environment brims with creative details."
+        ]
+      },
+      {
+        "h": "Standing Apart in a Crowded Genre",
+        "p": [
+          "The modern streaming landscape is saturated with successful science fiction productions, from Prime Video's Fallout to Apple TV's Silo and Pluribus, Hulu's Alien: Earth, and Netflix's Stranger Things and Black Mirror. Many of these hits rely on darker, grounded tones.",
+          "Because it embraces comedy alongside its genre elements, the series has largely flown under the radar compared to those massive global sensations. Yet, it has quietly carved out a distinct identity without relying on pre-existing source material."
+        ]
+      },
+      {
+        "h": "Critical Reception and Legacy",
+        "p": [
+          "Over its four-season run spanning 2020 to 2025, the show earned an impressive 87 percent critics' score on Rotten Tomatoes. It also holds a solid 7.7 rating on IMDb based on more than 92 thousand user ratings.",
+          "Spanning 29 episodes, the project concludes its journey having delivered a masterclass in futuristic worldbuilding. It remains an inventive, unconventional entry in the platform's catalog that rewarded viewers with steady creativity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video's 29-episode sci-fi comedy series Upload, created by Greg Daniels, has earned praise for its intricate worldbuilding across its four-season run from 2020 to 2025. Set in 2033 and starring Robbie Amell as Nathan Brown, the show explores a digital afterlife called Lakeview while maintaining strong critical scores on Rotten Tomatoes and IMDb despite flying under the radar compared to other streaming giants."
+        ]
+      }
+    ],
+    "facts": [
+      "Upload is a sci-fi comedy series created by Greg Daniels.",
+      "The series ran for four seasons from 2020 to 2025, totaling 29 episodes.",
+      "The story is set in the year 2033.",
+      "Robbie Amell stars as Nathan Brown, a programmer who is uploaded into Lakeview.",
+      "The show holds an 87 percent critics' score on Rotten Tomatoes.",
+      "The series has a 7.7 IMDb score based on over 92 thousand ratings."
+    ],
+    "entities": {
+      "people": [
+        "Felipe Rangel",
+        "Greg Daniels",
+        "Robbie Amell",
+        "Andy Allo",
+        "Nathan Brown"
+      ],
+      "titles": [
+        "Upload",
+        "The Expanse",
+        "Blade Runner 2099",
+        "Black Mirror",
+        "Silo",
+        "The Office",
+        "Parks and Recreation",
+        "The Paper",
+        "Fallout",
+        "Pluribus",
+        "Alien: Earth",
+        "Stranger Things"
+      ]
+    },
+    "keywords": [
+      "Upload Prime Video series",
+      "Greg Daniels sci-fi show",
+      "Robbie Amell Lakeview",
+      "Upload 29 episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/allegra-edwards-in-upload.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video Sci-Fi Comedy Upload Delivers Worldbuilding Masterclass Across 29 Episodes",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 13:30:18 GMT"
   }
 };
