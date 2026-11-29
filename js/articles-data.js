@@ -280870,5 +280870,403 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T03:52:08Z"
+  },
+  "1ngldl2": {
+    "id": "1ngldl2",
+    "type": "news",
+    "headline": "Ramayana Day 24 Box Office: Nitesh Tiwari's Epic Crosses Rs 1,814 Crore Worldwide",
+    "dek": "The Bollywood epic Ramayana: Part 1 witnessed a notable weekend surge on Day 24 in cinemas, approaching Rs 1,815 crore globally while producer Namit Malhotra dismissed loss rumours and confirmed a Diwali 2028 release for the sequel.",
+    "body": [
+      {
+        "h": "Box Office Momentum on Day 24",
+        "p": [
+          "Nitesh Tiwari’s directorial venture Ramayana demonstrated unexpected resilience during its fourth week in cinemas. Rather than slipping into a sharper decline as the fourth weekend commenced, the big-budget Bollywood epic picked up significant momentum on Saturday, driving its cumulative worldwide figures closer to the milestone Rs 1,850 crore range.",
+          "According to data from Sacnilk, the feature pulled in Rs 14.65 crore nett in India across 7,028 shows on its twenty-fourth day. This translated to a substantial 73.4 per cent jump compared to the Rs 8.45 crore net recorded on Friday, offering a welcome financial boost to the theatrical run."
+        ]
+      },
+      {
+        "h": "Breakdown of Domestic and Overseas Earnings",
+        "p": [
+          "The latest figures push the film's total India net collection to Rs 1,015.20 crore, while the domestic gross stands at Rs 1,212.55 crore. When combined with an overseas gross of Rs 602 crore, the worldwide collection reaches an impressive Rs 1,814.55 crore after 24 days in theatres.",
+          "International markets currently account for 33.2 per cent of the global gross, whereas India contributes the remaining 66.8 per cent. The overseas sector alone maintained steady contributions, bringing in Rs 7 crore on Day 24 alone."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "The Hindi version continued to drive the majority of the domestic earnings on Saturday, securing Rs 9.50 crore from 5,252 shows and accounting for nearly 65 per cent of the day's total domestic intake. Regional versions also added healthy sums, with Tamil contributing Rs 1.90 crore and Malayalam following closely at Rs 1.60 crore.",
+          "Additionally, the Kannada version brought in Rs 1.40 crore on Day 24, while the Telugu version added another Rs 25 lakh. Overall cumulative domestic net collections show Hindi leading significantly at Rs 767.15 crore, followed by Kannada at Rs 81.30 crore, Telugu at Rs 58.30 crore, Malayalam at Rs 55.90 crore, and Tamil at Rs 52.55 crore."
+        ]
+      },
+      {
+        "h": "Weekly Trajectory and Box Office History",
+        "p": [
+          "A closer analysis of the theatrical run reveals that the production had to work hard to sustain its momentum through successive weeks. The feature opened strongly, collecting Rs 564.60 crore net during its first eight days in cinemas.",
+          "Subsequent weeks saw expected drops, with the second week bringing in Rs 299.15 crore representing a 47 per cent decrease, and the third week dropping another 57.1 per cent to collect Rs 128.35 crore. The first two days of the fourth week added Rs 23.10 crore net before Saturday's jump provided relief."
+        ]
+      },
+      {
+        "h": "Producer Namit Malhotra Responds to Budget and Loss Claims",
+        "p": [
+          "Amidst the massive box office figures, discussions regarding the project's reported combined budget of Rs 4,000 crore have persisted. Producer Namit Malhotra firmly rejected speculations that the venture is heading toward financial losses.",
+          "During an interview with DD News, Malhotra defended the high spending, which included substantial marketing costs, and criticized detractors for lacking understanding of industry business dynamics. He credited Lord Ram's blessing for the venture remaining profitable."
+        ]
+      },
+      {
+        "h": "Sequel Announcement and Future Plans",
+        "p": [
+          "Capitalising on the strong audience reception and high anticipation for the continuation of the story, Malhotra confirmed that the team is actively preparing for the second instalment. The producer stated that Part 2 is slated for a Diwali 2028 release and promises an even larger undertaking.",
+          "Starring Ranbir Kapoor, Sai Pallavi, Yash, and Ravi Dubey, the first chapter originally opened in theatres on November 5. With the ongoing theatrical run and future plans locked in, the cultural footprint of Tiwari's epic retelling remains prominent."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 reached a worldwide collection of Rs 1,814.55 crore after 24 days in cinemas following a strong Saturday surge in India. Producer Namit Malhotra rejected loss claims regarding the reported budget and confirmed that the sequel is planned for release in Diwali 2028."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 reached Rs 1,814.55 crore worldwide after 24 days in cinemas.",
+      "On Day 24, Ramayana collected Rs 14.65 crore nett in India across 7,028 shows.",
+      "Friday collections were Rs 8.45 crore, marking a 73.4 percent jump.",
+      "India net collection stands at Rs 1,015.20 crore.",
+      "Domestic gross has reached Rs 1,212.55 crore.",
+      "Overseas gross stands at Rs 602 crore.",
+      "Hindi version brought in Rs 9.50 crore from 5,252 shows on Day 24.",
+      "Tamil contributed Rs 1.90 crore on Day 24.",
+      "Malayalam contributed Rs 1.60 crore on Day 24.",
+      "Kannada contributed Rs 1.40 crore on Day 24.",
+      "Telugu version added Rs 25 lakh on Day 24.",
+      "Overseas business brought in Rs 7 crore on Day 24.",
+      "First week collected Rs 564.60 crore net.",
+      "Second week collected Rs 299.15 crore, a 47 percent drop.",
+      "Third week collected Rs 128.35 crore, a 57.1 percent drop.",
+      "First two days of the fourth week added Rs 23.10 crore net.",
+      "Hindi cumulative net collection is Rs 767.15 crore.",
+      "Kannada cumulative net collection is Rs 81.30 crore.",
+      "Telugu cumulative net collection is Rs 58.30 crore.",
+      "Malayalam cumulative net collection is Rs 55.90 crore.",
+      "Tamil cumulative net collection is Rs 52.55 crore.",
+      "Combined budget is reportedly Rs 4,000 crore.",
+      "Part 2 is planned for a Diwali 2028 release.",
+      "Starring Ranbir Kapoor, Sai Pallavi, Yash, and Ravi Dubey.",
+      "Released in theatres on November 5."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Ravi Dubey"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part 1 collection",
+      "Namit Malhotra Ramayana budget",
+      "Ramayana Day 24 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/ramayana-194134571-16x9_1.png?VersionId=ZySWBowz80srhwDawGYSbTr1Qif6XJE6",
+        "caption": "Ramayana Day 24 Box Office: Nitesh Tiwari's Epic Crosses Rs 1,814 Crore Worldwide",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 10:01:35 +0530"
+  },
+  "k400hj": {
+    "id": "k400hj",
+    "type": "news",
+    "headline": "Rishab Shetty Receives Best Actor Honour at IFFI 2026 for Kantara: A Legend - Chapter 1",
+    "dek": "Kannada actor and filmmaker Rishab Shetty secured the Silver Peacock for Best Actor at the 57th International Film Festival of India, receiving high praise from the jury for his captivating performance.",
+    "body": [
+      {
+        "h": "Major Victory at IFFI 2026",
+        "p": [
+          "Kannada star and filmmaker Rishab Shetty earned prestigious recognition at the 57th International Film Festival of India 2026, held in Goa. He was awarded the Silver Peacock for Best Actor (Male) during the closing ceremony of the multi-day cinematic event.",
+          "The accolade highlights his remarkable work in the mythological period drama film Kantara: A Legend - Chapter 1, which drew widespread attention throughout the international festival."
+        ]
+      },
+      {
+        "h": "Jury's Breathtaking Praise",
+        "p": [
+          "The international jury offered a special citation to accompany Rishab Shetty's Best Actor win. They specifically noted how the performer utilized his complete physicality and expressions to animate the character and convey complex emotions.",
+          "According to the jury panel, the portrayal went far beyond conventional acting to become an immersive experience. They described how the actor laughed, cried, and embodied a vast spectrum of feelings that resonated throughout the entire cinematic presentation."
+        ]
+      },
+      {
+        "h": "Special Mention for the Film",
+        "p": [
+          "In addition to the individual acting honour, Kantara: A Legend - Chapter 1 captured an official Special Mention from the International Jury at IFFI 2026. The judges highlighted the production's technical execution, compelling musical score, and unique narrative approach.",
+          "This dual recognition underscored the widespread impact of the Kannada period project on the global stage during the nine-day celebration of international cinema."
+        ]
+      },
+      {
+        "h": "Other Notable Festival Winners",
+        "p": [
+          "The closing ceremony of IFFI 2026 also announced several other major international and domestic winners. The French-Portuguese co-production Aquí, directed by Tiago Guedes, claimed the Golden Peacock for Best Film in the Main International Competition.",
+          "German filmmaker Volker Schlöndorff took home the Silver Peacock for Best Director for Visitation, while Maya O’Rourke won Best Actor (Female) for The Meltdown. Additional honours included the Special Jury Award for the Argentine film The River Train and the Best Debut Feature Film award for Bérenger Thouin."
+        ]
+      },
+      {
+        "h": "Indian Cinema Honours",
+        "p": [
+          "Domestic talent was also celebrated extensively at the Goa-based festival. Vishal Chaturvedi earned the Best Debut Director of an Indian Feature Film Award for his work on Hanuman Ansh.",
+          "Meanwhile, the Hindi docudrama series Made in India: A Titan Story triumphed in the Best Web Series (OTT) category, reflecting the growing diversification of recognized content."
+        ]
+      },
+      {
+        "h": "Upcoming Projects for Rishab Shetty",
+        "p": [
+          "Following his major festival success, Rishab Shetty has several high-profile cinematic ventures lined up for future release. He is slated to appear in Jai Hanuman, a project directed by HanuMan fame Prasanth Varma, where he will portray Lord Hanuman alongside co-star Rana Daggubati.",
+          "Additionally, the actor is set to lead the historical period drama The Pride of Bharat: Chhatrapati Shivaji Maharaj, which will be helmed by filmmaker Sandeep Singh."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rishab Shetty won the Silver Peacock for Best Actor at the 57th International Film Festival of India 2026 for his role in Kantara: A Legend - Chapter 1. The film also secured a Special Mention from the jury, while various other international and domestic titles were honoured during the nine-day event's closing ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "Rishab Shetty won the Silver Peacock for Best Actor (Male) at the 57th International Film Festival of India (IFFI) 2026 in Goa.",
+      "The award was given for his performance in Kantara: A Legend - Chapter 1.",
+      "Kantara: A Legend - Chapter 1 also received a Special Mention from the International Jury at IFFI 2026.",
+      "Aquí, directed by Tiago Guedes, won the Golden Peacock for Best Film.",
+      "Volker Schlöndorff won Best Director for Visitation.",
+      "Maya O’Rourke won Best Actor (Female) for The Meltdown.",
+      "The festival lasted for nine days.",
+      "Rishab Shetty is set to star in Jai Hanuman directed by Prasanth Varma and The Pride of Bharat: Chhatrapati Shivaji Maharaj directed by Sandeep Singh."
+    ],
+    "entities": {
+      "people": [
+        "Rishab Shetty",
+        "Tiago Guedes",
+        "Volker Schlöndorff",
+        "Maya O’Rourke",
+        "Bérenger Thouin",
+        "Vishal Chaturvedi",
+        "Prasanth Varma",
+        "Rana Daggubati",
+        "Sandeep Singh"
+      ],
+      "titles": [
+        "Kantara: A Legend - Chapter 1",
+        "Aquí",
+        "Visitation",
+        "The Meltdown",
+        "The River Train",
+        "The Golden Age",
+        "Hanuman Ansh",
+        "Made in India: A Titan Story",
+        "Jai Hanuman",
+        "HanuMan",
+        "The Pride of Bharat: Chhatrapati Shivaji Maharaj"
+      ]
+    },
+    "keywords": [
+      "Rishab Shetty Best Actor",
+      "IFFI 2026 winners",
+      "Kantara A Legend Chapter 1",
+      "Rishab Shetty IFFI award"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136259470,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rishab Shetty Receives Best Actor Honour at IFFI 2026 for Kantara: A Legend - Chapter 1",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T09:40:13+05:30"
+  },
+  "qapfgr": {
+    "id": "qapfgr",
+    "type": "news",
+    "headline": "Stephen Mulhern Opens Up About Childhood Trauma While Facing His Deepest Phobias in Accidental Tourist",
+    "dek": "The popular television host discusses how an incident from his youth in east London still affects him today as he takes on extreme challenges across Asia for an expanded three-part television series.",
+    "body": [
+      {
+        "h": "Uncovering Deep-Seated Insecurities",
+        "p": [
+          "Beneath the cheerful exterior that has established Stephen Mulhern as a familiar face on television screens sits a hidden layer of anxiety. Known for hosting popular programs like Catchphrase and Deal Or No Deal, the entertainer has long preferred the safety of home over unfamiliar environments. His extensive list of phobias includes heights, confined spaces, snakes, spiders, the ocean, and various animals.",
+          "Recognizing his reluctance to step outside his comfort zone, television duo Ant and Dec devised a plan to push him toward his limits. This intervention led to an acclaimed one-off documentary last year shot in South Korea, where the presenter sampled new cultures, foods, and emotional experiences."
+        ]
+      },
+      {
+        "h": "Expanding the Format Into a Three-Part Series",
+        "p": [
+          "Following the positive reception of the original special, the concept has now grown into a three-part travelogue. Producers and hosts Ant and Dec have dispatched Mulhern on an array of fresh challenges spanning across Bali, Vietnam, India, and returning to South Korea.",
+          "Throughout the journey, the team watches as the presenter confronts difficult trials. These range from spicy regional cuisine and exotic wildlife encounters to unusual local wellness treatments."
+        ]
+      },
+      {
+        "h": "The Lingering Shadow of Childhood Bullying",
+        "p": [
+          "Some of the presenter's most enduring anxieties trace back to a difficult period during his youth growing up in east London. He specifically recalls a distressing afternoon spent in West Ham Park at the hands of a local bully.",
+          "The tormentor commanded him to stand stationary in the middle of the park under the threat of physical violence if he attempted to leave. Trapped by fear, he stood frozen for roughly an hour and a half, an event that left an emotional mark he carries into adulthood."
+        ]
+      },
+      {
+        "h": "Confronting Heights and Wilderness in Bali",
+        "p": [
+          "The childhood memory resurfaced vividly during one of the most intense sequences of the new television project in Bali. While attempting to abseil down a 50-foot waterfall amidst roaring water, the host experienced a profound panic regarding his fear of heights.",
+          "Despite fearing for his safety during the descent, he managed to complete the task, labeling it a triumphant milestone. Later in the same region, he ventured into the jungle to face his aversion to wildlife, encountering a large python, catching eels, and visiting a temple populated by monkeys."
+        ]
+      },
+      {
+        "h": "Learning the Power of Refusal",
+        "p": [
+          "Beyond conquering physical phobias, the journey has prompted a shift in the presenter's personal boundaries. Having spent much of his life trying to please everyone around him, he has started realizing that bravery involves knowing when to decline certain requests.",
+          "During a stop at a spiritual retreat in Bali, staff introduced the prospect of a cleansing coffee enema. Refusing to go along with the procedure, he put his foot down and contacted Ant and Dec to register his frustration via a voicemail message."
+        ]
+      },
+      {
+        "h": "A Shift in Perspective",
+        "p": [
+          "That small act of standing his ground marked a notable turning point for someone who previously avoided conflict at all costs. Reflecting on the entire ordeal, he noted that he lacked the courage to say no before embarking on these extreme television experiments.",
+          "What initially felt like an elaborate practical joke at his expense ultimately transformed into a journey of self-discovery. He concluded that the unknown is far less intimidating once faced directly through a leap of faith."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Television presenter Stephen Mulhern discusses how a traumatic childhood bullying incident in east London continues to influence him while filming the expanded series Accidental Tourist. The show features him confronting various phobias across Bali, Vietnam, India, and South Korea under the direction of Ant and Dec. The program is scheduled to air on Tuesday 8 December on ITV1 and ITVX."
+        ]
+      }
+    ],
+    "facts": [
+      "Stephen Mulhern is 49 years old.",
+      "The bullying incident took place in West Ham Park in east London.",
+      "Accidental Tourist returns on Tuesday 8 December on ITV1 and ITVX.",
+      "The new series features challenges in Bali, Vietnam, India, and South Korea."
+    ],
+    "entities": {
+      "people": [
+        "Stephen Mulhern",
+        "Ant",
+        "Dec"
+      ],
+      "titles": [
+        "Accidental Tourist",
+        "Catchphrase",
+        "Deal Or No Deal"
+      ]
+    },
+    "keywords": [
+      "Stephen Mulhern Accidental Tourist",
+      "Stephen Mulhern childhood bully",
+      "Accidental Tourist ITV release date",
+      "Stephen Mulhern Ant and Dec"
+    ],
+    "images": [],
+    "published": "2026-11-29T04:52:51Z"
+  },
+  "1ckat13": {
+    "id": "1ckat13",
+    "type": "news",
+    "headline": "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu",
+    "dek": "Producer Namit Malhotra has revealed plans for an open-world video game based on the epic Ramayana, allowing players to soar with Jatayu and battle Ravana.",
+    "body": [
+      {
+        "h": "Bringing Epic Mythology to Interactive Gaming",
+        "p": [
+          "Producer Namit Malhotra has ambitious plans to transport the grand mythological world of Ramayana beyond traditional cinematic boundaries and directly into the interactive realm of video games. By drawing inspiration from the open-world mechanics famously associated with the GTA franchise, the creators aim to offer an engaging digital environment tailored for younger generations who prefer interactive media.",
+          "The upcoming interactive title is designed to function as both a source of entertainment and education. According to the producer, children will be able to immerse themselves fully in the legendary narrative, experiencing key mythological moments firsthand rather than merely observing them passively from a theater seat."
+        ]
+      },
+      {
+        "h": "Gameplay Features and Interactive Combat",
+        "p": [
+          "While specific details regarding the mechanics remain under wraps for now, early disclosures indicate that players will be given control over pivotal narrative scenarios. The interactive experience will specifically allow users to take flight alongside the mythical bird Jatayu and engage in direct combat encounters against the formidable antagonist Ravana.",
+          "This strategic vision relies heavily on first establishing audience familiarity and emotional investment through the theatrical feature. Once viewers build confidence and enjoyment within the cinematic universe, they can seamlessly transition into these active gaming sequences."
+        ]
+      },
+      {
+        "h": "Production Status and Future Reveals",
+        "p": [
+          "Industry updates confirm that the game is already in active production, though the creative team is holding back comprehensive announcements until an appropriate future date. Producer Namit Malhotra indicated that a more thorough breakdown of features, platform availability, and gameplay footage will be shared later.",
+          "The project forms a crucial cornerstone of a wider multimedia rollout. Rather than standing alone, the title is intended to complement the broader universe established by the film adaptations, creating a cohesive ecosystem of entertainment."
+        ]
+      },
+      {
+        "h": "Theatrical Success Driving Multimedia Expansion",
+        "p": [
+          "This major gaming announcement arrives while the cinematic predecessor continues an exceptionally strong box office run. Early estimates provided by Sacnilk indicate that Ramayana: Part 1 has successfully crossed the impressive milestone of Rs 1,000 crore net in India within a span of twenty-three days.",
+          "Furthermore, domestic gross collections for the feature have reached a massive Rs 1,195.10 crore. This robust financial performance has provided the necessary momentum and audience trust to greenlight expansive multi-format plans for the franchise."
+        ]
+      },
+      {
+        "h": "Building a Comprehensive Entertainment Universe",
+        "p": [
+          "The gaming venture is merely one component of a much larger strategy envisioned by Namit Malhotra to transform the epic into a sprawling multi-format entertainment property suitable for families and youth. Alongside the digital title, proposals include the development of theme parks, dedicated museums, and various animation projects.",
+          "This diverse approach highlights a modern paradigm in media production, where cinematic milestones act as anchors for interconnected experiences spanning physical attractions, interactive software, and animated storytelling."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Creative Leadership",
+        "p": [
+          "The underlying cinematic universe is steered by director Nitesh Tiwari, who brings together a prominent ensemble cast. Ranbir Kapoor takes on the mantle of Lord Rama, paired with Sai Pallavi as Sita, while Yash steps into the role of the powerful adversary Ravana.",
+          "Additional key cast members feature Sunny Deol as Hanuman and Ravi Dubey portraying Lakshman. The auditory landscape of the project is crafted through musical compositions by AR Rahman and Hans Zimmer, supported by Prime Focus Studios in association with Monster Mind Creations and international distribution by Sony Pictures Entertainment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Namit Malhotra has announced that an open-world video game based on Ramayana is currently in production, allowing younger audiences to fly with Jatayu and fight Ravana in a format similar to GTA. This interactive expansion follows the strong box office performance of Ramayana: Part 1, which crossed Rs 1,000 crore net in India after 23 days, and forms part of a broader strategy that includes theme parks, museums, and animation projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Namit Malhotra announced a GTA-style Ramayana video game featuring Jatayu and Ravana.",
+      "The video game is currently in production.",
+      "Ramayana: Part 1 crossed Rs 1,000 crore net in India after 23 days.",
+      "Domestic gross collection for Ramayana: Part 1 is reported at Rs 1,195.10 crore.",
+      "Ramayana: Part 1 is directed by Nitesh Tiwari.",
+      "Ranbir Kapoor stars as Lord Rama, Sai Pallavi as Sita, and Yash as Ravana.",
+      "Sunny Deol plays Hanuman and Ravi Dubey appears as Lakshman.",
+      "AR Rahman and Hans Zimmer composed the music for the film.",
+      "Prime Focus Studios is presenting the film in association with Monster Mind Creations.",
+      "Sony Pictures Entertainment is handling international distribution."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "AR Rahman",
+        "Hans Zimmer"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Namit Malhotra Ramayana game",
+      "Ramayana Part 1 box office",
+      "Nitesh Tiwari Ramayana film",
+      "Ranbir Kapoor Sai Pallavi Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/ramayanagtafeature-36271795924048.jpg",
+        "caption": "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 09:22:51 +0530"
   }
 };

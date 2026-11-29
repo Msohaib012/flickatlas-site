@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-11-29T03:52:17Z",
+  "generated": "2026-11-29T05:07:39Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 3
   },
   "today": {
-    "users": 17,
-    "pageviews": 17,
-    "sessions": 17,
-    "avg_session_seconds": 5.0
+    "users": 20,
+    "pageviews": 20,
+    "sessions": 20,
+    "avg_session_seconds": 4.9
   },
   "last7": {
-    "users": 255,
-    "pageviews": 321,
-    "sessions": 263,
-    "avg_session_seconds": 21.2
+    "users": 258,
+    "pageviews": 324,
+    "sessions": 266,
+    "avg_session_seconds": 23.7
   },
   "top_pages": [
     {
@@ -32,8 +32,8 @@
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 15,
-      "avg_time_seconds": 3.8
+      "views": 16,
+      "avg_time_seconds": 4.0
     },
     {
       "path": "/movie",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 247,
-      "users": 243
+      "sessions": 250,
+      "users": 246
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 6,
-      "users": 6
+      "sessions": 5,
+      "users": 5
     },
     {
       "source": "facebook.com",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 217
+      "users": 220
     },
     {
       "device": "mobile",
