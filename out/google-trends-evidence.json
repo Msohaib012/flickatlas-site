@@ -1,8 +1,880 @@
 {
  "source": "google-rss",
- "checked_at": "2026-11-29T07:02:39.264984Z",
+ "checked_at": "2026-11-29T08:59:38.848619Z",
  "status": "ok",
  "items": [
+  {
+   "q": "gta6 pc",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+     "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo"
+    },
+    {
+     "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+     "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update"
+    },
+    {
+     "title": "We Got GTA 6 Online Before GTA 6 Online",
+     "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online"
+    }
+   ]
+  },
+  {
+   "q": "italy",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Holders Italy edge out Czechs to reach Davis Cup final again",
+     "url": "https://www.reuters.com/sports/tennis/musetti-puts-italy-ahead-davis-cup-semi-final-2026-11-27/"
+    },
+    {
+     "title": "Musetti pulls off double duty, Italy claws into fourth straight Davis Cup final",
+     "url": "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf"
+    },
+    {
+     "title": "Volandri: “We were ready to die” for Italy win",
+     "url": "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori"
+    }
+   ]
+  },
+  {
+   "q": "el niño",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Super El Niño fuels cross-country December storm threatening more than 30 million",
+     "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
+    },
+    {
+     "title": "Gulf Coast Winter Outlook: What a Strong El Niño Could Mean for Rain, Snow and Severe Weather",
+     "url": "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562"
+    },
+    {
+     "title": "The 2026-2027 Winter Outlook: El Nino and its impacts on Virginia",
+     "url": "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia"
+    }
+   ]
+  },
+  {
+   "q": "aus vs eng",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "++[ TODAY] International cricket viewing guide: Australia vs. England Live Stream and broadcasters Ｏｎｌｉｎｅ (29 November 2026)",
+     "url": "https://www.tallahatchienews.ms/node/490248"
+    }
+   ]
+  },
+  {
+   "q": "ufc 335 fight card changes",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "UFC 335 Loses Main Card Fight to Injury 2 Weeks Before the Year's Last UFC Event",
+     "url": "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event"
+    },
+    {
+     "title": "Baisangur Susurkaev Withdraws From Damian Pinas Fight After Breaking Foot",
+     "url": "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-withdraws-damian-pinas-235534516.html"
+    },
+    {
+     "title": "UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury",
+     "url": "https://twaslnews1.twaslnews.com/8468352/"
+    }
+   ]
+  },
+  {
+   "q": "la perle gta 6",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T07:50:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Where to find Auntie's Place in La Perle in GTA 6",
+     "url": "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/"
+    },
+    {
+     "title": "Grand Theft Auto 6: How to find Chapter 3’s free Pfister Growler",
+     "url": "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/"
+    },
+    {
+     "title": "How to Get the Pink Porsche in GTA 6 – Chapter 3 Missable",
+     "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/"
+    }
+   ]
+  },
+  {
+   "q": "weather winter storm warning",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T07:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "'Powerful and dynamic' storm brings wind, cold and snow to Colorado",
+     "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65"
+    },
+    {
+     "title": "Thousands without power in Denver as winter storm brings winds, snow",
+     "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/"
+    },
+    {
+     "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
+     "url": "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/"
+    }
+   ]
+  },
+  {
+   "q": "waipahu vs kapaa",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T07:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Hawaii Division I Championship Live Online Waipahu vs Kapa'a Live",
+     "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2184799"
+    },
+    {
+     "title": "Waipahu vs. Kapaa in D1 Football State Championship",
+     "url": "https://www.kitv.com/sports/high-school/waipahu-vs-kapaa-in-d1-football-state-championship/video_8ae21bab-8ec6-5a1e-8859-9021cc3fcb07.html"
+    },
+    {
+     "title": "FOOTBALL~ Waipahu vs Kapa'a football live updates! Score, highlights, analysis",
+     "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028"
+    }
+   ]
+  },
+  {
+   "q": "alexandra daddario",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T07:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)",
+     "url": "https://people.com/alexandra-daddario-says-becoming-a-mom-helped-her-connect-with-infertility-storyline-in-hershey-exclusive-12276932"
+    },
+    {
+     "title": "Alexandra Daddario Had To Wear Lots Of Corsets In Hershey, But It Was ‘Fantastic’",
+     "url": "https://www.cinemablend.com/movies/alexandra-daddario-wear-corsets-hershey-fantastic"
+    },
+    {
+     "title": "Alexandra Daddario explains why Hershey storyline is 'heartbreaking'",
+     "url": "https://uk.news.yahoo.com/alexandra-daddario-explains-why-hershey-020000727.html"
+    }
+   ]
+  },
+  {
+   "q": "blake lively",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-11-29T07:10:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity",
+     "url": "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html"
+    },
+    {
+     "title": "Blake Lively's Latest 'Date Night' Post Has People Questioning Whether Ryan Reynolds Was Even There",
+     "url": "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors"
+    },
+    {
+     "title": "Blake Lively fans spot alarming detail in her date night selfie with husband Ryan Reynolds: 'That is not him!'",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16309365/Blake-Lively-alarming-date-night-selfie-Ryan-Reynolds.html"
+    }
+   ]
+  },
+  {
+   "q": "joel davies",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Australia England Cricket",
+     "url": "https://www.chronicle-tribune.com/sports/wire/australia-england-cricket/image_51d63f10-8598-552e-bfc8-0e8527897c18.html"
+    },
+    {
+     "title": "Australia England Cricket",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/australia-england-cricket/image_d867b503-2e5c-5f1b-a1e0-d260ef71d5e6.html"
+    },
+    {
+     "title": "Australia England Cricket",
+     "url": "https://www.chronicle-tribune.com/sports/wire/australia-england-cricket/image_9eb48b65-faef-5ed2-a724-1ea599a663e0.html"
+    }
+   ]
+  },
+  {
+   "q": "সংবাদ",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "করাচিতে ছয়তলা ভবন ধসে নিহত ৬, নিখোঁজ বহু: ১৬ কর্মকর্তাকে বরখাস্তের নির্দেশ",
+     "url": "https://www.deshebideshe.com/464238/six-storey-building-collapses-in-karachi/"
+    },
+    {
+     "title": "পাকিস্তানে ভবনধসে নিহতের সংখ্যা বেড়ে ১৫ | আন্তর্জাতিক | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+     "url": "https://www.bssnews.net/bangla/international/364855"
+    },
+    {
+     "title": "পাকিস্তানকে ২৫ কোটি ডলার দিচ্ছে এডিবি",
+     "url": "https://www.kalerkantho.com/online/world/2026/11/27/1773555"
+    }
+   ]
+  },
+  {
+   "q": "england vs australia",
+   "traffic": "100000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Australia vs England LIVE: Fourth T20, SCG, Sydney - cricket score, commentary & updates",
+     "url": "https://www.bbc.com/sport/cricket/live/cgjxe8l7w43t"
+    },
+    {
+     "title": "Australia v England: fourth men’s Twenty20 cricket international – live",
+     "url": "https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live"
+    },
+    {
+     "title": "England bat first; Johnson returns for Australia among three changes",
+     "url": "https://www.espn.in/cricket/story/_/id/50630578/england-bat-first-spencer-johnson-returns-australia-three-changes"
+    }
+   ]
+  },
+  {
+   "q": "eng vs aus",
+   "traffic": "50000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "WA 159 vs ENG 251 (Lance Morris 0(9) ) | Western Australia vs England, Tour Match, England tour of Australia, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/178111/wa-vs-eng-tour-match-england-tour-of-australia-2026"
+    },
+    {
+     "title": "Australia vs England, AUS vs ENG 3rd T20I Live Score",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/australia-vs-england-aus-vs-eng-live-score-3rd-t20i-updates-commentary/liveblog/136215541.cms"
+    },
+    {
+     "title": "Australia Vs England 4th T20I LIVE Score: Follow Scorecard & Match Updates From Sydney",
+     "url": "https://www.news18.com/cricket/australia-vs-england-4th-t20i-live-score-follow-scorecard-match-updates-from-sydney-liveblog-ws-l-10445446.html"
+    }
+   ]
+  },
+  {
+   "q": "eng बनाम aus",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:20:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ऑस्ट्रेलिया की धरती पर ओवरटन का कहर, कंगारू टीम के नाम दर्ज हुआ शर्मनाक रिकॉर्ड, इंग्लैंड ने बनाई लीड",
+     "url": "https://www.indiatv.in/sports/cricket/jamie-overton-takes-5-for-12-as-australia-record-their-lowest-t20i-score-at-home-eng-vs-aus-3rd-t20i-2026-11-27-1256845"
+    },
+    {
+     "title": "निखिल चौधरीः बर्थडे मनाने गए थे, कोविड में फंसे और फिर ऑस्ट्रेलिया के स्टार ऑलराउंडर बन गए",
+     "url": "https://www.bbc.com/hindi/articles/ckqx54qeew3zo"
+    },
+    {
+     "title": "AUS vs ENG: जेमी ओवरटन के 'पंजे' ने खोल दी ऑस्ट्रेलिया की कलई, 108 रनों पर ढेर हुई टीम",
+     "url": "https://www.jagran.com/cricket/headlines-aus-vs-eng-3rd-t20i-jamie-overton-5-wicket-haul-australian-cricket-team-all-out-108-40450283.html"
+    }
+   ]
+  },
+  {
+   "q": "मन की बात कार्यक्रम",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:20:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Mann Ki Baat: नशामुक्त युवा से लेकर भारतीय कला की वैश्विक पहचान तक, पीएम मोदी के संबोधन की 10 बड़ी बातें",
+     "url": "https://navbharatlive.com/india/mann-ki-baat-pm-modi-10-big-points-nasha-mukt-yuva-indian-art-global-recognition-ags10"
+    },
+    {
+     "title": "नशे को कहें ना, फिट रहें: 'विकसित भारत' के लिए 'मन की बात' में पीएम मोदी का संदेश",
+     "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-s-mann-ki-baat-140th-episode-with-the-nation"
+    },
+    {
+     "title": "Mann Ki Baat 29-11-2026",
+     "url": "https://www.bjp.org/hi/mann-ki-baat-29-11-2026"
+    }
+   ]
+  },
+  {
+   "q": "england cricket team vs australia national cricket team match scorecard",
+   "traffic": "50000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "AUS vs ENG, 3rd T20I, England tour of Australia, 2026 - Commentary",
+     "url": "https://m.cricbuzz.com/live-cricket-scores/151352/vs-australia-2026-11-27-the-gabba"
+    },
+    {
+     "title": "Jamie Overton runs riot with five-wicket haul as Australia register lowest-ever home T20I total",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/jamie-overton-runs-riot-with-five-wicket-haul-as-australia-register-lowest-ever-home-t20i-total/articleshow/136218444.cms"
+    },
+    {
+     "title": "Australia Vs England Highlights, 3rd T20I: ENG Take 2-1 Lead In Brisbane",
+     "url": "https://www.news18.com/cricket/australia-vs-england-live-score-3rd-t20-commentary-timeline-aus-eng-2026-brisbane-liveblog-10443335.html"
+    }
+   ]
+  },
+  {
+   "q": "lottery sambad today",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Nagaland Dear Lucky Saturday Lottery Result, Today 8 PM: Rs 1 Crore Jackpot Winner and Full List of Winning Numbers",
+     "url": "https://newsable.asianetnews.com/india/nagaland-dear-lucky-saturday-lottery-result-today-8-pm-rs-1-crore-jackpot-winner-and-full-list-of-winning-numbers-articleshow-od2a70i"
+    },
+    {
+     "title": "Nagaland Dear Lottery Result Today 27.11.2026 1 PM 6 PM 8 PM | Lottery Sambad LIVE: Full Winners List Here",
+     "url": "https://www.goodreturns.in/news/nagaland-dear-lottery-result-today-27-11-2026-1-pm-6-pm-8-pm-lottery-sambad-live-full-winners-list-1550133.html"
+    },
+    {
+     "title": "Nagaland State Lottery Sambad Dear Star Thursday result for November 26, 2026",
+     "url": "https://www.easternmirrornagaland.com/nagaland-state-lottery-sambad-dear-star-thursday-result-for-november-26-2026"
+    }
+   ]
+  },
+  {
+   "q": "pak a vs sl a",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T07:50:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "SLA vs INDA, 1st Semi-Final (A1 v B2), ACC Men's Asia Cup Rising Stars 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/177210/inda-vs-sla-1st-semi-final-a1-v-b2-acc-mens-asia-cup-rising-stars-2026"
+    },
+    {
+     "title": "Sri Lanka A defeat India A by 8 wickets to enter Asia Cup Rising Stars final",
+     "url": "https://newsonair.gov.in/sri-lanka-a-defeat-india-a-by-8-wickets-to-enter-asia-cup-rising-stars-final/"
+    },
+    {
+     "title": "'One bad day for us': Tilak Varma admits India A's bowling let them down after Sri Lanka A's stunning cha",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/one-bad-day-for-us-tilak-varma-admits-india-as-bowling-let-them-down-after-sri-lanka-as-stunning-chase/articleshow/136200806.cms"
+    }
+   ]
+  },
+  {
+   "q": "lottery sambad live",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-29T07:50:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Sikkim State Lottery Results Today - 28th November, 2026 - Sikkim Lottery Sambad Result Live Update",
+     "url": "https://www.sentinelassam.com/north-east-india-news/sikkim-news/sikkim-state-lottery-results-today-28th-november-2026-sikkim-lottery-sambad-result-live-update"
+    },
+    {
+     "title": "Nagaland Dear Lucky Saturday Lottery Result, Today 8 PM: Rs 1 Crore Jackpot Winner and Full List of Winning Numbers",
+     "url": "https://newsable.asianetnews.com/india/nagaland-dear-lucky-saturday-lottery-result-today-8-pm-rs-1-crore-jackpot-winner-and-full-list-of-winning-numbers-articleshow-od2a70i"
+    },
+    {
+     "title": "Nagaland Dear Lottery Result Today 27.11.2026 1 PM 6 PM 8 PM | Lottery Sambad LIVE: Full Winners List Here",
+     "url": "https://www.goodreturns.in/news/nagaland-dear-lottery-result-today-27-11-2026-1-pm-6-pm-8-pm-lottery-sambad-live-full-winners-list-1550133.html"
+    }
+   ]
+  },
+  {
+   "q": "eng vs aus",
+   "traffic": "10000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "‘I’m good at slogging, not batting’ — how Aneurin Donald broke through",
+     "url": "https://www.thetimes.com/sport/cricket/article/england-t20-cricket-australia-aneurin-donald-wales-c095n0qdv"
+    },
+    {
+     "title": "Harry Brook keen to add to happy MCG memories when T20 series starts",
+     "url": "https://www.belfasttelegraph.co.uk/sport/cricket/harry-brook-keen-to-add-to-happy-mcg-memories-when-t20-series-starts/a/164832681.html"
+    },
+    {
+     "title": "Welsh slogger blasts England to crushing win over Australia",
+     "url": "https://www.telegraph.co.uk/cricket/2026/11/24/australia-vs-england-live-score-latest-updates-second-t20/"
+    }
+   ]
+  },
+  {
+   "q": "elizabeth holmes",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "The Guide #271: The strange success of You Can See Everything gives me hope for the future of risk-taking creatives",
+     "url": "https://www.theguardian.com/culture/2026/nov/27/the-strange-success-of-you-can-see-everything-gives-me-hope-for-the-future-of-risk-taking-creatives"
+    },
+    {
+     "title": "10 brilliant films and series to watch after You Can See Everything",
+     "url": "https://www.thetimes.com/culture/tv-radio/article/10-films-and-series-to-watch-after-you-can-see-everything-xt3jkh7qd"
+    },
+    {
+     "title": "You Can See Everything – a mind-bending odyssey that will leave you questioning what you see",
+     "url": "https://theconversation.com/you-can-see-everything-a-mind-bending-odyssey-that-will-leave-you-questioning-what-you-see-297326"
+    }
+   ]
+  },
+  {
+   "q": "artificial intelligence solving math problems",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+     "title": "You don’t need to grasp Riemann hypothesis to see what it means for future",
+     "url": "https://www.thetimes.com/comment/columnists/article/riemann-hypothesis-artificial-intelligence-pqn89prdk"
+    },
+    {
+     "title": "AI cracks maths. How did it advance so quickly and what's next?",
+     "url": "https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298"
+    }
+   ]
+  },
+  {
+   "q": "arsenal vs man city",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do"
+    },
+    {
+     "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+     "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut"
+    },
+    {
+     "title": "Arsenal vs Manchester City: Prediction, Tips and Odds | Premier League",
+     "url": "https://www.tntsports.co.uk/betting/tips/arsenal-vs-manchester-city-prediction-tips-and-odds-premier-league-29-11-26/"
+    }
+   ]
+  },
+  {
+   "q": "spain election",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+     "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world"
+    },
+    {
+     "title": "Why Spain's election is so important",
+     "url": "https://www.bbc.co.uk/news/videos/cke8905v712no"
+    },
+    {
+     "title": "Spain’s far right edges towards power as voters go to the polls",
+     "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "q": "liverpool vs everton",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:20:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Everton vs Liverpool: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cwm25mem27lnt"
+    },
+    {
+     "title": "Everton v Liverpool: Merseyside derby team news",
+     "url": "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+    },
+    {
+     "title": "Liverpool: Andoni Iraola previews Merseyside derby against Everton",
+     "url": "https://www.skysports.com/football/video/13617207/liverpool-andoni-iraola-previews-merseyside-derby-against-everton"
+    }
+   ]
+  },
+  {
+   "q": "physical activity",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:20:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "One type of physical activity is linked to a 20% higher dementia risk",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm"
+    },
+    {
+     "title": "Your job could be raising your dementia risk, even if it keeps you active: study",
+     "url": "https://nypost.com/2026/11/27/health/your-manual-labor-job-could-be-raising-your-dementia-risk/"
+    },
+    {
+     "title": "Not All Physical Activity Protects Against Dementia, Study Finds",
+     "url": "https://health.yahoo.com/conditions/neurological/articles/not-physical-activity-protects-against-181428514.html"
+    }
+   ]
+  },
+  {
+   "q": "formby",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:10:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Breaking News: Formby Village cordoned off following reports of multiple stabbings",
+     "url": "https://www.formbybubble.com/single-post/breaking-news-formby-village-cordoned-off-following-reports-of-multiple-stabbings"
+    },
+    {
+     "title": "Police Investigate Serious Stabbing Reports in Formby Village",
+     "url": "https://demokratis.co.id/en/formby-village-stabbing-police-investigation"
+    },
+    {
+     "title": "Police Cordon Formby Village After Reported Street Violence",
+     "url": "https://cwibc.co.id/en/formby-village-police-cordon"
+    }
+   ]
+  },
+  {
+   "q": "ageing",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:10:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Age before abs, China zoo lets viral leopard Pan Baobao keep his curves",
+     "url": "https://www.malaymail.com/news/life/2026/11/29/age-before-abs-china-zoo-lets-viral-leopard-pan-baobao-keep-his-curves/245189"
+    },
+    {
+     "title": "Tubby leopard that resembles a Disney character is too old to diet at 19",
+     "url": "https://metro.co.uk/2026/11/27/tubby-leopard-resembles-a-disney-character-old-diet-19-29824664/"
+    },
+    {
+     "title": "China’s Chubby Leopard Gets a Retirement Plan: No More Dieting for Pan Baobao",
+     "url": "https://timesofindia.indiatimes.com/short-videos/briefs/chinas-chubby-leopard-gets-a-retirement-plan-no-more-dieting-for-pan-baobao/videoshow/136197508.cms"
+    }
+   ]
+  },
+  {
+   "q": "teachers pensions administrator change problems",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-29T08:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+     "url": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
+    },
+    {
+     "title": "DfE Teachers Pension Scheme Payments 2026-2027",
+     "url": "https://casrai.org/news/dfe-teachers-pension-scheme-employer-contributions-payments-2026-2027"
+    },
+    {
+     "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+     "url": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
+    }
+   ]
+  },
+  {
+   "q": "home alone",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T08:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "‘Home Alone’ Reboot in the Works at Disney from Macaulay Culkin, Seth Rogen and Evan Goldberg",
+     "url": "https://variety.com/2026/film/news/home-alone-reboot-disney-macaulay-culkin-seth-rogen-1236954344/"
+    },
+    {
+     "title": "‘Home Alone’ Sequel With Macaulay Culkin In Early Works With Seth Rogen & Evan Goldberg Writing & Producing",
+     "url": "https://deadline.com/2026/11/home-alone-macaulay-culkin-seth-rogen-evan-goldberg-1237230258/"
+    },
+    {
+     "title": "Macaulay Culkin confirms he’s returning for another ‘Home Alone’ movie",
+     "url": "https://www.wmur.com/article/macaulay-culkin-home-alone-sequel/74550285"
+    }
+   ]
+  },
+  {
+   "q": "eng vs aus",
+   "traffic": "20000+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'Speechless': Poms go NUCLEAR as 151-run demolition hands Aussies record-breaking blow",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-england-second-t20i-match-report-and-final-scores-who-won-aneurin-donald-phil-salt/1hi2ohfb23wjv1pyoeresrgy11"
+    },
+    {
+     "title": "Unsung hero as Poms rocked; 'never seen before' Aussies stun",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/aussies-out-to-bounce-back-from-week-of-turmoil-as-vics-star-makes-debut-live/1u2owpxxgjcd1zuwy7eknucbc"
+    },
+    {
+     "title": "Poms put to sword as Aussies strike early in hope of ending grim 13-year T20 drought",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-england-third-t20i-live-scores-and-blog-match-updates-team-changes/13762tk9k18ni1ariqe2u2jp4g"
+    }
+   ]
+  },
+  {
+   "q": "bbl",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T08:30:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Star’s vow to new BBL teammates after cocaine suspension",
+     "url": "https://www.nine.com.au/sport/cricket/bbl-news-melbourne-renegades-sign-chris-lynn-cocaine-suspension-20261126-p61hlr.html"
+    },
+    {
+     "title": "Renegades land Big Bash coup as great joins roster for BBL|16",
+     "url": "https://www.cricket.com.au/news/4613022/chris-lynn-signs-with-melbourne-renegades-big-bash-leagues-2026-2027-adelaide-strikers-tim-paine-bbl16"
+    },
+    {
+     "title": "‘D**khead’: BBL great on drugs ban",
+     "url": "https://www.theaustralian.com.au/sport/cricket/one-poor-decision-chris-lynn-addresses-drug-ban-ahead-of-melbourne-renegades-season/news-story/decdde93fa5eacc5576b0c2c956a5547"
+    }
+   ]
+  },
+  {
+   "q": "queensland police surfers paradise charges",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T08:10:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "13th person charged over alleged group bashing during Gold Coast schoolies",
+     "url": "https://www.abc.net.au/news/2026-11-29/thirteenth-person-charged-gold-coast-schoolies-alleged-bashing/107439826"
+    },
+    {
+     "title": "Update 3: Grievous Bodily Harm, Surfers Paradise",
+     "url": "https://mypolice.qld.gov.au/news/2026/11/27/update-3-grievous-bodily-harm-surfers-paradise/"
+    },
+    {
+     "title": "New charges amid explosive fresh claims over how Schoolies bashing allegedly started",
+     "url": "https://www.couriermail.com.au/truecrimeaustralia/police-courts-qld/12th-teen-charged-after-brutal-gold-coast-schoolies-attack-leaves-boy-fighting-for-life/news-story/f66df0319873dfbc61a193ea08b9b2cf"
+    }
+   ]
+  },
+  {
+   "q": "artificial intelligence solving math problems",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T08:10:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+     "title": "Anthropic Mathematician Claims to Have Solved Math’s Most Famous Problem",
+     "url": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html"
+    },
+    {
+     "title": "More or Less | Has AI solved the Riemann Hypothesis?",
+     "url": "https://www.bbc.com/audio/play/w3ct999r"
+    }
+   ]
+  },
+  {
+   "q": "ombudsman horse",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T07:50:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Ombudsman signs off in style with first success for Godolphin in Japan Cup",
+     "url": "https://www.racingpost.com/news/reports/ombudsman-signs-off-in-style-with-first-success-for-godolphin-in-japan-cup-aF6ry0Q3vmg4/"
+    },
+    {
+     "title": "Japan Cup results and replay – (Ombudsman) 2026",
+     "url": "https://www.justhorseracing.com.au/fields-results/results/japan-cup-results-and-replay-ombudsman-2026/916387"
+    },
+    {
+     "title": "Ombudsman primed for Japan Cup swansong",
+     "url": "https://www.racing.com/news/2026/11/28/news-international-ombudsman-swansong"
+    }
+   ]
+  },
+  {
+   "q": "queensland police news",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T07:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Five dead, multiple people in hospital after three horror crashes across Qld",
+     "url": "https://www.abc.net.au/news/2026-11-29/multiple-dead-in-qld-horror-crashes/107439554"
+    },
+    {
+     "title": "Watch 9News Latest Stories - Season 2026 - Four teenagers among seven killed in deadliest day on Queensland roads",
+     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx1k3q8900040hmxrjpzp1wb"
+    },
+    {
+     "title": "Four teens killed, girl fights for life after horror crash",
+     "url": "https://www.couriermail.com.au/news/emergency-services/four-critical-after-lockyer-valley-crash/news-story/39940ac66040aee30e8fed0d6da5dda9"
+    }
+   ]
+  },
+  {
+   "q": "woman falls at harry styles concert",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T07:40:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Footage emerges of woman’s horrifying balcony plunge at Harry Styles concert",
+     "url": "https://www.heraldsun.com.au/news/victoria/woman-in-stable-condition-after-falling-from-stands-at-harry-styles-gig-at-marvel-stadium/news-story/a07920e8e7e9de020afe32e91bf990c0"
+    },
+    {
+     "title": "Harry Styles fan hospitalised after horror fall at Melbourne concert",
+     "url": "https://7news.com.au/news/vic/harry-styles-fan-hospitalised-after-horror-fall-at-melbourne-concert-c-23227625"
+    },
+    {
+     "title": "‘Horrifying’: Woman injured after falling off second-tier balcony at Harry Styles’ Melbourne concert",
+     "url": "https://www.news24.com.au/news/local/knew-it-was-bad-woman-stable-after-falling-backwards-over-secondtier-balcony-at-harry-styles-marvel-stadium-concert/news-story/6659944292d64246359c7662abafa1fa"
+    }
+   ]
+  },
+  {
+   "q": "data center",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T07:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Lee vows to make AI data centers driving force of regional development as GS breaks ground on Gangwon facility",
+     "url": "https://www.koreajoongangdaily.com/korea/lee-vows-to-make-ai-data-centers-driving-force-of-regional-development-as-gs-breaks-ground-on-gangwon-facility/12995359"
+    },
+    {
+     "title": "Amazon and South Korea are building a massive artificial intelligence centre",
+     "url": "https://ukrmedia.news/en/science-tech/amazon-sk-group-data-tsentr-ulsan/"
+    },
+    {
+     "title": "Korea breaks ground on GS's 2.4 GW AI data center in Donghae",
+     "url": "https://mlq.ai/news/korea-breaks-ground-on-gss-24-gw-ai-data-center-in-donghae/"
+    }
+   ]
+  },
+  {
+   "q": "albania",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-29T07:00:00Z",
+   "observed_at": "2026-11-29T08:59:38.848619Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Thousands clash with police in Tirana demanding Albanian PM Edi Rama resign",
+     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx1kj92k001q0hlegf6215fc"
+    },
+    {
+     "title": "Student-led protest against PM turns violent in Albania",
+     "url": "https://www.canberratimes.com.au/story/9399902/student-led-protest-against-pm-turns-violent-in-albania/"
+    },
+    {
+     "title": "Police officer set on fire during Albania protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests"
+    }
+   ]
+  },
   {
    "q": "arsenal vs man city",
    "traffic": "200+",
@@ -1270,873 +2142,6 @@
     {
      "title": "DV 186/8 (20) vs MIE 186/4 (Mujeeb Ur Rahman 5(2) Khuzaima Tanveer 14(5)) | Desert Vipers vs MI Emirates, 9th Match, International League T20 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & C",
      "url": "https://www.cricbuzz.com/live-cricket-scores/175290/dv-vs-mie-9th-match-ilt20-026"
-    }
-   ]
-  },
-  {
-   "q": "raf lakenheath",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T04:20:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "US military repelled drones at RAF base",
-     "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1"
-    },
-    {
-     "title": "Drones ‘swarmed’ US army base at RAF Lakenheath in Suffolk in November",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
-    },
-    {
-     "title": "US defended RAF base against drone attack",
-     "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/"
-    }
-   ]
-  },
-  {
-   "q": "kelly osbourne",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T04:20:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
-     "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/"
-    },
-    {
-     "title": "Kelly Osbourne Makes Rare Comment About Why She and Sid Wilson Split, Says the Relationship ‘Wasn’t Healthy’",
-     "url": "https://people.com/kelly-osbourne-reveals-why-she-split-from-sid-wilson-rare-relationship-comment-12284803"
-    },
-    {
-     "title": "Kelly Osbourne Shares Brief Comment About Why She & Fiance Sid Wilson Broke Up",
-     "url": "https://www.imdb.com/it/news/ni66131636/?ref_=nwc_art_perm"
-    }
-   ]
-  },
-  {
-   "q": "prince harry, duke of sussex",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T03:50:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'Harry meets King' and 'Plea to vax kids'",
-     "url": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o"
-    },
-    {
-     "title": "Prince Harry ‘saw King Charles at Balmoral last month’",
-     "url": "https://www.thetimes.com/uk/royal-family/article/prince-harry-king-charles-meeting-balmoral-z2wrfmtmw"
-    },
-    {
-     "title": "King Charles invites Prince Harry to secret Balmoral summit in bid to stay on ‘good terms’",
-     "url": "https://www.telegraph.co.uk/news/2026/11/28/king-charles-invites-prince-harry-to-secret-balmoral-summit/"
-    }
-   ]
-  },
-  {
-   "q": "i",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T03:00:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Opinion | My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.",
-     "url": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html"
-    },
-    {
-     "title": "New docu-play 'Here There Are Blueberries' makes its way to Broadway",
-     "url": "https://ny1.com/nyc/all-boroughs/on-stage-episodes/2026/11/21/new-docu-play-here-there-are-blueberries-makes-its-way-to-broadway"
-    },
-    {
-     "title": "\"Here There Are Blueberries\" Presented by Three Bone Theatre",
-     "url": "https://www.wfae.org/community-calendar/event/here-there-are-blueberries-presented-by-three-bone-theatre-19-11-2026-14-06-35"
-    }
-   ]
-  },
-  {
-   "q": "restaurant",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-     "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
-    },
-    {
-     "title": "Meta's Muse has launched in the UK. I found it helpful but awkward",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o"
-    },
-    {
-     "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-     "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
-    }
-   ]
-  },
-  {
-   "q": "fortnite",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed",
-     "url": "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/"
-    },
-    {
-     "title": "Fortnite's Out of Time Chapter Finale Event Takes Place December 5",
-     "url": "https://bleedingcool.com/games/fortnites-out-of-time-chapter-finale-event-takes-place-december-5/"
-    },
-    {
-     "title": "When Is The Next Fortnite Live Event? C8 Ending Event",
-     "url": "https://www.hotspawn.com/fortnite/news/when-is-c8-next-fortnite-live-event"
-    }
-   ]
-  },
-  {
-   "q": "xbox game pass",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T02:00:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Xbox Game Pass: All Games Coming Soon In December 2026",
-     "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-december-2026"
-    },
-    {
-     "title": "Game Pass Late November: MOTORSLICE, Arkheron and More",
-     "url": "https://godisageek.com/2026/11/game-pass-november-games-motorslice-arkheron/"
-    },
-    {
-     "title": "Game Pass closes November with action, parkour and long-range shots",
-     "url": "https://foro3d.com/en/2026/noviembre/game-pass-cierra-noviembre-con-accion-parkour-y-tiros-de-largo-alcance.html"
-    }
-   ]
-  },
-  {
-   "q": "bbc strictly come dancing",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T01:50:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Strictly’s latest challenge is a recipe for disaster – and television gold",
-     "url": "https://www.telegraph.co.uk/tv/2026/11/28/strictly-come-dancing-saturday-recap/"
-    },
-    {
-     "title": "Strictly star tells celeb partner 'you ruined it' during Instant Dance challenge chaos",
-     "url": "https://www.express.co.uk/showbiz/tv-radio/2270128/strictly-star-tells-celeb-partner"
-    },
-    {
-     "title": "Strictly Come Dancing 2026 scores from week 10 - see who topped the leaderboard",
-     "url": "https://www.chelmsfordcitynews.co.uk/news/national/uk-today/26771992.strictly-come-dancing-2026---week-10-scores-leaderboard/"
-    }
-   ]
-  },
-  {
-   "q": "super el niño",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T01:40:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Meteorologists warn super El Niño is about to have dramatic shift",
-     "url": "https://www.independent.co.uk/bulletin/news/super-el-nino-weather-pacific-atlantic-b3093248.html"
-    },
-    {
-     "title": "The ‘Godzilla’ El Niño that experts say could devastate vulnerable Britain",
-     "url": "https://www.telegraph.co.uk/news/2026/11/27/godzilla-el-nino-extreme-weather-britain-defence/"
-    },
-    {
-     "title": "Super El Niño 'morphs into a mega El Niño' - how will it affect the UK?",
-     "url": "https://metro.co.uk/2026/11/24/super-el-nino-morphed-a-mega-el-nino-scientists-warn-29815004/"
-    }
-   ]
-  },
-  {
-   "q": "quantum computing",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:40:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-    },
-    {
-     "title": "Can AI crack encryption?",
-     "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
-    },
-    {
-     "title": "AI on brink of making online security useless, mathematicians fear",
-     "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"
-    }
-   ]
-  },
-  {
-   "q": "mike love",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:30:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Mike Love, Beach Boys co-founder who co-wrote ‘Good Vibrations’ and ‘Wouldn’t It Be Nice,’ dies at 85",
-     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740"
-    },
-    {
-     "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
-     "url": "https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/"
-    },
-    {
-     "title": "Mike Love Dies: Beach Boys Co-Founder Who Sang & Wrote Era-Defining Hits Was 85",
-     "url": "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/"
-    }
-   ]
-  },
-  {
-   "q": "supercars championship",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:30:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Sunday starting grid: 2026 bp Adelaide Grand Final",
-     "url": "https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-sunday-starting-grid-race-start-time-pole-position-drivers"
-    },
-    {
-     "title": "Highlights: Race 2 2026 DUNLOP Super2 Series | 2026 bp Adelaide Grand Final",
-     "url": "https://www.supercars.com/videos/6408997518112/highlights:-race-2-2026-dunlop-super2-series-or-2026-bp-adelaide-grand-final"
-    },
-    {
-     "title": "Photo gallery: BP Adelaide Grand Final puts SA in the fast lane",
-     "url": "https://www.adelaidenow.com.au/lifestyle/social-photos/bp-grand-final-photo-gallery-from-adelaides-blockbuster-motorsport-event/image-gallery/c67995abc509e93f3447ec1a550c2500"
-    }
-   ]
-  },
-  {
-   "q": "doctor doom",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:30:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Doctor Doom Appears at WWE Survivor Series Ahead of Avengers: Doomsday",
-     "url": "https://sports.yahoo.com/wrestling/articles/doctor-doom-appears-wwe-survivor-033932918.html"
-    },
-    {
-     "title": "WWE x Marvel Signature Series Titles Available For $700",
-     "url": "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700/"
-    },
-    {
-     "title": "Doctor Doom Makes WWE Debut At Survivor Series: WarGame",
-     "url": "https://www.sacnilk.com/news/doctor-doom-makes-wwe-debut-at-survivor-series-wargame"
-    }
-   ]
-  },
-  {
-   "q": "london broncos",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:30:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "London Broncos appoint Mestrov as CEO",
-     "url": "https://www.nrl.com/news/2026/11/28/london-broncos-appoint-mestrov-as-ceo-for-return-to-super-league/"
-    },
-    {
-     "title": "Super League returnees London Broncos eye new venues and Australia-friendly KO times",
-     "url": "https://www.theguardian.com/sport/2026/nov/26/super-league-returnees-london-broncos-eye-new-venues-and-australia-friendly-ko-times-rugby-league"
-    },
-    {
-     "title": "Super League: London Broncos confirmed as 15th team for 2027 season after clubs voted in favour of motion",
-     "url": "https://www.skysports.com/rugby-league/news/13616443/super-league-london-broncos-confirmed-as-15th-team-for-2027-season-after-clubs-voted-in-favour-of-motion"
-    }
-   ]
-  },
-  {
-   "q": "oregon vs washington",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:20:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Oregon sees Big Ten title, CFP hopes dashed with 2OT loss to Washington",
-     "url": "https://www.espn.com.au/college-football/story/_/id/50629589/washington-stuns-oregon-stomps-ducks-big-ten-title-hopes"
-    },
-    {
-     "title": "Huskies spoil Oregon’s playoff hopes with double OT stunner",
-     "url": "https://www.seattletimes.com/sports/washington-huskies-football/washington-huskies-stun-oregon-with-wild-win-in-double-overtime/"
-    },
-    {
-     "title": "Raiola connects with Johnson for touchdown",
-     "url": "https://sports.yahoo.com/general/videos/raiola-connects-johnson-touchdown-030521011.html"
-    }
-   ]
-  },
-  {
-   "q": "richmond football club",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:20:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Top 10 to draft bargains: How best mates slid to AFL rivals after ‘tough’ year",
-     "url": "https://www.heraldsun.com.au/sport/afl/draft/noah-williams-on-being-drafted-to-richmond-and-sharing-the-moment-with-essendon-draftee-jack-pickett/news-story/0e81eb0434e698797f7b49d6894d87ee"
-    },
-    {
-     "title": "The AFL legend Richmond draftee admires",
-     "url": "https://www.richmondfc.com.au/news/2169431/the-afl-legend-richmond-draftee-admires"
-    },
-    {
-     "title": "“Created a monster”: How delisted rookie plans to prove Richmond wrong",
-     "url": "https://www.sen.com.au/news/2026/11/26/afl-news-richmond-rookie-list-steely-green-delisted-tiger"
-    }
-   ]
-  },
-  {
-   "q": "golden week fortnite",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:10:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "What Time Are Fortnite Treasure Hours Today? November 28 Start and End Times",
-     "url": "https://www.vice.com/en/article/fortnite-treasure-hours-november-28/"
-    },
-    {
-     "title": "Fortnite Pirate Shop token gets highest odds yet ahead of end of chapter event",
-     "url": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/"
-    },
-    {
-     "title": "Fortnite November 24 patch notes: Golden skins and new collabs",
-     "url": "https://www.thebiglead.com/fortnite-patch-notes-november-24-update/"
-    }
-   ]
-  },
-  {
-   "q": "nash morris",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:00:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Morris beats Vaughan to Super2 title in tense finale",
-     "url": "https://www.supercars.com/news/supercars-news-2026-super2-adelaide-race-2-report-nash-morris-lochie-dalton-crash-incident-video"
-    },
-    {
-     "title": "Teammate clash dumps Logan out of Super2 Series lead",
-     "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-super2-series-saturday-race-results-reuben-goodall-win/"
-    },
-    {
-     "title": "Why Tickford didn’t opt for team orders amid title fight",
-     "url": "https://www.v8sleuth.com.au/why-tickford-didnt-opt-for-team-orders-amid-title-fight/"
-    }
-   ]
-  },
-  {
-   "q": "alabama vs auburn",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-29T04:00:00Z",
-   "observed_at": "2026-11-29T05:07:27.106350Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
-     "url": "https://www.espn.com.au/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn"
-    },
-    {
-     "title": "Auburn stuns No. 6 Alabama in Iron Bowl: Tigers alter Crimson Tide's CFP outlook with upset",
-     "url": "https://www.cbssports.com/college-football/news/alabama-auburn-live-updates-score-iron-bowl-college-football-week-13-2026/live/"
-    },
-    {
-     "title": "Live updates: Kalen DeBoer speaks at press conference after losing Iron Bowl",
-     "url": "https://www.al.com/alabamafootball/2026/11/live-updates-kalen-deboer-speaks-at-press-conference-after-losing-iron-bowl.html"
-    }
-   ]
-  },
-  {
-   "q": "pascal siakam",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Pacers' Pascal Siakam: Struggles mightily in blowout loss",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/pacers-pascal-siakam-struggles-mightily-in-blowout-loss/"
-    },
-    {
-     "title": "Pascal Siakam struggles in loss to 76ers",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pascal-siakam-struggles-in-loss-to-76ers"
-    },
-    {
-     "title": "Pascal Siakam News: Struggles mightily in blowout loss",
-     "url": "https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330"
-    }
-   ]
-  },
-  {
-   "q": "boise state broncos football standings",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Here’s how Boise State football stacks up to its challengers for a playoff spot",
-     "url": "https://www.idahostatesman.com/sports/college/mountain-west/boise-state-university/boise-state-football/article318257758.html"
-    },
-    {
-     "title": "Colin Cowherd unaware of the existence of Texas State",
-     "url": "https://awfulannouncing.com/college-football/colin-cowherd-unaware-existence-texas-state.html"
-    },
-    {
-     "title": "MWCConnection Reacts Results: Broncos should still be ranked.",
-     "url": "https://sports.yahoo.com/college-football/articles/mwcconnection-reacts-results-broncos-still-140000447.html"
-    }
-   ]
-  },
-  {
-   "q": "the rookie north",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Hit TV show spinoff spotted filming in downtown Vancouver",
-     "url": "https://dailyhive.com/vancouver/the-rookie-north-filming-vancouver"
-    },
-    {
-     "title": "The Rookie's Expansion Series Officially Caps Off 2026 With The Best News",
-     "url": "https://screenrant.com/the-rookie-north-season-1-production-wrap-best-news/"
-    },
-    {
-     "title": "The Rookie: North - Season 1 - Promo",
-     "url": "https://www.flicks.com.au/trailer/the-rookie-north-season-1/50567/tv/"
-    }
-   ]
-  },
-  {
-   "q": "946 wwe",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Will Naomi Return at WWE Survivor Series to Help The Bloodline Against 946?",
-     "url": "https://athlonsports.com/wrestling/will-naomi-return-wwe-survivor-series-help-bloodline-946"
-    },
-    {
-     "title": "Jacob Fatu, Becky Lynch and Most Likely Heel and Face Turns at WWE Survivor Series: WarGames 2026",
-     "url": "https://bleacherreport.com/articles/25535848-jacob-fatu-becky-lynch-and-most-likely-heel-and-face-turns-wwe-survivor-series-wargames-2026"
-    },
-    {
-     "title": "The 946 vow to take everything from The Bloodline: Raw highlights, Nov. 23, 2026",
-     "url": "https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026"
-    }
-   ]
-  },
-  {
-   "q": "jey uso",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:30:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "WATCH: Jey Uso & Jaida Parker Spotted Kissing Before 946 vs. Bloodline at Survivor Series",
-     "url": "https://www.yahoo.com/entertainment/articles/watch-jey-uso-jaida-parker-023827335.html"
-    },
-    {
-     "title": "Are Jey Uso & Jaida Parker Dating Each Other? Here's Everything You Need to Know Behind the Scenes",
-     "url": "https://athlonsports.com/wrestling/are-jey-uso-jaida-parker-dating-heres-everything-you-need-to-know"
-    },
-    {
-     "title": "Jey Uso Defends Privacy After Video of Him Kissing Jaida Parker Surfaces Online",
-     "url": "https://www.aol.com/articles/jey-uso-defends-privacy-video-184417000.html"
-    }
-   ]
-  },
-  {
-   "q": "hunting wives season 3",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:30:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The Hunting Wives Season 2 Ending Explained: What Happens to Sophie and Margo?",
-     "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained"
-    },
-    {
-     "title": "‘The Hunting Wives’ star-crossed lovers return for murder, mayhem and twists in Season 2",
-     "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-11-27/the-hunting-wives-season-2-malin-akerman-brittany-snow"
-    },
-    {
-     "title": "What 'The Hunting Wives' Understands About How to Make Addictive TV",
-     "url": "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/"
-    }
-   ]
-  },
-  {
-   "q": "kevin durant",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:20:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Aaron Rodgers clears waivers, officially a free agent following Wednesday's release from Steelers",
-     "url": "https://sports.yahoo.com/nfl/breaking-news/article/aaron-rodgers-clears-waivers-officially-a-free-agent-following-wednesdays-release-from-steelers-214545644.html"
-    },
-    {
-     "title": "Aaron Rodgers' NFL career may be over: Has bitter ending with Steelers tarnished QB's legacy?",
-     "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-nfl-career-may-be-over-bitter-ending-steelers-tarnished-legacy/"
-    },
-    {
-     "title": "Cardinals mailbag: Let’s have the Aaron Rodgers conversation",
-     "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-mailbag-lets-have-the-aaron-rodgers-conversation"
-    }
-   ]
-  },
-  {
-   "q": "laura rutledge",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:20:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Tom Fornelli's College Football Power Ratings: Georgia leaving everyone else behind",
-     "url": "https://www.cbssports.com/college-football/news/college-football-power-ratings-georgia-pulling-away/"
-    },
-    {
-     "title": "Georgia's Offensive Improvement has Been Drastic This Season - Inside the Numbers",
-     "url": "https://dawgpost.com/s/8595/georgias-offensive-improvement-has-been-drastic-this-season---inside-the-numbers"
-    },
-    {
-     "title": "BS Report: Let’s look at the numbers",
-     "url": "https://www.41nbc.com/bs-report-lets-look-at-the-numbers/"
-    }
-   ]
-  },
-  {
-   "q": "myles turner",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:20:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Myles Turner (knee) will not return Saturday",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday"
-    },
-    {
-     "title": "Bucks' Kyle Kuzma: Cleared from injury report",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-cleared-from-injury-report/"
-    },
-    {
-     "title": "Bucks vs. Trail Blazers Injury Report Lists Five Total Starters",
-     "url": "https://ca.sports.yahoo.com/news/bucks-vs-trail-blazers-injury-225345243.html"
-    }
-   ]
-  },
-  {
-   "q": "oilers vs kraken",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-     "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026"
-    },
-    {
-     "title": "Kraken 4-2 Oilers (Nov 27, 2026) Game Recap",
-     "url": "https://www.espn.com/nhl/recap/_/gameId/401892809"
-    },
-    {
-     "title": "Kraken aim to sweep reeling Oilers in home-and-home finale",
-     "url": "https://www.cbssports.com/nhl/news/kraken-aim-to-sweep-reeling-oilers-in-home-and-home-finale/"
-    }
-   ]
-  },
-  {
-   "q": "bucks vs thunder",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Bucks - Thunder LIVE. NBA latest updates",
-     "url": "https://www.marca.com/en/basket/nba/bucks-thunder/2026/11/29/02_0202_20261129_7413_8960-live.html"
-    },
-    {
-     "title": "Thunder Bucks Basketball",
-     "url": "https://www.corsicanadailysun.com/sports/national_sports/thunder-bucks-basketball/image_9a3c4809-8566-593b-aed8-887ba9b1918e.html"
-    },
-    {
-     "title": "3 Critical Storylines to Watch in OKC Thunder Must Win Game vs. Bucks",
-     "url": "https://www.si.com/nba/thunder/onsi/3-critical-storylines-to-watch-in-okc-thunder-must-win-game-vs-bucks-01m8j5t53vv8"
-    }
-   ]
-  },
-  {
-   "q": "bulls vs pacers",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Bulls getting schedule gift payback hosting Pacers",
-     "url": "https://www.blogabull.com/p/bulls-getting-schedule-gift-payback"
-    },
-    {
-     "title": "Indiana plays Chicago, looks to end road skid",
-     "url": "https://wgntv.com/sports/bulls/indiana-plays-chicago-looks-to-end-road-skid/"
-    },
-    {
-     "title": "Pacers Bulls Basketball",
-     "url": "https://www.corsicanadailysun.com/sports/national_sports/pacers-bulls-basketball/image_8eb952e8-a0c9-58b3-8a5c-e6865e7758ca.html"
-    }
-   ]
-  },
-  {
-   "q": "deepam controversy",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "No Muslim community member resisted lighting of Karthigai Deepam at ‘deepathoon’: SC-appointed Receiver",
-     "url": "https://www.thehindu.com/news/cities/Madurai/sc-appointed-receiver-says-no-member-of-muslim-community-resisted-lighting-of-lamp/article71755036.ece"
-    },
-    {
-     "title": "Madurai witnesses silent protest against SC order in Thiruparankundram row",
-     "url": "https://www.thenewsminute.com/tamil-nadu/madurai-witnesses-silent-protest-against-sc-order-in-thiruparankundram-row"
-    },
-    {
-     "title": "Deepam row: Stalin accuses CM Vijay of 'hiding behind officials', questions Congress silence",
-     "url": "https://timesofindia.indiatimes.com/india/deepam-row-stalin-accuses-cm-vijay-of-hiding-behind-officials-questions-congress-silence/articleshow/136250439.cms"
-    }
-   ]
-  },
-  {
-   "q": "ps-w vs bh-w",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:30:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "BRHW vs PRSW, 39th Match, Womens Big Bash League 2026 - Commentary",
-     "url": "https://www.cricbuzz.com/live-cricket-scores/162967/brhw-vs-prsw-39th-match-wbbl-2026"
-    },
-    {
-     "title": "Womens Big Bash League 2026: Match predictions for Brisbane Heat vs Perth Scorchers and Adelaide Strikers vs Hobart Hurricanes – November 29th",
-     "url": "https://www.cricketworld.com/womens-big-bash-league-2026-match-predictions-for-brisbane-heat-vs-perth-scorchers-and-adelaide-strikers-vs-hobart-hurricanes-november-29th/114558.htm"
-    },
-    {
-     "title": "WBBL 2026: Match 39, BH W vs PS W Match Prediction – Who will win today’s WBBL match between Brisbane Heat Women vs Perth Scorchers Women?",
-     "url": "https://www.crictracker.com/cricket-match-predictions/wbbl-2026-match-39-bh-w-vs-ps-w-match-prediction-who-will-win-todays-wbbl-match-between-brisbane-heat-women-vs-perth-scorchers-women/"
-    }
-   ]
-  },
-  {
-   "q": "espn cricinfo",
-   "traffic": "5000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:30:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Sixers to host WBBL|12 final as Thunder season ends in thriller",
-     "url": "https://www.cricket.com.au/news/4615823/sydney-thunder-sixers-wbbl12-womens-big-bash-league-report-highlights-perry-gardner"
-    },
-    {
-     "title": "Women's Big Bash 2026-27 LIVE: Sydney Thunder vs Sydney Sixers - cricket score & commentary",
-     "url": "https://www.bbc.com/sport/cricket/live/cqn7374204d2t"
-    },
-    {
-     "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
-     "url": "https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-thunder-women-vs-sydney-sixers-women-38th-match-1543981/match-report"
-    }
-   ]
-  },
-  {
-   "q": "రుతురాజ్ గైక్వాడ్",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:30:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Rohit Sharma: మొదట సందేహించా.. ఆకాశ్‌ అంబానీ అడగడంతో..: ‘కెప్టెన్సీ’పై రోహిత్",
-     "url": "https://www.eenadu.net/telugu-news/sports/rohit-sharma-opens-up-on-mumbai-indians-captaincy-return/0401/126216835"
-    },
-    {
-     "title": "రోహిత్ కెప్టెన్సీతోనే ఎంఐ ఛాంపియన్‌గా నిలుస్తుందని అనుకోలేం: అశ్విన్",
-     "url": "https://www.andhrajyothy.com/2026/sports/ashwin-says-rohit-sharma-captaincy-alone-cannot-make-mumbai-indians-champions-ipl-2027-srav-1580549.html"
-    },
-    {
-     "title": "Mumbai Indians Captains: సచిన్ నుంచి రోహిత్ వరకు.. ముంబై ఇండియన్స్‌ను ఏలిన కెప్టెన్ల పూర్తి లిస్ట్ ఇదే",
-     "url": "https://telugu.asianetnews.com/gallery/sports/sachin-tendulkar-to-rohit-sharma-list-of-mumbai-indians-captains-and-records-in-ipl-5620hz9"
-    }
-   ]
-  },
-  {
-   "q": "ಎಟಿಎಂ",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:20:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ATM ಕ್ಯಾಶ್ ವಿತ್‌ಡ್ರಾ ಕುರಿತು ಆರ್‌ಬಿಐ ಹೊಸ ರೂಲ್ಸ್‌ : ಗ್ರಾಹಕರು ತಿಳಿಯಲೇಬೇಕಾದ 6 ಪ್ರಮುಖ ಅಂಶಗಳು",
-     "url": "https://kannada.economictimes.com/personal-finance/news/rbi-new-atm-pos-cash-withdrawal-rules-2026-free-transaction-alert-kannada/articleshow/136241759.cms"
-    },
-    {
-     "title": "RBI ಹೊಸ ಕಾರ್ಡ್ ನಿಯಮಗಳು ಜಾರಿ: ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವಾಗಿಡಲು ಇಂದೇ ಈ ಬದಲಾವಣೆಗಳನ್ನು ಮಾಡಿ!",
-     "url": "https://kannada.goodreturns.in/classroom/rbi-new-card-payment-rules-2026-security-updates-011-43559.html"
-    },
-    {
-     "title": "ಡಿಜಿಟಲ್‌ ಬ್ಯಾಂಕಿಂಗ್‌ ವಂಚನೆ ತಡೆಗೆ ಸ್ಟಾಪ್‌ ಸ್ವಿಚ್‌ ಪ್ರಸ್ತಾಪ, ಖಾತೆಗಳ ಮೇಲೆ ಗ್ರಾಹಕರಿಗೆ ಹೆಚ್ಚಿನ ನಿಯಂತ್ರಣ",
-     "url": "https://kannada.asianetnews.com/business/rbi-proposes-stop-switch-to-curb-digital-banking-fraud-more-control-for-customers-san/articleshow-xqz7hq8"
-    }
-   ]
-  },
-  {
-   "q": "નવેમ્બર ૨૯",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Daily Horoscope for November 29, 2026",
-     "url": "https://www.baltimoresun.com/2026/11/28/daily-horoscope-for-november-29-2026/"
-    },
-    {
-     "title": "Sagittarius Horoscope Today: November 29, 2026",
-     "url": "https://www.vogue.in/content/sagittarius-horoscope-today-november-29-2026"
-    },
-    {
-     "title": "Aries Shani Horoscope Today, 29 November 2026: Jupiter in Magha as Shani Teaches Patience With Your Daily",
-     "url": "https://timesofindia.indiatimes.com/astrology/horoscope/aries-shani-horoscope-today-29-november-2026-jupiter-in-magha-as-shani-teaches-patience-with-your-daily-energy/articleshow/136122190.cms"
-    }
-   ]
-  },
-  {
-   "q": "indian naval academy",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "President Droupadi Murmu says India is making rapid progress in strengthening its maritime capabilitie",
-     "url": "https://newsonair.gov.in/president-droupadi-murmu-attends-passing-out-parade-of-autumn-term-2026-at-indian-naval-academy-in-kerala/"
-    },
-    {
-     "title": "President Murmu says maritime domain increasingly important in interconnected world",
-     "url": "https://www.thehindu.com/news/national/kerala/president-murmu-says-maritime-domain-increasingly-important-in-interconnected-world/article71753670.ece"
-    },
-    {
-     "title": "President Droupadi Murmu arrives in Keralam on two-day visit",
-     "url": "https://government.economictimes.indiatimes.com/news/governance/president-droupadi-murmu-arrives-in-keralam-on-two-day-visit/136211132"
-    }
-   ]
-  },
-  {
-   "q": "माध्यमिक शिक्षा मंडल, मध्य प्रदेश",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-29T02:10:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": []
-  },
-  {
-   "q": "the rock",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-29T01:40:00Z",
-   "observed_at": "2026-11-29T02:58:50.592376Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "The Rock makes an ELECTRIFYING 30th Anniversary return: Survivor Series: WarGames highlights",
-     "url": "https://www.wwe.com/videos/the-rock-makes-an-electrifying-30th-anniversary-return-survivor-series-wargames-highlights"
-    },
-    {
-     "title": "WWE Survivor Series: What I'm hearing about The Rock's return and a potential Roman Reigns match",
-     "url": "https://sports.yahoo.com/wrestling/article/wwe-survivor-series-what-im-hearing-about-the-rocks-return-potential-roman-reigns-match-wrestlemania-43-cm-punk-cody-rhodes-190328047.html"
-    },
-    {
-     "title": "JBL on The Rock vs. Roman Reigns at WrestleMania: 'I think the ship has passed, but you never know'",
-     "url": "https://www.f4wonline.com/news/wwe/jbl-the-rock-vs-roman-reigns-wrestlemania-never-know/"
     }
    ]
   }

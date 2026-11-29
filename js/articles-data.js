@@ -282373,5 +282373,372 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 06:30:56 +0000"
+  },
+  "13oyd48": {
+    "id": "13oyd48",
+    "type": "news",
+    "headline": "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya",
+    "dek": "The original cinematic Prem, Salman Khan, took to social media to extend his warm regards and congratulations to director Sooraj Barjatya for his new theatrical release, Yeh Prem Mol Liya.",
+    "body": [
+      {
+        "h": "Salman Khan Sends Wishes For Yeh Prem Mol Liya",
+        "p": [
+          "Bollywood superstar Salman Khan has publicly extended his support to filmmaker Sooraj Barjatya for his newest cinematic venture, Yeh Prem Mol Liya. The movie officially hit the big screen on November 27, 2026, marking a fresh chapter in the director's signature style of family-centric storytelling. Known widely for embodying the iconic persona of Prem across multiple iconic projects, Salman chose social media to share his excitement with his followers.",
+          "Using the Instagram Story feature, the actor posted the official promotional poster for the newly released feature to convey his appreciation. He addressed the director warmly in his digital note while expressing how encouraging the initial word-of-mouth chatter has been since the premiere."
+        ]
+      },
+      {
+        "h": "A Special Note From The Original Prem",
+        "p": [
+          "In his online message, Salman penned an affectionate public note to the veteran director. He wrote to congratulate him and signed off with a clever play on his legendary screen identity, offering plenty of affection straight from the original character.",
+          "The heartfelt shoutout did not go unnoticed by the main cast members of the family drama. Ayushmann Khurrana promptly reposted the superstar's gracious message on his own profile, while leading lady Sharvari also took to her Instagram Stories to express her gratitude for the encouraging words."
+        ]
+      },
+      {
+        "h": "The Legacy Of The Iconic Character Named Prem",
+        "p": [
+          "The connection between Salman Khan and the name Prem runs deep in the history of Hindi cinema. Their fruitful creative partnership began in 1989 with the theatrical debut Maine Pyar Kiya, which featured Salman alongside Bhagyashree and cemented his status as a major leading man.",
+          "The legendary actor and the director later reunited for several massive box office hits, including Hum Aapke Hain Koun..! alongside Madhuri Dixit and the 1999 family multi-starrer Hum Saath-Saath Hain. They collaborated once again as recently as 2015 for Prem Ratan Dhan Payo, which starred Sonam Kapoor in the leading female role."
+        ]
+      },
+      {
+        "h": "Passing The Torch To Ayushmann Khurrana",
+        "p": [
+          "While Salman remains firmly linked to the moniker in popular culture, the cinematic universe has expanded to include other performers. Notably, Shahid Kapoor also portrayed a character named Prem in the Barjatya directorial Vivah.",
+          "With the release of Yeh Prem Mol Liya, Ayushmann Khurrana has officially stepped into the shoes of the iconic character within the director's distinctive cinematic framework. Early public reviews have described the feature as a green flag romance infused with traditional family drama."
+        ]
+      },
+      {
+        "h": "Upcoming Projects For Salman Khan",
+        "p": [
+          "Aside from cheering on his longtime collaborator's latest theatrical release, Salman Khan has a busy slate of upcoming acting commitments. He is slated to appear next on the big screen in a project titled Maatrubhumi: May War Rest in Peace, which features Chitrangda Singh as his co-star.",
+          "That upcoming film is currently lined up for a theatrical arrival on December 4, 2026. Furthermore, he has signed on for an upcoming action entertainer directed by Vamshi Paidipally, starring Nayanthara, which has been locked in for an Eid 2027 release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan publicly congratulated director Sooraj Barjatya on the theatrical release of Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari. The film carries deep significance given Salman's historical association with playing the iconic character Prem across multiple past projects by the same filmmaker."
+        ]
+      }
+    ],
+    "facts": [
+      "Yeh Prem Mol Liya released in theatres on November 27, 2026",
+      "Salman Khan played Prem in Maine Pyar Kiya in 1989",
+      "Maine Pyar Kiya co-starred Bhagyashree",
+      "Hum Aapke Hain Koun..! starred Madhuri Dixit",
+      "Hum Saath-Saath Hain released in 1999",
+      "Prem Ratan Dhan Payo released in 2015 and co-starred Sonam Kapoor",
+      "Shahid Kapoor played Prem in Vivah",
+      "Maatrubhumi: May War Rest in Peace is scheduled to release on December 4, 2026",
+      "Maatrubhumi: May War Rest in Peace co-stars Chitrangda Singh",
+      "Vamshi Paidipally is directing an action entertainer featuring Nayanthara for an Eid 2027 release"
+    ],
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Salman Khan",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Bhagyashree",
+        "Madhuri Dixit",
+        "Sonam Kapoor",
+        "Shahid Kapoor",
+        "Chitrangda Singh",
+        "Vamshi Paidipally",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Maine Pyar Kiya",
+        "Hum Aapke Hain Koun..!",
+        "Hum Saath-Saath Hain",
+        "Prem Ratan Dhan Payo",
+        "Vivah",
+        "Maatrubhumi: May War Rest in Peace"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya",
+      "Salman Khan Sooraj Barjatya",
+      "Ayushmann Khurrana Sharvari",
+      "Maatrubhumi May War Rest in Peace"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/salman-khan-yeh-prem-mol-liya1795936955.jpg",
+        "caption": "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-29T13:10:29+05:30"
+  },
+  "esx59": {
+    "id": "esx59",
+    "type": "news",
+    "headline": "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
+    "dek": "A new line of posable action figures inspired by The Legend of Zelda: Tears of the Kingdom is slated to ship in mid-2027.",
+    "body": [
+      {
+        "h": "Introduction To Heroes Of Hyrule",
+        "p": [
+          "A fresh line of merchandise named Heroes of Hyrule has been announced, giving enthusiasts of the franchise another avenue to collect affordable character figures. Developed by Hasbro in partnership with Nintendo, these items focus on characters from the open-world entry Tears of the Kingdom.",
+          "While not a brand-new video game or spinoff release, the collection is notable for bringing dedicated figures of specific fan-favorite characters to collectors. The lineup forms part of a broader wave of releases tied to the ongoing fortieth anniversary celebrations of the franchise."
+        ]
+      },
+      {
+        "h": "Character Lineup And Design",
+        "p": [
+          "The initial Heroes of Hyrule collection consists of three specific figures based on their appearances in Tears of the Kingdom. The characters included in this initial set are Link, Zelda, and Ganondorf.",
+          "Each collectible stands at six inches tall and features multiple points of articulation. Hasbro describes the items as premium collectibles designed to give fans well-crafted shelf displays."
+        ]
+      },
+      {
+        "h": "Included Accessories And Features",
+        "p": [
+          "Every figure comes equipped with character-specific accessories and interchangeable parts. The Link figure features his recognizable Zonai arm, the Hylian shield, and the Master Sword.",
+          "Meanwhile, the Zelda figure includes the broken, decayed Master Sword alongside an interchangeable sword-grip hand. The Ganondorf figure highlights an enormously ripped and barrel-chested design, accompanied by his Gloom Sword, a scabbard, and an interchangeable sword-grip hand."
+        ]
+      },
+      {
+        "h": "Pricing And Cost Discrepancy",
+        "p": [
+          "Despite all three figures standing at the exact same height of six inches, there is a notable price difference across the set. Both the Link and Zelda figures are priced individually at $27.99.",
+          "In contrast, the Ganondorf figure carries a substantially higher price tag of $42.99. The exact reason for this pricing discrepancy between the similarly sized items has not been made entirely clear."
+        ]
+      },
+      {
+        "h": "Availability And Pre-Orders",
+        "p": [
+          "The collection was originally made available for pre-order through the official Hasbro Pulse website. However, the items are no longer available for pre-order and currently show as unavailable.",
+          "It remains uncertain whether additional stock will be replenished on the platform at a later date. Buyers are encouraged to watch for updates in case more inventory appears."
+        ]
+      },
+      {
+        "h": "Release And Shipping Schedule",
+        "p": [
+          "The scheduled shipping date for all three Heroes of Hyrule figures is June 1, 2027. This aligns with the broader set of releases slated for mid-2027.",
+          "As the shipping date approaches, it is anticipated that the collectibles will also become accessible at select retail stores. Fans hoping to secure the set should keep their eyes peeled for store availability around that time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hasbro and Nintendo are launching a new six-inch action figure collection titled Heroes of Hyrule featuring characters from Tears of the Kingdom. The set includes Link, Zelda, and Ganondorf with specific accessories, scheduled to ship on June 1, 2027, with prices ranging from $27.99 to $42.99."
+        ]
+      }
+    ],
+    "facts": [
+      "The Heroes of Hyrule line is produced by Hasbro in collaboration with Nintendo.",
+      "The figures are based on characters from The Legend of Zelda: Tears of the Kingdom.",
+      "There are three figures in the initial set: Zelda, Link, and Ganondorf.",
+      "All three figures stand at six inches tall.",
+      "The Link and Zelda figures cost $27.99 each.",
+      "The Ganondorf figure costs $42.99.",
+      "The figures are scheduled to ship on June 1, 2027.",
+      "Pre-orders were hosted on the Hasbro Pulse website."
+    ],
+    "entities": {
+      "people": [
+        "Tom Wilson"
+      ],
+      "titles": [
+        "The Legend of Zelda: Heroes of Hyrule",
+        "The Legend of Zelda",
+        "Ocarina of Time",
+        "Majora's Mask",
+        "Tears of the Kingdom"
+      ]
+    },
+    "keywords": [
+      "Heroes of Hyrule",
+      "The Legend of Zelda Tears of the Kingdom",
+      "Hasbro Nintendo Zelda figures",
+      "Link Zelda Ganondorf action figures 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 07:00:18 GMT"
+  },
+  "14iupiz": {
+    "id": "14iupiz",
+    "type": "news",
+    "headline": "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
+    "dek": "During the latest Weekend Ka Vaar episode of Bigg Boss 20, host Salman Khan severely reprimanded contestant ScoutOP for his comments regarding Love Gill, stating that his words ruined her reputation.",
+    "body": [
+      {
+        "h": "A Dramatic Turn on Weekend Ka Vaar",
+        "p": [
+          "The current season of Bigg Boss has showcased a composed yet biting demeanor from host Salman Khan, who typically manages high-tension house disputes using sharp sarcasm without losing his temper. However, the most recent Weekend Ka Vaar episode shifted dramatically when the host directed his full attention toward YouTuber ScoutOP.",
+          "The confrontation followed inflammatory remarks made by ScoutOP regarding his fellow contestant, Love Gill. A broadcasted video clip revealed ScoutOP accusing Love of tempting and manipulating him during their time in the house."
+        ]
+      },
+      {
+        "h": "Inside the Controversial Video Clip",
+        "p": [
+          "In the footage shown to the housemates, ScoutOP discussed his frustrations alongside Gullu, also known as Kushal Tanwar. He complained about dedicating four weeks of his time and mentioned a moment of extreme frustration when he shaved his head.",
+          "He described the experience as deeply stressful, claiming that Love would frequently stare at him unblinking for extended periods. He even compared his dynamic with her to owning a Ferrari, suggesting that he enjoyed it while it lasted but ultimately regretted how things unfolded."
+        ]
+      },
+      {
+        "h": "Salman Khan Intervenes and Defends Love Gill",
+        "p": [
+          "The airing of the clip visibly distressed Love Gill, who broke down in tears and remained inconsolable on set. Salman Khan immediately stepped in to question ScoutOP regarding his underlying thought process and motivations behind the statements.",
+          "The host asserted that the contestant threw Love under the bus and attempted to craft a clean narrative where he played the victim trapped in a web. Salman emphasized that these accusations unfairly placed all the blame on her."
+        ]
+      },
+      {
+        "h": "A Heated Exchange and Lost Cool",
+        "p": [
+          "When ScoutOP attempted to defend his position and offered a confused expression, Salman lost his composure. The host criticized the YouTuber for justifying his actions while making Love appear entirely at fault.",
+          "Refusing to accept any deflection of responsibility, Salman expressed intense disappointment, noting that the situation moved him deeply and warranted a sharp reaction to protect the contestant's standing."
+        ]
+      },
+      {
+        "h": "Background of the Complex Equation",
+        "p": [
+          "The closeness between Love Gill and ScoutOP had already sparked heavy speculation and questioning among the audience. Even Salman had previously offered warnings to the pair regarding their public dynamic.",
+          "Earlier in the season, the show's producers introduced ScoutOP's girlfriend, Kashvi, who urged him to keep his distance from Love and accused Love of manipulation. Although ScoutOP initially maintained ties, a subsequent fight led to him shaving his head, an action he initially attributed to guilt over a separate altercation with Yung DSA."
+        ]
+      },
+      {
+        "h": "Broadcast Details",
+        "p": [
+          "Bigg Boss 20 continues to air new episodes for viewers looking to track the high-voltage drama. The reality show is hosted by Salman Khan and streams on JioHotstar from Monday through Saturday at 9 pm, alongside television broadcasts on Colors TV at 10:30 pm."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan lashed out at ScoutOP during a Bigg Boss 20 Weekend Ka Vaar episode after a video clip showed ScoutOP blaming Love Gill for manipulating him. The host stated that the contestant destroyed Love's reputation by casting her as the sole party at fault."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on November 29, 2026",
+      "Host: Salman Khan",
+      "Show: Bigg Boss 20",
+      "Contestants involved: ScoutOP and Love Gill",
+      "Other names mentioned: Gullu, Kushal Tanwar, Kashvi, Yung DSA, Riya Sharma"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "ScoutOP",
+        "Love Gill",
+        "Kushal Tanwar",
+        "Gullu",
+        "Kashvi",
+        "Yung DSA",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Salman Khan ScoutOP",
+      "Love Gill Bigg Boss",
+      "ScoutOP Love Gill remarks"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Salman_ScoutOP_Love_Gill_1795932317028_wAe3_1795932323058_f3fZ_facc88e7-b81c-4859-8f7b-b94e5361a031_CGzL.jpg",
+        "caption": "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:23:00 +0530"
+  },
+  "17oztax": {
+    "id": "17oztax",
+    "type": "news",
+    "headline": "Oscar-Nominated War Thriller 'Blood Diamond' Leaving Netflix Soon",
+    "dek": "The acclaimed 2006 political action-thriller starring Leonardo DiCaprio and Djimon Hounsou is scheduled to depart Netflix in December 2026.",
+    "body": [
+      {
+        "h": "Impending Departure From Netflix",
+        "p": [
+          "The acclaimed 2006 political action-thriller Blood Diamond is set to leave Netflix within days. Subscribers have a limited window to stream the Oscar-nominated feature before its removal from the platform.",
+          "Following its departure on December 24, the movie will still remain accessible for streaming on other platforms including Prime Video and Apple TV."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "The narrative unfolds against the chaotic backdrop of the 1999 Sierra Leone civil war. The plot centres on an unlikely alliance between a hardened diamond smuggler and a desperate fisherman attempting to recover a rare precious gem.",
+          "Solomon Vandy stumbles upon an extraordinary 100-carat pink diamond during the conflict. After hiding the stone moments before being captured and imprisoned by rebel forces, he eventually crosses paths with smuggler Danny Archer, striking a deal to trade the gem for help reuniting with his family."
+        ]
+      },
+      {
+        "h": "Cast and Characters",
+        "p": [
+          "Leonardo DiCaprio stars as Danny Archer, a Rhodesian-born ex-mercenary turned smuggler. Djimon Hounsou portrays Solomon Vandy, a fisherman torn from his loved ones and forced into slave labour by rebel forces.",
+          "David Harewood also features prominently in the cast, delivering a terrifying and charismatic performance as the monstrous African warlord Captain Poison."
+        ]
+      },
+      {
+        "h": "Themes and Criticism",
+        "p": [
+          "The film explores profound themes including corporate greed, consumer complicity, and the resource curse. This concept examines how the discovery of valuable natural resources in developing nations frequently brings suffering rather than prosperity to local communities.",
+          "Despite its acclaim, critics and audiences have raised reservations about certain aspects of its portrayal. Some detractors argue that the movie leans too heavily on the white saviour trope by prioritising Archer's journey over highlighting the Sierra Leonean perspective."
+        ]
+      },
+      {
+        "h": "Critical Reception and Awards",
+        "p": [
+          "Blood Diamond secured five Oscar nominations during its awards run. These nods included a Best Actor nomination for Leonardo DiCaprio and a Best Supporting Actor nomination for Djimon Hounsou.",
+          "Viewers and critics have frequently praised the movie for its stellar acting, brilliant direction, and epic adventure, with many highlighting the phenomenal performances delivered by the principal cast members."
+        ]
+      },
+      {
+        "h": "Viewer Legacy",
+        "p": [
+          "Audiences on Rotten Tomatoes have expressed enduring admiration for the political thriller. Many fans cite it as an all-time favourite, noting that films of this scale are rarely made anymore.",
+          "Reviewers frequently praise the compelling story and the intense exploration of human lengths driven by the pursuit of expensive and rare items."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The acclaimed 2006 political action-thriller Blood Diamond, directed by Edward Zwick and set during the 1999 Sierra Leone civil war, is departing Netflix on December 24. The Oscar-nominated film stars Leonardo DiCaprio, Djimon Hounsou, and David Harewood, and will remain available on Prime Video and Apple TV after its removal."
+        ]
+      }
+    ],
+    "facts": [
+      "Blood Diamond is a 2006 political action-thriller directed by Edward Zwick.",
+      "The film takes place against the backdrop of the 1999 Sierra Leone civil war.",
+      "The plot involves a 100-carat pink diamond.",
+      "Leonardo DiCaprio stars as Danny Archer.",
+      "Djimon Hounsou plays Solomon Vandy.",
+      "David Harewood plays Captain Poison.",
+      "The film received five Oscar nominations, including Best Actor for DiCaprio and Best Supporting Actor for Hounsou.",
+      "Blood Diamond leaves Netflix on December 24 and will still be viewable on Prime Video and Apple TV."
+    ],
+    "entities": {
+      "people": [
+        "Leonardo DiCaprio",
+        "Djimon Hounsou",
+        "Edward Zwick",
+        "David Harewood"
+      ],
+      "titles": [
+        "Blood Diamond"
+      ]
+    },
+    "keywords": [
+      "Blood Diamond",
+      "Leonardo DiCaprio Blood Diamond",
+      "Djimon Hounsou Blood Diamond",
+      "Blood Diamond Netflix departure"
+    ],
+    "images": [],
+    "published": "Sun, 29 Nov 2026 07:00:00 +0000"
   }
 };
