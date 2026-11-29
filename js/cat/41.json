@@ -1,6 +1,6 @@
 {
  "bucket": "41",
- "count": 76,
+ "count": 77,
  "titles": {
   "movie:1068141": {
    "backdrop_path": "/5gbeErtfkOgrppxlRYM3whR82NN.jpg",
@@ -8525,6 +8525,109 @@
    "type": "movie",
    "vote_average": 5.5,
    "vote_count": 320
+  },
+  "movie:9941": {
+   "backdrop_path": "/g6VLgLRtdY334NO0VWlIo1Wckw8.jpg",
+   "budget": 14000000,
+   "cast": [
+    {
+     "c": "Jerry Baskin",
+     "n": "Nick Nolte"
+    },
+    {
+     "c": "Barbara Whiteman",
+     "n": "Bette Midler"
+    },
+    {
+     "c": "Dave Whiteman",
+     "n": "Richard Dreyfuss"
+    },
+    {
+     "c": "Orvis Goodnight",
+     "n": "Little Richard"
+    },
+    {
+     "c": "Jenny Whiteman",
+     "n": "Tracy Nelson"
+    },
+    {
+     "c": "Carmen",
+     "n": "Elizabeth Peña"
+    },
+    {
+     "c": "Max Whiteman",
+     "n": "Evan Richards"
+    },
+    {
+     "c": "Dr. Von Zimmer",
+     "n": "Donald F. Muhich"
+    },
+    {
+     "c": "Sidney Waxman",
+     "n": "Paul Mazursky"
+    },
+    {
+     "c": "Pearl Waxman",
+     "n": "Valerie Curtin"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Paul Mazursky"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 9941,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Beverly Hills couple Barbara and Dave Whiteman find their lives altered by the arrival of a vagrant who tries to drown himself in their swimming pool.",
+   "popularity": 2.9054,
+   "poster_path": "/5bfbUsKcJD4HHFmlTcpHBI2wR2k.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-11-29",
+   "release_date": "1986-01-31",
+   "revenue": 62134225,
+   "runtime": 103,
+   "source": "catalogue",
+   "spoken_languages": [
+    "zh",
+    "en",
+    "es"
+   ],
+   "status": "Released",
+   "tagline": "See what happens when a dirty bum meets the filthy rich.",
+   "title": "Down and Out in Beverly Hills",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.923,
+   "vote_count": 300
   },
   "tv:131041": {
    "backdrop_path": "/seMRyWVwIVBWbC9xaMzDMZJ8fUH.jpg",

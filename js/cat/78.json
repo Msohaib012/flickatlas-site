@@ -1,6 +1,6 @@
 {
  "bucket": "78",
- "count": 57,
+ "count": 58,
  "titles": {
   "movie:10178": {
    "backdrop_path": "/xSN7sVwIC6ExQZVMIUMjm4Tl2TN.jpg",
@@ -789,6 +789,101 @@
    "type": "movie",
    "vote_average": 6.8,
    "vote_count": 438
+  },
+  "movie:12778": {
+   "backdrop_path": "/8CBIP7avPE8gMOfuxjygY6Wy92Z.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Daniel",
+     "n": "Michael J. Fox"
+    },
+    {
+     "c": "Uncle Joe",
+     "n": "Kirk Douglas"
+    },
+    {
+     "c": "Robin",
+     "n": "Nancy Travis"
+    },
+    {
+     "c": "Molly Richardson",
+     "n": "Olivia D'Abo"
+    },
+    {
+     "c": "Frank",
+     "n": "Phil Hartman"
+    },
+    {
+     "c": "Carl",
+     "n": "Ed Begley Jr."
+    },
+    {
+     "c": "Glen",
+     "n": "Jere Burns"
+    },
+    {
+     "c": "Patti",
+     "n": "Colleen Camp"
+    },
+    {
+     "c": "Ed",
+     "n": "Bob Balaban"
+    },
+    {
+     "c": "Muriel",
+     "n": "Joyce Hyser"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Jonathan Lynn"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 12778,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Meet the McTeagues. They've come to stake a claim in their wealthy uncle's will… only he's not dead yet!",
+   "popularity": 1.9025,
+   "poster_path": "/5OpvMU6CTXe4pRAQUVWcVJeZCSS.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-11-29",
+   "release_date": "1994-03-04",
+   "revenue": 13145977,
+   "runtime": 113,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Where there’s a will, there’s a relative.",
+   "title": "Greedy",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.14,
+   "vote_count": 300
   },
   "movie:1365378": {
    "backdrop_path": "/bQPWY2u154jJ5koDp9KcM67Wioi.jpg",
