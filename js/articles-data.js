@@ -250049,10 +250049,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana film",
-      "Ranbir Kapoor Yash Ramayana",
       "Ramayana box office Day 21",
-      "Ramayana Golden Globes"
+      "Ranbir Kapoor Yash Ramayana collection",
+      "Ramayana Nitesh Tiwari mythological epic",
+      "Ramayana India collection milestone"
     ],
     "images": [
       {
@@ -250667,10 +250667,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Shah Rukh Khan defamation notice",
-      "Shah Rukh Khan influencer reel",
-      "Suvigya Sharma Instagram reel",
-      "Shah Rukh Khan King movie"
+      "Shah Rukh Khan legal action Suvigya Sharma",
+      "Shah Rukh Khan defamation notice influencer",
+      "Shah Rukh Khan Instagram reel legal notice",
+      "Suvigya Sharma Shah Rukh Khan video"
     ],
     "images": [
       {
@@ -250874,10 +250874,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office",
-      "Ranbir Kapoor Ramayana",
-      "Ramayana beats Pushpa 2",
-      "Ramayana Day 21 collection"
+      "Ramayana global ranking Pushpa 2",
+      "Ranbir Kapoor Ramayana worldwide milestone",
+      "Ramayana fourth place globally",
+      "Ramayana surpassing Pushpa 2"
     ],
     "images": [
       {
@@ -250974,10 +250974,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "ABC FCC lawsuit",
-      "Jimmy Kimmel FCC",
-      "Loren AliKhan ABC",
-      "ABC broadcast licenses"
+      "ABC court protection against FCC",
+      "Loren AliKhan preliminary injunction ABC",
+      "FCC broadcast license review Jimmy Kimmel",
+      "ABC federal judge injunction"
     ],
     "images": [
       {
@@ -251083,10 +251083,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Park Ji-Hyun Emmy nomination",
-      "You and Everything Else Netflix",
-      "Park Ji-Hyun You and Everything Else",
-      "International Emmy Awards 2026"
+      "Park Ji-Hyun International Emmy nomination",
+      "You and Everything Else Park Ji-Hyun",
+      "South Korean International Emmy acting nomination",
+      "Park Ji-Hyun 54th International Emmy Awards"
     ],
     "images": [
       {
@@ -251201,10 +251201,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "The Mandalorian Adventures with Grogu Pop-Up Storybook",
-      "Matthew Reinhart",
-      "The Mandalorian",
-      "Jon Favreau",
-      "Pedro Pascal"
+      "Matthew Reinhart Mandalorian pop-up book",
+      "Din Djarin and Grogu paper-engineered book",
+      "The Mandalorian pop-up storybook"
     ],
     "images": [
       {
@@ -251279,10 +251278,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ravi Kishan Koffee With Karan",
+      "Ravi Kishan Koffee With Karan Season 9",
+      "Ravi Kishan parental opposition acting",
       "Akshay Kumar Koffee With Karan",
-      "Ravi Kishan father acting dreams",
-      "Koffee With Karan Season 9"
+      "Karan Johar Koffee With Karan guest"
     ],
     "images": [
       {
@@ -251388,10 +251387,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Anna remake talks",
-      "Suzy Anna series",
-      "Intimate Stranger novel adaptation",
-      "Coupang Play Anna US UK"
+      "Suzy Anna series remake discussions",
+      "Anna Coupang Play original series",
+      "Suzy Anna international remakes",
+      "Anna global remake territories"
     ],
     "images": [
       {
@@ -251497,11 +251496,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yeh Prem Mol Liya",
-      "Gunmaaster G9",
-      "Ayushmann Khurrana Yeh Prem Mol Liya",
-      "Emraan Hashmi Gunmaaster G9",
-      "advance booking collection box office"
+      "Yeh Prem Mol Liya vs Gunmaaster G9",
+      "Ayushmann Khurrana Yeh Prem Mol Liya advance booking",
+      "Emraan Hashmi Gunmaaster G9 box office clash",
+      "Yeh Prem Mol Liya ticket sales"
     ],
     "images": [
       {
@@ -251588,10 +251586,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Last Siren drama",
-      "Shuri Last Siren",
-      "Yosuke Sugino Fuji TV",
-      "Last Siren release date"
+      "Shuri Yosuke Sugino Last Siren",
+      "Last Siren Fuji TV medical rescue series",
+      "Shuri Fuji TV drama Last Siren",
+      "Yosuke Sugino Yokohama drama"
     ],
     "images": [
       {
@@ -251703,10 +251701,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "OM Operation Mole box office",
-      "Dhanush Mammootty movie",
-      "OM India net collection",
-      "Rajkumar Periasamy film"
+      "OM Operation Mole worldwide collection",
+      "Dhanush Mammootty Operation Mole six days",
+      "OM Operation Mole spy action thriller",
+      "Dhanush global box office milestone"
     ],
     "images": [
       {
@@ -252163,10 +252161,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Wild Horse Nine film",
       "Sam Rockwell Wild Horse Nine",
-      "Martin McDonagh Wild Horse Nine",
-      "Wild Horse Nine box office"
+      "Wild Horse Nine theater cut Martin McDonagh",
+      "Wild Horse Nine box office footprint",
+      "Sam Rockwell dark comedy film"
     ],
     "images": [
       {
@@ -252258,10 +252256,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Bhogi movie",
-      "Sampath Nandi Bhogi",
-      "Sharwanand Bhogi release date",
-      "Bhogi CBFC Revising Committee"
+      "Sampath Nandi Bhogi movie",
+      "Sharwanand Bhogi action sequences",
+      "Bhogi release date November 27",
+      "Sampath Nandi real-life inspirations Bhogi"
     ],
     "images": [
       {
@@ -252373,10 +252371,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "56 Days series",
-      "Bridgerton Netflix",
-      "Dove Cameron 56 Days",
-      "Avan Jogia 56 Days"
+      "adult-oriented television series streaming",
+      "56 Days television project",
+      "Bridgerton mature themes streaming",
+      "top adult streaming series"
     ],
     "images": [
       {
@@ -258916,10 +258914,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Survivor Sorting Hogs",
-      "Survivor Season 51 Episode 10",
-      "Sharonda Survivor",
-      "Maggie Survivor elimination"
+      "Survivor Season 51 Episode 10 recap",
+      "Sharonda Survivor island command",
+      "Survivor Sorting Hogs episode",
+      "Mike Survivor immunity"
     ],
     "images": [
       {
@@ -280119,5 +280117,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 00:38:00 +0000"
+  },
+  "1jkcjjf": {
+    "id": "1jkcjjf",
+    "type": "news",
+    "headline": "Gunmaaster G9 Box Office Collection Day 2: Emraan Hashmi and Genelia Deshmukh Starrer Witnesses 19.2 Percent Growth",
+    "dek": "The romantic action thriller Gunmaaster G9 experienced a solid boost on its second day in theaters, pushing its cumulative domestic net collections to Rs 8 crore and crossing the Rs 10 crore mark globally.",
+    "body": [
+      {
+        "h": "Strong Saturday Growth at the Box Office",
+        "p": [
+          "The romantic action thriller Gunmaaster G9 enjoyed an encouraging upward trajectory on its first Saturday in cinemas. The film pulled in Rs 4.35 crore in India net collections on its second day, marking a noticeable 19.2 percent improvement over its opening-day earnings of Rs 3.65 crore.",
+          "This weekend jump has officially established Saturday as the feature's strongest single-day theatrical performance since its debut. The domestic figures reflect positive momentum as audiences turned out in higher numbers for the weekend screenings."
+        ]
+      },
+      {
+        "h": "Milestones in Domestic and Worldwide Earnings",
+        "p": [
+          "With the latest additions from its second-day run, the cumulative domestic net collection for Gunmaaster G9 has officially reached Rs 8 crore. According to tracking data from Sacnilk, the film also recorded a domestic gross of Rs 5.20 crore for the day, bringing its total India gross to Rs 9.50 crore.",
+          "On the global front, the project has successfully crossed the Rs 10 crore milestone in worldwide gross collections. International markets contributed an overseas gross of Rs 50 lakh on Saturday, pushing the cumulative international gross to Rs 80 lakh and leading to a combined worldwide total of Rs 10.30 crore."
+        ]
+      },
+      {
+        "h": "Theatrical Screenings and Occupancy Rates",
+        "p": [
+          "The box office growth was mirrored by an encouraging increase in overall theater occupancy across the country. On Saturday, the Hindi 2D version of the movie registered an overall occupancy rate of 17.58 percent, spread across 7,591 shows nationwide.",
+          "A breakdown of the daily screenings reveals steady audience footfall throughout the day. Morning shows opened with 8.23 percent occupancy, followed by 16 percent during afternoon screenings, 17.85 percent in the evening, and a peak of 28.23 percent during night shows."
+        ]
+      },
+      {
+        "h": "Comparing the Opening Days",
+        "p": [
+          "The film began its theatrical journey with 7,740 screenings on its opening Friday, generating Rs 3.65 crore in net domestic earnings. Despite a slight reduction in overall screen count to 7,591 shows on Saturday, the project managed to extract a higher average collection per show, which stood at Rs 5,730.",
+          "Across its first two days in theaters, Gunmaaster G9 has accumulated a total of 15,331 screenings. Industry analysts note that its performance over the remainder of the opening weekend will determine if the movie can sustain its newly found momentum."
+        ]
+      },
+      {
+        "h": "Plot and Character Overview",
+        "p": [
+          "Gunmaaster G9 centers on a dairy farmer whose routine life is abruptly thrown into chaos by a menacing gang. When his loved ones face grave danger, he is compelled into a desperate fight for their survival, forcing him to confront a violent past identity he thought he had left behind.",
+          "The narrative also introduces Agent Eshwar, also known by the codename Agent G9. His clandestine missions plunge him deep into a criminal underworld filled with firearms, espionage, and personal conflict as he confronts a ruthless antagonist."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Creative Reunions",
+        "p": [
+          "Directed by Aditya Datt, the film stars Emraan Hashmi in the titular role alongside Genelia Deshmukh and Aparshakti Khurana. The screenplay was penned by Sarim Momin and Junaid Wasis.",
+          "The production notably marks a major creative reunion, bringing together actor Emraan Hashmi, director Aditya Datt, and music composer Himesh Reshammiya nineteen years after they last collaborated on the 2007 romantic comedy Good Boy, Bad Boy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gunmaaster G9 recorded a 19.2 percent growth in its box office collections on Saturday, earning Rs 4.35 crore in India net collections and bringing its total domestic net to Rs 8 crore. The Emraan Hashmi and Genelia Deshmukh starrer has also pushed its worldwide gross past the Rs 10 crore mark across 7,591 shows."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 earned Rs 4.35 cr in India net collections on day 2.",
+      "Day 2 collections showed a 19.2% rise over the opening day earnings of Rs 3.65 cr.",
+      "The cumulative domestic net collection reached Rs 8 cr.",
+      "Worldwide gross crossed the Rs 10 cr mark, reaching Rs 10.30 cr.",
+      "The film had 7,591 shows on Saturday and 7,740 screenings on Friday.",
+      "Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana star in the film directed by Aditya Datt."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Aditya Datt",
+        "Sarim Momin",
+        "Junaid Wasis",
+        "Himesh Reshammiya"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Good Boy, Bad Boy"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Emraan Hashmi Gunmaaster G9",
+      "Genelia Deshmukh film",
+      "Gunmaaster G9 day 2 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136258190,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunmaaster G9 Box Office Collection Day 2: Emraan Hashmi and Genelia Deshmukh Starrer Witnesses 19.2 Percent Growth",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T07:03:44+05:30"
+  },
+  "hwsold": {
+    "id": "hwsold",
+    "type": "news",
+    "headline": "Salman Khan Charms Fans with Gentle Airport Interaction Amid Strict Security Protocols",
+    "dek": "Bollywood superstar Salman Khan charmed onlookers at the Mumbai airport by pausing to share a tender moment with a young supporter despite being surrounded by heavy security.",
+    "body": [
+      {
+        "h": "Airport Encounter Captivates Audiences",
+        "p": [
+          "Bollywood icon Salman Khan recently captured widespread attention during his arrival at the Mumbai airport. Returning from a promotional engagement, the actor showcased his softer side by pausing to acknowledge a young child who approached him.",
+          "Opting for a stylish all-black ensemble, the performer cut a striking figure as he navigated the terminal. Despite the bustling environment, he took a moment to connect with the youngster, creating a memorable interaction that quickly found its way across digital platforms."
+        ]
+      },
+      {
+        "h": "A Heartwarming Gesture",
+        "p": [
+          "Amid the heavy protective detail surrounding him, the actor noticed a little fan stepping forward. Without hesitation, he extended a warm greeting and planted a gentle kiss on the child's forehead.",
+          "The tender act immediately melted hearts both at the scene and online. Spectators noted how naturally the kid requested the affectionate greeting and how readily the superstar obliged, leaving internet users deeply moved by the wholesome exchange."
+        ]
+      },
+      {
+        "h": "Navigating Heavy Security",
+        "p": [
+          "The public appearance underscored the rigorous safety measures currently accompanying the celebrity. Due to persistent threats to his safety, public outings require comprehensive protective arrangements.",
+          "Because of the strict perimeter maintained by security personnel, photographers and media representatives were restricted to capturing the moments from a distance. Nevertheless, the heavy detail could not prevent the spontaneous display of warmth toward his admirers."
+        ]
+      },
+      {
+        "h": "Promotional Trail for Upcoming Release",
+        "p": [
+          "The airport appearance comes as part of a busy promotional schedule for his highly anticipated project. The star has been actively working to build excitement for his upcoming cinematic venture.",
+          "Accompanying him during these promotional rounds has been his co-star, who plays the female lead in the upcoming movie. Their joint efforts are currently driving significant anticipation among moviegoers."
+        ]
+      },
+      {
+        "h": "About the Project and Release Timeline",
+        "p": [
+          "The upcoming film has faced a prolonged journey to the silver screen, having experienced an approximate eight-month delay from its initial plans. Originally slated for an April premiere, the arrival was pushed to June before makers opted for extensive enhancements.",
+          "Specifically, the production team decided to refine the visual effects, ultimately locking in a finalized release date of December 4. The feature is directed by Apoorva Lakhia and boasts an extensive supporting cast."
+        ]
+      },
+      {
+        "h": "Box Office Clash and Future Ventures",
+        "p": [
+          "Upon hitting theaters, the Salman Khan starrer is set for a major box office showdown against another prominent release starring Shraddha Kapoor. Industry watchers are keeping a close eye on this competitive theatrical matchup.",
+          "Looking beyond this project, the actor has already lined up his subsequent cinematic undertaking. He is slated to collaborate on a venture directed by Vamshi Paidipally, tentatively titled Monster, with production handled by Dil Raju and a female lead played by Nayanthara, targeting an Eid 2027 arrival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan was spotted at the Mumbai airport returning from promotional rounds for his upcoming movie, Maatrubhumi: May War Rest In Peace. Despite traveling with tight security due to ongoing safety concerns, he won over internet users by planting a sweet kiss on a young fan's forehead.",
+          "The widely shared video highlights his enduring connection with supporters even as he prepares for his film's December 4 theatrical release and subsequent projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan was spotted at Mumbai airport returning from a promotional event.",
+      "He greeted a little fan by planting a kiss on his forehead.",
+      "Maatrubhumi: May War Rest In Peace is releasing on December 4, 2026.",
+      "The film was originally supposed to be released in theatres in April 2026.",
+      "Maatrubhumi is directed by Apoorva Lakhia.",
+      "Chitrangada Singh is the female lead of Maatrubhumi.",
+      "Maatrubhumi will clash with Shraddha Kapoor's Eetha at the box office.",
+      "Salman Khan's next film after Maatrubhumi is tentatively titled Monster, directed by Vamshi Paidipally and produced by Dil Raju, starring Nayanthara, expected on Eid 2027."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Apoorva Lakhia",
+        "Shraddha Kapoor",
+        "Vamshi Paidipally",
+        "Dil Raju",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salman Khan airport video",
+      "Maatrubhumi May War Rest In Peace release date",
+      "Salman Khan little fan kiss",
+      "Apoorva Lakhia Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156579796,thumbsize-510496,width-1280,height-720,resizemode-75/156579796.jpg",
+        "caption": "Salman Khan Charms Fans with Gentle Airport Interaction Amid Strict Security Protocols",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T03:11:32Z"
+  },
+  "t49i4h": {
+    "id": "t49i4h",
+    "type": "news",
+    "headline": "Kung Fu Panda 3 Heads to Netflix This December",
+    "dek": "DreamWorks Animation's hit martial arts comedy starring Jackie Chan and Kate Hudson is arriving on Netflix's U.S. library next month.",
+    "body": [
+      {
+        "h": "Coming to Netflix in December",
+        "p": [
+          "DreamWorks Animation's Kung Fu Panda 3 is joining the Netflix U.S. library on December 17, 2026. This 2016 animated martial arts comedy arrives as part of a packed lineup of new titles scheduled for the platform during the final month of the year.",
+          "Subscribers will be able to stream Po's animated adventure alongside dozens of other films and specials landing on the streaming service throughout December."
+        ]
+      },
+      {
+        "h": "Plot and Character Journey",
+        "p": [
+          "The narrative follows the panda protagonist Po as he reunites with his biological father, Li Shan, voiced by Bryan Cranston. During this journey, Po discovers a secret village of pandas tucked away in the mountains.",
+          "To protect his newfound community, Po must learn to master chi in order to defeat General Kai, a menacing spirit warrior who steals chi from kung fu masters."
+        ]
+      },
+      {
+        "h": "Cast and Direction",
+        "p": [
+          "Jennifer Yuh Nelson and Alessandro Carloni co-directed the feature film. The screenplay was written by the writing duo Jonathan Aibel and Glenn Berger.",
+          "The star-studded voice cast features Jack Black, Dustin Hoffman, Angelina Jolie, Seth Rogen, J.K. Simmons, Jackie Chan, and Kate Hudson."
+        ]
+      },
+      {
+        "h": "Production Milestones",
+        "p": [
+          "DreamWorks Animation and Oriental DreamWorks jointly produced the project. This partnership marked a significant milestone as the first major American animated feature co-produced alongside a Chinese firm."
+        ]
+      },
+      {
+        "h": "Box Office Success",
+        "p": [
+          "The movie achieved massive commercial success, earning $521 million worldwide against a production budget of $145 million. It also dominated the North American box office during its debut weekend by pulling in $41.3 million.",
+          "That opening weekend set an impressive record as the best animated film debut in the month of January."
+        ]
+      },
+      {
+        "h": "Critical Reception",
+        "p": [
+          "Critics responded warmly to the sequel, particularly praising its vibrant visuals and engaging storytelling. On Rotten Tomatoes, the film achieved an 87 percent approval rating based on 179 reviews.",
+          "Meanwhile, Metacritic awarded the movie a score of 66 out of 100, which reflects generally favorable reviews from 34 critics."
+        ]
+      },
+      {
+        "h": "December Lineup Context",
+        "p": [
+          "The arrival of Kung Fu Panda 3 coincides with several other notable additions to Netflix in December. These include Brad Bird's animated film Ray Gunn and Cameron Diaz's comedy Bad Day.",
+          "The streaming platform is also hosting major live events during the same month, such as NFL Christmas Day football and a bout featuring Tyson Fury versus Anthony Joshua."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "DreamWorks Animation's Kung Fu Panda 3 is scheduled to land on Netflix in the United States on December 17, 2026. The 2016 animated hit grossed $521 million worldwide and features a voice cast that includes Jackie Chan and Kate Hudson."
+        ]
+      }
+    ],
+    "facts": [
+      "Kung Fu Panda 3 releases on Netflix on December 17, 2026.",
+      "The film earned $521 million worldwide against a $145 million budget.",
+      "The opening weekend box office in North America was $41.3 million.",
+      "Rotten Tomatoes approval rating is 87% based on 179 reviews.",
+      "Metacritic score is 66 out of 100 from 34 critics."
+    ],
+    "entities": {
+      "people": [
+        "Jackie Chan",
+        "Kate Hudson",
+        "Bryan Cranston",
+        "Jennifer Yuh Nelson",
+        "Alessandro Carloni",
+        "Jonathan Aibel",
+        "Glenn Berger",
+        "Jack Black",
+        "Dustin Hoffman",
+        "Angelina Jolie",
+        "Seth Rogen",
+        "J.K. Simmons",
+        "Brad Bird",
+        "Cameron Diaz",
+        "Tyson Fury",
+        "Anthony Joshua",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Kung Fu Panda 3",
+        "Ray Gunn",
+        "Bad Day",
+        "Now You See Me",
+        "Now You See Me 2"
+      ]
+    },
+    "keywords": [
+      "Kung Fu Panda 3",
+      "Jackie Chan Kung Fu Panda 3",
+      "Kate Hudson Kung Fu Panda 3",
+      "Kung Fu Panda 3 Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/MixCollage-27-Nov-2026-06-47-PM-7208.jpg?resize=1200,630",
+        "caption": "Kung Fu Panda 3 Heads to Netflix This December",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 02:30:00 +0000"
+  },
+  "blgmmp": {
+    "id": "blgmmp",
+    "type": "news",
+    "headline": "The Witcher 4 Development Progress Shared by CD Projekt",
+    "dek": "CD Projekt offers a fresh update on The Witcher 4, detailing team size, expectations for upcoming events, and upcoming franchise plans.",
+    "body": [
+      {
+        "h": "Development Status",
+        "p": [
+          "CD Projekt has shared new details regarding the ongoing creation of the next major chapter in the fantasy role-playing franchise. Fans who spent hundreds of hours in the previous installment have new information to consider as production continues moving forward.",
+          "The studio's recent disclosures point to positive momentum behind the scenes, offering reassurance that the project remains a high priority for the internal teams."
+        ]
+      },
+      {
+        "h": "Team Size and Staffing",
+        "p": [
+          "According to recent statements from CD Projekt, the workforce dedicated to the upcoming role-playing sequel has grown significantly compared to past projects. A total of 519 developers are currently assigned to build the title.",
+          "By comparison, the predecessor relied on slightly more than 200 in-house staff members during its creation, as noted by joint CEO Michał Nowakowski. Additionally, 184 developers are currently allocated to the follow-up project for Cyberpunk 2077."
+        ]
+      },
+      {
+        "h": "The Game Awards Presence",
+        "p": [
+          "While the title has received a nomination in the Most Anticipated Game category, studio leadership has managed expectations regarding any immediate promotional reveals.",
+          "Michał Nowakowski expressed gratitude for the community votes in that category. However, he explicitly confirmed that the studio will not present any fresh footage or promotional material during the event."
+        ]
+      },
+      {
+        "h": "Timeline Expectations",
+        "p": [
+          "The decision to withhold new media at the ceremony suggests that the launch is still a considerable distance away. Observers deduce that a release in the near term is unlikely, and enthusiasts should prepare for a multi-year wait.",
+          "Similarly, the sequel to Cyberpunk 2077 is not expected to arrive within the current decade, placing its potential debut further out on the horizon."
+        ]
+      },
+      {
+        "h": "Remaster and Expansion Plans",
+        "p": [
+          "To help pass the time during the ongoing wait, players can revisit the upgraded version of The Witcher 3: Wild Hunt. This refreshed edition includes enhancements to visuals, combat mechanics, and underlying role-playing systems.",
+          "Furthermore, a forthcoming expansion titled Songs of the Past is scheduled to arrive in 2027 to bridge the gap and prepare audiences for the upcoming sequel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CD Projekt has provided new details concerning the staff numbers and future timeline for the upcoming sequel, noting that 519 developers are currently working on the project. Studio leadership confirmed that while the title is nominated for an award, no new content or media will be shown at the ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "519 developers are currently working on The Witcher 4",
+      "184 developers are working on the Cyberpunk 2077 sequel",
+      "Michał Nowakowski is the joint CEO of CD Projekt RED",
+      "The Witcher 4 will not be shown at The Game Awards",
+      "An expansion called Songs of the Past is scheduled for 2027"
+    ],
+    "entities": {
+      "people": [
+        "Michał Nowakowski",
+        "Ewan Moore"
+      ],
+      "titles": [
+        "The Witcher 4",
+        "The Witcher 3: Wild Hunt",
+        "Cyberpunk 2077",
+        "Songs of the Past"
+      ]
+    },
+    "keywords": [
+      "The Witcher 4",
+      "CD Projekt",
+      "Michał Nowakowski",
+      "The Witcher 3 Wild Hunt"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/the-witcher-4-ciri.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Witcher 4 Development Progress Shared by CD Projekt",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 02:01:18 GMT"
   }
 };
