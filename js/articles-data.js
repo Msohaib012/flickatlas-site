@@ -287805,5 +287805,382 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T19:52:33Z"
+  },
+  "1e8db79": {
+    "id": "1e8db79",
+    "type": "news",
+    "headline": "Fresh Violence Erupts in Bangladesh Following Clashes Ahead of Sheikh Hasina's Proposed Return",
+    "dek": "Violent confrontations between ousted Prime Minister Sheikh Hasina's supporters and BNP activists have left one dead in Bangladesh, prompting heavy security deployments as tensions escalate prior to her planned December return from India.",
+    "body": [
+      {
+        "h": "Rising Tensions and Fatal Clashes",
+        "p": [
+          "Fresh violence has broken out in Bangladesh as confrontations intensify between loyalists of ousted Prime Minister Sheikh Hasina and activists from the ruling Bangladesh Nationalist Party. The mounting unrest stems from preparations surrounding her anticipated homecoming from India.",
+          "The situation deteriorated sharply when armed factions engaged in fierce battles, utilizing lethal tactics and explosive devices. These street-level skirmishes have severely disrupted public safety in various regions across the country."
+        ]
+      },
+      {
+        "h": "Casualties and Shariatpur District Unrest",
+        "p": [
+          "During the violent exchanges in Shariatpur district, situated approximately eighty kilometres away from the epicenter, a man identified as Ibrahim Sepahi lost his life. Police officials confirmed that the victim, believed to be an Awami League activist, succumbed to his injuries while being transported for medical treatment.",
+          "Investigators reported that rival groups hurled Molotov cocktails at one another during the deadly confrontation. Witnesses noted that crowds had assembled near a critical access point linked to the Padma Bridge."
+        ]
+      },
+      {
+        "h": "Arson and Destruction Near Padma Bridge",
+        "p": [
+          "The unrest near the Padma Bridge arterial link resulted in widespread property damage. Mobs targeted commercial areas, setting fire to numerous roadside stalls, local shops, and motorcycles overnight.",
+          "This strategic bridge connects the capital of Dhaka with the southwestern portion of the nation, making the surrounding territory a critical flashpoint for ongoing political friction and violent demonstrations."
+        ]
+      },
+      {
+        "h": "Gopalganj as the Epicenter of Unrest",
+        "p": [
+          "Gopalganj, serving as Hasina's political stronghold and hometown, has transformed into the primary center of agitation. On Sunday, journalists observed demonstrators marching through streets brandishing machetes, sticks, and various other weapons.",
+          "Supporters of the ousted leader were seen staging impromptu processions and rallies, demanding that the current administration reverse the official ban placed on their political organization."
+        ]
+      },
+      {
+        "h": "Awami League Protests and Political Grievances",
+        "p": [
+          "The Awami League called for a two-day nationwide strike to protest what members characterized as targeted political retribution by the state. The party's activities remain officially banned by the government.",
+          "Local party members voiced frustration regarding the current political climate, noting that despite regional support bases, governing authorities have failed to establish lasting peace or lift restrictions on their collective assembly."
+        ]
+      },
+      {
+        "h": "Security Deployments and City Shutdowns",
+        "p": [
+          "In response to the escalating street violence, authorities have deployed hundreds of additional paramilitary personnel to Gopalganj to restore order and suppress further armed gatherings.",
+          "Most commercial establishments and local shops chose to remain closed throughout Sunday as residents sheltered indoors amidst the heightened risk of continuing civil unrest."
+        ]
+      },
+      {
+        "h": "Sheikh Hasina's Legal Status and Exile",
+        "p": [
+          "Sheikh Hasina, aged 79, has publicly stated her intention to travel back to Bangladesh from her current base of exile in India during the month of December. Her planned return comes despite a death sentence handed down in absentia.",
+          "The legal judgment against her relates to criminal charges concerning a deadly government crackdown on a student-led uprising that took place in the country in the year 2024."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Violent clashes between supporters of ousted Prime Minister Sheikh Hasina and ruling BNP activists in Bangladesh have resulted in one fatality in Shariatpur district. The unrest unfolds ahead of Hasina's planned December return from India, prompting heavy paramilitary deployments in her hometown of Gopalganj."
+        ]
+      }
+    ],
+    "facts": [
+      "Sheikh Hasina is 79 years old.",
+      "Sheikh Hasina plans to return to Bangladesh from India in December.",
+      "Ibrahim Sepahi was killed during clashes in Shariatpur district.",
+      "Clashes occurred on Sunday, November 29, 2026.",
+      "Shariatpur district is located around 80 kilometres or 50 miles away.",
+      "The Awami League called for a two-day nationwide strike.",
+      "The BNP-led government assumed office in February."
+    ],
+    "entities": {
+      "people": [
+        "Sheikh Hasina",
+        "Ibrahim Sepahi",
+        "Md Zakaria Rahman",
+        "Hamid Gazi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Sheikh Hasina return Bangladesh",
+      "Bangladesh violence Hasina supporters BNP",
+      "Gopalganj clashes Awami League",
+      "Ibrahim Sepahi Shariatpur district"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8068-your-us-air-defence-munitions-running-low-paragraph-text-2026-11-29t174216326.jpg",
+        "caption": "Fresh Violence Erupts in Bangladesh Following Clashes Ahead of Sheikh Hasina's Proposed Return",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T20:49:13Z"
+  },
+  "3i7leo": {
+    "id": "3i7leo",
+    "type": "news",
+    "headline": "India and Canada Accelerate Negotiations for Comprehensive Economic Partnership Agreement",
+    "dek": "Diplomatic and trade talks between India and Canada gather significant pace as officials work towards a landmark free trade pact ahead of Prime Minister Narendra Modi's anticipated visit.",
+    "body": [
+      {
+        "h": "Accelerated Negotiations Ahead of December Visit",
+        "p": [
+          "Diplomatic efforts between India and Canada have intensified as both nations push to finalize a Comprehensive Economic Partnership Agreement. Prime Minister Narendra Modi is scheduled to travel to Toronto and Ottawa for a diplomatic visit, creating a firm timeline for the ongoing trade discussions.",
+          "Negotiators are actively working through various policy sectors to bridge gaps and reach a consensus. The upcoming ministerial and leadership engagements are expected to provide the final momentum required to bring the extensive trade pact to fruition."
+        ]
+      },
+      {
+        "h": "Scope and Structure of the Proposed CEPA",
+        "p": [
+          "The framework being negotiated extends far beyond a standard free-trade arrangement, encompassing a wide array of economic and developmental sectors. According to official disclosures, the agreement is designed to address modern trade realities, including digital commerce and sustainable growth.",
+          "Discussions span sixteen distinct policy areas, reflecting the comprehensive nature of the pact. Officials have already closed negotiations on three specific chapters concerning services, with another round of formal talks planned for the month of December."
+        ]
+      },
+      {
+        "h": "Bilateral Trade Targets and Economic Goals",
+        "p": [
+          "Current economic exchanges between the two nations form a solid foundation for future expansion, having recorded substantial financial figures previously. Both governments share an ambitious target to more than double their bilateral trade in goods and services by the end of the decade.",
+          "Achieving the projected target of $49 billion by 2030 would mark a major milestone in economic cooperation. This trajectory is supported by continuous commercial delegations and high-level ministerial meetings held across multiple major cities."
+        ]
+      },
+      {
+        "h": "Strategic Motivations and Diversification Priorities",
+        "p": [
+          "Beyond purely financial incentives, the diplomatic push is heavily influenced by strategic shifts in both countries' foreign trade policies. Canadian leadership has placed strong emphasis on reducing heavy export reliance on a single primary market, seeking broader international partnerships.",
+          "Concurrently, as one of the fastest-growing major economies globally, India is actively pursuing stable and dependable external sources for essential resources. The alignment of these national interests creates a mutually beneficial environment for long-term collaboration."
+        ]
+      },
+      {
+        "h": "Complementary Strengths and Resource Sharing",
+        "p": [
+          "The economic synergy between the two countries rests on deeply complementary industrial and resource capabilities. Canada offers abundant supplies of natural gas, uranium, potash, agricultural pulses, and essential minerals alongside substantial investment capital.",
+          "In return, India presents an expansive consumer base numbering in the billions, a highly skilled engineering workforce, and an advanced generic pharmaceutical sector. This structural compatibility is further reinforced by a significant diaspora living abroad."
+        ]
+      },
+      {
+        "h": "Foundational Diplomatic Engagements and Previous Pacts",
+        "p": [
+          "The current acceleration builds directly upon high-level bilateral meetings that established foundational frameworks earlier in the diplomatic cycle. Official visits and G7 summit interactions between leadership figures set clear terms of reference for the ongoing trade talks.",
+          "Previous delegations have already yielded multi-billion dollar agreements in sectors like uranium supply, renewable energy, and critical minerals. Subsequent trade missions have continued to foster commercial partnerships and deepen institutional ties."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "India and Canada are rapidly advancing talks for a Comprehensive Economic Partnership Agreement ahead of a planned visit by Prime Minister Narendra Modi in December. The pact aims to boost bilateral trade to $49 billion by 2030 by leveraging mutual economic strengths and strategic priorities."
+        ]
+      }
+    ],
+    "facts": [
+      "Trade targets aim to reach $49 billion by 2030",
+      "Bilateral trade in goods and services reached $21.3 billion in 2025",
+      "Prime Minister Narendra Modi is expected to visit Toronto and Ottawa on December 11-12",
+      "Officials are negotiating 16 policy areas with 3 chapters on services finalised",
+      "Canada's merchandise exports to the US accounted for 71.7 percent in 2025, down from 75.9 percent",
+      "Canada has a diaspora of 1.8 million Canadians of Indian origin",
+      "Cameco signed a uranium supply agreement worth $1.8 billion",
+      "Trade Minister Maninder Sidhu led a delegation of nearly 300 businesses resulting in 34 commercial agreements worth nearly $210 million",
+      "Trade Minister Maninder Sidhu and Piyush Goyal have held 10 meetings since May 2025"
+    ],
+    "entities": {
+      "people": [
+        "Narendra Modi",
+        "Mark Carney",
+        "Olivia Marie Gagnon",
+        "Maninder Sidhu",
+        "Piyush Goyal"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "India Canada free trade pact",
+      "CEPA talks India Canada",
+      "PM Modi Canada visit",
+      "Mark Carney Narendra Modi meeting"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8065-your-us-air-defence-munitions-running-low-paragraph-text-2026-11-29t171837804.jpg",
+        "caption": "India and Canada Accelerate Negotiations for Comprehensive Economic Partnership Agreement",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T20:49:13Z"
+  },
+  "ftqbfd": {
+    "id": "ftqbfd",
+    "type": "news",
+    "headline": "Frank Herbert's Iconic Sci-Fi Sequel Receives a Fresh Paperback Release Ahead of the Final Cinematic Chapter",
+    "dek": "As anticipation builds for the cinematic conclusion of Denis Villeneuve's epic trilogy, Ace publishes a brand-new movie tie-in edition of Frank Herbert's classic novel.",
+    "body": [
+      {
+        "h": "The Return of a Sci-Fi Masterpiece",
+        "p": [
+          "Audiences exiting theaters after experiencing the complex moral ambiguities of Paul Atreides in the second cinematic installment will soon find ample narrative depth explored further in the literary continuation. Written by legendary author Frank Herbert and originally published in 1969, the narrative picks up twelve years following the ascension of Paul to ultimate imperial power.",
+          "During this intervening era, massive geopolitical shifts have occurred under his banner, leading to staggering casualties in his name across the cosmos. This direction represents one of the most intellectually challenging and heavily scrutinized narrative turns within the overarching six-book literary series."
+        ]
+      },
+      {
+        "h": "Laying the Groundwork on Screen",
+        "p": [
+          "Filmmaker Denis Villeneuve has meticulously established the thematic underpinnings of Paul's gradual descent into authoritarianism through his cinematic lens. A crucial component of this foundation involves the characterization of Chani, portrayed by Zendaya, whose dramatic departure at the conclusion of the second film introduces severe friction into their shared history.",
+          "These cinematic divergences create compelling narrative territory for how the director plans to adapt the final chapter of the saga. With the premiere date drawing closer, enthusiasts of the cinematic universe have a timely literary resource to explore the original text's perspective."
+        ]
+      },
+      {
+        "h": "Details of the New Tie-In Paperback",
+        "p": [
+          "To coincide with the approaching conclusion of the trilogy, publishing house Ace released a brand-new movie tie-in edition of the foundational source material. Hitting retail shelves on November 17, the 304-page trade paperback features striking key artwork directly inspired by the upcoming third film.",
+          "Priced at twenty dollars, the publication arrives shortly after the November rollout of alternative complementary material, including the opening volume of Abrams ComicArts’ graphic novel adaptation penned by Brian Herbert and Kevin J. Anderson alongside illustrator Michael Shelfer."
+        ]
+      },
+      {
+        "h": "Deconstructing the Literary Legacy",
+        "p": [
+          "The original 1969 novel remains renowned for subverting traditional heroic tropes, actively working to dismantle the messianic archetype it initially popularized. Frank Herbert intentionally crafted the narrative to warn readers about the inherent dangers of charismatic leadership and unquestioned devotion.",
+          "This subversive nature explains why cinematic adaptations required careful handling and why filmmakers waited for the right technological and artistic maturity before bringing this specific installment to the big screen."
+        ]
+      },
+      {
+        "h": "Bridging Literature and Cinema",
+        "p": [
+          "The synergy between modern big-screen adaptations and traditional publishing highlights the enduring commercial and cultural footprint of the franchise. By offering updated covers and accessible formats, publishers allow both veteran readers and new cinematic fans to engage deeply with the source material.",
+          "Such companion releases serve as crucial cultural touchstones, maintaining reader engagement while the cinematic universe expands into its grand finale under Villeneuve's direction."
+        ]
+      },
+      {
+        "h": "Concluding the Epic Journey",
+        "p": [
+          "The ongoing cultural fascination with the desert planet and its reluctant ruler demonstrates science fiction's capacity for complex ethical storytelling. Whether through printed pages, comic adaptations, or high-budget filmmaking, the chronicle continues to captivate global audiences.",
+          "As the theatrical release approaches, the availability of these companion editions ensures that the philosophical debates surrounding power, destiny, and corruption will remain at the forefront of popular discourse."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A brand-new movie tie-in paperback edition of Frank Herbert's classic sequel has officially hit shelves following its release on November 17 by publisher Ace. This 304-page publication arrives just ahead of the theatrical debut of the final installment in Denis Villeneuve's trilogy, offering fans a chance to revisit the original literary narrative."
+        ]
+      }
+    ],
+    "facts": [
+      "Frank Herbert's sequel was published in 1969.",
+      "The new movie tie-in edition of Dune Messiah hit shelves on November 17.",
+      "The 304-page trade paperback is published by Ace and retails for $20.",
+      "The first volume of Abrams ComicArts' graphic novel adaptation was published on November 3.",
+      "The graphic novel was written by Brian Herbert and Kevin J. Anderson, and illustrated by Michael Shelfer."
+    ],
+    "entities": {
+      "people": [
+        "Frank Herbert",
+        "Denis Villeneuve",
+        "Zendaya",
+        "Timothée Chalamet",
+        "Brian Herbert",
+        "Kevin J. Anderson",
+        "Michael Shelfer"
+      ],
+      "titles": [
+        "Dune",
+        "Dune: Part Two",
+        "Dune: Part Three",
+        "Dune Messiah"
+      ]
+    },
+    "keywords": [
+      "Frank Herbert Dune Messiah",
+      "Denis Villeneuve Dune Part Three",
+      "Ace movie tie in edition",
+      "Brian Herbert graphic novel adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/dune_-part-three.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Frank Herbert's Iconic Sci-Fi Sequel Receives a Fresh Paperback Release Ahead of the Final Cinematic Chapter",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 19:30:12 GMT"
+  },
+  "emjjov": {
+    "id": "emjjov",
+    "type": "news",
+    "headline": "Mahhi Vij's Comparison of Love Gill to Priyanka Jagga Stirs Up Bigg Boss 20",
+    "dek": "A fiery argument inside the Bigg Boss 20 house led Mahhi Vij to draw parallels between Love Gill and controversial former contestant Priyanka Jagga, prompting confusion among housemates and a social media reaction from Jagga herself.",
+    "body": [
+      {
+        "h": "The Heated Exchange and the Comparison",
+        "p": [
+          "Inside the Bigg Boss 20 house, tensions flared during a cage punishment task following a bitter argument between Mahhi Vij and Love Gill. During the clash, Mahhi made a sharp remark directed at Love, comparing her actions and conduct to the notoriously controversial Priyanka Jagga from an older season.",
+          "The comment quickly became a talking point among the participants. Speaking privately to other housemates afterward, Mahhi boasted that a single line of hers was enough to silence Love completely and leave her unsettled."
+        ]
+      },
+      {
+        "h": "Confusion Among the Housemates",
+        "p": [
+          "Love Gill appeared entirely bewildered by the unexpected reference. Seeking clarity, she turned to her friends inside the house, Kanika Mann and Gullu, to ask who Priyanka Jagga actually was.",
+          "Kanika Mann was equally uncertain about the historical reference. She questioned her fellow contestants about whether Priyanka carried a negative reputation, trying to decode the underlying implication of Mahhi's insult."
+        ]
+      },
+      {
+        "h": "Revisiting Priyanka Jagga's Controversial Legacy",
+        "p": [
+          "As the housemates debated the remark, the conversation naturally drifted back to Priyanka Jagga's tumultuous journey during Bigg Boss 10, which famously featured a commoner-versus-celebrity theme.",
+          "Priyanka's time on the reality program came to an abrupt end in December 2016 following a severe clash with host Salman Khan during a Weekend Ka Vaar episode over personal remarks directed at other participants."
+        ]
+      },
+      {
+        "h": "Salman Khan's Strictest Action",
+        "p": [
+          "During that infamous 2016 episode, host Salman Khan confronted Priyanka by playing footage of her contentious personal attacks against housemates like Lopamudra Raut and Manu Punjabi.",
+          "The confrontation escalated to the point where Salman ordered Priyanka to walk out of the house immediately, even issuing an ultimatum to the channel regarding his future association if she were ever invited back."
+        ]
+      },
+      {
+        "h": "Priyanka Jagga's Social Media Reaction",
+        "p": [
+          "The unfolding drama inside the current season did not go unnoticed on the outside. Hearing her name brought back into the limelight prompted Priyanka Jagga to respond publicly.",
+          "She acknowledged the renewed chatter by resharing a fan-created video clip on her social media profile, effectively drawing attention back to her historic stint on the program."
+        ]
+      },
+      {
+        "h": "Current Season Details and Broadcasting",
+        "p": [
+          "Bigg Boss 20 officially premiered on September 6, continuing its run under the hosting of Salman Khan as the competition moves closer toward its anticipated finale.",
+          "Viewers can catch the television broadcast on Colors at 10:30 pm or stream the episodes digitally on JioHotstar starting at 9 pm daily."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mahhi Vij compared Love Gill to former contestant Priyanka Jagga during a heated argument on Bigg Boss 20, causing confusion among housemates Kanika Mann and Gullu. The remark prompted online reactions from Jagga, reminding viewers of her controversial exit in December 2016 under host Salman Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Mahhi Vij compared Love Gill to Priyanka Jagga during Bigg Boss 20.",
+      "The incident occurred during the cage punishment task following a heated argument.",
+      "Love Gill and Kanika Mann were confused about who Priyanka Jagga was.",
+      "Priyanka Jagga participated in Bigg Boss 10, which featured a commoner-versus-celebrity format.",
+      "Priyanka Jagga left the show in December 2016 after an argument with host Salman Khan.",
+      "Salman Khan reprimanded Priyanka for making personal remarks about Lopamudra Raut and Manu Punjabi.",
+      "Priyanka Jagga reacted to the house mention by resharing a fan-made video on social media.",
+      "Bigg Boss 20 premiered on September 6 and is hosted by Salman Khan.",
+      "Bigg Boss 20 airs on Colors at 10:30 pm and streams on JioHotstar at 9 pm."
+    ],
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Love Gill",
+        "Priyanka Jagga",
+        "Kanika Mann",
+        "Gullu",
+        "Salman Khan",
+        "Lopamudra Raut",
+        "Manu Punjabi"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss 10"
+      ]
+    },
+    "keywords": [
+      "Mahhi Vij Love Gill Priyanka Jagga",
+      "Bigg Boss 20",
+      "Bigg Boss 10 Priyanka Jagga",
+      "Salman Khan Bigg Boss 20"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8027-priyanka-jagga.png",
+        "caption": "Mahhi Vij's Comparison of Love Gill to Priyanka Jagga Stirs Up Bigg Boss 20",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T20:49:13Z"
   }
 };
