@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-11-28T18:52:39Z",
-   "last_run": "2026-11-28T18:52:39Z",
+   "last_attempt_at": "2026-11-29T00:51:53Z",
+   "last_run": "2026-11-29T00:51:53Z",
    "last_status": "success",
-   "last_success": "2026-11-28T18:52:39Z",
+   "last_success": "2026-11-29T00:51:53Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -17,12 +17,12 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-11-28T20:54:37Z",
-   "last_run": "2026-11-28T20:54:37Z",
+   "last_attempt_at": "2026-11-29T00:54:15Z",
+   "last_run": "2026-11-29T00:54:15Z",
    "last_status": "success",
-   "last_success": "2026-11-28T20:54:37Z",
+   "last_success": "2026-11-29T00:54:15Z",
    "consecutive_failures": 0,
-   "detail": "validated 219 rows; 1 staging files changed"
+   "detail": "validated 221 rows; 1 staging files changed"
   },
   "moviemint_boxoffice": {
    "last_attempt_at": "2026-11-28T22:57:17Z",
@@ -49,12 +49,12 @@
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
-   "last_attempt_at": "2026-11-28T18:54:02Z",
-   "last_run": "2026-11-28T18:54:02Z",
+   "last_attempt_at": "2026-11-29T00:54:57Z",
+   "last_run": "2026-11-29T00:54:57Z",
    "last_status": "success",
-   "last_success": "2026-11-28T18:54:02Z",
+   "last_success": "2026-11-29T00:54:57Z",
    "consecutive_failures": 0,
-   "detail": "validated 101 rows; 0 staging files changed"
+   "detail": "validated 103 rows; 1 staging files changed"
   },
   "filmibeat_boxoffice": {
    "last_attempt_at": "2026-11-28T22:57:20Z",
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-11-28T23:57:27Z"
+ "updated_at": "2026-11-29T00:54:57Z"
 }

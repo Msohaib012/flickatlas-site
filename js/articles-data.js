@@ -278909,5 +278909,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-28T22:52:13Z"
+  },
+  "7ydbdt": {
+    "id": "7ydbdt",
+    "type": "news",
+    "headline": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana and Sharvari Starrer Nears Rs 10 Crore After Solid Growth",
+    "dek": "Sooraj Barjatya's directorial venture Yeh Prem Mol Liya witnesses an upward swing on its second day in theaters, inching steadily toward the Rs 10 crore milestone in India.",
+    "body": [
+      {
+        "h": "Opening Weekend Momentum",
+        "p": [
+          "The theatrical journey of Yeh Prem Mol Liya has begun on an encouraging note, showing visible signs of upward momentum across Indian cinemas. Helmed by renowned filmmaker Sooraj Barjatya, the family romance secured a steady start on its opening day and quickly expanded its earnings during the subsequent theatrical window. Industry trackers have closely monitored the feature as it steadily approaches the double-digit mark in total domestic collections.",
+          "With strong audience turnout during prime evening screenings, the romantic drama has outperformed early projection models. The feature benefits from word-of-mouth chatter that continues to draw families to multiplexes, positioning the project favorably for a solid opening weekend trajectory."
+        ]
+      },
+      {
+        "h": "Second Day Financial Breakdown",
+        "p": [
+          "According to early trade estimates provided by Sacnilk, the romantic feature pulled in Rs 5.25 crore on its second day from an operating count of 7,126 shows across the country. This marked a notable 31.3 percent surge compared to the opening day figures of Rs 4 crore recorded on November 27, 2026. Consequently, the cumulative India net collection for the Hindi title reached Rs 9.25 crore.",
+          "An analysis of theater occupancy metrics revealed an overall rate of 14.82 percent for the second day. Exhibitors noted that evening and night shows saw significant spikes, with attendance numbers virtually doubling the morning footfalls and pointing toward sustained local enthusiasm."
+        ]
+      },
+      {
+        "h": "Competitive Theatrical Landscape",
+        "p": [
+          "Releasing into a crowded market, Sooraj Barjatya's creation shared its release slate with Gunmaaster G9 alongside Hollywood features Focker-In-Law, Hexed, and You Can See Everything. Despite the multi-film competition, the romantic drama carved out its own audience share while managing the ongoing dominance of Nitesh Tiwari's epic feature Ramayana Part 1.",
+          "The enduring fantasy epic, featuring Ranbir Kapoor, Yash, and Sai Pallavi, has maintained an unstoppable run at the box office, having recently crossed the prestigious Rs 1,000 crore club milestone in India within a three-week window. Even amidst such monumental box office presence, the Rajshri production has successfully carved a distinct niche for family audiences."
+        ]
+      },
+      {
+        "h": "Director Sooraj Barjatya's Box Office Legacy",
+        "p": [
+          "The commercial performance of Yeh Prem Mol Liya arrives against the backdrop of disparate box office outcomes for Sooraj Barjatya's prior directorial ventures. The veteran filmmaker's 2022 multi-starrer Uunchai, featuring Amitabh Bachchan, Anupam Kher, and Neena Gupta, collected Rs 1.65 crore on its first day.",
+          "In stark contrast, the massive 2015 blockbuster Prem Ratan Dhan Payo, starring Salman Khan and Sonam Kapoor, made history by pulling in a staggering Rs 40.35 crore on its opening day. The latest romance sits comfortably between these historical benchmarks, reflecting steady family patronage."
+        ]
+      },
+      {
+        "h": "Star Cast Box Office History",
+        "p": [
+          "Lead actors Ayushmann Khurrana and Sharvari bring varied box office tracks to this collaboration. Ayushmann's earlier comedy Pati Patni Aur Woh Do secured a first-day nett collection of Rs 4.38 crore, while his spy comedy Udta Teer brought in Rs 4.10 crore on day one.",
+          "Meanwhile, Sharvari's historical drama Main Vaapas Aaunga opened modestly with Rs 1.28 crore before mounting a remarkable sleeper hit campaign to finish at Rs 78.65 crore. Additionally, her spy collaboration with Alia Bhatt, Alpha, posted an opening day collection of Rs 9.12 crore."
+        ]
+      },
+      {
+        "h": "Ensemble Cast and Musical Score",
+        "p": [
+          "Beyond the principal leads, the Rajshri production features a sprawling ensemble cast portraying various family members. The supporting line-up includes Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa, Swanand Kirkire, Geeta Agarwal Sharma, Surbhi Tiwari, Shruti Seth, and Krish Rao.",
+          "The auditory landscape of the romantic drama is shaped by composer Himesh Reshammiya, whose musical numbers have accompanied the film's promotional push and enhanced the emotional beats of the narrative across theatrical screenings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sooraj Barjatya's Yeh Prem Mol Liya earned Rs 5.25 crore on its second day, bringing its total India net collection to Rs 9.25 crore. Starring Ayushmann Khurrana and Sharvari, the family romance grew by 31.3 percent from its opening day while competing against major titles like Ramayana Part 1."
+        ]
+      }
+    ],
+    "facts": [
+      "Yeh Prem Mol Liya released on November 27, 2026.",
+      "Day 1 collection was Rs 4 crore.",
+      "Day 2 collection was Rs 5.25 crore from 7,126 shows.",
+      "Total India nett collection reached Rs 9.25 crore.",
+      "Second day overall occupancy was 14.82 percent.",
+      "Uunchai released in 2022 and earned Rs 1.65 crore on day 1.",
+      "Prem Ratan Dhan Payo released in 2015 and earned Rs 40.35 crore on day 1.",
+      "Pati Patni Aur Woh Do collected Rs 4.38 crore nett on its first day.",
+      "Udta Teer earned Rs 4.10 crore on day one.",
+      "Main Vaapas Aaunga earned Rs 1.28 crore on release day and finished with Rs 78.65 crore.",
+      "Alpha earned Rs 9.12 crore on its first day."
+    ],
+    "entities": {
+      "people": [
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Amitabh Bachchan",
+        "Anupam Kher",
+        "Neena Gupta",
+        "Salman Khan",
+        "Sonam Kapoor",
+        "Alia Bhatt",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Shaad Randhawa",
+        "Swanand Kirkire",
+        "Geeta Agarwal Sharma",
+        "Surbhi Tiwari",
+        "Shruti Seth",
+        "Krish Rao",
+        "Himesh Reshammiya",
+        "Emraan Hashmi"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Focker-In-Law",
+        "Hexed",
+        "You Can See Everything",
+        "Ramayana Part 1",
+        "Uunchai",
+        "Prem Ratan Dhan Payo",
+        "Pati Patni Aur Woh Do",
+        "Udta Teer",
+        "Main Vaapas Aaunga",
+        "Alpha"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya",
+      "Ayushmann Khurrana",
+      "Sharvari",
+      "Sooraj Barjatya",
+      "Yeh Prem Mol Liya box office"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156581064,thumbsize-1518634,width-1280,height-720,resizemode-75/156581064.jpg",
+        "caption": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana and Sharvari Starrer Nears Rs 10 Crore After Solid Gro",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T00:52:13Z"
+  },
+  "cemb9a": {
+    "id": "cemb9a",
+    "type": "news",
+    "headline": "Two New Harry Potter Books Set for Publication in Early 2027",
+    "dek": "Bloomsbury Children's Books has confirmed the upcoming release of two new illustrated entries in the Pocket Potters series, focusing on Professor McGonagall and the Weasley twins.",
+    "body": [
+      {
+        "h": "The Continuing Legacy of the Wizarding World",
+        "p": [
+          "Nearly two decades have passed since J.K. Rowling concluded her seminal seven-book series, yet public fascination with the magical universe remains exceptionally strong. Readers across generations continue to explore the intricate lore of Hogwarts School of Witchcraft and Wizardry, engaging with characters who achieved cultural prominence alongside the titular hero. While the universe has continually expanded through various media, the announcement of fresh literary material brings readers right back to the original format that started the global phenomenon.",
+          "The enduring appetite for new stories set within the wizarding universe is further demonstrated by upcoming multimedia projects, including HBO's major television adaptation scheduled for release around Christmas. As television creators prepare to introduce a brand-new cast of actors to interpret these legendary roles, the literary side of the franchise continues to provide dedicated fans with carefully crafted additions to their personal bookshelves."
+        ]
+      },
+      {
+        "h": "Bloomsbury Announces Fresh Additions",
+        "p": [
+          "Bloomsbury Children's Books has officially confirmed that enthusiasts will have two more additions to collect early next year. The publisher scheduled the release date for February 23, 2027, bringing two beloved figures from the magical institution into the spotlight. These upcoming releases are designed to expand upon specific characters who played crucial roles in the ongoing saga, offering fresh insights into their backgrounds and daily lives within the castle walls."
+        ]
+      },
+      {
+        "h": "Focus on the Illustrated Pocket Potters Series",
+        "p": [
+          "The newly announced titles form part of the illustrated Pocket Potters series, a collection known for its compact format and vibrant artistic contributions. By granting individual volumes to standout personalities from the franchise, the publisher allows readers to dive deeper into narrower aspects of the overarching narrative. Each book in this specific line pairs concise storytelling with distinct visual artistry, creating collectible items tailored for longtime admirers of the wizarding world."
+        ]
+      },
+      {
+        "h": "Professor McGonagall's Backstory Explored",
+        "p": [
+          "Among the upcoming publications is Pocket Potters: Professor McGonagall, which features illustrations by Natalie Smillie. This volume revisits the rich history of the stern yet deeply caring Hogwarts professor, charting her journey well before Harry's arrival at the school. The narrative highlights her remarkable and unusual ability to transform into a cat, alongside her significant decision to purchase Harry his very first broomstick."
+        ]
+      },
+      {
+        "h": "Pranks and Passageways with Fred and George",
+        "p": [
+          "The second publication arriving on the same date is Pocket Potters: Fred and George Weasley, illustrated by Helen Brady. This entry centers heavily on the mischievous exploits of the iconic twin brothers, celebrating their endless array of pranks and magical inventions. Furthermore, the book explores their encyclopedic knowledge of Hogwarts' hidden corridors and secret passageways, showcasing the clever mindsets behind their legendary shop ambitions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bloomsbury Children's Books has officially confirmed the release of two new illustrated books in the Pocket Potters series on February 23, 2027. The upcoming volumes focus respectively on Professor McGonagall and the duo Fred and George Weasley, featuring illustrations by Natalie Smillie and Helen Brady. These additions arrive alongside broader multimedia expansions within the franchise, including HBO's upcoming television adaptation."
+        ]
+      }
+    ],
+    "facts": [
+      "Bloomsbury Children's Books confirmed two new Harry Potter books.",
+      "The release date is set for February 23, 2027.",
+      "The books are part of the illustrated Pocket Potters series.",
+      "Pocket Potters: Professor McGonagall is illustrated by Natalie Smillie.",
+      "Pocket Potters: Fred and George Weasley is illustrated by Helen Brady."
+    ],
+    "entities": {
+      "people": [
+        "J.K. Rowling",
+        "Natalie Smillie",
+        "Helen Brady",
+        "Professor Minerva McGonagall",
+        "Fred Weasley",
+        "George Weasley"
+      ],
+      "titles": [
+        "Pocket Potters: Professor McGonagall",
+        "Pocket Potters: Fred and George Weasley"
+      ]
+    },
+    "keywords": [
+      "Harry Potter new books",
+      "Pocket Potters Professor McGonagall",
+      "Fred and George Weasley book",
+      "Bloomsbury Childrens Books 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/harry-potter-and-the-deathly-hallows-part-ii-maggie-smith-minerva-mcgonagall.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Two New Harry Potter Books Set for Publication in Early 2027",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 00:45:12 GMT"
+  },
+  "2exnfx": {
+    "id": "2exnfx",
+    "type": "news",
+    "headline": "Dhai Chaal Series Season 1 Review: Gagan Arora's Political Drama Takes Too Long To Find Its Footing",
+    "dek": "An ambitious campus political drama that explores student elections, ideological clashes, and power struggles, Dhai Chaal struggles with sluggish storytelling and underdeveloped conflicts despite strong performances.",
+    "body": [
+      {
+        "h": "Introduction to Dhai Chaal",
+        "p": [
+          "Dhai Chaal is a Hindi political drama series set in Jaipur that explores the murky intersection of student politics and the larger world of electoral power. The story follows a college student's gradual entry into campus politics, where protests, student elections, and ideological differences shape his journey.",
+          "Authored by Arpita Sarkar and updated on Nov 28 2026, the series was released on Nov 27, 2026, and is now streaming on JioHotstar with a critic rating of 2.5."
+        ]
+      },
+      {
+        "h": "Campus Politics and Character Dynamics",
+        "p": [
+          "The series finds some of its better moments in the equation between protagonist Mayur Bhardwaj, played by Gagan Arora, and student leader Raghavendra Sharma, portrayed by Aadil Zafar Khan. Their association begins with a shared desire to bring about change but soon runs into ideological differences that add an interesting layer to the narrative.",
+          "Gagan Arora brings sincerity to Mayur, making his journey from an ordinary college student to an emerging political figure reasonably engaging. Aadil Zafar Khan stands out with his commanding screen presence and convincing portrayal of Raghavendra."
+        ]
+      },
+      {
+        "h": "Key Highlights and Idealism",
+        "p": [
+          "A notable sequence in the series is the nukkad natak organised by Mayur and his friends around women's safety. This sequence gives viewers a glimpse of the idealism that drives the younger characters and establishes what Mayur initially hopes to achieve through student politics.",
+          "The show also features Anjali Tatrari and explores how ambition and the pursuit of power can complicate the ideals of young political aspirants."
+        ]
+      },
+      {
+        "h": "Pacing Issues and Slow Progression",
+        "p": [
+          "The biggest problem with Dhai Chaal is its pacing. The first four episodes spend considerable time introducing characters, establishing relationships, and setting up political rivalries, but offer limited dramatic payoffs.",
+          "The weekly release format also makes the slow progression more noticeable. With multiple conflicts left hanging, the initial episodes do not offer enough gripping developments to create a strong sense of anticipation."
+        ]
+      },
+      {
+        "h": "State-Level Ambitions and Underdeveloped Motivations",
+        "p": [
+          "The larger political game involving Rajesh Kumar's Chief Minister Rajyesh Singh, Ankit Siwach's Education Minister Sikander Beniwal, and Paritosh Sand's Home Minister Shyam Josh is introduced gradually, but their individual motivations remain underdeveloped.",
+          "The series wants to establish how college elections can become a playground for bigger political ambitions, but the transition between campus-level conflicts and state-level manipulation needs sharper writing."
+        ]
+      },
+      {
+        "h": "Final Verdict",
+        "p": [
+          "Dhai Chaal has a promising premise and benefits from sincere performances, particularly from Gagan Arora and Aadil Zafar Khan. However, its uneven pacing, predictable developments, and underexplored political conflicts prevent it from becoming an engaging thriller."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dhai Chaal is a Hindi political drama series streaming on JioHotstar that follows a college student's journey into campus politics in Jaipur. While actors Gagan Arora and Aadil Zafar Khan deliver convincing performances, the show struggles with sluggish pacing and underdeveloped conflicts."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhai Chaal was released on Nov 27, 2026.",
+      "The review was updated on Nov 28, 2026.",
+      "The critic rating for Dhai Chaal is 2.5.",
+      "Gagan Arora plays Mayur Bhardwaj.",
+      "Aadil Zafar Khan plays Raghvendra Sharma.",
+      "Rajesh Kumar plays Chief Minister Rajyesh Singh.",
+      "Ankit Siwach plays Education Minister Sikander Beniwal.",
+      "Paritosh Sand plays Home Minister Shyam Josh.",
+      "Dhai Chaal is streaming on JioHotstar."
+    ],
+    "entities": {
+      "people": [
+        "Gagan Arora",
+        "Aadil Zafar Khan",
+        "Anjali Tatrari",
+        "Rajesh Kumar",
+        "Rajyesh Singh",
+        "Ankit Siwach",
+        "Sikander Beniwal",
+        "Paritosh Sand",
+        "Shyam Josh",
+        "Arpita Sarkar",
+        "Mayur Bhardwaj",
+        "Raghvendra Sharma"
+      ],
+      "titles": [
+        "Dhai Chaal",
+        "Garmi",
+        "Dahaad",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Focker-In-Law",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "Dhai Chaal Series",
+      "Gagan Arora Dhai Chaal",
+      "Aadil Zafar Khan",
+      "Dhai Chaal review JioHotstar"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156579308,thumbsize-362809,width-1280,height-720,resizemode-75/156579308.jpg",
+        "caption": "Dhai Chaal Series Season 1 Review: Gagan Arora's Political Drama Takes Too Long To Find Its Footing",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T00:52:13Z"
+  },
+  "1enyg3": {
+    "id": "1enyg3",
+    "type": "news",
+    "headline": "Prince Harry and King Charles Hold Private Meeting Following UK Relocation",
+    "dek": "Prince Harry and King Charles III reportedly met in secret at Balmoral Estate, marking their first private gathering since the Duke of Sussex relocated back to the United Kingdom.",
+    "body": [
+      {
+        "h": "A Private Father-Son Gathering",
+        "p": [
+          "Prince Harry and King Charles III recently shared a private encounter at the Balmoral Estate in Scotland. This marks the first time the father and son have spent time together in person since the Duke of Sussex moved back to the United Kingdom.",
+          "The monarch, aged 78, extended the invitation to his younger son for a solo visit last month. Notably absent from the gathering were Meghan Markle and the couple's two children, Archie and Lilibet."
+        ]
+      },
+      {
+        "h": "Absence of Other Senior Royals",
+        "p": [
+          "Along with the Duchess of Sussex, Queen Camilla was also missing from the private family engagement. Reports indicate she was attending Champions Day at Royal Ascot instead.",
+          "Insiders close to the household have shared that there is an active mutual interest between the monarch and the Duke to maintain amicable relations despite past tensions."
+        ]
+      },
+      {
+        "h": "Relocation and Family Health Context",
+        "p": [
+          "In August, Prince Harry and Meghan Markle announced their intentions to return to the UK for an extended stay, leaving behind their California residence established in 2020. A primary motivation behind the move was reportedly the prince's desire to be closer to his family following King Charles's cancer diagnosis announcement in February 2024.",
+          "At the same time, separate reports suggest that administrative factors also played a role in the sudden transition. Sources indicated that the prince's U.S. visa had expired and was not immediately renewed, prompting questions about documentation timelines."
+        ]
+      },
+      {
+        "h": "Continuing Royal Estrangement",
+        "p": [
+          "Even with the Duke's return to British soil, a significant familial divide remains elsewhere in the household. Prince Harry continues to remain estranged from his older brother, Prince William.",
+          "The ongoing separation between the brothers highlights the complex nature of the family's current dynamics, even as bridges are slowly being built between the Duke and the King."
+        ]
+      },
+      {
+        "h": "Upcoming Holiday Plans",
+        "p": [
+          "Looking ahead to the winter season, it is expected that Prince Harry and Meghan Markle will celebrate the holidays away from the broader royal family circle. During a television appearance on the British daytime show 'This Morning', Harry mentioned that his mother-in-law, Doria Ragland, would likely handle the cooking duties.",
+          "He teased potential holiday menu items during the broadcast, suggesting either turkey or gumbo prepared by his wife and mother-in-law."
+        ]
+      },
+      {
+        "h": "Holiday Traditions and Domestic Life",
+        "p": [
+          "Meghan Markle also recently shared insights into her personal holiday routines in a prominent magazine feature. Emphasizing small details, she noted her preference for preparing as much as possible well in advance.",
+          "She detailed practices such as setting dining tables the day prior to ensure ordinary moments feel distinct and celebratory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prince Harry and King Charles III held a secret meeting at Balmoral Estate without Meghan Markle, marking their first private visit since the Duke of Sussex returned to the UK. While the reunion signals a desire to maintain good terms following the King's cancer diagnosis, Harry remains estranged from Prince William."
+        ]
+      }
+    ],
+    "facts": [
+      "King Charles III is 78 years old",
+      "Prince Harry is 42 years old",
+      "Meghan Markle is 45 years old",
+      "Prince Archie is 7 years old",
+      "Princess Lilibet is 5 years old",
+      "Prince William is 44 years old",
+      "King Charles announced his cancer diagnosis in February 2024",
+      "Prince Harry and Meghan Markle left the UK for California in 2020",
+      "Prince Harry and Meghan Markle announced a move back to the UK in August"
+    ],
+    "entities": {
+      "people": [
+        "Prince Harry",
+        "King Charles III",
+        "Meghan Markle",
+        "Archie",
+        "Lilibet",
+        "Queen Camilla",
+        "Prince William",
+        "Doria Ragland"
+      ],
+      "titles": [
+        "Spare",
+        "Suits",
+        "This Morning",
+        "Bon Appétit"
+      ]
+    },
+    "keywords": [
+      "Prince Harry King Charles meeting",
+      "Prince Harry Balmoral Estate",
+      "Meghan Markle UK return",
+      "King Charles cancer diagnosis"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150321357.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Prince Harry and King Charles Hold Private Meeting Following UK Relocation",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Sat, 28 Nov 2026 19:09:30 -0500"
   }
 };
