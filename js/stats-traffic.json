@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-11-29T15:58:14Z",
+  "generated": "2026-11-29T16:59:49Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 5
   },
   "today": {
-    "users": 65,
-    "pageviews": 74,
-    "sessions": 65,
-    "avg_session_seconds": 10.3
+    "users": 73,
+    "pageviews": 81,
+    "sessions": 73,
+    "avg_session_seconds": 9.9
   },
   "last7": {
-    "users": 302,
-    "pageviews": 378,
-    "sessions": 311,
-    "avg_session_seconds": 22.1
+    "users": 310,
+    "pageviews": 385,
+    "sessions": 319,
+    "avg_session_seconds": 21.7
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 89,
-      "avg_time_seconds": 16.7
+      "views": 92,
+      "avg_time_seconds": 16.3
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 29,
-      "avg_time_seconds": 4.3
+      "views": 31,
+      "avg_time_seconds": 4.2
     },
     {
       "path": "/",
@@ -38,8 +38,8 @@
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 8,
-      "avg_time_seconds": 27.0
+      "views": 10,
+      "avg_time_seconds": 24.4
     },
     {
       "path": "/box-office/",
@@ -82,20 +82,20 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 288,
-      "users": 283
+      "sessions": 293,
+      "users": 288
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 16,
-      "users": 12
+      "sessions": 18,
+      "users": 14
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 7,
-      "users": 7
+      "sessions": 8,
+      "users": 8
     },
     {
       "source": "facebook.com",
@@ -119,15 +119,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 97
+      "users": 99
     },
     {
       "country": "Brazil",
-      "users": 43
+      "users": 44
     },
     {
       "country": "India",
-      "users": 24
+      "users": 27
     },
     {
       "country": "China",
@@ -143,7 +143,7 @@
     },
     {
       "country": "Singapore",
-      "users": 13
+      "users": 14
     },
     {
       "country": "Hong Kong",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 258
+      "users": 265
     },
     {
       "device": "mobile",
-      "users": 44
+      "users": 45
     }
   ],
   "per_post": {}

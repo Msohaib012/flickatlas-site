@@ -286090,5 +286090,401 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 20:45:04 +0530"
+  },
+  "poy3qj": {
+    "id": "poy3qj",
+    "type": "news",
+    "headline": "Ramayana Box Office Day 25: Ranbir Kapoor And Yash Starrer Maintains Strong Fourth Weekend And Crosses ₹1030 Crore",
+    "dek": "Nitesh Tiwari's mythological epic Ramayana continues its stellar theatrical run, successfully holding its ground in its fourth week despite fresh cinematic releases.",
+    "body": [
+      {
+        "h": "Continued Box Office Momentum",
+        "p": [
+          "The mythological drama Ramayana has exhibited extraordinary theatrical staying power, remaining a dominant force at the box office well into its fourth week. Even as newer films enter the market, audience turnout remains exceptionally high.",
+          "The production continues to draw crowds in double digits during its weekend screenings, proving that moviegoers still prefer this grand cinematic spectacle over fresh alternatives."
+        ]
+      },
+      {
+        "h": "Milestone Achievements and Records",
+        "p": [
+          "Having successfully surpassed the monumental ₹1000 crore benchmark in India, the film joins an elite group of cinematic blockbusters. It stands as the fourth Indian film overall to cross this historic threshold.",
+          "Furthermore, the feature holds the distinction of being the second Bollywood release to achieve this impressive milestone, following a major cinematic hit from earlier in the year."
+        ]
+      },
+      {
+        "h": "Opening Records and Box Office Trajectory",
+        "p": [
+          "Upon its theatrical debut on November 5 ahead of Diwali, the movie secured the fourth-highest opening in the history of Bollywood by pulling in ₹64.85 crore on its first day.",
+          "The momentum surged further over the following days, recording massive figures including ₹69.80 crore on Saturday, alongside historic net earnings of ₹107 crore on Monday and ₹94 crore on Tuesday."
+        ]
+      },
+      {
+        "h": "Strategic Ticket Pricing and Sustained Weekdays",
+        "p": [
+          "In response to a natural dip in collections during its third week, the film's distributors implemented strategic ticket price reductions across the country.",
+          "This adjustment proved highly effective, successfully reviving weekday footfall and keeping the daily collections stable ahead of the fourth weekend."
+        ]
+      },
+      {
+        "h": "Latest Day 25 Collections",
+        "p": [
+          "According to the latest figures reported by Sacnilk, the feature brought in ₹17.70 crore on its twenty-fifth day.",
+          "This represented an upward tick compared to the previous day's haul of ₹14.65 crore, elevating the feature's cumulative domestic box office tally to ₹1,032.90 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Official Meetings",
+        "p": [
+          "Directed by Nitesh Tiwari, the movie features a star-studded ensemble cast with Ranbir Kapoor portraying Lord Rama, Sai Pallavi as Sita, and Yash in the role of Ravana.",
+          "Amid this commercial success, key members of the team including the director, lead actors, and producer Namit Malhotra traveled to Delhi on November 26 to meet Home Minister Amit Shah."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's Ramayana has crossed ₹1030 crore at the box office, maintaining a strong fourth weekend despite new film releases. Starring Ranbir Kapoor, Yash, and Sai Pallavi, the mythological epic continues its historic theatrical run following its Diwali release on November 5."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana was released in theatres on November 5, ahead of Diwali.",
+      "The film is directed by Nitesh Tiwari.",
+      "The film collected ₹64.85 crore on its first day.",
+      "The film earned ₹69.80 crore on Saturday.",
+      "The film earned ₹107 crore net on Monday.",
+      "The film earned ₹94 crore net on Tuesday.",
+      "Ticket prices were slashed across India in the third week.",
+      "Ramayana collected ₹17.70 crore on day 25.",
+      "Previous day haul before day 25 was ₹14.65 crore.",
+      "Total box office collection reached ₹1,032.90 crore.",
+      "The team met Home Minister Amit Shah on November 26 in Delhi.",
+      "Ranbir Kapoor plays Lord Rama, Sai Pallavi plays Sita, and Yash plays Ravana."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Amit Shah",
+        "Namit Malhotra",
+        "Ravi Dubey",
+        "Kajal Aggarwal",
+        "Lara Dutta",
+        "Arun Govil",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Moh Liya",
+        "Gunmaaster G9",
+        "Baahubali 2: The Conclusion",
+        "Pushpa 2: The Rule",
+        "Dhurandhar 2: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ramayana day 25 collection",
+      "Ranbir Kapoor Yash Ramayana",
+      "Nitesh Tiwari Ramayana movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Ramayana_poster__1795969362673_akSI_1795969362838_tq90_19ad9691-58aa-40e9-b17a-ea40af5662a2_ANga.jpg",
+        "caption": "Ramayana Box Office Day 25: Ranbir Kapoor And Yash Starrer Maintains Strong Fourth Weekend And Crosses ₹1030 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 22:11:18 +0530"
+  },
+  "mxt0qa": {
+    "id": "mxt0qa",
+    "type": "news",
+    "headline": "Why the 'Reacher' Franchise Deliberately Avoids James Bond-Style Villains",
+    "dek": "Author Lee Child explains why keeping bad guys ordinary and banal is essential for the success of the Jack Reacher series, steering clear of traditional world-domination tropes.",
+    "body": [
+      {
+        "h": "The Drifter's Journey",
+        "p": [
+          "Jack Reacher is a character defined by his nomadic existence across the United States, carrying little more than the clothes on his back and a toothbrush. Wherever he goes, trouble seems to follow him naturally, turning ordinary moments into high-stakes encounters.",
+          "Whether it is observing someone behaving suspiciously from a diner booth or stepping off a bus into a quiet small town like Margrave in the Prime Video adaptation, Reacher's adventures often begin with simple, grounded observations rather than grand conspiracies."
+        ]
+      },
+      {
+        "h": "A Conversation on Craft",
+        "p": [
+          "Lee Child and his brother, Andrew Child, sat down to discuss the creative process behind the latest novel in the franchise, Chain Reaction. A central topic of their discussion was how they conceptualize and build the antagonists that challenge Reacher in each installment.",
+          "Rather than relying on formulaic tropes, the authors focus on creating antagonists that fit naturally into the gritty, realistic underworld that Reacher routinely wanders into during his travels."
+        ]
+      },
+      {
+        "h": "Avoiding the James Bond Escalation Trap",
+        "p": [
+          "One of the primary pitfalls Lee Child sought to dodge was the kind of escalating stakes often seen in the James Bond franchise. In traditional spy thrillers, each successive villain must pose a drastically greater threat than the last, pushing boundaries further and further.",
+          "Child noted that this constant inflation creates a massive storytelling problem. If a protagonist takes on an adversary with grand ambitions of global domination early on, a writer quickly runs out of logical places to take the character in subsequent books."
+        ]
+      },
+      {
+        "h": "Rejecting the Underground Lair Cliché",
+        "p": [
+          "During the discussion, Child explicitly criticized the classic crime fiction trope of the cartoonish mastermind. He noted that avoiding the cliché of a madman sitting in an underground lair stroking a cat keeps the narrative grounded in reality.",
+          "The inflation of absurd villainy forces writers into a corner, making it difficult to maintain a sense of genuine realism or logical consistency across a long-running book series."
+        ]
+      },
+      {
+        "h": "Embracing Banal and Ordinary Antagonists",
+        "p": [
+          "Instead of larger-than-life masterminds, the creators deliberately shape their villains around everyday people they find genuinely loathsome. This approach allows the antagonists to feel entirely ordinary and grounded in real-world behavior.",
+          "Child emphasized that true criminality is rarely glamorous; instead, real crime is typically banal, sordid, and squalid, making ordinary bad guys a much more honest reflection of actual wrongdoing."
+        ]
+      },
+      {
+        "h": "The Prime Video Adaptation",
+        "p": [
+          "The grounded nature of the source material has translated effectively to the screen through Prime Video's television adaptation starring Alan Ritchson. The series captures the essence of Lee Child's novels by keeping the scope focused and character-driven.",
+          "By maintaining these realistic stakes, both the books and the television series preserve the unique appeal of a wandering protagonist who simply wants to uncover local mysteries without saving the entire world from cartoonish threats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lee Child discussed the creative direction of the Jack Reacher franchise, explaining why he and Andrew Child deliberately avoid James Bond-style villains with global ambitions. By keeping antagonists ordinary, banal, and rooted in realistic crime, the authors ensure the series maintains its grounded appeal."
+        ]
+      }
+    ],
+    "facts": [
+      "Lee Child co-writes the Reacher books with Andrew Child.",
+      "The latest novel in the series is titled Chain Reaction.",
+      "Alan Ritchson stars as Jack Reacher in the Prime Video adaptation.",
+      "The story is set in locations including Margrave."
+    ],
+    "entities": {
+      "people": [
+        "Lee Child",
+        "Andrew Child",
+        "Alan Ritchson"
+      ],
+      "titles": [
+        "Reacher",
+        "Chain Reaction"
+      ]
+    },
+    "keywords": [
+      "Jack Reacher",
+      "Lee Child",
+      "Chain Reaction",
+      "Alan Ritchson",
+      "Reacher Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/copy-of-collider-template-2026-11-26t112733-740.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why the 'Reacher' Franchise Deliberately Avoids James Bond-Style Villains",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 16:00:12 GMT"
+  },
+  "1k8igum": {
+    "id": "1k8igum",
+    "type": "news",
+    "headline": "Ramayana Outpaces New Releases Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office",
+    "dek": "Hindi cinema witnesses a three-way box office contest as veteran-directed romantic drama and high-octane action thrillers contend with Nitesh Tiwari's record-setting epic in its fourth week.",
+    "body": [
+      {
+        "h": "A Multi-Faceted Box Office Showdown",
+        "p": [
+          "The theatrical circuit in Hindi cinema witnesses an intriguing multi-film face-off following the arrival of fresh titles on November 27, 2026. Two distinct cinematic offerings hit the silver screen simultaneously, presenting ticket buyers with contrasting choices.",
+          "While one contender leans heavily into traditional emotional values, the other pursues a high-stakes action thriller path. Both challengers entered multiplexes aiming to capture specific segments of weekend audiences."
+        ]
+      },
+      {
+        "h": "The Return of Family Romance",
+        "p": [
+          "Director Sooraj Barjatya returns to his signature romantic family drama genre with the release of Yeh Prem Mol Liya, bringing emotional storytelling back to the forefront. The feature pairs Ayushmann Khurrana and Sharvari together on screen for the very first time.",
+          "Given the filmmaker's established reputation for crafting warm, relationship-driven narratives, the feature naturally attracted viewers seeking conventional theatrical sentiment and sentimental family dynamics."
+        ]
+      },
+      {
+        "h": "Action Thriller Dynamics",
+        "p": [
+          "In contrast, Gunmaaster G9 offers an alternative cinematic experience rooted in tension and fast-paced sequences. Directed by Aditya Datt, the project brings together a cast featuring Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana.",
+          "The project marks a notable creative reunion between Hashmi and Datt after nearly two decades, alongside pairing Hashmi with Genelia Deshmukh for the inaugural time in their respective careers."
+        ]
+      },
+      {
+        "h": "The Continuing Dominance of Ramayana",
+        "p": [
+          "Despite the arrival of these fresh theatrical choices, Nitesh Tiwari's grand epic Ramayana continues to hold an iron grip on the box office during its fourth week of theatrical run. Headlined by Ranbir Kapoor, Sai Pallavi, and Yash, the massive production has refused to slow down.",
+          "The epic feature has effectively eclipsed its newest competitors, pulling in multiple times the earnings of the fresh releases despite being well past its opening month."
+        ]
+      },
+      {
+        "h": "Day 25 Collections for the Epic",
+        "p": [
+          "According to a report published in Sacnilk, Ramayana accumulated Rs 14.67 crore on its twenty-fifth day, which marked the fourth Sunday, running until 9 pm. This single-day figure includes regional contributions of Rs 11.05 crore from the Hindi version, Rs 2.02 crore from Tamil, and Rs 1.6 crore from Kannada.",
+          "This latest Sunday surge propelled the grand venture's cumulative overall collections to an astonishing milestone of Rs 1029.87 crore."
+        ]
+      },
+      {
+        "h": "First Weekend Progress for New Entrants",
+        "p": [
+          "Meanwhile, the fresh theatrical entrants completed their initial weekend run on Sunday, November 29, 2026. The Ayushmann Khurrana starrer Yeh Prem Mol Liya brought in Rs 5.45 crore by 9 pm on its third day, lifting its total domestic earnings to Rs 14.45 crore.",
+          "Simultaneously, the Emraan Hashmi and Genelia Deshmukh starrer Gunmaaster G9 secured Rs 4.36 crore by 9 pm on its third day, bringing its collective tally to Rs 12.36 crore."
+        ]
+      },
+      {
+        "h": "Comparative Verdict and Outlook",
+        "p": [
+          "The box office breakdown clearly illustrates that Ramayana has dominated the competition, pulling in revenues over three times higher than the combined figures of its newer rivals. Observers note that the upcoming weekdays will determine if the recent releases can find a steady footing.",
+          "Whether subsequent days provide a ray of hope for the romantic drama and the action thriller remains to be seen as they contend against the phenomenal momentum of the reigning epic."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana leads the box office against new releases Yeh Prem Mol Liya and Gunmaaster G9 during their opening weekend concluding on November 29, 2026. While the newer titles crossed minor milestones in their first three days, the fourth-week epic surpassed them significantly with substantial Sunday earnings."
+        ]
+      }
+    ],
+    "facts": [
+      "New films Gunmaaster G9 and Yeh Prem Mol Liya released in theatres on November 27, 2026.",
+      "Yeh Prem Mol Liya is directed by Sooraj Barjatya and stars Ayushmann Khurrana and Sharvari.",
+      "Gunmaaster G9 is directed by Aditya Datt and stars Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana.",
+      "Ramayana is directed by Nitesh Tiwari and stars Ranbir Kapoor, Sai Pallavi, and Yash.",
+      "Ramayana earned Rs 14.67cr on day 25/fourth Sunday until 9pm, including Rs 11.05cr in Hindi, Rs 2.02cr in Tamil, and Rs 1.6cr in Kannada.",
+      "Ramayana total collection reached Rs 1029.87cr.",
+      "Yeh Prem Mol Liya earned Rs 5.45cr on day 3/first Sunday until 9pm, taking its total to Rs 14.45cr.",
+      "Gunmaaster G9 earned Rs 4.36cr on day 3/first Sunday until 9pm, taking its total to Rs 12.36cr."
+    ],
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Aditya Datt",
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya box office",
+      "Gunmaaster G9 collection",
+      "Ramayana vs Yeh Prem Mol Liya vs Gunmaaster G9"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/boxofficefeature-79751795968266.jpg",
+        "caption": "Ramayana Outpaces New Releases Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 21:40:28 +0530"
+  },
+  "erogty": {
+    "id": "erogty",
+    "type": "news",
+    "headline": "Strictly Come Dancing elimination leaks early as viewers react to the weekend results",
+    "dek": "Another celebrity departs the popular dancing competition as social media reacts to leaked spoiler results.",
+    "body": [
+      {
+        "h": "The Weekend Elimination Leak",
+        "p": [
+          "The latest elimination outcome from the hit dancing series has circulated widely online hours before its official broadcast on television. Although the results show airs on Sunday evenings, the programme is actually recorded on Saturday night in front of a live studio audience, providing an opportunity for spoilers to emerge early.",
+          "While publications and observant viewers often encounter these digital leaks ahead of schedule, the premature disclosure has once again sparked massive online discussions. Fans tuning into the weekend episodes frequently find themselves stumbling across the outcome well before the official network broadcast takes place."
+        ]
+      },
+      {
+        "h": "Leaderboards and Performances",
+        "p": [
+          "During the recent Saturday broadcast, remaining celebrity couples performed on the floor to impress the panel of expert judges. Contestants hoped to secure high scores and avoid the dreaded bottom of the leaderboard as the competition enters its more intense phases.",
+          "Delta Goodrem claimed the top spot with a standout couple's choice routine that thrilled the audience and judges alike. Conversely, Graeme Hall struggled to capture the same momentum, finishing at the opposite end of the spectrum with a total score of 27 points for his performance."
+        ]
+      },
+      {
+        "h": "The Judging Panel",
+        "p": [
+          "The scoring and critical feedback this week were delivered by the familiar panel of professional judges. Shirley Ballas, Anton Du Beke, Motsi Mabuse, and Craig Revel Horwood evaluated each celebrity couple's technical execution and performance quality.",
+          "Their critiques ultimately shaped the leaderboard standings and influenced which routines stood out. As the competition progresses towards its later stages, every score and judge's comment carries significantly more weight for the participating stars."
+        ]
+      },
+      {
+        "h": "The Instant Dance Challenge",
+        "p": [
+          "Saturday night's episode also featured the dramatic return of a fan-favourite segment known as the Instant Dance Challenge. This special format requires every couple to randomly select a dance style and discover on the spot which musical track they must perform to.",
+          "The surprise element tests the versatility, quick thinking, and adaptability of the remaining contestants under pressure. Viewers thoroughly enjoy watching the celebrities improvise and cope with the sudden musical and stylistic changes."
+        ]
+      },
+      {
+        "h": "Viewer Reactions on Social Media",
+        "p": [
+          "Following the leak, audiences flooded social media platforms to share their thoughts regarding who managed to survive and who found themselves trapped in the dance-off. Many commenters expressed relief, noting that the departing celebrity had a great run but it was ultimately time for them to exit.",
+          "Other viewers admitted feeling shocked to see certain fan favorites land in the danger zone, especially after delivering what felt like their strongest routines of the series so far. The sentiment online highlighted how competitive and unpredictable the show has become."
+        ]
+      },
+      {
+        "h": "Milestones and Departures",
+        "p": [
+          "The latest casualty marks the ninth contestant to leave the high-profile BBC programme this season. While some supporters were glad to see a long-overdue exit, others felt emotional seeing a beloved personality bow out of the running.",
+          "Several fans pointed out that reaching this stage of the competition, including participating in iconic milestones like the Blackpool episodes, represents a commendable achievement for the departing star regardless of the final result."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The latest Strictly Come Dancing elimination outcome leaked online ahead of its scheduled Sunday broadcast following Saturday's studio recording. Viewers took to social media to share mixed reactions regarding the ninth celebrity to exit the competition after performances judged by Shirley Ballas, Anton Du Beke, Motsi Mabuse, and Craig Revel Horwood."
+        ]
+      }
+    ],
+    "facts": [
+      "The elimination outcome was leaked online on November 29, 2026.",
+      "The show is recorded on Saturday night in front of a studio audience and broadcast on Sunday evenings.",
+      "Delta Goodrem topped the leaderboard with her couple's choice routine.",
+      "Graeme Hall received a score of 27 for his routine.",
+      "The departing contestant is the ninth celebrity to leave the BBC programme."
+    ],
+    "entities": {
+      "people": [
+        "Shirley Ballas",
+        "Anton Du Beke",
+        "Motsi Mabuse",
+        "Craig Revel Horwood",
+        "Delta Goodrem",
+        "Graeme Hall",
+        "Tianna Corbin"
+      ],
+      "titles": [
+        "Strictly Come Dancing",
+        "EastEnders",
+        "Good Morning Britain",
+        "This Morning",
+        "Loose Women",
+        "Emmerdale",
+        "Coronation Street",
+        "Love Island",
+        "I'm A Celebrity"
+      ]
+    },
+    "keywords": [
+      "Strictly Come Dancing result leaked",
+      "Strictly Come Dancing elimination",
+      "Delta Goodrem Strictly",
+      "Graeme Hall Strictly"
+    ],
+    "images": [],
+    "published": "Sun, 29 Nov 2026 16:14:07 +0000"
   }
 };

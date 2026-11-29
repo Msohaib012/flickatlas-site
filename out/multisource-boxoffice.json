@@ -2612,21 +2612,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 19.9
+              "filmynewsnetwork": 20.8
             },
-            "value": 19.9
+            "value": 20.8
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 22
+              "filmynewsnetwork": 25
             },
-            "value": 22
+            "value": 25
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 497
+              "filmynewsnetwork": 565
             },
-            "value": 497
+            "value": 565
           }
         },
         "india": true,
@@ -5324,21 +5324,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 12.1
+              "filmynewsnetwork": 14.1
             },
-            "value": 12.1
+            "value": 14.1
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 18
+              "filmynewsnetwork": 19
             },
-            "value": 18
+            "value": 19
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 438
+              "filmynewsnetwork": 521
             },
-            "value": 438
+            "value": 521
           }
         },
         "india": true,
@@ -8246,34 +8246,34 @@
       "38": {
         "ai_first": false,
         "collection_currency": "USD",
-        "collection_inr_cr": 0.03,
+        "collection_inr_cr": 0.04,
         "collection_scope": "india_net",
-        "collection_usd": 3170,
+        "collection_usd": 4226,
         "date": "2026-11-29",
         "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 20.6
+              "filmynewsnetwork": 20.4
             },
-            "value": 20.6
+            "value": 20.4
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 39
+              "filmynewsnetwork": 48
             },
-            "value": 39
+            "value": 48
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 1069
+              "filmynewsnetwork": 1270
             },
-            "value": 1069
+            "value": 1270
           }
         },
         "india": true,
         "sources": {
-          "filmynewsnetwork": 0.03
+          "filmynewsnetwork": 0.04
         }
       },
       "4": {
