@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T11:51:13Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 278,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Anupam Kher receives Natsamrat Balgandharva Award for contribution to Indian theatre; dedicates honour to backstage workers",
-      "Bhogi Box Office Collection Day 1: Opens 32% Lower Than Sharwanand’s Previous Release",
-      "ENE Repeat North America Box Office: Vishwak Sen Starrer Delivers 34% Profit In Its Opening Week!",
-      "Javed Akhtar reacts to Salman Khan's 'Teri Sexy Beauty' song: 'Vocabulary has shrunk'",
-      "Dustin Hoffman looks back on his career in ‘Look At Me’ memoir; denies sexual misconduct allegations",
-      "AbRam taught me Gen-Z words: Shah Rukh Khan",
-      "Aditya Dhar calls Yami Gautam his ‘biggest strength’ on her birthday: ‘You’re my home’",
-      "Aishwarya Rai and Abhishek Bachchan twin in magenta at Shaina NC's bash",
-      "article aftab shivdasani visits puris jagannath temple to offer prayers says it was a wonderful experience 3163211",
-      "article diljit dosanjh responds to bomb threats at mumbai concert watch video 3163271",
-      "article fwice threatens to halt netflix shoots in india from december 5 over pakistani series jo bachay hai sang samait lo 3163250",
-      "article samay raina creates history with 1 million paid channel members on youtube 3163222",
-      "article sunjay kapur estate dispute sc signals end to mediation after 15 failed sittings between rani kapur and priya sachdeva kapoor 3163204",
-      "article king shah rukh khan and kareena kapoor khan reunite after 15 years in energetic dance track daddy cool 3163254",
-      "article randeep hooda opens up on romancing shraddha kapoor in laxman utekars eetha 3163287",
-      "article the pitt season 3 release date emmy winning medical drama to premiere on this date 3163237",
-      "article call me bae season 2 unveils fiery new poster featuring ananya panday gurfateh pirzada and vihaan samat 3163241",
-      "article neha swami shuts down troll accusing arjun bijlani of disrespecting her on pati patni aur panga 2 3163218",
-      "article after dmk ncp sp brs backs delimitation bill ktr telangana lok sabha seats 3163305",
-      "pdp mla aga muntazir mehdi slams waqf board overreach questions delimitation and pressure on clerics 3163304"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "278 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T12:51:44Z",
     "run_id": "46146641992",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 5 duplicates removed, 106 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T11:51:52Z",
-    "run_id": "46141762713",
+    "run_at": "2026-11-29T09:51:47Z",
+    "run_id": "46249368952",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 266,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Legend Of Zelda: The Minish Cap Is Receiving A Fan-Made 3D Remake In Unreal Engine 5",
-      "Samay Raina Makes Global History With One Million Paid YouTube Members",
-      "Javed Akhtar Weighs In On Salman Khan's Song Amid Vocabulary Debate",
-      "BRS Extends Support to Centre's Revised Delimitation Bill"
+      "Clayface vs Hexed China Box Office: Disney’s Animation Edges Ahead Of DC Horror In Tight Weekend Showdown",
+      "Gilmore Girls: Was Paris Geller The Real IT Girl? Rewatching The Show As An Adult Changes Everything",
+      "Box Office: Ranbir Kapoor Overtakes Akshay Kumar In Koimoi Star Ranking, Breaks Into The Top 3!",
+      "Ramayana Becomes The Highest-Grossing Non-Malayalam Movie in Kerala as Producer Namit Malhotra Provides Update on The Film's OTT Release",
+      "Chiranjeevi teases new ‘Auto Johnny’ avatar in 'Kaaka'",
+      "Chad Lowe’s daughter Fiona Lowe appears in ‘Way of the Warrior Kid’ posthumously",
+      "Throwback: Shatrughan Sinha says Sanjeev Kumar died of a ‘broken heart’",
+      "Alia's daughter Raha has vanity of her own, Mahesh reveals",
+      "Shah Rukh Khan says logic can go haywire in 'King'",
+      "Vivek Oberoi hopes Salman Khan's Maatrubhumi ‘receives a lot of love’ and inspires people",
+      "Neena Gupta says wearing spaghetti straps doesn’t change her Karol Bagh roots, calls Panchayat her new lifeline after Choli Ke Peeche",
+      "Netflix’s Hit Guy Ritchie Crime Series Officially Reaches Major Season 3 Milestone",
+      "Russell Crowe’s Divisive Biblical Movie Officially Finds a Free Streaming Home",
+      "‘The Boys’ Officially Recasts Homelander for New Release",
+      "All 8 Episodes Of Netflix's 2026 Thriller With 95% RT Rating Are Perfect From Start To Finish",
+      "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
+      "Indonesian Film ‘Pernikahan Berdarah,’ Faded to Red, Gets Second Life as ‘Qodrat’ Director Charles Gozali Calls Out Archive Neglect at JAFF Market",
+      "POLL: What are you watching Tonight? - 29th November 2026",
+      "Meri Mohabbat ko mere liye Saza bana Diya  😱 | Mera Ghar | ARY Digital Drama",
+      "Mujhe Attitude Kyun Dikha Rahe Ho? #meraghar"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 253,
+     "detail": "263 stories, 0 duplicates removed, 3 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T09:52:25Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
+      "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
+      "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
+      "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T11:51:52Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 456,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 453, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1901,27 @@
      "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T09:52:25Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": {
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 475, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T12:08:55Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1iyovom",
-      "cdfean",
-      "1h8pldw"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2411,27 +2390,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:08:28Z",
-    "run_id": "46141762713",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T09:57:27Z",
+    "run_id": "46249368952",
     "status": "success",
     "checked": {
-     "candidates": 769,
-     "detail": "698 collected staging rows from readers; 262 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 736 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2845,19 +2823,27 @@
      "detail": "+2 new rows, 6 updated rows, 745 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T09:57:25Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": {
+     "candidates": 779,
+     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3094,32 +3080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:08:54Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Legend Of Zelda: The Minish Cap Is Receiving A Fan-Made 3D Remake In Unreal Engine 5",
-      "Samay Raina Makes Global History With One Million Paid YouTube Members",
-      "BRS Extends Support to Centre's Revised Delimitation Bill",
-      "Javed Akhtar Weighs In On Salman Khan's Song Amid Vocabulary Debate"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3650,19 +3623,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T09:57:26Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
+      "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
+      "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
+      "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3938,19 +3924,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4270,31 +4256,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T11:51:51Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 10/6, tv_dramas 6/4, episodes 1/2, box_office 6/6, celebrities_events 12/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 1/3, awards 2/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "The Legend Of Zelda: The Minish Cap Is Receiving A Fan-Made 3D Remake In Unreal Engine 5",
-      "Samay Raina Makes Global History With One Million Paid YouTube Members",
-      "Javed Akhtar Weighs In On Salman Khan's Song Amid Vocabulary Debate",
-      "BRS Extends Support to Centre's Revised Delimitation Bill"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4795,26 +4769,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T09:52:24Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 253 still unprocessed; today by category: movies 6/6, tv_dramas 6/4, episodes 1/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 0/3, awards 3/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
+      "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
+      "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
+      "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T11:53:14Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": {
-     "candidates": 65,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5121,24 +5100,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 369,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5478,24 +5452,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 410,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5840,19 +5814,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 37,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6102,19 +6081,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6349,19 +6328,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6646,19 +6625,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6899,19 +6878,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7141,19 +7120,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7402,6 +7381,16 @@
     "category": "Trending News",
     "run_at": "2026-11-29T08:59:49Z",
     "run_id": "46244502794",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7945,16 +7934,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-28T12:55:18Z",
     "run_id": "46146641992",
     "status": "skipped",
@@ -8191,19 +8170,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-28T12:09:04Z",
-    "run_id": "46141762713",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8433,8 +8412,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T09:57:34Z",
+    "run_id": "46249368952",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-29T08:59:49Z"
+ "updated_at": "2026-11-29T09:57:34Z"
 }
