@@ -95,6 +95,131 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-29T20:49:13Z"
   },
+  "1wjy8uy": {
+    "id": "1wjy8uy",
+    "type": "news",
+    "headline": "Strictly Come Dancing Fans Share Strong Reactions to Latest Elimination",
+    "dek": "Audiences took to social media following the departure of Graeme Hall and Lauren Oakley from the dance competition, setting the stage for the upcoming quarter-finals.",
+    "entities": {
+      "people": [
+        "Graeme Hall",
+        "Lauren Oakley",
+        "Dani Dyer",
+        "Nikita Kuzmin",
+        "Anton Du Beke",
+        "Craig Revel Horwood",
+        "Motsi Mabuse",
+        "Shirley Ballas"
+      ],
+      "titles": [
+        "Strictly Come Dancing"
+      ]
+    },
+    "keywords": [
+      "Strictly Come Dancing elimination",
+      "Graeme Hall Lauren Oakley",
+      "Dani Dyer Nikita Kuzmin",
+      "Strictly Come Dancing 2026",
+      "Strictly Come Dancing quarter-finals"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/42bd01ca-aaae-468b-82f5-c176fcd56e3a.jpg?crop=1.00xw:0.893xh;0,0&amp;resize=1200:*",
+        "caption": "Strictly Come Dancing Fans Share Strong Reactions to Latest Elimination",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:44:00 +0000"
+  },
+  "175qe8i": {
+    "id": "175qe8i",
+    "type": "news",
+    "headline": "Amazon's Massive Fantasy Hit Raises the Bar for Television Scale",
+    "dek": "Exploring how Prime Video's high-budget Middle-earth series reshapes expectations for television production and fantasy world-building.",
+    "entities": {
+      "people": [
+        "J.R.R. Tolkien",
+        "Peter Jackson",
+        "Charlie Vickers",
+        "Robert Aramayo",
+        "Morfydd Clark",
+        "John D. Payne",
+        "Patrick McKay",
+        "Ismael Cruz Cordova",
+        "J.A. Bayona",
+        "Sanaa Hamri",
+        "Justin Doble",
+        "Jason Cahill",
+        "Gennifer Hutchison",
+        "Stephany Folsom",
+        "Nicholas Adams"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Rings of Power",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "The Lord of the Rings: The Rings of Power",
+      "Prime Video fantasy series",
+      "The Rings of Power budget",
+      "Middle earth television adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/rings-of-power-isildur-season-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Amazon's Massive Fantasy Hit Raises the Bar for Television Scale",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:00:17 GMT"
+  },
+  "v2xker": {
+    "id": "v2xker",
+    "type": "news",
+    "headline": "Pakistani Actor Danish Taimoor Expresses Desire to Work With Salman Khan, Shah Rukh Khan and Ranbir Kapoor",
+    "dek": "Amid the ongoing controversy surrounding the Netflix premiere of Jo Bachay Hain Sang Samait Lo, Pakistani actor Danish Taimoor has gone viral for naming his favorite Bollywood stars he wishes to collaborate with.",
+    "entities": {
+      "people": [
+        "Danish Taimoor",
+        "Salman Khan",
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Amitabh Bachchan",
+        "Deepika Padukone",
+        "Kareena Kapoor",
+        "Alia Bhatt",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Amir",
+        "Iqra Aziz",
+        "Sanam Saeed",
+        "Hamza Abbasi",
+        "Ahad Raza Mir",
+        "Sheheryar Munawar",
+        "Dur-e-fishan Saleem",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo",
+        "Dar-E-Nijaat"
+      ]
+    },
+    "keywords": [
+      "Danish Taimoor viral video",
+      "Jo Bachay Hain Sang Samait Lo Netflix",
+      "Danish Taimoor Salman Khan Shah Rukh Khan",
+      "Jo Bachay Hain Sang Samait Lo controversy"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/danishsalmanfeature-63701795982123.jpg",
+        "caption": "Pakistani Actor Danish Taimoor Expresses Desire to Work With Salman Khan, Shah Rukh Khan and Ranbir Kapoor",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 01:28:31 +0530"
+  },
   "1dwl9pl": {
     "id": "1dwl9pl",
     "type": "news",
@@ -405,6 +530,34 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-29T18:52:01Z"
+  },
+  "7eu66": {
+    "id": "7eu66",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Reaches Day 26 Box Office Tracking",
+    "dek": "An analysis of Ramayana: Part 1 box office collections, regional language earnings, and audience occupancy as the film progresses through its twenty-sixth day in theaters.",
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana: Part 1 box office",
+      "Ramayana Part 1 collection",
+      "Ramayana Part 1 day 26",
+      "Ramayana Part 1 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjebIERYogMuhJi1gxBt7zd10QX2jbuoqLQKRgnjHvsR-6NlmKord9Y11dC1A9GntOAadxPGNTyF15qxGSO3r-_wXpYeIbIVRxRG385u-BDkQO8_nMNlBXAMMMGbklx1M5A2W6tLmoWZihyphenhyphensg1NpicPDEPQEH-dF-WWG9sm_idVwKiGdGt8XqlJZ65u8kU/w1600/ramayana-part-1-day-26-box-office-collection.jpg",
+        "caption": "Ramayana: Part 1 Reaches Day 26 Box Office Tracking",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-11-30T00:20:04.150+05:30"
   },
   "n01dwl": {
     "id": "n01dwl",
@@ -4553,59 +4706,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-28T17:00:05Z"
   },
-  "hev3mp": {
-    "id": "hev3mp",
-    "type": "news",
-    "headline": "Steven Spielberg Finally Directs His First Western With The Heart in Winter Adaptation",
-    "dek": "After a 55-year career spanning nearly every major genre, legendary filmmaker Steven Spielberg is officially stepping behind the camera to direct his very first Western.",
-    "entities": {
-      "people": [
-        "Steven Spielberg",
-        "Kevin Barry",
-        "Paul Thomas Anderson",
-        "Cillian Murphy",
-        "Jessie Buckley",
-        "Mark Rylance",
-        "John Ford",
-        "Tom Cruise"
-      ],
-      "titles": [
-        "The Heart in Winter",
-        "Jaws",
-        "E.T.",
-        "Schindler's List",
-        "Saving Private Ryan",
-        "Disclosure Day",
-        "Into the West",
-        "Back to the Future Part III",
-        "Cowboys & Aliens",
-        "Arkansas",
-        "The Fabelmans",
-        "Duel",
-        "Indiana Jones",
-        "The Adventures of Tintin",
-        "Jurassic Park",
-        "The Searchers",
-        "Close Encounters of the Third Kind",
-        "Superman",
-        "Blackhawk"
-      ]
-    },
-    "keywords": [
-      "Steven Spielberg The Heart in Winter",
-      "Cillian Murphy Western movie",
-      "Kevin Barry novel adaptation",
-      "Paul Thomas Anderson screenplay"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/steven-spielberg-at-the-oscars.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Steven Spielberg Finally Directs His First Western With The Heart in Winter Adaptation",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sat, 28 Nov 2026 16:30:18 GMT"
-  },
   "1a6nz3i": {
     "id": "1a6nz3i",
     "type": "news",
@@ -5089,6 +5189,97 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-25T15:00:10Z"
+  },
+  "1i9dg7w": {
+    "id": "1i9dg7w",
+    "type": "news",
+    "headline": "Sylvester Stallone Pitches Arnold Schwarzenegger for a Tulsa King Spin-Off",
+    "dek": "The action icon has a bold vision for expanding Taylor Sheridan's streaming empire by bringing his former Expendables co-star into the fold.",
+    "entities": {
+      "people": [
+        "Jonathan Fuge",
+        "Taylor Sheridan",
+        "Sylvester Stallone",
+        "Samuel L. Jackson",
+        "Arnold Schwarzenegger",
+        "Dave Erickson",
+        "Terence Winter",
+        "Allen Coulter",
+        "Benjamin Semanoff",
+        "David Semel",
+        "Guy Ferland",
+        "Joshua Marston",
+        "Kevin Dowling",
+        "Lodge Kerrigan",
+        "Jim McKay",
+        "Joseph Riccobene",
+        "David Flebotte",
+        "William Schmidt",
+        "Taylor Elmore",
+        "Tom Sierchio",
+        "Regina Corrado",
+        "Stephen Scaia"
+      ],
+      "titles": [
+        "Tulsa King",
+        "Frisco King",
+        "Yellowstone",
+        "The Expendables",
+        "FUBAR",
+        "Dutton Ranch",
+        "Mortal Kombat II"
+      ]
+    },
+    "keywords": [
+      "Tulsa King",
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger",
+      "Frisco King",
+      "Taylor Sheridan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/xx-7.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Sylvester Stallone Pitches Arnold Schwarzenegger for a Tulsa King Spin-Off",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 25 Nov 2026 13:47:32 GMT"
+  },
+  "15943hm": {
+    "id": "15943hm",
+    "type": "news",
+    "headline": "Kevin Feige Reveals Doctor Doom Was Always Part of the MCU Plan for Secret Wars",
+    "dek": "Marvel Studios head Kevin Feige clarifies that Doctor Doom was planned for Secret Wars long before the Jonathan Majors controversy prompted a shift to a Doom-centered narrative.",
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Jonathan Majors",
+        "Robert Downey Jr.",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Kang Dynasty",
+        "Ant-Man and the Wasp: Quantumania",
+        "Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Kevin Feige Doctor Doom",
+      "Avengers Doomsday release date",
+      "Robert Downey Jr Doctor Doom",
+      "Secret Wars MCU plans",
+      "Jonathan Majors Kang fallout"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/25/1600x900/logo/Doomsday_1776858889593_1776858910794_1795578518727_VPOz_13836a59-53d5-4bdc-b9b0-f4ce88ba2905_ajtZ.jpg",
+        "caption": "Kevin Feige Reveals Doctor Doom Was Always Part of the MCU Plan for Secret Wars",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 25 Nov 2026 10:15:52 +0530"
   },
   "1ypg7z1": {
     "id": "1ypg7z1",

@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-11-29T20:51:31Z",
+  "generated": "2026-11-29T21:57:13Z",
   "realtime": {
-    "active_users": 5
+    "active_users": 4
   },
   "today": {
     "users": 0,
@@ -11,17 +11,17 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 269,
-    "pageviews": 331,
-    "sessions": 279,
-    "avg_session_seconds": 23.9
+    "users": 276,
+    "pageviews": 338,
+    "sessions": 286,
+    "avg_session_seconds": 23.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 51,
-      "avg_time_seconds": 17.5
+      "views": 55,
+      "avg_time_seconds": 16.6
     },
     {
       "path": "/person",
@@ -38,8 +38,8 @@
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 16,
-      "avg_time_seconds": 30.2
+      "views": 17,
+      "avg_time_seconds": 29.2
     },
     {
       "path": "/box-office/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 251,
-      "users": 245
+      "sessions": 256,
+      "users": 250
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 22,
-      "users": 18
+      "sessions": 23,
+      "users": 19
     },
     {
       "source": "(not set)",
@@ -119,19 +119,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 93
+      "users": 94
     },
     {
       "country": "Brazil",
-      "users": 31
+      "users": 32
     },
     {
       "country": "India",
-      "users": 25
+      "users": 26
     },
     {
       "country": "China",
-      "users": 19
+      "users": 20
     },
     {
       "country": "Singapore",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 222
+      "users": 227
     },
     {
       "device": "mobile",
-      "users": 48
+      "users": 49
     }
   ],
   "per_post": {}

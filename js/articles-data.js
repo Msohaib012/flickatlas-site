@@ -288182,5 +288182,394 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-29T20:49:13Z"
+  },
+  "7eu66": {
+    "id": "7eu66",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Reaches Day 26 Box Office Tracking",
+    "dek": "An analysis of Ramayana: Part 1 box office collections, regional language earnings, and audience occupancy as the film progresses through its twenty-sixth day in theaters.",
+    "body": [
+      {
+        "h": "Initial Opening and Weekend Momentum",
+        "p": [
+          "The theatrical journey of Ramayana: Part 1 began with substantial figures across multiple regional markets in India. On its opening day, the production drew a strong response, pulling in a net collection of 62.5 crore rupees.",
+          "The Hindi version contributed 45 crore rupees to that first day, while the Kannada, Telugu, Tamil, and Malayalam versions added crucial support to the overall opening sum."
+        ]
+      },
+      {
+        "h": "First Week Milestones and Earnings",
+        "p": [
+          "As the first week progressed, the feature maintained notable momentum at ticket windows across the country. By the completion of its initial eight-day tracking period, the film accumulated an estimated 564.75 crore rupees in net domestic collections.",
+          "The Hindi language segment alone accounted for 439.5 crore rupees of this milestone, demonstrating widespread appeal among domestic theatergoers."
+        ]
+      },
+      {
+        "h": "Second Week Performance and Trajectory",
+        "p": [
+          "Entering its second week, the cinematic release continued to draw audiences despite normal weekday drops in theater attendance. Total earnings for the second week reached an estimated 295.75 crore rupees net.",
+          "The Hindi version sustained its lead during this phase, contributing 220.5 crore rupees to the running weekly tally."
+        ]
+      },
+      {
+        "h": "Third Week Trends and Regional Contributions",
+        "p": [
+          "By the third week, box office numbers began to stabilize as the theatrical run matured further. The third-week tracking period closed with an estimated total of 121.45 crore rupees net.",
+          "Regional language versions alongside the primary Hindi print continued to register consistent, albeit smaller, daily contributions during this stretch."
+        ]
+      },
+      {
+        "h": "Global Reach and Overseas Performance",
+        "p": [
+          "Beyond domestic borders, the feature found considerable success in international territories. Overseas collections were estimated at 64.5 million dollars, translating to approximately 609.6 crore rupees.",
+          "When combined with domestic figures, the worldwide gross earnings climbed to an impressive 1812.85 crore rupees."
+        ]
+      },
+      {
+        "h": "Verdict and Overall Financial Status",
+        "p": [
+          "Industry trackers and analysts have awarded the film a hit verdict based on its extended box office performance. Total estimated net collections within India stood at 1019.7 crore rupees, with a gross domestic total of 1203.25 crore rupees.",
+          "These figures reflect a robust commercial run across its first twenty-six days in cinemas."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 continues its box office tracking on its twenty-six day in theaters, building on extensive regional and overseas earnings reported throughout its theatrical run. With estimated worldwide collections reaching 1812.85 crore rupees, the production has secured a hit verdict among industry sources."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 reached day 26 of its box office tracking on November 30, 2026.",
+      "Day 1 net collection was 62.5 crore rupees.",
+      "Week 1 total net collection was 564.75 crore rupees.",
+      "Week 2 total net collection was 295.75 crore rupees.",
+      "Week 3 total net collection was 121.45 crore rupees.",
+      "Total India net collection is estimated at 1019.7 crore rupees.",
+      "Total India gross collection is estimated at 1203.25 crore rupees.",
+      "Overseas collection is estimated at 64.5 million dollars.",
+      "Worldwide total collection is estimated at 1812.85 crore rupees.",
+      "The box office verdict for Ramayana: Part 1 is a hit."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana: Part 1 box office",
+      "Ramayana Part 1 collection",
+      "Ramayana Part 1 day 26",
+      "Ramayana Part 1 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjebIERYogMuhJi1gxBt7zd10QX2jbuoqLQKRgnjHvsR-6NlmKord9Y11dC1A9GntOAadxPGNTyF15qxGSO3r-_wXpYeIbIVRxRG385u-BDkQO8_nMNlBXAMMMGbklx1M5A2W6tLmoWZihyphenhyphensg1NpicPDEPQEH-dF-WWG9sm_idVwKiGdGt8XqlJZ65u8kU/w1600/ramayana-part-1-day-26-box-office-collection.jpg",
+        "caption": "Ramayana: Part 1 Reaches Day 26 Box Office Tracking",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-11-30T00:20:04.150+05:30"
+  },
+  "1wjy8uy": {
+    "id": "1wjy8uy",
+    "type": "news",
+    "headline": "Strictly Come Dancing Fans Share Strong Reactions to Latest Elimination",
+    "dek": "Audiences took to social media following the departure of Graeme Hall and Lauren Oakley from the dance competition, setting the stage for the upcoming quarter-finals.",
+    "body": [
+      {
+        "h": "The Latest Departure",
+        "p": [
+          "Viewers of the popular BBC dance competition recently witnessed the exit of Graeme Hall and his professional partner Lauren Oakley. Their departure marks the removal of the ninth couple from this year's series as the competition swiftly approaches its crucial quarter-final stage.",
+          "The results episode captured the tension as Graeme and Lauren found themselves in the bottom two. They faced off against Dani Dyer and Nikita Kuzmin in the dance-off to secure their place in the ongoing contest."
+        ]
+      },
+      {
+        "h": "The Final Dance-Off",
+        "p": [
+          "For their final routine on the floor, Graeme and Lauren performed their Paso Doble to the iconic Queen track 'We Will Rock You'. Despite their best efforts, the performance was not enough to keep them in the running against their competitors.",
+          "The judging panel reached a unanimous verdict regarding who to save. Anton Du Beke, Craig Revel Horwood, and Motsi Mabuse all voted to keep Dani and Nikita in the competition, while Head Judge Shirley Ballas noted she would have done the same."
+        ]
+      },
+      {
+        "h": "Viewer Reactions on Social Media",
+        "p": [
+          "In the wake of the broadcast, audiences flooded digital platforms to express their perspectives on the outcome. Many commentators felt that the elimination was justified based on the technical execution of the routines.",
+          "One user remarked that the correct person went home while noting that both bottom couples had minor errors. Another supporter concurred that while the eliminated contestant was pleasant, their routines fell short of the competition standard."
+        ]
+      },
+      {
+        "h": "Praise for the Journey",
+        "p": [
+          "Alongside critiques of the dance-off, numerous fans took the opportunity to celebrate the partnership between Graeme and Lauren. Viewers highlighted specific highlights, such as an impressive Cha Cha Cha from the opening week.",
+          "Supporters also commended the professional dancer for highlighting her partner's strengths throughout the season. Many praised the genuine bond and friendship displayed by the pair during their time on the programme."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Quarter-Finals",
+        "p": [
+          "With another couple successfully sent home, attention now shifts directly to the remaining participants. The competition is set to continue next week with an eagerly awaited Musicals Week theme.",
+          "As the series progresses toward its climax, the remaining dancers will need to elevate their performances. Fans can continue tuning into the broadcasts via BBC One and BBC iPlayer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Graeme Hall and Lauren Oakley became the ninth couple to leave Strictly Come Dancing after a dance-off against Dani Dyer and Nikita Kuzmin. Judges unanimously voted to save Dani and Nikita, prompting widespread agreement and warm tributes from fans online ahead of Musicals Week."
+        ]
+      }
+    ],
+    "facts": [
+      "Graeme Hall and Lauren Oakley are the ninth couple to leave the competition",
+      "They competed against Dani Dyer and Nikita Kuzmin in the dance-off",
+      "They performed a Paso Doble to 'We Will Rock You' by Queen",
+      "Anton Du Beke, Craig Revel Horwood, and Motsi Mabuse voted to save Dani and Nikita",
+      "Shirley Ballas confirmed she would have also voted to save Dani and Nikita",
+      "Next week's theme is Musicals Week for the quarter-final"
+    ],
+    "entities": {
+      "people": [
+        "Graeme Hall",
+        "Lauren Oakley",
+        "Dani Dyer",
+        "Nikita Kuzmin",
+        "Anton Du Beke",
+        "Craig Revel Horwood",
+        "Motsi Mabuse",
+        "Shirley Ballas"
+      ],
+      "titles": [
+        "Strictly Come Dancing"
+      ]
+    },
+    "keywords": [
+      "Strictly Come Dancing elimination",
+      "Graeme Hall Lauren Oakley",
+      "Dani Dyer Nikita Kuzmin",
+      "Strictly Come Dancing 2026",
+      "Strictly Come Dancing quarter-finals"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/42bd01ca-aaae-468b-82f5-c176fcd56e3a.jpg?crop=1.00xw:0.893xh;0,0&amp;resize=1200:*",
+        "caption": "Strictly Come Dancing Fans Share Strong Reactions to Latest Elimination",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:44:00 +0000"
+  },
+  "v2xker": {
+    "id": "v2xker",
+    "type": "news",
+    "headline": "Pakistani Actor Danish Taimoor Expresses Desire to Work With Salman Khan, Shah Rukh Khan and Ranbir Kapoor",
+    "dek": "Amid the ongoing controversy surrounding the Netflix premiere of Jo Bachay Hain Sang Samait Lo, Pakistani actor Danish Taimoor has gone viral for naming his favorite Bollywood stars he wishes to collaborate with.",
+    "body": [
+      {
+        "h": "Viral Video Sparks Discussion",
+        "p": [
+          "Pakistani actor Danish Taimoor has recently drawn considerable attention across social media platforms following a viral video clip from an event. During the appearance, the television star was asked about his aspirations regarding Bollywood and which prominent Hindi film stars he would love to share screen space with.",
+          "His remarks quickly circulated online, capturing the interest of entertainment enthusiasts on both sides of the border and stirring fresh conversations about cross-cultural artistic appreciation despite ongoing political tensions."
+        ]
+      },
+      {
+        "h": "Danish Taimoor Names Top Bollywood Actors",
+        "p": [
+          "During the interactive session, Taimoor openly shared his admiration for several legendary and leading actors of the Indian film industry. He specifically highlighted Salman Khan, stating he would love to work alongside him, while also expressing deep appreciation for Shah Rukh Khan and Ranbir Kapoor.",
+          "In addition to the younger and contemporary icons, the Pakistani actor also paid tribute to veteran star Amitabh Bachchan, noting the remarkable wealth of talent present within the Hindi cinema landscape."
+        ]
+      },
+      {
+        "h": "Favorite Bollywood Actresses Revealed",
+        "p": [
+          "Continuing the conversation about his cinematic preferences, Taimoor expanded his list to include several leading Bollywood actresses whom he finds exceptionally talented.",
+          "He singled out Deepika Padukone as a personal favorite, while mentioning that he previously admired Kareena Kapoor Khan. Among the current generation of performers, he praised Alia Bhatt alongside her talented peers."
+        ]
+      },
+      {
+        "h": "The Jo Bachay Hain Sang Samait Lo Controversy",
+        "p": [
+          "Taimoor's viral statements emerge against the backdrop of intense scrutiny surrounding the upcoming international series Jo Bachay Hain Sang Samait Lo. The high-profile Pakistani project is scheduled for a worldwide Netflix premiere on December 4.",
+          "However, the streaming release has faced major opposition within India, resulting in significant friction and public debate regarding the distribution of cross-border artistic content."
+        ]
+      },
+      {
+        "h": "Bodies Push for Streaming Restrictions",
+        "p": [
+          "The resistance against the Netflix series has been led by prominent industry organizations, including the All Indian Cine Workers Association and the Federation of Western India Cine Employees.",
+          "These bodies formally approached Prime Minister Narendra Modi to halt the streaming of the show in India, leading the Ministry of Information and Broadcasting to request that Netflix remove the title from its domestic premiere lineup."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast of the Netflix Series",
+        "p": [
+          "The controversial streaming title boasts an expansive ensemble cast featuring some of the biggest names in the Pakistani entertainment industry. Key performers attached to the project include Fawad Khan, Mahira Khan, and Hania Amir.",
+          "Other notable names rounding out the stellar lineup are Iqra Aziz, Sanam Saeed, Hamza Abbasi, and Ahad Raza Mir, which has only heightened public anticipation and scrutiny surrounding its release."
+        ]
+      },
+      {
+        "h": "Dar-E-Nijaat Screening Backlash",
+        "p": [
+          "Tensions regarding cross-border media have also impacted other Pakistani television dramas enjoying strong viewership in India, such as Dar-E-Nijaat starring Sheheryar Munawar and Dur-e-fishan Saleem.",
+          "A private screening of the series in Bengaluru drew intense social media backlash after organizers asked attendees to wear traditional Pakistani attire, ultimately forcing the cancellation of the events."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pakistani actor Danish Taimoor went viral after expressing his desire to work with Bollywood stars like Salman Khan, Shah Rukh Khan, and Ranbir Kapoor during a recent event appearance. His comments surfaced amidst heightened controversy regarding the Netflix release of Jo Bachay Hain Sang Samait Lo, which has faced significant opposition and calls for bans from Indian film employee associations."
+        ]
+      }
+    ],
+    "facts": [
+      "Danish Taimoor stated he wants to work with Salman Khan, Shah Rukh Khan, Ranbir Kapoor, and Amitabh Bachchan.",
+      "Danish Taimoor named Deepika Padukone, Kareena Kapoor, and Alia Bhatt as favorite actresses.",
+      "Jo Bachay Hain Sang Samait Lo is scheduled to premiere on Netflix on December 4.",
+      "The cast of Jo Bachay Hain Sang Samait Lo includes Fawad Khan, Mahira Khan, Hania Amir, Iqra Aziz, Sanam Saeed, Hamza Abbasi, and Ahad Raza Mir.",
+      "AICWA and FWICE approached PM Modi to stop the streaming of Jo Bachay Hain Sang Samait Lo in India.",
+      "The Ministry of Information and Broadcasting asked Netflix to remove Jo Bachay Hain Sang Samait Lo from its Indian premiere list.",
+      "Dar-E-Nijaat stars Sheheryar Munawar and Dur-e-fishan Saleem.",
+      "A private screening of Dar-E-Nijaat in Bengaluru was cancelled after facing backlash over a dress code."
+    ],
+    "entities": {
+      "people": [
+        "Danish Taimoor",
+        "Salman Khan",
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Amitabh Bachchan",
+        "Deepika Padukone",
+        "Kareena Kapoor",
+        "Alia Bhatt",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Amir",
+        "Iqra Aziz",
+        "Sanam Saeed",
+        "Hamza Abbasi",
+        "Ahad Raza Mir",
+        "Sheheryar Munawar",
+        "Dur-e-fishan Saleem",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo",
+        "Dar-E-Nijaat"
+      ]
+    },
+    "keywords": [
+      "Danish Taimoor viral video",
+      "Jo Bachay Hain Sang Samait Lo Netflix",
+      "Danish Taimoor Salman Khan Shah Rukh Khan",
+      "Jo Bachay Hain Sang Samait Lo controversy"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/danishsalmanfeature-63701795982123.jpg",
+        "caption": "Pakistani Actor Danish Taimoor Expresses Desire to Work With Salman Khan, Shah Rukh Khan and Ranbir Kapoor",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 01:28:31 +0530"
+  },
+  "175qe8i": {
+    "id": "175qe8i",
+    "type": "news",
+    "headline": "Amazon's Massive Fantasy Hit Raises the Bar for Television Scale",
+    "dek": "Exploring how Prime Video's high-budget Middle-earth series reshapes expectations for television production and fantasy world-building.",
+    "body": [
+      {
+        "h": "A High-Fantasy Giant on Prime Video",
+        "p": [
+          "Amazon Prime Video hosts an expansive catalog of fantasy titles, but none match the staggering physical and financial scale of its flagship Middle-earth series. While the television landscape has seen numerous epic entries emerge in the wake of Game of Thrones, this particular project stands apart due to its direct association with one of the most famous literary properties in history.",
+          "Utilizing the beloved intellectual property grants the series an immediate ability to capture public attention. However, this connection also places the production under intense scrutiny from fans and critics alike who hold the source material in high regard."
+        ]
+      },
+      {
+        "h": "The Double-Edged Sword of Tolkien's Lore",
+        "p": [
+          "Adapting the works of J.R.R. Tolkien comes with built-in advantages and distinct challenges. While the recognizable setting serves as an instant selling point, it also generates lofty expectations that are exceptionally difficult to satisfy.",
+          "Creative decisions regarding lore expansions and narrative adjustments have drawn mixed reactions from the audience. This division is reflected in the contrast between critical reception and viewer scores, demonstrating that the ambitious creative direction is not universally embraced."
+        ]
+      },
+      {
+        "h": "Unprecedented Production Budgets and Scale",
+        "p": [
+          "Beyond narrative debates, the series redefines the boundaries of television production values. The first season commanded a reported budget of approximately $465 million, translating to roughly $58 million per episode.",
+          "This financial commitment dwarfs historical precedents, surpassing even the final seasons of Game of Thrones. The substantial investment is directly visible in the elaborate set designs, intricate costumes, and sophisticated visual effects."
+        ]
+      },
+      {
+        "h": "Building Upon a Legendary Foundation",
+        "p": [
+          "A major asset for the Prime Video production is the pre-existing depth of its setting. Middle-earth offers some of the most comprehensive world-building in fantasy fiction, giving the series a lived-in authenticity that other shows often require years to cultivate.",
+          "This rich background allows the narrative to explore sprawling, interconnected storylines with a sense of history that feels fully realized from the very beginning."
+        ]
+      },
+      {
+        "h": "Evolution of the Television Landscape",
+        "p": [
+          "The television medium has undergone a dramatic transformation since the era preceding modern streaming giants. The ability to mount cinematic epics on the small screen would have been unimaginable to television producers in the 1990s and early 2000s.",
+          "By demonstrating a willingness to invest heavily in grand fantasy narratives, Amazon has encouraged other studios and streaming platforms to pursue greater ambition in their own genre offerings."
+        ]
+      },
+      {
+        "h": "Patience and Creative Commitment",
+        "p": [
+          "Achieving a successful sprawling fantasy requires more than just high budgets; it demands creative commitment and time to let complex plots develop. The series has continued to find its footing over multiple seasons, benefiting from a platform willing to support long-term storytelling.",
+          "While not every studio can replicate such immense financial expenditures, the broader lesson for the genre is the importance of cultivating rich world-building and narrative scope over time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon's high-budget fantasy series continues to redefine television scale and production standards despite receiving mixed reviews regarding its adherence to Tolkien's lore. Backed by substantial financial investments and the enduring appeal of Middle-earth, the show demonstrates the evolving ambition of modern streaming platforms."
+        ]
+      }
+    ],
+    "facts": [
+      "The Lord of the Rings: The Rings of Power is streamed on Amazon Prime Video.",
+      "The reported budget for the first season of the show was around $465 million.",
+      "The show holds an 85% critic score and a 54% audience score on Rotten Tomatoes.",
+      "Game of Thrones reportedly started at around $6 million per episode and grew to around $15 million per installment."
+    ],
+    "entities": {
+      "people": [
+        "J.R.R. Tolkien",
+        "Peter Jackson",
+        "Charlie Vickers",
+        "Robert Aramayo",
+        "Morfydd Clark",
+        "John D. Payne",
+        "Patrick McKay",
+        "Ismael Cruz Cordova",
+        "J.A. Bayona",
+        "Sanaa Hamri",
+        "Justin Doble",
+        "Jason Cahill",
+        "Gennifer Hutchison",
+        "Stephany Folsom",
+        "Nicholas Adams"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Rings of Power",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "The Lord of the Rings: The Rings of Power",
+      "Prime Video fantasy series",
+      "The Rings of Power budget",
+      "Middle earth television adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/rings-of-power-isildur-season-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Amazon's Massive Fantasy Hit Raises the Bar for Television Scale",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 20:00:17 GMT"
   }
 };
