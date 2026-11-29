@@ -71,6 +71,79 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 29 Nov 2026 12:15:10 +0000"
   },
+  "qpq3el": {
+    "id": "qpq3el",
+    "type": "news",
+    "headline": "Must-Watch Series Coming to Netflix This December",
+    "dek": "Netflix offers a diverse lineup of new releases and returning favorites arriving this December, ranging from period literary adaptations and luxury real estate reality television to true crime dramas and historical K-dramas.",
+    "entities": {
+      "people": [
+        "Laura Adams",
+        "Hiroshi Kamei",
+        "Abby Trott",
+        "AJ Beckles",
+        "Aleks Le",
+        "Christian Linke",
+        "Barthélemy Maunoury",
+        "Amanda Overton",
+        "Mariah Carey",
+        "Jane Austen",
+        "David Letterman",
+        "Emma Corrin",
+        "Elizabeth Bennet",
+        "Jack Lowden",
+        "Darcy",
+        "Freya Mavor",
+        "Mrs. Bennet",
+        "Olivia Colman",
+        "Dolly Alderton",
+        "Euros Lyn",
+        "Mr. Bingley",
+        "Daryl McCormack",
+        "Rufus Sewell",
+        "Heather Rae El Moussa",
+        "Christine Quinn",
+        "Bre Tiesi",
+        "Amanza Smith",
+        "Melissa McCarthy",
+        "Clive Owen",
+        "JonBenét Ramsey",
+        "Patsy Ramsey",
+        "John Ramsey",
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Dustin Henderson",
+        "Emily",
+        "Wednesday",
+        "Gi-hun"
+      ],
+      "titles": [
+        "Pride and Prejudice",
+        "Selling Sunset",
+        "Emily in Paris",
+        "Heartstopper",
+        "The Murder of JonBenét Ramsey",
+        "Tantara",
+        "Stranger Things",
+        "Wednesday",
+        "Squid Game"
+      ]
+    },
+    "keywords": [
+      "Pride and Prejudice Netflix series",
+      "Selling Sunset Season 10",
+      "The Murder of JonBenet Ramsey Netflix",
+      "Tantara K-drama Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-netflix-emma-corrin-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Must-Watch Series Coming to Netflix This December",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:09:12 GMT"
+  },
   "o4urt9": {
     "id": "o4urt9",
     "type": "news",
@@ -192,6 +265,135 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-29T11:51:48Z"
+  },
+  "l92xvb": {
+    "id": "l92xvb",
+    "type": "news",
+    "headline": "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix",
+    "dek": "The acclaimed historical epic directed by Javier Calvo and Javier Ambrossi arrives on streaming following its debut at the 79th Cannes Film Festival.",
+    "entities": {
+      "people": [
+        "Penélope Cruz",
+        "Glenn Close",
+        "Jake Hodges",
+        "Selin Hizli",
+        "Rose Ayling-Ellis",
+        "Harlan Coben",
+        "Chelsea Peretti",
+        "Nick Park",
+        "Merlin Crossingham",
+        "Christopher Nolan",
+        "Anne Hathaway",
+        "Zendaya",
+        "Robert Pattinson",
+        "Matt Damon",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Victoria Luxford",
+        "Olivia Wilde",
+        "Bong Joon-ho",
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "titles": [
+        "Wallace and Gromit: A Vengeance Most Fowl",
+        "Sinners",
+        "The Odyssey",
+        "The Dark Knight",
+        "The Dark Knight Rises",
+        "La Bola Negra",
+        "The Invite",
+        "Parasite",
+        "Everything Everywhere All at Once",
+        "Oppenheimer",
+        "Birdman",
+        "No Country for Old Men"
+      ]
+    },
+    "keywords": [
+      "La Bola Negra Netflix",
+      "Penelope Cruz Glenn Close La Bola Negra",
+      "Javier Calvo Javier Ambrossi film",
+      "La Bola Negra release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 11:30:12 GMT"
+  },
+  "pu3fkw": {
+    "id": "pu3fkw",
+    "type": "news",
+    "headline": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+    "dek": "The theatrical release faces heavy social media backlash regarding its choreography and a slow start at the box office.",
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Avneet Kaur",
+        "Janhvi Kapoor",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Peddi"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 film",
+      "Emraan Hashmi Gunmaaster G9",
+      "Avneet Kaur dance number",
+      "Gunmaaster G9 box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136265656,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T16:58:21+05:30"
+  },
+  "156d4c0": {
+    "id": "156d4c0",
+    "type": "news",
+    "headline": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+    "dek": "Helmed by Nitesh Tiwari, the epic feature surpassed Ranveer Singh's 'Dhurandhar 2' in just 24 days to claim the highest-grossing global title excluding the Chinese market.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ranveer Singh",
+        "Nitesh Tiwari",
+        "Aamir Khan",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar 2",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ramayana worldwide gross",
+      "Ranbir Kapoor Ramayana film",
+      "Ramayana overtakes Dhurandhar 2",
+      "Ramayana Nitesh Tiwari"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136264866,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T16:21:34+05:30"
   },
   "2ihcpv": {
     "id": "2ihcpv",
@@ -4598,144 +4800,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 28 Nov 2026 10:06:31 +0000"
-  },
-  "161xw0p": {
-    "id": "161xw0p",
-    "type": "news",
-    "headline": "The Legend Of Zelda: The Minish Cap Is Receiving A Fan-Made 3D Remake In Unreal Engine 5",
-    "dek": "After spending a decade working on an Ocarina of Time project, creator CryZENx has turned their attention to the Game Boy Advance classic for an ambitious 3D reimagining.",
-    "entities": {
-      "people": [
-        "CryZENx",
-        "Ewan Moore"
-      ],
-      "titles": [
-        "The Legend Of Zelda: The Minish Cap",
-        "Ocarina of Time"
-      ]
-    },
-    "keywords": [
-      "The Legend of Zelda The Minish Cap",
-      "CryZENx Minish Cap 3D",
-      "The Minish Cap Unreal Engine 5",
-      "Legend of Zelda fan remake"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2022/10/Zelda_Switch_Ports_Classic_Titles_Minish_Link.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "The Legend Of Zelda: The Minish Cap Is Receiving A Fan-Made 3D Remake In Unreal Engine 5",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sat, 28 Nov 2026 10:00:18 GMT"
-  },
-  "77azko": {
-    "id": "77azko",
-    "type": "news",
-    "headline": "Netflix's Assassin's Creed Series Stays True to Game Lore, Says Director Stefan Schwartz",
-    "dek": "Director Stefan Schwartz provides updates on the upcoming live-action Assassin's Creed series for Netflix, promising an original narrative deeply rooted in the franchise's universe.",
-    "entities": {
-      "people": [
-        "Stefan Schwartz",
-        "Lola Petticrew",
-        "Toby Wallace",
-        "Zachary Hart",
-        "Laura Marcus",
-        "Noomi Rapace",
-        "Ramzy Bedia",
-        "Sean Harris"
-      ],
-      "titles": [
-        "Assassin's Creed",
-        "The Rings of Power",
-        "The Rings of Power season 3"
-      ]
-    },
-    "keywords": [
-      "Assassin's Creed Netflix show",
-      "Stefan Schwartz Assassin's Creed",
-      "Assassin's Creed live action cast",
-      "Assassin's Creed Roman Empire 64AD"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/BVWyTp7EKid4yJU55MNzf3-1920-80.jpg",
-        "caption": "Netflix's Assassin's Creed Series Stays True to Game Lore, Says Director Stefan Schwartz",
-        "source": "Total Film (GamesRadar)"
-      }
-    ],
-    "published": "Sat, 28 Nov 2026 10:00:00 +0000"
-  },
-  "18rw7nm": {
-    "id": "18rw7nm",
-    "type": "news",
-    "headline": "Actress Pooja Batra Mourns Loss of Her Father, Shares Emotional Instagram Tribute",
-    "dek": "Virasat actress Pooja Batra is going through the darkest phase of her life after the passing of her father, an Army veteran and military officer who fought in two wars.",
-    "entities": {
-      "people": [
-        "Pooja Batra",
-        "Anil Kapoor",
-        "Suniel Shetty",
-        "Arun Khetarpal",
-        "Nilesh Sahay"
-      ],
-      "titles": [
-        "Virasat",
-        "Bhai",
-        "Haseena Maan Jayegi",
-        "Dil Ne Phir Yaad Kiya",
-        "Kahin Pyaar Na Ho Jaaye",
-        "Nayak: The Real Hero",
-        "Taj Mahal: An Eternal Love Story",
-        "Squad"
-      ]
-    },
-    "keywords": [
-      "Pooja Batra",
-      "Pooja Batra father",
-      "Virasat actress",
-      "Pooja Batra Instagram"
-    ],
-    "images": [],
-    "published": "2026-11-28T09:52:48Z"
-  },
-  "1hol4ii": {
-    "id": "1hol4ii",
-    "type": "news",
-    "headline": "Shah Rukh Khan Suggests A Dramatic Filmy Bio For His Upcoming Character In King",
-    "dek": "During a conversation with Karan Johar at the Daddy Cool song launch, Shah Rukh Khan revealed a powerful dialogue from King that he thinks would make the ultimate Instagram bio.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Karan Johar",
-        "Kareena Kapoor Khan",
-        "Sachin-Jigar",
-        "Kumaar",
-        "Arijit Singh",
-        "Shilpa Rao",
-        "Vaibhavi Merchant",
-        "Siddharth Anand"
-      ],
-      "titles": [
-        "King",
-        "Daddy Cool",
-        "Ra.One"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan King movie",
-      "Daddy Cool song King",
-      "Karan Johar Shah Rukh Khan",
-      "Siddharth Anand King release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156576672,thumbsize-140094,width-1280,height-720,resizemode-75/156576672.jpg",
-        "caption": "Shah Rukh Khan Suggests A Dramatic Filmy Bio For His Upcoming Character In King",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-28T09:52:48Z"
   },
   "u0kvup": {
     "id": "u0kvup",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T14:51:07Z",
-    "run_id": "46156718992",
-    "status": "success",
-    "checked": {
-     "candidates": 263,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Mona Singh questions Bollywood's sequel craze and obsession with remaking hits",
-      "Malayalam film director Liju Krishna acquitted in 2022 sexual assault case",
-      "Emraan Hashmi: The One-Man Army! From Challenging The Conventional Image Of An Actor To Taking On Heavyweights At The Box Office, He’s Always Played By His Own Rules",
-      "One Cool Connection Georgie And Mandy Actually Has With Young Sheldon I Hadn't Realized Before",
-      "I Just Realized Hollywood Has Spent Hundreds Of Millions Trying To Get Matt Damon Home In Movies",
-      "‘The Housemaid’ Author Officially Scores Another Bestseller",
-      "‘The Bear’ Star’s ‘Social Network’ Successor Is Officially a Streaming Hit",
-      "The 8 Best Cormac McCarthy Books, Ranked",
-      "ABC’s Benson and Stabler Replacement Is Already One of the Best Slow Burns on TV",
-      "‘Resident Evil’ Star’s New Survival Thriller Officially Removed From 99% of Theaters",
-      "Tom Hiddleston's 88% Rated Thriller Series Is a Perfect Prime Video Binge Before Season 3Tom Hiddleston's 88% Rated Thriller Series Is a Perfect Prime Video Binge Before Season 3",
-      "Landman’s Most Divisive Characters Are More Important To Taylor Sheridan’s Show Than You Think",
-      "6 Best Characters In The Godfather Movies (Who Aren't Part Of The Corleone Family), Ranked",
-      "NCIS Begins An Entirely New Era After Major BTS Change",
-      "Star Trek: Mirror Mirror Officially Brings Back The Original Series Crew",
-      "1 DC Studios Project With An Uncertain Future Finds New Life In Next Series",
-      "Netflix Has Its True Rival To Disney & Pixar (& It’s Bigger Than Anything Either Of Them Have Right Now)",
-      "BioWare veteran says Mass Effect Andromeda chased procedural planet generation for way too long",
-      "The best movies to watch on planes in 2026, from ‘Crazy Rich Asians’ to ‘Spider-Man: Brand New Day’",
-      "‘Toos: The Van der Valk Kidnapping’ Review: Netflix’s Dutch Hot Streak Continues With a Gripping True-Crime Thriller"
-     ],
-     "updated": [],
-     "count": 259,
-     "detail": "263 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-28T15:51:42Z",
     "run_id": "46161978763",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "261 stories, 3 duplicates removed, 52 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-28T14:51:36Z",
-    "run_id": "46156718992",
+    "run_at": "2026-11-29T12:51:10Z",
+    "run_id": "46264355701",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 252,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Emraan Hashmi's Path As Bollywood's Ultimate Independent Force",
-      "Sukesh Chandrashekhar Serves Legal Notice To Netflix Demanding Postponement Of True-Crime Documentary",
-      "Peter Berg Confirms Existence of Script for Will Smith Superhero Sequel Hancock 2",
-      "Kate Middleton Opens Up About The Frightening Reality Of Her Hospital Stay In New Documentary"
+      "Sonam Kapoor Sparks Controversy; Wishes Fawad Khan Birthday Amid Jo Bachay Hain Sang Samait Lo Row",
+      "Octopus Ending Explained: Where Did Nikita Disappear & Who Killed Shalini?",
+      "Emraan Hashmi's 'Gunmaaster G9' faces backlash over Avneet's dance number",
+      "Ramayana grosses Rs 1,814.5 cr in 24 days; overseas markets grow",
+      "Vijay Sethupathi reveals he was original choice for Karthi's 'Kaithi'",
+      "Nick Jonas misses ‘jaan’ Priyanka Chopra at Thanksgiving celebrations with daughter Malti Marie and family, says she is 'crushing it' in Australia",
+      "Yashpal Sharma calls Nana Patekar his best co-actor, recalls Ab Tak Chhappan days",
+      "Actor Pawan Singh announces family split, shares emotional post amid divorce battle",
+      "article sumona chakravarti says grateful for this body as she reflects on her journey 3163371",
+      "article alaya f birthday special a look at films that shaped her bollywood journey 3163326",
+      "article iffi 2026 hanuman ansh filmmaker vishal chaturvedi bags best debut director of indian feature film award 3163336",
+      "article kareena kapoor khan and darasing khurana team up for mental health podcast 3163318",
+      "article salman khan sends heartfelt wishes to sooraj barjatya on yeh prem mol liya release 3163342",
+      "article top 10 movies in india on netflix today november 29 2026 drishyam the conclusion to baththa check whats trending now 3163345",
+      "article david fincher hints at retirement after the further mis adventures of cliff booth 3163350",
+      "article dialogue of the day from haikyuu the ball hasnt dropped yet 3163334",
+      "article sunday ott watchlist top 7 shows and movies to stream from its a wonderful life to left handed girl 3163338",
+      "article bigg boss 20 mahhi vij compares love gill to priyanka jagga sparking house buzz 3163344",
+      "article bigg boss 20 weekend ka vaar salman khan loses his cool at scoutop for throwing love gill under the bus 3163349",
+      "article 496 million indians moved out of poverty between 2011 and 2023 cites world bank brief 3163384"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 246,
+     "detail": "252 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-29T12:51:33Z",
+    "run_id": "46264355701",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+      "Must-Watch Series Coming to Netflix This December",
+      "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+      "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-28T15:52:54Z",
-    "run_id": "46161978763",
-    "status": "success",
-    "checked": {
-     "candidates": 456,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 453, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-28T14:51:39Z",
-    "run_id": "46156718992",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-29T12:51:33Z",
+    "run_id": "46264355701",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 481,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 475, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2407,27 +2390,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T14:51:37Z",
-    "run_id": "46156718992",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-29T12:51:36Z",
+    "run_id": "46264355701",
     "status": "success",
     "checked": {
-     "candidates": 769,
-     "detail": "700 collected staging rows from readers; 262 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 738 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2841,19 +2823,27 @@
      "detail": "+0 new rows, 8 updated rows, 745 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T12:51:34Z",
+    "run_id": "46264355701",
+    "status": "success",
+    "checked": {
+     "candidates": 779,
+     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3090,32 +3080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-28T14:51:38Z",
-    "run_id": "46156718992",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Emraan Hashmi's Path As Bollywood's Ultimate Independent Force",
-      "Sukesh Chandrashekhar Serves Legal Notice To Netflix Demanding Postponement Of True-Crime Documentary",
-      "Peter Berg Confirms Existence of Script for Will Smith Superhero Sequel Hancock 2",
-      "Kate Middleton Opens Up About The Frightening Reality Of Her Hospital Stay In New Documentary"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3646,19 +3623,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-29T12:51:35Z",
+    "run_id": "46264355701",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Must-Watch Series Coming to Netflix This December",
+      "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix",
+      "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+      "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3927,19 +3917,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4259,31 +4249,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-28T14:51:36Z",
-    "run_id": "46156718992",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 259 still unprocessed; today by category: movies 11/6, tv_dramas 9/4, episodes 2/2, box_office 9/6, celebrities_events 14/5, upcoming_releases 3/4, ott_streaming 8/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Emraan Hashmi's Path As Bollywood's Ultimate Independent Force",
-      "Sukesh Chandrashekhar Serves Legal Notice To Netflix Demanding Postponement Of True-Crime Documentary",
-      "Peter Berg Confirms Existence of Script for Will Smith Superhero Sequel Hancock 2",
-      "Kate Middleton Opens Up About The Frightening Reality Of Her Hospital Stay In New Documentary"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4784,19 +4762,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-29T12:51:33Z",
+    "run_id": "46264355701",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 246 still unprocessed; today by category: movies 6/6, tv_dramas 9/4, episodes 1/2, box_office 10/6, celebrities_events 9/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 0/3, awards 3/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+      "Must-Watch Series Coming to Netflix This December",
+      "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+      "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5110,24 +5100,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 390,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5467,24 +5452,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 437,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5829,19 +5814,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6091,19 +6081,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6338,19 +6328,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6635,19 +6625,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6888,19 +6878,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7130,19 +7120,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7391,6 +7381,16 @@
     "category": "Trending News",
     "run_at": "2026-11-29T12:40:51Z",
     "run_id": "46262210781",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7934,16 +7934,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-28T16:02:22Z",
     "run_id": "46161978763",
     "status": "skipped",
@@ -8180,19 +8170,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-28T14:51:49Z",
-    "run_id": "46156718992",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8422,8 +8412,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-29T12:51:45Z",
+    "run_id": "46264355701",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-29T12:40:51Z"
+ "updated_at": "2026-11-29T12:51:45Z"
 }

@@ -284395,5 +284395,442 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 12:15:10 +0000"
+  },
+  "156d4c0": {
+    "id": "156d4c0",
+    "type": "news",
+    "headline": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+    "dek": "Helmed by Nitesh Tiwari, the epic feature surpassed Ranveer Singh's 'Dhurandhar 2' in just 24 days to claim the highest-grossing global title excluding the Chinese market.",
+    "body": [
+      {
+        "h": "A Historic Box Office Milestone",
+        "p": [
+          "The cinematic event titled 'Ramayana' has officially achieved a massive milestone by becoming the highest-earning Indian movie globally that did not secure a release in China. Directed by filmmaker Nitesh Tiwari, the feature outpaced the lifetime earnings of 'Dhurandhar 2' within a rapid 24-day window. This feat sets an entirely new benchmark for the international theatrical performance of Indian cinema.",
+          "The accomplishment gains notable weight considering that China was left completely out of the equation. That specific overseas market previously served as a crucial catalyst in driving Aamir Khan's 'Dangal' to the absolute peak of all-time Indian worldwide grossers."
+        ]
+      },
+      {
+        "h": "Breaking Down the Numbers",
+        "p": [
+          "According to tracking data provided by Sacnilk, 'Ramayana' accumulated an approximate gross of 1,212.50 crore inside India. Furthermore, it pulled in upwards of 602 crore across various international territories following its fourth Saturday in cinemas.",
+          "Combining these figures places its current worldwide tally at roughly 1,814.50 crore. This impressive sum successfully edges past the lifetime earnings of 'Dhurandhar 2', which finished its strong run at 1,813.40 crore to previously hold the top rank in global earnings excluding China."
+        ]
+      },
+      {
+        "h": "The Contrast with Dangal's Legacy",
+        "p": [
+          "The distinctive nature of this achievement becomes far more apparent when examining the unprecedented box office run of 'Dangal'. Released back as a sports drama in 2016, that film accumulated a staggering 2,070 crore worldwide. However, the immense majority of that total—exceeding 1,300 crore gross—arrived directly from its explosive theatrical reception in China throughout 2017.",
+          "Subtracting those specific eastern ticket sales would leave the older film well behind the numbers currently commanded by 'Ramayana'. Consequently, this fresh record highlights the formidable expansion of other global territories for Indian productions."
+        ]
+      },
+      {
+        "h": "Growth Across International Markets",
+        "p": [
+          "Modern global distributions rely heavily on a diverse spread of international regions rather than depending on a single dominant territory. Substantial financial contributions for contemporary releases now flow steadily from established and growing markets alike.",
+          "Key regions driving these expansions include North America, the United Kingdom, and the Gulf, showcasing a broader and more resilient financial foundation for major Indian cinematic projects abroad."
+        ]
+      },
+      {
+        "h": "Upcoming International Rollout Plans",
+        "p": [
+          "Even without an initial launch in select eastern territories, 'Ramayana' is actively preparing for theatrical debuts in China, Japan, South Korea, and Russia. These rollouts are provisionally slated for the first quarter of 2027, pending final schedules and necessary regulatory clearances.",
+          "Given that director Nitesh Tiwari previously forged a massive connection with audiences there through 'Dangal', China could potentially repeat that success. Nevertheless, industry observers note that outcomes remain uncertain and will heavily rely on local viewer reception."
+        ]
+      },
+      {
+        "h": "Chasing the Two Thousand Crore Mark",
+        "p": [
+          "At the present moment, 'Ramayana' sits firmly in second place on the all-time global leaderboard when counting the historic figures posted by 'Dangal' alongside its Chinese collections. The immediate challenge for the team involves sustaining current theatrical momentum.",
+          "Reaching the elusive 2,000 crore milestone remains the next major target for the production team led by Namit Malhotra. Whether that threshold is conquered during the ongoing run or requires assistance from forthcoming overseas markets remains an open question."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Directed by Nitesh Tiwari and starring Ranbir Kapoor, Yash, and Sai Pallavi, 'Ramayana' has surpassed 'Dhurandhar 2' to become the highest-grossing Indian film worldwide without a China release. Backed by Namit Malhotra's production, the feature reached a global total of roughly 1,814.50 crore in 24 days and is eyeing further international rollouts."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana surpassed Dhurandhar 2 within 24 days.",
+      "Ramayana collected an estimated 1212.50 crore gross in India.",
+      "Ramayana collected over 602 crore overseas after its fourth Saturday.",
+      "Ramayana reached a worldwide total of roughly 1814.50 crore.",
+      "Dhurandhar 2 had a lifetime figure of 1813.40 crore.",
+      "Dangal grossed 2070 crore worldwide, with over 1300 crore coming from China in 2017.",
+      "Ramayana is slated for releases in China, Japan, South Korea, and Russia in the first quarter of 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ranveer Singh",
+        "Nitesh Tiwari",
+        "Aamir Khan",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar 2",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ramayana worldwide gross",
+      "Ranbir Kapoor Ramayana film",
+      "Ramayana overtakes Dhurandhar 2",
+      "Ramayana Nitesh Tiwari"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136264866,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T16:21:34+05:30"
+  },
+  "qpq3el": {
+    "id": "qpq3el",
+    "type": "news",
+    "headline": "Must-Watch Series Coming to Netflix This December",
+    "dek": "Netflix offers a diverse lineup of new releases and returning favorites arriving this December, ranging from period literary adaptations and luxury real estate reality television to true crime dramas and historical K-dramas.",
+    "body": [
+      {
+        "h": "Introduction to the December Lineup",
+        "p": [
+          "The winter season brings chilly weather alongside a varied streaming schedule designed to appeal to multiple viewing preferences. As the year draws to a close, platforms roll out prominent additions.",
+          "From familiar reality formats to literary classics given a fresh spin, the platform curates options intended to capture audience attention throughout the final month of the year."
+        ]
+      },
+      {
+        "h": "Pride and Prejudice Adaptation",
+        "p": [
+          "Jane Austen's classic romance is reinterpreted as a six-part series scheduled for release on December 3. Developed by screenwriter Dolly Alderton and directed by Euros Lyn, the production features a brand new ensemble cast.",
+          "The plot centers on the five Bennet sisters navigating societal expectations and romance after wealthy arrivals shake up their local community, featuring Emma Corrin as Elizabeth Bennet and Jack Lowden as Mr. Darcy, alongside Olivia Colman."
+        ]
+      },
+      {
+        "h": "Selling Sunset Season 10",
+        "p": [
+          "The reality series returns for its tenth season on December 4, focusing on high-end Los Angeles real estate transactions and workplace friction among agents at the O Group.",
+          "This milestone season brings back original cast members including Christine Quinn and Heather Rae El Moussa, who join Bre Tiesi and Amanza Smith amidst shifting office dynamics and high-stakes property deals."
+        ]
+      },
+      {
+        "h": "The Murder of JonBenét Ramsey",
+        "p": [
+          "Revisiting an infamous unsolved American case, this limited series premieres on December 10, examining the tragic event that occurred on Christmas night in 1996.",
+          "Starring Melissa McCarthy and Clive Owen as Patsy and John Ramsey, the program looks back at the investigation in Boulder, Colorado, three decades after the initial public media frenzy."
+        ]
+      },
+      {
+        "h": "Tantara",
+        "p": [
+          "Set in South Korea during the 1970s, this upcoming series arrives on December 11, following a circle of friends chasing ambitions within the entertainment sector.",
+          "Starring Song Hye-kyo and Gong Yoo, the narrative explores the challenges and competitive realities faced by characters striving to alter their futures against a nostalgic historical backdrop."
+        ]
+      },
+      {
+        "h": "Additional Monthly Highlights",
+        "p": [
+          "Alongside these high-profile titles, the streaming schedule includes more true crime content, interview specials hosted by David Letterman, and the return of popular comedic drama Emily in Paris.",
+          "These varied additions ensure viewers have access to multiple genres as they look for entertainment options to close out the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's December schedule features a diverse assortment of fresh adaptations, reality television returns, true crime investigations, and historical dramas. Key titles arriving during the month include a new take on Pride and Prejudice, the tenth season of Selling Sunset, a limited series on the JonBenét Ramsey case, and the K-drama Tantara."
+        ]
+      }
+    ],
+    "facts": [
+      "Pride and Prejudice releases on December 3, 2026.",
+      "Selling Sunset Season 10 releases on December 4, 2026.",
+      "The Murder of JonBenét Ramsey releases on December 10, 2026.",
+      "Tantara releases on December 11, 2026.",
+      "The JonBenét Ramsey tragedy occurred on Christmas night in 1996 in Boulder, Colorado."
+    ],
+    "entities": {
+      "people": [
+        "Laura Adams",
+        "Hiroshi Kamei",
+        "Abby Trott",
+        "AJ Beckles",
+        "Aleks Le",
+        "Christian Linke",
+        "Barthélemy Maunoury",
+        "Amanda Overton",
+        "Mariah Carey",
+        "Jane Austen",
+        "David Letterman",
+        "Emma Corrin",
+        "Elizabeth Bennet",
+        "Jack Lowden",
+        "Darcy",
+        "Freya Mavor",
+        "Mrs. Bennet",
+        "Olivia Colman",
+        "Dolly Alderton",
+        "Euros Lyn",
+        "Mr. Bingley",
+        "Daryl McCormack",
+        "Rufus Sewell",
+        "Heather Rae El Moussa",
+        "Christine Quinn",
+        "Bre Tiesi",
+        "Amanza Smith",
+        "Melissa McCarthy",
+        "Clive Owen",
+        "JonBenét Ramsey",
+        "Patsy Ramsey",
+        "John Ramsey",
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Dustin Henderson",
+        "Emily",
+        "Wednesday",
+        "Gi-hun"
+      ],
+      "titles": [
+        "Pride and Prejudice",
+        "Selling Sunset",
+        "Emily in Paris",
+        "Heartstopper",
+        "The Murder of JonBenét Ramsey",
+        "Tantara",
+        "Stranger Things",
+        "Wednesday",
+        "Squid Game"
+      ]
+    },
+    "keywords": [
+      "Pride and Prejudice Netflix series",
+      "Selling Sunset Season 10",
+      "The Murder of JonBenet Ramsey Netflix",
+      "Tantara K-drama Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-netflix-emma-corrin-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Must-Watch Series Coming to Netflix This December",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 12:09:12 GMT"
+  },
+  "pu3fkw": {
+    "id": "pu3fkw",
+    "type": "news",
+    "headline": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+    "dek": "The theatrical release faces heavy social media backlash regarding its choreography and a slow start at the box office.",
+    "body": [
+      {
+        "h": "A New Cinematic Controversy Online",
+        "p": [
+          "Emraan Hashmi's latest theatrical release, 'Gunmaaster G9', has found itself placed squarely at the center of an intense social media debate. While the action thriller attempts to draw crowds into cinema halls, a specific dance number featuring actress Avneet Kaur has rapidly turned into a major talking point across various digital platforms. Short video clips showcasing the musical sequence are circulating widely online, prompting intense viewer scrutiny.",
+          "As these clips gain traction, a large number of internet users have openly criticized the film's choreography and the specific portrayal of the young actress. The widespread disapproval has ignited discussions regarding the trajectory of commercial cinema and the recurring use of high-energy item numbers in mainstream feature films."
+        ]
+      },
+      {
+        "h": "Viewers Express Anger Over Choreography",
+        "p": [
+          "Avneet Kaur's surprise musical appearance has not been well received by a significant section of social media users, largely due to the nature of her dance steps. Critics have labeled the choreography entirely inappropriate, raising questions about whether such sequences hold any artistic necessity within a standard commercial movie.",
+          "One particularly prominent social media user pointed out the actress's age, writing that she recently turned twenty-five while questioning the logic behind pushing her into item numbers. Other comments echoed similar frustrations, asking when the perceived sexualisation of actresses in modern entertainment will finally come to a definitive halt."
+        ]
+      },
+      {
+        "h": "Debates on Child Stardom and Industry Choices",
+        "p": [
+          "The online discourse has also taken a retrospective look at the actress's professional background. Several commentators expressed deep concern that an entertainer who famously started her career as a child artist is now being cast in such suggestive song routines.",
+          "Additionally, the discussion expanded to highlight the professional dynamic between the lead actor and the younger performer, noting the age difference between Emraan Hashmi and Avneet Kaur as a separate point of discussion among concerned viewers."
+        ]
+      },
+      {
+        "h": "Comparisons with Janhvi Kapoor's 'Peddi'",
+        "p": [
+          "The digital outrage did not remain contained within the boundaries of 'Gunmaaster G9' alone. Many netizens quickly began comparing Avneet's specific dance moves directly to the dance sequence performed by Janhvi Kapoor in the movie 'Peddi'.",
+          "Numerous comments across platforms questioned the broader industry trend of increasing suggestive choreography in commercial Indian cinema. Observers argued that performers possessing genuine acting talents ought to be provided with more substantive roles that offer broader scope for actual performance rather than relying solely on flashy musical numbers."
+        ]
+      },
+      {
+        "h": "Divided Opinions Among the Audience",
+        "p": [
+          "Despite the heavy wave of criticism, public opinion remains rather divided. While one segment of the audience continues to voice sharp outrage over the creative choices made by the filmmakers, others have questioned the selective nature of the backlash.",
+          "Some users specifically noted a perceived double standard, arguing that similar dance sequences in other recent films did not generate the exact same level of sustained public outcry, leaving the broader community split on the matter."
+        ]
+      },
+      {
+        "h": "Modest Box Office Opening Results",
+        "p": [
+          "Away from the digital controversies, 'Gunmaaster G9' has also faced commercial hurdles upon its arrival in theatres. Featuring an ensemble cast that includes Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana, the action thriller recorded a noticeably slow start at the box office.",
+          "According to tracking data from Sacnilk, the film managed to collect Rs 3.65 crore on its opening day. This initial figure fell significantly short of early trade expectations, which had projected a opening day haul closer to Rs 6 to 8 crore."
+        ]
+      },
+      {
+        "h": "Crucial Days Ahead for the Action Thriller",
+        "p": [
+          "Caught between mounting box-office pressure and intense social media scrutiny, the film's commercial journey hangs in a delicate balance. Its performance through the remainder of the opening weekend will be critical in determining its staying power.",
+          "The production team and makers will now rely heavily on organic audience interest to help the action thriller gain much-needed momentum in ticket sales over the coming days."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's theatrical release 'Gunmaaster G9' has sparked significant social media backlash regarding a dance number featuring Avneet Kaur, with netizens comparing the choreography to Janhvi Kapoor's work in 'Peddi'.",
+          "Concurrently, the action thriller starring Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana recorded a slow opening day box office collection of Rs 3.65 crore, falling short of initial trade expectations."
+        ]
+      }
+    ],
+    "facts": [
+      "Emraan Hashmi stars in 'Gunmaaster G9'",
+      "Avneet Kaur features in a dance number in 'Gunmaaster G9'",
+      "Genelia Deshmukh stars in 'Gunmaaster G9'",
+      "Aparshakti Khurana stars in 'Gunmaaster G9'",
+      "Janhvi Kapoor performed a dance sequence in the movie 'Peddi'",
+      "Sacnilk reported the opening day box office collection for 'Gunmaaster G9'",
+      "'Gunmaaster G9' collected Rs 3.65 crore on its opening day"
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Avneet Kaur",
+        "Janhvi Kapoor",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Peddi"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 film",
+      "Emraan Hashmi Gunmaaster G9",
+      "Avneet Kaur dance number",
+      "Gunmaaster G9 box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136265656,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T16:58:21+05:30"
+  },
+  "l92xvb": {
+    "id": "l92xvb",
+    "type": "news",
+    "headline": "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix",
+    "dek": "The acclaimed historical epic directed by Javier Calvo and Javier Ambrossi arrives on streaming following its debut at the 79th Cannes Film Festival.",
+    "body": [
+      {
+        "h": "Streaming Debut Arrives",
+        "p": [
+          "The anticipated historical epic La Bola Negra is officially arriving on Netflix, marking a major streaming milestone for the production. Directed by Javier Calvo and Javier Ambrossi, the 155-minute feature is scheduled to premiere on December 2, 2026.",
+          "The digital release gives the ambitious project a significant platform push, allowing a wider global audience to experience the acclaimed title following its initial theatrical rollout and festival run."
+        ]
+      },
+      {
+        "h": "Festival Acclaim and Critical Reception",
+        "p": [
+          "Prior to its arrival on the streaming platform, the movie first premiered at the 79th Cannes Film Festival to widespread attention. Critics and reviewers have praised the feature extensively, positioning it strongly within the current awards conversation.",
+          "Victoria Luxford, writing for Collider, highlighted the feature as a clear frontrunner for several categories at the upcoming Academy Awards, establishing it as one of the most celebrated releases of the year."
+        ]
+      },
+      {
+        "h": "Star-Studded International Cast",
+        "p": [
+          "While the production primarily features prominent Spanish acting talent, it also incorporates recognizable Hollywood mainstays. Acclaimed actors Penélope Cruz and Glenn Close take on key roles in the narrative.",
+          "Penélope Cruz is navigating a particularly busy awards season, as she is simultaneously pursuing Academy recognition for her supporting performance in Olivia Wilde's film The Invite."
+        ]
+      },
+      {
+        "h": "Navigating the Awards Landscape",
+        "p": [
+          "The arrival of La Bola Negra on a major subscription service comes during a fiercely competitive awards cycle. Reviewers have lauded its deeply resonant queer historical narrative, which sets it apart from traditional historical dramas.",
+          "As streaming platforms continue to influence the Academy Awards race, this digital release strategy may provide the necessary momentum to secure major nominations and broader voter engagement."
+        ]
+      },
+      {
+        "h": "Box Office and Industry Rivals",
+        "p": [
+          "While streaming titles vie for recognition, the overall 2026 awards race is also dominated by massive theatrical box office hits. Christopher Nolan's historical epic The Odyssey has emerged as a primary frontrunner for Best Picture.",
+          "The Odyssey surpassed global box office expectations by grossing over $1.8 billion, breaking records within Nolan's filmography and setting a high benchmark for competing historical dramas like La Bola Negra."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Directors Javier Calvo and Javier Ambrossi are bringing their 155-minute epic La Bola Negra to Netflix on December 2, 2026. Featuring performances by Penélope Cruz and Glenn Close, the critically acclaimed historical story aims to capture major recognition during the current awards season following its Cannes debut."
+        ]
+      }
+    ],
+    "facts": [
+      "La Bola Negra arrives on Netflix on December 2, 2026",
+      "The runtime of La Bola Negra is 155 minutes",
+      "La Bola Negra was directed by Javier Calvo and Javier Ambrossi",
+      "The film debuted at the 79th Cannes Film Festival",
+      "Penélope Cruz and Glenn Close star in La Bola Negra",
+      "Penélope Cruz is also hunting Academy recognition for Olivia Wilde's The Invite",
+      "Christopher Nolan's The Odyssey made more than $1.8 billion at the global box office"
+    ],
+    "entities": {
+      "people": [
+        "Penélope Cruz",
+        "Glenn Close",
+        "Jake Hodges",
+        "Selin Hizli",
+        "Rose Ayling-Ellis",
+        "Harlan Coben",
+        "Chelsea Peretti",
+        "Nick Park",
+        "Merlin Crossingham",
+        "Christopher Nolan",
+        "Anne Hathaway",
+        "Zendaya",
+        "Robert Pattinson",
+        "Matt Damon",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Victoria Luxford",
+        "Olivia Wilde",
+        "Bong Joon-ho",
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "titles": [
+        "Wallace and Gromit: A Vengeance Most Fowl",
+        "Sinners",
+        "The Odyssey",
+        "The Dark Knight",
+        "The Dark Knight Rises",
+        "La Bola Negra",
+        "The Invite",
+        "Parasite",
+        "Everything Everywhere All at Once",
+        "Oppenheimer",
+        "Birdman",
+        "No Country for Old Men"
+      ]
+    },
+    "keywords": [
+      "La Bola Negra Netflix",
+      "Penelope Cruz Glenn Close La Bola Negra",
+      "Javier Calvo Javier Ambrossi film",
+      "La Bola Negra release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Penélope Cruz and Glenn Close Thriller La Bola Negra Lands on Netflix",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 29 Nov 2026 11:30:12 GMT"
   }
 };
