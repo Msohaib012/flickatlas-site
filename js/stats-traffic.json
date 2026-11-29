@@ -1,45 +1,45 @@
 {
   "connected": true,
-  "generated": "2026-11-29T21:57:13Z",
+  "generated": "2026-11-29T22:57:20Z",
   "realtime": {
-    "active_users": 4
+    "active_users": 2
   },
   "today": {
-    "users": 0,
-    "pageviews": 0,
-    "sessions": 0,
-    "avg_session_seconds": 0
+    "users": 8,
+    "pageviews": 8,
+    "sessions": 8,
+    "avg_session_seconds": 4.2
   },
   "last7": {
-    "users": 276,
-    "pageviews": 338,
-    "sessions": 286,
-    "avg_session_seconds": 23.4
+    "users": 285,
+    "pageviews": 348,
+    "sessions": 295,
+    "avg_session_seconds": 22.9
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 55,
-      "avg_time_seconds": 16.6
+      "views": 58,
+      "avg_time_seconds": 15.8
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 32,
-      "avg_time_seconds": 4.9
+      "views": 35,
+      "avg_time_seconds": 5.0
+    },
+    {
+      "path": "/movie",
+      "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+      "views": 18,
+      "avg_time_seconds": 29.3
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 17,
       "avg_time_seconds": 14.3
-    },
-    {
-      "path": "/movie",
-      "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 29.2
     },
     {
       "path": "/box-office/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 256,
-      "users": 250
+      "sessions": 264,
+      "users": 258
     },
     {
       "source": "google",
@@ -94,8 +94,14 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 7,
-      "users": 7
+      "sessions": 8,
+      "users": 8
+    },
+    {
+      "source": "m.facebook.com",
+      "medium": "referral",
+      "sessions": 2,
+      "users": 2
     },
     {
       "source": "facebook.com",
@@ -108,18 +114,12 @@
       "medium": "referral",
       "sessions": 1,
       "users": 1
-    },
-    {
-      "source": "m.facebook.com",
-      "medium": "referral",
-      "sessions": 1,
-      "users": 1
     }
   ],
   "countries": [
     {
       "country": "United States",
-      "users": 94
+      "users": 96
     },
     {
       "country": "Brazil",
@@ -135,7 +135,7 @@
     },
     {
       "country": "Singapore",
-      "users": 16
+      "users": 17
     },
     {
       "country": "Vietnam",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 227
+      "users": 234
     },
     {
       "device": "mobile",
-      "users": 49
+      "users": 51
     }
   ],
   "per_post": {}
