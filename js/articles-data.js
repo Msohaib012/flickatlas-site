@@ -297527,5 +297527,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 19:53:04 +0000"
+  },
+  "4azi28": {
+    "id": "4azi28",
+    "type": "news",
+    "headline": "Ramayana Conquers South Indian Box Office With Massive Collections",
+    "dek": "Nitesh Tiwari's mythological epic starring Ranbir Kapoor, Yash and Sai Pallavi crosses Rs 237 crore net across four dubbed versions in South India.",
+    "body": [
+      {
+        "h": "Record Breaking South Indian Run",
+        "p": [
+          "The mythological epic Ramayana has scripted history by delivering an extraordinary box office performance across South Indian markets over its first three weeks. Directed by Nitesh Tiwari, the Hindi film has successfully captured regional audiences through its dubbed versions, setting a completely new standard for Bollywood releases in the South.",
+          "Trade figures indicate that the combined net collections across Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, and Kerala have touched a massive Rs 237.75 crore. The feature features prominent performances by leading stars including Ranbir Kapoor, Yash, and Sai Pallavi, whose star appeal has transcended language barriers."
+        ]
+      },
+      {
+        "h": "Kannada Version Dominates Karnataka",
+        "p": [
+          "Among all the regional markets, Karnataka has emerged as the highest contributor to the film's dubbed collections. This stellar performance is largely attributed to the immense regional star power of Yash, who portrays the character of Ravana and also handled the distribution duties for the Kannada version.",
+          "The local release kicked off with a remarkable Rs 53.40 crore in its opening week, followed by Rs 22 crore in the second week and another Rs 8 crore in the third. This brought the total three-week tally in Karnataka to approximately Rs 83.52 crore."
+        ]
+      },
+      {
+        "h": "Stellar Momentum in Telugu States",
+        "p": [
+          "Ramayana: Part 1 has maintained equally robust momentum across the Telugu-speaking territories of Andhra Pradesh and Telangana. Achieving a dubbed Hindi film success of this magnitude in these states is considered a rare and notable feat.",
+          "The feature brought in approximately Rs 43.50 crore during its inaugural week, sustaining its strong audience pull with Rs 14 crore in week two and Rs 3 crore in week three. The cumulative earnings in the region have reached around Rs 60.72 crore."
+        ]
+      },
+      {
+        "h": "Strong Traction in Tamil Nadu",
+        "p": [
+          "The project has also drawn substantial viewership in Tamil Nadu, aided heavily by the combined audience appeal of Sai Pallavi and Yash. The regional version opened to solid numbers and continued to pull crowds consistently.",
+          "After an opening week collection of Rs 20.83 crore, the film brought in Rs 18.32 crore in the second week and Rs 7.57 crore in the third. The cumulative Tamil version earnings stand at an impressive Rs 46.72 crore over the three-week period."
+        ]
+      },
+      {
+        "h": "Milestone Achievement in Kerala",
+        "p": [
+          "In Kerala, the Malayalam-dubbed version of Ramayana recorded a phenomenal run that culminated in a major milestone. Trade reports indicate that it has emerged as the highest-grossing Hindi film ever released in the state.",
+          "The Kerala run started with Rs 16.50 crore in the first week, scaled up to Rs 19.20 crore in the second week, and added another Rs 11 crore in the third. The three-week grand total for the state rests at approximately Rs 46.79 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's Ramayana has achieved a groundbreaking Rs 237.75 crore net across its four dubbed versions in South India during its first three weeks. Headlined by Ranbir Kapoor, Yash, and Sai Pallavi, the film recorded stellar regional contributions led by Karnataka and notable milestones in Kerala."
+        ]
+      }
+    ],
+    "facts": [
+      "The dubbed versions of Ramayana earned Rs 237.75 crore net across Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, and Kerala in its first three weeks.",
+      "The Kannada version earned Rs 53.40 crore in week one, Rs 22 crore in week two, and Rs 8 crore in week three, totaling approximately Rs 83.52 crore.",
+      "The Telugu version collected approximately Rs 43.50 crore in week one, Rs 14 crore in week two, and Rs 3 crore in week three, totaling approximately Rs 60.72 crore.",
+      "The Tamil version opened with Rs 20.83 crore in week one, earned Rs 18.32 crore in week two, and Rs 7.57 crore in week three, totaling Rs 46.72 crore.",
+      "The Malayalam version collected Rs 16.50 crore in week one, Rs 19.20 crore in week two, and Rs 11 crore in week three, totaling approximately Rs 46.79 crore."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Sashidhar Adivi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana South India box office",
+      "Ramayana Kannada version collection",
+      "Ramayana Ranbir Kapoor Yash",
+      "Ramayana movie collections"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/ramayana-south-india-box-office-collections-ranbir-kapoor-yash-s-film-continues1796025151.jpg",
+        "caption": "Ramayana Conquers South Indian Box Office With Massive Collections",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-30T13:26:27+05:30"
+  },
+  "1spyav8": {
+    "id": "1spyav8",
+    "type": "news",
+    "headline": "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
+    "dek": "Running for six seasons on TNT, the gritty crime drama offers a compelling blend of Taylor Sheridan-style family politics and high-octane Grand Theft Auto style heists.",
+    "body": [
+      {
+        "h": "An Under-the-Radar Crime Series",
+        "p": [
+          "Animal Kingdom originally aired on TNT across six seasons from 2016 to 2022, spanning a total of 75 episodes. Despite flying under the radar during its initial broadcast run, its core premise has demonstrated remarkable longevity.",
+          "The narrative centers on a close-knit clan of armed robbers operating out of a beach community in Southern California. Every member in the household answers to a formidable matriarch who views absolute loyalty as a non-negotiable duty."
+        ]
+      },
+      {
+        "h": "Parallels to Taylor Sheridan Dramas",
+        "p": [
+          "The comparisons to Taylor Sheridan's work are evident primarily through Janine \"Smurf\" Cody, portrayed by Ellen Barkin. Much like John Dutton in Yellowstone, she governs her domestic circle like an enterprise and her enterprise like a family.",
+          "Her adult sons orbit her home, depend on her financial distribution, and constantly vie for her validation. Set against the backdrop of Oceanside rather than Montana, internal disputes are handled with cold efficiency and strict domestic rules."
+        ]
+      },
+      {
+        "h": "The Outsider Perspective and Dialogue",
+        "p": [
+          "The dynamic of entering a tightly wound family empire is anchored by seventeen-year-old Joshua \"J\" Cody, played by Finn Cole. Following his mother's overdose, he moves into the household and must quickly master the established rules, functioning much like a newcomer arriving at a ranch bunkhouse.",
+          "The conversational style throughout the series is direct and working-class. It reflects characters who excel at executing high-risk criminal operations yet struggle to articulate their internal emotions."
+        ]
+      },
+      {
+        "h": "Adrenaline-Fueled Heists Akin to Grand Theft Auto",
+        "p": [
+          "The series incorporates elements reminiscent of Grand Theft Auto VI through its adrenaline-seeking characters and elaborate score execution. Between operations, the Cody brothers engage in surfing, skydiving, and dirt biking.",
+          "The criminal jobs escalate in scale over time, ranging from targeting a jewelry store to hitting a military base payroll and a megachurch. Each operation is thoroughly planned, rehearsed, and carried out using disguises and stolen vehicles while rotating perspectives across the crew."
+        ]
+      },
+      {
+        "h": "Standout Performances and Character Dynamics",
+        "p": [
+          "Ellen Barkin delivers a commanding performance as Smurf, balancing maternal affection with strict control. She manages her sons' finances, secrets, and mutual apprehensions, ensuring every interaction carries underlying strategic weight.",
+          "The supporting cast receives equal depth, featuring Shawn Hatosy as Pope, the oldest and most volatile brother, alongside Finn Cole's transformation from an outsider into a ruthless player. Developed by Jonathan Lisco, the series is an adaptation of David Michôd's 2010 Australian film, which drew inspiration from a real-life crime family in Melbourne."
+        ]
+      },
+      {
+        "h": "Long-Term Consequences and Legacy",
+        "p": [
+          "A defining element of the narrative is that every criminal score carries lasting repercussions. Clean getaways in one season frequently result in lingering grudges or surfacing witnesses years later, giving the heists a narrative weight that standard action sequences cannot match.",
+          "Ultimately, the series captures the devastating personal costs associated with a life of crime. It stands as an overlooked gem that shares thematic territory with major crime franchises and contemporary television powerhouses."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The article highlights Animal Kingdom as a 75-episode crime drama running from 2016 to 2022 that blends family dynamics reminiscent of Taylor Sheridan's work with heists akin to Grand Theft Auto. Featuring standout performances by Ellen Barkin and Finn Cole, the series adapts a 2010 Australian film to explore the high personal costs of a life of crime."
+        ]
+      }
+    ],
+    "facts": [
+      "Animal Kingdom ran for six seasons and 75 episodes on TNT.",
+      "The series aired from 2016 to 2022.",
+      "Jonathan Lisco developed the series as an adaptation of David Michôd's 2010 Australian film.",
+      "Ellen Barkin stars as Janine 'Smurf' Cody.",
+      "Finn Cole stars as Joshua 'J' Cody.",
+      "Shawn Hatosy portrays the character Pope."
+    ],
+    "entities": {
+      "people": [
+        "Adam Symchuk",
+        "Janine \"Smurf\" Cody",
+        "Ellen Barkin",
+        "John Dutton",
+        "Joshua \"J\" Cody",
+        "Finn Cole",
+        "Shawn Hatosy",
+        "Jonathan Lisco",
+        "David Michôd",
+        "Taylor Sheridan"
+      ],
+      "titles": [
+        "Animal Kingdom",
+        "Yellowstone",
+        "Grand Theft Auto VI",
+        "Grand Theft Auto V",
+        "The Pitt"
+      ]
+    },
+    "keywords": [
+      "Animal Kingdom",
+      "Animal Kingdom TNT series",
+      "Ellen Barkin Animal Kingdom",
+      "Jonathan Lisco Animal Kingdom",
+      "Animal Kingdom Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/02/animal-kingdom-jake-weary-tv-show.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 21:00:17 GMT"
+  },
+  "chyo0b": {
+    "id": "chyo0b",
+    "type": "news",
+    "headline": "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
+    "dek": "Sooraj Barjatya's directorial venture maintains a solid lead over Aditya Datt's action feature in the domestic and international markets during their first three days in cinemas.",
+    "body": [
+      {
+        "h": "Opening Weekend Box Office Clash",
+        "p": [
+          "The theatrical circuit recently witnessed a direct box office contest between Sooraj Barjatya's latest feature and Aditya Datt's action project. Both titles experienced a moderate opening trajectory across the country during their initial weekend run.",
+          "Despite respectable weekend figures, the two releases encountered stiff competition from an ongoing blockbuster holding strong grip over cinema halls nationwide."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Leading Figures",
+        "p": [
+          "According to reports from Sacnilk, Sooraj Barjatya's cinematic offering secured an advantage over its competitor by the end of the opening weekend. On the third day of its theatrical run, the film brought in a net collection of Rs 5.65 crore.",
+          "This third-day performance was achieved across a total of 6,762 shows screened nationwide, pushing the overall domestic net total to Rs 14.65 crore."
+        ]
+      },
+      {
+        "h": "Domestic and Worldwide Gross Totals",
+        "p": [
+          "Expanding beyond net earnings, the domestic gross for the Sooraj Barjatya project climbed to a total of Rs 17.55 crore following the conclusion of its first three days.",
+          "When factoring in strong international revenues, including a foreign collection of Rs 2.50 crore on the third day and a cumulative overseas gross of Rs 10.25 crore, the worldwide gross figures reached Rs 27.80 crore."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Box Office Performance",
+        "p": [
+          "Aditya Datt's film maintained a steady presence in theatres as well, recording a net collection of Rs 5 crore on its third day of release. This single-day number came through a wider screen count spanning 7,309 shows.",
+          "The cumulative domestic net collection for the action feature reached Rs 13 crore by the end of the weekend, accompanied by a domestic gross standing at Rs 15.45 crore."
+        ]
+      },
+      {
+        "h": "Overseas Numbers for Gunmaaster G9",
+        "p": [
+          "In contrast to its domestic run, the international collections for Aditya Datt's film remained modest over the weekend period. The project added Rs 25 lakh from foreign territories on the third day.",
+          "This brought its cumulative overseas gross to a total of Rs 1.05 crore, contributing to a worldwide gross collection of Rs 16.50 crore by the close of the opening weekend."
+        ]
+      },
+      {
+        "h": "Market Standing and Weekday Outlook",
+        "p": [
+          "Although the gap between their daily collections narrowed slightly by the third day, the Sooraj Barjatya feature successfully sustained a comfortable lead in both domestic and international segments.",
+          "The upcoming weekdays will serve as the true test for both cinematic releases, determining whether they can maintain theatrical momentum or if their audience numbers will taper off."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sooraj Barjatya's Yeh Prem Mol Liya outperformed Aditya Datt's Gunmaaster G9 during their opening weekend box office run. While both titles faced competition from Ramayana, Yeh Prem Mol Liya secured stronger domestic and overseas numbers to lead the weekend collections."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Nov 30, 2026",
+      "Sooraj Barjatya directed Yeh Prem Mol Liya",
+      "Aditya Datt directed Gunmaaster G9",
+      "Yeh Prem Mol Liya earned Rs 5.65 crore net on its third day across 6,762 shows",
+      "Yeh Prem Mol Liya total India net collection reached Rs 14.65 crore",
+      "Yeh Prem Mol Liya domestic gross stood at Rs 17.55 crore",
+      "Yeh Prem Mol Liya overseas gross reached Rs 10.25 crore with Rs 2.50 crore on Day 3",
+      "Yeh Prem Mol Liya worldwide gross collection stands at Rs 27.80 crore",
+      "Gunmaaster G9 collected Rs 5 crore net across 7,309 shows on its third day",
+      "Gunmaaster G9 total India net collection stands at Rs 13 crore",
+      "Gunmaaster G9 domestic gross reached Rs 15.45 crore",
+      "Gunmaaster G9 earned Rs 25 lakh overseas on Day 3",
+      "Gunmaaster G9 cumulative overseas gross reached Rs 1.05 crore",
+      "Gunmaaster G9 worldwide gross collection reached Rs 16.50 crore"
+    ],
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Aditya Datt",
+        "Ayushmann",
+        "Sharvari",
+        "Jiya Surana",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya box office",
+      "Gunmaaster G9 box office numbers",
+      "Sooraj Barjatya Yeh Prem Mol Liya",
+      "Aditya Datt Gunmaaster G9"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/yeh-prem-mol-liya-leads-over-gunmaaster-g9-in-opening-weekend-box-office-numbers1796034989.jpg",
+        "caption": "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-30T16:09:48+05:30"
+  },
+  "1o4etw7": {
+    "id": "1o4etw7",
+    "type": "news",
+    "headline": "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper",
+    "dek": "A newly released two-episode docuseries about a strange 2017 case in Colorado Springs has quickly climbed the streaming charts on HBO Max.",
+    "body": [
+      {
+        "h": "Introduction to a Bizarre Crime",
+        "p": [
+          "HBO Max has captured audience attention with a peculiar two-episode docuseries that explores one of the strangest occurrences in modern United States history. Blending elements of comedy and crime while maintaining a serious approach, the show revisits an unusual real-life case that rattled a local community nearly a decade prior.",
+          "The narrative centers on events that unfolded in Colorado Springs, drawing widespread national media coverage and inspiring a strange moniker for the central figure. Viewers are taken back to the happenings of 2017 through a production that quickly established itself as a major streaming success."
+        ]
+      },
+      {
+        "h": "The Infamous Colorado Springs Jogger",
+        "p": [
+          "The story revolves around a female jogger who traveled through multiple neighborhoods, repeatedly pausing her run to relieve herself on private front lawns and sidewalks. Although security cameras captured the acts and footage aired on national television, her identity remained a mystery at the time.",
+          "The documentary features firsthand accounts from witnesses who encountered the woman directly. One such individual remembered a casual and dismissive apology given by the jogger when confronted, adding to the perplexing nature of the local investigation."
+        ]
+      },
+      {
+        "h": "New Revelations and Investigation Insights",
+        "p": [
+          "While leaving residents of Colorado Springs with persistent questions regarding motives and identity, the series introduces fresh developments to the historical case. Among these additions is a statement from a detective involved in the matter, providing viewers with a striking disclosure.",
+          "The documentary compiles various perspectives to reconstruct the timeline of events. It highlights the difficulties faced by local authorities and observers while trying to make sense of inexplicable human behavior."
+        ]
+      },
+      {
+        "h": "Audience Reception and Critic Silence",
+        "p": [
+          "Despite its strong performance on digital platforms, the release has received minimal attention from traditional film and television critics. As a result, it has not yet accumulated an official score on review aggregator Rotten Tomatoes.",
+          "Nevertheless, general audiences have utilized the platform to share their astonishment and disbelief. User reviews frequently label the production as a ridiculous yet entertaining experience that must be seen firsthand to be fully comprehended."
+        ]
+      },
+      {
+        "h": "Comparisons to Other True-Crime Projects",
+        "p": [
+          "Observers have noted that the strange subject matter might feel better aligned with a true-crime parody like American Vandal on Netflix. However, this production stands apart by being grounded entirely in documented reality and bizarre human actions.",
+          "When placed alongside high-end HBO documentary projects, the series does not match traditional prestige production values. It lacks the scope of landmark titles such as The Jinx: The Life and Deaths of Robert Durst, I'll Be Gone in the Dark, The Vow, or The Case Against Adnan Syed, yet it succeeds through its sheer uniqueness."
+        ]
+      },
+      {
+        "h": "Streaming Success and Chart Rankings",
+        "p": [
+          "The two-part documentary initially aired on TLC one day prior to its arrival on HBO Max, where it rapidly emerged as a prominent hit. Updated United States streaming metrics place the program at the number three spot on the platform's top-ten list for popular series.",
+          "In reaching this position, the show managed to rank ahead of various other programs and titles, including War, Holiday Baking Championship, and Harry Potter: Wizards of Baking, trailing behind shows like The Gilded Age and Gold Rush."
+        ]
+      },
+      {
+        "h": "Tone and Legacy of the Mystery",
+        "p": [
+          "The documentary adopts a tone designed to elicit amusement while simultaneously awakening an investigative spirit in viewers. It prompts audiences to ponder how bewildering it would be to find such a mystery individual performing these acts outside one's residence.",
+          "Directed by Zach Goldbaum and released on November 19, 2026, the project cements itself as a memorable exploration of bizarre real-life events. It demonstrates how peculiar local news can transform into compelling streaming entertainment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A two-episode docuseries titled The Mad Pooper explores a strange 2017 case in Colorado Springs involving a jogger who defecated on lawns. After airing on TLC and premiering on HBO Max on November 19, 2026, the series directed by Zach Goldbaum climbed to number three on the platform's top-ten streaming charts."
+        ]
+      }
+    ],
+    "facts": [
+      "The docuseries consists of two episodes.",
+      "The events took place in Colorado Springs in 2017.",
+      "The series premiered on HBO Max on November 19, 2026.",
+      "The show aired on TLC a day before its HBO Max premiere.",
+      "The series reached No. 3 on the HBO Max top-10 list.",
+      "The director of the project is Zach Goldbaum."
+    ],
+    "entities": {
+      "people": [
+        "Zach Goldbaum",
+        "Robert Durst",
+        "Adnan Syed"
+      ],
+      "titles": [
+        "The Mad Pooper",
+        "American Vandal",
+        "The Jinx: The Life and Deaths of Robert Durst",
+        "I'll Be Gone in the Dark",
+        "The Vow",
+        "The Case Against Adnan Syed",
+        "The Gilded Age",
+        "Gold Rush",
+        "War",
+        "Holiday Baking Championship",
+        "Harry Potter: Wizards of Baking",
+        "Andrew Tate: Toxic Empire",
+        "Deadly Women 2.0",
+        "Deadly Invitation",
+        "I Want to Kill My Boss"
+      ]
+    },
+    "keywords": [
+      "The Mad Pooper",
+      "The Mad Pooper HBO Max",
+      "The Mad Pooper documentary",
+      "Zach Goldbaum The Mad Pooper"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/10/hbo-max-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 21:00:17 GMT"
   }
 };

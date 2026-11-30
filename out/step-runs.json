@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T22:52:01Z",
-    "run_id": "46320004225",
-    "status": "success",
-    "checked": {
-     "candidates": 286,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "'The Hunger Games' dominates; 'Ramayana' slips out of Top 10",
-      "Dakota Johnson and MGK spotted on family dinner- PICS",
-      "pawan singh break connection with family net worth lavish house car living desi life mother wife divorce emotional tmovb 2709802 2026 11 29",
-      "alia bhatt ranbir kapoor daughter raha kapoor has her own vanity mahesh bhatt reveals tmovj dskc 2709884 2026 11 29",
-      "bigg boss 20 weekend ka vaar chitrangda singh katrina name salman khan saree video tmovg dskc 2709866 2026 11 29",
-      "home minister amit shah watches ramayana movie in ahmedabad namit malhotra reveals tmovj dskc 2709846 2026 11 29",
-      "salman khan maatrubhumi movie rang kesari song out sukhwinder singh tmovg dskc 2709898 2026 11 29",
-      "bhuvan bam faces fir over obscene act during gujarat university comedy show tmovg dskc 2709883 2026 11 29",
-      "iffi goa turkish diector faysal soysal rahma israeli diplomat reaction ntcppl dskc 2709667 2026 11 29",
-      "love gill evicted from bigg boss 20 salman khan announces elimination scout op gullu controversy tmovj dskc 2709925 2026 11 29",
-      "pawan singh bhojpuri singer family problem viral emotional post mother and brother bihar politics mmtc 2709839 2026 11 29",
-      "ravi dubey sargun mehta romantic photos ramayana lakshman role bollywood tv punjabi cinema mmtc 2709833 2026 11 29",
-      "shraddha kapoor and akshara singh eetha movie promotion patna event bhojpuri bollywoos contraversy mmtc 2709723 2026 11 29",
-      "gunmaaster g9 box office collection day 3 emraan hashmi film maintains steady run crosses rs 12 crore mark article 156584720",
-      "salman khan gets relief over pan masala ad after rajasthan high court stays proceedings against actor article 156584973",
-      "salman khan receives notice over alleged pan masala advertisement rajasthan commission to hear case on january 19 article 156584340",
-      "yeh prem mol liya box office collection day 3 ayushmann sharvaris romance film totals rs 14 65 crore on first weekend article 156584790",
-      "harry styles melbourne concert fan lands in hospital after falling from balcony while posing for photos article 156584624",
-      "mike love the beach boys co founder dies at 85 full house john stamos says tonight i will cry myself to sleep article 156583516",
-      "new kdramas december 2026 release dates cast ott tantara sacred jewel second signal article 156583718"
-     ],
-     "updated": [],
-     "count": 175,
-     "detail": "182 stories, 4 duplicates removed, 104 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T23:51:55Z",
     "run_id": "46325471942",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "358 stories, 1 duplicates removed, 61 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T21:52:03Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 315,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Superman: How The Original Movies Made The Man Of Steel Fly Without CGI Or Modern Visual Effects",
+      "Johnny Depp lost $650 million and spent $2 million a month at height of his fame",
+      "Paul Walker Died 13 Years Ago, And His Daughter Meadow Posted A Touching Tribute",
+      "The Incredible Amount Taylor Swift Is Gonna Owe Thanks To New York’s New Taxes",
+      "The 7 Greatest Hard Magic Systems in Fantasy Books, Ranked",
+      "3 Elite Netflix Series to Binge This Week (Nov 30-Dec 4)",
+      "‘Focker-In-Law’ Director Reveals Why It Took 16 Years To Bring Ben Stiller and Robert De Niro Back",
+      "Forget ‘Star Wars,’ This 4-Season Sci-Fi Series Is Still a Masterclass in Series Finales",
+      "’Spider-Man: Brand New Day’s Theater Return Will Officially Tie Into ‘Avengers: Doomsday’",
+      "‘Will Trent’ Officially Dominates Netflix’s Top 10 Charts",
+      "Prime Video Scores Big as Lord of the Rings Hits 866 Million Minutes in 1 Week",
+      "Penélope Cruz Recalls the ‘Terrifying’ MRI Results She Got While Filming La Bola Negra",
+      "Timothée Chalamet & Anthony Mackie Movie Now Streaming Free Before Dune 3 & Avengers: Doomsday",
+      "ABC’s Next Big TV Show Is The Pitt Meets The Mentalist, More Details Revealed",
+      "The Hunchback of Notre Dame Remake Is a Bigger Streaming Hit Than Anyone Expected",
+      "Quentin Tarantino Backtracks on Retirement Plan After 10 Movies: ‘Doesn’t Sound So Bad’",
+      "First Trailer for 'Dolphins: My Close Encounters' Marine Biologist Doc",
+      "Watch an Exclusive 'Whalefall Deleted' Scene Ahead of Its Digital & Physical Release",
+      "'The Mummy 4' Gets Status Update From Brendan Fraser Ahead of Long-Awaited Return",
+      "Taylor Sheridan's 'Landman' Officially Adds '90s TV Star Ahead of Season 3"
+     ],
+     "updated": [],
+     "count": 282,
+     "detail": "300 stories, 0 duplicates removed, 15 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-11-29T23:51:56Z",
-    "run_id": "46325471942",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T21:52:32Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Conquers South Indian Box Office With Massive Collections",
+      "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
+      "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
+      "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T23:51:56Z",
-    "run_id": "46325471942",
-    "status": "success",
-    "checked": {
-     "candidates": 484,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 478, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,29 +1901,27 @@
      "detail": "now 484, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T21:52:32Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 490,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 484, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T00:06:19Z",
-    "run_id": "46325471942",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "140zl6e",
-      "115aw56"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2419,27 +2404,33 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T22:09:09Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "66nw31",
+      "1e8db79",
+      "1ckat13",
+      "byuahj",
+      "khplxi",
+      "1djcvf5"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T22:57:10Z",
-    "run_id": "46320004225",
-    "status": "success",
-    "checked": {
-     "candidates": 779,
-     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2853,19 +2844,27 @@
      "detail": "+0 new rows, 6 updated rows, 752 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T22:08:45Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 786,
+     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3102,27 +3101,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T00:06:18Z",
-    "run_id": "46325471942",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3651,19 +3642,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T22:09:08Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
+      "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper",
+      "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
+      "Ramayana Conquers South Indian Box Office With Massive Collections"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3935,19 +3939,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4259,26 +4263,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T22:52:02Z",
-    "run_id": "46320004225",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4779,19 +4776,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T21:52:31Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 282 still unprocessed; today by category: movies 11/6, tv_dramas 16/4, episodes 1/2, box_office 14/6, celebrities_events 19/5, upcoming_releases 9/4, ott_streaming 9/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Conquers South Indian Box Office With Massive Collections",
+      "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
+      "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
+      "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5098,19 +5107,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T21:54:42Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5450,24 +5466,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 33,
+     "count": 393,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5802,19 +5818,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6064,19 +6085,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6311,19 +6332,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6609,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6862,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7104,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7369,31 +7390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-28T23:51:28Z",
-    "run_id": "46203519309",
-    "status": "success",
-    "checked": {
-     "candidates": 628,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 615"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7904,19 +7913,31 @@
      "count": 11
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-30T21:53:35Z",
+    "run_id": "46520927040",
+    "status": "success",
+    "checked": {
+     "candidates": 640,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 591"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 12
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8156,19 +8177,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T22:57:21Z",
-    "run_id": "46320004225",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8398,8 +8419,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T22:09:20Z",
+    "run_id": "46520927040",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-30T20:59:37Z"
+ "updated_at": "2026-11-30T22:09:20Z"
 }
