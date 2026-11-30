@@ -292566,5 +292566,454 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 08:43:43 +0000"
+  },
+  "1y3rwty": {
+    "id": "1y3rwty",
+    "type": "news",
+    "headline": "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy to Advance Hyderabad IMAX Project",
+    "dek": "Actor Mahesh Babu recently met with Telangana Chief Minister Revanth Reddy to discuss regulatory approvals, clearances, and ticket pricing structures for the upcoming AMB IMAX theatre in Hyderabad.",
+    "body": [
+      {
+        "h": "The Meeting With Telangana Chief Minister",
+        "p": [
+          "Telugu cinema star Mahesh Babu recently held discussions with Telangana Chief Minister Revanth Reddy regarding the upcoming AMB IMAX theatre project located in Hyderabad. The actor took a personal interest in advancing the administrative steps required to bring the venture to fruition.",
+          "The primary focus of this official meeting centered on securing vital regulatory clearances and establishing a viable ticket pricing framework. These discussions are viewed as a necessary milestone for the operational launch of the expansive cinema facility."
+        ]
+      },
+      {
+        "h": "Bringing IMAX Back to Hyderabad",
+        "p": [
+          "The new exhibition venue marks a major milestone for the city, as Hyderabad prepares to welcome back the immersive IMAX format after an absence of more than ten years. Film enthusiasts in the region have long awaited the return of this large-screen cinematic presentation style.",
+          "The project, officially named AMB Victory Cinemas and IMAX at RTC X Roads, represents a collaborative effort between Asian Cinemas, actor Mahesh Babu, and Venkatesh, expanding their footprint in the exhibition sector."
+        ]
+      },
+      {
+        "h": "Project Timeline and Opening Plans",
+        "p": [
+          "Current scheduling places the grand opening of the newly developed facility on December 18, 2026. Preparations at the location are moving forward rapidly to meet this targeted launch date.",
+          "Reports indicate that the very first cinematic presentation to be screened at the newly minted venue will be director Denis Villeneuve's high-profile Hollywood feature Dune: Part Three, marking its inauguration."
+        ]
+      },
+      {
+        "h": "Ticket Pricing Challenges",
+        "p": [
+          "A critical hurdle in establishing the venue involves navigating regional regulations. The state of Telangana maintains strict price caps on tickets sold within conventional multiplexes across the territory.",
+          "Because the implementation of modern IMAX laser projection hardware involves notably higher operational expenses, securing exemptions or specialized rate approvals from the government remains essential for the business model."
+        ]
+      },
+      {
+        "h": "Association With Future Blockbusters",
+        "p": [
+          "The introduction of this premium large-format screen carries broader strategic importance for the domestic film industry, particularly with several high-budget regional projects slated for production and release.",
+          "Among the prominent titles anticipated to utilize the format is SS Rajamouli's highly anticipated feature Varanasi, which stars Mahesh Babu in the lead role and generates significant excitement among fans."
+        ]
+      },
+      {
+        "h": "Release Schedule for Varanasi",
+        "p": [
+          "The theatrical debut for SS Rajamouli's Varanasi has been officially slated for April 7, 2027, positioning it as one of the major upcoming cinematic events in Telugu cinema.",
+          "Despite the official calendar date, various discussions and speculative rumors regarding a potential scheduling adjustment have recently begun circulating across social media platforms among eager followers."
+        ]
+      },
+      {
+        "h": "Mahesh Babu's Exhibition Ventures",
+        "p": [
+          "This latest infrastructure endeavor builds firmly upon the actor's existing business ventures within the entertainment exhibition sector, most notably through his established involvement with AMB Cinemas.",
+          "As the scheduled opening date approaches, stakeholders and spectators alike await the final official announcements concerning government approvals and the definitive pricing structure for the auditorium."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Mahesh Babu met with Telangana Chief Minister Revanth Reddy to secure necessary permissions and ticket pricing approvals for the upcoming AMB IMAX theatre in Hyderabad. The venue, developed by Asian Cinemas in association with Mahesh Babu and Venkatesh, is scheduled to open on December 18, 2026, with Dune: Part Three as its first release."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Mahesh Babu met Telangana Chief Minister Revanth Reddy on November 30, 2026.",
+      "The AMB Victory Cinemas and IMAX at RTC X Roads is scheduled to open on December 18, 2026.",
+      "Denis Villeneuve's Dune: Part Three is expected to be the first release at the new IMAX theatre.",
+      "SS Rajamouli's Varanasi starring Mahesh Babu is scheduled for an April 7, 2027 theatrical release."
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Revanth Reddy",
+        "Denis Villeneuve",
+        "Venkatesh",
+        "SS Rajamouli",
+        "T Naga Maruthi Acharya"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Varanasi",
+        "AMB Victory Cinemas & IMAX",
+        "AMB Cinemas"
+      ]
+    },
+    "keywords": [
+      "Mahesh Babu IMAX theatre Hyderabad",
+      "Revanth Reddy Mahesh Babu meeting",
+      "AMB IMAX RTC X Roads",
+      "Varanasi movie IMAX release"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/mahesh-babu-anumula-revanth-reddy-sonia-gandhi-302719333-16x9_0.jpg?VersionId=NLzkmBnLaW31tFIcDyh8rrw87rMPXSUK",
+        "caption": "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy to Advance Hyderabad IMAX Project",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:44:56 +0530"
+  },
+  "nnpd1l": {
+    "id": "nnpd1l",
+    "type": "news",
+    "headline": "First Teaser Drops for Refugee Camp Soccer Documentary Champions of Nowhere",
+    "dek": "Moses Bwayo and brothers Kevin and Toby Schmutzler are currently shooting a feature documentary about the vibrant soccer culture within the Kakuma Refugee Camp in Kenya.",
+    "body": [
+      {
+        "h": "Introduction to Champions of Nowhere",
+        "p": [
+          "A fresh first-look teaser has been revealed for Champions of Nowhere, an upcoming feature documentary that explores the profound impact of soccer within one of the largest refugee settlements globally. Currently in production at the Kakuma Refugee Camp in Kenya, the film captures how sports serve as a universal medium for expression and connection.",
+          "The project shines a light on the human spirit thriving amidst challenging surroundings, providing audiences with an intimate look at individuals who find purpose and joy through the beautiful game."
+        ]
+      },
+      {
+        "h": "Behind the Camera: Directors and Production Teams",
+        "p": [
+          "The documentary is co-directed by Academy Award-nominated Ugandan filmmaker and journalist Moses Bwayo, recognized for his work on Bobi Wine: The People’s President. He is joined by directing partners Kevin and Toby Schmutzler, the German sibling duo responsible for the child marriage feature Nawi: Dear Future Me.",
+          "Champions of Nowhere marks the inaugural project under a three-picture co-production partnership between Pierce Capital Entertainment, founded by Thomas Pierce, and Munich-based FilmCrew Media. Pierce previously served as an executive producer on acclaimed projects such as The Brutalist and The Wizard of the Kremlin."
+        ]
+      },
+      {
+        "h": "Life and Football Inside Kakuma Refugee Camp",
+        "p": [
+          "Situated in northwestern Kenya, the Kakuma Refugee Camp accommodates more than 300,000 residents originating from over 20 different countries under the administration of the United Nations High Commissioner for Refugees. Within the camp's borders, inhabitants have established 94 soccer pitches and operate the Kakuma Premier League.",
+          "A strict rule governs the local league: no single team can consist entirely of players from just one nationality. Additionally, the camp features a selection team known as Kakuma United, which actively competes in Kenya's broader national league system and serves as a rare pathway for players to journey outside the camp."
+        ]
+      },
+      {
+        "h": "On and Off the Pitch Realities",
+        "p": [
+          "The documentary closely follows various players and coaches as they navigate their daily routines both on and off the playing field. Participants engage in training sessions before sunrise, enduring temperatures reaching 40 degrees Celsius on surfaces composed entirely of sand and stone.",
+          "Between matches, these athletes support their families, navigate romantic struggles, and maintain aspirations that stretch far beyond the boundaries of the camp. The film documents their stubborn hope that someone out there is watching their journey."
+        ]
+      },
+      {
+        "h": "Filmmakers' Perspective on Resilience and Dignity",
+        "p": [
+          "Director Moses Bwayo notes that despite the harsh climate and semi-desert landscape, the inhabitants have cultivated an atmosphere filled with aspiration, dignity, and a fighting spirit. The once-desolate area now resonates with the universal language of sports.",
+          "Co-director Kevin Schmutzler emphasizes that Kakuma is a location often overlooked by the wider world, yet it houses some of the most determined individuals imaginable. The creative team aims for viewers to recognize the human beings and players first, rather than simply viewing them as refugees."
+        ]
+      },
+      {
+        "h": "Broader Cultural Impact and Production Goals",
+        "p": [
+          "Producer Thomas Pierce highlights that capturing life in Kakuma aligns perfectly with his company's mission to produce cinema that resonates globally. The goal is to spark broader cultural conversations and inspire positive societal change through powerful storytelling.",
+          "By focusing on dedication and sweat rather than despair, the documentary seeks to change public perception and offer a window into what athletic passion and resilience can achieve in difficult environments."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A first teaser has been released for the feature documentary Champions of Nowhere, which is currently filming at the Kakuma Refugee Camp in Kenya. Directed by Moses Bwayo alongside Kevin and Toby Schmutzler, the film highlights the Kakuma Football League and follows the lives of players striving for hope and opportunity through sports."
+        ]
+      }
+    ],
+    "facts": [
+      "Champions of Nowhere is a feature documentary about a soccer league in the Kakuma Refugee Camp in Kenya.",
+      "The film is directed by Moses Bwayo, Kevin Schmutzler, and Toby Schmutzler.",
+      "The project is the first film under a three-picture co-production deal between Pierce Capital Entertainment and FilmCrew Media.",
+      "Kakuma Refugee Camp houses more than 300,000 people from more than 20 countries and has 94 soccer pitches."
+    ],
+    "entities": {
+      "people": [
+        "Georg Szalai",
+        "Moses Bwayo",
+        "Kevin Schmutzler",
+        "Toby Schmutzler",
+        "Thomas Pierce",
+        "Brady Corbet",
+        "Olivier Assayas",
+        "Masaaki Yuasa",
+        "Banana Yoshimoto",
+        "Rob Lowe",
+        "David Fincher",
+        "Danny Trejo",
+        "Sylvester Stallone",
+        "Arnold Schwarzenegger",
+        "Carly Thomas",
+        "Ryan Gajewski",
+        "Kimberly Nordyke",
+        "McKinley Franklin",
+        "James Hibberd",
+        "Mia Galuppo",
+        "Winston Cho",
+        "Aaron Couch",
+        "Caitlin Huston",
+        "Katie Kilkenny",
+        "Borys Kit",
+        "Lacey Rose",
+        "Seija Rankin",
+        "Kirsten Chuba",
+        "Nicole Fell",
+        "Eric Winter",
+        "Carnie Wilson",
+        "Mike Love"
+      ],
+      "titles": [
+        "Champions of Nowhere",
+        "Bobi Wine: The People’s President",
+        "Nawi : Dear Future Me",
+        "The Brutalist",
+        "The Wizard of the Kremlin",
+        "Daisy's Life",
+        "Hotel New Hampshire",
+        "Hunger Games: Sunrise on the Reaping",
+        "Hexed",
+        "The Further Mis-Adventures of Cliff Booth",
+        "I Play Rocky",
+        "How to Rob a Bank",
+        "The Rookie",
+        "Tulsa King"
+      ]
+    },
+    "keywords": [
+      "Champions of Nowhere",
+      "Moses Bwayo",
+      "Kakuma Refugee Camp",
+      "Kakuma Football League"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Champions-of-Nowhere-team.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "First Teaser Drops for Refugee Camp Soccer Documentary Champions of Nowhere",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 10:30:00 +0000"
+  },
+  "koqrn6": {
+    "id": "koqrn6",
+    "type": "news",
+    "headline": "Grand Theft Auto VI Soundtrack Reaches Historic Milestone by Debuting at Number One on Billboard 200",
+    "dek": "The soundtrack for Grand Theft Auto VI has made history as the first video game album to top the Billboard 200 chart, outperforming major releases by Olivia Rodrigo and Ella Langley.",
+    "body": [
+      {
+        "h": "A Historic Chart Triumph",
+        "p": [
+          "The music accompanying the widely discussed video game Grand Theft Auto VI has achieved a groundbreaking milestone by securing the number one position on the Billboard 200 chart. This marks the first occasion in chart history that a video game soundtrack has achieved the top rank. Furthermore, it is the first time a video game album has even managed to enter the top twenty positions.",
+          "The companion album captured the top spot by moving 165,000 equivalent album units during its opening week. According to data provided by Luminate, this performance represents the largest debut week for any multi-artist compilation album since the release of the soundtrack for A Star Is Born in October 2018, which sold over 231,000 units in its first week."
+        ]
+      },
+      {
+        "h": "Streaming Dominance and Chart Performance",
+        "p": [
+          "Industry tracking indicates that the songs featured on the Grand Theft Auto VI soundtrack accumulated 80.79 million streams overall during the debut week. The release successfully disrupted the charts by pushing several prominent artists down the rankings. Olivia Rodrigo's former number one album, You Seem Pretty Sad for a Girl So in Love, shifted to the second position.",
+          "Additional movement in the upper tiers of the chart includes TOMORROW X TOGETHER at number three with Perfect Storm. Meanwhile, Ella Langley's album Dandelion and Morgan Wallen's release I’m the Problem round out the top five positions on the current Billboard 200 tally."
+        ]
+      },
+      {
+        "h": "An Eclectic Musical Lineup",
+        "p": [
+          "The soundtrack serves as an expansive accompaniment to the video game and consists of 34 distinct tracks. The collection features a mix of previously unreleased music specifically produced for the gaming experience alongside established hits from a diverse group of global performers.",
+          "The comprehensive artist roster for the album includes high-profile names such as Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA, and Morgan Wallen. Additionally, the compilation embraces international sounds by incorporating the Bengali disco track Aaj Shanibar by Rupa Biswas."
+        ]
+      },
+      {
+        "h": "Preceded by a Record-Breaking Game Launch",
+        "p": [
+          "The monumental success of the accompanying album follows the historic global release of Grand Theft Auto VI on November 19. The title became available on PlayStation 5, Xbox Series X and S, and through Xbox's Cloud Gaming service for Xbox One. Developed on a reported budget of $1 billion, it stands as the most expensive video game ever produced.",
+          "Publisher Take-Two Interactive and developer Rockstar Games reported that the title generated over $3.7 billion through combined preorders and first-day sales. This unprecedented figure established a new benchmark for entertainment across all media formats."
+        ]
+      },
+      {
+        "h": "Surpassing Cinematic Box Office Giants",
+        "p": [
+          "The launch performance of Grand Theft Auto VI outperformed the historic box-office achievements of major blockbuster films. Its first-day revenue eclipsed the lifetime earnings of Avengers: Endgame, which holds the record as the highest-grossing film of all time with $2.8 billion.",
+          "Additionally, the game's initial sales surpassed the earnings of Spider-Man: Brand New Day, which minted $2.5 billion as the highest-grossing film of the year. The milestone underscores the massive commercial scale of the interactive entertainment franchise."
+        ]
+      },
+      {
+        "h": "Broader Soundtrack Milestones",
+        "p": [
+          "The achievement of the Grand Theft Auto VI album also breaks a drought for soundtrack releases on the primary album charts. It represents the first soundtrack album to claim the top spot of the Billboard 200 in over a year.",
+          "The last soundtrack to achieve the number one ranking prior to this release was the collection compiled for the Netflix film K-pop Demon Hunters. The current crossover success highlights the increasing cultural and commercial overlap between gaming audio and mainstream music charts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The soundtrack for Grand Theft Auto VI made chart history by debuting at number one on the Billboard 200, becoming the first video game album to ever top the chart or reach the top twenty. Moving 165,000 equivalent units and garnering over 80 million streams in its first week, the 34-track album surpassed recent releases by artists like Olivia Rodrigo and Ella Langley. This musical milestone follows the game's record-breaking global launch on November 19, which generated over $3.7 billion in preorders and first-day sales."
+        ]
+      }
+    ],
+    "facts": [
+      "Grand Theft Auto VI: The Soundtrack debuted at number one on the Billboard 200 chart.",
+      "The album sold 165,000 equivalent album units in its debut week.",
+      "Songs from the soundtrack were streamed 80.79 million times in its debut week.",
+      "The soundtrack features 34 tracks, including the Bengali disco track Aaj Shanibar by Rupa Biswas.",
+      "Grand Theft Auto VI was launched globally on November 19.",
+      "The game was made on a reported $1 billion budget.",
+      "First-day sales and preorders for Grand Theft Auto VI exceeded $3.7 billion."
+    ],
+    "entities": {
+      "people": [
+        "Jason Duval",
+        "Lucia Caminos",
+        "Olivia Rodrigo",
+        "Ella Langley",
+        "Lana Del Rey",
+        "Dua Lipa",
+        "Future",
+        "Travis Scott",
+        "SZA",
+        "Morgan Wallen",
+        "Rupa Biswas",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Grand Theft Auto VI",
+        "Grand Theft Auto VI: The Soundtrack",
+        "A Star Is Born",
+        "You Seem Pretty Sad for a Girl So in Love",
+        "Perfect Storm",
+        "Dandelion",
+        "I’m the Problem",
+        "Aaj Shanibar",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "K-pop Demon Hunters"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto VI soundtrack",
+      "GTA VI Billboard 200",
+      "GTA 6 album sales",
+      "Grand Theft Auto VI music"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/GTA_VI_1796030070313_V0m0_1796030070507_NUHm_86b516ab-bb53-4ec3-91cc-d03bbdc0c4c8_VTzC.jpg",
+        "caption": "Grand Theft Auto VI Soundtrack Reaches Historic Milestone by Debuting at Number One on Billboard 200",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:00:18 +0530"
+  },
+  "y4o0nj": {
+    "id": "y4o0nj",
+    "type": "news",
+    "headline": "Soundarya Rajinikanth Shares Unseen Family Photo From Anirudh Ravichander And Kavya Maran's Wedding",
+    "dek": "Filmmaker Soundarya Rajinikanth has shared a heartwarming family picture welcoming Kavya Maran into the family following her marriage to composer Anirudh Ravichander.",
+    "body": [
+      {
+        "h": "A Grand Celebration In Greece",
+        "p": [
+          "The wedding of prominent composer and singer Anirudh Ravichander and Sunrisers Hyderabad co-owner Kavya Maran has quickly become one of the most widely discussed events of the year. The couple united in marriage on November 11, 2026, hosting a grand destination ceremony in Greece.",
+          "Rather than adhering to standard customs involving a priest and conventional religious rituals, the couple opted for a self-respect marriage. This unique celebration brought together two highly influential families from the entertainment, business, and political spheres."
+        ]
+      },
+      {
+        "h": "Soundarya Rajinikanth's Heartfelt Message",
+        "p": [
+          "Following the destination festivities, filmmaker Soundarya Rajinikanth took to social media to share an unseen photograph capturing the newlyweds alongside her immediate family. The snapshot featured her sister Aishwarya, her husband Vishagan Vanangamudi, and her older son Ved Krishna.",
+          "Expressing her joy online, Soundarya welcomed the newest addition to their household and wished the couple a lifetime of love and happiness. She shared that her heart felt completely full seeing the duo celebrate their union."
+        ]
+      },
+      {
+        "h": "Star-Studded Receptions In Chennai",
+        "p": [
+          "After returning from Greece, the newlywed couple hosted two separate wedding receptions in Chennai on November 21 and 22, 2026. These gatherings proved to be exceptionally star-studded, drawing numerous personalities from the South Indian film industry, sports, and politics.",
+          "Prominent figures spotted at the celebrations included former cricketer MS Dhoni, alongside acclaimed actors and filmmakers such as Ajith Kumar, Nayanthara, Vijay Deverakonda, Rashmika Mandanna, Simran, Pooja Hegde, Ramya Krishnan, and Sivakarthikeyan."
+        ]
+      },
+      {
+        "h": "Prominent Guests And Political Figures",
+        "p": [
+          "The Chennai receptions also welcomed several leading directors and political leaders. Filmmakers like Nelson Dilipkumar, Lokesh Kanagaraj, Ashwath Marimuthu, Atlee, and Karthik Subbaraj attended to extend their personal congratulations.",
+          "Significantly, the guest list featured major political figures. South superstar Rajinikanth, former Tamil Nadu Chief Minister MK Stalin, DMK leader Udhayanidhi Stalin, and Tamil Nadu Chief Minister Vijay all graced the events."
+        ]
+      },
+      {
+        "h": "Family Ties And Backgrounds",
+        "p": [
+          "Soundarya Rajinikanth and Anirudh Ravichander share a close familial bond as first cousins. Their connection stems from their mothers, as Soundarya's mother Latha and Anirudh's father Ravi Raghavendra are siblings.",
+          "Anirudh's father, Ravi Raghavendra, is a recognized actor who has appeared in several notable films including Oke Oka Jeevitham, Rocketry: The Nambi Effect, and Vidaamuyarchi, continuing a rich family legacy in cinema."
+        ]
+      },
+      {
+        "h": "Business And Enterprise Legacies",
+        "p": [
+          "The marriage successfully united two pillars of South Indian business and media. Kavya Maran is the daughter of Sun Pictures chairman Kalanithi Maran and serves as an executive director at Sun TV Network.",
+          "In addition to her corporate media responsibilities, Kavya is widely recognized as the co-owner of the Indian Premier League cricket franchise Sunrisers Hyderabad, further amplifying the prominence of the union."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Soundarya Rajinikanth shared a family photograph celebrating the marriage of her cousin Anirudh Ravichander and Kavya Maran, which took place in Greece on November 11, 2026. The wedding and subsequent star-studded Chennai receptions brought together major figures from cinema, sports, and politics."
+        ]
+      }
+    ],
+    "facts": [
+      "Anirudh Ravichander and Kavya Maran married on November 11, 2026",
+      "The wedding took place in Greece",
+      "Wedding receptions in Chennai were held on November 21 and 22, 2026",
+      "Soundarya Rajinikanth and Anirudh Ravichander are first cousins",
+      "Kavya Maran is the daughter of Kalanithi Maran and co-owner of Sunrisers Hyderabad"
+    ],
+    "entities": {
+      "people": [
+        "Soundarya Rajinikanth",
+        "Anirudh Ravichander",
+        "Kavya Maran",
+        "Aishwarya",
+        "Vishagan Vanangamudi",
+        "Ved Krishna",
+        "Rajinikanth",
+        "MK Stalin",
+        "Kalanithi Maran",
+        "MS Dhoni",
+        "Ajith Kumar",
+        "Nayanthara",
+        "Vijay Deverakonda",
+        "Rashmika Mandanna",
+        "Simran",
+        "Pooja Hegde",
+        "Ramya Krishnan",
+        "Sivakarthikeyan",
+        "Regina Cassandra",
+        "Nelson Dilipkumar",
+        "Lokesh Kanagaraj",
+        "Ashwath Marimuthu",
+        "Atlee",
+        "Karthik Subbaraj",
+        "Udhayanidhi Stalin",
+        "Vijay",
+        "Latha",
+        "Ravi Raghavendra"
+      ],
+      "titles": [
+        "Oke Oka Jeevitham",
+        "Rocketry: The Nambi Effect",
+        "Vidaamuyarchi"
+      ]
+    },
+    "keywords": [
+      "Anirudh Ravichander Kavya Maran",
+      "Soundarya Rajinikanth family pic",
+      "Anirudh Ravichander wedding",
+      "Kavya Maran wedding Greece"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156584397,thumbsize-1126962,width-1280,height-720,resizemode-75/156584397.jpg",
+        "caption": "Soundarya Rajinikanth Shares Unseen Family Photo From Anirudh Ravichander And Kavya Maran's Wedding",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T10:52:18Z"
   }
 };
