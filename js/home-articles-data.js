@@ -141,6 +141,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 07:08:01 +0000"
   },
+  "12w604l": {
+    "id": "12w604l",
+    "type": "news",
+    "headline": "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+    "dek": "An FIR has been lodged against comedian and YouTuber Bhuvan Bam at the Waghodia police station under Section 296 of the Bharatiya Nyaya Sanhita following a viral video from a university event.",
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh",
+        "Mahendrapratap Singh",
+        "Sushil Agrawal"
+      ],
+      "titles": [
+        "Lavari"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam Gujarat University",
+      "Bhuvan Bam FIR Waghodia police station",
+      "Bhuvan Bam Lavari comedy show",
+      "Parul University Bhuvan Bam complaint"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/11/Bhuvan-Bam-Booked-Over-Obscene-Conduct.webp",
+        "caption": "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:07:51 +0000"
+  },
   "14phmhj": {
     "id": "14phmhj",
     "type": "news",
@@ -176,6 +207,52 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T06:52:30Z"
+  },
+  "1vxu59k": {
+    "id": "1vxu59k",
+    "type": "news",
+    "headline": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+    "dek": "Almost the entire Bigg Boss 20 house finds itself in the danger zone for week 13 as a fresh nomination task changes the game.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Kanika Mann",
+        "Yung",
+        "Scout",
+        "Gullu",
+        "Aamrapali",
+        "Uditi",
+        "Arishfa",
+        "Mahi",
+        "Qazi",
+        "Qazi Touqeer",
+        "Scout OP",
+        "Yung DSA",
+        "Uditi Singh",
+        "Arishfa Khan",
+        "Aamrapali Dubey",
+        "Mahi Vijj"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Bigg Boss 20 Nominated Contestants Week 13",
+      "Kanika Mann",
+      "Qazi Touqeer",
+      "Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/biggboss20nov26eptimed1-82941796020481.jpg",
+        "caption": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 12:06:38 +0530"
   },
   "pp74qf": {
     "id": "pp74qf",
@@ -215,6 +292,75 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T11:50:51+05:30"
+  },
+  "1lwajpi": {
+    "id": "1lwajpi",
+    "type": "news",
+    "headline": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+    "dek": "The long-awaited second season of the hit 2016 drama drops a brand new teaser ahead of its December premiere, featuring returning stars and a new cast addition.",
+    "entities": {
+      "people": [
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Cho Jin Woong",
+        "Ahn Jae Hong",
+        "Cha Soo Hyun",
+        "Park Hae Young",
+        "Bex Geum Joo",
+        "S Nam"
+      ],
+      "titles": [
+        "Signal Part 2",
+        "Signal",
+        "Taxi Driver"
+      ]
+    },
+    "keywords": [
+      "Signal Part 2",
+      "Kim Hye Soo Signal",
+      "Lee Je Hoon Signal Part 2",
+      "Ahn Jae Hong Signal",
+      "Signal Part 2 teaser"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30145429/signal-part-2-.png",
+        "caption": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 06:17:11 +0000"
+  },
+  "1sdvf00": {
+    "id": "1sdvf00",
+    "type": "news",
+    "headline": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
+    "dek": "The acclaimed actress has officially joined the cast of Mondays, stepping into the role of an advertising producer trapped in a repeating weekly cycle.",
+    "entities": {
+      "people": [
+        "Kim Hyang Gi",
+        "Shin Ji Soo",
+        "R Suhaila"
+      ],
+      "titles": [
+        "Mondays",
+        "Moment of 18"
+      ]
+    },
+    "keywords": [
+      "Kim Hyang Gi Mondays film",
+      "Mondays time loop movie",
+      "Kim Hyang Gi P4 Studio",
+      "Shin Ji Soo Mondays"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30131159/kim-hyang-gi.jpg",
+        "caption": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 06:09:35 +0000"
   },
   "1f7c551": {
     "id": "1f7c551",
@@ -4560,139 +4706,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-29T03:11:32Z"
   },
-  "if63r8": {
-    "id": "if63r8",
-    "type": "news",
-    "headline": "Aakasamlo Oka Tara Box Office Day 9: Dulquer Salmaan Starrer Crosses Rs 51 Crore Worldwide",
-    "dek": "Dulquer Salmaan's Aakasamlo Oka Tara saw a significant 60.7% surge in earnings on its ninth day, driving its cumulative worldwide gross past the Rs 51 crore mark.",
-    "entities": {
-      "people": [
-        "Dulquer Salmaan",
-        "Satvika Veeravalli",
-        "Shruti Haasan",
-        "Ruhani Sharma"
-      ],
-      "titles": [
-        "Aakasamlo Oka Tara"
-      ]
-    },
-    "keywords": [
-      "Aakasamlo Oka Tara box office",
-      "Dulquer Salmaan Aakasamlo Oka Tara",
-      "Aakasamlo Oka Tara collection day 9",
-      "Aakasamlo Oka Tara worldwide gross"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136258757,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Aakasamlo Oka Tara Box Office Day 9: Dulquer Salmaan Starrer Crosses Rs 51 Crore Worldwide",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T08:32:39+05:30"
-  },
-  "1ternlh": {
-    "id": "1ternlh",
-    "type": "news",
-    "headline": "Batman: Arkham Officially Returns in January 2027 With New LEGO Collaboration",
-    "dek": "The acclaimed Batman: Arkham franchise is set to make an official comeback in 2027 through an exciting partnership between LEGO and Rocksteady Games, featuring an iconic vehicle build.",
-    "entities": {
-      "people": [
-        "Ewan Moore"
-      ],
-      "titles": [
-        "Batman: Arkham",
-        "Arkham Knight",
-        "Legacy of the Dark Knight"
-      ]
-    },
-    "keywords": [
-      "Batman Arkham",
-      "LEGO Batman Arkham Knight Batmobile",
-      "Rocksteady Games LEGO set",
-      "LEGO Batman Legacy of the Dark Knight"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/batman-arkham-knight-nightwing.png?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Batman: Arkham Officially Returns in January 2027 With New LEGO Collaboration",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 03:01:18 GMT"
-  },
-  "qr46kn": {
-    "id": "qr46kn",
-    "type": "news",
-    "headline": "Kevin Pietersen Transforms Into a Phulera Native for Panchayat Season 5 Promo",
-    "dek": "Former England cricketer Kevin Pietersen embraces village life in a new promotional video for the upcoming fifth season of the Prime Video web series Panchayat.",
-    "entities": {
-      "people": [
-        "Kevin Pietersen",
-        "Chandan Kumar",
-        "Deepak Kumar Mishra",
-        "Arunabh Kumar",
-        "Jitendra Kumar",
-        "Raghubir Yadav",
-        "Neena Gupta",
-        "Sunita Rajwar",
-        "Faizal Malik",
-        "Chandan Roy",
-        "Sanvikaa",
-        "Durgesh Kumar",
-        "Ashok Pathak"
-      ],
-      "titles": [
-        "Panchayat"
-      ]
-    },
-    "keywords": [
-      "Kevin Pietersen Panchayat promo",
-      "Panchayat Season 5 release date",
-      "Prime Video Panchayat web series",
-      "Kranti Devi Manju Devi Panchayat"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Panchayat_1795919867172_Ruon_1795919867359_Kn65_f9430d10-4d7b-4659-b650-3d0215fb06cb_jd4V.png",
-        "caption": "Kevin Pietersen Transforms Into a Phulera Native for Panchayat Season 5 Promo",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 08:30:39 +0530"
-  },
-  "adpxre": {
-    "id": "adpxre",
-    "type": "news",
-    "headline": "The Remarried Empress Achieves Global No. 1 Status Across 53 Countries Following Final Episodes",
-    "dek": "Even after dropping its final episodes, the hit streaming series maintains its top spot globally and surges in webtoon readership.",
-    "entities": {
-      "people": [
-        "Jo Soo Won",
-        "Shin Min Ah",
-        "Joo Ji Hoon",
-        "Lee Se Young",
-        "Lee Jong Suk"
-      ],
-      "titles": [
-        "The Remarried Empress"
-      ]
-    },
-    "keywords": [
-      "The Remarried Empress",
-      "Shin Min Ah The Remarried Empress",
-      "Disney+ The Remarried Empress",
-      "Jo Soo Won director"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/Pee5Jy_2d.jpg",
-        "caption": "The Remarried Empress Achieves Global No. 1 Status Across 53 Countries Following Final Episodes",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 02:41:19 +0000"
-  },
   "16pn80d": {
     "id": "16pn80d",
     "type": "news",
@@ -5084,53 +5097,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 27 Nov 2026 10:00:00 -0500"
-  },
-  "1rx9v7": {
-    "id": "1rx9v7",
-    "type": "news",
-    "headline": "The Further Mis-Adventures of Cliff Booth Crosses Initial Box Office Milestone in Theaters",
-    "dek": "Quentin Tarantino's newly written sequel has arrived in IMAX locations, bringing Brad Pitt back to the big screen under David Fincher's direction ahead of its Netflix premiere.",
-    "entities": {
-      "people": [
-        "Quentin Tarantino",
-        "Brad Pitt",
-        "David Fincher",
-        "Elizabeth Debicki",
-        "Yahya Abdul-Mateen II",
-        "Peter Weller",
-        "Timothy Olyphant",
-        "Rohan Naahar",
-        "Francois Ozon",
-        "Greta Gerwig"
-      ],
-      "titles": [
-        "The Further Mis-Adventures of Cliff Booth",
-        "Once Upon a Time in Hollywood",
-        "Narnia: The Magician's Nephew",
-        "Mank",
-        "The Killer",
-        "House of Cards",
-        "Mindhunter",
-        "Wake Up Dead Man: A Knives Out Mystery",
-        "Glass Onion: A Knives Out Mystery",
-        "La Bola Negra",
-        "The Mosquito Bowl"
-      ]
-    },
-    "keywords": [
-      "The Further Mis-Adventures of Cliff Booth",
-      "Quentin Tarantino Cliff Booth film",
-      "David Fincher movie Netflix",
-      "Brad Pitt Cliff Booth box office"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-further-mis-adventures-of-cliff-booth-carla-gugino.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "The Further Mis-Adventures of Cliff Booth Crosses Initial Box Office Milestone in Theaters",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 26 Nov 2026 18:07:07 GMT"
   },
   "d70lqr": {
     "id": "d70lqr",

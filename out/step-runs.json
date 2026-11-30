@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T09:51:47Z",
-    "run_id": "46249368952",
-    "status": "success",
-    "checked": {
-     "candidates": 266,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Clayface vs Hexed China Box Office: Disney’s Animation Edges Ahead Of DC Horror In Tight Weekend Showdown",
-      "Gilmore Girls: Was Paris Geller The Real IT Girl? Rewatching The Show As An Adult Changes Everything",
-      "Box Office: Ranbir Kapoor Overtakes Akshay Kumar In Koimoi Star Ranking, Breaks Into The Top 3!",
-      "Ramayana Becomes The Highest-Grossing Non-Malayalam Movie in Kerala as Producer Namit Malhotra Provides Update on The Film's OTT Release",
-      "Chiranjeevi teases new ‘Auto Johnny’ avatar in 'Kaaka'",
-      "Chad Lowe’s daughter Fiona Lowe appears in ‘Way of the Warrior Kid’ posthumously",
-      "Throwback: Shatrughan Sinha says Sanjeev Kumar died of a ‘broken heart’",
-      "Alia's daughter Raha has vanity of her own, Mahesh reveals",
-      "Shah Rukh Khan says logic can go haywire in 'King'",
-      "Vivek Oberoi hopes Salman Khan's Maatrubhumi ‘receives a lot of love’ and inspires people",
-      "Neena Gupta says wearing spaghetti straps doesn’t change her Karol Bagh roots, calls Panchayat her new lifeline after Choli Ke Peeche",
-      "Netflix’s Hit Guy Ritchie Crime Series Officially Reaches Major Season 3 Milestone",
-      "Russell Crowe’s Divisive Biblical Movie Officially Finds a Free Streaming Home",
-      "‘The Boys’ Officially Recasts Homelander for New Release",
-      "All 8 Episodes Of Netflix's 2026 Thriller With 95% RT Rating Are Perfect From Start To Finish",
-      "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
-      "Indonesian Film ‘Pernikahan Berdarah,’ Faded to Red, Gets Second Life as ‘Qodrat’ Director Charles Gozali Calls Out Archive Neglect at JAFF Market",
-      "POLL: What are you watching Tonight? - 29th November 2026",
-      "Meri Mohabbat ko mere liye Saza bana Diya  😱 | Mera Ghar | ARY Digital Drama",
-      "Mujhe Attitude Kyun Dikha Rahe Ho? #meraghar"
-     ],
-     "updated": [],
-     "count": 253,
-     "detail": "263 stories, 0 duplicates removed, 3 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T10:51:47Z",
     "run_id": "46254276410",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "249 stories, 3 duplicates removed, 15 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T10:52:30Z",
-    "run_id": "46254276410",
+    "run_at": "2026-11-30T08:51:16Z",
+    "run_id": "46385149306",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 246,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Take That Claims 10th U.K. No. 1 Album with Dreamers",
-      "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
-      "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
-      "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History"
+      "Yeh Prem Mol Liya and Gunmaaster G9 Day 3 Box Office Collection",
+      "THROWBACK: Shah Rukh Khan reveals he lent LAKHS to One 2 Ka 4 producer and was NEVER repaid; admits he charged Boney Kapoor for cameo due to financial troubles!",
+      "Bigg Boss 20 Nominated Contestants Week 13: THESE 8 Contestants Nominated For Eviction This Week - BIG TWIST",
+      "Eetha Box Office Prediction: HIT Or FLOP! Will Shraddha Kapoor Smash SIXER? Astrologer Decodes- EXCLUSIVE",
+      "The Further Mis-Adventures of Cliff Booth Box Office: Brad Pitt Delivers Netflix’s Biggest Opening Weekend Of 2026 Despite A Limited IMAX Release",
+      "Gunmaaster G9 Box Office Day 3: Emraan Hashmi Gets 6th Highest-Grossing Film Of His Post-COVID Career!",
+      "Yeh Prem Mol Liya Box Office Day 3: Sooraj Barjatya Delivers 8th Highest-Grossing Romantic Film Of 2026 In 72 Hours!",
+      "Hail Mary Box Office Day 4: Surpasses Kunchacko Boban’s Unmadham & Bachelor Party Deux In Its Opening Weekend In India",
+      "Aakasamlo Oka Tara Box Office Day 10: Beats Dulquer Salmaan’s Kurup To Enter Top 3 Highest-Grossing Films Of The Actor In India",
+      "Hexed Box Office: Fails To Dethrone Hoppers As 2026’s Biggest Global Opener For An Original Animation",
+      "Ramayana Crosses ₹417 Crore Gross In South India As Yash's KGF Chapter 2 Lifetime Collection In Karnataka Comes Under Threat",
+      "Chiranjeevi Hosts 'Aakasamlo Oka Tara' Team At Home; Ram Charan Also Joins",
+      "Nivetha Thomas opens up about marriage, choosing the right partner",
+      "Chiranjeevi reveals how he resisted pressure to drink for film opportunities",
+      "H Vinoth eyes reunion with Natty for his next directorial",
+      "Priyanka shares BTS pics from 'Bluefly' sets - PHOTOS",
+      "Vivek Oberoi says children's response to Ramayana matters more than its  ₹1800 crore box office haul in measuring film's success",
+      "Ramayana has out-earned Baahubali and Dhurandhar, but is that enough for it to be a hit? Decoding Ranbir Kapoor, Yash-starrer's box office performance",
+      "Avengers: Doomsday India advance booking crosses Rs 75 crore, 12 lakh tickets sold",
+      "Explained: Bhuvan Bam's vulgar remark, obscene water bottle act that led to FIR"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 237,
+     "detail": "246 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T08:51:37Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+      "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+      "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+      "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T12:27:46Z",
-    "run_id": "46262210781",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,29 +1891,27 @@
      "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T08:51:37Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 486,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 480, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T11:06:29Z",
-    "run_id": "46254276410",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "jkgei7",
-      "e7y50d"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2414,27 +2394,35 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T08:53:38Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1vxu59k",
+      "1girg0y",
+      "1wjy8uy",
+      "n7nby5",
+      "erogty",
+      "1o2e88c",
+      "14hrdpx",
+      "1q8movu"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T09:57:25Z",
-    "run_id": "46249368952",
-    "status": "success",
-    "checked": {
-     "candidates": 779,
-     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2848,19 +2836,27 @@
      "detail": "+0 new rows, 5 updated rows, 752 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T08:53:35Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 786,
+     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+1 new rows, 5 updated rows, 752 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3097,32 +3093,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T11:06:28Z",
-    "run_id": "46254276410",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Take That Claims 10th U.K. No. 1 Album with Dreamers",
-      "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
-      "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
-      "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3642,19 +3625,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T08:53:37Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+      "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+      "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+      "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3928,19 +3924,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4251,31 +4247,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T09:52:24Z",
-    "run_id": "46249368952",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 253 still unprocessed; today by category: movies 6/6, tv_dramas 6/4, episodes 1/2, box_office 6/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 0/3, awards 3/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
-      "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
-      "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
-      "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4771,19 +4755,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T08:51:36Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 237 still unprocessed; today by category: movies 2/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 5/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 0/3, awards 1/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+      "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+      "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+      "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5097,24 +5093,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 410,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5449,24 +5440,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 37,
+     "count": 372,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5811,19 +5802,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6073,19 +6064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6320,19 +6311,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6618,19 +6609,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6871,19 +6862,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7113,19 +7104,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7374,6 +7365,16 @@
     "category": "Trending News",
     "run_at": "2026-11-30T08:02:23Z",
     "run_id": "46376831839",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7919,16 +7920,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-29T11:06:36Z",
     "run_id": "46254276410",
     "status": "skipped",
@@ -8165,19 +8156,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T09:57:34Z",
-    "run_id": "46249368952",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8407,8 +8398,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T08:53:47Z",
+    "run_id": "46385149306",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-30T08:02:23Z"
+ "updated_at": "2026-11-30T08:53:47Z"
 }

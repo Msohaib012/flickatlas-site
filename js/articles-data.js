@@ -291790,5 +291790,377 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 07:33:18 +0000"
+  },
+  "12w604l": {
+    "id": "12w604l",
+    "type": "news",
+    "headline": "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+    "dek": "An FIR has been lodged against comedian and YouTuber Bhuvan Bam at the Waghodia police station under Section 296 of the Bharatiya Nyaya Sanhita following a viral video from a university event.",
+    "body": [
+      {
+        "h": "First Information Report Filed Against Comedian",
+        "p": [
+          "Popular YouTuber and comedian Bhuvan Bam has landed in serious legal trouble after local authorities registered a formal complaint against him. The legal action stems from accusations that he engaged in inappropriate behaviour and uttered objectionable remarks during a live public appearance.",
+          "The case has been officially registered at the Waghodia police station, invoking specific legal provisions relating to public indecency. Law enforcement officials are actively looking into the matter to determine the exact sequence of events that transpired on stage."
+        ]
+      },
+      {
+        "h": "University Event Details and Timing",
+        "p": [
+          "The controversy centres around a comedy show titled Lavari which took place on November 25. The programme was hosted by Parul University inside its campus located in Limda village within the Waghodia taluka of Vadodara district.",
+          "Scheduled to run during the early evening hours from 5:30 pm to 7:30 pm, the event drew a large gathering of students and various other members of the audience who had assembled to watch the live performances."
+        ]
+      },
+      {
+        "h": "Allegations of Objectionable Remarks and Acts",
+        "p": [
+          "According to details mentioned in the official police complaint, the comedian allegedly made controversial statements while interacting with actor Sanjeeda Shaikh, who was also present at the venue alongside other performers.",
+          "Furthermore, the FIR claims that Bam performed an explicit and objectionable act involving a water bottle, reportedly mimicking the act of urinating in front of the assembled audience and fellow actors."
+        ]
+      },
+      {
+        "h": "Viral Video Sparks Online Backlash",
+        "p": [
+          "The situation escalated rapidly after a video capturing portions of the stage performance surfaced on various social media platforms. The footage quickly circulated widely online, triggering significant public criticism and intense debate.",
+          "It was this digital spread of the recorded incident that ultimately prompted formal legal action, as authorities took note of the material gaining traction across the internet."
+        ]
+      },
+      {
+        "h": "University Stance and Official Complaint",
+        "p": [
+          "The formal police complaint was lodged by Mahendrapratap Singh, who serves as the security head of Parul University. The institution stated that while permission had been granted for the comedy show, explicit instructions were given to preserve the decorum and discipline of an educational campus.",
+          "The university's complaint explicitly mentions that management authorities were neither informed about nor provided any prior consent for the specific remarks and acts that became the subject of the police case."
+        ]
+      },
+      {
+        "h": "Police Investigation Underway",
+        "p": [
+          "Vadodara Rural Superintendent of Police Sushil Agrawal confirmed the registration of the case against the digital star. Law enforcement officials have initiated a comprehensive inquiry to verify the claims made in the initial report.",
+          "Investigators are currently examining the circumstances surrounding the incident, and any subsequent legal steps will depend entirely on the final findings of the ongoing police probe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bhuvan Bam has been booked by the Gujarat Police following a viral video from a comedy show at Parul University. The FIR cites alleged obscene conduct and remarks made during the campus event."
+        ]
+      }
+    ],
+    "facts": [
+      "Bhuvan Bam was booked by the Gujarat Police.",
+      "The incident occurred at Parul University in Vadodara district.",
+      "The FIR was registered at the Waghodia police station under Section 296 of the Bharatiya Nyaya Sanhita.",
+      "The event took place on November 25.",
+      "The comedy show was titled Lavari.",
+      "The event timing was between 5:30 pm and 7:30 pm in Limda village, Waghodia taluka.",
+      "Actor Sanjeeda Shaikh was present at the event.",
+      "The complaint was filed by Mahendrapratap Singh, security head of Parul University.",
+      "Vadodara Rural Superintendent of Police is Sushil Agrawal."
+    ],
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh",
+        "Mahendrapratap Singh",
+        "Sushil Agrawal"
+      ],
+      "titles": [
+        "Lavari"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam Gujarat University",
+      "Bhuvan Bam FIR Waghodia police station",
+      "Bhuvan Bam Lavari comedy show",
+      "Parul University Bhuvan Bam complaint"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/11/Bhuvan-Bam-Booked-Over-Obscene-Conduct.webp",
+        "caption": "Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct During Gujarat Campus Show",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:07:51 +0000"
+  },
+  "1lwajpi": {
+    "id": "1lwajpi",
+    "type": "news",
+    "headline": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+    "dek": "The long-awaited second season of the hit 2016 drama drops a brand new teaser ahead of its December premiere, featuring returning stars and a new cast addition.",
+    "body": [
+      {
+        "h": "The Return of a Hit Series",
+        "p": [
+          "Fans of the acclaimed 2016 television drama are finally getting a continuation with the upcoming release of its second season. The original program captured audiences globally by blending traditional detective work with a speculative element where investigators from different eras communicate via a walkie-talkie to crack cold cases."
+        ]
+      },
+      {
+        "h": "Overcoming Production Hurdles",
+        "p": [
+          "Bringing the continuation to the screen was not without obstacles. The future of the project faced significant uncertainty following controversy surrounding one of its original lead actors, who subsequently announced his retirement from the industry. Despite these hurdles, production pressed forward and the upcoming season secured a concrete premiere date."
+        ]
+      },
+      {
+        "h": "Teaser Highlights Reunion",
+        "p": [
+          "A newly unveiled promotional video showcases the emotional reunion between key characters Cha Soo Hyun and Park Hae Young. The footage establishes that a full decade has passed since the events of the first season, setting a tense tone as the investigators resume their search for truth."
+        ]
+      },
+      {
+        "h": "Emotional Narration and Stakes",
+        "p": [
+          "Voiceovers in the preview heighten the dramatic tension. Park Hae Young expresses a desperate determination regarding missing individuals, while Cha Soo Hyun notes a fifteen-year wait. Another line mentions how the mysterious communication device altered history, hinting at major consequences across timelines."
+        ]
+      },
+      {
+        "h": "Fresh Faces Joining the Cast",
+        "p": [
+          "Alongside the returning main cast members, the upcoming episodes introduce new talent to the narrative. Ahn Jae Hong joins the ensemble as Bae Geum Joo, a character originating from the past who brings fresh layers of mystery for the detectives to untangle."
+        ]
+      },
+      {
+        "h": "Premiere Details",
+        "p": [
+          "Viewers will not have to wait much longer to see how the story unfolds. The show is scheduled to debut on December 7 at 10 p.m. KST, treating audiences to two consecutive episodes right out of the gate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Signal Part 2 has released a new teaser featuring returning stars Kim Hye Soo and Lee Je Hoon reuniting after ten years alongside new cast addition Ahn Jae Hong. The sequel is confirmed to premiere on December 7 with two consecutive episodes following earlier uncertainty caused by lead actor Cho Jin Woong's retirement."
+        ]
+      }
+    ],
+    "facts": [
+      "Signal Part 2 premieres on December 7 at 10 p.m. KST",
+      "The original Signal was released in 2016",
+      "Cho Jin Woong announced his retirement following controversy",
+      "Ahn Jae Hong joins the cast as Bae Geum Joo",
+      "Kim Hye Soo plays Cha Soo Hyun and Lee Je Hoon plays Park Hae Young"
+    ],
+    "entities": {
+      "people": [
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Cho Jin Woong",
+        "Ahn Jae Hong",
+        "Cha Soo Hyun",
+        "Park Hae Young",
+        "Bex Geum Joo",
+        "S Nam"
+      ],
+      "titles": [
+        "Signal Part 2",
+        "Signal",
+        "Taxi Driver"
+      ]
+    },
+    "keywords": [
+      "Signal Part 2",
+      "Kim Hye Soo Signal",
+      "Lee Je Hoon Signal Part 2",
+      "Ahn Jae Hong Signal",
+      "Signal Part 2 teaser"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30145429/signal-part-2-.png",
+        "caption": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 06:17:11 +0000"
+  },
+  "1vxu59k": {
+    "id": "1vxu59k",
+    "type": "news",
+    "headline": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+    "dek": "Almost the entire Bigg Boss 20 house finds itself in the danger zone for week 13 as a fresh nomination task changes the game.",
+    "body": [
+      {
+        "h": "Increasing Pressure Inside The House",
+        "p": [
+          "The competition inside the Bigg Boss 20 house is intensifying with each passing week as the participants draw closer to the grand finale. The pressure to secure a solid place in the reality television game is clearly visible among the housemates, who are navigating mounting tension.",
+          "Recent episodes of the Salman Khan hosted program have introduced fresh arguments, unexpected strategic moves, and shifting equations. These continuous developments have successfully kept viewers deeply engaged with the reality show as the stakes reach new heights."
+        ]
+      },
+      {
+        "h": "The Unique Nomination Task Twist",
+        "p": [
+          "A fresh nomination task introduced by Bigg Boss this week added an intriguing twist to the proceedings. Housemates were asked to put forward names for eviction simply by raising their hands, altering the typical dynamic of the show.",
+          "Unlike previous tasks featured in the season, the participants were not required to explain or justify their choices. This straightforward approach made the nomination process quick yet equally intense for everyone involved."
+        ]
+      },
+      {
+        "h": "Individual Votes Breakdown",
+        "p": [
+          "During the voting process, Yung received votes from Scout and Gullu, while Gullu was targeted by multiple housemates including Aamrapali, Uditi, Yung, Arishfa, and Mahi. Aamrapali found herself nominated by Gullu alone.",
+          "Additionally, Uditi's name was put forward by Scout and Gullu. Arishfa received nominations from Gullu, Scout, Kanika, and Qazi, while Mahi was nominated by Scout, Gullu, and Kanika."
+        ]
+      },
+      {
+        "h": "Qazi And Captaincy Safety",
+        "p": [
+          "Qazi also landed on the danger list after Kanika, Arishfa, and Aamrapali raised their hands against him. The rapid succession of raised hands left multiple contestants vulnerable to potential elimination.",
+          "Amidst the widespread vulnerability, current house captain Kanika Mann managed to stay completely safe from the nomination process, exempting her from the upcoming eviction round."
+        ]
+      },
+      {
+        "h": "Almost The Entire House Nominated",
+        "p": [
+          "With the conclusion of the nomination task, reports indicate that almost the entire house is now facing the threat of eviction for week 13. A total of eight contestants have been put at risk.",
+          "The complete list of nominated housemates includes Qazi Touqeer, Scout OP, Yung DSA, Uditi Singh, Arishfa Khan, Aamrapali Dubey, Mahi Vijj, and Gullu."
+        ]
+      },
+      {
+        "h": "Anticipation For Weekend Ka Vaar",
+        "p": [
+          "With so many participants currently standing at risk of elimination, the upcoming Weekend Ka Vaar episode is expected to bring major twists and turns to the competition. Viewers are anticipating high drama as the host addresses the outcome.",
+          "Despite widespread reports regarding the extensive list of nominees, an official confirmation regarding the final eviction mechanics for the week is still awaited by the audience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss 20 entered its thirteenth week with a unique nomination task where housemates raised their hands to nominate each other without giving justifications. Consequently, eight contestants including Qazi Touqeer, Scout OP, Yung DSA, Uditi Singh, Arishfa Khan, Aamrapali Dubey, Mahi Vijj, and Gullu face potential eviction, while captain Kanika Mann remains safe."
+        ]
+      }
+    ],
+    "facts": [
+      "The nomination task took place during week 13 of Bigg Boss 20.",
+      "Eight contestants were nominated for eviction.",
+      "Kanika Mann is the house captain and remains safe from nominations.",
+      "Nominated contestants are Qazi Touqeer, Scout OP, Yung DSA, Uditi Singh, Arishfa Khan, Aamrapali Dubey, Mahi Vijj, and Gullu.",
+      "The show is hosted by Salman Khan.",
+      "The story was published on Monday, November 30, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Kanika Mann",
+        "Yung",
+        "Scout",
+        "Gullu",
+        "Aamrapali",
+        "Uditi",
+        "Arishfa",
+        "Mahi",
+        "Qazi",
+        "Qazi Touqeer",
+        "Scout OP",
+        "Yung DSA",
+        "Uditi Singh",
+        "Arishfa Khan",
+        "Aamrapali Dubey",
+        "Mahi Vijj"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Bigg Boss 20 Nominated Contestants Week 13",
+      "Kanika Mann",
+      "Qazi Touqeer",
+      "Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/biggboss20nov26eptimed1-82941796020481.jpg",
+        "caption": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 12:06:38 +0530"
+  },
+  "1sdvf00": {
+    "id": "1sdvf00",
+    "type": "news",
+    "headline": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
+    "dek": "The acclaimed actress has officially joined the cast of Mondays, stepping into the role of an advertising producer trapped in a repeating weekly cycle.",
+    "body": [
+      {
+        "h": "Official Casting Announcement",
+        "p": [
+          "South Korean actress Kim Hyang Gi has officially signed on to headline the upcoming cinematic project titled Mondays. Operating under a working title, the upcoming feature centers on a fascinating time-loop premise that traps its protagonist within an endlessly repeating cycle of days.",
+          "Production for the feature is currently underway, generating early anticipation among fans of the genre. As cameras roll, viewers are eager to see how the narrative unfolds and how the time-loop mechanics will be portrayed on screen."
+        ]
+      },
+      {
+        "h": "The Plot And Premise",
+        "p": [
+          "The narrative follows an advertising producer who finds herself stuck in an infinite loop where the exact same week repeats endlessly. Struggling to break free from the temporal prison, she must rely on the assistance of her coworkers to find a way out.",
+          "Beyond the sci-fi elements of the time loop, the story incorporates grounded themes regarding modern career struggles. The protagonist deals with heavy workloads, demanding clients, and the difficult reality of contemplating a career shift under immense pressure."
+        ]
+      },
+      {
+        "h": "Character Breakdown",
+        "p": [
+          "Kim Hyang Gi has been cast in the central role of Shin Ji Soo, a fourth-year advertising producer working at a fictional company named P4 Studio. Her character is thrust into a position of high responsibility after a senior colleague departs from the firm.",
+          "Following the departure, Shin Ji Soo takes on sole charge of planning and directing a major project. She demonstrates strong leadership, a deep passion for her profession, and an unwavering sense of duty toward her team."
+        ]
+      },
+      {
+        "h": "Inner Growth And Relationships",
+        "p": [
+          "The actress is expected to bring significant emotional depth to the character, balancing professional dedication with underlying personal conflicts. Through the repeating circumstances, her character undergoes a distinct journey of inner growth.",
+          "As the narrative progresses, Shin Ji Soo must navigate shifting dynamics and relationships with her colleagues. Initially focused purely on individual goal achievement, she eventually learns to value teamwork and moves forward alongside the people around her."
+        ]
+      },
+      {
+        "h": "Broader Themes And Relatability",
+        "p": [
+          "The storyline touches closely on the challenges and pressures faced by young professionals in contemporary work environments. Unpredictable demands from advertisers and mounting stress paint a realistic picture of modern career hurdles.",
+          "By blending fantastical time-loop mechanics with genuine workplace dilemmas, the production aims to deliver a narrative that resonates deeply with viewers who juggle intense professional responsibilities."
+        ]
+      },
+      {
+        "h": "Previous Works And Background",
+        "p": [
+          "Kim Hyang Gi continues to build an impressive filmography with this latest casting confirmation. Audiences can familiarize themselves with her acting range by watching her previous television work, such as Moment of 18.",
+          "While production on Mondays moves forward, fans of the lead actress have plenty of reasons to follow updates regarding the film's eventual release and promotional rollout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kim Hyang Gi has been confirmed to star in the upcoming time-loop film Mondays as advertising producer Shin Ji Soo at P4 Studio. The story follows her struggles with a repeating week, workplace pressures, and personal growth alongside her colleagues while production is currently underway."
+        ]
+      }
+    ],
+    "facts": [
+      "Kim Hyang Gi will star in the upcoming film Mondays",
+      "Shin Ji Soo is a fourth-year advertising producer at P4 Studio",
+      "Kim Hyang Gi previously appeared in Moment of 18",
+      "Mondays is currently in production"
+    ],
+    "entities": {
+      "people": [
+        "Kim Hyang Gi",
+        "Shin Ji Soo",
+        "R Suhaila"
+      ],
+      "titles": [
+        "Mondays",
+        "Moment of 18"
+      ]
+    },
+    "keywords": [
+      "Kim Hyang Gi Mondays film",
+      "Mondays time loop movie",
+      "Kim Hyang Gi P4 Studio",
+      "Shin Ji Soo Mondays"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30131159/kim-hyang-gi.jpg",
+        "caption": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 06:09:35 +0000"
   }
 };
