@@ -288993,5 +288993,393 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 00:21:11 +0000"
+  },
+  "xqepco": {
+    "id": "xqepco",
+    "type": "news",
+    "headline": "Yeh Prem Mol Liya Box Office Collection Day 3: Ayushmann Khurrana and Sharvari Starrer Reaches Rs 14.65 Crore Over Opening Weekend",
+    "dek": "Sooraj Barjatya's romantic family drama Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, closes its first weekend with steady domestic collections and strong word of mouth.",
+    "body": [
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The newly released romantic family feature Yeh Prem Mol Liya has successfully navigated its opening weekend at the domestic box office. Starring Ayushmann Khurrana and Sharvari in the lead roles, the film has managed to draw consistent audiences despite competing against high-profile theatrical releases in the marketplace.",
+          "Trade tracking indicates that the feature has steadily built its momentum since premiering in cinemas. Industry observers note that the romantic drama is performing well enough to comfortably approach the significant milestone of fifteen crore rupees in total earnings by the end of its initial theatrical run."
+        ]
+      },
+      {
+        "h": "Day-Wise Earnings Breakdown",
+        "p": [
+          "According to early trade estimates provided by Sacnilk, the romantic venture kicked off its theatrical journey on November 27, 2026, by pulling in four crore rupees on its opening day. The momentum continued into the second day as earnings saw a positive upward adjustment.",
+          "By Sunday, November 29, the picture recorded collections of five point sixty-five crore rupees across six thousand seven hundred and sixty-two shows. This figure represented a seven point six percent growth compared to the previous day, bringing the cumulative three-day domestic total to fourteen point sixty-five crore rupees."
+        ]
+      },
+      {
+        "h": "Budget and Recovery Outlook",
+        "p": [
+          "Industry analysts have reported that the family-oriented romantic project was produced on a modest budget of twenty-two point zero one crore rupees. Given its current pace at the ticket windows, the film is well positioned to recover its production costs comfortably ahead of entering its second week in theatres.",
+          "The steady growth pattern observed over the first three days demonstrates sustained viewer interest, which should help the romantic title maintain healthy screening counts as it transitions into weekdays."
+        ]
+      },
+      {
+        "h": "Box Office Competition",
+        "p": [
+          "The theatrical landscape during this release window has proven to be quite competitive. Sooraj Barjatya's directorial venture is currently sharing screen space with several other notable titles, including Emraan Hashmi's action feature Gunmaaster G9.",
+          "Additionally, the romantic drama has had to contend with Nitesh Tiwari's epic feature Ramayana Part 1, which has dominated headlines by crossing the remarkable benchmark of one thousand crore rupees in India within a span of just three weeks."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Production Background",
+        "p": [
+          "Directed by Sooraj Barjatya and distributed by Yash Raj Films, Yeh Prem Mol Liya marks the first time that lead performers Ayushmann Khurrana and Sharvari have collaborated with the filmmaker and Rajshri Productions. The project was originally developed under the working title Prem Ki Shaadi, with production commencing after the release of Uunchai in 2022.",
+          "The extensive supporting cast features veteran and well-known actors such as Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa, Swanand Kirkire, Geeta Agarwal Sharma, Surbhi Tiwari, Shruti Seth, and Krish Rao. The musical score for the romantic feature has been composed by Himesh Reshammiya."
+        ]
+      },
+      {
+        "h": "Industry Support and Legacy of Prem",
+        "p": [
+          "The release has also generated considerable industry goodwill, notably highlighted by Salman Khan—who famously portrayed Barjatya's original iconic character Prem—taking to social media to congratulate the team. Sharing his enthusiasm on Instagram, the actor posted a congratulatory message wishing success to the director and the cast.",
+          "Over the decades, the cinematic universe created by Barjatya has seen several prominent actors step into the role of Prem, including Salman Khan, Hrithik Roshan, Abhishek Bachchan, Shahid Kapoor, Sonu Sood, and now Ayushmann Khurrana. The filmmaker has noted that he views the character not through the lens of a specific actor, but as a personal reflection of his own creative journey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sooraj Barjatya's romance film Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, concluded its opening weekend with a three-day domestic total of fourteen point sixty-five crore rupees. Backed by a budget of twenty-two point zero one crore rupees, the Yash Raj Films release is on track to recoup its costs as it faces competition from other major theatrical titles."
+        ]
+      }
+    ],
+    "facts": [
+      "Yeh Prem Mol Liya released in theatres on November 27, 2026",
+      "Sunday box office collection on November 29, 2026 was Rs 5.65 crore",
+      "Day two earnings were Rs 5.25 crore",
+      "Opening day collection was Rs 4 crore",
+      "Total first weekend box office collection is Rs 14.65 crore",
+      "Reported budget of the film is Rs 22.01 crore",
+      "The film played across 6,762 shows on Sunday",
+      "Ramayana Part 1 made Rs 1,000 crore in three weeks in India"
+    ],
+    "entities": {
+      "people": [
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya",
+        "Emraan Hashmi",
+        "Nitesh Tiwari",
+        "Salman Khan",
+        "Hrithik Roshan",
+        "Abhishek Bachchan",
+        "Shahid Kapoor",
+        "Sonu Sood",
+        "Himesh Reshammiya",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Shaad Randhawa",
+        "Swanand Kirkire",
+        "Geeta Agarwal Sharma",
+        "Surbhi Tiwari",
+        "Shruti Seth",
+        "Krish Rao"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Ramayana Part 1",
+        "Uunchai",
+        "Prem Ki Shaadi"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya box office",
+      "Ayushmann Khurrana Sharvari film",
+      "Sooraj Barjatya Yeh Prem Mol Liya",
+      "Yeh Prem Mol Liya collection day 3"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156584763,thumbsize-2153798,width-1280,height-720,resizemode-75/156584763.jpg",
+        "caption": "Yeh Prem Mol Liya Box Office Collection Day 3: Ayushmann Khurrana and Sharvari Starrer Reaches Rs 14.65 Crore Over Openi",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T01:51:54Z"
+  },
+  "8hbj4f": {
+    "id": "8hbj4f",
+    "type": "news",
+    "headline": "Leonardo DiCaprio Passed on Reprising Rick Dalton Role in David Fincher Project",
+    "dek": "Director David Fincher revealed that Leonardo DiCaprio turned down the opportunity to play an older, heavier Rick Dalton in 'The Further Mis-Adventures of Cliff Booth.'",
+    "body": [
+      {
+        "h": "Initial Plans for Rick Dalton",
+        "p": [
+          "In the early development stages of the upcoming film 'The Further Mis-Adventures of Cliff Booth,' writer Quentin Tarantino incorporated a sizeable role for the character Rick Dalton. According to an interview with British GQ, the initial screenplay featured Dalton across approximately three distinct sequences, amounting to roughly fifteen to thirty pages of script material.",
+          "Director David Fincher envisioned a vastly different phase in the actor's life, picturing him as an older and heavier veteran of the industry who had relocated all the way to Australia. This version of the character would have made a notable reunion appearance with Cliff Booth over Mexican food at Lucy's El Adobe before eventually fading into the background of the narrative."
+        ]
+      },
+      {
+        "h": "The Obi-Wan Kenobi Comparison",
+        "p": [
+          "Fincher likened this older iteration of Dalton to a mentor figure, describing him as functioning essentially like Obi-Wan Kenobi. The character would have maintained a haunting presence in subsequent scenes alongside the primary figures, a concept the director characterized as genuinely amusing and well-suited to the tone.",
+          "However, this creative direction required a distinct physical transformation that ultimately altered the feasibility of the concept for the star attached to the role."
+        ]
+      },
+      {
+        "h": "Physical Demands and the Decision to Step Away",
+        "p": [
+          "The primary obstacle for Leonardo DiCaprio involved a substantial physical commitment to achieve the intended silhouette. Production estimates indicated the actor would need to wear specialized body padding for a total of twelve days to accurately portray the heavier variation of Dalton.",
+          "Faced with this requirement, DiCaprio ultimately chose to pass on the project, politely informing the creative team that he intended to sit the opportunity out. When Fincher relayed this decision to Tarantino, the writer expressed a complete lack of surprise at the actor's withdrawal."
+        ]
+      },
+      {
+        "h": "Removing the Character from the Script",
+        "p": [
+          "Following the actor's refusal to return, the creative team decided against recasting the part entirely. Instead, they completely removed all thirty pages of scenes featuring Dalton from the screenplay.",
+          "Fincher noted that eliminating these sequences proved remarkably straightforward once they realized nobody else could inhabit the role in the exact manner required by the original vision."
+        ]
+      },
+      {
+        "h": "Story Redirection and Thesis",
+        "p": [
+          "The elimination of the character serendipitously aligned with Fincher's core thesis regarding Dalton's trajectory within the broader cinematic universe. The narrative premise assumed the actor relocated away from Hollywood primarily because of his weight gain.",
+          "'The Further Mis-Adventures of Cliff Booth' advances the timeline to 1977, taking place eight years after the narrative events of 'Once Upon a Time… in Hollywood.' Without Dalton in the picture, the spotlight shifts entirely back to the stuntman-turned-fixer."
+        ]
+      },
+      {
+        "h": "Cast and Release Details",
+        "p": [
+          "The narrative centers around Cliff operating in his updated capacity as a Hollywood fixer. The broader ensemble cast features prominent names such as Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, and Carla Gugino.",
+          "Regarding its theatrical distribution, the feature launched with an exclusive two-week IMAX theatrical run on November 25, which precedes a wider streaming release slated for Netflix on December 23."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Leonardo DiCaprio declined to reprise his role as Rick Dalton in David Fincher's 'The Further Mis-Adventures of Cliff Booth' due to the physical requirement of wearing padding for twelve days. Consequently, filmmakers removed the character's scenes from the script, shifting the 1977-set story's exclusive focus onto Brad Pitt's character ahead of its IMAX and Netflix releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Leonardo DiCaprio was originally written into David Fincher’s 'The Further Mis-Adventures of Cliff Booth'",
+      "Quentin Tarantino’s first draft included Dalton for about 15 pages, amounting to closer to 30 pages across three scenes",
+      "The character would have reunited with Cliff Booth over Mexican food at Lucy's El Adobe",
+      "DiCaprio would need to spend 12 days wearing padding to portray the heavier version of the character",
+      "The film picks up in 1977, eight years after the events of 'Once Upon a Time… in Hollywood'",
+      "The film stars Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II and Carla Gugino",
+      "The film began its exclusive two-week IMAX theatrical engagement Nov. 25, before its Netflix debut scheduled for Dec. 23"
+    ],
+    "entities": {
+      "people": [
+        "Leonardo DiCaprio",
+        "David Fincher",
+        "Quentin Tarantino",
+        "Rick Dalton",
+        "Cliff Booth",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II",
+        "Carla Gugino"
+      ],
+      "titles": [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Once Upon a Time… in Hollywood"
+      ]
+    },
+    "keywords": [
+      "Leonardo DiCaprio Cliff Booth",
+      "David Fincher Rick Dalton",
+      "The Further Mis-Adventures of Cliff Booth",
+      "Once Upon a Time in Hollywood sequel"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/Untitled-Design-9.jpg",
+        "caption": "Leonardo DiCaprio Passed on Reprising Rick Dalton Role in David Fincher Project",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 00:10:53 +0000"
+  },
+  "bwn71m": {
+    "id": "bwn71m",
+    "type": "news",
+    "headline": "AICWA Petitions Prime Minister Narendra Modi to Block Pakistani Series on Netflix India",
+    "dek": "The All Indian Cine Workers Association has formally requested a nationwide ban on the upcoming streaming title Jo Bachay Hain Sang Samait Lo, citing government advisories against cross-border content.",
+    "body": [
+      {
+        "h": "Association Appeals to Government",
+        "p": [
+          "The All Indian Cine Workers Association has formally approached Prime Minister Narendra Modi with an urgent appeal to halt the availability of an upcoming streaming title on digital platforms within the country. The organization's leadership has transmitted formal communication pressing for immediate intervention regarding cross-border media distribution.",
+          "Alongside executive appeals, the film workers body has coordinated with the Federation of Western India Cine Employees to petition the Ministry of Information and Broadcasting directly, seeking an official injunction against the scheduled streaming rollout."
+        ]
+      },
+      {
+        "h": "Controversial Streaming Title Details",
+        "p": [
+          "The project at the center of the dispute is Jo Bachay Hain Sang Samait Lo, a high-profile web series billed as a major digital release for early December. Adapted from an established literary work by an overseas author, the production features an ensemble cast from the neighboring region.",
+          "The narrative structure encompasses multiple romantic arcs across different generations, drawing substantial pre-release attention prior to the current administrative and public friction surrounding its planned distribution."
+        ]
+      },
+      {
+        "h": "Stance on National Security and Directives",
+        "p": [
+          "Representatives for the organization emphasized that previous cross-border incidents, including major security events, necessitate strict adherence to existing cultural policies. The collective argued that honoring the memory of affected security personnel and citizens requires an uncompromising stance on media imports.",
+          "Reference was made to prior governmental advisories issued previously by the Ministry of Information and Broadcasting, which directed digital platforms to eliminate serialized fiction, cinematic works, and audio content originating from across the border."
+        ]
+      },
+      {
+        "h": "Demands Regarding Platform Compliance",
+        "p": [
+          "The official communication dispatched to leadership outlines severe punitive measures for alleged non-compliance with national guidelines. Demands include halting all promotional campaigns, restricting platform availability entirely, and pursuing legal accountability against corporate executives.",
+          "Further measures proposed by the collective involve boycotting domestic content distribution partnerships with the streaming service should the foreign production remain accessible to local viewers."
+        ]
+      },
+      {
+        "h": "Public Protests and Subscription Boycott Calls",
+        "p": [
+          "Beyond direct administrative lobbying, worker coalitions have organized demonstrations outside corporate offices to voice opposition. Members intend to stage peaceful gatherings to register their dissatisfaction visibly.",
+          "Furthermore, organizers have urged domestic consumers to terminate their digital subscriptions as a form of protest against the platform's initial scheduling decisions regarding the controversial project."
+        ]
+      },
+      {
+        "h": "Platform Status and Industry Response",
+        "p": [
+          "Despite initial promotion on upcoming release slates, media reports indicate that the streaming service may have reconsidered its distribution strategy for local subscribers by altering its release roster.",
+          "While official confirmation from corporate representatives remains pending, the intense scrutiny has triggered widespread discussions regarding the future handling of foreign media imports on domestic platforms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The All Indian Cine Workers Association has urged Prime Minister Narendra Modi and the Ministry of Information and Broadcasting to ban the upcoming Pakistani series Jo Bachay Hain Sang Samait Lo on Netflix India. Citing government advisories and national security concerns following past terror attacks, the association has called for legal action, platform penalties, and public subscription cancellations.",
+          "Reports suggest the streaming service may have already removed the title from its domestic upcoming slate, though official confirmations are still awaited amidst ongoing protests."
+        ]
+      }
+    ],
+    "facts": [
+      "The All Indian Cine Workers Association urged PM Narendra Modi to ban Jo Bachay Hain Sang Samait Lo on Netflix India.",
+      "The web series was scheduled to release on December 4, 2026.",
+      "The Ministry of Information and Broadcasting issued an advisory on May 8, 2025, directing platforms to discontinue Pakistani-origin streaming content.",
+      "The show stars Fawad Khan, Mahira Khan, Hania Aamir, Ahad Raza Mir, Sanam Saeed, Iqra Aziz, and Hamza Ali Abbasi.",
+      "The series is directed by Momina Duraid and adapted from an Urdu book by Farhat Ishtiaq."
+    ],
+    "entities": {
+      "people": [
+        "Narendra Modi",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Aamir",
+        "Ahad Raza Mir",
+        "Sanam Saeed",
+        "Iqra Aziz",
+        "Hamza Ali Abbasi",
+        "Farhat Ishtiaq",
+        "Momina Duraid"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "AICWA Netflix ban",
+      "Fawad Khan Netflix series",
+      "Jo Bachay Hain Sang Samait Lo release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156583821,thumbsize-834778,width-1280,height-720,resizemode-75/156583821.jpg",
+        "caption": "AICWA Petitions Prime Minister Narendra Modi to Block Pakistani Series on Netflix India",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T01:51:54Z"
+  },
+  "fj4kue": {
+    "id": "fj4kue",
+    "type": "news",
+    "headline": "Olivia Attwood to Take Over as Love Island Host Replacing Maya Jama",
+    "dek": "After finding fame on the hit dating series nine years ago, Olivia Attwood is reportedly set to be announced as the new host of Love Island, taking over from Maya Jama ahead of the January filming schedule.",
+    "body": [
+      {
+        "h": "The Upcoming Host Transition",
+        "p": [
+          "Broadcaster ITV has reportedly chosen Olivia Attwood to step into the role of Love Island host, succeeding Maya Jama. Sources indicate that the official announcement could arrive as early as next week, setting the stage for Olivia to travel to South Africa in January.",
+          "This appointment marks a significant career milestone for the 35-year-old television personality, who originally launched her public career as a contestant on the reality dating show back in 2017."
+        ]
+      },
+      {
+        "h": "Fan Support and Industry Contenders",
+        "p": [
+          "Prior to the selection, social media users heavily tipped Olivia for the position, with many expressing that her background made her an ideal fit for the job. ITV executives reportedly maintained their focus on her due to her extensive experience.",
+          "Other notable names previously circulating in discussions for the hosting vacancy included former contestant Maura Higgins and Chicken Shop Date creator Amelia Dimoldenberg, though sources confirmed that the channel ultimately favored Olivia."
+        ]
+      },
+      {
+        "h": "Strong Ties with ITV",
+        "p": [
+          "Olivia enters the role with an established, successful working relationship with ITV. She has previously fronted several programs for the network, including Getting Filthy Rich, The Price of Perfection, and Bad Boyfriends.",
+          "Insiders noted that giving her the hosting gig feels like a complete full circle moment, transitioning from her initial appearance as a contestant nine years ago to leading the entire production."
+        ]
+      },
+      {
+        "h": "Maya Jama's Departure",
+        "p": [
+          "The hosting change follows Maya Jama's surprise announcement on November 8 that she was stepping down from Love Island after hosting nine series across three years. Maya took over the role from Laura Whitmore in October 2022 and made her debut in 2023.",
+          "In her departure statement shared on Instagram, Maya expressed profound gratitude to the production team and viewers, noting that she began hosting at age 28 and felt it was time to embrace a new professional chapter."
+        ]
+      },
+      {
+        "h": "Upcoming Schedule and Spinoffs",
+        "p": [
+          "The transition comes just as the reality franchise prepares for its upcoming All Stars spin-off, scheduled to air in January in South Africa. The incoming host will immediately step into a busy production environment as the franchise continues its global broadcasting schedule.",
+          "Meanwhile, former contenders like Amelia Dimoldenberg were also exploring new career opportunities after recently stepping away from her long-running interview project."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Olivia Attwood is set to be announced as the new host of Love Island, replacing Maya Jama who stepped down in November after leading nine series. Olivia first gained fame on the dating show in 2017 and will take over hosting duties ahead of the January program in South Africa."
+        ]
+      }
+    ],
+    "facts": [
+      "Olivia Attwood is 35 years old.",
+      "Olivia Attwood first found fame on Love Island in 2017.",
+      "Maya Jama announced she was quitting Love Island on November 8 after hosting nine series over three years.",
+      "Maya Jama took over the role in October 2022 and made her debut in 2023.",
+      "Maura Higgins is 36 years old.",
+      "Amelia Dimoldenberg is 32 years old and quit her show after 12 years."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Attwood",
+        "Maya Jama",
+        "Maura Higgins",
+        "Amelia Dimoldenberg",
+        "Laura Whitmore",
+        "Guy Ritchie"
+      ],
+      "titles": [
+        "Love Island",
+        "Bad Boyfriends",
+        "The Price of Perfection",
+        "Getting Filthy Rich",
+        "Chicken Shop Date",
+        "Celebrity Traitors",
+        "The Gentlemen",
+        "Full House"
+      ]
+    },
+    "keywords": [
+      "Olivia Attwood Love Island host",
+      "Maya Jama leaves Love Island",
+      "Love Island new host 2026",
+      "Olivia Attwood ITV"
+    ],
+    "images": [],
+    "published": "2026-11-30T01:51:54Z"
   }
 };

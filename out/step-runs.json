@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T03:10:46Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 245,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Hanuman Ansh Movie Review: Faith Is The Biggest Magical Power In This Country – It’ll Make You Love Anything & Everything, Let’s Just Say Sitaram!",
-      "You Can See Everything Ending Explained: Did Nathan Fielder Become Too Involved With Elizabeth Holmes?",
-      "HIT 4: Director confirms wrap up of Karthi starrer’s writing; Says ‘will narrate story to Nani’",
-      "Dhyan says he is the most boring person in his daughter's life",
-      "Pedro Pascal opens up about his mental health struggles following his mother’s demise",
-      "'Gunmaaster G9' day 2: Emraan Hashmi, Genelia Deshmukh film records 19.2% growth",
-      "'Scene' BO day 23 vs 'Mookuthi Amman 2'",
-      "'Hail Mary' vs 'Bachelor Party D'eux': Which film is leading?",
-      "OG Prem Salman Khan sends love to Sooraj Barjatya, Ayushmann Khurrana, Sharvari for Yeh Prem Mol Liya",
-      "8 Elite Miniseries to Binge on Prime Video Right Now",
-      "Netflix’s 4-Episode Historical Thriller Is the Perfect ‘Mindhunter’ Replacement",
-      "We Officially Ranked the 10 Best Fantasy Movies of All Time",
-      "Russell Crowe’s Forgotten Western Thriller Officially Sets Free Streaming Release",
-      "‘Hunger Games’ Fans Officially Get Another YA Sci-Fi Adventure to Stream for Free",
-      "5 Greatest Fantasy Series With Fewer Than 30 Episodes",
-      "‘Dune’ Officially Returns to HBO Max Just 3 Weeks Before ‘Part Three’",
-      "‘Edward Scissorhands’ Officially Makes Its Netflix Debut in 2 Days",
-      "‘Suits’ Star’s Forgotten ‘S.W.A.T.’ Sequel Is Officially Leaving Netflix",
-      "Harlan Coben’s 8-Episode Netflix Psychological Thriller Demands a Rewatch",
-      "Jackie Chan & Kate Hudson’s $521M Action Movie To Stream on Netflix"
-     ],
-     "updated": [],
-     "count": 232,
-     "detail": "245 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T03:51:47Z",
     "run_id": "46222156662",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "173 stories, 0 duplicates removed, 4 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T03:11:32Z",
-    "run_id": "46219113949",
+    "run_at": "2026-11-30T01:51:08Z",
+    "run_id": "46337251817",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 173,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Gunmaaster G9 Box Office Collection Day 2: Emraan Hashmi and Genelia Deshmukh Starrer Witnesses 19.2 Percent Growth",
-      "Salman Khan Charms Fans with Gentle Airport Interaction Amid Strict Security Protocols",
-      "Kung Fu Panda 3 Heads to Netflix This December",
-      "The Witcher 4 Development Progress Shared by CD Projekt"
+      "Grinch: Why Was Jim Carrey Willing To Give Up His $20 Million Salary For The OG Christmas Movie?",
+      "I Just Found Out One Major Detail Convinced Young Sheldon Alum Jason Alexander To Join The Show",
+      "I Wondered Why Florence Pugh Got Covered In Clay For Dune: Part Three. Denis Villeneuve Explained",
+      "Netflix’s ‘Bosch’ Replacement Officially Gets Major Final Season Update",
+      "‘Black Doves’ Officially Meets ‘The Night Manager’ in Apple TV’s 10/10 Spy Thriller",
+      "The 10 Best Sonic Games of All Time, Ranked",
+      "‘The Expanse’ Meets ‘Battlestar Galactica’ as Epic Sci-Fi Trilogy Officially Ends",
+      "10 Great Fantasy Books to Read If You Love 'A Song of Ice and Fire'",
+      "Ryan Reynolds' Action Hit Hailed as \"One of the Year's Best\" Refuses to Back Down on Streaming",
+      "Netflix's New 12-Part Hard Sci-Fi Thriller Is Officially a Global Streaming Hit",
+      "Quentin Tarantino’s 2019 Masterpiece Almost Launched A Timothy Olyphant Spinoff",
+      "7 Iconic Darth Vader Stories Perfect For Hayden Christensen’s Big-Screen Return (& He’s Willing To Come Back)",
+      "A Deep Cut Lord Of The Rings Detail Solves A 72-Year-Old Tolkien Mystery",
+      "10 1990s Anti-Heroes So Extreme Comics Forgot About",
+      "James Bond Star Opens Up About The Pressure Of Her Franchise-Changing Role",
+      "5 Best New Netflix Series To Binge-Watch This Week (Nov 30–Dec 4, 2026)",
+      "Netflix's 16-Episode Sci-Fi Masterpiece Series Has Earned Its Cult Classic Status",
+      "10 Greatest Anime Spin-offs To Ever Air on Cartoon Network",
+      "Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’",
+      "David Fincher Says Leonardo DiCaprio Was Supposed to Return as a ‘Chubby’ Rick Dalton in ‘Cliff Booth’"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 161,
+     "detail": "173 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T01:51:54Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Yeh Prem Mol Liya Box Office Collection Day 3: Ayushmann Khurrana and Sharvari Starrer Reaches Rs 14.65 Crore Over Opening Weekend",
+      "Leonardo DiCaprio Passed on Reprising Rick Dalton Role in David Fincher Project",
+      "AICWA Petitions Prime Minister Narendra Modi to Block Pakistani Series on Netflix India",
+      "Olivia Attwood to Take Over as Love Island Host Replacing Maya Jama"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T05:52:12Z",
-    "run_id": "46230865436",
-    "status": "success",
-    "checked": {
-     "candidates": 463,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 460, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 478, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T03:30:11Z",
-    "run_id": "46219113949",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T01:51:54Z",
+    "run_id": "46337251817",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 484,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 478, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2402,27 +2385,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T02:00:55Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1e8db79",
+      "140zl6e",
+      "115aw56"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T03:29:50Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 777,
-     "detail": "700 collected staging rows from readers; 264 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 744 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2836,19 +2822,27 @@
      "detail": "+0 new rows, 6 updated rows, 747 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T02:00:37Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 785,
+     "detail": "703 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 748 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3085,32 +3079,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T03:30:10Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Charms Fans with Gentle Airport Interaction Amid Strict Security Protocols",
-      "Kung Fu Panda 3 Heads to Netflix This December",
-      "The Witcher 4 Development Progress Shared by CD Projekt",
-      "Gunmaaster G9 Box Office Collection Day 2: Emraan Hashmi and Genelia Deshmukh Starrer Witnesses 19.2 Percent Growth"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3635,19 +3616,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T02:00:55Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Yeh Prem Mol Liya Box Office Collection Day 3: Ayushmann Khurrana and Sharvari Starrer Reaches Rs 14.65 Crore Over Opening Weekend",
+      "Leonardo DiCaprio Passed on Reprising Rick Dalton Role in David Fincher Project",
+      "AICWA Petitions Prime Minister Narendra Modi to Block Pakistani Series on Netflix India",
+      "Olivia Attwood to Take Over as Love Island Host Replacing Maya Jama"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3921,19 +3915,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4248,31 +4242,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T03:11:32Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 232 still unprocessed; today by category: movies 2/6, tv_dramas 1/4, episodes 0/2, box_office 4/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 3/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Gunmaaster G9 Box Office Collection Day 2: Emraan Hashmi and Genelia Deshmukh Starrer Witnesses 19.2 Percent Growth",
-      "Salman Khan Charms Fans with Gentle Airport Interaction Amid Strict Security Protocols",
-      "Kung Fu Panda 3 Heads to Netflix This December",
-      "The Witcher 4 Development Progress Shared by CD Projekt"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4768,26 +4750,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T01:51:53Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 161 still unprocessed; today by category: movies 1/6, tv_dramas 3/4, episodes 0/2, box_office 2/6, celebrities_events 0/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Yeh Prem Mol Liya Box Office Collection Day 3: Ayushmann Khurrana and Sharvari Starrer Reaches Rs 14.65 Crore Over Opening Weekend",
+      "Leonardo DiCaprio Passed on Reprising Rick Dalton Role in David Fincher Project",
+      "AICWA Petitions Prime Minister Narendra Modi to Block Pakistani Series on Netflix India",
+      "Olivia Attwood to Take Over as Love Island Host Replacing Maya Jama"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T03:13:15Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5094,24 +5081,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T01:53:24Z",
+    "run_id": "46337251817",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 439,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5446,24 +5435,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 388,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5808,19 +5797,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6070,19 +6064,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6317,19 +6311,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6614,19 +6608,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6852,6 +6846,16 @@
     "category": "OTT",
     "run_at": "2026-11-30T00:55:20Z",
     "run_id": "46331286308",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6862,16 +6866,6 @@
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-11-29T03:52:18Z",
     "run_id": "46222156662",
     "status": "skipped",
@@ -7098,45 +7092,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-11-29T03:30:10Z",
-    "run_id": "46219113949",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Director Sampath Nandi Opens Up About Natural Violence and Real-Life Inspiration",
-      "Ravi Kishan Shares Startling Memories Of Parental Opposition To Acting On Koffee",
-      "Yeh Prem Mol Liya Vs Gunmaaster G9 Advance Booking Clash: Ayushmann Khurrana And",
-      "Sam Rockwell's Newest Project Wild Horse Nine Suffers Major Theater Cut",
-      "O.M: Operation Mole Crosses 106 Crore Worldwide in Six Days",
-      "Exploring the Top Adult-Oriented Television Series Available to Stream Now",
-      "Park Ji-Hyun Achieves Historic First International Emmy Acting Nomination for So",
-      "Suzy's Hit Series 'Anna' In Global Remake Discussions Across Seven International",
-      "Shuri and Yosuke Sugino to Lead New Fuji TV Medical Rescue Series Last Siren",
-      "Survivor Season 51 Episode 10 Recap: The Quiet Mastery of Sharonda",
-      "The Mandalorian Adventures with Grogu Pop-Up Storybook Launches for Fans",
-      "ABC Secures Court Protection Against FCC Over License Review Dispute",
-      "Ramayana Reaches Fourth Place Globally After Surpassing Pushpa 2",
-      "Shah Rukh Khan Takes Legal Action Against Content Creator Over Viral Social Medi",
-      "Ramayana Box Office Day 21: Ranbir Kapoor, Yash's Film Records Lowest-Ever Colle"
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-11-29T03:52:18Z",
     "run_id": "46222156662",
     "status": "skipped",
@@ -7359,6 +7330,16 @@
     "category": "Trending News",
     "run_at": "2026-11-30T00:55:20Z",
     "run_id": "46331286308",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7366,28 +7347,6 @@
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-28T03:51:58Z",
-    "run_id": "46104751682",
-    "status": "success",
-    "checked": {
-     "candidates": 625,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 610"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7896,19 +7855,33 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-30T01:52:22Z",
+    "run_id": "46337251817",
+    "status": "success",
+    "checked": {
+     "candidates": 642,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 21; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Yeh Prem Mol Liya (1209723)",
+      "Ramayana: Rise of a Legend (656908)",
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 16
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8148,19 +8121,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-29T03:30:20Z",
-    "run_id": "46219113949",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8390,8 +8363,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T02:01:03Z",
+    "run_id": "46337251817",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-30T00:55:20Z"
+ "updated_at": "2026-11-30T02:01:03Z"
 }

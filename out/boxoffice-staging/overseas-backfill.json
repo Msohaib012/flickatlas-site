@@ -98,6 +98,14 @@
       "overseas_inr_cr": 4.0,
       "shows": 7126,
       "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 3,
+      "occupancy_pct": 17.0,
+      "overseas_inr_cr": 2.5,
+      "shows": 6762,
+      "source": "overseas-backfill"
     }
   ],
   "1234139": [
@@ -1180,6 +1188,13 @@
       "occupancy_pct": 15.0,
       "shows": 7591,
       "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 3,
+      "occupancy_pct": 18.0,
+      "shows": 7309,
+      "source": "overseas-backfill"
     }
   ],
   "1515692": [
@@ -1982,6 +1997,22 @@
       "occupancy_pct": 22.1,
       "overseas_inr_cr": 5.0,
       "shows": 6584,
+      "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 24,
+      "occupancy_pct": 36.2,
+      "overseas_inr_cr": 7.0,
+      "shows": 7028,
+      "source": "overseas-backfill"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 25,
+      "occupancy_pct": 42.5,
+      "overseas_inr_cr": 6.0,
+      "shows": 7527,
       "source": "overseas-backfill"
     }
   ],

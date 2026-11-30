@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-11-30T00:55:17Z",
+  "generated": "2026-11-30T02:01:02Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 5
   },
   "today": {
-    "users": 27,
-    "pageviews": 26,
-    "sessions": 27,
-    "avg_session_seconds": 5.1
+    "users": 34,
+    "pageviews": 33,
+    "sessions": 34,
+    "avg_session_seconds": 4.7
   },
   "last7": {
-    "users": 304,
-    "pageviews": 366,
-    "sessions": 314,
-    "avg_session_seconds": 21.8
+    "users": 311,
+    "pageviews": 373,
+    "sessions": 321,
+    "avg_session_seconds": 21.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 66,
-      "avg_time_seconds": 14.1
+      "views": 71,
+      "avg_time_seconds": 13.3
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 43,
-      "avg_time_seconds": 4.9
+      "views": 45,
+      "avg_time_seconds": 4.8
     },
     {
       "path": "/movie",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 281,
-      "users": 275
+      "sessions": 288,
+      "users": 282
     },
     {
       "source": "google",
@@ -127,31 +127,31 @@
     },
     {
       "country": "India",
-      "users": 27
+      "users": 28
+    },
+    {
+      "country": "Singapore",
+      "users": 21
     },
     {
       "country": "China",
       "users": 20
     },
     {
-      "country": "Singapore",
-      "users": 20
-    },
-    {
       "country": "Hong Kong",
-      "users": 16
+      "users": 18
     },
     {
       "country": "Vietnam",
       "users": 15
     },
     {
-      "country": "United Kingdom",
+      "country": "Colombia",
       "users": 10
     },
     {
-      "country": "Colombia",
-      "users": 9
+      "country": "United Kingdom",
+      "users": 10
     },
     {
       "country": "Germany",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 252
+      "users": 259
     },
     {
       "device": "mobile",
