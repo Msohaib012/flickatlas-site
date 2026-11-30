@@ -297140,5 +297140,392 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T03:00:29.827Z"
+  },
+  "10pkkz5": {
+    "id": "10pkkz5",
+    "type": "news",
+    "headline": "Movies Releasing This Week (Dec 1-7, 2026)",
+    "dek": "Universal's action sequel and Searchlight's awards contender lead a diverse lineup of theatrical and streaming releases for the first week of December 2026.",
+    "body": [
+      {
+        "h": "Theatrical Openers Lead the Week",
+        "p": [
+          "The first week of December 2026 brings two very distinct wide theatrical releases on December 4. Universal Pictures is launching an action-comedy sequel, while Searchlight Pictures enters the fray with a heavy awards-season contender.",
+          "Both films aim to capture distinct segments of the audience before the massive holiday blockbusters arrive later in the month, offering cinemagoers a choice between high-concept violence and introspective drama."
+        ]
+      },
+      {
+        "h": "Violent Night 2 Brings Back Holiday Action",
+        "p": [
+          "David Harbour returns to his role as an unconventional, rough-around-the-edges Santa Claus in Universal's sequel. This time around, the holiday icon faces off against a dangerous gang terrorizing a local mall community.",
+          "Director Tommy Wirkola is back at the helm, leading a cast that includes Kristen Bell, Jared Harris, and Daniela Melchior. The original 2022 film established a dedicated cult following as an R-rated Christmas action-comedy produced on a modest budget, and this follow-up looks to capitalize on that same early-December counter-programming slot."
+        ]
+      },
+      {
+        "h": "Behemoth! Enters Awards Season",
+        "p": [
+          "Searchlight Pictures brings Tony Gilroy's drama to wide release on December 4 following a previous screening at the New York Film Festival on October 2. Pedro Pascal stars as a famous cellist dealing with a profound existential crisis while recording film scores in Los Angeles.",
+          "The supporting cast features Olivia Wilde, Eva Victor, and Will Arnett. Notably, Will Arnett stepped into the project after David Harbour departed earlier in January 2026, though the recasting occurred well ahead of the festival debut and did not impact its reception."
+        ]
+      },
+      {
+        "h": "Ray Gunn Lands Limited Run Before Streaming",
+        "p": [
+          "Brad Bird's stylish neo-noir animated feature receives a limited theatrical engagement starting December 4. Sam Rockwell heads up the voice cast for the project.",
+          "Following its brief theatrical window, the movie is scheduled to drop on Netflix on December 18. This tight two-week gap serves as an awards-qualifying run rather than an expansive theatrical box office rollout."
+        ]
+      },
+      {
+        "h": "Streaming Highlights on Netflix",
+        "p": [
+          "Netflix kicks off the month with the documentary 'an open field' on December 1, following director Teboho Edkins as he travels back to the location of the 2019 Ethiopian plane crash that claimed the life of his younger brother.",
+          "Additionally, the platform debuts the limited series 'Pride Prejudice' on December 3, featuring performances from Jack Lowden and Emma Corrin."
+        ]
+      },
+      {
+        "h": "Prime Video Holiday Counter-Programming",
+        "p": [
+          "Over on Prime Video, Arnold Schwarzenegger takes on the role of Santa Claus in the action-comedy film 'The Man With the Bag', releasing on December 2. This project presents a different tone for the actor compared to his usual fare.",
+          "Rounding out the Prime Video schedule for the week is the Korean historical drama 'Sacred Jewel', which becomes available to viewers on December 5."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The first week of December 2026 features a split release calendar anchored by wide theatrical openers like 'Violent Night 2' and 'Behemoth!', alongside limited runs such as 'Ray Gunn'. Meanwhile, streaming platforms offer a variety of titles ranging from documentaries and limited series to festive comedies and international dramas.",
+          "These early December projects provide counter-programming options for audiences ahead of the heavy blockbuster slate slated for later in the month."
+        ]
+      }
+    ],
+    "facts": [
+      "The release week covers December 1 through December 7, 2026.",
+      "Violent Night 2 and Behemoth! release wide on December 4, 2026.",
+      "Ray Gunn gets a limited theatrical run on December 4 before heading to Netflix on December 18, 2026.",
+      "Behemoth! previously premiered at the New York Film Festival on October 2.",
+      "Will Arnett replaced David Harbour in Behemoth! in January 2026.",
+      "The documentary an open field launches on Netflix on December 1, 2026.",
+      "The limited series Pride Prejudice debuts on Netflix on December 3, 2026.",
+      "The Man With the Bag releases on Prime Video on December 2, 2026.",
+      "Sacred Jewel arrives on Prime Video on December 5, 2026."
+    ],
+    "entities": {
+      "people": [
+        "David Harbour",
+        "Tommy Wirkola",
+        "Kristen Bell",
+        "Jared Harris",
+        "Daniela Melchior",
+        "Tony Gilroy",
+        "Pedro Pascal",
+        "Olivia Wilde",
+        "Eva Victor",
+        "Will Arnett",
+        "Brad Bird",
+        "Sam Rockwell",
+        "Teboho Edkins",
+        "Jack Lowden",
+        "Emma Corrin",
+        "Arnold Schwarzenegger"
+      ],
+      "titles": [
+        "Violent Night 2",
+        "Behemoth!",
+        "Ray Gunn",
+        "an open field",
+        "Pride Prejudice",
+        "The Man With the Bag",
+        "Sacred Jewel",
+        "Violent Night"
+      ]
+    },
+    "keywords": [
+      "Violent Night 2",
+      "Behemoth!",
+      "Ray Gunn",
+      "The Man With the Bag",
+      "Pride Prejudice"
+    ],
+    "images": [
+      {
+        "url": "https://showpulp.com/wp-content/uploads/2026/10/empty-cinema.jpg",
+        "caption": "Movies Releasing This Week (Dec 1-7, 2026)",
+        "source": "ShowPulp"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:25:46 +0000"
+  },
+  "qa3ohe": {
+    "id": "qa3ohe",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Faces Legal Hurdles Ahead of December Release",
+    "dek": "The biographical film Eetha, starring Shraddha Kapoor and directed by Laxman Utekar, has run into controversy as the family of Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar raises objections and issues legal notices.",
+    "body": [
+      {
+        "h": "Introduction",
+        "p": [
+          "Shraddha Kapoor is set to make her return to the big screen following her appearance in Stree 2 two years ago. Her upcoming project, a musical dance biographical feature titled Eetha, has drawn significant attention from audiences and media alike.",
+          "The project is slated for a theatrical release on December 4, but fresh controversies have cast a shadow over its arrival. Fans who have eagerly awaited the actor's return must now navigate these unfolding production challenges."
+        ]
+      },
+      {
+        "h": "Premise and Cast Details",
+        "p": [
+          "Directed by filmmaker Laxman Utekar, Eetha centers on the life of renowned Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar. Shraddha Kapoor takes on the titular lead role of Eetha, with her distinctive look generating major buzz online.",
+          "Alongside the lead star, the ensemble cast features Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi. Additionally, the movie marks the penultimate big-screen appearance of the late actor Nana Patekar."
+        ]
+      },
+      {
+        "h": "Family Objections",
+        "p": [
+          "Despite the anticipation built by promotional trailers and songs, the movie has encountered serious hurdles before reaching theaters. A report from Bollywood Hungama reveals that Vithabai's daughter, Mangala Bansode, and her family have dispatched a legal notice to the production team.",
+          "The family expressed deep disappointment over intimate scenes displayed in the teaser and challenged the overall portrayal of Vithabai. Mangala Bansode asserted that the filmmakers never sought proper authorization from the family before moving forward with the biographical project."
+        ]
+      },
+      {
+        "h": "Threat of a Ban",
+        "p": [
+          "Raising serious concerns about the narrative accuracy, Mangala claimed that the depiction of her mother is entirely fabricated. She warned that the family would actively seek an official ban on the Shraddha Kapoor starrer if the creators failed to address their grievances.",
+          "Emphasizing that multiple family members remain alive, Mangala stated that unauthorized rumors and incorrect portrayals regarding her mother will not be tolerated by the descendants."
+        ]
+      },
+      {
+        "h": "Intervention of the CBFC",
+        "p": [
+          "In addition to the legal notice, the family has taken their grievances to the Central Board of Film Certification to demand official intervention. Their legal counsel noted that utilizing Vithabai's personal life demands prior approval from her surviving relatives.",
+          "The legal representative pointed out that the family remains unaware of the total number of intimate sequences included in the final cut. They argue that these objectionable sequences could severely damage Vithabai's enduring legacy and public reputation."
+        ]
+      },
+      {
+        "h": "Changes in Schedule and Allegations",
+        "p": [
+          "When relatives attempted to discuss these matters directly with director Laxman Utekar, they discovered alterations to the release schedule. The feature was originally planned for an August debut before getting postponed to December.",
+          "According to the family, the director utilized the extra months to incorporate new sequences. Subsequently, representatives claim the director began distancing the project by asserting that the film is no longer based on Vithabai's life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's upcoming biographical film Eetha has run into legal trouble after the family of artist Vithabai Bhau Mang Narayangaonkar objected to its portrayal and intimate teaser scenes. With the film scheduled for a December 4 release, the family has approached the CBFC and threatened a ban if their concerns remain unaddressed."
+        ]
+      }
+    ],
+    "facts": [
+      "Shraddha Kapoor was last seen in Stree 2 two years ago.",
+      "Eetha is directed by Laxman Utekar.",
+      "The film is a musical dance biographical feature based on Vithabai Bhau Mang Narayangaonkar.",
+      "Eetha stars Shraddha Kapoor, Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi.",
+      "The movie marks the penultimate big-screen appearance of the late actor Nana Patekar.",
+      "The film is scheduled to release on December 4.",
+      "Vithabai's daughter is Mangala Bansode.",
+      "The film was initially scheduled to release in August before being postponed to December."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Nana Patekar",
+        "Mangala Bansode"
+      ],
+      "titles": [
+        "Stree 2",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha",
+      "Shraddha Kapoor",
+      "Vithabai Bhau Mang Narayangaonkar",
+      "Laxman Utekar",
+      "Eetha legal trouble"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/eethalegaltroublefeature-16611796061694.jpg",
+        "caption": "Shraddha Kapoor's Eetha Faces Legal Hurdles Ahead of December Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 01:43:25 +0530"
+  },
+  "16vnoml": {
+    "id": "16vnoml",
+    "type": "news",
+    "headline": "Payal Gaming Weighs In On Bigg Boss 20 Controversy Surrounding ScoutOP And Love Gill",
+    "dek": "Gaming creator Payal Gaming has shared a pointed post about accountability and community loyalty following Salman Khan confronting ScoutOP on Bigg Boss 20.",
+    "body": [
+      {
+        "h": "The Bigg Boss 20 Controversy",
+        "p": [
+          "Bigg Boss 20 has generated intense discussions among viewers following a dramatic Weekend Ka Vaar episode. The latest controversy centers around contestant ScoutOP and remarks he made about fellow housemate Love Gill.",
+          "The exchange quickly became one of the most talked-about moments of the season, drawing reactions from both inside and outside the house."
+        ]
+      },
+      {
+        "h": "Salman Khan Confronts ScoutOP",
+        "p": [
+          "During the Weekend Ka Vaar episode, host Salman Khan confronted ScoutOP over a conversation he had with Gullu regarding Love Gill. Salman played the relevant video clip in front of all the contestants, highlighting remarks made in Love's absence.",
+          "The host noted that these comments affected Love's image inside the house and questioned if Scout had unfairly shifted blame onto her. The situation left Love Gill visibly upset and moved to tears, leading to a tense exchange when Scout disagreed with Salman's description of his comments as character-shaming."
+        ]
+      },
+      {
+        "h": "Payal Gaming Responds On Social Media",
+        "p": [
+          "Gaming creator Payal Gaming took to X to share a pointed note addressing community loyalty and personal accountability. Although she did not explicitly name him, her timing and wording were widely linked by viewers to ScoutOP.",
+          "Payal emphasized that sharing the same community does not obligate someone to offer blind support. She stated that how individuals treat others and speak about them in their absence matters significantly."
+        ]
+      },
+      {
+        "h": "The Debate On Community Support",
+        "p": [
+          "ScoutOP has frequently spoken about receiving backing from the YouTube and gaming community throughout his journey on Bigg Boss 20. Payal's reference to community support stood out against this backdrop.",
+          "Her statement highlighted a separation between professional or community identity and personal conduct, suggesting that shared backgrounds are not enough to defend questionable behavior."
+        ]
+      },
+      {
+        "h": "Broader Discussions On Influencer Responsibility",
+        "p": [
+          "The fallout from the episode has extended beyond a single argument inside the Bigg Boss house. It has triggered wider debates on public conduct and influencer responsibility.",
+          "Viewers and fans are increasingly discussing whether online communities should automatically defend content creators without questioning their actions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gaming creator Payal Gaming posted a statement on X addressing community loyalty and personal accountability following the latest Weekend Ka Vaar episode of Bigg Boss 20. Her remarks followed host Salman Khan confronting contestant ScoutOP over comments he made about Love Gill in her absence."
+        ]
+      }
+    ],
+    "facts": [
+      "Payal Gaming posted a note on X about accountability and community loyalty.",
+      "Salman Khan confronted ScoutOP during the latest Weekend Ka Vaar episode of Bigg Boss 20.",
+      "Salman questioned ScoutOP over his remarks about fellow contestant Love Gill.",
+      "The host played a clip of ScoutOP's conversation with Gullu about Love Gill.",
+      "Love Gill broke down and was visibly upset after the clip was shown.",
+      "Salman described ScoutOP's comments as character-shaming, which ScoutOP disagreed with."
+    ],
+    "entities": {
+      "people": [
+        "Payal Gaming",
+        "ScoutOP",
+        "Love Gill",
+        "Salman Khan",
+        "Gullu"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Payal Gaming",
+      "Bigg Boss 20",
+      "ScoutOP",
+      "Love Gill",
+      "Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/payalscoutfeature-29391796066654.jpg",
+        "caption": "Payal Gaming Weighs In On Bigg Boss 20 Controversy Surrounding ScoutOP And Love Gill",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 00:55:57 +0530"
+  },
+  "66nw31": {
+    "id": "66nw31",
+    "type": "news",
+    "headline": "Dave Bautista's Secret Star Wars: Starfighter Role Confirmed",
+    "dek": "Dave Bautista officially confirms his involvement in Star Wars: Starfighter, portraying an alien bartender named Derk.",
+    "body": [
+      {
+        "h": "The Trailer Drop and Initial Speculation",
+        "p": [
+          "The entertainment world was sent into a frenzy following the release of the official trailer for Star Wars: Starfighter. As the preview showcased the high-speed interstellar adventures of speed-demon Kade Auberon, eagle-eyed and sharp-eared viewers immediately began speculating about a familiar voice appearing roughly twenty-seven seconds into the footage.",
+          "Fans quickly took to social media to discuss the mysterious new alien character named Derk. Many suspected that the distinct vocal tones and imposing physical presence belonged to none other than former professional wrestler and acclaimed actor Dave Bautista."
+        ]
+      },
+      {
+        "h": "Confirmation from the Actor Himself",
+        "p": [
+          "Speculation regarding the secret cameo did not last long, as confirmation arrived directly from the actor's social media presence. Bautista updated his Instagram profile picture to feature the alien bartender, effectively validating the widespread fan theories and confirming his participation in the galactic epic.",
+          "In the newly released footage, Derk can be seen serving patrons and dispensing crucial information to the film's rascally main protagonist. This marks an exciting addition to Bautista's growing repertoire of prominent science fiction and fantasy roles."
+        ]
+      },
+      {
+        "h": "Director and Star-Studded Cast",
+        "p": [
+          "Star Wars: Starfighter is directed by Shawn Levy, who spearheads this anticipated journey into the iconic franchise. The project represents a notable milestone as the first theatrical Star Wars movie to be set following the events of The Rise Of Skywalker.",
+          "Bautista joins a remarkably starry ensemble cast assembled for the blockbuster. Alongside the aforementioned lead actor Ryan Gosling, the movie features performances by newcomer Flynn Gray, Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings, and Amy Adams."
+        ]
+      },
+      {
+        "h": "Character Details and Connections",
+        "p": [
+          "Within the narrative of Star Wars: Starfighter, Bautista takes on the role of Derk, an alien who works as a bartender. The character serves as an informant, providing key intelligence to the central hero, Kade Auberon, as navigation through the galaxy unfolds in the trailer.",
+          "Fans of the actor's previous work have eagerly drawn humorous parallels to his iconic portrayal of Drax the Destroyer in the Marvel Cinematic Universe, wondering if Derk shares a similar knack for remaining entirely motionless."
+        ]
+      },
+      {
+        "h": "Release Information and Timeline",
+        "p": [
+          "Audiences around the world will not have to wait much longer to see the complete adventure on the big screen. Star Wars: Starfighter is officially scheduled to hit cinemas globally on May 28, 2027.",
+          "The arrival of the first trailer has successfully skyrocketed public anticipation, introducing various new elements to the franchise including fresh ship designs and cyborg characters like Matt Smith's role."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dave Bautista has been officially confirmed to play an alien bartender named Derk in Shawn Levy's upcoming movie Star Wars: Starfighter. The announcement followed the release of the film's first trailer, which features Ryan Gosling and is scheduled to premiere in cinemas on May 28, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Dave Bautista plays an alien bartender named Derk in Star Wars: Starfighter.",
+      "The trailer for Star Wars: Starfighter was released on 30th November 2026.",
+      "Star Wars: Starfighter is directed by Shawn Levy.",
+      "Ryan Gosling stars as speed-demon Kade Auberon in the film.",
+      "Star Wars: Starfighter is scheduled to hit cinemas on May 28, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Dave Bautista",
+        "Shawn Levy",
+        "Ryan Gosling",
+        "Matt Smith",
+        "Flynn Gray",
+        "Mia Goth",
+        "Aaron Pierre",
+        "Jamael Westman",
+        "Daniel Ings",
+        "Amy Adams",
+        "Jordan King"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "The Rise Of Skywalker",
+        "Project Hail Mary",
+        "God Of War"
+      ]
+    },
+    "keywords": [
+      "Dave Bautista Star Wars Starfighter",
+      "Star Wars Starfighter trailer",
+      "Shawn Levy Star Wars film",
+      "Ryan Gosling Kade Auberon"
+    ],
+    "images": [
+      {
+        "url": "https://images.bauerhosting.com/digital-publishing/sites/42/2026/11/Derk.png?ar=16%3A9&amp;fit=crop&amp;crop=top&amp;auto=format&amp;w=undefined&amp;q=80",
+        "caption": "Dave Bautista's Secret Star Wars: Starfighter Role Confirmed",
+        "source": "Empire"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 19:53:04 +0000"
   }
 };
