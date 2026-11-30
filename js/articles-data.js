@@ -293379,5 +293379,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T11:52:06Z"
+  },
+  "1kt4i6k": {
+    "id": "1kt4i6k",
+    "type": "news",
+    "headline": "Shraddha Kapoor Starrer Eetha Sells Out First Audience Preview in Just Thirty Minutes",
+    "dek": "The inaugural public screening for the upcoming film Eetha in Pune sold out instantly following a social media announcement by lead actor Shraddha Kapoor.",
+    "body": [
+      {
+        "h": "Overwhelming Demand for Early Screening",
+        "p": [
+          "Excitement has reached a fever pitch for the upcoming cinematic release Eetha, which recently achieved a remarkable milestone ahead of its official theatrical debut. The very first public screening organized for eager fans in Pune was met with an unprecedented level of enthusiasm, resulting in every single seat being claimed almost immediately. Industry insiders noted that the intense public interest underscores the massive appeal surrounding the project and its principal cast members.",
+          "The special preview is officially scheduled to take place on December 2 at the popular Citypride Kothrud venue starting at 8 pm. This exclusive opportunity allows supporters to experience the feature two full days prior to its widespread commercial rollout across cinema halls on Friday, December 4."
+        ]
+      },
+      {
+        "h": "The Power of Social Media Influence",
+        "p": [
+          "A major catalyst behind the lightning-fast ticket sales was a direct digital update shared by the film's lead star. Shraddha Kapoor, who takes on the central titular role, utilized her personal Instagram Story to break the news about the special audience screening to her vast follower base.",
+          "Within a mere half-hour of her online disclosure, the ticketing portals registered complete occupancy for the auditorium. The rapid sell-out highlights the extraordinary pulling power of the actor and the intense anticipation building around her latest silver screen venture."
+        ]
+      },
+      {
+        "h": "Celebrating Traditional Regional Culture",
+        "p": [
+          "Beyond the recent ticket booking frenzy, the production has already etched its name into the record books for its cultural tributes. The project previously secured official entries in both the India Book of Records and the Asia Book of Records by orchestrating a massive gathering of female artists performing traditional Lavani hook steps simultaneously within a single minute.",
+          "That notable feat was achieved to the energetic beats of the promotional track 'Ji Ji Re Ji'. By incorporating authentic elements of Maharashtra's vibrant heritage, the venture consistently honors regional dance forms while expanding their reach to wider demographics."
+        ]
+      },
+      {
+        "h": "Bringing the Cinematic Experience Closer",
+        "p": [
+          "The forthcoming Pune screening represents a deliberate effort to connect the creative team directly with foundational audiences. With Shraddha Kapoor leading the promotional charge, fans in the region are getting a rare chance to engage with the project ahead of the general public.",
+          "Local enthusiasm continues to grow as the calendar ticks closer to the early December date. Observers anticipate that this grassroots momentum will translate into strong word-of-mouth chatter when the feature finally arrives in commercial theaters."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Production Team",
+        "p": [
+          "The creative vision behind the project is spearheaded by filmmaker Laxman Utekar, who takes charge of directing duties. His stewardship brings a distinct narrative style to the unfolding drama, blending commercial appeal with cultural touchstones.",
+          "On the production front, the venture is backed by an established team consisting of Dinesh Vijan, Laxman Utekar, and Karishma Sharma. Furthermore, the film benefits from major backing by prominent production banners Maddock Films and Kathputli Creations."
+        ]
+      },
+      {
+        "h": "Path to the Big Screen",
+        "p": [
+          "As preparations finalize for the official theatrical rollout, the creative team has navigated standard regulatory steps, including recent modifications by the Central Board of Film Certification. These adjustments ensure the feature meets all necessary guidelines for its planned December release window.",
+          "Audiences nationwide are preparing for the broader distribution of the title, which promises to deliver a unique blend of entertainment and regional performance art when it finally opens commercially."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The first public screening of Eetha in Pune sold out in thirty minutes following an Instagram announcement by lead actor Shraddha Kapoor. Scheduled for December 2 at Citypride Kothrud ahead of its December 4 release, the film is presented by Maddock Films and Kathputli Creations, and directed by Laxman Utekar."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha's first audience show is scheduled on December 2 at Citypride Kothrud at 8 pm",
+      "The film releases in cinemas on December 4, 2026",
+      "The audience show sold out in 30 minutes after Shraddha Kapoor's Instagram Story announcement",
+      "The film entered the India and Asia Book of Records for maximum female participants performing Lavani hook steps in one minute to 'Ji Ji Re Ji'",
+      "The film is presented by Maddock Films and Kathputli Creations",
+      "The film is directed by Laxman Utekar and produced by Dinesh Vijan, Laxman Utekar, and Karishma Sharma"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Dinesh Vijan",
+        "Karishma Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Ji Ji Re Ji"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Shraddha Kapoor Eetha",
+      "Eetha Pune screening",
+      "Eetha December release"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/11/Eetha-2-1.jpeg",
+        "caption": "Shraddha Kapoor Starrer Eetha Sells Out First Audience Preview in Just Thirty Minutes",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 17:53:32 +0200"
+  },
+  "2c94in": {
+    "id": "2c94in",
+    "type": "news",
+    "headline": "Judi Dench Delivers Cheeky Retort to Risqué James Bond Inquiry Involving 007 Icons",
+    "dek": "The renowned actor recently handled a provocative fan question regarding Daniel Craig, Pierce Brosnan, and Sean Connery with trademark wit during a wide-ranging discussion.",
+    "body": [
+      {
+        "h": "A Playful Rebuke",
+        "p": [
+          "Dame Judi Dench recently deflected a cheeky and provocative query from a devoted follower during a public question-and-answer session. A London-based reader named Helen posed a classic pop culture game to the veteran performer, asking her to choose between shagging, marrying, or killing three iconic actors who have portrayed the famous spy James Bond: Daniel Craig, Pierce Brosnan, and Sean Connery.",
+          "Rather than engaging with the playful scenario, the 91-year-old artist immediately shut down the prompt with sharp humor. She called out the questioner directly, demanding to know who submitted it and playfully stating that the fan should feel a strong sense of embarrassment for proposing such a risque game."
+        ]
+      },
+      {
+        "h": "The Bond Legacy and M",
+        "p": [
+          "The lighthearted exchange naturally touched upon the actor's extensive history with the legendary spy franchise. Throughout her tenure, Dench famously portrayed M, the head of MI6, serving as a commanding presence opposite every single one of the actors mentioned in the fan's provocative question.",
+          "Her journey in the cinematic universe began back in 1995 with the release of GoldenEye and concluded with her final appearance in the 2012 blockbuster Skyfall. Across multiple eras of the franchise, she remained a steadfast anchor for the Secret Intelligence Service."
+        ]
+      },
+      {
+        "h": "Stepping Into Iconic Shoes",
+        "p": [
+          "Becoming the very first female actor to step into the role of M carried a tremendous amount of personal pressure for the performer. She acknowledged that she constantly worried about disappointing the audience or letting down the production team.",
+          "Furthermore, she harbored a deep sense of responsibility because she was following in the footsteps of Bernard Lee, who had originally defined the authoritative spymaster role in the earliest cinematic adventures."
+        ]
+      },
+      {
+        "h": "Memories From the Set",
+        "p": [
+          "Looking back on her time filming the franchise, the actor shared vivid recollections of both excitement and apprehension. She vividly remembered experiencing a mixture of thrill and absolute terror upon arriving on the set for her very first day of shooting GoldenEye.",
+          "Among her fondest memories from Skyfall was an extraordinary moment involving Daniel Craig. She recalled how her co-star drove her through the busy streets of London in an Aston Martin while every single traffic light magically turned green for them along the route."
+        ]
+      },
+      {
+        "h": "A Star-Studded Dialogue",
+        "p": [
+          "The memorable Q and A session featured participation from an array of notable entertainment industry figures. Prominent stars such as Ian McKellen, Celia Imrie, Stephen Fry, and Lethal Bizzle all contributed inquiries for the legendary actor.",
+          "This intimate conversation took place while the artist was seated at her country house located in Surrey, offering fans a rare glimpse into her personal reflections and life away from the bustling film sets."
+        ]
+      },
+      {
+        "h": "Literary Context",
+        "p": [
+          "The extensive discussion served as part of the promotional campaign for her newly released literary work. She co-authored her memoir, titled Is It Too Late to Make a Run for It?, alongside collaborator Brendan O’Hea.",
+          "The book captures her quick wit and provides readers with deeper insights into her remarkable life, legendary career, and enduring legacy within the British film and television landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dame Judi Dench playfully scolded a fan who asked a risqué question regarding three James Bond actors during a recent interview published by The Guardian. The 91-year-old actor, who played M across multiple eras of the franchise, reflected on her historic tenure alongside her recent memoir."
+        ]
+      }
+    ],
+    "facts": [
+      "Judi Dench is 91 years old.",
+      "The question was asked by a reader named Helen from London.",
+      "The three James Bond actors mentioned were Daniel Craig, Pierce Brosnan, and Sean Connery.",
+      "Judi Dench played M from 1995's GoldenEye through 2012's Skyfall.",
+      "Her memoir is titled Is It Too Late to Make a Run for It? and was co-written with Brendan O’Hea."
+    ],
+    "entities": {
+      "people": [
+        "Judi Dench",
+        "Helen",
+        "Daniel Craig",
+        "Pierce Brosnan",
+        "Sean Connery",
+        "Bernard Lee",
+        "Ian McKellen",
+        "Celia Imrie",
+        "Stephen Fry",
+        "Lethal Bizzle",
+        "Brendan O’Hea"
+      ],
+      "titles": [
+        "James Bond",
+        "GoldenEye",
+        "Skyfall",
+        "Is It Too Late to Make a Run for It?"
+      ]
+    },
+    "keywords": [
+      "Judi Dench James Bond",
+      "Judi Dench M",
+      "Daniel Craig Pierce Brosnan Sean Connery",
+      "Is It Too Late to Make a Run for It"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/MixCollage-30-Nov-2026-07-36-PM-5545.jpg?resize=1200,630",
+        "caption": "Judi Dench Delivers Cheeky Retort to Risqué James Bond Inquiry Involving 007 Icons",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 12:00:00 +0000"
+  },
+  "16q3927": {
+    "id": "16q3927",
+    "type": "news",
+    "headline": "When Ajay Devgn Caused a Stir by Sharing Kajol's WhatsApp Number Online",
+    "dek": "Bollywood star Ajay Devgn shocked social media users when he tweeted what he claimed was his wife Kajol's personal phone number, triggering a massive wave of reactions before revealing it was all a prank.",
+    "body": [
+      {
+        "h": "The Viral Social Media Prank",
+        "p": [
+          "Celebrity pranks rarely capture the attention of the internet quite like the playful stunt orchestrated by Bollywood actor Ajay Devgn on X. The Singham star decided to bypass standard promotional antics and instead posted a phone number directly onto the platform, casually claiming it belonged to his wife and fellow actor, Kajol. Within moments, the internet descended into absolute chaos as fans and followers tried to process the unexpected share.",
+          "The post immediately caught the digital world off guard, transforming an ordinary afternoon into a trending spectacle. Users across the platform scrambled to verify whether the account had been hacked or if the superstar was genuinely inviting direct public communication with his spouse."
+        ]
+      },
+      {
+        "h": "Details of the Tweet and Public Reaction",
+        "p": [
+          "The specific message shared by the actor instructed his followers that Kajol was currently out of the country and advised them to coordinate with her directly on WhatsApp at the number 9820123300. This prompted the Twitterverse to go into overdrive, with thousands reacting almost instantly to the bizarre directive.",
+          "Several eager users even posted screenshots of the actual messages they had fired off to the provided number. Some well-meaning fans went as far as sending urgent warnings to the phone, advising whoever was on the receiving end to switch off the device immediately if it genuinely belonged to the celebrity."
+        ]
+      },
+      {
+        "h": "The Reveal and Good-Natured Banter",
+        "p": [
+          "As memes and frantic speculations began flooding timelines, Ajay returned to social media a few hours later to clear the air. He admitted that the entire episode was simply a prank, noting that traditional pranks on film sets had become a bit passe, prompting him to try one out on his digital audience instead.",
+          "Embracing the playful spirit of the aftermath, the actor actively engaged with the meme-makers. In one particular response, he joked that the stunt was executed by a highly trained professional and sternly warned his followers not to attempt anything similar at home."
+        ]
+      },
+      {
+        "h": "Playful Interactions with Fans",
+        "p": [
+          "The interaction did not stop at standard clarifications, as the actor leaned into various jibes from his fanbase. When one user remarked that the stunt served as a hilarious reminder of how active the actor himself remains on the platform, he responded with amusement.",
+          "He also took a moment to address the situation playfully from his household's perspective, jokingly urging a stressed-out Kajol to relax and share a laugh over the widespread digital commotion he had just caused."
+        ]
+      },
+      {
+        "h": "Ajay Devgn's Recent Professional Projects",
+        "p": [
+          "Away from his social media antics, the actor has maintained a robust presence in the Indian film industry with high-profile cinematic releases. He was most notably seen on the silver screen in the successful thriller drama Drishyam: The Conclusion.",
+          "That third instalment of the franchise, titled Drishyam 3, was directed by Abhishek Pathak and featured an ensemble cast including Tabu, Shriya Saran, and Rajat Kapoor, alongside the addition of Prakash Raj. Fans looking to revisit the suspense can currently stream the film in Hindi on Netflix."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood star Ajay Devgn once caused a massive online stir by tweeting a phone number which he claimed belonged to his wife Kajol. After fans flooded the platform with memes and screenshots, the actor revealed it was merely a prank. He later addressed the viral reactions with humor while his recent film Drishyam 3 continues streaming on Netflix."
+        ]
+      }
+    ],
+    "facts": [
+      "Ajay Devgn tweeted a phone number claiming it was Kajol's.",
+      "The phone number shared in the tweet was 9820123300.",
+      "Ajay Devgn later revealed the tweet was a prank.",
+      "Ajay Devgn was last seen in Drishyam: The Conclusion.",
+      "Drishyam 3 was directed by Abhishek Pathak.",
+      "Drishyam 3 stars Tabu, Shriya Saran, Rajat Kapoor, and Prakash Raj.",
+      "Drishyam 3 is available to stream on Netflix in Hindi."
+    ],
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Kajol",
+        "Abhishek Pathak",
+        "Tabu",
+        "Shriya Saran",
+        "Rajat Kapoor",
+        "Prakash Raj"
+      ],
+      "titles": [
+        "Drishyam: The Conclusion",
+        "Drishyam 3"
+      ]
+    },
+    "keywords": [
+      "Ajay Devgn Kajol WhatsApp number",
+      "Ajay Devgn Twitter prank",
+      "Drishyam 3 Netflix",
+      "Ajay Devgn news"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136295532,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "When Ajay Devgn Caused a Stir by Sharing Kajol's WhatsApp Number Online",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T17:47:58+05:30"
+  },
+  "y8e8g5": {
+    "id": "y8e8g5",
+    "type": "news",
+    "headline": "Sheheryar Munawar Responds as Atif Aslam Sings Dhurandhar 2 Track Amid Streaming Controversies",
+    "dek": "Pakistani actor Sheheryar Munawar shares his thoughts after Atif Aslam performs a popular track from the Ranveer Singh starrer during a live concert in Dubai, sparking widespread discussion online.",
+    "body": [
+      {
+        "h": "The Viral Dubai Performance",
+        "p": [
+          "Renowned singer Atif Aslam recently captured public attention during a concert in Dubai by performing a version of the classic track Jaan Se Guzarte Hain. The song featured in the highly successful film Dhurandhar 2, directed by Aditya Dhar and starring Ranveer Singh. The cinematic release itself became a massive global phenomenon, with its soundtrack drawing substantial acclaim alongside the primary storyline.",
+          "While several tracks from the movie like Vaari Jaavan, Tere Ishq Ne, Jaiye Sajana, and Aari Aari gained considerable traction, this particular number holds deep roots. Originally associated with the legendary Nusrat Fateh Ali Khan, the newly adapted version quickly went viral across various internet platforms, dividing opinions and sparking intense discussions regarding cross-border artistic appreciation."
+        ]
+      },
+      {
+        "h": "Timing Amidst Streaming Controversies",
+        "p": [
+          "The timing of the viral video coincided with heightened tensions surrounding content originating from across the border. Specifically, the discussion arose alongside an ongoing controversy regarding the streaming of the Pakistani series Jo Bachay Hain Sang Samait Lo in India, which features prominent actors such as Fawad Khan and Mahira Khan.",
+          "As the clip circulated widely on the internet, audiences reacted with diverse perspectives. Many social media users emphasized that musical pieces transcend geographical boundaries and visa restrictions, while others pointed to the legacy of the original artist, Nusrat Fateh Ali Khan, in shaping the song's enduring appeal."
+        ]
+      },
+      {
+        "h": "Sheheryar Munawar Joins the Discourse",
+        "p": [
+          "Amidst the escalating debate, actor Sheheryar Munawar, known for playing Abu Bakar in Dar-E-Nijaat, stepped forward to address the viral video. Taking to social media platforms, he shared the performance clip and offered a pointed commentary on cultural exchange and double standards in the entertainment industry.",
+          "Drawing a sharp comparison, Munawar likened the situation to recovering historical artifacts from a museum. He argued that if genuine appreciation of foreign talent is restricted, then cultural appropriation should face similar prohibitions, questioning why inspiration derived from foreign stories and music is often accepted while direct acknowledgment of the artists is penalized."
+        ]
+      },
+      {
+        "h": "Economics Over Artistry",
+        "p": [
+          "Munawar further elaborated on his stance by suggesting that the core motivation behind such restrictions stems from economic factors rather than matters of nationalism or religion. He expressed confidence in providence, noting that sustenance is pre-determined for everyone, and emphasized that true art remains secure and graceful regardless of external friction.",
+          "Concluding his remarks on social media, the actor offered a sympathetic nod to disappointed followers who wished to celebrate the performance freely, quoting lines that underscored the perceived unfairness of punishing simple affection for art."
+        ]
+      },
+      {
+        "h": "Institutional Pushback and AICWA's Role",
+        "p": [
+          "The broader climate surrounding cross-border media has seen active intervention from industry bodies in India. Organizations such as the All Indian Cine Workers Association and the Federation of Western India Cine Employees formally approached Prime Minister Narendra Modi to urge a complete halt to the streaming of Jo Bachay Hain Sang Samait Lo within the country.",
+          "Following these representations, official channels took swift action. The Ministry of Information and Broadcasting formally directed Netflix to comply with advisory guidelines calling for the discontinuation of Pakistani-origin web series, films, podcasts, and musical numbers on its platform."
+        ]
+      },
+      {
+        "h": "Platform Compliance and Fallout",
+        "p": [
+          "In response to the directives issued by the ministry, subsequent updates indicated that streaming giant Netflix had agreed to abide by the guidelines. Consequently, plans were set in motion to ban the availability of Jo Bachay Hain Sang Samait Lo for Indian audiences.",
+          "This regulatory enforcement highlights the tightening grip on cross-border entertainment availability, serving as the immediate backdrop to why public figures like Sheheryar Munawar found themselves commenting on Atif Aslam's viral musical tribute."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pakistani actor Sheheryar Munawar publicly reacted to a viral video of Atif Aslam singing a Dhurandhar 2 track during a Dubai concert. The incident unfolded against a backdrop of restrictions involving Pakistani media content in India, including official directives asking Netflix to pull the series Jo Bachay Hain Sang Samait Lo following appeals from industry associations."
+        ]
+      }
+    ],
+    "facts": [
+      "Atif Aslam sang the Dhurandhar 2 version of Jaan Se Guzarte Hain during a Dubai concert.",
+      "Dhurandhar 2 is directed by Aditya Dhar and stars Ranveer Singh.",
+      "Sheheryar Munawar plays Abu Bakar in Dar-E-Nijaat.",
+      "AICWA and FWICE approached Prime Minister Narendra Modi to stop the streaming of Jo Bachay Hain Sang Samait Lo in India.",
+      "The Ministry of Information and Broadcasting asked Netflix to discontinue streaming Pakistani-origin web series, films, songs, and podcasts in India.",
+      "Netflix agreed to ban the streaming of Jo Bachay Hain Sang Samait Lo in India.",
+      "Story first published on Monday, November 30, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Atif Aslam",
+        "Sheheryar Munawar",
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Nusrat Fateh Ali Khan",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Dhurandhar 2",
+        "Dar-E-Nijaat",
+        "Jo Bachay Hain Sang Samait Lo",
+        "Jaan Se Guzarte Hain",
+        "Vaari Jaavan",
+        "Tere Ishq Ne",
+        "Jaiye Sajana",
+        "Aari Aari"
+      ]
+    },
+    "keywords": [
+      "Atif Aslam Dhurandhar 2 song",
+      "Sheheryar Munawar Atif Aslam",
+      "Jo Bachay Hain Sang Samait Lo Netflix",
+      "Dhurandhar 2 Jaan Se Guzarte Hain"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/shehereyardhurandhar2feature-35381796038852.jpg",
+        "caption": "Sheheryar Munawar Responds as Atif Aslam Sings Dhurandhar 2 Track Amid Streaming Controversies",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 17:14:03 +0530"
   }
 };
