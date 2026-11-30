@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-11-29T04:52:51Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Day 24 Box Office: Nitesh Tiwari's Epic Crosses Rs 1,814 Crore Worldwide",
-      "Rishab Shetty Receives Best Actor Honour at IFFI 2026 for Kantara: A Legend - Chapter 1",
-      "Stephen Mulhern Opens Up About Childhood Trauma While Facing His Deepest Phobias in Accidental Tourist",
-      "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-11-29T05:52:12Z",
     "run_id": "46230865436",
     "status": "success",
@@ -1480,6 +1457,24 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:25:04Z",
+    "run_id": "46343579649",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1917,29 +1912,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T05:07:28Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "6ud4wl",
-      "1e4pysf",
-      "15943hm",
-      "i6fzr",
-      "6m5bdy"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,6 +2382,23 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T03:25:06Z",
+    "run_id": "46343579649",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3099,29 +3088,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-11-29T05:07:27Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Day 24 Box Office: Nitesh Tiwari's Epic Crosses Rs 1,814 Crore Worldwide",
-      "Stephen Mulhern Opens Up About Childhood Trauma While Facing His Deepest Phobias in Accidental Tourist",
-      "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu",
-      "Rishab Shetty Receives Best Actor Honour at IFFI 2026 for Kantara: A Legend - Chapter 1"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-11-29T05:52:15Z",
     "run_id": "46230865436",
     "status": "success",
@@ -3643,6 +3609,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:25:05Z",
+    "run_id": "46343579649",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8391,5 +8375,5 @@
    }
   ]
  },
- "updated_at": "2026-11-30T03:05:46Z"
+ "updated_at": "2026-11-30T03:25:06Z"
 }
