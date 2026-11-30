@@ -293015,5 +293015,369 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T10:52:18Z"
+  },
+  "4vjedr": {
+    "id": "4vjedr",
+    "type": "news",
+    "headline": "Namit Malhotra Clears The Air Regarding Ramayana OTT Rumours",
+    "dek": "Producer Namit Malhotra has officially refuted claims of a massive Rs 450 crore streaming agreement for Ramayana, emphasizing a prolonged theatrical journey.",
+    "body": [
+      {
+        "h": "Addressing The Streaming Rumours",
+        "p": [
+          "Recent market reports suggested that JioHotstar had secured the digital distribution rights for the mythological epic Ramayana for an astronomical sum of Rs 450 crore. Producer Namit Malhotra came forward over the weekend to firmly debunk these speculations, making it clear that no such transaction has taken place.",
+          "While digital inquiries and preliminary dialogues with streaming services naturally happen for a project of this magnitude, Malhotra stressed that zero binding agreements have been finalized with any platform."
+        ]
+      },
+      {
+        "h": "Prioritizing The Theatrical Experience",
+        "p": [
+          "The creative team behind the cinematic adaptation is fiercely dedicated to preserving the big-screen experience for moviegoers worldwide. Malhotra expressed a strong desire to keep the film exclusive to theatres for a much longer duration.",
+          "He explained that digital distribution is not being approached through conventional fast-track timelines, ensuring that audiences can soak in the grand scale and visual presentation exclusively in cinema halls for months to come."
+        ]
+      },
+      {
+        "h": "No Immediate Digital Premiere",
+        "p": [
+          "Reiterating that the distribution ownership remains entirely with the creators, Malhotra dismissed any timeline pointing towards an early home viewing release. He noted that viewers must purchase a theatre ticket if they wish to experience the movie right now.",
+          "The producer maintained that whenever a digital arrival eventually happens, it will occur after a considerable theatrical window has concluded, reinforcing that current plans exclude any rushed OTT rollout."
+        ]
+      },
+      {
+        "h": "Box Office Momentum And Scale",
+        "p": [
+          "The decision to hold back on digital licensing aligns naturally with the unprecedented theatrical run the film has enjoyed since its initial premiere. The Nitesh Tiwari directorial has dominated box office charts globally following its November 5 release.",
+          "With domestic net collections crossing Rs 1,030 crore and worldwide numbers soaring past Rs 1,840 crore, the cinematic spectacle continues to draw massive crowds to auditoriums."
+        ]
+      },
+      {
+        "h": "Music And Visual Spectacle",
+        "p": [
+          "A major driving force behind the theatrical preference is the immersive audio-visual craftsmanship embedded throughout the feature. The collaborative musical score composed by AR Rahman and Hans Zimmer demands a theater sound system.",
+          "Without a theatrical ticket, experiencing the monumental scale of the visuals alongside the grand soundtrack remains impossible, validating the producer's stance on keeping it away from small screens."
+        ]
+      },
+      {
+        "h": "Cast And Creative Vision",
+        "p": [
+          "The grand mythological venture brings together prominent star power led by Ranbir Kapoor, Yash, and Sai Pallavi. Their performances anchor the ambitious narrative spearheaded by director Nitesh Tiwari.",
+          "Malhotra previously highlighted the technical heights achieved by the production, noting that international industries should take note of the high-caliber storytelling coming out of India."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Namit Malhotra has officially denied reports claiming that JioHotstar purchased the streaming rights for Ramayana for Rs 450 crore. He confirmed that no digital contracts have been signed and that the film will maintain an extended theatrical run before ever arriving on an OTT platform."
+        ]
+      }
+    ],
+    "facts": [
+      "Namit Malhotra denied the Rs 450 crore Ramayana OTT deal with JioHotstar.",
+      "The film was released on November 5, 2026.",
+      "Ramayana has crossed Rs 1,030 crore net in India and Rs 1,840 crore globally.",
+      "The film is directed by Nitesh Tiwari and stars Ranbir Kapoor, Yash, and Sai Pallavi.",
+      "The music and score are composed by AR Rahman and Hans Zimmer."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "AR Rahman",
+        "Hans Zimmer"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Namit Malhotra Ramayana",
+      "Ramayana OTT deal",
+      "Ramayana box office collection",
+      "Nitesh Tiwari Ramayana film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/namit-malhotra-denies-rs-450-crore-ramayana-ott-deal-wants-big-screen-run-first1796030806.jpg",
+        "caption": "Namit Malhotra Clears The Air Regarding Ramayana OTT Rumours",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-30T15:06:05+05:30"
+  },
+  "bibvlb": {
+    "id": "bibvlb",
+    "type": "news",
+    "headline": "Stacey Solomon Quips She Would Be 'Impressed' by a Joe Swash Affair",
+    "dek": "Television personality Stacey Solomon addressed ongoing marriage rumors and shared candid remarks about her relationship with Joe Swash in their new series.",
+    "body": [
+      {
+        "h": "Addressing Marriage Speculation",
+        "p": [
+          "Television star Stacey Solomon recently made headlines with a characteristically humorous and candid response to rumors surrounding her marriage. Speaking about the latest season of her reality series, Stacey & Joe: In Too Deep, she offered a direct take on how she would react if her husband, Joe Swash, ever strayed.",
+          "Rather than expressing jealousy or concern, Solomon joked that she would actually find herself quite amazed by his logistical abilities. She quipped that she would want to know how he managed to balance such a schedule, praising what she humorously called his incredible time management."
+        ]
+      },
+      {
+        "h": "Reflecting on Past Rumors",
+        "p": [
+          "The lighthearted comments arrive on the heels of frequent public speculation about the couple's relationship status, often fueled by photographs of Stacey appearing without her wedding ring. During an appearance on The One Show, the couple addressed these persistent split rumors directly.",
+          "Solomon explained that she frequently removes her genuine jewelry because of her hands-on lifestyle at home, opting for fake alternatives instead. Whether she is tending to garden tasks or managing daily chores, she noted that practicality always comes first when it comes to her accessories."
+        ]
+      },
+      {
+        "h": "Comfort and Evolution in Partnership",
+        "p": [
+          "As the couple promotes their new television project, they have been remarkably open about how their dynamic has evolved over a decade together. Solomon pointed out that the beauty of a long-term relationship is the newfound level of relaxation and comfort that develops over time.",
+          "Addressing her husband directly during interviews, she joked about milestones such as leaving doors open and no longer feeling pressured to maintain daily grooming routines. Swash, meanwhile, chimed in with his own lighthearted banter regarding his commitment to wearing his wedding band consistently."
+        ]
+      },
+      {
+        "h": "Addressing the Press and Media",
+        "p": [
+          "The pair has faced a revolving door of tabloid whispers this year, primarily centered around whether Stacey's bare ring finger indicated trouble in paradise. During a separate appearance on This Morning alongside presenter Ben Shephard, the rumors were brought up directly for discussion.",
+          "Demonstrating her trademark humor, Solomon brushed off the weekly fabrication mill by asking what particular story was circulating at the moment. Both stars have consistently chosen to laugh off the fabricated drama rather than let it affect their family life."
+        ]
+      },
+      {
+        "h": "A Decade Together",
+        "p": [
+          "Stacey Solomon and Joe Swash share a long history, having first began dating in the year 2016 before officially tying the knot in a 2022 wedding ceremony. Their blended family includes children Rex, Rose, and Belle, alongside older children from their previous relationships.",
+          "The reality stars have built a brand around sharing the chaotic, relatable realities of parenting and domestic life with their massive fan base. Their willingness to invite cameras into their home has made them one of Britain's most beloved celebrity couples."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Stacey Solomon humorously claimed she would be impressed by Joe Swash's time management if he ever had an affair, while promoting their series Stacey & Joe: In Too Deep. The couple also addressed persistent media rumors regarding missing wedding rings, attributing them to practical daily habits after a decade together."
+        ]
+      }
+    ],
+    "facts": [
+      "Stacey Solomon stated she would be quite impressed if Joe Swash had an affair.",
+      "The couple stars in the series Stacey & Joe: In Too Deep.",
+      "Stacey Solomon and Joe Swash began dating in 2016 and got married in 2022.",
+      "The couple shares children Rex, Rose, and Belle."
+    ],
+    "entities": {
+      "people": [
+        "Stacey Solomon",
+        "Joe Swash",
+        "Ben Shephard"
+      ],
+      "titles": [
+        "Stacey & Joe: In Too Deep",
+        "The One Show",
+        "This Morning"
+      ]
+    },
+    "keywords": [
+      "Stacey Solomon",
+      "Joe Swash",
+      "Stacey and Joe In Too Deep",
+      "Stacey Solomon marriage rumors"
+    ],
+    "images": [],
+    "published": "Mon, 30 Nov 2026 10:01:33 +0000"
+  },
+  "ggbwp2": {
+    "id": "ggbwp2",
+    "type": "news",
+    "headline": "Naga Chaitanya's Vrushakarma Generates Massive Anticipation Before Theatrical Debut",
+    "dek": "As the release date approaches, Naga Chaitanya's upcoming mythological thriller Vrushakarma is capturing the spotlight with its supernatural premise, grand scale production, and unique character arc.",
+    "body": [
+      {
+        "h": "Introduction to the Mythical Thriller",
+        "p": [
+          "The upcoming cinematic venture Vrushakarma starring Naga Chaitanya has successfully captured widespread attention across the entertainment sphere prior to its theatrical premiere. Combining a distinct mythical premise with supernatural thrills, the feature has quickly emerged as one of the most talked-about projects in recent Telugu cinema.",
+          "With anticipation steadily climbing, audiences are eager to witness how the film handles its high-concept storytelling and unconventional genre fusion when it arrives in theaters on December 4, 2026."
+        ]
+      },
+      {
+        "h": "An Intriguing Supernatural Plotline",
+        "p": [
+          "At the core of the production is a mysterious narrative that ventures into unexplored territory for regional storytelling. The plot weaves together ancient lore, supernatural encounters, and high-stakes adventure elements.",
+          "The storyline revolves around protagonists who must decode ancient cave carvings to unearth a hidden prophecy tied directly to an ancient royal lineage and an impending supernatural danger."
+        ]
+      },
+      {
+        "h": "Naga Chaitanya's Transformation as Arjun",
+        "p": [
+          "Leading man Naga Chaitanya steps into the shoes of Arjun, working as a rugged archaeologist, history student, and treasure hunter who accidentally uncovers a five-millennium-old supernatural enigma. The narrative sees him transition into Vrushakarma, a celestial entity chosen to safeguard cosmic balance.",
+          "To prepare for the demanding physical sequences and the larger-than-life nature of the role, the actor underwent an intensive fitness regimen involving strength training, swimming, and yoga."
+        ]
+      },
+      {
+        "h": "Lavish Production Design and Sets",
+        "p": [
+          "The makers have invested heavily in physical infrastructure to bring the fictional universe to life, constructing massive sets including an expansive Brahmagiri cave set spanning roughly seven acres at a studio.",
+          "Production crews excavated a depth of approximately 40 feet to properly structure the crucial sequences and accommodate specialized camera setups and digital effects, with the cave environment dominating the opening half-hour of the runtime."
+        ]
+      },
+      {
+        "h": "Extensive Visual Effects Integration",
+        "p": [
+          "Digital artistry plays a monumental role in the project, with visual effects integrated across a vast majority of the picture's approximately 165-minute runtime to construct the required mythical atmosphere.",
+          "According to the creative team, nearly 90 percent of the final cut relies on VFX to visually articulate the supernatural elements and grand fantasy landscapes."
+        ]
+      },
+      {
+        "h": "An Ambitious Multi-Genre Experiment",
+        "p": [
+          "Helmed by director Karthik Varma Dandu, the project serves as a bold genre-bending experiment that merges fantasy spectacle, treasure-hunting lore, horror, and mythological mystery.",
+          "For the lead actor, this venture represents a significant step away from conventional roles, placing him squarely in a massive mythological adventure format."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's upcoming mythological thriller Vrushakarma is generating considerable excitement ahead of its December 4, 2026 release. Directed by Karthik Varma Dandu, the film blends supernatural elements, extensive VFX, and lavish physical sets to tell a unique story about an archaeologist facing a 5,000-year-old mystery."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma releases on December 4, 2026",
+      "Naga Chaitanya plays Arjun and Vrushakarma",
+      "The film has a runtime of approximately 165 minutes",
+      "Nearly 90 percent of the film features VFX",
+      "The Brahmagiri cave set spans approximately seven acres and was excavated to a depth of around 40 feet",
+      "Director Karthik Varma Dandu helms the project"
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Karthik Varma Dandu",
+        "Arjun",
+        "Vrushakarma"
+      ],
+      "titles": [
+        "Vrushakarma"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma",
+      "Naga Chaitanya",
+      "Vrushakarma release date",
+      "Karthik Varma Dandu"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/naga-chaitanya-s-vrushakarma-generates-buzz-ahead-of-release1796024129.jpg",
+        "caption": "Naga Chaitanya's Vrushakarma Generates Massive Anticipation Before Theatrical Debut",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-30T13:16:31+05:30"
+  },
+  "1qdiwl9": {
+    "id": "1qdiwl9",
+    "type": "news",
+    "headline": "The Extraordinary Life, Literary Triumph, and Tragic Fall of Oscar Wilde",
+    "dek": "Explore the formative years, meteoric literary rise, sensational downfall, and enduring legacy of one of the greatest playwrights of the Victorian era.",
+    "body": [
+      {
+        "h": "Early Life and Academic Brilliance",
+        "p": [
+          "Oscar Fingal O’Flahertie Wills Wilde was born on October 16, 1854, in Dublin, Ireland, into a cultured and intellectual household. His father, Sir William Robert Wills Wilde, earned renown as an eye-ear surgeon and author, while his mother, Jane Francesca Agnes Wilde, wrote nationalist poetry under the pseudonym 'Speranza'. Growing up alongside his siblings, young Oscar received early tutoring at home from a German governess and a French nurse, laying the groundwork for his multilingual abilities.",
+          "He later attended Portora Royal School in Enniskillen before earning a scholarship to Trinity College, Dublin, where his academic prowess in classics quickly shone. Under the mentorship of figures like John P. Mahaffy, Wilde secured top honors, including the Foundation Scholarship and the Berkeley Gold Medal. He subsequently entered Magdalen College, Oxford, where teachers such as John Ruskin and Walter Pater deeply influenced his developing philosophy on art."
+        ]
+      },
+      {
+        "h": "Embracing the Aesthetic Movement",
+        "p": [
+          "During his time at Oxford, Wilde became an ardent devotee of aestheticism, the artistic philosophy advocating that art must be practiced solely for its own sake rather than serving moral or political ends. He cultivated a flamboyant public persona, famously wearing his hair long, decorating his rooms with peacock feathers and lilies, and openly rejecting conventional masculine sports.",
+          "His poetic talents also flourished during this period, culminating in 1878 when he won the prestigious Newdigate Prize for his long poem 'Ravenna'. Graduating with a double first in his B.A., he stood poised to take the cultural capitals of the British Empire by storm with his wit and distinct artistic sensibilities."
+        ]
+      },
+      {
+        "h": "Relocation to London and North American Lecture Tour",
+        "p": [
+          "Following the death of his father and the subsequent sale of the family home, Wilde relocated to London. Although early efforts to secure an academic post in classics proved unsuccessful, he published his first poetry collection, 'Poems', in 1881. This initial volume established him as an upcoming talent within literary circles.",
+          "Later that year, he embarked on an extensive lecture tour across the United States and Canada organized by Richard D'Oyly Carte. Originally scheduled for four months, the highly successful tour stretched to nearly a year, during which Wilde delivered roughly 140 lectures on aestheticism, mingled with prominent American figures, and lectured miners in Colorado alongside high society elites in New York and Boston."
+        ]
+      },
+      {
+        "h": "Literary Success and Journalistic Endeavors",
+        "p": [
+          "Upon returning to Great Britain, Wilde continued lecturing and completed his play 'The Duchess of Padua' during a brief stay in Paris. By 1887, he took on the role of editor for 'Lady's World', successfully revitalizing the women's fashion magazine by introducing broader discussions on art, literature, and modern social life.",
+          "His creative output accelerated significantly during this phase. In 1888, he published 'The Happy Prince and Other Tales', followed by his sole novel, 'The Picture of Dorian Gray', in 1890. Despite facing initial criticism for its perceived decadence, the novel solidified his controversial literary prominence alongside essays like 'The Soul of Man under Socialism' and story collections like 'Lord Arthur Savile's Crime and Other Stories'."
+        ]
+      },
+      {
+        "h": "Masterpieces of Comedy and Satire",
+        "p": [
+          "Wilde achieved his greatest theatrical triumphs by satirizing the hypocrisies of upper-class Victorian society. Plays such as 'Lady Windermere's Fan', 'A Woman of No Importance', and 'An Ideal Husband' captivated audiences with their sparkling wit, intricate plots exploring blackmail and social conformity, and brilliant dialogue.",
+          "His final and most celebrated play, 'The Importance of Being Earnest', premiered on February 14, 1895, at the St James's Theatre in London. This farcical comedy, centered on protagonists maintaining double identities, became an enduring classic that has been revived countless times on stage and adapted into films."
+        ]
+      },
+      {
+        "h": "Marriage, Downfall, and Final Years",
+        "p": [
+          "In May 1884, Wilde married Constance Lloyd, the daughter of a wealthy Queen's Counsel, with whom he had two sons, Cyril and Vyvyan. However, his personal life fractured dramatically when his homosexual relationships came to public light, leading to a sensational trial and a sentence of two years of rigorous imprisonment.",
+          "Upon his release from prison, a broken Wilde traveled to France, where he spent his final years in impoverished isolation, estranged from his family and shunned by former acquaintances. He passed away from meningitis in Paris at the age of forty-six, leaving behind a complex literary legacy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This biographical overview details the extraordinary life of celebrated Victorian playwright and author Oscar Wilde, tracing his journey from an intellectual upbringing in Dublin to his academic triumphs at Oxford. The article highlights his rise as a leading voice of the aesthetic movement, his successful literary career in London and America, and his tragic imprisonment and final years in Paris."
+        ]
+      }
+    ],
+    "facts": [
+      "Oscar Wilde was born on October 16, 1854, in Dublin, Ireland.",
+      "He died on November 30, 1900, in Paris, France, at the age of forty-six from meningitis.",
+      "His father was Sir William Robert Wills Wilde, and his mother was Jane Francesca Agnes Wilde.",
+      "He married Constance Lloyd on May 29, 1884, and they had two sons, Cyril and Vyvyan.",
+      "'The Importance of Being Earnest' premiered on February 14, 1895, at the St James's Theatre, London."
+    ],
+    "entities": {
+      "people": [
+        "Oscar Wilde",
+        "Sir William Robert Wills Wilde",
+        "Jane Francesca Agnes Wilde",
+        "Constance Lloyd",
+        "Cyril",
+        "Vyvyan",
+        "John P. Mahaffy",
+        "John Ruskin",
+        "Walter Pater",
+        "Richard D'Oyly Carte"
+      ],
+      "titles": [
+        "Poems",
+        "Ravenna",
+        "The Duchess of Padua",
+        "The Happy Prince and Other Tales",
+        "The Decay of Lying",
+        "The Picture of Dorian Gray",
+        "Intentions",
+        "The Soul of Man under Socialism",
+        "Lord Arthur Savile's Crime and Other Stories",
+        "A House of Pomegranates",
+        "Salome",
+        "Lady Windermere's Fan",
+        "A Woman of No Importance",
+        "An Ideal Husband",
+        "The Importance of Being Earnest"
+      ]
+    },
+    "keywords": [
+      "Oscar Wilde",
+      "The Importance of Being Earnest",
+      "The Picture of Dorian Gray",
+      "Oscar Wilde biography"
+    ],
+    "images": [
+      {
+        "url": "https://www.thefamouspeople.com/profiles/images/og-oscar-wilde-63.jpg",
+        "caption": "The Extraordinary Life, Literary Triumph, and Tragic Fall of Oscar Wilde",
+        "source": "The Famous People"
+      }
+    ],
+    "published": "2026-11-30T11:52:06Z"
   }
 };

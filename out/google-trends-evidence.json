@@ -1,8 +1,876 @@
 {
  "source": "google-rss",
- "checked_at": "2026-11-30T10:05:39.217142Z",
+ "checked_at": "2026-11-30T11:56:38.082208Z",
  "status": "ok",
  "items": [
+  {
+   "q": "погода",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Антициклон вернет в Петербург морозы после недолгой оттепели",
+     "url": "https://www.rosbalt.ru/news/2026-11-30/antitsiklon-vernet-v-peterburg-morozy-posle-nedolgoy-ottepeli-5745017"
+    },
+    {
+     "title": "Осень прощается с Петербургом без слёз",
+     "url": "https://www.fontanka.ru/2026/11/30/76799214/"
+    },
+    {
+     "title": "Синоптик Колесов предупредил: Петербург попадет в плен температурных качелей",
+     "url": "https://gorodovoy.ru/news/sinoptik-kolesov-predupredil-peterburg-popadet-v-plen-temperaturnyh-kacheley_id915403_a194_c5_dp261130"
+    }
+   ]
+  },
+  {
+   "q": "colin farrell",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Colin Farrell Reflects on His Sobriety Journey and How His Son Changed His Life: ‘I Made James My Higher Power’",
+     "url": "https://people.com/colin-farrell-reflects-on-his-sobriety-journey-and-how-his-son-changed-his-life-i-made-james-my-higher-power-12263907"
+    },
+    {
+     "title": "The Slightest Touch review – running marathons in Colin Farrell and Emma Fogarty’s odd-couple friendship",
+     "url": "https://www.theguardian.com/film/2026/nov/25/the-slightest-touch-review-warm-story-of-colin-farrell-and-emma-fogartys-odd-couple-friendship"
+    },
+    {
+     "title": "She wasn't expected to survive infancy. Now she's changing lives with Colin Farrell",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/26/emma-fogarty-colin-farrell-the-slightest-touch-hbo-documentary/92848564007/"
+    }
+   ]
+  },
+  {
+   "q": "weather",
+   "traffic": "100000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Cooler temps with rain moving out: Cleveland weather forecast for Nov. 30, 2026",
+     "url": "https://www.wkyc.com/video/weather/forecast/cooler-temps-with-rain-moving-out-cleveland-weather-forecast-for-nov-30-2026/95-d016c12f-226b-4ba2-b7e3-7e50579aec3d"
+    },
+    {
+     "title": "FIRST ALERT 7 Forecast for Monday, November 30th",
+     "url": "https://www.firstalert7.com/2026/11/30/first-alert-7-forecast-monday-november-30th/"
+    },
+    {
+     "title": "First Coast News Weather: Monday, November 30, 2026",
+     "url": "https://www.firstcoastnews.com/video/news/first-coast-news-weather-monday-november-30-2026/77-bb7a2270-f012-46d2-b9d8-e4783dbeaee6"
+    }
+   ]
+  },
+  {
+   "q": "clima",
+   "traffic": "20000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Pronóstico del clima en Miami para este lunes 30 de noviembre",
+     "url": "https://laopinion.com/2026/11/30/pronostico-del-clima-en-miami-para-este-lunes-30-de-noviembre/"
+    },
+    {
+     "title": "Miami sigue con cielo cubierto y temperaturas frescas",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47426_miami-sigue-con-cielo-cubierto-y-temperaturas-frescas.htm"
+    },
+    {
+     "title": "Pronóstico del tiempo en Miami, Florida",
+     "url": "https://www.telemundo51.com/video/el-tiempo/el-tiempo-pronostico/pronostico-del-tiempo-en-miami-florida-2320/2853624/"
+    }
+   ]
+  },
+  {
+   "q": "weather nyc",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Video: Rain, wind gusts ahead for early Monday",
+     "url": "https://www.wmur.com/article/wmur-weather-videocast-evening-1129/74558209"
+    },
+    {
+     "title": "Strong winds, colder temperatures follow Monday rain in Maine",
+     "url": "https://wgme.com/news/local/strong-winds-colder-temperatures-follow-monday-rain-in-maine"
+    },
+    {
+     "title": "Impact period starts Sunday night in the Susquehanna Valley",
+     "url": "https://www.wgal.com/article/impact-period-starts-sunday-night-in-the-susquehanna-valley/74556438"
+    }
+   ]
+  },
+  {
+   "q": "dunkin free coffee nov 30",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Dunkin’ Donuts Is Giving Away 1 Million Free Coffees on November 30—Here’s How to Claim Yours",
+     "url": "https://parade.com/news/dunkin-donuts-giving-away-1-million-free-coffees-november-30-heres-how-claim-yours"
+    },
+    {
+     "title": "Dunkin’ foundation donates $35K to aid Augusta kids facing hunger, illness",
+     "url": "https://www.wrdw.com/2026/11/24/dunkin-foundation-donates-35k-aid-augusta-kids-facing-hunger-illness/"
+    },
+    {
+     "title": "Dunkin' Is Giving Out Coffee On Giving Tuesday...For Free In CNY",
+     "url": "https://www.newsbreak.com/lite-98-7-520881/5019630500424-dunkin-is-giving-out-coffee-on-giving-tuesday-for-free-in-cny"
+    }
+   ]
+  },
+  {
+   "q": "nifty 50",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "India's Nifty 50 turns positive for 2026 after best month in over six years",
+     "url": "https://www.reuters.com/world/india/indian-shares-may-open-higher-markets-head-best-month-six-years-2026-11-30/"
+    },
+    {
+     "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999"
+    },
+    {
+     "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-bse-sensex-jumps-over-1300-points-nifty50-tops-25950-key-reasons-behind-rally/articleshow/136287578.cms"
+    }
+   ]
+  },
+  {
+   "q": "bowl projections after week 13",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "College Football Playoff top 12 projection after Week 13",
+     "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp"
+    },
+    {
+     "title": "College Football Playoff rankings predictions: Bracket, top 25 projections for Week 14 conference championship week",
+     "url": "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket"
+    },
+    {
+     "title": "College Football Playoff bracket predictions: Iowa in, Alabama out and an Indiana-UCLA play-in",
+     "url": "https://www.nytimes.com/athletic/7820427/2026/11/29/college-football-playoff-bracket-predictions-iowa-alabama/"
+    }
+   ]
+  },
+  {
+   "q": "irs",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Trump is using the IRS as a weapon in his relentless war on DEI",
+     "url": "https://thehill.com/opinion/education/6243177-trump-irs-dei-crackdown/"
+    },
+    {
+     "title": "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000",
+     "url": "https://finance.yahoo.com/economy/policy/articles/irs-rules-2027-let-keep-113500425.html"
+    },
+    {
+     "title": "Vanguard breaks down 401(k) tax change; Schwab, Fidelity flag paycheck hit",
+     "url": "https://www.thestreet.com/retirement/vanguard-breaks-down-401k-tax-change-schwab-fidelity-flag-paycheck-hit"
+    }
+   ]
+  },
+  {
+   "q": "météo",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-11-30T11:20:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Une perturbation et une baisse du mercure: à quelle météo faut-il s'attendre pour cette semaine?",
+     "url": "https://www.bfmtv.com/meteo/une-perturbation-et-une-baisse-du-mercure-a-quelle-meteo-faut-il-s-attendre-pour-cette-semaine_AV-202611300341.html"
+    },
+    {
+     "title": "Météo demain : l'hiver météorologique débute sous une grisaille tenace",
+     "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-11-30/meteo-demain-l-hiver-meteorologique-debute-sous-une-grisaille-tenace-94734"
+    },
+    {
+     "title": "Brouillards denses à Tours et en Indre-et-Loire. Quelles sont les prévisions de Météo France dans les prochains jours ?",
+     "url": "https://actu.fr/centre-val-de-loire/tours_37261/brouillards-denses-a-tours-et-en-indre-et-loire-quelles-sont-les-previsions-de-meteo-france-dans-les-prochains-jours_65115693.html"
+    }
+   ]
+  },
+  {
+   "q": "delhi vs baroda",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:20:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "BRD vs DEL, 4th Match, Super League, Group A, Syed Mushtaq Ali Trophy Elite 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/165363/brd-vs-del-4th-match-super-league-group-a-syed-mushtaq-ali-trophy-elite-2026"
+    },
+    {
+     "title": "Baroda vs Delhi, Match 116, 30 Nov 2026 | Syed Mushtaq Ali Trophy Elite 2026/27 | Match Centre",
+     "url": "https://www.bcci.tv/matches/9bfcd718-f798-41be-aef7-dd248566aa29/baroda-vs-delhi"
+    },
+    {
+     "title": "Syed Mushtaq Ali Trophy Super League 2026-27 LIVE: Baroda removes Arya, Dhull against Delhi, Andhra wins by four wickets against Mumbai",
+     "url": "https://sportstar.thehindu.com/cricket/domestic/syed-mushtaq-ali-trophy-2026-super-league-live-score-mumbai-andhra-baroda-delhi/article71760122.ece"
+    }
+   ]
+  },
+  {
+   "q": "nifty 50",
+   "traffic": "20000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-bse-sensex-jumps-over-1300-points-nifty50-tops-25950-key-reasons-behind-rally/articleshow/136287578.cms"
+    },
+    {
+     "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999"
+    },
+    {
+     "title": "Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance",
+     "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-november-tata-shares-oil-price-12394553"
+    }
+   ]
+  },
+  {
+   "q": "पासबुक",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "EPFO: वेबसाइट क्रैश की टेंशन खत्म! WhatsApp पर डाउनलोड करें पासबुक, चेक करें बैलेंस और देखें 5 ट्रांजैक्शन; आसान प्रोसेस",
+     "url": "https://www.jagran.com/business/personal-finance-epfo-whatsapp-download-pf-passbook-check-balance-easily-40453109.html"
+    },
+    {
+     "title": "NPS स्टेटस और डॉक्यूमेंट का डिजिलॉकर से एक्सेस करने की प्रक्रिया",
+     "url": "https://hindi.economictimes.com/wealth/bachat/process-for-accessing-nps-status-adocuments-via-digilocker/articleshow/136268230.cms"
+    },
+    {
+     "title": "PF Balance Check: WhatsApp से चेक करें PF बैलेंस, जानें तरीका",
+     "url": "https://www.prabhatkhabar.com/technology/pf-balance-check-online-whatsapp-epfo-passbook-step-by-step-guide"
+    }
+   ]
+  },
+  {
+   "q": "માર્કો જેન્સેન",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Big blow before IPL 2027 Punjab Kings 7 crore player suddenly retires",
+     "url": "https://sandesh.com/cricket/news/big-blow-before-ipl-2027-punjab-kings-7-crore-player-suddenly-retires"
+    }
+   ]
+  },
+  {
+   "q": "shutterstock",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Form 4 Shutterstock: Michael N. Thompson Jr (Director) For: 8 September",
+     "url": "https://in.investing.com/news/stock-market-news/form-4-shutterstock-michael-n-thompson-jr-director-for-8-september-93CH-5729744"
+    },
+    {
+     "title": "Shutterstock founder Jon Oringer and his wife bought a ski-in townhome in Aspen for $25.5 million in 2021",
+     "url": "https://timesofindia.indiatimes.com/real-estate/news/shutterstock-founder-jon-oringer-and-his-wife-bought-a-ski-in-townhome-in-aspen-for-25-5-million-in-2021-and-renovated-it-the-following-year-five-years-later-the-colorado-property-has-sold-for-40-million/articleshow/136283031.cms"
+    },
+    {
+     "title": "Shutterstock Founder Sells Ski-In Aspen Townhome for $40 Million",
+     "url": "https://www.mansionglobal.com/articles/shutterstock-founder-sells-ski-in-aspen-townhome-for-40-million-92552205"
+    }
+   ]
+  },
+  {
+   "q": "bhagyathara lottery result today",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Kerala lottery Samrudhi SM-83 result today 29/11/2026: ₹1 cr first prize for MD 870197 | Check complete list",
+     "url": "https://www.onmanorama.com/news/kerala/2026/11/29/samrudhi-sm-83-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
+    },
+    {
+     "title": "Kerala Lottery results Dhanalekshmi DL-79 weekly lottery Wednesday (November 25, 2026) winner list and how to claim prizes",
+     "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/11/25/kerala-lottery-result-dhanalekshmi-dl-weekly-list-of-winners-claim-prizes-every-wednesday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html"
+    },
+    {
+     "title": "Kerala Lottery Bhagyathara BT-82 result: Ticket number BY 923487 won the Rs 1 crore first prize",
+     "url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-bhagyathara-bt-82-result-live-today-november-30-2026-x1vbt7kg"
+    }
+   ]
+  },
+  {
+   "q": "मार्को जानसेन",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T10:50:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "आईपीएल में पंजाब किंग्स को झटका, ऑलराउंडर मार्को जसेन ने लिया संन्यास",
+     "url": "https://www.aajtak.in/india/news/video/preity-zintas-punjab-kings-suffers-blow-as-marco-jansen-retires-from-ipl-ytvd-2710425-2026-11-30"
+    },
+    {
+     "title": "मार्को यानसेन का बड़ा फैसला, IPL से लिया संन्यास; हैरान करने वाली है वजह",
+     "url": "https://www.jagran.com/cricket/headlines-marco-jansen-announced-retirement-from-ipl-to-prioritise-well-being-40453176.html"
+    },
+    {
+     "title": "आईपीएल 2027 से पहले अचानक खिलाड़ी ने कर दिया रिटायरमेंट का ऐलान, तीन टीमों के लिए खेला टूर्नामेंट",
+     "url": "https://www.indiatv.in/sports/cricket/marco-jansen-announces-retirement-from-ipl-with-immediate-effect-2026-11-30-1257217"
+    }
+   ]
+  },
+  {
+   "q": "jagdambika pal",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T10:50:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "हमने CM बनवाया आपको... जगदंबिका पाल ने ऐसा क्या कहा कि सपा सांसद को बोलनी पड़ी ये बात",
+     "url": "https://www.abplive.com/states/up-uk/up-politics-what-did-jagdambika-pal-say-in-lok-sabha-that-lalji-verma-make-cm-remark-3221367"
+    },
+    {
+     "title": "શશિ થરૂર બોલ્યા- સાંસદોની સંખ્યા નહીં, તેમની ક્ષમતા વધારો: સુપ્રિયા સુલેએ રાહુલ અને પ્રિયંકા ગાંધી સાથે કરી...",
+     "url": "https://www.divyabhaskar.co.in/national/news/parliament-special-session-delimitation-bill-narendra-modi-seats-hike-139840201.html"
+    },
+    {
+     "title": "LIVE Delimitation Bill LIVE: સીમાંકન બિલ મુદ્દે અમિત શાહે સ્ટાલિન, શરદ પવાર અને YSRCPને કહ્યું થેન્ક્યુ..",
+     "url": "https://sandesh.com/business/news/delimitation-bill-live--amit-shah-pm-narendra-modi-sharad-pawar-dmk-mk-stalin-rahul-gandhi-parliament-delimitation-bill-women-reservation-bill-loksabha-om-birla-all-polirical-news-in-gujarati"
+    }
+   ]
+  },
+  {
+   "q": "david khamthin arunachal pradesh",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T10:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Arunachal’s Popular Comedy Creator David Khamthin Passes Away",
+     "url": "https://northeasttoday.in/northeast/arunachal-pradesh/arunachals-popular-comedy-creator-david-khamthin-passes-away/"
+    },
+    {
+     "title": "David Khamthin of Arunachal Passes Away in Delhi",
+     "url": "https://northeastlivetv.com/topnews/social-media-influencer-david-khamthin-of-arunachal-passes-away-in-delhi/"
+    }
+   ]
+  },
+  {
+   "q": "kashmir",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-11-30T10:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Why newly carved Anantnag Lok Sabha, Padder–Nagseni Assembly in J&K are eye-openers ahead of delimitation",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/why-newly-carved-anantnag-lok-sabha-paddernagseni-assembly-in-jk-are-eye-openers-ahead-of-delimitation/article71757847.ece"
+    },
+    {
+     "title": "Gerrymandering: Why J&K Is Cited As An Example To Oppose Delimitation Bill",
+     "url": "https://www.ndtv.com/india-news/gerrymandering-why-j-k-is-cited-as-an-example-to-oppose-delimitation-bill-12396307"
+    },
+    {
+     "title": "Tariq Karra accuses BJP of trying to alter India's territorial map, says Opposition united against bill",
+     "url": "https://risingkashmir.com/jammu-and-kashmir/tariqkarrabjpoppositionbill-12852916"
+    }
+   ]
+  },
+  {
+   "q": "john swinney scottish energy payment",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T11:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Some Scots in higher council tax bands to get £100 energy payment",
+     "url": "https://www.bbc.com/news/articles/cvrlg20ynn38o"
+    },
+    {
+     "title": "How and when 20 million households in England will get £100 energy payment",
+     "url": "https://news.sky.com/story/how-and-when-20-million-households-in-england-will-get-100-energy-payment-13616561"
+    },
+    {
+     "title": "Cost of living help worth up to £560 this winter - full list of payments and eligibility",
+     "url": "https://www.manchestereveningnews.co.uk/news/cost-of-living/cost-living-help-worth-up-34970231"
+    }
+   ]
+  },
+  {
+   "q": "gta 6 update 1.003",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T11:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained",
+     "url": "https://insider-gaming.com/gta-6-patch-notes-today-update/"
+    },
+    {
+     "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+     "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
+    },
+    {
+     "title": "GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes",
+     "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+    }
+   ]
+  },
+  {
+   "q": "rover",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T11:00:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "JAXA’s LUPEX Rover Crawls Toward Moon Ice That Could Fuel Future Rockets",
+     "url": "https://www.techeblog.com/jaxa-lupex-mission-rover-prototype/"
+    },
+    {
+     "title": "JAXA Unveils Chandrayaan-5 Rover Prototype Ahead of India-Japan Lunar Mission",
+     "url": "https://boldnewsonline.com/jaxa-unveils-chandrayaan-5-rover-prototype-ahead-of-india-japan-lunar-mission/"
+    },
+    {
+     "title": "JAXA Unveils Test Run of Lunar Rover, Set for H3 Launch in Summer 2028",
+     "url": "https://finance.biggo.com/news/2a74f3c7-9ad6-40f8-a49f-2bbaa186b1c8"
+    }
+   ]
+  },
+  {
+   "q": "nifty 50",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T11:00:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999"
+    },
+    {
+     "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-bse-sensex-jumps-over-1300-points-nifty50-tops-25950-key-reasons-behind-rally/articleshow/136287578.cms"
+    },
+    {
+     "title": "India's Nifty 50 turns positive for 2026 after best month in over six years",
+     "url": "https://www.reuters.com/world/india/indian-shares-may-open-higher-markets-head-best-month-six-years-2026-11-30/"
+    }
+   ]
+  },
+  {
+   "q": "louise redknapp",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T10:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Pop royalty Louise Redknapp headds back on tour",
+     "url": "https://www.itv.com/thismorning/articles/pop-royalty-louise-redknapp-headds-back-on-tour"
+    },
+    {
+     "title": "Louise Redknapp on This Morning: Age, Marital status and 2027 tour",
+     "url": "https://wheretowatch.tv/music-news/louise-redknapp-this-morning-age-partner-new-album-2027-tour/30/11/"
+    },
+    {
+     "title": "Louise Redknapp Announces 2027 UK Tour and New Album",
+     "url": "https://cwibc.co.id/en/louise-redknapp-2027-uk-tour"
+    }
+   ]
+  },
+  {
+   "q": "celtic football",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T10:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Haissem Hassan removes Celtic mentions from social media - Scottish gossip",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo"
+    },
+    {
+     "title": "Haissem Hassan deletes all Celtic content on Instagram after Hearts call",
+     "url": "https://www.67hailhail.com/news/haissem-hassan-does-a-garnacho-after-being-left-out-by-celtic-for-hearts-defeat/"
+    },
+    {
+     "title": "Celtic's next transfer? Martin O'Neill issues official response to January speculation",
+     "url": "https://www.footballtransfers.com/en/transfer-news/gb-sct-premier-league/2026/11/celtic-transfer-news-martin-oneill-haissem-hassan-january-speculation"
+    }
+   ]
+  },
+  {
+   "q": "lacey turner strictly come dancing",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T10:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Lacey and Vito’s playful instant Rumba",
+     "url": "https://www.bbc.co.uk/videos/c6x2e72lpdngo"
+    },
+    {
+     "title": "Strictly fans celebrate Lacey Turner’s chaotic dance challenge: ‘Funnier than most comedy programmes’",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/strictly-lacey-turner-instant-dance-challenge-wardrobe-malfunction-b3093686.html"
+    },
+    {
+     "title": "Lacey Turner’s disaster changed the course of Strictly Come Dancing",
+     "url": "https://metro.co.uk/2026/11/29/lacey-turners-disaster-changed-course-strictly-come-dancing-29826703/"
+    }
+   ]
+  },
+  {
+   "q": "nations championship debut year analysis",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T10:00:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Nations Championship: After France beat Springboks, how did tournament fare in debut year?",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o"
+    },
+    {
+     "title": "Nations Championship was brilliant – but finals weekend needs rethink",
+     "url": "https://www.telegraph.co.uk/rugby-union/2026/11/30/nations-championship-was-brilliant-until-finals-weekend/"
+    },
+    {
+     "title": "A truly global rugby game",
+     "url": "https://www.economist.com/the-world-in-brief/2026/11/29/8080e6f4-ce81-4172-b0cf-dda1344efc18"
+    }
+   ]
+  },
+  {
+   "q": "jude bellingham red card real madrid",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T09:50:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "'100% sure there was contact' - Bellingham denies diving",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o"
+    },
+    {
+     "title": "Defeat at the Bernabéu",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-alaves-j14-liga-28-11-2026"
+    },
+    {
+     "title": "Jude Bellingham sent off for diving during Real Madrid defeat!",
+     "url": "https://www.skysports.com/football/video/13617850/jude-bellingham-sent-off-for-diving-during-real-madrid-defeat"
+    }
+   ]
+  },
+  {
+   "q": "neil robertson",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-11-30T09:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Neil Robertson urges Liam Highfield to ‘rein in’ slow play after ‘line is crossed’",
+     "url": "https://www.livesnooker.com/major-ranking-events/uk-championship-snooker/neil-robertson-liam-highfield-line-is-crossed/"
+    },
+    {
+     "title": "Neil Robertson: ‘It’s not cheating, but it crosses the line’",
+     "url": "https://snookerhq.com/2026/11/30/neil-robertson-liam-highfield-cheating-slow-play/"
+    },
+    {
+     "title": "Liam Highfield Rejects Criticism Over Slow Snooker Play",
+     "url": "https://demokratis.co.id/en/highfield-rejects-slow-play-criticism"
+    }
+   ]
+  },
+  {
+   "q": "gta6 update",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T11:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update",
+     "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+    },
+    {
+     "title": "Sony India has declared Grand Theft Auto 6 a buggy game for some PlayStation 5 owners.",
+     "url": "https://en.gamegpu.com/news/igry/podrazdelenie-sony-india-priznalo-igru-grand-theft-auto-6-neispravnoj-dlya-chasti-vladeltsev-playstation-5"
+    },
+    {
+     "title": "GTA 6 players become eligible for refund on PlayStation 5 following 'blackout' error code",
+     "url": "https://www.gamingbible.com/news/gta-6-refunded-on-playstation-5-following-blackout-095385-20261130"
+    }
+   ]
+  },
+  {
+   "q": "childcare",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Voters agreed to pay more taxes to fund childcare. Can elected leaders deliver, too?",
+     "url": "https://apnews.com/article/election-free-childcare-preschool-taxes-81176df30624c6c30a72dd7376c1ae10"
+    },
+    {
+     "title": "The Child Care Election",
+     "url": "https://washingtonmonthly.com/2026/11/24/child-care-election/"
+    },
+    {
+     "title": "Voters agreed to pay more taxes to fund childcare. Can elected leaders deliver, too?",
+     "url": "https://theaugustapress.com/voters-agreed-to-pay-more-taxes-to-fund-childcare-can-elected-leaders-deliver-too/"
+    }
+   ]
+  },
+  {
+   "q": "world liberty financial",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T11:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Trump’s crypto sinks as billionaire ramps up attack",
+     "url": "https://www.smh.com.au/business/markets/trump-s-crypto-sinks-as-billionaire-ramps-up-attack-20261130-p61i9t.html"
+    },
+    {
+     "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+     "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
+    },
+    {
+     "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+     "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+    }
+   ]
+  },
+  {
+   "q": "trust",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T11:00:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Family trust deadline extended: advisers say wait it out",
+     "url": "https://www.theaustralian.com.au/wealth/personal-finance/federal-government-delays-discretionary-trust-crackdown-until-after-election-amid-industry-pushback/news-story/9da8c009908c2043d1b603c60da0054d"
+    },
+    {
+     "title": "Trust tax delay for construction firms on the cards",
+     "url": "https://www.canberratimes.com.au/story/9400758/trust-tax-delay-for-construction-firms-on-the-cards/"
+    },
+    {
+     "title": "Wealthy families hold off on trust restructures, betting on election",
+     "url": "https://www.afr.com/policy/tax-and-super/election-gamble-accountants-warn-against-rushing-trust-changes-20261128-p61gw3"
+    }
+   ]
+  },
+  {
+   "q": "student visa fee australia",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T10:50:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Government imposes new $1,500 fee for visa applicants in Australia",
+     "url": "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992"
+    },
+    {
+     "title": "Australia hikes student, graduate visa fees again",
+     "url": "https://www.timeshighereducation.com/news/australia-hikes-student-graduate-visa-fees-again"
+    },
+    {
+     "title": "Labor to hit international students with $1500 fee",
+     "url": "https://www.theaustralian.com.au/higher-education/international-students-face-extra-1500-fee-to-apply-for-visas-onshore-under-labor-plan/news-story/6f39fb1e374aff391ccdbd38dd0c52f2"
+    }
+   ]
+  },
+  {
+   "q": "gta 6 update",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T10:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "GTA 6 Update 1.003.000 Is Live Today – November 30 Patch Notes",
+     "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+    },
+    {
+     "title": "Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained",
+     "url": "https://insider-gaming.com/gta-6-patch-notes-today-update/"
+    },
+    {
+     "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+     "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
+    }
+   ]
+  },
+  {
+   "q": "cfmeu royal commission",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T10:20:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Jacinta Allan was warned CFMEU traffic contracts could cost taxpayers hundreds of millions more, Big Build inquiry hears",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/jacinta-allan-warned-cfmeu-traffic-contracts-could-cost-taxpayers-hundreds-of-millions-more-big-build-inquiry-hears-ntwnfb"
+    },
+    {
+     "title": "Wilson vows to broaden Big Build royal commission on first day as premier",
+     "url": "https://www.theage.com.au/politics/victoria/wilson-vows-to-broaden-big-build-royal-commission-on-first-day-as-premier-20261130-p61ihm.html"
+    },
+    {
+     "title": "Allan warned CFMEU takeover of civil had ‘blown the budget’",
+     "url": "https://www.afr.com/work-and-careers/workplace/allan-warned-cfmeu-takeover-of-civil-had-blown-the-budget-20261130-p61icr"
+    }
+   ]
+  },
+  {
+   "q": "darwin military museum logbook stolen",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T10:10:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'Irreplaceable': Theft of WWII Spitfire pilot's logbook condemned by son",
+     "url": "https://www.abc.net.au/news/2026-11-30/wwii-pilot-logbook-stolen-from-darwin-military-museum/107443612"
+    },
+    {
+     "title": "‘Significant’ WWII item stolen from Darwin Military Museum",
+     "url": "https://www.ntnews.com.au/news/spitfire-log-book-stolen-from-darwin-military-museum/news-story/501e3c954c63f31b168f0cdf57408049"
+    },
+    {
+     "title": "WWII Pilot’s Logbook Stolen From Darwin Museum",
+     "url": "https://ozarab.media/wwii-pilots-logbook-stolen-from-darwin-museum/"
+    }
+   ]
+  },
+  {
+   "q": "wedding cake rock",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T09:40:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Crime scene at Wedding Cake Rock after woman found dead",
+     "url": "https://www.nine.com.au/australia-news/nsw/wedding-cake-rock-crime-scene-police-investigation-royal-national-park-death-20261130-p61il0.html"
+    },
+    {
+     "title": "Murder investigation after woman pulled from water near Wedding Cake Rock in Royal National Park near Sydney",
+     "url": "https://7news.com.au/news/woman-dies-after-being-pulled-from-water-near-wedding-cake-rock-in-royal-national-park-near-sydney-c-23232376"
+    },
+    {
+     "title": "Woman found dead at iconic tourist spot",
+     "url": "https://www.heraldsun.com.au/news/breaking-news/woman-dies-after-being-pulled-from-the-water-near-sydneys-wedding-cake-rock/news-story/445417bbb167b9aee61679f68d4d411c"
+    }
+   ]
+  },
+  {
+   "q": "marco jansen",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-11-30T09:30:00Z",
+   "observed_at": "2026-11-30T11:56:38.082208Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Marco Jansen retires from IPL with 'immediate effect'",
+     "url": "https://www.cricinfo.com/story/south-africa-allrounder-marco-jansen-retires-from-ipl-with-immediate-effect-1564729"
+    },
+    {
+     "title": "World No.1 gives up $1.1m AND future riches with big 'retirement' reveal... at age 26",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-marco-jansen-retires-from-ipl/1cwzdlvlrszyd1rg7p3q1mkufg"
+    },
+    {
+     "title": "Marco Jansen 'retires' from IPL to prioritise well-being",
+     "url": "https://www.cricbuzz.com/cricket-news/141111/marco-jansen-retires-from-ipl-to-prioritise-well-being"
+    }
+   ]
+  },
   {
    "q": "youth soccer",
    "traffic": "200+",
@@ -440,50 +1308,6 @@
    ]
   },
   {
-   "q": "jude bellingham red card real madrid",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T09:50:00Z",
-   "observed_at": "2026-11-30T10:05:39.217142Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'100% sure there was contact' - Bellingham denies diving",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o"
-    },
-    {
-     "title": "Defeat at the Bernabéu",
-     "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-alaves-j14-liga-28-11-2026"
-    },
-    {
-     "title": "Real Madrid 1-2 Deportivo Alaves – La Liga result and reaction as Jude Bellingham sent off for diving, with Los Blancos suffering rare home defeat",
-     "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/real-madrid-deportivo-alaves_mtc21891596/live-commentary.shtml"
-    }
-   ]
-  },
-  {
-   "q": "neil robertson",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T09:30:00Z",
-   "observed_at": "2026-11-30T10:05:39.217142Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'I am here to win' - O'Sullivan targets ninth UK title",
-     "url": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o"
-    },
-    {
-     "title": "Lift Off For The Rocket In York",
-     "url": "https://www.wst.tv/news/2026/november/29/lift-off-for-rocket-in-york/"
-    },
-    {
-     "title": "UK Championship snooker: Ronnie O'Sullivan's winning frame against Jack Lisowski",
-     "url": "https://www.bbc.com/sport/snooker/videos/cmd91k83z10wo"
-    }
-   ]
-  },
-  {
    "q": "matt weston",
    "traffic": "100+",
    "geo": "GB",
@@ -678,50 +1502,6 @@
     {
      "title": "Labor to hit international students with $1500 fee",
      "url": "https://www.theaustralian.com.au/higher-education/international-students-face-extra-1500-fee-to-apply-for-visas-onshore-under-labor-plan/news-story/6f39fb1e374aff391ccdbd38dd0c52f2"
-    }
-   ]
-  },
-  {
-   "q": "wedding cake rock",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T09:40:00Z",
-   "observed_at": "2026-11-30T10:05:39.217142Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Woman found dead at iconic tourist spot",
-     "url": "https://www.theaustralian.com.au/breaking-news/woman-dies-after-being-pulled-from-the-water-near-sydneys-wedding-cake-rock/news-story/445417bbb167b9aee61679f68d4d411c"
-    },
-    {
-     "title": "Body found with suspicious injuries in Royal National Park",
-     "url": "https://7news.com.au/video/news/body-found-with-suspicious-injuries-in-royal-national-park-bc-6409028628112"
-    },
-    {
-     "title": "Woman dies after being pulled from water near Wedding Cake Rock in Royal National Park near Sydney",
-     "url": "https://7news.com.au/news/woman-dies-after-being-pulled-from-water-near-wedding-cake-rock-in-royal-national-park-near-sydney-c-23232376"
-    }
-   ]
-  },
-  {
-   "q": "marco jansen",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T09:30:00Z",
-   "observed_at": "2026-11-30T10:05:39.217142Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Marco Jansen retires from IPL with 'immediate effect'",
-     "url": "https://www.cricinfo.com/story/south-africa-allrounder-marco-jansen-retires-from-ipl-with-immediate-effect-1564729"
-    },
-    {
-     "title": "Marco Jansen 'retires' from IPL to prioritise well-being",
-     "url": "https://www.cricbuzz.com/cricket-news/141111/marco-jansen-retires-from-ipl-to-prioritise-well-being"
-    },
-    {
-     "title": "Big loss for IPL, huge gain for SA: Steyn on Jansen's IPL retirement",
-     "url": "https://inshorts.com/en/news/big-loss-for-ipl--huge-gain-for-sa--steyn-on-jansen-s-ipl-retirement-1796030841429"
     }
    ]
   },
@@ -1396,764 +2176,6 @@
     {
      "title": "'Please don't look at my boobs' - Darts host Polly James in bizarre interview",
      "url": "https://www.thesun.co.uk/sport/41197570/polly-james-darts-dirk-van-duijvenbode-interview/"
-    }
-   ]
-  },
-  {
-   "q": "max verstappen qatar grand prix damage",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T07:50:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'It definitely hurt my pace' – Verstappen and Hadjar detail damage caused to Red Bull cars in Qatar GP",
-     "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de"
-    },
-    {
-     "title": "Max Verstappen lays bare Red Bull damage at Qatar GP:“Half my car was full of holes”",
-     "url": "https://www.crash.net/f1/news/1111551/1/max-verstappen-lays-bare-red-bull-damage-qatar-gphalf-my-car-was-full-holes"
-    },
-    {
-     "title": "Verstappen says Hadjar’s gravel spray on first lap left his car “full of holes”",
-     "url": "https://www.racefans.net/2026/11/29/verstappen-says-hadjars-gravel-spray-on-first-lap-left-his-car-full-of-holes/"
-    }
-   ]
-  },
-  {
-   "q": "delimitation bill",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T07:50:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": []
-  },
-  {
-   "q": "david jones qantas partnership ending",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T08:10:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Will not be available’: David Jones halt loyalty program with Qantas",
-     "url": "https://www.smh.com.au/business/companies/will-not-be-available-david-jones-halt-loyalty-program-with-qantas-20261130-p61ij1.html"
-    },
-    {
-     "title": "David Jones receivers drop loyalty program, ending Qantas tie-up",
-     "url": "https://www.afr.com/companies/retail/david-jones-receivers-drop-loyalty-program-ending-qantas-tie-up-20261130-p61idj"
-    },
-    {
-     "title": "‘Will not be available’: David Jones halts loyalty program with Qantas",
-     "url": "https://www.watoday.com.au/business/companies/will-not-be-available-david-jones-halt-loyalty-program-with-qantas-20261130-p61ij1.html"
-    }
-   ]
-  },
-  {
-   "q": "jetstar long haul expansion 787",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T08:10:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Jetstar boss eyes non-stop flights to Europe, California",
-     "url": "https://www.smh.com.au/business/companies/jetstar-boss-eyes-non-stop-flights-to-europe-california-20261130-p61icy.html"
-    },
-    {
-     "title": "‘16hrs’: Jetstar’s massive route overhaul",
-     "url": "https://au.news.yahoo.com/16hrs-jetstar-massive-route-overhaul-035959566.html"
-    },
-    {
-     "title": "Jetstar Considering Non-Stop Perth-To-Europe Flight After Deciding Its Customers Haven't Suffered Enough",
-     "url": "https://www.thebelltowertimes.com/jetstar-considering-non-stop-perth-to-europe-flight-after-deciding-its-customers-havent-suffered-enough/"
-    }
-   ]
-  },
-  {
-   "q": "cricket news",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T07:50:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Nathan Lyon to play on following Test axing",
-     "url": "https://www.abc.net.au/news/2026-11-30/nathan-lyon-australia-test-cricket-new-zealand/107444224"
-    },
-    {
-     "title": "'Naivety' behind Australia's next Test cricketer",
-     "url": "https://www.canberratimes.com.au/story/9400926/naivety-behind-australias-next-test-cricketer/"
-    },
-    {
-     "title": "'Seeking mastery': Workhorse Rocchiccioli's path to Test call-up",
-     "url": "https://www.cricket.com.au/news/4616235/corey-rocchiccioli-path-journey-to-australia-test-call-up-wa-spinner-work-ethic-training-nathan-lyon-university-cricket-club"
-    }
-   ]
-  },
-  {
-   "q": "princess kate three peaks documentary",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T07:40:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Heal with the Princess of Wales review – Meghan and Harry must be absolutely wailing and weeping at this",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/nov/29/heal-with-the-princess-of-wales-review-meghan-harry-must-be-wailing-weeping"
-    },
-    {
-     "title": "Watch 9News Latest Stories - Season 2026 - Princess Kate's moving documentary sheds light on royal's cancer journey",
-     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmx2yjq4r000f0hmxtbr4xd0a"
-    },
-    {
-     "title": "Emotional Kate’s ‘family’ reveal in new vid",
-     "url": "https://kidspot.news.com.au/lifestyle/entertainment/the-princess-of-wales-calls-cancer-battle-a-lonely-road-in-emotional-new-documentary-teaser/news-story/58b618b6028ccd2b49466b42fb6481ce"
-    }
-   ]
-  },
-  {
-   "q": "pedro pascal interview commentary",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T07:20:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
-     "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma"
-    },
-    {
-     "title": "Star breaks down in heartbreaking interview",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/pedro-pascal-breaks-down-in-heartbreaking-interview/news-story/fb6971ecb9ea18391d1589260a2ded58"
-    },
-    {
-     "title": "Pedro Pascal breaks down over family tragedy",
-     "url": "https://www.adelaidenow.com.au/entertainment/celebrity-life/pedro-pascal-breaks-down-over-family-tragedy/video/a0db643606cfb6e1964a4fa1f4f79175"
-    }
-   ]
-  },
-  {
-   "q": "heytea",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T07:20:00Z",
-   "observed_at": "2026-11-30T08:53:36.956244Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Why we can’t stop splurging on ‘little sweet treats’ in a cost of living crisis",
-     "url": "https://www.nine.com.au/lifestyle/food/heytea-little-treat-economy-aussies-snacks-drinks-20261130-p61i8g.html"
-    },
-    {
-     "title": "heytea launches bake lab+",
-     "url": "https://bakingbusiness.com.au/heytea-launches-bake-lab/"
-    },
-    {
-     "title": "Sourdough egg tarts? Find then at Heytea’s new Chatswood Bake Lab+",
-     "url": "https://www.hospitalitymagazine.com.au/sourdough-egg-tarts-find-then-at-heyteas-new-chatswood-bake-lab/"
-    }
-   ]
-  },
-  {
-   "q": "iran news",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
-     "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
-    },
-    {
-     "title": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-    },
-    {
-     "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-     "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces"
-    }
-   ]
-  },
-  {
-   "q": "kenley jansen",
-   "traffic": "2000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Giants adding closer Jansen on free-agent deal (source)",
-     "url": "https://www.mlb.com/news/kenley-jansen-giants-contract"
-    },
-    {
-     "title": "Ex-Tiger Kenley Jansen finds new home. What went wrong in Detroit?",
-     "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/11/30/kenley-jansen-signs-with-giants-after-up-and-down-2026-with-tigers/93014036007/"
-    },
-    {
-     "title": "Giants To Sign Kenley Jansen",
-     "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html"
-    }
-   ]
-  },
-  {
-   "q": "russia news",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
-     "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port"
-    },
-    {
-     "title": "Russia accuses Ukraine of trying to spread war to Mediterranean and Baltic seas after attack on Russian ships in Libya",
-     "url": "https://africa.businessinsider.com/local/markets/russia-accuses-ukraine-of-trying-to-spread-war-to-mediterranean-and-baltic-seas-after/04ewvw1"
-    },
-    {
-     "title": "sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments Archives",
-     "url": "https://tvoneusa.com/tag/sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments/"
-    }
-   ]
-  },
-  {
-   "q": "christchurch weather",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "NZ vs IND, 2nd Test, India tour of New Zealand 2026 - Live Stream",
-     "url": "https://www.cricbuzz.com/live-cricket-stream/161296/nz-vs-ind-2nd-test-india-tour-of-new-zealand-2026"
-    },
-    {
-     "title": "Black Caps on weather watch as India dig in to blunt NZ's chance at victory",
-     "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-new-zealand-on-weather-watch-as-visitors-cling-on-in-hunt-for-test-series-victory/XJTHDFVSB5AUHKR4U7JGUBTRXA/"
-    },
-    {
-     "title": "India bowl in Christchurch; Brar debuts in place of Prasidh",
-     "url": "https://www.cricinfo.com/story/nz-vs-ind-2nd-test-india-bowl-in-christchurch-gurnoor-brar-debuts-in-place-of-prasidh-krishna-1564351"
-    }
-   ]
-  },
-  {
-   "q": "aftershock",
-   "traffic": "10000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:20:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-     "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/"
-    },
-    {
-     "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
-    },
-    {
-     "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-     "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/"
-    }
-   ]
-  },
-  {
-   "q": "pokemon 30th anniversary",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:10:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
-     "url": "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/"
-    },
-    {
-     "title": "Pokémon Day & Night Officially Unveils New Eeveelution Designs",
-     "url": "https://opencritic.com/news/40562/pok-mon-day-night-officially-unveils-new-eeveelution-designs"
-    },
-    {
-     "title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
-     "url": "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/"
-    }
-   ]
-  },
-  {
-   "q": "shane steichen",
-   "traffic": "20000+",
-   "geo": "US",
-   "trending_started_at": "2026-11-30T05:00:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
-     "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense"
-    },
-    {
-     "title": "Booms and Busts: Colts offense shows signs of fantasy football hope in Week 12",
-     "url": "https://sports.yahoo.com/fantasy/article/booms-and-busts-colts-offense-shows-signs-of-fantasy-football-hope-in-week-12-002537516.html"
-    },
-    {
-     "title": "Why Anthony Richardson’s productive return is an indictment of Colts coach Shane Steichen",
-     "url": "https://www.nytimes.com/athletic/7823752/2026/11/29/colts-anthony-richardson-shane-steichen-daniel-jones/"
-    }
-   ]
-  },
-  {
-   "q": "रेलगाड़ी",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Indian Railway: रेलवे का बड़ा फैसला... फरवरी तक ये 20 ट्रेनें रहेंगी कैंसिल, देखें लिस्‍ट",
-     "url": "https://www.aajtak.in/business/utility/story/indian-railways-canceled-20-trains-till-december-2027-list-here-tutd-dskc-2708527-2026-11-28"
-    },
-    {
-     "title": "कोहरे के कारण दो एक्सप्रेस ट्रेनें बंद रहेंगी: नेपालगंज रोड-वाराणसी रूट पर एक दिसंबर से 3 महीने तक नहीं चले...",
-     "url": "https://www.bhaskar.com/local/uttar-pradesh/bahraich/news/nepalganj-road-varanasi-train-cancellation-schedule-winter-fog-update-139840489.html"
-    },
-    {
-     "title": "यात्रीगण कृपया ध्यान दें! दिल्ली-सहारनपुर-शामली रेलमार्ग पर एक दिसंबर से 28 फरवरी तक दो ट्रेनें रहेंगी रद",
-     "url": "https://www.jagran.com/uttar-pradesh/bagpat-delhisaharanpurshamli-trains-suspended-dec-1-feb-28-40452361.html"
-    }
-   ]
-  },
-  {
-   "q": "sensex nifty stock market today",
-   "traffic": "20000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Stock Market LIVE Updates, Sensex Today: Sensex Jumps 1,000 Points Higher, Tata Shares Advance",
-     "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-november-tata-shares-oil-price-12394553"
-    },
-    {
-     "title": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares",
-     "url": "https://www.thehindu.com/business/Industry/stock-markets-rally-in-early-trade-on-strong-foreign-fund-inflows-buying-in-bank-shares/article71759748.ece"
-    },
-    {
-     "title": "Sensex jumps 640 points, Nifty tops 25,780 as bank shares lead rebound",
-     "url": "https://www.nationalheraldindia.com/business/sensex-jumps-640-points-nifty-tops-25780-as-bank-shares-lead-rebound"
-    }
-   ]
-  },
-  {
-   "q": "അവധി",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "കേരളത്തില്‍ മൂന്ന് ദിവസം തുടര്‍ച്ചയായി പ്രവര്‍ത്തിക്കില്ല; അറിയാം ഡിസംബറിലെ ബാങ്ക് അവധികള്‍",
-     "url": "https://www.samakalikamalayalam.com/business-news/december-2026-bank-holidays-banks-to-remain-closed-on-these-dates"
-    },
-    {
-     "title": "ഡിസംബറിൽ ബാങ്കുകൾക്ക് എത്ര ദിവസം അവധി? ക്രിസ്മസ് ഉൾപ്പെടെ പ്രധാന തീയതികൾ അറിയാം | RBI Bank Holidays December 2026: Check State-Wise Holiday List and Kerala Bank Closure Dates",
-     "url": "https://www.malayalamtv9.com/business/rbi-bank-holidays-december-2026-check-state-wise-holiday-list-and-kerala-bank-closure-dates-2252760.html"
-    },
-    {
-     "title": "ജീവകാരുണ്യത്തിന്റെ പത്താം വാർഷികം; യുഎഇ 55-ാമത് ദേശീയദിനത്തിൽ മെഗാ രക്തദാന ക്യാംപുമായി ദുബായ് കെഎംസിസി",
-     "url": "https://www.manoramaonline.com/global-malayali/gulf/2026/11/29/dubai-kmcc-mega-blood-donation-drive-uae-national-day.html"
-    }
-   ]
-  },
-  {
-   "q": "ఘట్టమనేని గౌతమ్",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Gautam Ghattamaneni: ‘ఆదర్శకుటుంబం’పై మహేశ్‌ కుమారుడు గౌతమ్‌ రివ్యూ",
-     "url": "https://www.eenadu.net/telugu-news/movies/mahesh-babus-son-gautam-ghattamaneni-review-on-aadarsha-kutumbam/0201/126218128"
-    },
-    {
-     "title": "ఏఐతో మ్యూజిక్‌ చేశారా..? వెంకటేశ్‌ సినిమాపై గౌతమ్‌ షాకింగ్‌ రివ్యూ..",
-     "url": "https://www.sakshi.com/telugu-news/movies/gautam-ghattamaneni-review-aadarsha-kutumbam-2974181"
-    },
-    {
-     "title": "Gautam Ghattamaneni: 'ఏకే47'పై గౌతమ్ ఘట్టమనేని రివ్యూ.. తమన్ మాత్రం..!",
-     "url": "https://ntvtelugu.com/news/gautam-ghattamaneni-gives-2-star-rating-to-venkateshs-adarsha-kutumbam-comments-on-thaman-bgm-1040255.html"
-    }
-   ]
-  },
-  {
-   "q": "abp ananda live",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "আসনবৃদ্ধি ছাড়াও আসছে আরও তিন বিল, একটি পেশ করবেন শাহ, সোমবার লোকসভার অধিবেশনে কী কী হতে চলেছে",
-     "url": "https://www.anandabazar.com/india/centre-to-introduce-three-bills-in-lok-sabha-on-monday-dgtl/cid/1729830"
-    },
-    {
-     "title": "নাৰী শক্তিৰ সবলীকৰণ আৰু মহিলাৰ প্ৰতিনিধিত্ব বৃদ্ধিৰ দৃঢ় প্ৰতিশ্ৰুতি দোহাৰে প্ৰধানমন্ত্ৰীয়ে",
-     "url": "https://www.pmindia.gov.in/asm/news_updates/%E0%A6%A8%E0%A6%BE%E0%A7%B0%E0%A7%80-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A7%B0-%E0%A6%B8%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%95%E0%A7%B0%E0%A6%A3-%E0%A6%86%E0%A7%B0%E0%A7%81-%E0%A6%AE/"
-    },
-    {
-     "title": "সমর্থনের জন্য কৃতজ্ঞতা, পুনর্বিন্যাস বিলে সমর্থনের জন্য স্ট্যালিনকে ধন্যবাদ শাহর",
-     "url": "https://www.sangbadpratidin.in/india/constitutional-amendment-bill-amit-shah-express-gratitude-for-the-support-provided-by-dmk-leader-m-k-stalin/pid/1451226/"
-    }
-   ]
-  },
-  {
-   "q": "क्राइस्टचर्च",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "IND Vs NZ: 303 रन बाकी, भारत की जीत मुमकिन... लेकिन क्राइस्टचर्च का मौसम बनेगा विलेन?",
-     "url": "https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-christchurch-test-kl-rahul-devdutt-padikkal-weather-rain-bmsp-dskc-2710194-2026-11-30"
-    },
-    {
-     "title": "न्यूज़ीलैंड और भारत को क्राइस्टचर्च में बेहतर टेस्ट क्रिकेट की उम्मीद होगी",
-     "url": "https://www.cricinfo.com/hindi/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/match-preview"
-    },
-    {
-     "title": "IND vs NZ: बारिश बनेगी विलेन, बादल ड्रॉ कराएंगे सीरीज! जानिए कैसा रहेगा क्राइस्टचर्च में पांचवें दिन का मौसम",
-     "url": "https://www.jagran.com/cricket/headlines-ind-vs-nz-2nd-test-weather-forecast-of-christchurch-day-5-40453052.html"
-    }
-   ]
-  },
-  {
-   "q": "వార్త",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Live Updates: నేటి తాజా వార్తలు @ ఈనాడు.నెట్‌ (28/11/2026)",
-     "url": "https://www.eenadu.net/live-news/general/today-latest-news-updates28112026/6302/126216786"
-    },
-    {
-     "title": "వందో సారి రక్తదానం.. ఆదర్శంగా నంద్యాల సాఫ్ట్‌వేర్‌ ఇంజనీర్‌",
-     "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/nandyal-software-engineer-donates-blood-for-the-100th-time-sets-an-inspiring-example-1581085.html"
-    },
-    {
-     "title": "రక్తదానంలో నంద్యాల టెక్కీ సెంచరీ - రక్తదాతల కోసం e-BLOOD డిజిటల్ వేదిక",
-     "url": "https://telugu.webdunia.com/article/andhra-pradesh-news/nandyal-software-engineer-donates-blood-for-the-100th-time-sets-an-inspiring-example-126113000013_1.html"
-    }
-   ]
-  },
-  {
-   "q": "punjab police",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "2 arrested as ISI-sponsored terror module busted in Punjab",
-     "url": "https://theprint.in/india/2-arrested-as-isi-sponsored-terror-module-busted-in-punjab/3112489/"
-    },
-    {
-     "title": "Punjab: 2 KCF operatives held with four grenades, two pistols | Hindustan Times",
-     "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-2-kcf-operatives-held-with-four-grenades-two-pistols-101795980328699.html"
-    },
-    {
-     "title": "Punjab Police arrest 2 suspects linked to ISI-backed Khalistan group",
-     "url": "https://www.newsbytesapp.com/news/india/punjab-police-arrest-2-suspects-linked-to-isi-backed-khalistan-group/tldr"
-    }
-   ]
-  },
-  {
-   "q": "asianet news live",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ചക്കക്കൊമ്പൻ വീണ്ടും തോട്ടം മേഖലയിലെത്തി: ആക്രമണം തുടർന്നാൽ പിടിച്ചു മാറ്റുമെന്ന് എംഎൽഎ: ആന നിരീക്ഷണത്തിൽ",
-     "url": "https://www.manoramaonline.com/district-news/idukki/2026/11/30/chakkakomban-returns-to-idukki-estate.html"
-    },
-    {
-     "title": "'അവസാന കൊമ്പനാണ്, 10 വർഷം കഴിഞ്ഞും ചിന്നക്കനാലിൽ ആനയുണ്ടായാൽ അതൊരു വിസ്മയം'",
-     "url": "https://www.manoramanews.com/kerala/spotlight/2026/11/29/writer-kr-meera-has-criticised-human-interference-in-wildlife-habitats-amid-the-ongoing-chakkakompan-elephant-operation.html"
-    },
-    {
-     "title": "ചക്കക്കൊമ്പന്‍റെ ജീവന് ഭീഷണി; ദൗത്യം നിർത്തിവയ്ക്കണമെന്ന ഹർജി ഹൈക്കോടതിയിൽ",
-     "url": "https://www.deepika.com/kerala/wild-elephant/chakkakkomban/threat-to-chakkakomban-s-life-petition-filed-in-high-court-seeking-suspension-of-the-mission-222950"
-    }
-   ]
-  },
-  {
-   "q": "aries horoscope today",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-11-30T06:20:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Horoscope Today: November 30, 2026",
-     "url": "https://www.vogue.in/content/horoscope-today-november-30-2026"
-    },
-    {
-     "title": "Aries Shani Horoscope Today, 30 November 2026: Mercury in Vishakha, Shani Rewards a Calm Approach to an U",
-     "url": "https://timesofindia.indiatimes.com/astrology/horoscope/aries-shani-horoscope-today-30-november-2026-mercury-in-vishakha-shani-rewards-a-calm-approach-to-an-unfinished-plan/articleshow/136122723.cms"
-    },
-    {
-     "title": "Financial Horoscope Today, November 29, 2026: Savings Will Increase for Gemini, Know the Fate of Other Signs",
-     "url": "https://www.indiatoday.in/horoscopes/financial-horoscope/story/economic-horoscope-today-november-29-2026-savings-will-increase-for-gemini-know-the-fate-of-other-signs-3049120-2026-11-29"
-    }
-   ]
-  },
-  {
-   "q": "policja",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:50:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Nowa metoda oszustów. Wysyłają taką wiadomość. Policja ostrzega",
-     "url": "https://finanse.wp.pl/nowa-metoda-oszustow-wysylaja-taka-wiadomosc-policja-ostrzega-7355897088821344a"
-    },
-    {
-     "title": "\"Mamo, mam problem”. Jedna wiadomość wystarczyła, by straciła pieniądze. Policja alarmuje",
-     "url": "https://www.biznesinfo.pl/dostajesz-taka-wiadomosc-od-dziecka-policja-ostrzega-mozna-stracic-oszczednosci-jb-wks-291126"
-    },
-    {
-     "title": "Uwierzyła w wiadomość od córki. Jedna rozmowa kosztowała ją ponad 9 tysięcy złotych",
-     "url": "https://istotne.pl/wiadomosc/65813"
-    }
-   ]
-  },
-  {
-   "q": "uk house prices income ratio 2027",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "UK house prices forecast to hit 25-year low relative to incomes",
-     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes"
-    },
-    {
-     "title": "UK homes set to become most affordable in 25 years",
-     "url": "https://www.ft.com/content/384a92f4-454a-4ec7-8bf5-36fd90277103?syn-25a6b1a6=1"
-    },
-    {
-     "title": "Why flat-lining house prices are good for Britain",
-     "url": "https://www.telegraph.co.uk/business/2026/11/29/why-flat-lining-house-prices-are-good-for-britain/"
-    }
-   ]
-  },
-  {
-   "q": "pogoda",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": []
-  },
-  {
-   "q": "clima",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Clima hoy en San Luis, el pronóstico del tiempo para este 30 noviembre 2026",
-     "url": "https://www.infocampo.com.ar/clima-hoy-en-san-luis-el-pronostico-del-tiempo-para-este-30-noviembre-2026/"
-    },
-    {
-     "title": "Anticipan un fin de semana cálido con máximas que rondarán los 33°C",
-     "url": "https://agenciasanluis.com/2026/11/27/1236335-anticipan-un-fin-de-semana-calido-con-maximas-que-rondaran-los-33c/"
-    },
-    {
-     "title": "Luego de la lluvia, llega el calor: para el fin de semana se esperan hasta 33°C en San Luis",
-     "url": "https://elchorrillero.com/nota/2026/11/27/682472-luego-de-la-lluvia-llega-el-calor-para-el-fin-de-semana-se-esperan-hasta-33c-en-san-luis/amp/"
-    }
-   ]
-  },
-  {
-   "q": "orai",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Trumpas sureagavo į rinkimų Ispanijoje rezultatus",
-     "url": "https://www.delfi.lt/naujienos/uzsienyje/trumpas-sureagavo-i-rinkimu-ispanijoje-rezultatus-120340954"
-    },
-    {
-     "title": "Po pergalės rinkimuose Ispanijos dešinieji džiaugiasi pokyčiais",
-     "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-pergales-rinkimuose-ispanijos-desinieji-dziaugiasi-pokyciais-57-2817248"
-    },
-    {
-     "title": "Parlamento rinkimai Ispanijoje: dešinieji ir kraštutiniai dešinieji iškovojo daugumą",
-     "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3129020/parlamento-rinkimai-ispanijoje-desinieji-ir-krastutiniai-desinieji-iskovojo-dauguma"
-    }
-   ]
-  },
-  {
-   "q": "sunday post thanksgiving flight status",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Flights delayed across US on one of busiest travel days of the year",
-     "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po"
-    },
-    {
-     "title": "Hundreds of flights delayed or cancelled as storms continue to batter US coasts",
-     "url": "https://edition.cnn.com/2026/11/27/us/video/us-thanksgiving-travel-disruptions-intldsk"
-    },
-    {
-     "title": "Sean Duffy reveals what’s driving Thanksgiving flight delays",
-     "url": "https://twaslnews1.twaslnews.com/8455283/"
-    }
-   ]
-  },
-  {
-   "q": "hava durumu",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Sivas Hava Durumu: Kar Yağışı Bekleniyor! Sıcaklıklar Düşüyor",
-     "url": "https://www.gundemsivas.com/sivas-haberleri/sivas-hava-durumu-kar-yagisi-2/502538"
-    },
-    {
-     "title": "Sivas’ta Bugün Hava Nasıl? İşte Saat Saat Hava Durumu",
-     "url": "https://haberoptimum.com/haber/29244253/sivasta-bugun-hava-nasil-iste-saat-saat-hava-durumu"
-    },
-    {
-     "title": "Sivas'ta Bugün Hava Nasıl Olacak? - 30 Kasım 2026",
-     "url": "https://www.sivasekspres.com/haber/sivasta-bugun-hava-nasil-olacak-30-kasim-2026-101180.html"
-    }
-   ]
-  },
-  {
-   "q": "edinburgh weather",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:30:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Edinburgh weather forecast: Heavy rain and humidity expected today with high winds",
-     "url": "https://timesofindia.indiatimes.com/weather/uk/edinburgh-weather-forecast-heavy-rain-and-humidity-expected-today-with-high-winds/articleshow/136282629.cms"
-    },
-    {
-     "title": "Edinburgh Forecast Shows Sunshine and 8C Temperatures November 29",
-     "url": "https://demokratis.co.id/en/edinburgh-weather-forecast-november-29"
-    },
-    {
-     "title": "Edinburgh Forecast Brings Rain and Chilly Temperatures November 24",
-     "url": "https://cwibc.co.id/en/edinburgh-rain-forecast-november-24"
-    }
-   ]
-  },
-  {
-   "q": "the tarapacá giant",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:20:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o"
-    }
-   ]
-  },
-  {
-   "q": "tiempo",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-11-30T06:20:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "AEMET: pronóstico del tiempo en Murcia para hoy, lunes 30 de noviembre",
-     "url": "https://www.elconfidencial.com/el-tiempo/2026-11-30/el-tiempo-en-murcia-lunes_4461374/"
-    },
-    {
-     "title": "Nieblas densas, heladas y cielos cubiertos a las puertas del invierno meteorológico: estas serán las zonas más afectadas",
-     "url": "https://www.20minutos.es/nacional/nieblas-densas-heladas-cielos-cubiertos-las-puertas-invierno-meteorologico-estas-seran-las-zonas-mas-afectadas_7067291_0.html"
-    },
-    {
-     "title": "Puente de diciembre: AEMET prevé una semana estable y algo más cálida de lo normal que podría acabar con un descenso acusado de las temperaturas",
-     "url": "https://prensamercosur.org/2026/11/28/puente-de-diciembre-aemet-preve-una-semana-estable-y-algo-mas-calida-de-lo-normal-que-podria-acabar-con-un-descenso-acusado-de-las-temperaturas/"
-    }
-   ]
-  },
-  {
-   "q": "kane cornes",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-11-30T06:40:00Z",
-   "observed_at": "2026-11-30T07:03:24.753644Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Kane Cornes’ five first-time All Australians in 2027",
-     "url": "https://www.sen.com.au/news/2026/11/29/afl-2027-kane-cornes-five-first-time-all-australians-in-2027"
-    },
-    {
-     "title": "Collingwood thanks Justin Leppitsch",
-     "url": "https://www.collingwoodfc.com.au/news/2170328/collingwood-thanks-justin-leppitsch"
-    },
-    {
-     "title": "Cornes: The 8 Leppitsch mistakes at Collingwood",
-     "url": "https://www.sen.com.au/news/2026/11/29/afl-news-justin-leppitsch-leaves-collingwood-8-mistakes-kane-cornes"
     }
    ]
   }
