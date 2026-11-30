@@ -62,6 +62,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 23:58:50 +0530"
   },
+  "8r6dnl": {
+    "id": "8r6dnl",
+    "type": "news",
+    "headline": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
+    "dek": "Musician Shamir Tandon shares the fascinating backstory of how his melody 'Mera Jee Nahi Bhara' found a home in Salman Khan's upcoming feature after sitting in storage for a decade and a half.",
+    "entities": {
+      "people": [
+        "Shamir Tandon",
+        "Salman Khan",
+        "Vishal Mishra",
+        "Shreya Ghoshal",
+        "Vishwadeep Zeest",
+        "Zeyn Shaw",
+        "Abhishree Sen",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace",
+        "Mera Jee Nahi Bhara"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi movie",
+      "Mera Jee Nahi Bhara song",
+      "Shamir Tandon Salman Khan",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136305222,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T23:34:57+05:30"
+  },
   "1y7vq3": {
     "id": "1y7vq3",
     "type": "news",
@@ -84,6 +121,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-11-30T18:00:00.162+00:00"
+  },
+  "1uii7t3": {
+    "id": "1uii7t3",
+    "type": "news",
+    "headline": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
+    "dek": "Nitesh Tiwari's mythological epic Ramayana continues its strong theatrical run in its fourth week, comfortably outperforming fresh Monday releases Yeh Prem Mol Liya and Gunmaaster G9.",
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Aditya Datt",
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya box office",
+      "Gunmaaster G9 collection",
+      "Ramayana vs Yeh Prem Mol Liya"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/ramayanvsymplvsg9mondayfeature-65931796061336.jpg",
+        "caption": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 23:28:07 +0530"
   },
   "49n91n": {
     "id": "49n91n",
@@ -1889,6 +1966,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-30T13:16:31+05:30"
   },
+  "jh6bsq": {
+    "id": "jh6bsq",
+    "type": "news",
+    "headline": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
+    "dek": "Stacey attempts to throw a surprise party for Wendy that goes hilariously wrong, while Gizelle clashes with Karen over unresolved grief.",
+    "entities": {
+      "people": [
+        "Stacey",
+        "Wendy",
+        "Courtney",
+        "Alexis",
+        "Thiemo",
+        "Gizelle",
+        "Karen",
+        "Eddie",
+        "Robyn",
+        "Ashley",
+        "Tia",
+        "Rob"
+      ],
+      "titles": [
+        "The Real Housewives of Potomac"
+      ]
+    },
+    "keywords": [
+      "The Real Housewives of Potomac",
+      "Surprise Surprise",
+      "Stacey Wendy",
+      "Gizelle Karen"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/e92/c1d/1924ec26a1881690e85467ba0ccd3d5615-rhop-.1x.rsocial.w1200.jpg",
+        "caption": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-11-30T07:38:46.480Z"
+  },
   "8gene2": {
     "id": "8gene2",
     "type": "news",
@@ -2747,6 +2863,57 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 09:16:47 +0530"
+  },
+  "16cnw8g": {
+    "id": "16cnw8g",
+    "type": "news",
+    "headline": "The President Arrives on Fifth Avenue in Season 4 Episode 5",
+    "dek": "A high-stakes presidential dinner brings out simmering tensions, unexpected culinary preferences, and family strife for the Russells and the Van Rhijns.",
+    "entities": {
+      "people": [
+        "George",
+        "Larry",
+        "William",
+        "Peggy",
+        "Frederick Douglass",
+        "Ida B. Wells",
+        "Bertha",
+        "Mrs. Bauer",
+        "Borden",
+        "Agnes",
+        "Ada",
+        "Marian",
+        "Oscar",
+        "Enid",
+        "Gladys",
+        "Hector",
+        "Jim Gaffigan",
+        "Rockefeller",
+        "Carnegie",
+        "Secretary Manning",
+        "Mr. Fish",
+        "Mrs. Astor",
+        "Jack",
+        "Miss Summers"
+      ],
+      "titles": [
+        "The Gilded Age"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age season 4 episode 5",
+      "Peggy Statue of Liberty speech",
+      "George Russell laudanum",
+      "The Gilded Age president dinner"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/6e2/662/49483b8636f2728ebee1558ac865ae60ec-morgan-spector-carrie-coon-1.1x.rsocial.w1200.jpg",
+        "caption": "The President Arrives on Fifth Avenue in Season 4 Episode 5",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-11-30T03:00:29.827Z"
   },
   "j1mf71": {
     "id": "j1mf71",
@@ -4552,79 +4719,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-29T15:00:15Z"
   },
-  "191pegw": {
-    "id": "191pegw",
-    "type": "news",
-    "headline": "Robert Pattinson's Bruce Wayne Look From The Batman Part 2 Sparks Online Frenzy",
-    "dek": "Behind-the-scenes pictures of Robert Pattinson as Bruce Wayne for the upcoming sequel have captured the internet's attention, drawing fan comparisons and widespread praise.",
-    "entities": {
-      "people": [
-        "Robert Pattinson",
-        "Ben Affleck",
-        "Matt Reeves",
-        "Colin Farrell",
-        "Jeffrey Wright",
-        "Andy Serkis",
-        "Scarlett Johansson",
-        "Sebastian Stan",
-        "Barry Keoghan"
-      ],
-      "titles": [
-        "The Batman: Part 2",
-        "The Batman"
-      ]
-    },
-    "keywords": [
-      "The Batman Part 2",
-      "Robert Pattinson Bruce Wayne",
-      "Matt Reeves",
-      "Ben Affleck"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156582392,thumbsize-708875,width-1280,height-720,resizemode-75/156582392.jpg",
-        "caption": "Robert Pattinson's Bruce Wayne Look From The Batman Part 2 Sparks Online Frenzy",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T14:51:37Z"
-  },
-  "fet40j": {
-    "id": "fet40j",
-    "type": "news",
-    "headline": "Vishal Chaturvedi Wins Best Debut Director At IFFI 2026 For Hanuman Ansh",
-    "dek": "Filmmaker Vishal Chaturvedi was awarded the Best Debut Director of the Indian Feature Film Award at the 57th International Film Festival of India in Goa for his hit movie Hanuman Ansh.",
-    "entities": {
-      "people": [
-        "Vishal Chaturvedi",
-        "Neem Karoli Baba",
-        "Shobhinaw Satyaa",
-        "Vihaan Shedge",
-        "Chandan K Anand",
-        "Purnima Tiwari",
-        "Anil Rastogi",
-        "Gulshan Pandey",
-        "Bhagvandas Patel"
-      ],
-      "titles": [
-        "Hanuman Ansh"
-      ]
-    },
-    "keywords": [
-      "Vishal Chaturvedi",
-      "Hanuman Ansh",
-      "IFFI 2026",
-      "Best Debut Director"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8018-hanuman-ansh.png",
-        "caption": "Vishal Chaturvedi Wins Best Debut Director At IFFI 2026 For Hanuman Ansh",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T14:51:37Z"
-  },
   "byuahj": {
     "id": "byuahj",
     "type": "news",
@@ -4842,6 +4936,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-28T15:00:31Z"
+  },
+  "1djcvf5": {
+    "id": "1djcvf5",
+    "type": "news",
+    "headline": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
+    "dek": "A new Channel 4 documentary featuring disgraced broadcaster Huw Edwards has triggered widespread fury, drawing sharp condemnation from Downing Street and child protection campaigners.",
+    "entities": {
+      "people": [
+        "Huw Edwards",
+        "Andy Burnham",
+        "Patrick Forbes",
+        "Martin Clunes",
+        "Rebecca Sayce"
+      ],
+      "titles": [
+        "Huw Edwards - Guilty",
+        "Coronation Street",
+        "EastEnders",
+        "Emmerdale",
+        "Chicken Shop Date",
+        "The Traitors",
+        "Legends"
+      ]
+    },
+    "keywords": [
+      "Huw Edwards documentary",
+      "Channel 4 Huw Edwards",
+      "Huw Edwards Guilty",
+      "Downing Street Huw Edwards",
+      "Patrick Forbes director"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/7fffbe2b-0b0b-49c0-bfa0-f41cf460bd4e.jpg?crop=1.00xw:0.369xh;0,0.0432xh&amp;resize=1200:*",
+        "caption": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Fri, 27 Nov 2026 21:50:00 +0000"
   },
   "u0kvup": {
     "id": "u0kvup",

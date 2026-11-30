@@ -296738,5 +296738,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 23:58:50 +0530"
+  },
+  "8r6dnl": {
+    "id": "8r6dnl",
+    "type": "news",
+    "headline": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
+    "dek": "Musician Shamir Tandon shares the fascinating backstory of how his melody 'Mera Jee Nahi Bhara' found a home in Salman Khan's upcoming feature after sitting in storage for a decade and a half.",
+    "body": [
+      {
+        "h": "A Decade-And-A-Half Journey",
+        "p": [
+          "The creative process in the Hindi film industry often takes unexpected pathways, and a prime example has recently come to light regarding an upcoming feature film. Musician Shamir Tandon has shared details about how one of his past creations found its way into a major cinematic project. The track in question, titled 'Mera Jee Nahi Bhara', is set to feature in the upcoming movie starring prominent actors.",
+          "According to the composer, the genesis of this particular piece dates back fifteen years. What began as a casual sharing of an independent tune during a trip abroad has ultimately culminated in a high-profile film placement. The timeline underscores how enduring melodies can persist in the memories of industry insiders until the appropriate project emerges."
+        ]
+      },
+      {
+        "h": "The London Connection",
+        "p": [
+          "The story behind the creation and eventual selection of the track stretches back to a specific journey overseas. Fifteen years ago, while staying in London, the composer crossed paths with an acquaintance who shared mutual connections with leading Bollywood personality Salman Khan. During this encounter, the musician decided to play one of his personal recordings for this friend on an informal basis.",
+          "Impressed by what he heard, the common acquaintance took the initiative to share the audio recording with Salman Khan himself. At that time, the tune remained strictly a private demo, and the creator never anticipated how far that initial overseas encounter would eventually reach within the upper echelons of the entertainment world."
+        ]
+      },
+      {
+        "h": "From Demo to Mainstream Feature",
+        "p": [
+          "Years passed following that initial introduction in London, but the melody evidently left a lasting impression on the actor's mind. When development began on the upcoming feature project, the creative team revisited the stored composition. The musician expressed genuine surprise upon learning that the piece he crafted a decade and a half prior had been officially selected for inclusion in the feature.",
+          "Reflecting on the unexpected turn of events, the composer noted that old creative output rarely goes to waste if it possesses genuine quality. The realization that a piece of music could survive years of dormancy and still command the attention of a major star validated timeless wisdom regarding perseverance and artistic integrity."
+        ]
+      },
+      {
+        "h": "Vocalists and Musical Personnel",
+        "p": [
+          "While the creator initially recorded the vocal track himself when the melody was first conceived fifteen years ago, the final cinematic version required a fresh vocal interpretation. For the official movie release, prominent playback singers Vishal Mishra and Shreya Ghoshal were brought on board by Salman Khan to lend their voices to the recording.",
+          "The completed song features musical arrangement by Shamir Tandon alongside lyrical contributions penned jointly by Shamir Tandon and Vishwadeep Zeest. This collaborative effort transformed a simple, decade-old demo into a polished, contemporary romantic or emotional track ready for the big screen."
+        ]
+      },
+      {
+        "h": "Overview of 'Maatrubhumi: May War Rest In Peace'",
+        "p": [
+          "The overarching project that houses this long-awaited composition is titled 'Maatrubhumi: May War Rest In Peace'. Alongside the musical highlights, the film features leading performances by prominent actors Salman Khan and Chitrangda Singh, who shoulder the principal roles in the narrative.",
+          "In addition to the established lead pair, the cinematic project also showcases newer acting talent, including cast members Zeyn Shaw and Abhishree Sen. As anticipation builds among fans of the star, the studio has locked in the theatrical release schedule for early December 2026."
+        ]
+      },
+      {
+        "h": "Release Timeline and Expectations",
+        "p": [
+          "Audiences eager to experience the combination of the newly recorded vocals and the fifteen-year-old composition will not have to wait much longer. The feature film is officially slated to arrive in movie theaters on December 4, 2026, positioning it as one of the notable late-year releases in Bollywood.",
+          "With prominent names attached to both the on-screen performances and the behind-the-scenes music production, the project continues to generate substantial discussion across entertainment portals. The unique history of its soundtrack adds an extra layer of intrigue for cinephiles tracking the film's journey to the silver screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Composer Shamir Tandon has revealed that the song 'Mera Jee Nahi Bhara' for Salman Khan's upcoming film 'Maatrubhumi: May War Rest In Peace' was originally composed 15 years ago after being shared through a mutual friend in London. Though Tandon initially sang the track himself, the final version features vocals by Vishal Mishra and Shreya Ghoshal alongside lyrics by Tandon and Vishwadeep Zeest. The film, starring Salman Khan and Chitrangda Singh alongside Zeyn Shaw and Abhishree Sen, is scheduled to release in theatres on December 4, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Shamir Tandon composed 'Mera Jee Nahi Bhara' 15 years ago",
+      "Vishal Mishra and Shreya Ghoshal sang the final version of the song",
+      "Shamir Tandon and Vishwadeep Zeest penned the lyrics",
+      "The film 'Maatrubhumi: May War Rest In Peace' stars Salman Khan and Chitrangda Singh",
+      "The cast also includes Zeyn Shaw and Abhishree Sen",
+      "The film releases on December 4, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Shamir Tandon",
+        "Salman Khan",
+        "Vishal Mishra",
+        "Shreya Ghoshal",
+        "Vishwadeep Zeest",
+        "Zeyn Shaw",
+        "Abhishree Sen",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace",
+        "Mera Jee Nahi Bhara"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi movie",
+      "Mera Jee Nahi Bhara song",
+      "Shamir Tandon Salman Khan",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136305222,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T23:34:57+05:30"
+  },
+  "jh6bsq": {
+    "id": "jh6bsq",
+    "type": "news",
+    "headline": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
+    "dek": "Stacey attempts to throw a surprise party for Wendy that goes hilariously wrong, while Gizelle clashes with Karen over unresolved grief.",
+    "body": [
+      {
+        "h": "Introduction to the Potomac Dynamics",
+        "p": [
+          "Viewers and fans of Bravo have often joked about the unique position that Potomac holds within the broader hierarchy of reality television's most lavish shows. While some critics throw around uncharitable nicknames regarding the modest production choices, the cast members consistently deliver memorable television moments.",
+          "Budget constraints or personal aesthetics aside, the women of this franchise have rarely demonstrated a natural flair for hosting flawless gatherings. This running trend continued in the latest episode as the drama unfolded behind closed doors."
+        ]
+      },
+      {
+        "h": "Stacey and Courtney Find Common Ground",
+        "p": [
+          "Amidst the ongoing tensions, unexpected bonds began to form between Courtney and Stacey. Despite a rocky introduction to the group, the two women realized they share several notable life experiences and background details.",
+          "Both individuals grew up in deeply religious environments, relocated to European countries to live with their respective husbands, and navigated the complex challenges of cultural assimilation. This shared history paved the way for a charming double-date outing alongside Alexis and Thiemo."
+        ]
+      },
+      {
+        "h": "An Unforgettable Double Date in French",
+        "p": [
+          "During the double date, Courtney surprised viewers and companions alike by displaying a remarkably comfortable grasp of the French language. Her ability to use specific conversational contractions highlighted genuine exposure to spoken French.",
+          "The couples bonded over shared anecdotes about courting their partners and adjusting to life abroad. This rare moment of genuine connection offered a refreshing break from the usual alliance-building and infighting typically seen among the cast."
+        ]
+      },
+      {
+        "h": "The Chaotic Surprise Party Planning",
+        "p": [
+          "Back home, Stacey attempted to coordinate a surprise celebration for Wendy right inside Wendy's own house while the guest of honor was still upstairs getting ready. The planning process quickly devolved into a chaotic scene reminiscent of a frantic school bake sale.",
+          "With a confused chef cornered in the kitchen and a box of loose balloons, the arriving guests were handed makeshift workstations instead of entering a finished venue. The ensuing pandemonium included sliding wigs and bursting dresses as the cast scrambled to keep quiet."
+        ]
+      },
+      {
+        "h": "Gizelle Faces Grief and Family Tension",
+        "p": [
+          "Meanwhile, Gizelle navigated complex personal waters while discussing plans to collaborate with the city of Houston on a park honoring her late father. Tensions arose from reports regarding a disputed will and the revelation that she and her siblings were financially cut off.",
+          "Rather than openly addressing the deep emotional impact of these posthumous revelations on camera, Gizelle shifted her focus toward celebrating her twin daughters becoming members of Alpha Kappa Alpha."
+        ]
+      },
+      {
+        "h": "Explosive Confrontation Between Gizelle and Karen",
+        "p": [
+          "Arriving at the surprise function, Gizelle's underlying frustrations quickly boiled over into a fierce altercation with Karen. Seething over perceived slights involving her late father's name and past events, Gizelle confronted her recently incarcerated friend immediately.",
+          "The verbal back-and-forth escalated rapidly into a physical shouting match as the remaining cast members desperately tried to intervene. All the while, Wendy remained completely unaware upstairs, waiting for her grand entrance amidst the chaos."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "In the eighth episode of The Real Housewives of Potomac, Stacey attempts to throw a surprise party for Wendy that descends into total disarray while Courtney and Stacey bond over their shared experiences living abroad. Concurrently, Gizelle grapples with unresolved family tensions regarding her late father's estate, leading to an explosive physical confrontation with Karen as the rest of the cast looks on in shock."
+        ]
+      }
+    ],
+    "facts": [
+      "The episode is Season 11 Episode 8 of The Real Housewives of Potomac titled Surprise Surprise.",
+      "Stacey attempted to throw a surprise party for Wendy.",
+      "Courtney and Stacey bonded over being raised in religious households and living in Europe with their husbands.",
+      "Gizelle discussed plans with the city of Houston to build a park honoring her late father.",
+      "Gizelle and Karen engaged in a physical altercation at the party."
+    ],
+    "entities": {
+      "people": [
+        "Stacey",
+        "Wendy",
+        "Courtney",
+        "Alexis",
+        "Thiemo",
+        "Gizelle",
+        "Karen",
+        "Eddie",
+        "Robyn",
+        "Ashley",
+        "Tia",
+        "Rob"
+      ],
+      "titles": [
+        "The Real Housewives of Potomac"
+      ]
+    },
+    "keywords": [
+      "The Real Housewives of Potomac",
+      "Surprise Surprise",
+      "Stacey Wendy",
+      "Gizelle Karen"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/e92/c1d/1924ec26a1881690e85467ba0ccd3d5615-rhop-.1x.rsocial.w1200.jpg",
+        "caption": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-11-30T07:38:46.480Z"
+  },
+  "1uii7t3": {
+    "id": "1uii7t3",
+    "type": "news",
+    "headline": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
+    "dek": "Nitesh Tiwari's mythological epic Ramayana continues its strong theatrical run in its fourth week, comfortably outperforming fresh Monday releases Yeh Prem Mol Liya and Gunmaaster G9.",
+    "body": [
+      {
+        "h": "An Intriguing Box Office Clash",
+        "p": [
+          "Hindi cinema witnessed a fascinating box office battle on Monday, November 30, 2026. The theatrical landscape featured two distinct new releases competing alongside a powerful holdover title.",
+          "The contrasting tones of the fresh arrivals created a diverse environment for moviegoers, ranging from heartwarming family sentiment to high-octane action thrillers."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Brings Family Drama Back",
+        "p": [
+          "Filmmaker Sooraj Barjatya returned to his signature romantic family drama genre with the release of Yeh Prem Mol Liya. The project brought together the fresh onscreen pairing of Ayushmann Khurrana and Sharvari.",
+          "Drawing on Barjatya's established reputation for emotional, relationships-focused storytelling, the film appealed directly to audiences seeking traditional big-screen sentiment."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Delivers Action and Thrills",
+        "p": [
+          "In contrast, Gunmaaster G9 offered a heavy dose of action, tension, and star-driven drama under the direction of Aditya Datt. The feature starred Emraan Hashmi, Genelia Deshmukh, and Aparshakti Khurana.",
+          "The project marked a reunion for Emraan Hashmi and director Aditya Datt after nearly two decades, while also pairing the lead actor opposite Genelia Deshmukh for the very first time."
+        ]
+      },
+      {
+        "h": "Ramayana Refuses to Slow Down",
+        "p": [
+          "Despite the arrival of new competition, Nitesh Tiwari's directorial venture Ramayana maintained an iron grip on the box office during its fourth week in theaters.",
+          "The mythological epic features a star-studded cast including Ranbir Kapoor, Sai Pallavi, and Yash, proving resilient against newer cinematic offerings."
+        ]
+      },
+      {
+        "h": "Monday Box Office Breakdown",
+        "p": [
+          "According to early reports for Monday until 9 pm, Ramayana earned Rs 3.93 crore on day 26. This figure comprised Rs 2.93 crore from the Hindi version, Rs 61 lakh from Tamil, and Rs 39 lakh from Kannada, pushing its overall lifetime collection to an immense Rs 1,036.63 crore.",
+          "Meanwhile, the Ayushmann Khurrana starrer Yeh Prem Mol Liya collected Rs 1.51 crore on its fourth day, bringing its total earnings to Rs 16.16 crore. Concurrently, the Emraan Hashmi and Genelia Deshmukh starrer Gunmaaster G9 brought in Rs 1.8 crore on day 4, raising its cumulative total to Rs 14.8 crore."
+        ]
+      },
+      {
+        "h": "The Box Office Verdict",
+        "p": [
+          "The early update figures clearly demonstrate that Ramayana managed to comfortably outperform both Yeh Prem Mol Liya and Gunmaaster G9 on Monday, even amidst a general weekday dip in numbers.",
+          "Industry observers now look toward upcoming releases later in the week to see if the overall box office dynamics will experience any major shifts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On Monday, November 30, 2026, the box office saw a competitive clash between new releases Yeh Prem Mol Liya and Gunmaaster G9 alongside the ongoing fourth-week run of Ramayana. Ultimately, the Nitesh Tiwari directorial outpaced both newer films despite a Monday dip, maintaining its massive theatrical dominance."
+        ]
+      }
+    ],
+    "facts": [
+      "Date of report: November 30, 2026",
+      "Ramayana day 26 collection (until 9pm): Rs 3.93 crore",
+      "Ramayana Hindi day 26 collection: Rs 2.93 crore",
+      "Ramayana Tamil day 26 collection: Rs 61 lakh",
+      "Ramayana Kannada day 26 collection: Rs 39 lakh",
+      "Ramayana overall collection: Rs 1,036.63 crore",
+      "Yeh Prem Mol Liya day 4 collection (until 9pm): Rs 1.51 crore",
+      "Yeh Prem Mol Liya total collection: Rs 16.16 crore",
+      "Gunmaaster G9 day 4 collection (until 9pm): Rs 1.8 crore",
+      "Gunmaaster G9 total collection: Rs 14.8 crore"
+    ],
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Aditya Datt",
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya box office",
+      "Gunmaaster G9 collection",
+      "Ramayana vs Yeh Prem Mol Liya"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/ramayanvsymplvsg9mondayfeature-65931796061336.jpg",
+        "caption": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 23:28:07 +0530"
+  },
+  "16cnw8g": {
+    "id": "16cnw8g",
+    "type": "news",
+    "headline": "The President Arrives on Fifth Avenue in Season 4 Episode 5",
+    "dek": "A high-stakes presidential dinner brings out simmering tensions, unexpected culinary preferences, and family strife for the Russells and the Van Rhijns.",
+    "body": [
+      {
+        "h": "The Presidential Arrival on Fifth Avenue",
+        "p": [
+          "The latest chapter of the period drama brings the highly anticipated presidential dinner to Fifth Avenue, dominating nearly the entire runtime with social friction and dramatic encounters. An array of key figures gathers for the grand event, including the Russells, the Van Rhijns, the Astors, Mamie Fish, and visiting family members.",
+          "Among the arrivals are Gladys and Hector, who journey across the sea with their baby to attend the gathering. George experiences a rare moment of joy upon meeting his infant grandson, providing a brief respite before the intense demands of his industrial empire pull his attention elsewhere."
+        ]
+      },
+      {
+        "h": "Personal Struggles and Secret News",
+        "p": [
+          "Behind the scenes, Larry consults privately with William regarding his father's condition. William advises monitoring George's symptoms closely, warning that potential laudanum addiction would require professional medical intervention.",
+          "Meanwhile, Peggy shares thrilling news with William: Frederick Douglass has invited her to deliver a speech at the celebration of the Statue of Liberty, and she has even received fan mail from Ida B. Wells. William's underwhelming reaction dampens the celebratory mood, leaving him momentarily out of touch with her monumental achievements."
+        ]
+      },
+      {
+        "h": "Preparations and Kitchen Rivalries",
+        "p": [
+          "As the evening approaches, Larry informs Bertha about his concerns regarding George's health and reliance on laudanum. Bertha brushes off the warning, choosing to remain in denial while focusing entirely on hosting the president successfully.",
+          "In the kitchens, a fierce rivalry brews between Borden and Mrs. Bauer. Although Borden won a committee vote, Mrs. Bauer possesses crucial secret knowledge about the president's preferences that will ultimately shift the balance of power during the banquet."
+        ]
+      },
+      {
+        "h": "An Unfolding Culinary Disaster",
+        "p": [
+          "The dinner party begins with immediate social and culinary missteps. Bertha attempts to serve an elaborate menu featuring foie gras ice cream and turtle soup, both of which fail to impress the distinguished guests.",
+          "When the main kitchen oven malfunctions, the dinner is forced to move across the street to the Van Rhijn kitchen, causing significant delays. The prolonged schedule tests the patience of attendees and strains the nerves of the hosts."
+        ]
+      },
+      {
+        "h": "Agnes Triumphs Through Secret Knowledge",
+        "p": [
+          "Thanks to Mrs. Bauer's preparatory insights, Agnes realizes that the president holds humble tastes and prefers simple food over pretentious delicacies. She arranges for Schlitz beer and Irish stew to be served to him.",
+          "The president is thoroughly delighted by these accommodations, warmly thanking Agnes and praising her cook. This clever tactical move allows Agnes to steal the social advantage right out from under Bertha's nose."
+        ]
+      },
+      {
+        "h": "A Violent Outburst and Household Fallout",
+        "p": [
+          "Tensions finally reach a boiling point when George overhears business discussions between Rockefeller and Carnegie concerning the railways. Overcome by anger, George publicly accuses Secretary Manning and erupts into a furious tirade against Rockefeller.",
+          "After the guests depart, a confrontation erupts between George and Bertha, with each blaming the other for ruining the evening. When Larry attempts to intervene and block an exiting George, a horrified Bertha watches as George strikes his own son in the face."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Season 4, episode 5 of The Gilded Age centers on a chaotic presidential dinner on Fifth Avenue that exposes deep cracks in the Russell household. While Agnes and Mrs. Bauer outmaneuver Bertha using secret knowledge of the president's simple tastes, George's unhinged behavior and violent outburst against Larry leave the evening in complete ruin."
+        ]
+      }
+    ],
+    "facts": [
+      "The episode features a presidential dinner on Fifth Avenue.",
+      "Gladys and Hector return across the sea with their baby.",
+      "Frederick Douglass invites Peggy to speak at the celebration of the Statue of Liberty.",
+      "Peggy receives fan mail from Ida B. Wells.",
+      "Mrs. Bauer's knowledge helps serve Schlitz beer and Irish stew to the president.",
+      "George punches Larry in the face after an angry outburst against Rockefeller."
+    ],
+    "entities": {
+      "people": [
+        "George",
+        "Larry",
+        "William",
+        "Peggy",
+        "Frederick Douglass",
+        "Ida B. Wells",
+        "Bertha",
+        "Mrs. Bauer",
+        "Borden",
+        "Agnes",
+        "Ada",
+        "Marian",
+        "Oscar",
+        "Enid",
+        "Gladys",
+        "Hector",
+        "Jim Gaffigan",
+        "Rockefeller",
+        "Carnegie",
+        "Secretary Manning",
+        "Mr. Fish",
+        "Mrs. Astor",
+        "Jack",
+        "Miss Summers"
+      ],
+      "titles": [
+        "The Gilded Age"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age season 4 episode 5",
+      "Peggy Statue of Liberty speech",
+      "George Russell laudanum",
+      "The Gilded Age president dinner"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/6e2/662/49483b8636f2728ebee1558ac865ae60ec-morgan-spector-carrie-coon-1.1x.rsocial.w1200.jpg",
+        "caption": "The President Arrives on Fifth Avenue in Season 4 Episode 5",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-11-30T03:00:29.827Z"
   }
 };
