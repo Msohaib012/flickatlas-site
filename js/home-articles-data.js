@@ -316,6 +316,155 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 13:40:18 +0000"
   },
+  "ktzdxu": {
+    "id": "ktzdxu",
+    "type": "news",
+    "headline": "Game of Thrones: Winter Is Coming Announces Battle of the Narrow Sea Update",
+    "dek": "YOOZOO Games has officially scheduled a revamped version of the Battle of the Narrow Sea event for December 16, highlighting a busy upcoming content roadmap for the strategy game.",
+    "entities": {
+      "people": [
+        "George R.R. Martin",
+        "Ned Stark"
+      ],
+      "titles": [
+        "Game of Thrones",
+        "The Winds of Winter",
+        "A Knight of the Seven Kingdoms",
+        "House of the Dragon",
+        "Aegon's Conquest",
+        "Game of Thrones: War for Westeros",
+        "Game of Thrones: Winter Is Coming"
+      ]
+    },
+    "keywords": [
+      "Game of Thrones Winter Is Coming",
+      "Battle of the Narrow Sea",
+      "YOOZOO Games",
+      "War for Westeros"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/04/daenerys-dragons-burning-ships-in-meereen-in-game-of-thrones-season-6-episode-9.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Game of Thrones: Winter Is Coming Announces Battle of the Narrow Sea Update",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:11:19 GMT"
+  },
+  "1u3g7jc": {
+    "id": "1u3g7jc",
+    "type": "news",
+    "headline": "Sharvari Shares Thoughts on Alpha Box Office Results",
+    "dek": "Actor Sharvari discusses Alpha's commercial performance, her career trajectory, and her upcoming projects.",
+    "entities": {
+      "people": [
+        "Sharvari",
+        "Imtiaz Ali",
+        "Diljit Dosanjh",
+        "Vedang Raina",
+        "Naseeruddin Shah",
+        "Shiv Rawail",
+        "Aditya Chopra",
+        "Alia Bhatt",
+        "Bobby Deol",
+        "Anil Kapoor",
+        "Hrithik Roshan",
+        "Ayushmann Khurrana",
+        "Sooraj Barjatya",
+        "Anita Britto",
+        "Priyanka Sharma"
+      ],
+      "titles": [
+        "Alpha",
+        "Main Vaapas Aunga",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Sharvari Alpha box office",
+      "Main Vaapas Aunga box office",
+      "Yeh Prem Mol Liya release",
+      "Sharvari action film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/sharvari-300632190-16x9_0.jpg?VersionId=dQdn.s6v8WL4KwA27KKWaPhgra4XWaZ1",
+        "caption": "Sharvari Shares Thoughts on Alpha Box Office Results",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 18:40:27 +0530"
+  },
+  "1aobnz": {
+    "id": "1aobnz",
+    "type": "news",
+    "headline": "Pakistan Demands Netflix Halt Indian Content Amid Row Over Blocked Pakistani Original",
+    "dek": "The Pakistan Telecommunication Authority has urged Netflix to suspend all Indian films and TV shows in the country after restrictions were placed on a highly anticipated Pakistani streaming series in India.",
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Farhat Ishtiaq",
+        "Narendra Modi",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Fawad Khan Mahira Khan Netflix",
+      "Netflix Pakistani content ban India"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/Netflix_pak_show_1796042320214_cZZt_1796042327420_F4TZ_dda14956-57dc-4490-8645-7aa9af9a34b4_Xm51.jpg",
+        "caption": "Pakistan Demands Netflix Halt Indian Content Amid Row Over Blocked Pakistani Original",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 18:39:54 +0530"
+  },
+  "1ezb2ie": {
+    "id": "1ezb2ie",
+    "type": "news",
+    "headline": "Will The Avengers Notice Doctor Doom Looks Like Tony Stark? The Russo Brothers Address The Big MCU Question",
+    "dek": "As Robert Downey Jr. prepares to return to the Marvel Cinematic Universe as the villain Doctor Doom in Avengers: Doomsday, fans and directors Joe and Anthony Russo weigh in on whether Earth's Mightiest Heroes will spot the uncanny resemblance to the late Tony Stark.",
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Tony Stark",
+        "Victor von Doom",
+        "Steve Rogers",
+        "Thor",
+        "Sam Wilson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Avengers Endgame: Encore"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Doctor Doom",
+      "Robert Downey Jr Doctor Doom",
+      "Russo brothers Avengers Doomsday",
+      "Tony Stark Doctor Doom resemblance"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/WrzZ4aZmErWUVGTLFFwLM-2000-80.jpg",
+        "caption": "Will The Avengers Notice Doctor Doom Looks Like Tony Stark? The Russo Brothers Address The Big MCU Question",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:01:01 +0000"
+  },
   "d27q94": {
     "id": "d27q94",
     "type": "news",
@@ -4740,175 +4889,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-29T09:52:24Z"
-  },
-  "yrj5to": {
-    "id": "yrj5to",
-    "type": "news",
-    "headline": "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
-    "dek": "Actor Vivek Oberoi has spoken out in support of Salman Khan's upcoming film Maatrubhumi, while also sharing his perspective on the bustling December 2026 box office landscape involving Shah Rukh Khan's King and his own project Mr Mrs Grey.",
-    "entities": {
-      "people": [
-        "Vivek Oberoi",
-        "Salman Khan",
-        "Shah Rukh Khan",
-        "Apoorva Lakhia",
-        "Suresh Oberoi"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "King",
-        "Mr Mrs Grey",
-        "Ramayana",
-        "Shootout at Lokhandwala"
-      ]
-    },
-    "keywords": [
-      "Vivek Oberoi",
-      "Salman Khan Maatrubhumi",
-      "Shah Rukh Khan King",
-      "Mr Mrs Grey film"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156582226,thumbsize-898224,width-1280,height-720,resizemode-75/156582226.jpg",
-        "caption": "Vivek Oberoi Backs Salman Khan's Maatrubhumi And Discusses December 2026 Clash With King",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T09:52:24Z"
-  },
-  "16oj99x": {
-    "id": "16oj99x",
-    "type": "news",
-    "headline": "Jo Bachay Hain Sang Samait Lo Dropped From Netflix India Slate Amid Heavy Opposition",
-    "dek": "The high-profile Pakistani romantic drama featuring Fawad Khan and Mahira Khan has been removed from Netflix's upcoming releases in India following industry backlash and government reminders.",
-    "entities": {
-      "people": [
-        "Fawad Khan",
-        "Mahira Khan",
-        "Farhat Ishtiaq",
-        "Momina Duraid",
-        "Hania Aamir",
-        "Ahad Raza Mir",
-        "Sanam Saeed",
-        "Iqra Aziz",
-        "Hamza Ali Abbasi",
-        "Narendra Modi"
-      ],
-      "titles": [
-        "Jo Bachay Hain Sang Samait Lo"
-      ]
-    },
-    "keywords": [
-      "Jo Bachay Hain Sang Samait Lo",
-      "Fawad Khan Mahira Khan Netflix",
-      "Jo Bachay Hain Sang Samait Lo India release",
-      "Netflix Pakistani series controversy"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/jbhsslfeature-54981795945822.jpg",
-        "caption": "Jo Bachay Hain Sang Samait Lo Dropped From Netflix India Slate Amid Heavy Opposition",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 15:22:07 +0530"
-  },
-  "16rd4an": {
-    "id": "16rd4an",
-    "type": "news",
-    "headline": "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
-    "dek": "Cormoran Strike and Robin Ellacott return for a dangerous undercover investigation into a secretive religious cult in Strike – The Running Grave.",
-    "entities": {
-      "people": [
-        "Tom Burke",
-        "Holliday Grainger",
-        "J.K. Rowling",
-        "Robert Galbraith",
-        "Sir Colin Edensor",
-        "Sally Edensor",
-        "Will",
-        "James Fleet",
-        "Fabian McCallum",
-        "John Lynch",
-        "Keeley Forsyth",
-        "Ruth Sheen",
-        "Pat",
-        "Jack Greenlees",
-        "Sam Barclay",
-        "Tupele Dorgu",
-        "Midge",
-        "Natasha O’Keeffe",
-        "Charlotte",
-        "Sarah Sweeney",
-        "Lucy",
-        "Ben Crompton",
-        "Shanker",
-        "Stephen Hagan",
-        "DCI Richard Murphy",
-        "Caitlin Innes Edwards",
-        "Ilsa",
-        "Mazu Wace",
-        "Jonathan Wace"
-      ],
-      "titles": [
-        "Strike",
-        "Strike – The Running Grave",
-        "Furiosa: A Mad Max Saga",
-        "The Capture",
-        "Bridgerton",
-        "The Witcher",
-        "Blue Lights",
-        "Happy Valley",
-        "Mog's Christmas",
-        "I'm A Celebrity",
-        "Sisters In Arms",
-        "Call the Midwife"
-      ]
-    },
-    "keywords": [
-      "Strike The Running Grave",
-      "Tom Burke Strike",
-      "Holliday Grainger Robin Ellacott",
-      "Robert Galbraith Strike TV"
-    ],
-    "images": [
-      {
-        "url": "https://tellymix.co.uk/wp-content/uploads/2026/11/585845.jpg",
-        "caption": "New Trailer Drops for Seventh Installment of Hit Detective Drama Strike",
-        "source": "TellyMix"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 09:32:05 +0000"
-  },
-  "1afz4w8": {
-    "id": "1afz4w8",
-    "type": "news",
-    "headline": "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard",
-    "dek": "A legal dispute between rapper Sexyy Red's team and a former bodyguard has concluded with a court-approved settlement requiring her associates to shell out over $86,000.",
-    "entities": {
-      "people": [
-        "Sexyy Red",
-        "Carl Thompson",
-        "Stan Gabart",
-        "Javier Sang"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Sexyy Red security guard lawsuit",
-      "Carl Thompson Sexyy Red settlement",
-      "Lavi Touring LLC Stan Gabart Javier Sang",
-      "Sexyy Red Florida mansion burglary"
-    ],
-    "images": [
-      {
-        "url": "https://imagez.tmz.com/image/6c/16by9/2026/11/23/6c46ca2cb4d74fd8bd7b72ff67d90543_xl.jpg",
-        "caption": "Sexyy Red's Associates Agree to Pay $86K Settlement to Former Security Guard",
-        "source": "TMZ"
-      }
-    ],
-    "published": "2026-11-29T01:00:03-08:00"
   },
   "1ckat13": {
     "id": "1ckat13",

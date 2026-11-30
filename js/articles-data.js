@@ -294604,5 +294604,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T14:17:48Z"
+  },
+  "1aobnz": {
+    "id": "1aobnz",
+    "type": "news",
+    "headline": "Pakistan Demands Netflix Halt Indian Content Amid Row Over Blocked Pakistani Original",
+    "dek": "The Pakistan Telecommunication Authority has urged Netflix to suspend all Indian films and TV shows in the country after restrictions were placed on a highly anticipated Pakistani streaming series in India.",
+    "body": [
+      {
+        "h": "Regulatory Action in Pakistan",
+        "p": [
+          "The Pakistan Telecommunication Authority has officially requested Netflix to immediately suspend access to all Indian films, television dramas, web series, documentaries, and other entertainment offerings within the country. Furthermore, the regulatory body directed the streaming platform to halt the addition of any new Indian entertainment content until further notice is communicated.",
+          "This directive was issued through a formal press release shared by the authority on X on a Monday. The decision came in direct response to the platform's reported choice to restrict the release of a Pakistani original production within the Indian market, igniting a cross-border digital entertainment dispute."
+        ]
+      },
+      {
+        "h": "The Contested Series and Its Background",
+        "p": [
+          "At the center of the controversy is the upcoming series Jo Bachay Hain Sang Samait Lo, which was scheduled to debut on Netflix on December 4. The project holds the distinction of being billed as Pakistan's first-ever Netflix original production and is adapted from a 2013 Urdu novel written by Farhat Ishtiaq.",
+          "The series features a prominent cast including actors Fawad Khan, Mahira Khan, and Sanam Saeed. According to individuals familiar with the matter, the project was commissioned specifically by the EMEA office of Netflix rather than its domestic Indian division."
+        ]
+      },
+      {
+        "h": "Indian Ministry Intervention and Prior Advisories",
+        "p": [
+          "The escalation follows actions taken by the Indian Ministry of Information and Broadcasting on November 26, when authorities asked Netflix to adhere to an earlier advisory from May 8, 2025. This advisory mandated that content originating from Pakistan should not be made available to subscribers in India.",
+          "The ministry's renewed enforcement followed multiple complaints regarding the planned release of the series in India. Officials noted that Netflix had previously informed the ministry in June 2025 that no Pakistani-origin films or series were being made available to Indian users."
+        ]
+      },
+      {
+        "h": "Cine Associations and Complaints",
+        "p": [
+          "Pressure on the Indian government also came from domestic industry bodies, most notably the All Indian Cine Workers Association. In a letter addressed to Prime Minister Narendra Modi on November 24, the association called for a halt to the series' release and advocated for a permanent legislative ban on Pakistani artists, productions, and content across television, cinemas, and OTT platforms.",
+          "The broader regulatory framework in India was heavily influenced by earlier security events, specifically following a terror attack in Pahalgam on April 22, 2025, which resulted in the deaths of approximately 26 people during Operation Sindoor."
+        ]
+      },
+      {
+        "h": "Calls for Reciprocity and Transparency",
+        "p": [
+          "In its public statement, the Pakistani regulatory agency criticized the differential treatment of content across borders, pointing out that Indian entertainment continues to be accessible on Netflix in Pakistan while Pakistani productions face restrictions in India. The authority emphasized that such disparities raise valid questions about market access, fairness, and reciprocal treatment.",
+          "Netflix has been given a deadline of three working days to clarify the policy and regulatory considerations driving its decisions regarding Pakistani content in India. The Pakistani authority stated that it retains the prerogative to pursue further actions permitted under national laws if necessary."
+        ]
+      },
+      {
+        "h": "Platform Responses and Cultural Exchange",
+        "p": [
+          "Despite the mounting pressure, Netflix has not issued any public confirmation regarding whether it has permanently canceled the Indian release of the series. Representatives from both Netflix and the Indian Ministry of Information and Broadcasting were approached for comment, with the ministry declining to speak and Netflix offering no immediate response.",
+          "The Pakistani regulator maintained that the nation remains supportive of artistic and cultural exchanges built on foundations of mutual respect and fairness. However, it stressed that international digital platforms are expected to maintain consistent standards when interacting with regulators across different jurisdictions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pakistan Telecommunication Authority has instructed Netflix to halt all Indian content in the country following reports that the Pakistani original series Jo Bachay Hain Sang Samait Lo would be restricted in India. The Indian ministry had previously advised platforms against hosting Pakistani content following an earlier terror attack, prompting industry complaints and subsequent retaliatory regulatory measures from Pakistan."
+        ]
+      }
+    ],
+    "facts": [
+      "Pakistan Telecommunication Authority asked Netflix to suspend Indian shows on November 30, 2026.",
+      "Jo Bachay Hain Sang Samait Lo was scheduled to stream on Netflix on December 4.",
+      "The Indian Ministry of Information and Broadcasting asked Netflix to follow its May 8, 2025 advisory on November 26.",
+      "The series is based on Farhat Ishtiaq's 2013 Urdu novel.",
+      "The cast of the series includes Fawad Khan, Mahira Khan, and Sanam Saeed.",
+      "The AICWA wrote a letter to PM Narendra Modi on November 24.",
+      "The Pahalgam terror attack occurred on April 22, 2025, killing about 26 people."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Farhat Ishtiaq",
+        "Narendra Modi",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Fawad Khan Mahira Khan Netflix",
+      "Netflix Pakistani content ban India"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/Netflix_pak_show_1796042320214_cZZt_1796042327420_F4TZ_dda14956-57dc-4490-8645-7aa9af9a34b4_Xm51.jpg",
+        "caption": "Pakistan Demands Netflix Halt Indian Content Amid Row Over Blocked Pakistani Original",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 18:39:54 +0530"
+  },
+  "ktzdxu": {
+    "id": "ktzdxu",
+    "type": "news",
+    "headline": "Game of Thrones: Winter Is Coming Announces Battle of the Narrow Sea Update",
+    "dek": "YOOZOO Games has officially scheduled a revamped version of the Battle of the Narrow Sea event for December 16, highlighting a busy upcoming content roadmap for the strategy game.",
+    "body": [
+      {
+        "h": "Introduction to the Upcoming Release",
+        "p": [
+          "Fans of the Westeros universe have plenty of content to look forward to in the coming years, but they will not have to wait until 2027 to revisit the franchise. Developer YOOZOO Games has formally announced a brand new content schedule for Game of Thrones: Winter Is Coming.",
+          "Highlighting this upcoming holiday slate is the newly revamped Battle of the Narrow Sea event. Scheduled to launch on December 16, 2026, the update shifts the ongoing struggle for power out onto the open waters."
+        ]
+      },
+      {
+        "h": "What to Expect from Battle of the Narrow Sea",
+        "p": [
+          "Although the exact changes to this upcoming iteration remain under wraps by the developers, the Battle of the Narrow Sea has long stood as a recurring feature in the title. Historically, previous versions have challenged players with engaging five-day maritime expeditions.",
+          "During these naval journeys, participants explore different oceanic regions, engage hostile ships in combat, salvage shipwrecks for valuable treasure, and improve their warships. Exclusive event currency is also earned and traded for various rewards."
+        ]
+      },
+      {
+        "h": "The Broader Content Roadmap",
+        "p": [
+          "The maritime update is only one piece of a much larger schedule planned over the next two months. The current roadmap outlines several specific dates and activities for players to experience.",
+          "The rollout begins with the Alliance Banquet Hall on November 26, followed by Glorious Battle: Glorious Battlefield on December 2. Following the December 16 naval event, the calendar extends into the new year with Alliance Horse Racing on January 4, 2027, and a fresh Arena of Honor season featuring additional Faction Skills on January 24, 2027."
+        ]
+      },
+      {
+        "h": "Quality-of-Life Improvements",
+        "p": [
+          "Alongside the scheduled events, the development team is implementing several key quality-of-life adjustments based directly on community feedback. These changes aim to enhance the overall gameplay experience.",
+          "Updates include the introduction of one-click completion for repetitive daily tasks, more flexible scheduling for events, streamlined game menus, and decreased participation requirements for specific activities. Note that these five scheduled events will not appear on the Great Reunion Server."
+        ]
+      },
+      {
+        "h": "Background of Game of Thrones: Winter Is Coming",
+        "p": [
+          "Originally launched in March 2019, Game of Thrones: Winter Is Coming is an officially licensed multiplayer real-time strategy game. The narrative framework begins immediately following the execution of Ned Stark.",
+          "Players take on the persona of an ambitious Westerosi lord or lady. They construct robust strongholds, recruit iconic characters drawn from the HBO television series, build powerful armies, and forge strategic alliances to capture the Iron Throne."
+        ]
+      },
+      {
+        "h": "Franchise Momentum and Future Projects",
+        "p": [
+          "The franchise continues to maintain immense momentum across multiple mediums while fans await George R.R. Martin to finish The Winds of Winter. The upcoming years boast projects like A Knight of the Seven Kingdoms Season 2 in 2027, House of the Dragon Season 4 in 2028, and Aegon's Conquest in 2029.",
+          "Additionally, the strategy game Game of Thrones: War for Westeros is slated for early next year. Until then, updates like the upcoming naval event offer another avenue for fans to immerse themselves in the warfare of the Seven Kingdoms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Developer YOOZOO Games has scheduled a revamped Battle of the Narrow Sea event for December 16, 2026, as part of a wider winter content roadmap for the strategy game Game of Thrones: Winter Is Coming. The update brings new maritime gameplay alongside quality-of-life improvements and sits alongside a broader lineup of upcoming franchise projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Game of Thrones: Winter Is Coming launched in March 2019",
+      "Developer update announced on November 25",
+      "Battle of the Narrow Sea event scheduled for December 16, 2026",
+      "Alliance Banquet Hall scheduled for November 26",
+      "Glorious Battle: Glorious Battlefield scheduled for December 2",
+      "Alliance Horse Racing scheduled for January 4, 2027",
+      "New Arena of Honor season with additional Faction Skills scheduled for January 24, 2027",
+      "A Knight of the Seven Kingdoms Season 2 set for 2027",
+      "House of the Dragon final season set for 2028",
+      "Aegon's Conquest set for 2029"
+    ],
+    "entities": {
+      "people": [
+        "George R.R. Martin",
+        "Ned Stark"
+      ],
+      "titles": [
+        "Game of Thrones",
+        "The Winds of Winter",
+        "A Knight of the Seven Kingdoms",
+        "House of the Dragon",
+        "Aegon's Conquest",
+        "Game of Thrones: War for Westeros",
+        "Game of Thrones: Winter Is Coming"
+      ]
+    },
+    "keywords": [
+      "Game of Thrones Winter Is Coming",
+      "Battle of the Narrow Sea",
+      "YOOZOO Games",
+      "War for Westeros"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/04/daenerys-dragons-burning-ships-in-meereen-in-game-of-thrones-season-6-episode-9.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Game of Thrones: Winter Is Coming Announces Battle of the Narrow Sea Update",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:11:19 GMT"
+  },
+  "1u3g7jc": {
+    "id": "1u3g7jc",
+    "type": "news",
+    "headline": "Sharvari Shares Thoughts on Alpha Box Office Results",
+    "dek": "Actor Sharvari discusses Alpha's commercial performance, her career trajectory, and her upcoming projects.",
+    "body": [
+      {
+        "h": "Alpha's Commercial Run",
+        "p": [
+          "Actor Sharvari recently shared her perspective on the theatrical performance of Alpha. Despite the film's underperformance at the box office, she believes the project was a personal success for her career.",
+          "She pointed out that the significant amount of audience sampling and viewer engagement during the opening days highlighted positive responses to her physical training and action sequences."
+        ]
+      },
+      {
+        "h": "Action Sequences and Fitness",
+        "p": [
+          "The actor expressed gratitude for the appreciation she received for her action work in Alpha. Viewers frequently approached her to compliment her appearance and performance in those high-octane scenes.",
+          "She hopes that this specific praise and visibility in the action genre will pave the way for her to secure more roles featuring intense physical combat and stunts."
+        ]
+      },
+      {
+        "h": "Balancing Multiple Projects",
+        "p": [
+          "Sharvari compared the journey of Alpha with her other release, Main Vaapas Aunga. Although the two films experienced very different box office trajectories, she holds equal affection for both.",
+          "She emphasized that every film requires immense dedication, stating that she invests her heart and soul into each character she portrays regardless of commercial outcomes."
+        ]
+      },
+      {
+        "h": "Main Vaapas Aunga Background",
+        "p": [
+          "Directed by Imtiaz Ali, Main Vaapas Aunga explores themes of love, separation, and longing. The ensemble cast features Diljit Dosanjh, Sharvari, Vedang Raina, and Naseeruddin Shah.",
+          "The film grew from a modest opening of Rs 1.15 crore net in India into a sleeper success, ultimately collecting Rs 99.39 crore worldwide."
+        ]
+      },
+      {
+        "h": "Alpha Within the Spy Universe",
+        "p": [
+          "Directed by Shiv Rawail and produced by Aditya Chopra, Alpha stands as the first female-led action thriller in the YRF Spy Universe. The story features Alia Bhatt and Sharvari as highly trained agents.",
+          "The supporting cast includes Bobby Deol as the antagonist, Anil Kapoor in a pivotal role, and Hrithik Roshan making a special appearance as Kabir, though the film faced criticism for its writing."
+        ]
+      },
+      {
+        "h": "Latest Release: Yeh Prem Mol Liya",
+        "p": [
+          "Continuing her busy schedule, Sharvari stars opposite Ayushmann Khurrana in Yeh Prem Mol Liya. The film arrived in theatres on November 27.",
+          "India Today gave the film a 3-star rating, describing it as a pretty cinematic experience with pleasant relationships and intentions, though it noted the film never quite manages to truly wow the audience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Sharvari reflected on Alpha's box office underperformance, noting that the positive feedback she received for her action sequences and fitness made the project a personal success. She also compared it to her sleeper hit Main Vaapas Aunga and discussed her latest release Yeh Prem Mol Liya."
+        ]
+      }
+    ],
+    "facts": [
+      "Sharvari is 29 years old.",
+      "Main Vaapas Aunga earned an opening of Rs 1.15 crore net in India.",
+      "Main Vaapas Aunga earned Rs 99.39 crore worldwide.",
+      "Yeh Prem Mol Liya released in theatres on November 27.",
+      "Yeh Prem Mol Liya received a rating of 3 stars from India Today."
+    ],
+    "entities": {
+      "people": [
+        "Sharvari",
+        "Imtiaz Ali",
+        "Diljit Dosanjh",
+        "Vedang Raina",
+        "Naseeruddin Shah",
+        "Shiv Rawail",
+        "Aditya Chopra",
+        "Alia Bhatt",
+        "Bobby Deol",
+        "Anil Kapoor",
+        "Hrithik Roshan",
+        "Ayushmann Khurrana",
+        "Sooraj Barjatya",
+        "Anita Britto",
+        "Priyanka Sharma"
+      ],
+      "titles": [
+        "Alpha",
+        "Main Vaapas Aunga",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Sharvari Alpha box office",
+      "Main Vaapas Aunga box office",
+      "Yeh Prem Mol Liya release",
+      "Sharvari action film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/sharvari-300632190-16x9_0.jpg?VersionId=dQdn.s6v8WL4KwA27KKWaPhgra4XWaZ1",
+        "caption": "Sharvari Shares Thoughts on Alpha Box Office Results",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 18:40:27 +0530"
+  },
+  "1ezb2ie": {
+    "id": "1ezb2ie",
+    "type": "news",
+    "headline": "Will The Avengers Notice Doctor Doom Looks Like Tony Stark? The Russo Brothers Address The Big MCU Question",
+    "dek": "As Robert Downey Jr. prepares to return to the Marvel Cinematic Universe as the villain Doctor Doom in Avengers: Doomsday, fans and directors Joe and Anthony Russo weigh in on whether Earth's Mightiest Heroes will spot the uncanny resemblance to the late Tony Stark.",
+    "body": [
+      {
+        "h": "The Uncanny Resemblance Question",
+        "p": [
+          "The upcoming release of Avengers: Doomsday brings a massive twist to the Marvel Cinematic Universe by introducing Victor von Doom. More shockingly, the iconic villain is being played by none of course than Robert Downey Jr., who previously anchored the franchise as Tony Stark.",
+          "This surprising casting decision immediately sparked a central question among followers of the shared universe. Fans have continuously wondered if the remaining heroes will realize that their new adversary shares the exact face of their fallen friend and savior."
+        ]
+      },
+      {
+        "h": "Directors Weigh In On The Mystery",
+        "p": [
+          "Co-directors Joe and Anthony Russo were recently questioned about this exact dilemma during a promotional push. True to form for Marvel filmmakers accustomed to massive secrecy, the siblings chose to remain cagey regarding specific plot mechanics.",
+          "Instead of confirming or denying whether the heroes will connect the dots, the directors steered the conversation toward the actor's profound capability for transformation and his dedication to crafting an entirely different persona."
+        ]
+      },
+      {
+        "h": "A Chameleon Performance",
+        "p": [
+          "Addressing the character's creation, Anthony Russo highlighted the performer's incredible range as a true chameleon actor. He emphasized that audiences should expect a portrayal that feels completely distinct from anything seen from the star before.",
+          "Whether looking at his decade-long tenure as Tony Stark or other celebrated career stops, the filmmakers are confident that the new cinematic antagonist will stand entirely on his own through sheer performance level."
+        ]
+      },
+      {
+        "h": "Deep Dive Into Character Development",
+        "p": [
+          "This commitment goes far beyond simple line delivery, as the Oscar-winning actor has reportedly been heavily involved in shaping the villain. Sources indicate he has spent extensive time collaborating on backstory details and visual styling.",
+          "Such deep involvement demonstrates that the creative team is treating the new role with utmost seriousness, aiming to distance the physical presence of the villain from past associations within the franchise."
+        ]
+      },
+      {
+        "h": "Masks And Facial Scars",
+        "p": [
+          "Of course, practical narrative hurdles remain within the story itself. Historically, the Latverian despot is known for severe facial disfigurement, which heavily necessitates his famous metallic mask for a significant portion of the runtime.",
+          "Because the character spends much of his time concealed behind facial plating, the heroes might not even get a clear look at him right away, though an eventual reveal could still trigger immense emotional fallout."
+        ]
+      },
+      {
+        "h": "Fan Reactions And Legacy",
+        "p": [
+          "The surprise reveal at San Diego Comic-Con in 2024 generated a massive wave of mixed emotions across the fandom. While some enthusiasts felt hesitant about a beloved hero returning as a primary antagonist, recent promotional footage has helped sway skeptics.",
+          "The actor himself has noted a strong personal preference for this new antagonist role compared to his historic MCU exit, setting the stage for high emotional stakes if the Avengers finally see who is beneath the mask."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The directors of Avengers: Doomsday have addressed fan queries about whether the Avengers will notice that Doctor Doom shares the face of Tony Stark. While avoiding a direct confirmation, the filmmakers emphasized Robert Downey Jr.'s transformative performance as the franchise prepares for its upcoming theatrical releases in December 2026 and December 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday is scheduled for release on December 18, 2026.",
+      "Avengers: Secret Wars is scheduled for release on December 17, 2027.",
+      "Robert Downey Jr. is cast as Doctor Doom.",
+      "The casting announcement was made at San Diego Comic-Con in 2024."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Tony Stark",
+        "Victor von Doom",
+        "Steve Rogers",
+        "Thor",
+        "Sam Wilson"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Avengers Endgame: Encore"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Doctor Doom",
+      "Robert Downey Jr Doctor Doom",
+      "Russo brothers Avengers Doomsday",
+      "Tony Stark Doctor Doom resemblance"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/WrzZ4aZmErWUVGTLFFwLM-2000-80.jpg",
+        "caption": "Will The Avengers Notice Doctor Doom Looks Like Tony Stark? The Russo Brothers Address The Big MCU Question",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:01:01 +0000"
   }
 };
