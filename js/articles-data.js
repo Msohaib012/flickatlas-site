@@ -297920,5 +297920,385 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 21:00:17 GMT"
+  },
+  "s7urgw": {
+    "id": "s7urgw",
+    "type": "news",
+    "headline": "Actor-Politician Pawan Singh Announces Disconnection From Family Amid Domestic Turmoil",
+    "dek": "Bihar MLC and Bhojpuri star Pawan Singh has publicly declared that he is cutting ties with all relatives except his mother and eldest brother Ranu Singh.",
+    "body": [
+      {
+        "h": "The Public Declaration",
+        "p": [
+          "In a startling development that has sent ripples through the entertainment and political circles, actor-politician Pawan Singh has formally severed ties with his extended family and clan. The Bihar MLC utilized his official Instagram Stories to share an emotional message addressing the public and his supporters directly.",
+          "Writing in Bhojpuri, the performer explained that his patience had finally reached its breaking point due to continuous domestic discord. He expressed deep sorrow while making the announcement and asked for understanding from his followers."
+        ]
+      },
+      {
+        "h": "Exceptions Within The Family",
+        "p": [
+          "Despite cutting off ties with the rest of his relatives and clan members, the actor explicitly carved out exceptions for two specific individuals who remain close to his heart. He stated that he would continue to cherish and protect his mother, the person who gave him life, as long as he lives.",
+          "In addition to his mother, the performer maintained a strong bond with his eldest brother, Ranu Singh. He affirmed that his dedication and willingness to sacrifice his life remain steadfast solely for these two family members."
+        ]
+      },
+      {
+        "h": "Background Of Marital Disputes",
+        "p": [
+          "This drastic family estrangement comes against the backdrop of a bitter and ongoing divorce battle with his second wife, Jyoti Singh. The couple tied the knot in the year 2018, but their marriage subsequently ran into severe legal and personal troubles.",
+          "Jyoti Singh has previously leveled serious accusations against the actor-politician, alleging physical and mental harassment. Furthermore, she claimed that she was compelled to take abortion pills, while Pawan Singh has consistently denied these allegations as the legal proceedings continue."
+        ]
+      },
+      {
+        "h": "History Of Personal Controversies",
+        "p": [
+          "Pawan Singh's personal life has frequently found itself under the intense scrutiny of public attention and media headlines. His first marriage ended in tragedy when his wife, Neelam Devi, died by suicide in the year 2015.",
+          "Following that, his association with actress Akshara Singh also attracted significant controversy. Akshara publicly accused the star of controlling behavior, physical abuse, and threats, culminating in an FIR filed against him in 2019 over threatening statements and objectionable social media content, though Pawan has disputed aspects of their dynamic."
+        ]
+      },
+      {
+        "h": "Reactions And Significance",
+        "p": [
+          "The latest announcement has deeply divided opinions among his massive fan base within the Bhojpuri community and political observers alike. Many followers expressed shock over the sudden public disownment of his relatives during an already tumultuous period in his personal timeline.",
+          "Given his prominent dual role as an entertainer and a member of the Bihar Legislative Council, every development in his private sphere immediately commands widespread public discourse and media analysis across India."
+        ]
+      },
+      {
+        "h": "Legal Battles And Ongoing Proceedings",
+        "p": [
+          "The maintenance and formal divorce disputes involving Pawan Singh and Jyoti Singh remain completely unresolved as they wind their way through the legal system. Both parties continue to navigate the complicated fallout of their fractured marital history.",
+          "As the courts deliberate on the pending matters, the actor's sudden decision to isolate himself from his broader familial network marks a new and dramatic chapter in his heavily publicized life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor-politician and Bihar MLC Pawan Singh posted an emotional Bhojpuri statement on Instagram Stories announcing that he is severing all relations with his family and clan, except for his mother and eldest brother Ranu Singh. This development unfolds amidst his ongoing, unresolved divorce and maintenance disputes with his second wife, Jyoti Singh, alongside a history of past personal controversies."
+        ]
+      }
+    ],
+    "facts": [
+      "Pawan Singh is a Bihar MLC and actor.",
+      "The announcement was made on Instagram Stories on November 29, 2026.",
+      "Pawan Singh kept relations with his mother and eldest brother Ranu Singh.",
+      "He married his second wife Jyoti Singh in 2018.",
+      "His first wife Neelam Devi died by suicide in 2015.",
+      "Akshara Singh filed an FIR against him in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Pawan Singh",
+        "Ranu Singh",
+        "Jyoti Singh",
+        "Neelam Devi",
+        "Akshara Singh",
+        "Bhupen Hazarika",
+        "Narendra Modi",
+        "Rahul Gandhi",
+        "Kieron Pollard",
+        "Rohit Sharma"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Pawan Singh family feud",
+      "Pawan Singh divorce Jyoti Singh",
+      "Pawan Singh Instagram note",
+      "Pawan Singh Bihar MLC"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8083-awrwrt.png",
+        "caption": "Actor-Politician Pawan Singh Announces Disconnection From Family Amid Domestic Turmoil",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T22:51:31Z"
+  },
+  "37n7n6": {
+    "id": "37n7n6",
+    "type": "news",
+    "headline": "Why Line of Fire Won't Air a New Episode Tonight and When It Returns",
+    "dek": "NBC's freshman family drama Line of Fire is officially taking a winter break, pushing the release of season 1, episode 10 into next year.",
+    "body": [
+      {
+        "h": "The Midseason Hiatus Begins",
+        "p": [
+          "Fans tuning in expecting a fresh installment of Line of Fire tonight will instead encounter a scheduling pause. The NBC drama has officially concluded the first stretch of its freshman season, stepping away from the weekly broadcast lineup as November draws to a close.",
+          "Instead of pushing forward with new weekly chapters, the network has initiated its standard winter hiatus. This means viewers will have to wait quite a while before seeing how the Hollingsworth family navigates their latest crises."
+        ]
+      },
+      {
+        "h": "Looking Back at the Fall Finale",
+        "p": [
+          "The ninth episode of the series, which was broadcast on November 23, acted as the official fall finale. That particular holiday installment brought explosive family tensions to the forefront during a dramatic Thanksgiving gathering.",
+          "Rather than sticking to a standard procedural format, the show has spent its initial weeks diving deep into complicated personal dynamics. The emotional fallout from the holiday table left multiple relationships hanging by a thread."
+        ]
+      },
+      {
+        "h": "Unraveling the Mystery of Jack",
+        "p": [
+          "At the center of the series is the lingering mystery regarding the disappearance and presumed death of Jack, portrayed by Charlie Barnett. While the family continues to mourn, darker secrets regarding his fate have slowly bubbled to the surface.",
+          "Jane prepared to disclose a massive discovery about her brother during Thanksgiving dinner. However, hearing Mike talk about the family's ongoing grief caused her to hold back the truth at the last possible second."
+        ]
+      },
+      {
+        "h": "Holiday Scheduling Traditions",
+        "p": [
+          "The absence of new content throughout December is a routine strategy for broadcast television networks. Viewing habits tend to shift dramatically between Thanksgiving and New Year's Day as audiences lean toward holiday-themed specials.",
+          "By benching scripted dramas during this window, networks protect their ratings and split inaugural seasons into two easily digestible halves. This break gives creators time to build anticipation for the narrative shifts ahead."
+        ]
+      },
+      {
+        "h": "A Longer Wait Than Usual",
+        "p": [
+          "While many network shows return shortly after the New Year holiday concludes, NBC is extending this specific break significantly. Rather than a quick January comeback, the drama's schedule holds off on new content for a longer duration.",
+          "As a result, enthusiasts of the program will endure an absence lasting well over two months. The prolonged gap ensures that anticipation will be at an all-time high when the narrative finally resumes."
+        ]
+      },
+      {
+        "h": "What to Expect in Episode 10",
+        "p": [
+          "According to the official scheduling details provided by NBC, season 1, episode 10 will officially air on Monday, February 1, 2027. The upcoming chapter will pick up with a mountain of unresolved tensions among the Hollingsworth household.",
+          "A major focal point will be determining how long Jane can successfully conceal her brother's survival. With potential murder investigations looming over Jack, her protective instincts will inevitably clash with her professional duties."
+        ]
+      },
+      {
+        "h": "The Future of the Hollingsworth Family",
+        "p": [
+          "Line of Fire has earned strong narrative momentum by exploring how individual choices impact core family bonds. The upcoming second half of the season has plenty of room to investigate the fallout of these hidden truths.",
+          "Whether external circumstances force the truth out or Jane decides to confess, the eventual revelation is bound to reshape the family's perception of the past five years completely."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "NBC's freshman family drama Line of Fire is currently on its winter hiatus after airing its ninth episode as a fall finale on November 23. There will be no new episodes released tonight, November 30, or throughout the month of December, with the series returning for episode 10 on February 1, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Line of Fire season 1, episode 9 aired on November 23",
+      "Line of Fire season 1, episode 10 will air on Monday, February 1, 2027",
+      "Charlie Barnett plays the character Jack",
+      "Peter Krause stars in the series as Mike"
+    ],
+    "entities": {
+      "people": [
+        "Mads Misasi",
+        "Peter Krause",
+        "Charlie Barnett",
+        "Joshua Safran"
+      ],
+      "titles": [
+        "Line of Fire",
+        "Blue Bloods",
+        "House Of The Dragon",
+        "Lord Of The Rings: Rings Of Power"
+      ]
+    },
+    "keywords": [
+      "Line of Fire episode 10",
+      "Line of Fire winter hiatus",
+      "Line of Fire NBC drama",
+      "Line of Fire November 30"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/peter-krause-mike-hollingsworth-line-of-fire.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Line of Fire Won't Air a New Episode Tonight and When It Returns",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 21:00:19 GMT"
+  },
+  "1r5xwqu": {
+    "id": "1r5xwqu",
+    "type": "news",
+    "headline": "Usha Mangeshkar Receives Inaugural Dr Bhupen Hazarika National Award From PM Modi",
+    "dek": "Veteran singer Usha Mangeshkar was honored with the first-ever Dr Bhupen Hazarika National Award during the grand closing ceremony of the legendary musician's birth centenary celebrations in New Delhi.",
+    "body": [
+      {
+        "h": "The Inaugural Honor",
+        "p": [
+          "Veteran playback singer Usha Mangeshkar was presented with the very first Dr Bhupen Hazarika National Award in the national capital. The prestigious recognition marked a major highlight during the culmination of the iconic artist's birth centenary year.",
+          "Prime Minister Narendra Modi personally presented the honor to the veteran vocalist, celebrating her immense contributions to the landscape of Indian music and her long-standing cultural connections."
+        ]
+      },
+      {
+        "h": "Dignitaries at the Capital Event",
+        "p": [
+          "The high-profile event drew prominent political figures to New Delhi, including Assam Chief Minister Himanta Biswa Sarma. The gathering served as a momentous occasion to honor legends who have deeply shaped Indian culture.",
+          "Chief Minister Sarma shared his thoughts on social media, expressing immense joy upon seeing Usha Mangeshkar accept the inaugural prize from Prime Minister Modi at the capital's commemorative gathering."
+        ]
+      },
+      {
+        "h": "A Cherished Musical Bond",
+        "p": [
+          "The connection between the recipient and the legendary composer runs deep, rooted in creative collaborations from the past. Usha Mangeshkar famously lent her voice to several musical compositions created by Bhupen Hazarika.",
+          "Assam and its people continue to deeply cherish this enduring artistic partnership, making the presentation of this specific national honor particularly meaningful to the region and its cultural identity."
+        ]
+      },
+      {
+        "h": "Concluding a Year-Long Centenary",
+        "p": [
+          "The ceremony in New Delhi marked the official closing of a year-long celebration dedicated to honoring the legacy of the late musician and filmmaker. These extensive festivities had originally kicked off on September 8, 2025.",
+          "The year-long tribute successfully highlighted Hazarika's monumental footprint across Indian music, cinema, literature, and broader societal development over the course of his lifetime."
+        ]
+      },
+      {
+        "h": "Musical Tributes From Renowned Artists",
+        "p": [
+          "The closing ceremony featured vibrant musical performances dedicated to celebrating the rich artistic heritage left behind by the maestro. Prominent industry voices took the stage to pay their respects through song.",
+          "Celebrated artists including Shreya Ghoshal, Papon, and Shankar Mahadevan were among the key performers who delivered stirring musical tributes during the commemorative event."
+        ]
+      },
+      {
+        "h": "Legacy of Dr Bhupen Hazarika",
+        "p": [
+          "Born on September 8, 1926, in Sadiya, Assam, the legendary figure established himself as a versatile singer, composer, lyricist, filmmaker, and writer whose work resonated far beyond his home state.",
+          "His artistic creations drew heavily from the traditional folk music of Assam and the Northeast, championing vital themes such as human dignity, social equality, brotherhood, and the struggles of everyday people."
+        ]
+      },
+      {
+        "h": "Honors and Posthumous Recognition",
+        "p": [
+          "Throughout his illustrious career, the multi-faceted artist earned numerous accolades for enriching Indian cinema and music, most notably receiving the prestigious Dadasaheb Phalke Award.",
+          "In recognition of his towering cultural legacy, he was also posthumously conferred India's highest civilian honor, the Bharat Ratna, in the year 2019."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran singer Usha Mangeshkar received the inaugural Dr Bhupen Hazarika National Award from Prime Minister Narendra Modi in New Delhi. The event served as the closing ceremony for the birth centenary celebrations of the legendary musician, which also featured musical performances by artists like Shreya Ghoshal, Papon, and Shankar Mahadevan."
+        ]
+      }
+    ],
+    "facts": [
+      "Usha Mangeshkar received the inaugural Dr Bhupen Hazarika National Award from PM Modi.",
+      "The event took place in New Delhi at the closing ceremony of Dr Bhupen Hazarika's birth centenary celebrations.",
+      "Assam Chief Minister Himanta Biswa Sarma attended the event.",
+      "The year-long birth centenary celebrations began on September 8, 2025.",
+      "Artists who performed at the closing ceremony include Shreya Ghoshal, Papon, and Shankar Mahadevan.",
+      "Dr Bhupen Hazarika was born on September 8, 1926, in Sadiya, Assam.",
+      "Bhupen Hazarika received the Dadasaheb Phalke Award and was posthumously conferred the Bharat Ratna in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Usha Mangeshkar",
+        "Bhupen Hazarika",
+        "Narendra Modi",
+        "Himanta Biswa Sarma",
+        "Shreya Ghoshal",
+        "Papon",
+        "Shankar Mahadevan",
+        "Hirak Jyoti Goswami"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Usha Mangeshkar",
+      "Dr Bhupen Hazarika National Award",
+      "PM Modi",
+      "Himanta Biswa Sarma",
+      "Dr Bhupen Hazarika birth centenary"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/30/8140-jnj.png",
+        "caption": "Usha Mangeshkar Receives Inaugural Dr Bhupen Hazarika National Award From PM Modi",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T22:51:31Z"
+  },
+  "1c258ju": {
+    "id": "1c258ju",
+    "type": "news",
+    "headline": "Hunger Games Prequel Overpowers Focker-in-Law at Thanksgiving Box Office",
+    "dek": "The latest franchise entry secures the top spot over a holiday comedy fourquel, while several other releases make notable domestic box office debuts.",
+    "body": [
+      {
+        "h": "Holiday Box Office Leadership",
+        "p": [
+          "Audiences flocked to theaters in large numbers over the holiday weekend, giving preference to established franchises and origin stories. The box office charts demonstrated clear favorites among holiday moviegoers, with adventure and comedy titles leading the charge.",
+          "The competitive holiday frame brought out diverse demographics, leading to a vibrant marketplace for studios looking to capture family audiences during the festive break."
+        ]
+      },
+      {
+        "h": "The Reign of the Tributes",
+        "p": [
+          "Securing the number one position for a second consecutive weekend, Hunger Games: Sunrise on the Reaping dominated domestic ticket sales by pulling in another $83.5 million.",
+          "This strong hold over the holiday frame highlights the enduring popularity of the dystopian franchise among moviegoers."
+        ]
+      },
+      {
+        "h": "Surpassing Previous Benchmarks",
+        "p": [
+          "The latest installment achieved a notable milestone by outperforming its predecessor in a fraction of the time. Within just 10 days of release, the film accumulated a higher gross than the entire theatrical run of the earlier prequel, Ballad of Songbirds and Snakes.",
+          "Industry analysts point to the inclusion of the original cast epilogue as a major driver for this accelerated financial success."
+        ]
+      },
+      {
+        "h": "Comedy Fourquel Debuts in Second",
+        "p": [
+          "Universal Pictures entered the holiday race with Focker-in-Law, securing the second-place ranking on the domestic chart. The holiday comedy fourquel earned $39.5 million during its five-day opening weekend.",
+          "This solid performance provides a strong foundation for the studio as it looks ahead to its upcoming fivequel, Shrek 5."
+        ]
+      },
+      {
+        "h": "Mid-Chart Performances",
+        "p": [
+          "Further down the leaderboard, Disney's Walt Disney Animation release Hexed captured the third spot on the domestic chart. Meanwhile, Ebenezer secured fourth place with a respectable $12.2 million gross.",
+          "Continuing the holiday momentum, I Play Rocky followed closely behind in fifth place, bringing in $9.7 million during the same frame."
+        ]
+      },
+      {
+        "h": "Niche Releases and Chocolate Origins",
+        "p": [
+          "Positioned just outside the top five, Angel Studios fielded an improbable contender with Hershey, a feature exploring the invention of the famous chocolate kiss. The biographical picture managed to pull in $7 million over its four-day release window.",
+          "The success of these varied origin stories underscored a weekend where historical and biographical concepts found receptive audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hunger Games: Sunrise on the Reaping captured the top spot at the Thanksgiving box office for the second weekend in a row by earning $83.5 million domestically. Meanwhile, Universal's Focker-in-Law debuted in second place with $39.5 million over its five-day opening weekend, trailing behind the reigning franchise leader."
+        ]
+      }
+    ],
+    "facts": [
+      "Hunger Games: Sunrise on the Reaping earned $83.5 million domestically in its second weekend.",
+      "Focker-in-Law earned $39.5 million in its five-day opening weekend.",
+      "Ebenezer earned $12.2 million.",
+      "I Play Rocky earned $9.7 million.",
+      "Hershey brought in $7 million over its 4-day release window."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Hunger Games: Sunrise on the Reaping",
+        "Ballad of Songbirds and Snakes",
+        "Focker-in-Law",
+        "Shrek 5",
+        "Hexed",
+        "Ebenezer",
+        "I Play Rocky",
+        "Hershey"
+      ]
+    },
+    "keywords": [
+      "Hunger Games Sunrise on the Reaping",
+      "Focker-in-Law box office",
+      "Thanksgiving box office weekend",
+      "Hershey movie release"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/e8d/20c/da533399762422da8585e340d50b840bfa-focker-in-law.1x.rsocial.w1200.jpg",
+        "caption": "Hunger Games Prequel Overpowers Focker-in-Law at Thanksgiving Box Office",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-11-30T05:26:25.986Z"
   }
 };
