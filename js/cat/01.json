@@ -1,6 +1,6 @@
 {
  "bucket": "01",
- "count": 69,
+ "count": 70,
  "titles": {
   "movie:101": {
    "backdrop_path": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
@@ -3429,6 +3429,120 @@
    "type": "movie",
    "vote_average": 6.854,
    "vote_count": 411
+  },
+  "movie:3101": {
+   "backdrop_path": "/joBJxmTxjQNN9q14UoCMkTBiIMH.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Joey Boca",
+     "n": "Kevin Kline"
+    },
+    {
+     "c": "Rosalie Boca",
+     "n": "Tracey Ullman"
+    },
+    {
+     "c": "Harlan James",
+     "n": "William Hurt"
+    },
+    {
+     "c": "Devo Nod",
+     "n": "River Phoenix"
+    },
+    {
+     "c": "Nadja",
+     "n": "Joan Plowright"
+    },
+    {
+     "c": "Marlon James",
+     "n": "Keanu Reeves"
+    },
+    {
+     "c": "Lt. Larry Schooner",
+     "n": "James Gammon"
+    },
+    {
+     "c": "Sgt. Carlos Wiley",
+     "n": "Jack Kehler"
+    },
+    {
+     "c": "Lacey",
+     "n": "Victoria Jackson"
+    },
+    {
+     "c": "Joey's Mother",
+     "n": "Miriam Margolyes"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Lawrence Kasdan"
+   ],
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Romance"
+   ],
+   "id": 3101,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Joey Boca is the owner of a pizza parlour, and has been married to Rosalie for years. When Rosalie discovers that Joey is a womanizer and has been cheating on her for a long time, she goes to extreme lengths to punish him.",
+   "popularity": 2.9078,
+   "poster_path": "/8LdWJLUfEa5JeUJ7SljJQMIJikZ.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Sony Pictures Core Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-11-30",
+   "release_date": "1990-04-06",
+   "revenue": 0,
+   "runtime": 94,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "With these people trying to kill him, Joey Boca may just live forever.",
+   "title": "I Love You to Death",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.39,
+   "vote_count": 300
   },
   "movie:337401": {
    "backdrop_path": "/zMrk2G3XsnfYKiIp1NEfdtvDyBH.jpg",

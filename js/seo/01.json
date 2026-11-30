@@ -1,6 +1,6 @@
 {
  "bucket": "01",
- "count": 86,
+ "count": 87,
  "titles": {
   "movie:101": {
    "d": "Léon: The Professional (1996): Crime/Drama film. Story: Léon, the top hit man in New York, has earned a rep… See cast, budget $16M, and TMDB rating 8.3/10.",
@@ -2422,6 +2422,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>The Pit and the Pendulum (1961)</h1>\n<p class=\"ssr-lead\">In the sixteenth century, Francis Barnard travels to Spain to clarify the strange circumstances of his sister&#x27;s death after she had married the son of a cruel Spanish Inquisitor.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 August 1961</li><li>Runtime: 80 minutes</li><li>Director: Roger Corman</li><li>Genres: Horror, Mystery, Drama</li><li>Tagline: Betrayal cuts both ways!</li><li>Certification: 12</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Theatrical Trailer - The Pit and the Pendulum (Vincent Price)</li><li>Budget: $200.0k</li><li>TMDB rating: 6.9/10 (411 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Vincent Price as Nicholas Medina / Sebastian Medina</li><li>John Kerr as Francis Barnard</li><li>Barbara Steele as Elizabeth Barnard Medina</li><li>Luana Anders as Catherine Medina</li><li>Antony Carbone as Doctor Leon</li><li>Patrick Westwood as Maximillian</li><li>Lynette Bernay as Maria</li><li>Mary Menzies as Isabella</li><li>Charles Victor as Bartolome</li><li>Larry Turner as Young Nicholas</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video</li></ul>\n</article>",
    "t": "The Pit and the Pendulum (1961) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1961"
+  },
+  "movie:3101": {
+   "d": "I Love You to Death (1990): Comedy/Crime film. Story: Joey Boca is the owner of a pizza parlour, and has… See cast and TMDB rating 6.4/10.",
+   "img": "https://image.tmdb.org/t/p/w780/joBJxmTxjQNN9q14UoCMkTBiIMH.jpg",
+   "industry": "world",
+   "k": "I Love You to Death, I Love You to Death movie, I Love You to Death cast, I Love You to Death story, I Love You to Death box office collection, I Love You to Death budget, I Love You to Death review, I Love You to Death rating, I Love You to Death release date, I Love You to Death Comedy, I Love You to Death Crime, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Kevin Kline"
+     },
+     {
+      "@type": "Person",
+      "name": "Tracey Ullman"
+     },
+     {
+      "@type": "Person",
+      "name": "William Hurt"
+     },
+     {
+      "@type": "Person",
+      "name": "River Phoenix"
+     },
+     {
+      "@type": "Person",
+      "name": "Joan Plowright"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 6.4,
+     "worstRating": 0
+    },
+    "description": "I Love You to Death (1990): Comedy/Crime film. Story: Joey Boca is the owner of a pizza parlour, and has… See cast and TMDB rating 6.4/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Lawrence Kasdan"
+     }
+    ],
+    "duration": "PT94M",
+    "genre": [
+     "Comedy",
+     "Crime"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/joBJxmTxjQNN9q14UoCMkTBiIMH.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=3101",
+    "name": "I Love You to Death",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1990-04-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=3101"
+   },
+   "modified": "",
+   "published": "2026-11-30",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>I Love You to Death (1990)</h1>\n<p class=\"ssr-lead\">Joey Boca is the owner of a pizza parlour, and has been married to Rosalie for years. When Rosalie discovers that Joey is a womanizer and has been cheating on her for a long time, she goes to extreme lengths to punish him.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 April 1990</li><li>Runtime: 94 minutes</li><li>Director: Lawrence Kasdan</li><li>Genres: Comedy, Crime, Romance</li><li>Tagline: With these people trying to kill him, Joey Boca may just live forever.</li><li>Certification: R</li><li>Original language: English</li><li>Spoken languages: IT, English</li><li>Production countries: United States</li><li>TMDB rating: 6.4/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kevin Kline as Joey Boca</li><li>Tracey Ullman as Rosalie Boca</li><li>William Hurt as Harlan James</li><li>River Phoenix as Devo Nod</li><li>Joan Plowright as Nadja</li><li>Keanu Reeves as Marlon James</li><li>James Gammon as Lt. Larry Schooner</li><li>Jack Kehler as Sgt. Carlos Wiley</li><li>Victoria Jackson as Lacey</li><li>Miriam Margolyes as Joey&#x27;s Mother</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Apple TV Store, Amazon Video</li><li>Buy: Apple TV Store</li></ul>\n</article>",
+   "t": "I Love You to Death (1990) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1990"
   },
   "movie:337401": {
    "d": "Mulan (2020): Adventure/Fantasy film. Story: When the Emperor of China issues a decree that one… See cast, budget $200M, and TMDB rating 6.8/10.",

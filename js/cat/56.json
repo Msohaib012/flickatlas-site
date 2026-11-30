@@ -1,6 +1,6 @@
 {
  "bucket": "56",
- "count": 74,
+ "count": 75,
  "titles": {
   "movie:1010756": {
    "backdrop_path": "/AkzGC9vQbKMHGebetpjBF4bU4VS.jpg",
@@ -3719,6 +3719,136 @@
    "type": "movie",
    "vote_average": 7.817,
    "vote_count": 11370
+  },
+  "movie:29056": {
+   "backdrop_path": "/y4DdIOaqH2PD9zpvx2IqzSvGiBw.jpg",
+   "budget": 350000,
+   "cast": [
+    {
+     "c": "Dr. Erasmus Craven",
+     "n": "Vincent Price"
+    },
+    {
+     "c": "Dr. Adolphus Bedlo",
+     "n": "Peter Lorre"
+    },
+    {
+     "c": "Dr. Scarabus",
+     "n": "Boris Karloff"
+    },
+    {
+     "c": "Lenore Craven",
+     "n": "Hazel Court"
+    },
+    {
+     "c": "Estelle Craven",
+     "n": "Olive Sturgess"
+    },
+    {
+     "c": "Rexford Bedlo",
+     "n": "Jack Nicholson"
+    },
+    {
+     "c": "Roderick Craven",
+     "n": "John Dierkes"
+    },
+    {
+     "c": "Maid",
+     "n": "Connie Wallace"
+    },
+    {
+     "c": "Grimes",
+     "n": "William Baskin"
+    },
+    {
+     "c": "Gort",
+     "n": "Aaron Saxon"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "9",
+   "date_kind": "release",
+   "director": [
+    "Roger Corman"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Fantasy",
+    "Drama"
+   ],
+   "id": 29056,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A magician who has been turned into a raven turns to a former sorcerer for help.",
+   "popularity": 2.1855,
+   "poster_path": "/tt7m22ki1raa0NrvesawJgsQ4Jn.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "MGM+ Amazon Channel"
+    },
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "MGM Plus Roku Premium Channel"
+    },
+    {
+     "name": "MGM Plus"
+    },
+    {
+     "name": "ScreenPix Apple TV channel"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "ScreenPix Amazon Channel "
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-11-30",
+   "release_date": "1963-01-25",
+   "revenue": 1499275,
+   "runtime": 86,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The Macabre Masterpiece of Terror!",
+   "title": "The Raven",
+   "trailer": {
+    "key": "Evw20AXS3kg",
+    "name": "Classic Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.348,
+   "vote_count": 300
   },
   "movie:31056": {
    "backdrop_path": "/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",

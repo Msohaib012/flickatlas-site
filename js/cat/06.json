@@ -1,6 +1,6 @@
 {
  "bucket": "06",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:10206": {
    "backdrop_path": "/qMf1MuY9u6BfBYTscEjWbIlWMrg.jpg",
@@ -7672,6 +7672,126 @@
    "type": "movie",
    "vote_average": 7.008,
    "vote_count": 366
+  },
+  "movie:914206": {
+   "backdrop_path": "/e4GdyAtLXbaTW1RmZIc8Atf3EFZ.jpg",
+   "budget": 7500000,
+   "cast": [
+    {
+     "c": "Gabrielle",
+     "n": "Léa Seydoux"
+    },
+    {
+     "c": "Louis",
+     "n": "George MacKay"
+    },
+    {
+     "c": "Poupée Kelly",
+     "n": "Guslagie Malanda"
+    },
+    {
+     "c": "Dakota",
+     "n": "Dasha Nekrasova"
+    },
+    {
+     "c": "Georges",
+     "n": "Martin Scali"
+    },
+    {
+     "c": "La voyante",
+     "n": "Elina Löwensohn"
+    },
+    {
+     "c": "Gina",
+     "n": "Marta Hoskins"
+    },
+    {
+     "c": "Sophie",
+     "n": "Julia Faure"
+    },
+    {
+     "c": "Tom",
+     "n": "Kester Lovelace"
+    },
+    {
+     "c": "Augustin",
+     "n": "Félicien Pinot"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Bertrand Bonello"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Drama",
+    "Romance"
+   ],
+   "id": 914206,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "In the near future where emotions have become a threat, Gabrielle finally decides to purify her DNA in a machine that will immerse her in her past lives and rid her of any strong feelings. She then meets Louis and feels a powerful connection, as if she had known him forever.",
+   "popularity": 4.327,
+   "poster_path": "/96Jb7yjDkzluBqQZ21j54CJdYeM.jpg",
+   "production_countries": [
+    "FR",
+    "CA",
+    "CH"
+   ],
+   "providers": [
+    {
+     "name": "VI movies and tv"
+    },
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "Channel 4"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+     "name": "VI movies and tv",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-11-30",
+   "release_date": "2024-02-07",
+   "revenue": 760979,
+   "runtime": 146,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "You remember, don't you? That we have already met?",
+   "title": "The Beast",
+   "trailer": {
+    "key": "cxjTAeaCWQc",
+    "name": "Official Trailer [Subtitled]",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.297,
+   "vote_count": 300
   },
   "movie:926606": {
    "backdrop_path": "/Lu57GTE24Ja5O61jieY2aIBk8d.jpg",

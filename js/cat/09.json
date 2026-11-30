@@ -1,6 +1,6 @@
 {
  "bucket": "09",
- "count": 73,
+ "count": 72,
  "titles": {
   "movie:1002109": {
    "backdrop_path": "/h7VBwwztl4it7BSA6HsJR41nC37.jpg",
@@ -8356,97 +8356,6 @@
    "type": "tv",
    "vote_average": 8.8,
    "vote_count": 34
-  },
-  "tv:320909": {
-   "backdrop_path": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
-   "budget": 0,
-   "cast": [
-    {
-     "c": "Satoko Kirigaya (voice)",
-     "n": "Lynn"
-    },
-    {
-     "c": "Shinpei Goto (voice)",
-     "n": "Koki Uchiyama"
-    }
-   ],
-   "catalogue": true,
-   "catalogue_stage": 1,
-   "categories": [
-    "catalogue"
-   ],
-   "certification": "M18",
-   "channel": "Fuji TV",
-   "created_by": [],
-   "director": [],
-   "episode_run_time": [
-    23
-   ],
-   "first_air_date": "2026-10-09",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "id": 320909,
-   "industry": "world",
-   "networks": [
-    "Fuji TV"
-   ],
-   "number_of_episodes": 12,
-   "number_of_seasons": 1,
-   "origin_country": [
-    "JP"
-   ],
-   "original_language": "ja",
-   "overview": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both.",
-   "popularity": 31.8856,
-   "poster_path": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
-   "production_countries": [
-    "JP"
-   ],
-   "providers": [
-    {
-     "name": "Crunchyroll"
-    },
-    {
-     "name": "Crunchyroll Amazon Channel"
-    }
-   ],
-   "providers_wtw": [
-    {
-     "kind": "flatrate",
-     "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
-     "name": "Crunchyroll",
-     "region": "IN"
-    },
-    {
-     "kind": "flatrate",
-     "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
-     "name": "Crunchyroll Amazon Channel",
-     "region": "IN"
-    }
-   ],
-   "published_at": "2026-11-14",
-   "revenue": 0,
-   "seasons": [
-    {
-     "air_date": "2026-10-09",
-     "episode_count": 12,
-     "name": "Season 1",
-     "season_number": 1
-    }
-   ],
-   "source": "catalogue",
-   "spoken_languages": [
-    "ja"
-   ],
-   "status": "Returning Series",
-   "tagline": "",
-   "title": "Firefly Wedding",
-   "trailer": null,
-   "type": "tv",
-   "vote_average": 9.104,
-   "vote_count": 24
   },
   "tv:32209": {
    "backdrop_path": "/9kGfwwA0N0KOen7oTBGSVoQsXLz.jpg",
