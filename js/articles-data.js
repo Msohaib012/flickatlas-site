@@ -295851,5 +295851,540 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 15:10:56 GMT"
+  },
+  "vcxyy": {
+    "id": "vcxyy",
+    "type": "news",
+    "headline": "Bano Episode 47 — Watch Online on Geo TV",
+    "dek": "Bano episode 47 aired on 2026-11-30 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 47 aired on 2026-11-30 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=xKgYTDAkqpI"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Murtaza apni ma ke ghar jata hai jahan uski ma usko dekh kar gussa hoti hai ke woh yahan kyun aaya hai jabke woh Bano ko chor chuka hai. Murtaza kehta hai ke woh Bano ko bhul nahi pa raha kyunke usne sab kuch Bano ke liye hi hasil kiya tha. Uske baad Farhana aur Rumi ke beech phone par behes hoti hai jisme Farhana unhe dhamki deti hai ke agar Bano aur Murtaza uske ghar aaye toh woh unhein barbad kar degi. Idhar Shariyar aur Bano ghar se nikal kar ek nayi jagah rehne lagte hain aur ek doosre ka saath dete hain. \n\nBaad mein Murtaza raste mein Shariyar ko milta hai aur Bano ke bare mein poochta hai, jis par Shariyar ka dost Murtaza ko thappad maar deta hai. Dusri taraf, Rumi aur baqi gharwale pareshan hote hain ke Bano aur Shariyar kahan hain. Aakhir mein Murtaza wapas ghar aata hai jahan woh Bano ke saamne apne kiye par pachtawa karta hai aur kehta hai ke agar woh zehar hoti toh woh pi leta, lekin Bano usko maaf nahi karti aur wahan se chali jati hai. Episode ka end yahin hota hai jahan sab pareshan hain aur rishton mein tana-tani jari hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 47 aired on 2026-11-30.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=xKgYTDAkqpI",
+      "YouTube views: 138,052.",
+      "Episode summary added 2026-11-30."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/xKgYTDAkqpI/hqdefault.jpg",
+        "caption": "Bano Episode 47",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-11-30T17:00:27Z"
+  },
+  "er6gep": {
+    "id": "er6gep",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 1 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 1 aired on 2026-11-30 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 1 aired on 2026-11-30 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=r2TMWn4PF7E"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Sanaia aur uske khandan ki subah ki routine dikhayi jaati hai, jahan Sanaia apne khwabon aur khayalon ki duniya mein khoyi rehti hai aur ek shaadi shuda ya behtar zindagi ka khwaab dekhti hai. Dusri taraf, Sahir Merchant aur uska bhai ek padle match ke dauran apni jeet aur business projects par baat karte hain. Sahir ek school ki property ko demolition ke liye le kar aata hai jahan Sanaia ke baba kaam karte hain aur school ke bachon ki parwarish se juray hue hain. \n\nSanaia school pahonchti hai aur wahan Sahir se takrar hoti hai jab woh school ko girane ki koshish karta hai, lekin Sanaia apne dosto ke sath wahan khari ho kar mukabla karti hai. Baad mein, Sahir ki family mein Sanaia ki shadi ya rishte ki baat chalti hai jahan dadi aur amma yeh tay karti hain ke Sahir ke liye sirf Bareera hi behtar jor hai, jabke Sahir kisi aur khayal mein rehta hai. Episode ke aakhir mein aik bara hadsa hota hai jahan shopping mall mein aag lagne ki khabar aati hai aur wahan unke kuch aziz ya log phans jaate hain, jis se poori family mein kohram mach jata hai aur episode aik ghamgeen aur jazbati mod par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 1 aired on 2026-11-30.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=r2TMWn4PF7E",
+      "YouTube views: 21,970.",
+      "Episode summary added 2026-11-30."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/r2TMWn4PF7E/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 1",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-30T17:00:24Z"
+  },
+  "164tecy": {
+    "id": "164tecy",
+    "type": "news",
+    "headline": "Hurmat Episode 17 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 17 aired on 2026-11-30 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 17 aired on 2026-11-30 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=-m0YNrXFkxY"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Hurmat aur uske sathiyon ki bank ki taraf se tankhwah na milne par protest ki video social media par viral ho jati hai. Bank management ke baad, branch manager Hurmat aur baqi mulazmin ko phasa kar police ke zariye arrest karwa deta hai. Hurmat aur doosre mulazmin ko jail bhej diya jata hai, jahan woh adalat ke hukm par remand par rehte hain. Hurmat ki dost Qainat jail mein us se milti hai aur batati hai ke uske khilaf fake bank statements aur do government tenders ki waja se case bohot sangeen ho gaya hai, jis se uski rehai ke chances bohot kam hain aur us par jail ki saza ka khatra hai. Hurmat apni maa ke baare mein soch kar bohot pareshan aur rone lagti hai. Jail ki ek purani qaidi Hurmat ko sahara deti hai. Ek scene mein, Hurmat ki maa ghar par akeli hai aur beti ki yaad mein ghumgeen rehti hai. Episode ka aakhri scene is cliffhanger par khatam hota hai ke jail mein Hurmat ko bataya jata hai ke uski maa ka inteqaal ho gaya hai, aur Hurmat shock aur behad sadme ki halat mein khamosh reh jati hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 17 aired on 2026-11-30.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=-m0YNrXFkxY",
+      "YouTube views: 800,798.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-11-30."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/-m0YNrXFkxY/hqdefault.jpg",
+        "caption": "Hurmat Episode 17",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-30T16:00:19Z"
+  },
+  "1m9ivkj": {
+    "id": "1m9ivkj",
+    "type": "news",
+    "headline": "Apoorva Lakhia Highlights Anti-War Message in Maatrubhumi",
+    "dek": "Director Apoorva Lakhia shares insights into his patriotic drama Maatrubhumi, emphasizing its powerful anti-war stance and the unseen sacrifices made by soldiers' families.",
+    "body": [
+      {
+        "h": "Director's Vision on Conflict",
+        "p": [
+          "Director Apoorva Lakhia has opened up about the central theme of his forthcoming patriotic project, stating clearly that the production carries a strong anti-war message. According to the filmmaker, the project aims to demonstrate that armed conflicts bring zero meaningful gains while leaving behind devastating personal losses.",
+          "In a conversation with ANI, Lakhia stressed that talking through differences can effectively halt a hostile situation before it escalates into full-scale violence. The core objective was to craft a narrative proving that war serves no one's best interests."
+        ]
+      },
+      {
+        "h": "Exploring Dialogue and Peace",
+        "p": [
+          "Elaborating on the philosophy driving the script, Lakhia pointed out how brief interactions can disarm hostility. He noted that the ultimate tragedy of armed conflict falls upon mothers who lose their sons on the battlefield.",
+          "To capture this sentiment on screen, the movie features a specific piece of dialogue delivered by Ankur Bhatia, which emphasizes proactive conflict resolution. The director used a conceptual example of continuous conversation eventually wearing down an aggressor's intent to kill."
+        ]
+      },
+      {
+        "h": "The Unsung Battles at Home",
+        "p": [
+          "Beyond active combat zones, the storyline turns its lens toward the domestic struggles endured by the spouses of service members. Lakhia explained that armed conflicts occur simultaneously on two separate fronts, with the home front managed entirely by the soldier's wife.",
+          "These women shoulder immense responsibilities, from caring for elderly parents and managing medical emergencies to guiding their children's education. Remarkably, they often choose to shield their deployed partners from these daily domestic stresses during rare phone calls."
+        ]
+      },
+      {
+        "h": "Enduring Long Separations",
+        "p": [
+          "The narrative also explores the emotional toll on families when soldiers are stationed away at borders for months or even years. During these extended deployments, communication is frequently cut off due to poor network signals, leaving partners isolated.",
+          "The director highlighted the profound emotional endurance and quiet sacrifices required from loved ones who remain behind while the men serve on the frontline."
+        ]
+      },
+      {
+        "h": "Star Cast and Character Roles",
+        "p": [
+          "The upcoming feature stars superstar Salman Khan in the role of an army officer, bringing a commanding presence to the patriotic narrative. Opposite him, actress Chitrangda Singh essays the character of his love interest.",
+          "The combination of these lead performers anchors the emotional stakes of the story, blending high-stakes military duty with deeply personal romantic ties."
+        ]
+      },
+      {
+        "h": "Evolution of the Project",
+        "p": [
+          "The creative inspiration for the film stems directly from the real-life 2020 Galwan Valley clash between Indian and Chinese military forces. During its initial development phase, the project was known under the working title 'Battle of Galwan'.",
+          "It was later retitled 'Maatrubhumi: May War Rest In Peace' to better reflect its broader thematic focus on peace and national devotion. The production is backed by producer Salma Khan."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Arrival",
+        "p": [
+          "Audiences have experienced a wait for the film, which was originally scheduled to premiere in April before facing a postponement. Following the schedule change, the release path is now fully cleared.",
+          "The project is officially set to arrive in cinemas on December 4, bringing its message of peace and military sacrifice to the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia explains that his patriotic film Maatrubhumi delivers an anti-war message inspired by the 2020 Galwan Valley clash. Starring Salman Khan and Chitrangda Singh, the production highlights both frontline military service and the domestic sacrifices of soldiers' wives before its theatrical release on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Apoorva Lakhia is the director of Maatrubhumi.",
+      "The film was inspired by the 2020 Galwan Valley clash.",
+      "The project was initially titled Battle of Galwan.",
+      "The full title of the film is Maatrubhumi: May War Rest In Peace.",
+      "Salman Khan plays an army officer in the film.",
+      "Chitrangda Singh plays the love interest of Salman Khan's character.",
+      "Ankur Bhatia has a dialogue in the movie about stopping conflict.",
+      "Salma Khan is the producer of the film.",
+      "The film was initially planned for an April release.",
+      "The film will release in theatres on December 4."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Ankur Bhatia",
+        "Salman Khan",
+        "Chitrangda Singh",
+        "Salma Khan"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Battle of Galwan",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Apoorva Lakhia Maatrubhumi",
+      "Salman Khan Maatrubhumi",
+      "Battle of Galwan film",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136303810,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Apoorva Lakhia Highlights Anti-War Message in Maatrubhumi",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T22:45:06+05:30"
+  },
+  "49n91n": {
+    "id": "49n91n",
+    "type": "news",
+    "headline": "Mysterious Countdown Launches for Standalone King Kong Movie Trailer",
+    "dek": "A cryptic website named Stripes has ignited massive excitement among monster-movie enthusiasts, featuring a countdown timer for an upcoming King Kong teaser and global sighting maps.",
+    "body": [
+      {
+        "h": "Cryptic Website Sparks Fan Speculation",
+        "p": [
+          "Monster-movie enthusiasts have a mysterious new teaser reveal to anticipate as a countdown officially gets underway. A cryptic online portal known as Stripes has surfaced, fueling heavy speculation regarding an unannounced giant-monster project.",
+          "The digital platform features a dedicated Watch Teaser section equipped with a live countdown clock. According to the interface, the upcoming promotional footage is scheduled to drop on December 28, 2026, at precisely 11:59 p.m. EST."
+        ]
+      },
+      {
+        "h": "Taglines and Interactive Creature Maps",
+        "p": [
+          "The background of the mysterious portal prominently displays the word Stripes alongside an intriguing tagline. The phrase When Worlds Collide, Kings Rise has captured the attention of cinephiles tracking the viral marketing campaign.",
+          "Below the main slogan, visitors can explore an interactive global map detailing reported creature sightings. The user-generated incident reports mention various unusual entities, though official verification regarding their inclusion in the final project remains absent."
+        ]
+      },
+      {
+        "h": "Classified Archives and Hidden Footage",
+        "p": [
+          "The global incident map on the promotional platform contains heavily restricted files and classified sections. Most areas of the interactive interface currently display an Access Denied warning, with specific red-marked zones locked behind passcodes.",
+          "According to reports from Toy People, entering the specific code 1228 into the Military Archives successfully unlocks classified footage. The hidden video reportedly displays King Kong screaming violently while attacking an urban cityscape."
+        ]
+      },
+      {
+        "h": "Standalone Nature and R-Rating Rumors",
+        "p": [
+          "Industry reports from Scified indicate that the mysterious venture is a completely standalone King Kong film. Sources claim the project will exist independently outside of the established cinematic continuity known as the MonsterVerse.",
+          "Additional unverified details circulating online suggest that the upcoming feature might receive an R rating. Furthermore, industry speculations point toward a targeted theatrical release window during the summer of 2027."
+        ]
+      },
+      {
+        "h": "Connection to Godzilla x Kong Supernova",
+        "p": [
+          "The timing of the mysterious teaser campaign coincides closely with ongoing anticipation for other major monster blockbusters. Amid the rollout of the Stripes website, discussions regarding a potential synopsis for Godzilla x Kong Supernova have also circulated widely.",
+          "While the standalone Kong project builds its own distinct hype through viral clocks and locked military archives, fans of the broader franchise can look forward to the theatrical debut of Godzilla x Kong Supernova next year on March 26, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A cryptic website named Stripes has launched a countdown for a King Kong movie trailer set to release on December 28, 2026. The platform features an interactive creature map and secret footage unlocked with a specific passcode.",
+          "Reports indicate the project may be a standalone film separate from the MonsterVerse, targeting a summer 2027 release alongside the upcoming Godzilla x Kong Supernova."
+        ]
+      }
+    ],
+    "facts": [
+      "Website name is Stripes",
+      "Countdown set for December 28, 2026, at 11:59 p.m. EST",
+      "Tagline is When Worlds Collide, Kings Rise",
+      "Code 1228 unlocks military archive footage of King Kong attacking a city",
+      "Godzilla x Kong Supernova releases on March 26, 2027",
+      "Article published on November 30, 2026",
+      "Author is Disita Sikdar"
+    ],
+    "entities": {
+      "people": [
+        "Disita Sikdar"
+      ],
+      "titles": [
+        "Godzilla x Kong: Supernova"
+      ]
+    },
+    "keywords": [
+      "King Kong movie trailer",
+      "Stripes website countdown",
+      "Godzilla x Kong Supernova",
+      "King Kong standalone movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/New-King-Kong-Movie-Trailer-Release-Date-Announced-Ahead-of-Godzilla-x-Kong-Supernova-1.jpg?resize=1200,630",
+        "caption": "Mysterious Countdown Launches for Standalone King Kong Movie Trailer",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 17:50:44 +0000"
+  },
+  "16bb7yu": {
+    "id": "16bb7yu",
+    "type": "news",
+    "headline": "Emraan Hashmi's Gunmaaster G9 Leads Day 4 Collections Over Yeh Prem Mol Liya",
+    "dek": "Emraan Hashmi starrer Gunmaaster G9 outperforms Yeh Prem Mol Liya on the fourth day at the box office despite experiencing a sharp dip in numbers.",
+    "body": [
+      {
+        "h": "Introduction to the Clash",
+        "p": [
+          "Emraan Hashmi returns to the action-romantic thriller genre with Gunmaaster G9, a release that has quickly become one of the most talked about Hindi films of the week. Directed by Aditya Datt, the project brings Hashmi back into high-octane territory reminiscent of his earlier work in Awarapan 2.",
+          "The movie has drawn considerable attention for its high-energy premise and fresh casting choices. As it runs in theaters, it finds itself locked in a notable box office contest against another major contemporary release."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "In Gunmaaster G9, Emraan Hashmi essays the role of Eeshwar, also recognized as Agent G9. His character is central to the narrative as he faces off against a dangerous and powerful mafia network.",
+          "The film also features Genelia Deshmukh and Aparshakti Khurana in pivotal roles, marking their first on-screen collaboration with Hashmi. Pre-release curiosity was significantly bolstered by the film's music, helping it capture the interest of commercial thriller enthusiasts."
+        ]
+      },
+      {
+        "h": "Box Office Opening and Competition",
+        "p": [
+          "Upon release, Gunmaaster G9 opened to a mixed response from audiences and critics alike. The feature began its theatrical run at a slow pace before registering a minor uptick in collections.",
+          "At the box office, it has faced fierce competition from Yeh Prem Mol Liya, a romantic family drama starring Ayushmann Khurrana and Sharvari. That rival film managed to secure an early lead over the opening weekend."
+        ]
+      },
+      {
+        "h": "Day 4 Occupancy Rates",
+        "p": [
+          "Following a decent performance over its opening weekend, Gunmaaster G9 experienced a notable dip in overall numbers by its first Monday. Industry tracking indicates a downward shift in daily momentum.",
+          "Nevertheless, according to Sacnilk reports, the film recorded an evening show occupancy rate of 12 percent on its fourth day, managing to edge out its primary competitor in that specific metric."
+        ]
+      },
+      {
+        "h": "Head-to-Head Collections",
+        "p": [
+          "In the direct comparison of day four earnings, Gunmaaster G9 pulled ahead by reaching a collection of Rs 1.8 crore by 9 pm on Monday. This figure surpassed the earnings of Yeh Prem Mol Liya, which stood at Rs 1.51 crore by the same time.",
+          "With these latest additions, the cumulative domestic box office collection for Gunmaaster G9 has reached a total of Rs 14.8 crore."
+        ]
+      },
+      {
+        "h": "Overseas and Worldwide Figures",
+        "p": [
+          "Beyond domestic earnings, the action thriller has also found some traction in international markets. On its third day of release, the movie brought in Rs 25 lakh from overseas territories.",
+          "This international addition lifted the overall overseas gross to Rs 1.05 crore, bringing the cumulative worldwide box office collection for Gunmaaster G9 to a total of Rs 16.5 crore after three days."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's action-thriller Gunmaaster G9 has brought in a day four collection of Rs 1.8 crore by 9 pm, outperforming rival release Yeh Prem Mol Liya despite an overall dip in numbers. The film's total domestic earnings now stand at Rs 14.8 crore alongside a worldwide total of Rs 16.5 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 released on November 30, 2026",
+      "Day 4 evening occupancy for Gunmaaster G9 was 12 percent",
+      "Day 4 evening occupancy for Yeh Prem Mol Liya was 10.31 percent",
+      "Gunmaaster G9 day 4 collection until 9pm was Rs 1.8cr",
+      "Yeh Prem Mol Liya day 4 collection until 9pm was Rs 1.51cr",
+      "Gunmaaster G9 total domestic collection stands at Rs 14.8cr",
+      "Gunmaaster G9 overseas collection on day 3 was Rs 25lakhs",
+      "Gunmaaster G9 total overseas collection is Rs 1.05cr",
+      "Gunmaaster G9 total worldwide collection after 3 days is Rs 16.5cr"
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Aditya Datt",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Ayushmann Khurrana",
+        "Sharvari"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Awarapan 2",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office day 4",
+      "Emraan Hashmi Gunmaaster G9 collection",
+      "Gunmaaster G9 vs Yeh Prem Mol Liya",
+      "Gunmaaster G9 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/gunmasterg9earlyfeature-24281796058113.jpg",
+        "caption": "Emraan Hashmi's Gunmaaster G9 Leads Day 4 Collections Over Yeh Prem Mol Liya",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 22:34:14 +0530"
+  },
+  "13n315u": {
+    "id": "13n315u",
+    "type": "news",
+    "headline": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Starrer Faces Steep Drop on First Monday",
+    "dek": "Ayushmann Khurrana and Sharvari's family drama Yeh Prem Mol Liya witnesses a sharp decline in collections on its first Monday, raising crucial questions about its theatrical trajectory.",
+    "body": [
+      {
+        "h": "First Monday Box Office Reality",
+        "p": [
+          "The theatrical journey of Yeh Prem Mol Liya has hit a major obstacle as the romantic family drama entered its crucial first Monday. Early tracking reports indicate that the feature suffered a steep downturn in audience turnout following its opening weekend run.",
+          "Industry trackers noted that the weekday slump arrived as an unexpected setback for the distribution and production teams. The sharp deceleration underscores the challenges the film faces in maintaining momentum past its initial release window."
+        ]
+      },
+      {
+        "h": "Day 4 Evening Occupancy Figures",
+        "p": [
+          "According to data published by Sacnilk, evening show screenings for Yeh Prem Mol Liya registered an occupancy rate of 10.31 percent on day 4. This sparse attendance during prime time slots reflected the broader lack of sustained weekday footfalls across cinema halls.",
+          "The modest evening occupancy figures compounded the challenges set by a sluggish afternoon and morning turnout, preventing the project from registering any notable late-day surges."
+        ]
+      },
+      {
+        "h": "Collection Drop and Earnings Breakdown",
+        "p": [
+          "The transition from Sunday to Monday brought a drop of over 65 percent in daily figures for the Ayushmann Khurrana starrer. Having previously pulled in Rs 5.65 crore on day 3, the movie experienced a dramatic contraction in revenue.",
+          "Earnings failed to cross the Rs 2 crore threshold by 9 pm on its first Monday, adding a modest Rs 1.51 crore to push the domestic total to Rs 16.16 crore by the conclusion of the fourth day."
+        ]
+      },
+      {
+        "h": "Overseas and Worldwide Performance",
+        "p": [
+          "Beyond domestic numbers, the feature maintained some international traction during its early days in cinemas. Overseas collections added Rs 2.5 crore by day 3, bringing the total international earnings to Rs 10.25 crore.",
+          "Combined figures from domestic and international territories placed the worldwide gross at Rs 27.8 crore following the first three days of exhibition."
+        ]
+      },
+      {
+        "h": "Director Sooraj Barjatya and the Legacy of Prem",
+        "p": [
+          "Yeh Prem Mol Liya marks a notable return for filmmaker Sooraj Barjatya to his signature romantic family drama genre. The production generated significant pre-release anticipation by bringing the director back to the storytelling space that defined his career.",
+          "The movie also introduces Ayushmann Khurrana as the newest cinematic iteration of Prem, a character name deeply tied to Barjatya's filmography. Previous actors who have carried the mantle of Prem include Salman Khan, Hrithik Roshan, Abhishek Bachchan, Shahid Kapoor, and Sonu Sood."
+        ]
+      },
+      {
+        "h": "Cast and Collaborative Efforts",
+        "p": [
+          "The project pairs Ayushmann Khurrana opposite Sharvari for the very first time on the big screen, a fresh pairing heavily featured in the film's promotional campaign.",
+          "Alongside the lead pair, the ensemble cast features prominent names such as Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa, and Swanand Kirkire, rounding out the family-centric narrative."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ayushmann Khurrana's Yeh Prem Mol Liya experienced a significant 65 percent drop on its first Monday, earning Rs 1.51 crore to reach a domestic total of Rs 16.16 crore. Directed by Sooraj Barjatya, the film features an ensemble cast including Sharvari and Anupam Kher, while holding a worldwide total of Rs 27.8 crore after its initial weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "November 30, 2026",
+      "Ayushmann Khurrana",
+      "Sharvari",
+      "Sooraj Barjatya",
+      "Anupam Kher",
+      "Supriya Pathak",
+      "Seema Pahwa",
+      "Saumya Tandon",
+      "Shaad Randhawa",
+      "Swanand Kirkire",
+      "Salman Khan",
+      "Hrithik Roshan",
+      "Abhishek Bachchan",
+      "Shahid Kapoor",
+      "Sonu Sood",
+      "Rs 5.65cr",
+      "Rs 1.51cr",
+      "Rs 16.16cr",
+      "Rs 2.5cr",
+      "Rs 10.25cr",
+      "Rs 27.8",
+      "10.31%"
+    ],
+    "entities": {
+      "people": [
+        "Ayushmann Khurrana",
+        "Sooraj Barjatya",
+        "Sharvari",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Shaad Randhawa",
+        "Swanand Kirkire",
+        "Salman Khan",
+        "Hrithik Roshan",
+        "Abhishek Bachchan",
+        "Shahid Kapoor",
+        "Sonu Sood"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya",
+      "Ayushmann Khurrana Yeh Prem Mol Liya",
+      "Yeh Prem Mol Liya box office collection",
+      "Sooraj Barjatya film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/ypmlday4earlyfeature-21141796055420.jpg",
+        "caption": "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Starrer Faces Steep Drop on First Monday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 21:49:05 +0530"
   }
 };

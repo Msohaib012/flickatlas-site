@@ -5789,6 +5789,11 @@ window.FA_DAYWISE = {
       "collection": 528262,
       "shows": 7309,
       "occupancy": 18.0
+    },
+    {
+      "date": "2026-11-30",
+      "day": "Day 4",
+      "collection": 190174
     }
   ],
   "1400336": [
@@ -5829,6 +5834,11 @@ window.FA_DAYWISE = {
       "overseas": 264131,
       "shows": 6762,
       "occupancy": 17.0
+    },
+    {
+      "date": "2026-11-30",
+      "day": "Day 4",
+      "collection": 159535
     }
   ],
   "1704200": [
