@@ -296386,5 +296386,357 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 21:49:05 +0530"
+  },
+  "1mv1sju": {
+    "id": "1mv1sju",
+    "type": "news",
+    "headline": "Mohanlal Honoured with Akashvani's Top Grade Certificate for Radio Drama Performances",
+    "dek": "The Malayalam superstar has received Akashvani's prestigious Top Grade certificate for his voice acting in radio theatre during the 2026 All Kerala Radio Drama Festival.",
+    "body": [
+      {
+        "h": "The Prestigious Honour",
+        "p": [
+          "Malayalam cinema icon Mohanlal has been awarded Akashvani's distinguished Top Grade certificate in the Drama category. The recognition honours his exceptional voice performances and artistic contributions to radio theatre.",
+          "The accolade was presented to the celebrated actor in Kochi. Officials representing Akashvani handed over the institutional distinction on behalf of the organisation's Director General."
+        ]
+      },
+      {
+        "h": "Festival Context",
+        "p": [
+          "The recognition follows Mohanlal's participation in two radio plays showcased at the 2026 All Kerala Radio Drama Festival. The cultural event was jointly organised by Akashvani's Kochi and Thiruvananthapuram stations.",
+          "This year's festival marked a notable return for the event after a break of eight years. The superstar's involvement brought substantial attention back to the traditional medium of audio storytelling."
+        ]
+      },
+      {
+        "h": "Distinguished Attendees",
+        "p": [
+          "The felicitation ceremony in Kochi was attended by several notable figures and senior Akashvani officials. Dr A. G. Baiju and P. A. Biju were among those who presented the certificate to the actor.",
+          "Other officials present at the event included Chartered Accountant Sanil Kumar MB, Ruby Babu, G Santhosh Kumar, Dr Jayamohan, Fahad Raza, Aiswarya Nair, and Riyas KI."
+        ]
+      },
+      {
+        "h": "Legacy in Radio Broadcasting",
+        "p": [
+          "Beyond his massive success on the silver screen, Mohanlal has a rich history with radio broadcasting. His past voice performances for Akashvani radio theatre remain cherished by listeners.",
+          "His earlier works include notable productions such as Kathukal Kadha Parayunnu and Jeevanulla Prathimakal. These audio dramas reflect his long-standing dedication to the medium."
+        ]
+      },
+      {
+        "h": "The Art of Radio Theatre",
+        "p": [
+          "Radio drama relies entirely on vocal talent and soundscapes to build characters and convey deep emotions. Mohanlal's ability to express complex feelings through his voice alone highlights his incredible versatility.",
+          "This traditional storytelling format continues to hold a vital place in Malayalam cultural heritage. The Top Grade certificate celebrates the performer's enduring ability to connect with audiences through spoken words."
+        ]
+      },
+      {
+        "h": "Significance of the Return",
+        "p": [
+          "The 2026 edition of the All Kerala Radio Drama Festival served as a major platform to revive interest in audio plays. At a time when digital streaming dominates entertainment, the event reminded audiences of the timeless appeal of radio theatre.",
+          "Mohanlal's active participation underscored the cultural relevance of the medium. His latest accolade stands as a testament to artists who continue to preserve and enrich theatrical broadcasting traditions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Malayalam superstar Mohanlal received Akashvani's Top Grade certificate for his voice performances in two radio plays at the 2026 All Kerala Radio Drama Festival. The event marked the festival's return after an eight-year hiatus and highlighted the actor's enduring legacy in radio theatre."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohanlal received Akashvani's Top Grade certificate in the Drama category.",
+      "The honour was presented at the 2026 All Kerala Radio Drama Festival.",
+      "The festival returned after an eight-year hiatus.",
+      "The event was organised by Akashvani's Thiruvananthapuram and Kochi stations.",
+      "Mohanlal previously lent his voice to radio dramas Kathukal Kadha Parayunnu and Jeevanulla Prathimakal."
+    ],
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Dr A. G. Baiju",
+        "P. A. Biju",
+        "Sanil Kumar MB",
+        "Ruby Babu",
+        "G Santhosh Kumar",
+        "Dr Jayamohan",
+        "Fahad Raza",
+        "Aiswarya Nair",
+        "Riyas KI"
+      ],
+      "titles": [
+        "Kathukal Kadha Parayunnu",
+        "Jeevanulla Prathimakal"
+      ]
+    },
+    "keywords": [
+      "Mohanlal",
+      "Akashvani",
+      "All Kerala Radio Drama Festival",
+      "Kathukal Kadha Parayunnu"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/mohanlal217960252951796025300.jpg",
+        "caption": "Mohanlal Honoured with Akashvani's Top Grade Certificate for Radio Drama Performances",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-30T13:27:09+05:30"
+  },
+  "1y7vq3": {
+    "id": "1y7vq3",
+    "type": "news",
+    "headline": "NCIS: New York Episode 1.08 'Statuario' Press Release and Promotional Photos Released",
+    "dek": "CBS shares details for the upcoming eighth episode of NCIS: New York titled 'Statuario,' featuring a high-stakes investigation and personal developments for the team.",
+    "body": [
+      {
+        "h": "Introduction to the Episode",
+        "p": [
+          "CBS has officially unveiled the press release and promotional image gallery for the upcoming eighth episode of its procedural drama series, NCIS: New York. Titled 'Statuario,' the episode promises to deliver another tense and compelling installment for fans of the network's expanding franchise.",
+          "Viewers can anticipate the usual blend of intricate investigative work and character-driven subplots that have defined the series since its premiere, adding further depth to the ongoing season narrative."
+        ]
+      },
+      {
+        "h": "The Core Investigation",
+        "p": [
+          "The plot of 'Statuario' centers on a grim discovery involving a financial consultant to the Navy. After going out for a late-night bike ride, the victim is found dead under mysterious circumstances, thrusting the team into immediate action.",
+          "Investigators must track down the motorcyclist responsible for shooting the consultant, navigating the urban landscape of New York City to piece together the evidence before the perpetrator can slip away."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Personal Lives",
+        "p": [
+          "Beyond the primary murder case, the episode makes room for personal developments among the main cast members. Specifically, Addy takes it upon herself to push Wyatt to go out with a girl he encountered while working on the job.",
+          "These lighter interpersonal moments offer a counterbalance to the dark nature of the central crime investigation, giving audiences a chance to see the human side of the procedural characters."
+        ]
+      },
+      {
+        "h": "Broadcast and Streaming Details",
+        "p": [
+          "Fans tuning in for 'Statuario' can catch the broadcast on the CBS Television Network. The episode is scheduled to air on Tuesday, Dec. 8, in the 9:00-10:00 PM, ET/PT time slot.",
+          "For those who prefer digital viewing, the episode will also be available for live streaming on Paramount+ for premium subscribers, as well as being made accessible for streaming the next day."
+        ]
+      },
+      {
+        "h": "Franchise Context",
+        "p": [
+          "NCIS: New York continues the long-standing television legacy of the iconic military police procedural franchise. By transplanting the investigative formula to a new metropolitan setting, the series expands the universe with fresh character dynamics.",
+          "The inclusion of specialized units, local threats, and distinct backdrops helps keep the overarching television brand relevant to both longtime followers of the original series and new viewers alike."
+        ]
+      },
+      {
+        "h": "Promotional Material and Availability",
+        "p": [
+          "The release of promotional photographs alongside the official synopsis gives eager fans a preliminary look at the visual tone of the episode. These previews often highlight key scenes, guest actors, and setting locations.",
+          "As anticipation builds toward the December broadcast date, viewers can track further updates and episode details through entertainment coverage and network announcements."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CBS has released promotional photos and the official press release for the eighth episode of NCIS: New York, titled 'Statuario,' scheduled to air on December 8. The episode follows the team as they investigate the murder of a Navy financial consultant shot during a late-night bike ride, alongside a personal subplot involving Addy and Wyatt. Viewers can watch the broadcast on CBS or stream it live and next-day via Paramount+."
+        ]
+      }
+    ],
+    "facts": [
+      "NCIS: New York Episode 1.08 is titled 'Statuario'.",
+      "The episode is scheduled to air on Tuesday, Dec. 8.",
+      "The broadcast time is 9:00-10:00 PM, ET/PT.",
+      "The episode will air on the CBS Television Network and stream on Paramount+.",
+      "The plot involves a financial consultant to the Navy found dead after a late-night bike ride.",
+      "Addy pushes Wyatt to go out with a girl he met on the job."
+    ],
+    "entities": {
+      "people": [
+        "Addy",
+        "Wyatt"
+      ],
+      "titles": [
+        "NCIS: New York"
+      ]
+    },
+    "keywords": [
+      "NCIS New York Statuario",
+      "NCIS New York episode 8",
+      "NCIS New York press release",
+      "Addy and Wyatt NCIS New York"
+    ],
+    "images": [],
+    "published": "2026-11-30T18:00:00.162+00:00"
+  },
+  "d4eugt": {
+    "id": "d4eugt",
+    "type": "news",
+    "headline": "Wildwood Surpasses The Boxtrolls to Become Laika’s 3rd Highest-Grossing Film in North America",
+    "dek": "The stop-motion animation feature Wildwood achieved a major milestone at the North American box office during the Thanksgiving weekend, overtaking The Boxtrolls and setting its sights on ParaNorman.",
+    "body": [
+      {
+        "h": "Thanksgiving Weekend Success",
+        "p": [
+          "Wildwood experienced a strong performance at the North American box office over the Thanksgiving holiday weekend. The stop-motion animated project successfully cleared the domestic lifetime haul of an earlier studio release, securing its place within the top three all-time domestic earners for its production company.",
+          "Industry tracking indicates that the feature continues to hold ground despite facing theater reductions and standard box-office dips."
+        ]
+      },
+      {
+        "h": "Weekend Earnings and Theater Count",
+        "p": [
+          "Distributed by Fathom, the film brought in $1.3 million during its sixth three-day weekend in North American cinemas. This performance came despite a 38.7% decline from the previous weekend and the loss of 657 theaters on a single Wednesday.",
+          "Currently, the feature is showing across 645 screens throughout the region, pushing its cumulative domestic earnings to a notable $55 million."
+        ]
+      },
+      {
+        "h": "Overtaking The Boxtrolls",
+        "p": [
+          "With its latest ticket sales, Wildwood officially moved past the lifetime domestic gross of The Boxtrolls. Released in 2014, the previous stop-motion venture had accumulated $50.8 million during its domestic theatrical run according to Box Office Mojo records.",
+          "The Boxtrolls itself was loosely inspired by Alan Snow’s 2005 publication Here Be Monsters. By surpassing this figure, Wildwood has claimed the number three spot among the studio's highest-grossing domestic titles."
+        ]
+      },
+      {
+        "h": "Closing In On ParaNorman",
+        "p": [
+          "Projections suggest that the journey for the animated feature is far from complete, with expected final domestic earnings estimated between $58 million and $70 million. These numbers place the film on a direct path to outpace ParaNorman, which finished its domestic run at $56 million.",
+          "Surpassing ParaNorman would elevate the movie to the second highest-grossing film ever for Laika Studios in the domestic market, marking its ultimate box-office milestone in the region."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The narrative of the film centers on a young girl's perilous journey to rescue her infant brother. Her quest leads her directly into an enchanted forest populated by unusual creatures, potential allies, and formidable adversaries.",
+          "Within this hidden realm, she uncovers dangerous secrets and participates in a high-stakes adventure where the fate of an entire world hangs in the balance. The picture originally premiered in theaters on October 23."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Wildwood became Laika Studios' third highest-grossing film in North America after earning $1.3 million on its sixth three-day weekend, bringing its domestic total to $55 million and beating The Boxtrolls. The stop-motion feature is now projected to reach between $58 million and $70 million, putting it on track to surpass ParaNorman."
+        ]
+      }
+    ],
+    "facts": [
+      "Wildwood collected $1.3 million on its 6th three-day weekend in North America.",
+      "The domestic total for Wildwood has reached $55 million.",
+      "Wildwood is playing in 645 screens in North America.",
+      "The Boxtrolls was released in 2014.",
+      "The Boxtrolls is loosely based on Alan Snow’s 2005 novel Here Be Monsters.",
+      "The Boxtrolls collected $50.8 million at the North American box office.",
+      "Wildwood is expected to earn between $58 million and $70 million in its domestic run.",
+      "ParaNorman earned $56 million at the domestic box office.",
+      "Wildwood was released on October 23."
+    ],
+    "entities": {
+      "people": [
+        "Alan Snow"
+      ],
+      "titles": [
+        "Wildwood",
+        "The Boxtrolls",
+        "Here Be Monsters",
+        "ParaNorman"
+      ]
+    },
+    "keywords": [
+      "Wildwood box office",
+      "Laika Studios Wildwood",
+      "Wildwood North America",
+      "Wildwood beats The Boxtrolls"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/wildwood-becomes-laikas-3rd-highest-grosser-001.jpg",
+        "caption": "Wildwood Surpasses The Boxtrolls to Become Laika’s 3rd Highest-Grossing Film in North America",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 18:32:35 +0000"
+  },
+  "1eo0r2l": {
+    "id": "1eo0r2l",
+    "type": "news",
+    "headline": "Aishwarya Sharma and Neil Bhatt Face Fresh Separation Whispers Following Instagram Updates",
+    "dek": "Television actors Aishwarya Sharma and Neil Bhatt are once again grabbing headlines as online sleuths notice changes to their social media handles.",
+    "body": [
+      {
+        "h": "The Latest Online Activity",
+        "p": [
+          "A fresh wave of speculation regarding the marital status of television personalities Aishwarya Sharma and Neil Bhatt has begun circulating across the internet. Observers on Instagram noticed that Aishwarya has reportedly stopped following Neil and has also deleted multiple photographs featuring the two of them together from her profile.",
+          "Despite these changes made by Aishwarya, Neil's account reportedly still follows her and retains their shared pictures on the platform. Neither of the performers has released any formal statement or confirmation regarding a split or marital troubles."
+        ]
+      },
+      {
+        "h": "Prior Speculation and Public Scrutiny",
+        "p": [
+          "Discussion about the state of their marriage is not entirely new for the couple's followers. Chatter had already grown due to a noticeable decrease in the number of joint pictures they shared online over time.",
+          "In June 2025, Aishwarya addressed online gossip regarding her personal life very firmly. She stated on social media that her life should not be treated as content for others and emphasized that her silence did not give anyone permission to speculate, while also clarifying she had not given any interviews on the matter."
+        ]
+      },
+      {
+        "h": "Festive Celebrations Without Joint Appearances",
+        "p": [
+          "Further questions from followers arose around the time of Ganesh Chaturthi in August 2025. Aishwarya shared pictures from the festivities that did not feature Neil, leading to renewed questions from admirers.",
+          "Even with these visual cues on social media, the couple chose not to address the renewed rumors publicly at that time, leaving fans to wonder about their relationship status."
+        ]
+      },
+      {
+        "h": "Origins on Ghum Hai Kisikey Pyaar Meiin",
+        "p": [
+          "The professional and personal paths of Aishwarya and Neil initially crossed on the sets of the Star Plus television drama Ghum Hai Kisikey Pyaar Meiin. During their time on the show, Neil portrayed the character of Virat Chavan, while Aishwarya played Patralekha, who was also known as Pakhi.",
+          "Their working relationship blossomed into a personal bond while filming the daily soap, prompting them to take their relationship to the next level off-screen."
+        ]
+      },
+      {
+        "h": "Marriage and Reality Television Appearances",
+        "p": [
+          "The pair tied the knot in a traditional ceremony on November 30, 2021, held in Ujjain, Madhya Pradesh, surrounded by close family members and friends. Afterward, they organized a reception in Mumbai for their peers and colleagues from the television industry.",
+          "Following their wedding, Aishwarya and Neil extended their public visibility by participating together in reality television programs such as Smart Jodi and Bigg Boss 17, which showcased both affectionate moments and disagreements between them."
+        ]
+      },
+      {
+        "h": "Current Status and Fan Response",
+        "p": [
+          "As the latest round of digital rumors continues to circulate across platforms, fans and followers remain in a holding pattern. Many are looking forward to an official clarification from either actor to clear the air.",
+          "For now, the absence of any direct confirmation means that the chatter remains purely speculative, built entirely on observations of their changing social media presence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aishwarya Sharma and Neil Bhatt are facing fresh separation rumours after Aishwarya reportedly unfollowed Neil and removed shared photographs from her Instagram profile. While Neil still follows her and keeps their pictures online, neither actor has issued an official statement regarding their relationship. The couple previously married on November 30, 2021, after meeting on Ghum Hai Kisikey Pyaar Meiin."
+        ]
+      }
+    ],
+    "facts": [
+      "Aishwarya Sharma unfollowed Neil Bhatt on Instagram",
+      "Aishwarya Sharma and Neil Bhatt got married on November 30, 2021",
+      "The wedding took place in Ujjain, Madhya Pradesh",
+      "They first met on Ghum Hai Kisikey Pyaar Meiin",
+      "Neil played Virat Chavan and Aishwarya played Patralekha / Pakhi on their show",
+      "They appeared together on Smart Jodi and Bigg Boss 17",
+      "Aishwarya posted about her personal life in June 2025",
+      "Rumours also surfaced around Ganesh Chaturthi in August 2025"
+    ],
+    "entities": {
+      "people": [
+        "Aishwarya Sharma",
+        "Neil Bhatt"
+      ],
+      "titles": [
+        "Ghum Hai Kisikey Pyaar Meiin",
+        "Smart Jodi",
+        "Bigg Boss 17"
+      ]
+    },
+    "keywords": [
+      "Aishwarya Sharma Neil Bhatt",
+      "Aishwarya Sharma unfollows Neil Bhatt",
+      "Neil Bhatt marriage rumours",
+      "Ghum Hai Kisikey Pyaar Meiin cast"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/aishwaryaneilfeature-39371796061516.jpg",
+        "caption": "Aishwarya Sharma and Neil Bhatt Face Fresh Separation Whispers Following Instagram Updates",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 23:58:50 +0530"
   }
 };

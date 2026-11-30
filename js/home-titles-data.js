@@ -45341,5 +45341,489 @@ window.FA_PUBLISHED = {
     ],
     "release_date": "2026-10-09",
     "popularity": 0.499
+  },
+  "1854734": {
+    "id": 1854734,
+    "type": "movie",
+    "title": "Femmes, sexisme et politique",
+    "poster_path": "/qbiQWUJEV68ctwqz4VLUowjMeON.jpg",
+    "backdrop_path": "/6rtP3VEoI7IYQkoZS04uVpTdxlm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-07",
+    "popularity": 0
+  },
+  "1773316": {
+    "id": 1773316,
+    "type": "movie",
+    "title": "The Most Wonderful Secret",
+    "poster_path": "/mNMvG02DQaJ4cqcqIaVoGzPzEb3.jpg",
+    "backdrop_path": "/6FuSIYFaIvOSWh8KpE8Iysr8EoB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A burned-out art teacher visiting family for Christmas is chosen for a town's traditional holiday scavenger hunt, reigniting her passion for teaching and sparking romance with a charming electrician.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-28",
+    "popularity": 1.9298
+  },
+  "1078446": {
+    "id": 1078446,
+    "type": "movie",
+    "title": "Violent Night 2",
+    "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+    "backdrop_path": "/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+    "vote_average": 5.8,
+    "vote_count": 2,
+    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "de"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-02",
+    "popularity": 17.5951
+  },
+  "1841611": {
+    "id": 1841611,
+    "type": "movie",
+    "title": "A Mind Made of Glass",
+    "poster_path": "/5NyBw1Rady10wJUAUbSGT2bBLP5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A painting experience",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-07",
+    "popularity": 0.0505
+  },
+  "1654925": {
+    "id": 1654925,
+    "type": "movie",
+    "title": "Beck 55 - The Wages of Sin",
+    "poster_path": "/pRQG2dIlfkkrqVwyRKKFFyKjnIC.jpg",
+    "backdrop_path": "/cJx13ibGy8q98WgFIlts6IhCkYE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tensions are high within the overburdened Beck team when they take on a case in which a criminal family appears to be the target of a bloody act of revenge.",
+    "industry": "world",
+    "original_language": "sv",
+    "origin_country": [
+      "SE"
+    ],
+    "production_countries": [
+      "SE"
+    ],
+    "spoken_languages": [
+      "sv"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-27",
+    "popularity": 2.7812
+  },
+  "1854562": {
+    "id": 1854562,
+    "type": "movie",
+    "title": "Fentanyl & Co. - Die globale Bedrohung durch synthetische Drogen",
+    "poster_path": "/atSxqF2anFidqjGx7VKtqbABIn4.jpg",
+    "backdrop_path": "/jhC6tlf3wu88wklRpxpGMDGy5ej.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0
+  },
+  "1773042": {
+    "id": 1773042,
+    "type": "movie",
+    "title": "Return to Santa",
+    "poster_path": "/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
+    "backdrop_path": "/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Santa discovers Jake's long-lost childhood letter and begins granting his forgotten wishes, he enlists his childhood best friend Julie to help manage the ensuing chaos, rekindling their connection along the way.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-27",
+    "popularity": 2.743
+  },
+  "1753323": {
+    "id": 1753323,
+    "type": "movie",
+    "title": "Water of the Sea",
+    "poster_path": "/jy8O3T8ssJsas7EhgV5iCB1EPot.jpg",
+    "backdrop_path": "/idcBnitZk008zSnx50AuoJCnP19.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Chen Weidong grew up during a time when revolutionary movements were raging everywhere. His father and mother turned against each other, and his father, surrounded by enemies, took him to their ancestral home in the distant south before leaving alone. Chen Weidong grew up without the companionship of his parents and later became the CEO of a company. One day, his eldest brother Chen Weiguo, who had always lived with their mother, called him home and asked him to take their mother to visit their father's ancestral home - this was the dying wish of their elderly mother. So Chen Weidong led them on a flight to the south, and the hidden love and hatred once again surfaced.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0.257
+  },
+  "1773318": {
+    "id": 1773318,
+    "type": "movie",
+    "title": "The Christmas Eve Feast",
+    "poster_path": "/7l7XSkSJWO5Ajb2faaqfamcxy0A.jpg",
+    "backdrop_path": "/7aGoQSkb7fypVyFkiixIGu14dey.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A New York chef returns to Boston to prepare her family's traditional Italian Christmas feast, rediscovering her passion for cooking and finding romance with a local photographer.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "CA",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-27",
+    "popularity": 2.7426
+  },
+  "1571970": {
+    "id": 1571970,
+    "type": "movie",
+    "title": "Egret is a Black Monster",
+    "poster_path": "/7OWMoQvBzTEPU6yvCt3Oal9gbWW.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "TW"
+    ],
+    "production_countries": [
+      "TW"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0.1654
+  },
+  "1255833": {
+    "id": 1255833,
+    "type": "movie",
+    "title": "Whalefall",
+    "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+    "backdrop_path": "/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+    "vote_average": 6.5,
+    "vote_count": 152,
+    "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-14",
+    "popularity": 23.2599
+  },
+  "1853943": {
+    "id": 1853943,
+    "type": "movie",
+    "title": "Tana Bana",
+    "poster_path": "/znoBcKH3Kffqpdli0a71TKtpjaC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film documents the lives of migrant women creating Khadi in Punjab from over 40 years, exploring how each stage involved in the making of Khadi becomes a metaphor for their inherited hardships, monotonous lives and unfulfilled dreams.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-11-30",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-10",
+    "popularity": 0
+  },
+  "335963": {
+    "id": 335963,
+    "type": "tv",
+    "title": "Sayoneee",
+    "poster_path": "/9sZ4NJBI05HxBI0JnxmuFGdyp0y.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "For young Saanvi, the word mother equals world. When fate brings her close to her long-lost mother, a promise stands between their reunion! But for how long?",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-11-30",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-09-23",
+    "popularity": 1.2335
+  },
+  "1564177": {
+    "id": 1564177,
+    "type": "movie",
+    "title": "Dongri: Gangster's Paradise",
+    "poster_path": "/lJMTZaKY2cDVzvATj6guwQLPJVG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-11-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-09",
+    "popularity": 0.8763
+  },
+  "320909": {
+    "id": 320909,
+    "type": "tv",
+    "title": "Firefly Wedding",
+    "poster_path": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
+    "backdrop_path": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
+    "vote_average": 8.816,
+    "vote_count": 38,
+    "overview": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-11-30",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-09",
+    "popularity": 41.2897
   }
 };
