@@ -4828,6 +4828,42 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-28T15:00:31Z"
   },
+  "140zl6e": {
+    "id": "140zl6e",
+    "type": "news",
+    "headline": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+    "dek": "The Tamil star expressed his surprise and happiness after learning that Hollywood icon Tom Hanks watched his 2024 film and lauded the young actor's performance.",
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Tom Hanks",
+        "Sachana Namidass",
+        "Kavita Gupta",
+        "Nithilan Saminathan",
+        "Aamir Khan"
+      ],
+      "titles": [
+        "Maharaja",
+        "Forrest Gump",
+        "Laal Singh Chaddha",
+        "Train"
+      ]
+    },
+    "keywords": [
+      "Vijay Sethupathi Maharaja",
+      "Tom Hanks Maharaja",
+      "Sachana Namidass",
+      "Nithilan Saminathan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/maharaja17958654241795865434.jpg",
+        "caption": "Vijay Sethupathi Responds as Tom Hanks Praises Maharaja and Sachana Namidass",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-28T17:03:55+05:30"
+  },
   "u0kvup": {
     "id": "u0kvup",
     "type": "news",
@@ -4970,100 +5006,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-27T15:00:02Z"
   },
-  "1q8movu": {
-    "id": "1q8movu",
-    "type": "news",
-    "headline": "‘The Hunting Wives’ Season 2 Episode 5 Delivers Unprecedented Chaos and Tragedy",
-    "dek": "An in-depth breakdown of the fifth episode of The Hunting Wives Season 2 on Netflix, highlighting secret romances, shocking murders, and the unraveling of dark secrets.",
-    "entities": {
-      "people": [
-        "Salazar",
-        "Walter Flynn",
-        "Jonny",
-        "Kyle Burkett",
-        "Margo",
-        "Sophie",
-        "Graham",
-        "Jed",
-        "Callie",
-        "Nadia",
-        "Chad",
-        "Nick Hagelin",
-        "Jill",
-        "Brad",
-        "Jamie",
-        "Chase",
-        "Clint",
-        "Sean T. Collins"
-      ],
-      "titles": [
-        "The Hunting Wives",
-        "Married Justice",
-        "Pain Don’t Hurt: Meditations on Road House",
-        "9-1-1: Nashville",
-        "The Slightest Touch",
-        "The Mosquito Bowl",
-        "Euphoria",
-        "Nocturne",
-        "Blood of My Blood",
-        "Jingle All the Way",
-        "The Altruists",
-        "Landman",
-        "MobLand",
-        "From",
-        "The West Wing"
-      ]
-    },
-    "keywords": [
-      "The Hunting Wives Season 2 Episode 5",
-      "The Hunting Wives Netflix",
-      "Margo and Sophie The Hunting Wives",
-      "Brad The Hunting Wives",
-      "The Hunting Wives recap"
-    ],
-    "images": [
-      {
-        "url": "https://decider.com/wp-content/uploads/2026/11/hunting-wives-2051.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
-        "caption": "‘The Hunting Wives’ Season 2 Episode 5 Delivers Unprecedented Chaos and Tragedy",
-        "source": "Decider"
-      }
-    ],
-    "published": "Fri, 27 Nov 2026 10:00:00 -0500"
-  },
-  "1e4pysf": {
-    "id": "1e4pysf",
-    "type": "news",
-    "headline": "Marvel Drops New Avengers Doomsday Teaser Highlighting Magneto and Doctor Doom Showdown",
-    "dek": "A fresh promotional spot for Avengers: Doomsday reveals a tense encounter between Ian McKellen's Magneto and Robert Downey Jr.'s Doctor Doom, alongside emotional tributes planned for the late Patrick Stewart.",
-    "entities": {
-      "people": [
-        "Ian McKellen",
-        "Robert Downey Jr.",
-        "Patrick Stewart",
-        "Kevin Feige",
-        "Anthony Russo",
-        "Joe Russo",
-        "Mimansa Shekhar"
-      ],
-      "titles": [
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Magneto Doctor Doom teaser",
-      "Ian McKellen Robert Downey Jr",
-      "Patrick Stewart Professor X"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156570434,thumbsize-878667,width-1280,height-720,resizemode-75/156570434.jpg",
-        "caption": "Marvel Drops New Avengers Doomsday Teaser Highlighting Magneto and Doctor Doom Showdown",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-26T22:31:40Z"
-  },
   "d70lqr": {
     "id": "d70lqr",
     "type": "news",
@@ -5189,97 +5131,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-25T15:00:10Z"
-  },
-  "1i9dg7w": {
-    "id": "1i9dg7w",
-    "type": "news",
-    "headline": "Sylvester Stallone Pitches Arnold Schwarzenegger for a Tulsa King Spin-Off",
-    "dek": "The action icon has a bold vision for expanding Taylor Sheridan's streaming empire by bringing his former Expendables co-star into the fold.",
-    "entities": {
-      "people": [
-        "Jonathan Fuge",
-        "Taylor Sheridan",
-        "Sylvester Stallone",
-        "Samuel L. Jackson",
-        "Arnold Schwarzenegger",
-        "Dave Erickson",
-        "Terence Winter",
-        "Allen Coulter",
-        "Benjamin Semanoff",
-        "David Semel",
-        "Guy Ferland",
-        "Joshua Marston",
-        "Kevin Dowling",
-        "Lodge Kerrigan",
-        "Jim McKay",
-        "Joseph Riccobene",
-        "David Flebotte",
-        "William Schmidt",
-        "Taylor Elmore",
-        "Tom Sierchio",
-        "Regina Corrado",
-        "Stephen Scaia"
-      ],
-      "titles": [
-        "Tulsa King",
-        "Frisco King",
-        "Yellowstone",
-        "The Expendables",
-        "FUBAR",
-        "Dutton Ranch",
-        "Mortal Kombat II"
-      ]
-    },
-    "keywords": [
-      "Tulsa King",
-      "Sylvester Stallone",
-      "Arnold Schwarzenegger",
-      "Frisco King",
-      "Taylor Sheridan"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/xx-7.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Sylvester Stallone Pitches Arnold Schwarzenegger for a Tulsa King Spin-Off",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Wed, 25 Nov 2026 13:47:32 GMT"
-  },
-  "15943hm": {
-    "id": "15943hm",
-    "type": "news",
-    "headline": "Kevin Feige Reveals Doctor Doom Was Always Part of the MCU Plan for Secret Wars",
-    "dek": "Marvel Studios head Kevin Feige clarifies that Doctor Doom was planned for Secret Wars long before the Jonathan Majors controversy prompted a shift to a Doom-centered narrative.",
-    "entities": {
-      "people": [
-        "Kevin Feige",
-        "Jonathan Majors",
-        "Robert Downey Jr.",
-        "Abhimanyu Mathur"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Kang Dynasty",
-        "Ant-Man and the Wasp: Quantumania",
-        "Secret Wars"
-      ]
-    },
-    "keywords": [
-      "Kevin Feige Doctor Doom",
-      "Avengers Doomsday release date",
-      "Robert Downey Jr Doctor Doom",
-      "Secret Wars MCU plans",
-      "Jonathan Majors Kang fallout"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/25/1600x900/logo/Doomsday_1776858889593_1776858910794_1795578518727_VPOz_13836a59-53d5-4bdc-b9b0-f4ce88ba2905_ajtZ.jpg",
-        "caption": "Kevin Feige Reveals Doctor Doom Was Always Part of the MCU Plan for Secret Wars",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 25 Nov 2026 10:15:52 +0530"
   },
   "1ypg7z1": {
     "id": "1ypg7z1",
@@ -5472,6 +5323,53 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-23T15:00:06Z"
+  },
+  "115aw56": {
+    "id": "115aw56",
+    "type": "news",
+    "headline": "Why Tom Hanks' 1993 Drama Remains His Finest Career Achievement Over Three Decades Later",
+    "dek": "Decades after its original release, the Oscar-winning drama starring Tom Hanks and Denzel Washington stands as a defining cinematic milestone that transformed a comedy icon into a powerhouse dramatic actor.",
+    "entities": {
+      "people": [
+        "Tom Hanks",
+        "Denzel Washington",
+        "Bruce Springsteen",
+        "Jonathan Demme",
+        "Ron Nyswaner",
+        "Andrew Beckett",
+        "Joe Miller",
+        "Mr. Rogers",
+        "Santa",
+        "Woody",
+        "Walt Disney"
+      ],
+      "titles": [
+        "Philadelphia",
+        "Streets of Philadelphia",
+        "Big",
+        "Turner Hooch",
+        "The 'Burbs",
+        "Splash",
+        "A League of Their Own",
+        "Apollo 13",
+        "Saving Private Ryan",
+        "The Green Mile"
+      ]
+    },
+    "keywords": [
+      "Tom Hanks Philadelphia",
+      "Philadelphia movie 1993",
+      "Tom Hanks Denzel Washington",
+      "Jonathan Demme film Philadelphia"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/tom-hanks-philadelphia.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Why Tom Hanks' 1993 Drama Remains His Finest Career Achievement Over Three Decades Later",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 23 Nov 2026 05:14:12 GMT"
   },
   "f4chlg": {
     "id": "f4chlg",
