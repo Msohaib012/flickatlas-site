@@ -288571,5 +288571,427 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 20:00:17 GMT"
+  },
+  "1vkg7kc": {
+    "id": "1vkg7kc",
+    "type": "news",
+    "headline": "Gunmaaster G9 Box Office Collection Day 3: Emraan Hashmi Starrer Crosses Rs 12 Crore Mark After Steady Weekend Run",
+    "dek": "Emraan Hashmi and Genelia Deshmukh's action film Gunmaaster G9 successfully maintained its momentum through its opening weekend, crossing the Rs 12 crore milestone following a solid Sunday performance.",
+    "body": [
+      {
+        "h": "First Weekend Box Office Performance",
+        "p": [
+          "The action-packed cinematic venture Gunmaaster G9 has sustained a consistent trajectory at the box office ever since its theatrical debut. Starring Emraan Hashmi and Genelia Deshmukh in primary roles, the movie officially opened to audiences on November 27. Throughout its opening weekend, the feature managed to hold its ground, culminating in a notable collection milestone by the end of Sunday.",
+          "Trade tracking figures and early industry estimates highlighted a positive upswing for the movie as it wrapped up its initial three-day run. While the title did not experience an explosive surge, its steady momentum ensured a reliable performance across cinema halls on its first Sunday."
+        ]
+      },
+      {
+        "h": "Detailed Day-Wise Earnings Breakdown",
+        "p": [
+          "On its third day in theatres, corresponding to Sunday, the Emraan Hashmi vehicle pulled in an estimated Rs 5 crore domestically. This represented a 14.9 per cent growth compared to its previous figures, supported by an overall theatrical occupancy rate of 17 per cent during Sunday screenings.",
+          "When factoring in the earlier numbers, the movie's cumulative domestic earnings reached Rs 13 crore over the three-day period, with the domestic gross collection climbing to Rs 15.45 crore. The progression began with Rs 3.65 crore on day one, followed by Rs 4.35 crore on day two, and rounded out by the Rs 5 crore haul on day three."
+        ]
+      },
+      {
+        "h": "Box Office Clash With Competitors",
+        "p": [
+          "The theatrical release of Gunmaaster G9 coincided with another prominent title, Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari. Both films entered cinemas on the same date, creating a direct box office contest during the weekend window.",
+          "In this competitive landscape, Yeh Prem Mol Liya edged slightly ahead, crossing the Rs 14 crore threshold by the close of its first weekend. The Sooraj Barjatya-directed family drama features an ensemble cast including Anupam Kher, Supriya Pathak, Seema Pahwa, Swanand Kirkire, and Saumya Tandon."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Character Details",
+        "p": [
+          "Directed by filmmaker Aditya Datt, Gunmaaster G9 showcases Emraan Hashmi stepping into the persona of Eeshwar, described as a former gangster and hitman. Genelia Deshmukh stars alongside him as the female lead, while Aparshakti Khurana takes on the antagonistic role.",
+          "The supporting cast features performances by Avneet Kaur and Inayat Verma, rounding out the key personnel bringing the narrative to life on the big screen."
+        ]
+      },
+      {
+        "h": "Emraan Hashmi's 20th Year Box Office Context",
+        "p": [
+          "This release marks Emraan Hashmi's second cinematic outing of the year 2026. His earlier venture in the calendar year, Awarapan 2, proved to be a massive commercial success, accumulating a staggering Rs 213 crore at the box office and featuring Disha Patani in the lead role.",
+          "While Gunmaaster G9 has established a stable footing, industry observers anticipate a standard tapering of box office numbers for both this action feature and its contemporary, Yeh Prem Mol Liya, as the weekdays commence."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Competition",
+        "p": [
+          "Looking ahead, the current theatrical landscape is preparing for major new arrivals early in the following month. Two significant films are scheduled to hit the big screen on December 4, 2026.",
+          "The upcoming slate features the Salman Khan-starrer Maatrubhumi: May War Rest In Peace alongside the Shraddha Kapoor vehicle Eetha, both of which are expected to shift audience attention in the coming weeks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi and Genelia Deshmukh's action film Gunmaaster G9 maintained a steady run through its first weekend, crossing the Rs 12 crore mark with a Sunday collection of Rs 5 crore. Directed by Aditya Datt and facing competition from Ayushmann Khurrana's Yeh Prem Mol Liya, the film accumulated a total of Rs 13 crore domestically over its first three days before heading into the upcoming weekday collections and major December releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 was released on November 27, 2026.",
+      "The film crossed the Rs 12 crore mark on Sunday.",
+      "Day 3 box office collection was Rs 5 crore.",
+      "Day 1 collection was Rs 3.65 crore.",
+      "Day 2 collection was Rs 4.35 crore.",
+      "Total domestic collection after three days is Rs 13 crore.",
+      "Gross domestic collection is Rs 15.45 crore.",
+      "The film had 17 per cent occupancy on Sunday.",
+      "Yeh Prem Mol Liya crossed the Rs 14 crore mark on its first weekend.",
+      "Maatrubhumi: May War Rest In Peace and Eetha are releasing on December 4, 2026.",
+      "Awarapan 2 earned Rs 213 crore at the box office."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Swanand Kirkire",
+        "Saumya Tandon",
+        "Aditya Datt",
+        "Aparshakti Khurana",
+        "Avneet Kaur",
+        "Inayat Verma",
+        "Disha Patani",
+        "Salman Khan",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya",
+        "Awarapan 2",
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Emraan Hashmi Gunmaaster G9",
+      "Gunmaaster G9 day 3 collection",
+      "Yeh Prem Mol Liya box office"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156584721,thumbsize-194280,width-1280,height-720,resizemode-75/156584721.jpg",
+        "caption": "Gunmaaster G9 Box Office Collection Day 3: Emraan Hashmi Starrer Crosses Rs 12 Crore Mark After Steady Weekend Run",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T00:52:12Z"
+  },
+  "1j6evle": {
+    "id": "1j6evle",
+    "type": "news",
+    "headline": "Sunday K-Drama Ratings: 'Love on the Menu' Hits Record 17.0% as '100 Days of Deception' Concludes",
+    "dek": "Two prominent weekend K-dramas reached new viewership peaks on Sunday, November 29, 2026, with KBS2's 'Love on the Menu' setting a personal best and tvN's '100 Days of Deception' wrapping up its broadcast with a strong finale.",
+    "body": [
+      {
+        "h": "Sunday Night Milestones",
+        "p": [
+          "The weekend broadcasting landscape experienced notable viewership milestones on Sunday, November 29, 2026. According to figures provided by Nielsen Korea, multiple major K-dramas captured audiences nationwide, with two standout series achieving impressive new personal bests during their respective broadcasts.",
+          "Viewers tuned in across various networks, driving significant engagement for both ongoing weekend programming and concluding television serials. The competitive Sunday evening timeslot continued to demonstrate strong audience retention for top-tier broadcast and cable networks alike."
+        ]
+      },
+      {
+        "h": "Love on the Menu Sets a New Record",
+        "p": [
+          "KBS2's weekend drama 'Love on the Menu' emerged as the most-watched program of the entire day. Broadcast data recorded a nationwide rating of 17.0 percent for its thirty-fifth episode.",
+          "This achievement marks the first instance the series has crossed into the seventeen percent viewership threshold. It successfully surpassed its previous high watermark of 16.7 percent, solidifying its dominant position in the weekend lineup."
+        ]
+      },
+      {
+        "h": "100 Days of Deception Concludes Its Run",
+        "p": [
+          "Meanwhile, tvN's television series '100 Days of Deception' drew its broadcast journey to a close with a robust series finale. The final sixteenth episode secured a nationwide rating of 14.3 percent.",
+          "This closing figure represents a substantial increase from the 11.7 percent rating earned by the fourteenth episode. The show originally debuted in October with a modest 5.3 percent viewership rating."
+        ]
+      },
+      {
+        "h": "Performances of Sword Silence and Final Table",
+        "p": [
+          "Other notable weekend broadcasts also experienced shifts in their viewer metrics. KBS2's 'Sword Silence' demonstrated upward momentum, climbing for the second consecutive episode to reach a 4.3 percent rating for its sixth installment.",
+          "On the cable network side, JTBC's 'Final Table' concluded its own television run. The twelfth and final episode of the series registered a nationwide viewership rating of 1.6 percent."
+        ]
+      },
+      {
+        "h": "Background and Context",
+        "p": [
+          "The evening's broadcasting results reflect the ongoing competitiveness within the South Korean television sector. Weekend slots consistently attract substantial audiences, with long-running family and weekend serials frequently dominating national viewing metrics.",
+          "Cable networks like tvN and JTBC continue to mount strong competition against traditional free-to-air broadcasters such as KBS2, drawing significant attention with high-profile miniseries finales and targeted programming strategies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "On Sunday, November 29, 2026, KBS2's 'Love on the Menu' achieved a record 17.0 percent rating for episode 35, while tvN's '100 Days of Deception' concluded its run with a series-high 14.3 percent for its finale. Additional broadcasts included 'Sword Silence' rising to 4.3 percent and 'Final Table' wrapping up its broadcast at 1.6 percent according to Nielsen Korea data."
+        ]
+      }
+    ],
+    "facts": [
+      "Sunday drama ratings were recorded on November 29, 2026.",
+      "Love on the Menu episode 35 achieved a 17.0 percent nationwide rating on KBS2.",
+      "Love on the Menu beat its previous record of 16.7 percent.",
+      "100 Days of Deception ended its run on tvN with a series-high 14.3 percent for its finale.",
+      "100 Days of Deception premiered at 5.3 percent in October.",
+      "100 Days of Deception episode 14 previously had an 11.7 percent rating.",
+      "Sword Silence rose for a second straight episode to 4.3 percent for episode 6 on KBS2.",
+      "Final Table ended its run on JTBC with 1.6 percent for episode 12."
+    ],
+    "entities": {
+      "people": [
+        "Park Jin Young",
+        "Kim Yoo Jung",
+        "Hana"
+      ],
+      "titles": [
+        "Love on the Menu",
+        "100 Days of Deception",
+        "Sword Silence",
+        "Final Table"
+      ]
+    },
+    "keywords": [
+      "Love on the Menu",
+      "100 Days of Deception",
+      "Sword Silence",
+      "Final Table",
+      "Park Jin Young Kim Yoo Jung"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/DyyOgo_2d.jpg",
+        "caption": "Sunday K-Drama Ratings: 'Love on the Menu' Hits Record 17.0% as '100 Days of Deception' Concludes",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 00:27:32 +0000"
+  },
+  "1515bxa": {
+    "id": "1515bxa",
+    "type": "news",
+    "headline": "Love Gill Evicted From Salman Khan Show; ScoutOP Faces Backlash From Housemates In Bigg Boss 20 Episode 85",
+    "dek": "The latest episode of Bigg Boss 20 featured an intense Weekend Ka Vaar with Salman Khan, including ScoutOP facing severe criticism over character shaming, the exit of Love Gill, and promotional appearances by Chitrangada Singh and Apoorva Lakhia.",
+    "body": [
+      {
+        "h": "Weekend Ka Vaar Tension",
+        "p": [
+          "The eighty-fifth episode of Bigg Boss 20 brought an intense atmosphere into the house during the Weekend Ka Vaar segment hosted by superstar Salman Khan. Viewers witnessed severe confrontations, emotional breakdowns, and significant disciplinary actions taken by the host.",
+          "The primary focus of the episode centered on inappropriate remarks made within the house, leading to widespread condemnation from both co-contestants and the show's host."
+        ]
+      },
+      {
+        "h": "ScoutOP Faces Heavy Criticism",
+        "p": [
+          "Contestant ScoutOP faced severe backlash from multiple housemates regarding derogatory remarks directed at Love Gill and her character. Housemates Mahhi Vij, Arishfa Khan, and Amrapali Dubey lost their cool and scolded the gamer harshly for attempting to tarnish Love's image.",
+          "Despite facing aggressive condemnation, Scout attempted to justify his statements by claiming his intentions were never wrong, which only further aggravated the already heated environment inside the house."
+        ]
+      },
+      {
+        "h": "Confrontations And Medical Interventions",
+        "p": [
+          "The arguments escalated further when Yung DSA criticized Gullu for participating in dirty conversations, asserting that such behavior lacked integrity. Yung offered emotional strength to Love Gill while expressing extreme outrage over the remarks made about female contestants.",
+          "The intense emotional toll of the ongoing dispute deeply affected Love Gill, who ultimately fell unconscious during the altercations and had to be rushed to the medical room for urgent attention."
+        ]
+      },
+      {
+        "h": "Salman Khan Steps In",
+        "p": [
+          "Host Salman Khan addressed the issue directly, sternly rebuking ScoutOP for his actions and asking him to offer an apology to Love Gill. Salman also asked Kanika Mann to share her perspective on the behavior exhibited by Gullu and Scout.",
+          "During the session, Salman candidly remarked that this particular installment stood out as the worst Weekend Ka Vaar of the season, describing it as the lowest point in the show's current run."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Promotional Visit",
+        "p": [
+          "Bringing a brief shift in mood, actress Chitrangada Singh and director Apoorva Lakhia appeared on the stage to promote their upcoming film Maatrubhumi. The guests engaged in fun interactive segments with Salman Khan, including playful costume swaps.",
+          "During their interaction with the housemates, they launched a brand-new song titled Rang Kesari from the film. Singer Qazi performed the track live and dedicated several retro numbers to Chitrangada, while Apoorva announced Mahhi Vij, Amrapali Dubey, and ScoutOP as the safe contestants of the week."
+        ]
+      },
+      {
+        "h": "Brand Partnership And Elimination",
+        "p": [
+          "Following the exit of the film's team, Salman Khan welcomed entrepreneur Ghazal Alagh, who promoted her skincare brand and distributed special goodies to the housemates. Afterwards, Salman shared a romantic dance performance with Chitrangada Singh on stage.",
+          "The episode concluded with the official elimination process. After asking Love about her feelings and comforting her as she broke down in tears, Salman announced her name as the evicted contestant, encouraging her to leave with a smile."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 85 of Bigg Boss 20 featured ScoutOP facing backlash for character shaming Love Gill, leading to a strong rebuke from host Salman Khan. The episode also included promotional visits for Maatrubhumi by Chitrangada Singh and Apoorva Lakhia alongside the final elimination of Love Gill."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode 85 of Bigg Boss 20 aired on November 29, 2026",
+      "Love Gill was evicted from the show",
+      "ScoutOP faced backlash from housemates including Mahhi Vij, Arishfa Khan, and Amrapali Dubey",
+      "Chitrangada Singh and Apoorva Lakhia appeared to promote Maatrubhumi",
+      "The song Rang Kesari was launched on the show"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Love Gill",
+        "ScoutOP",
+        "Mahhi Vij",
+        "Arishfa Khan",
+        "Amrapali Dubey",
+        "Kanika Mann",
+        "Yung DSA",
+        "Gullu",
+        "Chitrangada Singh",
+        "Apoorva Lakhia",
+        "Qazi",
+        "Ghazal Alagh"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Maatrubhumi",
+        "Rang Kesari"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Episode 85",
+      "Love Gill eviction",
+      "ScoutOP Bigg Boss",
+      "Salman Khan Weekend Ka Vaar",
+      "Maatrubhumi song launch"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156584974,thumbsize-777611,width-1280,height-720,resizemode-75/156584974.jpg",
+        "caption": "Love Gill Evicted From Salman Khan Show; ScoutOP Faces Backlash From Housemates In Bigg Boss 20 Episode 85",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T00:52:12Z"
+  },
+  "1qnhsq": {
+    "id": "1qnhsq",
+    "type": "news",
+    "headline": "Grand Theft Auto Soundtrack Makes History With No. 1 Billboard Debut",
+    "dek": "The music compilation for the gaming franchise has broken records by debuting at the top of the Billboard 200 chart, outperforming major pop releases.",
+    "body": [
+      {
+        "h": "A Landmark Achievement on the Billboard Charts",
+        "p": [
+          "Amid intense anticipation surrounding the gaming franchise, the companion music collection has achieved a major milestone by securing the No. 1 position on the Billboard 200 album chart.",
+          "According to data from Luminate, the release opened at the summit with 165,000 equivalent album units, setting a remarkable benchmark for the category."
+        ]
+      },
+      {
+        "h": "Breaking Barriers for Gaming Soundtracks",
+        "p": [
+          "This placement marks a historic first for the medium. Not only has the compilation reached the top spot, but it is also the very first gaming soundtrack to break into the top 20 of the chart.",
+          "Industry analysts note that traditional game music releases rarely achieve mainstream chart dominance on this scale, making this performance a watershed moment."
+        ]
+      },
+      {
+        "h": "Strong Sales and Massive Streaming Numbers",
+        "p": [
+          "Physical and digital purchases played a significant role in the opening week success. Full album sales contributed 85,000 copies, making up more than half of the total unit calculation.",
+          "In addition to direct purchases, listener engagement on digital platforms was exceptionally high, racking up a total of 80.79 million streams during its debut tracking window."
+        ]
+      },
+      {
+        "h": "Comparing With Past Chart Milestones",
+        "p": [
+          "The collection's impressive bow delivered the highest weekly tally for any soundtrack or various-artists compilation since the release of the music from \"A Star Is Born\" eight years prior.",
+          "Furthermore, it represents the first soundtrack to claim the No. 1 position since \"KPop Demon Hunters\" achieved the feat in October of the previous year."
+        ]
+      },
+      {
+        "h": "Expanding Editions and Star-Studded Track Lists",
+        "p": [
+          "To capitalize on the momentum, creators rolled out increasingly expansive track lists during the opening week. The rollout began with a 34-song standard edition available across digital and physical formats.",
+          "This was followed three days later by a digital deluxe version adding 23 extra tracks for a total of 57, alongside an iTunes-exclusive variant that brought the final count to 61 cuts."
+        ]
+      },
+      {
+        "h": "An All-Star Roster of Contributing Artists",
+        "p": [
+          "The expansive track list features contributions from a wide variety of high-profile musicians across genres. Among the many artists featured with new songs are Morgan Wallen, SZA, Dua Lipa, Travis Scott, Future, and Lana Del Rey.",
+          "Additional performers on the massive roster include Jennie, Zara Larsson, Slayyyter, PinkPantheress, Don Toliver, Tame Impala, Cardi B, Justice, King Gizzard the Lizard Wizard, Keith Richards, Playboi Carti, Burna Boy, Gunna, and Rauw Alejandro."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The soundtrack for the gaming franchise debuted at No. 1 on the Billboard 200 with 165,000 equivalent units, marking the first time a videogame album has ever reached the top 20.",
+          "Driven by strong physical sales and tens of millions of streams, the multi-edition release features a star-studded lineup of contemporary artists."
+        ]
+      }
+    ],
+    "facts": [
+      "The soundtrack debuted at No. 1 on the Billboard 200 album chart.",
+      "The album achieved 165,000 equivalent album units.",
+      "Full album sales added up to 85,000 copies.",
+      "Songs from the album were streamed 80.79 million times.",
+      "The standard edition contained 34 songs.",
+      "The digital deluxe edition added 23 tracks for a total of 57.",
+      "The iTunes-exclusive edition brought the total to 61 cuts."
+    ],
+    "entities": {
+      "people": [
+        "Morgan Wallen",
+        "SZA",
+        "Dua Lipa",
+        "Travis Scott",
+        "Future",
+        "Lana Del Rey",
+        "Jennie",
+        "Zara Larsson",
+        "Slayyyter",
+        "PinkPantheress",
+        "Don Toliver",
+        "Tame Impala",
+        "Cardi B",
+        "Justice",
+        "King Gizzard the Lizard Wizard",
+        "Keith Richards",
+        "Playboi Carti",
+        "Burna Boy",
+        "Gunna",
+        "Rauw Alejandro",
+        "Bing Crosby",
+        "Michael Buble",
+        "Ella Langley",
+        "Noah Kahan",
+        "Olivia Dean",
+        "Olivia Rodrigo",
+        "U2"
+      ],
+      "titles": [
+        "Grand Theft Auto IV",
+        "Grand Theft Auto VI",
+        "Grand Theft Auto VI: The Album",
+        "A Star Is Born",
+        "KPop Demon Hunters",
+        "Golden Hour: Part 6",
+        "You Look Pretty Sad for a Girl So in Love",
+        "Perfect Storm",
+        "Dandelion",
+        "The Great Divide",
+        "Stick Season"
+      ]
+    },
+    "keywords": [
+      "Grand Theft Auto soundtrack",
+      "Billboard 200 No 1",
+      "videogame soundtrack album",
+      "Grand Theft Auto music"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-3.50.34-PM.png?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Grand Theft Auto Soundtrack Makes History With No. 1 Billboard Debut",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 00:21:11 +0000"
   }
 };
