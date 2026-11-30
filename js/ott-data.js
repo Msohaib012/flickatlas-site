@@ -86,11 +86,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-28",
       "date_kind": "digital",
       "id": 1810889,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -5580,10 +5588,6 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
-        },
-        {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
-          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -5998,11 +6002,11 @@ window.FA_OTT = {
       "id": 95480,
       "providers": [
         {
-          "logo_path": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         },
         {
-          "logo_path": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+          "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
         }
       ],

@@ -289381,5 +289381,413 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-11-30T01:51:54Z"
+  },
+  "1vu278x": {
+    "id": "1vu278x",
+    "type": "news",
+    "headline": "Ramayana Surpasses Baahubali 2 Lifetime Earnings With Strong 25-Day Box Office Run",
+    "dek": "Nitesh Tiwari's mythological epic Ramayana continues its stellar box office journey, crossing Rs 1032.7 crore domestically and overtaking Baahubali 2 in its fourth weekend.",
+    "body": [
+      {
+        "h": "Theatrical Staying Power",
+        "p": [
+          "The mythological epic Ramayana continues to demonstrate remarkable endurance at the box office as it enters its fourth week of theatrical release. Directed by Nitesh Tiwari and inspired by Valmiki's classic text, the film has maintained a commanding lead over newer cinematic arrivals, proving that audience enthusiasm remains robust even nearly a month after its debut."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble",
+        "p": [
+          "Headlined by a prominent cast featuring Ranbir Kapoor, Yash, and Sai Pallavi, the feature has captured significant attention throughout 2026. For Ranbir Kapoor, the project marks a major return to the big screen following a three-year hiatus. The expansive ensemble also includes Anupam Kher, Ravi Dubey, Lara Dutta, Arun Govil, Rakul Preet Singh, and Vivek Oberoi in pivotal supporting roles."
+        ]
+      },
+      {
+        "h": "Fourth Weekend Numbers",
+        "p": [
+          "According to reports from Sacnilk, the film accumulated Rs 17.5 crore on its twenty-fifth day, which coincided with its fourth Sunday in domestic theaters. This single-day surge propelled its cumulative domestic collection to an impressive Rs 1032.7 crore following the completion of its fourth weekend."
+        ]
+      },
+      {
+        "h": "Global and Overseas Performance",
+        "p": [
+          "Beyond domestic borders, the feature has drawn substantial international crowds, bringing in Rs 6 crore from overseas markets on the same day. This international traction pushed its cumulative overseas earnings to a staggering Rs 608 crore, contributing to an overall worldwide collection of Rs 1841.35 crore after twenty-five days in cinemas."
+        ]
+      },
+      {
+        "h": "Milestone Against Baahubali 2",
+        "p": [
+          "With its domestic tally reaching Rs 1032.7 crore, Ramayana has officially surpassed the lifetime Indian box office collection of Prabhas's iconic Baahubali 2, which previously stood at Rs 1030.42 crore. This achievement secures the film's position as the third highest-grossing movie in India, trailing behind Pushpa 2 at Rs 1234.1 crore and Dhurandhar 2 at Rs 1149.3 crore."
+        ]
+      },
+      {
+        "h": "Addressing Public Criticism",
+        "p": [
+          "Amid its commercial triumph, the project has faced some public criticism regarding the depiction of the antagonist. In response to accusations of glorifying Raavan, producer Namit Malhotra clarified in an interview with DD News that the character was not portrayed positively. He emphasized that the audience simply appreciated Yash's stellar performance and that the character wreaked havoc until Lord Rama intervened to end the terror."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's Ramayana has achieved a major milestone by overtaking Baahubali 2's lifetime domestic collection with a total of Rs 1032.7 crore after twenty-five days in theaters. Backed by a strong ensemble cast including Ranbir Kapoor, Yash, and Sai Pallavi, the mythological epic has amassed a worldwide collection of Rs 1841.35 crore while addressing criticisms surrounding its character portrayals."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana reached a total collection of Rs 1032.7 crore in India after the 4th weekend.",
+      "The film earned Rs 17.5 crore on day 25 in India.",
+      "The overseas collection reached Rs 608 crore with a Rs 6 crore earning on day 25.",
+      "The worldwide collection reached Rs 1841.35 crore after 25 days.",
+      "Baahubali 2 had a lifetime collection of Rs 1030.42 crore in India.",
+      "Pushpa 2 collected Rs 1234.1 crore and Dhurandhar 2 collected Rs 1149.3 crore."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Anupam Kher",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Rakul Preet Singh",
+        "Vivek Oberoi",
+        "Prabhas",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Baahubali 2",
+        "Pushpa 2",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Ranbir Kapoor Ramayana collection",
+      "Ramayana beats Baahubali 2",
+      "Nitesh Tiwari Ramayana 25 days"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/ramayanaday25feature-21041795991113.jpg",
+        "caption": "Ramayana Surpasses Baahubali 2 Lifetime Earnings With Strong 25-Day Box Office Run",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:55:10 +0530"
+  },
+  "g10zyj": {
+    "id": "g10zyj",
+    "type": "news",
+    "headline": "Avengers: Doomsday Loses IMAX Screens in South Korea to Dune: Part Three",
+    "dek": "Marvel Studios faces a major international hurdle as Walt Disney Company Korea decides against an IMAX release for Avengers: Doomsday due to a scheduling clash with Denis Villeneuve's sci-fi epic.",
+    "body": [
+      {
+        "h": "International Scheduling Conflict",
+        "p": [
+          "Marvel Studios is encountering a significant international scheduling hurdle ahead of the release of its upcoming blockbuster crossover. Walt Disney Company Korea has reportedly chosen not to release Avengers: Doomsday in IMAX auditoriums across South Korea. This international setback mirrors a similar situation previously encountered in North America regarding premium screen allocations.",
+          "The root of the scheduling predicament lies in a calendar overlap with Denis Villeneuve's Dune: Part Three. Because Marvel Studios shifted its superhero movie from an original May release date to December 2026, competing cinematic projects had already locked down premium large-format bookings well in advance."
+        ]
+      },
+      {
+        "h": "Competition With Dune: Part Three",
+        "p": [
+          "Denis Villeneuve's sci-fi franchise continuation, scheduled to debut in South Korean cinemas on December 16, 2026, managed to secure all available IMAX screens in the region. Because those arrangements were finalized earlier, the Marvel crossover was entirely shut out of the format in that specific market.",
+          "The inability to utilize IMAX screens represents a notable disadvantage in South Korea, where large-format presentations historically drive substantial ticket sales. For instance, the 2019 predecessor generated approximately 590,000 admissions solely through its Korean IMAX runs."
+        ]
+      },
+      {
+        "h": "Alternative Premium Format Solutions",
+        "p": [
+          "Despite missing out on IMAX screenings, Disney has secured an alternative path to offer local moviegoers a premium cinematic experience. The studio plans to utilize its Infinity Vision certification program to promote the upcoming superhero film across alternative large screens in the region.",
+          "To qualify for Infinity Vision certification, participating venues must meet specific technical parameters, including a minimum screen width of 45 feet alongside strict evaluations of projection brightness. At the time of publication, 95 theaters across South Korea meet these requirements."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Cast",
+        "p": [
+          "Avengers: Doomsday is directed by the filmmaking duo Anthony Russo and Joe Russo, serving as a direct follow-up to the 2019 box-office giant Avengers: Endgame. The screenplay is penned by Stephen McFeely and Michael Waldron, kicking off Phase 6 of the Marvel Cinematic Universe.",
+          "The sprawling narrative features a massive ensemble cast that brings together heroes from multiple realities, including members of the Avengers, the Fantastic Four, and the X-Men, as they unite to face a formidable new threat."
+        ]
+      },
+      {
+        "h": "The Return of Robert Downey Jr.",
+        "p": [
+          "One of the most talked-about elements of the upcoming crossover is the return of Robert Downey Jr. to the franchise. However, rather than reprising his iconic role as Tony Stark, he is stepping into the shoes of the villainous Doctor Doom, also known as Victor von Doom.",
+          "This casting shift was officially revealed during San Diego Comic-Con in 2024, instantly establishing the character as a major antagonist for the multi-reality superhero coalition."
+        ]
+      },
+      {
+        "h": "Release Timelines and Significance",
+        "p": [
+          "The film is officially slated to arrive in South Korean theaters on December 16, 2026, closely followed by its North American theatrical launch on December 18, 2026. The project carries a runtime of 165 minutes and holds a PG-13 rating for superhero action, sci-fi adventure.",
+          "As the fifth installment in the overarching Avengers film series, it represents a crucial milestone for Marvel Studios as it attempts to unite disparate franchises and characters into a cohesive, high-stakes multiversal conflict."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Walt Disney Company Korea has decided against releasing Avengers: Doomsday in IMAX theaters due to a scheduling clash with Dune: Part Three, which secured all IMAX screens for its December 16, 2026 release. To counter this international setback, Disney will utilize its Infinity Vision certification across 95 qualifying South Korean theaters."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday is directed by Anthony Russo and Joe Russo.",
+      "The film is written by Stephen McFeely and Michael Waldron.",
+      "Robert Downey Jr. plays the villainous Doctor Doom in the movie.",
+      "Walt Disney Company Korea decided against releasing Avengers: Doomsday in IMAX theaters.",
+      "Dune: Part Three arrives in Korean theaters on December 16, 2026.",
+      "Avengers: Endgame brought in around 590,000 ticket sales through Korean IMAX screenings in 2019.",
+      "Ninety-five theaters in South Korea have Infinity Vision at the time of publication.",
+      "Avengers: Doomsday releases in theaters on December 16, 2026 in South Korea and December 18, 2026 in North America.",
+      "The runtime of Avengers: Doomsday is 165 minutes.",
+      "Doctor Doom was revealed at San Diego Comic-Con in 2024 to be played by Robert Downey Jr."
+    ],
+    "entities": {
+      "people": [
+        "Jennifer Chu",
+        "Anthony Russo",
+        "Joe Russo",
+        "Stephen McFeely",
+        "Michael Waldron",
+        "Robert Downey Jr.",
+        "Denis Villeneuve",
+        "Pedro Pascal",
+        "Chris Hemsworth",
+        "Vanessa Kirby"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Dune: Part Three",
+        "Alien: Earth",
+        "Kitchen Nightmares"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday IMAX Korea",
+      "Dune Part Three South Korea release",
+      "Robert Downey Jr Doctor Doom",
+      "Anthony Russo Joe Russo Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-talking-in-avengers-doomsday.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Avengers: Doomsday Loses IMAX Screens in South Korea to Dune: Part Three",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 02:21:33 GMT"
+  },
+  "1girg0y": {
+    "id": "1girg0y",
+    "type": "news",
+    "headline": "Love Gill Evicted From Bigg Boss 20 As Salman Khan Slams Show's Worst Episode",
+    "dek": "Host Salman Khan termed the latest Weekend Ka Vaar the worst episode in the history of Bigg Boss 20 following severe backlash over ScoutOP's remarks and Love Gill's sudden eviction.",
+    "body": [
+      {
+        "h": "Shocking Eviction On Bigg Boss 20",
+        "p": [
+          "The latest Weekend Ka Vaar episode of Bigg Boss 20 left viewers stunned when Punjabi actor Love Gill was eliminated from the reality television program due to insufficient votes. Her abrupt departure cut short a journey that many followers anticipated would extend all the way to the grand finale.",
+          "The eviction followed a tumultuous week inside the house that ultimately turned against Love despite her consistent gameplay since the season premiere. With her exit, the number of remaining contestants in the house dropped to nine as the competition narrows down."
+        ]
+      },
+      {
+        "h": "Host Salman Khan's Severe Outburst",
+        "p": [
+          "Host Salman Khan expressed intense fury during the episode, explicitly labelling it the worst installment in the entire history of the reality franchise. His anger was directed primarily at contestant ScoutOP over controversial remarks made regarding Love.",
+          "During the segment, Salman presented footage to the housemates showing ScoutOP and Gullu discussing Love, during which the YouTuber blamed her for tempting him and mentioned shaving his head out of frustration following an argument."
+        ]
+      },
+      {
+        "h": "Medical Emergency And House Reactions",
+        "p": [
+          "The public reprimand and video revelation overwhelmed Love to the point where she could no longer stand independently. Fellow housemates had to physically carry her to the medical room for assistance.",
+          "The exposed conversation also caused a major shift in alliances within the house, with multiple contestants turning their backs on ScoutOP and Gullu in light of the remarks."
+        ]
+      },
+      {
+        "h": "The Detonator Elimination Process",
+        "p": [
+          "Guest star Chitrangada Singh joined Salman on stage to announce that Mahhi Vij, Amrapali Dubey, and ScoutOP had successfully secured safety from elimination. Meanwhile, Kanika Mann, Gullu, and Love faced the threat of eviction.",
+          "The three vulnerable contestants stood in front of personal cutouts and activated their detonators, resulting in the explosion of Love's cutout to mark her official exit from the house."
+        ]
+      },
+      {
+        "h": "Love Gill's Parting Words And Emotions",
+        "p": [
+          "Visibly heartbroken, Love broke down while packing her belongings and declined to make any statement when invited to speak by the host. Salman offered her comforting advice to maintain her dignity and exit through the tunnel without reacting further.",
+          "Before leaving, she made an exception to meet Kanika Mann while ignoring ScoutOP's attempts to apologise. She voiced deep disappointment in Hindi, hoping no one else would endure what she experienced and declaring she would not forgive those responsible."
+        ]
+      },
+      {
+        "h": "Controversial Bond And Game Dynamics",
+        "p": [
+          "Throughout the season, Love and ScoutOP maintained that they shared a strict brother-sister dynamic, though their closeness frequently sparked discussions both inside and outside the house. Salman questioned the validity of this relationship following ScoutOP's confession.",
+          "As the show prepares for its upcoming family week and approaches its ultimate finale, remaining participants like Qazi Touqeer, Yung DSA, and ScoutOP continue to vie strongly for the trophy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Love Gill has been evicted from Bigg Boss 20 following a dramatic Weekend Ka Vaar episode that host Salman Khan labeled the worst in the show's history due to character-shaming controversies involving ScoutOP. The elimination leaves nine contestants remaining in the house as the competition approaches its upcoming family week and finale."
+        ]
+      }
+    ],
+    "facts": [
+      "Love Gill was evicted from Bigg Boss 20 on November 30, 2026.",
+      "Salman Khan hosts Bigg Boss 20.",
+      "Nine contestants remain in the house after the eviction.",
+      "Chitrangada Singh appeared as a guest star on stage with Salman Khan.",
+      "Mahhi Vij, Amrapali Dubey, and ScoutOP were saved from eviction during the episode."
+    ],
+    "entities": {
+      "people": [
+        "Love Gill",
+        "Salman Khan",
+        "ScoutOP",
+        "Gullu",
+        "Chitrangada Singh",
+        "Mahhi Vij",
+        "Amrapali Dubey",
+        "Kanika Mann",
+        "Qazi Touqeer",
+        "Yung DSA",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Love Gill Bigg Boss 20",
+      "Salman Khan Bigg Boss 20",
+      "ScoutOP Love Gill",
+      "Bigg Boss 20 eviction"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Love_Salman_1796003424640_pTWZ_1796003433821_o8Hi_5c67b193-15af-434b-b95d-3e734d15d12f_n7Dy.jpg",
+        "caption": "Love Gill Evicted From Bigg Boss 20 As Salman Khan Slams Show's Worst Episode",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:34:39 +0530"
+  },
+  "1rfcz9c": {
+    "id": "1rfcz9c",
+    "type": "news",
+    "headline": "Netflix Sci-Fi Crime Thriller Bodies Offers a Riveting Cross-Timeline Mystery",
+    "dek": "A closer look at Netflix's critically acclaimed eight-part miniseries Bodies, blending time travel, deep character drama, and a haunting murder mystery spanning 150 years.",
+    "body": [
+      {
+        "h": "A Compelling Premise Across Multiple Eras",
+        "p": [
+          "High-concept science fiction can often struggle under the weight of its own ambitions, but Netflix's eight-part miniseries Bodies executes its intricate premise with remarkable precision. Based on the DC Vertigo graphic novel by Si Spencer, the narrative kicks off when an unidentified corpse is discovered in the exact same London alleyway, Longharvest Lane in Whitechapel, by four different investigators across four distinct time periods spanning 150 years.",
+          "Created for television by Paul Tomalin, the series tasks its protagonists with solving a murder that defies the laws of time. Each investigator soon realizes that their individual case is tied to a sprawling conspiracy orchestrated by a mysterious political figure named Elias Mannix, forcing them to collaborate across centuries to prevent a catastrophic temporal loop."
+        ]
+      },
+      {
+        "h": "Four Detectives Across Four Distinct Timelines",
+        "p": [
+          "The story unfolds across Victorian London in 1890, World War II-era 1941, present-day 2023, and a post-apocalyptic future in 2053. In 1890, Detective Inspector Alfred Hillinghead makes the grim discovery, while Detective Sergeant Charles Whiteman investigates the same body in 1941. In the modern era of 2023, Detective Sergeant Shahara Hasan uncovers the clues, and in 2053, Detective Constable Iris Maplewood finds that the victim is actually a living scientist from her own time period.",
+          "Instead of relying on heavy-handed and confusing sci-fi terminology, the show allows its time-loop mechanics to unfold naturally. Clues discovered in one era have direct ripple effects across the timeline, turning the overarching mystery into an engaging puzzle for both the characters and the audience."
+        ]
+      },
+      {
+        "h": "Rich Character Drama Amidst Sci-Fi Dystopia",
+        "p": [
+          "Bodies successfully merges four distinct genres: a Victorian murder mystery, a noir thriller, a contemporary crime procedural, and a sci-fi dystopia. Despite the grand scale of the plot, the series maintains a strong focus on character-driven storytelling, ensuring that the personal struggles of the investigators remain at the forefront.",
+          "Each detective serves as an outsider or outcast within their respective era. DI Hillinghead battles Victorian-era homophobia while concealing his personal life, and DS Whiteman navigates antisemitism as a Jewish refugee during World War II. Meanwhile, DS Hasan faces modern-day Islamophobia while balancing her duties as a mother, and DC Maplewood lives as a disabled woman under a harsh future regime."
+        ]
+      },
+      {
+        "h": "Standout Performances From an Ensemble Cast",
+        "p": [
+          "Stephen Graham anchors the production with a chillingly calm and menacing portrayal of the enigmatic Elias Mannix. Gabriel Howell complements Graham's performance by playing the younger version of Elias, capturing the character's vulnerability and emotional strain with impressive skill.",
+          "Kyle Soller delivers a career-best performance as Hillinghead, anchored by powerful emotional scenes alongside George Parker, who portrays Hillinghead's lover Harry Ashe. Jacob Fortune-Lloyd brings rugged charisma to his role as a morally compromised detective, and Amaka Okafor delivers a commanding presence as DS Hasan. Tom Mothersdale also leaves a memorable impression portraying the titular body that sets the entire mystery in motion."
+        ]
+      },
+      {
+        "h": "A Streamlined Visual and Narrative Masterpiece",
+        "p": [
+          "Visually, the miniseries excels at capturing the distinct atmosphere of each era it visits. From the warm, moody tones of Victorian London to the cold, sterile aesthetics of the year 2053, the production design grounds the ambitious narrative in tangible reality.",
+          "Rather than overstaying its welcome or stretching its premise into unnecessary subsequent seasons, Bodies maintains its impact by sticking to a tight, self-contained miniseries format. This decisive storytelling choice ensures that every episode contributes meaningfully to the central mystery without diluting its emotional resonance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's eight-part miniseries Bodies adapts Si Spencer's graphic novel into a critically praised sci-fi detective story following four investigators across 150 years as they solve the same murder. Created by Paul Tomalin and featuring standout performances from an ensemble cast including Stephen Graham and Kyle Soller, the show combines time-loop mechanics with deeply personal character struggles."
+        ]
+      }
+    ],
+    "facts": [
+      "Bodies is an eight-part Netflix miniseries based on a DC Vertigo graphic novel by Si Spencer.",
+      "The story follows four detectives discovering the same corpse across four time periods: 1890, 1941, 2023, and 2053.",
+      "The series was created by Paul Tomalin.",
+      "The cast includes Kyle Soller, Jacob Fortune-Lloyd, Amaka Okafor, Shira Haas, Stephen Graham, Gabriel Howell, George Parker, and Tom Mothersdale."
+    ],
+    "entities": {
+      "people": [
+        "Michael Block",
+        "Paul Tomalin",
+        "Si Spencer",
+        "Alfred Hillinghead",
+        "Kyle Soller",
+        "Charles Whiteman",
+        "Jacob Fortune-Lloyd",
+        "Shahara Hasan",
+        "Amaka Okafor",
+        "Iris Maplewood",
+        "Shira Haas",
+        "Elias Mannix",
+        "Stephen Graham",
+        "Gabriel Howell",
+        "Harry Ashe",
+        "George Parker",
+        "Tom Mothersdale",
+        "John Nettles",
+        "Neil Dudgeon",
+        "Olivia Colman",
+        "David Tennant",
+        "Chris Chibnall",
+        "Jodie Whittaker",
+        "John Luther",
+        "Idris Elba",
+        "Vera Stanhope",
+        "Brenda Blethyn",
+        "Ann Cleeves"
+      ],
+      "titles": [
+        "Bodies",
+        "Lost",
+        "The Boys",
+        "Midsomer Murders",
+        "Broadchurch",
+        "Doctor Who",
+        "Luther",
+        "Luther: The Fallen Sun",
+        "Vera",
+        "Shetland"
+      ]
+    },
+    "keywords": [
+      "Bodies Netflix miniseries",
+      "Paul Tomalin Bodies show",
+      "Bodies time travel detective series",
+      "Stephen Graham Bodies cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/bodies-amaka-okafor.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Sci-Fi Crime Thriller Bodies Offers a Riveting Cross-Timeline Mystery",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 02:31:12 GMT"
   }
 };

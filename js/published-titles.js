@@ -5522,12 +5522,6 @@ window.FA_PUBLISHED = {
         "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "IN",
         "type": "flatrate"
-      },
-      {
-        "name": "JioHotstar",
-        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
-        "region": "IN",
-        "type": "flatrate"
       }
     ],
     "release_date": "2025-04-16",
@@ -49082,13 +49076,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Apple TV",
-        "logo_path": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+        "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
         "region": "IN",
         "type": "flatrate"
       },
       {
         "name": "Apple TV Amazon Channel",
-        "logo_path": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+        "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -58252,7 +58246,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-28",
     "date_kind": "release",
     "runtime": 44,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1799512": {
