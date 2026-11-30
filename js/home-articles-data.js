@@ -32,6 +32,194 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 17:53:32 +0200"
   },
+  "1xpr7sh": {
+    "id": "1xpr7sh",
+    "type": "news",
+    "headline": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
+    "dek": "CINTAA president Upasana Singh shares that the upcoming court hearing in the contempt of court case against former office-bearers Poonam Dhillon and Padmini Kolhapure has been rescheduled to December 1 following a change in judges.",
+    "entities": {
+      "people": [
+        "Upasana Singh",
+        "Poonam Dhillon",
+        "Padmini Kolhapure",
+        "Vishakha Pandit"
+      ],
+      "titles": [
+        "CINTAA"
+      ]
+    },
+    "keywords": [
+      "Upasana Singh CINTAA dispute",
+      "Poonam Dhillon Padmini Kolhapure court case",
+      "CINTAA contempt of court hearing",
+      "Cine and TV Artistes Association election"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/CINTAA_1796051998739_KZAJ_1796051998868_bBfO_0f1b3c5f-eee4-469e-a176-8365e7c42135_Y9kW.jpg",
+        "caption": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:55:12 +0530"
+  },
+  "1pr9pxu": {
+    "id": "1pr9pxu",
+    "type": "news",
+    "headline": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
+    "dek": "Actor and theatre artist Ambika Soni has formally approached Maharashtra Cyber, demanding an FIR against content creator and comedian Bhuvan Bam for alleged inappropriate remarks and conduct during a university performance.",
+    "entities": {
+      "people": [
+        "Ambika Soni",
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh"
+      ],
+      "titles": [
+        "The Lavari Show"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam",
+      "Ambika Soni",
+      "The Lavari Show",
+      "Sanjeeda Shaikh",
+      "Maharashtra Cyber"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136300565,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T20:46:46+05:30"
+  },
+  "1ca7y9x": {
+    "id": "1ca7y9x",
+    "type": "news",
+    "headline": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
+    "dek": "After battling severe health and financial troubles, actor Sharad Kapoor thanks his supporters worldwide and promises a comeback to the silver screen.",
+    "entities": {
+      "people": [
+        "Sharad Kapoor",
+        "Anisha Rao",
+        "Hema",
+        "Sushmita Sen",
+        "Salman Khan",
+        "Sonu Sood",
+        "Amitabh Bachchan"
+      ],
+      "titles": [
+        "Mera Pyara Bharat",
+        "Dastak",
+        "Tamanna",
+        "Josh",
+        "Khauff",
+        "Kyo Kii... Main Jhuth Nahin Bolta",
+        "Jaani Dushman: Ek Anokhi Kahani",
+        "LOC Kargil",
+        "Lakshya"
+      ]
+    },
+    "keywords": [
+      "Sharad Kapoor",
+      "Sharad Kapoor health update",
+      "Bezubaan Trust Sharad Kapoor",
+      "Sharad Kapoor films"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/sharad-kapoor-300737732-16x9_0.jpg?VersionId=ZFA75HCh.9rXYTN_NzCn82sacyHHWtCp",
+        "caption": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:44:17 +0530"
+  },
+  "3vndqy": {
+    "id": "3vndqy",
+    "type": "news",
+    "headline": "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
+    "dek": "Akira Yagami's calculated risk to hand over a strategic advantage sets the stage for high-stakes political intrigue and the upcoming release of Episode 9.",
+    "entities": {
+      "people": [
+        "Akira Yagami",
+        "Karen",
+        "Chloe",
+        "Hanzo",
+        "Duke Simon",
+        "Echigoya",
+        "Albert",
+        "Eirene",
+        "Dike",
+        "Eunomia"
+      ],
+      "titles": [
+        "So What's Wrong with Getting Reborn as a Goblin?",
+        "So What's Wrong with Wanting to Move Up in the World for My People's Sake?"
+      ]
+    },
+    "keywords": [
+      "So What's Wrong with Getting Reborn as a Goblin",
+      "Akira Yagami anime",
+      "Episode 9 Crunchyroll release",
+      "Duke Simon and Akira"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/webp-2026-10-05T202249.349.webp",
+        "caption": "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:09:09 +0000"
+  },
+  "5jarjc": {
+    "id": "5jarjc",
+    "type": "news",
+    "headline": "Mera Ghar Episode 14 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 14 aired on 2026-11-30 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Ud-NWIsvvYU/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 14",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-11-30T15:00:31Z"
+  },
+  "bs0rx9": {
+    "id": "bs0rx9",
+    "type": "news",
+    "headline": "Khushi Episode 79 — Watch Online on HUM TV",
+    "dek": "Khushi episode 79 aired on 2026-11-30 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
+        "caption": "Khushi Episode 79",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-30T15:00:12Z"
+  },
   "3rx7jp": {
     "id": "3rx7jp",
     "type": "news",
@@ -4636,297 +4824,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 29 Nov 2026 10:36:34 +0000"
   },
-  "1bjjxtd": {
-    "id": "1bjjxtd",
-    "type": "news",
-    "headline": "Take That Claims 10th U.K. No. 1 Album with Dreamers",
-    "dek": "The British pop trio has achieved a major chart milestone, securing the best opening week for a group with their tenth studio album.",
-    "entities": {
-      "people": [
-        "Gary Barlow",
-        "Mark Owen",
-        "Howard Donaldson",
-        "Michael Jackson",
-        "Elton John",
-        "ABBA",
-        "Queen",
-        "Coldplay",
-        "Robbie Williams",
-        "Harry Styles",
-        "Lucy Dann",
-        "Alex Sayers",
-        "Olivia Rodrigo",
-        "Olivia Dean",
-        "Noah Kahan"
-      ],
-      "titles": [
-        "Dreamers",
-        "Everything Changes",
-        "Nobody Else",
-        "Beautiful World",
-        "The Circus",
-        "Progress",
-        "III",
-        "This Life",
-        "Greatest Hits",
-        "Odyssey",
-        "Kiss All The Time. Disco, Occasionally.",
-        "The Essentials",
-        "The Great Divide"
-      ]
-    },
-    "keywords": [
-      "Take That Dreamers album",
-      "Take That UK Number One",
-      "Dreamers album chart units",
-      "Gary Barlow Mark Owen Howard Donaldson"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/11/Take-That-Carsten-Windhorst-billboard-1800.jpg?w=1024",
-        "caption": "Take That Claims 10th U.K. No. 1 Album with Dreamers",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 10:36:11 +0000"
-  },
-  "z7yaa8": {
-    "id": "z7yaa8",
-    "type": "news",
-    "headline": "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History",
-    "dek": "Director Nitesh Tiwari achieves a historic milestone as Ramayana: Part 1 surpasses Dhurandhar: The Revenge to become the second-highest-grossing Indian film of all time, standing right behind his own previous blockbuster Dangal.",
-    "entities": {
-      "people": [
-        "Nitesh Tiwari",
-        "Aamir Khan",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Namit Malhotra",
-        "Salman Khan",
-        "Shah Rukh Khan",
-        "S.S. Rajamouli",
-        "Rajkumar Hirani",
-        "Kabir Khan",
-        "Siddharth Anand",
-        "Vijay Krishna Acharya",
-        "Aditya Dhar",
-        "Atlee",
-        "Nag Ashwin",
-        "Sukumar",
-        "Prashanth Neel"
-      ],
-      "titles": [
-        "Ramayana: Part 1",
-        "Dhurandhar: The Revenge",
-        "Dangal",
-        "Baahubali 2: The Conclusion",
-        "RRR",
-        "Pushpa 2: The Rule",
-        "KGF: Chapter 2",
-        "Jawan",
-        "Pathaan",
-        "Kalki 2898 AD",
-        "Maatrubhumi",
-        "King",
-        "Baahubali",
-        "Baahubali 2: The Beginning",
-        "3 Idiots",
-        "PK",
-        "Sanju",
-        "Ek Tha Tiger",
-        "Bajrangi Bhaijaan",
-        "War",
-        "Dhoom 3",
-        "Thugs of Hindostan"
-      ]
-    },
-    "keywords": [
-      "Nitesh Tiwari",
-      "Ramayana Part 1",
-      "Dangal box office",
-      "Dhurandhar The Revenge"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Nitesh_Tiwari_1795942364526_vLFH_1795942364700_HKXe_69bd7607-36ea-40b7-8297-80b80157d230_kUHv.jpg",
-        "caption": "Nitesh Tiwari Claims Top Two Spots in Indian Cinema Box Office History",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 15:46:23 +0530"
-  },
-  "132dyg1": {
-    "id": "132dyg1",
-    "type": "news",
-    "headline": "Sai Pallavi Crowned Highest-Grossing Indian Actress in a Calendar Year",
-    "dek": "With a record-breaking box office run in 2026 led by the monumental success of Ramayana, Sai Pallavi has surpassed Rashmika Mandanna to claim a historic milestone.",
-    "entities": {
-      "people": [
-        "Sai Pallavi",
-        "Rashmika Mandanna"
-      ],
-      "titles": [
-        "Ek Din",
-        "Ramayana",
-        "OM",
-        "Pushpa 2"
-      ]
-    },
-    "keywords": [
-      "Sai Pallavi Ramayana collection",
-      "highest-grossing Indian actress 2026",
-      "Sai Pallavi OM box office",
-      "Rashmika Mandanna record"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/box-office-sai-pallavi-beats-rashmika-mandanna-to-become-highest-grossing-indian-actress-in-a-calendar-year-01.jpg",
-        "caption": "Sai Pallavi Crowned Highest-Grossing Indian Actress in a Calendar Year",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 10:13:03 +0000"
-  },
-  "1hzou6x": {
-    "id": "1hzou6x",
-    "type": "news",
-    "headline": "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
-    "dek": "The highly anticipated finale of the Korean drama 100 Days Of Deception starring Kim You-jung and Park Jin-young is scheduled to stream online today on Netflix.",
-    "entities": {
-      "people": [
-        "Kim You-jung",
-        "Park Jin-young"
-      ],
-      "titles": [
-        "100 Days Of Deception"
-      ]
-    },
-    "keywords": [
-      "100 Days Of Deception Episode 16",
-      "100 Days Of Deception Netflix release time",
-      "Kim You-jung 100 Days Of Deception",
-      "Park Jin-young kdrama"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/100daysofdeceptionep4timed-82911795946915.jpg",
-        "caption": "100 Days Of Deception Episode 16 Finale Release Date, Time, and OTT Streaming Details",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 15:41:00 +0530"
-  },
-  "18nb6vi": {
-    "id": "18nb6vi",
-    "type": "news",
-    "headline": "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-    "dek": "Ranbir Kapoor and Yash's epic saga, Ramayana Part One, is all set to cross the Rs. 80 crore mark by EOD in Kerala.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Nitesh Tiwari"
-      ],
-      "titles": [
-        "Ramayana Part One"
-      ]
-    },
-    "keywords": [
-      "Ramayana Kerala Box Office",
-      "Ranbir Kapoor Ramayana",
-      "Ramayana Part One box office",
-      "Ramayana collection Kerala"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-11/297456789_ramayana-_9_.webp",
-        "caption": "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 15:35:24 +0530"
-  },
-  "nl5ez6": {
-    "id": "nl5ez6",
-    "type": "news",
-    "headline": "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
-    "dek": "Namit Malhotra reflects on the global acclaim of Ramayana, its inclusion in the 99th Academy Awards contention, and why the mythological epic is a source of national pride.",
-    "entities": {
-      "people": [
-        "Namit Malhotra",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Ravi Dubey"
-      ],
-      "titles": [
-        "Ramayana",
-        "Ramayana: Part One",
-        "Avatar",
-        "Dune: Part Three",
-        "Spider-Man: Brand New Day",
-        "The Odyssey",
-        "Project Hail Mary",
-        "Disclosure Day",
-        "Avengers: Doomsday",
-        "Godzilla: Minus Zero"
-      ]
-    },
-    "keywords": [
-      "Ramayana film",
-      "Namit Malhotra Ramayana",
-      "Ramayana Oscars 2027",
-      "Ranbir Kapoor Ramayana"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156581706,thumbsize-513634,width-1280,height-720,resizemode-75/156581706.jpg",
-        "caption": "Producer Namit Malhotra Discusses Ramayana Oscar Aspirations And International Reception",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T09:52:24Z"
-  },
-  "1ckat13": {
-    "id": "1ckat13",
-    "type": "news",
-    "headline": "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu",
-    "dek": "Producer Namit Malhotra has revealed plans for an open-world video game based on the epic Ramayana, allowing players to soar with Jatayu and battle Ravana.",
-    "entities": {
-      "people": [
-        "Namit Malhotra",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Sunny Deol",
-        "Ravi Dubey",
-        "AR Rahman",
-        "Hans Zimmer"
-      ],
-      "titles": [
-        "Ramayana",
-        "Ramayana: Part 1"
-      ]
-    },
-    "keywords": [
-      "Namit Malhotra Ramayana game",
-      "Ramayana Part 1 box office",
-      "Nitesh Tiwari Ramayana film",
-      "Ranbir Kapoor Sai Pallavi Yash Ramayana"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/ramayanagtafeature-36271795924048.jpg",
-        "caption": "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 09:22:51 +0530"
-  },
   "16pn80d": {
     "id": "16pn80d",
     "type": "news",
@@ -5291,41 +5188,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-26T15:00:30Z"
   },
-  "olxn20": {
-    "id": "olxn20",
-    "type": "news",
-    "headline": "South Park Takes on Grand Theft Auto VI, Artificial Intelligence, and Foreign Espionage",
-    "dek": "The latest episode of the hit animated comedy lampoons the massive video game release, local power grid failures, and ongoing international espionage concerns.",
-    "entities": {
-      "people": [
-        "Mayor McDaniels",
-        "Officer Johnson",
-        "Sean Duffy",
-        "Darryl Weathers",
-        "Jensen Huang",
-        "Mr. Kim",
-        "Kenny"
-      ],
-      "titles": [
-        "South Park",
-        "Grand Theft Auto VI"
-      ]
-    },
-    "keywords": [
-      "South Park Grand Theft Auto VI",
-      "South Park Nov. 25 episode",
-      "Grand Theft Auto VI mania South Park",
-      "Weenietown AI Factory South Park"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/south-park-nov-25-episode.jpg",
-        "caption": "South Park Takes on Grand Theft Auto VI, Artificial Intelligence, and Foreign Espionage",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Thu, 26 Nov 2026 06:37:13 +0000"
-  },
   "1ihedvj": {
     "id": "1ihedvj",
     "type": "news",
@@ -5667,45 +5529,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-22T16:00:10Z"
-  },
-  "hxpv8w": {
-    "id": "hxpv8w",
-    "type": "news",
-    "headline": "Khushi Episode 71 — Watch Online on HUM TV",
-    "dek": "Khushi episode 71 aired on 2026-11-22 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Khushi"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/TPcUI8j0ers/hqdefault.jpg",
-        "caption": "Khushi Episode 71",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-11-22T15:00:33Z"
-  },
-  "1h72xoa": {
-    "id": "1h72xoa",
-    "type": "news",
-    "headline": "Mera Ghar Episode 6 — Watch Online on ARY Digital",
-    "dek": "Mera Ghar episode 6 aired on 2026-11-22 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Mera Ghar"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/A_PhJ2C8B5s/hqdefault.jpg",
-        "caption": "Mera Ghar Episode 6",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-11-22T15:00:16Z"
   }
 };

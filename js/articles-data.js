@@ -294987,5 +294987,484 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 13:01:01 +0000"
+  },
+  "5jarjc": {
+    "id": "5jarjc",
+    "type": "news",
+    "headline": "Mera Ghar Episode 14 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 14 aired on 2026-11-30 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 14 aired on 2026-11-30 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=Ud-NWIsvvYU"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Meenu apni dadi ko batati hai ke woh aaj university nahi ja pa rahi kyunke uski tabiyat theek nahi hai aur woh kisi se ajeeb bechaini mehsoos kar rahi hai. Dadi usko sambhalti hain aur kehti hain ke waqt ke sath sab theek ho jata hai. Dusri taraf, university mein Shehryar aur Fahad ki baat hoti hai jahan Fahad Shehryar ko yaad dilata hai ke usne Meenu ke sath kesa rawaiyya rakha tha aur use kis haalat mein chhod diya tha. Shehryar ko is baat ka ehsas hota hai aur woh pareshan ho kar apne purane waqt ki yaadein aur Meenu ki tasveerein aur cards aag mein jala deta hai. Ghar par Ahmad aur Sameera ki khushi dekhi jati hai jab Sameera ke walidain unke ghar aate hain. Sameera ka bhai Ahmad wahan aata hai aur sabke samne yeh anokha inkishaf karta hai ke Sameera ki pasand ka rishta kisi aur se nahi balkay Shehryar se hai, jise sun kar ghar walon ko bara dhachka lagta hai aur dadi gusse se bhar jati hain. Episode ka ikhtitam is tense cliffhanger par hota hai ke dadi Sameera ko is rishte ke liye saaf inkar kar deti hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 14 aired on 2026-11-30.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=Ud-NWIsvvYU",
+      "YouTube views: 1,982.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-11-30."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Ud-NWIsvvYU/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 14",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-11-30T15:00:31Z"
+  },
+  "bs0rx9": {
+    "id": "bs0rx9",
+    "type": "news",
+    "headline": "Khushi Episode 79 — Watch Online on HUM TV",
+    "dek": "Khushi episode 79 aired on 2026-11-30 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 79 aired on 2026-11-30 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=-bzjc7fIJUQ"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Ammar apne ghar walon se maafi maangta hai aur kehta hai ke use Khushi aur apne aap par bohot sharmindagi hai. Phir scene ghar ka hota hai jahan Humna aur Saim baat kar rahe hote hain, aur Humna Saim ko purana perfume yaad dilati hai. Saim ki ammi Humna ko aik gynecologist ke paas check-up ke liye le jaane ki zidd karti hain. Hospital mein Humna ko chalne mein takleef hoti hai aur dard mehsoos hota hai. Baad mein Saim aur Ihsan ki baat hoti hai jahan Ihsan batata hai ke Khushi us flat mein akele rehti hai, aur Saim is baat se pareshan ho jata hai. Saim ka cousin use batata hai ke Khushi ki shaadi ho chuki hai, yeh sun kar Saim shock ho jata hai aur baap ko batata hai. Ek aur scene mein Saim aur Humna ki baat hoti hai jahan Saim kehta hai ke woh Humna se pyaar karta hai aur dono aik doosre ke bina nahi reh sakte. Akhir mein, Saim office se jab late ho jata hai aur Amna call karti hai ke uski ammi ki tabiyat kharab hai, to Saim car mein nikalta hai aur phir raste mein kuch soch kar pareshan ho jata hai, aur episode aik emotional tension ke sath khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 79 aired on 2026-11-30.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=-bzjc7fIJUQ",
+      "YouTube views: 223,486.",
+      "Episode summary added 2026-11-30."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
+        "caption": "Khushi Episode 79",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-11-30T15:00:12Z"
+  },
+  "1pr9pxu": {
+    "id": "1pr9pxu",
+    "type": "news",
+    "headline": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
+    "dek": "Actor and theatre artist Ambika Soni has formally approached Maharashtra Cyber, demanding an FIR against content creator and comedian Bhuvan Bam for alleged inappropriate remarks and conduct during a university performance.",
+    "body": [
+      {
+        "h": "Complaint Filed With Maharashtra Cyber",
+        "p": [
+          "The entertainment industry faces a new controversy as theatre artist and actor Ambika Soni takes formal legal steps against popular content creator, actor, and comedian Bhuvan Bam. Soni has officially approached Maharashtra Cyber, urging authorities to register a First Information Report against the performer.",
+          "The grievance stems from a live comedic stage presentation where Bhuvan Bam allegedly made explicit remarks and engaged in questionable on-stage conduct. The complainant has further requested law enforcement to secure and thoroughly analyze the complete event recording."
+        ]
+      },
+      {
+        "h": "Details From 'The Lavari Show'",
+        "p": [
+          "The controversial incident reportedly took place during a live presentation of 'The Lavari Show' staged at a university venue on November 25, 2026. According to the filed complaint, the performance featured actress Sanjeeda Shaikh portraying a character discussing distress over forced marriage pressures.",
+          "During this sequence, Bhuvan Bam—performing under his popular persona 'Titu Mama'—allegedly responded with the remark, “Come under me, and no one will bother you for nine months.” Witnesses and the complaint note that he compounded the act by using a water bottle to mimic urination on stage before a student audience."
+        ]
+      },
+      {
+        "h": "Core Objections Raised by Ambika Soni",
+        "p": [
+          "Drawing from reports by IANS, Ambika Soni's primary objection centers on how a serious social issue regarding a woman's distress over marriage pressure was trivialized into an explicit sexual joke. Soni emphasized that framing such dialogue as comedy does not excuse its delivery.",
+          "Furthermore, the complaint highlights the inappropriateness of the venue, noting that university campuses are educational spaces meant for constructive engagement rather than hosting explicit adult humor targeted at young students."
+        ]
+      },
+      {
+        "h": "Demand to Secure Digital Evidence",
+        "p": [
+          "Beyond addressing the statements themselves, Ambika Soni has urged cyber authorities to collect unedited, comprehensive footage of the event directly from the organizers. Securing the original digital records is considered essential to establish the exact sequence of events.",
+          "Investigators have also been asked to track down and identify all individuals responsible for uploading and circulating the video clips across various online social media platforms, ensuring digital accountability for the viral content."
+        ]
+      },
+      {
+        "h": "Legal Provisions and Sections Cited",
+        "p": [
+          "The formal complaint requests that law enforcement examine specific legal parameters regarding electronic transmission and public obscenity. Authorities have been asked to review whether Section 67 of the Information Technology Act, 2000, applies to the distribution of obscene material online.",
+          "Additionally, the complaint asks the police to evaluate if Section 296 of the Bharatiya Nyaya Sanhita covers the nature of the remarks and the associated onstage behavior exhibited during the university program."
+        ]
+      },
+      {
+        "h": "Demands for Administrative Transparency",
+        "p": [
+          "As part of her formal approach, Soni has insisted on receiving an official written acknowledgement of her complaint from the cyber department. This includes securing a distinct reference number for tracking purposes.",
+          "The complainant also expects detailed updates regarding any subsequent investigative steps or legal actions taken by Maharashtra Cyber in response to the submission."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ambika Soni has urged Maharashtra Cyber to file an FIR against actor and comedian Bhuvan Bam following controversial remarks made during 'The Lavari Show' at a university. The complaint highlights an inappropriate joke delivered during a sketch about marriage pressure, prompting demands to secure unedited video footage and investigate potential legal violations under IT and penal acts."
+        ]
+      }
+    ],
+    "facts": [
+      "Ambika Soni approached Maharashtra Cyber to demand an FIR against Bhuvan Bam.",
+      "The event took place at a university on November 25, 2026.",
+      "The show was titled 'The Lavari Show'.",
+      "Sanjeeda Shaikh played a character speaking about being forced into marriage.",
+      "Bhuvan Bam performed as 'Titu Mama'.",
+      "The complaint cites potential violations under Section 67 of the Information Technology Act, 2000, and Section 296 of the Bharatiya Nyaya Sanhita."
+    ],
+    "entities": {
+      "people": [
+        "Ambika Soni",
+        "Bhuvan Bam",
+        "Sanjeeda Shaikh"
+      ],
+      "titles": [
+        "The Lavari Show"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam",
+      "Ambika Soni",
+      "The Lavari Show",
+      "Sanjeeda Shaikh",
+      "Maharashtra Cyber"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136300565,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T20:46:46+05:30"
+  },
+  "1xpr7sh": {
+    "id": "1xpr7sh",
+    "type": "news",
+    "headline": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
+    "dek": "CINTAA president Upasana Singh shares that the upcoming court hearing in the contempt of court case against former office-bearers Poonam Dhillon and Padmini Kolhapure has been rescheduled to December 1 following a change in judges.",
+    "body": [
+      {
+        "h": "The Latest Legal Update",
+        "p": [
+          "The ongoing judicial dispute concerning the Cine and TV Artistes Association has reached a new procedural phase as the contempt of court proceedings involving former president Poonam Dhillon and former vice-president Padmini Kolhapure are shifted. Current CINTAA president Upasana Singh confirmed that the court date has been moved to December 1.",
+          "The session was originally placed on the docket for November 18. However, administrative adjustments within the judiciary necessitated a delay, granting the newly assigned judge adequate time to review the case files."
+        ]
+      },
+      {
+        "h": "Origin of the Contempt Proceedings",
+        "p": [
+          "These contempt proceedings arose after a rival faction proceeded with a separate association election on October 20. This vote occurred despite an ongoing leadership controversy and explicit directives from the court forbidding such an action.",
+          "Upasana Singh outlined the timeline leading up to the conflict, noting that her faction had previously secured a legitimate victory through an election conducted under the supervision of the Federation of Western India Cine Employees on September 12."
+        ]
+      },
+      {
+        "h": "High Court Directives and Allegations",
+        "p": [
+          "According to the association's leadership, the Bombay High Court explicitly ruled on October 19 that no secondary election could take place because valid polls had already concluded, warning that defying this order would constitute contempt.",
+          "Despite this judicial caution, the rival group held their vote the following day. When the matter returned to court on October 21, the actions were characterized as a severe violation amounting to a double contempt of court."
+        ]
+      },
+      {
+        "h": "Legal Consequences and Restraining Orders",
+        "p": [
+          "In response to the disputed poll, the Bombay High Court restricted the rival faction from implementing or acting upon any results generated from their election. Furthermore, the court issued show-cause notices for contempt.",
+          "The scheduled November 18 proceeding was intended to give Poonam Dhillon and Padmini Kolhapure an opportunity to address the bench and explain their stance regarding the alleged disobedience of court directions."
+        ]
+      },
+      {
+        "h": "Wider Judicial Record and Setbacks",
+        "p": [
+          "Upasana Singh asserted that her administration has consistently prevailed in the numerous legal challenges brought forward during this organizational crisis. Her side has reportedly achieved favorable verdicts in both the Dindoshi court and the High Court.",
+          "She pointed out that the opposing faction has experienced repeated dismissals, noting that Dhillon and Kolhapure have faced rejection on multiple pleas across different judicial forums prior to the upcoming December 1 session."
+        ]
+      },
+      {
+        "h": "Background of the Association Conflict",
+        "p": [
+          "The organizational rift within the artist body widened significantly after eleven Executive Committee members tendered their resignations on August 7 amid deep internal disagreements.",
+          "This mass departure triggered the sequence of events that led to the FWICE-supervised elections in September, where Upasana Singh received the highest vote count to assume the presidency."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CINTAA president Upasana Singh announced that the contempt of court hearing concerning former leaders Poonam Dhillon and Padmini Kolhapure has been postponed to December 1 due to a change of judge. The legal conflict stems from a disputed rival election held in October despite previous court warnings, adding to a series of prior legal setbacks faced by the opposing faction."
+        ]
+      }
+    ],
+    "facts": [
+      "The next court hearing is scheduled for December 1, 2026.",
+      "The hearing was initially scheduled for November 18, 2026.",
+      "Upasana Singh is the president of CINTAA.",
+      "Poonam Dhillon is the ex-president of CINTAA.",
+      "Padmini Kolhapure is the former vice-president of CINTAA.",
+      "The rival faction held a separate CINTAA election on October 20, 2026.",
+      "Upasana Singh's faction won the election conducted by FWICE on September 12, 2026.",
+      "The High Court issued a directive on October 19, 2026, stating that an election could not be held.",
+      "Eleven Executive Committee members resigned on August 7, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Upasana Singh",
+        "Poonam Dhillon",
+        "Padmini Kolhapure",
+        "Vishakha Pandit"
+      ],
+      "titles": [
+        "CINTAA"
+      ]
+    },
+    "keywords": [
+      "Upasana Singh CINTAA dispute",
+      "Poonam Dhillon Padmini Kolhapure court case",
+      "CINTAA contempt of court hearing",
+      "Cine and TV Artistes Association election"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/CINTAA_1796051998739_KZAJ_1796051998868_bBfO_0f1b3c5f-eee4-469e-a176-8365e7c42135_Y9kW.jpg",
+        "caption": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:55:12 +0530"
+  },
+  "3vndqy": {
+    "id": "3vndqy",
+    "type": "news",
+    "headline": "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
+    "dek": "Akira Yagami's calculated risk to hand over a strategic advantage sets the stage for high-stakes political intrigue and the upcoming release of Episode 9.",
+    "body": [
+      {
+        "h": "The Setup for Episode 9",
+        "p": [
+          "Akira Yagami's choice to willingly surrender a strategic advantage to a human duke serves as the pivotal turning point heading into Episode 9 of So What's Wrong with Getting Reborn as a Goblin?. This calculated move appears like a setback initially, yet it forms the bedrock of Akira's overarching survival blueprint for his community.",
+          "The upcoming chapter is scheduled for a simultaneous global streaming release on Crunchyroll, bringing the latest narrative developments to audiences worldwide on Monday, November 30, 2026."
+        ]
+      },
+      {
+        "h": "Global Streaming Schedules",
+        "p": [
+          "Viewers across different regions can tune into the simultaneous release according to their local time zones. In the United States and Canada, the episode arrives during the morning hours, while audiences in the United Kingdom, Portugal, and Ghana access the stream in the early afternoon.",
+          "Central European nations, India, Japan, South Korea, and Australia follow respective afternoon and evening slots, with Australian viewers receiving the release shortly after midnight on Tuesday, December 1. Additionally, Japanese fans enjoy the unique advantage of streaming the series one week prior to its television broadcast on ABEMA and Prime Video."
+        ]
+      },
+      {
+        "h": "Reflecting on Episode 8",
+        "p": [
+          "The eighth episode, titled So What's Wrong with Wanting to Move Up in the World for My People's Sake? and aired on November 23, 2026, directly follows the aftermath of an unlawful adventurer attack targeting Chloe, the demon girl under Akira's care.",
+          "Following a joint agreement with the human public order supervisor Karen, the goblin Hanzo physically addressed the attackers. This violent breach highlighted the urgent necessity for Akira to transition from passive defense toward active political negotiation within human society."
+        ]
+      },
+      {
+        "h": "The Gamble with Duke Simon",
+        "p": [
+          "A central focal point of Episode 8 involves Akira's lengthy strategic dialogue with Duke Simon. Rather than issuing demands, Akira offers an apology for past actions and proposes establishing a peaceful settlement zone for both goblins and humans.",
+          "Duke Simon advises Akira that safeguarding his community requires eventually elevating his village into a recognized kingdom. Akira's prior choice to let Simon win a game involving a clothing merchant named Echigoya was an intentional tactic designed to capture the noble's respect and analytical attention."
+        ]
+      },
+      {
+        "h": "Shifting Character Dynamics",
+        "p": [
+          "Character arcs experience substantial evolution throughout the episode. Akira transforms from a mere defensive survivor into a proactive political strategist, while Karen navigates a tense position of trust after receiving a Goblin Slayer dagger meant to eliminate Akira if he turns hostile.",
+          "Meanwhile, Chloe displays a calmer demeanor, reflecting the positive civilizing influence of Akira's leadership. Concurrently, the discovery of an injured scout dragon belonging to the Third Prince, Albert, introduces an underlying layer of high-stakes political surveillance and intrigue."
+        ]
+      },
+      {
+        "h": "Negotiation Over Brute Force",
+        "p": [
+          "What distinguishes this series from conventional power fantasies is Akira's reliance on intellect rather than raw physical power. His victories stem from profound psychological understanding, careful anticipation, and strategic sacrifices designed to secure a future where his kind can avoid total extermination.",
+          "By positioning himself as a valuable asset through his Great Heal skill rather than an immediate threat, Akira successfully turns potential adversaries into cautious allies, cementing his status as an astute negotiator."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Akira Yagami's strategic concessions to Duke Simon in Episode 8 establish the foundation for political survival as audiences await the worldwide streaming release of Episode 9 on Crunchyroll. Through careful negotiation, alliances, and intelligence rather than brute force, Akira continues to secure a future for his people amidst mounting human and royal scrutiny."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode 9 of So What's Wrong with Getting Reborn as a Goblin? is scheduled to stream on November 30, 2026, at 1:00 PM UTC on Crunchyroll.",
+      "Episode 8 aired on November 23, 2026.",
+      "Episode 8 is titled So What's Wrong with Wanting to Move Up in the World for My People's Sake?.",
+      "Akira Yagami interacted with Duke Simon and let him win a clothing merchant named Echigoya.",
+      "Karen received a Goblin Slayer dagger from Duke Simon.",
+      "Albert is the Third Prince who owns an injured scout dragon found by the goblins."
+    ],
+    "entities": {
+      "people": [
+        "Akira Yagami",
+        "Karen",
+        "Chloe",
+        "Hanzo",
+        "Duke Simon",
+        "Echigoya",
+        "Albert",
+        "Eirene",
+        "Dike",
+        "Eunomia"
+      ],
+      "titles": [
+        "So What's Wrong with Getting Reborn as a Goblin?",
+        "So What's Wrong with Wanting to Move Up in the World for My People's Sake?"
+      ]
+    },
+    "keywords": [
+      "So What's Wrong with Getting Reborn as a Goblin",
+      "Akira Yagami anime",
+      "Episode 9 Crunchyroll release",
+      "Duke Simon and Akira"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/webp-2026-10-05T202249.349.webp",
+        "caption": "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:09:09 +0000"
+  },
+  "1ca7y9x": {
+    "id": "1ca7y9x",
+    "type": "news",
+    "headline": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
+    "dek": "After battling severe health and financial troubles, actor Sharad Kapoor thanks his supporters worldwide and promises a comeback to the silver screen.",
+    "body": [
+      {
+        "h": "The Road to Recovery",
+        "p": [
+          "Actor Sharad Kapoor has shared a positive health update with his well-wishers, stating that he has achieved a 99.9 per cent recovery from his ailments. The performer is now eagerly looking forward to facing the camera once again and resuming his acting career on the big screen.",
+          "His announcement comes after a prolonged period of adversity that tested him both personally and professionally. With his health restored, he is preparing to transition back into the routine of filmmaking and public life."
+        ]
+      },
+      {
+        "h": "Gratitude for Global Support",
+        "p": [
+          "In a video message released via the social media platform of the Bezubaan Trust, Kapoor expressed deep appreciation for the outpouring of affection he received globally. He credited this widespread backing with giving him the mental and emotional fortitude to overcome his darkest days.",
+          "Rather than referring to his supporters merely as fans, the actor chose to address them as his extended Instagram family. He emphasized his desire to maintain a lifelong bond with the people who stood by him throughout his ordeal."
+        ]
+      },
+      {
+        "h": "Plans for Kolkata and Spiritual Gratitude",
+        "p": [
+          "Alongside his professional comeback, Kapoor revealed immediate travel plans that include a visit to Kolkata, West Bengal. He expressed a strong desire to seek the blessings of Maa Kali following his remarkable recovery.",
+          "The actor noted that his well-wishers in Bengal have been insistent on his visit. He hopes to offer prayers and share those spiritual moments with the community that supported him."
+        ]
+      },
+      {
+        "h": "Reconnecting with Supporters Online",
+        "p": [
+          "As part of his return to normalcy, Kapoor informed his online community that he plans to resume active social media usage within a span of a week. He promised to keep his followers updated on his daily activities and future projects.",
+          "He also invited his digital family to reach out to him or Hema if they ever encountered personal hardships, expressing a wish to offer support in return."
+        ]
+      },
+      {
+        "h": "Background of Financial and Health Struggles",
+        "p": [
+          "Kapoor's recent difficulties drew public attention when footage emerged showing him visibly emotional about parting ways with his four beloved pet dogs. Due to his severe circumstances, the pets had to be relocated to an animal welfare center.",
+          "Subsequent videos released by the Bezubaan Trust highlighted his battle with depression and featured a direct appeal to the film industry for work and financial assistance. His situation resonated widely within the Hindi film fraternity."
+        ]
+      },
+      {
+        "h": "Industry Assistance and Bollywood Backing",
+        "p": [
+          "In response to his public appeal, several prominent figures from Bollywood stepped forward to extend a helping hand. Colleagues such as Salman Khan, Sonu Sood, and Amitabh Bachchan provided crucial medical assistance and aided him in finding employment opportunities.",
+          "Film bodies and industry peers united to support the veteran actor during his time of crisis, showcasing solidarity within the entertainment community."
+        ]
+      },
+      {
+        "h": "A Storied Filmography",
+        "p": [
+          "Sharad Kapoor started his Bollywood journey with Mera Pyara Bharat and earned significant recognition through the 1996 thriller Dastak, a project that also launched Sushmita Sen into Hindi cinema. Over the decades, he built a diverse career featuring notable roles.",
+          "His extensive film credits include appearances in prominent titles like Tamanna, Josh, Khauff, Kyo Kii... Main Jhuth Nahin Bolta, Jaani Dushman: Ek Anokhi Kahani, LOC Kargil, and Lakshya."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Sharad Kapoor has announced a 99.9 per cent recovery from a challenging phase involving health and financial struggles, thanking global supporters and Bollywood figures like Salman Khan, Sonu Sood, and Amitabh Bachchan who assisted him. He plans to return to films and visit Kolkata soon."
+        ]
+      }
+    ],
+    "facts": [
+      "Sharad Kapoor recovered 99.9 per cent",
+      "Video shared on November 30, 2026",
+      "Dastak released in 1996",
+      "Sushmita Sen made her entry into Hindi cinema with Dastak"
+    ],
+    "entities": {
+      "people": [
+        "Sharad Kapoor",
+        "Anisha Rao",
+        "Hema",
+        "Sushmita Sen",
+        "Salman Khan",
+        "Sonu Sood",
+        "Amitabh Bachchan"
+      ],
+      "titles": [
+        "Mera Pyara Bharat",
+        "Dastak",
+        "Tamanna",
+        "Josh",
+        "Khauff",
+        "Kyo Kii... Main Jhuth Nahin Bolta",
+        "Jaani Dushman: Ek Anokhi Kahani",
+        "LOC Kargil",
+        "Lakshya"
+      ]
+    },
+    "keywords": [
+      "Sharad Kapoor",
+      "Sharad Kapoor health update",
+      "Bezubaan Trust Sharad Kapoor",
+      "Sharad Kapoor films"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/sharad-kapoor-300737732-16x9_0.jpg?VersionId=ZFA75HCh.9rXYTN_NzCn82sacyHHWtCp",
+        "caption": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:44:17 +0530"
   }
 };
