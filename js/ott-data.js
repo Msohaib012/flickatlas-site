@@ -3751,6 +3751,22 @@ window.FA_OTT = {
     },
     {
       "date": "2026-10-09",
+      "date_kind": "release",
+      "id": 1792167,
+      "providers": [
+        {
+          "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+          "name": "Lionsgate Play Apple TV Channel"
+        },
+        {
+          "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+          "name": "Lionsgate Play Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-09",
       "date_kind": "digital",
       "id": 1389172,
       "providers": [
@@ -6008,6 +6024,18 @@ window.FA_OTT = {
         {
           "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2022-01-24",
+      "date_kind": "release",
+      "id": 81723,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "tv"

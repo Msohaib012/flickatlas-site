@@ -58456,7 +58456,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Mondial is the oldest movie theater in Japan still in operation. It was built in 1911, in northern Japan, in Takada, then a garrison town. In the 1960s, the military abandoned it. Only the heart of the small town, made up of traditional wooden houses, remained. The outskirts became a ghost town. Threatened with bankruptcy, the Mondial was saved for the first time by Studio Nikkatsu, a producer of erotic films. At the end of the 1970s, the Mondial, a victim of an earthquake, would have been permanently destroyed if a man—Mr. Masumura—a monk, film buff, and jazz lover, and a few friends had not fought to save it and organize a film club there. The members are now his age, in their 70s, and one of the members is over 90, but the fervor remains intact. This is all the more true as the film club is preparing a new screening to celebrate the end of winter.",
     "industry": "world",
-    "popularity": 0.2601,
+    "popularity": 0.1918,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -58566,7 +58566,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After a chance encounter with a homeless woman, a young man is drawn into a quiet search for connection, belonging and family.",
     "industry": "world",
-    "popularity": 0.1727,
+    "popularity": 0.1927,
     "original_language": "nl",
     "origin_country": [
       "BE"
@@ -58648,7 +58648,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "From Incheon to the world, and back to where it all began. NMIXX brings their first world tour to an unforgettable finale, broadcast live to cinemas worldwide for NSWER to experience together.",
     "industry": "world",
-    "popularity": 0.6343,
+    "popularity": 0.7753,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -58673,7 +58673,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-11-29",
     "date_kind": "release",
-    "runtime": 210,
+    "runtime": 180,
     "providers": [],
     "providers_wtw": []
   },
@@ -58891,7 +58891,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After being separated for many years, orphans Thandi and Lunghelo meet up for a coffee. But they don't speak the same language anymore. Their sibling bond is tested as they try to reconnect.",
     "industry": "world",
-    "popularity": 0.0367,
+    "popularity": 0.1188,
     "original_language": "en",
     "origin_country": [
       "ZA"
@@ -59019,7 +59019,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After hitting a breaking point, drag superstar Priyanka is forced to reevaluate her life, identity, and relationships.",
     "industry": "world",
-    "popularity": 0.5495,
+    "popularity": 0.8195,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -59060,7 +59060,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "“Art does not come from happiness:” this is the belief of Ennio, a talented young painter. After reaching the lowest point of his sadness, he is convinced that he will succeed in creating a great work of art… But no, he fails, he has lost his inspiration.",
     "industry": "world",
-    "popularity": 0.539,
+    "popularity": 0.5921,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -59099,7 +59099,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A teenager struggles to find his place alongside his older brother, whose past struggles with addiction cast a shadow over their relationship. Their bond shifts between admiration, affection and distance. Set against the rolling hills surrounding Ronse, the film tells a story of brotherhood, growing up and everything that remains unspoken.",
     "industry": "world",
-    "popularity": 0.2495,
+    "popularity": 0.2389,
     "original_language": "nl",
     "origin_country": [
       "BE"
@@ -59141,7 +59141,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1682,
+    "popularity": 0.3024,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -59365,7 +59365,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.167,
+    "popularity": 0.1765,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -59441,7 +59441,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An aimless psychonaut scores a bad batch of ketamine and is forced to confront his deepest fears as he drifts between memories and hallucinations.",
     "industry": "world",
-    "popularity": 0.226,
+    "popularity": 0.244,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -59484,7 +59484,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1603,
+    "popularity": 0.1735,
     "original_language": "es",
     "origin_country": [
       "AR"
@@ -59561,7 +59561,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0173,
+    "popularity": 0.0734,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -59603,7 +59603,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 1945, the Dutch were preoccupied with the resistance led by Robert Wolter Mongisidi and his fighters. Bote, as he was known, caught the attention of Emmy Saelan, a nurse at Stella Maris Hospital, through his daring acts. Emmy joined Bote’s group, prompting the Dutch to order the ruthless psychopath Raymond Westerling to hunt them down, dead or alive. What fate awaits Bote and Emmy as they become the targets of a relentless manhunt?",
     "industry": "world",
-    "popularity": 0.176,
+    "popularity": 0.4231,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -59647,7 +59647,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When an unexpected setback threatens their Christmas wedding, Emma and Caleb discover that the greatest gifts are found in faith, selfless love and a community that reminds them to keep believing.",
     "industry": "world",
-    "popularity": 1.3412,
+    "popularity": 1.7001,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -59691,7 +59691,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Hannah, who works for a large auction house in New York City, is excited for her best friend Ethan to return home for a visit during Hanukkah and is looking forward to some time off from work That plan is short-lived when Ethan shares the news that he's convinced the daughter of his wealthy boss to use Hannah's auction house to sell their family's collection of Judaica with the condition that Hannah handles the sale. Complicating her holiday further, she meets the mysterious Pearl, who gifts her with an antique menorah that is anything but ordinary as it takes her back to a different times of her life each night of Hanukkah, with Pearl as her guide. This front row seat to past moments leads Hannah to reflect, break out of her comfort zone and overcome her fear of failure. Thanks to her trips through the past, and as she and Ethan spend time together in the present, Hannah realizes she has feelings for him she never acknowledged.",
     "industry": "world",
-    "popularity": 0.9954,
+    "popularity": 1.5469,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -59733,7 +59733,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When an early snowstorm sweeps through the Midwest, punctual, straight-laced \"suit\" Cassidy Fields is forced to hitch a ride with free spirited, music loving Johanna \"Jo\" Woods in her bother Chase's 18-wheeler to the nearest airport to catch another flight. However, when Jo's flight successfully takes off and Cassidy's is cancelled again at the last minute, she joins Chase on the road back to Tennessee from Chicago to make it home in time to spend Christmas with her father. Quickly, Cassidy and Chase's connection begins to spark. Through losing the car keys, stopping to partake in a Mrs. Claus parade and a surprise run-in with Jo, whose plane got grounded mid-flight due to weather, Cassidy builds bonds with both siblings as they all challenge one another's life philosophies. As the trio pushes past every obstacle, they work to embrace their differences and find that the fastest way home is when they lean on one another for help.",
     "industry": "world",
-    "popularity": 0.9972,
+    "popularity": 1.2205,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -59775,7 +59775,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of her favourite gift. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops.",
     "industry": "world",
-    "popularity": 0.3352,
+    "popularity": 0.3737,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -60968,7 +60968,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0194,
+    "popularity": 0.1433,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -60985,7 +60985,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -61054,7 +61054,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.0916,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -61069,7 +61069,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "fr"
@@ -61091,7 +61091,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 2019, the morbid, mangled bodies of filmmaker Emma Thomas (Lizzie Aaryn-Stanton) and her girlfriend Lauren White (Katie Martin) are discovered in the woods following a night at the notorious ‘Satan’s Grotto’ – a festive attraction that was home to a horrific holiday massacre in the early 1980s.  A paranormal researcher (Emily Booth) presents the recovered recordings, narrating the footage as the two girls, and Emma’s father (Cory Peterson), embark on their perilous journey through the grisly grotto. At first all seems swell as they wander through the wicked winter wonderland, but when a mysterious figure appears on screen and her father disappears, Emma’s skepticism turns to obsession. Desperate to uncover the truth, Emma’s reality unravels as she discovers she’s trapped in an endless Christmas Day loop, where madness and violence are inescapable.",
     "industry": "world",
-    "popularity": 0.4734,
+    "popularity": 0.1782,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61108,7 +61108,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "Christmas can be Hell",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -61128,7 +61128,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
     "industry": "world",
-    "popularity": 0.734,
+    "popularity": 1.399,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61150,7 +61150,7 @@ window.FA_PUBLISHED = {
       "Animation"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -61174,10 +61174,10 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Maria, a machine appraiser, brings her unemployed boyfriend, Awan, to inspect a long-abandoned steel factory. Two men still haunt the place: a guard watching for reasons unknown, and a former worker hammering at machines that will never wake.",
     "industry": "world",
-    "popularity": 0.144,
-    "original_language": "en",
+    "popularity": 0.0719,
+    "original_language": "id",
     "origin_country": [
-      "US"
+      "ID"
     ],
     "trailer": null,
     "categories": [
@@ -61187,16 +61187,20 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Drama"
+    ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
-    "spoken_languages": [],
-    "certification": "",
-    "release_date": "2026-11-30",
-    "date_kind": "release",
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "17+",
+    "release_date": "2026-12-01",
+    "date_kind": "festival",
     "runtime": 21,
     "providers": [],
     "providers_wtw": []
@@ -61211,7 +61215,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0563,
+    "popularity": 0.0129,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -61228,7 +61232,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "BR"
     ],
@@ -61250,7 +61254,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 1980, supernatural detective Raden Mastemu investigates a murder linked to the forbidden art of Tapak Proletariat. With the help of Batara Komput and a CIA-agent insect, he uncovers a zombie sect tied to the long-missing monster Jagalkorak. Armed with the giant mecha Pusaka Tempur, Mastemu faces Jagalkorak and his newly enhanced psychic powers.",
     "industry": "world",
-    "popularity": 0.1451,
+    "popularity": 0.032,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -61267,7 +61271,7 @@ window.FA_PUBLISHED = {
       "Animation"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -61291,7 +61295,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Typhoon “Erlang Shen” is approaching landfall. In a small riverside town in Southern China, a young girl named Dezhen makes a secret pact with the gods.",
     "industry": "world",
-    "popularity": 0.0774,
+    "popularity": 0.0691,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -61308,7 +61312,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -61332,7 +61336,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Eight-year-old Zhuldyz lives in a rundown shack near her wealthy relatives. When her cousin’s expensive doll goes missing, Zhuldyz is accused of theft, and the relatives board up the fence between them. That night, a tragic fire breaks out, killing Zhuldyz and her mother. Faced with the reality of loss, her young cousin is forced to confront guilt and the harsh end of her childhood.",
     "industry": "world",
-    "popularity": 0.1719,
+    "popularity": 0.0779,
     "original_language": "kk",
     "origin_country": [
       "KZ"
@@ -61350,7 +61354,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "KZ"
     ],
@@ -61374,7 +61378,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In a demolition zone awaiting erasure, Chun, a young mother of three, spends her days caring for her children. Only at dusk does she step onto her skateboard and drift briefly away from the life closing in around her.",
     "industry": "world",
-    "popularity": 0.0738,
+    "popularity": 0.0535,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -61391,7 +61395,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -61415,7 +61419,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An innocent childhood wish takes an unexpected turn when a little boy wants to dress up like his sister. While his sister embraces his playful curiosity, his brother's reaction exposes the rigid expectations society places on masculinity.  A 2-minute college project film exploring childhood innocence, gender stereotypes, and the freedom of self-expression.  Sometimes, the most innocent questions reveal the deepest prejudices.  Who decides how a boy should be?",
     "industry": "bollywood",
-    "popularity": 0.0669,
+    "popularity": 0.0282,
     "original_language": "en",
     "origin_country": [
       "IN"
@@ -61433,7 +61437,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "An innocent question. A society full of expectations.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "ml"
@@ -61455,7 +61459,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On a Venetian street, the Boy and the Ghost embrace themselves. Suddenly, the latter rises and takes flight. From then on, the two search for each other, through chats, digital archives and lagoon landscapes, in a flow that moves between this world and the other.",
     "industry": "world",
-    "popularity": 0.1959,
+    "popularity": 0.1086,
     "original_language": "it",
     "origin_country": [
       "IT",
@@ -61471,7 +61475,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "it"
@@ -61493,7 +61497,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0846,
+    "popularity": 0.0428,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -61510,7 +61514,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IT"
     ],
@@ -61532,7 +61536,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A self-pitying bureaucrat informs foreign workers about their imminent doom. While he drowns  in his insignificance, a great sense of guilt creeps up on him.",
     "industry": "world",
-    "popularity": 0.505,
+    "popularity": 0.3234,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61547,7 +61551,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "BE"
     ],
@@ -61574,7 +61578,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1261,
+    "popularity": 0.2118,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -61592,7 +61596,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "es"
@@ -61614,7 +61618,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "With an enemy army closing in, this war council meeting shouldn't be as dull as it is... To the Queens delight, it spirals into chaos when rival royal twins must settle their differences the only way they know how; an extremely ill-timed duel.",
     "industry": "world",
-    "popularity": 0.1074,
+    "popularity": 0.2884,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61632,7 +61636,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Looks like one of us is going to have to change.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -61656,7 +61660,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A music documentary about the impact and importance of music",
     "industry": "world",
-    "popularity": 0.0273,
+    "popularity": 0.0257,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -61674,7 +61678,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "Music is universal",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -61696,7 +61700,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1455,
+    "popularity": 0.0785,
     "original_language": "pt",
     "origin_country": [],
     "trailer": null,
@@ -61712,7 +61716,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "14",
@@ -62041,9 +62045,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/txQDQlmeotg1SHOPkeiaKm2OP4H.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Oh Universe Sing in Reverse is a short drama about grief, memory, and the enduring connection between a parent and child. The film follows Daniel as he returns to his childhood home following his mother’s death, discovering a box of photographs, keepsakes, and a final recording she left for him.  Moving between the present and hazy fragments of memory, the film explores Daniel’s complicated relationship with his mother — the warmth they shared, the distance that grew between them, and the regret left behind after her passing. Through familiar objects and recollections of ordinary moments, the house becomes a space where past and present begin to overlap.  As Daniel listens to his mother’s final message, he is forced to confront the weight of their separation and the love that remained despite it. Oh Universe Sing in Reverse is ultimately a quiet reflection on loss, forgiveness, and the memories we carry with us after someone is gone.",
+    "overview": "A young man returns home and is confronted with memories from his past.",
     "industry": "world",
-    "popularity": 0.0412,
+    "popularity": 0.066,
     "original_language": "en",
     "origin_country": [
       "NZ"
@@ -62060,7 +62064,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "NZ"
     ],
@@ -62192,7 +62196,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Kevin, a young man from the working class, attends the after-party of an upscale wedding. The evening turns increasingly strange and nightmarish, and his feelings of being out-of-place trigger uncontrollable anguish in this ambience where he feels he’s being constantly observed and judged.",
     "industry": "world",
-    "popularity": 0.2526,
+    "popularity": 0.1042,
     "original_language": "en",
     "origin_country": [
       "IE"
@@ -62209,7 +62213,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -62278,7 +62282,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Past 200 days of employment",
     "industry": "world",
-    "popularity": 0.0525,
+    "popularity": 0.0365,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62295,7 +62299,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -62354,7 +62358,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "While pursuing his doctoral studies in the United States, promising pianist Lee Hoon suffers a stroke that paralyzes his right hand. Returning to Korea, he discovers the possibility of performing with his left hand alone and begins rebuilding both his life and identity through music. Supported by his mother and inspired by the joy that first drew him to the piano, he overcomes his limitations and embraces a new path.",
     "industry": "world",
-    "popularity": 0.5592,
+    "popularity": 0.6729,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -62397,7 +62401,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "\"Once it gets into your head, it never leaves.\"  A woman tormented by various phobias, including trypophobia, is gradually consumed by madness following an encounter with a mysterious figure.",
     "industry": "world",
-    "popularity": 0.216,
+    "popularity": 0.317,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -62414,7 +62418,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "JP"
     ],
@@ -62438,7 +62442,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Four friends challenge each other to a surreal competition consisting in devising elaborate pranks to play on one another, until yet another prank takes a horrific turn.",
     "industry": "world",
-    "popularity": 0.182,
+    "popularity": 0.1494,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -62457,7 +62461,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "Literally the oldest trick in the book!",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "it"
@@ -62479,7 +62483,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When a cosmic warp strikes a commuter tracks, a stylish teenager named Dorthy Ross ( Soroya Clayton-Wright) and her trusty dog poodle Smarty  are transported from the ordinary world straight into Stardust City—a glittering, neon-lit fantasy metropolis. Arriving in style aboard a custom-built, purple clockwork locomotive, she is greeted by the glamorous The Good Witch of the South ( Joh'Vonnie Monroe ), who welcomes her with a show-stopping musical number.  But the party is short-lived. Armed with a pink shirt, a purple poodle skirt, and a magical pair of silver slippers, the young trendsetter must navigate the dangers of the Yellow Brick Road after the Wicked Witch crashes the celebration. Packed with high-fashion aesthetics, explosive blue-diamond wand fireworks, and a soulful, show-stopping soundtrack, The Wonderful Wizard of Ha's is a bold, comedic, and modern reimagining of L. Frank Baum’s classic 1900 tale.",
     "industry": "world",
-    "popularity": 0.8252,
+    "popularity": 0.8409,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62498,7 +62502,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "\"The stardust is gleaming, the clockwork is spinning, and the magic is high.\"",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -62516,13 +62520,13 @@ window.FA_PUBLISHED = {
     "id": 1652990,
     "type": "movie",
     "title": "SP-2125",
-    "poster_path": "/xf8vzP14D6skRY91jFyMYVTNNlF.jpg",
+    "poster_path": "/lZJZZbez1pqfdtB6Cs0OxlYJ1Fw.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "After receiving a mysterious email offering to fund his deep space exploration, Damen Richards must make his way to the moon to begin his journey across the stars.",
     "industry": "world",
-    "popularity": 0.0261,
+    "popularity": 0.0669,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62535,9 +62539,12 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Drama",
+      "Science Fiction"
+    ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -62557,7 +62564,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After the apocalypse on Earth, seven people find themselves in an unknown space without any memories of who they are, or how they got there. One of them is convinced that they are all in her dream, from which she is trying to wake up by all means.",
     "industry": "world",
-    "popularity": 0.63,
+    "popularity": 0.7521,
     "original_language": "sr",
     "origin_country": [
       "RS"
@@ -62599,7 +62606,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In a near-future surveillance state, a detective secretly aligned with a rebellion investigates the assassination of their leader under the watchful eye of his manipulative new partner.",
     "industry": "world",
-    "popularity": 0.2209,
+    "popularity": 0.1874,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -62617,7 +62624,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "Can't save the truth? Shape it.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -68083,7 +68090,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A new story of love, passion, and destiny is about to unfold. Some bonds are written in fate, while others are made in the heart.",
     "industry": "pakistani",
-    "popularity": 0.2295,
+    "popularity": 0.2331,
     "original_language": "ur",
     "origin_country": [
       "PK"
@@ -72613,5 +72620,762 @@ window.FA_PUBLISHED = {
     "runtime": 36,
     "providers": [],
     "providers_wtw": []
+  },
+  "1570366": {
+    "id": 1570366,
+    "type": "movie",
+    "title": "Pantham",
+    "poster_path": "/2CqSUBsv22lI1fnlfBRYUygb2kh.jpg",
+    "backdrop_path": "/uV8iH1QRouVQyiQqy3Ln8V292XL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The socio- political family thriller movie \"Pantham\" is primarily confined to a harijan colony named Kalan Parambu Harijan Colony which is situated in a remote area in Malappuram. The central character Balan and his family are residents in the colony. Balan and his companions earn their bread by making and selling unlicensed spirits.",
+    "industry": "bollywood",
+    "popularity": 1.1397,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "The Unquenchable Fire",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2026-11-27",
+    "date_kind": "release",
+    "runtime": 115,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1822826": {
+    "id": 1822826,
+    "type": "movie",
+    "title": "Hubris",
+    "poster_path": "/sjvR8swSaQQtIe7dQda7rh5muke.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A reclusive boy experiences an ominous vision of an angel as he grows weary from juggling his academic and work life.",
+    "industry": "world",
+    "popularity": 0.0543,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 50,
+    "revenue": 50,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "festival",
+    "runtime": 3,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "337031": {
+    "id": 337031,
+    "type": "tv",
+    "title": "Munawwara Ka Khadim",
+    "poster_path": "/5WJr9LpLukDgUmd97biSqFDiSuK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Munawwara Ka Khadim is an upcoming Pakistani television drama series on HUM TV that stars the popular on-screen reunion of Hamza Sohail and Sehar Khan.",
+    "industry": "pakistani",
+    "popularity": 0.8597,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "PK"
+    ],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-07",
+    "networks": [
+      "Hum TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "Hum TV",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-12-07",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Momina Duraid"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1795167": {
+    "id": 1795167,
+    "type": "movie",
+    "title": "The Swear Jar",
+    "poster_path": "/5b54bdA1h7NRHv2DFWDuivFkcDx.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Jared, a young man with a filthy mouth, is challenged by his girlfriend to cut down on his swearing. However, coming up to Christmas, he finds that his language will cost him more than just his reputation.",
+    "industry": "world",
+    "popularity": 0.065,
+    "original_language": "en",
+    "origin_country": [
+      "XI"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 20,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "festival",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1788143": {
+    "id": 1788143,
+    "type": "movie",
+    "title": "MILE SixTONES Stadium Tour",
+    "poster_path": "/zE9SlTRyHLkZf3X56wuZlGZKgt9.jpg",
+    "backdrop_path": "/qHise5ry7LquFdtwwM5iNR4WvPQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "SixTONES first stadium tour, MILESixTONES, held to commemorate the group's sixth anniversary since debut. This release features the group's performance at Yanmar Stadium Nagai and is available exclusively on Netflix.",
+    "industry": "world",
+    "popularity": 0.3842,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771940": {
+    "id": 1771940,
+    "type": "movie",
+    "title": "Yes, Santa",
+    "poster_path": "/6hZmE1Fc0hpXXmE4slFMxiRFz2Z.jpg",
+    "backdrop_path": "/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When stressed-out single mom Dorothy falls under a magical holiday curse that forces her to say “yes” to every Christmas request, she’s thrown into a whirlwind of festive chaos. But with the help of her cheerful (and handsome) neighbor Walter, she just might rediscover the joy of the season.",
+    "industry": "world",
+    "popularity": 0.3632,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Family",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [
+      {
+        "name": "Passionflix Amazon Channel",
+        "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Passionflix Amazon Channel",
+        "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1769124": {
+    "id": 1769124,
+    "type": "movie",
+    "title": "Heval Birako",
+    "poster_path": "/ey7IfYZy1E56k61PJB9ByHGwyB0.jpg",
+    "backdrop_path": "/rt8QE3sDpcgdFThsVhQ93p32FUF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A gripping Kurdish war drama set during the fight against terror in Rojava, centering on two comrades-in-arms bound by brotherhood, sacrifice, and the enduring memory of fallen defenders.",
+    "industry": "world",
+    "popularity": 0.115,
+    "original_language": "ku",
+    "origin_country": [
+      "SY"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "ku"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 92,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1709152": {
+    "id": 1709152,
+    "type": "movie",
+    "title": "Temps Mort",
+    "poster_path": "/oXa6wHVcBO2OdgQBnWK6Nu00jlE.jpg",
+    "backdrop_path": "/wudoqpk7RoZx5yTCKFRTFluK38s.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0648,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GF"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1695466": {
+    "id": 1695466,
+    "type": "movie",
+    "title": "Το Άδειο Θρανίο: Σιωπή Ή Δράση?",
+    "poster_path": "/f1aRjdpk0hsbDgW0CVwbLoQ0njx.jpg",
+    "backdrop_path": "/tnFMkxpBLvXPEA9YUyZBUpkyXkU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0323,
+    "original_language": "el",
+    "origin_country": [
+      "GR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "GR"
+    ],
+    "spoken_languages": [
+      "el"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1690936": {
+    "id": 1690936,
+    "type": "movie",
+    "title": "Maishafko Rupa",
+    "poster_path": "/fiABb1EI1ij4OhfY5pWQVUCBr8L.jpg",
+    "backdrop_path": "/gJDOST0CFMZ0qtmVgnKDCBNDgrj.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Maishafko Mohani is a romantic musical story about a Dangali prince and a beautiful Rukum princess. One night, the prince dreams of meeting his dream princess at the enchanting Godawari Park in Lalitpur. As he approaches her, they share a magical connection filled with joy, romance, and beautiful dance moments. In his dream, the prince expresses his admiration for her beauty, grace, and charming personality. As their bond grows stronger, he proposes marriage to her, and she happily accepts his proposal. Together, they celebrate their love through playful moments, romantic dances, and heartfelt expressions. The song takes viewers on a dreamy journey where love feels limitless and reality fades away. Through colorful visuals, graceful performances, and romantic chemistry, Maishafko Mohani portrays the timeless fantasy of finding one’s perfect love. It is a beautiful dream of a prince who sees his beloved princess as the most beautiful woman in his world.",
+    "industry": "world",
+    "popularity": 0.2416,
+    "original_language": "en",
+    "origin_country": [
+      "NP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 2000,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Music",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "NP"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1566555": {
+    "id": 1566555,
+    "type": "movie",
+    "title": "Shrinking Space",
+    "poster_path": "/qJ2WkYFTojnQolDxFyQxpd9QguM.jpg",
+    "backdrop_path": "/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2596,
+    "original_language": "es",
+    "origin_country": [
+      "ES",
+      "PS"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ES",
+      "PS"
+    ],
+    "spoken_languages": [
+      "en",
+      "ar",
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "81723": {
+    "id": 81723,
+    "type": "tv",
+    "title": "The Gilded Age",
+    "poster_path": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+    "backdrop_path": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+    "vote_average": 7.691,
+    "vote_count": 306,
+    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+    "industry": "world",
+    "popularity": 1167.6663,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "wKj1cMz3yfI",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "What's your family worth?",
+    "status": "Returning Series",
+    "production_countries": [
+      "US",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2022-01-24",
+    "networks": [
+      "HBO"
+    ],
+    "number_of_seasons": 5,
+    "number_of_episodes": 33,
+    "channel": "HBO",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 4,
+        "air_date": "2022-04-29",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 9,
+        "air_date": "2022-01-24",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 8,
+        "air_date": "2023-10-28",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 8,
+        "air_date": "2025-06-22",
+        "name": "Season 3"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 8,
+        "air_date": "2026-11-01",
+        "name": "Season 4"
+      },
+      {
+        "season_number": 5,
+        "episode_count": 0,
+        "air_date": "",
+        "name": "Season 5"
+      }
+    ],
+    "created_by": [
+      "Julian Fellowes"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "334326": {
+    "id": 334326,
+    "type": "tv",
+    "title": "Shayad Yahi Hai Pyaar",
+    "poster_path": "/hYggrzrQ7WuakPpRk5zwfVyzXRC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Escaping a toxic relationship, 35-year-old Preeti finds love and solace with Aarav. But the age gap stigma follows them everywhere! Can love overpower it all?",
+    "industry": "bollywood",
+    "popularity": 0.8586,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "U/A 13+",
+    "first_air_date": "2026-09-28",
+    "networks": [
+      "Colors"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "Colors",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-09-28",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1793869": {
+    "id": 1793869,
+    "type": "movie",
+    "title": "Adam and Eve",
+    "poster_path": "/lK8c6HPjxikwTsTdGmVlT3DfPcW.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A psychological dark mystery thriller that takes a gripping look into deception and danger. The story follows a seemingly charming and perfect gentleman whose attractive exterior masks the terrifying reality of a cold-blooded serial killer.",
+    "industry": "bollywood",
+    "popularity": 0.3005,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "9Bk8e6Q69mY",
+      "name": "Adam and Eve (Official Trailer) | Alisha Chopra | Prem Parrijaa",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Mystery",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-10-09",
+    "date_kind": "release",
+    "runtime": 40,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1792167": {
+    "id": 1792167,
+    "type": "movie",
+    "title": "Only Me",
+    "poster_path": "/9wBJWjhIr6R6b4ml6IVlTpnK1kF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A disoriented man wakes up in a car in the middle of nowhere, with a gun, a cryptic note and a bound woman. As events unfold, he is drawn into the disturbing world of a Mumbai model whose carefully constructed rituals blur the lines between victim and predator. Through violence, deception and haunting memories, the film explores trauma, control and the struggle to reclaim one's agency.",
+    "industry": "bollywood",
+    "popularity": 0.499,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "fZsekMKSpkY",
+      "name": "Only Me (Official Trailer) | Gayatri Bharadwaj | Rishabh Sawhney | Sarfaraz Ali Mirza",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-11-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-10-09",
+    "date_kind": "release",
+    "runtime": 28,
+    "providers": [
+      {
+        "name": "Lionsgate Play Apple TV Channel",
+        "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Amazon Channel",
+        "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Lionsgate Play Apple TV Channel",
+        "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Amazon Channel",
+        "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
   }
 };

@@ -1562,21 +1562,25 @@
    "year": "2026"
   },
   "movie:1652990": {
-   "d": "SP-2125 (2026) is a film. Story: After receiving a mysterious email offering to fund… See cast and release date 30 November 2026.",
-   "img": "https://image.tmdb.org/t/p/w500/xf8vzP14D6skRY91jFyMYVTNNlF.jpg",
+   "d": "SP-2125 (2026): Drama/Science Fiction film. Story: After receiving a mysterious email offering to fund… See cast and release date 30 November 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/lZJZZbez1pqfdtB6Cs0OxlYJ1Fw.jpg",
    "industry": "world",
-   "k": "SP-2125, SP-2125 movie, SP-2125 cast, SP-2125 story, SP-2125 box office collection, SP-2125 budget, SP-2125 review, SP-2125 rating, SP-2125 release date, international movies, FlickAtlas",
+   "k": "SP-2125, SP-2125 movie, SP-2125 cast, SP-2125 story, SP-2125 box office collection, SP-2125 budget, SP-2125 review, SP-2125 rating, SP-2125 release date, SP-2125 Drama, SP-2125 Science Fiction, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
-    "description": "SP-2125 (2026) is a film. Story: After receiving a mysterious email offering to fund… See cast and release date 30 November 2026.",
+    "description": "SP-2125 (2026): Drama/Science Fiction film. Story: After receiving a mysterious email offering to fund… See cast and release date 30 November 2026.",
     "director": [
      {
       "@type": "Person",
       "name": "Daniel Mashburn"
      }
     ],
-    "image": "https://image.tmdb.org/t/p/w500/xf8vzP14D6skRY91jFyMYVTNNlF.jpg",
+    "genre": [
+     "Drama",
+     "Science Fiction"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/lZJZZbez1pqfdtB6Cs0OxlYJ1Fw.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1652990",
     "name": "SP-2125",
     "releasedEvent": {
@@ -1588,7 +1592,7 @@
    "modified": "",
    "published": "2026-11-23",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>SP-2125 (2026)</h1>\n<p class=\"ssr-lead\">After receiving a mysterious email offering to fund his deep space exploration, Damen Richards must make his way to the moon to begin his journey across the stars.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 November 2026</li><li>Director: Daniel Mashburn</li><li>Original language: English</li><li>Status: In Production</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>SP-2125 (2026)</h1>\n<p class=\"ssr-lead\">After receiving a mysterious email offering to fund his deep space exploration, Damen Richards must make his way to the moon to begin his journey across the stars.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 November 2026</li><li>Director: Daniel Mashburn</li><li>Genres: Drama, Science Fiction</li><li>Original language: English</li></ul>\n</article>",
    "t": "SP-2125 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

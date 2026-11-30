@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T07:51:09Z",
-    "run_id": "46239822669",
-    "status": "success",
-    "checked": {
-     "candidates": 241,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Made in India – A Titan Story receives Best Web Series (OTT) honour at 57th International Film Festival of India",
-      "Gunmaaster G9 Box Office Collection Day 2: Emraan's Film Sees 19% Jump But Fails To Beat Yeh Prem Mol Liya",
-      "Fool In Love Episode 16 Release Timings: Ex-Lovers Turn Business Partners? Will Ing & Yok Finally Reconcile?",
-      "OM Worldwide Box Office Day 9: Becomes Dhanush’s 4th Highest-Grossing Film Of All Time",
-      "Focker In Law North America Box Office: Robert De Niro Starrer Delivers Biggest First Friday In Franchise History, Jumps 40.3% From Thanksgiving",
-      "Mahesh Babu meets Telangana CM Revanth Reddy ahead of ‘Varanasi’ release",
-      "Kunchacko Boban was the original choice to play Murali in 'Classmates'",
-      "Bob Forrest reveals that Johnny Depp helped him when he was dealing with addiction",
-      "Shruti Haasan wants films where she holds the story",
-      "Rathna Kumar reveals reason for 'Meyaadha Maan 2'",
-      "Sukumar loses Allu Aravind’s Rs. 1 crore challenge after watching ‘Aakasamlo Oka Tara’",
-      "Yami playfully asks Aditya to marry her again",
-      "Nani promises to quit films if ‘Alias Rukmini’ fails to impress audiences",
-      "Ramayana worldwide box office collection: Ranbir Kapoor, Yash, Sai Pallavi's epic beats Dhurandhar 2's lifetime to become 2nd highest Indian grosser",
-      "Salman Khan lashes out at Scout OP for ‘character shaming’ Love Gill: ‘You have destroyed her reputation’",
-      "Vivek Oberoi roots for Salman Khan’s Maatrubhumi: ‘Hope it receives a lot of love’",
-      "Salman Khan recalls father Salim Khan’s advice before Maine Pyar Kiya: ‘Only you can go against yourself’",
-      "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide",
-      "How Telugu Cinema in 2026 turned the fight for identity into a factory setting",
-      "40 Years Later, 'Platoon,' One of the Greatest War Movies of All Time Is Officially Returning to Streaming"
-     ],
-     "updated": [],
-     "count": 206,
-     "detail": "241 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T08:51:48Z",
     "run_id": "46244502794",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "177 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T08:52:28Z",
-    "run_id": "46244502794",
+    "run_at": "2026-11-30T06:51:06Z",
+    "run_id": "46369240832",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 177,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya",
-      "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
-      "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
-      "Oscar-Nominated War Thriller 'Blood Diamond' Leaving Netflix Soon"
+      "Adivi Sesh turns ALT EFF Goodwill Ambassador, backs environmental awareness and wildlife conservation",
+      "Bigg Boss 20: Is Kanika Mann Obsessed With Qazi Touqeer's Growing Popularity? Salman EXPOSES Her Game In WKV",
+      "Why Is Bhuvan Bam Facing Backlash? Swara Bhasker Reacts To His Obscene Gesture Controversy: Stop Pandering To…",
+      "Shah Rukh Khan And Kareena Kapoor Khan Reunite After 15 Years In King's Daddy Cool Song",
+      "Sharvari reveals COMMON GROUNDS between Imtiaz and Sooraj",
+      "‘Spider-Man' leaked post-credit scene linked to ‘Doomsday’? - WATCH",
+      "Here’s all you need to know about the Latverian Witches in ‘Avengers: Doomsday'",
+      "Chiranjeevi was asked to consume alcohol for film roles. Hanuman bhakti came first",
+      "Avneet Kaur's Gunmaaster G9 dance number draws flak, invites Peddi comparison",
+      "Wanna Feel Old? See The Boy Meets World Cast Celebrate 30 YEARS Of Friendship In New Video",
+      "Anya Taylor-Joy’s 137-Minute Action Epic Is the Best Historical Drama of the 2020s",
+      "Netflix’s 16-Episode Fantasy Series Is a Masterclass in Worldbuilding",
+      "Young & Restless Spoilers for What Happens This Week (November 30-December 4)?",
+      "Hexed Fails To Conjure Box Office Magic for Disney Over Thanksgiving",
+      "Channing Tatum Isn’t Sure He’ll Play Gambit Again After Avengers: Doomsday",
+      "Bold & Beautiful Spoilers Video Hints at Dylan’s Secret Costing Her Will",
+      "General Hospital Spoilers for What Happens This Week (November 30-December 4)",
+      "Fallout 4 Gets Seriously Impressive Next-Gen Visual Upgrade",
+      "Elden Ring: Dominion Of Rot Officially Releasing 2027",
+      "After Spider-Man: Brand New Day, There’s Only New MCU Costume The Fans Will Ever Accept"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 167,
+     "detail": "177 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T06:52:30Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
+      "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
+      "Ramayana Producer Namit Malhotra Clarifies OTT Release Plans And Streaming Platform Status",
+      "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T11:51:49Z",
-    "run_id": "46259216781",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,31 +1891,27 @@
      "detail": "now 478, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T06:52:31Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 486,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 480, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T08:59:40Z",
-    "run_id": "46244502794",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "tx1a74",
-      "11etaq1",
-      "jkgei7",
-      "e7y50d"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2388,35 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T07:03:26Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "y9ufk",
+      "1wjy8uy",
+      "n7nby5",
+      "erogty",
+      "1j0kfmd",
+      "14hrdpx",
+      "1q8movu",
+      "1rx9v7"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T07:52:22Z",
-    "run_id": "46239822669",
-    "status": "success",
-    "checked": {
-     "candidates": 779,
-     "detail": "701 collected staging rows from readers; 264 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 746 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2830,27 @@
      "detail": "+0 new rows, 5 updated rows, 752 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T07:03:19Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 785,
+     "detail": "703 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 752 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,32 +3087,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T08:59:39Z",
-    "run_id": "46244502794",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
-      "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
-      "Oscar-Nominated War Thriller 'Blood Diamond' Leaving Netflix Soon",
-      "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3638,19 +3619,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T07:03:25Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
+      "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
+      "Ramayana Producer Namit Malhotra Clarifies OTT Release Plans And Streaming Platform Status",
+      "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3924,19 +3918,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4206,31 +4200,60 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T07:52:21Z",
-    "run_id": "46239822669",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T06:51:40Z",
+    "run_id": "46369240832",
     "status": "success",
     "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 206 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 1/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 0/3, awards 2/2, music_ost 1/2, viral 1/2"
+     "candidates": 517,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 42,
+      "pk_movies": 15
+     },
+     "picked": 17,
+     "skipped": 2,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy Ahead of Varanasi Release",
-      "Fool In Love Episode 16 Release Timings and Streaming Details",
-      "Nani Vows to Quit Filmmaking if Nithiin’s ‘Alias Rukmini’ Fails to Captivate Audiences",
-      "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles"
+      "Pantham (1570366)",
+      "Hubris (1822826)",
+      "Munawwara Ka Khadim (337031)",
+      "The Swear Jar (1795167)",
+      "MILE SixTONES Stadium Tour (1788143)",
+      "Yes, Santa (1771940)",
+      "Heval Birako (1769124)",
+      "Temps Mort (1709152)",
+      "Το Άδειο Θρανίο: Σιωπή Ή Δράση? (1695466)",
+      "Maishafko Rupa (1690936)",
+      "Shrinking Space (1566555)",
+      "The Gilded Age (81723)",
+      "Shayad Yahi Hai Pyaar (334326)",
+      "Adam and Eve (1793869)",
+      "Only Me (1792167)"
      ],
      "updated": [],
-     "count": 4
+     "count": 15
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4726,19 +4749,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T06:52:29Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 167 still unprocessed; today by category: movies 1/6, tv_dramas 6/4, episodes 0/2, box_office 7/6, celebrities_events 3/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 0/3, awards 1/2, music_ost 2/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
+      "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
+      "Ramayana Producer Namit Malhotra Clarifies OTT Release Plans And Streaming Platform Status",
+      "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5052,24 +5087,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 370,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5404,24 +5434,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 390,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5766,19 +5796,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 41,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6023,22 +6058,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 79,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
     "run_at": "2026-11-29T08:59:49Z",
     "run_id": "46244502794",
     "status": "skipped",
@@ -6265,22 +6305,27 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-11-29T08:59:49Z",
     "run_id": "46244502794",
     "status": "skipped",
@@ -6507,19 +6552,75 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T06:52:11Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "La dernière bobine, Pierre Schoendoerffer et les images perdues de Diên Biên Phu (1839489)",
+      "SKATE BY SKATERS (1839231)",
+      "Santaphobia (1828699)",
+      "Family Guy The Peter Clause (1827764)",
+      "Tetanus (1824664)",
+      "O Sentimento da Queda (1823940)",
+      "Jagalkorak Tapak Proletariat (1822482)",
+      "Here Comes Her Typhoon (1822473)",
+      "Fairy Baursaq (1821451)",
+      "Dust in Dawn (1821422)",
+      "CANDEUR (1819250)",
+      "What a Ghost Can Do (1818282)",
+      "Le case spezzate (1818199)",
+      "Bearer of bad news (1817825)",
+      "Amigo Invisible (1817726)",
+      "One Must Change (1809648)",
+      "From The Soul (1805350)",
+      "A Minha Reputação De Mulherengo É Uma Piada Que Me Fez Rir Amargamente Pelas Dez Mil Noites Que Eu Passei Sozinho (1800514)",
+      "Oh Universe Sing in Reverse (1788626)",
+      "The Afters (1783511)",
+      "Aa dina (1754964)",
+      "Left Hand Pianist (1743604)",
+      "Fear Addiction (1731458)",
+      "In On The Joke (1728993)",
+      "The Wonderful Wizard Of Ha's (1699787)",
+      "SP-2125 (1652990)",
+      "Saligia (1637120)",
+      "The Defectors (1625689)",
+      "Tere Mere Darmiyan (343608)",
+      "The Eternal of Takada (1828903)",
+      "Adieu Simone (1824884)",
+      "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING (1824086)",
+      "Unspoken (1821960)",
+      "Priyanka! What's My Name? (1820637)",
+      "Ultramarine Blue, Pearl White, and a Hint of Honey Yellow (1820396)",
+      "Nothing Hurts Forever (1819257)",
+      "Under the Rain (1818534)",
+      "DOMANI (1837182)",
+      "Fireman Ket and Death (1817427)",
+      "Calcomanía de poltrona (1814139)",
+      "First Date Trial (1798641)",
+      "Emmy (1795163)",
+      "The Greatest Christmas Gift (1776670)",
+      "Eight Nights for Love (1773298)",
+      "Miles to Christmas (1773293)",
+      "Royal Ballet & Opera 2026/27: The Nutcracker (1702761)"
+     ],
+     "count": 46
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6760,19 +6861,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7002,19 +7103,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7263,6 +7364,16 @@
     "category": "Trending News",
     "run_at": "2026-11-30T05:56:24Z",
     "run_id": "46362272345",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7808,16 +7919,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-29T08:59:49Z",
     "run_id": "46244502794",
     "status": "skipped",
@@ -8049,19 +8150,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 249,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-29T07:52:31Z",
-    "run_id": "46239822669",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8291,8 +8397,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T07:03:36Z",
+    "run_id": "46369240832",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-30T05:56:24Z"
+ "updated_at": "2026-11-30T07:03:36Z"
 }

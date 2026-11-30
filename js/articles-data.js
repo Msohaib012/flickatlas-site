@@ -290987,5 +290987,395 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 10:25:33 +0530"
+  },
+  "10lh17y": {
+    "id": "10lh17y",
+    "type": "news",
+    "headline": "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
+    "dek": "Bollywood superstars Shah Rukh Khan and Kareena Kapoor Khan are coming back together on screen after 15 years for a special track in Siddharth Anand's upcoming action entertainer King.",
+    "body": [
+      {
+        "h": "A Historic On-Screen Reunion",
+        "p": [
+          "Bollywood fans have plenty to celebrate as two of the industry's biggest icons prepare to share the screen once again. Shah Rukh Khan and Kareena Kapoor Khan are reuniting after a 15-year gap for a high-profile musical number.",
+          "The much-anticipated track serves as a major highlight for the upcoming movie and brings back an iconic pairing that audiences have missed seeing together for over a decade."
+        ]
+      },
+      {
+        "h": "The Track and Creators",
+        "p": [
+          "Titled Daddy Cool (King Version), the newly released song reworks Boney M's classic 1976 disco hit for modern audiences. The fresh version is composed by the talented duo Sachin-Jigar.",
+          "The vocals for the track are delivered by Arijit Singh and Shilpa Rao, while the Hindi lyrics are penned by Kumaar. The song adds a vibrant flavor to the film's growing musical campaign."
+        ]
+      },
+      {
+        "h": "Starry Remarks and Sneak Peeks",
+        "p": [
+          "Expressing his excitement over the collaboration, Shah Rukh Khan shared his thoughts on the reunion. He noted that they were back together with Bebo for an old school yet still cool vibe.",
+          "For now, eager fans can catch a short 104-second video clip of the song streaming on YouTube as anticipation continues to build ahead of the theatrical debut."
+        ]
+      },
+      {
+        "h": "Behind the Director's Chair",
+        "p": [
+          "The film is directed by Siddharth Anand, who is steering this major action project. His vision brings together a massive ensemble cast alongside the main leads.",
+          "As the release date approaches, the promotional campaign relies heavily on musical releases like this one to capture audience attention."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "Apart from Shah Rukh Khan and Kareena Kapoor Khan, the movie boasts a stellar supporting cast. Viewers will see Arshad Warsi, Abhishek Bachchan, and Anil Kapoor on screen.",
+          "The project also features Suhana Khan, adding another layer of excitement to the expansive character lineup."
+        ]
+      },
+      {
+        "h": "Context of Past Releases",
+        "p": [
+          "King marks Shah Rukh Khan's return to the big screen following his 2023 hit film Dunki. That same stellar year also saw him deliver back-to-back all-time blockbusters with Pathaan and Jawan.",
+          "Those prior successes established a massive momentum for the superstar, making every subsequent project a major event for the Indian box office."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Debut",
+        "p": [
+          "The action entertainer is officially scheduled to hit theatres on December 24. Much of the pre-release momentum now relies on how well the music campaign builds buzz over the coming weeks.",
+          "Supporters and moviegoers are watching closely to see how the promotional tracks translate into opening day excitement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan and Kareena Kapoor Khan are reuniting on screen after 15 years for the song Daddy Cool (King Version) from the upcoming film King. Directed by Siddharth Anand and scheduled for a December 24 release, the movie features music composed by Sachin-Jigar and a star-studded supporting cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan and Kareena Kapoor Khan are reuniting after 15 years.",
+      "The song is titled Daddy Cool (King Version).",
+      "The movie King is directed by Siddharth Anand.",
+      "The track reworks Boney M's 1976 disco hit.",
+      "The song is composed by Sachin-Jigar.",
+      "The track is sung by Arijit Singh and Shilpa Rao.",
+      "Kumaar penned the Hindi lyrics for the song.",
+      "A 104-second video clip of the song is available on YouTube.",
+      "The film King is scheduled to release on December 24.",
+      "King also stars Arshad Warsi, Abhishek Bachchan, Anil Kapoor, and Suhana Khan.",
+      "Dunki released on December 21, 2023, earning a Hit verdict with an opening day of 29.20 crore.",
+      "Jawan released on September 7, 2023, earning an All Time Blockbuster verdict with an opening day of 75.00 crore.",
+      "Pathaan released on January 25, 2023, earning an All Time Blockbuster verdict with an opening day of 57.00 crore."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Kareena Kapoor Khan",
+        "Siddharth Anand",
+        "Sachin-Jigar",
+        "Arijit Singh",
+        "Shilpa Rao",
+        "Kumaar",
+        "Arshad Warsi",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Suhana Khan"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Jawan",
+        "Pathaan",
+        "Zero",
+        "Jab Harry Met Sejal"
+      ]
+    },
+    "keywords": [
+      "King Daddy Cool song",
+      "Shah Rukh Khan Kareena Kapoor",
+      "Siddharth Anand King film",
+      "Daddy Cool King Version"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028803.jpg",
+        "caption": "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 04:53:53 +0000"
+  },
+  "1ijdrxo": {
+    "id": "1ijdrxo",
+    "type": "news",
+    "headline": "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
+    "dek": "The 34th annual Hanteo Music Awards has officially locked in its schedule and location, alongside the debut of H-CON 2027.",
+    "body": [
+      {
+        "h": "Date And Venue Announcement",
+        "p": [
+          "The organizers behind the major South Korean music celebration have revealed the official schedule and location for the upcoming iteration. Hanteo Global stated that the event will welcome fans and industry professionals early next year.",
+          "The prestigious celebration is scheduled to take place on January 29, 2027, bringing the entertainment community together at KINTEX for a massive gathering."
+        ]
+      },
+      {
+        "h": "Launch Of H-CON 2027",
+        "p": [
+          "In addition to the main prize distribution, this year introduces an expanded multi-day convention experience known as H-CON 2027. The large-scale gathering is set to span three days.",
+          "The convention will run from January 29 to January 31, occupying Hall 1 of Exhibition Center 1 at KINTEX and offering various attractions for attendees."
+        ]
+      },
+      {
+        "h": "Convention Activities And Scope",
+        "p": [
+          "Moving past a standard trophy presentation, the newly minted convention aims to deliver an immersive experience for everyone involved in the scene. Visitors can expect a blend of entertainment and educational offerings.",
+          "The schedule features a global industry forum, a live festival component, specialized exhibitions, and interactive spaces designed to engage the audience deeply over the weekend."
+        ]
+      },
+      {
+        "h": "Opening Day And Industry Forum",
+        "p": [
+          "The first day of the convention kickstarts the festivities with a heavy focus on professional networking and accolades. January 29 will serve as the cornerstone for industry discussions and prize presentations.",
+          "Proceedings begin with the Global Music Industry Forum, which is organized through a partnership with Forbes Korea, before leading directly into the live trophy distribution ceremony."
+        ]
+      },
+      {
+        "h": "Choreography Focus And Choreo Awards",
+        "p": [
+          "As the weekend progresses, the second day shifts its spotlight toward the creative minds behind iconic dance routines. January 30 highlights the vital contributions of movement artists.",
+          "Created in collaboration with the Korea Choreography Copyright Association, the agenda includes the Choreo Awards 2026 to celebrate creators alongside high-energy street dance battles."
+        ]
+      },
+      {
+        "h": "Rising Star Stage And Finale",
+        "p": [
+          "The final leg of the three-day convention aims to champion up-and-coming talent in the music sphere. January 31 is dedicated to showcasing fresh faces and independent creators.",
+          "The Rising Star Stage will feature next-generation performers, accompanied by ongoing exhibitions and interactive programs to conclude the massive gathering on a high note."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hanteo Global announced that the 34th annual event will take place on January 29, 2027, at KINTEX. The ceremony also marks the launch of H-CON 2027, a three-day convention running through January 31 that includes industry forums, choreography awards, and showcases for emerging artists."
+        ]
+      }
+    ],
+    "facts": [
+      "The 34th annual Hanteo Music Awards takes place on January 29, 2027.",
+      "The venue for the event is KINTEX.",
+      "H-CON 2027 is a three-day convention running from January 29 to 31, 2027.",
+      "The event is held at Hall 1 of Exhibition Center 1 at KINTEX.",
+      "The Global Music Industry Forum is organized in partnership with Forbes Korea.",
+      "The Choreo Awards 2026 are held in partnership with the Korea Choreography Copyright Association."
+    ],
+    "entities": {
+      "people": [
+        "R Suhaila"
+      ],
+      "titles": [
+        "Hanteo Music Awards",
+        "H-CON 2027",
+        "Choreo Awards 2026"
+      ]
+    },
+    "keywords": [
+      "Hanteo Music Awards 2026",
+      "H-CON 2027",
+      "Choreo Awards 2026",
+      "Global Music Industry Forum"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30123330/hma-2026.jpg",
+        "caption": "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 05:15:58 +0000"
+  },
+  "14phmhj": {
+    "id": "14phmhj",
+    "type": "news",
+    "headline": "Ramayana Producer Namit Malhotra Clarifies OTT Release Plans And Streaming Platform Status",
+    "dek": "Producer Namit Malhotra has addressed ongoing speculation regarding the streaming premiere of the blockbuster mythological epic starring Ranbir Kapoor, Sai Pallavi, and Yash.",
+    "body": [
+      {
+        "h": "Addressing Streaming Speculation",
+        "p": [
+          "As the mythological epic continues its historic theatrical run, viewers who missed the big-screen experience have grown increasingly curious about its digital debut. Speculation has swirled across internet forums regarding when and where the film will make its online premiere.",
+          "To clear the air, producer Namit Malhotra stepped forward to address these exact questions. His comments arrived directly amidst widespread public discussion about the eventual shift from cinema halls to home screens."
+        ]
+      },
+      {
+        "h": "The Theatrical-First Vision",
+        "p": [
+          "Malhotra explained that the project purposely bypassed traditional release strategies because of his vision for the film. He emphasized strongly that the feature was meticulously crafted to be experienced specifically inside a cinema hall.",
+          "According to the producer, the grand scale of the production, along with its intricate visual effects and musical score, demands a massive screen. He noted that many fans opted to skip theatres simply assuming they could watch it for free later at home."
+        ]
+      },
+      {
+        "h": "No Digital Deals Signed Yet",
+        "p": [
+          "Setting the record straight on distribution rumors, Malhotra confirmed that no agreements have been finalized with any streaming service. He stressed that he has not sold the movie to anyone for digital distribution at this time.",
+          "Furthermore, he stated unequivocally that there are no immediate plans in place for an online launch. Any official digital premiere will only occur after several months have passed."
+        ]
+      },
+      {
+        "h": "Box Office Milestones and Legacy",
+        "p": [
+          "The timing of the producer's remarks coincides with a massive commercial triumph at the box office. The film has officially crossed the coveted Rs 1000 crore mark in India net collections.",
+          "This incredible milestone places the production into an elite club of high-grossing Indian cinema alongside massive blockbusters like Baahubali 2, Pushpa 2, and Dhurandhar 2."
+        ]
+      },
+      {
+        "h": "Strong Fourth-Week Numbers",
+        "p": [
+          "Even in its fourth week of release, the theatrical momentum has barely slowed down. Data highlights continued strong footfalls and impressive daily collections across thousands of shows nationwide.",
+          "The worldwide gross has climbed substantially, driven by robust domestic figures as well as strong overseas earnings from international markets."
+        ]
+      },
+      {
+        "h": "Future Phases Ahead",
+        "p": [
+          "Beyond just discussing the current digital status, Malhotra also opened up about the larger roadmap for the franchise. He addressed audience queries concerning the second and third phases of the epic saga.",
+          "The ambitious storytelling model requires a phased approach, reinforcing why protecting the theatrical window for the first part remains a top priority for the creative team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Namit Malhotra has confirmed that Ramayana has no immediate OTT release plans and no digital deals signed yet. While the Ranbir Kapoor and Yash-starrer continues its strong box office run past Rs 1000 crore, the maker insists the epic must be enjoyed on the big screen first."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 was released on November 5",
+      "Namit Malhotra is the producer of Ramayana",
+      "The film has crossed Rs 1000 crore India net",
+      "The worldwide collection stands at Rs 1,814.55 crore",
+      "India net collection crossed Rs 1,015.20 crore on Day 24"
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Mimansa Shekhar"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part 1",
+        "Baahubali 2",
+        "Pushpa 2",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana OTT release date",
+      "Namit Malhotra Ramayana streaming",
+      "Ranbir Kapoor Yash Ramayana film",
+      "Ramayana box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156583357,thumbsize-267259,width-1280,height-720,resizemode-75/156583357.jpg",
+        "caption": "Ramayana Producer Namit Malhotra Clarifies OTT Release Plans And Streaming Platform Status",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T06:52:30Z"
+  },
+  "1jwksqw": {
+    "id": "1jwksqw",
+    "type": "news",
+    "headline": "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon",
+    "dek": "The long-awaited follow-up to the 2016 hit Signal has released its official main trailer, showcasing returning stars and a brand new addition to the cast ahead of its December premiere.",
+    "body": [
+      {
+        "h": "Main Trailer Release",
+        "p": [
+          "Network broadcaster tvN has officially rolled out the main promotional video for The Second Signal, serving as the direct continuation of the 2016 acclaimed television series Signal. Fans of the original mystery thriller have been waiting years for this continuation, and the newly revealed footage immediately plunges viewers back into the gripping world of time-defying investigations and unresolved cases."
+        ]
+      },
+      {
+        "h": "Reuniting the Original Leads",
+        "p": [
+          "The newly published preview begins with characters Cha Soo Hyun, portrayed by Kim Hye Soo, and Park Hae Young, played by Lee Je Hoon, standing face to face. This poignant opening moment directly follows the narrative thread left dangling at the conclusion of the first season.",
+          "Emotional dialogue highlights the passage of time and the weight of perseverance. Park Hae Young remarks that holding onto survival creates room for hope, while Cha Soo Hyun confesses that she spent fifteen years waiting, explicitly noting how the mysterious walkie-talkie managed to alter the past."
+        ]
+      },
+      {
+        "h": "New Additions to the Cast",
+        "p": [
+          "Alongside the returning main actors, the preview grants audiences their very first glimpse of Ahn Jae Hong stepping into the narrative. He takes on the role of Bae Geum Ju, described as a crucial figure emerging from history to entangle further with the investigators."
+        ]
+      },
+      {
+        "h": "Creative Team and Premiere Details",
+        "p": [
+          "Behind the scenes, the series is penned by writer Kim Eun Hee and directed by filmmaker Ahn Tae Jin. The plot once again kicks off when a desperate communication transmission travels across the barrier of time.",
+          "The broadcasting schedule is officially locked in for a December 7 debut at 10 p.m. Korean Standard Time. The network has planned a double-episode launch, with subsequent broadcasts scheduled for Mondays and Tuesdays."
+        ]
+      },
+      {
+        "h": "Addressing Cast Controversies",
+        "p": [
+          "Actor Jo Jin Woong, who previously portrayed Lee Jae Han during the inaugural season, is absent from the newly dropped promotional video. The program faced scheduling turbulence after originally targeting a June release window, which was subsequently delayed following disclosures regarding the actor's past juvenile record.",
+          "Although artificial intelligence editing alternatives were evaluated by the production team, eliminating the performer entirely proved unfeasible. Consequently, the network confirmed that Jo Jin Woong will still appear in the final broadcast as originally intended."
+        ]
+      },
+      {
+        "h": "Network Stance and Production Philosophy",
+        "p": [
+          "Addressing the decision to keep the actor in the final cut, tvN issued a clarifying statement emphasizing that airing the series does not validate or excuse past controversies. The network underscored that the project represents the collective labor of numerous staff members, production crew, and cast participants rather than belonging to any single individual."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "tvN has released the official main trailer for The Second Signal, the sequel to the 2016 series Signal, featuring the return of Kim Hye Soo and Lee Je Hoon alongside new cast member Ahn Jae Hong. Written by Kim Eun Hee and directed by Ahn Tae Jin, the drama is scheduled to premiere on December 7 with back-to-back episodes following previous scheduling delays involving cast member Jo Jin Woong."
+        ]
+      }
+    ],
+    "facts": [
+      "The Second Signal is the follow-up to Signal (2016).",
+      "Kim Hye Soo plays Cha Soo Hyun and Lee Je Hoon plays Park Hae Young.",
+      "Ahn Jae Hong joins the cast as Bae Geum Ju.",
+      "The drama is written by Kim Eun Hee and directed by Ahn Tae Jin.",
+      "It premieres on December 7 at 10 p.m. KST with two back-to-back episodes, airing Mondays and Tuesdays.",
+      "Jo Jin Woong plays Lee Jae Han from the first season and will appear as planned."
+    ],
+    "entities": {
+      "people": [
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Cha Soo Hyun",
+        "Park Hae Young",
+        "Ahn Jae Hong",
+        "Bae Geum Ju",
+        "Kim Eun Hee",
+        "Ahn Tae Jin",
+        "Jo Jin Woong",
+        "Lee Jae Han"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Signal"
+      ]
+    },
+    "keywords": [
+      "The Second Signal",
+      "Kim Hye Soo",
+      "Lee Je Hoon",
+      "Ahn Jae Hong",
+      "Signal"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/ONNOLb_2d.jpg",
+        "caption": "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 05:37:18 +0000"
   }
 };
