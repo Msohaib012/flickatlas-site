@@ -292162,5 +292162,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 06:09:35 +0000"
+  },
+  "1pt5tin": {
+    "id": "1pt5tin",
+    "type": "news",
+    "headline": "Anupama Parameswaran Shares Unpleasant On-Set Experience After Being Poked and pelted with Books by a Teenager",
+    "dek": "Actor Anupama Parameswaran took to Instagram to describe an incident where a teenager intentionally poked her and aggressively threw books at her during an outdoor school shoot.",
+    "body": [
+      {
+        "h": "An Incident at a School Set",
+        "p": [
+          "Actor Anupama Parameswaran recently used her Instagram account to recount a distressing event that occurred while she was filming a scene at a school location. According to her statement, a teenager present during the shoot intentionally poked her without any provocation or instructions to do so.",
+          "Following the incident, the crew reviewed video footage which revealed that the same individual had also aggressively hurled two books at her. Although she acknowledged it was just a book, the occurrence prompted her to reflect on larger issues concerning personal boundaries."
+        ]
+      },
+      {
+        "h": "Reflecting on Fame and Boundaries",
+        "p": [
+          "Expressing deep gratitude for the unconditional love, concern, and affection she routinely receives from fans, Anupama pointed out that this appreciation sometimes morphs into a troubling sense of entitlement. She noted that public visibility can lead some individuals to believe they have the liberty to cross lines without considering the emotional or physical impact.",
+          "The actor emphasized that performers are human beings first and that celebrity status does not diminish their fundamental right to personal space and safety. She asserted that people would never dream of attacking a complete stranger in such a manner, stressing that fame must never be mistaken for permission to cause harm."
+        ]
+      },
+      {
+        "h": "Hinting at an Upcoming Project",
+        "p": [
+          "While the actor chose not to name the specific film project she was currently working on during the incident, she offered fans a subtle clue about her role just hours before sharing her long note. Uploading a sneak peek of her look featuring her hair tied up in ribbons, she hinted that she might be portraying a school student in the upcoming feature.",
+          "The glimpse of her costume generated curiosity among her followers, even as the conversation quickly shifted toward the troubling behavior she experienced while capturing those very scenes on location."
+        ]
+      },
+      {
+        "h": "Recent Film Releases",
+        "p": [
+          "Anupama's career has seen a steady stream of releases across various South Indian film industries recently. She kicked off the year by starring in AR Jeeva's debut Tamil thriller Lockdown, a project that had faced multiple postponements since 2024 before finally securing a theatrical release alongside co-stars Charle, Livingston, Nirosha, and Priya Venkat.",
+          "Additionally, she appeared in Satish Kasetty's Telugu drama Mareechika alongside Viraj Ashwin and Regina Cassandra, as well as Badrappa Gajula's Crazy Kalyanam featuring Tharun Bhascker and Naresh. Her most recent wide release before the incident was Sampath Nandi's Telugu film Bhogi, which arrived in cinemas on November 27 with Sharwanand and Dimple Hayathi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Anupama Parameswaran shared an Instagram post detailing how a teenager unprovokedly poked her and aggressively threw books at her during a school film shoot. She used the incident to remind the public that actors are human beings deserving of personal boundaries and basic respect, regardless of their fame."
+        ]
+      }
+    ],
+    "facts": [
+      "Anupama Parameswaran shared an Instagram note about a teenager poking her and throwing books at her during a school shoot.",
+      "Lockdown is an AR Jeeva debut Tamil thriller starring Anupama Parameswaran, Charle, Livingston, Nirosha, and Priya Venkat.",
+      "Mareechika is a Telugu film directed by Satish Kasetty starring Anupama Parameswaran, Viraj Ashwin, and Regina Cassandra.",
+      "Crazy Kalyanam is a Telugu film directed by Badrappa Gajula starring Anupama Parameswaran, Tharun Bhascker, and Naresh.",
+      "Bhogi is a Telugu film directed by Sampath Nandi released on November 27, starring Anupama Parameswaran, Sharwanand, and Dimple Hayathi."
+    ],
+    "entities": {
+      "people": [
+        "Anupama Parameswaran",
+        "AR Jeeva",
+        "Charle",
+        "Livingston",
+        "Nirosha",
+        "Priya Venkat",
+        "Satish Kasetty",
+        "Viraj Ashwin",
+        "Regina Cassandra",
+        "Badrappa Gajula",
+        "Tharun Bhascker",
+        "Naresh",
+        "Sampath Nandi",
+        "Sharwanand",
+        "Dimple Hayathi",
+        "Neeshita Nyayapati",
+        "Shaan"
+      ],
+      "titles": [
+        "Lockdown",
+        "Mareechika",
+        "Crazy Kalyanam",
+        "Bhogi"
+      ]
+    },
+    "keywords": [
+      "Anupama Parameswaran school shoot",
+      "Anupama Parameswaran Instagram note",
+      "Anupama Parameswaran teenager incident",
+      "Bhogi film Anupama Parameswaran",
+      "Lockdown movie cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Anupama_Parameswaran_set_1796024748792_9YtO_1796024788425_8gCV_da3764e2-ee7d-480b-9921-de11cc1edb61_7M8s.jpg",
+        "caption": "Anupama Parameswaran Shares Unpleasant On-Set Experience After Being Poked and pelted with Books by a Teenager",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 14:24:52 +0530"
+  },
+  "1d03prv": {
+    "id": "1d03prv",
+    "type": "news",
+    "headline": "Sam Heughan Cast in The Lord of the Rings: The Hunt for Gollum",
+    "dek": "The Outlander star is heading to Middle-Earth to portray Berric, one of the final woodmen of Mirkwood, in Warner Bros.' upcoming expansion of the fantasy franchise.",
+    "body": [
+      {
+        "h": "Stepping into Middle-Earth",
+        "p": [
+          "Following the conclusion of the hit television series Outlander, Scottish actor Sam Heughan is transitioning to the expansive cinematic universe of Middle-Earth. Warner Bros. used social media announcements to officially confirm that the performer has boarded the ensemble of the highly anticipated fantasy feature.",
+          "The studio revealed the casting on a Monday via a post on X, coinciding with celebrations for St. Andrew's Day. Alongside the announcement, officials shared an official first-look photograph of the actor completely transformed for his role."
+        ]
+      },
+      {
+        "h": "Character and Production Details",
+        "p": [
+          "Heughan has been cast in the specific role of Berric, identified as one of the very last woodmen of Mirkwood. In the promotional reveal shared by the studio, the actor can be seen wearing distinctive character details including two long braids.",
+          "The announcement of his involvement arrives just as production on the feature has concluded, having officially wrapped filming four days prior to the public studio disclosure."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ensemble Cast",
+        "p": [
+          "The Scottish actor joins an already massive and prestigious roster of talent assembled for the project. Franchise veteran Andy Serkis will reprise his iconic role as the titular Gollum while also serving in the director's chair.",
+          "Other notable returning faces include Ian McKellen stepping back into his legendary wizard robes as Gandalf the Grey and Elijah Wood revisiting his iconic journey as Frodo Baggins."
+        ]
+      },
+      {
+        "h": "Expanding the Fellowship",
+        "p": [
+          "The extensive supporting lineup features several high-profile additions to the cinematic lore. Kate Winslet joins the production as Marigol, a character whose specific details are currently being kept tightly under wraps.",
+          "Additionally, Jamie Dornan takes on the role of Strider, the chief of the Dúnedain rangers. He is joined by Leo Woodall as fellow ranger Halvard, Lee Pace returning as Elven king Thranduil, Anya Taylor-Joy portraying the elf Seren, and now Sam Heughan rounding out the group."
+        ]
+      },
+      {
+        "h": "Plot and Timeline Context",
+        "p": [
+          "The narrative of the upcoming feature is designed to expand directly upon the storytelling established in Peter Jackson's celebrated film trilogies based on both The Lord of the Rings and The Hobbit.",
+          "Chronologically, the plot focuses heavily on Strider as he undertakes a mission to track down and locate Gollum. This storyline takes place in the gap between the events of the core trilogies and specifically occurs during the timeline of 2001's The Fellowship of the Ring."
+        ]
+      },
+      {
+        "h": "Release Strategy and Expectations",
+        "p": [
+          "Moviegoers and franchise enthusiasts will not have to wait indefinitely to see the final product on the big screen. Warner Bros. has scheduled the theatrical debut for December 17, 2027.",
+          "Expectations remain exceptionally high for the project given the enduring popularity of the intellectual property and the star-studded nature of the ensemble cast."
+        ]
+      },
+      {
+        "h": "Heughan's Career Background",
+        "p": [
+          "The casting marks another major milestone in a diverse career that spans both television and feature films. Heughan spent over a decade leading the historical drama series Outlander in his celebrated capacity as the dashing Highland warrior Jamie Fraser.",
+          "His broader cinematic credits include prominent appearances in the 2018 action-comedy The Spy Who Dumped Me, the thriller SAS: Red Notice released in 2021, and the romantic comedy Love Again in 2023."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Warner Bros. announced that Outlander star Sam Heughan has joined the cast of The Lord of the Rings: The Hunt for Gollum as Berric, a woodman of Mirkwood. He joins a stacked ensemble for the film, which wrapped production recently and is slated for a theatrical release on December 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sam Heughan joined the cast of The Lord of the Rings: The Hunt for Gollum",
+      "Heughan plays Berric, one of the last woodmen of Mirkwood",
+      "Production on the film wrapped four days prior to the studio announcement",
+      "The film is directed by Andy Serkis",
+      "The theatrical release date is set for December 17, 2027",
+      "Other cast members include Ian McKellen, Kate Winslet, Jamie Dornan, Leo Woodall, Lee Pace, Elijah Wood, and Anya Taylor-Joy"
+    ],
+    "entities": {
+      "people": [
+        "Sam Heughan",
+        "Andy Serkis",
+        "Ian McKellen",
+        "Kate Winslet",
+        "Jamie Dornan",
+        "Leo Woodall",
+        "Lee Pace",
+        "Elijah Wood",
+        "Anya Taylor-Joy",
+        "Peter Jackson",
+        "Jamie Fraser"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Outlander",
+        "The Lord of the Rings",
+        "The Hobbit",
+        "The Fellowship of the Ring",
+        "The Spy Who Dumped Me",
+        "SAS: Red Notice",
+        "Love Again"
+      ]
+    },
+    "keywords": [
+      "Sam Heughan Lord of the Rings",
+      "The Hunt for Gollum cast",
+      "Sam Heughan Berric Mirkwood",
+      "The Lord of the Rings The Hunt for Gollum release date"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/sam-heughan.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Sam Heughan Cast in The Lord of the Rings: The Hunt for Gollum",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 09:39:53 +0000"
+  },
+  "bp4fyh": {
+    "id": "bp4fyh",
+    "type": "news",
+    "headline": "Jagriti Yatra's Moving Buffet Goes Viral as 525 Entrepreneurs Journey Across India",
+    "dek": "Social media clips showcasing a unique on-board buffet for 525 innovators traveling via the Jagriti Yatra train have captured widespread attention online.",
+    "body": [
+      {
+        "h": "The Viral Train Journey Captures Attention",
+        "p": [
+          "Clips featuring meals served aboard the Jagriti Yatra train have sparked widespread discussion across social media platforms, drawing public curiosity to this distinctive experiential tour.",
+          "The special train, recognized as a massive entrepreneurial journey on rails, recently made a stop in Visakhapatnam, carrying hundreds of bright minds and innovators."
+        ]
+      },
+      {
+        "h": "Welcomed by Regional Railways",
+        "p": [
+          "The South Coast Railway formally greeted the incoming delegation as the initiative pressed forward with its extensive 15-day itinerary spanning the nation.",
+          "This unique voyage combines travel with hands-on learning, offering a rare platform for future business leaders to connect and exchange ideas while crossing state borders."
+        ]
+      },
+      {
+        "h": "Origins and Objectives of the Initiative",
+        "p": [
+          "First established in the year 2008, the annual enterprise-led tour was created to foster commercial innovation and economic growth among young minds.",
+          "Managed by the non-profit Jagriti Sewa Sansthan, the route spans thousands of kilometers and multiple destinations with the primary goal of job creation in smaller towns."
+        ]
+      },
+      {
+        "h": "An Innovative On-Board Dining Experience",
+        "p": [
+          "Instead of standard pre-packaged meal trays typically found on long-distance railways, passengers were treated to a dynamic moving buffet featuring freshly handled serving containers.",
+          "Footage shared online captured servers carrying containers filled with breads, dal, and sabzi down the aisle, offering a comforting communal meal experience."
+        ]
+      },
+      {
+        "h": "Enthusiastic Feedback From Passengers",
+        "p": [
+          "Footage also revealed participants comfortably seated with plates filled with food, enjoying the communal dining arrangement.",
+          "The reaction from those on board was entirely positive, with everyone praising the distinct flavors and the novelty of the dining setup."
+        ]
+      },
+      {
+        "h": "A Blend of Mentorship and Travel",
+        "p": [
+          "The expedition accommodates a carefully selected group of participants alongside experienced professionals who act as guides and mentors.",
+          "Throughout the journey, travelers engage with established business figures to better understand how local commercial ventures can solve regional challenges."
+        ]
+      },
+      {
+        "h": "Current Route and Upcoming Destinations",
+        "p": [
+          "Having launched from Mumbai in late November, the itinerary includes stops in numerous cities before looping back to its starting point.",
+          "Scheduled stops include locations such as Hubli, Kochi, Madurai, Delhi, Jaipur, and Ahmedabad, ensuring a comprehensive national tour."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Videos showcasing a moving buffet on the Jagriti Yatra train have gone viral as 525 entrepreneurs travel across India on a 15-day journey.",
+          "Organized by Jagriti Sewa Sansthan, the initiative features mentors and participants visiting multiple destinations to promote enterprise-led development."
+        ]
+      }
+    ],
+    "facts": [
+      "Jagriti Yatra was launched in 2008.",
+      "The journey features 525 aspiring entrepreneurs and innovators.",
+      "The train arrived in Visakhapatnam on Sunday.",
+      "The initiative is organized by the non-profit Jagriti Sewa Sansthan.",
+      "The journey covers 8,000 km and 12 destinations.",
+      "The train carries 75 Facilitators and 450 Participants.",
+      "The journey began in Mumbai on November 23."
+    ],
+    "entities": {
+      "people": [
+        "Sanya Jain",
+        "Amrendra Tiwari"
+      ],
+      "titles": [
+        "Jagriti Yatra"
+      ]
+    },
+    "keywords": [
+      "Jagriti Yatra",
+      "Jagriti Yatra moving buffet",
+      "Jagriti Yatra train journey",
+      "Jagriti Sewa Sansthan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/jagriti_yatra_1796031195105_hKvV_1796031203616_CF0W_954f488d-9838-439d-b47c-2568b252aa93_kUAD.png",
+        "caption": "Jagriti Yatra's Moving Buffet Goes Viral as 525 Entrepreneurs Journey Across India",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:04:39 +0530"
+  },
+  "wy1aqa": {
+    "id": "wy1aqa",
+    "type": "news",
+    "headline": "Former Below Deck Star Camille Lamb Demands Federal Investigation Into Bravo",
+    "dek": "Reality TV personality Camille Lamb has released a video detailing severe workplace allegations against Bravo, production company 51 Minds, and several industry figures.",
+    "body": [
+      {
+        "h": "Explosive Claims Shared Online",
+        "p": [
+          "Former reality television personality Camille Lamb utilized social media to level severe accusations against the network behind the popular maritime franchise. In an online video shared on November 29, 2026, the former cast member detailed experiences of intense workplace distress during her time on the programme.",
+          "Lamb publicly stated her refusal to remain silent regarding what she characterized as systemic exploitation by major television networks and production entities. Her statement drew immediate attention across the entertainment industry due to the gravity of the accusations."
+        ]
+      },
+      {
+        "h": "Call For Federal Intervention",
+        "p": [
+          "The former cast member formally requested that the United States government initiate a formal inquiry into the operations of the network and associated entities. Specifically, she called upon federal authorities and leadership to examine the practices surrounding the production.",
+          "Among the agencies mentioned in her public address were the Federal Bureau of Investigation and the Department of Justice. She urged federal oversight to investigate the structural environment and treatment of cast members during filming."
+        ]
+      },
+      {
+        "h": "Specific Individuals Named",
+        "p": [
+          "Throughout her video statement, Lamb mentioned multiple high-profile individuals connected to the network and its parent corporations. She cited several executive producers associated with the franchise, including Mark Cronin, Lauren Simms, Courtland Cox, and Rebecca Taylor Henning.",
+          "Additionally, she included television personality Andy Cohen in her statements. Reports noted that Cohen does not hold an executive role on the specific series in question and does not serve in an executive capacity at the network."
+        ]
+      },
+      {
+        "h": "Production Company Details",
+        "p": [
+          "The video addressed the production entities responsible for bringing the unscripted series to viewers, pointing specifically toward 51 Minds. Lamb touched upon corporate structures within the larger media landscape involving Bunim/Murray.",
+          "Industry records indicate that 51 Minds transitioned under the Bunim/Murray umbrella following leadership changes in 2023. Both organizations operate under the broader corporate framework of Banijay."
+        ]
+      },
+      {
+        "h": "Personal Toll and Legal References",
+        "p": [
+          "Lamb expressed that the aftermath of her time on television significantly impacted her personal well-being and professional standing. She detailed experiencing financial setbacks alongside mental health challenges following her appearance on the programme.",
+          "To support her stance, she referenced maritime regulations, specifically citing The Jones Act. This particular legislation historically provides maritime workers avenues to address employer negligence occurring at sea."
+        ]
+      },
+      {
+        "h": "Background on Season 10 Departure",
+        "p": [
+          "Viewers previously witnessed Lamb's departure from Season 10 of the reality series in 2023. Captain Sandy Yawn made the decision to let the stewardess go during the course of the charter season.",
+          "At the time of the broadcast, the captain explained during a confessional segment that the decision stemmed from concerns regarding work ethic and overall attitude while aboard the yacht."
+        ]
+      },
+      {
+        "h": "Network Response Status",
+        "p": [
+          "As the story continues to circulate across media platforms, the major corporate entities involved have maintained a silent stance. Neither the network nor the primary production studio has issued a formal statement regarding the allegations.",
+          "Industry observers continue to monitor developments as the public commentary gains traction across various entertainment news outlets and social media channels."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Former Below Deck star Camille Lamb released an Instagram video on November 29, 2026, alleging severe workplace harassment from her time on Season 10 and calling for a federal investigation involving the FBI, DOJ, and President Donald Trump. She named production company 51 Minds, several executive producers, and Andy Cohen, while noting the personal and financial fallout she experienced following her 2023 exit by Captain Sandy Yawn."
+        ]
+      }
+    ],
+    "facts": [
+      "Camille Lamb appeared on Season 10 of Below Deck.",
+      "The Instagram video was posted on November 29, 2026.",
+      "51 Minds moved under Bunim/Murray in 2023 after Christian Sarabia's departure.",
+      "Captain Sandy Yawn fired Camille Lamb from Below Deck Season 10 in 2023."
+    ],
+    "entities": {
+      "people": [
+        "Camille Lamb",
+        "Andy Cohen",
+        "Mark Cronin",
+        "Lauren Simms",
+        "Courtland Cox",
+        "Rebecca Taylor Henning",
+        "Christian Sarabia",
+        "Sandy Yawn",
+        "Donald Trump",
+        "Anubhav Chaudhry"
+      ],
+      "titles": [
+        "Below Deck",
+        "Watch What Happens Live",
+        "Transformers",
+        "Avengers: Doomsday",
+        "The Bold and the Beautiful",
+        "Euphoria",
+        "Below Deck Mediterranean",
+        "The Traitors"
+      ]
+    },
+    "keywords": [
+      "Camille Lamb Below Deck",
+      "Camille Lamb Instagram video",
+      "Below Deck Bravo investigation",
+      "Camille Lamb Andy Cohen"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Below-Deck-Andy-Cohen.jpg?resize=1200,630",
+        "caption": "Former Below Deck Star Camille Lamb Demands Federal Investigation Into Bravo",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 08:43:43 +0000"
   }
 };
