@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-11-30T12:55:02Z",
+  "generated": "2026-11-30T14:05:18Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 1
   },
   "today": {
-    "users": 84,
-    "pageviews": 91,
-    "sessions": 84,
-    "avg_session_seconds": 7.7
+    "users": 86,
+    "pageviews": 92,
+    "sessions": 86,
+    "avg_session_seconds": 7.6
   },
   "last7": {
-    "users": 360,
-    "pageviews": 431,
-    "sessions": 373,
-    "avg_session_seconds": 20.2
+    "users": 362,
+    "pageviews": 432,
+    "sessions": 375,
+    "avg_session_seconds": 20.1
   },
   "top_pages": [
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 335,
-      "users": 328
+      "sessions": 336,
+      "users": 329
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 8,
-      "users": 8
+      "sessions": 9,
+      "users": 9
     },
     {
       "source": "m.facebook.com",
@@ -119,7 +119,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 110
+      "users": 111
     },
     {
       "country": "Brazil",
@@ -146,11 +146,11 @@
       "users": 16
     },
     {
-      "country": "Japan",
-      "users": 14
+      "country": "United Kingdom",
+      "users": 15
     },
     {
-      "country": "United Kingdom",
+      "country": "Japan",
       "users": 14
     },
     {
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 305
+      "users": 307
     },
     {
       "device": "mobile",

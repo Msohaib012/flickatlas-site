@@ -293755,5 +293755,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 17:14:03 +0530"
+  },
+  "d27q94": {
+    "id": "d27q94",
+    "type": "news",
+    "headline": "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+    "dek": "The acclaimed actor recently discussed his philosophy on giving back, community support, and creating positive global change.",
+    "body": [
+      {
+        "h": "Philosophy of Giving Back",
+        "p": [
+          "Renowned Hollywood icon Samuel L. Jackson recently shared a powerful perspective on human responsibility, stating that service is the fundamental price we pay for existing on Earth. During a podcast appearance, the veteran actor emphasized that individuals are meant to support one another and actively contribute to bettering the world.",
+          "His remarks challenge self-centered mindsets by urging people to consider their daily contributions rather than just personal gains. According to the star, shared human struggles make collective care an essential part of living."
+        ]
+      },
+      {
+        "h": "Redefining Community Service",
+        "p": [
+          "Jackson noted that service should not be viewed as an action reserved solely for the wealthy or powerful to perform for the disadvantaged. Instead, he described it as a mutual, everyday commitment among peers.",
+          "Whether through mentoring, standing up for others, or simply making daily life easier for neighbors, he believes true community engagement requires showing up and creating positive change."
+        ]
+      },
+      {
+        "h": "Early Life and Upbringing",
+        "p": [
+          "Growing up in Chattanooga, Tennessee, during the Jim Crow era of the 1950s and early 1960s, Jackson was raised primarily by his maternal grandparents alongside his mother. His father lived elsewhere in Kansas City and passed away after battling alcoholism.",
+          "During his childhood, Jackson suffered from a severe stutter that led to severe bullying by classmates. To cope, he spent extensive time reading at the library and eventually worked with a speech therapist while playing musical instruments to control his breathing."
+        ]
+      },
+      {
+        "h": "Education and Path to Acting",
+        "p": [
+          "Initially enrolling at Morehouse College to study marine biology, Jackson eventually shifted his academic focus to drama after realizing his true interests lay in performance arts. He graduated in 1972 and relocated to New York City to hone his craft.",
+          "In New York, he became a regular performer at the Negro Ensemble Company and acted in various theatrical productions written by August Wilson before breaking into film and television."
+        ]
+      },
+      {
+        "h": "Breakthrough Roles and Career Rise",
+        "p": [
+          "Jackson gained widespread recognition through collaborations with director Spike Lee, appearing in projects such as 'School Daze', 'Do the Right Thing', and 'Mo' Better Blues'. His career reached new heights following his performance in the 1991 hit 'Jungle Fever'.",
+          "Over the decades, he has built a massive filmography spanning over 150 projects, including major roles in blockbuster franchises like 'Star Wars' and the Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "Recent and Upcoming Projects",
+        "p": [
+          "Demonstrating his ongoing versatility, Jackson recently portrayed the President of the United States in the film 'The Beast', which released on October 9, 2026.",
+          "He is also set to star as Russell Lee Washington Jr. in the upcoming 'Tulsa King' spinoff series titled 'Frisco King', scheduled to premiere on December 18, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Samuel L. Jackson recently shared a thoughtful perspective on community service and human responsibility during a podcast appearance, framing giving back as an essential duty for everyone. This philosophy reflects a long career in entertainment spanning more than 150 projects, from his early struggles with a speech impediment in Tennessee to his recent roles in major Hollywood productions."
+        ]
+      }
+    ],
+    "facts": [
+      "Samuel L. Jackson has worked in more than 150 films and projects.",
+      "He grew up in Chattanooga, Tennessee, during the 1950s and early 1960s.",
+      "He graduated from Morehouse College in 1972.",
+      "He starred in Spike Lee's film 'Jungle Fever', released in 1991.",
+      "He played the President of the United States in 'The Beast', released on October 9, 2026.",
+      "He is starring as Russell Lee Washington Jr. in the upcoming spinoff 'Frisco King', premiering on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Samuel L. Jackson",
+        "Paloma Faith",
+        "Edgar Montgomery",
+        "Pearl Montgomery",
+        "Elizabeth",
+        "Roy Henry Jackson",
+        "Bill Cosby",
+        "Spike Lee",
+        "August Wilson",
+        "Russell Lee Washington Jr."
+      ],
+      "titles": [
+        "Mad, Sad, and Bad with Paloma Faith",
+        "The Piano Lesson",
+        "Two Trains Running",
+        "The Cosby Show",
+        "School Daze",
+        "Do the Right Thing",
+        "Mo' Better Blues",
+        "Jungle Fever",
+        "Die Hard with a Vengeance",
+        "A Time to Kill",
+        "Jackie Brown",
+        "The Negotiator",
+        "Star Wars",
+        "The Beast",
+        "Tulsa King",
+        "Frisco King"
+      ]
+    },
+    "keywords": [
+      "Samuel L Jackson quote",
+      "Frisco King spinoff",
+      "The Beast film",
+      "Samuel L Jackson career"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136288981,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T18:00:00+05:30"
+  },
+  "1i75rr8": {
+    "id": "1i75rr8",
+    "type": "news",
+    "headline": "Shrek 5 trailer sparks fan division over major character redesigns",
+    "dek": "Audiences have reacted with mixed feelings after the first trailer for Shrek 5 revealed updated CGI models and altered appearances for classic fairytale characters.",
+    "body": [
+      {
+        "h": "The Long-Awaited Return",
+        "p": [
+          "Movie enthusiasts have finally received their first major look at the upcoming fifth installment in the iconic animated franchise, marking over a decade and a half since a mainline movie graced cinema screens. The beloved green ogre is scheduled to make his grand return to the big screen next summer, bringing back the celebrated original voice actors to reprise their iconic roles.",
+          "The newly released promotional footage has immediately captured widespread attention across social media platforms. Fans who grew up following the adventures from the very beginning quickly noticed that familiar faces from the fairytale kingdom are sporting noticeable physical revisions compared to their previous appearances."
+        ]
+      },
+      {
+        "h": "Spotting the Redesigns",
+        "p": [
+          "Among the most heavily discussed alterations are the updated character models for several secondary figures. The Three Little Pigs feature prominently in the visual discourse, exhibiting much heavier lower bodies and considerably smaller eyes than their original iterations.",
+          "Other staple characters have also undergone distinct cosmetic shifts. The promotional clip showcases a noticeably more hunched-back Big Bad Wolf alongside Pinocchio as they step out of an onion-shaped carriage, while the dragon companion appears far pinker with striking green eyes."
+        ]
+      },
+      {
+        "h": "Core Trio and Familiar Tropes",
+        "p": [
+          "Despite the fresh visual style, the central heroes maintain several of their defining characteristics. Shrek continues to wear his trademark rustic tunic and dark brown vest, though rendered through much sleeker and more polished modern computer graphics.",
+          "The teaser trailer also confirms that the signature humor and tone of the series remain intact. Donkey delivers his characteristic comedic quips and musical moments, while the preview itself even incorporates the classic anthem All Star by Smash Mouth to set a nostalgic mood."
+        ]
+      },
+      {
+        "h": "Evolution of Animation Technology",
+        "p": [
+          "The substantial visual differences stem from the vast technological advancements achieved in computer-generated imagery since the previous full-length installment premiered in the year 2010. When the studio originally introduced the groundbreaking ogre to audiences in 2001, the production relied on pioneering 3D animation techniques.",
+          "Over the subsequent decades, rendering capabilities and software tools have evolved dramatically. These technical upgrades allow artists to introduce refined colour palettes, altered eye shapes, and detailed textures that were simply unattainable during the production of the earlier chapters."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Divided Opinions",
+        "p": [
+          "The drastic makeover has naturally led to intense debate within the online community. While some viewers appreciate the modernized aesthetic and cleaner resolution, others express nostalgia for the original textures and proportions that defined their childhood memories.",
+          "Discussion forums and social media threads continue to buzz with comparisons between the classic designs and the new trailer footage. The polarizing reception highlights just how deeply attached audiences remain to the classic visual identity of the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The release of the new trailer for the upcoming film has ignited passionate discussions among audiences due to unexpected character redesigns. Fans noted altered appearances in several figures, highlighting the technological evolution in computer animation since the previous movie released in 2010."
+        ]
+      }
+    ],
+    "facts": [
+      "The trailer was published on November 29, 2026.",
+      "The last full-length Shrek film, Shrek Forever After, was released in 2010.",
+      "Original voice cast members include Mike Myers, Eddie Murphy, and Cameron Diaz.",
+      "The original movie featured Smash Mouth's All Star as its opening song."
+    ],
+    "entities": {
+      "people": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz"
+      ],
+      "titles": [
+        "Shrek",
+        "Shrek 5",
+        "Shrek Forever After",
+        "All Star"
+      ]
+    },
+    "keywords": [
+      "Shrek 5 trailer",
+      "Shrek 5 character redesigns",
+      "Mike Myers Eddie Murphy Cameron Diaz",
+      "Shrek 5 animation"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322410294-cbc0.jpg?quality=90&strip=all&w=646",
+        "caption": "Shrek 5 trailer sparks fan division over major character redesigns",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T13:52:21Z"
+  },
+  "1nqbz55": {
+    "id": "1nqbz55",
+    "type": "news",
+    "headline": "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+    "dek": "Rein Maychaelson's debut film picked up four top prizes at the JAFF Market closing ceremony in Yogyakarta, while the industry event successfully recorded millions in overall deals.",
+    "body": [
+      {
+        "h": "Primal Dominates JAFF Future Project Awards",
+        "p": [
+          "The Indonesian body horror feature \"Primal\" emerged as the standout winner at the JAFF Future Project awards, securing four separate honors during the closing ceremony. Held in Yogyakarta, Indonesia, the event marked the conclusion of three intensive days of industry business at the JAFF Market.",
+          "Among its wins, the project secured one of two prestigious Amar Bank grants, providing crucial early support for its upcoming production phases."
+        ]
+      },
+      {
+        "h": "Premise and Creative Team Behind the Feature",
+        "p": [
+          "Directed by Rein Maychaelson as his debut feature, \"Primal\" follows the harrowing story of a veterinarian whose abducted teenage daughter mysteriously returns home alive, yet entirely stripped of her vital organs.",
+          "The production is backed by a collaborative team of producers, including Edwin Nazir and Astrid Saerong representing Angka Fortuna Sinema, alongside Sam Chua Weishi of Potocol and Lee Dongha of RedPeter Films."
+        ]
+      },
+      {
+        "h": "Grants, Post-Production Support, and International Exposure",
+        "p": [
+          "In addition to its cash grant from headline sponsor Amar Bank, \"Primal\" secured a valuable spot at the HKIFF Industry Project Market scheduled for March 2027. This trip is fully covered by the MTN International Facilitation program, backed by Indonesia's national talent management scheme for arts and culture.",
+          "The project also expanded its technical capabilities through industry packages, claiming a 5.1 audio post-production package from Kantana Bespokelab as well as dedicated editing and color grading services from Prodigihouse Ecosystem."
+        ]
+      },
+      {
+        "h": "Financing Progress and Next Steps for the Creators",
+        "p": [
+          "Speaking about the milestone, producer Sam Chua expressed enthusiasm over the collaborative spirit driving the film forward and noted that the team aims to actively secure remaining financing to begin shooting next year.",
+          "With roughly twelve percent of the total budget currently secured, the team utilized the market meetings to map out their next funding phase while director Rein Maychaelson prepares to focus on writing."
+        ]
+      },
+      {
+        "h": "Additional Winners Across the Project Showcase",
+        "p": [
+          "Several other notable works received critical backing during the ceremony. Amar Bank additionally awarded \"Trinity,\" a drama directed by Boo Junfeng, while Amanda Iswan's supernatural dark comedy \"Gokill\" earned a special mention and color grading services from Prodigihouse.",
+          "Other recognized titles included Dhiwangkara Seta's debut feature \"Alpa (Absence),\" Yudhatama Fajar Nugroho's animated feature \"Pupus: The Orchid of Merapi,\" Ninndi Raras's island drama \"A Quiet Sunshine,\" and Timoteus Anggawan Kusno's fantasy project \"Orphaned Atlas.\""
+        ]
+      },
+      {
+        "h": "Market Statistics, Attendance, and Economic Impact",
+        "p": [
+          "The wider JAFF Market proved to be a bustling hub for regional cinema, drawing thousands of attendees, international exhibitors, accredited media representatives, and film students from across dozens of countries.",
+          "Market director Linda Gozali reported a significant overall economic impact for the gathering, noting that total deals closed or initiated over the multi-day event reached millions of dollars alongside thousands of scheduled professional meetings."
+        ]
+      },
+      {
+        "h": "Industry Transition and Sustainable Growth",
+        "p": [
+          "Addressing attendees, Linda Gozali emphasized the importance of navigating current socio-political and consumer shifts by focusing deeply on industry responsibility, sustainability, and ethical practices.",
+          "She urged creators and executives to embrace market turbulences as a catalyst for pushing Indonesian cinema toward greater heights of artistic quality rather than sheer volume alone."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Indonesian body horror project \"Primal\" won four major prizes at the JAFF Future Project awards during the closing ceremony of the JAFF Market in Yogyakarta. The event wrapped up a successful three-day industry gathering that generated millions in deals and highlighted emerging talent from across the region."
+        ]
+      }
+    ],
+    "facts": [
+      "The JAFF Future Project awards took place on November 30, 2026.",
+      "The JAFF Market wrapped three days of business that produced $2.4 million in deals.",
+      "Amar Bank gave IDR125 million ($7,000) apiece to \"Primal\" and \"Trinity.\"",
+      "The market's total economic impact was put at IDR119.8 billion ($6.7 million).",
+      "The market drew 4,401 unique visitors from 29 countries."
+    ],
+    "entities": {
+      "people": [
+        "Jenny S. Li",
+        "Domi Eka",
+        "Naman Ramachandran",
+        "Rein Maychaelson",
+        "Edwin Nazir",
+        "Astrid Saerong",
+        "Sam Chua Weishi",
+        "Lee Dongha",
+        "Boo Junfeng",
+        "Raymond Phathanavirangoon",
+        "Suryana Paramita",
+        "Jacob Wong",
+        "Kim Hyeok",
+        "Amanda Iswan",
+        "James Erlangga",
+        "Damar Ardi",
+        "Aufa Ariaputra",
+        "Dhiwangkara Seta",
+        "Eliza Cheisa",
+        "Yudhatama Fajar Nugroho",
+        "Faza Meonk",
+        "Dewi Novitasari",
+        "Ninndi Raras",
+        "Giovanni Rahmadeva",
+        "Timoteus Anggawan Kusno",
+        "Ifa Isfansyah",
+        "Agustiya Herdwiyanto",
+        "Linda Gozali"
+      ],
+      "titles": [
+        "Primal",
+        "Trinity",
+        "Gokill",
+        "Alpa (Absence)",
+        "Pupus: The Orchid of Merapi",
+        "A Quiet Sunshine",
+        "Orphaned Atlas"
+      ]
+    },
+    "keywords": [
+      "Primal film",
+      "JAFF Future Project awards",
+      "Rein Maychaelson Primal",
+      "JAFF Market 2026"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/JAFF-Market-winners.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 11:52:44 +0000"
+  },
+  "wlalt4": {
+    "id": "wlalt4",
+    "type": "news",
+    "headline": "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers",
+    "dek": "The Department of Personnel and Training has published the initial service allocation list for the UPSC Civil Services Examination 2025, assigning 851 candidates across 23 services.",
+    "body": [
+      {
+        "h": "Release of the Allocation List",
+        "p": [
+          "The Department of Personnel and Training has officially published the first service allocation list for the UPSC Civil Services Examination 2025. This comprehensive roster assigns 851 candidates to a total of 23 distinct administrative services.",
+          "Aspirants can access and verify their assigned services directly through the official CSE Plus portal maintained by the Department of Personnel and Training. The rollout marks a significant milestone following the conclusion of the rigorous examination cycle."
+        ]
+      },
+      {
+        "h": "Top Rankers Secure IAS Positions",
+        "p": [
+          "A notable highlight of this initial round is that every single one of the top 12 rank holders has been successfully allotted to the Indian Administrative Service. Leading the entire merit list is Anuj Agnihotri at All India Rank 1.",
+          "Following the topper closely are Rajeshwari Suve M, who secured All India Rank 2, and Akansh Dhull, who claimed All India Rank 3. Their elite placements secure their entry into the nation's premier administrative cadre."
+        ]
+      },
+      {
+        "h": "Placements for Other Top Ranks",
+        "p": [
+          "While the top dozen candidates secured the Indian Administrative Service, subsequent high-ranking aspirants have been distributed among other prestigious civil services. For instance, Ananya Sharma, holding All India Rank 13, has been designated for the Indian Foreign Service.",
+          "Further down the merit spectrum, Rahul Shekhar, who attained All India Rank 75, has been assigned to the Indian Police Service. Additional lists are anticipated to cover the remaining recommended candidates."
+        ]
+      },
+      {
+        "h": "Vacancy Breakdowns and Candidate Numbers",
+        "p": [
+          "The Union Public Service Commission had originally declared the final results for the examination earlier, recommending a total of 958 candidates for prospective government appointments. The current allocation document successfully covers 851 of those individuals, spanning ranks from the very top down to All India Rank 956.",
+          "Government vacancy reports for this specific examination cycle indicated a total of 1,087 openings. This figure encompassed 180 slots designated for the Indian Administrative Service, 150 for the Indian Police Service, and 55 for the Indian Foreign Service, with the remainder allocated to various Central Services Group A and Group B positions."
+        ]
+      },
+      {
+        "h": "How to Access Your Allocation Status",
+        "p": [
+          "Candidates seeking to view their official placement must navigate to the dedicated portal URL provided by the authorities. The released document is structured as a downloadable file detailing individual ranks, roll numbers, personal names, and respective service allotments.",
+          "Because this publication represents solely the first iteration, individuals who did not secure a service designation in this round are advised to monitor the portal for upcoming lists. Furthermore, specific cadre allocations for specialized services will be processed separately under newly revised policy guidelines."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Department of Personnel and Training released the first service allocation list for the UPSC Civil Services Examination 2025, assigning 851 candidates to 23 services. All top 12 rankers, led by Anuj Agnihotri at AIR 1, secured the Indian Administrative Service."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on 28 November 2026",
+      "Assigned 851 candidates to 23 services",
+      "Final result declared on 6 March 2026 recommending 958 candidates",
+      "Government reported 1,087 vacancies including 180 for IAS, 150 for IPS, and 55 for IFS",
+      "AIR 1 is Anuj Agnihotri, AIR 2 is Rajeshwari Suve M, and AIR 3 is Akansh Dhull",
+      "AIR 13 is Ananya Sharma and AIR 75 is Rahul Shekhar",
+      "Centre issued a revised cadre allocation policy on 23 January 2026"
+    ],
+    "entities": {
+      "people": [
+        "Anuj Agnihotri",
+        "Rajeshwari Suve M",
+        "Akansh Dhull",
+        "Ananya Sharma",
+        "Rahul Shekhar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "UPSC CSE 2025 service allocation list",
+      "Anuj Agnihotri IAS",
+      "UPSC Civil Services Examination 2025",
+      "DoPT CSE Plus portal"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/30/8189-1-96.jpg",
+        "caption": "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T13:52:21Z"
   }
 };

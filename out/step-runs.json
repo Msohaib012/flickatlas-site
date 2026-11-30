@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T13:51:51Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": {
-     "candidates": 279,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bhuvan Bam Booked Over Vulgar Joke & Obscene Act At Vadodra University",
-      "Pawan Singh Cut Ties With Family Amid Ongoing Divorce Battle With Jyoti: Jo Mujhe Paida Ki Meri Maa…",
-      "Ebenezer North America Box Office: Closes In On Corpse Bride’s Domestic Haul, Tim Burton-Johnny Depp’s Critically Acclaimed Animated Musical",
-      "Resident Evil China Box Office: Crosses $85 Million Mark, But Can It Hit Another Major Milestone Before Leaving Theaters?",
-      "Hail Mary Kerala Box Office: Kunchacko Boban and Suraj Venjaramoodu starrer jumps by 40 per cent on Saturday, grosses Rs 3.75 crore in 3 days",
-      "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-      "Gunmaaster G9 Box Office Collections: Emraan Hashmi and Genelia starrer records 33 per cent jump on Day 2, nets Rs 7 crore in two days",
-      "Yeh Prem Mol Liya Box Office: Ayushmann Khurrana and Sharvari starrer registers 35 per cent jump on Day 2, nets Rs 8 crore in two days",
-      "O.M Chapter 1 India Box Office: Dhanush, Mammootty &  Sai Pallavi starrer spikes by 50 per cent on 2nd Saturday, grosses Rs 80 crore in 9 days",
-      "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to Rs 1000 crore mark",
-      "Soundarya Rajinikanth welcomes Kavya Maran into the family",
-      "Quote of the day by Mike Love",
-      "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara varsity event",
-      "Mahesh Babu's son Gautam Ghattamaneni says most star-led films in TFI are lazily executed as he reviews Venkatesh Daggubati's Aadarsha Kutumbam",
-      "Chiranjeevi recalls being urged to drink and party: ‘I couldn’t do it as I am a Hanuman bhakt’",
-      "Karan Kundrra, Tejasswi Prakash on marriage plans, live-in relationship: ‘Process has begun’",
-      "Anupam Kher says he needs no house or bodyguards; recalls living with 14 people in a small room",
-      "Soundarya Rajinikanth drops unseen photo from Anirudh Ravichander wedding: ‘My heart is so full’",
-      "Manoj Bajpayee on why he keeps working despite wife Neha asking for more family time",
-      "‘Ramayana’s value can’t be measured by how many crores it earns’: Vivek Oberoi"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "268 stories, 0 duplicates removed, 11 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T14:51:09Z",
     "run_id": "46275040319",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "410 stories, 2 duplicates removed, 21 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T14:51:38Z",
-    "run_id": "46275040319",
+    "run_at": "2026-11-30T13:51:17Z",
+    "run_id": "46432510336",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 487,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-      "Vishal Chaturvedi Wins Best Debut Director At IFFI 2026 For Hanuman Ansh",
-      "UK Streamers Face Major New Three-Figure Fee Proposal Under Government Review",
-      "Robert Pattinson's Bruce Wayne Look From The Batman Part 2 Sparks Online Frenzy"
+      "article upsc cse 2025 service allocation list out anuj agnihotri gets ias all top 12 rankers allotted ias 3163497",
+      "article actor politician pawan singh severs ties with his family amid ongoing feud 3163399",
+      "article bhojpuri superstar pawan singh severs all ties with family except mother and elder brother 3163426",
+      "article florence pugh recalls the night her mother got high with snoop dogg at an oscars party 3163396",
+      "article javed akhtar admitted he was attracted to shabana azmi much before he told it to himself 3163398",
+      "article latest ott releases this week november 30 to december 6 2026 what to watch on netflix zee5 prime video 3163420",
+      "article usha mangeshkar receives inaugural dr bhupen hazarika national award from pm modi 3163450",
+      "article dialogue of the day from the pursuit of happyness dont let somebody tell you 3163414",
+      "article dmk sacks mano thangaraj after he questions mk stalins stand on delimitation bill 3163495",
+      "article fir against bhuvan bam over alleged obscene act at gujarat university comedy show 3163498",
+      "article dale steyn reacts to marco jansens ipl retirement calls it big loss for league huge gain for south africa 3163499",
+      "article india vs new zealand 2nd test rain threat looms over day 5 as india chase 418 in christchurch 3163496",
+      "video delimitation bill news pm modi s big push ahead of parliament showdown on delimitation congress 3224841",
+      "avengers doomsday joe russo teases a surprising history behind doctor dooms latverian witches",
+      "bhuvan bam faces fir over alleged obscene act during show at parul university heres what happened",
+      "monkey bar returns to kolkatas park street with a new space regional flavours and a fresh cocktail menu",
+      "pawan singhs emotional post amid divorce proceedings i have no relationship with my family",
+      "ramayana ott release namit malhotra reveals why the film wont arrive on streaming anytime soon",
+      "woman falls from balcony at harry styles melbourne concert more details inside",
+      "chuck schumer senate leader leave 1235665567"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 417,
+     "detail": "446 stories, 0 duplicates removed, 41 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T13:52:21Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+      "Shrek 5 trailer sparks fan division over major character redesigns",
+      "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+      "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T16:52:34Z",
-    "run_id": "46286247383",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T14:56:40Z",
-    "run_id": "46275040319",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T13:52:21Z",
+    "run_id": "46432510336",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 486,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2441,27 +2424,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T14:05:04Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "koqrn6",
+      "1qnhsq",
+      "1ckat13",
+      "olxn20"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:04:04Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": {
-     "candidates": 779,
-     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2875,19 +2862,27 @@
      "detail": "+0 new rows, 6 updated rows, 752 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:04:49Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 786,
+     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3124,32 +3119,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:56:39Z",
-    "run_id": "46275040319",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-      "Vishal Chaturvedi Wins Best Debut Director At IFFI 2026 For Hanuman Ansh",
-      "UK Streamers Face Major New Three-Figure Fee Proposal Under Government Review",
-      "Robert Pattinson's Bruce Wayne Look From The Batman Part 2 Sparks Online Frenzy"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3669,26 +3651,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:05:03Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shrek 5 trailer sparks fan division over major character redesigns",
+      "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+      "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers",
+      "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T13:51:54Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3955,19 +3943,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T13:51:21Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 4 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4278,31 +4273,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T13:52:16Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 6/6, tv_dramas 10/4, episodes 1/2, box_office 11/6, celebrities_events 10/5, upcoming_releases 7/4, ott_streaming 9/4, trailers 1/3, awards 3/2, music_ost 3/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to Rs 1000 crore mark",
-      "Shrek 5 Trailer Sparks Fan Outrage Over Character Redesigns and Animation Style",
-      "Comedian Bhuvan Bam Faces Police Case Over Alleged Obscene Conduct at Vadodara University Event",
-      "Prime Video Sci-Fi Comedy Upload Delivers Worldbuilding Masterclass Across 29 Episodes"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4798,26 +4781,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T13:52:20Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 417 still unprocessed; today by category: movies 6/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 12/5, upcoming_releases 7/4, ott_streaming 5/4, trailers 2/3, awards 1/2, music_ost 3/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+      "Shrek 5 trailer sparks fan division over major character redesigns",
+      "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+      "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T13:53:34Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5124,24 +5112,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T13:53:39Z",
+    "run_id": "46432510336",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 381,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5476,24 +5466,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 399,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5828,19 +5818,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6090,19 +6085,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6337,19 +6332,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6635,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6888,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7130,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7395,31 +7390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-28T15:53:15Z",
-    "run_id": "46161978763",
-    "status": "success",
-    "checked": {
-     "candidates": 627,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 613"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7930,19 +7913,31 @@
      "count": 11
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-30T13:52:43Z",
+    "run_id": "46432510336",
+    "status": "success",
+    "checked": {
+     "candidates": 640,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 627"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8182,19 +8177,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:04:37Z",
-    "run_id": "46269579524",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8424,8 +8419,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:05:19Z",
+    "run_id": "46432510336",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-30T12:55:04Z"
+ "updated_at": "2026-11-30T14:05:19Z"
 }

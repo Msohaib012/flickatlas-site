@@ -32,6 +32,121 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 17:53:32 +0200"
   },
+  "1i75rr8": {
+    "id": "1i75rr8",
+    "type": "news",
+    "headline": "Shrek 5 trailer sparks fan division over major character redesigns",
+    "dek": "Audiences have reacted with mixed feelings after the first trailer for Shrek 5 revealed updated CGI models and altered appearances for classic fairytale characters.",
+    "entities": {
+      "people": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz"
+      ],
+      "titles": [
+        "Shrek",
+        "Shrek 5",
+        "Shrek Forever After",
+        "All Star"
+      ]
+    },
+    "keywords": [
+      "Shrek 5 trailer",
+      "Shrek 5 character redesigns",
+      "Mike Myers Eddie Murphy Cameron Diaz",
+      "Shrek 5 animation"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322410294-cbc0.jpg?quality=90&strip=all&w=646",
+        "caption": "Shrek 5 trailer sparks fan division over major character redesigns",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T13:52:21Z"
+  },
+  "wlalt4": {
+    "id": "wlalt4",
+    "type": "news",
+    "headline": "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers",
+    "dek": "The Department of Personnel and Training has published the initial service allocation list for the UPSC Civil Services Examination 2025, assigning 851 candidates across 23 services.",
+    "entities": {
+      "people": [
+        "Anuj Agnihotri",
+        "Rajeshwari Suve M",
+        "Akansh Dhull",
+        "Ananya Sharma",
+        "Rahul Shekhar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "UPSC CSE 2025 service allocation list",
+      "Anuj Agnihotri IAS",
+      "UPSC Civil Services Examination 2025",
+      "DoPT CSE Plus portal"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/30/8189-1-96.jpg",
+        "caption": "UPSC CSE 2025 Service Allocation List Released With IAS For All Top 12 Rankers",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T13:52:21Z"
+  },
+  "d27q94": {
+    "id": "d27q94",
+    "type": "news",
+    "headline": "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+    "dek": "The acclaimed actor recently discussed his philosophy on giving back, community support, and creating positive global change.",
+    "entities": {
+      "people": [
+        "Samuel L. Jackson",
+        "Paloma Faith",
+        "Edgar Montgomery",
+        "Pearl Montgomery",
+        "Elizabeth",
+        "Roy Henry Jackson",
+        "Bill Cosby",
+        "Spike Lee",
+        "August Wilson",
+        "Russell Lee Washington Jr."
+      ],
+      "titles": [
+        "Mad, Sad, and Bad with Paloma Faith",
+        "The Piano Lesson",
+        "Two Trains Running",
+        "The Cosby Show",
+        "School Daze",
+        "Do the Right Thing",
+        "Mo' Better Blues",
+        "Jungle Fever",
+        "Die Hard with a Vengeance",
+        "A Time to Kill",
+        "Jackie Brown",
+        "The Negotiator",
+        "Star Wars",
+        "The Beast",
+        "Tulsa King",
+        "Frisco King"
+      ]
+    },
+    "keywords": [
+      "Samuel L Jackson quote",
+      "Frisco King spinoff",
+      "The Beast film",
+      "Samuel L Jackson career"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136288981,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Samuel L. Jackson Shares Deep Insights on Public Service and Human Responsibility",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T18:00:00+05:30"
+  },
   "16q3927": {
     "id": "16q3927",
     "type": "news",
@@ -107,6 +222,67 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 12:00:00 +0000"
+  },
+  "1nqbz55": {
+    "id": "1nqbz55",
+    "type": "news",
+    "headline": "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+    "dek": "Rein Maychaelson's debut film picked up four top prizes at the JAFF Market closing ceremony in Yogyakarta, while the industry event successfully recorded millions in overall deals.",
+    "entities": {
+      "people": [
+        "Jenny S. Li",
+        "Domi Eka",
+        "Naman Ramachandran",
+        "Rein Maychaelson",
+        "Edwin Nazir",
+        "Astrid Saerong",
+        "Sam Chua Weishi",
+        "Lee Dongha",
+        "Boo Junfeng",
+        "Raymond Phathanavirangoon",
+        "Suryana Paramita",
+        "Jacob Wong",
+        "Kim Hyeok",
+        "Amanda Iswan",
+        "James Erlangga",
+        "Damar Ardi",
+        "Aufa Ariaputra",
+        "Dhiwangkara Seta",
+        "Eliza Cheisa",
+        "Yudhatama Fajar Nugroho",
+        "Faza Meonk",
+        "Dewi Novitasari",
+        "Ninndi Raras",
+        "Giovanni Rahmadeva",
+        "Timoteus Anggawan Kusno",
+        "Ifa Isfansyah",
+        "Agustiya Herdwiyanto",
+        "Linda Gozali"
+      ],
+      "titles": [
+        "Primal",
+        "Trinity",
+        "Gokill",
+        "Alpa (Absence)",
+        "Pupus: The Orchid of Merapi",
+        "A Quiet Sunshine",
+        "Orphaned Atlas"
+      ]
+    },
+    "keywords": [
+      "Primal film",
+      "JAFF Future Project awards",
+      "Rein Maychaelson Primal",
+      "JAFF Market 2026"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/JAFF-Market-winners.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Indonesian Body Horror Feature 'Primal' Leads JAFF Future Project Winners",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 11:52:44 +0000"
   },
   "1qdiwl9": {
     "id": "1qdiwl9",
@@ -4659,132 +4835,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 29 Nov 2026 07:00:18 GMT"
   },
-  "17oztax": {
-    "id": "17oztax",
-    "type": "news",
-    "headline": "Oscar-Nominated War Thriller 'Blood Diamond' Leaving Netflix Soon",
-    "dek": "The acclaimed 2006 political action-thriller starring Leonardo DiCaprio and Djimon Hounsou is scheduled to depart Netflix in December 2026.",
-    "entities": {
-      "people": [
-        "Leonardo DiCaprio",
-        "Djimon Hounsou",
-        "Edward Zwick",
-        "David Harewood"
-      ],
-      "titles": [
-        "Blood Diamond"
-      ]
-    },
-    "keywords": [
-      "Blood Diamond",
-      "Leonardo DiCaprio Blood Diamond",
-      "Djimon Hounsou Blood Diamond",
-      "Blood Diamond Netflix departure"
-    ],
-    "images": [],
-    "published": "Sun, 29 Nov 2026 07:00:00 +0000"
-  },
-  "14iupiz": {
-    "id": "14iupiz",
-    "type": "news",
-    "headline": "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
-    "dek": "During the latest Weekend Ka Vaar episode of Bigg Boss 20, host Salman Khan severely reprimanded contestant ScoutOP for his comments regarding Love Gill, stating that his words ruined her reputation.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "ScoutOP",
-        "Love Gill",
-        "Kushal Tanwar",
-        "Gullu",
-        "Kashvi",
-        "Yung DSA",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss 20",
-      "Salman Khan ScoutOP",
-      "Love Gill Bigg Boss",
-      "ScoutOP Love Gill remarks"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/Salman_ScoutOP_Love_Gill_1795932317028_wAe3_1795932323058_f3fZ_facc88e7-b81c-4859-8f7b-b94e5361a031_CGzL.jpg",
-        "caption": "Salman Khan Scolds ScoutOP on Bigg Boss 20 Over Remarks About Love Gill",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 12:23:00 +0530"
-  },
-  "1csuad1": {
-    "id": "1csuad1",
-    "type": "news",
-    "headline": "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles",
-    "dek": "Senritsu Kanano of femme fatale, Akuma no Kiss, and ZOCX shared her personal history and details about her recent suicide attempt and hospitalization.",
-    "entities": {
-      "people": [
-        "Senritsu Kanano",
-        "Tonchiki Sakina",
-        "DJ Maru"
-      ],
-      "titles": [
-        "femme fatale",
-        "Akuma no Kiss",
-        "ZOCX",
-        "ZOC"
-      ]
-    },
-    "keywords": [
-      "Senritsu Kanano",
-      "ZOCX",
-      "femme fatale",
-      "Tonchiki Sakina"
-    ],
-    "images": [
-      {
-        "url": "https://image.koreaboo.com/2026/11/FEATURED-IMAGE-2026-11-29T002959.716.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798610400&amp;KeyName=kb&amp;Signature=qDK4uSZuMHFJWHZYq77jXR6LXQ0=",
-        "caption": "J-Pop Idol Senritsu Kanano Opens Up About Her Past and Recent Mental Health Struggles",
-        "source": "Koreaboo"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 06:30:56 +0000"
-  },
-  "z5yrd6": {
-    "id": "z5yrd6",
-    "type": "news",
-    "headline": "Fool In Love Episode 16 Release Timings and Streaming Details",
-    "dek": "Everything you need to know about the release date, timings, platforms, and spoilers for Fool In Love Episode 16.",
-    "entities": {
-      "people": [
-        "Bank Artit",
-        "Copter Nuntapong",
-        "Ing",
-        "Yok",
-        "Itt"
-      ],
-      "titles": [
-        "Fool In Love",
-        "Fool In Love First Fall"
-      ]
-    },
-    "keywords": [
-      "Fool In Love Episode 16",
-      "Bank Artit Copter Nuntapong",
-      "Fool In Love Thai BL",
-      "Fool In Love iQIYI release time"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/feature-2026-11-27t133309-395-93011795766888.jpg",
-        "caption": "Fool In Love Episode 16 Release Timings and Streaming Details",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 12:00:14 +0530"
-  },
   "1ckat13": {
     "id": "1ckat13",
     "type": "news",
@@ -4983,34 +5033,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-28T15:00:31Z"
-  },
-  "14hrdpx": {
-    "id": "14hrdpx",
-    "type": "news",
-    "headline": "BRS Extends Support to Centre's Revised Delimitation Bill",
-    "dek": "The Bharat Rashtra Samithi has announced its backing for the Centre's revised delimitation proposal, which is projected to increase Telangana's Lok Sabha seats.",
-    "entities": {
-      "people": [
-        "Subhrajit Roy",
-        "Sharad Pawar",
-        "KT Rama Rao"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Delimitation Bill",
-      "BRS Telangana Lok Sabha seats",
-      "KT Rama Rao Delimitation Bill",
-      "Centre Delimitation proposal"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/28/7984-1280-x-720-3.jpg",
-        "caption": "BRS Extends Support to Centre's Revised Delimitation Bill",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-11-28T11:51:51Z"
   },
   "u0kvup": {
     "id": "u0kvup",
@@ -5213,6 +5235,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-26T15:00:30Z"
+  },
+  "olxn20": {
+    "id": "olxn20",
+    "type": "news",
+    "headline": "South Park Takes on Grand Theft Auto VI, Artificial Intelligence, and Foreign Espionage",
+    "dek": "The latest episode of the hit animated comedy lampoons the massive video game release, local power grid failures, and ongoing international espionage concerns.",
+    "entities": {
+      "people": [
+        "Mayor McDaniels",
+        "Officer Johnson",
+        "Sean Duffy",
+        "Darryl Weathers",
+        "Jensen Huang",
+        "Mr. Kim",
+        "Kenny"
+      ],
+      "titles": [
+        "South Park",
+        "Grand Theft Auto VI"
+      ]
+    },
+    "keywords": [
+      "South Park Grand Theft Auto VI",
+      "South Park Nov. 25 episode",
+      "Grand Theft Auto VI mania South Park",
+      "Weenietown AI Factory South Park"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/south-park-nov-25-episode.jpg",
+        "caption": "South Park Takes on Grand Theft Auto VI, Artificial Intelligence, and Foreign Espionage",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Thu, 26 Nov 2026 06:37:13 +0000"
   },
   "1ihedvj": {
     "id": "1ihedvj",
