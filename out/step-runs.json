@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T14:51:09Z",
-    "run_id": "46275040319",
-    "status": "success",
-    "checked": {
-     "candidates": 265,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Pawan Singh Cut Ties With Family Amid Ongoing Divorce Battle With Jyoti: Jo Mujhe Paida Ki Meri Maa…",
-      "Ebenezer North America Box Office: Closes In On Corpse Bride’s Domestic Haul, Tim Burton-Johnny Depp’s Critically Acclaimed Animated Musical",
-      "Resident Evil China Box Office: Crosses $85 Million Mark, But Can It Hit Another Major Milestone Before Leaving Theaters?",
-      "Hail Mary Kerala Box Office: Kunchacko Boban and Suraj Venjaramoodu starrer jumps by 40 per cent on Saturday, grosses Rs 3.75 crore in 3 days",
-      "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-      "Gunmaaster G9 Box Office Collections: Emraan Hashmi and Genelia starrer records 33 per cent jump on Day 2, nets Rs 7 crore in two days",
-      "Yeh Prem Mol Liya Box Office: Ayushmann Khurrana and Sharvari starrer registers 35 per cent jump on Day 2, nets Rs 8 crore in two days",
-      "O.M Chapter 1 India Box Office: Dhanush, Mammootty &  Sai Pallavi starrer spikes by 50 per cent on 2nd Saturday, grosses Rs 80 crore in 9 days",
-      "Soundarya Rajinikanth welcomes Kavya Maran into the family",
-      "Quote of the day by Mike Love",
-      "Mahesh Babu's son Gautam Ghattamaneni says most star-led films in TFI are lazily executed as he reviews Venkatesh Daggubati's Aadarsha Kutumbam",
-      "Chiranjeevi recalls being urged to drink and party: ‘I couldn’t do it as I am a Hanuman bhakt’",
-      "Karan Kundrra, Tejasswi Prakash on marriage plans, live-in relationship: ‘Process has begun’",
-      "Anupam Kher says he needs no house or bodyguards; recalls living with 14 people in a small room",
-      "Soundarya Rajinikanth drops unseen photo from Anirudh Ravichander wedding: ‘My heart is so full’",
-      "Manoj Bajpayee on why he keeps working despite wife Neha asking for more family time",
-      "‘Ramayana’s value can’t be measured by how many crores it earns’: Vivek Oberoi",
-      "Pushpa director pays Rs 1 lakh to Allu Aravind after losing Aakasamlo Oka Tara challenge",
-      "See Hailee Steinfeld Try Not To Look Panicked When Asked About Doomsday Just Before Casting Reveal",
-      "HBO Max Officially Removes Sam Raimi’s Genre-Defining Horror Sequel in 2 Days"
-     ],
-     "updated": [],
-     "count": 260,
-     "detail": "265 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T15:51:38Z",
     "run_id": "46280653444",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "446 stories, 0 duplicates removed, 41 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T15:52:44Z",
-    "run_id": "46280653444",
+    "run_at": "2026-11-30T14:17:04Z",
+    "run_id": "46436960919",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 384,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "YouTuber Bhuvan Bam faces FIR over alleged obscene act at Gujarat university event",
-      "Disney+ And Hulu Schedule Highlights Upcoming Releases For Early December 2026",
-      "Vivek Oberoi Values Children's Reactions Above Ramayana's Massive Box Office Earnings",
-      "Akshara Singh Defends Co-Star Shraddha Kapoor Over Chhath Puja Controversy in Patna"
+      "Bombay High Court declines Ajay Devgn's request for urgent hearing in pan masala ad case; next hearing on December 22",
+      "Highest-Grossing Hollywood Films At The Worldwide Box Office",
+      "Eetha: Shraddha Kapoor’s First Pune Show Sells Out In Just 30 Minutes Amid Growing Buzz",
+      "You Can See Everything North America Box Office: Beats Marty Supreme To Become The 2nd Highest-Grossing A24 Film Ever!",
+      "Godzilla Minus Zero North America Box Office: Beats Godzilla Minus One To Become The Highest-Grossing Japanese Live-Action Release Ever",
+      "Ebenezer Worldwide Box Office: Crosses $100M, Becomes Johnny Depp’s First Film To Achieve The Feat Since 2018",
+      "Sooraj Barjatya showers praise on 'Dhurandhar': 'One of the most perfectly made films'",
+      "Pawan Kalyan takes 126-day Shanmukha Deeksha; tonsures head at Tiruttani temple",
+      "Exclusive| Deepak Qazir Kejriwal on CINTAA row: Deepak Parashar fell on the floor, wish he had done such a performance in films, would help his career",
+      "Exclusive| Saif Ali Khan: We didn’t have any copyright issues in the 90s because no one cared",
+      "Pakistan asks Netflix to suspend Indian shows in the country in retaliation to Jo Bachay Hain Sang Samait Lo ban in India",
+      "Arya gives witty reply to awkward question about doing push-ups with Hello Kadhal co-star Nikhila Vimal on his back",
+      "Yuvraj Singh and Hazel Keech mark 10 years of marriage with a romantic getaway, share family photos",
+      "It's her life: Dulquer Salmaan says husbands, fathers can't dictate women's choices",
+      "It worked for me: Sharvari on Alpha's underperformance at box office",
+      "Shraddha Kapoor’s Eetha Creates Buzz In Pune; First Show Sells Out In 30 Minutes",
+      "The Percy Jackson Cast Has Thoughts On Percy Or Thalia Being Stronger Demigods (But Fans Don’t Agree)",
+      "I’m A Roller Coaster Enthusiast. There’s A Bunch Of Exciting Stuff Coming This Year (Again)",
+      "I’ve Wondered If The Avengers Will Notice Doctor Doom Looks Like Tony Stark. Someone Asked The Russos",
+      "CBS’ ‘Fire Country’ Officially Sets Up Bode’s Hardest Decision Yet"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 354,
+     "detail": "359 stories, 1 duplicates removed, 25 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:17:48Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+      "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+      "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+      "Woman Falls From Balcony at Harry Styles Concert in Melbourne"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T17:57:22Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,30 +1891,27 @@
      "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T14:17:49Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": {
+     "candidates": 486,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 480, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T15:58:05Z",
-    "run_id": "46280653444",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1evl0v4",
-      "3r1ugr",
-      "1w81ynl"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2446,27 +2425,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:56:38Z",
-    "run_id": "46275040319",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T14:22:53Z",
+    "run_id": "46436960919",
     "status": "success",
     "checked": {
-     "candidates": 779,
-     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2880,19 +2858,27 @@
      "detail": "+0 new rows, 5 updated rows, 753 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:22:51Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": {
+     "candidates": 786,
+     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3129,34 +3115,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T15:58:04Z",
-    "run_id": "46280653444",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "YouTuber Bhuvan Bam faces FIR over alleged obscene act at Gujarat university event",
-      "Disney+ And Hulu Schedule Highlights Upcoming Releases For Early December 2026",
-      "Akshara Singh Defends Co-Star Shraddha Kapoor Over Chhath Puja Controversy in Patna",
-      "Vivek Oberoi Values Children's Reactions Above Ramayana's Massive Box Office Earnings",
-      "Mera Ghar Episode 13 — Watch Online on ARY Digital",
-      "Khushi Episode 78 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3674,19 +3645,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:22:52Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+      "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+      "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+      "Woman Falls From Balcony at Harry Styles Concert in Melbourne"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3960,19 +3944,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4283,31 +4267,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:51:37Z",
-    "run_id": "46275040319",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 260 still unprocessed; today by category: movies 6/6, tv_dramas 10/4, episodes 1/2, box_office 12/6, celebrities_events 10/5, upcoming_releases 7/4, ott_streaming 10/4, trailers 1/3, awards 4/2, music_ost 3/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Kerala Box Office: Ranbir Kapoor and Yash starrer records good jump on 4th Saturday, nears Rs 80 crore mark",
-      "Vishal Chaturvedi Wins Best Debut Director At IFFI 2026 For Hanuman Ansh",
-      "UK Streamers Face Major New Three-Figure Fee Proposal Under Government Review",
-      "Robert Pattinson's Bruce Wayne Look From The Batman Part 2 Sparks Online Frenzy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4803,19 +4775,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:17:48Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 354 still unprocessed; today by category: movies 6/6, tv_dramas 9/4, episodes 0/2, box_office 8/6, celebrities_events 13/5, upcoming_releases 7/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 3/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+      "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+      "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+      "Woman Falls From Balcony at Harry Styles Concert in Melbourne"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5129,24 +5113,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 376,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5481,24 +5460,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 450,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5833,19 +5812,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6095,19 +6079,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6342,19 +6326,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6640,19 +6624,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6893,19 +6877,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7135,19 +7119,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7396,6 +7380,16 @@
     "category": "Trending News",
     "run_at": "2026-11-30T14:05:19Z",
     "run_id": "46432510336",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7941,16 +7935,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-29T15:58:15Z",
     "run_id": "46280653444",
     "status": "skipped",
@@ -8187,19 +8171,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T14:56:49Z",
-    "run_id": "46275040319",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8429,8 +8413,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T14:23:02Z",
+    "run_id": "46436960919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-30T14:05:19Z"
+ "updated_at": "2026-11-30T14:23:02Z"
 }

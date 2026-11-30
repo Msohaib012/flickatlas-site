@@ -32,6 +32,192 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 17:53:32 +0200"
   },
+  "3rx7jp": {
+    "id": "3rx7jp",
+    "type": "news",
+    "headline": "Woman Falls From Balcony at Harry Styles Concert in Melbourne",
+    "dek": "An accident at Marvel Stadium left a concertgoer injured after falling from a balcony following Harry Styles' performance in Melbourne.",
+    "entities": {
+      "people": [
+        "Harry Styles",
+        "Bianca Vicino",
+        "Jaymie Vicino",
+        "Adele Dyson",
+        "Mahi Pillai"
+      ],
+      "titles": [
+        "Together, Together tour"
+      ]
+    },
+    "keywords": [
+      "Harry Styles Melbourne concert",
+      "Marvel Stadium balcony fall",
+      "Harry Styles Australia tour",
+      "Together Together tour"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/11/30132507/Miss-Malini-Wordpress-Images-2026-11-30T132423.294.jpg",
+        "caption": "Woman Falls From Balcony at Harry Styles Concert in Melbourne",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-11-30T14:17:48Z"
+  },
+  "14i682c": {
+    "id": "14i682c",
+    "type": "news",
+    "headline": "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+    "dek": "The Academy has overhauled long-standing regulations for the international race, abandoning the strict one-country-one-film policy and shifting the focus from nations to the films themselves.",
+    "entities": {
+      "people": [
+        "Bruce Davis",
+        "Joachim Trier",
+        "David Fincher",
+        "Leonardo DiCaprio",
+        "Rick Dalton",
+        "Cliff Booth",
+        "Kartik Aaryan"
+      ],
+      "titles": [
+        "The Lunchbox",
+        "RRR",
+        "All That Breathes",
+        "Midday Meal",
+        "Shame and Money",
+        "To Hold a Mountain",
+        "Yellow Letters",
+        "Anatomy of a Fall",
+        "Happening",
+        "Titane",
+        "The Taste of Things",
+        "Dahomey",
+        "Alcarràs",
+        "Yuni",
+        "Bad Luck Banging or Loony Porn",
+        "Flee",
+        "It Was Just an Accident",
+        "Anora",
+        "Sentimental Value",
+        "Cliff Booth",
+        "Operation Sindoor"
+      ]
+    },
+    "keywords": [
+      "Oscars international feature rules",
+      "Best International Feature Film category",
+      "Anatomy of a Fall Oscars",
+      "Bruce Davis Academy Awards"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/Anatomy-of-a-Fall-Oscar-winners.jpg",
+        "caption": "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 14:13:33 +0000"
+  },
+  "1rezwch": {
+    "id": "1rezwch",
+    "type": "news",
+    "headline": "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+    "dek": "As the beloved medical comedy celebrates its milestone 200th episode on ABC, lead actors Zach Braff and Sarah Chalke discuss the revival, returning fan-favorite guest stars, and a touching tribute to the late Sam Lloyd.",
+    "entities": {
+      "people": [
+        "Zach Braff",
+        "Sarah Chalke",
+        "Michael Schneider",
+        "Jenn Kuzmyk",
+        "Macy Gray",
+        "Angga Dwimas Sasongko",
+        "Zou Jing",
+        "Bill Lawrence",
+        "Aseem Batra",
+        "Donald Faison",
+        "John C. McGinley",
+        "Judy Reyes",
+        "Robert Maschio",
+        "Vanessa Bayer",
+        "David Gridley",
+        "Jacob Dudman",
+        "John Higgins",
+        "Ava Bunn",
+        "Michael Spiller",
+        "Randall Winston",
+        "Michael James Scott",
+        "Amanda Morrow",
+        "Stephanie Koenig",
+        "Layla Mohammadi",
+        "Mike Livanos",
+        "Sam Lloyd",
+        "Rubaiyat Hossain",
+        "Hunter Schafer",
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Ariana Grande",
+        "Greg Vrotsos",
+        "Andy Garcia",
+        "Leonardo DiCaprio",
+        "Denis Villeneuve",
+        "Mike Love",
+        "David",
+        "Princess Kate",
+        "Cate Blanchett",
+        "Olivia Colman",
+        "Kate Winslet",
+        "Trish Summerville",
+        "Lauren Hutton",
+        "Elizabeth Debicki",
+        "Monica Bellucci",
+        "Mel Gibson",
+        "Sam Heughan",
+        "Andrew Wallenstein",
+        "David Ellison",
+        "Ben Affleck",
+        "Pete Davidson"
+      ],
+      "titles": [
+        "Scrubs",
+        "Dancing With the Stars",
+        "Jumbo",
+        "A Girl Unknown",
+        "Seinfeld",
+        "Friends",
+        "My Worthless Peon",
+        "The Difficult Bride",
+        "Hazara Town",
+        "Blade Runner 2099",
+        "12 12 12",
+        "Focker-in-Law",
+        "Situations",
+        "The Godfather Part III",
+        "The Godfather Part IV",
+        "Dune 3",
+        "Dune Messiah",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Heal",
+        "Hunger Games: Sunrise on the Reaping",
+        "Hexed",
+        "Lord of the Rings: The Hunt for Gollum",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Scrubs 200th episode",
+      "Zach Braff Scrubs revival",
+      "Sarah Chalke Scrubs cameo",
+      "Scrubs My Worthless Peon"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/183910_0418.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 14:00:00 +0000"
+  },
   "1i75rr8": {
     "id": "1i75rr8",
     "type": "news",
@@ -94,6 +280,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T13:52:21Z"
+  },
+  "1aue65c": {
+    "id": "1aue65c",
+    "type": "news",
+    "headline": "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+    "dek": "A comprehensive look at the top-earning Hollywood motion pictures of all time, featuring billion-dollar blockbusters that have shattered box-office records worldwide.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Endgame",
+        "Avatar",
+        "Spider-Man: Brand New Day",
+        "Avatar: The Way Of Water",
+        "Titanic",
+        "Star Wars: Episode VII - The Force Awakens",
+        "Avengers: Infinity War",
+        "Spider-Man: No Way Home",
+        "Zootopia 2",
+        "The Odyssey"
+      ]
+    },
+    "keywords": [
+      "Avengers Endgame box office",
+      "Avatar worldwide collection",
+      "highest grossing Hollywood films",
+      "all time box office grossers"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:40:18 +0000"
   },
   "d27q94": {
     "id": "d27q94",
@@ -4688,152 +4909,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-29T01:00:03-08:00"
-  },
-  "xi53af": {
-    "id": "xi53af",
-    "type": "news",
-    "headline": "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to Rs 1000 crore mark",
-    "dek": "Ranbir Kapoor and Sai Pallavi starrer maintained a strong hold at the box office. The movie is on the track to Rs. 1000 crore nett mark in India.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Nitesh Tiwari"
-      ],
-      "titles": [
-        "Ramayana: Part One",
-        "Dhurandhar 2"
-      ]
-    },
-    "keywords": [
-      "Ramayana Part One",
-      "Ranbir Kapoor Ramayana box office",
-      "Ramayana collection 1000 crore",
-      "Nitesh Tiwari film"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-11/1013390239_ramayana-_10_.webp",
-        "caption": "Ramayana Part One Box Office Collections: Ranbir Kapoor starrer registers 75 per cent spike on 4th Saturday, on track to",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 13:20:58 +0530"
-  },
-  "13oyd48": {
-    "id": "13oyd48",
-    "type": "news",
-    "headline": "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya",
-    "dek": "The original cinematic Prem, Salman Khan, took to social media to extend his warm regards and congratulations to director Sooraj Barjatya for his new theatrical release, Yeh Prem Mol Liya.",
-    "entities": {
-      "people": [
-        "Sooraj Barjatya",
-        "Salman Khan",
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Bhagyashree",
-        "Madhuri Dixit",
-        "Sonam Kapoor",
-        "Shahid Kapoor",
-        "Chitrangda Singh",
-        "Vamshi Paidipally",
-        "Nayanthara"
-      ],
-      "titles": [
-        "Yeh Prem Mol Liya",
-        "Maine Pyar Kiya",
-        "Hum Aapke Hain Koun..!",
-        "Hum Saath-Saath Hain",
-        "Prem Ratan Dhan Payo",
-        "Vivah",
-        "Maatrubhumi: May War Rest in Peace"
-      ]
-    },
-    "keywords": [
-      "Yeh Prem Mol Liya",
-      "Salman Khan Sooraj Barjatya",
-      "Ayushmann Khurrana Sharvari",
-      "Maatrubhumi May War Rest in Peace"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/nov/salman-khan-yeh-prem-mol-liya1795936955.jpg",
-        "caption": "Salman Khan Cheers For Ayushmann Khurrana And Sharvari In Sooraj Barjatya's Yeh Prem Mol Liya",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-11-29T13:10:29+05:30"
-  },
-  "o2d6zw": {
-    "id": "o2d6zw",
-    "type": "news",
-    "headline": "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months",
-    "dek": "Oscar-winning composer AR Rahman shares that the producer of Rockstar held back his payment for eight months because he disliked the music, yet Rahman continued funding the musicians and travel expenses out of his own pocket.",
-    "entities": {
-      "people": [
-        "AR Rahman",
-        "Srijita Sen",
-        "Imtiaz Ali",
-        "Irshad Kamil",
-        "Yami Gautam",
-        "Aditya Dhar"
-      ],
-      "titles": [
-        "Rockstar",
-        "Highway",
-        "Tamasha",
-        "Amar Singh Chamkila",
-        "Main Vaapas Aaunga",
-        "Ramayana"
-      ]
-    },
-    "keywords": [
-      "AR Rahman Rockstar",
-      "Imtiaz Ali Rockstar",
-      "AR Rahman payment withheld",
-      "Dehradun Literature Festival AR Rahman"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/nov/rockstar1795937301.jpg",
-        "caption": "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-11-29T13:04:58+05:30"
-  },
-  "esx59": {
-    "id": "esx59",
-    "type": "news",
-    "headline": "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
-    "dek": "A new line of posable action figures inspired by The Legend of Zelda: Tears of the Kingdom is slated to ship in mid-2027.",
-    "entities": {
-      "people": [
-        "Tom Wilson"
-      ],
-      "titles": [
-        "The Legend of Zelda: Heroes of Hyrule",
-        "The Legend of Zelda",
-        "Ocarina of Time",
-        "Majora's Mask",
-        "Tears of the Kingdom"
-      ]
-    },
-    "keywords": [
-      "Heroes of Hyrule",
-      "The Legend of Zelda Tears of the Kingdom",
-      "Hasbro Nintendo Zelda figures",
-      "Link Zelda Ganondorf action figures 2027"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/link-aiming-his-bow-while-jumping-in-the-legend-of-zelda_-tears-of-the-kingdom.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Hasbro And Nintendo Announce Heroes Of Hyrule Collectibles Line For 2027",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 07:00:18 GMT"
   },
   "1ckat13": {
     "id": "1ckat13",

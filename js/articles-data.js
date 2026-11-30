@@ -294154,5 +294154,455 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T13:52:21Z"
+  },
+  "1aue65c": {
+    "id": "1aue65c",
+    "type": "news",
+    "headline": "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+    "dek": "A comprehensive look at the top-earning Hollywood motion pictures of all time, featuring billion-dollar blockbusters that have shattered box-office records worldwide.",
+    "body": [
+      {
+        "h": "The Pinnacle of Global Box Office Success",
+        "p": [
+          "The worldwide cinematic landscape is constantly shifting, but a select group of legendary motion pictures has managed to dominate financial charts for years. These massive global hits have captured the imaginations of audiences globally, resulting in historic financial milestones.",
+          "Tracking the lifetime earnings of these cinematic giants reveals the sheer scale of modern moviegoing culture, where top titles consistently break financial ceilings across international territories."
+        ]
+      },
+      {
+        "h": "Marvel Cinematic Universe Claims the Crown",
+        "p": [
+          "At the very top of the all-time earnings chart sits the superhero epic Avengers: Endgame, which leads the global rankings with an astounding total collection of $2.94 billion.",
+          "Close behind is James Cameron's visionary science fiction masterpiece Avatar, holding the second position firmly with a lifetime gross of $2.92 billion globally."
+        ]
+      },
+      {
+        "h": "Spider-Man and Avatar Sequels Dominate the Charts",
+        "p": [
+          "The competitive top ten features multiple entries from major franchise continuations. Spider-Man: Brand New Day captures the third spot with an impressive $2.52 billion earned worldwide.",
+          "Meanwhile, the long-awaited underwater follow-up Avatar: The Way Of Water continues James Cameron's box-office dominance by securing the fourth position with a massive haul of $2.33 billion."
+        ]
+      },
+      {
+        "h": "Timeless Classics and Romantic Epics",
+        "p": [
+          "James Cameron's historic romantic drama Titanic remains a formidable force in global cinema, comfortably sitting in fifth place with worldwide collections reaching $2.26 billion.",
+          "These enduring figures highlight how certain cinematic releases retain their appeal across generations, drawing massive crowds long after their initial theatrical debuts."
+        ]
+      },
+      {
+        "h": "Sci-Fi Sagas and Superhero Battles Continue",
+        "p": [
+          "The latter half of the upper tier showcases massive fan-favorite franchises. Star Wars: Episode VII - The Force Awakens holds the sixth position with a worldwide gross of $2.07 billion.",
+          "It is closely followed by another monumental Marvel crossover event, Avengers: Infinity War, which secured seventh place on the charts by pulling in $2.05 billion globally."
+        ]
+      },
+      {
+        "h": "Closing Out the Global Top Ten",
+        "p": [
+          "Rounding out the remaining positions on the prestigious list are several notable high-earning titles. Spider-Man: No Way Home achieved $1.92 billion to land in the eighth position.",
+          "Animated success Zootopia 2 captured ninth place with $1.87 billion, while The Odyssey completed the top ten rankings with a lifetime worldwide total of $1.81 billion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A recent update tracking the all-time highest-grossing Hollywood films at the worldwide box office highlights major blockbusters led by Avengers: Endgame and Avatar. These estimated earnings figures, updated as of late November 2026, showcase the enduring financial impact of major cinematic franchises."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Endgame earned $2.94 billion to rank first.",
+      "Avatar collected $2.92 billion to hold the second position.",
+      "Spider-Man: Brand New Day brought in $2.52 billion for third place.",
+      "Avatar: The Way Of Water grossed $2.33 billion to take fourth place.",
+      "Titanic earned $2.26 billion securing the fifth position.",
+      "Star Wars: Episode VII - The Force Awakens reached $2.07 billion in sixth place.",
+      "Avengers: Infinity War collected $2.05 billion for seventh place.",
+      "Spider-Man: No Way Home made $1.92 billion securing eighth place.",
+      "Zootopia 2 earned $1.87 billion to take ninth place.",
+      "The Odyssey finished tenth with $1.81 billion."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Endgame",
+        "Avatar",
+        "Spider-Man: Brand New Day",
+        "Avatar: The Way Of Water",
+        "Titanic",
+        "Star Wars: Episode VII - The Force Awakens",
+        "Avengers: Infinity War",
+        "Spider-Man: No Way Home",
+        "Zootopia 2",
+        "The Odyssey"
+      ]
+    },
+    "keywords": [
+      "Avengers Endgame box office",
+      "Avatar worldwide collection",
+      "highest grossing Hollywood films",
+      "all time box office grossers"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Exploring the All-Time Highest-Grossing Hollywood Films at the Global Box Office",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:40:18 +0000"
+  },
+  "14i682c": {
+    "id": "14i682c",
+    "type": "news",
+    "headline": "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+    "dek": "The Academy has overhauled long-standing regulations for the international race, abandoning the strict one-country-one-film policy and shifting the focus from nations to the films themselves.",
+    "body": [
+      {
+        "h": "The End of the One-Country One-Film Mandate",
+        "p": [
+          "For many years, the Academy Awards maintained a straightforward yet heavily debated guideline for the international feature race: each nation could submit only one specific movie for consideration. Former AMPAS executive director Bruce Davis famously compared this setup to the World Cup, where entire athletic leagues must funnel their talent into a single national roster.",
+          "Critics frequently argued that this rigid system resulted in glaring omissions. Remarkable works were often sidelined because local selection committees opted for safer titles that projected a specific cultural image rather than honoring the strongest cinematic achievements available."
+        ]
+      },
+      {
+        "h": "A New Pathway Through Major Film Festivals",
+        "p": [
+          "This year brings a historic departure from the traditional process as the Academy implements a more inclusive rule. Winners of top jury prizes at premier global cinema showcases now qualify directly for the Best International Feature Film category.",
+          "This update applies to festivals such as Berlin, Cannes, Venice, Toronto, Busan, and Sundance. Consequently, several projects entered the running independently of their home country selection committees, allowing countries like India and Iran to secure multiple entries for the first time."
+        ]
+      },
+      {
+        "h": "Global Productions and Complex Origins",
+        "p": [
+          "The inclusion criteria have also accommodated increasingly borderless filmmaking. Certain qualifying features involve so many international production partners that identifying a single point of origin becomes a complex task.",
+          "For instance, titles like Shame and Money and Yellow Letters operate across multiple nations, taking place in Kosovo and Turkey respectively, showcasing how modern financing transcends strict geographic borders."
+        ]
+      },
+      {
+        "h": "Historical Impact on Notable French Cinema",
+        "p": [
+          "A retrospective look at previous years demonstrates how these updated regulations might have altered past races. Between 2021 and 2025, acclaimed titles such as the Palme d’Or winner Anatomy of a Fall would likely have secured a nomination.",
+          "Under older guidelines, exceptional French contenders occasionally fell victim to intense internal competition. France notably bypassed Anatomy of a Fall in favor of The Taste of Things, while also selecting Titane over Happening in earlier cycles."
+        ]
+      },
+      {
+        "h": "A Symbolic Shift in Winner Recognition",
+        "p": [
+          "Beyond festival qualifications, the most profound modification might be entirely symbolic. Historically, the submitting country was officially recorded as the winner or nominee of the category, even though directors received personalized statuettes.",
+          "Moving forward, nations will no longer accumulate official victories or nominations in this category. The distinction will belong directly to the films themselves, marking the conclusion of an era where countries like Italy and France claimed institutional glory."
+        ]
+      },
+      {
+        "h": "Legacy of Country-Based Competition",
+        "p": [
+          "The transition from national prestige to a film-centric focus upends decades of historical statistics. Italy previously held the record for the most all-time wins in the category at eleven, while France boasted the highest total number of nominations at forty.",
+          "With countries stripped of official winner status, future milestones will celebrate individual motion pictures rather than national film industries, fundamentally transforming how historical achievements are cataloged."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Academy has overhauled the Oscars international feature category by abandoning the strict one-country-one-film rule and allowing top festival winners to qualify directly. Additionally, the organization has ended the tradition of crediting countries as official winners and nominees, shifting all future recognition entirely to the films themselves."
+        ]
+      }
+    ],
+    "facts": [
+      "There are a record 104 entries in the international category.",
+      "The new rule allows winners of top jury prizes at Berlin, Cannes, Venice, Toronto, Busan, and Sundance to qualify regardless of home country selection.",
+      "Four movies added to the field due to the new rule are Midday Meal, Shame and Money, To Hold a Mountain, and Yellow Letters.",
+      "Shame and Money takes place in Kosovo.",
+      "Yellow Letters takes place in Turkey.",
+      "Anatomy of a Fall won the Palme d'Or in 2023.",
+      "Happening won at Venice in 2021.",
+      "Titane was chosen by France over Happening in 2021.",
+      "The Taste of Things was chosen by France instead of Anatomy of a Fall three years later.",
+      "Directors began getting their names on statuettes in 2014.",
+      "Italy has the most all-time wins in the category with 11.",
+      "France has the most nominations with 40."
+    ],
+    "entities": {
+      "people": [
+        "Bruce Davis",
+        "Joachim Trier",
+        "David Fincher",
+        "Leonardo DiCaprio",
+        "Rick Dalton",
+        "Cliff Booth",
+        "Kartik Aaryan"
+      ],
+      "titles": [
+        "The Lunchbox",
+        "RRR",
+        "All That Breathes",
+        "Midday Meal",
+        "Shame and Money",
+        "To Hold a Mountain",
+        "Yellow Letters",
+        "Anatomy of a Fall",
+        "Happening",
+        "Titane",
+        "The Taste of Things",
+        "Dahomey",
+        "Alcarràs",
+        "Yuni",
+        "Bad Luck Banging or Loony Porn",
+        "Flee",
+        "It Was Just an Accident",
+        "Anora",
+        "Sentimental Value",
+        "Cliff Booth",
+        "Operation Sindoor"
+      ]
+    },
+    "keywords": [
+      "Oscars international feature rules",
+      "Best International Feature Film category",
+      "Anatomy of a Fall Oscars",
+      "Bruce Davis Academy Awards"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/Anatomy-of-a-Fall-Oscar-winners.jpg",
+        "caption": "Oscars Introduce Major Shakeup to International Feature Film Category Rules",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 14:13:33 +0000"
+  },
+  "1rezwch": {
+    "id": "1rezwch",
+    "type": "news",
+    "headline": "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+    "dek": "As the beloved medical comedy celebrates its milestone 200th episode on ABC, lead actors Zach Braff and Sarah Chalke discuss the revival, returning fan-favorite guest stars, and a touching tribute to the late Sam Lloyd.",
+    "body": [
+      {
+        "h": "Reaching a Major Milestone After a Long Hiatus",
+        "p": [
+          "The popular workplace comedy 'Scrubs' is officially marking its milestone 200th episode. The achievement comes a quarter of a century after the series first debuted on television screens, though that timeline includes a significant sixteen-year break between the conclusion of its original run and its recent revival.",
+          "Reflecting on the journey, star Zach Braff noted how surreal it is to look back at the show's origins. He recalled promoting the original launch back in 2001 as a guest on MTV's 'TRL', noting that some of the younger actors working on the current revival were not even born when the sitcom first premiered."
+        ]
+      },
+      {
+        "h": "Returning to the Roots of the Comedy",
+        "p": [
+          "When the creative team decided to bring the series back, they were initially filled with apprehension. Series creator Bill Lawrence, showrunner Aseem Batra, and the main cast wanted to ensure they honored the loyal fanbase that kept the niche comedy alive while avoiding the mistakes of tampering with a beloved classic.",
+          "To achieve this, the team made a conscious effort to ground the revival in reality. While the original series occasionally leaned into increasingly broad and surreal comedic territory as it progressed, the creators chose to establish a grounded baseline before building out into more whimsical moments."
+        ]
+      },
+      {
+        "h": "A Familiar Dynamic On and Off Screen",
+        "p": [
+          "For Sarah Chalke, stepping back onto the set felt like an overdue homecoming alongside her longtime co-stars Zach Braff and Donald Faison. She emphasized that the underlying chemistry and playful atmosphere among the cast members have remained entirely intact since their early twenties.",
+          "The creative team has also welcomed back numerous original cast members to satisfy dedicated fans. Familiar faces such as John C. McGinley, Judy Reyes, and Robert Maschio have all made notable returns to the hospital hallways during the revival."
+        ]
+      },
+      {
+        "h": "Teasing Big Surprises for the 200th Episode",
+        "p": [
+          "As the show hits its 200th installment, viewers can expect an escalation in special appearances. Zach Braff has explicitly teased that the landmark episode will feature a major surprise guest, alongside several other fun cameos.",
+          "The specific installment is titled 'My Worthless Peon' and is scheduled to air on ABC, becoming available for streaming on Hulu the following day. The logline indicates that J.D. will encounter a familiar face at the hospital, Elliot will struggle with workplace stress, and Turk will face physical limitations while playing basketball with Blake."
+        ]
+      },
+      {
+        "h": "Honoring the Memory of Sam Lloyd",
+        "p": [
+          "Beyond the comedy and guest appearances, the upcoming milestone episode carries significant emotional weight. The production has crafted a special tribute dedicated to the late actor Sam Lloyd, who famously portrayed the melancholic hospital lawyer Ted Buckland.",
+          "Braff shared that the cast and crew spent considerable time figuring out how to properly honor their late colleague. The resulting tribute serves as a heartfelt expression of love woven directly into the narrative of the special episode."
+        ]
+      },
+      {
+        "h": "Navigating Relationships and Fan Expectations",
+        "p": [
+          "One of the most heavily discussed elements of the revival has been the narrative decision to separate J.D. and Elliot. However, recent episodes have shown the former couple growing increasingly close, prompting viewer speculation about a potential romantic reunion.",
+          "Discussing their dynamic, Braff pointed out that the characters share a deep, enduring connection. He explained that they are trying their best to navigate their roles as co-workers and co-parents while maintaining a strong mutual affection."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The medical comedy 'Scrubs' has reached its 200th episode during its current revival on ABC, marking a 25-year span since the show's 2001 premiere. Stars Zach Braff and Sarah Chalke have teased major surprise cameos for the milestone broadcast, which will also feature a heartfelt tribute to the late cast member Sam Lloyd."
+        ]
+      }
+    ],
+    "facts": [
+      "Scrubs premiered in 2001.",
+      "The show's original run ended in 2010.",
+      "The revival arrived after a 16-year pause.",
+      "The series is reaching its 200th episode.",
+      "The milestone episode is titled 'My Worthless Peon'.",
+      "The episode airs on Wednesday, Dec. 2 at 8 p.m. ET on ABC and streams the next day on Hulu."
+    ],
+    "entities": {
+      "people": [
+        "Zach Braff",
+        "Sarah Chalke",
+        "Michael Schneider",
+        "Jenn Kuzmyk",
+        "Macy Gray",
+        "Angga Dwimas Sasongko",
+        "Zou Jing",
+        "Bill Lawrence",
+        "Aseem Batra",
+        "Donald Faison",
+        "John C. McGinley",
+        "Judy Reyes",
+        "Robert Maschio",
+        "Vanessa Bayer",
+        "David Gridley",
+        "Jacob Dudman",
+        "John Higgins",
+        "Ava Bunn",
+        "Michael Spiller",
+        "Randall Winston",
+        "Michael James Scott",
+        "Amanda Morrow",
+        "Stephanie Koenig",
+        "Layla Mohammadi",
+        "Mike Livanos",
+        "Sam Lloyd",
+        "Rubaiyat Hossain",
+        "Hunter Schafer",
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Ariana Grande",
+        "Greg Vrotsos",
+        "Andy Garcia",
+        "Leonardo DiCaprio",
+        "Denis Villeneuve",
+        "Mike Love",
+        "David",
+        "Princess Kate",
+        "Cate Blanchett",
+        "Olivia Colman",
+        "Kate Winslet",
+        "Trish Summerville",
+        "Lauren Hutton",
+        "Elizabeth Debicki",
+        "Monica Bellucci",
+        "Mel Gibson",
+        "Sam Heughan",
+        "Andrew Wallenstein",
+        "David Ellison",
+        "Ben Affleck",
+        "Pete Davidson"
+      ],
+      "titles": [
+        "Scrubs",
+        "Dancing With the Stars",
+        "Jumbo",
+        "A Girl Unknown",
+        "Seinfeld",
+        "Friends",
+        "My Worthless Peon",
+        "The Difficult Bride",
+        "Hazara Town",
+        "Blade Runner 2099",
+        "12 12 12",
+        "Focker-in-Law",
+        "Situations",
+        "The Godfather Part III",
+        "The Godfather Part IV",
+        "Dune 3",
+        "Dune Messiah",
+        "The Further Mis-Adventures of Cliff Booth",
+        "Heal",
+        "Hunger Games: Sunrise on the Reaping",
+        "Hexed",
+        "Lord of the Rings: The Hunt for Gollum",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Scrubs 200th episode",
+      "Zach Braff Scrubs revival",
+      "Sarah Chalke Scrubs cameo",
+      "Scrubs My Worthless Peon"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/183910_0418.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Scrubs Reaches 200th Episode Milestone as Stars Zach Braff and Sarah Chalke Tease Surprise Cameos",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 14:00:00 +0000"
+  },
+  "3rx7jp": {
+    "id": "3rx7jp",
+    "type": "news",
+    "headline": "Woman Falls From Balcony at Harry Styles Concert in Melbourne",
+    "dek": "An accident at Marvel Stadium left a concertgoer injured after falling from a balcony following Harry Styles' performance in Melbourne.",
+    "body": [
+      {
+        "h": "Incident at Marvel Stadium",
+        "p": [
+          "A concert featuring pop superstar Harry Styles at Marvel Stadium concluded with a distressing accident that left attendees and organizers deeply shaken. A female concertgoer in her 30s suffered a fall from a second-level balcony at the venue shortly after the performance wrapped up on Saturday night. She had been attending the large-scale music event in the company of two friends when the unexpected mishap occurred near the upper railing.",
+          "Emergency responders arrived at the stadium grounds promptly at around 11 pm local time to manage the situation. The injured individual was immediately transported to a nearby hospital for medical evaluation and treatment. According to updates published by The Guardian, she is currently recovering and remains in a stable medical condition while local authorities initiate a formal inquiry into the circumstances surrounding the fall."
+        ]
+      },
+      {
+        "h": "Eyewitness Accounts and Warnings",
+        "p": [
+          "By the time the accident took place, the vast majority of the audience had already exited the stadium after the show ended. However, a small handful of people remained inside the venue to take commemorative photographs and record videos of the empty arena. Witnesses reported seeing the group of friends positioned precariously near the elevated balcony ledge just moments before the fall transpired.",
+          "Several bystanders claimed they had actively shouted warnings at the group, urging them to step away from the edge and move to a safer area. Witness Bianca Vicino described the sheer panic of the moments that followed to 7News, noting that nearby floor crowds were left screaming, with some individuals nearly collapsing or vomiting from the trauma of witnessing the fall. Another witness, Adele Dyson, who was exiting with her daughters, characterized the event as a horrific conclusion to an otherwise wonderful concert experience."
+        ]
+      },
+      {
+        "h": "Online Reactions and Social Media Debate",
+        "p": [
+          "Footage and video clips documenting the aftermath of the incident quickly circulated across platforms like X, sparking widespread debate among internet users. Online commentators expressed a mix of shock, criticism, and calls for empathy regarding the accident and the behavior leading up to it. Some individuals questioned the decision to pose near such a high elevation for photographs.",
+          "Conversely, many social media users defended the victim against harsh online criticism, urging people to display basic human compassion during a medical crisis. Other commentators reflected on how modern technology and ubiquitous smartphone cameras instantly broadcast private tragedies to global audiences, contrasting today's digital environment with past generations where such incidents would not have been permanently recorded on video."
+        ]
+      },
+      {
+        "h": "Tour Context and Schedule",
+        "p": [
+          "The Melbourne performance served as part of Harry Styles' expansive live music itinerary. The pop artist is currently traveling across Australia as part of his massive Together, Together tour, which encompasses a staggering 108 scheduled shows spread across 18 distinct cities.",
+          "The Saturday performance marked the second installment of a four-concert residency in Melbourne. Following the completion of his scheduled dates at Marvel Stadium, which include upcoming performances on December 2 and December 4, the musician is slated to travel northward to continue the Australian leg of his tour in Sydney."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A woman in her 30s fell from a second-level balcony at Marvel Stadium following Harry Styles' concert in Melbourne on Saturday. She was hospitalized in a stable condition after emergency services arrived at the venue around 11 pm."
+        ]
+      }
+    ],
+    "facts": [
+      "A woman in her 30s fell from a second-level balcony at Marvel Stadium.",
+      "The incident occurred on Saturday following Harry Styles' concert.",
+      "Emergency services reached Marvel Stadium at around 11 pm local time.",
+      "The woman was taken to hospital and is in a stable condition.",
+      "Harry Styles' Together, Together tour has 108 shows scheduled across 18 cities.",
+      "The Melbourne concert was the second of four shows in the city.",
+      "Upcoming Melbourne dates are December 2 and December 4."
+    ],
+    "entities": {
+      "people": [
+        "Harry Styles",
+        "Bianca Vicino",
+        "Jaymie Vicino",
+        "Adele Dyson",
+        "Mahi Pillai"
+      ],
+      "titles": [
+        "Together, Together tour"
+      ]
+    },
+    "keywords": [
+      "Harry Styles Melbourne concert",
+      "Marvel Stadium balcony fall",
+      "Harry Styles Australia tour",
+      "Together Together tour"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/11/30132507/Miss-Malini-Wordpress-Images-2026-11-30T132423.294.jpg",
+        "caption": "Woman Falls From Balcony at Harry Styles Concert in Melbourne",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-11-30T14:17:48Z"
   }
 };
