@@ -290214,5 +290214,394 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T03:51:45Z"
+  },
+  "1wmnsxp": {
+    "id": "1wmnsxp",
+    "type": "news",
+    "headline": "Ramayana Closes In On Dhurandhar 2 For BookMyShow Ticket Sales Record",
+    "dek": "Namit Malhotra's Ramayana has bridged a major pre-sales gap to overtake KGF Chapter 2 and challenge Dhurandhar 2: The Revenge on BookMyShow, while Pushpa 2: The Rule continues to hold the top spot.",
+    "body": [
+      {
+        "h": "The Pre-Sales Deficit and Early Disadvantage",
+        "p": [
+          "When the theatrical showdown began, Dhurandhar 2: The Revenge held a commanding lead in digital advance bookings over Namit Malhotra's production, Ramayana. The Ranveer Singh vehicle secured more than double the pre-release ticket count of its mythological competitor, creating a significant hurdle for the Nitesh Tiwari directorial before it even hit screens.",
+          "Specifically, pre-release data showed Dhurandhar 2 accumulated 2.41 million ticket sales prior to opening, whereas Ramayana managed 1.06 million. This initial 1.35 million ticket deficit meant the fantasy epic had considerable ground to make up during its actual theatrical run."
+        ]
+      },
+      {
+        "h": "Steady Recovery and Extended Week Momentum",
+        "p": [
+          "Despite the slow start in advance bookings, Ramayana systematically turned the tide through consistent weekly performance. The epic drama gained vital traction during its extended opening week, pulling in 9.33 million tickets compared to its rival's 8.92 million.",
+          "The momentum accelerated further into the subsequent weeks, aided by extended holiday periods such as Diwali. During the third week alone, the Ranbir Kapoor starrer outperformed Dhurandhar 2's ticket sales by nearly 44 percent, allowing it to overtake the cumulative totals by the end of that timeframe."
+        ]
+      },
+      {
+        "h": "Fourth Weekend Dominance",
+        "p": [
+          "The competitive momentum remained firmly with the Nitesh Tiwari film as it entered its fourth weekend in cinemas. Across Friday, Saturday, and Sunday of its fourth week, Ramayana continued to generate higher daily digital ticket sales than the Aditya Dhar directorial.",
+          "On the fourth Friday, the epic registered 227,55K sales against its competitor's 166,73K, followed by 283,74K on Saturday and 220,05K on Sunday. Excluding pre-release numbers altogether, the film has delivered roughly 18 percent more ticket sales during its run than Dhurandhar 2 managed over the exact same duration."
+        ]
+      },
+      {
+        "h": "Milestone Achievement and Star-Studded Rankings",
+        "p": [
+          "The ongoing box office trajectory has pushed Ramayana past KGF: Chapter 2 in lifetime platform sales, securing a major milestone for Kannada superstar Yash. With this shift, Yash now holds the distinction of featuring in two of the top four most-ticketed Indian films on BookMyShow.",
+          "The current platform standings place Pushpa 2: The Rule at the pinnacle with over 20.41 million tickets, followed by Dhurandhar 2: The Revenge at 18.35 million, Ramayana at 17.60 million, KGF: Chapter 2 at 17.10 million, and Baahubali 2: The Conclusion rounding out the top five with 16.00 million."
+        ]
+      },
+      {
+        "h": "Outlook on the All-Time Platform Record",
+        "p": [
+          "With its current tally sitting at 17.60 million tickets while still running in theatres, Ramayana requires approximately 7.5 to 7.7 lakh additional bookings to surpass Dhurandhar 2. Industry observers view this target as achievable given its steady fourth-weekend hold.",
+          "However, climbing past the all-time high set by Pushpa 2: The Rule appears a much taller order at this juncture. The epic would need another 28.1 million bookings to dethrone the leader, making that ultimate crown unlikely to change hands during this theatrical window."
+        ]
+      },
+      {
+        "h": "Broader Box Office Context and Scale",
+        "p": [
+          "Beyond digital ticketing metrics, the film has achieved monumental financial milestones across domestic and international markets. Having opened on November 5, 2026, the feature has crossed significant financial thresholds, registering ₹1,032.70 crore in India net collections and a worldwide gross of ₹1,841.35 crore.",
+          "The clash between these major cinematic projects highlights an evolving landscape for Indian cinema, where digital pre-sales deficits can be entirely overturned by sustained word-of-mouth and long-tail theatrical endurance over multiple weeks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Namit Malhotra's Ramayana has successfully erased an early advance booking deficit against Dhurandhar 2: The Revenge to climb into the top tier of BookMyShow ticket sales. While Pushpa 2: The Rule maintains its position at the very top, the Ranbir Kapoor and Yash starrer continues its strong theatrical run past its fourth weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana accumulated approximately 17.60 million tickets on BookMyShow by the end of its fourth weekend.",
+      "Dhurandhar 2 sold 2.41 million tickets before its release compared to Ramayana's 1.06 million.",
+      "Ramayana released on Thursday, November 5, 2026.",
+      "Ramayana India net collection stands at ₹1,032.70 crore with a worldwide gross of ₹1,841.35 crore."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranveer Singh",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar 2: The Revenge",
+        "KGF Chapter 2",
+        "Pushpa 2: The Rule",
+        "Baahubali 2: The Conclusion"
+      ]
+    },
+    "keywords": [
+      "Ramayana",
+      "Dhurandhar 2",
+      "Pushpa 2",
+      "BookMyShow ticket sales",
+      "Ramiaha box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028802.jpg",
+        "caption": "Ramayana Closes In On Dhurandhar 2 For BookMyShow Ticket Sales Record",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 04:03:23 +0000"
+  },
+  "j1mf71": {
+    "id": "j1mf71",
+    "type": "news",
+    "headline": "Luke Wilson Shares New Details on 'The Families Stone' and Sarah Jessica Parker's Role in Reunion",
+    "dek": "Actor Luke Wilson discusses returning for the upcoming holiday sequel, working alongside Sarah Jessica Parker, and what audiences can expect more than twenty years after the original movie.",
+    "body": [
+      {
+        "h": "Returning to the Stone Family",
+        "p": [
+          "Actor Luke Wilson is sharing fresh insights regarding the highly anticipated sequel titled The Families Stone. The performer is stepping back into his role as Ben Stone over twenty years after the original film premiered.",
+          "Reflecting on the production process, Wilson mentioned that he spent recent weeks fully immersed in filming alongside his former castmates."
+        ]
+      },
+      {
+        "h": "Sarah Jessica Parker's Role in Reuniting the Cast",
+        "p": [
+          "According to Wilson, his co-star Sarah Jessica Parker played an instrumental part in getting the entire ensemble back together for the new project.",
+          "Parker originally portrayed Meredith Morton, who developed a romantic connection with Ben Stone in the first feature."
+        ]
+      },
+      {
+        "h": "Growing Holiday Tradition",
+        "p": [
+          "Wilson expressed surprise at how the first film transitioned into an annual viewing tradition for many households over the years, comparing it to classic holiday viewings.",
+          "He noted that audiences frequently approach him to share how watching the movie has become an integral part of their Thanksgiving and Christmas celebrations."
+        ]
+      },
+      {
+        "h": "Release Window and Plot Hints",
+        "p": [
+          "While maintaining strict confidentiality about specific narrative twists to avoid issues with the studio, the actor provided a general timeline for the project.",
+          "Wilson revealed that the storyline centers once again around the Christmas holiday and indicated that the movie is scheduled for release in November of next year."
+        ]
+      },
+      {
+        "h": "Family Dynamics and Cast Reunion",
+        "p": [
+          "The actor described the experience of revisiting the same character and collaborating with the original ensemble as a uniquely enjoyable endeavor in his career.",
+          "He also highlighted the presence of Craig T. Nelson, who reprises his role as the family patriarch, bringing humor and a positive atmosphere to the set."
+        ]
+      },
+      {
+        "h": "Sequel Premise and Logline",
+        "p": [
+          "Industry reports have outlined the official premise for the forthcoming picture, detailing the circumstances surrounding the upcoming holiday gathering.",
+          "The story takes place twenty years after the passing of the family matriarch, as the relatives reunite for Christmas and confront an unexpected twist involving their father's new romantic partner."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Luke Wilson has revealed new details regarding The Families Stone, noting that Sarah Jessica Parker helped assemble the cast for the sequel. The holiday-themed follow-up is set to arrive in November of next year and brings back original stars including Craig T. Nelson."
+        ]
+      }
+    ],
+    "facts": [
+      "Luke Wilson is 55 years old.",
+      "Luke Wilson plays Ben Stone.",
+      "Sarah Jessica Parker played Meredith Morton.",
+      "Craig T. Nelson plays the father.",
+      "The sequel is titled The Families Stone.",
+      "The sequel is scheduled to be released in November of next year."
+    ],
+    "entities": {
+      "people": [
+        "Luke Wilson",
+        "Sarah Jessica Parker",
+        "Craig T. Nelson",
+        "Meredith Morton",
+        "Ben Stone"
+      ],
+      "titles": [
+        "The Families Stone",
+        "The Family Stone",
+        "The Hawk",
+        "Christmas Vacation",
+        "It's a Wonderful Life"
+      ]
+    },
+    "keywords": [
+      "The Families Stone",
+      "Luke Wilson",
+      "Sarah Jessica Parker",
+      "The Family Stone"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/11/luke-sarah.jpg",
+        "caption": "Luke Wilson Shares New Details on 'The Families Stone' and Sarah Jessica Parker's Role in Reunion",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 02:56:21 +0000"
+  },
+  "9b50vn": {
+    "id": "9b50vn",
+    "type": "news",
+    "headline": "Turkish Film 'Rahma' Wins IFFI Gandhi Medal While Sparking Diplomatic Clash Over Gaza Dedication",
+    "dek": "The closing ceremony of the International Film Festival of India became the center of a geopolitical dispute after the makers of the Turkish drama Rahma dedicated their win to the children of Gaza, prompting sharp criticism from the Israeli envoy.",
+    "body": [
+      {
+        "h": "Festival Victory and Dedication",
+        "p": [
+          "The International Film Festival of India concluded its latest edition in Goa on a dramatic note when the Turkish feature film Rahma was awarded the prestigious ICFT-UNESCO Gandhi Medal. The closing ceremony celebrated the cinematic achievement, but the acceptance moment quickly shifted from art to international politics as the makers took the microphone.",
+          "Cinematographer Emre Pekçakır accepted the honor on behalf of director Faysal Soysal. During the speech, Pekçakır delivered a direct message from the filmmaker, dedicating the Gandhi Medal to the rebirth of humanity in Palestine and explicitly highlighting the plight of children in Gaza."
+        ]
+      },
+      {
+        "h": "Call for Gandhi's Ideals",
+        "p": [
+          "The acceptance message urged global leaders to look back at the teachings and principles of Mahatma Gandhi. The speech emphasized that leaders must uphold universal peace, freedom, and justice, especially during times of war crimes and ongoing global conflicts.",
+          "The invocation of Gandhi at an Indian state-backed festival was meant to draw a parallel between historical struggles for freedom and contemporary humanitarian crises, though it ultimately set off a fiery response from diplomatic quarters."
+        ]
+      },
+      {
+        "h": "Plot and Background of Rahma",
+        "p": [
+          "Rahma is a family drama centered around an archaeologist named Meryem who lives in Turkey. Meryem faces emotional and physical challenges while struggling with infertility, leading her through difficult medical procedures and plans for surrogacy in Georgia.",
+          "The narrative shifts when Meryem crosses paths with Rahma, a nine-year-old Syrian orphan. Their ensuing bond transforms her perspective on life. The picture was written and directed by Faysal Soysal, featuring actors Deniz Işın and Uğur Aslan in the main roles."
+        ]
+      },
+      {
+        "h": "Israeli Envoy Condemns the Speech",
+        "p": [
+          "The dedication did not sit well with diplomatic representatives. Yaniv Revach, the Consul General of Israel to Mid-West India, voiced deep anguish on social media regarding the speech delivered at the Goa event.",
+          "Revach publicly accused the Turkish filmmakers of attempting to hijack a major cinematic platform to engage in political grandstanding and selective outrage, stating that they used the festival for cheap publicity."
+        ]
+      },
+      {
+        "h": "Accusations and Omissions Raised",
+        "p": [
+          "The Israeli envoy criticized the speech for bringing up civilian casualties in Gaza while completely omitting the October 7, 2023, attacks led by Hamas. He noted that the attacks resulted in the deaths of approximately 1,200 Israelis, the abduction of around 250 people, and acts of severe violence.",
+          "Furthermore, Revach suggested that the remarks were a deliberate attempt to strain bilateral ties between India and Israel. He asserted that both nations share a common stance as victims of terrorism while remarking on Turkey's diplomatic stance."
+        ]
+      },
+      {
+        "h": "India's Official Stance",
+        "p": [
+          "Amidst the controversy at the festival, India has maintained a consistent and balanced diplomatic position on the broader Israel-Palestine conflict. New Delhi has continually advocated for a negotiated two-State solution.",
+          "This official policy supports the formation of a sovereign, independent, and viable State of Palestine that can exist peacefully alongside Israel within recognized borders. Historically, India was among the initial global nations to recognize Palestinian statehood back in 1988."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Turkish film Rahma won the ICFT-UNESCO Gandhi Medal at the closing ceremony of the International Film Festival of India in Goa, prompting its makers to dedicate the prize to children in Gaza. This speech drew strong condemnation from the Israeli envoy to Mid-West India, who criticized the omission of the October 7 attacks and accused the filmmakers of politicizing the event.",
+          "While the remarks stirred debate over international relations and festival platforms, India continues to uphold its longstanding foreign policy supporting a peaceful two-State solution for the Israel-Palestine conflict."
+        ]
+      }
+    ],
+    "facts": [
+      "Rahma won the ICFT-UNESCO Gandhi Medal at the closing ceremony of IFFI.",
+      "The festival took place in Goa on a Saturday in November 2026.",
+      "Faysal Soysal directed the film Rahma, and Emre Pekçakır accepted the award.",
+      "Yaniv Revach is the Consul General of Israel to Mid-West India.",
+      "The October 7, 2023 attacks resulted in around 1,200 deaths and approximately 250 abductions.",
+      "India recognized the State of Palestine in 1988."
+    ],
+    "entities": {
+      "people": [
+        "Faysal Soysal",
+        "Emre Pekçakır",
+        "Yaniv Revach",
+        "Mahatma Gandhi",
+        "Meryem",
+        "Rahma",
+        "Deniz Işın",
+        "Uğur Aslan",
+        "Abhimanyu Mathur"
+      ],
+      "titles": [
+        "Rahma"
+      ]
+    },
+    "keywords": [
+      "Rahma film IFFI",
+      "Faysal Soysal Gandhi Medal",
+      "Yaniv Revach Israel envoy",
+      "Rahma Turkish movie Goa"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Soysal-IFFI-Gandhi-Medal_1796007871745_X5E9_1796007879921_2gai_f4c3ce0f-5ace-474a-b9d3-c6b8b99bc472_7XXC.png",
+        "caption": "Turkish Film 'Rahma' Wins IFFI Gandhi Medal While Sparking Diplomatic Clash Over Gaza Dedication",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 09:16:47 +0530"
+  },
+  "hl6jrc": {
+    "id": "hl6jrc",
+    "type": "news",
+    "headline": "Disney's 'Hexed' Secures Top Spot at Mainland China Box Office Ahead of DC's 'Clayface'",
+    "dek": "Walt Disney Studios' latest release claimed the leading position in mainland China over the weekend, edging out Warner Bros.' thriller.",
+    "body": [
+      {
+        "h": "The Weekend Leader",
+        "p": [
+          "Walt Disney Studios captured the number one position at the mainland China box office with its newest feature, Hexed, during the weekend spanning November 27 to 29. According to figures supplied by Artisan Gateway, the film pulled in an opening three-day gross of RMB23.8 million, which converts to approximately $3.6 million.",
+          "This debut performance allowed the studio to outpace major studio competition in the region during a late-fall market that saw overall modest improvements compared to the previous week."
+        ]
+      },
+      {
+        "h": "Close Competitor in Second Place",
+        "p": [
+          "Following right behind the leader was Warner Bros.' DC Studios thriller, Clayface, which secured the second position at the box office. The film generated $3.3 million over the identical three-day frame.",
+          "Clayface was directed by James Watkins, known for Speak No Evil, and features a screenplay crafted by the writing duo Mike Flanagan and Hossein Amini."
+        ]
+      },
+      {
+        "h": "Holdovers and Mid-Tier Performers",
+        "p": [
+          "Lionsgate Films' dystopian prequel, The Hunger Games: Sunrise on the Reaping, shifted down to the third position during its second weekend in theaters. It collected an additional $2.2 million, bringing its total cumulative earnings to $10.1 million since its launch on November 20.",
+          "Meanwhile, New Classics Pictures' crime procedural drama, Traces of Justice, maintained a steady presence in the fourth spot. The film added $1.7 million in its ninth frame, lifting its massive multi-week haul to $116.6 million following its October 1 premiere."
+        ]
+      },
+      {
+        "h": "The Creative Team Behind Traces of Justice",
+        "p": [
+          "The long-running investigation epic Traces of Justice was directed by Chen Sicheng, who previously worked on Detective Chinatown, and was co-written alongside Zhang Ji and Yan Zijie. The plot follows an elite public security detective tackling major criminal investigations inspired by real-life events.",
+          "The ensemble cast features prominent performances by Zhang Yi, Ma Li, and Chen Minghao, alongside guest appearances from actors Karry Wang, Fan Chengcheng, and Chen Feiyu."
+        ]
+      },
+      {
+        "h": "Rounding Out the Top Five",
+        "p": [
+          "Rounding out the top five highest-grossing films in mainland China was the horror reboot Resident Evil, a collaboration between Constantin Film and Sony Pictures. The title added $1.3 million to its tally during its eighth weekend in release.",
+          "This latest weekend revenue pushed the horror picture's overall cumulative box office haul to $84.9 million since its rollout began on October 5."
+        ]
+      },
+      {
+        "h": "Overall Market Performance",
+        "p": [
+          "The influx of fresh Hollywood titles provided a slight boost to the mainland China theatrical market, pushing the collective weekend box office up to $17.7 million. This figure marks an incremental increase over the previous week's total of $16 million.",
+          "Despite the weekend lift, broader economic tracking shows that the year-to-date box office revenue currently rests at $4.83 billion, trailing the performance metrics from the exact same period in 2025 by 32%."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney's Hexed debuted at the top of the mainland China box office with $3.6 million, outperforming the DC thriller Clayface during the November 27-29 weekend. Broader ticket sales received a minor lift from new Hollywood arrivals, even as cumulative yearly revenues continue to lag behind 2025 benchmarks."
+        ]
+      }
+    ],
+    "facts": [
+      "Hexed grossed $3.6 million or RMB23.8 million during its Nov. 27–29 opening weekend.",
+      "Clayface grossed $3.3 million over the three-day weekend.",
+      "The Hunger Games: Sunrise on the Reaping reached a cumulative total of $10.1 million.",
+      "Traces of Justice has amassed a cumulative total of $116.6 million since its Oct. 1 premiere.",
+      "Resident Evil reached a cumulative total of $84.9 million since rolling out on Oct. 5.",
+      "Mainland China's overall weekend box office reached $17.7 million.",
+      "Year-to-date box office revenue stands at $4.83 billion."
+    ],
+    "entities": {
+      "people": [
+        "James Watkins",
+        "Mike Flanagan",
+        "Hossein Amini",
+        "Chen Sicheng",
+        "Zhang Ji",
+        "Yan Zijie",
+        "Zhang Yi",
+        "Ma Li",
+        "Chen Minghao",
+        "Karry Wang",
+        "Fan Chengcheng",
+        "Chen Feiyu"
+      ],
+      "titles": [
+        "Hexed",
+        "Clayface",
+        "Speak No Evil",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Traces of Justice",
+        "Detective Chinatown",
+        "Resident Evil"
+      ]
+    },
+    "keywords": [
+      "Hexed film",
+      "Clayface movie",
+      "Traces of Justice box office",
+      "China box office Hexed",
+      "The Hunger Games Sunrise on the Reaping China"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/hexed.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Disney's 'Hexed' Secures Top Spot at Mainland China Box Office Ahead of DC's 'Clayface'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 04:20:35 +0000"
   }
 };
