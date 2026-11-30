@@ -291377,5 +291377,418 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 05:37:18 +0000"
+  },
+  "8gene2": {
+    "id": "8gene2",
+    "type": "news",
+    "headline": "Janhvi Kapoor to Honor Late Mother Sridevi with Special Performance at IIFA 2027",
+    "dek": "IIFA co-founder Andre Timmins confirms that actress Janhvi Kapoor will deliver a dedicated homage to the legendary Sridevi at the upcoming 27th International Indian Film Academy Weekend and Awards.",
+    "body": [
+      {
+        "h": "A Special Homage Announcement",
+        "p": [
+          "The entertainment world is gearing up for a deeply emotional moment at the upcoming 27th International Indian Film Academy Weekend and Awards. Co-founder Andre Timmins recently shared that actress Janhvi Kapoor is preparing to deliver a special tribute dedicated to her late mother, the legendary screen icon Sridevi.",
+          "According to Timmins, the artistic contributions of Sridevi left an indelible mark on global cinema, making her one of the most brilliant artists the world has ever witnessed. The announcement has created significant anticipation among fans and industry insiders alike."
+        ]
+      },
+      {
+        "h": "Family Pride and Excitement",
+        "p": [
+          "While Janhvi Kapoor is deeply enthusiastic about taking on this emotional performance, the excitement runs even deeper within her family. Timmins revealed that Janhvi's father, Boney Kapoor, is exceedingly thrilled and proud about the upcoming tribute to his late wife.",
+          "The collaborative family support highlights the personal significance of the event, transforming a standard award ceremony segment into a heartfelt familial remembrance on a massive global stage."
+        ]
+      },
+      {
+        "h": "Janhvi Kapoor's Reflection on IIFA",
+        "p": [
+          "Expressing her own thoughts on returning to the grand stage, Janhvi Kapoor recalled her maiden IIFA performance in Abu Dhabi. She noted that the experience holds an extremely special place in her heart, filled with initial nerves, excitement, and unmatched energy.",
+          "The actress shared that coming back to the IIFA platform feels akin to returning home with an abundance of affection and anticipation. She emphasized how the annual celebration brilliantly unites global audiences, artists, and the worldwide Indian diaspora through a shared love for cinema."
+        ]
+      },
+      {
+        "h": "Returning to Yas Island",
+        "p": [
+          "Having experienced the vibrant atmosphere of Abu Dhabi during her first outing, Janhvi expressed pure delight at returning to Yas Island for this upcoming chapter. She stated her eagerness to dance, entertain, and craft memories that linger with spectators long after the venue lights dim.",
+          "Her enthusiasm mirrors the broader ambition of the organizers, who are curating an environment where global spectators can celebrate Indian music, films, and performers with immense fervor."
+        ]
+      },
+      {
+        "h": "Scale of the 27th Edition",
+        "p": [
+          "The upcoming 27th Edition of the IIFA Weekend and Awards aims to be the largest celebration hosted by the organization to date. The high-profile event is scheduled to take place at the Etihad Arena on Yas Island, Abu Dhabi, spanning across 22-23 January 2027.",
+          "Organizers are bringing together an unprecedented gathering of over one hundred stars, industry stalwarts, prominent filmmakers, leading performers, and celebrated music icons."
+        ]
+      },
+      {
+        "h": "Star-Studded Attendance",
+        "p": [
+          "A vast roster of prominent personalities from across the entertainment industry is slated to participate in the grand festivities. The anticipated guest and performer list features luminaries such as Salman Khan, Karan Johar, Kareena Kapoor Khan, Shah Rukh Khan's contemporary peers, and numerous others.",
+          "Additional notable names expected at the venue include Anil Kapoor, Boney Kapoor, A. R. Rahman, Kriti Sanon, Vicky Kaushal, Ram Charan, and dozens of other leading icons from Indian cinema."
+        ]
+      },
+      {
+        "h": "Ticketing and Event Access",
+        "p": [
+          "With preparations finalized and anticipation reaching a fever pitch, public access passes for the massive celebration are officially available. Enthusiastic followers can secure entries for both the main ceremony and accompanying digital events through official online ticketing portals.",
+          "The availability of bookings for the IIFA Awards 2027 and the IIFA Digital Awards 2027 marks the official countdown to what is expected to be a historic weekend of cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "IIFA co-founder Andre Timmins announced that actress Janhvi Kapoor will perform a special tribute to her mother, legendary actress Sridevi, at the 27th IIFA Weekend and Awards in Abu Dhabi. The massive two-day celebration will take place at the Etihad Arena on January 22-23, 2027, featuring over 100 stars and open-to-public ticket sales."
+        ]
+      }
+    ],
+    "facts": [
+      "Janhvi Kapoor will pay a tribute to Sridevi at IIFA 2027.",
+      "Andre Timmins is the IIFA co-founder who revealed the tribute.",
+      "The 27th Edition of the IIFA Weekend & Awards takes place on 22-23 January 2027.",
+      "The event is held at Etihad Arena, Yas Island, Abu Dhabi."
+    ],
+    "entities": {
+      "people": [
+        "Janhvi Kapoor",
+        "Sridevi",
+        "Andre Timmins",
+        "Boney Kapoor",
+        "Salman Khan",
+        "Karan Johar",
+        "Varun Dhawan",
+        "Maniesh Paul",
+        "Ananya Panday",
+        "Shahid Kapoor",
+        "Kareena Kapoor Khan",
+        "Rashmika Mandanna",
+        "Nora Fatehi",
+        "Pankaj Tripathi",
+        "Ali Fazal",
+        "Abhishek Banerjee",
+        "Himesh Reshammiya",
+        "Sunidhi Chauhan",
+        "Ram Charan",
+        "Rani Mukerji",
+        "Vicky Kaushal",
+        "A. R. Rahman",
+        "Ravi Kishan",
+        "Chunky Panday",
+        "Anil Kapoor",
+        "Ramesh Taurani",
+        "Rakesh Omprakash Mehra",
+        "Ashutosh Gowariker",
+        "Vikrant Massey",
+        "Anupam Kher",
+        "Mrunal Thakur",
+        "Urvashi Rautela",
+        "David Dhawan",
+        "Rajkumar Santoshi"
+      ],
+      "titles": [
+        "IIFA Awards 2027",
+        "IIFA Digital Awards 2027"
+      ]
+    },
+    "keywords": [
+      "Janhvi Kapoor",
+      "Sridevi",
+      "IIFA 2027",
+      "Andre Timmins"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/janhvikapooriifa2027-47021796023851.jpg",
+        "caption": "Janhvi Kapoor to Honor Late Mother Sridevi with Special Performance at IIFA 2027",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 13:04:15 +0530"
+  },
+  "8r03ea": {
+    "id": "8r03ea",
+    "type": "news",
+    "headline": "Sam Heughan Joins The Lord of the Rings: The Hunt for Gollum Cast",
+    "dek": "Warner Bros. has officially announced that Outlander star Sam Heughan is joining the ensemble of the upcoming fantasy film.",
+    "body": [
+      {
+        "h": "Sam Heughan Cast as Berric",
+        "p": [
+          "Warner Bros. has officially welcomed Outlander star Sam Heughan to the expansive world of Middle-earth. The studio used its social media platforms to break the news about the actor joining the upcoming project.",
+          "Heughan is stepping into the role of a character named Berric, expanding the ever-growing lineup of talent for the highly anticipated cinematic venture."
+        ]
+      },
+      {
+        "h": "Special Social Media Announcement",
+        "p": [
+          "The casting reveal was paired with a special video message shared on official channels. Warner Bros. acknowledged the timing of the announcement by thanking Scotland for providing one of its most celebrated talents in honor of St Andrew's Day.",
+          "Alongside the message, a motion poster gave fans their very first glimpse of Heughan as Berric. The visual featured the actor standing amid a dark woodland setting, clutching a weapon while light filtered through the branches."
+        ]
+      },
+      {
+        "h": "A Rugged and Mysterious Appearance",
+        "p": [
+          "The newly released footage highlights a distinct aesthetic for Heughan's character. His rugged outward appearance conveys a clear warrior-like presence wrapped in mystery.",
+          "Furthermore, his costume blends naturally into the established aesthetic of the Middle-earth universe, matching the tone set by previous cinematic entries in the franchise."
+        ]
+      },
+      {
+        "h": "An Impressive Ensemble Cast",
+        "p": [
+          "Heughan joins an already stacked roster of actors attached to the film. The ensemble features prominent names such as Anya Taylor-Joy, Jamie Dornan, Kate Winslet, and Leo Woodall.",
+          "Reports indicate that Dornan will take on the role of a younger version of Aragorn. Meanwhile, Taylor-Joy, Winslet, and Woodall have been cast in brand-new roles specifically created for the production."
+        ]
+      },
+      {
+        "h": "Returning Franchise Favorites",
+        "p": [
+          "In addition to the new faces, the movie will bring back several iconic figures from the original trilogies. Audiences can look forward to seeing Andy Serkis, Ian McKellen, and Elijah Wood reprise their connections to the franchise.",
+          "The combination of returning legacy stars and fresh additions positions the project as a major cinematic event for fantasy enthusiasts worldwide."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Release Plans",
+        "p": [
+          "Behind the scenes, original director Peter Jackson is involved as a producer alongside Fran Walsh, Philippa Boyens, and Zane Weiner. Executive producers attached to the film include Ken Kamins, Andy Serkis, and Jonathan Cavendish.",
+          "The screenplay is authored by Walsh, Boyens, Phoebe Gittins, and Arty Papageorgiou, with Andy Serkis also taking the director's chair. The film is currently slated to hit theaters on December 17, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Warner Bros. announced via social media that Outlander star Sam Heughan has joined the cast of The Lord of the Rings: The Hunt for Gollum as a character named Berric. Heughan joins an ensemble that features Anya Taylor-Joy, Jamie Dornan, Kate Winslet, Leo Woodall, and returning franchise stars Andy Serkis, Ian McKellen, and Elijah Wood, with a theatrical release planned for December 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sam Heughan joined the cast of The Lord of the Rings: The Hunt for Gollum as Berric.",
+      "Warner Bros. announced the casting on social media on November 30, 2026.",
+      "The film is scheduled to arrive in theaters on December 17, 2027.",
+      "Other cast members include Anya Taylor-Joy, Jamie Dornan, Kate Winslet, Leo Woodall, Andy Serkis, Ian McKellen, and Elijah Wood."
+    ],
+    "entities": {
+      "people": [
+        "Sam Heughan",
+        "Ojas Kulkarni",
+        "Jamie Fraser",
+        "Anya Taylor-Joy",
+        "Jamie Dornan",
+        "Kate Winslet",
+        "Leo Woodall",
+        "Aragorn",
+        "Andy Serkis",
+        "Ian McKellen",
+        "Elijah Wood",
+        "Peter Jackson",
+        "Fran Walsh",
+        "Philippa Boyens",
+        "Zane Weiner",
+        "Ken Kamins",
+        "Jonathan Cavendish",
+        "Phoebe Gittins",
+        "Arty Papageorgiou"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Outlander",
+        "The Lord of the Rings"
+      ]
+    },
+    "keywords": [
+      "Sam Heughan The Lord of the Rings",
+      "The Hunt for Gollum cast",
+      "Sam Heughan Berric",
+      "The Lord of the Rings The Hunt for Gollum"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/The-Lord-of-the-Rings_-The-Hunt-for-Gollum.jpg?resize=1200,630",
+        "caption": "Sam Heughan Joins The Lord of the Rings: The Hunt for Gollum Cast",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:08:01 +0000"
+  },
+  "pp74qf": {
+    "id": "pp74qf",
+    "type": "news",
+    "headline": "Rishab Shetty Announces New Adventure Drama Motorcycle Diarys",
+    "dek": "Acclaimed actor Rishab Shetty has revealed his upcoming project titled Motorcycle Diarys, a multilingual road-trip drama featuring music by GV Prakash Kumar.",
+    "body": [
+      {
+        "h": "Introduction to Motorcycle Diarys",
+        "p": [
+          "Rishab Shetty has officially announced his next cinematic venture, an adventure drama carrying the title Motorcycle Diarys. The official first-look poster for the project was revealed to the public on November 29, offering audiences an initial glimpse into the thematic direction of the film.",
+          "The newly unveiled promotional material suggests that the storyline will delve into core themes of travel, personal memories, and profound life experiences. This announcement arrives on the heels of Rishab's recent widespread acclaim and box-office success with Kantara: A Legend – Chapter 1."
+        ]
+      },
+      {
+        "h": "First-Look Poster and Promotional Tagline",
+        "p": [
+          "The title reveal came accompanied by a striking poster depicting an individual riding a motorcycle through an expansive, scenic landscape. Prominently featured alongside the rider is a diary, visually reinforcing the narrative focus on personal reflection and travel recollections.",
+          "To further build intrigue, the makers shared a evocative promotional tagline alongside the visual: Some journeys change your destination. Others change who you are. The film is being presented by Rishab Shetty himself."
+        ]
+      },
+      {
+        "h": "Production Collaboration and Directorial Team",
+        "p": [
+          "The creative enterprise brings together prominent production banners Rishab Shetty Films and Sithara Entertainments in a collaborative partnership. The project is being produced by Suryadevara Naga Vamsi and Pragathi Rishab Shetty.",
+          "The directorial reins are held by Shivaa Chiranthanaa, who wrote and directed the feature. This project marks a significant continued partnership, as Shivaa Chiranthanaa previously worked alongside Rishab as an assistant director during the production of the Kantara franchise."
+        ]
+      },
+      {
+        "h": "Multilingual Release Strategy",
+        "p": [
+          "While the production team has kept specific plot details tightly under wraps, they have indicated that the narrative will heavily emphasize the unique emotions, experiences, and memories forged during travel. Specific character arcs and story secrets remain unannounced.",
+          "Demonstrating a broad commercial ambition, the project is planned for a pan-Indian multilingual release. The film is expected to hit theaters in Kannada, Telugu, Tamil, Malayalam, and Hindi."
+        ]
+      },
+      {
+        "h": "Technical Crew and Musical Composition",
+        "p": [
+          "Motorcycle Diarys has assembled a noteworthy technical crew to handle various facets of production. Renowned composer GV Prakash Kumar has been signed to create the musical score for the road-trip drama.",
+          "Additional key crew members include Bhuvan Reddy handling cinematography, Navin Nooli serving as editor, and Dharani Gangeputra managing art direction. Furthermore, Raghu Niduvalli is penning the dialogue, while Pragathi Rishab Shetty is also taking charge of costume design."
+        ]
+      },
+      {
+        "h": "Production Timeline and Upcoming Lineup",
+        "p": [
+          "Principal photography for the adventure drama is scheduled to commence shortly, though the complete cast roster has yet to be revealed by the producers. Fans await further announcements regarding supporting actors and specific shooting schedules.",
+          "Beyond his involvement in Motorcycle Diarys, Rishab Shetty maintains a busy professional schedule. His upcoming slate includes high-profile projects such as Jai Hanuman and The Pride of Bharat – Chhatrapati Shivaji Maharaj."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rishab Shetty has announced a new multilingual adventure drama titled Motorcycle Diarys, directed by Shivaa Chiranthanaa and featuring music by GV Prakash Kumar. The first-look poster was unveiled on November 29, setting the stage for a road-trip story centered on travel, memories, and self-discovery."
+        ]
+      }
+    ],
+    "facts": [
+      "Rishab Shetty announced a new film titled Motorcycle Diarys on November 29, 2026.",
+      "GV Prakash Kumar is the music composer for the film.",
+      "Shivaa Chiranthanaa is the writer and director of Motorcycle Diarys.",
+      "The film is being produced by Suryadevara Naga Vamsi and Pragathi Rishab Shetty.",
+      "The project will be released in Kannada, Telugu, Tamil, Malayalam, and Hindi."
+    ],
+    "entities": {
+      "people": [
+        "Rishab Shetty",
+        "GV Prakash Kumar",
+        "Shivaa Chiranthanaa",
+        "Suryadevara Naga Vamsi",
+        "Pragathi Rishab Shetty",
+        "Bhuvan Reddy",
+        "Navin Nooli",
+        "Dharani Gangeputra",
+        "Raghu Niduvalli"
+      ],
+      "titles": [
+        "Motorcycle Diarys",
+        "Kantara: A Legend – Chapter 1",
+        "Jai Hanuman",
+        "The Pride of Bharat – Chhatrapati Shivaji Maharaj"
+      ]
+    },
+    "keywords": [
+      "Motorcycle Diarys film",
+      "Rishab Shetty Motorcycle Diarys",
+      "Shivaa Chiranthanaa",
+      "GV Prakash Kumar music"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136283398,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rishab Shetty Announces New Adventure Drama Motorcycle Diarys",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T11:50:51+05:30"
+  },
+  "jk5or5": {
+    "id": "jk5or5",
+    "type": "news",
+    "headline": "Pedro Pascal Explains His Viral Six-Shot Starbucks Coffee Order",
+    "dek": "The actor has addressed his famous morning caffeine routine, clearing the air during a television interview about how he spaces out his drinks.",
+    "body": [
+      {
+        "h": "Addressing the Viral Caffeine Routine",
+        "p": [
+          "Pedro Pascal has finally spoken about the internet frenzy surrounding his massive morning coffee order. The prominent actor addressed the attention during a television appearance, confirming he has no plans to alter his daily habits.",
+          "The conversation brought renewed focus to the beverage choice that previously shocked social media users. Pascal made it clear that public awareness will not change what he drinks every morning."
+        ]
+      },
+      {
+        "h": "The Reality Behind the Six Shots",
+        "p": [
+          "During his interview with correspondent Tracy Smith on CBS Sunday Morning, Pascal confirmed he continues to consume six shots of espresso every single day. He jokingly told viewers who were unaware of the habit that it was now too late to worry.",
+          "The actor emphasized that he stretches the beverage out over a significant period. Rather than consuming everything at once, he treats the drink as a slow-paced morning ritual."
+        ]
+      },
+      {
+        "h": "A Two-Hour Morning Ritual",
+        "p": [
+          "Pascal explained that his coffee consumption is a carefully paced process spanning roughly two hours. He reassured concerned fans that this constitutes his total caffeine intake for the entire day, with no additional coffee consumed later.",
+          "This private morning habit allows him to enjoy the beverage slowly while beginning his day. He noted that he avoids any further caffeine once his initial routine is finished."
+        ]
+      },
+      {
+        "h": "Origins on TikTok and Late Night TV",
+        "p": [
+          "The massive coffee order first entered public view back in 2023 when a fan posted a TikTok video after meeting the actor in New York City. The clip highlighted an iced quad espresso in a venti cup containing a total of six shots.",
+          "That specific beverage totals approximately 384 milligrams of caffeine. This figure sits just below the FDA guideline of 400 milligrams per day as a safe amount for most adults."
+        ]
+      },
+      {
+        "h": "Previous Explanations of the Habit",
+        "p": [
+          "The actor previously discussed the famous beverage during an appearance on Jimmy Kimmel Live! in March 2025. He shared that the drink originally started with four shots before gradually increasing to six over time.",
+          "During that late-night appearance, he described the morning beverage as an incredibly private ritual. The latest interview further clarified the pacing of how he drinks it."
+        ]
+      },
+      {
+        "h": "Upcoming Acting Projects",
+        "p": [
+          "Beyond his coffee habits, Pascal remains busy with several high-profile acting roles. He currently stars in the film Behemoth!, where he portrays a former cello prodigy.",
+          "Additionally, he is set to reprise his role as Mister Fantastic in the upcoming movie Avengers: Doomsday, which is scheduled for release on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pedro Pascal has confirmed that he continues to drink six shots of espresso every morning, despite internet concerns following a viral 2023 TikTok video. He explained that he spreads the beverage out over a two-hour morning ritual and does not consume more caffeine for the rest of the day."
+        ]
+      }
+    ],
+    "facts": [
+      "Pedro Pascal confirmed he drinks six shots of espresso every morning during a November 29 interview on CBS Sunday Morning.",
+      "The viral order contains roughly 384 milligrams of caffeine.",
+      "The FDA cites 400 milligrams per day as a safe amount for most adults.",
+      "Pascal explained his coffee on Jimmy Kimmel Live! in March 2025.",
+      "Avengers: Doomsday releases on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Tracy Smith",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Behemoth!",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Pedro Pascal Starbucks order",
+      "Pedro Pascal coffee routine",
+      "Avengers Doomsday Pedro Pascal",
+      "Behemoth film Pedro Pascal"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Pedro-Pascal-Sets-the-Record-Straight-With-Tony-Gilroy-Over-Fantastic-Four-Mix-Up.jpg.webp?resize=1200,630",
+        "caption": "Pedro Pascal Explains His Viral Six-Shot Starbucks Coffee Order",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 07:33:18 +0000"
   }
 };
