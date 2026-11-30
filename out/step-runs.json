@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T04:51:54Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 211,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Yeh Prem Mol Liya Box Office Day 3 Advance Booking: Ayushmann Khurrana-Sooraj Barjatya film sells over 1.12 lakh tickets; Sunday advance hits Rs. 2.85 crores",
-      "Yeh Prem Mol Liya Box Office Day 2: Ayushmann's Film Sees 31% Hike; But Fails To Touch 10Cr In 2 Days",
-      "Namit Malhotra Announces GTA Style Ramayana Featuring Ravana & Jatayu - Deets Inside",
-      "Dulquer says husbands, fathers have no right to control women",
-      "Rishab Shetty wins Best Actor award at IFFI 2026 for ‘Kantara: Chapter 1’",
-      "‘ENE Repeat’ BO: Vishwak Sen starrer crosses Rs. 51 crore worldwide",
-      "Pushpa director Sukumar loses  ₹1 crore challenge to Allu Aravind after crying while watching Aakasamlo Oka Tara, gives  ₹1 lakh cheque",
-      "Yami Gautam is grateful for the blessings as she turns 38, asks husband Aditya Dhar to marry her again on birthday",
-      "Ramayana box office Day 24: Bollywood epic refuses to slow down, nears Rs 1,815 crore",
-      "Stephen King’s Near Perfect Thriller Is Leaving HBO Max",
-      "Prime Video’s Biggest Sci-Fi Mistake Could Be Apple TV’s Next Big Win With ‘Neuromancer’",
-      "The 10 Most Unwatchable Epic Movies, Ranked",
-      "Henry Cavill’s ‘300’ Meets ‘The Odyssey’ Action Fantasy Is Officially a Prime Video Hit",
-      "6 Prime Video Sci-Fi Series With No Bad Seasons, Ranked",
-      "Forget ‘Landman,’ Billy Bob Thornton’s Best Performance Is in Hulu’s 5-Part Masterpiece",
-      "HBO Max's Upcoming Mystery Thriller Fills The Void After Netflix's Dark",
-      "The Rookie Star Calls Out Fans For Crossing A Major Boundary In Rare Personal Statement",
-      "9-Episode Disney+ Sci-Fi Fantasy Series Has Earned Its Status As A Modern Classic",
-      "Chris Pratt's #1 Apple TV Movie Is A Reminder To Watch His 2-Part Action Thriller Series",
-      "Everything George R.R. Martin Is Working On Right Now - And What That Means For The Winds of Winter's Release"
-     ],
-     "updated": [],
-     "count": 206,
-     "detail": "207 stories, 0 duplicates removed, 4 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T05:51:10Z",
     "run_id": "46230865436",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "210 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T05:52:12Z",
-    "run_id": "46230865436",
+    "run_at": "2026-11-30T03:51:08Z",
+    "run_id": "46349544760",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 207,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Yami Gautam Celebrates 38th Birthday With Husband Aditya Dhar And Asks Him To Marry Her Again",
-      "Christine McGuinness Secures Trademark Victory Over US Sportswear Giant Alo Yoga for New Brand",
-      "MAMAMOO's Solar Stuns Knowing Bros Cast With Bizarre Mukbang Choices",
-      "Bollywood Villain Ranjeet's Daughter Divyanka Bedi Ties the Knot with Apoorv Mathur"
+      "OM Box Office Collection Day 10: Dhanush And Mammootty's Film Crosses ₹122 Crore Worldwide",
+      "‘Yeh Prem Mol Liya’ earns Rs 27.80 crore worldwide on debut weekend",
+      "'Gunmaaster G9' box office collection day 3",
+      "Sebastian Stan feels Thunderbolts was a success despite low box office returns, says it had 'more nuance' than recent Marvel films",
+      "Monica Bellucci believes she challenged Hollywood's ageism by becoming a ‘Bond lady’ at 50 in Spectre",
+      "Sharvari lists similarities between Imtiaz Ali and Sooraj Barjatya, says they put actors and emotions at the centre of filmmaking",
+      "Panchayat director Deepak Kumar Mishra opens up on Season 5, Kranti Devi coming to power and Pradhan Ji's loss | Exclusive",
+      "Actor Upasana Singh denies assault on Deepak Qazir, says he elbowed her",
+      "Wait, Marshals Referenced A Kevin Costner Classic While Seemingly Setting Up THAT Yellowstone Return",
+      "Test Audiences Had A Big Problem With The Last Hunger Games Prequel. Why?",
+      "The 10 Best Thriller Authors of All Time, Ranked",
+      "7 Greatest Movies Based on Books That You Haven't Seen",
+      "‘The Chosen’ Officially Expands With a New Release Arriving in 2 Weeks",
+      "‘Hundreds of Beavers’ Officially Returns to Theaters for a Christmas Re-Release",
+      "The 10 Greatest Fantasy TV Performances of All Time, Ranked",
+      "The ‘Fast & Furious’ Sequel Vin Diesel Rejected Is Officially Changing Streaming Homes",
+      "The Spy Thriller That Inspired ‘Reacher’ Officially Sets 2027 Return",
+      "5 Action Series That Are 10/10 Masterpieces",
+      "Forget Harlan Coben, Karin Slaughter's New 6-Part Crime Thriller Is a Streaming Smash Hit",
+      "The 6 Most Controversial Decisions Rockstar Made With 'GTA 6'"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 192,
+     "detail": "207 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,45 +1452,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:51:46Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "O.M: Operation Mole Crosses ₹122 Crore Worldwide on Day 10",
+      "Rishab Shetty Teams Up With Naga Vamsi For Adventure Film Motorcycle Diarys",
+      "Karin Slaughter Scores a Major Streaming Hit With Her New Crime Thriller Series",
+      "December 2026 K-Dramas: Six New Korean Shows Coming to OTT"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "+4 articles, +1 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T07:52:21Z",
-    "run_id": "46239822669",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T08:52:28Z",
-    "run_id": "46244502794",
-    "status": "success",
-    "checked": {
-     "candidates": 481,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 475, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1873,45 @@
      "detail": "now 478, coming 6"
     },
     "reason": null
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T05:52:16Z",
-    "run_id": "46230865436",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T03:52:00Z",
+    "run_id": "46349544760",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 484,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 478, coming 6"
     },
     "reason": "no-new-data"
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T03:52:00Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 484,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 478, coming 6"
+    },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2399,27 +2382,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T05:07:01Z",
-    "run_id": "46226542778",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T03:58:30Z",
+    "run_id": "46349544760",
     "status": "success",
     "checked": {
-     "candidates": 779,
-     "detail": "701 collected staging rows from readers; 264 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 7,
-     "detail": "+1 new rows, 6 updated rows, 744 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2833,19 +2815,27 @@
      "detail": "+0 new rows, 5 updated rows, 752 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:58:13Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 785,
+     "detail": "703 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 752 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3082,32 +3072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T05:52:15Z",
-    "run_id": "46230865436",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Bollywood Villain Ranjeet's Daughter Divyanka Bedi Ties the Knot with Apoorv Mathur",
-      "Yami Gautam Celebrates 38th Birthday With Husband Aditya Dhar And Asks Him To Marry Her Again",
-      "Christine McGuinness Secures Trademark Victory Over US Sportswear Giant Alo Yoga for New Brand",
-      "MAMAMOO's Solar Stuns Knowing Bros Cast With Bizarre Mukbang Choices"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3627,19 +3604,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:58:29Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "O.M: Operation Mole Crosses ₹122 Crore Worldwide on Day 10",
+      "Rishab Shetty Teams Up With Naga Vamsi For Adventure Film Motorcycle Diarys",
+      "Karin Slaughter Scores a Major Streaming Hit With Her New Crime Thriller Series",
+      "December 2026 K-Dramas: Six New Korean Shows Coming to OTT"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3913,19 +3903,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4240,31 +4230,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T04:52:50Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 206 still unprocessed; today by category: movies 2/6, tv_dramas 3/4, episodes 0/2, box_office 6/6, celebrities_events 3/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 0/3, awards 2/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Day 24 Box Office: Nitesh Tiwari's Epic Crosses Rs 1,814 Crore Worldwide",
-      "Rishab Shetty Receives Best Actor Honour at IFFI 2026 for Kantara: A Legend - Chapter 1",
-      "Stephen Mulhern Opens Up About Childhood Trauma While Facing His Deepest Phobias in Accidental Tourist",
-      "Namit Malhotra Announces GTA Style Ramayana Video Game Featuring Ravana and Jatayu"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4760,26 +4738,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:51:45Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 192 still unprocessed; today by category: movies 1/6, tv_dramas 4/4, episodes 0/2, box_office 4/6, celebrities_events 0/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "O.M: Operation Mole Crosses ₹122 Crore Worldwide on Day 10",
+      "Rishab Shetty Teams Up With Naga Vamsi For Adventure Film Motorcycle Diarys",
+      "Karin Slaughter Scores a Major Streaming Hit With Her New Crime Thriller Series",
+      "December 2026 K-Dramas: Six New Korean Shows Coming to OTT"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T04:54:20Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5086,24 +5069,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:53:30Z",
+    "run_id": "46349544760",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 398,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5438,24 +5423,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 488,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5800,19 +5785,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 30,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6062,19 +6052,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6309,19 +6299,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6606,19 +6596,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6859,22 +6849,22 @@
      "count": 1223
     },
     "reason": null
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-11-29T05:52:25Z",
     "run_id": "46230865436",
     "status": "skipped",
@@ -7101,22 +7091,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-11-29T05:52:25Z",
     "run_id": "46230865436",
     "status": "skipped",
@@ -7343,31 +7333,42 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T03:58:28Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Lee Seo Jin Sparks Massive Outcry After Making Menopause Joke About Han Ji Min a",
+      "O.M: Operation Mole Completes First Week With Strong Worldwide Numbers",
+      "Bengali Actor Mimi Chakraborty Ties the Knot with Siddhartha Dutta in Kolkata Re",
+      "'100 Days of Deception' Team Unveils Core Themes and Character Journeys Ahead of",
+      "Yeh Prem Mol Liya Early Reviews: Ayushmann Khurrana and Sooraj Barjatya's Family",
+      "Avengers: Doomsday Corrects a Longstanding Marvel Mistake With Cyclops",
+      "Deadpool 4 Enters Early Development At Marvel With Ryan Reynolds Expected To Ret",
+      "Avengers: Doomsday and Dune: Part Three Head Toward Massive December Box Office ",
+      "Netflix Axes Will Ferrell Comedy \"The Hawk\" After Just One Season",
+      "Tony Romo Takes On Chief Predictions Officer Role at Jake Paul Backed Betr App",
+      "JD Vance’s Thanksgiving Meal With Military Members Sparks Online Backlash",
+      "Ramayana Team Meets Amit Shah as Film Chases 2000 Crore Mark",
+      "Imtiaz Ali Praises Ranbir Kapoor's Portrayal Of Lord Rama In Nitesh Tiwari's Ram",
+      "Ramayana: Part 1 Enters Day 23 Amid Steady Theatrical Run",
+      "Avengers: Doomsday Review Embargo Date Emerges as Spoiler Warnings Rise"
+     ],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-28T05:52:30Z",
-    "run_id": "46113905930",
-    "status": "success",
-    "checked": {
-     "candidates": 626,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 21; attempt cooldown deferred: 605"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7878,19 +7879,31 @@
      "count": 16
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:52:35Z",
+    "run_id": "46349544760",
+    "status": "success",
+    "checked": {
+     "candidates": 640,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 28; attempt cooldown deferred: 612"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8130,19 +8143,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-29T05:07:40Z",
-    "run_id": "46226542778",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8372,8 +8385,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T03:58:38Z",
+    "run_id": "46349544760",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-11-30T03:25:06Z"
+ "updated_at": "2026-11-30T03:58:38Z"
 }

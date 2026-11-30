@@ -258071,10 +258071,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana Ramachandra",
-      "Ranbir Kapoor Sai Pallavi",
-      "Amit Shah Ramayana team",
-      "Ramayana box office collection"
+      "Ramayana team meets Amit Shah global box office",
+      "Ranbir Kapoor and Sai Pallavi meet Amit Shah",
+      "Ramayana 2000 crore mark Amit Shah meeting",
+      "Ranbir Kapoor Ramayana film global success"
     ],
     "images": [
       {
@@ -258160,10 +258160,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday review embargo",
-      "Avengers Doomsday release date",
-      "Doctor Doom Marvel movie",
-      "Avengers Doomsday spoilers"
+      "Avengers: Doomsday review embargo date December 15",
+      "Avengers: Doomsday spoiler warnings and world premiere",
+      "Marvel Studios Avengers: Doomsday review embargo",
+      "Avengers: Doomsday world premiere December 14"
     ],
     "images": [
       {
@@ -258254,10 +258254,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ranbir Kapoor Ramayana",
-      "Imtiaz Ali Ramayana",
-      "Nitesh Tiwari Ramayana film",
-      "Ramayana cast Rs 1,750 crore"
+      "Imtiaz Ali praises Ranbir Kapoor Ramayana",
+      "Imtiaz Ali Lord Rama portrayal Nitesh Tiwari Ramayana",
+      "Ranbir Kapoor Lord Rama in Nitesh Tiwari Ramayana",
+      "Imtiaz Ali and Ranbir Kapoor Rockstar Tamasha"
     ],
     "images": [
       {
@@ -258437,10 +258437,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ryan Reynolds Deadpool 4",
-      "Deadpool 4 early development",
-      "Marvel Studios Deadpool 4",
-      "Deadpool Wolverine box office"
+      "Deadpool 4 early development Marvel Studios",
+      "Ryan Reynolds to return as Wade Wilson in Deadpool 4",
+      "Deadpool Wolverine box office success",
+      "Deadpool 4 development after Deadpool Wolverine"
     ],
     "images": [
       {
@@ -258527,10 +258527,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "JD Vance Thanksgiving Armed Forces",
-      "JD Vance Wright-Patterson Air Force Base",
-      "Usha Vance Thanksgiving Ohio",
-      "JD Vance table manners viral"
+      "JD Vance Thanksgiving meal military members backlash",
+      "JD Vance and Usha Vance Ohio air force base",
+      "JD Vance Wright-Patterson Air Force Base Thanksgiving",
+      "JD Vance family Thanksgiving dinner photo"
     ],
     "images": [
       {
@@ -258633,11 +258633,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "Dune Part Three",
-      "Dunesday box office clash",
-      "Robert Downey Jr Doctor Doom",
-      "Denis Villeneuve Dune 3"
+      "Avengers: Doomsday and Dune: Part Three box office clash",
+      "Avengers: Doomsday $270 million domestic debut",
+      "Dune: Part Three $80 million opening",
+      "Avengers: Doomsday holiday showdown December"
     ],
     "images": [
       {
@@ -258741,10 +258740,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Hawk Netflix",
-      "Will Ferrell The Hawk",
-      "The Hawk canceled",
-      "Will Ferrell Netflix comedy"
+      "Netflix cancels Will Ferrell comedy The Hawk",
+      "The Hawk Netflix after one season",
+      "Will Ferrell series The Hawk canceled",
+      "Will Ferrell co-created comedy The Hawk"
     ],
     "images": [
       {
@@ -258818,10 +258817,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana: Part 1",
-      "Ramayana Part 1 box office",
-      "Ramayana Day 23 collection",
-      "Ramayana Part 1 earnings"
+      "Ramayana: Part 1 Day 23 theatrical run",
+      "Ramayana: Part 1 box office collections",
+      "Ramayana: Part 1 Day 1 collection 62.5 crore",
+      "Ramayana: Part 1 domestic and overseas markets"
     ],
     "images": [],
     "published": "2026-11-27T01:56:17.325+05:30"
@@ -259087,10 +259086,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Tony Romo Betr",
-      "Tony Romo chief predictions officer",
-      "Tony Romo CBS Sports exit",
-      "Jake Paul Betr app"
+      "Tony Romo Chief Predictions Officer Betr App",
+      "Tony Romo joins Jake Paul backed Betr",
+      "Tony Romo leaves CBS Sports nine-year tenure",
+      "Tony Romo sports gaming industry new position"
     ],
     "images": [
       {
@@ -259187,11 +259186,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yeh Prem Mol Liya",
-      "Ayushmann Khurrana",
-      "Sooraj Barjatya",
-      "Sharvari Yeh Prem Mol Liya",
-      "Gunmaaster G9 clash"
+      "Yeh Prem Mol Liya early reviews social media reactions",
+      "Ayushmann Khurrana and Sooraj Barjatya Yeh Prem Mol Liya",
+      "Rajshri Productions Yeh Prem Mol Liya family drama",
+      "Sharvari and Ayushmann Khurrana Yeh Prem Mol Liya"
     ],
     "images": [
       {
@@ -259491,10 +259489,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "James Marsden Cyclops",
-      "Avengers Doomsday X-Men",
-      "Scott Summers Marvel"
+      "Avengers: Doomsday Scott Summers Cyclops James Marsden",
+      "James Marsden returning in Avengers: Doomsday",
+      "Avengers: Doomsday X-Men leader portrayal",
+      "Avengers: Doomsday first Avengers sequel since Endgame"
     ],
     "images": [
       {
@@ -260400,10 +260398,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "OM Operation Mole box office",
-      "Dhanush Mammootty film",
-      "OM Operation Mole first week",
-      "Rajkumar Periasamy movie"
+      "O.M: Operation Mole first week worldwide numbers",
+      "Dhanush and Mammootty spy thriller O.M: Operation Mole",
+      "O.M: Operation Mole ₹111 crore milestone globally",
+      "OM Chapter 1: Udhiram - The Blood Wood box office"
     ],
     "images": [
       {
@@ -260502,11 +260500,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "100 Days of Deception",
-      "Kim Yoo Jung",
-      "Park Jin Young",
-      "tvN drama finale",
-      "100 Days of Deception finale"
+      "100 Days of Deception tvN finale core themes",
+      "100 Days of Deception November 29 conclusion",
+      "100 Days of Deception 1932 Japanese occupation setting",
+      "Lee Ga Kyung and Ryu Bo Ri 100 Days of Deception"
     ],
     "images": [
       {
@@ -261002,10 +260999,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Mimi Chakraborty wedding",
-      "Siddhartha Dutta marriage",
-      "Mimi Chakraborty husband",
-      "Bengali actor wedding Kolkata"
+      "Mimi Chakraborty marries Siddhartha Dutta in Kolkata",
+      "Mimi Chakraborty wedding Kolkata residence November 26",
+      "Siddhartha Dutta Merchant Navy wedding Mimi Chakraborty",
+      "Gaaner Oparey actor Mimi Chakraborty wedding"
     ],
     "images": [
       {
@@ -261510,10 +261507,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Lee Seo Jin Han Ji Min",
-      "Just Human Friends tvN",
-      "Lee Seo Jin menopause remark",
-      "Han Ji Min press conference"
+      "Lee Seo Jin menopause joke Han Ji Min",
+      "Lee Seo Jin outcry Han Ji Min press conference",
+      "Just Human Friends press conference Seoul hotel",
+      "Han Ji Min and Lee Seo Jin Just Human Friends"
     ],
     "images": [
       {
@@ -289789,5 +289786,433 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 02:31:12 GMT"
+  },
+  "1sa2e8t": {
+    "id": "1sa2e8t",
+    "type": "news",
+    "headline": "O.M: Operation Mole Crosses ₹122 Crore Worldwide on Day 10",
+    "dek": "Dhanush and Mammootty's spy action thriller witnessed a growth in collections on its second Sunday, pushing its global gross past the ₹120 crore milestone.",
+    "body": [
+      {
+        "h": "Second Sunday Growth at the Box Office",
+        "p": [
+          "The Tamil spy action thriller O.M: Operation Mole experienced a marginal upward tick in its box office earnings on its second Sunday, marking ten days since its arrival in cinemas. Tracking data indicated that the feature pulled in higher single-day figures compared to the previous day, successfully propelling its cumulative global gross past the ₹120 crore threshold.",
+          "Industry analysts noted that the weekend resurgence provided a helpful boost to the theatrical run as the feature completed its first full ten-day cycle on the big screen."
+        ]
+      },
+      {
+        "h": "Breakdown of Domestic Net Earnings",
+        "p": [
+          "According to reports from tracking platforms, the film secured an estimated domestic net collection of ₹3.52 crore within India on Sunday, November 29. This represented a 5.7 percent growth over the collections registered on the preceding Saturday.",
+          "The feature was screened across 2,542 shows nationwide, sustaining an average occupancy rate of roughly 30.2 percent throughout the day."
+        ]
+      },
+      {
+        "h": "Language-Wise Contribution and Regional Splits",
+        "p": [
+          "A closer look at the domestic earnings reveals that the Tamil version drove the majority of the box office numbers on its tenth day. Exhibited across 1,830 shows, the Tamil print brought in ₹2.63 crore net.",
+          "Meanwhile, the Telugu version contributed an additional ₹89 lakh from 712 shows. This meant the Tamil language market accounted for approximately 74.7 percent of the total domestic earnings for the day, with the remainder coming from the Telugu audience."
+        ]
+      },
+      {
+        "h": "Cumulative Domestic and International Totals",
+        "p": [
+          "With the latest weekend figures added to the ledger, the total domestic net collection for the project reached ₹78.62 crore in India. When converted to domestic gross numbers, the figure stands at ₹91.15 crore.",
+          "In addition to its domestic performance, the film has sustained a steady presence across international territories, where it has brought in an estimated ₹31.60 crore in overseas earnings."
+        ]
+      },
+      {
+        "h": "Global Gross Milestone Reached",
+        "p": [
+          "Combining the domestic gross earnings and the international collections, the worldwide gross for O.M: Operation Mole climbed to ₹122.75 crore by the end of its tenth day in theatres.",
+          "This milestone highlights the drawing power of its lead cast and the sustained interest from audiences in multiple regions during its initial ten-day theatrical window."
+        ]
+      },
+      {
+        "h": "First Week and Weekend Trajectory",
+        "p": [
+          "The feature kicked off its box office journey with an opening day net collection of ₹18.10 crore in India on November 20. This was followed by ₹15.75 crore on Saturday and ₹15.90 crore on Sunday, resulting in a strong opening weekend of ₹49.75 crore.",
+          "As the film transitioned into its first weekdays, collections saw a regular decline, moving from ₹6.30 crore on Monday down to ₹3.75 crore by Thursday, which concluded its first-week domestic net total at ₹69.30 crore."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Details",
+        "p": [
+          "Written and directed by Rajkumar Periasamy, the movie features prominent actors Dhanush and Mammootty in the main roles. The supporting cast includes Sai Pallavi, Sreeleela, Naseeruddin Shah, and Indrans.",
+          "The project is backed by production banners Wunderbar Films and RTake Studios, featuring a musical score composed by Sai Abhyankkar, cinematography by Ezhil Arasu K, and editing by R. Kalaivanan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "O.M: Operation Mole crossed a worldwide gross of ₹122.75 crore after ten days in theatres, supported by a Sunday domestic net collection of ₹3.52 crore on November 29. The spy action thriller features a star-studded cast including Dhanush and Mammootty, and is directed by Rajkumar Periasamy."
+        ]
+      }
+    ],
+    "facts": [
+      "The film was released on November 20, 2026.",
+      "Worldwide gross reached ₹122.75 crore in ten days.",
+      "India net collection on Sunday, November 29 was ₹3.52 crore.",
+      "Opening weekend collection was ₹49.75 crore.",
+      "First-week total in India was ₹69.30 crore.",
+      "Overseas earnings stand at ₹31.60 crore."
+    ],
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Indrans",
+        "Rajkumar Periasamy",
+        "Sai Abhyankkar",
+        "Ezhil Arasu K",
+        "R. Kalaivanan"
+      ],
+      "titles": [
+        "O.M: Operation Mole"
+      ]
+    },
+    "keywords": [
+      "O.M Operation Mole box office",
+      "Dhanush Mammootty movie",
+      "O.M Operation Mole collection Day 10",
+      "Rajkumar Periasamy film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/om-55791796006456.jpg",
+        "caption": "O.M: Operation Mole Crosses ₹122 Crore Worldwide on Day 10",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 08:12:11 +0530"
+  },
+  "rcub5o": {
+    "id": "rcub5o",
+    "type": "news",
+    "headline": "Rishab Shetty Teams Up With Naga Vamsi For Adventure Film Motorcycle Diarys",
+    "dek": "Fresh off his win at the International Film Festival of India, actor-filmmaker Rishab Shetty has announced his next project, an adventure drama titled Motorcycle Diarys, in collaboration with producer Naga Vamsi.",
+    "body": [
+      {
+        "h": "A Major Announcement Following Festival Glory",
+        "p": [
+          "Rishab Shetty has officially shared the details of his upcoming cinematic venture just a day after receiving a major accolade. At the closing ceremony of the 57th edition of the International Film Festival of India, held on November 28, 2026, he secured the Silver Peacock for Best Actor (Male).",
+          "This recognition came for his work in the period prequel Kantara: A Legend – Chapter 1. Capitalizing on this momentum, the star revealed his next project to the public on November 29, 2026."
+        ]
+      },
+      {
+        "h": "Stepping Into Contemporary Settings",
+        "p": [
+          "While his recent endeavors involved period pieces and historical settings, Motorcycle Diarys marks a notable shift for the actor-filmmaker. This adventure film brings him back to the present day.",
+          "The announcement was made via Instagram, where Shetty displayed the title alongside the first official poster. The promotional art features an open black notebook displaying a motorcyclist traversing forgotten forest paths."
+        ]
+      },
+      {
+        "h": "Collaboration With Producer Naga Vamsi",
+        "p": [
+          "For this project, Shetty is partnering with prominent Telugu producer Naga Vamsi. Vamsi has previously backed several hit Telugu titles, including Jersey from 2019, Ala Vaikunthapurramuloo from 2020, and Lucky Baskhar from 2024.",
+          "The film is jointly presented by Sithara Entertainments and Rishab Shetty Films. The creators have indicated that production will commence shortly."
+        ]
+      },
+      {
+        "h": "Directorial Debut and Technical Crew",
+        "p": [
+          "Motorcycle Diarys serves as the directorial debut for Shivaa Chiranthanaa, who previously worked as an assistant director on Shetty's earlier projects, Kantara and its chapter-based prequel. Chiranthanaa is also handling the screenplay.",
+          "The broader crew features Raghu Niduvalli writing the dialogues and Navin Nooli serving as editor. Bhuvan Reddy takes charge of cinematography, while Dharani Gangeputra works as the art director."
+        ]
+      },
+      {
+        "h": "Music and Production Details",
+        "p": [
+          "GV Prakash has been assigned to compose the music for the adventure drama. Pragathi Rishab Shetty is designing the costumes and sharing co-producer duties alongside Naga Vamsi.",
+          "The executive producer roles are filled by Suhas Shetty and Akshay Bellad. Additionally, a directorial team consisting of Dhanush Kumar, Manjunath, Shridhar GV, Kiran Kulkarni, and Shiva will support the director."
+        ]
+      },
+      {
+        "h": "Pan-India Distribution Plans",
+        "p": [
+          "The makers intend to distribute the film widely across the country. Motorcycle Diarys is scheduled for a pan-India release in multiple languages.",
+          "Audiences can expect prints in Telugu, Kannada, Tamil, Malayalam, and Hindi. At present, the team has not disclosed any casting details for the project."
+        ]
+      },
+      {
+        "h": "Rishab Shetty's Busy Slate",
+        "p": [
+          "Alongside Motorcycle Diarys, the actor has several other commitments in his upcoming schedule. He is set to star in the two-part historical epic The Pride of Bharat – Chhatrapati Shivaji Maharaj, playing the titular character with filming slated for 2027.",
+          "Furthermore, he is attached to play Lord Hanuman in Prasanth Varma's follow-up to Hanu-Man, titled Jai Hanuman. Rumours also link him to Kannada projects like Rudraprayag, Bell Bottom 2, Nathuram, and another Kantara sequel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rishab Shetty announced his upcoming adventure film Motorcycle Diarys alongside producer Naga Vamsi shortly after winning Best Actor at IFFI 2026. Directed by Shivaa Chiranthanaa, the multi-language pan-India project features a comprehensive technical crew and prepares to begin shooting soon."
+        ]
+      }
+    ],
+    "facts": [
+      "Rishab Shetty won Best Actor (Male) for Kantara: A Legend – Chapter 1 at IFFI 2026 on November 28, 2026.",
+      "Motorcycle Diarys was announced on November 29, 2026.",
+      "Naga Vamsi is the producer of Motorcycle Diarys.",
+      "Shivaa Chiranthanaa is making his directorial debut with Motorcycle Diarys.",
+      "Motorcycle Diarys will release in Telugu, Kannada, Tamil, Malayalam, and Hindi."
+    ],
+    "entities": {
+      "people": [
+        "Rishab Shetty",
+        "Naga Vamsi",
+        "Shivaa Chiranthanaa",
+        "Raghu Niduvalli",
+        "Navin Nooli",
+        "Bhuvan Reddy",
+        "Dharani Gangeputra",
+        "Pragathi Rishab Shetty",
+        "GV Prakash",
+        "Suhas Shetty",
+        "Akshay Bellad",
+        "Dhanush Kumar",
+        "Manjunath",
+        "Shridhar GV",
+        "Kiran Kulkarni",
+        "Shiva",
+        "Prasanth Varma"
+      ],
+      "titles": [
+        "Motorcycle Diarys",
+        "Kantara: A Legend – Chapter 1",
+        "Kantara",
+        "Jersey",
+        "Ala Vaikunthapurramuloo",
+        "Lucky Baskhar",
+        "The Pride of Bharat – Chhatrapati Shivaji Maharaj",
+        "Hanu-Man",
+        "Jai Hanuman",
+        "Rudraprayag",
+        "Bell Bottom 2",
+        "Nathuram"
+      ]
+    },
+    "keywords": [
+      "Motorcycle Diarys film",
+      "Rishab Shetty Motorcycle Diarys",
+      "Naga Vamsi producer",
+      "Shivaa Chiranthanaa director"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156583856,thumbsize-1294632,width-1280,height-720,resizemode-75/156583856.jpg",
+        "caption": "Rishab Shetty Teams Up With Naga Vamsi For Adventure Film Motorcycle Diarys",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T03:51:45Z"
+  },
+  "dou2vk": {
+    "id": "dou2vk",
+    "type": "news",
+    "headline": "Karin Slaughter Scores a Major Streaming Hit With Her New Crime Thriller Series",
+    "dek": "The six-part limited series adaptation of Karin Slaughter's bestselling novel is climbing the charts on Peacock and HBO Max.",
+    "body": [
+      {
+        "h": "Rising to the Top of the Streaming Charts",
+        "p": [
+          "The bingeable crime thriller genre has found a fresh contender as novelist Karin Slaughter makes waves with a six-part television adaptation. Sixteen days after its initial November 12 premiere, the limited series secured a strong position on the U.S. streaming charts. According to data from FlixPatrol, the show claimed the number three spot on Peacock, trailing only behind newcomer Dig and the reality program Southern Charm.",
+          "The project has also achieved significant reach outside of the United States. Through its international rollout on HBO Max, the thriller climbed to the number one spot in several European countries. This strong multi-territory performance highlights a growing global appetite for tightly plotted, serialized mystery narratives on streaming platforms."
+        ]
+      },
+      {
+        "h": "A Direct Hand in the Adaptation Process",
+        "p": [
+          "While Slaughter is no stranger to having her work brought to the screen, this project marks a major milestone in her television career. Netflix previously adapted her novel Pieces of Her in 2022, and ABC's procedural drama Will Trent continues to run successfully, but other writers handled both of those productions. For this new series, Slaughter took on the dual responsibilities of writing every single episode and serving as the primary showrunner.",
+          "Her hands-on involvement appears to have resonated deeply with the audience and helped establish a distinct tone. By steering the creative direction herself, the author ensured that the television translation stayed true to the psychological depth and complex plotting that readers of her books have come to expect over the years."
+        ]
+      },
+      {
+        "h": "Adapting the 2017 Bestselling Novel",
+        "p": [
+          "For viewers diving into the series without prior knowledge of the source material, the show adapts Slaughter's 2017 standalone novel set in Pikeville, Georgia. The narrative centers on the Quinn family and follows estranged sisters Sam and Charlie. Both women grew up to become lawyers, yet their lives remain heavily defined by a brutal home invasion that claimed the life of their mother two decades prior.",
+          "A sudden, deadly attack at Charlie's former high school drags the sisters back together, forcing them to confront painful memories and investigate the dark truths surrounding that fateful night. The complex family dynamics and long-buried trauma form the emotional anchor that drives the entire mystery forward across its six episodes."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast and Early Casting Changes",
+        "p": [
+          "The series features a prominent ensemble cast that has drawn praise from critics and viewers alike. Actresses Rose Byrne and Meghann Fahy star as the estranged sisters Samantha and Charlotte Quinn, delivering intense performances that reviewers frequently single out as the core strength of the production. Meanwhile, actor Brendan Gleeson takes on the role of their father, Rusty, a defense attorney whose controversial client list initially made the family a dangerous target.",
+          "Behind-the-scenes development for the project saw some initial adjustments before filming began. Actress Jessica Biel was originally attached to star in the production before departing in 2024. In hindsight, that casting shift cleared the path for the dynamic pairing of Byrne and Fahy, which ultimately became one of the most talked-about elements of the show."
+        ]
+      },
+      {
+        "h": "Overcoming a Rocky Critical Reception",
+        "p": [
+          "Despite its eventual popularity, the series faced an uphill battle when it first debuted for critics. Early reviews included harsh write-ups, with one British publication dismissing the show as a small-town secrets cliché reminiscent of Harlan Coben adaptations. The initial wave of negative press pushed the show's Rotten Tomatoes score down to a modest 50 percent upon release.",
+          "However, as more reviews trickled in, critical sentiment shifted significantly. The score eventually climbed to around 80 percent, earning a Certified Fresh badge. Critical opinions remained divided, with some outlets like ScreenRant panning it as overly dramatic, while others like Collider awarded it high praise for its compelling central case and memorable character work."
+        ]
+      },
+      {
+        "h": "Audience Response and the Harlan Coben Comparison",
+        "p": [
+          "Viewers largely sided with the more enthusiastic critics, pushing the audience score on review aggregators up to an impressive 88 percent. This strong viewer approval highlights a broader trend in television consumption, where audiences continuously return to fast-paced thrillers featuring short episode counts and central family secrets. The frequent comparisons to Harlan Coben's popular Netflix adaptations point to a shared appetite for bingeable mystery formats.",
+          "Slaughter herself has shared promising engagement metrics for the project, noting that the thriller brought in 5.2 million U.S. views during its first week alone. With additional projects like Will Trent continuing to draw viewers, the author's imprint on television crime dramas continues to expand rapidly."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karin Slaughter's six-part crime thriller adaptation of her 2017 novel has become a major streaming success on Peacock and HBO Max. Starring Rose Byrne, Meghann Fahy, and Brendan Gleeson, the series achieved strong viewership numbers and climbed high on international charts despite facing early critical division. By writing every episode herself and serving as showrunner, Slaughter has cemented her presence in television crime dramas."
+        ]
+      }
+    ],
+    "facts": [
+      "The limited series premiered on November 12.",
+      "The show ranks at #3 on Peacock's U.S. TV chart.",
+      "The series attracted 5.2 million U.S. views in its first week.",
+      "The show adapts Slaughter's 2017 standalone novel set in Pikeville, Georgia.",
+      "Jessica Biel was originally attached to star before departing in 2024."
+    ],
+    "entities": {
+      "people": [
+        "Karin Slaughter",
+        "Harlan Coben",
+        "Rose Byrne",
+        "Meghann Fahy",
+        "Brendan Gleeson",
+        "Jessica Biel"
+      ],
+      "titles": [
+        "The Good Daughter",
+        "Pieces of Her",
+        "Will Trent",
+        "Fool Me Once",
+        "Dig",
+        "Southern Charm"
+      ]
+    },
+    "keywords": [
+      "The Good Daughter Peacock",
+      "Karin Slaughter series",
+      "Rose Byrne Meghann Fahy show",
+      "The Good Daughter streaming"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/a-girl-protects-another-in-the-good-daughter-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Karin Slaughter Scores a Major Streaming Hit With Her New Crime Thriller Series",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 02:30:16 GMT"
+  },
+  "y9ufk": {
+    "id": "y9ufk",
+    "type": "news",
+    "headline": "December 2026 K-Dramas: Six New Korean Shows Coming to OTT",
+    "dek": "Discover the six new Korean dramas premiering in December 2026, featuring major stars like Song Hye-kyo, Gong Yoo, Kim Woo-bin, and Ahn Bo-hyun across various OTT platforms.",
+    "body": [
+      {
+        "h": "Introduction to December 2026 K-Dramas",
+        "p": [
+          "The final month of the year brings an extensive lineup of fresh Korean television content tailored for international and domestic fans alike. With genres spanning across sports fantasies, crime thrillers, historical adventures, and entertainment industry period pieces, the upcoming month offers diverse viewing choices.",
+          "Audiences can look forward to seeing prominent names return to the small screen, alongside ambitious multi-part series and highly anticipated sequels arriving on various streaming services."
+        ]
+      },
+      {
+        "h": "Gift: A Baseball-Themed Fantasy",
+        "p": [
+          "Releasing on December 5, 2026, on Netflix, Gift introduces viewers to a unique sports fantasy narrative. The storyline centers around a former pitching coach who acquires a mystical ability to instantly recognize anyone's baseball talent following an unexpected accident.",
+          "Starring Kim Woo-bin alongside Seo Eun-su and Seo Hyun-woo, the plot follows this newly empowered coach as he attempts to revitalize and rescue a struggling high school baseball team."
+        ]
+      },
+      {
+        "h": "Sacred Jewel: Historical Action and Romance",
+        "p": [
+          "Prime Video is set to premiere Sacred Jewel on December 5, 2026, taking viewers back to the Goryeo Dynasty in the year 1258. The historical action-romance follows a royal guard commander navigating a perilous mission to recover a sacred relic during the Mongol conflict.",
+          "The central protagonist is accompanied by a princess tied to him through a political marriage, a veteran warrior, and a street-food vendor who acts as their guide. The main cast features Ahn Bo-hyun, Claudia Kim, Lee Sung-min, Ha Yoon-kyung, and Yoon Kyung-sang."
+        ]
+      },
+      {
+        "h": "The Second Signal: The Return of a Crime Thriller",
+        "p": [
+          "Fans of mystery and science-fiction will see the continuation of a celebrated story with The Second Signal, scheduled for release on December 7, 2026. This project serves as a direct sequel to the critically acclaimed crime thriller Signal.",
+          "The production brings back familiar faces including Kim Hye-soo, Cho Jin-woong, and Lee Je-hoon. The premise revolves around a profiler, a contemporary officer, and a detective from the past utilizing a specialized timeline-bridging communication tool to crack unresolved cold cases."
+        ]
+      },
+      {
+        "h": "Tantara: Netflix's Grand Period Drama",
+        "p": [
+          "Tantara stands as an ambitious period drama slated for Netflix, rolling out its 22 episodes across three separate dates starting December 11, 2026, followed by December 18 and December 25. The narrative explores the hardships and ambitions of humble dreamers within South Korea's entertainment sector spanning the 1960s to the 1980s.",
+          "Song Hye-kyo stars as Min-ja, a woman who steps into the music industry after surviving a challenging childhood, while Gong Yoo plays Dong-gu, her loyal childhood friend. The ensemble also incorporates Kim Seol-hyun and Cha Seung-won as part of the showbiz journey."
+        ]
+      },
+      {
+        "h": "Your Ground and Family Matters 2",
+        "p": [
+          "Your Ground arrives on December 11, 2026, delivering a sports romance centered on baseball. It follows a former professional athlete whose career stalls due to an injury, only to rebuild with the guidance of a lawyer turned sports agent, featuring Han Hyo-joo and Gong Myung.",
+          "Additionally, Family Matters 2 debuts on Prime Video on December 18, 2026. The sequel follows Han Young-soo and her relatives as they relocate while concealing their past, ultimately confronting powerful adversaries to protect each other."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "December 2026 introduces six notable Korean dramas to streaming platforms, offering a wide array of genres from sports fantasies and historical romances to crime thrillers and period pieces. Major stars such as Kim Woo-bin, Ahn Bo-hyun, Song Hye-kyo, and Gong Yoo lead these upcoming projects across platforms like Netflix and Prime Video."
+        ]
+      }
+    ],
+    "facts": [
+      "December 2026 features six new K-dramas",
+      "Gift releases on December 5, 2026 on Netflix",
+      "Sacred Jewel releases on December 5, 2026 on Prime Video",
+      "The Second Signal releases on December 7, 2026",
+      "Tantara releases on December 11, 2026 on Netflix",
+      "Your Ground releases on December 11, 2026",
+      "Family Matters 2 releases on December 18, 2026 on Prime Video",
+      "Tantara has 22 episodes arriving in three parts"
+    ],
+    "entities": {
+      "people": [
+        "Song Hye-Kyo",
+        "Gong Yoo",
+        "Ahn Bo-Hyun",
+        "Kim Woo-bin",
+        "Seo Eun-su",
+        "Seo Hyun-woo",
+        "Claudia Kim",
+        "Lee Sung-min",
+        "Ha Yoon-kyung",
+        "Yoon Kyung-sang",
+        "Kim Hye-soo",
+        "Cho Jin-woong",
+        "Lee Je-hoon",
+        "Kim Seol-hyun",
+        "Cha Seung-won",
+        "Han Hyo-joo",
+        "Gong Myung",
+        "Han Young-soo"
+      ],
+      "titles": [
+        "Gift",
+        "Sacred Jewel",
+        "The Second Signal",
+        "Signal",
+        "Tantara",
+        "Your Ground",
+        "Family Matters 2"
+      ]
+    },
+    "keywords": [
+      "December 2026 K-dramas",
+      "Gift Netflix K-drama",
+      "Sacred Jewel Ahn Bo-hyun",
+      "The Second Signal sequel",
+      "Tantara Song Hye-kyo Gong Yoo"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156583950,thumbsize-941907,width-1280,height-720,resizemode-75/156583950.jpg",
+        "caption": "December 2026 K-Dramas: Six New Korean Shows Coming to OTT",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T03:51:45Z"
   }
 };
