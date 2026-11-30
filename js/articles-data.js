@@ -290603,5 +290603,389 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 04:20:35 +0000"
+  },
+  "1prxwy5": {
+    "id": "1prxwy5",
+    "type": "news",
+    "headline": "Rihanna Breaks Silence on Beverly Hills Home Shooting",
+    "dek": "Pop superstar Rihanna opens up for the first time about a terrifying home shooting incident that put her family, staff, and newborn daughter in extreme danger.",
+    "body": [
+      {
+        "h": "First Public Comments on the Incident",
+        "p": [
+          "Pop icon Rihanna has finally broken her silence regarding a harrowing shooting incident at her Beverly Hills residence that took place earlier this year in March. While initial reports suggested that the artist and her family remained safe and unharmed without major incident, the singer maintained a strict public silence on the matter for months.",
+          "That changed during a recent appearance when the artist addressed the frightening ordeal publicly for the very first time. Sharing her thoughts and the lingering trauma, she detailed the sheer intensity of the day and how she continues to cope with the aftermath of the terrifying event."
+        ]
+      },
+      {
+        "h": "The 'Made in Barbados' Conversation",
+        "p": [
+          "The vulnerable discussion took place on November 29 during the 'Made in Barbados' conversation, where the singer was invited to speak with the Prime Minister of Barbados, Mia Amor Mottley. Footage of the event circulated widely online, capturing the stark emotional weight of the singer's recollections.",
+          "During the dialogue, Rihanna explained the immense terror of being trapped in a high-stress situation while her young children were inside the house. She emphasized that the danger was not localized to just herself, encompassing everyone present on the property at the time."
+        ]
+      },
+      {
+        "h": "A Bullet Near the Temple and Newborn Children",
+        "p": [
+          "Describing the frightening physical reality of the attack, the singer revealed how close the danger came to her directly. A bullet struck a trailer located right by her temple, serving as a chilling reminder of how narrowly disaster was averted that day.",
+          "The presence of her newborn daughter, Rocki, who was only five months old at the time, amplified the panic. Rihanna recounted how she desperately worried about reaching her children and whether any of them had sustained injuries during the active gunfire."
+        ]
+      },
+      {
+        "h": "Widespread Danger for Family and Staff",
+        "p": [
+          "The threat was not limited to the musician alone, as she pointed out that her mother, her working staff, and the security personnel stationed outside were all directly in the line of fire. Everyone on the premises faced an immediate risk to their lives due to the sudden violence.",
+          "Reflecting on the senseless nature of the attack, the artist noted that she had no personal conflicts or disputes to provoke such an extreme response. She expressed disbelief that an individual could wake up, drive cross-country, and initiate such a destructive event."
+        ]
+      },
+      {
+        "h": "Details of the Arrest and Charges",
+        "p": [
+          "The suspect responsible for the shooting has been identified as Ivanna Lisette Ortiz, who traveled all the way from Florida to California to carry out the act. Authorities apprehended her shortly after the shots were fired at the Beverly Hills property.",
+          "Following a psychiatric evaluation that determined her sanity for trial, legal proceedings moved forward in court. Her formal indictment was unsealed in September, revealing a total of 14 separate felony counts filed by the Los Angeles County District Attorney’s Office."
+        ]
+      },
+      {
+        "h": "Legal Status and Potential Sentencing",
+        "p": [
+          "The extensive list of charges against the accused includes one count of attempted murder, ten felony counts of assault utilizing an assault weapon, and three felony counts of shooting directly into an inhabited dwelling. These severe accusations outline the profound danger posed during the incident.",
+          "Following a pretrial hearing held in October, the defendant's bail was established at USD 2.65 million. Legal analysts note that if she is ultimately convicted on all the counts listed in her indictment, she could potentially face a life sentence in state prison."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rihanna spoke out publicly for the first time about a March shooting at her Beverly Hills home, revealing that a bullet struck a trailer near her temple while her five-month-old daughter and family were inside. The suspect, Ivanna Lisette Ortiz, was arrested, underwent psychiatric evaluation, and faces 14 felony counts including attempted murder with a potential life sentence."
+        ]
+      }
+    ],
+    "facts": [
+      "The shooting incident at Rihanna's Beverly Hills home occurred in March.",
+      "Rihanna spoke about the shooting on November 29 during the 'Made in Barbados' conversation with Prime Minister Mia Amor Mottley.",
+      "The suspect who fired the shots is Ivanna Lisette Ortiz.",
+      "Ivanna Lisette Ortiz drove from Florida to California.",
+      "Ivanna Lisette Ortiz was indicted in September on 14 different charges, including one count of attempted murder, 10 felony counts of assault with an assault weapon, and 3 felony counts of shooting at an inhabited dwelling.",
+      "A pretrial hearing was held in October with bail set at USD 2.65 million."
+    ],
+    "entities": {
+      "people": [
+        "Rihanna",
+        "Mia Amor Mottley",
+        "Rocki",
+        "Ivanna Lisette Ortiz"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Rihanna Beverly Hills home shooting",
+      "Ivanna Lisette Ortiz arrest",
+      "Rihanna Made in Barbados conversation",
+      "Mia Amor Mottley Rihanna interview"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136282518,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rihanna Breaks Silence on Beverly Hills Home Shooting",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T10:33:20+05:30"
+  },
+  "1f7c551": {
+    "id": "1f7c551",
+    "type": "news",
+    "headline": "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
+    "dek": "A brilliant student caught up in an illegal proxy exam scheme finds his future hanging in the balance in the new K-drama The Substitute.",
+    "body": [
+      {
+        "h": "Introduction to The Substitute",
+        "p": [
+          "Audiences searching for an intense K-drama featuring academic rivalry, high-stakes exams, blackmail, and morally grey protagonists will find an engaging premise in The Substitute. The series introduces viewers to a brilliant student entangled in an illegal examination scheme, leaving his future completely uncertain amidst a web of twists and turns.",
+          "The narrative immediately establishes the strict regulations surrounding the CSAT in Korea, noting that students can only take the test once a year on the third Thursday of November during an eight-hour session. Breaking the cardinal rule of writing the exam under a false name becomes the defining trait of the main character, Kang Geon Tae."
+        ]
+      },
+      {
+        "h": "Kang Geon Tae and His Difficult Background",
+        "p": [
+          "Kang Geon Tae, portrayed by Cha Kang Yoon, opens the series in a montage of scenes taking the CSAT repeatedly under different aliases. Life has dealt him severe blows, beginning with his mother abandoning him and his older sister during childhood, followed by an absent father who selfishly drains large sums of money from his son's bank account.",
+          "Despite these hardships, Geon Tae maintains a reputation for hard work and top-tier intelligence, consistently ranking at the top of his class. He channels his academic brilliance into the illegal proxy-exam market purely to secure financial resources for his and his sister's education."
+        ]
+      },
+      {
+        "h": "The Catalyst: Rivalry and Betrayal",
+        "p": [
+          "The conflict escalates when schoolmate and academic rival Nam Jae Yeop, played by Bae Hyeon Seong, secures the Regional Recommendation for early application to Seoul National University instead of Geon Tae. Geon Tae discovers that Jae Yeop only achieved higher scores on the school exams because he purchased the question papers.",
+          "Opting to expose his rival, Geon Tae triggers a dangerous retaliation when Jae Yeop uncovers the proxy-exam business. Armed with this damaging information, Jae Yeop launches a campaign of blackmail, forcing Geon Tae to sit for the CSAT on his behalf or face exposure and potential imprisonment."
+        ]
+      },
+      {
+        "h": "Morally Complex Characters",
+        "p": [
+          "The narrative complexity deepens through Geon Tae's pragmatic and self-serving nature rather than standard righteous heroism. He knowingly ignored Jae Yeop's cheating until it directly impacted his own prospects, and he willingly participates in proxy testing for personal monetary gain without external coercion.",
+          "This dynamic places Geon Tae in a perilous position because he can only take the official CSAT once a year, creating immediate tension regarding how he will successfully sit for his own test while simultaneously taking someone else's examination."
+        ]
+      },
+      {
+        "h": "The Mindset of the Protagonist and Antagonist",
+        "p": [
+          "With his comprehensive knowledge of the correct answers, Geon Tae holds the capability to achieve any score he desires. This leaves viewers guessing whether he will deliberately underperform on Jae Yeop's test while maintaining a flawless score for himself.",
+          "Meanwhile, Nam Jae Yeop proves to be an equally fascinating antagonist, driven by an insatiable hunger for academic supremacy. Although he utilizes his parents' financial resources, the initiative and orchestration of the cheating scheme originate entirely from his own ambition."
+        ]
+      },
+      {
+        "h": "Initial Reception and Conclusion",
+        "p": [
+          "With its morally complex leads, fierce academic competition, and unpredictable storyline, The Substitute establishes a compelling foundation for its run. Both Kang Geon Tae and Nam Jae Yeop bring distinct motivations to the screen, elevating their growing rivalry into a captivating watch as they test the limits of how far they will go to stay on top."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The new K-drama The Substitute explores high-stakes academic rivalry and moral ambiguity centered around characters Kang Geon Tae and Nam Jae Yeop. Following proxy exam schemes, blackmail, and intense competition for university recommendations, the series delivers a suspenseful start for viewers."
+        ]
+      }
+    ],
+    "facts": [
+      "The Substitute is a K-drama premiered around November 2026.",
+      "Kang Geon Tae is played by Cha Kang Yoon.",
+      "Nam Jae Yeop is played by Bae Hyeon Seong.",
+      "The CSAT in Korea is held on the third Thursday of November and lasts for about eight hours."
+    ],
+    "entities": {
+      "people": [
+        "J Yousuf",
+        "Cha Kang Yoon",
+        "Bae Hyeon Seong",
+        "Javeria"
+      ],
+      "titles": [
+        "The Substitute",
+        "Love in Disguise",
+        "My Mister",
+        "The Whimsical Return",
+        "Wednesday, Thursday, Friday"
+      ]
+    },
+    "keywords": [
+      "The Substitute K drama",
+      "Kang Geon Tae The Substitute",
+      "Nam Jae Yeop Bae Hyeon Seong",
+      "Cha Kang Yoon The Substitute"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/10/22163506/The-Substitute.jpg",
+        "caption": "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 05:37:45 +0000"
+  },
+  "1p16jjv": {
+    "id": "1p16jjv",
+    "type": "news",
+    "headline": "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
+    "dek": "While Robert Pattinson steps into the role of 007, casting director Mukesh Chhabra shares that Ranveer Singh has the exact aura and sharpness needed to portray the iconic secret agent.",
+    "body": [
+      {
+        "h": "The Discussion Around 007",
+        "p": [
+          "The conversation surrounding the iconic role of James Bond has taken a fresh turn following recent casting updates in Hollywood. With Robert Pattinson officially announced as the new 007 for the upcoming feature, cinephiles and industry professionals alike have been weighing in on who else could potentially carry the mantle of the legendary secret agent.",
+          "Discussions have naturally branched out into hypothetical scenarios, imagining performers from various cinematic backgrounds stepping into the sharp tuxedo. Among those sharing perspectives is prominent casting director Mukesh Chhabra, who recently offered an intriguing perspective during a public appearance."
+        ]
+      },
+      {
+        "h": "Mukesh Chhabra's Pick from India",
+        "p": [
+          "While attending the Miss Diva 2026 event in Mumbai, Mukesh Chhabra engaged in an interaction with Filmfare regarding potential international casting choices. When asked which Indian actor possesses the right qualities to play James Bond, the well-known casting director pointed directly toward Ranveer Singh.",
+          "Chhabra highlighted that the Bollywood star commands a distinct presence, noting his unique blend of intensity and screen charisma. According to the casting professional, those specific traits would allow an actor to effortlessly capture the signature charm associated with the 007 franchise."
+        ]
+      },
+      {
+        "h": "Assessing the Actor's Persona",
+        "p": [
+          "The assessment of Ranveer Singh's suitability for an espionage role centers largely on his established screen persona. Chhabra specifically pointed to his aura, personality, and overall sharpness as key ingredients that align with the demands of the legendary spy character.",
+          "Over the years, the actor has demonstrated versatility across various high-octane and dramatic performances, building a reputation for commanding attention whenever he appears on screen. This vibrant energy forms the basis of why industry insiders believe he could tackle high-stakes action roles."
+        ]
+      },
+      {
+        "h": "Recent Career Developments and Projects",
+        "p": [
+          "Away from hypothetical international spy roles, the actor's professional journey has recently seen notable shifts. Earlier, he had been roped in to headline Don 3 under Farhan Akhtar's direction, though he eventually parted ways with the project before filming commenced due to script and schedule disagreements.",
+          "On the cinematic front, he is set to appear in Pralay, a post-apocalyptic zombie survival thriller directed by Jai Mehta. This ambitious venture also features Kalyani Priyadarshan and marks a production debut for the actor through Maa Kasam Films, alongside True Story Films and Birla Studios."
+        ]
+      },
+      {
+        "h": "Details on the Next James Bond Film",
+        "p": [
+          "The official 007 franchise is moving forward with its 26th instalment, marking the first film in the series since No Time to Die was released in 2021. Denis Villeneuve has been tapped to direct the upcoming project, bringing his visually ambitious style to the storied cinematic universe.",
+          "Forty-year-old Robert Pattinson is set to succeed Daniel Craig as the seventh actor to officially play the legendary spy. The screenplay is being written by Steven Knight, creator of Peaky Blinders, with production backing from figures such as Amy Pascal, David Heyman, and Tanya Lapointe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Casting director Mukesh Chhabra stated during an interaction in Mumbai that Ranveer Singh possesses the aura, personality, and sharpness to play James Bond. Meanwhile, Robert Pattinson has been confirmed as the new 007 for the franchise's upcoming 26th film directed by Denis Villeneuve."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Pattinson was announced as the new 007 for the upcoming James Bond film.",
+      "Denis Villeneuve will direct the next James Bond film.",
+      "Mukesh Chhabra attended the Miss Diva 2026 event in Mumbai.",
+      "Ranveer Singh was previously associated with Farhan Akhtar's Don 3 before exiting the project.",
+      "Ranveer Singh is set to star in Pralay, directed by Jai Mehta.",
+      "Robert Pattinson is forty years old."
+    ],
+    "entities": {
+      "people": [
+        "Mukesh Chhabra",
+        "Ranveer Singh",
+        "Robert Pattinson",
+        "Denis Villeneuve",
+        "Farhan Akhtar",
+        "Jai Mehta",
+        "Kalyani Priyadarshan",
+        "Daniel Craig",
+        "Steven Knight",
+        "Amy Pascal",
+        "David Heyman",
+        "Tanya Lapointe",
+        "Hansal Mehta",
+        "Sahil Saigal",
+        "Ananya Birla"
+      ],
+      "titles": [
+        "James Bond",
+        "Dhurandhar",
+        "Don 3",
+        "No Time to Die",
+        "Dune",
+        "Blade Runner 2049",
+        "Arrival",
+        "Sicario",
+        "Peaky Blinders",
+        "Pralay"
+      ]
+    },
+    "keywords": [
+      "Ranveer Singh James Bond",
+      "Mukesh Chhabra Ranveer Singh",
+      "Robert Pattinson James Bond 007",
+      "Pralay movie Ranveer Singh"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Ranuu_1796015256855_1Fpi_1796015267302_jxMm_1607cc32-22bf-43f0-9100-29c8d2ce1dae_BleS.jpg",
+        "caption": "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 10:37:59 +0530"
+  },
+  "193tmnv": {
+    "id": "193tmnv",
+    "type": "news",
+    "headline": "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer",
+    "dek": "Despite a reduction of roughly 500 North American theatres during Thanksgiving week, Ti West's Gothic holiday fantasy crosses the major global milestone.",
+    "body": [
+      {
+        "h": "A Major Global Milestone",
+        "p": [
+          "Actor Johnny Depp has achieved a significant theatrical milestone, returning to the $100 million global box office club for the first time in eight years. His latest starring vehicle, the Gothic holiday fantasy Ebenezer: A Christmas Carol, has officially crossed the $107 million threshold worldwide.",
+          "This achievement marks his strongest commercial performance since the 2018 release Fantastic Beasts: The Crimes of Grindelwald. The film's strong global earnings underscore the enduring international appeal of the veteran actor in a leading cinematic role."
+        ]
+      },
+      {
+        "h": "Navigating Theatre Count Reductions",
+        "p": [
+          "The worldwide milestone is particularly striking given that the picture experienced a notable contraction in its domestic screening footprint. During the busy Thanksgiving holiday period, the feature saw its North American count reduced by approximately 500 locations.",
+          "Exhibitors trimmed the location count from over 3,500 theatres during its opening frame down to around 3,000 theatres as the project entered its third week of release. This adjustment was necessary to accommodate a heavily crowded slate of major seasonal offerings."
+        ]
+      },
+      {
+        "h": "Facing Steep Holiday Competition",
+        "p": [
+          "The reduction in screens occurred as cinema operators made room for several high-profile Thanksgiving arrivals competing for audience attention. Among the titles entering the marketplace alongside the fantasy feature were The Hunger Games: Sunrise on the Reaping, Hexed, Focker-in-Law, and Hershey.",
+          "Despite this intense commercial rivalry and the loss of numerous screens, the movie managed to maintain momentum. It capitalized on strong holiday footfalls through the Thanksgiving frame, keeping ticket sales steady as it entered the month of December."
+        ]
+      },
+      {
+        "h": "Box Office Trajectory and Early Earnings",
+        "p": [
+          "Distributed globally following its November 13, 2026 release, the feature opened to nearly $20 million in North America alone. Notably, its global opening weekend earnings were robust enough to almost entirely cover its modest production cost.",
+          "Prior to the Sunday weekend update, tracking data placed cumulative earnings at $42.5 million domestically and $47.2 million internationally. These figures combined for a pre-Sunday total of $89.7 million before final weekend updates pushed the worldwide tally past the $107 million mark."
+        ]
+      },
+      {
+        "h": "Surpassing Past Career Benchmarks",
+        "p": [
+          "With domestic earnings steadily inching toward the $50 million milestone, the picture is well positioned to outperform past works. It is on track to surpass the North American lifetime collection of Corpse Bride, the 2005 animated hit featuring Depp in collaboration with Tim Burton.",
+          "The production budget of the feature was kept to a reasonable $38 million, allowing the project to turn a profit early in its theatrical run. This financial efficiency highlights a successful return to form for the star at the global box office."
+        ]
+      },
+      {
+        "h": "Cast, Direction, and Critical Response",
+        "p": [
+          "Directed by Ti West, the 116-minute cinematic adaptation draws inspiration from Charles Dickens' classic holiday novella. The narrative features Depp stepping into the shoes of the miserly Ebenezer Scrooge, supported by an ensemble cast that includes Daisy Ridley, Sam Claflin, Rupert Grint, Ian McKellen, and Andrea Riseborough.",
+          "While critical reviews for the project have been mixed, audience reception has proven significantly warmer. The film holds a 90 per cent Verified Hot audience score on Rotten Tomatoes, aiding positive word-of-mouth engagement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Depp has achieved his first $100 million global hit in eight years with Ebenezer: A Christmas Carol. Despite losing about 500 North American theatres during Thanksgiving competition, the film surpassed $107 million worldwide."
+        ]
+      }
+    ],
+    "facts": [
+      "Ebenezer: A Christmas Carol crossed $107 million worldwide.",
+      "The film lost roughly 500 North American theatres during Thanksgiving week.",
+      "It is Johnny Depp's first $100 million hit in eight years, since 2018's Fantastic Beasts: The Crimes of Grindelwald.",
+      "Other competing releases included The Hunger Games: Sunrise on the Reaping, Hexed, Focker-in-Law, and Hershey.",
+      "The film was released on November 13, 2026.",
+      "The North American opening weekend was nearly $20 million.",
+      "The production budget was $38 million.",
+      "Pre-Sunday cumulative earnings were $42.5 million domestically and $47.2 million internationally.",
+      "The theatre count in week 3 was around 3,000 locations.",
+      "The Rotten Tomatoes audience score is 90 percent.",
+      "The film has a runtime of 116 minutes."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Ti West",
+        "Charles Dickens",
+        "Daisy Ridley",
+        "Sam Claflin",
+        "Rupert Grint",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Tim Burton"
+      ],
+      "titles": [
+        "Ebenezer: A Christmas Carol",
+        "Fantastic Beasts: The Crimes of Grindelwald",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Hexed",
+        "Focker-in-Law",
+        "Hershey",
+        "Corpse Bride"
+      ]
+    },
+    "keywords": [
+      "Ebenezer A Christmas Carol",
+      "Johnny Depp Ebenezer box office",
+      "Ti West Ebenezer film",
+      "Ebenezer movie 100 million"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/ebenezer-gives-johnny-depp-1st-100-million-in-8-years-despite-500-theatre-cut-305516473-16x9_0.png?VersionId=MRH1Jb4IheQ.SRHiVkw1E2T41gQjSu7u",
+        "caption": "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 10:25:33 +0530"
   }
 };

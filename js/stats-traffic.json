@@ -1,38 +1,38 @@
 {
   "connected": true,
-  "generated": "2026-11-30T04:54:31Z",
+  "generated": "2026-11-30T05:56:23Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 1
   },
   "today": {
-    "users": 65,
-    "pageviews": 63,
-    "sessions": 65,
-    "avg_session_seconds": 5.4
+    "users": 69,
+    "pageviews": 67,
+    "sessions": 69,
+    "avg_session_seconds": 5.8
   },
   "last7": {
-    "users": 342,
-    "pageviews": 403,
-    "sessions": 353,
-    "avg_session_seconds": 20.5
+    "users": 346,
+    "pageviews": 407,
+    "sessions": 357,
+    "avg_session_seconds": 20.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 78,
-      "avg_time_seconds": 12.5
+      "views": 79,
+      "avg_time_seconds": 12.4
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 52,
-      "avg_time_seconds": 4.9
+      "views": 53,
+      "avg_time_seconds": 5.0
     },
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 18,
+      "views": 19,
       "avg_time_seconds": 27.6
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 318,
-      "users": 312
+      "sessions": 320,
+      "users": 314
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 23,
-      "users": 19
+      "sessions": 24,
+      "users": 20
     },
     {
       "source": "(not set)",
@@ -119,7 +119,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 105
+      "users": 106
     },
     {
       "country": "Brazil",
@@ -146,11 +146,11 @@
       "users": 15
     },
     {
-      "country": "Japan",
-      "users": 13
+      "country": "United Kingdom",
+      "users": 14
     },
     {
-      "country": "United Kingdom",
+      "country": "Japan",
       "users": 13
     },
     {
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 289
+      "users": 291
     },
     {
       "device": "mobile",
-      "users": 54
+      "users": 55
     }
   ],
   "per_post": {}
