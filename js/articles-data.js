@@ -295466,5 +295466,390 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 20:44:17 +0530"
+  },
+  "seh78t": {
+    "id": "seh78t",
+    "type": "news",
+    "headline": "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+    "dek": "Zee TV launches its brand new romantic family drama Shubh Shagun Shehnaiyan starring Fahmaan Khan and Brinda Dahal.",
+    "body": [
+      {
+        "h": "The Grand Premiere Tonight",
+        "p": [
+          "A brand new romantic television series arrives on Zee TV as Shubh Shagun Shehnaiyan makes its debut tonight. Fans and television audiences have eagerly anticipated the arrival of this fresh romantic pairing on their screens.",
+          "The premiere brings together an engaging storyline filled with emotional beats and interpersonal relationship conflicts, marking a significant new addition to the channel's prime-time lineup."
+        ]
+      },
+      {
+        "h": "Setting and Background Context",
+        "p": [
+          "The narrative unfolds against the vibrant backdrop of Lucknow, focusing heavily on family dynamics and the traditional values upheld by the central household.",
+          "At the core of the story is a mother's earnest aspiration to secure dignified, respectful unions for her daughters without prioritizing wealth or social standing above personal happiness."
+        ]
+      },
+      {
+        "h": "Meet the Leading Characters",
+        "p": [
+          "Brinda Dahal steps into the role of Amulya, described as an outspoken, energetic young woman who fiercely protects her sisters while maintaining strong ties to her family.",
+          "Fahmaan Khan takes on the character of Vedant Vikram Singh, portraying an ambitious, disciplined self-made entrepreneur who balances a tough professional exterior with deep loyalty toward his relatives."
+        ]
+      },
+      {
+        "h": "Supporting Ensemble and Family Ties",
+        "p": [
+          "The series features a robust supporting cast, including Jyoti Mukerji as the matriarch Sudha and Vishwanath Chatterjee as her husband Raghunath, who together run a household and a small catering enterprise.",
+          "Veteran actress Swati Chitnis also joins the ensemble cast, adding further depth to the familial interactions that anchor the dramatic elements of the narrative."
+        ]
+      },
+      {
+        "h": "Plot Dynamics and Business Ventures",
+        "p": [
+          "Beyond romance, the plot weaves in entrepreneurial pursuits, with Amulya utilizing her creative mindset to help her mother transition their homemade snacks and sweets business onto digital platforms.",
+          "The contrasting perspectives of Amulya and Vedant create natural friction, leading to dramatic clashes that promise a blend of humor, romance, and intense emotional confrontations."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Streaming Platform",
+        "p": [
+          "Viewers can tune into Zee TV at 10 PM tonight to catch the very first episode of the newly launched drama series.",
+          "In addition to traditional television broadcasting, the premiere episode will be available for online viewing via the ZEE5 digital streaming platform."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zee TV is launching its new series Shubh Shagun Shehnaiyan tonight with Fahmaan Khan and Brinda Dahal in lead roles. The narrative explores family dynamics in Lucknow and will be accessible via television broadcast and the ZEE5 streaming app."
+        ]
+      }
+    ],
+    "facts": [
+      "Shubh Shagun Shehnaiyan premieres on November 30",
+      "The show broadcasts on Zee TV at 10 PM",
+      "Fahmaan Khan plays Vedant Vikram Singh",
+      "Brinda Dahal plays Amulya",
+      "The series is set in Lucknow"
+    ],
+    "entities": {
+      "people": [
+        "Fahmaan Khan",
+        "Brinda Dahal",
+        "Jyoti Mukerji",
+        "Vishwanath Chatterjee",
+        "Swati Chitnis"
+      ],
+      "titles": [
+        "Shubh Shagun Shehnaiyan"
+      ]
+    },
+    "keywords": [
+      "Shubh Shagun Shehnaiyan",
+      "Fahmaan Khan",
+      "Brinda Dahal",
+      "Shubh Shagun Shehnaiyan Episode 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/shubhshagunshehnaiyanstartdatetimed1-47331796048877.jpg",
+        "caption": "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:01:25 +0530"
+  },
+  "1nmuh55": {
+    "id": "1nmuh55",
+    "type": "news",
+    "headline": "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+    "dek": "Tech giant Apple has forged content partnerships with prominent news organisations including CNN, the BBC, and the Associated Press to supply current reporting to Siri AI.",
+    "body": [
+      {
+        "h": "Major Media Partnerships Announced",
+        "p": [
+          "Apple has successfully established new content agreements with a broad array of leading media organizations. Announced on Monday, the arrangement brings prominent global and regional news outlets into the fold to supply informational material directly to Siri AI.",
+          "The lineup of participating publishers spans massive international broadcasters and legacy print titles. Participating entities include CNN, the BBC, the Associated Press, The Atlantic, the Australian Broadcasting Corporation, Axios, The Chosun Daily, Condé Nast, The Globe and Mail, The Guardian, Hearst, the Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, the Telegraph, the Toronto Star, The Washington Post, and the USA Today Co."
+        ]
+      },
+      {
+        "h": "Local News Outlets Join the Initiative",
+        "p": [
+          "Alongside major international names, several local American newspapers are also participating in the agreements. These regional publications will contribute their localized journalism to the technological ecosystem.",
+          "Included among the local outlets taking part in the arrangement are The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean."
+        ]
+      },
+      {
+        "h": "Apple's Stance on the Collaborations",
+        "p": [
+          "According to an official statement released by Apple, these collaborative agreements are designed to enhance the capabilities of Siri AI. The tech company noted that the integration helps the virtual assistant deliver accurate and current information pulled directly from the web.",
+          "Furthermore, Apple highlighted that the initiative reflects its sustained support for the journalism industry. Specific financial terms or structural details regarding the content usage agreements were not disclosed by the company."
+        ]
+      },
+      {
+        "h": "User Experience and Source Attribution",
+        "p": [
+          "A key component of the new feature involves how Siri AI displays its sourced information to the end user. When individuals ask the assistant for data, the generated responses will feature direct links back to the original source material.",
+          "This integration creates a direct pathway for users to tap and explore subjects further on the publisher's own platform, directing digital traffic back to the originating news outlet."
+        ]
+      },
+      {
+        "h": "Publisher Perspectives on AI Strategy",
+        "p": [
+          "Representatives from the participating media houses have begun addressing the strategic value of these partnerships. A spokesperson for CNN explained that the agreement aligns completely with the network's broader artificial intelligence strategy.",
+          "The spokesperson added that this approach guarantees the protection of CNN's intellectual property while simultaneously embracing commercial opportunities and maintaining ongoing discussions with responsible industry participants."
+        ]
+      },
+      {
+        "h": "Industry Context and Copyright Debates",
+        "p": [
+          "These new partnerships arrive against a backdrop of continuous legal and ethical debate surrounding the unauthorized deployment of copyrighted content for training purposes. Much of this controversy has been left for the court system to untangle.",
+          "Among the most high-profile ongoing battles is a lawsuit filed by The New York Times against Microsoft and OpenAI over training models. Despite these industry friction points, competitors like OpenAI have previously secured deals with publishers such as News Corp and the Associated Press."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple has announced content agreements with major news outlets like CNN, the BBC, and the Associated Press to provide accurate information to Siri AI. While financial terms remain undisclosed, the system will include direct source links to benefit publishers, arriving amidst wider industry debates over copyright and AI training."
+        ]
+      }
+    ],
+    "facts": [
+      "Apple announced agreements on Monday with CNN, the BBC, the Associated Press and other news outlets.",
+      "Participating publishers include The Atlantic, Australian Broadcasting Corporation, Axios, The Chosun Daily, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, and USA Today Co.",
+      "Local news outlets taking part include The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean.",
+      "The New York Times is suing Microsoft and OpenAI over content use in training models."
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Apple CNN AI partnership",
+      "Siri AI news agreements",
+      "Apple BBC Associated Press deal",
+      "Apple news publisher AI"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2021/04/Apple-logo-featured.jpg?w=1000",
+        "caption": "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:48:09 +0000"
+  },
+  "1519hof": {
+    "id": "1519hof",
+    "type": "news",
+    "headline": "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+    "dek": "The Outlander actor has been cast in the upcoming fantasy film directed by Andy Serkis, taking on the role of a woodman from Mirkwood.",
+    "body": [
+      {
+        "h": "The Casting Announcement",
+        "p": [
+          "Scottish performer Sam Heughan, widely recognized for his work in the television series Outlander, has officially secured a role in the upcoming cinematic return of Middle-earth. He will step into the fantasy world for the feature film titled The Lord of the Rings: The Hunt for Gollum. The studio announced his involvement around St Andrew's Day through their official social media channels, offering fans an initial glimpse of him dressed in character within a stark, rugged environment that mirrors the harsh lifestyle of his role.",
+          "This high-profile casting marks a notable addition to the expanding ensemble of the franchise. While the precise details surrounding his narrative arc are being kept tightly under wraps, his inclusion has generated considerable excitement among followers of the legendary fantasy universe."
+        ]
+      },
+      {
+        "h": "Introduction of Berric",
+        "p": [
+          "In the upcoming feature, Heughan is set to portray a character named Berric. Within the lore, Berric is identified as one of the very last woodmen residing in the perilous forests of Mirkwood. This particular region is notoriously hazardous, populated by hostile factions such as orcs, wolves, and outlaws, creating a constant struggle for survival for the inhabitants.",
+          "As a woodman of Mirkwood, Berric is expected to offer an entirely fresh perspective on the events unfolding in Middle-earth. The character's survivalist background and rugged environment will likely play a distinct part in the overarching plot of the motion picture."
+        ]
+      },
+      {
+        "h": "Plot Context and Timeline",
+        "p": [
+          "The narrative of the upcoming film is positioned to bridge a specific gap in the chronology of J.R.R. Tolkien's legendary realm. Viewers can anticipate a storyline that explores events taking place chronologically between the happenings of The Hobbit and the beginning of The Lord of the Rings: The Fellowship of the Ring.",
+          "The central plot revolves around Aragorn and his perilous mission to track down the creature Gollum. This pursuit must take place before the wretched creature can leak vital information concerning the One Ring to dangerous adversaries."
+        ]
+      },
+      {
+        "h": "Director and Returning Favorites",
+        "p": [
+          "The production boasts a significant connection to the celebrated original film trilogy, with actor Andy Serkis returning to the fold. Serkis will not only reprise his iconic motion-capture role as Gollum but will also take on the responsibilities of directing the entire feature.",
+          "Alongside Serkis, several legendary cast members from the original cinematic masterpieces are set to make a comeback. Ian McKellen will return as the wizard Gandalf, Elijah Wood will step back into the shoes of Frodo, and Lee Pace will reprise his portrayal of the Elven king Thranduil."
+        ]
+      },
+      {
+        "h": "Expanding the Ensemble Cast",
+        "p": [
+          "In addition to the returning veterans and the newly announced casting of Sam Heughan, the film features an impressive roster of additional talent. The expanding ensemble includes prominent names such as Jamie Dornan, Kate Winslet, Anya Taylor-Joy, and Leo Woodall.",
+          "This diverse mix of established stars and fresh faces is designed to breathe new life into the franchise while maintaining continuity with the beloved cinematic history established decades prior."
+        ]
+      },
+      {
+        "h": "Release Details and Schedule",
+        "p": [
+          "Followers of the legendary fantasy series will have to wait until late next year to experience the project on the big screen. The cinematic release has been officially scheduled to hit theaters across the globe on December 17, 2027.",
+          "As the production moves steadily toward its premiere date, further revelations regarding character dynamics and plot specifics are anticipated to emerge through official studio channels."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Outlander star Sam Heughan has joined the cast of The Lord of the Rings: The Hunt for Gollum as Berric, one of the last woodmen of Mirkwood. Directed by Andy Serkis, the film is scheduled for a worldwide theatrical release on December 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sam Heughan will play Berric in The Lord of the Rings: The Hunt for Gollum.",
+      "Berric is described as one of the last woodmen of Mirkwood.",
+      "Andy Serkis is directing the film and returning as Gollum.",
+      "The film features returning cast members Ian McKellen, Elijah Wood, and Lee Pace.",
+      "New cast members include Jamie Dornan, Kate Winslet, Anya Taylor-Joy, and Leo Woodall.",
+      "The film is scheduled for release on December 17, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Sam Heughan",
+        "Andy Serkis",
+        "Ian McKellen",
+        "Elijah Wood",
+        "Lee Pace",
+        "Jamie Dornan",
+        "Kate Winslet",
+        "Anya Taylor-Joy",
+        "Leo Woodall",
+        "Aragorn",
+        "Frodo",
+        "Gandalf",
+        "Thranduil",
+        "Gollum",
+        "Berric"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Outlander",
+        "The Hobbit",
+        "The Lord of the Rings: The Fellowship of the Ring",
+        "The Lord of the Rings"
+      ]
+    },
+    "keywords": [
+      "Sam Heughan The Lord of the Rings",
+      "The Hunt for Gollum film",
+      "Sam Heughan Berric",
+      "Andy Serkis Lord of the Rings"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136300060,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T20:25:36+05:30"
+  },
+  "1xznruf": {
+    "id": "1xznruf",
+    "type": "news",
+    "headline": "Street Fighter Digital Release Date Announced Following Theatrical Run",
+    "dek": "Paramount Pictures has officially confirmed the digital premiere date for the recent Street Fighter reboot, arriving just over a month after its theatrical debut.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "Paramount Pictures has officially scheduled the digital release of the recent video game adaptation reboot for December 1. Fans choosing to purchase the action movie digitally will gain access to exclusive bonus featurettes.",
+          "These additional materials provide audiences with a behind-the-scenes look at the film sets, character development, and the rigorous fight training undertaken by the cast."
+        ]
+      },
+      {
+        "h": "Background and Development",
+        "p": [
+          "The project spent a few years in development before finally arriving in theaters in October 2026. The production serves as a modern reboot of the cinematic adaptations inspired by Capcom's classic fighting game franchise.",
+          "Co-written and directed by Kitao Sakurai, the narrative follows estranged friends Ken and Ryu as they are pulled into a dangerous tournament spearheaded by the villainous M. Bison."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "The film features a star-studded ensemble cast bringing the iconic gaming roster to life on the big screen. Andrew Koji stars as Ryu, Noah Centineo takes on the role of Ken, Callina Liang portrays Chun-Li, and David Dastmalchian appears as M. Bison.",
+          "The creative team behind the camera includes producers such as Cale Boyter, Jason Momoa, Mary Parent, Stefan Makhoul, and Takayuki Nakayama, alongside co-writers like T.J. Fixman, Dalan Musson, and Gary Dauberman."
+        ]
+      },
+      {
+        "h": "Critical Reception and Audience Response",
+        "p": [
+          "Upon reaching movie theaters, the action feature drew mixed responses from professional critics, securing a 42% approval rating on Rotten Tomatoes.",
+          "In contrast, general viewers proved far more favorable toward the Easter egg-filled adaptation, awarding the picture a 78% approval rating on the review platform's Popcornmeter."
+        ]
+      },
+      {
+        "h": "Box Office Performance and Records",
+        "p": [
+          "The movie opened with a $31 million debut weekend, which sat a little under half of its $82 million production budget. However, the release soon experienced a steep second weekend drop of 72%.",
+          "Despite falling short of an estimated break-even point near the $200 million range and seeing its theater count reduced to 165 screens in North America, the title successfully surpassed the previous franchise record held by the Jean-Claude Van Damme-led cult classic."
+        ]
+      },
+      {
+        "h": "Potential Sequel and Future Prospects",
+        "p": [
+          "Questions regarding a potential follow-up have arisen amid the challenging box office performance. Prior to the premiere, Sakurai and members of the cast confirmed plans for future installments, with Olivier Richters mentioning a three-film contract.",
+          "The movie concludes with a major cliffhanger similar to Mortal Kombat, leaving open the possibility of a continuation should home viewing and upcoming streaming figures perform well."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paramount Pictures has announced the digital release date for the Street Fighter reboot following its theatrical run in late 2026. While the film struggled at the box office after a strong opening weekend, it set a franchise record and will soon be available for home viewing with behind-the-scenes bonus features."
+        ]
+      }
+    ],
+    "facts": [
+      "Digital release date is December 1.",
+      "The film was co-written and directed by Kitao Sakurai.",
+      "The production budget was $82 million.",
+      "Opening weekend box office was $31 million.",
+      "Rotten Tomatoes critic score is 42%.",
+      "Popcornmeter audience score is 78%.",
+      "Total box office gross reached just over $102.3 million.",
+      "Previous franchise record was $99.4 million."
+    ],
+    "entities": {
+      "people": [
+        "Grant Hermanns",
+        "Kitao Sakurai",
+        "Andrew Koji",
+        "Noah Centineo",
+        "Callina Liang",
+        "David Dastmalchian",
+        "Jean-Claude Van Damme",
+        "Brandon Zachary",
+        "Olivier Richters",
+        "T.J. Fixman",
+        "Dalan Musson",
+        "Gary Dauberman",
+        "Cale Boyter",
+        "Jason Momoa",
+        "Mary Parent",
+        "Stefan Makhoul",
+        "Takayuki Nakayama",
+        "Jay Ashenfelter",
+        "Jonathan Hook",
+        "Haruhiro Tsujimoto",
+        "Kenzo Tsujimoto"
+      ],
+      "titles": [
+        "The Eric André Show",
+        "Street Fighter",
+        "Mortal Kombat",
+        "Furious 7",
+        "Mortal Kombat 3"
+      ]
+    },
+    "keywords": [
+      "Street Fighter digital release",
+      "Kitao Sakurai Street Fighter",
+      "Noah Centineo Street Fighter",
+      "Andrew Koji Street Fighter"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/vega-in-street-fighter-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Street Fighter Digital Release Date Announced Following Theatrical Run",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:10:56 GMT"
   }
 };

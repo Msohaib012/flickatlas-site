@@ -32,6 +32,30 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 17:53:32 +0200"
   },
+  "1nmuh55": {
+    "id": "1nmuh55",
+    "type": "news",
+    "headline": "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+    "dek": "Tech giant Apple has forged content partnerships with prominent news organisations including CNN, the BBC, and the Associated Press to supply current reporting to Siri AI.",
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Apple CNN AI partnership",
+      "Siri AI news agreements",
+      "Apple BBC Associated Press deal",
+      "Apple news publisher AI"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2021/04/Apple-logo-featured.jpg?w=1000",
+        "caption": "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:48:09 +0000"
+  },
   "1xpr7sh": {
     "id": "1xpr7sh",
     "type": "news",
@@ -136,6 +160,58 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 30 Nov 2026 20:44:17 +0530"
   },
+  "1xznruf": {
+    "id": "1xznruf",
+    "type": "news",
+    "headline": "Street Fighter Digital Release Date Announced Following Theatrical Run",
+    "dek": "Paramount Pictures has officially confirmed the digital premiere date for the recent Street Fighter reboot, arriving just over a month after its theatrical debut.",
+    "entities": {
+      "people": [
+        "Grant Hermanns",
+        "Kitao Sakurai",
+        "Andrew Koji",
+        "Noah Centineo",
+        "Callina Liang",
+        "David Dastmalchian",
+        "Jean-Claude Van Damme",
+        "Brandon Zachary",
+        "Olivier Richters",
+        "T.J. Fixman",
+        "Dalan Musson",
+        "Gary Dauberman",
+        "Cale Boyter",
+        "Jason Momoa",
+        "Mary Parent",
+        "Stefan Makhoul",
+        "Takayuki Nakayama",
+        "Jay Ashenfelter",
+        "Jonathan Hook",
+        "Haruhiro Tsujimoto",
+        "Kenzo Tsujimoto"
+      ],
+      "titles": [
+        "The Eric André Show",
+        "Street Fighter",
+        "Mortal Kombat",
+        "Furious 7",
+        "Mortal Kombat 3"
+      ]
+    },
+    "keywords": [
+      "Street Fighter digital release",
+      "Kitao Sakurai Street Fighter",
+      "Noah Centineo Street Fighter",
+      "Andrew Koji Street Fighter"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/vega-in-street-fighter-2026.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Street Fighter Digital Release Date Announced Following Theatrical Run",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 15:10:56 GMT"
+  },
   "3vndqy": {
     "id": "3vndqy",
     "type": "news",
@@ -219,6 +295,84 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T15:00:12Z"
+  },
+  "1519hof": {
+    "id": "1519hof",
+    "type": "news",
+    "headline": "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+    "dek": "The Outlander actor has been cast in the upcoming fantasy film directed by Andy Serkis, taking on the role of a woodman from Mirkwood.",
+    "entities": {
+      "people": [
+        "Sam Heughan",
+        "Andy Serkis",
+        "Ian McKellen",
+        "Elijah Wood",
+        "Lee Pace",
+        "Jamie Dornan",
+        "Kate Winslet",
+        "Anya Taylor-Joy",
+        "Leo Woodall",
+        "Aragorn",
+        "Frodo",
+        "Gandalf",
+        "Thranduil",
+        "Gollum",
+        "Berric"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Outlander",
+        "The Hobbit",
+        "The Lord of the Rings: The Fellowship of the Ring",
+        "The Lord of the Rings"
+      ]
+    },
+    "keywords": [
+      "Sam Heughan The Lord of the Rings",
+      "The Hunt for Gollum film",
+      "Sam Heughan Berric",
+      "Andy Serkis Lord of the Rings"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136300060,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-11-30T20:25:36+05:30"
+  },
+  "seh78t": {
+    "id": "seh78t",
+    "type": "news",
+    "headline": "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+    "dek": "Zee TV launches its brand new romantic family drama Shubh Shagun Shehnaiyan starring Fahmaan Khan and Brinda Dahal.",
+    "entities": {
+      "people": [
+        "Fahmaan Khan",
+        "Brinda Dahal",
+        "Jyoti Mukerji",
+        "Vishwanath Chatterjee",
+        "Swati Chitnis"
+      ],
+      "titles": [
+        "Shubh Shagun Shehnaiyan"
+      ]
+    },
+    "keywords": [
+      "Shubh Shagun Shehnaiyan",
+      "Fahmaan Khan",
+      "Brinda Dahal",
+      "Shubh Shagun Shehnaiyan Episode 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/11/shubhshagunshehnaiyanstartdatetimed1-47331796048877.jpg",
+        "caption": "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 20:01:25 +0530"
   },
   "3rx7jp": {
     "id": "3rx7jp",
@@ -4625,204 +4779,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 29 Nov 2026 11:30:12 GMT"
-  },
-  "pu3fkw": {
-    "id": "pu3fkw",
-    "type": "news",
-    "headline": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
-    "dek": "The theatrical release faces heavy social media backlash regarding its choreography and a slow start at the box office.",
-    "entities": {
-      "people": [
-        "Emraan Hashmi",
-        "Avneet Kaur",
-        "Janhvi Kapoor",
-        "Genelia Deshmukh",
-        "Aparshakti Khurana"
-      ],
-      "titles": [
-        "Gunmaaster G9",
-        "Peddi"
-      ]
-    },
-    "keywords": [
-      "Gunmaaster G9 film",
-      "Emraan Hashmi Gunmaaster G9",
-      "Avneet Kaur dance number",
-      "Gunmaaster G9 box office"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136265656,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Emraan Hashmi's 'Gunmaaster G9' Sparks Online Controversy Over Avneet Kaur's Dance Number",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T16:58:21+05:30"
-  },
-  "156d4c0": {
-    "id": "156d4c0",
-    "type": "news",
-    "headline": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
-    "dek": "Helmed by Nitesh Tiwari, the epic feature surpassed Ranveer Singh's 'Dhurandhar 2' in just 24 days to claim the highest-grossing global title excluding the Chinese market.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Ranveer Singh",
-        "Nitesh Tiwari",
-        "Aamir Khan",
-        "Namit Malhotra"
-      ],
-      "titles": [
-        "Ramayana",
-        "Dhurandhar 2",
-        "Dangal"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office collection",
-      "Ramayana worldwide gross",
-      "Ranbir Kapoor Ramayana film",
-      "Ramayana overtakes Dhurandhar 2",
-      "Ramayana Nitesh Tiwari"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136264866,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Ranbir Kapoor, Yash, and Sai Pallavi's 'Ramayana' Shatters Records as the Biggest Indian Film Worldwide Without China",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-29T16:21:34+05:30"
-  },
-  "2ihcpv": {
-    "id": "2ihcpv",
-    "type": "news",
-    "headline": "Ahsoka Season 2 and New Marvel Comic Expand Star Wars Lore",
-    "dek": "Dave Filoni expands the Star Wars universe with the simultaneous arrival of Ahsoka Season 2 on Disney+ and a tie-in comic book series detailing Ezra Bridger's missing chapter.",
-    "entities": {
-      "people": [
-        "Hannah Hunt",
-        "Ezra Bridger",
-        "Hera Syndulla",
-        "Grand Admiral Thrawn",
-        "Rosario Dawson",
-        "Eman Esfandi",
-        "Lars Mikkelsen",
-        "Dave Filoni",
-        "Rodney Barnes",
-        "Andrea Di Vito",
-        "Phil Noto",
-        "Captain Enoch",
-        "Natasha Liu Bordizzo",
-        "Mary Elizabeth Winstead",
-        "Hayden Christensen",
-        "Steph Green",
-        "Jennifer Getzinger",
-        "Peter Ramsey",
-        "Rick Famuyiwa",
-        "Ahsoka Tano",
-        "Sabine Wren",
-        "Anakin Skywalker"
-      ],
-      "titles": [
-        "Ahsoka",
-        "Star Wars Rebels",
-        "Star Wars: Ahsoka – Escape From Thrawn",
-        "Skeleton Crew",
-        "The Mandalorian",
-        "The Mandalorian and Grogu",
-        "Millennium Falcon",
-        "The Ghost",
-        "The Razor Crest",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Hexed",
-        "The Fox",
-        "Ink",
-        "How to Rob a Bank",
-        "In Waves",
-        "The Last Temptation of Becky",
-        "The Beast",
-        "Queen: Hungarian Rhapsody - Live in Budapest '86"
-      ]
-    },
-    "keywords": [
-      "Ahsoka Season 2",
-      "Escape From Thrawn comic",
-      "Ezra Bridger Star Wars",
-      "Dave Filoni Ahsoka"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/10/ahsoka-eman-esfandi.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "Ahsoka Season 2 and New Marvel Comic Expand Star Wars Lore",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 10:40:12 GMT"
-  },
-  "i08wnh": {
-    "id": "i08wnh",
-    "type": "news",
-    "headline": "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
-    "dek": "Jamie Miller maintains his stronghold at the summit of the U.K. Official Singles Chart, while upcoming video game soundtrack tracks make massive waves.",
-    "entities": {
-      "people": [
-        "Jamie Miller",
-        "Matthew Langois",
-        "Sam Fender",
-        "Olivia Dean",
-        "Dave Edmunds",
-        "Ashe",
-        "Tame Impala",
-        "SZA",
-        "Dua Lipa",
-        "Carly Rae Jepsen",
-        "Travis Scott",
-        "Tove Lo",
-        "Morgan Wallen",
-        "Wham",
-        "Mariah Carey",
-        "Dolly Parton",
-        "Kelly Osbourne",
-        "Sid Wilson",
-        "Mike Love",
-        "John Farnham"
-      ],
-      "titles": [
-        "Babydoll",
-        "Rein Me In",
-        "I Hear You Knocking",
-        "Stop the Wedding!",
-        "Flower In a Hurricane",
-        "GTA VI",
-        "Go Easy",
-        "Run Away With Me",
-        "Burn This S**t Down",
-        "Starting From Zero",
-        "Blood In Your Eyes",
-        "Last Thing You Need",
-        "Last Christmas",
-        "All I Want For Christmas Is You",
-        "Jolene",
-        "Good Vibrations"
-      ]
-    },
-    "keywords": [
-      "Jamie Miller Babydoll",
-      "Babydoll U.K. No. 1",
-      "GTA VI soundtrack music",
-      "Justice Flower In a Hurricane"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/10/Jamie-Miller-Matthew-Langlois-Billboard-1800.jpg?w=1024",
-        "caption": "Jamie Miller Secures Sixth Week at No. 1 on U.K. Singles Chart with Babydoll",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Sun, 29 Nov 2026 10:36:34 +0000"
   },
   "16pn80d": {
     "id": "16pn80d",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T17:51:46Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": {
-     "candidates": 270,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "It’s Another Big Yikes For An Original Animated Disney Movie At The Box Office",
-      "DWTS’ Ezra Frech Shares An Uplifting Take On Losing His Prosthetic During The Finale",
-      "Al Pacino and Robert De Niro’s Crime Masterpiece Is Officially Streaming for Free",
-      "Forget ‘House of the Dragon,’ This Netflix Series Is Still One of Matt Smith’s Best Performances",
-      "6 Books From 2015 That Are 10/10 Masterpieces",
-      "Every Best Director Winner of the 2010s, Ranked",
-      "Sam Rockwell’s New Netflix Sci-Fi Mystery Movie Officially Debuts in Theaters",
-      "‘Stranger Things’ Star’s Racing Movie Is Officially Leaving HBO Max",
-      "Netflix’s 74-Episode 'Gilmore Girls' Replacement Is a Perfect Binge",
-      "Chris Hemsworth & Dakota Johnson’s Underrated Thriller & More HBO Max Releases This Week",
-      "Alan Ritchson & Arnold Schwarzenegger’s New Movie & More Prime Video Releases This Week",
-      "Watch: Kraftwerk's 'Autobahn' Extra Trippy 70s Animated Music Video",
-      "Brad Pitt's Near-Perfect Action Thriller Officially Exits 3,300+ Theaters",
-      "Anne Hathaway’s (Very) R-Rated Thriller Exits 3,500+ Theaters After Landing Brutal RT Score",
-      "HBO's 'Harry Potter' Reboot Is Officially Changing One of the Franchise's Most Iconic Lines",
-      "Jenna Ortega's New Post-Apocalyptic Sci-Fi Movie Gets Major Update Ahead of 2027 Filming",
-      "17 Years Later, Ridley Scott’s 7-Part Legal Thriller Is The Perfect 'Lincoln Lawyer' Replacement",
-      "8 Most Universally Loved 1980s Sci-Fis Of All Time",
-      "7 The Last Of Us Characters Who Will Have Much Bigger Roles In Season 3",
-      "The Elder Scrolls 6: Sentinel Gets Official Update From Todd Howard"
-     ],
-     "updated": [],
-     "count": 255,
-     "detail": "261 stories, 1 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-29T18:51:11Z",
     "run_id": "46297494390",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "429 stories, 2 duplicates removed, 19 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-29T18:52:01Z",
-    "run_id": "46297494390",
+    "run_at": "2026-11-30T16:51:08Z",
+    "run_id": "46466503896",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 405,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Mike Love, Co-Founder Of The Beach Boys, Passes Away At 85",
-      "World Bank Brief Highlights Massive Poverty Reduction In India Between 2011 And 2023",
-      "Concertgoer Hospitalized After Falling From Balcony During Melbourne Music Event",
-      "Veteran Actor Deepak Qazir Kejriwal Allegedly Attacked at CINTAA Mumbai Office"
+      "Shubh Shagun Shehnaiyan Episode 1 Release Time Today: What To Expect From Zee TV Show? Plot, Streaming DEETS",
+      "Sam Heughan joins ‘The Hunt for Gollum’ as Berric",
+      "'Hanuman Ansh' OTT release reactions: 'Still can't figure out how the audience liked the film'",
+      "Raghava Lawrence’s ‘Kanchana 4’ nears completion",
+      "In 1999, Chris Pratt used to live in a van; now he’s a renowned star with a net worth of $100 million",
+      "CINTAA president Upasana Singh on filing FIR against Deepak Qazir Kejriwal; says he hit her on nose during fight",
+      "Chiranjeevi's Netflix talk show Megaverse to release on December 18; host teases superstar guests",
+      "Exclusive | Salman Khan: Achhi picture koi nahi dekhne jaata toh woh flop picture hai",
+      "I Have Two Gilded Age Hot Takes After That Dinner From Hell",
+      "The Aftermath Of Alexa Bliss’ Viral Survivor Series Injury Is All Kinds Of Gnarly",
+      "Outlander’s Sam Heughan Was Just Added To LOTR. A Fan Reminded Me We’ve Already Gotten A Crossover",
+      "I’m Mourning Another Major Detail From The Sunrise On The Reaping Book That Got Cut From The Film",
+      "This Marvel Fan Edit Will Catch You Up Ahead Of Avengers: Doomsday In 6 Minutes",
+      "NBC Officially Pulls All 3 One Chicago Shows From This Week’s Schedule",
+      "'The Hunting Wives' Star Reveals Alternate Versions of Season 2's Ending",
+      "’Alien’s Most Divisive Sequel Officially Almost Lost Sigourney Weaver",
+      "Florence Pugh’s Western Hit Officially Suffers Streaming Slump Ahead of ‘Dunesday’",
+      "Brie Larson & Donald Glover’s $1 Billion Video Game Movie Is Now Streaming on Netflix",
+      "Dragon Quest Monsters: The Withered World Review: A Monstrously Good Time",
+      "Watch Gerard Butler & Jamie Foxx’s Brutal Revenge Thriller Before It Leaves Netflix"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 384,
+     "detail": "405 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-11-30T16:51:35Z",
+    "run_id": "46466503896",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+      "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+      "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+      "Street Fighter Digital Release Date Announced Following Theatrical Run"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-29T20:49:20Z",
-    "run_id": "46308536549",
-    "status": "success",
-    "checked": {
-     "candidates": 484,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 478, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-29T18:57:52Z",
-    "run_id": "46297494390",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-11-30T16:51:35Z",
+    "run_id": "46466503896",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 486,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 480, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2430,27 +2413,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T18:09:38Z",
-    "run_id": "46291837526",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-11-30T16:53:41Z",
+    "run_id": "46466503896",
     "status": "success",
     "checked": {
-     "candidates": 779,
-     "detail": "703 collected staging rows from readers; 264 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 748 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2864,19 +2846,27 @@
      "detail": "+0 new rows, 5 updated rows, 753 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T16:53:37Z",
+    "run_id": "46466503896",
+    "status": "success",
+    "checked": {
+     "candidates": 786,
+     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 752 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3113,32 +3103,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-29T18:57:52Z",
-    "run_id": "46297494390",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Mike Love, Co-Founder Of The Beach Boys, Passes Away At 85",
-      "World Bank Brief Highlights Massive Poverty Reduction In India Between 2011 And 2023",
-      "Veteran Actor Deepak Qazir Kejriwal Allegedly Attacked at CINTAA Mumbai Office",
-      "Concertgoer Hospitalized After Falling From Balcony During Melbourne Music Event"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3654,36 +3631,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-29T17:56:52Z",
-    "run_id": "46291837526",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-11-30T16:53:40Z",
+    "run_id": "46466503896",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Zehar-e-Mohabbat Ep 30",
-      "Bano Ep 46",
-      "Mohabbat Mukhtasir Ep 10",
-      "Nashtar Ep 38"
+      "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+      "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+      "Street Fighter Digital Release Date Announced Following Theatrical Run",
+      "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric"
      ],
-     "updated": [
-      "Nashtar Ep 38",
-      "Bano Ep 46",
-      "Mohabbat Mukhtasir Ep 10",
-      "Zehar-e-Mohabbat Ep 30"
-     ],
-     "count": 8
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3940,19 +3913,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4263,31 +4236,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-29T17:57:21Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 255 still unprocessed; today by category: movies 6/6, tv_dramas 12/4, episodes 1/2, box_office 16/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 12/4, trailers 1/3, awards 4/2, music_ost 3/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Netflix Cozy Romance Series Emerges as the Ideal Fall Binge Watch",
-      "Alaya F Birthday Special: Tracing Her Bollywood Journey Through Defining Roles",
-      "The Hunger Games: Sunrise On The Reaping Dominates Thanksgiving Box Office",
-      "AR Rahman Discloses Producer Withheld Rockstar Salary For Eight Months"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4783,26 +4744,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-11-30T16:51:35Z",
+    "run_id": "46466503896",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 384 still unprocessed; today by category: movies 8/6, tv_dramas 11/4, episodes 1/2, box_office 8/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 8/4, trailers 2/3, awards 2/2, music_ost 3/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
+      "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
+      "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
+      "Street Fighter Digital Release Date Announced Following Theatrical Run"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-29T17:58:52Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5109,24 +5075,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 567,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5461,24 +5422,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 42,
+     "count": 385,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5813,19 +5774,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6075,19 +6041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6322,19 +6288,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6620,19 +6586,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6873,19 +6839,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7115,19 +7081,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7376,6 +7342,16 @@
     "category": "Trending News",
     "run_at": "2026-11-30T16:07:46Z",
     "run_id": "46454947231",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7921,16 +7897,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-29T18:58:03Z",
     "run_id": "46297494390",
     "status": "success",
@@ -8167,19 +8133,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-29T18:10:20Z",
-    "run_id": "46291837526",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8409,8 +8375,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-11-30T16:53:50Z",
+    "run_id": "46466503896",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-11-30T16:07:46Z"
+ "updated_at": "2026-11-30T16:53:50Z"
 }
