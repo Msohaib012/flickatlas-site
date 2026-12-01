@@ -298300,5 +298300,454 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-11-30T05:26:25.986Z"
+  },
+  "1j6pwf2": {
+    "id": "1j6pwf2",
+    "type": "news",
+    "headline": "Deepika Padukone and Ranveer Singh Step Out for Family Day with Daughters Dua and Devi",
+    "dek": "Bollywood power couple Deepika Padukone and Ranveer Singh were recently spotted enjoying a peaceful family outing with their two young daughters, Dua and Devi, capturing the hearts of fans across social media platforms.",
+    "body": [
+      {
+        "h": "A Rare Family Outing",
+        "p": [
+          "Bollywood's prominent couple Deepika Padukone and Ranveer Singh recently enjoyed a quiet family day outdoors accompanied by their two daughters, Dua and Devi. The famous duo, who welcomed their younger child Devi in September, spent relaxed moments together away from heavy work schedules, offering glimpses of their personal life that instantly resonated with followers online.",
+          "The sighting highlights a rare instance of the actors sharing public space with both their children, drawing immediate attention from curious onlookers and ardent admirers alike. As snippets and recordings began circulating across various online platforms, the affectionate family dynamic became a major talking point throughout digital entertainment communities."
+        ]
+      },
+      {
+        "h": "Moments Captured on Camera",
+        "p": [
+          "During the outing, Deepika Padukone was observed wearing comfortable athleisure and a casual T-shirt while securely cradling infant Devi in her arms. Meanwhile, elder daughter Dua showcased a lively spirit, taking a brief respite from her role as an older sister by running around, engaging in play, and assisting her parents in holding a bottle.",
+          "Ranveer Singh was seen matching his partner's dedication by affectionately tending to his younger child. The actor attempted to capture the perfect photograph of baby Devi while simultaneously trying to keep her engaged and focused on his smartphone camera lens."
+        ]
+      },
+      {
+        "h": "Admirers React Online",
+        "p": [
+          "The circulating videos quickly sparked widespread online adoration, with fans gushing over the intimate family vignettes. Viewers flooded social networks with positive remarks celebrating the parents and their young children.",
+          "However, the viral material also prompted thoughtful discussions regarding boundaries. Several vigilant supporters chose to delete the footage and actively encouraged other fan clubs to follow suit, emphasizing the importance of respecting the privacy of the children."
+        ]
+      },
+      {
+        "h": "Naming the Newest Addition",
+        "p": [
+          "The public outing follows the couple's earlier announcement regarding the name of their second daughter, which they revealed to the world during the auspicious celebrations of Dussehra. Sharing an affectionate family portrait featuring both parents and children, they officially introduced their younger daughter as Devi Padukone Singh.",
+          "Accompanying the festive reveal, the parents shared a sweet message reading of love abundance alongside the child's name, marking a significant milestone for the family following her birth in September."
+        ]
+      },
+      {
+        "h": "Growing Family Timeline",
+        "p": [
+          "The journey to a family of four began when the couple announced their second pregnancy through a joint statement posted to social media earlier in April. This followed the joyous birth of their first daughter, Dua, who arrived on September 8, 2024.",
+          "Since welcoming their children into the world, Deepika and Ranveer have maintained a protective stance regarding their family life, deliberately keeping their daughters away from excessive public scrutiny while occasionally treating supporters to special glimpses."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Ventures",
+        "p": [
+          "Outside of their domestic life, both actors maintain busy professional calendars filled with notable upcoming cinematic projects. Deepika Padukone is slated to appear on the silver screen alongside superstar Shah Rukh Khan in the upcoming feature titled 'King'.",
+          "Ranveer Singh is preparing to take on the lead role in a post-apocalyptic thriller directed by filmmaker Jai Mehta. Entitled 'Pralay', the project is anticipated to be a VFX-heavy action film exploring dystopian zombie themes rarely attempted in Bollywood cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood couple Deepika Padukone and Ranveer Singh were spotted enjoying a family outing with their daughters Dua and Devi. The family previously announced Devi's birth in September and her name on Dussehra, while both actors continue to balance their parenthood with upcoming film projects like 'King' and 'Pralay'."
+        ]
+      }
+    ],
+    "facts": [
+      "Devi Padukone Singh was born in September.",
+      "Dua Padukone Singh was born on September 8, 2024.",
+      "The couple announced their second pregnancy in April.",
+      "Deepika Padukone will star in the upcoming film King alongside Shah Rukh Khan.",
+      "Ranveer Singh will lead Jai Mehta's post-apocalyptic thriller Pralay."
+    ],
+    "entities": {
+      "people": [
+        "Deepika Padukone",
+        "Ranveer Singh",
+        "Dua",
+        "Devi",
+        "Shah Rukh Khan",
+        "Jai Mehta"
+      ],
+      "titles": [
+        "King",
+        "Pralay"
+      ]
+    },
+    "keywords": [
+      "Deepika Padukone",
+      "Ranveer Singh",
+      "Dua and Devi",
+      "Pralay film",
+      "King movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136309964,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Deepika Padukone and Ranveer Singh Step Out for Family Day with Daughters Dua and Devi",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T04:38:06+05:30"
+  },
+  "2dfmzk": {
+    "id": "2dfmzk",
+    "type": "news",
+    "headline": "The 36th Annual Gotham Awards Celebrate Independent Cinema with Leading Nominees and Winners",
+    "dek": "The 36th annual Gotham Awards at Cipriani Wall Street in New York City honor the best in independent filmmaking, featuring top nominees like All of a Sudden and multiple competitive categories.",
+    "body": [
+      {
+        "h": "Kicking Off Awards Season in New York City",
+        "p": [
+          "The awards season officially kicks into gear as the 36th annual Gotham Awards take over Cipriani Wall Street in New York City. Industry insiders, nominees, and film enthusiasts gather to celebrate the finest independent cinema produced throughout the year, setting the tone for the cinematic honors to follow in the coming months.",
+          "As a premier event for independent film recognition, the ceremony highlights projects that operate outside major studio systems. Attendees and nominees alike bring considerable excitement to the iconic Manhattan venue, spotlighting unique storytelling and distinctive directorial voices."
+        ]
+      },
+      {
+        "h": "Frontrunners Dominate the Nomination Slate",
+        "p": [
+          "A select group of motion pictures establish themselves as early frontrunners by securing four nominations apiece. These leading contenders comprise All of a Sudden, Clarissa, La Gradiva, The Invite, and Tender Loving Care, positioning them at the center of this year's competitive races.",
+          "These heavily nominated titles span various categories, reflecting the breadth and diversity of independent filmmaking recognized by the Gotham institution. Their strong presence across multiple lists signals significant critical backing from voting bodies."
+        ]
+      },
+      {
+        "h": "Celebrating Special Tributes and Returning Honors",
+        "p": [
+          "Special tribute awards are designated to honor notable cinematic works, including celebrations of Laika, Michael, Being Heumann, and Elsinore. These tributes acknowledge broader contributions to the film landscape and enduring artistic achievements.",
+          "Additionally, the Gotham Audience Award makes its official return to the ceremony following a six-year break from the show. The competitive audience category features nominees such as Backrooms, La Bola Negra, The Drama, The Invite, Michael, Obsession, and Project Hail Mary."
+        ]
+      },
+      {
+        "h": "Competitive Directorial and Screenplay Categories",
+        "p": [
+          "The Best Director race features acclaimed filmmakers such as Ryusuke Hamaguchi for All of a Sudden, Sandra Wollner for Everytime, Andrey Zvyagintsev for Minotaur, Jane Schoenbrun for Teenage Sex and Death at Camp Miasma, and Mike Leigh for Tender Loving Care.",
+          "In the screenplay domains, notable winners emerge. Lee Chang-dong and Oh Jung-mi secure the Best Original Screenplay prize for Possible Love, while Ryusuke Hamaguchi and Léa le Dimna claim the Best Adapted Screenplay award for All of a Sudden."
+        ]
+      },
+      {
+        "h": "Recognizing Breakthrough Directorial Talent",
+        "p": [
+          "Emerging voices receive substantial recognition within the Breakthrough Director category. Nominated talents include Sophy Romvari for Blue Heron, Jordan Firstman for Club Kid, Aleshea Harris for Is God Is, Marine Atlan for La Gradiva, Joel Alfonso Vargas for Mad Bills to Pay (or Destiny, dile que no soy malo), and John Early for Maddie’s Secret.",
+          "This category underscores the commitment of the Gotham Awards to elevating fresh perspectives and nurturing new talent entering the independent film ecosystem."
+        ]
+      },
+      {
+        "h": "Star-Studded Lead and Supporting Performances",
+        "p": [
+          "The acting categories feature an array of celebrated industry veterans and distinctive performers. Outstanding Lead Performance nominees include Mahershala Ali, Gillian Anderson, Jeon Do-yeon, John Early, John Malkovich, Ian McKellen, Julianne Moore, Sophie Okonedo, Andrew Scott, and John Turturro.",
+          "Meanwhile, the Outstanding Supporting Performance and Breakthrough Performer races highlight remarkable work from actors such as Tom Courtenay, Esmé Creed-Miles, Penélope Cruz, Adam Driver, Andrew Garfield, Skyler Gisondo, Sandra Hüller, Kate O’Flynn, Tao Okamoto, Channing Tatum, Adia, India Amarteifio, Guitarricadelafuente, Colas Quignard, and Mason Reeves."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 36th annual Gotham Awards at Cipriani Wall Street in New York City celebrate independent cinema, led by top nominees All of a Sudden, Clarissa, La Gradiva, The Invite, and Tender Loving Care. The event features competitive categories across directing, writing, and acting, alongside special tributes and the return of the Gotham Audience Award."
+        ]
+      }
+    ],
+    "facts": [
+      "The 36th annual Gotham Awards took place at Cipriani Wall Street in New York City.",
+      "Five films led with four nominations each: All of a Sudden, Clarissa, La Gradiva, The Invite, and Tender Loving Care.",
+      "The Gotham Audience Award returned after a six-year break.",
+      "Lee Chang-dong and Oh Jung-mi won Best Original Screenplay for Possible Love.",
+      "Ryusuke Hamaguchi and Léa le Dimna won Best Adapted Screenplay for All of a Sudden."
+    ],
+    "entities": {
+      "people": [
+        "Skyler Gisondo",
+        "Ryusuke Hamaguchi",
+        "Sandra Wollner",
+        "Andrey Zvyagintsev",
+        "Jane Schoenbrun",
+        "Mike Leigh",
+        "Sophy Romvari",
+        "Jordan Firstman",
+        "Aleshea Harris",
+        "Marine Atlan",
+        "Joel Alfonso Vargas",
+        "John Early",
+        "Anne Brouillet",
+        "Lee Chang-dong",
+        "Oh Jung-mi",
+        "Martin McDonagh",
+        "Léa le Dimna",
+        "Chuko Esiri",
+        "Rashida Jones",
+        "Will McCormack",
+        "Simon Lyashenko",
+        "Ajon Singh",
+        "Mahershala Ali",
+        "Gillian Anderson",
+        "Jeon Do-yeon",
+        "John Malkovich",
+        "Ian McKellen",
+        "Julianne Moore",
+        "Sophie Okonedo",
+        "Andrew Scott",
+        "John Turturro",
+        "Tom Courtenay",
+        "Esmé Creed-Miles",
+        "Penélope Cruz",
+        "Adam Driver",
+        "Andrew Garfield",
+        "Sandra Hüller",
+        "Kate O’Flynn",
+        "Tao Okamoto",
+        "Channing Tatum",
+        "Adia",
+        "India Amarteifio",
+        "Guitarricadelafuente",
+        "Colas Quignard",
+        "Mason Reeves"
+      ],
+      "titles": [
+        "All of a Sudden",
+        "Clarissa",
+        "La Gradiva",
+        "The Invite",
+        "Tender Loving Care",
+        "Laika",
+        "Michael",
+        "Being Heumann",
+        "Elsinore",
+        "Club Kid",
+        "The Debut",
+        "Dreams in Nightmares",
+        "Josephine",
+        "Mouse",
+        "Paper Tiger",
+        "Primetime",
+        "Teenage Sex and Death at Camp Miasma",
+        "Your Mother Your Mother Your Mother",
+        "Closure",
+        "A Fox Under a Pink Moon",
+        "NAZA",
+        "Once Upon a Time in Harlem",
+        "You Can See Everything",
+        "Everytime",
+        "Minotaur",
+        "Blue Heron",
+        "Is God Is",
+        "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+        "Maddie’s Secret",
+        "Possible Love",
+        "Wild Horse Nine",
+        "Queen at Sea",
+        "Sense and Sensibility",
+        "Artificial",
+        "Fatherland",
+        "The Christophers",
+        "The Only Living Pickpocket in New York",
+        "La Bola Negra",
+        "Backrooms",
+        "The Drama",
+        "Obsession",
+        "Project Hail Mary"
+      ]
+    },
+    "keywords": [
+      "Gotham Awards 2026",
+      "All of a Sudden film",
+      "Clarissa movie",
+      "Gotham Awards winners"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/6cc/0e1/e3a3602848239ddcdaeea40a060e2141b1-skyler-gisondo.1x.rsocial.w1200.jpg",
+        "caption": "The 36th Annual Gotham Awards Celebrate Independent Cinema with Leading Nominees and Winners",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-01T00:06:19.916Z"
+  },
+  "17in9ee": {
+    "id": "17in9ee",
+    "type": "news",
+    "headline": "Pawan Singh's Journey From Bhojpuri Power Star to Bihar Legislative Council",
+    "dek": "Trace the incredible trajectory of Pawan Singh, from his early days singing in villages of Bihar to becoming a prominent Bhojpuri superstar and a Member of the Bihar Legislative Council.",
+    "body": [
+      {
+        "h": "Introduction to the Power Star",
+        "p": [
+          "Pawan Singh has carved a massive niche for himself in the regional entertainment sphere, earning the affectionate and powerful moniker of 'Power Star' among his massive fan base. His journey spans from modest beginnings on village stages to the prestigious corridors of the Bihar Legislative Council. Blending immense stardom with political ambition, his life trajectory resembles the script of a dramatic feature film.",
+          "Today, he is recognized as a prominent political figure associated with the Bharatiya Janata Party, holding the position of an MLC. However, reaching this stature required overcoming significant hurdles, navigating controversies, and maintaining a relentless work ethic throughout decades in the public eye."
+        ]
+      },
+      {
+        "h": "Early Roots in Arrah",
+        "p": [
+          "Born on January 5, 1986, in the Arrah district of Bihar, Pawan Singh spent a portion of his childhood pursuing education in Kolkata before returning to his home state. His introduction to music came directly from his uncle, Ajit Singh, who was deeply involved in the local music scene and taught the young Pawan how to sing and play various musical instruments.",
+          "During his formative years, he performed at local village festivals, wedding ceremonies, and social gatherings. These humble initial performances allowed him to hone his vocal skills and connect directly with rural audiences long before mainstream commercial success entered the picture."
+        ]
+      },
+      {
+        "h": "Stepping Into Professional Music",
+        "p": [
+          "Pawan Singh's professional entry into the music industry did not happen overnight, as early stage performances initially yielded little to no monetary compensation. Reports indicate that he delivered his first major stage performance at the tender age of 11 in Daltonganj, Jharkhand, gradually building local recognition.",
+          "After completing his 10th-grade education, he shifted his focus entirely toward music and the performing arts. By the late 1990s, he entered the recording industry, with his musical debut widely credited as the track 'Odhaniya Wali', released in 1997."
+        ]
+      },
+      {
+        "h": "The Breakthrough Phenomenon",
+        "p": [
+          "The absolute turning point in Pawan Singh's career arrived in 2008 with the release of the iconic track 'Lollipop Lagelu'. The song became an unprecedented viral phenomenon across all Bhojpuri-speaking regions, catapulting him to overnight superstardom and remaining a staple at celebrations and parties to this day.",
+          "The immense ripple effect of 'Lollipop Lagelu' expanded his career beyond playback singing into cinematic acting. Throughout the 2000s, he stepped onto the silver screen with projects like 'Rangili Chunariya Tohre Naam', establishing himself as a bankable leading man in Bhojpuri cinema."
+        ]
+      },
+      {
+        "h": "Evolution of the Power Star Persona",
+        "p": [
+          "As his filmography and discography grew, the title of 'Power Star' became synonymous with his brand, connecting deeply with audiences across villages and small towns alike. His distinctive voice and energetic performances powered numerous regional hits over the years.",
+          "His vocal talents eventually crossed regional boundaries into mainstream Hindi cinema as well. Notably, he lent his voice to the track 'Aayi Nai' for the hit Bollywood film 'Stree 2', further broadening his national appeal."
+        ]
+      },
+      {
+        "h": "Venturing Into Politics",
+        "p": [
+          "Pawan Singh officially stepped into the political arena in 2017 by joining the Bharatiya Janata Party, citing his admiration for Prime Minister Narendra Modi. During the 2024 Lok Sabha elections, the party initially slated him as a candidate from the Asansol constituency in West Bengal, though he subsequently withdrew and instead contested independently from Karakat in Bihar.",
+          "Following the Karakat electoral contest against CPI (ML) Liberation candidate Raja Ram Singh, he rejoined the BJP in 2025. Demonstrating continued political alignment, the party nominated him for the Bihar Legislative Council elections in 2026, successfully securing his path as an MLC."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pawan Singh's journey from a young singer in Arrah to a celebrated Bhojpuri icon and BJP MLC highlights a remarkable path of regional stardom and political transition. After achieving massive musical and cinematic milestones, including his breakout 2008 hit, he successfully transitioned into public service."
+        ]
+      }
+    ],
+    "facts": [
+      "Pawan Singh was born on January 5, 1986, in Arrah, Bihar.",
+      "He completed his education up to the 10th grade before focusing entirely on music.",
+      "His debut song 'Odhaniya Wali' was released in 1997.",
+      "The iconic song 'Lollipop Lagelu' was released in 2008.",
+      "He joined the Bharatiya Janata Party initially in 2017, rejoined in 2025, and became an MLC in 2026."
+    ],
+    "entities": {
+      "people": [
+        "Pawan Singh",
+        "Ajit Singh",
+        "Narendra Modi",
+        "Raja Ram Singh",
+        "Jyoti Singh"
+      ],
+      "titles": [
+        "Odhaniya Wali",
+        "Lollipop Lagelu",
+        "Rangili Chunariya Tohre Naam",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Pawan Singh",
+      "Pawan Singh biography",
+      "Pawan Singh MLC Bihar",
+      "Lollipop Lagelu singer",
+      "Pawan Singh political journey"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d47acba825-pawan-singh-305346468-16x9.jpg",
+        "caption": "Pawan Singh's Journey From Bhojpuri Power Star to Bihar Legislative Council",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T00:52:04Z"
+  },
+  "e19tli": {
+    "id": "e19tli",
+    "type": "news",
+    "headline": "Johnny Depp’s Ebenezer Scores Rare Box Office Feat in Third Weekend",
+    "dek": "Johnny Depp’s Ebenezer achieved a rare box office increase during its third weekend in domestic theaters, bolstered by the Thanksgiving holiday period.",
+    "body": [
+      {
+        "h": "Third Weekend Surge",
+        "p": [
+          "Johnny Depp’s latest film Ebenezer has managed a rare box office feat by recording an unexpected rise in earnings during its third weekend in domestic cinemas. Industry trackers noted that the holiday timing around Thanksgiving and Black Friday provided the Paramount Pictures release with a helpful boost.",
+          "Data indicates that the movie brought in $8.425 million domestically between November 27 and November 29. This particular total reflects an 8% improvement when compared directly to the $7.78 million collected during its second weekend from November 20 to 22."
+        ]
+      },
+      {
+        "h": "Domestic Chart Placement",
+        "p": [
+          "Thanks to this holiday uplift, the feature secured the fourth position on the domestic weekend box office charts. It positioned itself behind a trio of other theatrical titles that included The Hunger Games: Sunrise on the Reaping, Focker-in-Law, and Disney’s Hexed.",
+          "While the Hunger Games prequel debuted on November 20, the remaining two competitors arrived in cinema halls during the subsequent week. Despite facing this crowded marketplace, Depp's vehicle managed to hold ground effectively."
+        ]
+      },
+      {
+        "h": "Hollywood Return and Background",
+        "p": [
+          "The project stands as a notable milestone representing Johnny Depp’s return to Hollywood productions following an eight-year break from the industry. The narrative is an adaptation of Charles Dickens’ famous holiday novella A Christmas Carol.",
+          "Filmmaker Ti West directed the feature using a screenplay crafted by Nathaniel Halpern. In the lead role, Depp portrays the wealthy and miserly Ebenezer Scrooge, whose perspective shifts drastically following encounters with supernatural entities."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "Beyond the primary protagonist, the film features a prominent ensemble cast supporting the narrative. Rupert Grint steps into the role of Bob Cratchit, while Ian McKellen plays Jacob Marley and Daisy Ridley appears as Clara.",
+          "Additional performers filling out the supporting roster include Andrea Riseborough, Sam Claflin, and Tramell Tillman. Production duties for the movie were managed by Emma Watts."
+        ]
+      },
+      {
+        "h": "Global Totals and Critical Reception",
+        "p": [
+          "Since hitting cinema screens on November 13, the feature opened with a $19 million gross during its initial weekend. On a worldwide scale, the production has successfully accumulated more than $107 million in total box office revenues.",
+          "Review aggregator Rotten Tomatoes shows a PG-13 rating for the film, accompanied by a 55% critics’ score alongside a much higher 90% audience score. The movie remains available for viewing in theaters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Depp’s Ebenezer achieved an unexpected 8% increase in domestic box office earnings during its third weekend, pulling in $8.425 million over the holiday stretch. The Paramount Pictures release adapts Charles Dickens' classic tale and has crossed $107 million globally while continuing its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Johnny Depp plays Ebenezer Scrooge in Ebenezer.",
+      "Ebenezer earned $8.425 million in its third weekend from November 27 to 29, 2026.",
+      "The third weekend gross represented an 8% increase over its second-weekend gross of $7.78 million.",
+      "The film was released on November 13 and grossed $19 million during its opening weekend.",
+      "The movie has accumulated more than $107 million globally.",
+      "The cast includes Rupert Grint, Ian McKellen, Daisy Ridley, Andrea Riseborough, Sam Claflin, and Tramell Tillman.",
+      "The film is directed by Ti West and written by Nathaniel Halpern."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Ti West",
+        "Nathaniel Halpern",
+        "Rupert Grint",
+        "Ian McKellen",
+        "Daisy Ridley",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Emma Watts",
+        "Charles Dickens"
+      ],
+      "titles": [
+        "Ebenezer",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Focker-in-Law",
+        "Hexed",
+        "A Christmas Carol"
+      ]
+    },
+    "keywords": [
+      "Johnny Depp Ebenezer",
+      "Ebenezer box office",
+      "Ebenezer third weekend",
+      "Johnny Depp movie 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Johnny-Depps-Ebenezer-Scores-Rare-Box-Office-Feat-in-Third-Weekend.jpg?resize=1200,630",
+        "caption": "Johnny Depp’s Ebenezer Scores Rare Box Office Feat in Third Weekend",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 30 Nov 2026 22:42:55 +0000"
   }
 };
