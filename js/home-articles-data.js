@@ -41,6 +41,222 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 01 Dec 2026 14:20:12 +0200"
   },
+  "25b5e2": {
+    "id": "25b5e2",
+    "type": "news",
+    "headline": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
+    "dek": "High Korea: Under the Influence is set to premiere on Netflix in December 2026, offering an in-depth look at drug trafficking and high-profile scandals in South Korea.",
+    "entities": {
+      "people": [
+        "Park Mi So",
+        "Jung Myung Hoon",
+        "Won Hye Young",
+        "Park Wang Yeol",
+        "Yoo Ah In",
+        "G-Dragon",
+        "T.O.P.",
+        "Seungri",
+        "Jung Joon Young",
+        "Choi Jong Hoon",
+        "Roy Kim",
+        "Eddy Kim",
+        "Yong Jun Hyung",
+        "Lee Jong Hyun"
+      ],
+      "titles": [
+        "High Korea: Under the Influence",
+        "Alive",
+        "Hellbound",
+        "Goodbye Earth",
+        "Squid Game"
+      ]
+    },
+    "keywords": [
+      "High Korea Under the Influence",
+      "Netflix South Korea documentary",
+      "Burning Sun scandal Netflix",
+      "Park Mi So Jung Myung Hoon Won Hye Young",
+      "South Korea drug crime docuseries"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/high-korea-under-the-influence-netflix-doc-december-2026.jpg",
+        "caption": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:46:42 +0000"
+  },
+  "180vgdo": {
+    "id": "180vgdo",
+    "type": "news",
+    "headline": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
+    "dek": "Popular YouTuber and comedian Bhuvan Bam faces legal action by Gujarat Police after a performance at Parul University in Vadodara.",
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "PM Patel",
+        "Titu Mama"
+      ],
+      "titles": [
+        "The Lavari Show",
+        "Dhindora"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam",
+      "BNS Section 296",
+      "Parul University",
+      "The Lavari Show",
+      "Dhindora Season 2"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/bhuvan_insta_1776416345336_1776416357879_1796118196260_Dj0v_b2e17280-6f2f-405e-a069-0c986c65a333_8t73.jpg",
+        "caption": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 15:31:27 +0530"
+  },
+  "kmn0vb": {
+    "id": "kmn0vb",
+    "type": "news",
+    "headline": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
+    "dek": "The acclaimed British actor will be honored for his extraordinary career contributions at this Sunday's ceremony in London.",
+    "entities": {
+      "people": [
+        "Bill Nighy",
+        "Richard Harris",
+        "Samantha Morton",
+        "Riz Ahmed",
+        "Kristin Scott Thomas",
+        "Daniel Day-Lewis",
+        "Chiwetel Ejiofor",
+        "Julie Walters",
+        "Stephen Graham",
+        "Emily Watson",
+        "Richard Curtis",
+        "David Hare",
+        "Steven Daldry",
+        "David Yates",
+        "Sam Mendes",
+        "Lone Sherfig",
+        "Edgar Wright",
+        "Jonathan Pryce",
+        "Pete Postlethwaite",
+        "Willy Russell",
+        "Joe Penhall",
+        "Neil Hunter",
+        "Tom Hunsinger",
+        "Tim Fywell",
+        "Dodie Smith",
+        "Len Wiseman",
+        "Roger Michel",
+        "Fernando Mereilles",
+        "Ralph Fiennes",
+        "Oliver Hermanus",
+        "Akira Kurosawa",
+        "Kazuo Ishiguro",
+        "Pablo Trapero",
+        "Imelda Staunton",
+        "George Mackay",
+        "Morgan Matthews",
+        "Maisie Williams",
+        "Jason Statham",
+        "Helena Bonham-Carter",
+        "Henry James",
+        "Morton Tyldum",
+        "Damian Harris",
+        "Jared Harris",
+        "Jamie Harris",
+        "Richard Burton",
+        "Peter O'Toole",
+        "Paul Scofield",
+        "Michael Caine",
+        "Anthony Hopkins",
+        "Andrew Scott"
+      ],
+      "titles": [
+        "Love Actually",
+        "Pirates of the Caribbean",
+        "Illuminatus!",
+        "Skylight",
+        "Blue/Orange",
+        "Lawless Heart",
+        "I Capture the Castle",
+        "Underworld",
+        "Shaun of the Dead",
+        "Hot Fuzz",
+        "The World's End",
+        "Enduring Love",
+        "The Constant Gardener",
+        "Harry Potter and the Deathly Hallows: Part 1",
+        "Living",
+        "Ikiru",
+        "Sons",
+        "500 Miles",
+        "Shelter",
+        "Ride or Die",
+        "California Avenue",
+        "The Portrait of a Lady",
+        "Caine",
+        "Ibelin",
+        "A Town Called Nova Scotia",
+        "Elsinore"
+      ]
+    },
+    "keywords": [
+      "Bill Nighy Richard Harris Award",
+      "British Independent Film Awards 2026",
+      "Bill Nighy BIFA",
+      "Richard Harris Award BIFAs"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bill-Nighy_Aliona-Adrianova.jpg?w=821&#038;h=555&#038;crop=1",
+        "caption": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:00:00 +0000"
+  },
+  "1lwf9bs": {
+    "id": "1lwf9bs",
+    "type": "news",
+    "headline": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
+    "dek": "Director Apoorva Lakhia shares behind-the-scenes challenges of filming Maatrubhumi in Ladakh, revealing that Salman Khan braved sub-zero icy waters despite warnings from the team.",
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Mukesh Rishi",
+        "Ankur Bhatia",
+        "Yashpal Sharma",
+        "Daya Shankar Pandey"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Apoorva Lakhia",
+      "Salman Khan Ladakh shoot",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Apoorva-Lakhia-Opens-Up-On-Salman-Khan-Shooting-In-A-Freezing-River-In-Ladakh-For-Maatrubhumi.webp",
+        "caption": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 09:58:27 +0000"
+  },
   "1aa4821": {
     "id": "1aa4821",
     "type": "news",
@@ -4547,171 +4763,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 05:15:58 +0000"
-  },
-  "1p16jjv": {
-    "id": "1p16jjv",
-    "type": "news",
-    "headline": "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
-    "dek": "While Robert Pattinson steps into the role of 007, casting director Mukesh Chhabra shares that Ranveer Singh has the exact aura and sharpness needed to portray the iconic secret agent.",
-    "entities": {
-      "people": [
-        "Mukesh Chhabra",
-        "Ranveer Singh",
-        "Robert Pattinson",
-        "Denis Villeneuve",
-        "Farhan Akhtar",
-        "Jai Mehta",
-        "Kalyani Priyadarshan",
-        "Daniel Craig",
-        "Steven Knight",
-        "Amy Pascal",
-        "David Heyman",
-        "Tanya Lapointe",
-        "Hansal Mehta",
-        "Sahil Saigal",
-        "Ananya Birla"
-      ],
-      "titles": [
-        "James Bond",
-        "Dhurandhar",
-        "Don 3",
-        "No Time to Die",
-        "Dune",
-        "Blade Runner 2049",
-        "Arrival",
-        "Sicario",
-        "Peaky Blinders",
-        "Pralay"
-      ]
-    },
-    "keywords": [
-      "Ranveer Singh James Bond",
-      "Mukesh Chhabra Ranveer Singh",
-      "Robert Pattinson James Bond 007",
-      "Pralay movie Ranveer Singh"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Ranuu_1796015256855_1Fpi_1796015267302_jxMm_1607cc32-22bf-43f0-9100-29c8d2ce1dae_BleS.jpg",
-        "caption": "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 10:37:59 +0530"
-  },
-  "1prxwy5": {
-    "id": "1prxwy5",
-    "type": "news",
-    "headline": "Rihanna Breaks Silence on Beverly Hills Home Shooting",
-    "dek": "Pop superstar Rihanna opens up for the first time about a terrifying home shooting incident that put her family, staff, and newborn daughter in extreme danger.",
-    "entities": {
-      "people": [
-        "Rihanna",
-        "Mia Amor Mottley",
-        "Rocki",
-        "Ivanna Lisette Ortiz"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Rihanna Beverly Hills home shooting",
-      "Ivanna Lisette Ortiz arrest",
-      "Rihanna Made in Barbados conversation",
-      "Mia Amor Mottley Rihanna interview"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136282518,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Rihanna Breaks Silence on Beverly Hills Home Shooting",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-30T10:33:20+05:30"
-  },
-  "193tmnv": {
-    "id": "193tmnv",
-    "type": "news",
-    "headline": "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer",
-    "dek": "Despite a reduction of roughly 500 North American theatres during Thanksgiving week, Ti West's Gothic holiday fantasy crosses the major global milestone.",
-    "entities": {
-      "people": [
-        "Johnny Depp",
-        "Ti West",
-        "Charles Dickens",
-        "Daisy Ridley",
-        "Sam Claflin",
-        "Rupert Grint",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Tim Burton"
-      ],
-      "titles": [
-        "Ebenezer: A Christmas Carol",
-        "Fantastic Beasts: The Crimes of Grindelwald",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Hexed",
-        "Focker-in-Law",
-        "Hershey",
-        "Corpse Bride"
-      ]
-    },
-    "keywords": [
-      "Ebenezer A Christmas Carol",
-      "Johnny Depp Ebenezer box office",
-      "Ti West Ebenezer film",
-      "Ebenezer movie 100 million"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/ebenezer-gives-johnny-depp-1st-100-million-in-8-years-despite-500-theatre-cut-305516473-16x9_0.png?VersionId=MRH1Jb4IheQ.SRHiVkw1E2T41gQjSu7u",
-        "caption": "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 10:25:33 +0530"
-  },
-  "10lh17y": {
-    "id": "10lh17y",
-    "type": "news",
-    "headline": "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
-    "dek": "Bollywood superstars Shah Rukh Khan and Kareena Kapoor Khan are coming back together on screen after 15 years for a special track in Siddharth Anand's upcoming action entertainer King.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Kareena Kapoor Khan",
-        "Siddharth Anand",
-        "Sachin-Jigar",
-        "Arijit Singh",
-        "Shilpa Rao",
-        "Kumaar",
-        "Arshad Warsi",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Suhana Khan"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "Jawan",
-        "Pathaan",
-        "Zero",
-        "Jab Harry Met Sejal"
-      ]
-    },
-    "keywords": [
-      "King Daddy Cool song",
-      "Shah Rukh Khan Kareena Kapoor",
-      "Siddharth Anand King film",
-      "Daddy Cool King Version"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028803.jpg",
-        "caption": "Shah Rukh Khan and Kareena Kapoor Khan Reunite After 15 Years in King's Daddy Cool Song",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 04:53:53 +0000"
   },
   "n7nby5": {
     "id": "n7nby5",

@@ -11893,28 +11893,22 @@
             "value": 55.0
           },
           "overseas": {
-            "crore": 17.75,
+            "crore": 14.88,
             "currency": "USD",
             "date": "2026-11-06",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 12.0,
               "sacnilk": 17.75
             },
-            "value": 1875330
+            "value": 1572108
           },
           "shows": {
             "sources": {
-              "overseas-ai": 6317,
               "sacnilk": 6167
             },
-            "value": 6242
-          },
-          "tickets": {
-            "sources": {
-              "overseas-ai": 990000
-            },
-            "value": 990000
+            "value": 6167
           }
         },
         "india": true,
@@ -12130,15 +12124,16 @@
             "value": 62.5
           },
           "overseas": {
-            "crore": 18.0,
+            "crore": 17.0,
             "currency": "USD",
             "date": "2026-11-07",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 16.0,
               "sacnilk": 18.0
             },
-            "value": 1901743
+            "value": 1796091
           },
           "shows": {
             "sources": {
@@ -12175,6 +12170,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 10.0,
               "overseas-backfill": 10.0
             },
             "value": 1056524
@@ -12268,6 +12264,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 4.0,
               "overseas-backfill": 4.0
             },
             "value": 422610
@@ -14050,6 +14047,42 @@
         "sources": {
           "bollywoodhungama": 0.007
         }
+      }
+    },
+    "1496785": {
+      "4": {
+        "date": "2026-11-02",
+        "extras": {
+          "overseas": {
+            "crore": 0.75,
+            "currency": "USD",
+            "date": "2026-11-02",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.75
+            },
+            "value": 79239
+          }
+        },
+        "india": false
+      },
+      "5": {
+        "date": "2026-11-03",
+        "extras": {
+          "overseas": {
+            "crore": 0.5,
+            "currency": "USD",
+            "date": "2026-11-03",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.5
+            },
+            "value": 52826
+          }
+        },
+        "india": false
       }
     },
     "1497970": {
@@ -17502,17 +17535,10 @@
           },
           "shows": {
             "sources": {
-              "overseas-ai": 1826,
               "overseas-backfill": 1826,
               "sacnilk": 1826
             },
             "value": 1826
-          },
-          "tickets": {
-            "sources": {
-              "overseas-ai": 188285
-            },
-            "value": 188285
           }
         },
         "india": true,
@@ -22576,6 +22602,17 @@
             },
             "value": 3.0
           },
+          "overseas": {
+            "crore": 0.01,
+            "currency": "USD",
+            "date": "2026-10-30",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.01
+            },
+            "value": 1057
+          },
           "shows": {
             "sources": {
               "sacnilk": 247
@@ -22602,6 +22639,17 @@
               "sacnilk": 5.0
             },
             "value": 5.0
+          },
+          "overseas": {
+            "crore": 0.11,
+            "currency": "USD",
+            "date": "2026-10-31",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.11
+            },
+            "value": 11622
           },
           "shows": {
             "sources": {

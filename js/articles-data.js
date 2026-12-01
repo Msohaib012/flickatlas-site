@@ -302258,5 +302258,478 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 09:00:00 +0000"
+  },
+  "1lwf9bs": {
+    "id": "1lwf9bs",
+    "type": "news",
+    "headline": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
+    "dek": "Director Apoorva Lakhia shares behind-the-scenes challenges of filming Maatrubhumi in Ladakh, revealing that Salman Khan braved sub-zero icy waters despite warnings from the team.",
+    "body": [
+      {
+        "h": "Director Reveals Extreme Ladakh Shoot",
+        "p": [
+          "As the theatrical release date approaches for the upcoming war drama Maatrubhumi: May War Rest In Peace, excitement continues to build among fans. Director Apoorva Lakhia recently opened up about the grueling conditions the cast and crew endured while filming key portions of the movie in Ladakh.",
+          "Speaking during an interview, Lakhia discussed the severe environment of the region. He pointed out that extremely low oxygen levels and freezing temperatures created massive hurdles for the entire production unit."
+        ]
+      },
+      {
+        "h": "Skepticism Over the River Scene",
+        "p": [
+          "One of the major setpieces featured in the promotional material involves characters navigating a powerful river crossing. When this particular sequence appeared in the initial drafts, crew members expressed deep doubts about shooting it.",
+          "Lakhia shared that colleagues and team members repeatedly warned him that the lead star would refuse to film such a perilous sequence. However, contrary to everyone's expectations, the actor went ahead and completed the task."
+        ]
+      },
+      {
+        "h": "Brave Performance in Sub-Zero Waters",
+        "p": [
+          "The conditions during the shoot proved exceptionally harsh, with water temperatures dropping down to minus four and minus five degrees Celsius. To achieve the perfect take, the performers had to repeat the river crossing roughly five or six times.",
+          "The director commended the dedication required to perform repeatedly in such extreme weather. The team's commitment ensured that the intense sequence translated authentically onto the screen."
+        ]
+      },
+      {
+        "h": "Engineering Safe Crossings for the Cast and Crew",
+        "p": [
+          "To manage the intense water flow and deep channels, the production brought in specialized engineers from Delhi. These professionals typically construct metal structures for military and police operations, making them ideal for the challenging task.",
+          "Constructing the metal underwater bridge required approximately twenty-five days of intensive labor. The setup was designed to maintain stability while nearly two hundred people traversed the icy currents."
+        ]
+      },
+      {
+        "h": "Building Dual Pathways",
+        "p": [
+          "Safety remained a top priority for the production team throughout the difficult schedule. To facilitate movement, the crew engineered two distinct bridges across the water body.",
+          "While one bridge allowed actors and crew members to cross the river safely, the second structure provided a designated return path back to the starting point, minimizing risk during the extensive takes."
+        ]
+      },
+      {
+        "h": "Cast and Production Details",
+        "p": [
+          "Helmed by director Apoorva Lakhia, Maatrubhumi: May War Rest In Peace is backed by Salman Khan Films. The soldier drama highlights a prominent ensemble cast alongside the principal leads.",
+          "Chitrangada Singh stars as the wife of the lead character. The film also features performances by Anoop Bikram Shahi, Mukesh Rishi, Ankur Bhatia, Yashpal Sharma, and Daya Shankar Pandey."
+        ]
+      },
+      {
+        "h": "Global Theatrical Premiere",
+        "p": [
+          "Anticipation for the project has soared as the premiere draws near. The war drama is scheduled for a worldwide theatrical release on December 4, 2026.",
+          "Audiences and industry followers are eager to witness the scale of the production and the results of the grueling high-altitude and freezing river sequences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia discussed the difficult conditions of filming Maatrubhumi in Ladakh, where Salman Khan completed a challenging river-crossing sequence in freezing water despite initial doubts from the crew. The production utilized professional engineers to construct metal bridges to ensure safety during the shoot ahead of the film's global release on December 4, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Apoorva Lakhia directed Maatrubhumi: May War Rest In Peace.",
+      "Salman Khan stars in the film.",
+      "Water temperatures in Ladakh were between -4 and -5 degrees Celsius.",
+      "Engineers from Delhi constructed an underwater metal bridge that took 25 days to build.",
+      "Chitrangada Singh plays Salman Khan's wife in the movie.",
+      "Other cast members include Anoop Bikram Shahi, Mukesh Rishi, Ankur Bhatia, Yashpal Sharma, and Daya Shankar Pandey.",
+      "The film releases globally in theatres on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Mukesh Rishi",
+        "Ankur Bhatia",
+        "Yashpal Sharma",
+        "Daya Shankar Pandey"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Apoorva Lakhia",
+      "Salman Khan Ladakh shoot",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Apoorva-Lakhia-Opens-Up-On-Salman-Khan-Shooting-In-A-Freezing-River-In-Ladakh-For-Maatrubhumi.webp",
+        "caption": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 09:58:27 +0000"
+  },
+  "kmn0vb": {
+    "id": "kmn0vb",
+    "type": "news",
+    "headline": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
+    "dek": "The acclaimed British actor will be honored for his extraordinary career contributions at this Sunday's ceremony in London.",
+    "body": [
+      {
+        "h": "The Prestigious Accolade",
+        "p": [
+          "Bill Nighy has been named as the recipient of the Richard Harris Award for the 2026 British Independent Film Awards. The celebratory event is scheduled to take place this Sunday in London.",
+          "Established in 2002, this specific honor acknowledges an actor who has made an extraordinary contribution to British cinema throughout their professional life."
+        ]
+      },
+      {
+        "h": "An Illustrious Lineup of Past Honorees",
+        "p": [
+          "Nighy joins an elite group of past recipients who have helped shape the landscape of British acting. Previous honorees include luminaries such as Samantha Morton, Riz Ahmed, Kristin Scott Thomas, and Daniel Day-Lewis.",
+          "The list also features acclaimed performers like Chiwetel Ejiofor, Julie Walters, Stephen Graham, and Emily Watson, who received the tribute in 2025."
+        ]
+      },
+      {
+        "h": "Praise From the Organizers",
+        "p": [
+          "BIFA organizers praised Nighy as a genuine British icon whose work is instantly recognizable both on and off the screen. They highlighted his career spanning six decades and his ability to balance gravitas with mischievous charm.",
+          "The committee noted that his performances possess a unique alchemy, making him familiar yet entirely unpredictable while cementing his status as one of the nation's most beloved screen presences."
+        ]
+      },
+      {
+        "h": "Early Days on the Stage",
+        "p": [
+          "Before achieving global cinema fame, Nighy began his professional journey in the theater at the Liverpool Everyman. There, he collaborated closely with fellow future stars including Jonathan Pryce, Pete Postlethwaite, and Julie Walters.",
+          "He made his official London stage debut in 1977 at the National Theatre in Illuminatus!. His theatrical excellence later earned him a Tony Award for Skylight in 1995 and an Olivier Award nomination for Blue/Orange in 2001."
+        ]
+      },
+      {
+        "h": "Global Stardom and Memorable Roles",
+        "p": [
+          "Nighy achieved worldwide recognition through unforgettable performances such as the irreverent rockstar Billy Mack in Richard Curtis's Love Actually and the tentacled villain Davy Jones in the Pirates of the Caribbean franchise.",
+          "His incredible versatility was further demonstrated in 2003 when he appeared in I Capture the Castle, the vampire thriller Underworld, and Love Actually all in the same year."
+        ]
+      },
+      {
+        "h": "Critical Acclaim and Recent Work",
+        "p": [
+          "In 2022, Nighy earned his first Academy Award nomination for his moving portrayal of a terminally ill civil servant in Living, an adaptation directed by Oliver Hermanus and scripted by Kazuo Ishiguro.",
+          "His busy slate of upcoming and recent projects includes features such as Sons, 500 Miles, Shelter, Ride or Die, and the John Wick spinoff Caine."
+        ]
+      },
+      {
+        "h": "Personal Gratitude and Family Recognition",
+        "p": [
+          "Expressing his gratitude, Nighy recalled that Richard Harris was an inspirational figure who showed him kindness and encouragement during a crucial period in his own life.",
+          "The Harris children—Damian, Jared, and Jamie—praised Nighy as a vital bridge to the previous generation of acting greats, describing him as a steadfast champion of British independent cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bill Nighy will receive the Richard Harris Award at the 2026 British Independent Film Awards in London this Sunday for his outstanding contributions to British film. Organizers and the Harris family celebrated his six-decade career, memorable roles, and status as a beloved British icon."
+        ]
+      }
+    ],
+    "facts": [
+      "Bill Nighy will receive the Richard Harris Award at the 2026 British Independent Film Awards in London.",
+      "The Richard Harris Award was introduced in 2002.",
+      "Emily Watson received the Richard Harris Award in 2025.",
+      "Nighy won a best actor Tony Award for Skylight in 1995.",
+      "He received an Olivier Award nomination for Blue/Orange in 2001.",
+      "Nighy received his first Oscar nomination for Living in 2022.",
+      "The 29th BIFA awards ceremony takes place at London's Roundhouse in Camden."
+    ],
+    "entities": {
+      "people": [
+        "Bill Nighy",
+        "Richard Harris",
+        "Samantha Morton",
+        "Riz Ahmed",
+        "Kristin Scott Thomas",
+        "Daniel Day-Lewis",
+        "Chiwetel Ejiofor",
+        "Julie Walters",
+        "Stephen Graham",
+        "Emily Watson",
+        "Richard Curtis",
+        "David Hare",
+        "Steven Daldry",
+        "David Yates",
+        "Sam Mendes",
+        "Lone Sherfig",
+        "Edgar Wright",
+        "Jonathan Pryce",
+        "Pete Postlethwaite",
+        "Willy Russell",
+        "Joe Penhall",
+        "Neil Hunter",
+        "Tom Hunsinger",
+        "Tim Fywell",
+        "Dodie Smith",
+        "Len Wiseman",
+        "Roger Michel",
+        "Fernando Mereilles",
+        "Ralph Fiennes",
+        "Oliver Hermanus",
+        "Akira Kurosawa",
+        "Kazuo Ishiguro",
+        "Pablo Trapero",
+        "Imelda Staunton",
+        "George Mackay",
+        "Morgan Matthews",
+        "Maisie Williams",
+        "Jason Statham",
+        "Helena Bonham-Carter",
+        "Henry James",
+        "Morton Tyldum",
+        "Damian Harris",
+        "Jared Harris",
+        "Jamie Harris",
+        "Richard Burton",
+        "Peter O'Toole",
+        "Paul Scofield",
+        "Michael Caine",
+        "Anthony Hopkins",
+        "Andrew Scott"
+      ],
+      "titles": [
+        "Love Actually",
+        "Pirates of the Caribbean",
+        "Illuminatus!",
+        "Skylight",
+        "Blue/Orange",
+        "Lawless Heart",
+        "I Capture the Castle",
+        "Underworld",
+        "Shaun of the Dead",
+        "Hot Fuzz",
+        "The World's End",
+        "Enduring Love",
+        "The Constant Gardener",
+        "Harry Potter and the Deathly Hallows: Part 1",
+        "Living",
+        "Ikiru",
+        "Sons",
+        "500 Miles",
+        "Shelter",
+        "Ride or Die",
+        "California Avenue",
+        "The Portrait of a Lady",
+        "Caine",
+        "Ibelin",
+        "A Town Called Nova Scotia",
+        "Elsinore"
+      ]
+    },
+    "keywords": [
+      "Bill Nighy Richard Harris Award",
+      "British Independent Film Awards 2026",
+      "Bill Nighy BIFA",
+      "Richard Harris Award BIFAs"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bill-Nighy_Aliona-Adrianova.jpg?w=821&#038;h=555&#038;crop=1",
+        "caption": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:00:00 +0000"
+  },
+  "180vgdo": {
+    "id": "180vgdo",
+    "type": "news",
+    "headline": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
+    "dek": "Popular YouTuber and comedian Bhuvan Bam faces legal action by Gujarat Police after a performance at Parul University in Vadodara.",
+    "body": [
+      {
+        "h": "First Information Report Registered",
+        "p": [
+          "Gujarat Police have officially registered a case against prominent YouTuber and comedian Bhuvan Bam. The legal proceedings stem from allegations regarding inappropriate behavior and language during a live comedy performance.",
+          "The First Information Report was formally filed on November 29, 2026. This action followed a formal complaint lodged by the security head of the educational institution where the performance took place."
+        ]
+      },
+      {
+        "h": "Event Details at Parul University",
+        "p": [
+          "The controversy centers around a comedy programme held on November 25, 2026. The event took place at Parul University located in Vadodara, Gujarat.",
+          "The programme, titled The Lavari Show, was organized by the Comedy Factory Event Group. This group comprises students studying at the school and college levels within Parul University."
+        ]
+      },
+      {
+        "h": "Permission and Broken Conditions",
+        "p": [
+          "University authorities had granted official permission for the event after being approached by the student organizers. External artists were invited to participate alongside the student group.",
+          "The approval explicitly mandated that the event must maintain the discipline, standards, and decorum expected of an academic campus. It strictly prohibited any language or actions offensive to communities, religions, or general societal norms."
+        ]
+      },
+      {
+        "h": "Allegations and Police Investigation",
+        "p": [
+          "According to law enforcement authorities, the comedian allegedly uttered specific words and conducted actions deemed socially unacceptable during the performance. This prompted the university security head to step in with a police complaint.",
+          "Deputy Superintendent of Police PM Patel stated that investigators will thoroughly review video recordings of the programme. Authorities also plan to question other individuals connected to the event to determine all roles and responsibilities."
+        ]
+      },
+      {
+        "h": "Official Stance on Campus Standards",
+        "p": [
+          "Law enforcement officials strongly criticized the alleged conduct during the academic event. Deputy Superintendent PM Patel characterized the actions as entirely wrong and completely unacceptable.",
+          "Police emphasized that such language and behavior have no place within educational institutions or wider society. Efforts are currently ongoing by authorities to establish direct contact with the comedian."
+        ]
+      },
+      {
+        "h": "Legal Framework and Charges",
+        "p": [
+          "The formal case has been registered under Section 296 of the Bharatiya Nyaya Sanhita. This specific legal section deals directly with obscene acts and songs conducted in or near public places.",
+          "Further legal steps and decisions regarding the comedian will depend entirely on the findings gathered from the ongoing police investigation and video examinations."
+        ]
+      },
+      {
+        "h": "Recent Professional Works",
+        "p": [
+          "Aside from the live event controversy, the creator has been active in the entertainment space. He recently starred in the second season of his comedy-drama series.",
+          "The eight-episode series, titled Dhindora Season 2, premiered on Netflix on November 20, 2026. The show marks a transition from its original YouTube platform to the streaming giant, focusing on the character Titu Mama."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gujarat Police registered a case against comedian Bhuvan Bam under Section 296 of the Bharatiya Nyaya Sanhita following a complaint by Parul University's security head. The FIR relates to alleged obscene acts and language during a campus comedy show on November 25, 2026, with authorities currently reviewing video evidence and investigating all associated organizers."
+        ]
+      }
+    ],
+    "facts": [
+      "Gujarat Police registered a case against Bhuvan Bam under Section 296 of the Bharatiya Nyaya Sanhita.",
+      "The incident occurred during an event at Parul University in Vadodara on November 25, 2026.",
+      "The FIR was registered on November 29 following a complaint by the university's Security Head.",
+      "The event was titled The Lavari Show and organized by the Comedy Factory Event Group.",
+      "Dhindora Season 2 premiered on Netflix on November 20, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "PM Patel",
+        "Titu Mama"
+      ],
+      "titles": [
+        "The Lavari Show",
+        "Dhindora"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam",
+      "BNS Section 296",
+      "Parul University",
+      "The Lavari Show",
+      "Dhindora Season 2"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/bhuvan_insta_1776416345336_1776416357879_1796118196260_Dj0v_b2e17280-6f2f-405e-a069-0c986c65a333_8t73.jpg",
+        "caption": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 15:31:27 +0530"
+  },
+  "25b5e2": {
+    "id": "25b5e2",
+    "type": "news",
+    "headline": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
+    "dek": "High Korea: Under the Influence is set to premiere on Netflix in December 2026, offering an in-depth look at drug trafficking and high-profile scandals in South Korea.",
+    "body": [
+      {
+        "h": "Upcoming Release on Netflix",
+        "p": [
+          "Netflix has officially scheduled the premiere of the upcoming documentary series High Korea: Under the Influence for December 29, 2026. This South Korean Netflix Original project is produced by Park Mi So, Jung Myung Hoon, and Won Hye Young.",
+          "The upcoming show will consist of seven parts, focusing extensively on the expansion of drug trafficking networks across South Korea over recent years. It aims to provide viewers with firsthand accounts directly from street-level users, sellers, and journalists."
+        ]
+      },
+      {
+        "h": "Scope and Investigative Challenges",
+        "p": [
+          "The production of the docuseries required three years of deep investigative reporting under highly perilous circumstances. The creative team faced volatile environments while attempting to document the realities of the underground drug trade.",
+          "Producer Jung Myung Hoon highlighted the extreme dangers encountered during the project, noting that sources could vanish rapidly due to arrests or sudden deaths. Fellow producer Won Hye Young described the environment as an encounter with unimaginable cruelty and a hopeless reality."
+        ]
+      },
+      {
+        "h": "Focus on Institutions and Scandals",
+        "p": [
+          "Beyond street-level activity, the documentary examines drug distribution within various societal layers, including schools throughout the country. It also revisits major public controversies, such as the Burning Sun nightclub scandal that previously rocked the entertainment industry.",
+          "Park Mi So expressed deep concern over how some individuals actively aspired to emulate the path of incarcerated drug kingpin Park Wang Yeol, illustrating a troubling fascination with illicit power."
+        ]
+      },
+      {
+        "h": "South Korea's Stance on Substances",
+        "p": [
+          "Unlike nations such as the United States where recreational marijuana has seen legalization in certain states, South Korea maintains a strict zero-tolerance policy toward recreational drug use.",
+          "This uncompromising legal and social framework has resulted in severe public fallout for numerous prominent figures caught up in substance-related investigations over the past decade."
+        ]
+      },
+      {
+        "h": "Celebrity Involvements and Legal Fallout",
+        "p": [
+          "The broader cultural landscape has been shaken by several high-profile drug investigations involving actors and K-pop idols. Actor Yoo Ah In faced intense scrutiny for the abuse of propofol, medical substances, and marijuana, leading to his removal from projects like Hellbound season two and Goodbye Earth.",
+          "Similarly, members of the group BigBang, including G-Dragon and T.O.P., faced separate drug investigations over the years. While T.O.P. received a suspended prison sentence in 2017 for marijuana use, he has since returned to acting, appearing as an antagonist in Squid Game season two."
+        ]
+      },
+      {
+        "h": "The Burning Sun Scandal Context",
+        "p": [
+          "The documentary touches upon the sprawling 2019 Burning Sun scandal, which originated from an assault allegation at a Seoul nightclub linked to BigBang member Seungri. The investigation quickly widened to encompass prostitution mediation, drug offenses, and hidden-camera sex crimes.",
+          "The fallout snared several other artists in group chat investigations, including Jung Joon Young, Choi Jong Hoon, Roy Kim, Eddy Kim, Yong Jun Hyung, and Lee Jong Hyun, resulting in prison sentences or significant career damage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has set a December 29, 2026 release date for the seven-part South Korean documentary series High Korea: Under the Influence. Produced by Park Mi So, Jung Myung Hoon, and Won Hye Young, the project reflects three years of dangerous investigative reporting into the country's rising drug crime and historical celebrity scandals."
+        ]
+      }
+    ],
+    "facts": [
+      "High Korea: Under the Influence releases on December 29, 2026",
+      "The documentary has seven parts",
+      "Producers are Park Mi So, Jung Myung Hoon, and Won Hye Young",
+      "The project required three years of investigative reporting",
+      "Park Wang Yeol is an incarcerated drug kingpin",
+      "Yoo Ah In was investigated for propofol and marijuana abuse",
+      "G-Dragon was investigated in 2011 and 2023",
+      "T.O.P. received a suspended prison sentence in 2017",
+      "The Burning Sun scandal began in 2019"
+    ],
+    "entities": {
+      "people": [
+        "Park Mi So",
+        "Jung Myung Hoon",
+        "Won Hye Young",
+        "Park Wang Yeol",
+        "Yoo Ah In",
+        "G-Dragon",
+        "T.O.P.",
+        "Seungri",
+        "Jung Joon Young",
+        "Choi Jong Hoon",
+        "Roy Kim",
+        "Eddy Kim",
+        "Yong Jun Hyung",
+        "Lee Jong Hyun"
+      ],
+      "titles": [
+        "High Korea: Under the Influence",
+        "Alive",
+        "Hellbound",
+        "Goodbye Earth",
+        "Squid Game"
+      ]
+    },
+    "keywords": [
+      "High Korea Under the Influence",
+      "Netflix South Korea documentary",
+      "Burning Sun scandal Netflix",
+      "Park Mi So Jung Myung Hoon Won Hye Young",
+      "South Korea drug crime docuseries"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/high-korea-under-the-influence-netflix-doc-december-2026.jpg",
+        "caption": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:46:42 +0000"
   }
 };
