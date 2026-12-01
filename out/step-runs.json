@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T17:52:03Z",
-    "run_id": "46477760753",
-    "status": "success",
-    "checked": {
-     "candidates": 527,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Gunmaaster G9 Box Office Day 4 Update: Emraan's Film Overtakes Yeh Prem Mol Liya Despite A Significant Dip",
-      "Yeh Prem Mol Liya Box Office Day 4 Update: Ayushmann's Film Sees Over 65% Dip On Monday; To Fail To Touch 18cr",
-      "Marvel: Who Was The Asgardian After The Soul Stone Before Thanos? Know About The Dark MCU Theory",
-      "Chiranjeevi starrer Vishwambhara to release on Maha Shivaratri 2027 to avoid clash with Kaaka? Find out",
-      "Kanchana 4 Release Date: Raghava Lawrence’s delayed film to hit big screens on April 14, 2027; Here's what we know",
-      "Samantha Ruth Prabhu shares her first post about 'adventures' of motherhood after welcoming son Dev with Raj Nidimoru",
-      "Hail Mary Opening Weekend Box Office Collections: Kunchacko Boban starrer records good growth, grosses Rs 5.85 crore in 4 days",
-      "Ramayana Box Office Milestone: Ranbir Kapoor and Yash starrer storms past Jailer 2 in Kerala, emerges BIGGEST non-Malayalam grosser ever",
-      "ENE Repeat Box Office Collections: Vishwak Sen's film adds Rs 4.75 crore in 2nd Weekend, grosses Rs 33.50 crore in 11 days",
-      "Aakasamlo Oka Tara (AOT) 2nd Weekend Box Office: Dulquer Salmaan starrer records PHENOMENAL hold, emerges SUCCESS",
-      "Ramayana Part One Box Office: Ranbir Kapoor and Yash film rises to Rs. 1800 Cr worldwide with overseas exceeding Rs. 600 Cr",
-      "Soundarya Rajinikanth welcomes 'newest family member' Kavya Maran in unseen pic from Anirudh Ravichander ’s Greece wedding",
-      "EXCLUSIVE: Farhan Akhtar begins 1-month-long shoot for R D Burman biopic in Mumbai's Worli Koliwada wharf; Neeraj Pandey’s FFW backs film",
-      "O.M Chapter 1 Box Office: Dhanush, Mammootty & Sai Pallavi starrer adds Rs 10 crore in 2nd weekend, grosses Rs 85 crore in 10 days",
-      "Gunmaaster G9 Opening Weekend Box Office Collections: Emraan Hashmi and Genelia starrer collects DISMAL Rs 11.50 crore in 3 days",
-      "Yeh Prem Mol Liya Opening Weekend Box Office: Sooraj Barjatya's film records ordinary trends, collects Rs 13.50 crore in 3 days",
-      "Ramayana Part One Box Office Collections: Ranbir Kapoor and Yash starrer has a strong 4th weekend, Nears Rs. 1000 Cr nett in India",
-      "Apoorva Lakhia says 'Maatrubhumi' has anti-war message: 'War is good for nobody'",
-      "John Wayne’s son Ethan Wayne reacts as airport considers dropping actor’s name",
-      "'The Summer I Turned Pretty' movie confirms June 2027 release with Belly and Conrad's first poster"
-     ],
-     "updated": [],
-     "count": 474,
-     "detail": "502 stories, 1 duplicates removed, 25 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T18:52:08Z",
     "run_id": "46488700442",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "461 stories, 1 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T18:53:47Z",
-    "run_id": "46488700442",
+    "run_at": "2026-12-01T17:51:48Z",
+    "run_id": "46707822033",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 474,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Mohanlal Honoured with Akashvani's Top Grade Certificate for Radio Drama Performances",
-      "NCIS: New York Episode 1.08 'Statuario' Press Release and Promotional Photos Released",
-      "Wildwood Surpasses The Boxtrolls to Become Laika’s 3rd Highest-Grossing Film in North America",
-      "Aishwarya Sharma and Neil Bhatt Face Fresh Separation Whispers Following Instagram Updates"
+      "Panchayat 5 Total Episode Count: How Many Episodes Panchayat Season 5 Has? Check UPDATE About Prime Video Show",
+      "Sharad Kapoor Health Update: Actor’s Medical Condition Not Good, Struggles To Walk On His Own; Reveals Friend",
+      "Ebenezer Box Office: How Johnny Depp’s $38 Million Film Compares With Disney’s $190 Million Adaptation",
+      "Sir Michael Caine passes away at 93; family says 'Dark Knight Rises' actor died 'peacefully'",
+      "Deepak Qazir on CINTAA office fight with Deepak Parashar; claims he was hit by 3-4 people at office",
+      "‘Equal partners': Sir Michael Caine's wife Shakira and his daughters were the ‘most important things' to him",
+      "Legendary actor Sir Michael Caine, star of Batman Begins and Inception, dies at 93",
+      "Ramayana box office collection day 27: Ranbir Kapoor and Yash film refuses to slow down even on weekday, earns  ₹1044 crore",
+      "Yeh Prem Mol Liya box office collection day 5: Ayushmann Khurrana and Sharvari's film stays steady, crosses  ₹18 crore",
+      "Kunal Kapoor builds a robot to break in his jeans 24/7, asks fans to name it",
+      "Oscar-winning actor Michael Caine of The Italian Job, The Dark Knight fame dies at 93",
+      "An A+ Actress Wants To Take Over James Bond’s M From Judi Dench (And We Know She Can Rock The Same Haircut)",
+      "Oscar-Winning Actor Michael Caine Has Died At 93",
+      "8 Cool Things in 'GTA 6' More People Should Be Talking About",
+      "Taylor Sheridan’s ‘Landman’ Season 3 Officially Hit With Delay",
+      "Adam Driver’s Kylo Ren Officially Gets Final 2026 Release",
+      "Netflix’s 8-Part Supernatural Thriller Hit 1 Billion Minutes Watched in Just One Week",
+      "Michael Caine Dead at 93",
+      "‘Yellowstone’ Star’s New Serial Killer Thriller Gets Deadly First Trailer",
+      "Alan Ritchson Officially Leaves ‘Reacher’ Behind This Week"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 456,
+     "detail": "464 stories, 1 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T17:54:11Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Panchayat Season 5 Episode Count and Prime Video Release Details",
+      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
+      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
+      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T18:53:48Z",
-    "run_id": "46488700442",
-    "status": "success",
-    "checked": {
-     "candidates": 490,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 484, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T18:53:57Z",
-    "run_id": "46488700442",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T17:54:11Z",
+    "run_id": "46707822033",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2375,27 +2358,28 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T18:08:32Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1eaz0hw"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T18:07:47Z",
-    "run_id": "46477760753",
-    "status": "success",
-    "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2785,19 +2769,27 @@
      "detail": "+0 new rows, 6 updated rows, 764 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T18:08:14Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3034,32 +3026,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T18:53:56Z",
-    "run_id": "46488700442",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Wildwood Surpasses The Boxtrolls to Become Laika’s 3rd Highest-Grossing Film in North America",
-      "Aishwarya Sharma and Neil Bhatt Face Fresh Separation Whispers Following Instagram Updates",
-      "NCIS: New York Episode 1.08 'Statuario' Press Release and Promotional Photos Released",
-      "Mohanlal Honoured with Akashvani's Top Grade Certificate for Radio Drama Performances"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3580,34 +3559,35 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T17:53:14Z",
-    "run_id": "46477760753",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T18:08:32Z",
+    "run_id": "46707822033",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Bano Ep 47",
-      "Tere Mere Darmiyan Ep 1",
-      "Hurmat Ep 17"
+      "Panchayat Season 5 Episode Count and Prime Video Release Details",
+      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
+      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
+      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot",
+      "Tere Mere Darmiyan Episode 2 — Watch Online on HUM TV",
+      "Bano Episode 48 — Watch Online on Geo TV",
+      "Hurmat Episode 18 — Watch Online on HUM TV"
      ],
-     "updated": [
-      "Hurmat Ep 17",
-      "Bano Ep 47",
-      "Tere Mere Darmiyan Ep 1"
-     ],
-     "count": 6
+     "updated": [],
+     "count": 7,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3864,19 +3844,34 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T17:53:29Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 17,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 2",
+      "Bano Ep 48",
+      "Hurmat Ep 18"
+     ],
+     "updated": [
+      "Hurmat Ep 18",
+      "Bano Ep 48",
+      "Tere Mere Darmiyan Ep 2"
+     ],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4193,31 +4188,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T17:53:37Z",
-    "run_id": "46477760753",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 474 still unprocessed; today by category: movies 8/6, tv_dramas 11/4, episodes 1/2, box_office 10/6, celebrities_events 17/5, upcoming_releases 8/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Apoorva Lakhia Highlights Anti-War Message in Maatrubhumi",
-      "Mysterious Countdown Launches for Standalone King Kong Movie Trailer",
-      "Emraan Hashmi's Gunmaaster G9 Leads Day 4 Collections Over Yeh Prem Mol Liya",
-      "Yeh Prem Mol Liya Box Office Day 4: Ayushmann Khurrana Starrer Faces Steep Drop on First Monday"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4718,26 +4701,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T17:54:11Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 456 still unprocessed; today by category: movies 11/6, tv_dramas 12/4, episodes 1/2, box_office 13/6, celebrities_events 11/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Panchayat Season 5 Episode Count and Prime Video Release Details",
+      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
+      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
+      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T17:55:00Z",
-    "run_id": "46477760753",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5064,24 +5052,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T17:55:30Z",
+    "run_id": "46707822033",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 535,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5421,24 +5411,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 527,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5783,19 +5773,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 17,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6045,19 +6040,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6292,19 +6287,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6589,19 +6584,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6842,19 +6837,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7084,19 +7079,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7349,31 +7344,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-29T17:57:42Z",
-    "run_id": "46291837526",
-    "status": "success",
-    "checked": {
-     "candidates": 634,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7883,19 +7866,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-01T17:54:31Z",
+    "run_id": "46707822033",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 620"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8135,19 +8130,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-30T18:08:13Z",
-    "run_id": "46477760753",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8377,8 +8372,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T18:08:39Z",
+    "run_id": "46707822033",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-01T16:59:32Z"
+ "updated_at": "2026-12-01T18:08:39Z"
 }

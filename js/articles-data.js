@@ -305205,5 +305205,532 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 16:30:21 GMT"
+  },
+  "4hlqyc": {
+    "id": "4hlqyc",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 2 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 2 aired on 2026-12-01 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 2 aired on 2026-12-01 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=G5Up-vYwtHU"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shahzad uncle ki achanak death par unke funeral ki tayyariyaan dikhayi jati hain. Faiza, Amna aur baqi family wahan maujood hain aur sabhi bohat ghamgeen hain. Saim aur Shehryar bhi wahan pohanchte hain. Baad mein, Amna ke ghar par Samar aur uski biwi ke beech baat-cheet hoti hai jahan wo Samar ke stress aur unke aas-paas ke halaat par baat karte hain. Ek aur scene mein, ek buzurg kirdar (Amna ke father) Amna ke kamray mein aate hain aur unke high standards aur family se jude jazbaat par baat hoti hai. \n\nSaim aur Shehryar ek baar phir milte hain jahan wo apne doston aur family ke rishton par guftagu karte hain. Ek scene mein school ya office ka mahool dikhaya jata hai jahan Saim aur ek colleague ke beech choti-choti baatein hoti hain. Aakhir mein, Saim aur Saina ki school ke bench par aapas mein mulaqat hoti hai jahan wo dono apni zindagi aur mushkilat par baat karte hain, aur episode yahin ek emotional aur thori khamosh note par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 2 aired on 2026-12-01.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=G5Up-vYwtHU",
+      "YouTube views: 15,669.",
+      "Episode summary added 2026-12-01."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/G5Up-vYwtHU/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 2",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-01T17:00:27Z"
+  },
+  "y2yfer": {
+    "id": "y2yfer",
+    "type": "news",
+    "headline": "Bano Episode 48 — Watch Online on Geo TV",
+    "dek": "Bano episode 48 aired on 2026-12-01 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 48 aired on 2026-12-01 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=R4K2pA021o0"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shahzeb aur uski saali ke khawind ke beech behas aur phir haathapai hoti hai, jisse Shahzeb zakhmi hojata hai. Noor ko iski khabar milne par woh police station pohchti hai jahan Shahzeb aur uske saale ko bulaya jata hai. Inspector dono ko samjhata hai aur Noor ki marzi se mamla rafa-dafa hojata hai. \n\nBaad mein Shahzeb apni biwi ke sath ek business meeting mein jata hai jahan woh apne haath par lagi chot ki waja se thora pareshan rehta hai. Dusri taraf, Shahryar apni biwi Bano ke sath ek doctor ke paas jata hai jahan doctor batati hai ke Bano pregnant hai, aur ye khabar sunkar dono bohot khush hote hain. \n\nEpisode ke ek aur scene mein, Shahryar aur uski biwi Noor se milne aate hain aur Bano ki health ke bare mein baat karte hain. Akhir mein, Noor ki saas aur Bano ke beech kuch baat cheet hoti hai jahan Bano apni saas se apne khawind Shahryar ko maaf karne aur use ghar bulane ki darkhwast karti hai, aur episode isi jazbaati scene par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 48 aired on 2026-12-01.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=R4K2pA021o0",
+      "YouTube views: 133,425.",
+      "Episode summary added 2026-12-01."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/R4K2pA021o0/hqdefault.jpg",
+        "caption": "Bano Episode 48",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-01T17:00:00Z"
+  },
+  "1g9i68": {
+    "id": "1g9i68",
+    "type": "news",
+    "headline": "Hurmat Episode 18 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 18 aired on 2026-12-01 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 18 aired on 2026-12-01 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=9j1A5lZ2yB0"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein dikhaya gaya hai ke Hurmat ki ma ka inteqaal ho jata hai, jiska usay jail mein bohat bara sadma lagta hai. Wo ma ki laash ke paas jakar bohat roti hai aur behosh ho jati hai. Jail ke andar wo apni ma ke khayalon mein khoyi rehti hai aur ek budhi qaidin usey sabar ki talqeen karti hai. Is dauran, baahir ghar par Hurmat ki ma ke kaffan dafan aur rasm-o-riwaaj par khandan walon ke darmiyan bahas aur talq-kalami hoti hai, aur Nasra wahan aakar ghar ko talashee aur malikiat ke hawalay se dhmki deti hai. Doosri taraf, jail mein commissioner ka daura hota hai jahan wo qaidiyon ke halaat aur bacchon ki suhuliyat ka jaiza leta hai. Episode ke aakhir mein Hurmat ko jail ke aaram aur mukhtalif halaat se guzarte hue dekhaya jata hai jabke wo apni ma ko yaad kar ke phir se gumgeen ho jati hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 18 aired on 2026-12-01.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=9j1A5lZ2yB0",
+      "YouTube views: 1,001,834.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-12-01."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/9j1A5lZ2yB0/hqdefault.jpg",
+        "caption": "Hurmat Episode 18",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-01T16:00:15Z"
+  },
+  "16p6ske": {
+    "id": "16p6ske",
+    "type": "news",
+    "headline": "Panchayat Season 5 Episode Count and Prime Video Release Details",
+    "dek": "Fans eagerly await Panchayat Season 5 on Prime Video, featuring eight episodes, the return of familiar Phulera residents, and a major shift in village politics.",
+    "body": [
+      {
+        "h": "Anticipation Builds for Panchayat Season 5",
+        "p": [
+          "The upcoming fifth instalment of the widely appreciated comedy-drama series has generated immense excitement among viewers. Audiences are keen to return to the fictional village of Phulera to catch up with their favorite characters.",
+          "With each previous instalment enjoying substantial success, curiosity surrounding the streaming premiere and structural details of the new chapter has reached an all-time high."
+        ]
+      },
+      {
+        "h": "Expected Episode Count for the New Chapter",
+        "p": [
+          "While creators are yet to issue a formal standalone declaration regarding the exact breakdown, reports indicate that Panchayat Season 5 will comprise eight episodes.",
+          "This consistent episode length allows the narrative to maintain its trademark pacing while exploring the unfolding developments in the rural setting."
+        ]
+      },
+      {
+        "h": "Streaming Platform and Global Release Date",
+        "p": [
+          "Viewers across India and 240 countries and regions worldwide will be able to watch the series online through Prime Video.",
+          "The global release is scheduled to premiere on December 3, making it accessible to a massive international audience of streaming subscribers."
+        ]
+      },
+      {
+        "h": "Major Shifts in Phulera Village Politics",
+        "p": [
+          "The central plot of the new season introduces a significant alteration to the local leadership structure of Phulera. Banrakas has stepped up as the new Pradhanpati.",
+          "This shift paves the way for fresh disagreements, rivalries, and potential power struggles that will heavily influence the direction of the story."
+        ]
+      },
+      {
+        "h": "Returning Cast and Character Dynamics",
+        "p": [
+          "Jitendra Kumar reprises his well-known role as Abhishek Tripathi, affectionately referred to as Sachivji. He is joined by returning actors including Raghubir Yadav, Neena Gupta, Chandan Roy, and Faisal Malik.",
+          "Additional familiar faces like Sanvikaa, Durgesh Kumar, and Ashok Pathak also come back to flesh out the eccentric and endearing community of Phulera."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Production Team",
+        "p": [
+          "The creative execution of the series is anchored by director Deepak Kumar Mishra, who also shares creation credits alongside Chandan Kumar and Arunabh Kumar.",
+          "Production duties are handled by The Viral Fever, ensuring the signature tone of humor mixed with emotional moments remains intact."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 is scheduled to premiere on Prime Video on December 3, reaching audiences across India and 240 countries and regions worldwide. Reports indicate the new season will feature eight episodes, bringing back Jitendra Kumar, Neena Gupta, and other core cast members under the direction of Deepak Kumar Mishra to explore a new political setup in Phulera."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 premieres on Prime Video on December 3.",
+      "The season is available in India and 240 countries and regions worldwide.",
+      "Reports suggest Panchayat Season 5 will feature eight episodes.",
+      "Jitendra Kumar stars as Abhishek Tripathi, also known as Sachivji.",
+      "Deepak Kumar Mishra directed the fifth season.",
+      "The series is produced by The Viral Fever."
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Neena Gupta",
+        "Raghubir Yadav",
+        "Chandan Roy",
+        "Faisal Malik",
+        "Sanvikaa",
+        "Durgesh Kumar",
+        "Ashok Pathak",
+        "Deepak Kumar Mishra",
+        "Chandan Kumar",
+        "Arunabh Kumar"
+      ],
+      "titles": [
+        "Panchayat Season 5",
+        "Panchayat 5"
+      ]
+    },
+    "keywords": [
+      "Panchayat 5",
+      "Panchayat Season 5 episodes",
+      "Jitendra Kumar Panchayat",
+      "Prime Video Panchayat 5 release"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/panchayat5releasedated-30211796146759.jpg",
+        "caption": "Panchayat Season 5 Episode Count and Prime Video Release Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:11:58 +0530"
+  },
+  "1eaz0hw": {
+    "id": "1eaz0hw",
+    "type": "news",
+    "headline": "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
+    "dek": "The celebrated British actor, known for his decades-long career spanning character dramas and major blockbusters, has died at home in London at the age of 93.",
+    "body": [
+      {
+        "h": "The Passing of a Cinema Legend",
+        "p": [
+          "The entertainment world mourns the loss of Sir Michael Caine, who has died at the age of 93. The revered British actor passed away in London on Tuesday, November 30, according to an official statement released by his family. His relatives shared that he went peacefully at home, encircled by the family he cherished.",
+          "The announcement brought sorrow to fans and industry peers alike. The actor is survived by his beloved wife, Shakira, alongside his children and grandchildren, all of whom remained by his side during his final moments."
+        ]
+      },
+      {
+        "h": "A Career Spanning Decades",
+        "p": [
+          "Sir Michael Caine built an extraordinary acting legacy that stretched across many generations. Beginning his professional journey in the mid-1950s, he maintained a remarkably steady presence on screen until his final feature film role in 2023.",
+          "His filmography reflects immense versatility, seamlessly bridging the gap between intimate character-driven dramas and massive commercial blockbusters. He proved equally adept at playing complex psychological roles and engaging entertainment."
+        ]
+      },
+      {
+        "h": "Collaborations with Auteurs",
+        "p": [
+          "Throughout his legendary journey in film, Caine worked alongside an extensive roster of acclaimed directors. His collaborative history included iconic filmmakers such as Ken Russell, Mike Hodges, John Huston, Brian De Palma, and Oliver Stone.",
+          "He also brought his talents to projects directed by Sidney Lumet, Frank Oz, Peter Bogdanovich, Alfonso Cuaron, Matthew Vaughn, and Jon M. Chu, adapting effortlessly to diverse cinematic visions."
+        ]
+      },
+      {
+        "h": "The Christopher Nolan Partnership",
+        "p": [
+          "In his later years, the veteran performer became a signature fixture in the cinematic universe of director Christopher Nolan. He established a memorable creative partnership that yielded multiple major appearances.",
+          "His work with Nolan included roles in Batman Begins, The Dark Knight, The Dark Knight Rises, Inception, Interstellar, and Tenet, in addition to contributing a voice role to the war epic Dunkirk."
+        ]
+      },
+      {
+        "h": "The Final Screen Appearance",
+        "p": [
+          "The actor's poignant farewell to feature film acting arrived in 2023. He took on the lead role in Oliver Parker's drama The Great Escaper, bringing deep emotional resonance to his performance.",
+          "In the film, he portrayed Bernard Jordan, an elderly care home resident who embarks on a memorable journey, starring opposite the late, celebrated actress Glenda Jackson."
+        ]
+      },
+      {
+        "h": "Insurmountable Contributions",
+        "p": [
+          "The overall impact of Sir Michael Caine on global cinema remains virtually unmatched. His distinct voice, commanding presence, and remarkable talent shaped the landscape of modern film.",
+          "Tributes and condolences have poured in from all corners of the industry, as friends, colleagues, and admirers reflect on his monumental footprint in the arts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Legendary British actor Sir Michael Caine has died at the age of 93 in London on Tuesday, November 30, surrounded by his family. His decades-long career encompassed numerous acclaimed films and legendary collaborations with directors like Christopher Nolan, concluding with his final 2023 release, The Great Escaper."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died at the age of 93",
+      "He passed away in London on Tuesday, November 30",
+      "His career spanned from the mid-1950s to 2023",
+      "His final screen role was in the 2023 film The Great Escaper"
+    ],
+    "entities": {
+      "people": [
+        "Sir Michael Caine",
+        "Christopher Nolan",
+        "Shakira Caine",
+        "Ken Russell",
+        "Mike Hodges",
+        "John Huston",
+        "Brian De Palma",
+        "Oliver Stone",
+        "Sidney Lumet",
+        "Frank Oz",
+        "Peter Bogdanovich",
+        "Alfonso Cuaron",
+        "Matthew Vaughn",
+        "Jon M. Chu",
+        "Oliver Parker",
+        "Bernard Jordan",
+        "Glenda Jackson"
+      ],
+      "titles": [
+        "The Great Escaper",
+        "Batman Begins",
+        "The Dark Knight",
+        "The Dark Knight Rises",
+        "Inception",
+        "Interstellar",
+        "Tenet",
+        "Dunkirk"
+      ]
+    },
+    "keywords": [
+      "Sir Michael Caine",
+      "Michael Caine death",
+      "The Great Escaper",
+      "Christopher Nolan"
+    ],
+    "images": [
+      {
+        "url": "https://images.bauerhosting.com/digital-publishing/sites/42/2026/12/michael-caine.png?ar=16%3A9&amp;fit=crop&amp;crop=top&amp;auto=format&amp;w=undefined&amp;q=80",
+        "caption": "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
+        "source": "Empire"
+      }
+    ],
+    "published": "Tue, 1 Dec 2026 17:40:28 +0000"
+  },
+  "eopce3": {
+    "id": "eopce3",
+    "type": "news",
+    "headline": "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
+    "dek": "The Oscar-winning actress reveals she has spent the last two decades hoping to land the iconic MI6 role in the upcoming spy franchise reboot.",
+    "body": [
+      {
+        "h": "A Longstanding Ambition for a Legendary Role",
+        "p": [
+          "The casting buzz surrounding the upcoming espionage franchise reboot continues to heat up as prominent performers voice their interest in joining the production. Among the most enthusiastic names emerging is acclaimed performer Olivia Colman, who has made no secret of her professional aspirations. While promoting her upcoming Netflix project, the celebrated actress candidly admitted that she has actively yearned to step into the shoes of the iconic intelligence agency director for two decades.",
+          "The prospect of joining the storied cinematic universe has clearly been on the performer's mind for a very long time. Her open campaigning brings a fresh wave of excitement to the ongoing speculation about who will fill out the supporting roster for the British secret agent's next cinematic outing. As production preparations move forward, her passionate pursuit of the character has quickly become a major talking point for film enthusiasts tracking the development of the high-profile feature."
+        ]
+      },
+      {
+        "h": "The New Era of 007 Under Denis Villeneuve",
+        "p": [
+          "The upcoming motion picture represents a major turning point for the long-running film series, bringing together fresh creative leadership and a completely restructured cast. Acclaimed filmmaker Denis Villeneuve has taken the reins to direct the project, introducing a brand-new vision for the legendary British spy agency and its operatives. Alongside this visionary director, the cinematic franchise has locked in its lead star, with Robert Pattinson officially stepping into the coveted role of Agent 007.",
+          "With the core creative foundation securely established, attention has naturally shifted toward filling the remaining iconic positions within the agency. The casting process for adversaries, allies, and administrative supervisors like the head of MI6 remains a critical piece of the puzzle. The introduction of a new leading actor paired with an acclaimed director creates an entirely blank canvas for the supporting ensemble, making every casting rumor carry substantial weight for followers of the franchise."
+        ]
+      },
+      {
+        "h": "Tracing Olivia Colman's Distinguished Career",
+        "p": [
+          "The acclaimed performer brings an extraordinary pedigree to any potential role she might undertake within the spy thriller series. Having previously secured a prestigious Academy Award for her unforgettable work in The Favourite, she has continually demonstrated an exceptional range across both dramatic and comedic projects. Her remarkable filmography and immense talent make her an ideal candidate to take charge of the fictional intelligence division and guide the newly appointed secret agent.",
+          "Beyond her silver screen accolades, her busy schedule reflects her ongoing dominance in the television landscape. Her current promotional commitments center around her involvement in the upcoming Netflix television adaptation of Pride Prejudice, ensuring she remains prominently in the public eye. This combination of critical acclaim, box office success, and widespread popularity underscores why her vocal interest in the franchise has generated such massive traction online."
+        ]
+      },
+      {
+        "h": "The Dynamics of the MI6 Supervisory Role",
+        "p": [
+          "The character of the agency chief serves as the steadfast anchor for the globetrotting agent, providing crucial directives, stern reprimands, and vital operational support. Traditionally portrayed by legendary British actors who command immediate authority on screen, the supervisor position requires a performer capable of going toe-to-toe with the franchise's lead star. Bringing a talent of such immense caliber into the supervisory office would instantly establish a compelling dynamic of professional tension and mutual respect.",
+          "The historical significance of the character cannot be overstated, as the intelligence director acts as the moral compass and administrative boss within the secret service world. Fans of the franchise have long debated who should inherit the desk in future installments, especially during transitional phases for the property. Injecting a celebrated Oscar winner into this specific dynamic would offer a fascinating interpretive angle that honors the legacy of previous films while charting completely new territory."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Industry Speculation",
+        "p": [
+          "The internet immediately erupted with discussion after the prominent star voiced her twenty-year quest to secure the coveted supervisory part. Film enthusiasts and media commentators alike have praised the inspired casting idea, noting that pairing her commanding screen presence with the newly appointed lead actor would yield phenomenal dramatic results. Social media platforms quickly filled with enthusiastic commentary, with many urging the production team to seriously consider her passionate plea.",
+          "As the studio works through the complex casting phase for the major motion picture, public campaigns from respected industry veterans often influence broader conversations. While official casting decisions for supporting roles remain tightly under wraps, the vocal enthusiasm from such a decorated actor adds an entertaining layer to the pre-production cycle. The prospect of seeing her command the secret service headquarters has undoubtedly energized the global fanbase."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Next Chapter",
+        "p": [
+          "Anticipation continues to mount as the creative team prepares to bring the fresh iteration of the espionage property to life. Every piece of news regarding the upcoming production is scrutinized by eager followers hoping to catch a glimpse of how the narrative will unfold. The combination of an acclaimed filmmaker at the helm and a top-tier lead actor guarantees that the forthcoming installment will be one of the most closely watched releases of its era.",
+          "Whether the studio ultimately answers the actor's public campaign and offers her the iconic desk remains to be seen. In the meantime, the conversation surrounding her candid admission highlights the enduring cultural power of the franchise and the deep respect its performers hold for its legacy. As development progresses, the quest to fill out the remainder of the call sheet will undoubtedly yield further exciting updates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Oscar-winning actress Olivia Colman has openly expressed a twenty-year desire to play the iconic character M opposite Robert Pattinson in the upcoming franchise reboot Bond 26. The film will be directed by Denis Villeneuve, with Pattinson officially starring as James Bond. Colman revealed her long-held ambition while on a promotional tour for her new Netflix series Pride Prejudice."
+        ]
+      }
+    ],
+    "facts": [
+      "Olivia Colman has wanted to play M for the last 20 years.",
+      "Robert Pattinson is officially playing James Bond.",
+      "Denis Villeneuve is directing Bond 26.",
+      "Olivia Colman won an Oscar for The Favourite.",
+      "Olivia Colman stars in the Netflix series Pride Prejudice."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Colman",
+        "Robert Pattinson",
+        "Denis Villeneuve"
+      ],
+      "titles": [
+        "Bond 26",
+        "The Favourite",
+        "Pride Prejudice"
+      ]
+    },
+    "keywords": [
+      "Olivia Colman Bond 26",
+      "Robert Pattinson James Bond",
+      "Denis Villeneuve Bond 26",
+      "Olivia Colman M Bond"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/01120128/OLIVIA-COLMAN_M_BOND-26_DENIS-VILLENEUVE_ROBERT-PATTINSON_JAMES-BOND-REBOOT_.jpg",
+        "caption": "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 17:39:38 +0000"
+  },
+  "1ulq5ka": {
+    "id": "1ulq5ka",
+    "type": "news",
+    "headline": "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot",
+    "dek": "Actor Kunal Kapoor has successfully designed and built a custom robot to break in his selvedge denim 24/7, and he is now asking his followers to help name the machine.",
+    "body": [
+      {
+        "h": "Building a Custom Denim Machine",
+        "p": [
+          "Actor Kunal Kapoor has finished constructing a specialized robot dedicated to wearing and breaking in his raw selvedge denim around the clock. The unusual project required five months of effort, combining his personal interests in technology, design, and denim culture into a single mechanical creation.",
+          "The machine now resides at his home, tirelessly walking, sitting, and bending to help the fabric develop the distinctive creases and fades cherished by denim enthusiasts."
+        ]
+      },
+      {
+        "h": "Overcoming Technical Obstacles",
+        "p": [
+          "Developing the robot was far from straightforward, involving multiple failed prototypes, broken parts, and persistent technical setbacks. Early design phases featured a tiny single-leg prototype before evolving into a near-human-sized machine.",
+          "Kapoor encountered numerous hurdles during the construction process, including a black 3D-printed body that kept cracking, burnt-out drivers, and faulty motors that required him to completely rethink parts of the skeleton."
+        ]
+      },
+      {
+        "h": "Replicating Natural Human Movement",
+        "p": [
+          "A major challenge in the project was achieving the right kind of motion. Because raw denim ages and forms fades through repeated natural wear, Kapoor needed the machine to move like a tired human rather than a rigid, mechanical automaton.",
+          "He documented these various experimental hurdles on social media, keeping followers updated on the trial-and-error process that eventually led to a fully functioning system."
+        ]
+      },
+      {
+        "h": "Seeking a Name From Fans",
+        "p": [
+          "With the robot finally operational and taking over his denim collection, Kapoor joked that he could finally retire to the sofa with a book. However, the machine currently lacks a proper moniker.",
+          "He has turned to his social media followers for suggestions, noting that one early idea put forward is \"Ghisa Pita,\" a Hindi phrase roughly translating to something thoroughly used or well-worn."
+        ]
+      },
+      {
+        "h": "Film Background and Recent Work",
+        "p": [
+          "Outside of his unconventional fashion experiments, Kapoor was recently seen on the silver screen making a cameo appearance as Devraj Indra in Ramayana: Part 1. His role featured key battle sequences, including an encounter with Ravana and a scene approaching Lord Vishnu to request a new avatar.",
+          "The mythological epic is directed by Nitesh Tiwari and features Ranbir Kapoor as Lord Ram, Sai Pallavi as Sita, and Yash as Ravana. The first part of the project opened in theaters on November 5, with the second installment planned for 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Kunal Kapoor spent five months building a custom robot designed to wear and break in his selvedge jeans 24/7. After overcoming numerous mechanical hurdles, the machine is now active at his home while he asks fans to suggest a name for it."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Kunal Kapoor completed a robot that breaks in his selvedge jeans around the clock.",
+      "The project took five months to build.",
+      "Kunal Kapoor shared an update on Instagram on Tuesday, December 1, 2026.",
+      "Kunal Kapoor played Devraj Indra in Ramayana : Part 1.",
+      "Ramayana : Part 1 was directed by Nitesh Tiwari and released in theatres on November 5, 2026, with a second part scheduled for 2028.",
+      "The mythological epic stars Ranbir Kapoor as Lord Ram, Sai Pallavi as Sita and Yash as Ravana."
+    ],
+    "entities": {
+      "people": [
+        "Kunal Kapoor",
+        "Anisha Rao",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Lord Ram",
+        "Sita",
+        "Ravana",
+        "Devraj Indra",
+        "Lord Vishnu",
+        "Amit Shah",
+        "Stalin",
+        "Ryan Rickelton",
+        "Thor"
+      ],
+      "titles": [
+        "Ramayana : Part 1",
+        "Ramayana",
+        "Sooryavanshi"
+      ]
+    },
+    "keywords": [
+      "Kunal Kapoor robot jeans",
+      "Kunal Kapoor selvedge denim robot",
+      "Ramayana Part 1 Kunal Kapoor",
+      "Kunal Kapoor Ghisa Pita"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/kunal-kapoor-012754283-16x9_0.jpg?VersionId=wYStU1NgDLEay0EGRusuIwmJ4rYMqGlj",
+        "caption": "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:05:45 +0530"
   }
 };
