@@ -42,6 +42,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-01T13:51:41.140Z"
   },
+  "2dhq8p": {
+    "id": "2dhq8p",
+    "type": "news",
+    "headline": "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
+    "dek": "Suikoden: The Anime returns for Episode 9, continuing the tense negotiations in Two River while Jowy takes command of the Highland offensive.",
+    "entities": {
+      "people": [
+        "Saikat Nandy",
+        "Jowy",
+        "Riliu",
+        "Nanami",
+        "Makai",
+        "Ridley",
+        "Gengen",
+        "Gabocha",
+        "Chaco",
+        "Kiba",
+        "Solon Jhee",
+        "Luca Blight"
+      ],
+      "titles": [
+        "Suikoden: The Anime",
+        "Suikoden II"
+      ]
+    },
+    "keywords": [
+      "Suikoden Episode 9",
+      "Suikoden The Anime",
+      "Two River Part 2",
+      "Suikoden release time"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/webp-2026-10-02T225511.861.webp",
+        "caption": "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 13:44:04 +0000"
+  },
   "ocuvd9": {
     "id": "ocuvd9",
     "type": "news",
@@ -106,6 +146,63 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 19:11:20 +0530"
+  },
+  "1l2dnma": {
+    "id": "1l2dnma",
+    "type": "news",
+    "headline": "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+    "dek": "Bollywood superstar Salman Khan has mortgaged his newly constructed commercial building in Santacruz, Mumbai, to obtain a financial credit line of Rs. 125 crores.",
+    "entities": {
+      "people": [
+        "Salman Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salman Khan mortgages Mumbai property",
+      "Salman Khan Axis Bank loan",
+      "Salman Khan Santacruz property",
+      "Salman Khan Rs 125 crores"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/salman-khan-mortgages-his-mumbai-property-for-rs-125-crores1796131909.jpg",
+        "caption": "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T19:03:13+05:30"
+  },
+  "n1yx9r": {
+    "id": "n1yx9r",
+    "type": "news",
+    "headline": "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
+    "dek": "Ramayana is continuing its strong run at the Indian box office, setting its sights on the lifetime collections of Pushpa 2 in its Hindi version.",
+    "entities": {
+      "people": [],
+      "titles": [
+        "Ramayana",
+        "Pushpa 2",
+        "Dhurandhar 2",
+        "Dhurandhar",
+        "Stree 2",
+        "Chhaava",
+        "Jawan",
+        "Gadar 2",
+        "Pathaan",
+        "Baahubali 2",
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Ramayana Hindi box office",
+      "Ramayana day 26 collection",
+      "Pushpa 2 Hindi box office",
+      "highest-grossing Hindi films"
+    ],
+    "images": [],
+    "published": "Tue, 01 Dec 2026 13:13:00 +0000"
   },
   "1c1ydb4": {
     "id": "1c1ydb4",
@@ -178,6 +275,46 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 12:55:03 +0000"
+  },
+  "184c415": {
+    "id": "184c415",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+    "dek": "A closer look at the newly released trailer for Star Wars: Starfighter reveals major plot points, cast additions, and character inspirations.",
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Flynn Gray",
+        "Amy Adams",
+        "Mia Goth",
+        "Matt Smith",
+        "Dave Bautista",
+        "George Lucas",
+        "Patrick Cremona"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Deadpool Wolverine",
+        "Wednesday",
+        "A New Hope",
+        "The Rise of Skywalker"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars film",
+      "Kade Auberon Star Wars"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Screenshot-2026-12-01-at-12.07.07-0906499.jpg?resize=1200%2C630",
+        "caption": "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 12:49:35 GMT"
   },
   "nyticm": {
     "id": "nyticm",
@@ -4650,171 +4787,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T13:27:09+05:30"
-  },
-  "4azi28": {
-    "id": "4azi28",
-    "type": "news",
-    "headline": "Ramayana Conquers South Indian Box Office With Massive Collections",
-    "dek": "Nitesh Tiwari's mythological epic starring Ranbir Kapoor, Yash and Sai Pallavi crosses Rs 237 crore net across four dubbed versions in South India.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Nitesh Tiwari",
-        "Sashidhar Adivi"
-      ],
-      "titles": [
-        "Ramayana",
-        "Ramayana: Part 1"
-      ]
-    },
-    "keywords": [
-      "Ramayana South India box office",
-      "Ramayana Kannada version collection",
-      "Ramayana Ranbir Kapoor Yash",
-      "Ramayana movie collections"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/nov/ramayana-south-india-box-office-collections-ranbir-kapoor-yash-s-film-continues1796025151.jpg",
-        "caption": "Ramayana Conquers South Indian Box Office With Massive Collections",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-11-30T13:26:27+05:30"
-  },
-  "ggbwp2": {
-    "id": "ggbwp2",
-    "type": "news",
-    "headline": "Naga Chaitanya's Vrushakarma Generates Massive Anticipation Before Theatrical Debut",
-    "dek": "As the release date approaches, Naga Chaitanya's upcoming mythological thriller Vrushakarma is capturing the spotlight with its supernatural premise, grand scale production, and unique character arc.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "Karthik Varma Dandu",
-        "Arjun",
-        "Vrushakarma"
-      ],
-      "titles": [
-        "Vrushakarma"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma",
-      "Naga Chaitanya",
-      "Vrushakarma release date",
-      "Karthik Varma Dandu"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/nov/naga-chaitanya-s-vrushakarma-generates-buzz-ahead-of-release1796024129.jpg",
-        "caption": "Naga Chaitanya's Vrushakarma Generates Massive Anticipation Before Theatrical Debut",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-11-30T13:16:31+05:30"
-  },
-  "jh6bsq": {
-    "id": "jh6bsq",
-    "type": "news",
-    "headline": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
-    "dek": "Stacey attempts to throw a surprise party for Wendy that goes hilariously wrong, while Gizelle clashes with Karen over unresolved grief.",
-    "entities": {
-      "people": [
-        "Stacey",
-        "Wendy",
-        "Courtney",
-        "Alexis",
-        "Thiemo",
-        "Gizelle",
-        "Karen",
-        "Eddie",
-        "Robyn",
-        "Ashley",
-        "Tia",
-        "Rob"
-      ],
-      "titles": [
-        "The Real Housewives of Potomac"
-      ]
-    },
-    "keywords": [
-      "The Real Housewives of Potomac",
-      "Surprise Surprise",
-      "Stacey Wendy",
-      "Gizelle Karen"
-    ],
-    "images": [
-      {
-        "url": "https://pyxis.nymag.com/v1/imgs/e92/c1d/1924ec26a1881690e85467ba0ccd3d5615-rhop-.1x.rsocial.w1200.jpg",
-        "caption": "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
-        "source": "Vulture"
-      }
-    ],
-    "published": "2026-11-30T07:38:46.480Z"
-  },
-  "8gene2": {
-    "id": "8gene2",
-    "type": "news",
-    "headline": "Janhvi Kapoor to Honor Late Mother Sridevi with Special Performance at IIFA 2027",
-    "dek": "IIFA co-founder Andre Timmins confirms that actress Janhvi Kapoor will deliver a dedicated homage to the legendary Sridevi at the upcoming 27th International Indian Film Academy Weekend and Awards.",
-    "entities": {
-      "people": [
-        "Janhvi Kapoor",
-        "Sridevi",
-        "Andre Timmins",
-        "Boney Kapoor",
-        "Salman Khan",
-        "Karan Johar",
-        "Varun Dhawan",
-        "Maniesh Paul",
-        "Ananya Panday",
-        "Shahid Kapoor",
-        "Kareena Kapoor Khan",
-        "Rashmika Mandanna",
-        "Nora Fatehi",
-        "Pankaj Tripathi",
-        "Ali Fazal",
-        "Abhishek Banerjee",
-        "Himesh Reshammiya",
-        "Sunidhi Chauhan",
-        "Ram Charan",
-        "Rani Mukerji",
-        "Vicky Kaushal",
-        "A. R. Rahman",
-        "Ravi Kishan",
-        "Chunky Panday",
-        "Anil Kapoor",
-        "Ramesh Taurani",
-        "Rakesh Omprakash Mehra",
-        "Ashutosh Gowariker",
-        "Vikrant Massey",
-        "Anupam Kher",
-        "Mrunal Thakur",
-        "Urvashi Rautela",
-        "David Dhawan",
-        "Rajkumar Santoshi"
-      ],
-      "titles": [
-        "IIFA Awards 2027",
-        "IIFA Digital Awards 2027"
-      ]
-    },
-    "keywords": [
-      "Janhvi Kapoor",
-      "Sridevi",
-      "IIFA 2027",
-      "Andre Timmins"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/janhvikapooriifa2027-47021796023851.jpg",
-        "caption": "Janhvi Kapoor to Honor Late Mother Sridevi with Special Performance at IIFA 2027",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 13:04:15 +0530"
   },
   "1vlq595": {
     "id": "1vlq595",

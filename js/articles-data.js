@@ -303944,5 +303944,357 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 12:55:03 +0000"
+  },
+  "n1yx9r": {
+    "id": "n1yx9r",
+    "type": "news",
+    "headline": "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
+    "dek": "Ramayana is continuing its strong run at the Indian box office, setting its sights on the lifetime collections of Pushpa 2 in its Hindi version.",
+    "body": [
+      {
+        "h": "Box Office Milestones And Current Standings",
+        "p": [
+          "The theatrical run of Ramayana continues to draw considerable attention across India. While the feature has successfully cleared the massive milestone of 1,000 crore net in total nationwide collections, the performance of its Hindi version alone has been exceptionally robust.",
+          "Having recently crossed the 800 crore threshold in Hindi net earnings, the project is actively pursuing the lifetime domestic figures of Pushpa 2 in Hindi to cement its place among the top-tier earners in the country."
+        ]
+      },
+      {
+        "h": "Day 26 Collections And Gross Earnings",
+        "p": [
+          "On its fourth Monday, marking day 26 of its release, the big-budget Bollywood venture brought in 3.5 crore. This figure represented a standard weekday dip of approximately 30 percent compared to the 5 crore it pulled in on the fourth Friday.",
+          "Following this latest single-day addition, the cumulative Hindi net collection for the film at the Indian box office reached 810.07 crore, translating to an impressive gross total of 955.88 crore."
+        ]
+      },
+      {
+        "h": "Week-Wise Revenue Breakdown",
+        "p": [
+          "A closer look at the trajectory of the film reveals consistent earnings from its opening week onward. The extended first week covering eight days accounted for a massive 452.73 crore.",
+          "Subsequent weeks maintained strong momentum, with the second week bringing in 239.35 crore and the third week adding 89.68 crore to the tally before transitioning into individual daily figures towards the end of the fourth week."
+        ]
+      },
+      {
+        "h": "The Road To Surpassing Pushpa 2",
+        "p": [
+          "To claim the third position among the highest-grossing Hindi films ever in India, Ramayana still needs to bridge a gap of 26.02 crore, given that Pushpa 2 concluded its theatrical journey with a net collection of 836.09 crore.",
+          "Industry analysts suggest that if the current daily hold persists and the feature enjoys a standard weekend resurgence, it could achieve this target within the upcoming couple of weeks."
+        ]
+      },
+      {
+        "h": "Upcoming Box Office Competition",
+        "p": [
+          "The journey toward the milestone may face upcoming hurdles as new cinematic releases enter theatres. Specifically, Maatrubhumi and Eetha are scheduled to debut on Friday, December 4.",
+          "These new arrivals are expected to create some competition and potentially impact ticket sales and screen counts, making the final stretch of the chase an intriguing battle for box office dominance."
+        ]
+      },
+      {
+        "h": "Standing Among All-Time Grossers",
+        "p": [
+          "Within the elite list of highest-grossing Hindi films in India, Dhurandhar 2 leads at 1110.12 crore, followed by Dhurandhar at 894.49 crore, and Pushpa 2 at 836.09 crore. Ramayana currently occupies the fourth spot at 810.07 crore after 26 days of release.",
+          "The feature has already outperformed several major titles by substantial margins, standing significantly ahead of Stree 2 at fifth place while also outpacing Chhaava, Jawan, Gadar 2, Pathaan, and Baahubali 2."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has reached a Hindi net collection of 810.07 crore by its twenty-sixth day at the Indian box office. The film is now aiming to surpass Pushpa 2 to become the third-highest-grossing Hindi film of all time."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana crossed 800 crore net recently in its Hindi version.",
+      "On day 26, the film collected 3.5 crore.",
+      "The total Hindi net collection stands at 810.07 crore.",
+      "The gross total equals 955.88 crore.",
+      "Week 1 collection was 452.73 crore.",
+      "Week 2 collection was 239.35 crore.",
+      "Week 3 collection was 89.68 crore.",
+      "Pushpa 2 finished its run with 836.09 crore net.",
+      "Ramayana needs 26.02 crore more to pass Pushpa 2.",
+      "Maatrubhumi and Eetha release on December 4."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Ramayana",
+        "Pushpa 2",
+        "Dhurandhar 2",
+        "Dhurandhar",
+        "Stree 2",
+        "Chhaava",
+        "Jawan",
+        "Gadar 2",
+        "Pathaan",
+        "Baahubali 2",
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Ramayana Hindi box office",
+      "Ramayana day 26 collection",
+      "Pushpa 2 Hindi box office",
+      "highest-grossing Hindi films"
+    ],
+    "images": [],
+    "published": "Tue, 01 Dec 2026 13:13:00 +0000"
+  },
+  "184c415": {
+    "id": "184c415",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+    "dek": "A closer look at the newly released trailer for Star Wars: Starfighter reveals major plot points, cast additions, and character inspirations.",
+    "body": [
+      {
+        "h": "Introduction to the New Galactic Epic",
+        "p": [
+          "The upcoming science-fiction film Star Wars: Starfighter has drawn significant attention following the release of its brand new trailer. Directed by Shawn Levy, known for his work on Deadpool & Wolverine, the movie is scheduled to arrive in cinemas next May.",
+          "As the franchise approaches its milestone 50th anniversary since George Lucas launched the original blockbuster, this new project stands out as one of the most high-profile cinematic releases on the horizon for fans of the galaxy far, far away."
+        ]
+      },
+      {
+        "h": "Meet Kade Auberon",
+        "p": [
+          "Ryan Gosling leads the cast as Kade Auberon, a character described as originating from the wrong side of the galaxy. His fate becomes tied to the fastest starfighter ever constructed, placing him right in the middle of galactic high-stakes adventure.",
+          "The trailer establishes Kade within a familiar heroic archetype, bearing strong resemblances to Han Solo. Operating as a pilot and smuggler with a penchant for dangerous situations, he brings a charming and maverick energy reminiscent of classic sci-fi scoundrels, complete with aerial sequences featuring a touch of Top Gun flair."
+        ]
+      },
+      {
+        "h": "A Mysterious Mission Involving Rone Acroline",
+        "p": [
+          "While exact plot details remain heavily guarded, the preview footage teases a compelling rescue and transport mission. Kade finds himself hunted with a price on his head before being tracked down by a young character named Rone Acroline, played by Flynn Gray.",
+          "Rone approaches Kade with a message from his mother, setting off a dangerous journey that features stunning ocean environments. The boy's mother is portrayed by Amy Adams, though her specific motivations and the reasons behind Rone needing protection are still shrouded in mystery."
+        ]
+      },
+      {
+        "h": "Introduction of the Gravellins",
+        "p": [
+          "No new installment in the franchise would be complete without fresh alien species, and this movie introduces viewers to the Gravellins. Briefly spotted in the footage, these diminutive creatures sport orange jumpsuits and bright green eyes.",
+          "Director Shawn Levy has confirmed that the Gravellins serve as spiritual descendants of the classic Jawas from A New Hope. Production hopes are high that these scavengers will capture the imaginations of younger viewers and become a popular choice for future costumes."
+        ]
+      },
+      {
+        "h": "Villainous Turns and Surprise Cameos",
+        "p": [
+          "The supporting cast features major stars including Mia Goth and Amy Adams, alongside Matt Smith in a distinctly menacing antagonist role. Smith showcases a striking appearance complete with technological enhancements on his face and a hostile, unyielding demeanor.",
+          "Additionally, the footage offered a surprise glimpse of Dave Bautista as an alien bartender named Derk. Utilizing heavy prosthetics alongside his recognizable voice, Bautista engages in light banter with Kade in what remains a mysterious supporting appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The newly dropped trailer for Star Wars: Starfighter offers eager fans a comprehensive look at the upcoming cinematic release starring Ryan Gosling as pilot Kade Auberon. Directed by Shawn Levy, the film introduces unique alien species like the Gravellins alongside a stacked supporting cast featuring Matt Smith, Amy Adams, and Dave Bautista ahead of its theatrical debut."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter is directed by Shawn Levy",
+      "Ryan Gosling stars as Kade Auberon",
+      "Flynn Gray plays Rone Acroline",
+      "Amy Adams plays Rone's mother",
+      "Matt Smith plays a villainous role in the film",
+      "Dave Bautista plays an alien bartender named Derk",
+      "The film arrives in cinemas on 28 May 2027"
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Flynn Gray",
+        "Amy Adams",
+        "Mia Goth",
+        "Matt Smith",
+        "Dave Bautista",
+        "George Lucas",
+        "Patrick Cremona"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Deadpool Wolverine",
+        "Wednesday",
+        "A New Hope",
+        "The Rise of Skywalker"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars film",
+      "Kade Auberon Star Wars"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Screenshot-2026-12-01-at-12.07.07-0906499.jpg?resize=1200%2C630",
+        "caption": "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 12:49:35 GMT"
+  },
+  "1l2dnma": {
+    "id": "1l2dnma",
+    "type": "news",
+    "headline": "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+    "dek": "Bollywood superstar Salman Khan has mortgaged his newly constructed commercial building in Santacruz, Mumbai, to obtain a financial credit line of Rs. 125 crores.",
+    "body": [
+      {
+        "h": "Financial Arrangement Details",
+        "p": [
+          "Bollywood icon Salman Khan has entered into a significant financial agreement by securing an overdraft facility amounting to approximately Rs. 125 crores. This banking arrangement allows funds to be withdrawn beyond the standard available account balance, utilizing a newly finished commercial structure in the Santacruz area of Mumbai as collateral. Axis Bank finalized the approval for this credit arrangement intended for business purposes.",
+          "The mortgage documentation officially became registered in early November 2026. Under the terms of this credit structure, interest charges apply exclusively to the specific portion of money that is utilized by the borrower. The overarching arrangement is established to span a duration of 15 years."
+        ]
+      },
+      {
+        "h": "Property Architecture and Design",
+        "p": [
+          "The pledged asset is a newly constructed commercial real estate property situated in Mumbai's Santacruz neighborhood. Architectural plans for the building incorporate extensive facilities, featuring three distinct underground levels alongside a ground floor and six upper stories, complemented by an additional service floor.",
+          "Approved municipal blueprints for the structure have allocated specific spaces within the building for corporate offices and retail department stores. While ownership of the premises remains with the actor, the lending institution holds the title as security in the event that the borrowed funds are not repaid."
+        ]
+      },
+      {
+        "h": "Loan Terms and Interest Rates",
+        "p": [
+          "The financial facility carries an initial annual interest rate of eight percent. Additionally, the overall sanctioned borrowing limit is structured to decrease progressively by nearly Rs. 69.44 lakhs on a monthly basis over the course of the loan term.",
+          "Axis Bank approved the credit facility late in October 2026, while the formal mortgage deed registration concluded during the first week of November. Public records do not currently indicate the exact sum of money that has been actively utilized from the approved credit limit thus far."
+        ]
+      },
+      {
+        "h": "Documentation and Administrative Costs",
+        "p": [
+          "The formal mortgage paperwork required official administrative actions handled on behalf of the actor. Salman Khan's mother completed the necessary documentation procedures utilizing a designated power of attorney.",
+          "Total administrative expenditures associated with registering the mortgage reached nearly Rs. 49.7 lakhs. This comprehensive sum encompassed a processing fee of Rs. 29.5 lakhs, a government stamp duty payment of Rs. 20 lakhs, a registration fee of Rs. 15,000, and document handling charges totaling Rs. 4,640."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood star Salman Khan has mortgaged his commercial property in Santacruz, Mumbai, to secure a Rs. 125 crore overdraft facility from Axis Bank. The 15-year financial agreement involves a newly built multi-story building designated for corporate offices and department stores, with paperwork executed through a power of attorney."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan secured an overdraft facility of approximately Rs. 125 crores.",
+      "The collateral is a commercial property in Santacruz, Mumbai.",
+      "Axis Bank approved the credit facility on October 28, 2026.",
+      "The mortgage deed was registered on November 4, 2026.",
+      "The overdraft arrangement is set for 15 years with an initial annual interest rate of 8 percent.",
+      "The sanctioned borrowing limit reduces by approximately Rs. 69.44 lakhs per month.",
+      "Total administrative expenses reached Rs. 49.7 lakhs."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salman Khan mortgages Mumbai property",
+      "Salman Khan Axis Bank loan",
+      "Salman Khan Santacruz property",
+      "Salman Khan Rs 125 crores"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/salman-khan-mortgages-his-mumbai-property-for-rs-125-crores1796131909.jpg",
+        "caption": "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T19:03:13+05:30"
+  },
+  "2dhq8p": {
+    "id": "2dhq8p",
+    "type": "news",
+    "headline": "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
+    "dek": "Suikoden: The Anime returns for Episode 9, continuing the tense negotiations in Two River while Jowy takes command of the Highland offensive.",
+    "body": [
+      {
+        "h": "The Return of Suikoden: The Anime",
+        "p": [
+          "Suikoden: The Anime makes its triumphant return this week with the release of Episode 9. Titled \"Two River – Part 2,\" the chapter continues the intricate diplomatic missions and military escalations that have captivated fans of the series. Scheduled to drop on Tuesday, December 1, 2026, the episode picks up directly after the dramatic events of the previous week.",
+          "Viewers around the globe can tune in simultaneously, though local clock times vary depending on the region. The installment maintains the high narrative momentum established in the earlier chapters, pushing the overarching conflict closer to a boiling point."
+        ]
+      },
+      {
+        "h": "Global Streaming Options and Release Schedule",
+        "p": [
+          "Fans wishing to watch the latest chapter have several official platforms to choose from. Crunchyroll continues to provide access for audiences in regions such as the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand, South Africa, and parts of Central and South America, complete with English and Spanish subtitle options.",
+          "Additionally, the official Suikoden: The Anime English YouTube channel offers free streaming across more than 75 territories, encompassing nations in Latin America, the Caribbean, the Middle East, and large areas of Africa. In Japan, local television broadcasts air the episode across networks like TOKYO MX, Kansai TV, and BS Asahi, alongside digital options on Amazon Prime Video and U-NEXT."
+        ]
+      },
+      {
+        "h": "Exact Worldwide Premiere Times",
+        "p": [
+          "The standard premiere time is anchored at 6:30 a.m. Pacific Time on December 1, 2026. This translates to 9:30 a.m. Eastern Time in North America and 2:30 p.m. Greenwich Mean Time across the United Kingdom, Ireland, Portugal, and Ghana.",
+          "In Central Europe, the episode goes live at 3:30 p.m. Central European Time, while Indian viewers can watch at 8:00 p.m. Indian Standard Time. Audiences in Japan and South Korea receive the release at 11:30 p.m. in their respective time zones, whereas parts of Australia and New Zealand see the drop after midnight on Wednesday, December 2 due to daylight saving time."
+        ]
+      },
+      {
+        "h": "Recapping Episode 8: The Divided City of Two River",
+        "p": [
+          "To fully appreciate the upcoming events, viewers can look back at Episode 8, titled \"Two River – Part 1,\" which aired on November 24, 2026. The story previously introduced the tripartite city of Two River, where humans, Kobolds, and the Winged Horde inhabit separate districts divided by two rivers. Securing an alliance for the New Alliance Army requires the unanimous approval of all three groups.",
+          "Riliu and Nanami traveled to the city on a mission proposed by Fitcher, only to encounter deep-seated mistrust. Ambassador Makai welcomed the proposal for the human district, but friction with General Ridley of the Kobolds and a hostile reception from Chaco representing the Winged Horde complicated the negotiations."
+        ]
+      },
+      {
+        "h": "Conflicting Documents and Suspicion",
+        "p": [
+          "Complications deepened when General Ridley presented a discovered document suggesting that human leadership intended to trade Kobold land to Highland for peace. Although Makai denied agreeing to any such terms, the revelation planted seeds of profound doubt among the allied factions.",
+          "Riliu was left to determine whether the paperwork was a legitimate threat or a deliberate forgery designed to fracture the fragile coalition from within before the alliance could even be formally considered."
+        ]
+      },
+      {
+        "h": "Jowy's Military Rise and the Beast Rune",
+        "p": [
+          "Away from the diplomatic table, the narrative shifted toward Muse, where Jowy made a pivotal choice to step forward. He volunteered to replace Solon Jhee as the commander directing the Highland offensive against Greenhill, marking a major milestone in his military trajectory.",
+          "The episode concluded with a dark display of power as Luca Blight designated Solon Jhee as the initial blood sacrifice required to awaken the Beast Rune, one of the 27 True Runes representing uncontrollable animalistic rage and signaling a vastly more brutal phase of the war."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Suikoden: The Anime releases Episode 9 globally on December 1, 2026, continuing the alliance talks in Two River while Jowy commands the Greenhill campaign. Fans can stream the new chapter across platforms like Crunchyroll and YouTube following a standard worldwide premiere schedule."
+        ]
+      }
+    ],
+    "facts": [
+      "Suikoden Episode 9 is titled Two River – Part 2.",
+      "Episode 9 releases on Tuesday, December 1, 2026.",
+      "The standard premiere time is 6:30 a.m. Pacific Time.",
+      "Episode 8 aired on November 24, 2026, and was titled Two River – Part 1."
+    ],
+    "entities": {
+      "people": [
+        "Saikat Nandy",
+        "Jowy",
+        "Riliu",
+        "Nanami",
+        "Makai",
+        "Ridley",
+        "Gengen",
+        "Gabocha",
+        "Chaco",
+        "Kiba",
+        "Solon Jhee",
+        "Luca Blight"
+      ],
+      "titles": [
+        "Suikoden: The Anime",
+        "Suikoden II"
+      ]
+    },
+    "keywords": [
+      "Suikoden Episode 9",
+      "Suikoden The Anime",
+      "Two River Part 2",
+      "Suikoden release time"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/webp-2026-10-02T225511.861.webp",
+        "caption": "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 13:44:04 +0000"
   }
 };

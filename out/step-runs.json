@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T14:51:10Z",
-    "run_id": "46443445353",
-    "status": "success",
-    "checked": {
-     "candidates": 354,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bombay High Court declines Ajay Devgn's request for urgent hearing in pan masala ad case; next hearing on December 22",
-      "Eetha: Shraddha Kapoor’s First Pune Show Sells Out In Just 30 Minutes Amid Growing Buzz",
-      "You Can See Everything North America Box Office: Beats Marty Supreme To Become The 2nd Highest-Grossing A24 Film Ever!",
-      "Godzilla Minus Zero North America Box Office: Beats Godzilla Minus One To Become The Highest-Grossing Japanese Live-Action Release Ever",
-      "Ebenezer Worldwide Box Office: Crosses $100M, Becomes Johnny Depp’s First Film To Achieve The Feat Since 2018",
-      "Sooraj Barjatya showers praise on 'Dhurandhar': 'One of the most perfectly made films'",
-      "Pawan Kalyan takes 126-day Shanmukha Deeksha; tonsures head at Tiruttani temple",
-      "Exclusive| Deepak Qazir Kejriwal on CINTAA row: Deepak Parashar fell on the floor, wish he had done such a performance in films, would help his career",
-      "Exclusive| Saif Ali Khan: We didn’t have any copyright issues in the 90s because no one cared",
-      "Pakistan asks Netflix to suspend Indian shows in the country in retaliation to Jo Bachay Hain Sang Samait Lo ban in India",
-      "Arya gives witty reply to awkward question about doing push-ups with Hello Kadhal co-star Nikhila Vimal on his back",
-      "Yuvraj Singh and Hazel Keech mark 10 years of marriage with a romantic getaway, share family photos",
-      "It's her life: Dulquer Salmaan says husbands, fathers can't dictate women's choices",
-      "It worked for me: Sharvari on Alpha's underperformance at box office",
-      "Shraddha Kapoor’s Eetha Creates Buzz In Pune; First Show Sells Out In 30 Minutes",
-      "The Percy Jackson Cast Has Thoughts On Percy Or Thalia Being Stronger Demigods (But Fans Don’t Agree)",
-      "I’m A Roller Coaster Enthusiast. There’s A Bunch Of Exciting Stuff Coming This Year (Again)",
-      "I’ve Wondered If The Avengers Will Notice Doctor Doom Looks Like Tony Stark. Someone Asked The Russos",
-      "CBS’ ‘Fire Country’ Officially Sets Up Bode’s Hardest Decision Yet",
-      "Apple TV’s Near-Perfect Spy Thriller Officially Confirms 2027 Comeback"
-     ],
-     "updated": [],
-     "count": 339,
-     "detail": "354 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T15:52:02Z",
     "run_id": "46454947231",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "421 stories, 12 duplicates removed, 154 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T15:54:17Z",
-    "run_id": "46454947231",
+    "run_at": "2026-12-01T14:51:24Z",
+    "run_id": "46672030854",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 513,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
-      "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
-      "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
-      "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films"
+      "article indias current account deficit at 192 billion dollar in q2 fy27 2 pc of gdp rbi 3163605",
+      "article advance tax december 15 deadline to pay 75 pc of tax liability instalment schedule interest rules and more 3163604",
+      "article ambika soni seeks fir against bhuvan bam over alleged obscene remark at university show 3163511",
+      "article jacqueline fernandez visits shirdi sai baba temple prays for peace for everyone 3163504",
+      "article salman khan opens up about balancing maatrubhumi shoot and fathers hospital visits it was very disturbing 3163526",
+      "article no interest in politics trishas legal team disowns groups formed in her name 3163590",
+      "article traitors mahua moitra targets tmc mps kirti azad sajda ahmed over delimitation bill vote 3163607",
+      "article tanvi sharma scripts history breaks into bwf top 20 to become youngest indian since pv sindhu 3163606",
+      "article cant play only in ipl bcci sets condition for hardik pandyas odi return ahead of 2027 world cup 3163612",
+      "photo gallery ott releases this week panchayat 5 scene dalimb o saathi re latest indian movies films shows web series netflix prime video zee5 3224901",
+      "video delimitation bill news from vote chori to seat chori rjd mps tear copies in lok sabha big row 3224912",
+      "video delimitation bill news mps offered rs 130 cr to vote rohit pawar makes big allegations bjp 3224898",
+      "video delimitation bill news unilateral decisions resignations shock ncpsp over bill support 3224867",
+      "video pm modi hosts lunch for women mps amid delimitation showdown in lok sabha pm modi news 3224863",
+      "video us news 64 year old sikh man beaten choked for 13 minutes in dallas gas station attack 3224899",
+      "another one for the books kareena kapoor shares bts photos from daddy cool with shah rukh khan see pics",
+      "ryan goslings star wars starfighter teaser introduces a new galactic adventure beyond the skywalker saga",
+      "salman khan recalls aamir khans old sinking remark at maatrubhumi event heres what he said",
+      "salman khan recalls shooting maatrubhumi in ladakh says it was his most difficult film heres why",
+      "vin diesel remembers paul walker says completing fast furious without him will be the hardest part"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 427,
+     "detail": "460 stories, 0 duplicates removed, 53 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T14:51:57Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
+      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T15:54:17Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 486,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 480, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,30 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T14:51:57Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": {
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 508, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T16:07:39Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "koqrn6",
-      "jk5or5",
-      "1qnhsq"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2385,27 +2364,26 @@
      "count": 0
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T14:51:32Z",
-    "run_id": "46443445353",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T14:52:00Z",
+    "run_id": "46672030854",
     "status": "success",
     "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2795,19 +2773,27 @@
      "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T14:51:58Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": {
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3044,34 +3030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T16:07:39Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
-      "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
-      "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
-      "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
-      "Mera Ghar Episode 14 — Watch Online on ARY Digital",
-      "Khushi Episode 79 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3593,19 +3564,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T14:51:59Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
+      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
+      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3877,19 +3861,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4206,31 +4190,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T14:51:31Z",
-    "run_id": "46443445353",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 339 still unprocessed; today by category: movies 7/6, tv_dramas 10/4, episodes 0/2, box_office 8/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 2/3, awards 2/2, music_ost 3/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Pakistan Demands Netflix Halt Indian Content Amid Row Over Blocked Pakistani Original",
-      "Game of Thrones: Winter Is Coming Announces Battle of the Narrow Sea Update",
-      "Sharvari Shares Thoughts on Alpha Box Office Results",
-      "Will The Avengers Notice Doctor Doom Looks Like Tony Stark? The Russo Brothers Address The Big MCU Question"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4731,19 +4703,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T14:51:56Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 427 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 1/2, box_office 11/6, celebrities_events 9/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
+      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
+      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
+      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5077,24 +5061,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 383,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5434,24 +5413,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 352,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5796,19 +5775,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6058,19 +6042,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6305,19 +6289,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6602,19 +6586,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6855,19 +6839,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7097,19 +7081,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7358,6 +7342,16 @@
     "category": "Trending News",
     "run_at": "2026-12-01T14:08:55Z",
     "run_id": "46660653006",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7902,16 +7896,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-30T16:07:46Z",
     "run_id": "46454947231",
     "status": "skipped",
@@ -8148,19 +8132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T14:51:42Z",
-    "run_id": "46443445353",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8390,8 +8374,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T14:52:09Z",
+    "run_id": "46672030854",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-01T14:08:55Z"
+ "updated_at": "2026-12-01T14:52:09Z"
 }
