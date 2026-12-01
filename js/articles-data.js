@@ -300321,5 +300321,413 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-01T04:51:52Z"
+  },
+  "bmop47": {
+    "id": "bmop47",
+    "type": "news",
+    "headline": "Ramayana Box Office Collection Day 26: Less Than 32 Crore Away From The Next Big Milestone",
+    "dek": "Ranbir Kapoor, Yash, and Sai Pallavi's Ramayana continues its steady theatrical run, targeting the massive 1100-crore net milestone at the Indian box office.",
+    "body": [
+      {
+        "h": "Strong Theatrical Grip on Day 26",
+        "p": [
+          "The magnum opus Ramayana continues to draw audiences to theaters across India, maintaining its position as a primary choice for moviegoers. Even as it runs in its fourth week, the film maintains healthy daily collections and continues to elevate its overall earnings.",
+          "On its fourth Monday, marking the twenty-sixth day since release, the feature brought in an estimated 5.45 crore net. This figure displays a controlled drop of 35.5 percent from its fourth Friday collection of 8.45 crore, successfully clearing the crucial weekday test by keeping its decline well below fifty percent."
+        ]
+      },
+      {
+        "h": "Cumulative Earnings and Week-Wise Breakdown",
+        "p": [
+          "With the latest figures added to its ledger, the total net collection for the movie across all languages in India has climbed to an impressive 1068.67 crore. In gross terms, this total translates to approximately 1261.03 crore.",
+          "A look at the weekly trajectory highlights its sustained dominance at the box office. The film opened with a massive 581.58 crore during its extended first week of eight days, followed by 319.35 crore in the second week, and 122.88 crore in the third week. Individual figures for days 23 through 26 further showcase its resilient hold on ticket counters."
+        ]
+      },
+      {
+        "h": "Targeting the 1100-Crore Milestone",
+        "p": [
+          "Having already surpassed the lifetime collections of Baahubali 2, the production is now setting its sights on another historic benchmark. With a current net collection of 1068.67 crore, it needs roughly 31.33 crore more to reach the coveted 1100-crore net milestone.",
+          "Reaching this threshold would mark a monumental achievement for the project, as no other non-sequel film has attained this status in Indian cinema history. Previously, only sequels like Pushpa 2 and Dhurandhar 2 have managed to cross into this elite earnings bracket."
+        ]
+      },
+      {
+        "h": "Upcoming Competitors and Screen Count Impact",
+        "p": [
+          "The theatrical journey faces a slight hurdle this week with the arrival of new releases such as Maatrubhumi and Eetha. These incoming titles are expected to impact the overall show count and screen allocation for the continuing blockbuster.",
+          "Despite the reduction in available screens, industry observers note that the pre-release anticipation for the new contenders remains relatively low. This dynamic is expected to keep audience footfall steady for Ramayana, making the remaining 31.33 crore target entirely achievable."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Creative Direction",
+        "p": [
+          "The grand cinematic venture is directed by Nitesh Tiwari and backed by producers Namit Malhotra and Yash. The financial and production backing is shared by Prime Focus Studios, Monster Mind Creations, and DNEG.",
+          "Alongside its primary leads Ranbir Kapoor, Yash, and Sai Pallavi, the movie features an extensive ensemble cast. Notable actors participating in the epic include Ravi Dubey, Arun Govil, Lara Dutta, Indira Krishnan, Rakul Preet Singh, Sonal Jha, and Vivek Oberoi, among others."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana earned 5.45 crore net on its twenty-sixth day, bringing its total Indian box office collection to 1068.67 crore net.",
+          "The film now needs less than 32 crore more to reach the 1100-crore milestone, a feat previously achieved only by sequels."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana is currently in its fourth week at the box office.",
+      "Day 26 net collection was 5.45 crore.",
+      "Day 23 net collection was 8.45 crore.",
+      "Day 24 net collection was 14.46 crore.",
+      "Day 25 net collection was 16.5 crore.",
+      "Week 1 net collection was 581.58 crore across 8 days.",
+      "Week 2 net collection was 319.35 crore.",
+      "Week 3 net collection was 122.88 crore.",
+      "Total net collection stands at 1068.67 crore.",
+      "Total gross collection equals 1261.03 crore.",
+      "The film needs 31.33 crore more to reach the 1100-crore net milestone.",
+      "Nitesh Tiwari is the director of the film.",
+      "Namit Malhotra and Yash are the producers."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ravi Dubey",
+        "Arun Govil",
+        "Lara Dutta",
+        "Indira Krishnan",
+        "Rakul Preet Singh",
+        "Sonal Jha",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Baahubali 2",
+        "Pushpa 2",
+        "Dhurandhar 2",
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ramayana day 26",
+      "Ranbir Kapoor Ramayana collection",
+      "Ramayana 1100 crore milestone"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-box-office-collection-day-26-eyes-the-next-big-milestone-in-india-01.jpg",
+        "caption": "Ramayana Box Office Collection Day 26: Less Than 32 Crore Away From The Next Big Milestone",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 05:41:17 +0000"
+  },
+  "oe8fya": {
+    "id": "oe8fya",
+    "type": "news",
+    "headline": "Ramayana Trilogy Plans Scrapped, Assistant Director Confirms Two-Part Structure",
+    "dek": "Junior assistant director Pranesh Suvvari has revealed that Nitesh Tiwari's epic project starring Ranbir Kapoor and Yash will conclude in two parts instead of three, with future expansion taking the form of spinoffs.",
+    "body": [
+      {
+        "h": "Shift From Trilogy to Two-Part Epic",
+        "p": [
+          "Recent updates from behind the scenes of Nitesh Tiwari's mega project indicate that the initial vision of a three-film franchise has been altered. According to junior assistant director Pranesh Suvvari, the narrative will now wrap up entirely within two installments.",
+          "While producer Namit Malhotra had previously hinted at the possibility of a third film depending on audience reception, production choices have streamlined the grand adaptation into a dual-part release strategy."
+        ]
+      },
+      {
+        "h": "Insights From the Assistant Director",
+        "p": [
+          "In a recent interview with YouTuber Aadesh, Pranesh Suvvari opened up about the creative pivot. He noted that the entirety of the planned plot arc is being finalized in the second installment.",
+          "Suvvari explained that any further exploration of this cinematic universe will bypass a third main movie, shifting instead toward dedicated character spinoffs akin to what was teased in promotional preview material."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The ambitious production is helmed by director Nitesh Tiwari and features a prominent lineup of actors. Ranbir Kapoor essays the role of Lord Rama, alongside Sai Pallavi as Sita and Ravie Dubey as Lakshman.",
+          "Additionally, the film marks the Bollywood debut of Yash, who takes on the character of Ravana. Behind the scenes, Pranesh Suvvari not only assisted the director to learn the craft but also stepped in front of the camera to play Lord Vishnu."
+        ]
+      },
+      {
+        "h": "Box Office Success and Financial Milestones",
+        "p": [
+          "Ahead of the second installment's eventual arrival, the franchise has already generated massive commercial returns worldwide. The first film pulled in massive numbers, crossing Rs 1,784.91 crore globally.",
+          "On the domestic front, the feature crossed Rs 1,175.29 crore. Suvvari pointed out that these staggering figures meant the project had effectively secured its profitability even before its initial premiere."
+        ]
+      },
+      {
+        "h": "Future Spinoffs and Expanded Universe",
+        "p": [
+          "With the primary narrative capped at two films, the creators are looking at expanding the broader cinematic world through individual character spotlights. A project centered on Sunny Deol's Hanuman is among the prospective additions.",
+          "Other figures from the epic mythos being considered for potential standalone expansion include Indrajit, Jatayu, and Angad, allowing the filmmakers to delve deeper into specific storylines."
+        ]
+      },
+      {
+        "h": "Release Timeline and Delays",
+        "p": [
+          "Audiences awaiting the continuation of the saga will have to exercise patience. Ramayana Part 2 has faced a one-year postponement from its original schedule.",
+          "The second chapter of the epic is currently slated to hit theaters globally during the Diwali festival period in the year 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Junior assistant director Pranesh Suvvari revealed that Nitesh Tiwari's epic film starring Ranbir Kapoor and Yash will now span only two parts instead of a planned trilogy. The production, which has achieved massive global and domestic box office success, will explore further stories through character spinoffs rather than a third main film."
+        ]
+      }
+    ],
+    "facts": [
+      "Pranesh Suvvari is a junior assistant director who worked on the Nitesh Tiwari film.",
+      "Namit Malhotra is the producer of Ramayana.",
+      "Ramayana Part 1 released on November 5, 2026.",
+      "Ramayana Part 2 is scheduled to release on Diwali 2028.",
+      "The first film grossed Rs 1,784.91 crore globally and over Rs 1,175.29 crore domestically.",
+      "Ranbir Kapoor plays Lord Rama, Sai Pallavi plays Sita, Ravie Dubey plays Lakshman, and Yash plays Ravana.",
+      "Pranesh Suvvari also performed in the film as Lord Vishnu."
+    ],
+    "entities": {
+      "people": [
+        "Pranesh Suvvari",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Namit Malhotra",
+        "Sai Pallavi",
+        "Ravie Dubey",
+        "Sunny Deol",
+        "Aadesh"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana Part 1",
+        "Ramayana Part 2",
+        "Furiosa: A Mad Max Saga",
+        "Dune",
+        "Masters of the Air"
+      ]
+    },
+    "keywords": [
+      "Ramayana film trilogy scrapped",
+      "Pranesh Suvvari Ramayana",
+      "Ramayana Part 2 release date",
+      "Ranbir Kapoor Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156588877,thumbsize-1508621,width-1280,height-720,resizemode-75/156588877.jpg",
+        "caption": "Ramayana Trilogy Plans Scrapped, Assistant Director Confirms Two-Part Structure",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T05:52:50Z"
+  },
+  "h9wpwq": {
+    "id": "h9wpwq",
+    "type": "news",
+    "headline": "Russo Brothers Promise Unrelenting Tension and Massive Stakes in 'Avengers: Doomsday'",
+    "dek": "Directors Joe and Anthony Russo reveal that the upcoming Marvel blockbuster plunges audiences straight into maximum-danger territory from the very first frame.",
+    "body": [
+      {
+        "h": "An Explosive Start to the Blockbuster",
+        "p": [
+          "The filmmakers steering the highly anticipated crossover project have shared details regarding how the narrative gets underway. According to directors Joe and Anthony Russo, the production launches with intense momentum designed to grab the attention of viewers immediately.",
+          "In a recent interview with SFX Magazine, Joe Russo highlighted the deliberate pacing of the project. He noted that the opening frame establishes a level of peril that is difficult to surpass, ensuring the production maintains its driving rhythm from start to finish."
+        ]
+      },
+      {
+        "h": "A Tradition of High-Stakes Openings",
+        "p": [
+          "Kickstarting cinematic adventures with immediate gravity is not entirely new for the Marvel Cinematic Universe or for these specific directors. Previous entries have frequently relied on heavy emotional and narrative burdens right from the beginning scenes.",
+          "Notable examples include the 2022 release Black Panther: Wakanda Forever, which opened with Shuri attempting to save T'Challa, and Avengers: Infinity War in 2019, which featured Thanos seizing a vital stone while taking the lives of major characters."
+        ]
+      },
+      {
+        "h": "An Unprecedented Assembly of Heroes",
+        "p": [
+          "The danger level in this upcoming installment appears to exceed previous chapters due to the magnitude of the antagonist and the alliance required to fight him. Robert Downey Jr. takes on the role of Doom, presenting an adversary formidable enough to unite multiple factions.",
+          "To counter this massive threat, characters from across the franchise must put aside their differences. The roster combining forces against the villain spans across the Avengers, the Fantastic Four, the Thunderbolts, the Wakandans, and the X-Men."
+        ]
+      },
+      {
+        "h": "Teasing Monumental Narrative Swings",
+        "p": [
+          "Beyond the initial scenes, the filmmakers also offered glimpses into how the conclusion of the story will alter the broader cinematic landscape. Joe Russo pointed out that the scale of the narrative involves major risks that reshape the overarching universe.",
+          "This massive shift explains the intentional gap in Marvel Studios' schedule. The lack of intermediary theatrical releases before the follow-up highlights the distinct structural weight these two interconnected chapters carry."
+        ]
+      },
+      {
+        "h": "A Legacy of Connected Storytelling",
+        "p": [
+          "While the upcoming project ties heavily into the overarching universe, the directors emphasize a unique approach to how these chapters link together. Anthony Russo noted that the narrative flow differs from traditional formulas used in other releases.",
+          "This seamless narrative connection is something the filmmakers have prioritized throughout their tenure with Marvel Studios. Anthony highlighted that this style of cohesive storytelling has been a hallmark of their work since they directed The Winter Soldier."
+        ]
+      },
+      {
+        "h": "Release Timeline and Future Projects",
+        "p": [
+          "Audiences waiting to witness these colossal events on the big screen will not have to wait indefinitely. The feature is officially scheduled to debut in theaters on December 18, 2026.",
+          "Following this explosive chapter, the narrative arc continues directly into the subsequent sequel titled Avengers: Secret Wars, which is slated for release in December 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Directors Joe and Anthony Russo have teased that Avengers: Doomsday begins with the highest possible stakes and maintains unrelenting momentum throughout the film. Set to open in theaters on December 18, 2026, the blockbuster unites the Avengers, Fantastic Four, Thunderbolts, Wakandans, and X-Men against Robert Downey Jr.'s Doom before concluding with major narrative impacts leading into Avengers: Secret Wars."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe Russo and Anthony Russo are directing Avengers: Doomsday.",
+      "Black Panther: Wakanda Forever was released in 2022.",
+      "Avengers: Infinity War was released in 2019.",
+      "Robert Downey Jr. plays Doom.",
+      "Avengers: Doomsday opens in theaters on December 18, 2026.",
+      "Avengers: Secret Wars is scheduled for December 2027."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Chadwick Bozeman",
+        "Robert Downey Jr.",
+        "Shuri",
+        "T'Challa",
+        "Thanos",
+        "Thor",
+        "Loki",
+        "Heimdall",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Black Panther: Wakanda Forever",
+        "Avengers: Infinity War",
+        "The Winter Soldier",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Russo Brothers",
+      "Robert Downey Jr Doom",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/11/Avengers-Doomsday.jpg",
+        "caption": "Russo Brothers Promise Unrelenting Tension and Massive Stakes in 'Avengers: Doomsday'",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 05:09:46 +0000"
+  },
+  "1wt37a7": {
+    "id": "1wt37a7",
+    "type": "news",
+    "headline": "Avengers Doomsday Director Explains Why There Are No MCU Movies Between the Two Epics",
+    "dek": "Co-director Joe Russo sheds light on why Marvel Studios left a one-year gap between Avengers: Doomsday and Avengers: Secret Wars.",
+    "body": [
+      {
+        "h": "The One-Year Gap Explained",
+        "p": [
+          "Marvel Studios has planned an unusual release schedule for its upcoming blockbusters, leaving a full twelve-month window between two major crossover films. While the studio announced several new titles for the future, none of them will occupy the calendar space between the two massive event pictures.",
+          "Filmmaker Joe Russo revealed that this deliberate scheduling choice was made because both upcoming chapters are deeply tied together. The creative team wanted to give audiences ample time to digest the monumental shifts introduced in the first film before concluding the narrative arc in the second installment."
+        ]
+      },
+      {
+        "h": "Grand Storytelling and Big Swings",
+        "p": [
+          "Discussing the strategy with SFX Magazine, Joe Russo noted that both pictures feature remarkably ambitious creative choices. He emphasized that the overarching storyline of the cinematic universe experiences significant ramifications from these events.",
+          "The director pointed out that because the narrative weight is so heavy, inserting unrelated standalone adventures in between would disrupt the intended pacing. The studio deliberately cleared the release calendar to keep the spotlight entirely on this dual-part narrative."
+        ]
+      },
+      {
+        "h": "A Direct Connection Between the Two Chapters",
+        "p": [
+          "Addressing how the two event films relate to one another, Joe Russo confirmed they maintain a direct link. His brother and co-director Anthony Russo expanded on this by comparing the approach to their past work within the franchise.",
+          "Anthony explained that while the narrative flow might differ from traditional franchise connectivity, a seamless storytelling bridge connects them. They have always prioritized a continuous narrative thread throughout every project they have helmed for the studio."
+        ]
+      },
+      {
+        "h": "The Russo Brothers' Legacy in the Franchise",
+        "p": [
+          "Joe and Anthony Russo have a long history with the cinematic universe, starting their journey with Captain America: The Winter Soldier in 2014. They continued their tenure with Captain America: Civil War in 2016.",
+          "Their major success led them to helm Avengers: Infinity War in 2018 and Avengers: Endgame in 2019. This extensive track record of handling massive ensemble casts made them the natural choice to return for the upcoming two-part saga."
+        ]
+      },
+      {
+        "h": "Upcoming Projects on the Horizon",
+        "p": [
+          "Aside from the two central crossover events, the studio's pipeline includes several delayed titles slated for later years. An X-Men reboot directed by Jake Schreier with a brand-new cast is scheduled for May 5, 2028.",
+          "Additionally, Shawn Levy is directing a Ghost Rider project starring Ryan Gosling for July 2028, and Ryan Coogler is returning for Black Panther 3 in December 2028. Meanwhile, television offerings will feature the third season of Daredevil: Born Again on Disney+ in March 2027."
+        ]
+      },
+      {
+        "h": "Release Timeline for India",
+        "p": [
+          "Fans in India can mark their calendars for the arrival of the first epic event, which hits theaters on December 17, 2026. The concluding chapter will follow exactly one year later on December 17, 2027.",
+          "This precise twelve-month spacing ensures that viewers experience the narrative fallout without distraction from other cinematic releases during that specific period."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Co-director Joe Russo has revealed that Marvel Studios intentionally left a one-year gap between Avengers: Doomsday and Avengers: Secret Wars due to their deeply connected and grand storytelling. The filmmakers emphasize that both movies carry massive narrative significance, prompting a clear release calendar without any intervening theatrical films."
+        ]
+      }
+    ],
+    "facts": [
+      "Joe Russo and Anthony Russo are co-directing Avengers: Doomsday and Secret Wars.",
+      "Avengers: Doomsday releases in India on December 17, 2026.",
+      "Avengers: Secret Wars releases exactly one year later on December 17, 2027.",
+      "The Russo Brothers previously directed Captain America: The Winter Soldier, Civil War, Infinity War, and Endgame.",
+      "The X-Men reboot is directed by Jake Schreier and releases on May 5, 2028.",
+      "Ghost Rider stars Ryan Gosling and is directed by Shawn Levy, releasing on July 28, 2028.",
+      "Black Panther 3 is directed by Ryan Coogler and releases on December 15, 2028.",
+      "Daredevil: Born Again season 3 arrives on Disney+ in March 2027."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Ryan Gosling",
+        "Ryan Coogler",
+        "Jake Schreier",
+        "Shawn Levy",
+        "Letitia Wright",
+        "Winston Duke",
+        "David Jonsson",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Secret Wars",
+        "Captain America: The Winter Soldier",
+        "Captain America: Civil War",
+        "Avengers: Infinity War",
+        "Avengers: Endgame",
+        "Daredevil: Born Again",
+        "Black Panther 3"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Secret Wars",
+      "Joe Russo",
+      "Anthony Russo",
+      "MCU movies release gap"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156589600,thumbsize-81854,width-1280,height-720,resizemode-75/156589600.jpg",
+        "caption": "Avengers Doomsday Director Explains Why There Are No MCU Movies Between the Two Epics",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T05:52:50Z"
   }
 };
