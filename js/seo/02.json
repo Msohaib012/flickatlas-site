@@ -1,6 +1,6 @@
 {
  "bucket": "02",
- "count": 81,
+ "count": 82,
  "titles": {
   "movie:10002": {
    "d": "Mona Lisa (1986): Crime/Drama film. Story: George is a small-time crook just out of prison who… See cast, TMDB rating 6.9/10, and release date 13 June 1986.",
@@ -1423,6 +1423,51 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Meguru Sekai, Meguru Kotoba (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 November 2026</li><li>Runtime: 100 minutes</li><li>Director: Wataru Togashi</li><li>Genres: Documentary</li><li>Certification: G</li><li>Original language: Japanese</li><li>Spoken languages: Japanese</li><li>Production countries: Japan</li></ul>\n</article>",
    "t": "Meguru Sekai, Meguru Kotoba (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1839802": {
+   "d": "Wickham (2026): Drama/Thriller film. Story: On an isolated family farm, sixteen-year-old Liam is… See cast and release date 8 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/2rKowNvKTusHhCC0GxkX3iuIwjP.jpg",
+   "industry": "world",
+   "k": "Wickham, Wickham movie, Wickham cast, Wickham story, Wickham box office collection, Wickham budget, Wickham review, Wickham rating, Wickham release date, Wickham Drama, Wickham Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Conor Weir"
+     },
+     {
+      "@type": "Person",
+      "name": "Joshua Jaeger"
+     }
+    ],
+    "description": "Wickham (2026): Drama/Thriller film. Story: On an isolated family farm, sixteen-year-old Liam is… See cast and release date 8 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Jarred Dilernia"
+     }
+    ],
+    "duration": "PT7M",
+    "genre": [
+     "Drama",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/2rKowNvKTusHhCC0GxkX3iuIwjP.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1839802",
+    "name": "Wickham",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1839802"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Wickham (2026)</h1>\n<p class=\"ssr-lead\">On an isolated family farm, sixteen-year-old Liam is forced to confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test of obedience, masculinity and the future of the Wickham name.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 7 minutes</li><li>Director: Jarred Dilernia</li><li>Genres: Drama, Thriller</li><li>Original language: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Conor Weir as Liam Wickham</li><li>Joshua Jaeger as Adrien Wickham</li></ul>\n</article>",
+   "t": "Wickham (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:2": {

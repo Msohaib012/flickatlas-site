@@ -37757,7 +37757,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.1433
+    "popularity": 0.3111
   },
   "1084728": {
     "id": 1084728,
@@ -37809,7 +37809,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0916
+    "popularity": 0.1107
   },
   "1828699": {
     "id": 1828699,
@@ -37832,14 +37832,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.1782
+    "popularity": 0.3918
   },
   "1827764": {
     "id": 1827764,
     "type": "movie",
     "title": "Family Guy The Peter Clause",
-    "poster_path": "/aNljqiHhwo3NiOY7Nzxjar0MAc5.jpg",
-    "backdrop_path": null,
+    "poster_path": "/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+    "backdrop_path": "/6ZhlCVHSIWBC0KPXbaGtaDor8Ar.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
@@ -37859,7 +37859,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 1.399
+    "popularity": 6.5151
   },
   "1824664": {
     "id": 1824664,
@@ -37886,7 +37886,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0719
+    "popularity": 0.115
   },
   "1823940": {
     "id": 1823940,
@@ -37938,7 +37938,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.032
+    "popularity": 0.096
   },
   "1822473": {
     "id": 1822473,
@@ -37965,7 +37965,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0691
+    "popularity": 0.1066
   },
   "1821451": {
     "id": 1821451,
@@ -38044,7 +38044,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0282
+    "popularity": 0.1095
   },
   "1818282": {
     "id": 1818282,
@@ -38070,7 +38070,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.1086
+    "popularity": 0.1444
   },
   "1818199": {
     "id": 1818199,
@@ -38095,7 +38095,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0428
+    "popularity": 0.0854
   },
   "1817825": {
     "id": 1817825,
@@ -38125,7 +38125,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.3234
+    "popularity": 0.3827
   },
   "1817726": {
     "id": 1817726,
@@ -38150,7 +38150,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.2118
+    "popularity": 0.2297
   },
   "1809648": {
     "id": 1809648,
@@ -38202,7 +38202,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0257
+    "popularity": 0.0707
   },
   "1800514": {
     "id": 1800514,
@@ -38223,7 +38223,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0785
+    "popularity": 0.1135
   },
   "1813874": {
     "id": 1813874,
@@ -38438,7 +38438,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.066
+    "popularity": 0.0902
   },
   "1790656": {
     "id": 1790656,
@@ -38519,7 +38519,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.1042
+    "popularity": 0.3331
   },
   "1686178": {
     "id": 1686178,
@@ -38575,7 +38575,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.0365
+    "popularity": 0.0795
   },
   "1831191": {
     "id": 1831191,
@@ -38628,7 +38628,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.6729
+    "popularity": 0.6153
   },
   "1731458": {
     "id": 1731458,
@@ -38655,7 +38655,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-11-30",
-    "popularity": 0.317
+    "popularity": 0.3417
   },
   "1728993": {
     "id": 1728993,
@@ -38806,10 +38806,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0388
+    "popularity": 0.1017
   },
   "1841526": {
     "id": 1841526,
@@ -38833,16 +38833,16 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0388
+    "popularity": 0.1864
   },
   "1841144": {
     "id": 1841144,
     "type": "movie",
-    "title": "Волчек",
-    "poster_path": "/4Dmq99ZJ7hlH9Jzi6V61Mer2qxQ.jpg",
+    "title": "Volchek",
+    "poster_path": "/pIU7aCt53N2WCvcMtmKn89sExs0.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
@@ -38860,10 +38860,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0388
+    "popularity": 0.2862
   },
   "1829943": {
     "id": 1829943,
@@ -38883,10 +38883,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.2277
+    "popularity": 0.101
   },
   "1829445": {
     "id": 1829445,
@@ -38908,10 +38908,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1158
+    "popularity": 0.0675
   },
   "1826934": {
     "id": 1826934,
@@ -38919,8 +38919,8 @@ window.FA_PUBLISHED = {
     "title": "Différents et alors ?",
     "poster_path": "/gdJVYB7L2XD7Wqx6QAD3a7aYaMA.jpg",
     "backdrop_path": "/ioUQUl6xhnw6Aig62GWnNSVO72a.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "original_language": "fr",
@@ -38935,10 +38935,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.307
+    "popularity": 0.3671
   },
   "1823092": {
     "id": 1823092,
@@ -38958,10 +38958,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.2906
+    "popularity": 0.1998
   },
   "1820374": {
     "id": 1820374,
@@ -38985,10 +38985,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0899
+    "popularity": 0.0513
   },
   "1820340": {
     "id": 1820340,
@@ -39017,11 +39017,11 @@ window.FA_PUBLISHED = {
       "ja"
     ],
     "published_at": "2026-11-24",
-    "date_kind": "festival",
-    "status": "Post Production",
+    "date_kind": "release",
+    "status": "Released",
     "providers": [],
-    "release_date": "2026-12-01",
-    "popularity": 0.233
+    "release_date": "2027-01-07",
+    "popularity": 0.2924
   },
   "1820246": {
     "id": 1820246,
@@ -39045,10 +39045,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.7306
+    "popularity": 0.5606
   },
   "1818497": {
     "id": 1818497,
@@ -39068,10 +39068,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1729
+    "popularity": 0.1811
   },
   "1818425": {
     "id": 1818425,
@@ -39091,10 +39091,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0679
+    "popularity": 0.0414
   },
   "1818340": {
     "id": 1818340,
@@ -39114,16 +39114,16 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1008
+    "popularity": 0.1641
   },
   "1818253": {
     "id": 1818253,
     "type": "movie",
     "title": "V+M",
-    "poster_path": "/fg3Zd5hGsbBvDXP0VOgf69PJQ1H.jpg",
+    "poster_path": "/1C36K8uYfvF7mfuyepqQScfljes.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
@@ -39137,10 +39137,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0816
+    "popularity": 0.0261
   },
   "1817817": {
     "id": 1817817,
@@ -39166,10 +39166,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.3272
+    "popularity": 0.0733
   },
   "1815478": {
     "id": 1815478,
@@ -39191,10 +39191,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.0245
+    "popularity": 0.0456
   },
   "1807299": {
     "id": 1807299,
@@ -39216,15 +39216,15 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "In Production",
     "providers": [],
-    "release_date": "2026-12-01",
-    "popularity": 0.0521
+    "release_date": "2026-12-09",
+    "popularity": 0.085
   },
   "1800682": {
     "id": 1800682,
     "type": "movie",
-    "title": "Captain West-Flanders",
+    "title": "Kapitein West-Vlaanderen",
     "poster_path": "/8MtidhTPtPGsAoC6NyqTyRL14oT.jpg",
     "backdrop_path": "/nteo12t4yq9Dj15O53cUPuUuNzV.jpg",
     "vote_average": 0.0,
@@ -39241,10 +39241,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.2213
+    "popularity": 0.0537
   },
   "1799586": {
     "id": 1799586,
@@ -39266,10 +39266,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.06
+    "popularity": 0.0455
   },
   "1797904": {
     "id": 1797904,
@@ -39291,10 +39291,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1023
+    "popularity": 0.0462
   },
   "171802": {
     "id": 171802,
@@ -39445,10 +39445,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1067
+    "popularity": 0.0592
   },
   "1650093": {
     "id": 1650093,
@@ -39547,10 +39547,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1354
+    "popularity": 0.1333
   },
   "1767360": {
     "id": 1767360,
@@ -39625,10 +39625,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.039
+    "popularity": 0.0668
   },
   "1620313": {
     "id": 1620313,
@@ -39680,10 +39680,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.2144
+    "popularity": 0.3769
   },
   "1021848": {
     "id": 1021848,
@@ -39731,10 +39731,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.2142
+    "popularity": 0.3692
   },
   "1437696": {
     "id": 1437696,
@@ -39789,10 +39789,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-24",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-01",
-    "popularity": 0.1178
+    "popularity": 0.1168
   },
   "1840180": {
     "id": 1840180,
@@ -45857,5 +45857,491 @@ window.FA_PUBLISHED = {
     ],
     "first_air_date": "2026-10-09",
     "popularity": 41.2897
+  },
+  "1855376": {
+    "id": 1855376,
+    "type": "movie",
+    "title": "Eight Ball",
+    "poster_path": "/xXjk3sO7GhrKyZE13twraDHLh6o.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A cocky young pool player risks his father's approval, forcing him to choose between his father or the game he was born to play.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0
+  },
+  "1854439": {
+    "id": 1854439,
+    "type": "movie",
+    "title": "Les archives de l'ombre : Les dossiers secrets d'Hitler",
+    "poster_path": "/u4QRMoiKrzPAZbQyRUKnuVszx0c.jpg",
+    "backdrop_path": "/vKC1y3qJ6upXlTZ6m3ZDnmLTMpY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.2135
+  },
+  "1854167": {
+    "id": 1854167,
+    "type": "movie",
+    "title": "In Sheep's Clothing",
+    "poster_path": "/aGxQRhcwV9XPYPRdICyqRIM3LUV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After Ryann leaves religion, she must go back to what ended it all and save the Young Shepherds’ youth group leader, Lila, from herself.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1164
+  },
+  "1851966": {
+    "id": 1851966,
+    "type": "movie",
+    "title": "Klink",
+    "poster_path": "/rTsNTGZmeQsD6bKDNQfyygPrk07.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young boy who’s a few coins short of buying some candy starts chasing a girl who’s out collecting lost coins.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "IS"
+    ],
+    "production_countries": [
+      "IS"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1616
+  },
+  "1848098": {
+    "id": 1848098,
+    "type": "movie",
+    "title": "Chinamperos",
+    "poster_path": "/oVFUoA9ayn3395TGu9kvltLAt9v.jpg",
+    "backdrop_path": "/g35vJ9tv05ufv5TnM90S2APdDiU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1009
+  },
+  "1841570": {
+    "id": 1841570,
+    "type": "movie",
+    "title": "Belong:  A Poem About Running Away (Formerly Known as The Diary of Ivory Mollusk)",
+    "poster_path": "/nt3lGeOCiEnBxkV9mBCJ9lScTxE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through fragmented journal entries, we get a glimpse into the mind of Ivory Mollusk leading up to the day they decide to run away.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1116
+  },
+  "1839909": {
+    "id": 1839909,
+    "type": "movie",
+    "title": "Rat in the Trap",
+    "poster_path": "/8YcPbGqLbx4BjmxDRhOELXijvZr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1436
+  },
+  "1839802": {
+    "id": 1839802,
+    "type": "movie",
+    "title": "Wickham",
+    "poster_path": "/iL51kTeNQJ17xsyPZWmHkGmpUsI.jpg",
+    "backdrop_path": "/2rKowNvKTusHhCC0GxkX3iuIwjP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On an isolated family farm, sixteen-year-old Liam is forced to  confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test  of obedience, masculinity and the future of the Wickham name.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.2771
+  },
+  "1831522": {
+    "id": 1831522,
+    "type": "movie",
+    "title": "Subway City",
+    "poster_path": "/A01dMMgXmNeXeBojH1DfutVgzW2.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "3.5 million travelers use the New York subway system every day. Briefcase wielding city workers share their morning rides with peddlers, street musicians, the down and out, pickpockets, and drug addicts. This film explores the underground world in all its diversity, from the frenetic rush hour traffic to the eerie solitude of early morning runs. Besides those who merely use the subway as transportation, there are those who work there, those who live there, and those who commit crimes there.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1727
+  },
+  "1828761": {
+    "id": 1828761,
+    "type": "movie",
+    "title": "Cuckoo's Nest",
+    "poster_path": "/8uqomPEZQiWsvXpqfw5BipBDx7M.jpg",
+    "backdrop_path": "/fDBQt6asUV67EBp9S5oK6CfSBEC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "72 hours after her mother disappears, a young girl watches her father descend into madness after he comes across a strange egg in their chicken coop.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0876
+  },
+  "1827061": {
+    "id": 1827061,
+    "type": "movie",
+    "title": "Tranny Jackass",
+    "poster_path": "/91ceyAzWS8ghFRuDagVkNEHr3q0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An all-trans group of friends engaging in some of the signature Jackass antics, putting their bodies through a series of physical stunts, gags and pranks.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1652
+  },
+  "1827053": {
+    "id": 1827053,
+    "type": "movie",
+    "title": "Finding the Beat",
+    "poster_path": "/2Vm4zsC3hHVOUDkwQrZXDVnwytl.jpg",
+    "backdrop_path": "/5O2jsQfxEapZWycTeripulmyniS.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ella, a deaf culinary student, desires to be a drummer.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1087
+  },
+  "1827051": {
+    "id": 1827051,
+    "type": "movie",
+    "title": "E-Revolution",
+    "poster_path": "/z9NRXZG7SBHHFtJjjYYwX23flAF.jpg",
+    "backdrop_path": "/s3IyhEsh5siLKTK85iNr4c7MA9P.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "All across Australia, a silent revolution is speeding through bike lanes and sidewalks. E-bikes and e-scooters promise freedom and a greener future, but as their numbers surge, so do the risks. Through the eyes of riders, both enthusiasts and people who have had a crash bad enough to quit riding for good.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.3197
+  },
+  "1827032": {
+    "id": 1827032,
+    "type": "movie",
+    "title": "Dare To Be",
+    "poster_path": "/2eHpmqoXpFH48x7HjvoO1qfWceM.jpg",
+    "backdrop_path": "/aNeVXg5bmxyXDhvcIR8YYr0juLQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A boys trip gets out of hand when Gus finds himself questioning how far he’ll go to belong.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1184
+  },
+  "1824559": {
+    "id": 1824559,
+    "type": "movie",
+    "title": "Ride or Rise",
+    "poster_path": "/yPd5gsJGwUUgMkSuXMMlCjU7vqn.jpg",
+    "backdrop_path": "/b2M3YoWYDyb3fWzT0hoiz26zvRN.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hanif, an ordinary motorcycle taxi driver who does not use technology like mobile apps, is also a second-year university student struggling to cover his tuition fees. How can he get by in life without technology?",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0493
+  },
+  "1822409": {
+    "id": 1822409,
+    "type": "movie",
+    "title": "Rewind",
+    "poster_path": "/xAoxNPfvSvcb2OcPYLJKRzUNuaJ.jpg",
+    "backdrop_path": "/wR9N0myQxwCsbFLBm2nY0LXHNps.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "River struggles to navigate his friendships due to his special ability.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1124
+  },
+  "1822398": {
+    "id": 1822398,
+    "type": "movie",
+    "title": "Don't Forget the Grand",
+    "poster_path": "/nJYj0ilDsMPhJ9eLpB2AzHHPr4k.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Bucke realises he’s $100 short, he frantically searches for a way to make the money back.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.3001
+  },
+  "1810582": {
+    "id": 1810582,
+    "type": "movie",
+    "title": "Sock It to Me: The Legend of George Schlatter",
+    "poster_path": "/2E8MAcwjM9rRdIYyu0obupGnahV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Recalling a seven-decade career as a prolific TV producer and director, George Schlatter created Rowan & Martin’s Laugh-In, the groundbreaking comedy variety hour that launched on NBC in 1968.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 1.3013
+  },
+  "1804012": {
+    "id": 1804012,
+    "type": "movie",
+    "title": "So... Dream!",
+    "poster_path": "/3FsVEOaUkpLyQ7PhbT5M8lKaoER.jpg",
+    "backdrop_path": "/6XfGcn6wCRgrRCc4MA2sSIwmNBR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A struggling artist stuck in stagnation is a dreamer, however their dreams are always clouded. If they wish to clear the sky, an unforgettable dream may be the first step in overcoming their clouded mind, for every cloud has it’s Silver Lining.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0388
+  },
+  "1803548": {
+    "id": 1803548,
+    "type": "movie",
+    "title": "Jack in the Box",
+    "poster_path": "/mpLK6grXGWhVEcmk3AGUq7DeBbX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An intern accidentally kills his boss' child while babysitting. During his quest to hide the body, he discovers a dark secret about the child's origin.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.2584
   }
 };

@@ -50,14 +50,192 @@ window.FA_OTT = {
       "id": 791523,
       "providers": [],
       "type": "movie"
+    },
+    {
+      "country": "ID",
+      "date": "2026-12-09",
+      "date_kind": "digital",
+      "id": 1807299,
+      "providers": [],
+      "type": "movie"
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1771850,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1826934,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "CA",
       "date": "2026-12-01",
       "date_kind": "digital",
       "id": 1817427,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1841526,
+      "providers": [
+        {
+          "logo_path": "/j5w5U61YwOM6Adiaa5zuEVqrpP8.png",
+          "name": "TF1+"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1764525,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1841577,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1829943,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1781106,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-01",
+      "date_kind": "digital",
+      "id": 1799586,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1827764,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1828699,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "JP",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1731458,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IE",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1783511,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1839489,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1625689,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IT",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1728993,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1839231,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1819250,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "NZ",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1788626,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1652990,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-11-30",
+      "date_kind": "digital",
+      "id": 1823940,
       "providers": [],
       "type": "movie"
     },
@@ -340,6 +518,14 @@ window.FA_OTT = {
           "name": "Netflix"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-27",
+      "date_kind": "digital",
+      "id": 1831299,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -2039,6 +2225,14 @@ window.FA_OTT = {
       "date": "2026-11-10",
       "date_kind": "digital",
       "id": 1814871,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-11-10",
+      "date_kind": "digital",
+      "id": 1800514,
       "providers": [],
       "type": "movie"
     },

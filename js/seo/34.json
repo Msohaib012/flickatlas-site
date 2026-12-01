@@ -2019,7 +2019,7 @@
    "year": "2026"
   },
   "movie:1826934": {
-   "d": "Différents et alors ? (2026): Documentary/Family film. See cast and release date 1 December 2026.",
+   "d": "Différents et alors ? (2026): Documentary/Family film. See cast, TMDB rating 7.0/10, and release date 1 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/ioUQUl6xhnw6Aig62GWnNSVO72a.jpg",
    "industry": "world",
    "k": "Différents et alors ?, Différents et alors ? movie, Différents et alors ? cast, Différents et alors ? story, Différents et alors ? box office collection, Différents et alors ? budget, Différents et alors ? review, Différents et alors ? rating, Différents et alors ? release date, Différents et alors ? Documentary, Différents et alors ? Family, international movies, FlickAtlas",
@@ -2048,7 +2048,14 @@
       "name": "Hakim Arezki"
      }
     ],
-    "description": "Différents et alors ? (2026): Documentary/Family film. See cast and release date 1 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 7.0,
+     "worstRating": 0
+    },
+    "description": "Différents et alors ? (2026): Documentary/Family film. See cast, TMDB rating 7.0/10, and release date 1 December 2026.",
     "director": [
      {
       "@type": "Person",
@@ -2074,7 +2081,7 @@
    },
    "modified": "",
    "published": "2026-11-24",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Différents et alors ? (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 December 2026</li><li>Director: Tristan Carné, Emmanuel Le Ber</li><li>Genres: Documentary, Family</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Léa Salamé as Self : TV-Presenter</li><li>Emmanuelle Laborit as Self : Guest</li><li>Philippe Croizon as Self : Guest</li><li>Arnaud Toupense as Self : Guest</li><li>Hakim Arezki as Self : Guest</li><li>Matthieu Lartot as Self : Guest</li><li>Olivier Goy as Self : Guest</li><li>Sarah Talbi as Self : Guest</li><li>Gilbert Montagné as Self : Guest</li><li>Michaël Jeremiasz as Self : Guest</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Différents et alors ? (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 December 2026</li><li>Director: Tristan Carné, Emmanuel Le Ber</li><li>Genres: Documentary, Family</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 7.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Léa Salamé as Self : TV-Presenter</li><li>Emmanuelle Laborit as Self : Guest</li><li>Philippe Croizon as Self : Guest</li><li>Arnaud Toupense as Self : Guest</li><li>Hakim Arezki as Self : Guest</li><li>Matthieu Lartot as Self : Guest</li><li>Olivier Goy as Self : Guest</li><li>Sarah Talbi as Self : Guest</li><li>Gilbert Montagné as Self : Guest</li><li>Michaël Jeremiasz as Self : Guest</li></ul>\n</article>",
    "t": "Différents et alors ? (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

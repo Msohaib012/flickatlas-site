@@ -12,8 +12,64 @@ window.FA_ADVANCE = {
     {
       "date": "2026-12-18",
       "day": "",
-      "collection": 988000,
-      "scope": "Single-venue pre-sales"
+      "collection": 25000000,
+      "scope": "Domestic pre-sales"
+    }
+  ],
+  "1489396": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 208135
+    }
+  ],
+  "1475768": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 191231
+    }
+  ],
+  "1395627": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 47438
+    }
+  ],
+  "1503283": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 4332
+    }
+  ],
+  "1596658": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 3085
+    }
+  ],
+  "1504630": [
+    {
+      "date": "2026-12-11",
+      "day": "Day 1",
+      "collection": 665610
+    }
+  ],
+  "1713050": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 2535658
+    }
+  ],
+  "1736395": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 142525092
     }
   ]
 };

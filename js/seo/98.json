@@ -1,6 +1,6 @@
 {
  "bucket": "98",
- "count": 94,
+ "count": 96,
  "titles": {
   "movie:1061798": {
    "d": "Jim Queen (2026): Animation/Comedy film. Story: When Heterosis, a mysterious virus that turns gay men… See cast and TMDB rating 7.9/10.",
@@ -2463,6 +2463,56 @@
    "t": "A Trip to the South (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1822398": {
+   "d": "Don't Forget the Grand (2026): Comedy/Adventure film. Story: When Bucke realises he’s $100 short, he frantically… See cast and release date 8 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/nJYj0ilDsMPhJ9eLpB2AzHHPr4k.jpg",
+   "industry": "world",
+   "k": "Don't Forget the Grand, Don't Forget the Grand movie, Don't Forget the Grand cast, Don't Forget the Grand story, Don't Forget the Grand box office collection, Don't Forget the Grand budget, Don't Forget the Grand review, Don't Forget the Grand rating, Don't Forget the Grand release date, Don't Forget the Grand Comedy, Don't Forget the Grand Adventure, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Jalen Berry"
+     },
+     {
+      "@type": "Person",
+      "name": "Charlie Ragas"
+     },
+     {
+      "@type": "Person",
+      "name": "Abhi Suresh"
+     }
+    ],
+    "description": "Don't Forget the Grand (2026): Comedy/Adventure film. Story: When Bucke realises he’s $100 short, he frantically… See cast and release date 8 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Bailey Klingberg"
+     }
+    ],
+    "duration": "PT5M",
+    "genre": [
+     "Comedy",
+     "Adventure"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/nJYj0ilDsMPhJ9eLpB2AzHHPr4k.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1822398",
+    "name": "Don't Forget the Grand",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1822398"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Don&#x27;t Forget the Grand (2026)</h1>\n<p class=\"ssr-lead\">When Bucke realises he’s $100 short, he frantically searches for a way to make the money back.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 5 minutes</li><li>Director: Bailey Klingberg</li><li>Genres: Comedy, Adventure</li><li>Original language: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jalen Berry as Burke</li><li>Charlie Ragas as Quinn</li><li>Abhi Suresh as Ace</li></ul>\n</article>",
+   "t": "Don't Forget the Grand (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1826098": {
    "d": "Kill the Robot to Escape (2026): Science Fiction/Thriller film. Story: Five strangers are trapped in a room with a deadly… See cast.",
    "img": "https://image.tmdb.org/t/p/w780/cDjk13uVLJM1UpArlQu28GKkQgA.jpg",
@@ -2773,6 +2823,40 @@
    "published": "2026-11-28",
    "ssr": "<article class=\"ssr-facts\">\n<h1>We, the Weapon (2026)</h1>\n<p class=\"ssr-lead\">Five soldiers wait nervously for a potential enemy attack inside a confined bunker. As routine, boredom, and tension build, an unexpected emotional and intimate connection grows between two of the men, challenging traditional notions of masculinity and vulnerability.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Runtime: 22 minutes</li><li>Director: Mohamad Moe Sabbah</li><li>Original language: XX</li><li>Spoken languages: XX</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mustafa Kur</li><li>Josef Mohamed</li><li>Moussa Sullaiman</li><li>Mhd Wahid Albarzawi</li><li>Mohamed Saado Kharouf</li></ul>\n</article>",
    "t": "We, the Weapon (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1848098": {
+   "d": "Chinamperos (2026): Documentary film. See cast and release date 8 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/g35vJ9tv05ufv5TnM90S2APdDiU.jpg",
+   "industry": "world",
+   "k": "Chinamperos, Chinamperos movie, Chinamperos cast, Chinamperos story, Chinamperos box office collection, Chinamperos budget, Chinamperos review, Chinamperos rating, Chinamperos release date, Chinamperos Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "Chinamperos (2026): Documentary film. See cast and release date 8 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Rodrigo Jardón"
+     }
+    ],
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/g35vJ9tv05ufv5TnM90S2APdDiU.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1848098",
+    "name": "Chinamperos",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1848098"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Chinamperos (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Director: Rodrigo Jardón</li><li>Genres: Documentary</li><li>Original language: Spanish</li><li>Spoken languages: Spanish</li><li>Production countries: MX</li><li>Status: In Production</li></ul>\n</article>",
+   "t": "Chinamperos (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:18498": {

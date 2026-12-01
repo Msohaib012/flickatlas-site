@@ -60969,7 +60969,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1433,
+    "popularity": 0.3111,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -61055,7 +61055,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0916,
+    "popularity": 0.1107,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -61092,7 +61092,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 2019, the morbid, mangled bodies of filmmaker Emma Thomas (Lizzie Aaryn-Stanton) and her girlfriend Lauren White (Katie Martin) are discovered in the woods following a night at the notorious ‘Satan’s Grotto’ – a festive attraction that was home to a horrific holiday massacre in the early 1980s.  A paranormal researcher (Emily Booth) presents the recovered recordings, narrating the footage as the two girls, and Emma’s father (Cory Peterson), embark on their perilous journey through the grisly grotto. At first all seems swell as they wander through the wicked winter wonderland, but when a mysterious figure appears on screen and her father disappears, Emma’s skepticism turns to obsession. Desperate to uncover the truth, Emma’s reality unravels as she discovers she’s trapped in an endless Christmas Day loop, where madness and violence are inescapable.",
     "industry": "world",
-    "popularity": 0.1782,
+    "popularity": 0.3918,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61123,13 +61123,13 @@ window.FA_PUBLISHED = {
     "id": 1827764,
     "type": "movie",
     "title": "Family Guy The Peter Clause",
-    "poster_path": "/aNljqiHhwo3NiOY7Nzxjar0MAc5.jpg",
-    "backdrop_path": null,
+    "poster_path": "/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+    "backdrop_path": "/6ZhlCVHSIWBC0KPXbaGtaDor8Ar.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
     "industry": "world",
-    "popularity": 1.399,
+    "popularity": 6.5151,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61158,7 +61158,7 @@ window.FA_PUBLISHED = {
     "spoken_languages": [
       "en"
     ],
-    "certification": "R",
+    "certification": "PG-13",
     "release_date": "2026-11-30",
     "date_kind": "release",
     "runtime": 0,
@@ -61175,7 +61175,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Maria, a machine appraiser, brings her unemployed boyfriend, Awan, to inspect a long-abandoned steel factory. Two men still haunt the place: a guard watching for reasons unknown, and a former worker hammering at machines that will never wake.",
     "industry": "world",
-    "popularity": 0.0719,
+    "popularity": 0.115,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -61255,7 +61255,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In 1980, supernatural detective Raden Mastemu investigates a murder linked to the forbidden art of Tapak Proletariat. With the help of Batara Komput and a CIA-agent insect, he uncovers a zombie sect tied to the long-missing monster Jagalkorak. Armed with the giant mecha Pusaka Tempur, Mastemu faces Jagalkorak and his newly enhanced psychic powers.",
     "industry": "world",
-    "popularity": 0.032,
+    "popularity": 0.096,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -61296,7 +61296,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Typhoon “Erlang Shen” is approaching landfall. In a small riverside town in Southern China, a young girl named Dezhen makes a secret pact with the gods.",
     "industry": "world",
-    "popularity": 0.0691,
+    "popularity": 0.1066,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -61420,7 +61420,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An innocent childhood wish takes an unexpected turn when a little boy wants to dress up like his sister. While his sister embraces his playful curiosity, his brother's reaction exposes the rigid expectations society places on masculinity.  A 2-minute college project film exploring childhood innocence, gender stereotypes, and the freedom of self-expression.  Sometimes, the most innocent questions reveal the deepest prejudices.  Who decides how a boy should be?",
     "industry": "bollywood",
-    "popularity": 0.0282,
+    "popularity": 0.1095,
     "original_language": "en",
     "origin_country": [
       "IN"
@@ -61460,7 +61460,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On a Venetian street, the Boy and the Ghost embrace themselves. Suddenly, the latter rises and takes flight. From then on, the two search for each other, through chats, digital archives and lagoon landscapes, in a flow that moves between this world and the other.",
     "industry": "world",
-    "popularity": 0.1086,
+    "popularity": 0.1444,
     "original_language": "it",
     "origin_country": [
       "IT",
@@ -61498,7 +61498,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0428,
+    "popularity": 0.0854,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -61537,7 +61537,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A self-pitying bureaucrat informs foreign workers about their imminent doom. While he drowns  in his insignificance, a great sense of guilt creeps up on him.",
     "industry": "world",
-    "popularity": 0.3234,
+    "popularity": 0.3827,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -61579,7 +61579,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2118,
+    "popularity": 0.2297,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -61661,7 +61661,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A music documentary about the impact and importance of music",
     "industry": "world",
-    "popularity": 0.0257,
+    "popularity": 0.0707,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -61701,7 +61701,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0785,
+    "popularity": 0.1135,
     "original_language": "pt",
     "origin_country": [],
     "trailer": null,
@@ -62048,7 +62048,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young man returns home and is confronted with memories from his past.",
     "industry": "world",
-    "popularity": 0.066,
+    "popularity": 0.0902,
     "original_language": "en",
     "origin_country": [
       "NZ"
@@ -62197,7 +62197,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Kevin, a young man from the working class, attends the after-party of an upscale wedding. The evening turns increasingly strange and nightmarish, and his feelings of being out-of-place trigger uncontrollable anguish in this ambience where he feels he’s being constantly observed and judged.",
     "industry": "world",
-    "popularity": 0.1042,
+    "popularity": 0.3331,
     "original_language": "en",
     "origin_country": [
       "IE"
@@ -62283,7 +62283,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Past 200 days of employment",
     "industry": "world",
-    "popularity": 0.0365,
+    "popularity": 0.0795,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62359,7 +62359,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "While pursuing his doctoral studies in the United States, promising pianist Lee Hoon suffers a stroke that paralyzes his right hand. Returning to Korea, he discovers the possibility of performing with his left hand alone and begins rebuilding both his life and identity through music. Supported by his mother and inspired by the joy that first drew him to the piano, he overcomes his limitations and embraces a new path.",
     "industry": "world",
-    "popularity": 0.6729,
+    "popularity": 0.6153,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -62402,7 +62402,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "\"Once it gets into your head, it never leaves.\"  A woman tormented by various phobias, including trypophobia, is gradually consumed by madness following an encounter with a mysterious figure.",
     "industry": "world",
-    "popularity": 0.317,
+    "popularity": 0.3417,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -62647,7 +62647,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.1017,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62664,7 +62664,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -62688,7 +62688,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.1864,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62705,7 +62705,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -62722,14 +62722,14 @@ window.FA_PUBLISHED = {
   "1841144": {
     "id": 1841144,
     "type": "movie",
-    "title": "Волчек",
-    "poster_path": "/4Dmq99ZJ7hlH9Jzi6V61Mer2qxQ.jpg",
+    "title": "Volchek",
+    "poster_path": "/pIU7aCt53N2WCvcMtmKn89sExs0.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "This documentary explores how Galina Volchek created a \"Thaw-era\" theater, led the Sovremennik Theatre, staged banned plays, and became the first Soviet theater director to gain international recognition. She stood up to Party officials, defied censorship, and was among the first in the country to train new generations of theater practitioners using methods now known as \"laboratories.\" The film offers a fresh perspective on Volchek’s life, moving beyond the common clichés—long perpetuated in the media—that typically frame the \"destiny of a woman.\" But those clichés have nothing to do with Galina Volchek.",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.2862,
     "original_language": "ru",
     "origin_country": [
       "RU"
@@ -62746,7 +62746,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "RU"
     ],
@@ -62770,7 +62770,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A stinging satirical look at the military industrial complex of the modern day",
     "industry": "world",
-    "popularity": 0.2277,
+    "popularity": 0.101,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62785,7 +62785,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "Just one more click…",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -62805,7 +62805,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1158,
+    "popularity": 0.0675,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62822,7 +62822,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -62840,11 +62840,11 @@ window.FA_PUBLISHED = {
     "title": "Différents et alors ?",
     "poster_path": "/gdJVYB7L2XD7Wqx6QAD3a7aYaMA.jpg",
     "backdrop_path": "/ioUQUl6xhnw6Aig62GWnNSVO72a.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.307,
+    "popularity": 0.3671,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62862,7 +62862,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -62886,7 +62886,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2906,
+    "popularity": 0.1998,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -62901,7 +62901,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -62921,7 +62921,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A 19-year-old boy working in a bra manufacturing factory in southern China faces the pressures of toxic masculinity when his secret love poems are exposed.",
     "industry": "world",
-    "popularity": 0.0899,
+    "popularity": 0.0513,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -62938,7 +62938,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -62962,7 +62962,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Lively eight-year-old Ali has always dreamed of going on a family road trip across Japan to see snow. But when his illness takes a drastic turn for the worse, the strain of caring for him pulls his parents, Sasha and Rewan, apart. To fulfill Ali’s last wish, the couple embarks on a turbulent journey of acceptance and healing.",
     "industry": "world",
-    "popularity": 0.233,
+    "popularity": 0.2924,
     "original_language": "ms",
     "origin_country": [
       "MY",
@@ -62981,7 +62981,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "MY",
       "SG",
@@ -62993,8 +62993,8 @@ window.FA_PUBLISHED = {
       "ja"
     ],
     "certification": "13+",
-    "release_date": "2026-12-01",
-    "date_kind": "festival",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
     "runtime": 97,
     "providers": [],
     "providers_wtw": []
@@ -63009,7 +63009,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After getting laid off from his startup job, Bayu runs an errand for his ex-girlfriend’s wealthy father to retrieve a rare designer bag. When the bag and a borrowed motorcycle are stolen, Bayu embarks on a wild chase across Jakarta alongside a washed-up child star and a hacker friend. Beyond the chaotic twists, Bayu learns to let go of high-society validation and embrace his own self-worth.",
     "industry": "world",
-    "popularity": 0.7306,
+    "popularity": 0.5606,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -63026,7 +63026,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -63050,7 +63050,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1729,
+    "popularity": 0.1811,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -63065,7 +63065,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -63085,7 +63085,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0679,
+    "popularity": 0.0414,
     "original_language": "fa",
     "origin_country": [
       "IR"
@@ -63100,7 +63100,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -63120,7 +63120,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1008,
+    "popularity": 0.1641,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -63135,7 +63135,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -63149,13 +63149,13 @@ window.FA_PUBLISHED = {
     "id": 1818253,
     "type": "movie",
     "title": "V+M",
-    "poster_path": "/fg3Zd5hGsbBvDXP0VOgf69PJQ1H.jpg",
+    "poster_path": "/1C36K8uYfvF7mfuyepqQScfljes.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0816,
+    "popularity": 0.0261,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -63170,7 +63170,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -63190,7 +63190,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On a southern Chinese island, YAN searches for her missing daughter, only to encounter another young real estate agent, XIAOSONG. Together, they embark on a house-hunting journey, seeking a space where their shared loss can dwell.",
     "industry": "world",
-    "popularity": 0.3272,
+    "popularity": 0.0733,
     "original_language": "zh",
     "origin_country": [
       "CN",
@@ -63208,7 +63208,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Two strangers, haunted by the same absence.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CN",
       "US"
@@ -63233,7 +63233,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Daniel and Mauricio are trying to find the mystery of what Daniel did to upset his girlfriend.",
     "industry": "world",
-    "popularity": 0.0245,
+    "popularity": 0.0456,
     "original_language": "es",
     "origin_country": [
       "VE"
@@ -63251,7 +63251,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Typing...",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "VE"
     ],
@@ -63273,7 +63273,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "What happend? Inside an isolated hotel, a fatal plunge sets off a web of shifting alibis, blackmail or suicide, and deadpan confessions among the survivors. you to decide who is actually responsible.",
     "industry": "world",
-    "popularity": 0.0521,
+    "popularity": 0.085,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -63291,13 +63291,13 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "A tragedy, handled with absolute indifference.",
-    "status": "Post Production",
+    "status": "In Production",
     "production_countries": [
       "ID"
     ],
     "spoken_languages": [],
     "certification": "",
-    "release_date": "2026-12-01",
+    "release_date": "2026-12-09",
     "date_kind": "release",
     "runtime": 20,
     "providers": [],
@@ -63306,14 +63306,14 @@ window.FA_PUBLISHED = {
   "1800682": {
     "id": 1800682,
     "type": "movie",
-    "title": "Captain West-Flanders",
+    "title": "Kapitein West-Vlaanderen",
     "poster_path": "/8MtidhTPtPGsAoC6NyqTyRL14oT.jpg",
     "backdrop_path": "/nteo12t4yq9Dj15O53cUPuUuNzV.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "What is going on with the potatoes in West Flanders? When not only Joshua’s best friend, but the rest of the population as well, turns into a potato-zombie, it’s time to spring into action.  In this documentary, we follow Joshua on his quest for answers. It doesn’t take long for him to realize that something much bigger is afoot. He never imagined he would end up caught in such a massive conspiracy in 2026.  Captain West Flanders: The Movie - a low-budget passion project by Jietse Pauwaert - is a must-see, and a beautiful love letter to West Flanders.",
     "industry": "world",
-    "popularity": 0.2213,
+    "popularity": 0.0537,
     "original_language": "nl",
     "origin_country": [
       "BE"
@@ -63330,7 +63330,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "nl"
@@ -63352,7 +63352,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A contract killer known as Mr. Joyful is recruited to join a crew planning to rob a violent cult known as The Apostles. The heist, led by the son of a crime kingpin, quickly spirals into bloodshed and Mr. Joyful must navigate a lethal web of double-crosses that will send him on a rogue path with no way back.",
     "industry": "world",
-    "popularity": 0.06,
+    "popularity": 0.0455,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -63369,7 +63369,7 @@ window.FA_PUBLISHED = {
       "Action"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -63391,7 +63391,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An unusual girl arrives in a city where people have almost stopped noticing the light in their lives. She carries a suitcase in which she collects “pieces of sunlight.” Staying with a family torn apart by arguments and resentment, she begins creating happy memories with the help of her fragments. She transforms not only the home but the entire city, helping people remember that the light had been within them all along.",
     "industry": "world",
-    "popularity": 0.1023,
+    "popularity": 0.0462,
     "original_language": "ru",
     "origin_country": [
       "RU"
@@ -63410,7 +63410,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "ru"
@@ -63662,7 +63662,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When a mysterious digital signal reawakens humanity's forgotten memories, a cyber-psychologist races to uncover its origin-only to discover that the network isn't invading the world, it's trying to remember what it means to be human.",
     "industry": "world",
-    "popularity": 0.1067,
+    "popularity": 0.0592,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -63677,7 +63677,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "MA 15+",
@@ -63822,7 +63822,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The Price of Staying explores the broad societal costs of adapting to climate change from the perspective of Noordereiland, a waterfront neighborhood in Rotterdam. As climate risks increase, questions about how we protect the places where people live become harder to answer. Who is responsible, what risks are we willing to accept, and who ultimately bears the costs?  In the film, we follow researcher Zac Taylor (TU Delft & Resilient Delta initiative) as he explores these questions on Noordereiland and beyond. Zac speaks with residents and experts working on flood protection, urban planning, insurance and finance, each looking at the future of the delta from a different perspective.  Bringing those different worlds together is at the heart of Zac’s work as a scientist. With The Price of Staying, he takes that work beyond the university campus and into the places where the consequences of climate change are already being felt.",
     "industry": "world",
-    "popularity": 0.1354,
+    "popularity": 0.1333,
     "original_language": "en",
     "origin_country": [
       "NL"
@@ -63839,7 +63839,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en",
@@ -63949,7 +63949,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Being late for their party, two teenage girls must take a hike through the city to reach their destination.",
     "industry": "world",
-    "popularity": 0.039,
+    "popularity": 0.0668,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -63967,7 +63967,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -64034,7 +64034,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two witless fish delivery guys are forced to dispose of a body by local gangsters, but soon discover the old lady in the bodybag is very much alive.",
     "industry": "world",
-    "popularity": 0.2144,
+    "popularity": 0.3769,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -64052,7 +64052,7 @@ window.FA_PUBLISHED = {
       "Crime"
     ],
     "tagline": "A bro is a bro, no matter the cargo.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -64123,7 +64123,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2142,
+    "popularity": 0.3692,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -64140,7 +64140,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -64214,7 +64214,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1178,
+    "popularity": 0.1168,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -64231,7 +64231,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "12",
@@ -74251,5 +74251,780 @@ window.FA_PUBLISHED = {
         "kind": "flatrate"
       }
     ]
+  },
+  "1855376": {
+    "id": 1855376,
+    "type": "movie",
+    "title": "Eight Ball",
+    "poster_path": "/xXjk3sO7GhrKyZE13twraDHLh6o.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A cocky young pool player risks his father's approval, forcing him to choose between his father or the game he was born to play.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 850,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1854439": {
+    "id": 1854439,
+    "type": "movie",
+    "title": "Les archives de l'ombre : Les dossiers secrets d'Hitler",
+    "poster_path": "/u4QRMoiKrzPAZbQyRUKnuVszx0c.jpg",
+    "backdrop_path": "/vKC1y3qJ6upXlTZ6m3ZDnmLTMpY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2135,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "History",
+      "War"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1854167": {
+    "id": 1854167,
+    "type": "movie",
+    "title": "In Sheep's Clothing",
+    "poster_path": "/aGxQRhcwV9XPYPRdICyqRIM3LUV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After Ryann leaves religion, she must go back to what ended it all and save the Young Shepherds’ youth group leader, Lila, from herself.",
+    "industry": "world",
+    "popularity": 0.1164,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 3,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Welcome to the Good Shepards.",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 8,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1851966": {
+    "id": 1851966,
+    "type": "movie",
+    "title": "Klink",
+    "poster_path": "/rTsNTGZmeQsD6bKDNQfyygPrk07.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young boy who’s a few coins short of buying some candy starts chasing a girl who’s out collecting lost coins.",
+    "industry": "world",
+    "popularity": 0.1616,
+    "original_language": "en",
+    "origin_country": [
+      "IS"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 80,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IS"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1848098": {
+    "id": 1848098,
+    "type": "movie",
+    "title": "Chinamperos",
+    "poster_path": "/oVFUoA9ayn3395TGu9kvltLAt9v.jpg",
+    "backdrop_path": "/g35vJ9tv05ufv5TnM90S2APdDiU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1009,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841570": {
+    "id": 1841570,
+    "type": "movie",
+    "title": "Belong:  A Poem About Running Away (Formerly Known as The Diary of Ivory Mollusk)",
+    "poster_path": "/nt3lGeOCiEnBxkV9mBCJ9lScTxE.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through fragmented journal entries, we get a glimpse into the mind of Ivory Mollusk leading up to the day they decide to run away.",
+    "industry": "world",
+    "popularity": 0.1116,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 2000,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 8,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1839909": {
+    "id": 1839909,
+    "type": "movie",
+    "title": "Rat in the Trap",
+    "poster_path": "/8YcPbGqLbx4BjmxDRhOELXijvZr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1436,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "15",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 88,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1839802": {
+    "id": 1839802,
+    "type": "movie",
+    "title": "Wickham",
+    "poster_path": "/iL51kTeNQJ17xsyPZWmHkGmpUsI.jpg",
+    "backdrop_path": "/2rKowNvKTusHhCC0GxkX3iuIwjP.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On an isolated family farm, sixteen-year-old Liam is forced to  confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test  of obedience, masculinity and the future of the Wickham name.",
+    "industry": "world",
+    "popularity": 0.2771,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 7,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1831522": {
+    "id": 1831522,
+    "type": "movie",
+    "title": "Subway City",
+    "poster_path": "/A01dMMgXmNeXeBojH1DfutVgzW2.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "3.5 million travelers use the New York subway system every day. Briefcase wielding city workers share their morning rides with peddlers, street musicians, the down and out, pickpockets, and drug addicts. This film explores the underground world in all its diversity, from the frenetic rush hour traffic to the eerie solitude of early morning runs. Besides those who merely use the subway as transportation, there are those who work there, those who live there, and those who commit crimes there.",
+    "industry": "world",
+    "popularity": 0.1727,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 50,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1828761": {
+    "id": 1828761,
+    "type": "movie",
+    "title": "Cuckoo's Nest",
+    "poster_path": "/8uqomPEZQiWsvXpqfw5BipBDx7M.jpg",
+    "backdrop_path": "/fDBQt6asUV67EBp9S5oK6CfSBEC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "72 hours after her mother disappears, a young girl watches her father descend into madness after he comes across a strange egg in their chicken coop.",
+    "industry": "world",
+    "popularity": 0.0876,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827061": {
+    "id": 1827061,
+    "type": "movie",
+    "title": "Tranny Jackass",
+    "poster_path": "/91ceyAzWS8ghFRuDagVkNEHr3q0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An all-trans group of friends engaging in some of the signature Jackass antics, putting their bodies through a series of physical stunts, gags and pranks.",
+    "industry": "world",
+    "popularity": 0.1652,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "It Looks Just As Stupid When You Do It.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827053": {
+    "id": 1827053,
+    "type": "movie",
+    "title": "Finding the Beat",
+    "poster_path": "/2Vm4zsC3hHVOUDkwQrZXDVnwytl.jpg",
+    "backdrop_path": "/5O2jsQfxEapZWycTeripulmyniS.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ella, a deaf culinary student, desires to be a drummer.",
+    "industry": "world",
+    "popularity": 0.1087,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827051": {
+    "id": 1827051,
+    "type": "movie",
+    "title": "E-Revolution",
+    "poster_path": "/z9NRXZG7SBHHFtJjjYYwX23flAF.jpg",
+    "backdrop_path": "/s3IyhEsh5siLKTK85iNr4c7MA9P.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "All across Australia, a silent revolution is speeding through bike lanes and sidewalks. E-bikes and e-scooters promise freedom and a greener future, but as their numbers surge, so do the risks. Through the eyes of riders, both enthusiasts and people who have had a crash bad enough to quit riding for good.",
+    "industry": "world",
+    "popularity": 0.3197,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 6,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827032": {
+    "id": 1827032,
+    "type": "movie",
+    "title": "Dare To Be",
+    "poster_path": "/2eHpmqoXpFH48x7HjvoO1qfWceM.jpg",
+    "backdrop_path": "/aNeVXg5bmxyXDhvcIR8YYr0juLQ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A boys trip gets out of hand when Gus finds himself questioning how far he’ll go to belong.",
+    "industry": "world",
+    "popularity": 0.1184,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "Go On, Man Up",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 12,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824559": {
+    "id": 1824559,
+    "type": "movie",
+    "title": "Ride or Rise",
+    "poster_path": "/yPd5gsJGwUUgMkSuXMMlCjU7vqn.jpg",
+    "backdrop_path": "/b2M3YoWYDyb3fWzT0hoiz26zvRN.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hanif, an ordinary motorcycle taxi driver who does not use technology like mobile apps, is also a second-year university student struggling to cover his tuition fees. How can he get by in life without technology?",
+    "industry": "world",
+    "popularity": 0.0493,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 33,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1822409": {
+    "id": 1822409,
+    "type": "movie",
+    "title": "Rewind",
+    "poster_path": "/xAoxNPfvSvcb2OcPYLJKRzUNuaJ.jpg",
+    "backdrop_path": "/wR9N0myQxwCsbFLBm2nY0LXHNps.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "River struggles to navigate his friendships due to his special ability.",
+    "industry": "world",
+    "popularity": 0.1124,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "With great power comes a great pain in the ass",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 4,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1822398": {
+    "id": 1822398,
+    "type": "movie",
+    "title": "Don't Forget the Grand",
+    "poster_path": "/nJYj0ilDsMPhJ9eLpB2AzHHPr4k.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Bucke realises he’s $100 short, he frantically searches for a way to make the money back.",
+    "industry": "world",
+    "popularity": 0.3001,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1810582": {
+    "id": 1810582,
+    "type": "movie",
+    "title": "Sock It to Me: The Legend of George Schlatter",
+    "poster_path": "/2E8MAcwjM9rRdIYyu0obupGnahV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Recalling a seven-decade career as a prolific TV producer and director, George Schlatter created Rowan & Martin’s Laugh-In, the groundbreaking comedy variety hour that launched on NBC in 1968.",
+    "industry": "world",
+    "popularity": 1.3013,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "YMQ36hpZ42A",
+      "name": "Sock It To Me: The Legend of George Schlatter | Official Trailer (2026) —  DECEMBER 8",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1804012": {
+    "id": 1804012,
+    "type": "movie",
+    "title": "So... Dream!",
+    "poster_path": "/3FsVEOaUkpLyQ7PhbT5M8lKaoER.jpg",
+    "backdrop_path": "/6XfGcn6wCRgrRCc4MA2sSIwmNBR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A struggling artist stuck in stagnation is a dreamer, however their dreams are always clouded. If they wish to clear the sky, an unforgettable dream may be the first step in overcoming their clouded mind, for every cloud has it’s Silver Lining.",
+    "industry": "world",
+    "popularity": 0.0388,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "Remember me, won’t you?",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1803548": {
+    "id": 1803548,
+    "type": "movie",
+    "title": "Jack in the Box",
+    "poster_path": "/mpLK6grXGWhVEcmk3AGUq7DeBbX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An intern accidentally kills his boss' child while babysitting. During his quest to hide the body, he discovers a dark secret about the child's origin.",
+    "industry": "world",
+    "popularity": 0.2584,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 2600,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };
