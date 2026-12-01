@@ -344,7 +344,7 @@
    ],
    "interval_hours": 1,
    "last_success": "2026-12-01T04:03:07Z",
-   "last_attempt": "2026-12-01T06:23:30Z",
+   "last_attempt": "2026-12-01T08:23:22Z",
    "status": "failure"
   },
   "home_boxoffice_worldwide": {
@@ -370,7 +370,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-27T06:53:58Z",
-   "last_attempt": "2026-12-01T06:23:30Z",
+   "last_attempt": "2026-12-01T08:23:22Z",
    "status": "failure"
   },
   "gemini_reviews": {
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-01T06:23:20Z",
-   "last_attempt": "2026-12-01T06:23:20Z",
+   "last_success": "2026-12-01T08:23:08Z",
+   "last_attempt": "2026-12-01T08:23:08Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-01T06:23:30Z",
-   "last_attempt": "2026-12-01T06:23:30Z",
+   "last_success": "2026-12-01T08:23:22Z",
+   "last_attempt": "2026-12-01T08:23:22Z",
    "status": "success"
   },
   "advance_booking": {

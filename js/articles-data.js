@@ -301125,5 +301125,394 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 05:20:21 +0000"
+  },
+  "1xcznd8": {
+    "id": "1xcznd8",
+    "type": "news",
+    "headline": "The Curious Case of Mammootty and His Elusive Rs 100-Crore Solo Milestone",
+    "dek": "Despite a legendary five-decade career filled with critical acclaim and creative resurgence, Malayalam superstar Mammootty has famously lacked a solo Rs 100-crore blockbuster as a leading man, a curious box-office gap that recently saw a technical change with O.M: Operation Mole.",
+    "body": [
+      {
+        "h": "An Iconic Career Without a Solo Century",
+        "p": [
+          "Mammootty stands as one of the most respected and enduring figures in Indian cinema. Spanning over five decades, his career features four National Film Awards for Best Actor and an exceptional range of performances that leave little doubt about his acting prowess. Yet, despite his monumental stature, a Rs 100-crore film where he serves as the primary solo leading actor has remained surprisingly out of reach for most of his journey.",
+          "That technical milestone was finally crossed with O.M: Operation Mole, though the achievement comes with a distinct caveat. The film entered the global Rs 100-crore club on its fifth day of theatrical release on November 25, ultimately grossing Rs 125 crore worldwide according to Sacnilk. However, Dhanush and Sai Pallavi lead the project as principal protagonists, meaning Mammootty shares the milestone rather than carrying it entirely on his own shoulders."
+        ]
+      },
+      {
+        "h": "A Creative Resurgence in the 2020s",
+        "p": [
+          "The absence of a solo Rs 100-crore blockbuster is not indicative of an actor struggling to find relevant scripts or connect with audiences. On the contrary, the 2020s have marked one of the most creatively vibrant phases of Mammootty's professional life. Entering his late 60s and early 70s, he has actively embraced unconventional roles, supported experimental filmmaking, and continually challenged viewer expectations.",
+          "His willingness to take risks has yielded remarkable artistic and commercial successes. Rather than playing safe to protect a conventional image, he has taken on morally complex characters, ordinary police officers, and terrifying supernatural figures, proving his enduring appetite for daring material."
+        ]
+      },
+      {
+        "h": "Strong Contenders That Came Close",
+        "p": [
+          "Mammootty has come remarkably close to the Rs 100-crore threshold on multiple occasions through strong regional and international performances. Bheeshma Parvam, directed by Amal Neerad, saw him return to a larger-than-life avatar as Michael Anjootti and grossed approximately Rs 88 crore worldwide to become his highest-grossing standalone film alongside O.M: Operation Mole. Other notable commercial successes include the crime thriller Kannur Squad and the thriller Kalamkaval, both of which crossed the Rs 82-crore mark globally.",
+          "International markets have played a vital role in fueling these box-office numbers, consistently accounting for roughly 35 to 50 per cent of his recent films' worldwide collections. His strong diaspora following, particularly in the Gulf countries, underscores the broad cross-border appeal he commands outside the domestic circuit."
+        ]
+      },
+      {
+        "h": "The Missed Opportunity of Patriot",
+        "p": [
+          "The most substantial opportunity for Mammootty to secure a solo Rs 100-crore hit arrived with the Mahesh Narayanan directorial Patriot. The project generated immense anticipation by pairing Mammootty and Mohanlal together in central roles for the first time in 17 years, supported by an expansive ensemble cast featuring Fahadh Faasil, Kunchacko Boban, Nayanthara, and Revathi.",
+          "Reportedly made on a budget of Rs 100 crore, the film opened strongly with Rs 11.60 crore in India on its first day. However, following unfavorable reviews, collections suffered a steep decline, concluding its theatrical run at an estimated Rs 80 crore worldwide and marking another missed milestone for the superstar."
+        ]
+      },
+      {
+        "h": "Contrasting Box-Office Trajectories with Mohanlal",
+        "p": [
+          "The conversation around Mammootty's box-office figures often brings up his contemporary and longtime friend, Mohanlal, who has enjoyed a remarkably different commercial run in recent years. While Mohanlal has spearheaded massive blockbusters like Pulimurugan, Lucifer, L2: Empuraan, and Drishyam 3—some crossing the Rs 200-crore and Rs 260-crore marks—his choices have leaned heavily into franchise value, family audiences, and grand theatrical scale.",
+          "In contrast, Mammootty has consistently prioritized unconventional subjects and distinctive storytelling voices. While this strategy has earned him immense critical acclaim and accolades such as the Padma Bhushan in 2026 and a National Film Award for Bramayugam, it has not always translated into the same scale of commercial numbers."
+        ]
+      },
+      {
+        "h": "Looking Ahead to Future Projects",
+        "p": [
+          "At 75 years old, Mammootty shows no signs of slowing down, with an exciting upcoming slate that suggests continued experimentation. Projects like Khalid Rahman's Mattancherry Mafia, a reunion with Adoor Gopalakrishnan for Padayaatra, and Nithish Sahadev's mass action entertainer Mela highlight his diverse future engagements.",
+          "Whether one of these upcoming ventures will finally give Mammootty the elusive solo Rs 100-crore blockbuster remains to be seen. Having already proven his immense star power and ability to captivate audiences across generations, the milestone remains a fascinating footnote in an otherwise legendary career."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mammootty has officially entered the Rs 100-crore club globally with O.M: Operation Mole, though the film is led by Dhanush and Sai Pallavi. Despite delivering major regional hits like Bheeshma Parvam and Kannur Squad, a solo Rs 100-crore blockbuster as a leading man continues to elude the veteran actor.",
+          "While contemporaries like Mohanlal achieve massive box-office figures through large-scale commercial franchises, Mammootty continues to prioritize critically acclaimed, unconventional roles as he prepares for his upcoming theatrical releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Mammootty entered the Rs 100-crore club globally with O.M: Operation Mole on November 25.",
+      "O.M: Operation Mole grossed Rs 125 crore worldwide.",
+      "Bheeshma Parvam grossed around Rs 88 crore worldwide.",
+      "Kannur Squad collected around Rs 82 crore worldwide.",
+      "Kalamkaval collected over Rs 82 crore worldwide.",
+      "Patriot collected Rs 11.60 crore in India on its opening day.",
+      "Patriot concluded its theatrical run with a worldwide gross of approximately Rs 80 crore.",
+      "Mammootty received the Padma Bhushan in 2026.",
+      "Mammootty is 75 years old."
+    ],
+    "entities": {
+      "people": [
+        "Mammootty",
+        "Dhanush",
+        "Sai Pallavi",
+        "Mohanlal",
+        "Amal Neerad",
+        "Roby Varghese Raj",
+        "Mahesh Narayanan",
+        "Fahadh Faasil",
+        "Kunchacko Boban",
+        "Nayanthara",
+        "Revathi",
+        "Prithviraj Sukumaran",
+        "Jeethu Joseph",
+        "Khalid Rahman",
+        "Adoor Gopalakrishnan",
+        "Nithish Sahadev",
+        "Anuraj OB"
+      ],
+      "titles": [
+        "O.M: Operation Mole",
+        "Bheeshma Parvam",
+        "Rorschach",
+        "Nanpakal Nerathu Mayakkam",
+        "Kaathal: The Core",
+        "Kannur Squad",
+        "Bramayugam",
+        "Turbo",
+        "Kalamkaval",
+        "Patriot",
+        "Twenty:20",
+        "Pulimurugan",
+        "Lucifer",
+        "L2: Empuraan",
+        "Thudarum",
+        "Drishyam 3",
+        "Mattancherry Mafia",
+        "Padayaatra",
+        "Mela",
+        "Falimy"
+      ]
+    },
+    "keywords": [
+      "Mammootty",
+      "Operation Mole",
+      "Patriot film",
+      "Bheeshma Parvam"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mammootty-100-cr-015215531-16x9_0.png?VersionId=2b8lLzVL6_nmvGOD8UMjxkP5WDOjA3RE",
+        "caption": "The Curious Case of Mammootty and His Elusive Rs 100-Crore Solo Milestone",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 12:22:58 +0530"
+  },
+  "14sdvm9": {
+    "id": "14sdvm9",
+    "type": "news",
+    "headline": "Paris Jackson Challenges Michael Jackson Estate Over Alleged Financial Mismanagement",
+    "dek": "Paris Jackson pushes forward in her ongoing legal scrutiny of her father's estate, targeting executor John Branca over claims of lavish personal spending.",
+    "body": [
+      {
+        "h": "The Latest Court Filings",
+        "p": [
+          "New legal documents submitted on behalf of Paris Jackson have brought fresh attention to her ongoing dispute with the executors of Michael Jackson’s estate. Filed in court on November 24, the latest papers center around accusations directed at estate executor John Branca.",
+          "According to the submission, Jackson alleges that Branca has attempted to obscure exorbitant expenditures by utilizing the high-profile estate's finances to support his personal lifestyle."
+        ]
+      },
+      {
+        "h": "Accusations of Misusing Estate Funds",
+        "p": [
+          "The legal friction escalated further when details from the filing highlighted claims regarding unauthorized spending. Paris Jackson contends that Branca used estate money for personal travel and private amenities rather than strictly adhering to professional estate management duties.",
+          "A statement within the documents argued that the executor has sought to seal references to personal costs that were improperly charged to the estate, prompting sharp pushback from Jackson's legal team."
+        ]
+      },
+      {
+        "h": "Dispute Over Sealing Court Records",
+        "p": [
+          "The current showdown directly addresses a previous legal maneuver where John Branca successfully obtained a court order to seal portions of Paris Jackson’s objections to the estate’s 2021 accounting records.",
+          "Paris and her representatives have challenged that decision, asserting that the sealed material is not genuinely confidential information, but rather details that are simply embarrassing to the executor."
+        ]
+      },
+      {
+        "h": "Allegations of Private Jet Usage",
+        "p": [
+          "Specific figures highlighted in the dispute point to roughly USD 1 million spent on 22 private flights utilized by Branca, along with his family and friends, for destinations such as New York, Boston, Sarasota, and Las Vegas.",
+          "While initial assurances suggested the funds would be returned, Jackson's side claims the money was never reimbursed and that the trips bore no relation to valid estate operations."
+        ]
+      },
+      {
+        "h": "Estate Defense and Industry Standard",
+        "p": [
+          "Representatives for Michael Jackson’s estate have firmly defended their position, issuing a statement that characterizes the sealing requests as standard business practice designed to protect sensitive commercial information and third-party agreements.",
+          "The estate dismissed the objections as disingenuous, emphasizing that the opposing counsel is fully aware of the restricted and narrow scope of the materials being kept private."
+        ]
+      },
+      {
+        "h": "Fiduciary Duty and Public Image",
+        "p": [
+          "Paris Jackson's spokesperson heavily criticized the executor's actions, stating that deploying estate resources to manage public perception or fund private travel represents a clear breach of fiduciary duty to the beneficiaries.",
+          "The statement stressed that such financial practices have persisted unchecked for an extended period, creating an urgent need for greater transparency and accountability."
+        ]
+      },
+      {
+        "h": "Legal Status and Ongoing Proceedings",
+        "p": [
+          "As the legal battle continues to unfold, observations from legal commentators note that the claims presented represent allegations from the involved parties rather than established verdicts.",
+          "With no final ruling yet delivered by the court, the ongoing inquiry leaves the ultimate resolution of the accounting dispute open-ended."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paris Jackson has intensified her legal challenge against Michael Jackson's estate, accusing executor John Branca of mismanaging funds for personal travel and luxury expenses. While the estate maintains that its confidentiality requests follow standard industry practices, Jackson continues to press for transparency regarding the 2021 financial records."
+        ]
+      }
+    ],
+    "facts": [
+      "New documents were filed by Paris Jackson's legal representative in court on November 24, 2026.",
+      "The ongoing case involves Michael Jackson's estate and its executor, John Branca.",
+      "Paris Jackson alleges that around USD 1 million was spent on 22 private flights for Branca and his associates.",
+      "The contested financial records are related to the estate's 2021 accounting."
+    ],
+    "entities": {
+      "people": [
+        "Paris Jackson",
+        "Michael Jackson",
+        "John Branca"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Paris Jackson Michael Jackson estate",
+      "John Branca estate executor",
+      "Paris Jackson court documents November",
+      "Michael Jackson estate financial dispute"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136316567,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Paris Jackson Challenges Michael Jackson Estate Over Alleged Financial Mismanagement",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T11:59:04+05:30"
+  },
+  "1771biy": {
+    "id": "1771biy",
+    "type": "news",
+    "headline": "Netflix crime drama Bloodhounds leaves viewers entirely hooked across multiple seasons",
+    "dek": "Fans and critics alike are praising the gripping action series Bloodhounds for its intense fight choreography, compelling storyline, and stellar performances on Netflix.",
+    "body": [
+      {
+        "h": "The Allure of the Binge-Worthy Crime Series",
+        "p": [
+          "Viewers looking for an adrenaline-fueled viewing experience have turned their attention toward a gritty crime drama currently streaming on Netflix. Known for its expertly choreographed martial arts combat and relentless pacing, the show has successfully captured the imagination of global audiences.",
+          "With multiple seasons available for streaming, followers of the programme report staying up through the night to finish episodes, describing themselves as completely captivated by the high-stakes narrative and intense emotional arcs."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics in the Underworld",
+        "p": [
+          "The story centres on rookie boxing champion Kim Gun-woo, portrayed by Woo Do-hwan, and his former rival turned close friend Hong Woo-jin, played by Lee Sang-yi. Set against the unusual backdrop of Seoul during the Covid pandemic, the plot kicks off when the pair attempt to settle financial debts tied to Gun-woo's mother.",
+          "As their journey deepens, they are recruited as bodyguards by Choi Tae-ho, played by Huh Joon-ho. Tae-ho is a retired, wheelchair-bound moneylender who has reformed his ways to offer interest-free loans to those in need, forming an unlikely alliance with the young fighters."
+        ]
+      },
+      {
+        "h": "Taking Down the Smile Capital Operation",
+        "p": [
+          "United by a shared sense of justice, the trio embarks on a dangerous street campaign to dismantle Smile Capital, a ruthless organisation specialising in predatory loan-sharking and blackmail.",
+          "The narrative shifts across its run, with a later installment jumping forward in time to depict Gun-woo achieving professional boxing success while Woo-jin transitions into the role of his trusted coach."
+        ]
+      },
+      {
+        "h": "Webtoon Origins and Expansion",
+        "p": [
+          "The television adaptation draws its foundation from a widely popular South Korean webtoon of the same name, authored by Jeong Chan. While the first batch of episodes faithfully adapted the source material, subsequent chapters expanded the universe with an entirely fresh storyline.",
+          "The complete television experience spans 15 episodes across its run, featuring an eight-episode opening season followed by a seven-episode continuation."
+        ]
+      },
+      {
+        "h": "Critical Reception and Press Praise",
+        "p": [
+          "Reviewers have been quick to heap praise on the production values and fight choreography. Major publications like the South China Morning Post highlighted the programme's ability to generate intense suspense, likening the viewing experience to sitting ringside at a major prize fight.",
+          "Critics have specifically commended the realistic martial arts sequences, noting that the gritty action is elevated by underlying themes of discipline, loyalty, and mutual respect."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Comparisons",
+        "p": [
+          "Audience response on review aggregation platforms has been overwhelmingly positive, with many viewers drawing favorable comparisons to classic boxing cinema and martial arts franchises.",
+          "Fans have lauded the project as one of the finest action dramas available on streaming today, praising the top-notch performances of the cast and the gritty, uncompromising tone of the storytelling."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The hit action drama series Bloodhounds has captured widespread attention from viewers and critics on Netflix with its intense fight sequences and compelling underworld plot. Spanning 15 episodes across multiple seasons, the show adapts a popular webtoon while delivering high-stakes entertainment that keeps fans completely hooked."
+        ]
+      }
+    ],
+    "facts": [
+      "Bloodhounds is streaming on Netflix",
+      "The series spans 15 episodes in total",
+      "The first season has eight episodes and was released in 2023",
+      "The second season has seven episodes and was released in 2026",
+      "Woo Do-hwan plays Kim Gun-woo",
+      "Lee Sang-yi plays Hong Woo-jin",
+      "Huh Joon-ho plays Choi Tae-ho",
+      "Jeong Chan authored the original webtoon"
+    ],
+    "entities": {
+      "people": [
+        "Woo Do-hwan",
+        "Lee Sang-yi",
+        "Huh Joon-ho",
+        "Jeong Chan"
+      ],
+      "titles": [
+        "Bloodhounds"
+      ]
+    },
+    "keywords": [
+      "Bloodhounds Netflix series",
+      "Woo Do-hwan Bloodhounds",
+      "Bloodhounds season 2",
+      "Bloodhounds cast"
+    ],
+    "images": [],
+    "published": "Tue, 1 Dec 2026 07:00:00 +0000"
+  },
+  "l2xw9t": {
+    "id": "l2xw9t",
+    "type": "news",
+    "headline": "2026 Tencent Video Starlight Awards Announces First Wave Lineup",
+    "dek": "Tencent Video has revealed the initial artist lineup for the upcoming Starlight Awards, featuring over 140 stars and a brand-new All Star Week format.",
+    "body": [
+      {
+        "h": "Initial Lineup Announcement",
+        "p": [
+          "The first official lineup for the 2026 Tencent Video Starlight Awards has been formally revealed, confirming over 140 artists for the upcoming ceremony. Major media outlets, including the Xinhua News Agency, have shared the complete roster.",
+          "This initial wave brings together talent from multiple entertainment sectors, spanning acting, singing, comedy, and popular variety programs."
+        ]
+      },
+      {
+        "h": "Record-Breaking First Wave",
+        "p": [
+          "Organizers note that this is the largest first-wave artist announcement released for the event to date. The current roster remains subject to ongoing updates as the ceremony approaches.",
+          "Public discussion and official announcements have heavily highlighted several prominent names featured in this initial reveal."
+        ]
+      },
+      {
+        "h": "Key Star Attachments",
+        "p": [
+          "Prominent figures drawing substantial online attention include Ju Jing Yi, Liu Shi Shi, Zhang Ruo Yun, Tian Xi Wei, Chen Du Ling, and Meng Zi Yi.",
+          "Among these heavily discussed names, Liu Shi Shi's participation marks her very first appearance at the Starlight Awards, serving as a major highlight for fans."
+        ]
+      },
+      {
+        "h": "Rollout Schedule and Promotion",
+        "p": [
+          "Tencent Video distributed the initial batch of names in text format across its official platform accounts on December 1. This launch kicks off a nearly three-week promotional runway leading up to the main event.",
+          "Individual promotional posters and materials are slated for release in alphabetical order by artist name from December 2 through December 4."
+        ]
+      },
+      {
+        "h": "Event Expansion and All Star Week",
+        "p": [
+          "The 2026 proceedings introduce an expanded format, evolving into an All Star Week for the first time. This multi-city event runs from December 5 to December 20.",
+          "The celebratory activities take place across Hangzhou, Beijing, and Haikou, incorporating diverse programming such as an AIGC hackathon, creator talks, and the presentation of the Golden Goose Honors."
+        ]
+      },
+      {
+        "h": "Venue and Official Confirmation",
+        "p": [
+          "The primary main ceremony is scheduled to take place on December 20 in Haikou, China.",
+          "Viewers and attendees are advised to consult the official final rosters provided by the event organizers, as various lists circulating online remain unverified."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2026 Tencent Video Starlight Awards has announced its first lineup featuring over 140 artists for the December 20 ceremony in Haikou. The event has expanded into an All Star Week running across multiple cities from December 5 to December 20."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2026 Tencent Video Starlight Awards main ceremony will be held on December 20, 2026, in Haikou, China.",
+      "The first official lineup includes more than 140 artists.",
+      "The All Star Week runs from December 5 to December 20 across Hangzhou, Beijing, and Haikou.",
+      "The first batch of lineup names was released on December 1 at 12:20 p.m."
+    ],
+    "entities": {
+      "people": [
+        "Tian Xi Wei",
+        "Ju Jing Yi",
+        "Liu Shi Shi",
+        "Zhang Ruo Yun",
+        "Chen Du Ling",
+        "Meng Zi Yi",
+        "Lily Alice"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "2026 Tencent Video Starlight Awards",
+      "Liu Shi Shi Starlight Awards",
+      "Tian Xi Wei Ju Jing Yi",
+      "Tencent Video All Star Week"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/zvvqOO_2d.jpg",
+        "caption": "2026 Tencent Video Starlight Awards Announces First Wave Lineup",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 06:46:23 +0000"
   }
 };

@@ -146,8 +146,10 @@
     {
       "date": "2026-10-23",
       "day": 1,
-      "overseas_inr_cr": 1.5,
-      "source": "overseas-ai"
+      "overseas_inr_cr": 1.25,
+      "shows": 6265,
+      "source": "overseas-ai",
+      "tickets": 188000
     },
     {
       "date": "2026-10-24",
@@ -178,6 +180,12 @@
       "day": 6,
       "occupancy_pct": 12.0,
       "shows": 5781,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-29",
+      "day": 7,
+      "overseas_inr_cr": 0.5,
       "source": "overseas-ai"
     },
     {
@@ -283,6 +291,58 @@
       "source": "overseas-ai"
     }
   ],
+  "1475799": [
+    {
+      "date": "2026-09-12",
+      "day": 2,
+      "overseas_inr_cr": 1.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-09-13",
+      "day": 3,
+      "overseas_inr_cr": 0.75,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-09-14",
+      "day": 4,
+      "overseas_inr_cr": 0.25,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-09-15",
+      "day": 5,
+      "overseas_inr_cr": 0.15,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-09-17",
+      "day": 7,
+      "overseas_inr_cr": 0.1,
+      "source": "overseas-ai"
+    }
+  ],
+  "1510775": [
+    {
+      "date": "2026-11-27",
+      "day": 1,
+      "overseas_inr_cr": 0.3,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-28",
+      "day": 2,
+      "overseas_inr_cr": 0.5,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-29",
+      "day": 3,
+      "overseas_inr_cr": 0.25,
+      "source": "overseas-ai"
+    }
+  ],
   "1606527": [
     {
       "date": "2026-10-24",
@@ -311,6 +371,12 @@
       "date": "2026-10-17",
       "day": 2,
       "overseas_inr_cr": 0.75,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-20",
+      "day": 5,
+      "overseas_inr_cr": 0.25,
       "source": "overseas-ai"
     },
     {
@@ -397,6 +463,14 @@
       "date": "2026-10-30",
       "day": 1,
       "overseas_inr_cr": 12.54,
+      "source": "overseas-ai"
+    }
+  ],
+  "847742": [
+    {
+      "date": "2026-10-02",
+      "day": 1,
+      "overseas_inr_cr": 24.0,
       "source": "overseas-ai"
     }
   ],
