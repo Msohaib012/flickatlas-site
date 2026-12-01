@@ -301894,5 +301894,369 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-01T12:02:07+05:30"
+  },
+  "nyticm": {
+    "id": "nyticm",
+    "type": "news",
+    "headline": "Anticipated Comedy Sequel Prepares For Grand December Showcase",
+    "dek": "The creators of the upcoming comedy film are reportedly planning an extensive promotional launch ahead of its early theatrical arrival.",
+    "body": [
+      {
+        "h": "The Grand Promotional Plans",
+        "p": [
+          "Industry chatter suggests that the creative team behind the fifth chapter of a beloved comedy franchise is gearing up for a major promotional milestone. Reports indicate that a special event scheduled for December 18 in Mumbai will serve as the platform for unveiling the much-awaited preview of the upcoming feature.",
+          "Organizers are putting together a high-profile gathering where the principal actors and filmmakers are expected to make appearances. This gathering aims to give eager fans their very first comprehensive look at the upcoming cinematic venture."
+        ]
+      },
+      {
+        "h": "Release Timeline and Schedules",
+        "p": [
+          "The theatrical calendar is filling up quickly, and this particular comedy is positioned as a major release for the early part of 2027. Present plans place its official arrival in cinemas on January 8.",
+          "Because the release date falls early in the year, rolling out the promotional preview in December forms a crucial strategy for building momentum. Although industry insiders have shared details of the planned event, the studio has yet to release formal confirmation regarding the schedule."
+        ]
+      },
+      {
+        "h": "Welcoming Back Familiar Faces",
+        "p": [
+          "Audiences can expect a strong sense of nostalgia as several veteran performers reprise their much-loved roles from earlier chapters. The returning lineup features recognizable names like Arshad Warsi, Tusshar Kapoor, Kunal Kemmu, and Shreyas Talpade.",
+          "Their continued involvement preserves the distinct comedic chemistry that helped turn the previous chapters into fan favorites over the years."
+        ]
+      },
+      {
+        "h": "A Notable Two-Decade Return",
+        "p": [
+          "One of the most talked-about casting developments involves the comeback of Sharman Joshi to the series. His return happens nearly twenty years after his appearance in the original 2006 film.",
+          "Having missed all the intervening chapters, his reunion with the original ensemble brings a nostalgic touch that longtime followers of the franchise have eagerly anticipated."
+        ]
+      },
+      {
+        "h": "Fresh Additions to the Ensemble",
+        "p": [
+          "While maintaining its core roots, the production also introduces exciting new talent to shake up the established dynamic. Leading the new additions is Akshay Kumar, who is reportedly stepping into a unique negative comic role.",
+          "His inclusion alongside powerhouse lead Ajay Devgn introduces a brand-new flavor to the multi-starrer comedy format."
+        ]
+      },
+      {
+        "h": "A Packed Supporting Cast",
+        "p": [
+          "Beyond the primary leads, the movie boasts a robust lineup of reliable supporting actors who have contributed to the series' enduring charm. Performers such as Johny Lever, Sanjay Mishra, Mukesh Tiwari, Ashwini Kalsekar, and Priyamani are all part of the project.",
+          "This extensive roster ensures that the upcoming chapter will maintain its trademark chaotic humor and ensemble-driven storytelling style."
+        ]
+      },
+      {
+        "h": "Production Journey and Direction",
+        "p": [
+          "Behind the camera, filmmaker Rohit Shetty is steering the project, bringing back his signature directorial style to the franchise. Principal photography kicked off in March 2026, with the crew traveling to picturesque spots like Ooty to film key sequences.",
+          "Occasional behind-the-scenes snapshots and glimpses of the cast members reuniting on set have steadily fed the public excitement surrounding the movie's development."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that the upcoming comedy project starring Ajay Devgn and Akshay Kumar is preparing a grand preview event for December 18 in Mumbai ahead of its January 8, 2027 release. Directed by Rohit Shetty, the film reunites several original cast members alongside returning actor Sharman Joshi and a host of supporting stars."
+        ]
+      }
+    ],
+    "facts": [
+      "Golmaal 5 trailer reportedly launching on December 18",
+      "Launch event planned in Mumbai",
+      "Film scheduled to release in cinemas on January 8, 2027",
+      "Starring Ajay Devgn and Akshay Kumar",
+      "Returning cast includes Arshad Warsi, Tusshar Kapoor, Kunal Kemmu, and Shreyas Talpade",
+      "Sharman Joshi returns to the series nearly two decades after Golmaal: Fun Unlimited (2006)",
+      "Supporting cast features Johny Lever, Sanjay Mishra, Mukesh Tiwari, Ashwini Kalsekar, and Priyamani",
+      "Production began in March 2026 with shooting in locations including Ooty",
+      "Directed by Rohit Shetty",
+      "PVR INOX Pictures won the all-India distribution deal"
+    ],
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Arshad Warsi",
+        "Tusshar Kapoor",
+        "Kunal Kemmu",
+        "Shreyas Talpade",
+        "Sharman Joshi",
+        "Johny Lever",
+        "Sanjay Mishra",
+        "Mukesh Tiwari",
+        "Ashwini Kalsekar",
+        "Priyamani",
+        "Rohit Shetty"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal: Fun Unlimited"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 trailer",
+      "Ajay Devgn Akshay Kumar",
+      "Rohit Shetty film",
+      "Sharman Joshi Golmaal 5"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Golmaal-5-trailer.jpeg",
+        "caption": "Anticipated Comedy Sequel Prepares For Grand December Showcase",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 14:20:12 +0200"
+  },
+  "ecg4pa": {
+    "id": "ecg4pa",
+    "type": "news",
+    "headline": "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
+    "dek": "Streaming giant Netflix and production partners face a substantial financial penalty from Italy's Ministry of Culture following a controversial anatomical joke in the 2019 action film 6 Underground.",
+    "body": [
+      {
+        "h": "The Controversy in Italy",
+        "p": [
+          "An action movie released in 2019 has sparked significant legal and cultural fallout in Italy, culminating in a heavy fine for the streaming service involved. Netflix Italy has been ordered to pay a penalty amounting to €420,000, which is roughly $458,300, due to specific comedic lines directed at a world-famous piece of cultural heritage.",
+          "The penalty was issued by the country's ministry of culture after a long-standing dispute over how the historic sculpture was portrayed. Alongside Netflix, production entities Panorama Films and Eagle Pictures were also included in the judgment, though the original financial demand from authorities was initially set even higher at €1,000,000."
+        ]
+      },
+      {
+        "h": "The Scene in Question",
+        "p": [
+          "The focal point of the legal action is a high-octane, digitized car chase sequence set in the center of Florence. During this sequence, the characters speed directly through the Galleria d’Accademia and make a brief stop in front of Michelangelo's renowned statue of David.",
+          "While paused in front of the 16th-century masterpiece, the characters engage in a brief dialogue cracking jokes about the anatomy of the sculpture. The visual framing of the scene deliberately lingers on the historic artwork's physical features to emphasize the comedic exchange."
+        ]
+      },
+      {
+        "h": "Background and Production Details",
+        "p": [
+          "The film at the center of the dispute is 6 Underground, directed by filmmaker Michael Bay and starring actor Ryan Reynolds in the lead role. While the project achieved moderate reception globally, including a 60 percent Popcornmeter score on Rotten Tomatoes, it provoked immediate outrage among viewers in Italy.",
+          "Records indicate that Panorama Films had previously approached the Accademia Gallery to secure official permissions for filming inside the museum. Negotiations reportedly broke down when the museum quoted €400,000 for image rights alongside a €5,000,000 insurance policy, yet the artwork still appeared in the finished feature."
+        ]
+      },
+      {
+        "h": "Cultural Damage and Legal Fallout",
+        "p": [
+          "Following the widespread backlash, the movie was completely removed from the Netflix library in Italy. The Italian culture ministry subsequently launched a formal legal case, arguing that the sequence severely damaged the image of both the David statue and the city of Florence.",
+          "During the proceedings, the companies involved attempted to defend the sequence by asserting their fundamental right to critique and satire. However, the court firmly rejected this argument, ruling that the artistic value of the historic work was diminished by reducing the statue's dignity for a joke."
+        ]
+      },
+      {
+        "h": "Additional Penalties and Removal",
+        "p": [
+          "Aside from the substantial monetary fine imposed on the streaming platform and its local partners, the official court ruling carries an additional mandatory obligation. The presiding court has formally ordered that the offending imagery of the sculpture must be completely removed from the scene.",
+          "Despite the ruling, Netflix Italy has expressed strong disagreement with the decision handed down by the court. Representatives for the streaming network have indicated that they intend to officially appeal the verdict."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An Italian court has fined Netflix Italy and production partners roughly $458,300 over a controversial joke regarding Michelangelo's statue of David in the movie 6 Underground. The scene, which features characters making remarks about the sculpture's anatomy during a car chase through Florence, was filmed without proper image rights authorization after talks with the Accademia Gallery broke down. In addition to the monetary penalty and the court-mandated removal of the imagery, Netflix Italy plans to appeal the decision."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix Italy was ordered to pay a €420,000 fine, roughly $458,300.",
+      "The fine was issued by Italy's Ministry of Culture.",
+      "Panorama Films and Eagle Pictures are included in the fine.",
+      "The fine was initially set at €1,000,000.",
+      "6 Underground was released in 2019.",
+      "The movie was directed by Michael Bay and stars Ryan Reynolds.",
+      "6 Underground holds a 60 percent Popcornmeter score on Rotten Tomatoes.",
+      "Panorama Films had been quoted €400,000 for image rights and a €5,000,000 insurance policy by the Accademia Gallery before talks broke down."
+    ],
+    "entities": {
+      "people": [
+        "Michael Bay",
+        "Ryan Reynolds",
+        "Niamh Shackleton",
+        "Michelangelo"
+      ],
+      "titles": [
+        "6 Underground",
+        "The Hunting Wives",
+        "The Body"
+      ]
+    },
+    "keywords": [
+      "6 Underground",
+      "Netflix Italy fine",
+      "Michelangelo David statue joke",
+      "Michael Bay 6 Underground",
+      "Ryan Reynolds Netflix Italy"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt77b283a66d026891/6b0e8b6ee8b4a7e8e3172899/italian-court-fines-netflix.jpeg",
+        "caption": "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-12-01T08:58:57.779Z"
+  },
+  "1c8lleb": {
+    "id": "1c8lleb",
+    "type": "news",
+    "headline": "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
+    "dek": "Prem Bahadur, an Indian PE teacher working in Russia, has captured attention by revealing his annual salary of over ₹40 lakh along with free housing and meals, while highlighting the realities of working abroad.",
+    "body": [
+      {
+        "h": "An Eye-Opening Social Media Reveal",
+        "p": [
+          "An Indian physical education educator based in Russia recently drew widespread public attention after publishing details regarding his substantial annual earnings. The professional outlined that his yearly compensation package exceeds ₹40 lakh after taxes.",
+          "Beyond the financial figures, the educator emphasized that securing such a position requires careful consideration of various professional factors rather than focusing solely on the monetary compensation."
+        ]
+      },
+      {
+        "h": "Perks Beyond the Paycheck",
+        "p": [
+          "In addition to his substantial after-tax salary, the instructor highlighted several additional benefits included in his overseas employment contract. These perks comprise fully covered accommodation alongside complimentary breakfast and lunch provisions.",
+          "The social media posts showcase snippets of his daily routines, including navigating partially snow-covered pathways while dressed in heavy winter clothing suitable for the local climate."
+        ]
+      },
+      {
+        "h": "Qualifications and Core Requirements",
+        "p": [
+          "The teacher pointed out that achieving an international teaching role depends heavily on specific professional credentials. Key elements include academic qualifications, accumulated years of teaching experience, and deep familiarity with specific educational curricula.",
+          "Furthermore, he stressed the importance of selecting the right institution and developing strong communication abilities to thrive in a competitive overseas job market."
+        ]
+      },
+      {
+        "h": "Background and Career Journey",
+        "p": [
+          "Hailing originally from Narendra Nagar in the Tehri district of Uttarakhand, the educator identifies ethnically as a Gorkha and spent his formative years near Dehradun.",
+          "Before transitioning to international classrooms, he accumulated five to six years of professional teaching experience within India, laying the groundwork for his eventual career move abroad."
+        ]
+      },
+      {
+        "h": "Professional Status and Cultural Exposure",
+        "p": [
+          "Working in Moscow allows the educator to balance his professional responsibilities with rich cultural experiences. He has noted that the role of a physical education teacher often receives significantly higher recognition and importance in Russia compared to his home country.",
+          "He frequently utilizes digital platforms to share personal insights, offer practical guidance to aspiring global educators, and chronicle his transition into the international job market."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prem Bahadur, an Indian physical education teacher working in Russia, shared details about his ₹40 lakh annual salary and additional benefits like free housing and meals. He emphasized that international teaching requires solid qualifications, curriculum expertise, and several years of prior experience."
+        ]
+      }
+    ],
+    "facts": [
+      "Prem Bahadur earns a yearly salary of over ₹40 lakh after tax.",
+      "He receives free accommodation, lunch, and breakfast.",
+      "He is originally from Narendra Nagar in the Tehri district of Uttarakhand and is ethnically a Gorkha.",
+      "He worked in India for 5 to 6 years before moving abroad."
+    ],
+    "entities": {
+      "people": [
+        "Prem Bahadur",
+        "Trisha Sengupta"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Prem Bahadur",
+      "Indian PE teacher Russia",
+      "Russia teacher salary 40 lakh",
+      "Prem Bahadur destination hackers"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Indian_PE_Teacher_Salary_Russia_Viral_Video_1796114155212_YUNU_1796114155358_866c_514d3f61-13d8-4a67-bc8e-bb5786cb8cfd_wOBb.jpg",
+        "caption": "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 14:18:26 +0530"
+  },
+  "1aa4821": {
+    "id": "1aa4821",
+    "type": "news",
+    "headline": "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower",
+    "dek": "A comprehensive analysis of 71 independent studies reveals that short-term fasting does not significantly impair cognitive performance in healthy adults.",
+    "body": [
+      {
+        "h": "The Popularity and Concerns of Fasting",
+        "p": [
+          "Fasting has increasingly gained traction as a popular method for individuals attempting to manage their weight, though ongoing debates regarding its overall efficacy persist in public health discussions. Alongside weight concerns, a common assumption has long been that depriving the body of sustenance might negatively impact mental sharpness and daily brainpower.",
+          "Cultural ideas around eating, perpetuated by snack advertisements and traditional mantras about breakfast being the most important meal of the day, have reinforced the belief that going without food rapidly depletes mental reserves. However, a major new scientific review suggests that these worries about cognitive declines during moderate fasting may be overstated."
+        ]
+      },
+      {
+        "h": "Insights From a Massive Review",
+        "p": [
+          "A comprehensive review published in the Psychological Bulletin challenges the notion that cognitive dips are an inevitable consequence of fasting. By analyzing an extensive collection of scientific literature, the researchers sought to understand whether abstaining from food genuinely damages cognitive performance.",
+          "The investigation was built upon an analysis of 63 scientific articles representing 71 independent studies, encompassing a total of 3,484 participants. When evaluating the overall data, the findings indicated no meaningful difference in cognitive performance between individuals who were fasting and those consuming regular meals."
+        ]
+      },
+      {
+        "h": "Reassurance for Healthy Adults",
+        "p": [
+          "The researchers behind the analysis include psychologist Christoph Bamberg and cognitive neuroscientist David Moreau. Their primary objective was to ensure that individuals who might benefit from fasting protocols are not unnecessarily discouraged by fears of experiencing foggy thinking or mental fatigue.",
+          "For most healthy adults, these findings offer substantial reassurance regarding intermittent fasting and other restricted-eating regimens. Data across the studies demonstrated largely similar test scores between fasted and non-fasted individuals, indicating that mental sharpness remains stable during short-term routines."
+        ]
+      },
+      {
+        "h": "Methodology and Nuanced Findings",
+        "p": [
+          "To process the vast array of data, the research team utilized a Bayesian statistics approach, which generates a probability distribution instead of offering a simple black-and-white answer. The cognitive skills evaluated across the studies included memory recall, decision-making capabilities, and response speed alongside accuracy.",
+          "Despite the generally stable overall results, the review did uncover certain nuances. Fasting intervals extending beyond 12 hours showed modest cognitive performance reductions, while noticeable declines were observed in children and teenagers, suggesting developing brains may require more consistent nutrition."
+        ]
+      },
+      {
+        "h": "Food-Related Tasks and Circadian Rhythms",
+        "p": [
+          "Interestingly, performance impacts were most pronounced during food-related tasks, such as looking at pictures of food or processing food-related words. This indicates that specific brain circuits might flag when hungry, while general cognitive functioning on neutral content remains largely stable.",
+          "Additionally, individuals who fasted tended to perform slightly worse on cognitive tests conducted later in the day. This pattern hints that going without food may act as an amplifier for natural dips in concentration driven by human circadian rhythms."
+        ]
+      },
+      {
+        "h": "Broader Health Benefits and Expectations",
+        "p": [
+          "Beyond weight management, scientific studies have associated fasting with several other potential health benefits, including improvements in cardiovascular health and reductions in inflammation levels. These benefits are linked to biological shifts as the body transitions from utilizing glycogen stores to burning body fat through ketone bodies.",
+          "Expectations also played a role in an associated experiment, where hungry participants who anticipated that fasting would sharpen their focus performed better than those who expected to crash mentally."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A massive review analyzing 71 independent studies with 3,484 participants found that short-term fasting does not significantly impair general cognitive performance in healthy adults. While minor declines appeared during extended intervals beyond 12 hours and among younger demographics, experts conclude that fasting can be safely explored as a personal tool."
+        ]
+      }
+    ],
+    "facts": [
+      "The review was published in the Psychological Bulletin on 01 December 2026.",
+      "The analysis covered 63 scientific articles representing 71 independent studies.",
+      "A total of 3,484 participants were included in the research.",
+      "The median duration of short-term fasting across the studies was 12 hours.",
+      "The researchers behind the analysis were Christoph Bamberg and David Moreau."
+    ],
+    "entities": {
+      "people": [
+        "David Nield",
+        "Sebastian Moldoveanu",
+        "Christoph Bamberg",
+        "David Moreau",
+        "Kateryna Kon",
+        "Fiona MacDonald"
+      ],
+      "titles": [
+        "Psychological Bulletin",
+        "The Conversation"
+      ]
+    },
+    "keywords": [
+      "Christoph Bamberg David Moreau study",
+      "Psychological Bulletin fasting review",
+      "fasting cognitive performance research",
+      "intermittent fasting brainpower"
+    ],
+    "images": [
+      {
+        "url": "https://www.sciencealert.com/images/2026/11/EmptyPlateWithCutleryPurpleToned-1200x675.png",
+        "caption": "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower",
+        "source": "ScienceAlert"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 09:00:00 +0000"
   }
 };

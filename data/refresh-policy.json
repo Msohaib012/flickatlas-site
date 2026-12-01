@@ -180,7 +180,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-08T11:57:48Z",
-   "last_attempt": "2026-12-01T06:00:56Z",
+   "last_attempt": "2026-12-01T09:59:54Z",
    "status": "failed"
   },
   "fnn_boxoffice": {
@@ -220,7 +220,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-11-13T12:53:06Z",
-   "last_attempt": "2026-12-01T02:59:58Z",
+   "last_attempt": "2026-12-01T09:59:57Z",
    "status": "failed"
   },
   "bollybourse_boxoffice": {
@@ -256,7 +256,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-11-12T06:55:58Z",
-   "last_attempt": "2026-12-01T02:59:59Z",
+   "last_attempt": "2026-12-01T09:59:58Z",
    "status": "failed"
   },
   "bollywoodhungama_boxoffice": {
@@ -274,7 +274,7 @@
    ],
    "interval_hours": 6,
    "last_success": "2026-11-08T03:33:49Z",
-   "last_attempt": "2026-12-01T03:04:59Z",
+   "last_attempt": "2026-12-01T10:04:58Z",
    "status": "failed"
   },
   "moviemint_boxoffice": {
@@ -344,7 +344,7 @@
    ],
    "interval_hours": 1,
    "last_success": "2026-12-01T04:03:07Z",
-   "last_attempt": "2026-12-01T08:23:22Z",
+   "last_attempt": "2026-12-01T10:21:49Z",
    "status": "failure"
   },
   "home_boxoffice_worldwide": {
@@ -370,7 +370,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-11-27T06:53:58Z",
-   "last_attempt": "2026-12-01T08:23:22Z",
+   "last_attempt": "2026-12-01T10:21:49Z",
    "status": "failure"
   },
   "gemini_reviews": {
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-01T08:23:08Z",
-   "last_attempt": "2026-12-01T08:23:08Z",
+   "last_success": "2026-12-01T10:21:38Z",
+   "last_attempt": "2026-12-01T10:21:38Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2026-12-01T08:23:22Z",
-   "last_attempt": "2026-12-01T08:23:22Z",
+   "last_success": "2026-12-01T10:21:49Z",
+   "last_attempt": "2026-12-01T10:21:49Z",
    "status": "success"
   },
   "advance_booking": {
