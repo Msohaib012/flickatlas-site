@@ -46343,5 +46343,460 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-08",
     "popularity": 0.2584
+  },
+  "342842": {
+    "id": 342842,
+    "type": "tv",
+    "title": "Mukka chowk",
+    "poster_path": "/n6KoIiqdRWbXRJA7NtR1VNylFX5.jpg",
+    "backdrop_path": "/lgAxanP4EsITgm4YwrpCGSIOJLO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Every street has its characters. Every corner has its secrets. But there's something about this chowk that makes every story unforgettable.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-11-24",
+    "popularity": 0.3307
+  },
+  "294607": {
+    "id": 294607,
+    "type": "tv",
+    "title": "Trinity",
+    "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+    "vote_average": 5.6,
+    "vote_count": 8,
+    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB",
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-01",
+    "popularity": 9.327
+  },
+  "1831499": {
+    "id": 1831499,
+    "type": "movie",
+    "title": "First Date New York",
+    "poster_path": "/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tony and Theresa go on a first date",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1965
+  },
+  "1803273": {
+    "id": 1803273,
+    "type": "movie",
+    "title": "Peer Pressure",
+    "poster_path": "/wqGrHkWEuASRpbYH0tRUKAsPC2O.jpg",
+    "backdrop_path": "/vj5Nx19ELpw1wnfRrKLksNFruwt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A documentary crew follows up-and-coming singer Evan Wolki and producer Fletcher Stone through the week leading up to the release of Evan’s debut album.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0116
+  },
+  "1787902": {
+    "id": 1787902,
+    "type": "movie",
+    "title": "Clinical Vampirism",
+    "poster_path": "/f4bi9wsYzIjjoKE1tIU9UJehRjH.jpg",
+    "backdrop_path": "/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0939
+  },
+  "1782758": {
+    "id": 1782758,
+    "type": "movie",
+    "title": "In N' Out",
+    "poster_path": "/v7sltMjxhPnU6BovdbWriLWSXnL.jpg",
+    "backdrop_path": "/ygtw8sYHhlWWjXYkhdTRGMp0XEs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two agents are given a daring mission by their boss that entails boobytraps, antics and glizzys. Will they survive?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0135
+  },
+  "1781746": {
+    "id": 1781746,
+    "type": "movie",
+    "title": "You Are There",
+    "poster_path": "/2efH2vmgwTcH83gPXz4097OedBP.jpg",
+    "backdrop_path": "/o2zbbLGDVDeQiB3TiBckQYgZj32.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Eve is drowning in the grief of her friend, unable to accept her death; she tries anything she can to forget; however, her face is on every stranger on the street. Desperate to see her just one last time, she does anything she can to bring her back.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0188
+  },
+  "1777620": {
+    "id": 1777620,
+    "type": "movie",
+    "title": "The Fool",
+    "poster_path": "/dpCoo7UJLDW447kOmtubemXvqET.jpg",
+    "backdrop_path": "/e44dm0wW3z7iOCDhfow8oCeIneu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The nervous victim of a house robbery comes forward to track down the culprit. Not to worry, Robert Ludo is on the case! Actually… Maybe do worry…",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0305
+  },
+  "1775266": {
+    "id": 1775266,
+    "type": "movie",
+    "title": "Fridged!",
+    "poster_path": "/qLIeB3TY4CB7Y8Jf3en3lrAPwuL.jpg",
+    "backdrop_path": "/1Dk907w2QjkjQl8XM2tAArkeKFg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Detective Marlene Morgan investigates 3 women, who suddenly disappeared without a trace.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1646
+  },
+  "1760540": {
+    "id": 1760540,
+    "type": "movie",
+    "title": "Before It's Too Late",
+    "poster_path": "/nQTKAkS80BHqoCsNbMv3DTisIe6.jpg",
+    "backdrop_path": "/tdj0kuZQebpyXcpxwJlfEr2TRP6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After her break-up, on the day of her grandmothers funeral, Avery receives a brooch that allows her to travel through time.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.3061
+  },
+  "1759126": {
+    "id": 1759126,
+    "type": "movie",
+    "title": "Siddha",
+    "poster_path": "/qrfExJQRVzZTvSHzWzpGTyQozjH.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sidha, a simple-hearted man, faces comic misunderstandings, love, and family conflict as his innocence is challenged by harsh realities.",
+    "industry": "bollywood",
+    "original_language": "pa",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pa"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0546
+  },
+  "1758069": {
+    "id": 1758069,
+    "type": "movie",
+    "title": "PAPERS",
+    "poster_path": "/SQ27outkiA8HbiuSlhk6YlACOT.jpg",
+    "backdrop_path": "/b9YwaTqYp3H6BsvoVEt8GveIA9k.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A Woman in her 30s named Marissa who always stresses out about doing the paper work which she hates the most. She seeks for help and randomly talks to a talking piece of paper and things turn out of shape.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0835
+  },
+  "1739622": {
+    "id": 1739622,
+    "type": "movie",
+    "title": "Todos Os Meus Amigos Estão Vivendo Um Amor Adolescente",
+    "poster_path": "/c9G1UmV4xgJoffHe27hwb1eSP1B.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1658
+  },
+  "1736651": {
+    "id": 1736651,
+    "type": "movie",
+    "title": "The Test",
+    "poster_path": "/cvMPS0KaYNHfn3IdiOcxJhHDPxK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Caught between a pro bono murder investigation and a law school reunion, Mike Leonardo reconnects with classmates for a weekend to celebrate the past. But when buried secrets surface the reunion curdles into something far more dangerous.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.68
+  },
+  "1725869": {
+    "id": 1725869,
+    "type": "movie",
+    "title": "YOU-turn",
+    "poster_path": "/vArYrKKCTeOAswEF6J90XGMBqeO.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A tour guide's unexpected journey back home forces him to fix his relationship with his daughter, who he finds pregnant.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "UG"
+    ],
+    "production_countries": [
+      "UG"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0326
+  },
+  "1708667": {
+    "id": 1708667,
+    "type": "movie",
+    "title": "A LA CAZA (On the Hunt)",
+    "poster_path": "/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
+    "backdrop_path": "/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.502
+  },
+  "1698841": {
+    "id": 1698841,
+    "type": "movie",
+    "title": "Till Death Do Us Part",
+    "poster_path": "/bGQKgldefltJtNrwgQYLYMCo0zC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A husband suspects that his wife is having an affair and goes through extreme lengths to try and see if he's right.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.0228
+  },
+  "224377": {
+    "id": 224377,
+    "type": "tv",
+    "title": "Harry Potter",
+    "poster_path": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+    "backdrop_path": "/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB",
+      "US"
+    ],
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-01",
+    "status": "In Production",
+    "providers": [],
+    "first_air_date": "2026-12-25",
+    "popularity": 16.7359
   }
 };

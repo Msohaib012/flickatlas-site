@@ -1,6 +1,6 @@
 {
  "bucket": "20",
- "count": 89,
+ "count": 90,
  "titles": {
   "movie:10020": {
    "d": "Beauty and the Beast (1991): Romance/Family film. Story: Follow the adventures of Belle, a bright young woman… See cast, budget $25M, and TMDB rating 7.7/10.",
@@ -2392,6 +2392,63 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Laatbloeier (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 November 2026</li><li>Director: Jelle de Jonge</li><li>Genres: Drama, Comedy</li><li>Certification: AL</li><li>Original language: NL</li><li>Spoken languages: NL</li><li>Production countries: NL</li></ul>\n<h2>Top cast</h2>\n<ul><li>Raymonde de Kuyper as Joke</li><li>Laura Bakker</li><li>John Buijsman</li><li>Leonoor Koster</li><li>Daniel Cornelissen</li><li>Jetty Mathurin</li><li>Michiel Kerbosch</li><li>Rick Nicolet</li><li>Olga Zuiderhoek</li><li>Carly Wijs</li></ul>\n</article>",
    "t": "Laatbloeier (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1777620": {
+   "d": "The Fool (2026): Comedy/Mystery film. Story: The nervous victim of a house robbery comes forward… See cast and release date 8 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/e44dm0wW3z7iOCDhfow8oCeIneu.jpg",
+   "industry": "world",
+   "k": "The Fool, The Fool movie, The Fool cast, The Fool story, The Fool box office collection, The Fool budget, The Fool review, The Fool rating, The Fool release date, The Fool Comedy, The Fool Mystery, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Cohen Van-Roosmalen"
+     },
+     {
+      "@type": "Person",
+      "name": "Cassidy Ryan"
+     },
+     {
+      "@type": "Person",
+      "name": "Beau Horkins"
+     },
+     {
+      "@type": "Person",
+      "name": "Marley Wilson"
+     },
+     {
+      "@type": "Person",
+      "name": "Pippa Hartnett"
+     }
+    ],
+    "description": "The Fool (2026): Comedy/Mystery film. Story: The nervous victim of a house robbery comes forward… See cast and release date 8 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Nathan Pease"
+     }
+    ],
+    "duration": "PT12M",
+    "genre": [
+     "Comedy",
+     "Mystery"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/e44dm0wW3z7iOCDhfow8oCeIneu.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1777620",
+    "name": "The Fool",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1777620"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Fool (2026)</h1>\n<p class=\"ssr-lead\">The nervous victim of a house robbery comes forward to track down the culprit. Not to worry, Robert Ludo is on the case! Actually… Maybe do worry…</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 12 minutes</li><li>Director: Nathan Pease</li><li>Genres: Comedy, Mystery</li><li>Tagline: The mysteries won’t solve themselves. Neither will he.</li><li>Original language: English</li><li>Spoken languages: English</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Cohen Van-Roosmalen as Robert Ludo</li><li>Cassidy Ryan as Penny Welles</li><li>Beau Horkins as Tony Biggs</li><li>Marley Wilson as Clark McGee</li><li>Pippa Hartnett as Fortune Teller</li><li>Sophie Atkins as Cop/Thief</li></ul>\n</article>",
+   "t": "The Fool (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1803220": {

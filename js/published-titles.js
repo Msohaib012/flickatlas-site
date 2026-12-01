@@ -75026,5 +75026,783 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "342842": {
+    "id": 342842,
+    "type": "tv",
+    "title": "Mukka chowk",
+    "poster_path": "/n6KoIiqdRWbXRJA7NtR1VNylFX5.jpg",
+    "backdrop_path": "/lgAxanP4EsITgm4YwrpCGSIOJLO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Every street has its characters. Every corner has its secrets. But there's something about this chowk that makes every story unforgettable.",
+    "industry": "pakistani",
+    "popularity": 0.3307,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Drama",
+      "Action & Adventure",
+      "Soap"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "first_air_date": "2026-11-24",
+    "networks": [
+      "Green TV Entertainment"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 10,
+    "channel": "Green TV Entertainment",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2026-11-24",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "294607": {
+    "id": 294607,
+    "type": "tv",
+    "title": "Trinity",
+    "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+    "vote_average": 5.6,
+    "vote_count": 8,
+    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "industry": "world",
+    "popularity": 9.327,
+    "original_language": "en",
+    "origin_country": [
+      "GB",
+      "US"
+    ],
+    "trailer": {
+      "key": "oMeVvhr7GZw",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "War & Politics",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "US",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2026-12-01",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 7,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 7,
+        "air_date": "2026-12-01",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Jed Mercurio"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1831499": {
+    "id": 1831499,
+    "type": "movie",
+    "title": "First Date New York",
+    "poster_path": "/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Tony and Theresa go on a first date",
+    "industry": "world",
+    "popularity": 0.1965,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 72,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1803273": {
+    "id": 1803273,
+    "type": "movie",
+    "title": "Peer Pressure",
+    "poster_path": "/wqGrHkWEuASRpbYH0tRUKAsPC2O.jpg",
+    "backdrop_path": "/vj5Nx19ELpw1wnfRrKLksNFruwt.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A documentary crew follows up-and-coming singer Evan Wolki and producer Fletcher Stone through the week leading up to the release of Evan’s debut album.",
+    "industry": "world",
+    "popularity": 0.0116,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "How far are you willing to go for perfection?",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1787902": {
+    "id": 1787902,
+    "type": "movie",
+    "title": "Clinical Vampirism",
+    "poster_path": "/f4bi9wsYzIjjoKE1tIU9UJehRjH.jpg",
+    "backdrop_path": "/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.",
+    "industry": "world",
+    "popularity": 0.0939,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 9,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1782758": {
+    "id": 1782758,
+    "type": "movie",
+    "title": "In N' Out",
+    "poster_path": "/v7sltMjxhPnU6BovdbWriLWSXnL.jpg",
+    "backdrop_path": "/ygtw8sYHhlWWjXYkhdTRGMp0XEs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two agents are given a daring mission by their boss that entails boobytraps, antics and glizzys. Will they survive?",
+    "industry": "world",
+    "popularity": 0.0135,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Action",
+      "Adventure"
+    ],
+    "tagline": "Boobytraps, antics and glizzys",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 11,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1781746": {
+    "id": 1781746,
+    "type": "movie",
+    "title": "You Are There",
+    "poster_path": "/2efH2vmgwTcH83gPXz4097OedBP.jpg",
+    "backdrop_path": "/o2zbbLGDVDeQiB3TiBckQYgZj32.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Eve is drowning in the grief of her friend, unable to accept her death; she tries anything she can to forget; however, her face is on every stranger on the street. Desperate to see her just one last time, she does anything she can to bring her back.",
+    "industry": "world",
+    "popularity": 0.0188,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "I Am Still Awake",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1777620": {
+    "id": 1777620,
+    "type": "movie",
+    "title": "The Fool",
+    "poster_path": "/dpCoo7UJLDW447kOmtubemXvqET.jpg",
+    "backdrop_path": "/e44dm0wW3z7iOCDhfow8oCeIneu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The nervous victim of a house robbery comes forward to track down the culprit. Not to worry, Robert Ludo is on the case! Actually… Maybe do worry…",
+    "industry": "world",
+    "popularity": 0.0305,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Mystery"
+    ],
+    "tagline": "The mysteries won’t solve themselves. Neither will he.",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 12,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1775266": {
+    "id": 1775266,
+    "type": "movie",
+    "title": "Fridged!",
+    "poster_path": "/qLIeB3TY4CB7Y8Jf3en3lrAPwuL.jpg",
+    "backdrop_path": "/1Dk907w2QjkjQl8XM2tAArkeKFg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Detective Marlene Morgan investigates 3 women, who suddenly disappeared without a trace.",
+    "industry": "world",
+    "popularity": 0.1646,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Comedy",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1760540": {
+    "id": 1760540,
+    "type": "movie",
+    "title": "Before It's Too Late",
+    "poster_path": "/nQTKAkS80BHqoCsNbMv3DTisIe6.jpg",
+    "backdrop_path": "/tdj0kuZQebpyXcpxwJlfEr2TRP6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After her break-up, on the day of her grandmothers funeral, Avery receives a brooch that allows her to travel through time.",
+    "industry": "world",
+    "popularity": 0.3061,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Fantasy",
+      "Adventure"
+    ],
+    "tagline": "all the time in the world, where will you go?",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 12,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1759126": {
+    "id": 1759126,
+    "type": "movie",
+    "title": "Siddha",
+    "poster_path": "/qrfExJQRVzZTvSHzWzpGTyQozjH.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Sidha, a simple-hearted man, faces comic misunderstandings, love, and family conflict as his innocence is challenged by harsh realities.",
+    "industry": "bollywood",
+    "popularity": 0.0546,
+    "original_language": "pa",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pa"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 133,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1758069": {
+    "id": 1758069,
+    "type": "movie",
+    "title": "PAPERS",
+    "poster_path": "/SQ27outkiA8HbiuSlhk6YlACOT.jpg",
+    "backdrop_path": "/b9YwaTqYp3H6BsvoVEt8GveIA9k.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A Woman in her 30s named Marissa who always stresses out about doing the paper work which she hates the most. She seeks for help and randomly talks to a talking piece of paper and things turn out of shape.",
+    "industry": "world",
+    "popularity": 0.0835,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "MA 15+",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 7,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1739622": {
+    "id": 1739622,
+    "type": "movie",
+    "title": "Todos Os Meus Amigos Estão Vivendo Um Amor Adolescente",
+    "poster_path": "/c9G1UmV4xgJoffHe27hwb1eSP1B.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1658,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1736651": {
+    "id": 1736651,
+    "type": "movie",
+    "title": "The Test",
+    "poster_path": "/cvMPS0KaYNHfn3IdiOcxJhHDPxK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Caught between a pro bono murder investigation and a law school reunion, Mike Leonardo reconnects with classmates for a weekend to celebrate the past. But when buried secrets surface the reunion curdles into something far more dangerous.",
+    "industry": "world",
+    "popularity": 0.68,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 50,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "Sometimes the Choices We Make...Unmake Us.",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1725869": {
+    "id": 1725869,
+    "type": "movie",
+    "title": "YOU-turn",
+    "poster_path": "/vArYrKKCTeOAswEF6J90XGMBqeO.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A tour guide's unexpected journey back home forces him to fix his relationship with his daughter, who he finds pregnant.",
+    "industry": "world",
+    "popularity": 0.0326,
+    "original_language": "en",
+    "origin_country": [
+      "UG"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 500,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "UG"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 9,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1708667": {
+    "id": 1708667,
+    "type": "movie",
+    "title": "A LA CAZA (On the Hunt)",
+    "poster_path": "/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
+    "backdrop_path": "/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.502,
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 1,
+    "revenue": 0,
+    "genres": [
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1698841": {
+    "id": 1698841,
+    "type": "movie",
+    "title": "Till Death Do Us Part",
+    "poster_path": "/bGQKgldefltJtNrwgQYLYMCo0zC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A husband suspects that his wife is having an affair and goes through extreme lengths to try and see if he's right.",
+    "industry": "world",
+    "popularity": 0.0228,
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 30,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "Marriage is easy. It's learning who your spouse is that's hard.",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "M",
+    "release_date": "2026-12-08",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "224377": {
+    "id": 224377,
+    "type": "tv",
+    "title": "Harry Potter",
+    "poster_path": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+    "backdrop_path": "/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+    "industry": "world",
+    "popularity": 16.7359,
+    "original_language": "en",
+    "origin_country": [
+      "GB",
+      "US"
+    ],
+    "trailer": {
+      "key": "SJVmeJaS44s",
+      "name": "Harry Potter and the Philosopher's Stone Official Teaser Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "tagline": "The boy who lived.",
+    "status": "In Production",
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-14",
+    "first_air_date": "2026-12-25",
+    "networks": [
+      "HBO",
+      "HBO Max"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "HBO",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-12-25",
+        "name": "Harry Potter and the Philosopher's Stone"
+      }
+    ],
+    "created_by": [
+      "Francesca Gardiner"
+    ],
+    "providers": [],
+    "providers_wtw": []
   }
 };

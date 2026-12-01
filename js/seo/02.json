@@ -1,6 +1,6 @@
 {
  "bucket": "02",
- "count": 82,
+ "count": 83,
  "titles": {
   "movie:10002": {
    "d": "Mona Lisa (1986): Crime/Drama film. Story: George is a small-time crook just out of prison who… See cast, TMDB rating 6.9/10, and release date 13 June 1986.",
@@ -1324,6 +1324,63 @@
    "published": "2026-11-04",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Jean Gabin - La guerre, c&#x27;est pas du cinéma (2026)</h1>\n<p class=\"ssr-lead\">From Hollywood and Marlene Dietrich to the battles of the 2nd Armored Division, the seldom-known tale of monumental French actor Jean Gabin during the war.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 2 November 2026</li><li>Runtime: 61 minutes</li><li>Director: Patrick Jeudy</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Frédéric Pierrot as Narrator (voice over)</li><li>Jean Gabin as Self (archive footage)</li><li>Marlene Dietrich as Self (archive footage)</li></ul>\n</article>",
    "t": "Jean Gabin - La guerre, c'est pas du cinéma (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1787902": {
+   "d": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and release date 8 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
+   "industry": "world",
+   "k": "Clinical Vampirism, Clinical Vampirism movie, Clinical Vampirism cast, Clinical Vampirism story, Clinical Vampirism box office collection, Clinical Vampirism budget, Clinical Vampirism review, Clinical Vampirism rating, Clinical Vampirism release date, Clinical Vampirism Comedy, Clinical Vampirism Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Lachlan Bell"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryan Crabtree"
+     },
+     {
+      "@type": "Person",
+      "name": "Joseph Galea"
+     },
+     {
+      "@type": "Person",
+      "name": "Ava Pritchard"
+     },
+     {
+      "@type": "Person",
+      "name": "Harriet Hedger"
+     }
+    ],
+    "description": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and release date 8 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Nick Mills"
+     }
+    ],
+    "duration": "PT9M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1787902",
+    "name": "Clinical Vampirism",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1787902"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Clinical Vampirism (2026)</h1>\n<p class=\"ssr-lead\">In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 9 minutes</li><li>Director: Nick Mills</li><li>Genres: Comedy, Drama</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Australia</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Lachlan Bell as Patrick</li><li>Ryan Crabtree as James</li><li>Joseph Galea as Luke</li><li>Ava Pritchard as Lisa</li><li>Harriet Hedger as Karen</li><li>ZT Jackson as Paul</li><li>Alex Turk as Support Group Member</li><li>Simon Galvin as Support Group Member</li></ul>\n</article>",
+   "t": "Clinical Vampirism (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1802": {

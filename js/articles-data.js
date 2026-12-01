@@ -305732,5 +305732,375 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 23:05:45 +0530"
+  },
+  "87tze0": {
+    "id": "87tze0",
+    "type": "news",
+    "headline": "Global Tributes Pour In Following the Passing of Iconic British Actor Michael Caine",
+    "dek": "Figures from entertainment, politics, and royalty share their condolences and reflect on the extraordinary seven-decade career of the legendary two-time Academy Award winner.",
+    "body": [
+      {
+        "h": "Global Tributes After Michael Caine's Passing",
+        "p": [
+          "The entertainment industry, political figures, and cultural institutions have come together to offer heartfelt tributes following the death of Michael Caine. Widely regarded as one of Britain's most celebrated performers, Caine's illustrious career spanned over seven decades and established him as a global ambassador for British cinema.",
+          "News of his passing prompted an immediate wave of grief and admiration from leaders, royalty, and fellow artists alike. Tributes highlighted his unique charm, immense talent, and the lasting footprint he leaves on the silver screen."
+        ]
+      },
+      {
+        "h": "Breakthrough Roles and Cinematic Legacy",
+        "p": [
+          "Caine built an extraordinary cinematic legacy through a diverse array of unforgettable characters. From his early breakthrough performances in 'Zulu' and 'Alfie' to his Oscar-winning turns in 'Hannah and Her Sisters' and 'The Cider House Rules', he cemented his status as a cinematic icon.",
+          "His recognizable screen presence and effortless delivery made him a household name worldwide. Whether portraying gritty dramas or beloved supporting roles, Caine continuously showcased his incredible versatility as a performer."
+        ]
+      },
+      {
+        "h": "Prince William Remembers a True Giant",
+        "p": [
+          "Britain's Prince William led the royal tributes, praising the actor for embodying the pinnacle of British talent. The Prince noted that Caine's work ranged from classics like 'The Italian Job' to his magnificent portrayal of Alfred in the Batman films.",
+          "Highlighting his extraordinary talent, warmth, and wit, Prince William emphasized that Caine captivated generations of audiences and inspired countless filmmakers around the world, offering thoughts to the actor's family."
+        ]
+      },
+      {
+        "h": "The Royal Family's Fond Farewell",
+        "p": [
+          "The Royal Family also shared fond memories of the legendary actor, remembering him not only as a great artist but also as a dedicated friend of The King's Trust. They noted he would be deeply missed by admirers near and far.",
+          "In a nod to one of his most famous cinematic lines, the tribute recalled his unforgettable on-screen energy, stating that the beloved star truly knew how to blow the doors off life."
+        ]
+      },
+      {
+        "h": "Brian Cox on Caine's Influence on Working-Class Actors",
+        "p": [
+          "Scottish actor Brian Cox reflected on the profound impact Caine had on the industry, describing his passing as the loss of a true legend. Cox credited Caine as being singularly responsible for paving the way for many southern working-class actors.",
+          "Furthermore, Cox pointed out that Caine possessed a much greater range and dedication to his craft than people often realized, praising him as an incredible craftsman who thoroughly understood both his methods and motivations."
+        ]
+      },
+      {
+        "h": "BAFTA and Cultural Recognition",
+        "p": [
+          "The British Academy of Film and Television Arts recognized Caine's monumental career spanning eight decades, noting his two BAFTA wins, which included their highest honor, the Fellowship. He was additionally honored with a Britannia award and received seven further BAFTA nominations.",
+          "Britain's Culture Minister Lisa Nandy similarly lauded the actor as a titan of British cinema who helped tell Britain's story to the world with unmatched warmth, authenticity, and talent."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The death of celebrated British actor Michael Caine has prompted widespread tributes from Prince William, the Royal Family, Brian Cox, and cultural ministers. Spanning seven decades, his career included iconic roles in films like Zulu, Alfie, and the Batman series, alongside two Academy Awards and top honors from BAFTA."
+        ]
+      }
+    ],
+    "facts": [
+      "Michael Caine's career spanned more than seven decades",
+      "He won two Academy Awards",
+      "He won two BAFTAs including a Fellowship",
+      "He received a Britannia award and seven further BAFTA nominations",
+      "Notable films mentioned include Zulu, Alfie, Hannah and Her Sisters, The Cider House Rules, The Italian Job, and the Batman films"
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Prince William",
+        "Brian Cox",
+        "Lisa Nandy"
+      ],
+      "titles": [
+        "Zulu",
+        "Alfie",
+        "Hannah and Her Sisters",
+        "The Cider House Rules",
+        "The Italian Job",
+        "Batman"
+      ]
+    },
+    "keywords": [
+      "Michael Caine death",
+      "Michael Caine tributes",
+      "Brian Cox Michael Caine",
+      "Prince William Michael Caine"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood1_1753008085297_1753008115348.jpeg",
+        "caption": "Global Tributes Pour In Following the Passing of Iconic British Actor Michael Caine",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 00:08:22 +0530"
+  },
+  "1tcxdt9": {
+    "id": "1tcxdt9",
+    "type": "news",
+    "headline": "Netflix Unveils Trailer and Poster for Heist Thriller The Take Starring Robert Pattinson and Denzel Washington",
+    "dek": "Netflix has released the official trailer and poster for The Take, a high-stakes heist thriller directed by Fernando Meirelles and featuring an all-star cast.",
+    "body": [
+      {
+        "h": "First Look at The Take",
+        "p": [
+          "Streaming giant Netflix has generated significant anticipation by dropping the official trailer and promotional poster for its upcoming crime drama, The Take. Directed by acclaimed filmmaker Fernando Meirelles, the movie promises a tense narrative built around a massive Manhattan bank robbery.",
+          "The newly released footage introduces audiences to the high-stakes world of the film, highlighting the gritty atmosphere and complex dynamics between the central characters as they prepare for a dangerous criminal operation."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The story centers on Noah, a former army captain played by Robert Pattinson, who is struggling to adjust to civilian life after leaving the military. His life takes a dramatic turn when a seasoned master thief, portrayed by Denzel Washington, approaches him with an invitation to join an elite crew.",
+          "The objective is to pull off the ultimate score by robbing the wealthiest bank in Manhattan. However, the meticulous heist plan runs into a major complication when Noah discovers that his girlfriend, Rose, works at the target institution as a bank teller."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "The film boasts a prominent ensemble cast led by Robert Pattinson, Denzel Washington, and Daisy Edgar-Jones. Pattinson takes on the role of the troubled former soldier, while Washington plays the charismatic criminal mastermind.",
+          "Daisy Edgar-Jones stars as Noah's partner and bank employee Rose. The supporting lineup further strengthens the project with recognized talents including Danai Gurira, Sean Harris, Moises Arias, and Justin Kirk."
+        ]
+      },
+      {
+        "h": "Director and Crew Background",
+        "p": [
+          "Director Fernando Meirelles brings his distinct visual and narrative style to the project. Known previously for helming critically praised cinematic works such as City of God and The Two Popes, Meirelles is expected to inject profound tension and stylistic flair into the heist genre.",
+          "The combination of Meirelles' direction and a high-profile cast positions the project as one of the major upcoming releases on the platform's slate."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Conflict",
+        "p": [
+          "At the core of the narrative is a severe personal conflict for the protagonist, who must balance his involvement in the criminal underworld with his commitment to his relationship. With both time and his romantic partner's safety on the line, the former captain faces impossible choices.",
+          "As the operation unfolds, Noah is forced to question everyone around him, determining whose loyalties he can genuinely rely on if he intends to survive the ordeal."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Fans waiting to see the star-studded thriller will not have to wait much longer, as the film is scheduled to arrive early next year. Netflix has slated the feature for release on January 15th.",
+          "In addition to its streaming debut on the platform, the movie will also receive a theatrical rollout in select cinemas on the exact same date, catering to audiences who prefer the big screen experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released a new trailer and poster for the upcoming heist thriller The Take, directed by Fernando Meirelles. The film stars Robert Pattinson, Denzel Washington, and Daisy Edgar-Jones, and is scheduled for release on January 15th on the streaming service and in select theaters."
+        ]
+      }
+    ],
+    "facts": [
+      "The film is titled The Take.",
+      "It is directed by Fernando Meirelles.",
+      "Robert Pattinson stars as Noah.",
+      "Denzel Washington stars as Christian Carter.",
+      "Daisy Edgar-Jones plays Rose.",
+      "The cast also includes Danai Gurira, Sean Harris, Moises Arias, and Justin Kirk.",
+      "The film releases on January 15th on Netflix and in select theatres."
+    ],
+    "entities": {
+      "people": [
+        "Robert Pattinson",
+        "Denzel Washington",
+        "Daisy Edgar-Jones",
+        "Fernando Meirelles",
+        "Danai Gurira",
+        "Sean Harris",
+        "Moises Arias",
+        "Justin Kirk"
+      ],
+      "titles": [
+        "The Take",
+        "City of God",
+        "The Two Popes"
+      ]
+    },
+    "keywords": [
+      "The Take Netflix film",
+      "Robert Pattinson The Take",
+      "Denzel Washington heist thriller",
+      "Fernando Meirelles movie"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/11/THe-Take-2.jpg",
+        "caption": "Netflix Unveils Trailer and Poster for Heist Thriller The Take Starring Robert Pattinson and Denzel Washington",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 18:33:25 +0000"
+  },
+  "4guvov": {
+    "id": "4guvov",
+    "type": "news",
+    "headline": "Manish Naggdev Reflects on His Television Career from Pavitra Rishta to Anupamaa",
+    "dek": "Actor Manish Naggdev shares insights on his long-standing television journey, career milestones, ambition, and future goals in the entertainment industry.",
+    "body": [
+      {
+        "h": "Introduction to the Television Journey",
+        "p": [
+          "Actor Manish Naggdev, who is currently seen playing the character Toshu in the popular Star Plus show Anupamaa, believes that an acting career requires ongoing patience, learning, and reinvention. Throughout his career, he has participated in several well-known television series that have shaped his professional path.",
+          "Reflecting on his experiences, Manish feels that every single project has served as a major step forward, helping him navigate the various phases of the television industry and grow as a performer over the years."
+        ]
+      },
+      {
+        "h": "Early Work and Milestone Projects",
+        "p": [
+          "Before his current role, Manish built a solid resume by working in serials such as Banoo Main Teri Dulhann, Pavitra Rishta, and Madhubala. He notes that while he cannot point to just one single turning point, portraying Shashank in Pavitra Rishta was a monumental milestone that brought him immense recognition.",
+          "Now, stepping into the shoes of Toshu in Anupamaa has elevated his career to an entirely new level, granting him visibility and a strong connection with viewers across multiple generations."
+        ]
+      },
+      {
+        "h": "Gratitude and Avoiding Complacency",
+        "p": [
+          "Despite achieving notable success and earning his spot through consistent hard work, Manish maintains that total satisfaction should never lead to complacency. He views satisfaction as a potential roadblock to continuous personal and professional development.",
+          "Having experienced his share of struggles, disappointments, and achievements, he respects every phase of his journey while remaining eager to discover what lies ahead."
+        ]
+      },
+      {
+        "h": "Ambitions Beyond Traditional Acting",
+        "p": [
+          "Looking forward, Manish harbors ambitions that reach beyond simply securing good acting roles. He aims to establish himself as a versatile actor and build an independent brand where audiences recognize him apart from his on-screen personas.",
+          "His future aspirations include venturing into films, OTT platforms, comedy projects, hosting gigs, and exploring creative avenues outside the realm of traditional television acting."
+        ]
+      },
+      {
+        "h": "The Importance of Ambition and Dreams",
+        "p": [
+          "The actor emphasizes that having clear ambitions provides a daily sense of purpose and excitement, motivating him to look forward to new challenges every single day. In his view, stopping the pursuit of dreams halts personal growth.",
+          "He believes in keeping a driven mindset, ensuring that he always has goals to chase and new dimensions of his profession to conquer."
+        ]
+      },
+      {
+        "h": "Inspirations and Personal Identity",
+        "p": [
+          "When discussing mentors and role models, Manish credits Salman Khan as a major source of inspiration, admiring his strong screen presence, mass appeal, individuality, and audience connection. He points out that Salman's journey demonstrates the value of maintaining an authentic personal identity.",
+          "At the same time, Manish considers his primary competitor and inspiration to be his own reflection in the mirror, striving constantly to become an improved version of himself."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Manish Naggdev recently looked back on his television career spanning from shows like Banoo Main Teri Dulhann, Pavitra Rishta, and Madhubala to his current role as Toshu in Anupamaa. He expressed pride in his accomplishments while voicing his ambition to explore films, OTT, hosting, and building a versatile personal brand."
+        ]
+      }
+    ],
+    "facts": [
+      "Manish Naggdev plays Toshu in Anupamaa.",
+      "Manish Naggdev played Shashank in Pavitra Rishta.",
+      "Manish Naggdev also worked in Banoo Main Teri Dulhann and Madhubala.",
+      "Anupamaa airs on Star Plus."
+    ],
+    "entities": {
+      "people": [
+        "Manish Naggdev",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Anupamaa",
+        "Pavitra Rishta",
+        "Banoo Main Teri Dulhann",
+        "Madhubala"
+      ]
+    },
+    "keywords": [
+      "Manish Naggdev Anupamaa",
+      "Manish Naggdev Pavitra Rishta",
+      "Manish Naggdev interview",
+      "Manish Naggdev television journey"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/manishnaggdevd-44431796147717.jpg",
+        "caption": "Manish Naggdev Reflects on His Television Career from Pavitra Rishta to Anupamaa",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:27:29 +0530"
+  },
+  "16r7jwx": {
+    "id": "16r7jwx",
+    "type": "news",
+    "headline": "Amanda Seyfried Files for Divorce from Thomas Sadoski After Nearly Ten Years of Marriage",
+    "dek": "The Hollywood star has petitioned a New York court for an uncontested divorce from her actor husband following their September separation.",
+    "body": [
+      {
+        "h": "The Divorce Filing Details",
+        "p": [
+          "Amanda Seyfried has officially taken steps to legally end her marriage, filing for an uncontested divorce in a New York court on Monday, November 30. The legal action arrives nearly three months after public confirmation that she and her husband, Thomas Sadoski, had been living apart for a period.",
+          "The court petition marks the formal conclusion of a relationship that spanned nearly a decade of marriage. Representatives and court watchers noted that the paperwork was filed smoothly as an uncontested proceeding."
+        ]
+      },
+      {
+        "h": "Background on Their Relationship",
+        "p": [
+          "The former couple initially crossed paths in 2015 while starring together in the off-Broadway production The Way We Get By. Their professional chemistry blossomed into a personal romance, leading to an engagement announcement in September 2016.",
+          "They ultimately tied the knot during an intimate ceremony in Topanga, California, in March 2017. Throughout their marriage, they welcomed two children together: a daughter named Nina, and a son named Thomas Jr."
+        ]
+      },
+      {
+        "h": "Previous Separation and Rumours",
+        "p": [
+          "In September, the pair issued a joint statement through People confirming they had been separated for some time, expressing that the split was the right decision for their family unit while vowing to remain connected forever for each other.",
+          "Speculation about a potential reconciliation swirled earlier when Seyfried skipped the Governors Awards in Los Angeles on November 15 to attend the opening night of Sadoski's Broadway play, Downstate. However, those hopes were put to rest with the recent filing."
+        ]
+      },
+      {
+        "h": "Amanda Seyfried's Career and Projects",
+        "p": [
+          "Alongside her personal news, Seyfried continues to maintain a busy professional life in film and television. She recently provided her voice to the animated musical fantasy comedy film Steps, where she portrayed Cinderella.",
+          "Looking ahead, she is slated to return to musicals in Lin-Manuel Miranda's upcoming project Octet, which features an ensemble cast including Rachel Zegler, Sheryl Lee Ralph, Phillipa Soo, Gaten Matarazzo, and Jonathan Groff."
+        ]
+      },
+      {
+        "h": "Thomas Sadoski's Acting Journey",
+        "p": [
+          "Thomas Sadoski has built a robust career across television, film, and the stage. He is widely recognized for his television work playing Matt Short in the hit comedy-drama series Life In Pieces.",
+          "His resume also includes roles in the thriller series The Crowded Room and the biographical drama American Sports Story, alongside extensive theatre credits."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amanda Seyfried has filed for an uncontested divorce in a New York court from her husband Thomas Sadoski after nearly ten years of marriage. The legal filing follows a joint separation statement released by the couple in September and brief reconciliation speculation in November."
+        ]
+      }
+    ],
+    "facts": [
+      "Amanda Seyfried filed for divorce on Monday, November 30",
+      "The couple was married for almost 10 years",
+      "They married in Topanga, California, in March 2017",
+      "They share a daughter named Nina and a son named Thomas Jr.",
+      "They first met in 2015 while starring in The Way We Get By",
+      "They announced their separation in September via People"
+    ],
+    "entities": {
+      "people": [
+        "Amanda Seyfried",
+        "Thomas Sadoski",
+        "Lin-Manuel Miranda",
+        "Rachel Zegler",
+        "Sheryl Lee Ralph",
+        "Phillipa Soo",
+        "Gaten Matarazzo",
+        "Jonathan Groff"
+      ],
+      "titles": [
+        "The Way We Get By",
+        "Downstate",
+        "Steps",
+        "Octet",
+        "Life In Pieces",
+        "The Crowded Room",
+        "American Sports Story",
+        "Mamma Mia!"
+      ]
+    },
+    "keywords": [
+      "Amanda Seyfried divorce",
+      "Thomas Sadoski",
+      "Amanda Seyfried Thomas Sadoski",
+      "The Way We Get By"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/8d32c1a7-f653-4238-83e1-43cbf19c2379.jpg?crop=1.00xw:0.630xh;0,0.0342xh&amp;resize=1200:*",
+        "caption": "Amanda Seyfried Files for Divorce from Thomas Sadoski After Nearly Ten Years of Marriage",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 18:43:00 +0000"
   }
 };
