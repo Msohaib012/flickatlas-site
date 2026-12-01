@@ -304296,5 +304296,480 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 13:44:04 +0000"
+  },
+  "el8ce1": {
+    "id": "el8ce1",
+    "type": "news",
+    "headline": "Mera Ghar Episode 15 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 15 aired on 2026-12-01 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 15 aired on 2026-12-01 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=lxpneuIYJ_Y"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Samira aur Faryal ke mamle ko lekar ghar mein kafi tension shuru ho jati hai. Samira ghusse mein aakar Faryal ko shery ke sath jane se rokti hai aur kehti hai ke woh uske baghair kahin nahi jayegi, kyunke shery kisi aur ko pasand karta hai. Faryal ki waldah aur baaki ghar wale Faryal ko samjhane ki koshish karte hain, lekin Faryal chup rehti hai. Faryal aur shery ke darmiyan baat-cheet hoti hai jisme shery use manane ki koshish karta hai ke sab theek ho jayega. Faryal ki waldah ko baad mein aihsas hota hai ke faryal ki shadi shery ke sath karne ka faisla shayad theek nahi tha kyunke shery kisi aur ko chahta tha. Episode ke aakhir mein faryal aur shery ek sath waqt guzaarte hain jabke faryal ki waldah is rishte ko lekar bohot pareshan aur soch mein doobi hoti hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 15 aired on 2026-12-01.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=lxpneuIYJ_Y",
+      "YouTube views: 1,479.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-01."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/lxpneuIYJ_Y/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 15",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-01T15:00:11Z"
+  },
+  "zpb930": {
+    "id": "zpb930",
+    "type": "news",
+    "headline": "Khushi Episode 80 — Watch Online on HUM TV",
+    "dek": "Khushi episode 80 aired on 2026-12-01 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 80 aired on 2026-12-01 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=ScM-CA1u988"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Sam ki tabiyat kharab hone ki khabar milti hai jis se sab pareshan ho kar hospital pahonch jate hain. Khushi ko pata chalta hai ke Sam ka accident ho gaya hai aur woh us se milne ke liye bechain hoti hai lekin doctor ki mana karne ki wajah se woh pareshan rehti hai. Hospital mein sab log dua kar rahe hain ke Sam ki tabiyat jaldi theek ho jaye. Sam ki ammi uske paas jati hain aur ro kar duaein maangti hain. Sam abhi tak behosh hai aur doctor kehte hain ke abhi kuch kehna mushkil hai aur test reports ke baad hi kuch pata chal sakega. Khushi chupke se hospital pahonch kar Sam ke room ke paas jati hai aur use dekh kar rone lagti hai. Idhar ghar par Khushi ki ammi aur baaki log bhi pareshan hain. Episode ke aakhir mein Khushi aur baaki log Sam ki halat ko lekar mazeed fikramand nazar aate hain aur episode khatam ho jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 80 aired on 2026-12-01.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=ScM-CA1u988",
+      "YouTube views: 186,485.",
+      "Episode summary added 2026-12-01."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/ScM-CA1u988/hqdefault.jpg",
+        "caption": "Khushi Episode 80",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-01T15:00:04Z"
+  },
+  "1rdy9u9": {
+    "id": "1rdy9u9",
+    "type": "news",
+    "headline": "Nitesh Tiwari Achieves Historic Box Office Milestone with Ramayana and Dangal",
+    "dek": "Filmmaker Nitesh Tiwari secures a unique twin-record at the global box office, holding the top two spots with his blockbuster features.",
+    "body": [
+      {
+        "h": "Setting a New Benchmark in Global Cinema",
+        "p": [
+          "Filmmaker Nitesh Tiwari has rewritten the history books of Indian cinema by establishing an unprecedented benchmark at the global box office. Achieving a massive commercial triumph once in a career is typically regarded as a generational feat, but returning a decade later to challenge one's own legacy is entirely unheard of.",
+          "By capturing both the number one and number two global spots simultaneously, the director has proven that his only real competition is his own prior work. This remarkable accomplishment places him in an exclusive tier within the entertainment industry."
+        ]
+      },
+      {
+        "h": "The Exclusive Two-Hundred Million Dollar Club",
+        "p": [
+          "Helming the massive mythological visual spectacle Ramayana has propelled Nitesh Tiwari into a league of his own. Following the monumental success of Dangal, he is now the sole Indian director to deliver two separate worldwide blockbusters exceeding the two hundred million dollar threshold.",
+          "This rare milestone reflects the immense global appeal of his storytelling and his ability to resonate with massive audiences across international borders through grand cinematic visions."
+        ]
+      },
+      {
+        "h": "Ruling the Top Two Global Spots",
+        "p": [
+          "Never before has an Indian filmmaker simultaneously commanded the highest and second-highest positions on the all-time worldwide earnings chart. With Ramayana: Part One achieving a staggering global gross of eighteen hundred seventy-seven point zero three crore rupees, which translates to two hundred two million dollars, the director has cemented his dominance.",
+          "This achievement highlights the unprecedented commercial power of his cinematic projects, positioning his work at the very pinnacle of domestic and international box office charts."
+        ]
+      },
+      {
+        "h": "A Stellar Five-Film Directorial Journey",
+        "p": [
+          "The magnitude of this cinematic run becomes even clearer when examining the director's theatrical filmography. Across just five directorial ventures—namely Chillar Party, Bhoothnath Returns, Dangal, Chhichhore, and Ramayana Part One—his cumulative global theatrical gross has soared past four thousand crore rupees.",
+          "This diverse portfolio demonstrates a rare consistency in blending meaningful narratives with massive commercial viability, earning him critical acclaim and monumental box office returns alike."
+        ]
+      },
+      {
+        "h": "Upcoming International Markets and Future Prospects",
+        "p": [
+          "Even before its planned theatrical debuts in overseas markets such as China and Japan, Ramayana Part One stands remarkably close to matching Dangal's lifetime totals. With only one hundred ninety-three point two seven crore rupees separating the two blockbusters, analysts note that the only person capable of dethroning the director is himself.",
+          "These upcoming international releases promise to further expand the film's global footprint, potentially setting even higher revenue records for Indian cinema in foreign territories."
+        ]
+      },
+      {
+        "h": "An Untouchable Box Office Legacy",
+        "p": [
+          "Holding both Dangal and Ramayana at the summit of the all-time worldwide charts creates a twin box office legacy that may remain unbroken for decades. Such sustained commercial success requires a rare combination of cultural resonance, scale, and directorial precision.",
+          "Industry observers continue to analyze how a single creator managed to replicate such massive global success twice, setting a standard that future generations of filmmakers will strive to emulate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Nitesh Tiwari has become the only Indian director to achieve a twin-record by crossing the two hundred million dollar mark worldwide with both Dangal and Ramayana Part One. His cumulative global theatrical earnings have surpassed four thousand crore rupees across five films, with Ramayana currently standing one hundred ninety-three point two seven crore rupees away from Dangal."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part One grossed 1877.03 crore worldwide.",
+      "Ramayana: Part One grossed $202 million globally.",
+      "Nitesh Tiwari's cumulative global theatrical tally exceeds 4000 crore.",
+      "Ramayana Part 1 stands 193.27 crore away from Dangal.",
+      "Nitesh Tiwari has directed five theatrical films including Chillar Party, Bhoothnath Returns, Dangal, Chhichhore, and Ramayana Part 1."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dangal",
+        "Chillar Party",
+        "Bhoothnath Returns",
+        "Chhichhore",
+        "Ramayana Part 1"
+      ]
+    },
+    "keywords": [
+      "Nitesh Tiwari",
+      "Ramayana",
+      "Dangal",
+      "Ramayana Part 1",
+      "Nitesh Tiwari box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/nitesh-tiwari-box-office-twin-record-01.jpg",
+        "caption": "Nitesh Tiwari Achieves Historic Box Office Milestone with Ramayana and Dangal",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 14:23:18 +0000"
+  },
+  "1ye0fmm": {
+    "id": "1ye0fmm",
+    "type": "news",
+    "headline": "HBO's Harry Potter Series Unveils UK and US Christmas Day Episode Release Schedule",
+    "dek": "Fans of the Wizarding World can unwrap a double-episode premiere on Christmas Day as official streaming times for the new television adaptation are finally revealed.",
+    "body": [
+      {
+        "h": "Christmas Day Debut Confirmed",
+        "p": [
+          "Audiences awaiting the latest screen adaptation of the beloved literary phenomenon will receive a special holiday surprise this December. HBO has officially locked in the launch schedule for its brand-new television series, which begins its episodic retelling of the original novels by focusing on the inaugural story.",
+          "While previous updates confirmed that the production would arrive during the holiday season, specific clock times remained unavailable until now. The rollout ensures that enthusiasts across multiple continents can coordinate their holiday viewing parties accordingly."
+        ]
+      },
+      {
+        "h": "Premiere Structure and Weekly Schedule",
+        "p": [
+          "The streaming event kicks off in a grand way with a double-episode premiere on Christmas Day. Following the initial two-part launch, the remaining six chapters in the season will roll out on a consistent weekly cadence.",
+          "Subsequent installments will debut regularly on Sundays for viewers in North America, while international schedules are tailored to accommodate the time zone differences for overseas fans."
+        ]
+      },
+      {
+        "h": "UK Broadcast Timings on Christmas",
+        "p": [
+          "UK admirers of the franchise will not have to push their celebrations into Boxing Day to watch the magic unfold. The first two episodes become accessible via streaming platforms at eight o'clock in the morning on Christmas Day.",
+          "This morning release slot allows local followers to incorporate the opening chapters directly into their morning holiday festivities before sitting down for traditional family dinners."
+        ]
+      },
+      {
+        "h": "US Release Times and Regional Differences",
+        "p": [
+          "Across the Atlantic, the launch timing shifts depending on regional time zones. West Coast viewers gain access to the opening episodes at midnight on Christmas Eve, while East Coast audiences receive them at three o'clock in the morning.",
+          "For the remainder of the season, episodes three through eight will drop for US patrons at five o'clock in the afternoon Pacific Time and eight o'clock in the evening Eastern Time."
+        ]
+      },
+      {
+        "h": "Late Night UK Schedules for Later Episodes",
+        "p": [
+          "While the holiday premiere arrives at a convenient morning hour for British fans, the remaining weekly chapters require a bit more dedication. Episodes three onward land for UK audiences at one o'clock on Monday mornings.",
+          "This means followers hoping to catch every installment the exact minute it becomes available will need to prepare for some late-night viewing sessions during the subsequent weeks of the run."
+        ]
+      },
+      {
+        "h": "Where to Stream the Adaptation",
+        "p": [
+          "Viewers eager to dive back into the magical universe can access the new television adaptation through designated subscription platforms. In the UK, the episodes will be available to watch via HBO Max and NOW.",
+          "Fans are encouraged to plan their holiday schedules in advance to ensure they do not miss a single moment of the unfolding narrative arc."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO has announced the official release times for its upcoming Harry Potter television series, confirming a two-episode premiere on Christmas Day. UK fans can watch the first chapters at eight o'clock in the morning on December 25th, while subsequent episodes will drop at one o'clock on Monday mornings.",
+          "The project serves as a fresh episodic retelling starting with The Philosopher's Stone, bringing new life to the iconic Wizarding World on streaming services."
+        ]
+      }
+    ],
+    "facts": [
+      "The Harry Potter series starts streaming on Christmas Day 2026.",
+      "The adaptation begins with The Philosopher's Stone.",
+      "The series launches with a two-episode premiere.",
+      "There are eight total installments in the first season.",
+      "Episodes 1 and 2 launch in the UK at 8am on Christmas Day.",
+      "US West Coast viewers get the premiere at midnight on Christmas Eve.",
+      "US East Coast viewers get the premiere at 3am.",
+      "Episodes 3-8 arrive at 1am on Monday mornings for UK audiences.",
+      "US audiences get episodes 3-8 at 5pm PT and 8pm ET."
+    ],
+    "entities": {
+      "people": [
+        "Ben Travis"
+      ],
+      "titles": [
+        "Harry Potter",
+        "The Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter series",
+      "Harry Potter release times",
+      "Harry Potter Christmas Day",
+      "The Philosopher's Stone series"
+    ],
+    "images": [
+      {
+        "url": "https://images.bauerhosting.com/digital-publishing/sites/42/2026/12/Harry-Potter-HBO-Release.jpeg?ar=16%3A9&amp;fit=crop&amp;crop=top&amp;auto=format&amp;w=undefined&amp;q=80",
+        "caption": "HBO's Harry Potter Series Unveils UK and US Christmas Day Episode Release Schedule",
+        "source": "Empire"
+      }
+    ],
+    "published": "Tue, 1 Dec 2026 15:38:43 +0000"
+  },
+  "1pets9a": {
+    "id": "1pets9a",
+    "type": "news",
+    "headline": "Samantha Ruth Prabhu and Raj Nidimoru Celebrate First Wedding Anniversary with a Special Photo of Infant Son Dev",
+    "dek": "Marking their first year of marriage, actor Samantha Ruth Prabhu shared an emotional monochrome snapshot of her husband Raj Nidimoru holding their newborn son, Dev.",
+    "body": [
+      {
+        "h": "Commemorating a Milestone",
+        "p": [
+          "Popular actor Samantha Ruth Prabhu marked her first wedding anniversary with filmmaker husband Raj Nidimoru by posting a touching update for her supporters on social media. The milestone was celebrated exactly twelve months after the couple officially tied the knot, bringing immense joy to their followers worldwide.",
+          "The newly released post quickly captured public attention, with the actor expressing deep appreciation for their journey together. Her heartfelt words resonated deeply with fans who have followed the couple's relationship milestones from the very beginning."
+        ]
+      },
+      {
+        "h": "A Glimpse of Newborn Dev",
+        "p": [
+          "Alongside the anniversary message, the star shared a fresh black-and-white photograph featuring Raj Nidimoru cradling their newborn baby, Dev. The intimate frame presents a tender domestic scene with the father smiling warmly as he looks down at the infant.",
+          "In the monochrome image, the baby is securely wrapped in a light printed swaddle while facing away from the camera, keeping his face private. The cozy backdrop of a softly patterned wall enhances the serene and affectionate atmosphere of the family portrait."
+        ]
+      },
+      {
+        "h": "Expressing Gratitude Online",
+        "p": [
+          "The celebratory upload on Instagram carried a simple yet profoundly emotive caption reflecting on their journey as partners. The actor wrote about experiencing a full year of togetherness alongside an abundance of reasons to feel thankful.",
+          "To punctuate the message, the caption included the specific date notation alongside an infinity symbol, a classic red heart, and an evil-eye emoji. This symbolic combination highlighted both their protective affection for the newborn and their enduring bond."
+        ]
+      },
+      {
+        "h": "Recent Arrival of the Newborn",
+        "p": [
+          "This domestic celebration arrives closely on the heels of another major life update shared by the couple just weeks prior. They had officially announced the birth of their baby boy, Dev, to the public.",
+          "The arrival of their son added an extra layer of emotional significance to their first anniversary, transforming a standard relationship milestone into a double celebration for the growing family."
+        ]
+      },
+      {
+        "h": "Wedding Background and Romance",
+        "p": [
+          "The pair originally solemnized their relationship in a private wedding ceremony held at the Isha Yoga Centre located in Coimbatore. That intimate gathering took place exactly a year prior to their current anniversary celebration.",
+          "Before their romantic relationship blossomed into marriage, the two established a strong professional connection through notable collaborative projects. Their creative partnership notably included working together on well-known streaming titles."
+        ]
+      },
+      {
+        "h": "Collaborative Projects in the Industry",
+        "p": [
+          "The professional association between the actor and the filmmaker spans prominent entertainment ventures within the digital streaming space. Among these shared credits are high-profile series that attracted widespread critical acclaim and audience viewership.",
+          "Their collaborative footprint includes working together on the acclaimed streaming venture 'The Family Man 2' as well as the international spy action project 'Citadel: Honey Bunny'."
+        ]
+      },
+      {
+        "h": "Professional Front and Future Work",
+        "p": [
+          "Before stepping away for her maternity break, the actor remained active in the entertainment industry with significant film commitments. One of her notable pre-maternity projects includes the feature titled 'Maa Inti Bangaram'.",
+          "Additionally, she is associated with the upcoming Netflix original series 'Rakt Brahmand: The Bloody Kingdom', which was created by Raj Nidimoru in partnership with DK. Audiences and industry observers remain eager to see how she navigates her career return following this new chapter."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Samantha Ruth Prabhu and filmmaker Raj Nidimoru celebrated their first wedding anniversary by sharing a monochrome photo of Raj holding their newborn son, Dev. The couple, who married at the Isha Yoga Centre in Coimbatore, welcomed their baby shortly before marking this milestone, following previous professional collaborations on streaming projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Samantha Ruth Prabhu and Raj Nidimoru got married on December 1, 2025.",
+      "The wedding took place at the Isha Yoga Centre in Coimbatore.",
+      "They announced the birth of their son, Dev, on November 19, 2026.",
+      "Samantha shared the anniversary post and new photo on December 1, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Samantha Ruth Prabhu",
+        "Raj Nidimoru",
+        "Dev",
+        "DK"
+      ],
+      "titles": [
+        "The Family Man 2",
+        "Citadel: Honey Bunny",
+        "Maa Inti Bangaram",
+        "Rakt Brahmand: The Bloody Kingdom"
+      ]
+    },
+    "keywords": [
+      "Samantha Ruth Prabhu Raj Nidimoru anniversary",
+      "Samantha Ruth Prabhu baby Dev",
+      "Raj Nidimoru newborn son",
+      "Samantha Ruth Prabhu wedding anniversary"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136337771,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Samantha Ruth Prabhu and Raj Nidimoru Celebrate First Wedding Anniversary with a Special Photo of Infant Son Dev",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T20:42:00+05:30"
+  },
+  "a3wnk1": {
+    "id": "a3wnk1",
+    "type": "news",
+    "headline": "EastEnders unveils 2026 festive broadcasting lineup featuring a week of consecutive episodes",
+    "dek": "Albert Square prepares for a dramatic holiday season with Linda Carter's upcoming exit, Max Branning's flash-forward pay-off, and a packed holiday timetable.",
+    "body": [
+      {
+        "h": "Festive broadcasting lineup announced",
+        "p": [
+          "The holiday schedule for Albert Square has been officially confirmed, promising a bumper festive period for viewers. Audiences can look forward to a dense run of episodes as the year draws to a close, maintaining the soap's tradition of high-stakes holiday drama.",
+          "While standard broadcasting usually spans Monday to Thursday at 7.30pm, the holiday season introduces a revised timetable across multiple days to accommodate the seasonal storylines."
+        ]
+      },
+      {
+        "h": "Christmas week episode breakdown",
+        "p": [
+          "The festive week delivers seven distinct instalments spread across six days. The sequence begins on Monday 21 December with a thirty-minute broadcast at 7.30pm, followed by identical thirty-minute slots on Tuesday 22 December, Wednesday 23 December, and Christmas Eve.",
+          "On Christmas Day itself, viewers will be treated to a double helping: a thirty-minute episode at 7.40pm and a forty-minute special at 10.10pm. The holiday week concludes with a thirty-minute instalment on Boxing Day at 7.30pm."
+        ]
+      },
+      {
+        "h": "New Year schedule details",
+        "p": [
+          "Following the busy Christmas period, the New Year week scales back to a total of three broadcasts. These will air on Wednesday 30 December at 7.30pm, followed by a thirty-minute episode on New Year's Eve at 7.45pm.",
+          "The first day of the year brings a 7.30pm broadcast, continuing the narrative thread established earlier in the season."
+        ]
+      },
+      {
+        "h": "Linda Carter's impending departure",
+        "p": [
+          "A central focus of the holiday drama centers around Linda Carter, portrayed by Kellie Bright. The actress is set to leave her celebrated role in early 2027, with her departure playing out over the upcoming weeks following thirteen years on the show.",
+          "As Linda prepares to walk down the aisle with Max Branning, she remains unaware that their relationship is built upon deception."
+        ]
+      },
+      {
+        "h": "Deception and returning faces",
+        "p": [
+          "Max Branning, played by Jake Wood, has concealed a harsh reality from Linda. Her archenemy Janine Carter returned the previous month with claims that Mick perished at sea at the end of October 2022.",
+          "It was subsequently revealed that this narrative was a scam intended to prevent Janine from returning a life-insurance payout, adding severe complications to the wedding preparations."
+        ]
+      },
+      {
+        "h": "Wider Walford tensions and classic broadcast",
+        "p": [
+          "Beyond the main romance, fireworks are expected for other local families, including rising tensions between Nicola Mitchell and her brother-in-law Ned Hawkins. In addition to the main serial, BBC Four will air a special screening of the 1986 Christmas special.",
+          "This vintage broadcast features Den Watts handing divorce papers to Angie, accompanied by a special recorded introduction from Anita Dobson reflecting on the classic plot."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The holiday schedule for Albert Square has been revealed, featuring a dense week of consecutive broadcasts and special double episodes for Christmas Day. The narrative will spotlight Linda Carter's upcoming exit and the ongoing fallout from Max Branning's secrets."
+        ]
+      }
+    ],
+    "facts": [
+      "Kellie Bright is leaving EastEnders in early 2027 after 13 years",
+      "The 2026 Christmas week features 7 episodes airing across 6 days",
+      "Christmas Day features two episodes at 7:40pm and 10:10pm",
+      "Mick Carter went missing at sea in 2022",
+      "Janine Carter returned last month claiming Mick died at the end of October"
+    ],
+    "entities": {
+      "people": [
+        "Linda Carter",
+        "Kellie Bright",
+        "Max Branning",
+        "Jake Wood",
+        "Janine Carter",
+        "Charlie Brooks",
+        "Mick Carter",
+        "Nicola Mitchell",
+        "Laura Doddington",
+        "Ned Hawkins",
+        "Jamie Bamber",
+        "Den Watts",
+        "Leslie Grantham",
+        "Angie",
+        "Anita Dobson"
+      ],
+      "titles": [
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "EastEnders Christmas schedule",
+      "Linda Carter departure",
+      "Max Branning EastEnders",
+      "EastEnders 2026 festive episodes"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2025/12/Copy-of-Untitled-Design-5-df2d8f6.jpg?resize=1200%2C630",
+        "caption": "EastEnders unveils 2026 festive broadcasting lineup featuring a week of consecutive episodes",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 15:21:31 GMT"
   }
 };

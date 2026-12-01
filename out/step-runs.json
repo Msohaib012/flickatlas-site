@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T15:52:02Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 448,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Shubh Shagun Shehnaiyan Episode 1 Release Time Today: What To Expect From Zee TV Show? Plot, Streaming DEETS",
-      "Bhuvan Bam in trouble? Ambika Soni urges Maha Cyber to file FIR against him over remarks at university",
-      "Sam Heughan joins ‘The Hunt for Gollum’ as Berric",
-      "'Hanuman Ansh' OTT release reactions: 'Still can't figure out how the audience liked the film'",
-      "Raghava Lawrence’s ‘Kanchana 4’ nears completion",
-      "In 1999, Chris Pratt used to live in a van; now he’s a renowned star with a net worth of $100 million",
-      "Upasana Singh on contempt case hearing against Poonam Dhillon, Padmini Kolhapure: The hearing is now on December 1",
-      "CINTAA president Upasana Singh on filing FIR against Deepak Qazir Kejriwal; says he hit her on nose during fight",
-      "Chiranjeevi's Netflix talk show Megaverse to release on December 18; host teases superstar guests",
-      "Exclusive | Salman Khan: Achhi picture koi nahi dekhne jaata toh woh flop picture hai",
-      "Sharad Kapoor promises return to screen after difficult phase, says he's 99.9% well",
-      "I Have Two Gilded Age Hot Takes After That Dinner From Hell",
-      "The Aftermath Of Alexa Bliss’ Viral Survivor Series Injury Is All Kinds Of Gnarly",
-      "Outlander’s Sam Heughan Was Just Added To LOTR. A Fan Reminded Me We’ve Already Gotten A Crossover",
-      "I’m Mourning Another Major Detail From The Sunrise On The Reaping Book That Got Cut From The Film",
-      "This Marvel Fan Edit Will Catch You Up Ahead Of Avengers: Doomsday In 6 Minutes",
-      "NBC Officially Pulls All 3 One Chicago Shows From This Week’s Schedule",
-      "'The Hunting Wives' Star Reveals Alternate Versions of Season 2's Ending",
-      "’Alien’s Most Divisive Sequel Officially Almost Lost Sigourney Weaver",
-      "Florence Pugh’s Western Hit Officially Suffers Streaming Slump Ahead of ‘Dunesday’"
-     ],
-     "updated": [],
-     "count": 405,
-     "detail": "429 stories, 2 duplicates removed, 19 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T16:51:08Z",
     "run_id": "46466503896",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "460 stories, 0 duplicates removed, 53 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T16:51:35Z",
-    "run_id": "46466503896",
+    "run_at": "2026-12-01T15:51:44Z",
+    "run_id": "46683941662",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 578,
+     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
-      "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
-      "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric",
-      "Street Fighter Digital Release Date Announced Following Theatrical Run"
+      "Cinépolis India crosses 500-screen milestone; plans to add around 40 screens annually",
+      "Jitendra Kumar and Mahvash wrap up shooting for romantic comedy Tedhi Hain Par Meri Hain; film set for mid-2027 release",
+      "Shaji Pappan: Who Is Shalbin Vinayan, Milestone Makers YouTube Channel Owner Booked After Wife's Complaint?",
+      "EXCL! Swanand Kirkire On His 'Most Difficult' Role In Yeh Prem Mol Liya, Ramayana Competition: Not An Expert…",
+      "Who Is Deepak Qazir Kejriwal? Know All About The Senior Actor Who Was Assaulted At CINTAA Office",
+      "Hanuman Ansh OTT Backlash: 'Promotes Superstition, Propaganda, Poor VFX'- Why Netizens Are SLAMMING Film?",
+      "TV Bahu Turns Beach Babe In Sri Lanka! Anupamaa's Rahi Flaunts Toned Back & Sexy Curves- PICS Go Viral",
+      "Harry Potter: Warner Bros. Cut The Most Disturbing Villain From One Of J. K. Rowling Books’ Biggest Betrayals & I’m Not Okay With It!",
+      "Box Office: Nitesh Tiwari Trails Nitesh Tiwari! Becomes The Only Director Of Indian Hits A Twin-Record Not Once But Twice!",
+      "Ramayana Worldwide Box Office: After Striking Dhurandhar 2 As The 2nd Highest-Grossing Film Of Indian Cinema, Stands 193.27 Crore Away From Dangal!",
+      "Box Office: Suriya Has A Gala 2026, But Rajinikanth Is Set To Remain Kollywood’s Highest-Grossing Male Star Of The Year!",
+      "Samantha marks her first wedding anniversary with Raj; shares pic of their newborn baby Dev",
+      "Kumar Sanu says fan wars over him and Udit Narayan mean nothing: 'Our friendship was...'",
+      "'Emraan and I didn't care': 'Aashiq Banaya Aapne' director opens up on backlash over bold title track",
+      "'No difference to Bharat': AICWA reacts to Pakistan's demand of banning Indian content",
+      "Samantha Ruth Prabhu shares adorable pic of husband Raj Nidimoru holding their newborn son Dev as she celebrates first wedding anniversary",
+      "Gaurav Khanna says TV is a women-oriented medium and men rarely get varied roles, calls Dil Ki Bewafaiyaan a story told from male perspective",
+      "Nawazuddin Siddiqui says Indian actors need time, not lessons, to match the West",
+      "Samantha shares adorable pic of husband Raj with son Dev on first anniversary",
+      "Chiranjeevi wants to play The Professor from Money Heist, Lupin in a Netflix series"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 538,
+     "detail": "550 stories, 1 duplicates removed, 28 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T15:57:50Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Nitesh Tiwari Achieves Historic Box Office Milestone with Ramayana and Dangal",
+      "HBO's Harry Potter Series Unveils UK and US Christmas Day Episode Release Schedule",
+      "Samantha Ruth Prabhu and Raj Nidimoru Celebrate First Wedding Anniversary with a Special Photo of Infant Son Dev",
+      "EastEnders unveils 2026 festive broadcasting lineup featuring a week of consecutive episodes"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T16:51:35Z",
-    "run_id": "46466503896",
-    "status": "success",
-    "checked": {
-     "candidates": 486,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 480, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T16:53:41Z",
-    "run_id": "46466503896",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T15:57:50Z",
+    "run_id": "46683941662",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2381,27 +2364,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T16:07:13Z",
-    "run_id": "46454947231",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T16:02:07Z",
+    "run_id": "46683941662",
     "status": "success",
     "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+     "count": 0
     },
     "reason": null
-   },
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2791,19 +2773,27 @@
      "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T16:01:55Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": {
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3040,32 +3030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T16:53:40Z",
-    "run_id": "46466503896",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shubh Shagun Shehnaiyan Episode 1 Premiere on Zee TV: Cast, Plot and Streaming Details",
-      "Apple Secures Content Licensing Deals With Major Media Outlets for Siri AI Integration",
-      "Street Fighter Digital Release Date Announced Following Theatrical Run",
-      "Sam Heughan Boards The Lord of the Rings: The Hunt for Gollum as Berric"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3587,32 +3564,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T15:53:50Z",
-    "run_id": "46454947231",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T16:02:06Z",
+    "run_id": "46683941662",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 5 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 14",
-      "Khushi Ep 79"
+      "EastEnders unveils 2026 festive broadcasting lineup featuring a week of consecutive episodes",
+      "Nitesh Tiwari Achieves Historic Box Office Milestone with Ramayana and Dangal",
+      "HBO's Harry Potter Series Unveils UK and US Christmas Day Episode Release Schedule",
+      "Samantha Ruth Prabhu and Raj Nidimoru Celebrate First Wedding Anniversary with a Special Photo of Infant Son Dev",
+      "Mera Ghar Episode 15 — Watch Online on ARY Digital",
+      "Khushi Episode 80 — Watch Online on HUM TV"
      ],
-     "updated": [
-      "Khushi Ep 79",
-      "Mera Ghar Ep 14"
-     ],
-     "count": 4
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3871,19 +3850,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T15:57:11Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
+    },
+    "changed": {
+     "added": [
+      "Mera Ghar Ep 15",
+      "Khushi Ep 80"
+     ],
+     "updated": [
+      "Khushi Ep 80",
+      "Mera Ghar Ep 15"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4200,31 +4192,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T15:54:17Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 405 still unprocessed; today by category: movies 7/6, tv_dramas 10/4, episodes 1/2, box_office 8/6, celebrities_events 17/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 2/3, awards 2/2, music_ost 3/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
-      "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
-      "A Goblin's Gambit: Akira's Political Maneuvers and the Road to Episode 9",
-      "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4725,26 +4705,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T15:57:49Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 538 still unprocessed; today by category: movies 8/6, tv_dramas 10/4, episodes 1/2, box_office 12/6, celebrities_events 10/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Nitesh Tiwari Achieves Historic Box Office Milestone with Ramayana and Dangal",
+      "HBO's Harry Potter Series Unveils UK and US Christmas Day Episode Release Schedule",
+      "Samantha Ruth Prabhu and Raj Nidimoru Celebrate First Wedding Anniversary with a Special Photo of Infant Son Dev",
+      "EastEnders unveils 2026 festive broadcasting lineup featuring a week of consecutive episodes"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T15:56:33Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5071,24 +5056,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T15:59:04Z",
+    "run_id": "46683941662",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 479,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5428,24 +5415,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 475,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5790,19 +5777,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6052,19 +6044,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6299,19 +6291,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6596,19 +6588,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6849,19 +6841,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7091,19 +7083,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7356,31 +7348,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-29T15:53:03Z",
-    "run_id": "46280653444",
-    "status": "success",
-    "checked": {
-     "candidates": 634,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 620"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7890,19 +7870,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-01T15:58:10Z",
+    "run_id": "46683941662",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 620"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8142,19 +8134,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-30T16:07:46Z",
-    "run_id": "46454947231",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8384,8 +8376,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T16:02:22Z",
+    "run_id": "46683941662",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-01T14:52:09Z"
+ "updated_at": "2026-12-01T16:02:22Z"
 }
