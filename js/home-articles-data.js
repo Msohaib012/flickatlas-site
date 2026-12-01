@@ -4836,62 +4836,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 29 Nov 2026 09:22:51 +0530"
   },
-  "byuahj": {
-    "id": "byuahj",
-    "type": "news",
-    "headline": "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter",
-    "dek": "The Star Wars franchise is returning to the big screen with an original feature directed by Shawn Levy and starring Ryan Gosling.",
-    "entities": {
-      "people": [
-        "Adam Blevins",
-        "Shawn Levy",
-        "Ryan Gosling",
-        "Aaron Pierre",
-        "Amy Adams",
-        "Daniel Ings",
-        "Matt Smith",
-        "Mia Goth",
-        "Jonathan Tropper",
-        "Connor Storrie",
-        "Samuel L. Jackson",
-        "Harrison Ford"
-      ],
-      "titles": [
-        "The Mandalorian and Grogu",
-        "The Rise of Skywalker",
-        "Maul — Shadow Lord",
-        "Star Wars: Starfighter",
-        "Deadpool Wolverine",
-        "Project Hail Mary",
-        "Lanterns",
-        "Man of Steel",
-        "A Knight of the Seven Kingdoms",
-        "House of the Dragon",
-        "Pearl",
-        "Your Friends Neighbors",
-        "Attack of the Clones",
-        "Return of the Jedi",
-        "The Book of Boba Fett",
-        "Ghost Rider",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Hexed"
-      ]
-    },
-    "keywords": [
-      "Star Wars Starfighter",
-      "Ryan Gosling Star Wars",
-      "Shawn Levy Star Wars",
-      "Star Wars Starfighter release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/star-wars-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Star Wars Prepares for Theatrical Comeback with Upcoming Feature Starfighter",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 28 Nov 2026 19:00:12 GMT"
-  },
   "16pn80d": {
     "id": "16pn80d",
     "type": "news",
@@ -5094,45 +5038,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-11-28T15:00:31Z"
   },
-  "1djcvf5": {
-    "id": "1djcvf5",
-    "type": "news",
-    "headline": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
-    "dek": "A new Channel 4 documentary featuring disgraced broadcaster Huw Edwards has triggered widespread fury, drawing sharp condemnation from Downing Street and child protection campaigners.",
-    "entities": {
-      "people": [
-        "Huw Edwards",
-        "Andy Burnham",
-        "Patrick Forbes",
-        "Martin Clunes",
-        "Rebecca Sayce"
-      ],
-      "titles": [
-        "Huw Edwards - Guilty",
-        "Coronation Street",
-        "EastEnders",
-        "Emmerdale",
-        "Chicken Shop Date",
-        "The Traitors",
-        "Legends"
-      ]
-    },
-    "keywords": [
-      "Huw Edwards documentary",
-      "Channel 4 Huw Edwards",
-      "Huw Edwards Guilty",
-      "Downing Street Huw Edwards",
-      "Patrick Forbes director"
-    ],
-    "images": [
-      {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/7fffbe2b-0b0b-49c0-bfa0-f41cf460bd4e.jpg?crop=1.00xw:0.369xh;0,0.0432xh&amp;resize=1200:*",
-        "caption": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
-        "source": "Digital Spy"
-      }
-    ],
-    "published": "Fri, 27 Nov 2026 21:50:00 +0000"
-  },
   "u0kvup": {
     "id": "u0kvup",
     "type": "news",
@@ -5274,6 +5179,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-27T15:00:02Z"
+  },
+  "1w24uew": {
+    "id": "1w24uew",
+    "type": "news",
+    "headline": "Supreme Court Dismisses Plea Against Ranbir Kapoor Starrer Ramayana",
+    "dek": "The Supreme Court of India has refused to entertain a petition challenging the theatrical release of the epic film Ramayana over alleged factual distortions.",
+    "entities": {
+      "people": [
+        "Surya Kant",
+        "Bagchi",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Pushpa 2",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana film",
+      "Ranbir Kapoor Ramayana",
+      "Supreme Court Ramayana",
+      "Nitesh Tiwari Ramayana",
+      "Ramayana box office 1777 crores"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/nov/they-made-a-movie-as-they-understand-the-supreme-court-refuses-listing-against1795784143.jpeg",
+        "caption": "Supreme Court Dismisses Plea Against Ranbir Kapoor Starrer Ramayana",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-11-27T18:32:00+05:30"
   },
   "d70lqr": {
     "id": "d70lqr",
