@@ -304771,5 +304771,439 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 15:21:31 GMT"
+  },
+  "nd0c1l": {
+    "id": "nd0c1l",
+    "type": "news",
+    "headline": "Gunmaaster G9 Box Office Collection Day 5: Emraan Hashmi and Genelia D'Souza Film Crosses ₹17 Crore",
+    "dek": "Aditya Datt's romantic action thriller Gunmaaster G9 reaches a five-day domestic total above ₹17 crore following a Tuesday collection of over ₹2 crore, though it continues to trail competitor Yeh Prem Mol Liya.",
+    "body": [
+      {
+        "h": "Opening and Performance",
+        "p": [
+          "Aditya Datt's latest directorial venture, Gunmaaster G9, entered theatres on November 27. The romantic action thriller initially pulled in a moderate opening figure of ₹3.65 crore.",
+          "Despite securing lukewarm reviews upon release, the project experienced a healthy weekend surge, bringing in ₹4.35 crore on Saturday and climbing further to ₹5 crore on Sunday."
+        ]
+      },
+      {
+        "h": "Weekday Dip and Tuesday Figures",
+        "p": [
+          "As the workweek began, the film encountered a standard drop in viewership, recording ₹2.15 crore on Monday across its theatrical run.",
+          "According to data from the trade website Sacnilk, the feature maintained steady momentum by adding ₹2.14 crore on Tuesday, achieving an occupancy rate of 14.15% from 6,575 shows."
+        ]
+      },
+      {
+        "h": "Five-Day Total Collection",
+        "p": [
+          "With the Tuesday earnings factored in, the domestic five-day cumulative total for Gunmaaster G9 reached ₹17.29 crore.",
+          "The steady collection past the ₹17 crore threshold highlights continued audience traction despite the weekday drop following its opening weekend."
+        ]
+      },
+      {
+        "h": "Box Office Clash With Yeh Prem Mol Liya",
+        "p": [
+          "The theatrical release coincided with Sooraj Barjatya's Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, which debuted with a slightly higher opening of ₹3.75 crore.",
+          "Although Gunmaaster G9 initially launched close to its competitor, the rival film outperformed it over the weekend and surpassed its cumulative totals by Tuesday."
+        ]
+      },
+      {
+        "h": "Comparison With Past Releases",
+        "p": [
+          "When placed alongside Emraan Hashmi's prior filmography, the current box office trajectory lags behind Awarapan 2, which crossed the ₹100 crore milestone within its first five days.",
+          "However, Gunmaaster G9 has performed better in the same timeframe than previous titles like Haw and Ground Zero, which brought in ₹11.75 crore and ₹6.70 crore respectively."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Background",
+        "p": [
+          "Gunmaaster G9 is directed by Aditya Datt and features a script penned by Sarim Momin and Junaid Wasi. The production was handled by Deepak Mukut, Hunar Mukut, and Sangeeta Ahir under Soham Rockstar Entertainment and SRE Studios.",
+          "The project marks a reunion between director Aditya Datt, lead actor Emraan Hashmi, and composer Himesh Reshammiya nineteen years after their 2007 romantic comedy Good Boy, Bad Boy."
+        ]
+      },
+      {
+        "h": "Plot and Behind-the-Scenes Insights",
+        "p": [
+          "The narrative follows a dairy farmer who assists law enforcement in dismantling a drug cartel, forcing him to confront dangerous secrets from his hidden past.",
+          "Cast member Snehal Dixit Mehra praised the dedication of the lead actors, noting her firsthand experience watching Emraan Hashmi and Genelia D'Souza execute high-intensity action sequences live on set."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aditya Datt's romantic action thriller Gunmaaster G9 crossed ₹17 crore at the domestic box office after completing five days in theatres. Starring Emraan Hashmi and Genelia D'Souza, the film faced a Monday dip before earning ₹2.14 crore on Tuesday, while continuing to lag behind competitor Yeh Prem Mol Liya."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 released in theatres on November 27, 2026.",
+      "The film collected ₹3.65 crore on its opening day.",
+      "Saturday collections reached ₹4.35 crore.",
+      "Sunday collections reached ₹5.00 crore.",
+      "Monday collections dropped to ₹2.15 crore.",
+      "Tuesday collections were ₹2.14 crore.",
+      "The five-day domestic total reached ₹17.29 crore.",
+      "Tuesday occupancy was 14.15% across 6,575 shows.",
+      "Yeh Prem Mol Liya opened with ₹3.75 crore.",
+      "Awarapan 2 crossed ₹100 crore in five days.",
+      "Haw collected ₹11.75 crore in five days.",
+      "Ground Zero collected ₹6.70 crore in five days.",
+      "Good Boy, Bad Boy released in 2007."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Genelia D'Souza",
+        "Aditya Datt",
+        "Sooraj Barjatya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sarim Momin",
+        "Junaid Wasi",
+        "Deepak Mukut",
+        "Hunar Mukut",
+        "Sangeeta Ahir",
+        "Himesh Reshammiya",
+        "Snehal Dixit Mehra",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya",
+        "Awarapan 2",
+        "Haw",
+        "Ground Zero",
+        "Good Boy, Bad Boy"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office collection",
+      "Emraan Hashmi Genelia film",
+      "Yeh Prem Mol Liya box office",
+      "Aditya Datt Gunmaaster G9"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Gunmaaster_G9_1796131868836_wR01_1796131895197_YoNp_80450427-e16a-41c9-a39b-591c5c837aa4_3dPw.jpg",
+        "caption": "Gunmaaster G9 Box Office Collection Day 5: Emraan Hashmi and Genelia D'Souza Film Crosses ₹17 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 22:08:20 +0530"
+  },
+  "16lf0ns": {
+    "id": "16lf0ns",
+    "type": "news",
+    "headline": "How HBO Gave The Wire’s Omar an Alternate Fate Years Later",
+    "dek": "Eight years after The Wire wrapped, HBO's The Night Of offered viewers a glimpse of what life behind bars might have looked like for the legendary Omar Little.",
+    "body": [
+      {
+        "h": "The Subversive End of an Icon",
+        "p": [
+          "The departure of Omar Little in The Wire remains one of the most unexpected character conclusions in television history. As the breakout star of the critically acclaimed series, this shotgun-wielding figure drew audiences in with his unique code and fearlessness. Instead of offering viewers emotional closure or a heroic sendoff, the show chose a gritty and abrupt conclusion.",
+          "After successfully dodging law enforcement and rival gangs for years, the character met his end inside a corner store. A young, frightened individual looking to build a reputation on the streets gunned him down quietly, shocking fans who expected a much larger confrontation."
+        ]
+      },
+      {
+        "h": "A Return to HBO in The Night Of",
+        "p": [
+          "Eight years following the conclusion of The Wire, HBO cast Michael K. Williams in a different crime drama titled The Night Of. The series stars Riz Ahmed as a college student in a difficult situation after waking up next to a murdered woman.",
+          "John Turturro portrays the attorney working to prove the student's innocence, while Williams steps into the role of a connected prisoner who aids the main character on the inside. This new venture allowed the talented actor to explore a different side of institutionalized crime."
+        ]
+      },
+      {
+        "h": "Parallels Between Freddy and Omar",
+        "p": [
+          "Within the walls of the correctional facility, the inmate played by Williams takes the young student under his wing, integrating him into a prison gang. This transformation from an innocent man into a hardened criminal serves as a core dramatic element of the social critique presented by the series.",
+          "In many ways, this character functions as an alternate version of Omar who received a life sentence instead of meeting a violent end in a store. If the legendary stick-up man had settled into a permanent prison term, he likely would have operated a cell block in a similar manner."
+        ]
+      },
+      {
+        "h": "Real-World Inspirations and Fictional Paths",
+        "p": [
+          "The character of Omar was originally inspired by a real Baltimore thief and hitman named Donnie Andrews, though several elements were altered for television. Unlike his fictional counterpart, the real-world inspiration was straight and dealt with profound guilt.",
+          "Instead of being killed in a market, Andrews surrendered to a homicide detective named Ed Burns, who later worked as a writer for the show. Andrews ultimately served eighteen years behind bars for murder, making the fate of the character in The Night Of much closer to reality than the actual TV ending."
+        ]
+      },
+      {
+        "h": "Comparing Fates: Omar Versus Freddy",
+        "p": [
+          "Evaluating which character suffered a worse fate depends entirely on perspective, as both situations present distinct advantages and disadvantages. Omar's life was cut short abruptly, but he lived every single day on his own terms and experienced true freedom.",
+          "On the other hand, the character played by Williams in the later series will never see the sun again, yet he maintains access to unusual luxuries. With drugs, cigarettes, guards on the payroll, and a loyal following, his prison existence differs vastly from a typical inmate's struggle."
+        ]
+      },
+      {
+        "h": "A Continuing Legacy of Social Critique",
+        "p": [
+          "Both television programs serve as harrowing examinations of societal issues and scathing indictments of the justice system. They explore the complexities of morality and survival within flawed institutions.",
+          "Through these powerful performances, the creative teams delivered enduring statements on how environments shape individuals, leaving a permanent mark on crime drama television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Years after the conclusion of The Wire, HBO cast Michael K. Williams in The Night Of, providing a character arc that mirrors what an older Omar might have experienced in prison. The analysis explores the tragic ends of both figures, drawing parallels to the real-life inspiration behind the original Baltimore street legend."
+        ]
+      }
+    ],
+    "facts": [
+      "The Wire concluded its final season eight years before The Night Of aired.",
+      "Michael K. Williams played Omar Little in The Wire and Freddy in The Night Of.",
+      "Riz Ahmed starred as a college student in The Night Of.",
+      "John Turturro played a lawyer in The Night Of.",
+      "Donnie Andrews served 18 years in prison for the murder of a drug dealer.",
+      "Ed Burns was a homicide detective who later wrote for The Wire."
+    ],
+    "entities": {
+      "people": [
+        "Ben Sherlock",
+        "Michael K. Williams",
+        "Riz Ahmed",
+        "John Turturro",
+        "Donnie Andrews",
+        "Ed Burns"
+      ],
+      "titles": [
+        "The Wire",
+        "The Night Of"
+      ]
+    },
+    "keywords": [
+      "The Wire Omar ending",
+      "Michael K. Williams The Night Of",
+      "The Night Of Freddy character",
+      "Donnie Andrews real Omar"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-wire_tlapiw.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How HBO Gave The Wire’s Omar an Alternate Fate Years Later",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:30:21 GMT"
+  },
+  "ieldpc": {
+    "id": "ieldpc",
+    "type": "news",
+    "headline": "Indian Content Face Potential Ban On Netflix In Pakistan Following Regulatory Dispute",
+    "dek": "The Pakistan Telecommunication Authority has asked Netflix to block all Indian entertainment content in response to Indian authorities blocking the upcoming series Jo Bachay Hain Sang Samait Lo.",
+    "body": [
+      {
+        "h": "Streaming Dispute Erupts Between India and Pakistan",
+        "p": [
+          "A major digital streaming dispute has emerged between India and Pakistan following cross-border regulatory interventions regarding content availability on Netflix. The escalation began when the Indian Ministry of Information and Broadcasting instructed the platform not to release a high-profile Pakistani production to subscribers within India.",
+          "In direct response to this restriction, the Pakistan Telecommunication Authority took official action on Monday, November 30, demanding that the streaming service immediately halt access to all Indian-origin films, series, dramas, and documentaries across its platform within Pakistani territory."
+        ]
+      },
+      {
+        "h": "The Catalyst: Jo Bachay Hain Sang Samait Lo Controversy",
+        "p": [
+          "The core of the diplomatic and cultural tug-of-war centers around Pakistan's first Netflix original series, Jo Bachay Hain Sang Samait Lo. The much-anticipated show had been scheduled for its global premiere on December 4, generating substantial excitement among fans of South Asian drama.",
+          "However, the series faced immediate opposition in India, leading to Indian film workers' organisations voicing strong protests. Consequently, the Ministry of Information and Broadcasting directed Netflix to respect existing guidelines, specifically citing a May 8, 2025 advisory that followed the April 22 Pahalgam terror attack, thereby blocking the show from streaming in India."
+        ]
+      },
+      {
+        "h": "Regulatory Demands and Tit-for-Tat Actions",
+        "p": [
+          "Following the directive from Indian authorities, the Pakistan Telecommunication Authority characterized the situation as unequal treatment. The regulator questioned why Indian entertainment titles remain fully accessible in Pakistan while Pakistani productions encounter strict limitations in India.",
+          "As a countermeasure, the Pakistani regulatory body requested Netflix to suspend all existing Indian content and refrain from adding any new Indian-origin titles until further notice. Furthermore, the platform has been given a strict three-working-day window to provide a detailed explanation of its policies and outline its proposed course of action."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and High-Profile Production",
+        "p": [
+          "The focal point of this controversy, Jo Bachay Hain Sang Samait Lo, boasts an ensemble cast featuring some of the most prominent names in South Asian entertainment. The series stars renowned actors Fawad Khan and Mahira Khan in leading roles.",
+          "Additional prominent cast members include Sanam Saeed, Ahad Raza Mir, Iqra Aziz, Hania Aamir, and Hamza Ali Abbasi. The involvement of such a celebrated roster significantly amplified anticipation for the show, turning its streaming hurdles into a major headline."
+        ]
+      },
+      {
+        "h": "Previous Cross-Border Media Precedents",
+        "p": [
+          "The current standoff highlights the fragile and often volatile nature of cross-border entertainment distribution. While theatrical releases of Indian films routinely face outright bans in Pakistan, digital streaming has historically offered an alternative route for audiences.",
+          "For instance, the digital premiere of Dhurandhar on Netflix successfully bypassed theatrical restrictions, emerging as a major hit on the streaming platform in Pakistan despite ongoing bans on cinematic screenings in the neighboring country."
+        ]
+      },
+      {
+        "h": "Implications for Netflix Subscribers in Pakistan",
+        "p": [
+          "If Netflix complies fully with the recent request issued by the Pakistan Telecommunication Authority, viewers in Pakistan will lose access to a vast catalog of Indian films and web series that currently populate the streaming service.",
+          "The platform's impending response to the regulatory communication is expected to set a critical precedent for how global streaming services manage politically sensitive, cross-border content disputes in South Asia."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pakistan Telecommunication Authority has asked Netflix to block all Indian entertainment content in Pakistan following a directive by the Indian Ministry of Information and Broadcasting preventing the release of the Pakistani series Jo Bachay Hain Sang Samait Lo in India. The unfolding dispute has put the future availability of cross-border media on the streaming platform in serious question as authorities await an official response from the company."
+        ]
+      }
+    ],
+    "facts": [
+      "The communication from the Pakistan Telecommunication Authority was sent on Monday, November 30.",
+      "Jo Bachay Hain Sang Samait Lo is scheduled to release on December 4.",
+      "The Ministry of Information and Broadcasting's advisory was issued on May 8, 2025.",
+      "The Pahalgam terror attack occurred on April 22."
+    ],
+    "entities": {
+      "people": [
+        "Fawad Khan",
+        "Mahira Khan",
+        "Sanam Saeed",
+        "Ahad Raza Mir",
+        "Iqra Aziz",
+        "Hania Aamir",
+        "Hamza Ali Abbasi"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo",
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "Pakistan Telecommunication Authority Netflix",
+      "Fawad Khan Mahira Khan",
+      "Jo Bachay Hain Sang Samait Lo release"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/jobachayhainsangsamaitlocontroversy-98811796142911.jpg",
+        "caption": "Indian Content Face Potential Ban On Netflix In Pakistan Following Regulatory Dispute",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 22:09:40 +0530"
+  },
+  "1384kls": {
+    "id": "1384kls",
+    "type": "news",
+    "headline": "Reimagining the Original Avengers Team for Modern Cinema",
+    "dek": "An exploration of how the iconic 2012 superhero ensemble might be cast if the Marvel Cinematic Universe launched today, featuring contemporary stars for roles like Iron Man, Captain America, and Thor.",
+    "body": [
+      {
+        "h": "The Legacy of the Original Marvel Assembly",
+        "p": [
+          "The cinematic landscape was forever changed when Marvel Studios released its benchmark superhero team-up film in 2012. Bringing together separate heroes into a single cohesive narrative established the ultimate blueprint for modern franchise building.",
+          "The incredible success of that initial roster largely hinged on brilliant casting choices. Performers like Robert Downey Jr. and Chris Evans became synonymous with their comic book counterparts, creating an enduring legacy that still defines the genre today."
+        ]
+      },
+      {
+        "h": "Stepping Into the Armor as Tony Stark",
+        "p": [
+          "As the de facto leader of the team, the billionaire genius inventor requires an actor with immense natural charm and undeniable screen presence. Robert Downey Jr. was in his early forties when he first secured the role, setting an age expectation for whoever might step into the atomic-powered suit.",
+          "Jake Gyllenhaal emerges as a prime candidate for the billionaire industrialist. Having previously appeared in Spider-Man: Far From Home, Gyllenhaal brings the necessary prestige, established star power, and effortless charisma needed to anchor a massive cinematic universe."
+        ]
+      },
+      {
+        "h": "Carrying the Shield as Captain America",
+        "p": [
+          "The role of the sentinel of liberty demands an all-American hero capable of radiating pure idealism. The performer must possess the gravitas to command audience attention and lead an ensemble cast through high-stakes conflicts.",
+          "Glen Powell stands out as an ideal fit for the star-spangled avenger. Having already navigated high-octane blockbusters like Top Gun: Maverick, Powell has cultivated the kind of commanding persona required to lead Earth's mightiest heroes."
+        ]
+      },
+      {
+        "h": "Wielding Mjolnir as the God of Thunder",
+        "p": [
+          "When Chris Hemsworth was originally cast, he was a relatively unknown Australian actor breaking into the American market. Because the character is an immortal deity who does not age like a mortal, the rigid age requirements seen in human roles do not apply quite as strictly.",
+          "Joseph Zada presents an intriguing option to portray the thunder god. The young Australian actor has already demonstrated his blockbuster-leading capabilities in The Hunger Games: Sunrise on the Reaping, offering a fresh energy to the ancient warrior."
+        ]
+      },
+      {
+        "h": "Infiltrating Shadows as Black Widow",
+        "p": [
+          "The former Russian spy and master assassin requires an actor who can project supreme confidence while masking a complex history of espionage. The role demands emotional versatility and the ability to shift behavioral dynamics effortlessly.",
+          "Inde Navarette has experienced a massive career breakthrough following her standout performance in Obsession. Her impressive range makes her a compelling choice to bring depth and nuance to the cinematic universe's premier female operative."
+        ]
+      },
+      {
+        "h": "Unleashing Rage as the Hulk",
+        "p": [
+          "Portraying the brilliant scientist who transforms into a towering green rage monster requires an intellectual demeanor blended with dramatic intensity. The cinematic history of the character has seen various interpretations ranging from classic movie stars to nerdy intellectuals.",
+          "Andrew Scott offers exceptional dramatic range for the dual-natured scientist. Known for playing brilliant masterminds and eccentric characters across television and film, Scott brings critical acclaim and theatrical weight to the ensemble."
+        ]
+      },
+      {
+        "h": "Aiming True as Hawkeye",
+        "p": [
+          "Operating largely on the periphery before joining the core action, the resident archer requires an actor who can portray a hardened veteran of combat. The performance must exude quiet confidence and military discipline.",
+          "Garrett Hedlund fits the profile of a seasoned tactical operative. Having tackled similar gritty roles in his past film and television work, Hedlund possesses the rugged demeanor suited for an expert marksman."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This article explores a hypothetical recasting of the original 2012 superhero team for modern cinema, proposing contemporary actors for iconic roles like Iron Man and Captain America.",
+          "By examining current industry talent alongside the traits of the original cinematic icons, the piece highlights how different performers might shape the foundational blockbuster today."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday is scheduled for release in less than a month.",
+      "Robert Downey Jr. first played Iron Man 18 years ago in 2008.",
+      "Robert Downey Jr. was 43 years old when he was first cast as Iron Man.",
+      "Jake Gyllenhaal previously appeared in the 2019 film Spider-Man: Far From Home.",
+      "Joseph Zada is 21 years old and starred in The Hunger Games: Sunrise on the Reaping.",
+      "Inde Navarette starred in the film Obsession released in May."
+    ],
+    "entities": {
+      "people": [
+        "Josh Bate",
+        "Chris Evans",
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Scarlett Johansson",
+        "Mark Ruffalo",
+        "Jeremy Renner",
+        "Nick Fury",
+        "Loki",
+        "Steve Rogers",
+        "Johnny Storm",
+        "Jake Gyllenhaal",
+        "Glen Powell",
+        "Tom Cruise",
+        "Joseph Zada",
+        "Woody Harrelson",
+        "Inde Navarette",
+        "Edward Norton",
+        "Eric Bana",
+        "Andrew Scott",
+        "Garrett Hedlund"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Iron Man",
+        "The Avengers",
+        "Nightcrawler",
+        "Donnie Darko",
+        "Brokeback Mountain",
+        "Prisoners",
+        "Top Gun: Maverick",
+        "The Running Man",
+        "Red Dawn",
+        "The Cabin in the Woods",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Obsession",
+        "Superman Lois",
+        "13 Reasons Why",
+        "Wake Up Dead Man: A Knives Out Mystery",
+        "Sherlock",
+        "Elsinore",
+        "Tulsa King"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr Iron Man",
+      "Jake Gyllenhaal Tony Stark",
+      "Glen Powell Captain America"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/hawkeye-captain-american-and-black-widow-in-the-avengers.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Reimagining the Original Avengers Team for Modern Cinema",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:30:21 GMT"
   }
 };
