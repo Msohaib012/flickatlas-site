@@ -299127,5 +299127,427 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-01T07:00:08+05:30"
+  },
+  "12yb4j5": {
+    "id": "12yb4j5",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 86: Love Gill Slams Housemates And Family Week Begins",
+    "dek": "Episode 86 of Bigg Boss 20 featured Love Gill's emotional elimination, ScoutOP's apologies, and the start of the highly anticipated family week.",
+    "body": [
+      {
+        "h": "Love Gill's Exit Shakes the House",
+        "p": [
+          "The eighty-sixth episode of Bigg Boss 20 brought major drama with the elimination of Love Gill. Her departure left the house in a state of shock, particularly affecting ScoutOP, who was visibly devastated by the result.",
+          "As the Punjabi actress prepared to leave, she refused to engage with most of the housemates, making her frustration clear. While she shared hugs with Kanika Mann and Amrapali Dubey, she chose to keep her distance from the others."
+        ]
+      },
+      {
+        "h": "ScoutOP Seeks Forgiveness",
+        "p": [
+          "Following the elimination announcement, ScoutOP made earnest attempts to secure forgiveness from Love Gill. He begged for her pardon, but the departing contestant remained steadfast in her refusal.",
+          "Love expressed deep hurt, stating that the actions of her fellow contestants had ruined her journey on the reality show. She also confessed to the cameras that she never anticipated leaving the house at such an early stage."
+        ]
+      },
+      {
+        "h": "Housemates React to the Allegations",
+        "p": [
+          "Once Love Gill exited the premises, the remaining contestants gathered to discuss the sharp accusations she had leveled against them. Uditi Singh and Arishfa Khan shared their perspectives on the conflicts that had taken place.",
+          "Both Uditi and Arishfa pointed out that Love had often initiated arguments during her time in the house. Mahhi supported this viewpoint, leading to a broader conversation among the group about the underlying tensions."
+        ]
+      },
+      {
+        "h": "Consoling ScoutOP and Nominations Update",
+        "p": [
+          "Amidst the discussions, ScoutOP broke down and cried inconsolably over the fallout with Love. Kanika Mann and Amrapali Dubey stepped in to comfort him, offering hugs and trying to calm his nerves.",
+          "The following morning, housemates gathered in Room 20 for the nomination process called by Bigg Boss. However, after gathering everyone's opinions, Bigg Boss announced that there would be no formal nominations for elimination that particular week."
+        ]
+      },
+      {
+        "h": "Special Rewards for Captain Kanika",
+        "p": [
+          "While skipping the week's normal elimination cycle, Bigg Boss presented a special reward to the house captain, Kanika Mann. She was awarded a cash prize of Rs 1 lakh along with a suitcase gifted by Danube Properties.",
+          "Meanwhile, Yung DSA noticed ScoutOP struggling with emotional distress once more. The rapper approached Scout to offer reassurance, telling him that he should not blame himself for Love's departure."
+        ]
+      },
+      {
+        "h": "Family Week Kicks Off With Temptation",
+        "p": [
+          "The episode marked the official commencement of the much-awaited family week inside the Bigg Boss house. Bigg Boss introduced a special task requiring all contestants to gather on the stage where temptations would be offered at a cost.",
+          "In the first round, Yung DSA was surprised by the arrival of his mother, Poonam, in the confession room. Bigg Boss gave Yung a choice to meet his mother at the expense of giving up his captaincy."
+        ]
+      },
+      {
+        "h": "An Emotional Reunion",
+        "p": [
+          "Without any hesitation, Yung DSA decided to relinquish his captaincy in order to meet his mother. The emotional encounter brought tears to the rapper, who felt immensely proud to bring his mother onto national television.",
+          "Poonam also took the opportunity to interact with the rest of the housemates. During this heartwarming visit, ScoutOP hugged Yung's mother, leaving the entire house emotional and in tears."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 86 of Bigg Boss 20, hosted by Salman Khan on November 30, 2026, featured Love Gill's emotional elimination and her friction with housemates. It also highlighted ScoutOP's remorse, Captain Kanika Mann's special rewards, and the heartwarming start of family week involving Yung DSA and his mother Poonam."
+        ]
+      }
+    ],
+    "facts": [
+      "The episode aired on November 30, 2026.",
+      "Salman Khan hosts Bigg Boss 20.",
+      "Kanika Mann received Rs 1 lakh and a suitcase from Danube Properties as a captain's prize.",
+      "Yung DSA gave up his captaincy to meet his mother, Poonam."
+    ],
+    "entities": {
+      "people": [
+        "Love Gill",
+        "ScoutOP",
+        "Salman Khan",
+        "Gullu",
+        "Kanika Mann",
+        "Amrapali Dubey",
+        "Uditi Singh",
+        "Arishfa Khan",
+        "Mahhi",
+        "Yung DSA",
+        "Poonam"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Episode 86",
+      "Love Gill ScoutOP",
+      "Bigg Boss 20 family week",
+      "Kanika Mann captaincy",
+      "Salman Khan Bigg Boss 20"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156590216,thumbsize-611743,width-1280,height-720,resizemode-75/156590216.jpg",
+        "caption": "Bigg Boss 20 Episode 86: Love Gill Slams Housemates And Family Week Begins",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T02:52:13Z"
+  },
+  "tf0275": {
+    "id": "tf0275",
+    "type": "news",
+    "headline": "Dune: Part Three Cast Gathers in Los Angeles Following Weather Delay",
+    "dek": "Timothee Chalamet, Zendaya, and fellow cast members appeared at SiriusXM Studios after severe weather forced a postponement of the world premiere.",
+    "body": [
+      {
+        "h": "Cast Gathers in Los Angeles",
+        "p": [
+          "The principal cast of Dune: Part Three assembled together in Los Angeles on Monday, November 30, 2026, making a notable public appearance despite the shifting schedule of their promotional events. Timothee Chalamet and Zendaya led the ensemble during a visit to SiriusXM Studios.",
+          "The actors gathered to record an interview for Radio Andy’s The Julia Cunningham Show, giving fans an early promotional look at the upcoming cinematic release."
+        ]
+      },
+      {
+        "h": "Star-Studded Appearance",
+        "p": [
+          "Alongside Chalamet and Zendaya, several other prominent members of the film's cast and crew participated in the Monday afternoon media engagement at SiriusXM Studios.",
+          "Co-stars Anya Taylor-Joy, Florence Pugh, and Jason Momoa joined the recording session, accompanied by director Denis Villeneuve and acclaimed composer Hans Zimmer."
+        ]
+      },
+      {
+        "h": "Severe Weather Forces Premiere Postponement",
+        "p": [
+          "The promotional appearance took place amid sudden scheduling changes prompted by incoming severe weather conditions threatening the Los Angeles area.",
+          "Warner Bros. made the decision to delay the high-profile world premiere event, which was originally scheduled for Tuesday evening, December 1, 2026, at the TCL Chinese Theatre in Hollywood."
+        ]
+      },
+      {
+        "h": "Flood Watch and Safety Concerns",
+        "p": [
+          "The National Weather Service issued a flood watch covering Tuesday from 1 a.m. to 10 p.m. PT, predicting potential hazards including flooded roadways, travel disruptions, and downed trees.",
+          "Studio representatives released an official statement explaining that the premiere was pushed back to Wednesday, December 2, 2026, prioritizing the safety of guests, talent, and event staff in consultation with local officials."
+        ]
+      },
+      {
+        "h": "Plot and Setting of the Final Installment",
+        "p": [
+          "Dune: Part Three represents the third and final chapter in Denis Villeneuve’s cinematic adaptation trilogy, picking up nearly twenty years after Paul Atreides takes control of the Imperium.",
+          "Now ruling as Emperor, Paul faces the heavy political consequences of his reign, contending with returning allies, rising new enemies, and an internal conspiracy targeting his power."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Release Timeline",
+        "p": [
+          "The narrative explores the intricate and strained relationship between Emperor Paul Atreides, played by Timothee Chalamet, and Chani, portrayed by Zendaya, who sits at the heart of the expanding conflict.",
+          "The movie is scheduled to land in theaters and IMAX formats on December 18, 2026, with international territories launching screenings slightly earlier on December 16, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The cast of Dune: Part Three gathered in Los Angeles for a radio interview after severe weather forced Warner Bros. to postpone the world premiere by one day. Director Denis Villeneuve, composer Hans Zimmer, and stars including Timothee Chalamet and Zendaya appeared at SiriusXM Studios while safety preparations were made ahead of local flood warnings."
+        ]
+      }
+    ],
+    "facts": [
+      "Timothee Chalamet, Zendaya, Anya Taylor-Joy, Florence Pugh, Jason Momoa, Denis Villeneuve, and Hans Zimmer appeared at SiriusXM Studios on Monday, November 30, 2026.",
+      "The Dune: Part Three world premiere was originally set for Tuesday, December 1, 2026, at the TCL Chinese Theatre in Hollywood.",
+      "Warner Bros. postponed the world premiere to Wednesday, December 2, 2026.",
+      "The National Weather Service issued a flood watch for Tuesday from 1 a.m. to 10 p.m. PT.",
+      "Dune: Part Three releases in theaters and IMAX on December 18, 2026, with international screenings starting December 16, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Timothee Chalamet",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Denis Villeneuve",
+        "Hans Zimmer",
+        "Paul Atreides",
+        "Chani",
+        "Julia Cunningham"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "The Julia Cunningham Show",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Dune 3 premiere weather delay",
+      "Timothee Chalamet Zendaya Dune 3",
+      "Dune: Part Three Los Angeles premiere",
+      "Denis Villeneuve Dune 3 cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/11/dune-cast-siriusxm.jpg",
+        "caption": "Dune: Part Three Cast Gathers in Los Angeles Following Weather Delay",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 02:08:06 +0000"
+  },
+  "1h0psgc": {
+    "id": "1h0psgc",
+    "type": "news",
+    "headline": "New OTT Releases This Week: Panchayat Season 5, O Saathi Re, Pride And Prejudice And More Arrive On Streaming",
+    "dek": "Discover the top movies and TV shows premiering on Netflix, Amazon Prime Video, JioHotstar, and other streaming platforms between November 30 and December 4, 2026.",
+    "body": [
+      {
+        "h": "Introduction To The Week Of Streaming Premieres",
+        "p": [
+          "The final month of 2026 is kicking off with a diverse lineup of new OTT releases spanning multiple streaming services. Viewers can look forward to everything from returning fan-favorite comedy-dramas to fresh romantic series and holiday specials.",
+          "Major platforms like Netflix, Amazon Prime Video, and JioHotstar are dropping highly anticipated titles between November 30 and December 4, 2026, offering plenty of entertainment options for the beginning of December."
+        ]
+      },
+      {
+        "h": "Trinity And Bad Monkey Lead Early Week Releases",
+        "p": [
+          "Netflix opens the month on December 1, 2026, with the high-stakes political thriller Trinity. The story features naval officer Katherine Decker, played by Gugu Mbatha-Raw, aboard the nuclear submarine USS Kansas, where she becomes entangled in a dangerous conspiracy alongside the charismatic secretary of defence Webb Preston, portrayed by Richard Madden.",
+          "On December 2, Apple TV brings back its crime series Bad Monkey, starring Vince Vaughan as former detective Andrew Yancy. This time around, Yancy witnesses a major Florida murder and teams up with a forensic accountant to crack the case."
+        ]
+      },
+      {
+        "h": "Holiday Movies And Thrillers On Netflix And Zee5",
+        "p": [
+          "Holiday content arrives on Netflix on December 2 with In a Holidaze, a Christmas time-loop film starring Maddie Ziegler as Mae. Trapped reliving her family vacation, she must confess her feelings to her lifelong crush to secure her desired future.",
+          "Over on Zee5, psychological thriller Dalimb premieres on December 4. The narrative centers on a desperate father, played by Jitendra Kumar alongside Priya Bapat, trying to rescue a child who has gone missing inside a Mumbai skyscraper."
+        ]
+      },
+      {
+        "h": "Family Animation And Christmas Heist Capers",
+        "p": [
+          "Younger audiences receive an early holiday treat on December 4 with the animated release Diary of a Wimpy Kid Christmas: The Getaway on JioHotstar. The Heffley family takes an impromptu trip to escape their usual routine in search of relaxation.",
+          "Amazon Prime Video debuts the Christmas heist caper The Man with the Bag on December 2. Arnold Schwarzenegger stars as Santa Claus, who must recruit a thief named Vance, played by Alan Ritchson, after a naughty elf named Swizzle steals his magical bag of toys."
+        ]
+      },
+      {
+        "h": "Panchayat Season 5 Returns To Amazon Prime Video",
+        "p": [
+          "The acclaimed rural comedy Panchayat returns for its fifth season on Amazon Prime Video on December 3. Secretary Abhishek Tripathi, played by Jitendra Kumar, faces a challenging new environment after Manju Devi loses the election to Kranti Devi.",
+          "With new leadership in place, Abhishek turns his attention toward his MBA aspirations, while Banrakas and the local crew continue to stir up trouble in Phulera."
+        ]
+      },
+      {
+        "h": "Pride And Prejudice And O Saathi Re Adaptations",
+        "p": [
+          "Jane Austen's classic tale receives another retelling in Netflix's Pride and Prejudice on December 3. The production features Jack Lowden as Mr Darcy and Emma Corrin as Elizabeth Bennet, working alongside a notable British cast that includes Olivia Colman and Rufus Sewell.",
+          "On December 4, Netflix releases the romantic drama series O Saathi Re, created by Imtiaz Ali and directed by Arif Ali. Starring Aditi Rao Hydari, Avinash Tiwary, and Arjun Rampal, the show explores the evolution of affection between a divorcing couple."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A wide array of new movies and television series are premiering across major OTT platforms from November 30 to December 4, 2026. The weekly lineup features returning favorites like Panchayat Season 5 alongside new projects such as O Saathi Re, Trinity, and Pride and Prejudice."
+        ]
+      }
+    ],
+    "facts": [
+      "The streaming release window covers November 30 to December 4, 2026.",
+      "Trinity premieres on Netflix on December 1, 2026.",
+      "Bad Monkey returns on Apple TV on December 2, 2026.",
+      "In a Holidaze releases on Netflix on December 2, 2026.",
+      "The Man with the Bag debuts on Amazon Prime Video on December 2, 2026.",
+      "Panchayat Season 5 drops on Amazon Prime Video on December 3, 2026.",
+      "Pride and Prejudice launches on Netflix on December 3, 2026.",
+      "Dalimb premieres on Zee5 on December 4, 2026.",
+      "Diary of a Wimpy Kid Christmas: The Getaway releases on JioHotstar on December 4, 2026.",
+      "O Saathi Re premieres on Netflix on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Sonal Pandya",
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "Vince Vaughan",
+        "Maddie Ziegler",
+        "Jitendra Kumar",
+        "Priya Bapat",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Alan Ritchson",
+        "Neena Gupta",
+        "Sunita Rajwar",
+        "Durgesh Kumar",
+        "Jack Lowden",
+        "Emma Corrin",
+        "Dolly Alderton",
+        "Euros Lyn",
+        "Olivia Colman",
+        "Rufus Sewell",
+        "Freya Mavor",
+        "Jamie Demetriou",
+        "Daryl McCormack",
+        "Rhea Norwood",
+        "Siena Kelly",
+        "Louis Partridge",
+        "Imtiaz Ali",
+        "Aditi Rao Hydari",
+        "Avinash Tiwary",
+        "Arjun Rampal",
+        "Arif Ali"
+      ],
+      "titles": [
+        "Panchayat",
+        "O Saathi Re",
+        "Pride And Prejudice",
+        "Trinity",
+        "USS Kansas",
+        "Bad Monkey",
+        "In a Holidaze",
+        "Dalimb",
+        "Diary of a Wimpy Kid Christmas: The Getaway",
+        "The Man with the Bag",
+        "Reacher",
+        "The Crown",
+        "Slow Horses",
+        "She",
+        "Tamasha"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "O Saathi Re",
+      "Pride and Prejudice Netflix",
+      "Trinity Netflix",
+      "The Man with the Bag"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156589366,thumbsize-1625129,width-1280,height-720,resizemode-75/156589366.jpg",
+        "caption": "New OTT Releases This Week: Panchayat Season 5, O Saathi Re, Pride And Prejudice And More Arrive On Streaming",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T02:52:13Z"
+  },
+  "1jvptv": {
+    "id": "1jvptv",
+    "type": "news",
+    "headline": "Chae Jong Hyeop Confirmed To Lead KBS2 Historical Drama Unnamed Lamp",
+    "dek": "Actor Chae Jong Hyeop will make his historic genre debut in the upcoming KBS2 romantic series Unnamed Lamp.",
+    "body": [
+      {
+        "h": "First Historical Venture",
+        "p": [
+          "Performer Chae Jong Hyeop has officially locked in his next small-screen project, officially stepping into the historical drama genre for the first time since his career began. The makers behind the upcoming KBS2 television project announced his official casting on the first day of December.",
+          "This upcoming television series represents a major milestone for the performer, giving audiences an opportunity to witness a completely fresh persona and performance style compared to his previous contemporary works."
+        ]
+      },
+      {
+        "h": "Source Material and Setting",
+        "p": [
+          "The television project draws its foundation from a popular webtoon, adapting the illustrated source material into a live-action broadcast. The narrative unfolds against the tumultuous backdrop of the historical Joseon era.",
+          "The overarching plot focuses on a complicated dynamic centered around a female protagonist who holds the destiny of both a reigning monarch and a rebel within her hands, alongside a royal prince determined to keep her safe from harm."
+        ]
+      },
+      {
+        "h": "Character Details for Lee Hyo",
+        "p": [
+          "Chae Jong Hyeop has been cast in the leading role of Grand Prince Ok Ryun, also known as Lee Hyo, who serves as the second son of the sovereign king. The character possesses striking visual appeal alongside formidable archery talents capable of intimidating professional soldiers.",
+          "Beyond his battlefield and martial capabilities, the Grand Prince demonstrates profound proficiency in scholarly literature. Despite possessing such immense strength and intellect, his journey is defined by a deeply emotional and poignant romance."
+        ]
+      },
+      {
+        "h": "Potential Female Lead Casting",
+        "p": [
+          "While the male lead is firmly secured, the search for the central female protagonist is actively moving forward. Actress Won Ji An is currently engaged in discussions regarding the leading female role.",
+          "Her potential involvement has added further curiosity surrounding the project as negotiations continue between the production team and the actress's representatives."
+        ]
+      },
+      {
+        "h": "Production Expectations",
+        "p": [
+          "The creative team behind the series expressed strong confidence in the chosen leading man. Creators noted that the actor's innate warmth and nuanced emotional delivery will bring significant depth to the character of Lee Hyo.",
+          "The production expects the performance to brilliantly showcase a balance between the royal figure's physical power and his unyielding, pure devotion in matters of the heart."
+        ]
+      },
+      {
+        "h": "Broadcast Timeline",
+        "p": [
+          "Fans waiting for the series will need to exercise some patience as the network prepares the rollout. KBS2 has slated the official premiere of the drama for the year 2027.",
+          "Viewers have been advised to watch for additional casting announcements and promotional updates as production progresses toward the air date."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Chae Jong Hyeop is set to star in his first historical drama, titled Unnamed Lamp, scheduled to premiere on KBS2 in 2027. He will portray Grand Prince Lee Hyo, while actress Won Ji An remains in talks for the female lead."
+        ]
+      }
+    ],
+    "facts": [
+      "The casting was confirmed on December 1, 2026.",
+      "The drama will air on KBS2.",
+      "The title of the drama is Unnamed Lamp.",
+      "Chae Jong Hyeop plays Grand Prince Ok Ryun, also known as Lee Hyo.",
+      "Won Ji An is currently in talks for the female lead.",
+      "The drama is scheduled to premiere in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Chae Jong Hyeop",
+        "Won Ji An",
+        "Lee Hyo"
+      ],
+      "titles": [
+        "Unnamed Lamp",
+        "Eye Love You"
+      ]
+    },
+    "keywords": [
+      "Chae Jong Hyeop",
+      "Unnamed Lamp",
+      "Unnamed Lamp drama",
+      "Chae Jong Hyeop historical drama"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/01111536/Chae-Jong-Hyeop.jpg",
+        "caption": "Chae Jong Hyeop Confirmed To Lead KBS2 Historical Drama Unnamed Lamp",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 02:35:28 +0000"
   }
 };

@@ -62,11 +62,31 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-29",
       "date_kind": "digital",
       "id": 1594516,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -1197,8 +1217,8 @@ window.FA_OTT = {
       "id": 1822873,
       "providers": [
         {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -3763,11 +3783,11 @@ window.FA_OTT = {
       "id": 1148365,
       "providers": [
         {
-          "logo_path": "/9icYBfYFcwgCbky5VdGUIKJ4C5i.png",
+          "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
         },
         {
-          "logo_path": "/rerVCu9auZrgxTTiZu1criqrQzg.png",
+          "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
           "name": "Apple TV Amazon Channel"
         }
       ],
@@ -3945,6 +3965,18 @@ window.FA_OTT = {
         {
           "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
           "name": "Sonyliv Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-02",
+      "date_kind": "release",
+      "id": 922673,
+      "providers": [
+        {
+          "logo_path": "/x6trBIuWWDrMAiOb1UwXSZx9E5t.png",
+          "name": "ManoramaMAX Amazon Channel"
         }
       ],
       "type": "movie"
@@ -4399,12 +4431,8 @@ window.FA_OTT = {
       "id": 1081003,
       "providers": [
         {
-          "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
-          "name": "HBO Max Amazon Channel"
-        },
-        {
-          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-          "name": "HBO Max"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
