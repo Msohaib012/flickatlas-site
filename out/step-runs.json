@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T19:51:09Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": {
-     "candidates": 365,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana vs YMPL vs Gunmaaster G9 Today Box Office Update: Ranbir's Film Crushes Ayushmann & Emraan's Films",
-      "Jailer 2 actor Yogi Babu's wife's car linked to fatal accident in Chennai: Woman dies, police register case",
-      "Exclusive: Composer reveals 'Mera Jee Nahi Bhara' from 'Maatrubhumi' was made 15 years ago",
-      "Hailee Steinfeld Revealed A Detail About Her And Josh Allen's Wedding I Didn't See Coming",
-      "Fans Can’t Get Over The Fact The Summer I Turned Pretty Movie Is Going To Theaters (And LOL At The Reactions)",
-      "Tom Hardy Confirms His ‘Peaky Blinders’ Replacement Is Officially Returning After 9-Year Delay",
-      "‘Doctor Who’ Is About To Have a Massive Reunion in Disney+’s 6-Season Mystery Series",
-      "The Spy Thriller That Inspired 'Reacher' Officially Surges on Prime Video Before Season 2",
-      "The 10 Worst Horror Movies Released Since 'Troll 2'",
-      "10 Forgotten Fantasy Books That Deserve a Spot Among the Greatest of All Time",
-      "Die Hard Director Officially Confirms Why He Said No to Alien and James Bond",
-      "Clint Eastwood’s Retirement Status Gets Surprising Update From Star’s Daughter: ‘He’s 96’",
-      "DC Fans Are Expecting Huge Batman & Wonder Woman Movie Updates Tomorrow, Here’s Why",
-      "Netflix’s Oscar Chances Go Way Up as 2 Fired Warner Bros. Bosses Join Streaming Company",
-      "Dune 3’s Denis Villeneuve Schools Hollywood on Book Adaptations",
-      "Grin Trailer: Beloved Director’s New Horror Movie Is Jumanji With an Evil Demon Clown",
-      "Man of Tomorrow: Aaron Pierre’s Full Green Lantern DCU Costume Finally Gets First Look",
-      "Medusa: Dwayne Johnson Teases New Live-Action Disney Movie After Moana Role",
-      "Dune: Part Three Wild Crossover Video Introduces a Challenger to Arrakis’ Spice Throne",
-      "Spider-Man Star Denies Viral Spider-Verse Rumor Ahead of Third Miles Morales Marvel Movie"
-     ],
-     "updated": [],
-     "count": 350,
-     "detail": "365 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T20:51:53Z",
     "run_id": "46510373030",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "402 stories, 0 duplicates removed, 11 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T20:52:13Z",
-    "run_id": "46510373030",
+    "run_at": "2026-12-01T19:51:10Z",
+    "run_id": "46730898448",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 390,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Movies Releasing This Week (Dec 1-7, 2026)",
-      "Shraddha Kapoor's Eetha Faces Legal Hurdles Ahead of December Release",
-      "Payal Gaming Weighs In On Bigg Boss 20 Controversy Surrounding ScoutOP And Love Gill",
-      "Dave Bautista's Secret Star Wars: Starfighter Role Confirmed"
+      "From The Dark Knight to Inception, ‘lucky charm’ Sir Michael Caine starred in 8 out of 13 Christopher Nolan films",
+      "Timothèe Chalamet Thinks He Can Top Zendaya’s C-3PO Look From Dune (And I Actually Want To See It)",
+      "Hunger Games Fans Want More Prequels. I've Got A Wild Idea",
+      "The Muppets Have Posted A Tribute To Michael Caine After His Passing, And I’m In My Feelings",
+      "25 Years Later, ‘Harry Potter’ Officially Brings Back an Original Movie Star in First Look",
+      "Clayface Digital, 4K UHD, & Blu-ray Release Dates Set With Extra Content & Deleted Scenes",
+      "Ariana Grande’s 2 New Peacock Movies Get Exciting Trailer After Focker In-Law Role",
+      "Violent Night 2 Writers See Santa as the Next James Bond or Batman | Interview",
+      "HBO Max’s Hit Spy TV Show Returns With Even Higher Stakes in The Eastern Gate Season 2 Trailer",
+      "Doctor Who & Teletubbies Star Joins Tilly Norwood’s Company to Create More AI Characters",
+      "3 Beloved Renée Zellweger Movies Stream on Peacock Today",
+      "Jessica Alba & Hayden Christensen’s Nightmare Thriller Movie Streams Today on Netflix",
+      "New 'Sense and Sensibility' Adaptation Officially Sets Streaming Debut 2 Months Later",
+      "Henry Cavill's Long-Awaited Epic Sci-Fi Space Opera Already Has a 19-Minute Debut on Prime",
+      "The Handmaid’s Tale’s Spinoff Release Window Narrows As Filming Eyes Major Milestone",
+      "Today's Wordle Hints & Answer - December 1, 2026 (Puzzle #1991)",
+      "The Gilded Age Starts A New Era For A Character Who Had The Show’s Best Transformation",
+      "The Hunger Games Announces Exciting New Release After Sunrise On The Reaping Box Office Success",
+      "90 Years Later, H.P. Lovecraft's Final Masterpiece Is Getting A New Horror Adaptation",
+      "Harry Bosch Officially Returns In 2027 With A Twist"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 371,
+     "detail": "390 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T19:51:34Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
+      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
+      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
+      "Advance Tax December 15 Deadline For 75 Percent Liability"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T20:52:13Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 490,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 484, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,31 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T19:51:34Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 508, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T20:59:26Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "66nw31",
-      "1e8db79",
-      "byuahj",
-      "1djcvf5"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2377,27 +2355,31 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T20:34:04Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "87tze0",
+      "1tcxdt9",
+      "58yieb",
+      "1xznruf"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T19:56:54Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2787,26 +2769,27 @@
      "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T20:26:04Z",
-    "run_id": "46499617988",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:00:50Z",
+    "run_id": "46730898448",
     "status": "success",
     "checked": {
-     "candidates": 1416,
-     "detail": "released movies without a review; Tavily searches: 1570"
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3036,32 +3019,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T20:34:00Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 1451,
+     "detail": "released movies without a review; Tavily searches: 1594"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:59:26Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Movies Releasing This Week (Dec 1-7, 2026)",
-      "Shraddha Kapoor's Eetha Faces Legal Hurdles Ahead of December Release",
-      "Payal Gaming Weighs In On Bigg Boss 20 Controversy Surrounding ScoutOP And Love Gill",
-      "Dave Bautista's Secret Star Wars: Starfighter Role Confirmed"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3585,26 +3562,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:34:03Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
+      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
+      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
+      "Advance Tax December 15 Deadline For 75 Percent Liability"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T19:51:13Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 4 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3869,19 +3852,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T19:51:14Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4201,31 +4191,19 @@
      "count": 18
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T19:51:35Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 350 still unprocessed; today by category: movies 9/6, tv_dramas 14/4, episodes 1/2, box_office 12/6, celebrities_events 19/5, upcoming_releases 8/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
-      "The Real Housewives of Potomac Season 11 Episode 8 Recap: A Disastrous Surprise Party",
-      "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
-      "The President Arrives on Fifth Avenue in Season 4 Episode 5"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4726,26 +4704,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T19:51:33Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 371 still unprocessed; today by category: movies 11/6, tv_dramas 14/4, episodes 1/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 4/3, awards 4/2, music_ost 2/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
+      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
+      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
+      "Advance Tax December 15 Deadline For 75 Percent Liability"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T19:53:41Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5072,24 +5055,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T19:52:52Z",
+    "run_id": "46730898448",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 402,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5429,24 +5414,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 38,
+     "count": 381,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5791,19 +5776,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 34,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6053,19 +6043,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6300,19 +6290,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,19 +6587,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6840,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +7082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7357,31 +7347,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-29T19:52:51Z",
-    "run_id": "46303132073",
-    "status": "success",
-    "checked": {
-     "candidates": 634,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7891,19 +7869,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-01T19:51:53Z",
+    "run_id": "46730898448",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8143,19 +8133,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:26:20Z",
-    "run_id": "46499617988",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8385,8 +8375,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:34:16Z",
+    "run_id": "46730898448",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-01T18:53:14Z"
+ "updated_at": "2026-12-01T20:34:16Z"
 }

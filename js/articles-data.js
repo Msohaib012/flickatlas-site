@@ -306102,5 +306102,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 18:43:00 +0000"
+  },
+  "58yieb": {
+    "id": "58yieb",
+    "type": "news",
+    "headline": "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
+    "dek": "Reflecting on the legendary actor's frequent collaborations with director Christopher Nolan across eight celebrated feature films.",
+    "body": [
+      {
+        "h": "The Passing of an Acting Legend",
+        "p": [
+          "Sir Michael Caine, the celebrated British actor who won two Academy Awards for Best Supporting Actor, passed away at the age of 93. Throughout a remarkable career spanning eight decades, he appeared in more than 130 films.",
+          "While his filmography includes countless memorable performances across generations, modern audiences frequently associate him with his extensive collaborations with acclaimed director Christopher Nolan."
+        ]
+      },
+      {
+        "h": "A Partnership Across Eight Films",
+        "p": [
+          "Over a period of 15 years, Sir Michael Caine and Christopher Nolan worked together on eight feature films. Their partnership began with Batman Begins in 2005 and concluded with Tenet in 2020.",
+          "In addition to these titles, their joint projects included The Prestige, The Dark Knight, Inception, The Dark Knight Rises, Interstellar, and Dunkirk."
+        ]
+      },
+      {
+        "h": "Defining Roles in The Dark Knight Trilogy",
+        "p": [
+          "One of the actor's most enduring contributions to modern cinema was his portrayal of Alfred Pennyworth, Bruce Wayne's loyal butler. He appeared in all three films of Christopher Nolan's acclaimed trilogy.",
+          "His performance across Batman Begins, The Dark Knight, and The Dark Knight Rises helped anchor the emotional core of the superhero blockbusters."
+        ]
+      },
+      {
+        "h": "Being Nolan's Self-Described Lucky Charm",
+        "p": [
+          "In a 2020 interview, Sir Michael Caine lightheartedly referred to himself as the director's lucky charm, noting that if a script lacked a suitable character, Nolan would simply write one for him.",
+          "He also remarked on the commercial success of their joint projects, stating that their eight films together surpassed a billion dollars in box office earnings, cementing their professional bond."
+        ]
+      },
+      {
+        "h": "A Special Voice Cameo in Dunkirk",
+        "p": [
+          "Christopher Nolan was so determined to include the actor in every possible project that he arranged a voice cameo for him in the World War II drama Dunkirk.",
+          "Appearing near the beginning of the film, Sir Michael Caine provided orders to pilots portrayed by Tom Hardy and Jack Lowden, serving as a subtle nod to his past work in Battle of Britain."
+        ]
+      },
+      {
+        "h": "A Storied Career Beyond Nolan",
+        "p": [
+          "Alongside his work with Christopher Nolan, the veteran actor starred in numerous prominent films during the 2000s, including Miss Congeniality, Bewitched, Children of Men, and The Quiet American.",
+          "He earned his second Best Supporting Actor Oscar at the 72nd Academy Awards in 2000 for his performance as Dr. Wilbur Larch in The Cider House Rules, with his final film role being Bernie Jordan in The Great Escaper."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "British acting legend Sir Michael Caine passed away at age 93 after a career spanning over 130 films and eight decades. He is widely remembered for his frequent collaborations with director Christopher Nolan, appearing in eight of his films including The Dark Knight Trilogy and Inception."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died on December 1 at age 93.",
+      "He won two Oscars for Best Supporting Actor.",
+      "He appeared in more than 130 films over an eight-decade career.",
+      "He starred in 8 out of 13 Christopher Nolan films.",
+      "His collaborations with Nolan spanned 15 years from 2005 to 2020.",
+      "He won his second Oscar at the 72nd Oscars in 2000 for The Cider House Rules.",
+      "His final acting role was in the 2023 film The Great Escaper."
+    ],
+    "entities": {
+      "people": [
+        "Sir Michael Caine",
+        "Christopher Nolan",
+        "Aubrey Plaza",
+        "Tom Hardy",
+        "Jack Lowden",
+        "Dr Wilbur Larch",
+        "Bernard Bernie Jordan",
+        "Santanu Das"
+      ],
+      "titles": [
+        "The Dark Knight",
+        "Inception",
+        "Batman Begins",
+        "The Prestige",
+        "The Dark Knight Rises",
+        "Interstellar",
+        "Dunkirk",
+        "Tenet",
+        "Oppenheimer",
+        "The Odyssey",
+        "Battle of Britain",
+        "Miss Congeniality",
+        "Bewitched",
+        "Children of Men",
+        "The Quiet American",
+        "The Cider House Rules",
+        "The Great Escaper"
+      ]
+    },
+    "keywords": [
+      "Sir Michael Caine",
+      "Christopher Nolan",
+      "The Dark Knight Trilogy",
+      "Michael Caine films",
+      "Inception"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/michael_caine_1796147056350_SzVG_1796147056563_lho7_6da739d1-05bd-4e82-81dc-0dbd096194a1_pn7a.jpg",
+        "caption": "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:34:00 +0530"
+  },
+  "e1ytxt": {
+    "id": "e1ytxt",
+    "type": "news",
+    "headline": "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
+    "dek": "BBC Four is bringing back the historic 1986 festive specials featuring Den and Angie Watts on Christmas Day, complete with a special introduction by star Anita Dobson.",
+    "body": [
+      {
+        "h": "A Historic Festive Tradition",
+        "p": [
+          "For forty years, holiday television schedules in the United Kingdom have been anchored by festive specials from the soap opera EastEnders. Families tuning in on December 25th have come to expect high drama from the residents of Albert Square, often contrasting sharply with the peaceful celebrations taking place in living rooms across the country.",
+          "While the soap did not air a Christmas Day episode during its introductory year, the following year established a permanent tradition of high-stakes holiday broadcasting. The tradition set a standard that later influenced other major serialized dramas across British television."
+        ]
+      },
+      {
+        "h": "The 1986 Divorce Revelation",
+        "p": [
+          "The holiday season of 1986 delivered one of the most famous moments in television history to millions of viewers. At the culmination of a turbulent year marked by marital strain, personal struggles, and infidelity, Den Watts handed divorce papers to his wife, Angie Watts.",
+          "The unforgettable line delivered during the scene cemented the characters in pop culture history. A massive audience of 30 million viewers tuned in to witness the dramatic confrontation unfold on screen."
+        ]
+      },
+      {
+        "h": "Special Christmas Day Broadcast",
+        "p": [
+          "Four decades after the original broadcast, audiences will have the opportunity to experience the historic episodes again or watch them for the very first time. BBC Four has scheduled both parts of the classic holiday specials to air on December 25th.",
+          "The special television event will provide modern viewers with a direct link to the early years of the long-running drama, showcasing the storytelling that helped define the soap opera genre in the 1980s."
+        ]
+      },
+      {
+        "h": "Anita Dobson Returns with Reminiscences",
+        "p": [
+          "Alongside the vintage broadcasts, actress Anita Dobson will provide viewers with personal insights into the landmark episodes. She will present a specially filmed introductory program titled Anita Dobson Remembers... EastEnders: Angie Den.",
+          "During the special, the actress will reflect upon the original production process, the intense atmosphere on set, and the remarkable public reception that greeted the storyline when it first aired."
+        ]
+      },
+      {
+        "h": "Legacy of the Characters",
+        "p": [
+          "Anita Dobson portrayed Angie Watts until her departure from the programme in 1988. Although the character later passed away off-screen, the actress made a memorable return during anniversary celebrations when Sharon Watts envisioned a ghostly apparition of Angie during an explosion at The Queen Vic.",
+          "Leslie Grantham played Den Watts until his initial exit in 1989. While the character was seemingly killed off, a later plot twist in 2003 revealed he had survived a shooting, allowing the actor to continue in the role until 2005 before his passing in 2018."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BBC Four is airing the historic 1986 EastEnders Christmas episodes featuring Den and Angie Watts on December 25th to celebrate the show's 40th anniversary. The broadcast will feature a special introduction by star Anita Dobson, who reflects on the iconic divorce storyline that originally drew 30 million viewers."
+        ]
+      }
+    ],
+    "facts": [
+      "EastEnders is celebrating its 40th anniversary.",
+      "The iconic Den and Angie Christmas episodes originally aired in 1986.",
+      "30 million viewers tuned in to watch the original 1986 episodes.",
+      "BBC Four is airing the special episodes on December 25.",
+      "Anita Dobson presents Anita Dobson Remembers... EastEnders: Angie Den at 8:10pm.",
+      "The two instalments air between 8:25pm and 9:25pm.",
+      "Anita Dobson played Angie until 1988 and reprised her role last year.",
+      "Leslie Grantham played Den Watts, left in 1989, returned in 2003, and passed away in 2018."
+    ],
+    "entities": {
+      "people": [
+        "Anita Dobson",
+        "Leslie Grantham",
+        "Jan Hammond",
+        "Michelle Fowler",
+        "Pauline",
+        "Lou",
+        "Martin",
+        "Vicki",
+        "Sharon Watts",
+        "Rob Kazinsky",
+        "Sean Slater",
+        "Jo Joyner",
+        "Tanya",
+        "Penny Branning",
+        "Michael Adams"
+      ],
+      "titles": [
+        "EastEnders",
+        "Coronation Street",
+        "Emmerdale",
+        "Hollyoaks",
+        "Anita Dobson Remembers... EastEnders: Angie Den",
+        "The Queen Vic",
+        "The Radio Times Podcast"
+      ]
+    },
+    "keywords": [
+      "EastEnders",
+      "Den and Angie",
+      "Anita Dobson",
+      "Christmas Day special",
+      "EastEnders 40th anniversary"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2025/02/509080-0936148.jpg?resize=1200%2C630",
+        "caption": "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 18:00:24 GMT"
+  },
+  "1h312e4": {
+    "id": "1h312e4",
+    "type": "news",
+    "headline": "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
+    "dek": "Recent data published by the Reserve Bank of India reveals that the country's current account deficit reached $19.2 billion during the July-September quarter of 2026-27.",
+    "body": [
+      {
+        "h": "Quarterly Current Account Deficit Overview",
+        "p": [
+          "Data released by the Reserve Bank of India indicates that the nation recorded a current account deficit of $19.2 billion during the second quarter of the 2026-27 financial year. This monetary shortfall accounts for 2.0 percent of the gross domestic product.",
+          "When examining the corresponding period in the previous financial year, the deficit stood at $18.8 billion, which represented 2.1 percent of the gross domestic product."
+        ]
+      },
+      {
+        "h": "Merchandise Trade Performance",
+        "p": [
+          "The merchandise trade deficit was recorded at $88.6 billion for the second quarter of 2026-27. This figure marked a slight improvement compared to the $89.0 billion deficit registered during the same quarter of the prior year.",
+          "This trade gap remained lower despite ongoing disruptions affecting ship movement caused by the continuing conflict situated in West Asia."
+        ]
+      },
+      {
+        "h": "Growth in Services and Primary Income",
+        "p": [
+          "Net services receipts experienced a notable increase, rising to $53.9 billion in the July-September quarter from $50.9 billion recorded a year earlier. Major categories driving this export growth included computer services, transportation services, and other business services.",
+          "Conversely, the net outgo on the primary income account grew to $21.7 billion in the second quarter of 2026-27, largely reflecting payments related to investment income compared to $17.0 billion previously."
+        ]
+      },
+      {
+        "h": "Remittances and Personal Transfers",
+        "p": [
+          "Personal transfer receipts categorized under the secondary income account demonstrated upward movement. These receipts mainly represent remittances sent home by Indian citizens employed overseas.",
+          "During the second quarter of 2026-27, these personal transfers climbed to $39.3 billion, showing an increase from the $38.2 billion recorded in the same quarter of the 2025-26 financial year."
+        ]
+      },
+      {
+        "h": "Financial Account Inflows and Investments",
+        "p": [
+          "Foreign direct investment registered a net inflow of $6.1 billion during the second quarter, marking an increase from $2.5 billion in the corresponding period of the previous year. Meanwhile, foreign portfolio investment recorded a modest net inflow of $0.3 billion, reversing a net outflow of $5.7 billion from a year prior.",
+          "Non-resident deposits saw a dramatic net inflow reaching $122.8 billion during the quarter, contrasted with $2.5 billion previously. External commercial borrowings also contributed with net inflows of $7.5 billion compared to $2.2 billion in the earlier period."
+        ]
+      },
+      {
+        "h": "Foreign Exchange Reserves Movement",
+        "p": [
+          "Foreign exchange reserves expanded significantly, showing an increase of $74.9 billion on a balance of payments basis during the second quarter of 2026-27. This stands in stark contrast to a depletion of $10.9 billion observed in the identical quarter of the previous financial year."
+        ]
+      },
+      {
+        "h": "Half-Yearly Financial Summary",
+        "p": [
+          "Looking at the broader April-September period of 2026, the cumulative current account deficit stood at $25.4 billion, equating to 1.4 percent of gross domestic product. This compares to a deficit of $22.6 billion or 1.2 percent of gross domestic product for the first half of the preceding financial year.",
+          "Net foreign direct investment inflows for the first half rose to $9.5 billion from $8.1 billion, while foreign portfolio investment saw higher net outflows of $9.3 billion. Furthermore, foreign exchange reserves grew by $66.8 billion during the first half of the current financial year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Reserve Bank of India announced that the country's current account deficit for the second quarter of FY27 reached $19.2 billion, representing 2.0 percent of the GDP. Despite ongoing trade disruptions in West Asia, key sectors such as services exports and foreign investments contributed to overall financial movements during the period."
+        ]
+      }
+    ],
+    "facts": [
+      "Current account deficit stood at $19.2 billion in Q2 FY27",
+      "Deficit accounts for 2.0 percent of GDP in Q2 FY27",
+      "Merchandise trade deficit was $88.6 billion in Q2 2026-27",
+      "Net services receipts increased to $53.9 billion",
+      "Foreign exchange reserves increased by $74.9 billion in Q2 2026-27"
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Reserve Bank of India current account deficit",
+      "India current account deficit Q2 FY27",
+      "merchandise trade deficit Q2 2026-27",
+      "RBI Q2 FY27 data"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/01/8308-rupee-2-1.png",
+        "caption": "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T19:51:33Z"
+  },
+  "1bum7yh": {
+    "id": "1bum7yh",
+    "type": "news",
+    "headline": "Advance Tax December 15 Deadline For 75 Percent Liability",
+    "dek": "Taxpayers must meet the December 15 deadline to clear the cumulative 75 per cent advance tax liability, according to current regulations.",
+    "body": [
+      {
+        "h": "Third Instalment Deadline",
+        "p": [
+          "Eligible taxpayers face a crucial deadline on December 15 for clearing their third advance tax instalment. This payment brings the cumulative paid amount to 75 per cent of the estimated annual tax liability.",
+          "Prior instalments included a 15 per cent payment due by June 15, 2026, and a cumulative 45 per cent payment due by September 15."
+        ]
+      },
+      {
+        "h": "Understanding Advance Tax Requirements",
+        "p": [
+          "Advance tax is paid incrementally as income is generated throughout the year, differing from lump-sum payments made during regular income tax return filings. Any individual or entity with a net tax liability of Rs 10,000 or more after accounting for Tax Deducted at Source and Tax Collected at Source must comply.",
+          "The regulatory framework for these payments falls under Sections 207 to 211 and 218-219 of the Income-tax Act, 1961, as well as Sections 403 to 410 of the Income-tax Act, 2025."
+        ]
+      },
+      {
+        "h": "Applicability Across Different Income Sources",
+        "p": [
+          "Salaried employees often mistakenly believe that monthly employer deductions via Tax Deducted at Source completely exempt them from additional liabilities. However, freelancers, professionals, businesses, and salaried personnel alike are bound by the rules if their residual tax hits Rs 10,000 or more.",
+          "Common secondary revenue streams triggering this obligation include rental proceeds, savings or fixed deposit interest, freelance earnings, dividends, capital gains from mutual funds and shares, and other investment returns."
+        ]
+      },
+      {
+        "h": "Instalment Schedule Breakdown",
+        "p": [
+          "The structured yearly payment timeline requires 15 per cent of the total tax by June 15. This increases to 45 per cent cumulatively by September 15 after deducting earlier payments.",
+          "The December 15 threshold mandates a cumulative 75 per cent payment, while the fourth and final instalment due by March 15 covers the remaining balance of the total tax liability."
+        ]
+      },
+      {
+        "h": "Calculation and Regime Considerations",
+        "p": [
+          "Accurate calculation requires taxpayers to carefully assess total projected income annually rather than relying blindly on previous years' numbers. Shifts in earnings can easily trigger unexpected payment shortfalls.",
+          "Furthermore, choosing the correct tax regime is vital because available exemptions and deductions vary between options, directly altering the taxable income and final liability."
+        ]
+      },
+      {
+        "h": "Interest Rules For Shortfalls",
+        "p": [
+          "Failing to meet designated thresholds invokes a 1 per cent interest charge under Section 234C of the 1961 Act and Section 425 of the 2025 Act. This interest applies to shortfalls for three months following each of the first three instalments and one month for the final instalment.",
+          "Certain waivers apply if taxpayers pay at least 12 per cent by June 15 or 36 per cent by September 15. Additional interest rules under Section 234B or Section 424 apply if total advance payments fall below 90 per cent of the assessed tax by March 31."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taxpayers have until December 15 to clear the third advance tax instalment, reaching a cumulative 75 per cent of their estimated annual liability. Shortfalls across the instalment schedule attract a 1 per cent monthly interest penalty according to income tax regulations."
+        ]
+      }
+    ],
+    "facts": [
+      "December 15 is the deadline for the third instalment of advance tax",
+      "The third instalment amounts cumulatively to 75 per cent of estimated annual tax liability",
+      "The first instalment deadline was June 15, 2026",
+      "The second instalment cumulative deadline was September 15",
+      "The net tax liability threshold for advance tax is Rs 10,000 or more"
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Advance Tax December 15 deadline",
+      "advance tax 75 per cent liability",
+      "Income tax instalment schedule",
+      "advance tax interest rules"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/01/8307-advance-tax-1.png",
+        "caption": "Advance Tax December 15 Deadline For 75 Percent Liability",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T19:51:33Z"
   }
 };
