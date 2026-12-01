@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T05:51:37Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 177,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Adivi Sesh turns ALT EFF Goodwill Ambassador, backs environmental awareness and wildlife conservation",
-      "Salman Khan EMOTIONALLY recalls shooting Maatrubhumi while father Salim Khan was hospitalized: “I was shooting an emotional scene with a mask on my face; my father was going through a similar turmoil in REAL LIFE; it was very disturbing”",
-      "Bigg Boss 20: Is Kanika Mann Obsessed With Qazi Touqeer's Growing Popularity? Salman EXPOSES Her Game In WKV",
-      "Why Is Bhuvan Bam Facing Backlash? Swara Bhasker Reacts To His Obscene Gesture Controversy: Stop Pandering To…",
-      "Shah Rukh Khan And Kareena Kapoor Khan Reunite After 15 Years In King's Daddy Cool Song",
-      "Sharvari reveals COMMON GROUNDS between Imtiaz and Sooraj",
-      "Rihanna speaks out for the first time about her Beverly Hills home shooting",
-      "‘Spider-Man' leaked post-credit scene linked to ‘Doomsday’? - WATCH",
-      "Here’s all you need to know about the Latverian Witches in ‘Avengers: Doomsday'",
-      "Ranveer Singh as James Bond? Casting director Mukesh Chhabra says actor has the 'aura and personality' to pull off 007",
-      "Chiranjeevi was asked to consume alcohol for film roles. Hanuman bhakti came first",
-      "Ebenezer gives Johnny Depp 1st $100 million in 8 years despite 500-theatre cut",
-      "Avneet Kaur's Gunmaaster G9 dance number draws flak, invites Peddi comparison",
-      "Wanna Feel Old? See The Boy Meets World Cast Celebrate 30 YEARS Of Friendship In New Video",
-      "10 Westerns That Are Incredible From Start to Finish",
-      "Anya Taylor-Joy’s 137-Minute Action Epic Is the Best Historical Drama of the 2020s",
-      "Netflix’s 16-Episode Fantasy Series Is a Masterclass in Worldbuilding",
-      "Young & Restless Spoilers for What Happens This Week (November 30-December 4)?",
-      "Hexed Fails To Conjure Box Office Magic for Disney Over Thanksgiving",
-      "Channing Tatum Isn’t Sure He’ll Play Gambit Again After Avengers: Doomsday"
-     ],
-     "updated": [],
-     "count": 177,
-     "detail": "177 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T06:51:06Z",
     "run_id": "46369240832",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "203 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T05:52:10Z",
-    "run_id": "46362272345",
+    "run_at": "2026-12-01T04:51:08Z",
+    "run_id": "46578636394",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 189,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rihanna Breaks Silence on Beverly Hills Home Shooting",
-      "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
-      "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
-      "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer"
+      "Hanuman Ansh Ending Explained: Did Neem Karoli Baba Meet Bhakt Purnanand After 20 Years As Promised – The Last Knock & The Beginning Of Part 2!",
+      "Taylor Swift to pay USD 133.00 more in taxes due to the new New York City pied-à-terre tax",
+      "‘Doomsday': Russo Bros tease 'highest stakes' opening",
+      "'We used to sit in the edit, shoot, come back and go to the hospital'",
+      "Apoorva Lakhia says Salman Khan crossed a river in freezing cold in Ladakh for Maatrubhumi",
+      "HBO Max’s Dark 8-Episode Detective Mystery Is a Masterclass for ‘Sherlock’ Fans",
+      "Netflix’s 7-Part Psychological Miniseries Is a Masterpiece From Start to Finish",
+      "Calvin And Hobbes’ First And Last Comics End The Greatest Comic Strip Debate For Good",
+      "Marvel Just Set Up A Devastating Fantastic Four Twist For Avengers: Doomsday",
+      "Like GOT Season 8, George R.R. Martin’s 10-Part Sci-Fi Horror Had Real Potential",
+      "Vin Diesel & Meadow Walker Pay Tribute To ‘Fast & Furious’ Star Paul Walker 13 Years After His Death",
+      "NBCUniversal Shutting Down Universal Studios Hollywood Tuesday as Storm Threatens L.A.",
+      "These Travel Tuesday Deals Save You Up to 75% Off Last-Minute Flights and Bucket List Vacations Alike",
+      "David Byrne Turned Elon Musk’s Own Words Into a Song – But He’s Not Giving the Tech Mogul a Songwriting Credit",
+      "‘A Kidman Carol’ Off Broadway Review: Nicole and Cate Blanchett Conjure Up 3 Christmas Nightmares in an AMC Theater",
+      "CIA - Burned Rubber (2.08) - Rate the Episode!",
+      "Law and Order Toronto: Criminal Intent - Bitter Pill (2.09) - Rate the Episode!",
+      "NA body seeks review of nationality checks",
+      "Founder blames hack on Binance ‘complacency’",
+      "‘One small step’ for Zeeshan, a giant leap for Pak-China ties"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 180,
+     "detail": "189 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T04:51:52Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
+      "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
+      "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
+      "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T05:52:10Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 484,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 478, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,34 +1901,27 @@
      "detail": "now 486, coming 5"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T04:51:53Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 491,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 486, coming 5"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T05:56:14Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "y9ufk",
-      "1wjy8uy",
-      "1dwl9pl",
-      "mroh2p",
-      "erogty",
-      "1j0kfmd",
-      "1rx9v7"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2423,27 +2398,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T04:53:58Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "ktzdxu",
+      "fj4kue",
+      "7oh6t0"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T05:56:04Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 785,
-     "detail": "703 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 752 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2857,19 +2835,27 @@
      "detail": "+0 new rows, 5 updated rows, 760 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T04:53:55Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 793,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+1 new rows, 5 updated rows, 760 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3106,32 +3092,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T05:56:13Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
-      "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
-      "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer",
-      "Rihanna Breaks Silence on Beverly Hills Home Shooting"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3660,19 +3633,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T04:53:57Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
+      "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
+      "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
+      "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3944,19 +3930,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4268,31 +4254,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T05:52:09Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 177 still unprocessed; today by category: movies 1/6, tv_dramas 5/4, episodes 0/2, box_office 7/6, celebrities_events 3/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Rihanna Breaks Silence on Beverly Hills Home Shooting",
-      "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
-      "Casting Director Mukesh Chhabra Names Ranveer Singh as His Choice for James Bond",
-      "Johnny Depp Secures First $100 Million Hit in Eight Years with Ebenezer"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4793,26 +4767,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T04:51:51Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 180 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 5/6, celebrities_events 4/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 2/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
+      "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
+      "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
+      "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T05:53:21Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5119,24 +5098,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 384,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5476,24 +5450,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 383,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5828,19 +5802,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 21,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6090,19 +6069,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6337,19 +6316,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6635,19 +6614,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6888,19 +6867,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7130,19 +7109,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7395,6 +7374,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7935,16 +7924,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-30T07:03:36Z",
     "run_id": "46369240832",
     "status": "success",
@@ -8181,19 +8160,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-30T05:56:24Z",
-    "run_id": "46362272345",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8423,8 +8402,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T04:54:09Z",
+    "run_id": "46578636394",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-01T04:03:07Z"
+ "updated_at": "2026-12-01T04:54:09Z"
 }

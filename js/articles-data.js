@@ -299938,5 +299938,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 08:18:47 +0530"
+  },
+  "1s4mupj": {
+    "id": "1s4mupj",
+    "type": "news",
+    "headline": "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
+    "dek": "Amazon MGM Studios has announced a theatrical film continuation of the hit Young Adult series, slated for a June 2027 release directed by franchise creator Jenny Han.",
+    "body": [
+      {
+        "h": "Theatrical Transition Announced",
+        "p": [
+          "Fans of the popular romantic drama franchise are preparing for a major shift as the beloved universe moves from streaming platforms onto the big screen. Amazon MGM Studios officially shared that a brand new feature film based on the beloved property is currently in the works.",
+          "A dreamy promotional poster featuring the central romantic pairing was unveiled alongside the announcement, sparking immediate excitement across social media platforms among dedicated followers of the franchise."
+        ]
+      },
+      {
+        "h": "Release Window and Holiday Timing",
+        "p": [
+          "The upcoming motion picture has secured a high-profile release slot in the summer calendar, specifically scheduled to arrive in cinemas on June 30, 2027.",
+          "Positioning the feature at the end of June places it strategically right ahead of the major July 4th holiday celebrations in the United States, a prime window for major studio releases targeting younger audiences."
+        ]
+      },
+      {
+        "h": "Creative Leadership by Jenny Han",
+        "p": [
+          "Author and creator Jenny Han is stepping behind the camera to helm the project, marking her official feature film directorial debut after previously directing select episodes of the original web series.",
+          "In addition to her directorial duties, Han co-wrote the screenplay for the cinematic adaptation alongside collaborator Sarah Kucserka, ensuring that the story stays true to the spirit of the original literary trilogy."
+        ]
+      },
+      {
+        "h": "Returning Cast and New Additions",
+        "p": [
+          "The cinematic adaptation will bring back the core ensemble of characters that audiences have followed across previous seasons. Lola Tung will reprise her role as Belly Conklin, joined by Christopher Briney as Conrad and Gavin Casalegno as Jeremiah.",
+          "Other familiar faces returning for the big screen outing include Sean Kaufman, Rain Spencer, Colin Ferguson, Jackie Chung, and Tom Everett Scott, alongside franchise newcomer Freya Hannan-Mills."
+        ]
+      },
+      {
+        "h": "Plot and Franchise Background",
+        "p": [
+          "The narrative picks up following the dramatic events of the third season, showing Belly returning home to Cousins Beach for one final magical summer with Conrad by her side.",
+          "The original television adaptation premiered on Amazon Prime Video in June 2022, rapidly building a massive global following among teenagers and adults alike, aided by a recognizable soundtrack featuring top hits and Taylor Swift songs."
+        ]
+      },
+      {
+        "h": "Global Streaming Success",
+        "p": [
+          "The property established massive streaming milestones prior to its theatrical transition, with its third season drawing an impressive 70 million viewers worldwide within the first 70 days of release.",
+          "During its launch window, the streaming series ranked as the number one title globally on Amazon Prime Video, claiming the top spot in over 140 countries with international viewers accounting for more than half of its audience."
+        ]
+      },
+      {
+        "h": "Box Office Competition",
+        "p": [
+          "The upcoming feature is currently slated to face direct competition at the box office upon its arrival in cinemas during the summer season.",
+          "The film will open on the exact same date as DreamWorks Animation's highly anticipated Shrek 5, setting up a major showdown at the summer box office."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM Studios has announced that a theatrical feature film continuation of the popular series is scheduled for release on June 30, 2027. Franchise creator Jenny Han will make her feature directorial debut on the project, which brings back the core cast for one final summer at Cousins Beach."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon MGM Studios announced The Summer I Turned Pretty: The Movie for June 30, 2027",
+      "Jenny Han is directing the film and co-writing the screenplay with Sarah Kucserka",
+      "The third season of the web series drew 70 million viewers worldwide in its first 70 days",
+      "The movie will clash at the box office with DreamWorks Animation's Shrek 5"
+    ],
+    "entities": {
+      "people": [
+        "Sonal Pandya",
+        "Jenny Han",
+        "Sarah Kucserka",
+        "Lola Tung",
+        "Christopher Briney",
+        "Gavin Casalegno",
+        "Sean Kaufman",
+        "Rain Spencer",
+        "Colin Ferguson",
+        "Jackie Chung",
+        "Tom Everett Scott",
+        "Freya Hannan-Mills",
+        "Taylor Swift"
+      ],
+      "titles": [
+        "The Summer I Turned Pretty",
+        "The Summer I Turned Pretty: The Movie",
+        "Shrek 5"
+      ]
+    },
+    "keywords": [
+      "The Summer I Turned Pretty The Movie",
+      "Jenny Han film release date",
+      "Lola Tung Christopher Briney movie",
+      "The Summer I Turned Pretty theatrical release"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156589720,thumbsize-832397,width-1280,height-720,resizemode-75/156589720.jpg",
+        "caption": "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T04:51:52Z"
+  },
+  "6n3q2i": {
+    "id": "6n3q2i",
+    "type": "news",
+    "headline": "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
+    "dek": "Director Apoorva Lakhia reveals how Salman Khan braved freezing temperatures and low oxygen levels in Ladakh to shoot a demanding river-crossing sequence for his upcoming film Maatrubhumi: May War Rest in Peace.",
+    "body": [
+      {
+        "h": "Director Discusses Demanding Ladakh Schedule",
+        "p": [
+          "Filmmaker Apoorva Lakhia recently shared behind-the-scenes details regarding the intense production of his upcoming directorial venture. The movie, which centers around high-stakes military drama, required the cast and crew to endure harsh terrain to capture realistic sequences.",
+          "A significant portion of the production took place in the challenging topography of Ladakh, testing the physical limits of everyone involved in the project."
+        ]
+      },
+      {
+        "h": "Overcoming Skepticism for a Difficult Sequence",
+        "p": [
+          "According to the director, one particular sequence in the script sparked immediate doubt among crew members. When discussing a demanding river-crossing moment, multiple people warned Lakhia that the lead star would likely refuse to perform the stunt.",
+          "Despite doubts from the team, the actor willingly embraced the challenge, pushing past the initial reservations voiced by those around him."
+        ]
+      },
+      {
+        "h": "Engineering Feats in Extreme Conditions",
+        "p": [
+          "Shooting the water sequence demanded meticulous preparation and technical support. The production team flew in specialized engineers from Delhi to construct a custom underwater bridge specifically for the shoot.",
+          "Building this specialized structure required nearly twenty-five days of intensive labor, ensuring the safety of the performers while maintaining visual authenticity instead of relying on a controlled studio tank in Mumbai."
+        ]
+      },
+      {
+        "h": "Battling Freezing Cold and Low Oxygen",
+        "p": [
+          "The Ladakh schedule presented severe environmental hurdles for the entire cast and crew. With sparse oxygen levels and biting sub-zero temperatures, physical exertion became exceptionally difficult.",
+          "The leading man had to navigate the freezing river waters under these punishing atmospheric conditions, demonstrating immense dedication to the role."
+        ]
+      },
+      {
+        "h": "Quick Production Timeline",
+        "p": [
+          "Despite the rugged environment and logistical hurdles, the production wrapped up remarkably fast. The entire filming process took roughly sixty-six to sixty-seven days to complete.",
+          "Out of this total duration, approximately forty days were exclusively dedicated to the demanding Ladakh schedule, with the remaining portions captured in Mumbai."
+        ]
+      },
+      {
+        "h": "Plot Background and Cast Details",
+        "p": [
+          "The feature film is officially titled Maatrubhumi: May War Rest in Peace and draws inspiration from the real-life 2020 military confrontation between Indian and Chinese troops in the Galwan Valley.",
+          "Originally bearing the working title Battle of Galwan, the project features Chitrangada Singh alongside the male lead in a prominent role, backed by Salman Khan Films and produced by Salma Khan."
+        ]
+      },
+      {
+        "h": "Release Adjustments and Schedule",
+        "p": [
+          "The cinematic project experienced shifts in its theatrical timeline before locking down its final arrival date. Initially slated for an April release, the movie was postponed to a later window.",
+          "Fans eagerly awaiting the action drama can finally catch it in cinemas on December 4, following the completion of its arduous high-altitude filming schedule."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia revealed that Salman Khan braved freezing temperatures and low oxygen levels to shoot a difficult river-crossing scene in Ladakh for Maatrubhumi: May War Rest in Peace. The film, which focuses on the 2020 Galwan Valley clash and also stars Chitrangada Singh, required engineers to build a custom underwater bridge and is scheduled to release in theatres on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Apoorva Lakhia is the director of Maatrubhumi: May War Rest in Peace.",
+      "Salman Khan stars in the film.",
+      "Chitrangada Singh stars in a pivotal role in the film.",
+      "Salma Khan produced the film under the banner Salman Khan Films.",
+      "The film is based on the 2020 Galwan Valley clash between Indian and Chinese troops.",
+      "The film was earlier titled Battle of Galwan.",
+      "The film was initially scheduled to release in April.",
+      "The film is scheduled to release in theatres on December 4.",
+      "The total shoot took about 66 to 67 days.",
+      "Forty days of the shoot took place in Ladakh.",
+      "Engineers from Delhi constructed an underwater bridge that took 25 days to complete."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Salma Khan"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Apoorva Lakhia Maatrubhumi",
+      "Maatrubhumi May War Rest in Peace",
+      "Chitrangada Singh Maatrubhumi",
+      "Battle of Galwan movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Salman_1796094819975_IlLu_1796094820089_Mvil_9252da8e-2d81-4806-99a1-8a1bcb1ea0b6_7rfL.jpg",
+        "caption": "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 08:46:19 +0530"
+  },
+  "eshn85": {
+    "id": "eshn85",
+    "type": "news",
+    "headline": "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
+    "dek": "Popular actors Lim Ji Yeon and Wi Ha Joon will headline tvN's upcoming mystery revenge series Alike, scheduled to premiere in 2027.",
+    "body": [
+      {
+        "h": "Casting Confirmation",
+        "p": [
+          "Lim Ji Yeon and Wi Ha Joon have officially been locked in to star as the main leads in the upcoming tvN mystery revenge drama currently carrying the working title Alike. The production is scheduled to release on television in the year 2027.",
+          "The creative team behind the series includes writer Kim In Young and director No Young Seob, who are steering the project into its pre-production and filming stages."
+        ]
+      },
+      {
+        "h": "Plot Premise",
+        "p": [
+          "The story centers on a female protagonist whose existence was completely shattered simply because her facial features bore a resemblance to someone else's. Rather than accepting defeat, she decides to transform that exact facial similarity into a lethal weapon for her ultimate vengeance.",
+          "Furthermore, the narrative delves deeply into complex human behavior, placing its characters squarely inside a morally ambiguous gray zone where the traditional boundaries separating righteousness from wrongdoing become entirely blurred."
+        ]
+      },
+      {
+        "h": "Lim Ji Yeon's Dual Role",
+        "p": [
+          "Lim Ji Yeon is set to take on a challenging dual performance, portraying two distinct individuals whose fates cross paths due to their matching appearances. She will play Lee Eun Seok, who works as a contract employee at Geumsan Pharmaceutical.",
+          "Alongside that character, she will also embody Shin Jae Ryeong, a powerful second-generation corporate heir who entered the world possessing every advantage. Because of their striking physical likeness, the two figures end up stripping each other of everything while simultaneously losing all they hold dear to one another."
+        ]
+      },
+      {
+        "h": "Wi Ha Joon's Character",
+        "p": [
+          "Wi Ha Joon joins the cast as Kim Yu Chan, who serves as the head of legal affairs at Geumsan Pharmaceutical. Operating as a skilled attorney, he relies on a combination of cold calculation and meticulous planning to tidy up every single mess and scandal created by Shin Jae Ryeong.",
+          "However, his professional routine gets severely disrupted when he encounters Lee Eun Seok, who persistently thrusts herself into a battle she has no chance of winning. This encounter pulls the lawyer into a storm of confusing feelings, leaving him trapped in a dilemma between pragmatic choices and his personal moral convictions."
+        ]
+      },
+      {
+        "h": "Production Team Statements",
+        "p": [
+          "Speaking about the casting choices, the production team expressed enthusiasm and confidence regarding the creative journey ahead. They noted that the series boasts remarkably powerful characters paired with compelling interpersonal dynamics.",
+          "The creators added that collaborating with talented performers like Lim Ji Yeon and Wi Ha Joon brings immense reassurance, encouraging audiences to anticipate the fresh and distinct appeal both leads will display on screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lim Ji Yeon and Wi Ha Joon are confirmed to lead the upcoming tvN mystery revenge drama Alike, penned by Kim In Young and directed by No Young Seob for a 2027 premiere. The plot follows a woman seeking vengeance using her resemblance to a corporate heir, while a legal head played by Wi Ha Joon gets entangled in the unfolding conflict."
+        ]
+      }
+    ],
+    "facts": [
+      "Lim Ji Yeon and Wi Ha Joon are the confirmed leads of Alike",
+      "Alike is a mystery revenge drama on tvN",
+      "Alike is set to premiere in 2027",
+      "The writer of Alike is Kim In Young",
+      "The director of Alike is No Young Seob",
+      "Lim Ji Yeon plays a dual role as Lee Eun Seok and Shin Jae Ryeong",
+      "Wi Ha Joon plays Kim Yu Chan, head of legal affairs at Geumsan Pharmaceutical"
+    ],
+    "entities": {
+      "people": [
+        "Lim Ji Yeon",
+        "Wi Ha Joon",
+        "Kim In Young",
+        "No Young Seob"
+      ],
+      "titles": [
+        "Alike"
+      ]
+    },
+    "keywords": [
+      "Alike tvN drama",
+      "Lim Ji Yeon Alike",
+      "Wi Ha Joon Alike",
+      "Kim In Young No Young Seob"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/L22llD_2d.jpg",
+        "caption": "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 03:37:07 +0000"
+  },
+  "ds8x6s": {
+    "id": "ds8x6s",
+    "type": "news",
+    "headline": "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join",
+    "dek": "The iconic pop group is allegedly planning a massive comeback tour to celebrate twenty-five years since their formation, with rehearsals expected to begin in March.",
+    "body": [
+      {
+        "h": "The 25th Anniversary Reunion Plans",
+        "p": [
+          "Pop music fans may soon see the return of one of the UK's most successful girl groups, with reports indicating that Girls Aloud are plotting a massive tour for 2027. The upcoming venture is designed to mark twenty-five years since the band first came together on television.",
+          "According to insiders, the official announcement is expected to arrive within days, with preparations and rehearsals slated to kick off in March. Organizers have reportedly spent months coordinating the secret plans to capitalize on a wave of current pop nostalgia."
+        ]
+      },
+      {
+        "h": "Lineup and Band History",
+        "p": [
+          "Cheryl is reportedly confirmed to take part in the upcoming celebrations, joining bandmates Nadine Coyle, Nicola Roberts, and Kimberley Walsh on the road. Initial doubts regarding Cheryl's participation were put to rest as she committed to the milestone project.",
+          "Girls Aloud originally formed back in 2002 through the ITV reality program Pop Stars: The Rivals. They quickly ascended to stardom, securing twenty top-ten singles and five BRIT Award nominations, alongside a memorable Christmas number one with their debut single Sound Of The Underground."
+        ]
+      },
+      {
+        "h": "Tribute to Sarah Harding",
+        "p": [
+          "This forthcoming tour follows closely on the heels of the group's 2024 Girls Aloud Show tour. That previous thirty-date outing served as an emotional tribute to late bandmate Sarah Harding, who tragically passed away from breast cancer in 2021.",
+          "The upcoming anniversary concerts will continue to celebrate the group's enduring musical legacy, promising fans a mix of classic hits and unexpected surprises when the tour officially gets underway."
+        ]
+      },
+      {
+        "h": "Cheryl's Return to the Spotlight",
+        "p": [
+          "The reunion marks another major milestone in Cheryl's gradual return to the public eye following a period away focused on motherhood and personal grief. She previously stepped back from her music career after welcoming her son Bear in 2017.",
+          "In addition to her musical comeback, Cheryl has recently taken on brand ambassadorships, including appearing in an advertisement for Nivea, signaling a full-scale return to the entertainment industry."
+        ]
+      },
+      {
+        "h": "New Role on The Voice UK",
+        "p": [
+          "Alongside the tour preparations, Cheryl is making a high-profile television comeback as a coach on the upcoming series of The Voice UK. She recently gave viewers a sneak peek of her role by assisting her long-time colleague Will.i.am during the show's Battle Rounds.",
+          "Her surprise appearance earned positive reactions from audiences on social media who expressed joy at seeing her back on television screens. She has officially joined the line-up for the show's 2027 series, stepping into an environment where she can relate directly to the contestants."
+        ]
+      },
+      {
+        "h": "Changes and Controversy at The Voice",
+        "p": [
+          "The newly revamped series of The Voice UK has also seen several other high-profile adjustments to its lineup. Stacey Solomon and Alesha Dixon are set to take over hosting duties from Emma Willis, who transitioned to presenting Strictly Come Dancing.",
+          "Meanwhile, the coaching panel transition sparked debate after Tom Jones departure became public. The veteran singer asserted that his exit was not voluntary, claiming that ITV dropped him due to financial issues surrounding insurance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Girls Aloud are reportedly preparing to reunite for a major 2027 anniversary tour to mark twenty-five years since their formation on Pop Stars: The Rivals. Cheryl is confirmed to join Nadine Coyle, Nicola Roberts, and Kimberley Walsh following her recent return to television as a coach on The Voice UK."
+        ]
+      }
+    ],
+    "facts": [
+      "Girls Aloud formed in 2002 on ITV's Pop Stars: The Rivals.",
+      "Sarah Harding died from breast cancer in 2021.",
+      "Cheryl shares a son named Bear born in 2017.",
+      "The 2024 Girls Aloud Show tour lasted for 30 dates."
+    ],
+    "entities": {
+      "people": [
+        "Cheryl",
+        "Nadine Coyle",
+        "Nicola Roberts",
+        "Kimberly Walsh",
+        "Sarah Harding",
+        "Liam Payne",
+        "Will.i.am",
+        "Stacey Solomon",
+        "Alesha Dixon",
+        "Emma Willis",
+        "Tom Jones"
+      ],
+      "titles": [
+        "The Voice",
+        "Pop Stars: The Rivals",
+        "Sound Of The Underground",
+        "The Voice UK",
+        "Strictly Come Dancing"
+      ]
+    },
+    "keywords": [
+      "Girls Aloud",
+      "Cheryl",
+      "Girls Aloud tour",
+      "The Voice UK"
+    ],
+    "images": [],
+    "published": "2026-12-01T04:51:52Z"
   }
 };
