@@ -306866,5 +306866,424 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 20:22:35 GMT"
+  },
+  "kjz9kl": {
+    "id": "kjz9kl",
+    "type": "news",
+    "headline": "Salman Khan and Chitrangda Singh Recall Their First Meeting and Past Missed Collaborations Ahead of Maatrubhumi",
+    "dek": "Actresses Chitrangda Singh and Salman Khan shared a humorous anecdote about their initial encounter at a loud award event involving a Taj advertisement confusion, ahead of their upcoming film Maatrubhumi.",
+    "body": [
+      {
+        "h": "The First Meeting Mix-Up",
+        "p": [
+          "Salman Khan and Chitrangda Singh recently looked back on the first time they ever crossed paths, sharing an amusing story marked by mistaken identity. The encounter took place at a bustling award function where the environment was notably loud and crowded.",
+          "When Salman first noticed Chitrangda across the venue, his mind instantly connected her to a classic commercial. Without knowing her actual name at that moment, he greeted her by calling her Taj."
+        ]
+      },
+      {
+        "h": "The Wah Taj Advertisement Confusion",
+        "p": [
+          "The root of Salman's amusing slip-up stemmed from a popular advertising campaign from years past. He recalled a well-known tea commercial featuring Saif Ali Khan alongside Chitrangda, which permanently linked her image to the famous tagline in his memory.",
+          "Even after they had crossed paths initially, Salman also remembered seeing her again later at a Celebrity Cricket League event. However, the lasting memory from their earliest interaction remained tied to the famous advertisement."
+        ]
+      },
+      {
+        "h": "Akshay Kumar's Brief Introduction",
+        "p": [
+          "Chitrangda shared her perspective of the eventful evening, noting that she had never met Salman prior to that night. Hoping to make a proper connection, she enlisted the help of fellow actor Akshay Kumar to facilitate an introduction.",
+          "Unfortunately, the plan did not go smoothly due to the deafening music playing at the venue. After saying a quick greeting to Salman, Akshay walked away, leaving Chitrangda to handle the introduction entirely on her own."
+        ]
+      },
+      {
+        "h": "Clearing Up the Taj Misunderstanding",
+        "p": [
+          "Left to fend for herself amidst the commotion, Chitrangda approached Salman directly to introduce herself properly. Instead of a standard greeting, she was met with the familiar phrase referencing the tea commercial.",
+          "Due to the loud music, Chitrangda initially misheard the interaction and corrected him by stating her actual name. This comical misunderstanding marked the very beginning of their professional acquaintance."
+        ]
+      },
+      {
+        "h": "A Decade-Old Missed Opportunity",
+        "p": [
+          "Beyond their first meeting, the two actors discussed a cinematic collaboration that was originally planned many years ago. Salman had been attached to a smaller role in a remake of Mahesh Manjrekar's Marathi film Shikshanachya Aaicha Gho, while Chitrangda was slated to play the main lead.",
+          "That particular remake project ultimately failed to materialize, leaving Salman to wait for another opportunity to share the screen with her in a full-fledged capacity."
+        ]
+      },
+      {
+        "h": "Finally Sharing Screen Space in Maatrubhumi",
+        "p": [
+          "The long wait for a proper on-screen collaboration has finally come to an end. Salman and Chitrangda are set to star together in the upcoming movie Maatrubhumi.",
+          "In this new project, which serves as a home production for Salman, Chitrangda will be seen portraying the role of his wife."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan and Chitrangda Singh reminisced about their first meeting at a loud award function where Salman mistook her for a tea advertisement character. After a past collaboration on a Mahesh Manjrekar remake failed to happen, the two actors are finally working together as husband and wife in the upcoming film Maatrubhumi."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 1, 2026",
+      "Salman Khan and Chitrangda Singh are starring together in Maatrubhumi",
+      "Maatrubhumi is a home production for Salman Khan",
+      "Chitrangda Singh plays Salman Khan's wife in Maatrubhumi",
+      "They previously almost worked together in a remake of Mahesh Manjrekar's Marathi film Shikshanachya Aaicha Gho from 2010"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangda Singh",
+        "Saif Ali Khan",
+        "Akshay Kumar",
+        "Mahesh Manjrekar",
+        "Suman Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Shikshanachya Aaicha Gho",
+        "Aandhi-Toofan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Chitrangda Singh",
+      "Maatrubhumi film",
+      "Shikshanachya Aaicha Gho remake",
+      "Chitrangda Singh Taj ad"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/salman-khan1796124896.jpg",
+        "caption": "Salman Khan and Chitrangda Singh Recall Their First Meeting and Past Missed Collaborations Ahead of Maatrubhumi",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T17:11:42+05:30"
+  },
+  "1whoega": {
+    "id": "1whoega",
+    "type": "news",
+    "headline": "The Drop: A Snowfall Saga Renewed For Season 2 At FX",
+    "dek": "FX has officially ordered an eight-episode second season of The Drop: A Snowfall Saga, set to premiere next year.",
+    "body": [
+      {
+        "h": "Official Season 2 Renewal Announcement",
+        "p": [
+          "FX has given an official green light to a second season for the acclaimed drama series The Drop: A Snowfall Saga. The network revealed the renewal news on Tuesday, confirming that the upcoming sophomore run will consist of eight episodes.",
+          "Fans won't have to wait an extraordinarily long time to continue following the journey, as the network scheduled the season two premiere for next year. Episodes will be made available for viewers to watch on both FX and Hulu."
+        ]
+      },
+      {
+        "h": "Plot and Setting in the 1990s West Coast",
+        "p": [
+          "Serving as a continuation of the television universe established by Snowfall, the spinoff focuses on familiar characters Wanda Bell and Leon Simmons. The narrative advances into the early 1990s, capturing a critical historical juncture during the birth of West Coast hip-hop.",
+          "The storyline weaves together themes of family loyalty, personal ambition, and evolving cultural identity. Against a backdrop where music and community intersect, the characters strive to construct their own lasting legacies."
+        ]
+      },
+      {
+        "h": "What to Expect in the Upcoming Season",
+        "p": [
+          "According to insights provided by FX, the second season will pick up directly where the conclusion of season one left off. The plot plans to dive even deeper into the explosive rise of 1990s West Coast rap.",
+          "Additionally, the narrative will spotlight mounting industry pressures and rising tensions between recording artists, music labels, and everyone caught in the crossfire of the burgeoning rap scene."
+        ]
+      },
+      {
+        "h": "Executive Commentary and Authenticity",
+        "p": [
+          "Nick Grad, President of FX Entertainment, noted that the new show maintains the exact momentum that turned Snowfall into a major hit. He emphasized that the audience remained fiercely loyal right through the finale and is eager for more stories.",
+          "Grad also praised creator Malcolm Spellman and his production team for their meticulous attention to detail. From period-accurate fashion and original music to surprise needle drops, the creative team ensured the series immerses viewers fully into the action."
+        ]
+      },
+      {
+        "h": "Critical Acclaim and Streaming Success",
+        "p": [
+          "The first season established an extraordinary critical reputation, securing a rare 100% approval rating from critics on Rotten Tomatoes. This acclaim translated directly into impressive viewership numbers across streaming platforms.",
+          "FX reported that the first season finale surged dramatically, pulling in 23% more views than the season debut based on the first day of global streaming metrics."
+        ]
+      },
+      {
+        "h": "Production Team and Creative Leadership",
+        "p": [
+          "The spinoff was brought to life by series creator Malcolm Spellman, who serves as an executive producer alongside a seasoned team. Other key executive producers on the first season include Dave Andron, Thomas Schlamme, Julie DeJoie, Michael London, Trevor Engelson, and Paul Garnes.",
+          "Production duties for the television series are handled directly by FX Productions, maintaining high production standards established by the original parent show."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "FX has officially renewed The Drop: A Snowfall Saga for an eight-episode second season set to premiere next year on FX and Hulu. Created by Malcolm Spellman and starring characters Wanda Bell and Leon Simmons, the 1990s West Coast hip-hop drama earned a 100% Rotten Tomatoes score and strong viewership growth during its first season."
+        ]
+      }
+    ],
+    "facts": [
+      "FX renewed The Drop: A Snowfall Saga for an eight-episode second season on Tuesday, December 1, 2026.",
+      "Season 2 will premiere next year on FX and Hulu.",
+      "The series was created by Malcolm Spellman.",
+      "The show stars Snowfall characters Wanda Bell (played by Gail Bean) and Leon Simmons (played by Isaiah John).",
+      "Season 1 earned a 100% Rotten Tomatoes score from critics.",
+      "Season 1 finale viewership surged 23% over the season debut based on 1 day of global streaming."
+    ],
+    "entities": {
+      "people": [
+        "Malcolm Spellman",
+        "Gail Bean",
+        "Isaiah John",
+        "Nick Grad",
+        "Dave Andron",
+        "Thomas Schlamme",
+        "Julie DeJoie",
+        "Michael London",
+        "Trevor Engelson",
+        "Paul Garnes",
+        "Alonso Alvarez Barreda"
+      ],
+      "titles": [
+        "The Drop: A Snowfall Saga",
+        "Snowfall",
+        "The Studio",
+        "Star Wars: Starfighter",
+        "The Repossession",
+        "You Can See Everything",
+        "Hannah And Her Sisters",
+        "Alfie",
+        "Batman",
+        "(500) Days Of Summer",
+        "Voltron",
+        "The Hunting Wives",
+        "Majesty",
+        "Probably Not Guilty"
+      ]
+    },
+    "keywords": [
+      "The Drop A Snowfall Saga",
+      "Malcolm Spellman FX",
+      "Wanda Bell Leon Simmons",
+      "The Drop season 2 renewal"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/The-drop-a-snowfall-saga.jpg?w=1024",
+        "caption": "The Drop: A Snowfall Saga Renewed For Season 2 At FX",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 21:00:00 +0000"
+  },
+  "1x57s1o": {
+    "id": "1x57s1o",
+    "type": "news",
+    "headline": "Netflix Fined $436K in Italy Over 6 Underground Joke Involving Michelangelo's David",
+    "dek": "Nearly seven years after its release, Netflix and production partners face a hefty penalty from a Florence court for a controversial joke about Michelangelo's famous sculpture.",
+    "body": [
+      {
+        "h": "The Fine and the Court Verdict",
+        "p": [
+          "Netflix along with production companies Panorama Films and Eagle Pictures have been ordered by a Florence court to pay more than €400,000, roughly $436,000, to Italy's Ministry of Culture. The legal penalty stems from an inappropriate joke featured in the 2019 action thriller 6 Underground regarding the size of the genitalia on Michelangelo's iconic statue, David.",
+          "The court determined that the production companies and streaming platform engaged in the unauthorized use of the artwork's image. Despite defense arguments from Netflix framing the controversial dialogue as satire, the judicial body ultimately rejected the claim and ruled against the streaming giant."
+        ]
+      },
+      {
+        "h": "The Controversial Joke in Question",
+        "p": [
+          "The focal point of the legal dispute is a specific line in 6 Underground where two characters reference the genitals on Michelangelo's masterpiece as \"tiny.\" Critics and cultural authorities viewed this depiction as an offensive portrayal of an esteemed work of art representing Italy's rich cultural heritage.",
+          "Italy enforces a strict cultural heritage code mandating that any reproduction of state-owned artworks must secure proper permission, respect the artistic integrity of the piece, and pay designated fees."
+        ]
+      },
+      {
+        "h": "Production Decisions and Digital Insertion",
+        "p": [
+          "Before resorting to digital effects, the filmmakers initially sought permission from Florence's Galleria dell'Accademia to capture scenes directly in front of the actual David sculpture. However, the museum reportedly requested a €400,000 payment alongside a steep €5 million insurance policy.",
+          "Facing these expensive demands, the production opted against filming on location at the museum. Instead, they chose to insert a digital image of the sculpture into the film during post-production without acquiring the necessary licensing or approvals."
+        ]
+      },
+      {
+        "h": "Background on 6 Underground",
+        "p": [
+          "Directed by Michael Bay and produced with a $150 million budget by Skydance, 6 Underground premiered on Netflix on December 13, 2019. The story follows a team of vigilantes who fake their own deaths to pursue global criminals and terrorists.",
+          "The action thriller featured an ensemble cast led by Ryan Reynolds alongside Mélanie Laurent, Manuel García-Rulfo, Ben Hardy, Adria Arjona, Dave Franco, and Corey Hawkins."
+        ]
+      },
+      {
+        "h": "Critical Reception and Canceled Sequel Plans",
+        "p": [
+          "Upon its initial arrival on the platform, 6 Underground faced harsh reviews from critics, ultimately landing a 36% rating on Rotten Tomatoes. Despite generating initial viewership numbers for Netflix, plans for a franchise follow-up were permanently shelved.",
+          "In 2021, former Netflix films creative head Scott Stubber addressed the decision to scrap a sequel, noting that the company felt they did not completely nail the creative execution or build a deep audience love for the characters."
+        ]
+      },
+      {
+        "h": "Legacy of Michelangelo's David",
+        "p": [
+          "Sculpted by Michelangelo between 1501 and 1504, the marble masterpiece depicts the biblical figure David ahead of his historic confrontation with Goliath. The statue was later relocated in 1873 to the Galleria dell'Accademia in Florence.",
+          "Today, the sculpture remains celebrated globally as one of the most significant artistic achievements in history, making its unauthorized and satirical depiction in modern cinema a sensitive issue for Italian cultural authorities."
+        ]
+      },
+      {
+        "h": "Current Status and Future Appeal",
+        "p": [
+          "In response to the recent ruling and financial penalty imposed by the Florence court, representatives for Netflix have confirmed plans to appeal the verdict. At present, the film is no longer available to stream for users in Italy.",
+          "As the legal battle continues through the Italian judicial system, the case highlights the complex intersection of global streaming content and local cultural heritage laws."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A Florence court has ordered Netflix and production partners to pay $436K to Italy's Ministry of Culture over a crude joke about Michelangelo's David in the 2019 film 6 Underground. The platform defended the dialogue as satire and plans to appeal the verdict while the movie remains unavailable in Italy."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix fined $436K over 6 Underground",
+      "Fine issued by a Florence court to Italy's Ministry of Culture",
+      "6 Underground released on December 13, 2019",
+      "Film directed by Michael Bay with a $150 million budget",
+      "Statue sculpted by Michelangelo between 1501 and 1504",
+      "Statue housed in the Galleria dell'Accademia since 1873"
+    ],
+    "entities": {
+      "people": [
+        "Ryan Reynolds",
+        "Michael Bay",
+        "Michelangelo",
+        "Mélanie Laurent",
+        "Manuel García-Rulfo",
+        "Ben Hardy",
+        "Adria Arjona",
+        "Dave Franco",
+        "Corey Hawkins",
+        "Scott Stubber",
+        "David Ellison"
+      ],
+      "titles": [
+        "6 Underground",
+        "Red Notice",
+        "The Adam Project"
+      ]
+    },
+    "keywords": [
+      "6 Underground Netflix fine",
+      "Ryan Reynolds 6 Underground Italy",
+      "Michelangelo David joke lawsuit",
+      "Netflix Italy cultural heritage fine"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/ryan-reynolds-in-6-underground.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Fined $436K in Italy Over 6 Underground Joke Involving Michelangelo's David",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 20:54:25 GMT"
+  },
+  "ntnp2": {
+    "id": "ntnp2",
+    "type": "news",
+    "headline": "Tollywood November Box Office Analysis",
+    "dek": "November brought a mix of surprise hits, franchise powerhouses, and notable setbacks to the Telugu film industry.",
+    "body": [
+      {
+        "h": "Introduction to November Trends",
+        "p": [
+          "The month of November proved to be an eventful and volatile period for Telugu cinema, presenting a blend of expected outcomes and unexpected surprises at the box office.",
+          "While several titles managed to capture the attention of moviegoers, high-profile failures offered important insights into shifting audience preferences across the region."
+        ]
+      },
+      {
+        "h": "Homegrown Success Stories",
+        "p": [
+          "Dulquer Salmaan's Aakasamlo Oka Taara initially faced a sluggish opening that led many observers to dismiss its theatrical prospects, but positive word of mouth ultimately propelled it to become a hit.",
+          "Debut performance by Satvika Veeravalli also drew notable appreciation, receiving praise from prominent figures such as SS Rajamouli."
+        ]
+      },
+      {
+        "h": "Franchise Appeal and Dubbed Wins",
+        "p": [
+          "ENE Repeat capitalized on its established franchise connection to Ee Nagaraniki Emaindi, securing a loyal following in Hyderabad and maintaining stable runs in North America.",
+          "Among dubbed releases, Ranbir Kapoor's Ramayana: Part 1 emerged as a major commercial success with substantial earnings despite subdued pre-release hype, while Suriya's Scene also added respectable figures to the tally."
+        ]
+      },
+      {
+        "h": "Struggles for Major Banners",
+        "p": [
+          "Renowned production houses encountered unexpected hurdles, as Mythri Movie Makers faced a rare setback with their crime caper Donga Na Koduku.",
+          "Annapurna Studios similarly failed to draw crowds with Itlu Arjuna, and Sharwanand's violent film Bhogi suffered severe financial losses after being rejected by audiences."
+        ]
+      },
+      {
+        "h": "Audience Fatigue Regarding Violence",
+        "p": [
+          "The contrasting fortunes of clean family entertainers and aggressive action features point toward a growing viewer fatigue with relentless bloodshed.",
+          "Industry analysts note that while violent storytelling remains an option, future projects may require a more restrained and purposeful approach to keep viewers engaged."
+        ]
+      },
+      {
+        "h": "Looking Ahead to December",
+        "p": [
+          "With November's box-office lessons in mind, the Tollywood industry now prepares for a busy winter festive schedule filled with high-profile arrivals.",
+          "Upcoming titles like Naga Chaitanya's Vrushakarma, Nandamuri Balakrishna's Dada, and Akkineni Nagarjuna's KING 100 are poised to dominate the upcoming Christmas window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "November delivered a diverse mix of triumphs and setbacks at the Tollywood box office, highlighting a growing preference for clean entertainers over ultra-violent projects. Major titles like Ramayana: Part 1 and Aakasamlo Oka Taara succeeded while several marquee banner projects stumbled, setting the stage for forthcoming winter releases."
+        ]
+      }
+    ],
+    "facts": [
+      "November was an eventful and volatile month for Telugu cinema box office.",
+      "Dulquer Salmaan starred in Aakasamlo Oka Taara.",
+      "Satvika Veeravalli made her debut and received praise from SS Rajamouli.",
+      "ENE Repeat is the follow-up to Ee Nagaraniki Emaindi.",
+      "Ranbir Kapoor starred in Ramayana: Part 1, which collected Rs 70 crore.",
+      "Suriya starred in Scene, which added Rs 35 crore.",
+      "Dhanush starred in OM, which failed to sustain interest beyond its opening weekend.",
+      "Mythri Movie Makers produced Donga Na Koduku and Fauzi.",
+      "Annapurna Studios released Itlu Arjuna.",
+      "Sharwanand starred in Bhogi.",
+      "December releases include Naga Chaitanya's Vrushakarma, Nandamuri Balakrishna's Dada, and Akkineni Nagarjuna's KING 100."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "SS Rajamouli",
+        "Ranbir Kapoor",
+        "Suriya",
+        "Dhanush",
+        "Sharwanand",
+        "Naga Chaitanya",
+        "Nandamuri Balakrishna",
+        "Akkineni Nagarjuna"
+      ],
+      "titles": [
+        "Aakasamlo Oka Taara",
+        "Ee Nagaraniki Emaindi",
+        "ENE Repeat",
+        "Ramayana: Part 1",
+        "Scene",
+        "OM",
+        "Pushpa",
+        "Fauzi",
+        "Donga Na Koduku",
+        "Itlu Arjuna",
+        "Bhogi",
+        "Vrushakarma",
+        "Dada",
+        "KING 100"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Taara",
+      "Ramayana Part 1 box office",
+      "Tollywood November box office",
+      "Dulquer Salmaan Telugu film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/november-clean-crowd-pleasers-conquer-the-tollywood-box-office1796123285.jpg",
+        "caption": "Tollywood November Box Office Analysis",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T16:49:59+05:30"
   }
 };

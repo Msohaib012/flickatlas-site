@@ -1,6 +1,6 @@
 {
   "connected": true,
-  "generated": "2026-12-01T20:54:39Z",
+  "generated": "2026-12-01T22:08:22Z",
   "realtime": {
     "active_users": 1
   },
@@ -11,22 +11,22 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 485,
-    "pageviews": 601,
-    "sessions": 506,
-    "avg_session_seconds": 17.4
+    "users": 498,
+    "pageviews": 614,
+    "sessions": 519,
+    "avg_session_seconds": 17.2
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 107,
-      "avg_time_seconds": 3.3
+      "views": 113,
+      "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 106,
+      "views": 110,
       "avg_time_seconds": 3.7
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 468,
-      "users": 452
+      "sessions": 481,
+      "users": 465
     },
     {
       "source": "google",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 125
+      "users": 127
     },
     {
       "country": "Brazil",
-      "users": 52
+      "users": 54
     },
     {
       "country": "Singapore",
@@ -134,38 +134,38 @@
       "users": 31
     },
     {
+      "country": "Vietnam",
+      "users": 30
+    },
+    {
       "country": "Hong Kong",
       "users": 29
     },
     {
-      "country": "Vietnam",
-      "users": 28
+      "country": "United Kingdom",
+      "users": 25
     },
     {
       "country": "China",
       "users": 23
     },
     {
-      "country": "United Kingdom",
-      "users": 23
+      "country": "Germany",
+      "users": 22
     },
     {
       "country": "Indonesia",
       "users": 21
-    },
-    {
-      "country": "Germany",
-      "users": 20
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 424
+      "users": 436
     },
     {
       "device": "mobile",
-      "users": 61
+      "users": 62
     }
   ],
   "per_post": {}
