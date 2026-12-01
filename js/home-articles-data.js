@@ -51,6 +51,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 01 Dec 2026 21:00:00 +0000"
   },
+  "l4dlh3": {
+    "id": "l4dlh3",
+    "type": "news",
+    "headline": "Everything to Know About Hulu's 'Phony': Episode Count, Season 2 Status, and More",
+    "dek": "Discover how many episodes make up Hulu's hit coming-of-age thriller Phony, what the creator and cast have said about Season 2, and where you can stream the series right now.",
+    "entities": {
+      "people": [
+        "Nick Paley",
+        "Connie Britton",
+        "Sam Nivola",
+        "Joel Keller"
+      ],
+      "titles": [
+        "Phony",
+        "You've Got a Good Life"
+      ]
+    },
+    "keywords": [
+      "Phony Hulu series",
+      "Nick Paley Phony",
+      "Connie Britton Phony",
+      "Phony season 2"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/phony-hulu.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "Everything to Know About Hulu's 'Phony': Episode Count, Season 2 Status, and More",
+        "source": "Decider"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:00:00 -0500"
+  },
   "1x57s1o": {
     "id": "1x57s1o",
     "type": "news",
@@ -90,6 +122,49 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 20:54:25 GMT"
+  },
+  "18uiosz": {
+    "id": "18uiosz",
+    "type": "news",
+    "headline": "Feeling Old During TikTok Week on The Voice Alongside Kelly Clarkson",
+    "dek": "An exploration of how NBC's long-running singing competition series targeted younger viewers with TikTok Week, leaving some older audiences feeling completely out of the loop.",
+    "entities": {
+      "people": [
+        "Kelly Clarkson",
+        "Riley Green",
+        "Anna Sitar",
+        "Dixie D'Amelio",
+        "Zara Larsson",
+        "Brianna Cameron",
+        "Olivia Rodrigo",
+        "Kyle Davis",
+        "Dolly Parton",
+        "Ferryn Brinkley",
+        "Christina Radish"
+      ],
+      "titles": [
+        "The Voice",
+        "Get That Man a Beer",
+        "Midnight Sun",
+        "Since U Been Gone",
+        "driver's license",
+        "Everybody Wants to Rule the World"
+      ]
+    },
+    "keywords": [
+      "The Voice TikTok Week",
+      "Kelly Clarkson The Voice Season 30",
+      "The Voice Semifinals December",
+      "Ferryn Brinkley The Voice elimination"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/UW4L4mgV7CsUpCc7NWiPJY-2000-80.jpg",
+        "caption": "Feeling Old During TikTok Week on The Voice Alongside Kelly Clarkson",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 20:52:53 +0000"
   },
   "gy09lf": {
     "id": "gy09lf",
@@ -2097,6 +2172,84 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 09:58:27 +0000"
+  },
+  "1aodxr4": {
+    "id": "1aodxr4",
+    "type": "news",
+    "headline": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
+    "dek": "A fresh collaboration spotlights five emerging hip-hop artists from different corners of the country, blending unique native languages with modern beats.",
+    "entities": {
+      "people": [
+        "Jiya Surana",
+        "Mandar Thakur",
+        "Cizzy",
+        "Bhakt",
+        "Irfana",
+        "MNV",
+        "Kraantinaari",
+        "Kareena Kapoor Khan",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "OnePlus Audio Sessions",
+        "Amar Bhai",
+        "One Side",
+        "I'm Tamil",
+        "Dher Kitaaban",
+        "Simple Goal",
+        "Jana Gana Mana",
+        "Daddy Cool"
+      ]
+    },
+    "keywords": [
+      "OnePlus Audio Sessions",
+      "Times Music rap",
+      "Cizzy Amar Bhai",
+      "regional hip-hop India"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/celebrate-regional-music-and-homegrown-talent-with-oneplus-audio-sessions-by1796117299.jpeg",
+        "caption": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T15:01:28+05:30"
+  },
+  "117wgeb": {
+    "id": "117wgeb",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
+    "dek": "Disney surprises fans with a brand new teaser trailer for Star Wars: Starfighter, featuring Ryan Gosling and directed by Shawn Levy, slated for a May 2027 theatrical release.",
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Amy Adams",
+        "Flynn Gray"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars: Episode IX - The Rise of Skywalker",
+        "The Mandalorian and Grogu",
+        "Hail Mary",
+        "Arrival"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars",
+      "Star Wars Starfighter teaser trailer"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/ryan-gosling1796116879.jpg",
+        "caption": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T14:53:06+05:30"
   },
   "1aa4821": {
     "id": "1aa4821",
@@ -4478,110 +4631,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 15:48:09 +0000"
-  },
-  "1xpr7sh": {
-    "id": "1xpr7sh",
-    "type": "news",
-    "headline": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
-    "dek": "CINTAA president Upasana Singh shares that the upcoming court hearing in the contempt of court case against former office-bearers Poonam Dhillon and Padmini Kolhapure has been rescheduled to December 1 following a change in judges.",
-    "entities": {
-      "people": [
-        "Upasana Singh",
-        "Poonam Dhillon",
-        "Padmini Kolhapure",
-        "Vishakha Pandit"
-      ],
-      "titles": [
-        "CINTAA"
-      ]
-    },
-    "keywords": [
-      "Upasana Singh CINTAA dispute",
-      "Poonam Dhillon Padmini Kolhapure court case",
-      "CINTAA contempt of court hearing",
-      "Cine and TV Artistes Association election"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/CINTAA_1796051998739_KZAJ_1796051998868_bBfO_0f1b3c5f-eee4-469e-a176-8365e7c42135_Y9kW.jpg",
-        "caption": "Upasana Singh Provides Update on CINTAA Contempt Case Hearing Involving Poonam Dhillon and Padmini Kolhapure",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 20:55:12 +0530"
-  },
-  "1pr9pxu": {
-    "id": "1pr9pxu",
-    "type": "news",
-    "headline": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
-    "dek": "Actor and theatre artist Ambika Soni has formally approached Maharashtra Cyber, demanding an FIR against content creator and comedian Bhuvan Bam for alleged inappropriate remarks and conduct during a university performance.",
-    "entities": {
-      "people": [
-        "Ambika Soni",
-        "Bhuvan Bam",
-        "Sanjeeda Shaikh"
-      ],
-      "titles": [
-        "The Lavari Show"
-      ]
-    },
-    "keywords": [
-      "Bhuvan Bam",
-      "Ambika Soni",
-      "The Lavari Show",
-      "Sanjeeda Shaikh",
-      "Maharashtra Cyber"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136300565,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Ambika Soni Seeks Legal Action Against Bhuvan Bam Over Stage Remarks",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-30T20:46:46+05:30"
-  },
-  "1ca7y9x": {
-    "id": "1ca7y9x",
-    "type": "news",
-    "headline": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
-    "dek": "After battling severe health and financial troubles, actor Sharad Kapoor thanks his supporters worldwide and promises a comeback to the silver screen.",
-    "entities": {
-      "people": [
-        "Sharad Kapoor",
-        "Anisha Rao",
-        "Hema",
-        "Sushmita Sen",
-        "Salman Khan",
-        "Sonu Sood",
-        "Amitabh Bachchan"
-      ],
-      "titles": [
-        "Mera Pyara Bharat",
-        "Dastak",
-        "Tamanna",
-        "Josh",
-        "Khauff",
-        "Kyo Kii... Main Jhuth Nahin Bolta",
-        "Jaani Dushman: Ek Anokhi Kahani",
-        "LOC Kargil",
-        "Lakshya"
-      ]
-    },
-    "keywords": [
-      "Sharad Kapoor",
-      "Sharad Kapoor health update",
-      "Bezubaan Trust Sharad Kapoor",
-      "Sharad Kapoor films"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/sharad-kapoor-300737732-16x9_0.jpg?VersionId=ZFA75HCh.9rXYTN_NzCn82sacyHHWtCp",
-        "caption": "Actor Sharad Kapoor announces 99.9% recovery and upcoming return to films",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 20:44:17 +0530"
   },
   "1xznruf": {
     "id": "1xznruf",

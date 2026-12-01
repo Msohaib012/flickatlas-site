@@ -307285,5 +307285,385 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-01T16:49:59+05:30"
+  },
+  "117wgeb": {
+    "id": "117wgeb",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
+    "dek": "Disney surprises fans with a brand new teaser trailer for Star Wars: Starfighter, featuring Ryan Gosling and directed by Shawn Levy, slated for a May 2027 theatrical release.",
+    "body": [
+      {
+        "h": "First Look at Star Wars: Starfighter",
+        "p": [
+          "Disney has officially unveiled a surprise teaser trailer for its upcoming standalone film, Star Wars: Starfighter. The preview showcases a grand visual scope and introduces fresh characters to the beloved sci-fi universe.",
+          "The theatrical release of any installment from this franchise always feels like a massive celebration for the fanbase. Enthusiasts immediately begin discussing potential lore connections, new faces, and the sheer scale of the cinematic experience."
+        ]
+      },
+      {
+        "h": "Franchise Timeline and Return to Cinemas",
+        "p": [
+          "The franchise previously released its official sequel, Star Wars: Episode IX - The Rise of Skywalker, back in 2019. Following that release, fans waited seven years before experiencing the next theatrical entry with The Mandalorian and Grogu in 2026.",
+          "With the arrival of this new teaser on November 30, 2026, the studio has generated fresh excitement for the cinematic future of the legendary space opera."
+        ]
+      },
+      {
+        "h": "Meet Kade Auberon and the Creative Team",
+        "p": [
+          "Chronologically, the narrative picks up shortly after the events of The Rise of Skywalker, where the forces of good triumphed over evil. This naturally left many followers wondering about the future direction of the storyline.",
+          "Enter Kade Auberon, played by Ryan Gosling, who portrays a jaded pilot navigating the galaxy in the titular spacecraft. Director Shawn Levy explained that he wanted to craft a protagonist from the wrong side of the universe trying to survive in the shadow of major historical figures."
+        ]
+      },
+      {
+        "h": "Ryan Gosling's Approach and Co-Stars",
+        "p": [
+          "Fresh off producing and leading Hail Mary earlier in the year, Ryan Gosling steps into another major sci-fi universe. Discussing the project, the actor emphasized an approach rooted in historical respect combined with the thrilling energy of taking the vehicle for an unauthorized joyride.",
+          "The film also features Amy Adams, a six-time Oscar nominee known for her work in Arrival. Adams portrays a mother who assigns Gosling's character the task of protecting a young boy played by Flynn Gray."
+        ]
+      },
+      {
+        "h": "New Aliens and Release Details",
+        "p": [
+          "Viewers can also look forward to the introduction of an entirely new alien species called the Gravellins. These characters are described as cute, marshmallow-shaped beings wearing distinctive orange jumpsuits.",
+          "Fans eager to experience this new chapter in a galaxy far, far away will not have to wait too much longer, as the film is scheduled to hit theaters on May 28, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney released a surprise teaser trailer on November 30, 2026, for the upcoming standalone film Star Wars: Starfighter, directed by Shawn Levy and starring Ryan Gosling. Set after the events of Star Wars: Episode IX - The Rise of Skywalker, the movie features Gosling as a jaded pilot protecting a boy alongside co-stars Amy Adams and Flynn Gray, ahead of its May 28, 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "The teaser trailer for Star Wars: Starfighter was released on November 30, 2026.",
+      "The film is directed by Shawn Levy.",
+      "Ryan Gosling stars as the lead character Kade Auberon.",
+      "The movie is scheduled for theatrical release on May 28, 2027.",
+      "Amy Adams and Flynn Gray are also part of the cast.",
+      "The story is set after Star Wars: Episode IX - The Rise of Skywalker."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Amy Adams",
+        "Flynn Gray"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars: Episode IX - The Rise of Skywalker",
+        "The Mandalorian and Grogu",
+        "Hail Mary",
+        "Arrival"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars",
+      "Star Wars Starfighter teaser trailer"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/ryan-gosling1796116879.jpg",
+        "caption": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T14:53:06+05:30"
+  },
+  "l4dlh3": {
+    "id": "l4dlh3",
+    "type": "news",
+    "headline": "Everything to Know About Hulu's 'Phony': Episode Count, Season 2 Status, and More",
+    "dek": "Discover how many episodes make up Hulu's hit coming-of-age thriller Phony, what the creator and cast have said about Season 2, and where you can stream the series right now.",
+    "body": [
+      {
+        "h": "Introduction to the Streaming Phenomenon",
+        "p": [
+          "Audiences searching for an engaging new mystery series have increasingly turned their attention to the streaming platform Hulu. The original creation titled Phony has quickly captured the interest of viewers looking for an intriguing narrative. Developed by Nick Paley, the program blends thriller elements with a coming-of-age perspective, immediately establishing itself as a notable entry in modern television.",
+          "The story follows a young teenager who wakes up in a hospital following a severe car crash. While recovering from the physical trauma, he experiences a deeply unsettling realization: he believes his mother has been entirely replaced by an impostor. This surreal setup evokes classic anthology vibes, drawing comparisons to legendary mystery programs that toy with psychological perceptions."
+        ]
+      },
+      {
+        "h": "Critical Reception and Viewer Response",
+        "p": [
+          "Since its initial premiere, the show has drawn high praise from both professional reviewers and general audiences alike. Critics have highlighted its unique tonal balance, noting how it effortlessly shifts between moments of humor and profound tension. This ability to make viewers laugh while simultaneously inducing the same unease felt by the protagonist has been widely celebrated.",
+          "Review platforms have reflected this positive sentiment, highlighted by an impressive 94% Tomatometer score on Rotten Tomatoes. Reviewers have lauded the writing and performances, establishing the program as an essential watch for fans of intelligent dramedy and suspenseful storytelling."
+        ]
+      },
+      {
+        "h": "Episode Breakdown and Season 1 Finale",
+        "p": [
+          "For viewers wondering about the scope of the first outing, the program consists of eight total installments. Each chapter contributes to the unfolding mystery surrounding the protagonist and his elusive maternal figure.",
+          "The narrative recently reached its initial conclusion with the season finale, titled \"You've Got a Good Life.\" This climactic episode has successfully landed on streaming services, allowing fans to experience the culmination of the season's primary arcs."
+        ]
+      },
+      {
+        "h": "The Prospects of Season 2",
+        "p": [
+          "As the first batch of episodes wraps up, attention naturally shifts toward the future of the program. Although an official renewal announcement has not yet been formally issued by the platform, several strong indicators suggest a continuation is likely.",
+          "The combination of universal critical acclaim, robust viewership enthusiasm, and deliberate narrative choices positions the series well for a follow-up. Fans are eager to see how the unresolved plot threads will be handled in subsequent installments."
+        ]
+      },
+      {
+        "h": "Insights From Creative Leadership",
+        "p": [
+          "Key creative voices behind the production have already begun discussing future possibilities for the unfolding universe. Showrunner Nick Paley has expressed enthusiasm regarding the emotional weight of the finale's cliffhanger, noting that it serves as a powerful catalyst for the next phase of the narrative.",
+          "Cast member Connie Britton has also shared perspective on the long-term vision for the project. According to her statements, the creator has mapped out extensive plans spanning multiple years, indicating that narrative material for subsequent chapters is already heavily considered."
+        ]
+      },
+      {
+        "h": "Where and How to Watch",
+        "p": [
+          "All eight episodes of the first season are currently available for streaming across designated platforms, including Hulu and Disney+. Subscribers can access the library through various bundle options available to the public.",
+          "Pricing structures vary depending on the chosen plan, ranging from standard multi-service packages to discounted rates tailored specifically for college and graduate students looking to catch up on the latest streaming hits."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hulu's acclaimed dramedy Phony features an eight-episode first season created by Nick Paley and starring Connie Britton. While an official Season 2 renewal has not yet been announced, strong critical reception, major cliffhangers, and cast comments point toward a potential continuation."
+        ]
+      }
+    ],
+    "facts": [
+      "Phony is created by Nick Paley.",
+      "The show stars Connie Britton and Sam Nivola.",
+      "Phony consists of eight total episodes.",
+      "The season finale is titled \"You've Got a Good Life.\"",
+      "The show holds a 94% Tomatometer score on Rotten Tomatoes."
+    ],
+    "entities": {
+      "people": [
+        "Nick Paley",
+        "Connie Britton",
+        "Sam Nivola",
+        "Joel Keller"
+      ],
+      "titles": [
+        "Phony",
+        "You've Got a Good Life"
+      ]
+    },
+    "keywords": [
+      "Phony Hulu series",
+      "Nick Paley Phony",
+      "Connie Britton Phony",
+      "Phony season 2"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/phony-hulu.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "Everything to Know About Hulu's 'Phony': Episode Count, Season 2 Status, and More",
+        "source": "Decider"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:00:00 -0500"
+  },
+  "18uiosz": {
+    "id": "18uiosz",
+    "type": "news",
+    "headline": "Feeling Old During TikTok Week on The Voice Alongside Kelly Clarkson",
+    "dek": "An exploration of how NBC's long-running singing competition series targeted younger viewers with TikTok Week, leaving some older audiences feeling completely out of the loop.",
+    "body": [
+      {
+        "h": "Experiencing TikTok Week on The Voice",
+        "p": [
+          "The popular reality singing competition recently delivered an extended 90-minute episode as part of its ongoing Live Shows. Following previous thematic weeks like Y2K and a tribute dedicated to country music legend Dolly Parton, the program decided to embrace internet culture fully.",
+          "For some viewers, however, this pivot toward viral internet trends highlighted a generation gap. More songs featured during the broadcast were completely unfamiliar to certain long-term watchers than tracks they actually recognized, sparking questions about changing demographic targets."
+        ]
+      },
+      {
+        "h": "Relief Found Alongside Kelly Clarkson",
+        "p": [
+          "Unfamiliarity with the setlist was not entirely isolated to viewers at home. Superstar coach Kelly Clarkson, who is typically well-versed in a vast array of popular music and usually sings along effortlessly, admitted to lacking knowledge about specific tracks.",
+          "Finding shared confusion provided reassurance that being out of touch with certain internet sensations was normal. Other figures involved with the production also expressed similar unfamiliarity with the evening's specific musical choices."
+        ]
+      },
+      {
+        "h": "Digital Creators Join the Singing Competition",
+        "p": [
+          "To lean heavily into the theme, the broadcast integrated well-known online personalities into the proceedings. Prominent content creators with massive digital followings appeared during the program to participate in interactive musical games.",
+          "While these segments were designed to engage younger demographics watching through platforms like Peacock, they sidelined traditional elements of the broadcast. Some regular observers felt that time spent on digital influencers could have been better allocated to coach interactions."
+        ]
+      },
+      {
+        "h": "Connecting Through Familiar Standouts",
+        "p": [
+          "Despite the heavy emphasis on internet culture, the remaining contestants delivered strong vocal performances. Certain musical selections resonated deeply across age groups regardless of their presence on social media platforms.",
+          "Notable renditions included distinctive takes on well-known tracks originally released decades prior, proving that timeless songwriting can still bridge demographic divides during competitive television broadcasts."
+        ]
+      },
+      {
+        "h": "Eliminations and the Road to the Semifinals",
+        "p": [
+          "As the competition progressed toward its concluding stages, two acts were sent home from the roster. Among the eliminations was a consistent country duo that many observers considered highly marketable throughout the current run.",
+          "Following these departures, the remaining participants are preparing for the upcoming Semifinals. The schedule points toward a fast-approaching two-hour finale where the ultimate winner will be determined."
+        ]
+      },
+      {
+        "h": "Looking Forward to the Finale",
+        "p": [
+          "The journey toward crowning the next champion has kept audiences engaged as the coaching teams battle for supremacy. Anticipation remains high as viewers wait to see which mentor will guide their act to victory.",
+          "With multiple talented voices remaining in the competition, the outcome remains entirely unpredictable as the final broadcast dates draw closer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "TikTok Week on The Voice left some viewers and coach Kelly Clarkson feeling unfamiliar with the modern playlist choices featured on the show. Following influencer appearances and competitor eliminations, the remaining singers are advancing to the Semifinals ahead of the December finale."
+        ]
+      }
+    ],
+    "facts": [
+      "The Voice is airing its 30th season.",
+      "The TikTok Week episode ran for 90 minutes.",
+      "Anna Sitar and Dixie D'Amelio appeared as guest creators.",
+      "Ferryn Brinkley was eliminated during the episode.",
+      "The Semifinals are scheduled for Monday, December 7th.",
+      "The two-hour finale is set for December 14th."
+    ],
+    "entities": {
+      "people": [
+        "Kelly Clarkson",
+        "Riley Green",
+        "Anna Sitar",
+        "Dixie D'Amelio",
+        "Zara Larsson",
+        "Brianna Cameron",
+        "Olivia Rodrigo",
+        "Kyle Davis",
+        "Dolly Parton",
+        "Ferryn Brinkley",
+        "Christina Radish"
+      ],
+      "titles": [
+        "The Voice",
+        "Get That Man a Beer",
+        "Midnight Sun",
+        "Since U Been Gone",
+        "driver's license",
+        "Everybody Wants to Rule the World"
+      ]
+    },
+    "keywords": [
+      "The Voice TikTok Week",
+      "Kelly Clarkson The Voice Season 30",
+      "The Voice Semifinals December",
+      "Ferryn Brinkley The Voice elimination"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/UW4L4mgV7CsUpCc7NWiPJY-2000-80.jpg",
+        "caption": "Feeling Old During TikTok Week on The Voice Alongside Kelly Clarkson",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 20:52:53 +0000"
+  },
+  "1aodxr4": {
+    "id": "1aodxr4",
+    "type": "news",
+    "headline": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
+    "dek": "A fresh collaboration spotlights five emerging hip-hop artists from different corners of the country, blending unique native languages with modern beats.",
+    "body": [
+      {
+        "h": "Introduction to the Musical Initiative",
+        "p": [
+          "The contemporary Indian music scene is undergoing a significant transformation, with grassroots narratives and independent voices stepping into the mainstream. Driving this momentum forward is a fresh collaborative project designed to elevate underground rap artists originating from various regions of the nation.",
+          "By offering a structured platform, the initiative highlights the rich variety of native styles, allowing distinct linguistic identities to merge seamlessly with modern hip-hop production and reach wider listening communities."
+        ]
+      },
+      {
+        "h": "Highlighting Diverse Regional Sounds",
+        "p": [
+          "At the heart of the project are five distinct independent musicians, each bringing their own native dialect and personal background to the microphone. The collective features original lyrical compositions spanning multiple languages including Bengali, Marathi, Tamil, Punjabi, and Hindi.",
+          "Rather than sticking to uniform commercial formulas, the platform emphasizes regional authenticity, ensuring that each participant's cultural heritage remains central to their musical output and storytelling."
+        ]
+      },
+      {
+        "h": "Complete Creative Control for Artists",
+        "p": [
+          "A defining characteristic of this collaborative series is the high level of autonomy granted to every performer involved. Unlike standard industry partnerships, the participants retain full authority over their work from conception to completion.",
+          "From penning the lyrics and structuring the composition to executing the final vocal performance, the artists draw heavily from their lived experiences and local environments to shape their individual tracks."
+        ]
+      },
+      {
+        "h": "Meet the Featured Rap Artists",
+        "p": [
+          "The lineup includes Cizzy performing 'Amar Bhai' in Bengali and English, alongside Bhakt showcasing a Marathi soundscape with 'One Side'.",
+          "Rounding out the roster are Irfana with the Tamil and English track 'I'm Tamil', MNV delivering the Punjabi and English song 'Dher Kitaaban', and Kraantinaari presenting the Hindi and English composition 'Simple Goal'."
+        ]
+      },
+      {
+        "h": "The Debut Release and Leadership Vision",
+        "p": [
+          "Marking the official commencement of the music series, Cizzy's bilingual release serves as the introductory track for listeners. Leadership at the parent music label noted that the core objective is to dismantle linguistic borders and connect localized stories with broader demographics.",
+          "Executives highlighted that the most compelling musical expressions currently originate from regional communities, making wide distribution essential for these homegrown talents."
+        ]
+      },
+      {
+        "h": "Availability and Upcoming Schedule",
+        "p": [
+          "Listeners can access the debut single across major digital streaming providers, while the accompanying visual media is hosted on the primary channel of the distributing label.",
+          "The remaining compositions in the rollout plan are scheduled to debut sequentially over the following weeks, promising a steady stream of fresh regional hip-hop for fans."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Times Music launched OnePlus Audio Sessions to highlight five emerging independent rappers performing in Bengali, Marathi, Tamil, Punjabi, and Hindi with full creative control. Cizzy's track Amar Bhai initiated the release schedule on December 1, 2026, with additional songs from Bhakt, Irfana, MNV, and Kraantinaari slated to follow in the coming weeks."
+        ]
+      }
+    ],
+    "facts": [
+      "Times Music launched OnePlus Audio Sessions on December 1, 2026.",
+      "Jiya Surana published the article on Dec 1, 2026, 15:01 IST.",
+      "Mandar Thakur is the CEO of Times Music.",
+      "Five emerging rappers are featured in the series.",
+      "Cizzy performed 'Amar Bhai' in Bengali and English.",
+      "Bhakt performed 'One Side' in Marathi.",
+      "Irfana performed 'I'm Tamil' in Tamil and English.",
+      "MNV performed 'Dher Kitaaban' in Punjabi and English.",
+      "Kraantinaari performed 'Simple Goal' in Hindi and English."
+    ],
+    "entities": {
+      "people": [
+        "Jiya Surana",
+        "Mandar Thakur",
+        "Cizzy",
+        "Bhakt",
+        "Irfana",
+        "MNV",
+        "Kraantinaari",
+        "Kareena Kapoor Khan",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "OnePlus Audio Sessions",
+        "Amar Bhai",
+        "One Side",
+        "I'm Tamil",
+        "Dher Kitaaban",
+        "Simple Goal",
+        "Jana Gana Mana",
+        "Daddy Cool"
+      ]
+    },
+    "keywords": [
+      "OnePlus Audio Sessions",
+      "Times Music rap",
+      "Cizzy Amar Bhai",
+      "regional hip-hop India"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/celebrate-regional-music-and-homegrown-talent-with-oneplus-audio-sessions-by1796117299.jpeg",
+        "caption": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T15:01:28+05:30"
   }
 };
