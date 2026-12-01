@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-01T06:51:47Z",
-   "last_attempt": "2026-12-01T06:51:47Z",
+   "last_success": "2026-12-01T12:51:12Z",
+   "last_attempt": "2026-12-01T12:51:12Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -201,8 +201,8 @@
     1
    ],
    "interval_hours": 4,
-   "last_success": "2026-12-01T08:53:48Z",
-   "last_attempt": "2026-12-01T08:53:48Z",
+   "last_success": "2026-12-01T12:53:58Z",
+   "last_attempt": "2026-12-01T12:53:58Z",
    "status": "success"
   },
   "wp_boxoffice": {
@@ -237,8 +237,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-01T06:01:39Z",
-   "last_attempt": "2026-12-01T06:01:39Z",
+   "last_success": "2026-12-01T12:54:41Z",
+   "last_attempt": "2026-12-01T12:54:41Z",
    "status": "success"
   },
   "filmibeat_boxoffice": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-01T06:54:16Z",
-   "last_attempt": "2026-12-01T06:54:16Z",
+   "last_success": "2026-12-01T12:54:59Z",
+   "last_attempt": "2026-12-01T12:54:59Z",
    "status": "success"
   },
   "stats_health": {
@@ -580,8 +580,8 @@
    ],
    "interval_hours": 12,
    "last_success": "2026-12-01T06:52:10Z",
-   "last_attempt": "2026-12-01T06:52:10Z",
-   "status": "success"
+   "last_attempt": "2026-12-01T12:51:58Z",
+   "status": "failed"
   },
   "keywords_refresh": {
    "hours_utc": [

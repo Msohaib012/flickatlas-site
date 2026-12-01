@@ -303135,5 +303135,384 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 11:22:12 GMT"
+  },
+  "1aoipms": {
+    "id": "1aoipms",
+    "type": "news",
+    "headline": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
+    "dek": "Anthony and Joe Russo's upcoming Marvel Cinematic Universe crossover spectacle is generating massive pre-release numbers in India, securing a spot among top-grossing Hollywood films purely through advance bookings.",
+    "body": [
+      {
+        "h": "Unprecedented Pre-Release Momentum",
+        "p": [
+          "Advance ticket sales for the highly anticipated superhero feature Avengers: Doomsday are shattering expectations across India more than two weeks before its official theatrical debut. Directed by Anthony and Joe Russo, the upcoming Marvel Cinematic Universe crossover event has ignited an extraordinary wave of pre-release demand.",
+          "The film is scheduled to arrive in theaters on Thursday, December 17, 2026, which is one day ahead of its scheduled release in the United States. Fans across the country have rushed to secure their seats, turning the initial four-day opening weekend window into a massive box office phenomenon."
+        ]
+      },
+      {
+        "h": "Massive Advance Sales Figures",
+        "p": [
+          "Through advance bookings alone, the blockbuster has accumulated a net collection of 59.55 crore in India for its opening weekend. This impressive figure expands to a gross collection of 70.27 crore derived from an enormous total of 11.53 lakh tickets sold.",
+          "To accommodate the staggering demand, exhibitors have allocated 8,985 shows exclusively for the opening weekend. These remarkable pre-sales have successfully propelled the movie straight into the all-time Top 40 highest-grossing Hollywood films in India before opening day."
+        ]
+      },
+      {
+        "h": "Overtaking Previous Marvel and Hollywood Hits",
+        "p": [
+          "The staggering pre-release performance has allowed Avengers: Doomsday to surpass the entire lifetime theatrical collections of nine prominent Hollywood and Marvel releases in India. Among the major titles left behind by advance bookings are Iron Man 3, which finished at 50.5 crore, and The Amazing Spider-Man 2 at 52 crore.",
+          "Other notable releases eclipsed by this pre-sales wave include the original Avengers film at 53 crore, Deadpool 2 at 54 crore, Aquaman at 55 crore, and Venom: The Last Dance at 55 crore. Rounding out the surpassed titles are Jumanji: The Next Level at 58 crore, Spider-Man: Homecoming at 58 crore, and Captain America: Civil War at 59 crore."
+        ]
+      },
+      {
+        "h": "Climbing the 2026 Box Office Rankings in India",
+        "p": [
+          "In addition to conquering older lifetime records, the pre-sales surge has positioned the crossover event at number six among the highest-grossing Hollywood films of 2026 within the Indian market. This milestone has been reached without a single ticket being scanned at cinema gates.",
+          "During this rapid climb, the feature sailed past several other 2026 releases in advance earnings, including Avengers: Endgame Encore at 37.92 crore, Evil Dead Burn at 31.73 crore, The Devil Wreads Prada 2 at 30.35 crore, and Lee Cronin’s The Mummy at 25.32 crore."
+        ]
+      },
+      {
+        "h": "Targeting Further Milestones",
+        "p": [
+          "Sitting comfortably at the sixth position for 2026 Hollywood releases in India, the Marvel title currently trails behind Michael by a margin of 11.54 crore. Industry watchers are closely monitoring the trajectory as opening day approaches.",
+          "Given the current blistering pace of ticket purchases, analysts note that overtaking both Michael and Project Hail Mary prior to the screening of the very first show remains a distinct possibility for the Russo brothers' epic."
+        ]
+      },
+      {
+        "h": "Significance of the Crossover Spectacle",
+        "p": [
+          "The monumental pre-sales figures highlight the enduring popularity of the Marvel Cinematic Universe among Indian moviegoers. The franchise continues to demonstrate an unmatched ability to drive massive audience turnout well ahead of a film's premiere.",
+          "This exceptional opening weekend momentum underscores how eagerly fans await the next major chapter in the overarching superhero saga, setting a high benchmark for future Hollywood theatrical distributions in the region."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has generated massive advance sales in India ahead of its December 17, 2026 release, crossing major box office milestones purely through pre-bookings. The MCU film has entered the all-time Top 40 Hollywood grossers in India and secured the sixth spot for 2026 Hollywood releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on Thursday, December 17, 2026 in India.",
+      "The film is directed by Anthony and Joe Russo.",
+      "Advance net collection for the opening weekend is 59.55 crore.",
+      "Advance gross collection stands at 70.27 crore.",
+      "A total of 11.53 lakh tickets were sold across 8,985 shows.",
+      "Lifetime collections of surpassed films include Iron Man 3 at 50.5 crore, The Amazing Spider-Man 2 at 52 crore, Avengers at 53 crore, Deadpool 2 at 54 crore, Aquaman at 55 crore, Venom: The Last Dance at 55 crore, Jumanji: The Next Level at 58 crore, Spider-Man: Homecoming at 58 crore, and Captain America: Civil War at 59 crore.",
+      "Other surpassed 2026 releases include Avengers: Endgame Encore at 37.92 crore, Evil Dead Burn at 31.73 crore, The Devil Wreads Prada 2 at 30.35 crore, and The Mummy at 25.32 crore."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Lee Cronin"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Iron Man 3",
+        "The Amazing Spider-Man 2",
+        "Avengers",
+        "Deadpool 2",
+        "Aquaman",
+        "Venom: The Last Dance",
+        "Jumanji: The Next Level",
+        "Spider-Man: Homecoming",
+        "Captain America: Civil War",
+        "Avengers: Endgame Encore",
+        "Evil Dead Burn",
+        "The Devil Wreads Prada 2",
+        "The Mummy",
+        "Michael",
+        "Project Hail Mary"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday India advance sales",
+      "Avengers Doomsday box office",
+      "Anthony and Joe Russo Avengers Doomsday",
+      "Avengers Doomsday ticket sales India"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/avengers-doomsday-advance-box-office-update-001.jpg",
+        "caption": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:11:15 +0000"
+  },
+  "xv5vte": {
+    "id": "xv5vte",
+    "type": "news",
+    "headline": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
+    "dek": "Popular actors Hugh Jackman and Ryan Reynolds surprised fans with a real-life public appearance in New York City, swapping their famous superhero costumes and instantly reigniting intense speculation about a potential appearance in the upcoming blockbuster Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "An Unexpected NYC Appearance",
+        "p": [
+          "Fans in New York City experienced a memorable moment when popular actors Hugh Jackman and Ryan Reynolds made a public appearance in the heart of Times Square. Stepping out in full costume, the duo added a clever twist by wearing each other's signature superhero outfits rather than their own. Reynolds embraced his character's Canadian heritage by proudly sporting the Canadian flag emblem directly on Wolverine's chest, adding a layer of humorous detail to the outing.",
+          "The appearance quickly captured public attention, with images and videos circulating widely across social media platforms like Reddit. Given the theatrical nature of both performers and their long history of playful public banter, the stunt initially felt like another chapter in their ongoing comedic rivalry. However, the exact location and specific timing of the stunt have led many enthusiasts to look closer at what might be coming next."
+        ]
+      },
+      {
+        "h": "Suspicious Timing and Promotional Activity",
+        "p": [
+          "The choice of location and the proximity to major cinematic milestones have fueled considerable speculation across the entertainment world. New York City is currently serving as a primary epicenter for early promotional marketing related to the highly anticipated upcoming feature Avengers: Doomsday. Staging a high-profile public stunt in the middle of this promotional zone has led many followers to question whether the event was a spontaneous gag or a calculated teaser.",
+          "With the premiere of Avengers: Doomsday approaching in just a matter of weeks, any unexpected movement from prominent Marvel Cinematic Universe alumni draws immediate scrutiny. The deliberate pairing of these two specific characters in a high-traffic urban setting suggests that the actors may be laying the groundwork for a broader promotional push or hinting at a surprise crossover."
+        ]
+      },
+      {
+        "h": "Fueling the Rumor Mill for Avengers: Doomsday",
+        "p": [
+          "Speculation regarding a potential role for the duo in Avengers: Doomsday has been circulating for months, driven by various production whispers and industry leaks. These rumors gained significant traction after official records revealed that both Hugh Jackman and Ryan Reynolds hold official writing credits on the upcoming movie. While Reynolds characteristically offered a humorous and tongue-in-cheek reaction to the revelation of his writing involvement, it did little to quell the mounting anticipation.",
+          "The prospect of the characters entering the wider ensemble narrative has excited followers who hope to see them interact with other major factions in the cinematic universe. Their potential involvement would add substantial star power to an already crowded roster of characters slated to appear in the massive crossover event."
+        ]
+      },
+      {
+        "h": "A History of Record-Breaking Success",
+        "p": [
+          "The enduring popularity of these characters stems largely from their recent big-screen team-up, which dominated global box offices and captured cultural attention. Their collaborative movie successfully held the prestigious title of the highest-grossing R-rated film of all time for a significant period before eventually being surpassed by another release earlier this year.",
+          "Their on-screen chemistry and off-screen camaraderie have established them as central figures in modern comic book adaptations. This established legacy makes any joint appearance a major event for enthusiasts, amplifying expectations for how their characters might be integrated into future franchise storylines."
+        ]
+      },
+      {
+        "h": "A Expanding and Star-Studded Cast",
+        "p": [
+          "Away from the recent costume stunt, Avengers: Doomsday has continued to announce notable additions to its cast in recent weeks. Among the newly confirmed arrivals is actor Hailee Steinfeld, returning to her role as Kate Bishop, who will join a massive roster of established heroes preparing to confront a formidable new threat.",
+          "The assembled roster of characters facing down Robert Downey Jr.'s formidable Doctor Doom includes the Fantastic Four, the X-Men, and multiple distinct teams of Avengers. This expansive lineup positions the upcoming film as one of the most ambitious crossover projects in franchise history, accommodating numerous intersecting storylines and character arcs."
+        ]
+      },
+      {
+        "h": "Release Details and Global Schedule",
+        "p": [
+          "For enthusiasts tracking the theatrical rollout, Avengers: Doomsday has locked in its official premiere dates across international markets. The feature film is scheduled to arrive in cinemas across the United Kingdom on December 16, closely followed by its release in theaters across the United States on December 18.",
+          "Whether or not the recent Times Square appearance serves as a direct prelude to an on-screen cameo in the film, the coordinated stunt has successfully kept the spotlight firmly fixed on the franchise. As the premiere dates draw closer, audiences continue to examine every piece of promotional material and behind-the-scenes detail for further clues."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hugh Jackman and Ryan Reynolds recently appeared in Times Square wearing each other's costumes, sparking widespread speculation ahead of Avengers: Doomsday. The timing coincides with heavy marketing in New York and follows news of their writing credits on the upcoming film, which features a massive cast facing Robert Downey Jr.'s Doctor Doom and arrives in UK and US cinemas in December."
+        ]
+      }
+    ],
+    "facts": [
+      "Hugh Jackman and Ryan Reynolds appeared in Times Square dressed as Deadpool and Wolverine, swapping costumes.",
+      "Avengers: Doomsday features a writing credit for both Hugh Jackman and Ryan Reynolds.",
+      "Hailee Steinfeld is confirmed to reprise her role as Kate Bishop in Avengers: Doomsday.",
+      "Robert Downey Jr. stars as Doctor Doom in Avengers: Doomsday.",
+      "Avengers: Doomsday releases in UK cinemas on December 16 and US cinemas on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Hugh Jackman",
+        "Ryan Reynolds",
+        "Hailee Steinfeld",
+        "Robert Downey Jr.",
+        "Kevin Feige",
+        "Bradley Russell"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool and Wolverine",
+        "The Odyssey",
+        "House of M",
+        "Star Wars: Starfighter",
+        "Skyblivion"
+      ]
+    },
+    "keywords": [
+      "Hugh Jackman Ryan Reynolds",
+      "Avengers Doomsday",
+      "Deadpool and Wolverine",
+      "Hailee Steinfeld"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/KnWT38F7WuYkseacLGS98Y-1920-80.jpg",
+        "caption": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:57:34 +0000"
+  },
+  "1vlgict": {
+    "id": "1vlgict",
+    "type": "news",
+    "headline": "Ayushmann Khurrana Starrer Yeh Prem Mol Liya Crosses Rs 30 Crore Mark By Day 4",
+    "dek": "Ayushmann Khurrana's latest cinematic outing Yeh Prem Mol Liya continues its steady theatrical run, comfortably outpacing competitor Gunmaaster G9 as total collections surpass the thirty-crore milestone.",
+    "body": [
+      {
+        "h": "Initial Theatrical Run",
+        "p": [
+          "Ayushmann Khurrana returns to the silver screen with his latest project, drawing significant audience attention since its opening theatrical deployment. The film has steadily climbed the commercial charts over its first few days in cinemas.",
+          "Trade analysts have closely monitored the early box office trajectories, noting a resilient momentum that sets a solid foundation for the subsequent weeks of exhibition."
+        ]
+      },
+      {
+        "h": "Reaching The Milestone",
+        "p": [
+          "By the conclusion of its fourth day in theaters, the feature officially cleared the significant financial hurdle of thirty crore rupees in overall domestic earnings.",
+          "This steady accumulation demonstrates healthy audience retention following the opening weekend, indicating positive word-of-mouth support across various urban centers."
+        ]
+      },
+      {
+        "h": "Box Office Comparison",
+        "p": [
+          "In the ongoing box office race, Ayushmann Khurrana's feature has managed to perform notably better than competing release Gunmaaster G9.",
+          "While multiple titles vie for viewer attention during this theatrical window, the stronger daily numbers for Yeh Prem Mol Liya highlight a clear preference among ticket buyers."
+        ]
+      },
+      {
+        "h": "Actor's Commercial Trajectory",
+        "p": [
+          "Ayushmann Khurrana continues to anchor substantial theatrical projects, drawing viewers with his distinct choice of cinematic subjects.",
+          "The early success of this release reinforces his standing at the box office, translating strong pre-release anticipation into tangible ticket sales."
+        ]
+      },
+      {
+        "h": "Market Significance",
+        "p": [
+          "Achieving this revenue threshold within the initial four-day timeframe marks a encouraging performance for the production team and distributors alike.",
+          "Market observers note that sustaining this momentum through the upcoming weekdays will be crucial for determining the final lifetime theatrical yield of the film."
+        ]
+      },
+      {
+        "h": "Audience Reception",
+        "p": [
+          "Early indicators from theater chains point toward steady footfall, particularly during evening showtimes across major metropolitan markets.",
+          "The relative advantage over competing titles like Gunmaaster G9 suggests that viewers are favoring this particular narrative style currently."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ayushmann Khurrana's film Yeh Prem Mol Liya crossed the thirty crore rupee mark by its fourth day at the box office. The feature has performed better than Gunmaaster G9 during the same theatrical window."
+        ]
+      }
+    ],
+    "facts": [
+      "Film name: Yeh Prem Mol Liya",
+      "Lead actor: Ayushmann Khurrana",
+      "Day number: 4",
+      "Total collection milestone: Over Rs 30 crore",
+      "Competing film: Gunmaaster G9"
+    ],
+    "entities": {
+      "people": [
+        "Ayushmann Khurrana"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya box office",
+      "Ayushmann Khurrana Yeh Prem Mol Liya",
+      "Yeh Prem Mol Liya day 4 collection",
+      "Gunmaaster G9 box office"
+    ],
+    "images": [],
+    "published": "Tue, 01 Dec 2026 04:16:33 +0000"
+  },
+  "1l3hc5k": {
+    "id": "1l3hc5k",
+    "type": "news",
+    "headline": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
+    "dek": "The 2015 psychological thriller starring Ana de Armas and Keanu Reeves finds a new home on Tubi for free streaming.",
+    "body": [
+      {
+        "h": "A New Home for an R-Rated Thriller",
+        "p": [
+          "Ana de Armas continues to captivate audiences worldwide, but her cinematic journey spans back well before her current Hollywood stardom. For fans eager to revisit her early English-language debut, the 2015 R-rated thriller Knock Knock has recently arrived on Tubi as a free streaming option.",
+          "Clocking in at 99 minutes, the film offers a deep dive into psychological horror and dark temptation. It showcases a very different side of the actor before her breakout roles in major blockbusters."
+        ]
+      },
+      {
+        "h": "The Plot of Knock Knock",
+        "p": [
+          "Directed by Eli Roth, Knock Knock follows Evan Webber, an architect portrayed by Keanu Reeves. When his family departs for a Father's Day weekend vacation, Evan remains behind at home to focus on his work.",
+          "His solitude is interrupted when two soaked strangers, Bel and Genesis, knock on his door seeking shelter from the rain. What begins as a simple act of hospitality rapidly escalates into a dangerous game of seduction, betrayal, and manipulation."
+        ]
+      },
+      {
+        "h": "Cast and Character Dynamics",
+        "p": [
+          "The film features Ana de Armas as Bel and Lorenza Izzo as Genesis. Both women harbor hidden agendas, transforming Evan's quiet weekend into a waking nightmare.",
+          "The strong ensemble cast brings a palpable sense of menace to the screen, anchoring the provocative narrative through intense psychological interplay."
+        ]
+      },
+      {
+        "h": "Background and Remake Roots",
+        "p": [
+          "Knock Knock serves as a psychological thriller remake of the 1977 cult classic Death Game. It leans heavily into the tropes of the exploitation-thriller genre, updating the premise for modern audiences.",
+          "While the original 1970s film hinted at certain elements, Eli Roth's version places nudity, sexual content, and edgy themes directly in the spotlight."
+        ]
+      },
+      {
+        "h": "Box Office and Critical Reception",
+        "p": [
+          "Following its premiere at the Sundance Film Festival, Knock Knock arrived in theaters in October 2015. It faced a challenging theatrical run, grossing just over $6 million against a production budget of $10 million.",
+          "Critical and audience reception upon release was largely mixed-to-negative. Rotten Tomatoes reflects an audience score of 19% alongside a 37% critics' score, with reviewers divided between comparing it to classic masters and dismissing its repetitive home-invasion formula."
+        ]
+      },
+      {
+        "h": "Rediscovering the Film Today",
+        "p": [
+          "Though mostly forgotten in the years since its release as its main cast achieved greater success, the movie retains campy, steamy, and unpredictable qualities.",
+          "Its arrival on free streaming gives viewers a chance to reexamine the early American filmography of Ana de Armas through a fresh lens."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2015 psychological thriller Knock Knock, starring Ana de Armas and Keanu Reeves, is now available to stream for free on Tubi. Directed by Eli Roth, the R-rated film originally premiered in theaters following a Sundance debut and grossed over $6 million against a $10 million budget."
+        ]
+      }
+    ],
+    "facts": [
+      "Ana de Armas is 38 years old.",
+      "Knock Knock was released in theaters in October 2015.",
+      "The film grossed just over $6 million at the box office against a $10 million production budget.",
+      "The audience score on Rotten Tomatoes is 19% and the critics' score is 37%.",
+      "Knock Knock has a runtime of 96 or 99 minutes according to different mentions in the text.",
+      "The film is a remake of the 1977 cult classic Death Game.",
+      "Knock Knock is now streaming for free on Tubi."
+    ],
+    "entities": {
+      "people": [
+        "Ana de Armas",
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Eli Roth",
+        "Guillermo Amoedo",
+        "Nicolás López",
+        "Marilyn Monroe",
+        "Robert De Niro"
+      ],
+      "titles": [
+        "Knock Knock",
+        "Blonde",
+        "Blade Runner 2049",
+        "John Wick",
+        "Hacks",
+        "Death Game",
+        "Mortal Kombat II"
+      ]
+    },
+    "keywords": [
+      "Knock Knock film",
+      "Ana de Armas Knock Knock",
+      "Keanu Reeves thriller",
+      "Knock Knock streaming Tubi"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/ana-de-armas-at-the-for-louis-vuitton-show-during-paris-fashion-week.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:00:17 GMT"
   }
 };

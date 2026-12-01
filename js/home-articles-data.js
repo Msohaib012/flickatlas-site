@@ -171,6 +171,92 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 01 Dec 2026 11:19:45 +0000"
   },
+  "1aoipms": {
+    "id": "1aoipms",
+    "type": "news",
+    "headline": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
+    "dek": "Anthony and Joe Russo's upcoming Marvel Cinematic Universe crossover spectacle is generating massive pre-release numbers in India, securing a spot among top-grossing Hollywood films purely through advance bookings.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Lee Cronin"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Iron Man 3",
+        "The Amazing Spider-Man 2",
+        "Avengers",
+        "Deadpool 2",
+        "Aquaman",
+        "Venom: The Last Dance",
+        "Jumanji: The Next Level",
+        "Spider-Man: Homecoming",
+        "Captain America: Civil War",
+        "Avengers: Endgame Encore",
+        "Evil Dead Burn",
+        "The Devil Wreads Prada 2",
+        "The Mummy",
+        "Michael",
+        "Project Hail Mary"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday India advance sales",
+      "Avengers Doomsday box office",
+      "Anthony and Joe Russo Avengers Doomsday",
+      "Avengers Doomsday ticket sales India"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/avengers-doomsday-advance-box-office-update-001.jpg",
+        "caption": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:11:15 +0000"
+  },
+  "1l3hc5k": {
+    "id": "1l3hc5k",
+    "type": "news",
+    "headline": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
+    "dek": "The 2015 psychological thriller starring Ana de Armas and Keanu Reeves finds a new home on Tubi for free streaming.",
+    "entities": {
+      "people": [
+        "Ana de Armas",
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Eli Roth",
+        "Guillermo Amoedo",
+        "Nicolás López",
+        "Marilyn Monroe",
+        "Robert De Niro"
+      ],
+      "titles": [
+        "Knock Knock",
+        "Blonde",
+        "Blade Runner 2049",
+        "John Wick",
+        "Hacks",
+        "Death Game",
+        "Mortal Kombat II"
+      ]
+    },
+    "keywords": [
+      "Knock Knock film",
+      "Ana de Armas Knock Knock",
+      "Keanu Reeves thriller",
+      "Knock Knock streaming Tubi"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/ana-de-armas-at-the-for-louis-vuitton-show-during-paris-fashion-week.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:00:17 GMT"
+  },
   "1crnfth": {
     "id": "1crnfth",
     "type": "news",
@@ -203,6 +289,44 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 16:29:33 +0530"
+  },
+  "xv5vte": {
+    "id": "xv5vte",
+    "type": "news",
+    "headline": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
+    "dek": "Popular actors Hugh Jackman and Ryan Reynolds surprised fans with a real-life public appearance in New York City, swapping their famous superhero costumes and instantly reigniting intense speculation about a potential appearance in the upcoming blockbuster Avengers: Doomsday.",
+    "entities": {
+      "people": [
+        "Hugh Jackman",
+        "Ryan Reynolds",
+        "Hailee Steinfeld",
+        "Robert Downey Jr.",
+        "Kevin Feige",
+        "Bradley Russell"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool and Wolverine",
+        "The Odyssey",
+        "House of M",
+        "Star Wars: Starfighter",
+        "Skyblivion"
+      ]
+    },
+    "keywords": [
+      "Hugh Jackman Ryan Reynolds",
+      "Avengers Doomsday",
+      "Deadpool and Wolverine",
+      "Hailee Steinfeld"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/KnWT38F7WuYkseacLGS98Y-1920-80.jpg",
+        "caption": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 10:57:34 +0000"
   },
   "25b5e2": {
     "id": "25b5e2",
@@ -1230,6 +1354,29 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-01T04:51:52Z"
+  },
+  "1vlgict": {
+    "id": "1vlgict",
+    "type": "news",
+    "headline": "Ayushmann Khurrana Starrer Yeh Prem Mol Liya Crosses Rs 30 Crore Mark By Day 4",
+    "dek": "Ayushmann Khurrana's latest cinematic outing Yeh Prem Mol Liya continues its steady theatrical run, comfortably outpacing competitor Gunmaaster G9 as total collections surpass the thirty-crore milestone.",
+    "entities": {
+      "people": [
+        "Ayushmann Khurrana"
+      ],
+      "titles": [
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Yeh Prem Mol Liya box office",
+      "Ayushmann Khurrana Yeh Prem Mol Liya",
+      "Yeh Prem Mol Liya day 4 collection",
+      "Gunmaaster G9 box office"
+    ],
+    "images": [],
+    "published": "Tue, 01 Dec 2026 04:16:33 +0000"
   },
   "eshn85": {
     "id": "eshn85",
@@ -4635,160 +4782,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T06:52:30Z"
-  },
-  "1vxu59k": {
-    "id": "1vxu59k",
-    "type": "news",
-    "headline": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
-    "dek": "Almost the entire Bigg Boss 20 house finds itself in the danger zone for week 13 as a fresh nomination task changes the game.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Kanika Mann",
-        "Yung",
-        "Scout",
-        "Gullu",
-        "Aamrapali",
-        "Uditi",
-        "Arishfa",
-        "Mahi",
-        "Qazi",
-        "Qazi Touqeer",
-        "Scout OP",
-        "Yung DSA",
-        "Uditi Singh",
-        "Arishfa Khan",
-        "Aamrapali Dubey",
-        "Mahi Vijj"
-      ],
-      "titles": [
-        "Bigg Boss 20",
-        "Bigg Boss"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss 20",
-      "Bigg Boss 20 Nominated Contestants Week 13",
-      "Kanika Mann",
-      "Qazi Touqeer",
-      "Salman Khan"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/biggboss20nov26eptimed1-82941796020481.jpg",
-        "caption": "Bigg Boss 20 Week 13 Nominations: Eight Housemates Face Eviction Threat",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 12:06:38 +0530"
-  },
-  "pp74qf": {
-    "id": "pp74qf",
-    "type": "news",
-    "headline": "Rishab Shetty Announces New Adventure Drama Motorcycle Diarys",
-    "dek": "Acclaimed actor Rishab Shetty has revealed his upcoming project titled Motorcycle Diarys, a multilingual road-trip drama featuring music by GV Prakash Kumar.",
-    "entities": {
-      "people": [
-        "Rishab Shetty",
-        "GV Prakash Kumar",
-        "Shivaa Chiranthanaa",
-        "Suryadevara Naga Vamsi",
-        "Pragathi Rishab Shetty",
-        "Bhuvan Reddy",
-        "Navin Nooli",
-        "Dharani Gangeputra",
-        "Raghu Niduvalli"
-      ],
-      "titles": [
-        "Motorcycle Diarys",
-        "Kantara: A Legend – Chapter 1",
-        "Jai Hanuman",
-        "The Pride of Bharat – Chhatrapati Shivaji Maharaj"
-      ]
-    },
-    "keywords": [
-      "Motorcycle Diarys film",
-      "Rishab Shetty Motorcycle Diarys",
-      "Shivaa Chiranthanaa",
-      "GV Prakash Kumar music"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136283398,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Rishab Shetty Announces New Adventure Drama Motorcycle Diarys",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-30T11:50:51+05:30"
-  },
-  "1lwajpi": {
-    "id": "1lwajpi",
-    "type": "news",
-    "headline": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
-    "dek": "The long-awaited second season of the hit 2016 drama drops a brand new teaser ahead of its December premiere, featuring returning stars and a new cast addition.",
-    "entities": {
-      "people": [
-        "Kim Hye Soo",
-        "Lee Je Hoon",
-        "Cho Jin Woong",
-        "Ahn Jae Hong",
-        "Cha Soo Hyun",
-        "Park Hae Young",
-        "Bex Geum Joo",
-        "S Nam"
-      ],
-      "titles": [
-        "Signal Part 2",
-        "Signal",
-        "Taxi Driver"
-      ]
-    },
-    "keywords": [
-      "Signal Part 2",
-      "Kim Hye Soo Signal",
-      "Lee Je Hoon Signal Part 2",
-      "Ahn Jae Hong Signal",
-      "Signal Part 2 teaser"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30145429/signal-part-2-.png",
-        "caption": "Signal Part 2 Teaser Shows Kim Hye Soo And Lee Je Hoon Reuniting After Ten Years",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 06:17:11 +0000"
-  },
-  "1sdvf00": {
-    "id": "1sdvf00",
-    "type": "news",
-    "headline": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
-    "dek": "The acclaimed actress has officially joined the cast of Mondays, stepping into the role of an advertising producer trapped in a repeating weekly cycle.",
-    "entities": {
-      "people": [
-        "Kim Hyang Gi",
-        "Shin Ji Soo",
-        "R Suhaila"
-      ],
-      "titles": [
-        "Mondays",
-        "Moment of 18"
-      ]
-    },
-    "keywords": [
-      "Kim Hyang Gi Mondays film",
-      "Mondays time loop movie",
-      "Kim Hyang Gi P4 Studio",
-      "Shin Ji Soo Mondays"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30131159/kim-hyang-gi.jpg",
-        "caption": "Kim Hyang Gi Locked In To Lead Upcoming Time-Loop Film",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 06:09:35 +0000"
   },
   "n7nby5": {
     "id": "n7nby5",
