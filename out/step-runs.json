@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T20:51:53Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 419,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Eetha: Shraddha Kapoor's Film Lands In Legal Trouble After Vithabai’s Family Objects Over Her Portrayal",
-      "Bigg Boss 20 | Payal Gaming Slams Scout OP Over Character Assassinating Love: Can't Overlook Certain Things",
-      "Movies Releasing This Week (Dec 1-7, 2026)",
-      "'Ramayana will not be a trilogy,' confirms assistant director: 'Completing everything in Part 2'",
-      "Survivor Asked Fans Who They’re Rooting For, And I Bet You Can Guess Whose Picture They Forgot",
-      "Bobby Moynihan Found The Perfect Hat To Celebrate The Praise He’s Getting For Grand Theft Auto VI",
-      "I’m Rooting For Alexandra Daddario To Play A Bond Girl (But Prediction Markets Have Another Take)",
-      "Arnold Schwarzenegger (Still) Has A Rivalry With Sly Stallone. He Saw I Play Rocky Anyway",
-      "The 7 Greatest Movie Masterpieces Under 90 Minutes, Ranked",
-      "3 Best Netflix Movies To Watch This Week (Nov 30-Dec 4)",
-      "Chris Hemsworth’s 140-Minute Crime Thriller Is Officially Prime Video’s No. 1 Hit of 2026",
-      "Adam Driver’s New Crime Thriller Officially Surges 506% at the Box Office",
-      "Forget ‘Tracker,’ Josh Holloway Once Almost Starred in Taylor Sheridan’s Gritty Neo-Western",
-      "‘This Looks Awful’: Henry Cavill Voltron Movie’s First Look Is Being Torn Apart by Fans",
-      "Bob’s Burgers Trailer Sees the Belchers Return for New Christmas Special Ahead of Season 17",
-      "Vin Diesel Shares Emotional Paul Walker Post 13 Years After Accident Ahead of Fast Forever",
-      "Christina Ricci Seeks Restraining Order From Ex-Husband After Divorce & Alleged Abuse",
-      "Dune: Part Three Gets a New Release Just Days After Timothée Chalamet Movie Hits Theaters",
-      "Tyler Duckworth’s Mom Reveals Heartbreaking Truth After The Challenge Star’s Sudden Death",
-      "Diddy’s Prison Release Date Gets Another Wild Shake-Up"
-     ],
-     "updated": [],
-     "count": 344,
-     "detail": "358 stories, 1 duplicates removed, 61 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T21:52:03Z",
     "run_id": "46520927040",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "390 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T21:52:32Z",
-    "run_id": "46520927040",
+    "run_at": "2026-12-01T20:51:49Z",
+    "run_id": "46742212447",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 473,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Conquers South Indian Box Office With Massive Collections",
-      "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
-      "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
-      "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper"
+      "Sharad Kapoor Girlfriend:  Who Is Mansi Kapoor? What She Revealed About Their 17-Yr Age Gap, Son & His Health",
+      "The Sopranos Was So Realistic That The Actual Mob Once Reached Out To James Gandolfini With A Complaint",
+      "Sir Michael Caine was an actor of understated and distinct charisma who stood out even in the smallest of roles",
+      "8 Near-Perfect Netflix Sci-Fi Shows That Hook You in the First Episode",
+      "3 Best Books To Read This December 2026",
+      "Robert Pattinson Officially Proves Why He’s the Next James Bond in First Trailer for New Crime Thriller",
+      "‘Landman’ Star Billy Bob Thornton’s New Series Officially Debuts at No. 1",
+      "Keanu Reeves’ $1.7 Billion Action Franchise Officially Finds New Home",
+      "Alan Ritchson’s War Thriller Officially Crowned Netflix’s No. 1 Sci-Fi Movie of the Year",
+      "CBS’ New ‘Lincoln Lawyer’ Replacement Officially Drops Final 2026 Episode This Week",
+      "Nathan Fillion’s 9-Part Crime Series Is Officially a Netflix Sensation",
+      "‘Grey’s Anatomy’ Officially Sets Return Date After 7-Week Hiatus",
+      "Ridley Scott’s 8-Part Sci-Fi Series Gets New Look While Dominating Prime Video Streaming Charts",
+      "Yellowstone Spin-off Star Michelle Randolph on Why Taylor Sheridan Show’s Set Was ‘Painful’",
+      "Violent Night 3 Gets Promising Update From Franchise’s Writers",
+      "The Chosen: Crucifixion Jesus Movie Unveils Poster, Sets Trailer Release Date",
+      "Marvel’s Blade Video Game Gets Major Lifeline After Cancellation Fears",
+      "Street Fighter Giveaway Includes Digital Code, Popcorn Buckets, Merch, & More",
+      "‘My Career Is in the Toilet’: J.K. Rowling Mocks Critics While Scoring Major Career Milestone",
+      "The Muppets Honor Michael Caine’s Scrooge After Actor’s Death: ‘Forever Thankful to Him’"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 379,
+     "detail": "405 stories, 0 duplicates removed, 68 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:52:21Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "When The Real Mafia Called James Gandolfini Over Tony Soprano's Wardrobe",
+      "A Selection of Stellar Netflix Sci-Fi Series That Captivate Viewers Instantly",
+      "Sharad Kapoor's Partner Mansi Kapoor Opens Up About Their Relationship, Age Gap, and the Actor's Health Struggles",
+      "Robert Pattinson and Denzel Washington Team Up in Upcoming Crime Thriller The Take"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T21:52:32Z",
-    "run_id": "46520927040",
-    "status": "success",
-    "checked": {
-     "candidates": 490,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 484, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,33 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T20:52:21Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 508, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T22:09:09Z",
-    "run_id": "46520927040",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "66nw31",
-      "1e8db79",
-      "1ckat13",
-      "byuahj",
-      "khplxi",
-      "1djcvf5"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2377,27 +2353,32 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T20:54:31Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "d26ho9",
+      "87tze0",
+      "1tcxdt9",
+      "58yieb",
+      "1xznruf"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:59:22Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 752 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2787,19 +2768,27 @@
      "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:54:29Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 764 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3036,32 +3025,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T22:09:08Z",
-    "run_id": "46520927040",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Why Animal Kingdom Remains an Overlooked Crime Drama Masterpiece on Streaming",
-      "HBO Max Scores Big With New Bizarre Crime Series The Mad Pooper",
-      "Yeh Prem Mol Liya Outpaces Gunmaaster G9 During Their Opening Weekend Box Office Run",
-      "Ramayana Conquers South Indian Box Office With Massive Collections"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3585,19 +3561,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:54:30Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "When The Real Mafia Called James Gandolfini Over Tony Soprano's Wardrobe",
+      "A Selection of Stellar Netflix Sci-Fi Series That Captivate Viewers Instantly",
+      "Sharad Kapoor's Partner Mansi Kapoor Opens Up About Their Relationship, Age Gap, and the Actor's Health Struggles",
+      "Robert Pattinson and Denzel Washington Team Up in Upcoming Crime Thriller The Take"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3869,19 +3858,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4201,31 +4190,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:52:12Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 344 still unprocessed; today by category: movies 11/6, tv_dramas 15/4, episodes 1/2, box_office 12/6, celebrities_events 19/5, upcoming_releases 9/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 3/2, viral 5/2"
-    },
-    "changed": {
-     "added": [
-      "Movies Releasing This Week (Dec 1-7, 2026)",
-      "Shraddha Kapoor's Eetha Faces Legal Hurdles Ahead of December Release",
-      "Payal Gaming Weighs In On Bigg Boss 20 Controversy Surrounding ScoutOP And Love Gill",
-      "Dave Bautista's Secret Star Wars: Starfighter Role Confirmed"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4726,19 +4703,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:52:20Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 379 still unprocessed; today by category: movies 11/6, tv_dramas 15/4, episodes 1/2, box_office 13/6, celebrities_events 15/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 5/3, awards 4/2, music_ost 2/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "When The Real Mafia Called James Gandolfini Over Tony Soprano's Wardrobe",
+      "A Selection of Stellar Netflix Sci-Fi Series That Captivate Viewers Instantly",
+      "Sharad Kapoor's Partner Mansi Kapoor Opens Up About Their Relationship, Age Gap, and the Actor's Health Struggles",
+      "Robert Pattinson and Denzel Washington Team Up in Upcoming Crime Thriller The Take"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5072,24 +5061,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 387,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5429,24 +5413,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 9,
+     "count": 383,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5791,19 +5775,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6053,19 +6042,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6300,19 +6289,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,19 +6586,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6839,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +7081,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7353,6 +7342,16 @@
     "category": "Trending News",
     "run_at": "2026-12-01T20:34:16Z",
     "run_id": "46730898448",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7897,16 +7896,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-30T22:09:20Z",
     "run_id": "46520927040",
     "status": "skipped",
@@ -8143,19 +8132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T20:59:37Z",
-    "run_id": "46510373030",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8385,8 +8374,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T20:54:39Z",
+    "run_id": "46742212447",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-01T20:34:16Z"
+ "updated_at": "2026-12-01T20:54:39Z"
 }

@@ -503,10 +503,10 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-01",
       "day": "Day 40",
-      "collection": 1057,
+      "collection": 2113,
       "shows": 48,
-      "occupancy": 16.4,
-      "tickets": 902
+      "occupancy": 17.1,
+      "tickets": 944
     }
   ],
   "1400940": [
