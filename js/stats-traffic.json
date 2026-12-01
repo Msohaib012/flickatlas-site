@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-12-01T03:05:12Z",
+  "generated": "2026-12-01T04:03:07Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 1
   },
   "today": {
-    "users": 13,
-    "pageviews": 15,
-    "sessions": 15,
-    "avg_session_seconds": 1.1
+    "users": 28,
+    "pageviews": 32,
+    "sessions": 31,
+    "avg_session_seconds": 4.5
   },
   "last7": {
-    "users": 378,
-    "pageviews": 456,
-    "sessions": 393,
-    "avg_session_seconds": 15.5
+    "users": 393,
+    "pageviews": 473,
+    "sessions": 409,
+    "avg_session_seconds": 19.2
   },
   "top_pages": [
     {
@@ -26,38 +26,38 @@
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 68,
-      "avg_time_seconds": 4.1
+      "views": 72,
+      "avg_time_seconds": 3.9
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 20,
-      "avg_time_seconds": 14.9
+      "avg_time_seconds": 16.7
     },
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
       "views": 19,
-      "avg_time_seconds": 27.6
+      "avg_time_seconds": 128.6
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
       "views": 7,
-      "avg_time_seconds": 16.0
+      "avg_time_seconds": 15.5
     },
     {
       "path": "/dramas/",
       "title": "Pakistani Dramas & TV Serials | FlickAtlas",
       "views": 7,
-      "avg_time_seconds": 16.3
+      "avg_time_seconds": 12.9
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 7,
-      "avg_time_seconds": 63.4
+      "avg_time_seconds": 60.7
     },
     {
       "path": "/news/",
@@ -75,15 +75,15 @@
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
       "views": 5,
-      "avg_time_seconds": 11.8
+      "avg_time_seconds": 9.7
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 355,
-      "users": 346
+      "sessions": 372,
+      "users": 360
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 9,
-      "users": 9
+      "sessions": 7,
+      "users": 7
     },
     {
       "source": "m.facebook.com",
@@ -104,13 +104,13 @@
       "users": 4
     },
     {
-      "source": "facebook.com",
+      "source": "instagram.com",
       "medium": "referral",
-      "sessions": 1,
-      "users": 1
+      "sessions": 2,
+      "users": 2
     },
     {
-      "source": "instagram.com",
+      "source": "facebook.com",
       "medium": "referral",
       "sessions": 1,
       "users": 1
@@ -119,53 +119,53 @@
   "countries": [
     {
       "country": "United States",
-      "users": 113
+      "users": 119
     },
     {
       "country": "Brazil",
-      "users": 39
+      "users": 40
+    },
+    {
+      "country": "Singapore",
+      "users": 29
     },
     {
       "country": "India",
       "users": 28
     },
     {
-      "country": "Singapore",
-      "users": 27
+      "country": "Hong Kong",
+      "users": 22
     },
     {
       "country": "China",
       "users": 21
     },
     {
-      "country": "Hong Kong",
-      "users": 21
-    },
-    {
       "country": "Vietnam",
-      "users": 16
+      "users": 18
     },
     {
-      "country": "United Kingdom",
+      "country": "Germany",
       "users": 15
     },
     {
       "country": "Indonesia",
-      "users": 14
+      "users": 15
     },
     {
-      "country": "Japan",
-      "users": 14
+      "country": "United Kingdom",
+      "users": 15
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 321
+      "users": 335
     },
     {
       "device": "mobile",
-      "users": 57
+      "users": 58
     }
   ],
   "per_post": {}

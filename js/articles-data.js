@@ -269504,10 +269504,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Diljit Dosanjh Mumbai Concert",
+      "Diljit Dosanjh Mumbai concert",
       "Diljit Dosanjh bomb threat",
-      "Mahalaxmi Racecourse concert",
-      "Diljit Dosanjh November 2026"
+      "Diljit Dosanjh Mahalaxmi Racecourse",
+      "Diljit Dosanjh November concert"
     ],
     "images": [
       {
@@ -269720,10 +269720,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "King movie second song Daddy Cool",
-      "Shah Rukh Khan Kareena Kapoor King song",
-      "Daddy Cool song release date",
-      "King action thriller Siddharth Anand"
+      "Shah Rukh Khan Kareena Kapoor Khan King",
+      "Shah Rukh Khan Daddy Cool track",
+      "King second track Daddy Cool",
+      "Shah Rukh Khan Kareena Kapoor Khan reunion"
     ],
     "images": [
       {
@@ -269835,10 +269835,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Jack O'Connell Bond villain",
-      "Robert Pattinson James Bond",
-      "Denis Villeneuve Bond director",
-      "Danny Boyle Jack O'Connell"
+      "Jack O Connell James Bond villain",
+      "Jack O Connell 007 franchise",
+      "Amazon James Bond franchise",
+      "Robert Pattinson James Bond"
     ],
     "images": [
       {
@@ -269929,10 +269929,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Diljit Dosanjh",
-      "Diljit Dosanjh Mumbai concert",
-      "AURA India Tour 2026",
-      "Diljit Dosanjh bomb threat"
+      "Diljit Dosanjh Mumbai concert bomb threat",
+      "Diljit Dosanjh Mahalaxmi Racecourse",
+      "Diljit Dosanjh AURA India Tour 2026",
+      "Diljit Dosanjh concert security"
     ],
     "images": [
       {
@@ -270032,10 +270032,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Sandeep Reddy Vanga",
-      "Kamal Haasan Mammootty Chiranjeevi",
-      "Animal Park release",
-      "Sandeep Reddy Vanga interview"
+      "Sandeep Reddy Vanga Indian icons",
+      "Sandeep Reddy Vanga Robert De Niro",
+      "Sandeep Reddy Vanga Al Pacino",
+      "Sandeep Reddy Vanga actors body of work"
     ],
     "images": [
       {
@@ -270139,10 +270139,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Jermaine Haley",
-      "Bronson Reed",
-      "WWE Crown Jewel",
-      "Oba Femi"
+      "Jermaine Haley passes away",
+      "Bronson Reed WWE star passes away",
+      "Jermaine Haley age 38",
+      "WWE fans Bronson Reed death"
     ],
     "images": [
       {
@@ -270344,9 +270344,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Shah Rukh Khan Udaipur wedding",
-      "Shah Rukh Khan Lungi Dance",
-      "Shah Rukh Khan Sonu Nigam",
-      "King movie release date"
+      "Shah Rukh Khan and Sonu Nigam",
+      "Shah Rukh Khan Udaipur arrival",
+      "Shah Rukh Khan dances at wedding"
     ],
     "images": [
       {
@@ -270481,11 +270481,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Adolescence series Netflix",
-      "Broadchurch mystery drama",
-      "Mare of Easttown HBO",
-      "The Night Of Riz Ahmed",
-      "The Penguin Colin Farrell"
+      "Adolescence crime story Jack Thorne",
+      "Adolescence Stephen Graham",
+      "Broadchurch Chris Chibnall",
+      "crime dramas weekend binge"
     ],
     "images": [
       {
@@ -270570,10 +270569,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Hexed movie review",
-      "Hailee Steinfeld Hexed",
-      "Disney Hexed animated film",
-      "Hexed voice cast"
+      "Hexed movie Hailee Steinfeld",
+      "Hexed Disney animated fantasy",
+      "Hexed Rashida Jones Thanksgiving",
+      "Hexed animated movie release"
     ],
     "images": [
       {
@@ -270800,10 +270799,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "2026 Soul Train Awards winners",
-      "Tyla Chanel song",
+      "Tyla Soul Train Awards",
       "PARTYNEXTDOOR Soul Train Awards",
-      "Chaka Khan Classic Soul Honor"
+      "Tyla Chanel Soul Train Awards",
+      "PARTYNEXTDOOR RNB X International Artist"
     ],
     "images": [
       {
@@ -270895,10 +270894,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Shah Rukh Khan King",
-      "Siddharth Anand King film",
-      "Suhana Khan debut movie",
-      "Shah Rukh Khan 61 year old hero"
+      "Shah Rukh Khan King movie",
+      "Shah Rukh Khan Siddharth Anand",
+      "Shah Rukh Khan Meta event Mumbai",
+      "Shah Rukh Khan grey hair King"
     ],
     "images": [
       {
@@ -271001,10 +271000,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Colin Albert",
-      "The Trials of Karen Read",
-      "John O Keefe",
-      "Karen Read Netflix documentary"
+      "Colin Albert Trials of Karen Read",
+      "Colin Albert Netflix documentary",
+      "Colin Albert John O Keefe",
+      "Trials of Karen Read witness"
     ],
     "images": [
       {
@@ -271224,10 +271223,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "First Breath After Coma",
-      "Jason Iskandar film",
-      "Perayaan Pertama movie",
-      "JAFF Market Indonesian cinema"
+      "First Breath After Coma movie",
+      "Jason Iskandar First Breath After Coma",
+      "First Breath After Coma JAFF Market",
+      "First Breath After Coma Indonesian traditions"
     ],
     "images": [
       {
@@ -271324,10 +271323,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Denis Villeneuve Dune 3",
-      "Avengers Doomsday release date",
-      "Timothee Chalamet Dune Part Three",
-      "Denis Villeneuve disappointed Avengers clash"
+      "Denis Villeneuve Dune Part Three",
+      "Denis Villeneuve Avengers Doomsday",
+      "Dune Part Three box office clash",
+      "Avengers Doomsday December release"
     ],
     "images": [
       {
@@ -271450,10 +271449,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ravi Bharwani Secrets Netflix",
-      "Secrets Indonesian film Jogja Netpac",
-      "Sha Ine Febriyanti Secrets movie",
-      "Abimana Aryasatya Secrets thriller"
+      "Ravi Bharwani Secrets thriller",
+      "Ravi Bharwani Netflix film Secrets",
+      "Secrets Jogja Netpac Asian Film Festival",
+      "Ravi Bharwani first feature film"
     ],
     "images": [
       {
@@ -299549,5 +299548,395 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 02:35:28 +0000"
+  },
+  "82lcsv": {
+    "id": "82lcsv",
+    "type": "news",
+    "headline": "Star Wars Starfighter Teaser Trailer: Ryan Gosling Stars As A Bounty-Hunted Pilot In New Galactic Adventure",
+    "dek": "Directed by Shawn Levy, Star Wars: Starfighter shifts away from the Skywalker saga to follow a rogue pilot protecting a young boy in a new cinematic chapter.",
+    "body": [
+      {
+        "h": "Introduction To Star Wars: Starfighter",
+        "p": [
+          "Hollywood actor Ryan Gosling is officially entering the Star Wars franchise, taking on a role far removed from a traditional Jedi or conventional hero. The newly released teaser trailer for Star Wars: Starfighter provides audiences with an initial look at an untold story set within a galaxy far, far away.",
+          "In this upcoming cinematic venture, Ryan portrays a spaceship pilot whose predictable day-to-day existence is completely upended after he accepts the responsibility of safeguarding a vulnerable young boy."
+        ]
+      },
+      {
+        "h": "Director And Narrative Shift",
+        "p": [
+          "Helmed by director Shawn Levy, the feature film intentionally steps away from the long-standing Skywalker family narrative. Instead, the production introduces an entirely fresh array of characters, unique conflicts, and uncharted adventures for fans to explore.",
+          "Set chronologically five years after the events of The Rise of Skywalker, the plot unfolds in a cosmic landscape still trying to navigate its future. Without the traditional binary struggle of good and evil dominating the proceedings, the narrative instead examines the day-to-day realities of ordinary individuals left behind in the wake of galactic change."
+        ]
+      },
+      {
+        "h": "Meet Kade Auberon And The Cast",
+        "p": [
+          "Ryan Gosling steps into the role of Kade Auberon, a character who prefers solitude and carving out a living on his own terms. According to official database descriptions, Kade is a self-styled Rock Pirate of Kaneen, functioning as a reckless fuel thief and rogue who scavenges for volatile minerals among asteroids using his vessel, the Makytis.",
+          "The supporting ensemble includes Amy Adams as the mother of the young boy, alongside newcomer Flynn Gray who plays the child named Rone. Additional cast members featuring in the project include Matt Smith as a menacing figure sporting cybernetic enhancements, Mia Goth on the opposing side, as well as Aaron Pierre, Simon Bird, Jamael Westman, and Daniel Ings."
+        ]
+      },
+      {
+        "h": "Trailer Plot Points And Mysteries",
+        "p": [
+          "The teaser footage establishes early on that Kade is no stranger to law enforcement troubles, casually dismissing a warning from an alien bartender about a Sector Patrol bounty on his head with the quip that he is a hot commodity. The plot kicks into motion when young Rone tracks him down, stating that his mother selected the pilot specifically to keep him safe.",
+          "Brief glimpses of Amy Adams suggest her character faces grave danger, with red lightsaber-wielding antagonists seemingly on her trail. Furthermore, hints within the trailer suggest Rone might possess a connection to the Force, while the appearance of a lightsaber indicates that the Jedi order may still maintain a presence in this era."
+        ]
+      },
+      {
+        "h": "Production Scale And Theatrical Release",
+        "p": [
+          "The creative team behind the production has prioritized a grand theatrical presentation, filming Star Wars: Starfighter entirely with IMAX-certified cameras. In addition to standard formats, the motion picture is slated to receive screenings in IMAX 70mm at select exhibition locations.",
+          "The feature is officially scheduled to open in movie theatres on May 28, 2027. Notably, this release window coincides with the fiftieth anniversary year of the original, groundbreaking Star Wars film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The teaser trailer for Star Wars: Starfighter reveals Ryan Gosling starring as rogue pilot Kade Auberon, directed by Shawn Levy in a story set five years after The Rise of Skywalker. The film introduces a cast that includes Amy Adams, Flynn Gray, and Matt Smith, and is scheduled to premiere in theaters on May 28, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter is directed by Shawn Levy.",
+      "Ryan Gosling plays the pilot Kade Auberon.",
+      "The film is set five years after The Rise of Skywalker.",
+      "Flynn Gray plays the young boy Rone.",
+      "Amy Adams plays Rone's mother.",
+      "Other cast members include Matt Smith, Mia Goth, Aaron Pierre, Simon Bird, Jamael Westman, and Daniel Ings.",
+      "The film's release date is May 28, 2027.",
+      "The film was shot with IMAX-certified cameras and will screen in IMAX 70mm at select locations."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Amy Adams",
+        "Flynn Gray",
+        "Matt Smith",
+        "Mia Goth",
+        "Aaron Pierre",
+        "Simon Bird",
+        "Jamael Westman",
+        "Daniel Ings"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars",
+        "The Rise of Skywalker"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter teaser trailer",
+      "Ryan Gosling Star Wars film",
+      "Shawn Levy Star Wars Starfighter",
+      "Star Wars Starfighter release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/star-wars-starfighter-ryan-gosling_1796094375056_e7UW_1796094381013_a5oi_2a695fe4-bc02-4859-b567-9c72d80b0c8c_mUyK.png",
+        "caption": "Star Wars Starfighter Teaser Trailer: Ryan Gosling Stars As A Bounty-Hunted Pilot In New Galactic Adventure",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 08:49:06 +0530"
+  },
+  "1645u2f": {
+    "id": "1645u2f",
+    "type": "news",
+    "headline": "The Invite Secures Best Feature at the 2026 Gotham Awards",
+    "dek": "The 36th Annual Gotham Awards kicked off the 2026-2027 Oscar season in Manhattan, with The Invite claiming the top prize.",
+    "body": [
+      {
+        "h": "Opening the Awards Season",
+        "p": [
+          "The theatrical and cinematic awards season officially commenced on Monday night with the staging of the 36th Annual Gotham Awards in Manhattan. As the first major ceremony of the 2026-2027 Oscar circuit, this event offered early indicators of which films and performances might capture attention in the coming months.",
+          "Industry professionals, critics, and enthusiasts gathered in New York to celebrate independent cinema and notable artistic achievements. The evening set the tone for the competitive race ahead, highlighting diverse storytelling and standout talents from across the globe."
+        ]
+      },
+      {
+        "h": "Top Honors and Best Feature",
+        "p": [
+          "The most prestigious award of the evening, Best Feature, was awarded to 'The Invite'. The victory establishes the film as an early frontrunner for subsequent accolades as the awards season progresses.",
+          "In addition to its Best Feature win, 'The Invite' also saw recognition in the acting categories, proving its strength across multiple facets of filmmaking and performance."
+        ]
+      },
+      {
+        "h": "Directing Victories",
+        "p": [
+          "The directing category saw a unique outcome with two filmmakers sharing the Best Director honor. Andre Zyvagintsev was recognized for his work on 'Minatour'.",
+          "Sharing the category win was Jane Schoenbrun, who was honored for directing 'Teenage Sex And Death at Camp Minasma'. Additionally, Marine Atlan received the Breakthrough Director award for 'La Gradiva'."
+        ]
+      },
+      {
+        "h": "Acting Performances",
+        "p": [
+          "Individual acting accolades brought further celebration to the ceremony. John Malkovich won Outstanding Lead Performance for 'Wild Horse Nine', while Julianne Moore secured the same category win for 'The Debut'.",
+          "Supporting performance honors went to Tom Courtney for 'Queen at Sea' and Penelope Cruz for her acclaimed role in 'The Invite'."
+        ]
+      },
+      {
+        "h": "Documentary and International Honors",
+        "p": [
+          "In a notable upset within the documentary category, 'A Fox Under A Pink Moon' claimed the prize for Best Documentary Feature.",
+          "Meanwhile, the jury for Best International Feature chose to split the honor between two distinct projects, recognizing both 'Ben'hama' and 'Possible Love'."
+        ]
+      },
+      {
+        "h": "Screenplay Recognition",
+        "p": [
+          "Writing achievements were highlighted with two distinct screenplay awards. In a pleasant surprise, 'Clarissa' was awarded the prize for Adapted Screenplay.",
+          "The award for Original Screenplay was presented to 'Possible Love', capping off a strong showing for the film during the evening."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 36th Annual Gotham Awards in Manhattan marked the official start of the 2026-2027 Oscar season, with 'The Invite' winning Best Feature. Various other films, directors, and actors were also celebrated across multiple categories during the Monday night ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "The 36th Annual Gotham Awards took place on Monday, November 30, 2026.",
+      "The event was held in Manhattan.",
+      "The Invite won Best Feature.",
+      "Andre Zyvagintsev won Best Director for Minatour.",
+      "Jane Schoenbrun won Best Director for Teenage Sex And Death at Camp Minasma.",
+      "John Malkovich won Outstanding Lead Performance for Wild Horse Nine.",
+      "Julianne Moore won Outstanding Lead Performance for The Debut.",
+      "Tom Courtney won Outstanding Supporting Performance for Queen at Sea.",
+      "Penelope Cruz won Outstanding Supporting Performance for The Invite.",
+      "A Fox Under A Pink Moon won Best Documentary Feature.",
+      "Ben'hama and Possible Love shared Best International Feature.",
+      "Clarissa won Adapted Screenplay.",
+      "Possible Love won Original Screenplay.",
+      "Marine Atlan won Breakthrough Director for La Gradiva."
+    ],
+    "entities": {
+      "people": [
+        "Andre Zyvagintsev",
+        "Jane Schoenbrun",
+        "John Malkovich",
+        "Julianne Moore",
+        "Tom Courtney",
+        "Penelope Cruz",
+        "Marine Atlan"
+      ],
+      "titles": [
+        "The Invite",
+        "Minatour",
+        "Teenage Sex And Death at Camp Minasma",
+        "Wild Horse Nine",
+        "The Debut",
+        "Queen at Sea",
+        "A Fox Under A Pink Moon",
+        "Ben'hama",
+        "Possible Love",
+        "Clarissa",
+        "La Gradiva"
+      ]
+    },
+    "keywords": [
+      "The Invite Gotham Awards",
+      "2026 Gotham Awards winners",
+      "The Invite Best Feature",
+      "Gotham Awards Manhattan"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/05/27103056/https___cdn.sanity.io_images_xq1bjtf4_production_38feb2158863ccc02ad61ba316f1bfe030e868ae-3996x2160-1.jpg",
+        "caption": "The Invite Secures Best Feature at the 2026 Gotham Awards",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 03:17:13 +0000"
+  },
+  "xuhj77": {
+    "id": "xuhj77",
+    "type": "news",
+    "headline": "O.M: Operation Mole Crosses 125 Crore Worldwide As Collections Slow Down On Second Monday",
+    "dek": "Starring Dhanush and Mammootty, the spy action thriller O.M: Operation Mole recorded an estimated net collection of ₹1.52 crore on its second Monday, bringing its total worldwide gross to over ₹125 crore.",
+    "body": [
+      {
+        "h": "Second Monday Box Office Slowdown",
+        "p": [
+          "The theatrical run of O.M: Operation Mole encountered a notable dip in domestic earnings on its second Monday, November 30. Following a relatively stable performance through the weekend, box office tracking data revealed a substantial slowdown as the film entered its second week.",
+          "Sacnilk reported that the feature collected an estimated ₹1.52 crore net across India in 2,521 shows on Day 11. This figure marks a drop of roughly 60.5% compared to the ₹3.85 crore net achieved on the preceding Sunday."
+        ]
+      },
+      {
+        "h": "Cumulative India And Worldwide Totals",
+        "p": [
+          "Despite the weekday decline, the overall financial figures for the film remain substantial. The cumulative India net collection reached ₹80.47 crore after 11 days, while domestic gross earnings stand at ₹93.25 crore.",
+          "International markets contributed an estimated ₹15 lakh on Monday, pushing total international gross earnings to ₹32 crore. Combined with domestic figures, the worldwide gross collection for O.M: Operation Mole officially crossed the ₹125 crore milestone, reaching ₹125.25 crore."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "The theatrical earnings on Day 11 were distributed across multiple language versions. The Tamil version led the day with approximately ₹1 crore net from 1,694 shows, maintaining a 15% occupancy rate.",
+          "The Telugu version added ₹50 lakh net from 718 shows with a 19% occupancy rate, while the Hindi version brought in around ₹2 lakh from 109 shows at a 9% occupancy rate. Across all languages, average occupancy stood at 15.9% with a per-show average collection of approximately ₹6,029, bringing total reported footfalls to 65,56,540."
+        ]
+      },
+      {
+        "h": "First Week And Opening Weekend Trajectory",
+        "p": [
+          "O.M: Operation Mole debuted in cinemas on November 20 with a strong opening day net of ₹18.10 crore in India. Earnings continued steadily with ₹15.75 crore on Saturday and ₹15.90 crore on Sunday, culminating in a first-weekend total of ₹49.75 crore.",
+          "Following its opening weekend, the film experienced its first major weekday drop on November 23 with ₹6.30 crore, followed by steady daily declines through Thursday. By the end of its first seven days, the feature had accumulated a total India net collection of ₹69.30 crore and a domestic gross of ₹80.35 crore."
+        ]
+      },
+      {
+        "h": "Cast And Crew Overview",
+        "p": [
+          "Directed by Rajkumar Periasamy, O.M: Operation Mole is structured as a spy action thriller. The project features Dhanush in the lead role alongside a prominent supporting cast that includes Mammootty, Sai Pallavi, Sreeleela, Naseeruddin Shah, and Indrans.",
+          "The film was originally announced under the title OM Chapter 1: Udhiram - The Blood Wood before being retitled just prior to its theatrical release. It is produced by Wunderbar Films and RTake Studios, with music composed by Sai Abhyankkar, cinematography by Ezhil Arasu K, and editing by R. Kalaivanan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "O.M: Operation Mole crossed a worldwide gross of ₹125 crore despite experiencing a 60.5% drop in domestic net collections on its second Monday. The spy action thriller stars Dhanush and Mammootty, and continues its theatrical run across Tamil, Telugu, and Hindi formats."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhanush and Mammootty star in O.M: Operation Mole",
+      "Worldwide gross collection reached over ₹125 crore",
+      "Second Monday net collection in India was ₹1.52 crore on November 30",
+      "Total cumulative India net collection reached ₹80.47 crore after 11 days",
+      "Opening day net collection in India was ₹18.10 crore on November 20"
+    ],
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Indrans",
+        "Rajkumar Periasamy",
+        "Sai Abhyankkar",
+        "Ezhil Arasu K",
+        "R. Kalaivanan"
+      ],
+      "titles": [
+        "O.M: Operation Mole",
+        "OM Chapter 1: Udhiram - The Blood Wood"
+      ]
+    },
+    "keywords": [
+      "OM Box Office Collection",
+      "Dhanush Operation Mole",
+      "OM Day 11 Collection",
+      "Mammootty Operation Mole"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/om-95051796093532.jpg",
+        "caption": "O.M: Operation Mole Crosses 125 Crore Worldwide As Collections Slow Down On Second Monday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 08:23:15 +0530"
+  },
+  "xj2xso": {
+    "id": "xj2xso",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Receives UA 16+ Certification and Faces Family Legal Notice Ahead of Release",
+    "dek": "The Laxman Utekar directorial Eetha, starring Shraddha Kapoor as Vithabai Narayangaonkar, has been certified by the CBFC with a nearly three-hour runtime, while also encountering legal objections from the late artist's family.",
+    "body": [
+      {
+        "h": "CBFC Certification and Runtime",
+        "p": [
+          "The Central Board of Film Certification has officially cleared the upcoming biographical feature Eetha with a UA 16+ certification. Certified on November 27 by the board's Mumbai Regional Office, the movie stands as a major cinematic undertaking with a lengthy duration.",
+          "With a precise runtime of 172.14 minutes, translating to roughly 2 hours, 52 minutes and 14 seconds, the project marks the longest feature in lead actor Shraddha Kapoor's professional portfolio to date, narrowly surpassing her previous film Saaho."
+        ]
+      },
+      {
+        "h": "Production Background and Plot",
+        "p": [
+          "Jointly backed by Maddock Films and Kathputli Creations, the narrative is directed by Laxman Utekar. The feature chronicles the life of legendary Lavani and Tamasha performer Vithabai Narayangaonkar, set against the backdrop of post-Independence India.",
+          "The plot explores the struggles of a talented artist born on the societal margins who confronts caste prejudice, social conventions, and a male-dominated environment. Her journey highlights her determination to carve out her own legacy and challenge established power structures."
+        ]
+      },
+      {
+        "h": "Shraddha Kapoor's Preparation",
+        "p": [
+          "During a promotional appearance at Bharat Mandapam in Mumbai for the unveiling of the track Ji Ji Re, Shraddha discussed the rigorous preparation required for the role. She noted that she had no prior experience with the Lavani dance form before signing onto the project.",
+          "To master the traditional art, she engaged in extensive workshops and interacted with veteran performers, including Shakuntala ji. She emphasized that capturing the emotional expression of pain and joy inherent in the lives of Tamasha artists was just as vital as mastering the physical footwork with ghungroos."
+        ]
+      },
+      {
+        "h": "Legal Notice from the Family",
+        "p": [
+          "Despite the anticipation surrounding its theatrical arrival, the biographical project has encountered significant controversy. The descendants of Vithabai Narayangaonkar have issued a formal legal notice to the production team, contending that they were neither consulted nor asked for authorization regarding the depiction of her personal history.",
+          "During a press gathering on November 30, the artist's children—daughters Mangala Bansode, Malti Inamdar, and Bharti Sonawane, alongside sons Kailash and Rajesh Narayangaonkar—voiced strong reservations regarding specific intimate sequences showcased in the promotional teaser and trailer."
+        ]
+      },
+      {
+        "h": "Family Objections and Demands",
+        "p": [
+          "The family's legal representative questioned the absence of prior consultation before bringing these elements of her life to the screen. Relatives also noted that the promotional material's initial tagline, 'Based on incredible true events', was subsequently altered to 'Inspired by incredible true events'.",
+          "Furthermore, the family asserted that their requests for a private screening to verify whether any segments misrepresented Vithabai were turned down by the production house, prompting them to approach the CBFC for intervention to protect her reputation."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "As the controversy unfolds, the creators of the biographical drama have yet to release an official statement addressing the grievances raised by the Narayangaonkar family.",
+          "The feature remains on track for its scheduled theatrical rollout on December 4, bringing the story of the celebrated traditional performer to wider audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's upcoming biographical feature Eetha has received a UA 16+ certificate from the CBFC with a runtime of 172.14 minutes ahead of its December 4 theatrical release. Directed by Laxman Utekar and produced by Maddock Films and Kathputli Creations, the movie chronicles the life of Lavani artist Vithabai Narayangaonkar, but has concurrently faced a legal notice and objections from the late artist's family over its portrayal of her personal life."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha received a UA 16+ certificate from the CBFC.",
+      "The film is scheduled for a theatrical release on December 4.",
+      "It is produced by Maddock Films and Kathputli Creations.",
+      "Shraddha Kapoor stars as Vithabai Narayangaonkar.",
+      "The film was certified on November 27 by the Mumbai Regional Office.",
+      "The runtime is 172.14 minutes (2 hours, 52 minutes and 14 seconds).",
+      "The film is directed by Laxman Utekar.",
+      "Vithabai Narayangaonkar's children held a press conference on November 30.",
+      "Her children include Mangala Bansode, Malti Inamdar, Bharti Sonawane, Kailash Narayangaonkar, and Rajesh Narayangaonkar."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Narayangaonkar",
+        "Monica Yadav",
+        "Laxman Utekar",
+        "Shakuntala",
+        "Mangala Bansode",
+        "Malti Inamdar",
+        "Bharti Sonawane",
+        "Kailash Narayangaonkar",
+        "Rajesh Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha",
+        "Saaho",
+        "Ji Ji Re"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Shraddha Kapoor Eetha",
+      "Vithabai Narayangaonkar biopic",
+      "Eetha CBFC certificate"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/PTI11-28-2026-000326A-0_1796092715842_5ee0_1796092726288_c7hk_a88f637b-d439-4a60-9bfa-31fb2fa3385c_yuVB.jpg",
+        "caption": "Shraddha Kapoor's Eetha Receives UA 16+ Certification and Faces Family Legal Notice Ahead of Release",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 08:18:47 +0530"
   }
 };
