@@ -298749,5 +298749,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 22:42:55 +0000"
+  },
+  "njdc1": {
+    "id": "njdc1",
+    "type": "news",
+    "headline": "Gunmaaster G9 Box Office Day 4: Emraan Hashmi Starrer Sees Major Weekday Dip",
+    "dek": "The action thriller experiences a 57 percent drop on its first Monday, bringing its four-day cumulative domestic net total to Rs 15.15 crore.",
+    "body": [
+      {
+        "h": "Monday Box Office Performance",
+        "p": [
+          "The Hindi action thriller 'Gunmaaster G9' experienced a notable slowdown at the domestic box office on its fourth theatrical day, Monday, November 30. The movie brought in Rs 2.15 crore net across India, marking a sharp decline from its weekend numbers. This latest single-day collection pushes the film's total domestic net earnings to Rs 15.15 crore since its premiere.",
+          "The sharp downward movement represents a 57 percent drop compared to Sunday's collection of Rs 5 crore. While the feature enjoyed three consecutive days of steady growth following its opening on Friday, November 27, the arrival of the first weekday reversed that positive momentum across ticket counters nationwide."
+        ]
+      },
+      {
+        "h": "Opening Weekend Trajectory",
+        "p": [
+          "Before the weekday slump, the Aditya Datt directorial enjoyed a solid opening weekend at the box office. The movie launched on Friday, November 27, with Rs 3.65 crore net domestically. Ticket sales improved on Saturday, climbing 19.2 percent to bring in Rs 4.35 crore net.",
+          "The upward trend continued into Sunday, registering a 14.9 percent jump as the feature collected Rs 5 crore net. Across the initial three-day run, this weekend performance allowed the production to establish a firm foundational collection before encountering the Monday drop."
+        ]
+      },
+      {
+        "h": "Gross Earnings and Overseas Numbers",
+        "p": [
+          "In addition to domestic net figures, the project's broader financial tallies reflect steady international contributions. The India gross collection stands at Rs 17.95 crore following the four-day theatrical window. Meanwhile, international markets added Rs 15 lakh on Monday alone, lifting the total overseas gross to Rs 1.20 crore.",
+          "When combining domestic and international receipts, the worldwide gross for the feature has reached Rs 19.15 crore. The team will look toward the remainder of the week and the upcoming second weekend to help stabilize these figures and rebuild momentum."
+        ]
+      },
+      {
+        "h": "Show Counts and Ticket Sales",
+        "p": [
+          "Exhibition metrics highlight the scale of the release across Indian screens during its opening days. On its opening Friday, the title secured 7,740 shows, followed by 7,591 shows on Saturday and 7,309 shows on Sunday. Monday's screenings adjusted to 6,529 shows, bringing the cumulative four-day show count to 29,169.",
+          "Total estimated ticket sales for the film have reached 8,69,658 units. On Monday specifically, the feature averaged Rs 3,293 per show across its active domestic screenings."
+        ]
+      },
+      {
+        "h": "Audience Occupancy Trends",
+        "p": [
+          "An analysis of the Hindi 2D version shows an overall daily occupancy of 11.63 percent on Monday. Viewer turnout varied notably depending on the time of day, with morning screenings recording a modest 6.99 percent occupancy.",
+          "As the day progressed, afternoon shows reached 11.38 percent and evening screenings held steady at 12 percent. Night shows pulled in the strongest numbers of the day, registering 15.46 percent occupancy and indicating a preference for late-evening viewings."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Narrative Background",
+        "p": [
+          "Directed by Aditya Datt, 'Gunmaaster G9' stars Emraan Hashmi in the lead role as Eeshwar, a former hitman attempting to live a quiet life running a dairy business. His plans for peace are upended when a police officer threatens to expose his violent past and a drug cartel targets his family.",
+          "Genelia Deshmukh co-stars as Eeshwar's wife Aarti, alongside Inayat Verma as their daughter Jiya. The supporting cast features Aparshakti Khurana, Avneet Kaur, and Abhishek Singh, with musical compositions and songs managed by Himesh Reshammiya, Vikram Montrose, and Join conversation. The title itself pays homage to the codename used by Mithun Chakraborty in the classic films 'Surakksha' (1979) and 'Wardaat' (1981)."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi and Genelia Deshmukh's 'Gunmaaster G9' collected Rs 2.15 crore net on Monday, marking a 57 percent drop from its Sunday earnings. This brings the film's four-day domestic net total to Rs 15.15 crore and its worldwide gross to Rs 19.15 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 earned Rs 2.15 cr net in India on Monday, November 30.",
+      "The film's cumulative domestic net earnings reached Rs 15.15 cr after four days.",
+      "India gross collection stands at Rs 17.95 cr.",
+      "Worldwide gross reached Rs 19.15 cr, including Rs 1.20 cr overseas.",
+      "Monday's earnings saw a 57% drop compared to Sunday's collection of Rs 5 cr.",
+      "The film opened with Rs 3.65 cr net on Friday, November 27.",
+      "Saturday collections rose to Rs 4.35 cr, a 19.2% increase.",
+      "Sunday collections reached Rs 5 cr, a 14.9% jump.",
+      "Total estimated ticket sales reached 8,69,658.",
+      "Hindi 2D version recorded 11.63% overall occupancy on Monday."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Inayat Verma",
+        "Aparshakti Khurana",
+        "Avneet Kaur",
+        "Abhishek Singh",
+        "Aditya Datt",
+        "Himesh Reshammiya",
+        "Vikram Montrose",
+        "Mithun Chakraborty"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Surakksha",
+        "Wardaat"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office collection",
+      "Emraan Hashmi Genelia Deshmukh film",
+      "Gunmaaster G9 Monday collection",
+      "Gunmaaster G9 day 4 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136310768,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunmaaster G9 Box Office Day 4: Emraan Hashmi Starrer Sees Major Weekday Dip",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T06:28:35+05:30"
+  },
+  "wc49ks": {
+    "id": "wc49ks",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office: Dulquer Salmaan Starrer Crosses Rs 64 Crore Worldwide",
+    "dek": "Dulquer Salmaan's feel-good Telugu drama 'Aakasamlo Oka Tara' sustains a solid theatrical run, outperforming previous releases on day eleven and driving impressive multi-language domestic numbers.",
+    "body": [
+      {
+        "h": "Theatrical Earnings and Global Gross",
+        "p": [
+          "Dulquer Salmaan's latest silver screen venture has continued its steady march at the box office, maintaining momentum even as it entered the second week of its theatrical exhibition. The feel-good Telugu drama pulled in a notable Rs 2 cr net within the domestic market on its eleventh day, pushing its overall India net total to Rs 39.70 cr.",
+          "On the global front, the cinematic project achieved significant milestones, lifting its cumulative worldwide gross collection to an impressive Rs 64.33 cr. International territories added a steady stream of revenue, contributing Rs 75 lakh on the eleventh day alone to bring the overseas gross total up to Rs 18.25 cr."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance and Regional Domination",
+        "p": [
+          "The feature film was distributed across three linguistic versions, registering a total of 2,432 shows globally. Among them, the Telugu version commanded the lion's share of audience attention and financial returns, contributing the largest portion to the domestic box office figures.",
+          "While the Telugu variant brought in significant collections, the Malayalam and Tamil adaptations also held their ground across hundreds of dedicated screenings. The structured regional release strategy helped maximize theatrical reach across multiple states, ensuring steady footfalls outside its primary market."
+        ]
+      },
+      {
+        "h": "State-Wise Contribution and Occupancy Rates",
+        "p": [
+          "Geographical breakdowns highlight that Andhra Pradesh and Telangana remained the primary revenue drivers for the feature, accounting for the vast majority of the tracked regional gross. Other states such as Tamil Nadu, Kerala, and Karnataka further bolstered the cumulative tally through consistent ticket sales.",
+          "Audience turnout varied across different languages during the day, with evening and night screenings generally observing higher occupancy metrics. The favorable viewer engagement during late-day slots helped sustain overall theatre footfalls across various urban and semi-urban centers."
+        ]
+      },
+      {
+        "h": "First Week vs Second Week Trajectory",
+        "p": [
+          "During its opening seven-day window, the feature successfully accumulated Rs 25.05 cr net and Rs 29.08 cr gross domestically. These initial numbers laid a strong foundation for the subsequent days of its theatrical deployment.",
+          "The second week maintained a remarkable pace, adding substantial figures to the overall ledger and proving the longevity of the narrative. Even with the standard weekday drop in ticket sales typical of theatrical runs, the cumulative week-two addition kept the project commercially viable."
+        ]
+      },
+      {
+        "h": "Comparison with Previous Releases",
+        "p": [
+          "Industry analysts drew comparisons between the current box office trajectory and previous outings by the lead actor, particularly his earlier Malayalam release directed by Nahas Hidhayath. The current venture demonstrated a stronger eleventh-day performance relative to that earlier title.",
+          "While the previous Malayalam film experienced distinct fluctuations in occupancy and daily net earnings during its comparable theatrical window, the newer multi-language release sustained higher overall show counts and broader multi-state engagement."
+        ]
+      },
+      {
+        "h": "Cast and Industry Context",
+        "p": [
+          "The film features an ensemble cast led by Dulquer Salmaan alongside Satvika Veeravalli, Shruthi Haasan, and Ruhani Sharma. Their performances have been a talking point among audiences frequenting theatres across the southern states.",
+          "Compiled from various public and industry reports, the circulating figures offer an approximation of the project's commercial standing. Official studio updates and finalized international ledgers may introduce minor adjustments to these totals as the theatrical run progresses."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's 'Aakasamlo Oka Tara' achieved a worldwide gross of Rs 64.33 cr, recording a strong eleventh day with Rs 2 cr net in India. The multi-language drama was led by its Telugu version and outperformed previous releases like 'I'm Game' during its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Dulquer Salmaan film recorded a worldwide gross of Rs 64.33 cr.",
+      "The film collected Rs 2 cr net in India on its 11th day.",
+      "Domestic net total reached Rs 39.70 cr.",
+      "India gross collection reached Rs 46.08 cr.",
+      "Overseas gross stands at Rs 18.25 cr.",
+      "The film recorded 2,432 shows across its three language versions.",
+      "First week collected Rs 25.05 cr net and Rs 29.08 cr gross in India.",
+      "Second week covering Days 8 to 11 added Rs 14.65 cr net and Rs 17 cr gross.",
+      "Telugu version cumulative India net earnings stand at Rs 27.49 cr.",
+      "Malayalam contributed Rs 8.05 cr and Tamil version accounts for Rs 4.16 cr.",
+      "Previous release 'I'm Game' collected Rs 53 lakh net in India on its 11th day, Sunday, September 13, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruthi Haasan",
+        "Ruhani Sharma",
+        "Nahas Hidhayath"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "I'm Game"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara box office",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara collection",
+      "Im Game box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136310545,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office: Dulquer Salmaan Starrer Crosses Rs 64 Crore Worldwide",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T06:02:15+05:30"
+  },
+  "gitkx": {
+    "id": "gitkx",
+    "type": "news",
+    "headline": "Ryan Gosling's Crotch-Grab Moment in Disney's 'Star Wars: Starfighter' Trailer",
+    "dek": "A closer look at the surprising gesture made by Ryan Gosling in the new Star Wars: Starfighter trailer has caught viewers off guard.",
+    "body": [
+      {
+        "h": "The Surprising Trailer Moment",
+        "p": [
+          "A noticeable moment in the Star Wars: Starfighter trailer features actor Ryan Gosling performing a distinct hand gesture towards his lower region. Appearing right around the thirty-six-second mark of the promotional footage, the action is quite direct and difficult to miss.",
+          "Unlike a casual adjustment, the movement is performed with deliberate force while the rest of the frame remains relatively static. It arrives immediately after his on-screen persona delivers a confident voiceover line."
+        ]
+      },
+      {
+        "h": "Character Context and Dialogue",
+        "p": [
+          "In the newly released preview, Gosling portrays an outlaw pilot named Kade Auberon situated in a galaxy far, far away. Right before the conspicuous physical gesture occurs, the character states via voiceover that he is a hot commodity.",
+          "This singular focus on screen draws immediate attention to the actor, ensuring that viewers take notice of the unusual sequence embedded right into the heart of the Disney project."
+        ]
+      },
+      {
+        "h": "Audience Reaction and Discourse",
+        "p": [
+          "Public commentary regarding the promotional clip has largely overlooked the physical gesture, with online discussions focusing instead on general impressions. Fans have debated whether the project feels like traditional Star Wars material and questioned the inclusion of a younger character.",
+          "Discussions across various forums have mostly centered on the visual aesthetic and tone of the production, leaving the specific physical moment largely unaddressed by the broader fan base."
+        ]
+      },
+      {
+        "h": "Tone and Franchise Shift",
+        "p": [
+          "The inclusion of such a bold moment introduces an atypical tone compared to historical entries in the franchise. Observers noted that classic characters like Darth Vader never exhibited similar gestures during pivotal cinematic scenes.",
+          "This creative choice suggests a distinct departure from previous cinematic outings, injecting a different level of bravado into the fictional universe established by Lucasfilm."
+        ]
+      },
+      {
+        "h": "Behind-the-Scenes Speculation",
+        "p": [
+          "The presence of this sequence raises questions regarding internal studio discussions at Disney before the trailer's approval. Observers humorously ponder how executives debated the merits of including the striking shot in the final cut.",
+          "Such creative decisions arrive following softer financial returns for other franchise properties like The Mandalorian and Grogu, potentially signaling an intentional shift in branding."
+        ]
+      },
+      {
+        "h": "A Fresh Start for the Franchise",
+        "p": [
+          "Official press materials emphasize that the upcoming project features entirely new characters and locations. This approach indicates an effort to distance the production from legacy elements that fans might expect.",
+          "By presenting distinct narratives and unconventional character traits, the studio appears to be charting a different trajectory for the overarching property."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for Star Wars: Starfighter features Ryan Gosling grabbing his lower region right after a voiceover line. The unusual moment has sparked discussion about the unique tone of the upcoming Disney film."
+        ]
+      }
+    ],
+    "facts": [
+      "The trailer for Star Wars: Starfighter was released, featuring Ryan Gosling.",
+      "The moment occurs at the 36-second mark of the trailer.",
+      "Ryan Gosling plays a character named Kade Auberon.",
+      "Kade Auberon is described in the trailer voiceover as a hot commodity."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Brad Pitt",
+        "Yoda",
+        "Anakin",
+        "Kathleen Kennedy",
+        "Tyler Durden"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Fight Club",
+        "Project Hail Mary",
+        "Barbie",
+        "The Mandalorian and Grogu"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Star Wars",
+      "Kade Auberon Starfighter",
+      "Star Wars Starfighter Disney"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Ryan-Gosling-Star-Wars-Starfighter.png?crop=0px%2C24px%2C2437px%2C1363px&#038;resize=1440%2C810",
+        "caption": "Ryan Gosling's Crotch-Grab Moment in Disney's 'Star Wars: Starfighter' Trailer",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 00:09:24 +0000"
+  },
+  "1ua6b70": {
+    "id": "1ua6b70",
+    "type": "news",
+    "headline": "Cosmic Samson and Hail Mary Box Office: Sandeep Pradeep and Kunchacko Boban Films Face Weekday Slump",
+    "dek": "Malayalam releases Cosmic Samson and Hail Mary experience standard weekday drops at the box office following solid opening weekend performances.",
+    "body": [
+      {
+        "h": "Introduction to the Weekend Dip",
+        "p": [
+          "The Malayalam film industry witnessed a routine weekday correction as two notable features experienced lower ticket sales following their initial opening weekends. Both theatrical releases saw audiences taper off on Monday, November 30, shifting away from the high momentum they enjoyed during their debut days.",
+          "While both titles failed to match their previous weekend heights, they continued to pull in respectable sums across various regional screens, highlighting the contrasting trajectories of their ongoing theatrical runs."
+        ]
+      },
+      {
+        "h": "Cosmic Samson Day Four Performance",
+        "p": [
+          "Sandeep Pradeep's superhero venture Cosmic Samson brought in Rs 36 lakh net domestically on its fourth day in theaters. This daily total marked a notable 60.9 percent decrease from the Rs 92 lakh the film secured the prior day.",
+          "Despite the sharp weekday drop, the film's cumulative domestic net collection advanced to Rs 3.02 crore, while its overall domestic gross reached Rs 3.50 crore."
+        ]
+      },
+      {
+        "h": "Cosmic Samson Ticket Sales and Screenings",
+        "p": [
+          "Trade trackers noted that an estimated 28,280 tickets were purchased for the superhero feature on Monday, elevating its overall ticket sales since release to 227,014. The film played across 691 screenings on its fourth day.",
+          "Screen counts for the picture have gradually adjusted over the course of its run, beginning with 790 shows on its Friday opening and scaling through subsequent days before settling at Monday's count."
+        ]
+      },
+      {
+        "h": "Hail Mary Day Five Performance",
+        "p": [
+          "Kunchacko Boban's feature film Hail Mary maintained a stronger monetary standing on Monday, securing Rs 1.03 crore net across India on its fifth day. This represented a 55.2 percent decline compared to the Rs 2.30 crore earned on Sunday.",
+          "The fifth-day performance pushed the movie's total domestic net collections to Rs 7.18 crore, while its cumulative gross within India climbed to Rs 8.31 crore."
+        ]
+      },
+      {
+        "h": "Geographic Breakdown for Hail Mary",
+        "p": [
+          "The state of Kerala remained the primary revenue driver for the Kunchacko Boban starrer, generating Rs 1.05 crore of the film's daily gross on Monday. Neighboring and distant territories contributed smaller portions, with Karnataka adding Rs 7 lakh and Tamil Nadu bringing in Rs 3 lakh.",
+          "Additional minor contributions came from Andhra Pradesh and Telangana alongside other regions, keeping the project steady as it completed its first full business week."
+        ]
+      },
+      {
+        "h": "Audience Occupancy and Time Slots",
+        "p": [
+          "Audience turnout varied throughout the day for both features, with evening and night screenings generally drawing healthier numbers than morning shows. Cosmic Samson registered an overall occupancy of 16 percent across its scheduled shows, finding its peak audience during the late night slots.",
+          "Hail Mary reported a higher overall occupancy rate of 24.57 percent, with its night shows drawing a peak attendance figure that outperformed earlier daytime screenings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Malayalam films Cosmic Samson and Hail Mary recorded reduced box office collections on Monday, November 30, following strong opening weekends. Sandeep Pradeep's superhero movie earned Rs 36 lakh on its fourth day, while Kunchacko Boban's feature minted Rs 1.03 crore on its fifth day."
+        ]
+      }
+    ],
+    "facts": [
+      "Date of report: December 01, 2026",
+      "Monday date: November 30",
+      "Cosmic Samson day 4 net collection: Rs 36 lakh",
+      "Cosmic Samson cumulative domestic net collection: Rs 3.02 crore",
+      "Hail Mary day 5 net collection: Rs 1.03 crore",
+      "Hail Mary India net total: Rs 7.18 crore"
+    ],
+    "entities": {
+      "people": [
+        "Sandeep Pradeep",
+        "Kunchacko Boban"
+      ],
+      "titles": [
+        "Cosmic Samson",
+        "Hail Mary"
+      ]
+    },
+    "keywords": [
+      "Cosmic Samson box office",
+      "Hail Mary box office collection",
+      "Sandeep Pradeep film",
+      "Kunchacko Boban movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136311024,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Cosmic Samson and Hail Mary Box Office: Sandeep Pradeep and Kunchacko Boban Films Face Weekday Slump",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T07:00:08+05:30"
   }
 };
