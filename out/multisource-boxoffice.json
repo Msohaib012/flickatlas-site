@@ -2766,6 +2766,30 @@
           "bollybourse": 0.01
         }
       },
+      "48": {
+        "date": "2026-12-01",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 11.4
+            },
+            "value": 11.4
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 8
+            },
+            "value": 8
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 9
+            },
+            "value": 9
+          }
+        },
+        "india": false
+      },
       "5": {
         "ai_first": false,
         "collection_currency": "USD",
@@ -5572,21 +5596,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 3.7
+              "filmynewsnetwork": 1.9
             },
-            "value": 3.7
+            "value": 1.9
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 5
+              "filmynewsnetwork": 8
             },
-            "value": 5
+            "value": 8
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 48
+              "filmynewsnetwork": 38
             },
-            "value": 48
+            "value": 38
           }
         },
         "india": false
@@ -7255,31 +7279,33 @@
             "value": 12.7
           },
           "overseas": {
-            "crore": 1.5,
+            "crore": 1.42,
             "currency": "USD",
             "date": "2026-10-23",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
-              "overseas-ai": 1.5,
+              "overseas-ai": 1.25,
               "overseas-backfill": 1.5,
               "sacnilk": 1.5
             },
-            "value": 158479
+            "value": 150026
           },
           "shows": {
             "sources": {
               "moviemint": 6443,
+              "overseas-ai": 6265,
               "overseas-backfill": 6265,
               "sacnilk": 6265
             },
-            "value": 6324
+            "value": 6310
           },
           "tickets": {
             "sources": {
-              "moviemint": 170847
+              "moviemint": 170847,
+              "overseas-ai": 188000
             },
-            "value": 170847
+            "value": 179424
           }
         },
         "india": true,
@@ -8589,21 +8615,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 13.1
+              "filmynewsnetwork": 12.2
             },
-            "value": 13.1
+            "value": 12.2
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 26
+              "filmynewsnetwork": 28
             },
-            "value": 26
+            "value": 28
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 414
+              "filmynewsnetwork": 424
             },
-            "value": 414
+            "value": 424
           }
         },
         "india": true,
@@ -8732,6 +8758,17 @@
               "sacnilk": 11.0
             },
             "value": 10.7
+          },
+          "overseas": {
+            "crore": 0.5,
+            "currency": "USD",
+            "date": "2026-10-29",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.5
+            },
+            "value": 52826
           },
           "shows": {
             "sources": {
@@ -13792,6 +13829,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 1.0,
               "overseas-backfill": 1.0
             },
             "value": 105652
@@ -13823,6 +13861,17 @@
             },
             "value": 14.0
           },
+          "overseas": {
+            "crore": 0.75,
+            "currency": "USD",
+            "date": "2026-09-13",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.75
+            },
+            "value": 79239
+          },
           "shows": {
             "sources": {
               "overseas-backfill": 4374
@@ -13850,6 +13899,17 @@
             },
             "value": 10.0
           },
+          "overseas": {
+            "crore": 0.25,
+            "currency": "USD",
+            "date": "2026-09-14",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.25
+            },
+            "value": 26413
+          },
           "shows": {
             "sources": {
               "overseas-backfill": 3265
@@ -13876,6 +13936,17 @@
               "overseas-backfill": 12.0
             },
             "value": 12.0
+          },
+          "overseas": {
+            "crore": 0.15,
+            "currency": "USD",
+            "date": "2026-09-15",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.15
+            },
+            "value": 15848
           },
           "shows": {
             "sources": {
@@ -13930,6 +14001,17 @@
               "overseas-backfill": 9.0
             },
             "value": 9.0
+          },
+          "overseas": {
+            "crore": 0.1,
+            "currency": "USD",
+            "date": "2026-09-17",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.1
+            },
+            "value": 10565
           },
           "shows": {
             "sources": {
@@ -14391,6 +14473,17 @@
             },
             "value": 12.0
           },
+          "overseas": {
+            "crore": 0.3,
+            "currency": "USD",
+            "date": "2026-11-27",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.3
+            },
+            "value": 31696
+          },
           "shows": {
             "sources": {
               "overseas-backfill": 7740
@@ -14409,6 +14502,17 @@
             },
             "value": 15.0
           },
+          "overseas": {
+            "crore": 0.5,
+            "currency": "USD",
+            "date": "2026-11-28",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.5
+            },
+            "value": 52826
+          },
           "shows": {
             "sources": {
               "overseas-backfill": 7591
@@ -14426,6 +14530,17 @@
               "overseas-backfill": 18.0
             },
             "value": 18.0
+          },
+          "overseas": {
+            "crore": 0.25,
+            "currency": "USD",
+            "date": "2026-11-29",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.25
+            },
+            "value": 26413
           },
           "shows": {
             "sources": {
@@ -19450,6 +19565,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 0.25,
               "overseas-backfill": 0.25
             },
             "value": 26413
@@ -24264,6 +24380,25 @@
               "overseas-backfill": 22993
             },
             "value": 22993
+          }
+        },
+        "india": false
+      }
+    },
+    "847742": {
+      "1": {
+        "date": "2026-10-02",
+        "extras": {
+          "overseas": {
+            "crore": 24.0,
+            "currency": "USD",
+            "date": "2026-10-02",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 24.0
+            },
+            "value": 2535658
           }
         },
         "india": false

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T09:52:00Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": {
-     "candidates": 287,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "EXCLUSIVE: CBFC reduces blood loss scene by 30% in Eetha; replaces word with 'sarpanch' at three places",
-      "When a frustrated Apoorva Lakhia messaged Salman Khan, “Kya ho raha hai sir apni life mein?”; reveals how the superstar’s BEAUTIFUL response won his heart",
-      "Salman Khan's EPIC response when asked if controversies make him cynical: \"Not cynical, it makes me MAGICAL!\"; reveals his life mantra: \"Picture nahin chali, usse dimaag kharab nahin hona chahiye. Picture chal gayi, usse bhi dimaag kharab nahin hona chahiye\"",
-      "Cosmic Samson Kerala Box Office Collection Day 3: Sandeep Pradeep's Film Nears ₹3 Crore, Faces Crucial Day 4",
-      "Eetha Cast Fees: Who Is The Highest-Paid Actor In Eetha - Shraddha Kapoor Or Randeep Hooda? Full Cast Salary",
-      "Crash 2 K-drama Episode 5 Release Time Today: Who Plays What In The Korean Drama? Full Cast, Ep 5 Deets",
-      "Ramayana Kerala Box Office Collection Day 25: Ranbir-Yash's Film Beats Jailer 2, Eyes Pulimurugan And Empuraan",
-      "The Substitute K-drama Episode 3 Release Time Today: Who Plays What In The Korean Drama? Full Cast, Ep 3 Deets",
-      "Scene OTT Release Date: When And Where To Watch Suriya, Naslen And Nazriya Nazim's Film Online",
-      "OM Box Office Day 10: How Far Is Dhanush’s Film From Beating Amaran?",
-      "Elf Star Will Ferrell Turned Down $29 Million To Return As Buddy, And I Think He Made The Right Choice",
-      "Arnold Schwarzenegger Recalls Childhood Christmas Traditions In Austria: “We Sang Silent Night Around The Tree”",
-      "Focker In-Law North America Box Office: Records The Lowest 3-Day Opening Weekend In The Franchise",
-      "Rishab Shetty Films And Sithara Entertainments Announce 'Motorcycle Diary's'",
-      "Samay Raina Creates YouTube History, Becomes World's First Creator to Reach 1 Million Paid Channel Members",
-      "'Ramayana' day 25 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 4 box office collection (LIVE)",
-      "Inside 'Varanasi' star Mahesh Babu's Rs 28 crore Hyderabad home",
-      "Anupama Parameswaran urges respect for actors after school shoot incident",
-      "WCC rejects director Liju Krishna’s allegations",
-      "Gopichand Malineni unveils new ‘Dada’ poster, confirms December 24 release"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "272 stories, 3 duplicates removed, 15 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-11-30T10:51:50Z",
     "run_id": "46403735494",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "278 stories, 2 duplicates removed, 17 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T10:52:19Z",
-    "run_id": "46403735494",
+    "run_at": "2026-12-01T08:51:10Z",
+    "run_id": "46610654469",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 271,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy to Advance Hyderabad IMAX Project",
-      "First Teaser Drops for Refugee Camp Soccer Documentary Champions of Nowhere",
-      "Grand Theft Auto VI Soundtrack Reaches Historic Milestone by Debuting at Number One on Billboard 200",
-      "Soundarya Rajinikanth Shares Unseen Family Photo From Anirudh Ravichander And Kavya Maran's Wedding"
+      "Breaking Barriers, Building Dreams: Radha’s Path To Financial Independence; Anmol TV’s Humari Radha",
+      "Aakasamlo Oka Tara North America Box Office: Beats Mammootty’s OM By A Huge Margin, Hits $1 Million",
+      "Marvel: The 4 Powerful MCU Elements That Can Change Doom’s Fate IN Avengers Doomsday",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Enters Top 10 Biggest Thanksgiving Weekend Of All Time",
+      "Maatrubhumi Box Office Day 1 Advance Booking (3 Days To Go): 6.3K Tickets Sold In Limited Pre-Sales, Needs A Major Boost",
+      "Focker-In-Law Box Office: How Much Of Its $90 Million Budget Has It Recovered In 5 Days?",
+      "Yeh Prem Mol Liya Box Office: Ayushmann Khurrana and Sharvari starrer records 55 per cent drop on 1st Monday, needs miraculous turnaround",
+      "9 South Films To Watch in Theaters This Week: Naga Chaitanya’s Vrushakarma, Vijay Sethupathi’s Train to Alias Rukmini",
+      "Ramayana Box Office: Ranbir Kapoor, Sai Pallavi & Yash starrer collects Rs 5.25 crore on 4th Monday, nears Rs 1000 crore mark",
+      "Ramayana Video Game in Development as Namit Malhotra Reveals GTA-Inspired Gaming Ambitions for the Franchise",
+      "Ramayana Contributes Nearly 70% of the ₹1,504 Crore India Net Generated by November 2026 Releases",
+      "Ajay Devgn and Akshay Kumar's Golmaal 5 Trailer Set for December 18 Ahead of January 2027 Release",
+      "Ramayana Set to Become the First Kannada-Dubbed Film to Gross ₹100 Crore at the Box Office",
+      "Pawan Kalyan's ex-wife Renu Desai REACTS to online abuse against daughter",
+      "Meg Ryan’s former assistant files lawsuit against actress over bad behavior and various claims",
+      "'Makkal Kaavalan' trailer: Manikandan plays fearless cop",
+      "About Baseer Ali’s journey from contestant on ‘Roadies’ to becoming a gang leader in the latest season",
+      "Prabhas praises 'Ram Bhakt Hanuman'",
+      "After Tiruttani, Pawan Kalyan visits Tirumala with son Akira Nandan",
+      "Chiranjeevi's 'Megaverse' OTT: when and where to watch"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 256,
+     "detail": "271 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T08:51:37Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Trailer Release Date Announced Ahead of January 2027 Premiere",
+      "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
+      "Disney+ Unveils Panel and Premiere Window for Divorce Reality Program My Ex Is Getting Married",
+      "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-11-30T09:52:31Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": {
-     "candidates": 486,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 480, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1896,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T08:51:37Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": {
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 508, coming 6"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-11-30T10:57:22Z",
-    "run_id": "46403735494",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "koqrn6",
-      "1vxu59k",
-      "1girg0y",
-      "1qnhsq",
-      "n7nby5",
-      "1o2e88c",
-      "14hrdpx"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2395,27 +2370,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T10:05:16Z",
-    "run_id": "46394337730",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-01T08:53:50Z",
+    "run_id": "46610654469",
     "status": "success",
     "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2813,19 +2787,27 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T08:53:48Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": {
+     "candidates": 796,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "+0 new rows, 14 updated rows, 754 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3062,32 +3044,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-11-30T10:57:21Z",
-    "run_id": "46403735494",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Mahesh Babu Meets Telangana Chief Minister Revanth Reddy to Advance Hyderabad IMAX Project",
-      "First Teaser Drops for Refugee Camp Soccer Documentary Champions of Nowhere",
-      "Grand Theft Auto VI Soundtrack Reaches Historic Milestone by Debuting at Number One on Billboard 200",
-      "Soundarya Rajinikanth Shares Unseen Family Photo From Anirudh Ravichander And Kavya Maran's Wedding"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3611,19 +3580,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-01T08:53:49Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Trailer Release Date Announced Ahead of January 2027 Premiere",
+      "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
+      "Disney+ Unveils Panel and Premiere Window for Divorce Reality Program My Ex Is Getting Married",
+      "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3895,19 +3877,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4224,31 +4206,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T09:52:30Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 3/6, tv_dramas 8/4, episodes 0/2, box_office 7/6, celebrities_events 7/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 0/3, awards 1/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Anupama Parameswaran Shares Unpleasant On-Set Experience After Being Poked and pelted with Books by a Teenager",
-      "Sam Heughan Cast in The Lord of the Rings: The Hunt for Gollum",
-      "Jagriti Yatra's Moving Buffet Goes Viral as 525 Entrepreneurs Journey Across India",
-      "Former Below Deck Star Camille Lamb Demands Federal Investigation Into Bravo"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4749,26 +4719,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T08:51:36Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 256 still unprocessed; today by category: movies 6/6, tv_dramas 6/4, episodes 0/2, box_office 7/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 2/3, awards 2/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Trailer Release Date Announced Ahead of January 2027 Premiere",
+      "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
+      "Disney+ Unveils Panel and Premiere Window for Divorce Reality Program My Ex Is Getting Married",
+      "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T09:53:53Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5087,24 +5062,19 @@
      "count": 5
     },
     "reason": null
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 404,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5444,24 +5414,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 380,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5801,19 +5771,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 22,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6063,19 +6038,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6310,19 +6285,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6607,19 +6582,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6860,19 +6835,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7102,19 +7077,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7363,6 +7338,16 @@
     "category": "Trending News",
     "run_at": "2026-12-01T08:23:22Z",
     "run_id": "46601692691",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7907,16 +7892,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-11-30T10:57:32Z",
     "run_id": "46403735494",
     "status": "skipped",
@@ -8153,19 +8128,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-11-30T10:05:53Z",
-    "run_id": "46394337730",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8395,8 +8370,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-01T08:53:58Z",
+    "run_id": "46610654469",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-01T08:23:22Z"
+ "updated_at": "2026-12-01T08:53:58Z"
 }

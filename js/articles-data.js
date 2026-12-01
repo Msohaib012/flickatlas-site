@@ -301514,5 +301514,385 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 06:46:23 +0000"
+  },
+  "1m0x8v8": {
+    "id": "1m0x8v8",
+    "type": "news",
+    "headline": "Golmaal 5 Trailer Release Date Announced Ahead of January 2027 Premiere",
+    "dek": "Rohit Shetty is bringing back his iconic comedy franchise with Ajay Devgn and Akshay Kumar, featuring a December trailer launch and a January theatrical arrival.",
+    "body": [
+      {
+        "h": "The Return of a Beloved Comedy Franchise",
+        "p": [
+          "Almost ten years after the massive box office triumph of Golmaal Again, director Rohit Shetty is gearing up to introduce the fifth instalment of his famous comedy series. The upcoming movie brings back a trusted creative team while marking a major milestone for the brand, which first debuted on the silver screen two decades ago when Golmaal: Fun Unlimited premiered in 2006. Fans of the slapstick series have high expectations for this continuation.",
+          "The theatrical run is scheduled to kick off on January 8, 2027. Bringing the comedy back to the big screen after a lengthy hiatus has generated considerable buzz across the industry, especially as the project celebrates twenty years of laughs and chaotic ensemble storytelling."
+        ]
+      },
+      {
+        "h": "Trailer Launch Plans and Promotional Timeline",
+        "p": [
+          "According to reports from Variety India, the official promotional campaign will swing into high gear with the trailer release scheduled for December 18, 2026. The makers are reportedly planning a grand launch event in Mumbai, which will be attended by the prominent cast and crew members involved in the production.",
+          "This rollout schedule will leave approximately three weeks of promotional runway before the film finally hits cinemas. The upcoming trailer is expected to provide the very first clear look at the tone, narrative conflicts, and comedic chemistry driving this latest chapter."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and New Dynamics",
+        "p": [
+          "A major highlight of the upcoming project is the inclusion of Akshay Kumar, who takes on the role of a comic antagonist. He will go head-to-head against Ajay Devgn and the returning core group of quirky characters, creating a fresh dynamic for the long-running series.",
+          "The ensemble brings back familiar faces including Arshad Warsi, Tusshar Kapoor, Shreyas Talpade, and Kunal Kemmu. Notably, Sharman Joshi is also returning to the franchise, marking a special reunion since he last appeared in the very first movie of the series back in 2006."
+        ]
+      },
+      {
+        "h": "A Shift in Narrative Focus",
+        "p": [
+          "The fifth instalment is set to break away from certain established tropes by moving past conventional romantic subplots. Previous films in the series regularly featured prominent actresses such as Rimi Sen, Kareena Kapoor Khan, and Parineeti Chopra, where romance frequently served as a catalyst for comedic confusion.",
+          "Instead of relying on these traditional romantic tracks, the new narrative focuses heavily on the direct confrontation between Akshay Kumar's character and the established gang. This shift allows the director to experiment with fresh narrative beats while keeping the signature ensemble comedy intact."
+        ]
+      },
+      {
+        "h": "Box Office Legacy and Historical Precedent",
+        "p": [
+          "Golmaal 5 steps into theatres backed by a robust and proven box office legacy. Past chapters steadily grew their commercial footprint, with Golmaal Returns collecting roughly 51.15 crore India net in 2008, followed by Golmaal 3 breaking into the 100 crore club with approximately 106.64 crore in 2010.",
+          "The franchise reached unprecedented heights in 2017 when Golmaal Again pulled in an impressive 205.69 crore India net. The combination of Ajay Devgn, Akshay Kumar, and the returning cast gives this upcoming entry enormous potential at the box office."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rohit Shetty is bringing back the Golmaal franchise with Ajay Devgn and Akshay Kumar starring in Golmaal 5, scheduled for a January 8, 2027 theatrical release. The film's trailer is set to launch on December 18, 2026, leading into a comedy that features a returning ensemble cast and moves away from conventional romantic subplots."
+        ]
+      }
+    ],
+    "facts": [
+      "Golmaal 5 is scheduled for release on January 8, 2027.",
+      "The trailer for Golmaal 5 is set for December 18, 2026.",
+      "Golmaal: Fun Unlimited premiered in 2006.",
+      "Golmaal Returns collected approximately 51.15 crore India net in 2008.",
+      "Golmaal 3 collected around 106.64 crore India net in 2010.",
+      "Golmaal Again collected 205.69 crore India net in 2017."
+    ],
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Rohit Shetty",
+        "Arshad Warsi",
+        "Tusshar Kapoor",
+        "Shreyas Talpade",
+        "Kunal Kemmu",
+        "Sharman Joshi",
+        "Rimi Sen",
+        "Kareena Kapoor Khan",
+        "Parineeti Chopra"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal Again",
+        "Golmaal: Fun Unlimited",
+        "Golmaal Returns",
+        "Golmaal 3"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Ajay Devgn Akshay Kumar Golmaal 5",
+      "Golmaal 5 trailer release date",
+      "Rohit Shetty Golmaal 5 cast"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028830.jpg",
+        "caption": "Golmaal 5 Trailer Release Date Announced Ahead of January 2027 Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 06:26:52 +0000"
+  },
+  "1h05f38": {
+    "id": "1h05f38",
+    "type": "news",
+    "headline": "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
+    "dek": "Pop star Carly Rae Jepsen shares her thoughts on her 2015 track experiencing a massive resurgence via the gaming phenomenon.",
+    "body": [
+      {
+        "h": "A Surprising Viral Renaissance",
+        "p": [
+          "Pop music has a funny way of finding second acts in completely unexpected places, and Carly Rae Jepsen is currently experiencing that phenomenon firsthand. Her 2015 track has suddenly skyrocketed back into the cultural conversation, generating massive streaming numbers and capturing public attention years after its initial debut.",
+          "Rather than through a traditional radio push or a standard social media trend, this unexpected revival is being driven by the interactive entertainment world. Fans of a major new video game release have latched onto the melodic tune, propelling it into mainstream charts once again."
+        ]
+      },
+      {
+        "h": "Origins of the 2015 Hit",
+        "p": [
+          "The track originally entered the world in June 2015, rolling out first in Japan as part of the singer's third studio album titled Emotion. Shortly after that initial regional launch, it was distributed globally as the second official single from the record.",
+          "Even during its initial creation, the people in the room knew they had captured lightning in a bottle. The artist recalled feeling an undeniable thrill during the writing sessions, standing on their feet because they immediately recognized that the composition possessed a distinct magic."
+        ]
+      },
+      {
+        "h": "Integration Into Grand Theft Auto VI",
+        "p": [
+          "The catalyst for this unexpected charting success is none critically acclaimed title Grand Theft Auto VI, developed by Rockstar. The composition was woven directly into a Chapter 1 mission within the game, instantly exposing the tune to millions of active players.",
+          "Beyond its placement in the story missions, the audio also appears on the in-game Flash FM radio station. Players experiencing the open-world environment can encounter the tune organically while driving through the digital landscape."
+        ]
+      },
+      {
+        "h": "Remix Additions and Chart Success",
+        "p": [
+          "The inclusion goes beyond the original recording, as the project also incorporates a fresh remix crafted by Overmono and Pegassi. This catchy alternative version features prominently during the game's 'Day Release' mission.",
+          "The immense exposure inside the virtual world quickly translated to real-world listening metrics. According to NME, the massive spike in digital streams successfully pushed the track all the way up to number 28 on the UK Singles Chart."
+        ]
+      },
+      {
+        "h": "The Artist Reacts to the Plot Twist",
+        "p": [
+          "Reacting to the sudden chart resurgence, the 41-year-old performer expressed sheer delight to the BBC, describing the turn of events as a wild plot twist. She noted that experiencing this level of attention validates the special feeling she and her collaborators shared when they first recorded it.",
+          "She pointed out that while the song was always cherished by those who made it, it never quite received this magnitude of global eyes and ears during its initial release cycle, making this current wave especially rewarding."
+        ]
+      },
+      {
+        "h": "A New Frontier in Gaming",
+        "p": [
+          "Despite her song driving a major gaming moment, the singer admitted she has not yet played the blockbuster title herself. However, she expressed genuine excitement at the prospect of finally trying it out.",
+          "She confessed to the Los Angeles Times that she was largely in the dark regarding modern video games prior to this collaboration. Her previous framing of interactive entertainment was limited to nostalgic classics like Duck Hunt and Mario Kart, noting that the sheer technical level the industry has now reached is entirely mind-blowing to her."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Carly Rae Jepsen's 2015 song 'Run Away with Me' is experiencing a major viral resurgence after being featured in Rockstar's Grand Theft Auto VI. The artist expressed her excitement over the track's unexpected success and charting milestone, even though she is relatively new to the world of modern video games."
+        ]
+      }
+    ],
+    "facts": [
+      "Carly Rae Jepsen is 41 years old",
+      "'Run Away with Me' was originally released in June 2015",
+      "The song was part of the third studio album Emotion",
+      "The song reached 28 on the UK Singles Chart",
+      "The track is featured in the 'Day Release' mission and Flash FM radio station in Grand Theft Auto VI",
+      "Overmono and Pegassi provided a remix for the game"
+    ],
+    "entities": {
+      "people": [
+        "Carly Rae Jepsen",
+        "Overmono",
+        "Pegassi"
+      ],
+      "titles": [
+        "Run Away With Me",
+        "Emotion",
+        "Grand Theft Auto VI",
+        "Duck Hunt",
+        "Mario Kart"
+      ]
+    },
+    "keywords": [
+      "Carly Rae Jepsen",
+      "Grand Theft Auto VI",
+      "Run Away With Me",
+      "Emotion album"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/carly-rae-jepsen-gta-vi.jpg",
+        "caption": "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 06:58:06 +0000"
+  },
+  "1qkui1v": {
+    "id": "1qkui1v",
+    "type": "news",
+    "headline": "Disney+ Unveils Panel and Premiere Window for Divorce Reality Program My Ex Is Getting Married",
+    "dek": "The upcoming streaming show brings formerly married couples together under one roof, guided by a celebrity panel that includes notable actors, models, and screenwriters.",
+    "body": [
+      {
+        "h": "Introduction to the Upcoming Dating Series",
+        "p": [
+          "Disney+ has officially revealed plans for its upcoming unscripted dating program titled My Ex Is Getting Married. The platform announced the project on December 1, generating considerable discussion across the entertainment industry regarding its unique premise.",
+          "The show centers entirely around divorced couples who are brought together under a single roof. In this shared living space, participants will observe their former partners as they interact with new people and attempt to navigate fresh romantic connections."
+        ]
+      },
+      {
+        "h": "Broadcasting Schedule and Release Window",
+        "p": [
+          "Audiences won't have to wait forever to see how the social experiment unfolds, though a specific day has not yet been designated. Disney+ has confirmed that the program is officially scheduled to premiere sometime in the year 2027.",
+          "As production ramps up ahead of the scheduled debut, further promotional material and teaser trailers are expected to be released by the streaming network over the coming months."
+        ]
+      },
+      {
+        "h": "Core Premise and Participant Dynamics",
+        "p": [
+          "The central conflict of the series revolves around choice and emotional reflection. Participants must decide whether lingering feelings for their former spouses are strong enough to rekindle the past.",
+          "Alternatively, the participants have the option to officially close that chapter of their lives and fully commit to making an entirely fresh start with new romantic prospects."
+        ]
+      },
+      {
+        "h": "Star-Studded Celebrity Panel Lineup",
+        "p": [
+          "To help guide viewers through the emotional ups and downs of the show, a diverse panel of well-known entertainment figures has been assembled. The panel will observe every interaction and provide commentary on the choices made by the divorced couples.",
+          "The announced lineup features prominent actors, a celebrated fashion model, and a well-known comedian who will bring different perspectives to the complicated relationship dynamics playing out on screen."
+        ]
+      },
+      {
+        "h": "Individual Panel Members Revealed",
+        "p": [
+          "Among the confirmed individuals taking seats on the observation panel are actress Han Ga In and actor Kim Ji Seok. They will be joined by fashion model Lee Hyun Yi and comedian Kim Won Hun.",
+          "Each panelist brings a distinct voice and background to the program, promising engaging analysis as the participants navigate difficult emotional territory."
+        ]
+      },
+      {
+        "h": "Screenwriter Baek Mi Kyung Joins the Cast",
+        "p": [
+          "In a notable addition to the lineup, acclaimed screenwriter Baek Mi Kyung is set to join the panel. She is widely recognized for penning successful television dramas such as Strong Woman Do Bong Soon, Melting Me Softly, and Mine.",
+          "This project marks a significant career milestone for the writer, as it represents her very first time serving as a regular cast member on an entertainment television program."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney+ announced on December 1 that it will release the dating reality show My Ex Is Getting Married in 2027. The program features divorced couples living under one roof, observed by a panel consisting of Han Ga In, Kim Ji Seok, Lee Hyun Yi, Kim Won Hun, and screenwriter Baek Mi Kyung."
+        ]
+      }
+    ],
+    "facts": [
+      "Disney+ announced My Ex Is Getting Married on December 1, 2026",
+      "The show is scheduled to be released in 2027",
+      "Panelists include Han Ga In, Kim Ji Seok, Lee Hyun Yi, Kim Won Hun, and Baek Mi Kyung",
+      "Baek Mi Kyung previously wrote Strong Woman Do Bong Soon, Melting Me Softly, and Mine"
+    ],
+    "entities": {
+      "people": [
+        "Han Ga In",
+        "Kim Ji Seok",
+        "Lee Hyun Yi",
+        "Kim Won Hun",
+        "Baek Mi Kyung"
+      ],
+      "titles": [
+        "My Ex Is Getting Married",
+        "Strong Woman Do Bong Soon",
+        "Melting Me Softly",
+        "Mine",
+        "You Quiz on the Block",
+        "Monthly Magazine Home"
+      ]
+    },
+    "keywords": [
+      "My Ex Is Getting Married",
+      "Disney plus dating show",
+      "Kim Ji Seok My Ex Is Getting Married",
+      "Baek Mi Kyung panelist"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/01121632/han-ga-in-kim-ji-suk-lee-hyun-yi.jpg",
+        "caption": "Disney+ Unveils Panel and Premiere Window for Divorce Reality Program My Ex Is Getting Married",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 07:01:35 +0000"
+  },
+  "1gwu202": {
+    "id": "1gwu202",
+    "type": "news",
+    "headline": "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release",
+    "dek": "The makers of the upcoming Tamil film Makkal Kaavalan have released its official trailer, showcasing actor Manikandan in a high-stakes cop drama directed by debutant Santhosh Kumar.",
+    "body": [
+      {
+        "h": "Official Trailer Launch Introduces Makkal Kaavalan",
+        "p": [
+          "The creative team behind Makkal Kaavalan has officially unveiled the trailer for the upcoming Tamil cinematic feature. Generating substantial buzz among movie enthusiasts, the preview highlights a gritty narrative anchored in law enforcement and justice.",
+          "The promotional footage has drawn considerable praise across social platforms for its engaging plot lines and the distinct performance delivered by the lead actor, setting high expectations for the theatrical arrival."
+        ]
+      },
+      {
+        "h": "Manikandan Steps into a High-Stakes Cop Role",
+        "p": [
+          "Actor Manikandan takes on the central character of a determined sub-inspector in the film. The story kicks off with a seemingly straightforward investigation regarding a temple donation box robbery that spirals into a complex web.",
+          "Refusing to back down despite direct requests from his superior officer, the protagonist pushes forward with the probe. This stubborn pursuit of truth alienates powerful figures, turning a standard case into a dangerous battle for personal survival."
+        ]
+      },
+      {
+        "h": "An Ensemble Cast Supporting the Lead",
+        "p": [
+          "Known widely for his work in projects such as Good Night, Lover, and Kudumbasthan, Manikandan adopts a notably different persona for this venture. The movie features a diverse supporting lineup alongside him.",
+          "Actors including Vaagai Chandrasekar, Divya Sripada, A Venkatesh, RK Vijaymurugan, Shanmugam Muthusamy, Sabumon, Unnimaya Prasad, Jenson Dhivakar, Lallu, Gemini Mani, and Esakki Raghu take on significant roles in the narrative."
+        ]
+      },
+      {
+        "h": "Directorial Debut and Creative Team",
+        "p": [
+          "Makkal Kaavalan marks the feature film directorial debut of Santhosh Kumar, who is also responsible for writing the original story. His vision steers the tense atmosphere depicted in the promotional video.",
+          "Behind the scenes, the technical crew comprises Nivas K Prasanna as the music composer and Pratheepan Selvaratnam overseeing cinematography. Editing is managed by Arul Moses A, art direction by Pappanadu C Uthayakumar, and action choreography by Don Ashok."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "Audiences won't have to wait long to see the full narrative unfold on the big screen, as the movie is slated to premiere in theaters. The official release date is locked in for December 4.",
+          "With a plot focused on an entangled investigation and an uncompromising officer facing mounting threats, anticipation continues to build ahead of the early December rollout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The trailer for the upcoming Tamil movie Makkal Kaavalan has been released, featuring Manikandan as a determined sub-inspector navigating a dangerous robbery investigation. Directed by debutant Santhosh Kumar, the film is scheduled to hit theaters on December 4 with an ensemble supporting cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Makkal Kaavalan is scheduled to release on December 4.",
+      "Manikandan plays a sub-inspector in the film.",
+      "Santhosh Kumar is the director and story writer of the film.",
+      "Cast members include Vaagai Chandrasekar, Divya Sripada, A Venkatesh, RK Vijaymurugan, Shanmugam Muthusamy, Sabumon, Unnimaya Prasad, Jenson Dhivakar, Lallu, Gemini Mani, and Esakki Raghu.",
+      "Nivas K Prasanna is the music composer for the movie.",
+      "Pratheepan Selvaratnam handled the cinematography.",
+      "Arul Moses A is the editor.",
+      "Pappanadu C Uthayakumar is the art director.",
+      "Don Ashok is the action choreographer."
+    ],
+    "entities": {
+      "people": [
+        "Manikandan",
+        "Santhosh Kumar",
+        "Vaagai Chandrasekar",
+        "Divya Sripada",
+        "A Venkatesh",
+        "RK Vijaymurugan",
+        "Shanmugam Muthusamy",
+        "Sabumon",
+        "Unnimaya Prasad",
+        "Jenson Dhivakar",
+        "Lallu",
+        "Gemini Mani",
+        "Esakki Raghu",
+        "Nivas K Prasanna",
+        "Pratheepan Selvaratnam",
+        "Arul Moses A",
+        "Pappanadu C Uthayakumar",
+        "Don Ashok"
+      ],
+      "titles": [
+        "Makkal Kaavalan",
+        "Good Night",
+        "Lover",
+        "Kudumbasthan"
+      ]
+    },
+    "keywords": [
+      "Makkal Kaavalan trailer",
+      "Manikandan Makkal Kaavalan",
+      "Makkal Kaavalan release date",
+      "Santhosh Kumar director"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136316641,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-01T12:02:07+05:30"
   }
 };
