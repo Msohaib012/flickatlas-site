@@ -302731,5 +302731,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 10:46:42 +0000"
+  },
+  "1crnfth": {
+    "id": "1crnfth",
+    "type": "news",
+    "headline": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
+    "dek": "Advance ticket sales for the upcoming December theatrical showdown reveal that Shraddha Kapoor's Eetha has edged past Salman Khan's Maatrubhumi in initial pre-release figures.",
+    "body": [
+      {
+        "h": "The December Box Office Clash",
+        "p": [
+          "The month of December has officially arrived, bringing with it a major theatrical rivalry at the Indian box office following a massive wave driven by Ramayana. Two highly anticipated motion pictures are preparing to capture audience attention with distinct storylines and high-profile star power.",
+          "The competing titles heading to the big screen are Maatrubhumi May War Rest In Peace and Eetha. These releases have generated substantial chatter across the country despite belonging to entirely different cinematic genres."
+        ]
+      },
+      {
+        "h": "Overview of the Competing Films",
+        "p": [
+          "Maatrubhumi is a military action drama featuring superstar Salman Khan in the primary role. Directed by Apporva Lakhia, the narrative is said to draw inspiration from the 2020 military skirmishes along the Line of Control between the Indian Army's 16 Bihar Regiment and the People's Liberation Army of China.",
+          "In contrast, Eetha functions as a biographical drama celebrating the artistic journey of traditional Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar, with Shraddha Kapoor essaying the titular character."
+        ]
+      },
+      {
+        "h": "Advance Booking Kickoff",
+        "p": [
+          "With both feature films scheduled to debut in theaters on December 4, 2026, pre-release ticket windows have officially opened for audiences eager to secure their seats. Early tracking figures indicate strong enthusiasm from moviegoers for both projects.",
+          "The advance sales period has quickly become a point of intense discussion among industry analysts and fans monitoring the opening day trajectory of these two contrasting projects."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Initial Numbers",
+        "p": [
+          "According to tracking data published by Sacnilk, Salman Khan's military drama has managed to pull in significant numbers during the opening phase of advance reservations.",
+          "Specifically, Maatrubhumi accumulated Rs 66.66 lakhs through the purchase of 21,861 tickets by 4 pm on December 1, 2026."
+        ]
+      },
+      {
+        "h": "Eetha Pulls Ahead in Presales",
+        "p": [
+          "Meanwhile, Shraddha Kapoor's dance biopic has secured a stronger initial foothold in the pre-sale market, currently commanding an early advantage over its competitor.",
+          "Eetha reached a total of Rs 74.77 lakhs by selling 24,036 tickets up until the 4 pm cutoff on the same day, putting it ahead in the opening race."
+        ]
+      },
+      {
+        "h": "Behind the Clash and Salman Khan's Reaction",
+        "p": [
+          "The unexpected head-to-head opening date prompted a direct response from the leading actor of the war drama. Salman Khan mentioned in an interview with ABP that he was unaware of the simultaneous release when locking in the December 4 date.",
+          "Expressing regret over the scheduling overlap, Salman noted that he personally reached out to Shraddha Kapoor to apologize, mentioning that he has watched her grow up and did not intend to schedule his film against hers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Advance booking collections for the December 4 releases show Shraddha Kapoor's Eetha leading Salman Khan's Maatrubhumi with higher ticket sales and revenue as of December 1, 2026. While Maatrubhumi is a war drama directed by Apporva Lakhia, Eetha is a biographical film centered on artist Vithabai Bhau Mang Narayangaonkar. Salman Khan expressed regret over the accidental clash after speaking directly with Shraddha Kapoor."
+        ]
+      }
+    ],
+    "facts": [
+      "December 1, 2026",
+      "December 4, 2026",
+      "Salman Khan",
+      "Shraddha Kapoor",
+      "Apporva Lakhia",
+      "Rs 66.66lakhs",
+      "21,861 tickets",
+      "Rs 74.77lakhs",
+      "24,036 tickets"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apporva Lakhia",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi May War Rest In Peace",
+        "Eetha",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Eetha advance booking",
+      "Maatrubhumi advance booking collection",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethavsmaatrubhumifeature-21831796122633.jpg",
+        "caption": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:29:33 +0530"
+  },
+  "1l4kh1j": {
+    "id": "1l4kh1j",
+    "type": "news",
+    "headline": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
+    "dek": "Following a successful global streaming debut and strong viewership across Europe, Netflix has officially ordered a second round of the Italian crime-comedy series ChiaroScuro.",
+    "body": [
+      {
+        "h": "Official Season 2 Renewal Announcement",
+        "p": [
+          "Netflix Italy has officially confirmed a second season for its popular Italian crime-comedy series ChiaroScuro. The announcement came less than three weeks after the show made its initial platform debut, delivered through an entertaining and playful split-screen video call shared on social media.",
+          "The digital reveal featured the program's two main stars, Pierpaolo Spollon and Andrea Lattanzi, playfully engaging in character while sharing the renewal news with eager fans."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Creative Team",
+        "p": [
+          "The creative team behind ChiaroScuro includes production company Lux Vide, a Fremantle company, under the direction of filmmaker Jan Maria Michelini. The first season comprised eight episodes and debuted on the streaming platform following a special premiere screening at the Rome Film Fest.",
+          "The narrative follows an unlikely investigative partnership in Rome. Pierpaolo Spollon portrays Cosmo Speranza, a perceptive art advisor who happens to be the son of a renowned forger, while Andrea Lattanzi plays Inspector Angelo Tiberi, a grounded Roman police detective working to solve complex homicides."
+        ]
+      },
+      {
+        "h": "Premise and Artistic Murder Mysteries",
+        "p": [
+          "The core storyline centers around a bizarre and compelling wave of murders happening across the city. Each crime scene is meticulously staged to replicate famous historical paintings, creating a challenging puzzle for the detectives.",
+          "Compounding the danger for the protagonists, several of the recreated masterpieces tied directly into the dark secrets of Cosmo Speranza’s own family history, blending serialized mystery with episodic investigations."
+        ]
+      },
+      {
+        "h": "Critical Reception and Early Praise",
+        "p": [
+          "Before earning its swift renewal, the series also drew positive attention from reviewers who praised its distinct pacing. Critics highlighted the seamless blend of standalone episodic cases with an overarching serialized mystery.",
+          "Additionally, reviewers lauded the natural on-screen chemistry between Spollon and Lattanzi, as well as the production's picturesque and gorgeous cinematic utilization of Rome as a primary backdrop."
+        ]
+      },
+      {
+        "h": "Global Streaming Performance and Charts",
+        "p": [
+          "While audience traction in major English-speaking markets like the US and UK remained modest, the series found massive success throughout Europe and parts of Latin America. During the week of November 16 through November 22, the show entered the official Global Non-English TV Top 10 at the number six spot.",
+          "That week alone generated 2.4 million total views and roughly 15.5 million hours watched. Tracking data further indicated that the program cracked daily TV Top 10 lists across 34 different countries during its initial launch window."
+        ]
+      },
+      {
+        "h": "International Regional Success",
+        "p": [
+          "The project demonstrated impressive staying power in several European territories. It secured the top position in Italy and maintained strong positions in countries such as Hungary, Slovakia, the Czech Republic, Greece, and Ukraine.",
+          "Beyond Europe, the procedural found a dedicated following in Latin American nations including Argentina, Brazil, and Venezuela, alongside brief chart entries in Thailand and New Caledonia."
+        ]
+      },
+      {
+        "h": "Future Outlook and Production Expectations",
+        "p": [
+          "Netflix has not yet released specific plot details, episode counts, or expanded cast lists for the upcoming second season, though both leading actors are confirmed to return. Supporting actors from the first run included Matilde Gioli, Romana Maggiora Vergano, Aurora Giovinazzo, Paz Vega, and Alessandro Preziosi.",
+          "With writing and pre-production expected to ramp up quickly, industry watchers anticipate that cameras could soon roll in Rome, pointing toward a prospective release window in late 2027 or early 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has officially renewed the Italian crime-comedy series ChiaroScuro for a second season following a strong European viewership run and a solid debut on the global charts. The program follows an art advisor and a police detective as they solve murder mysteries tied to famous paintings.",
+          "Both lead actors will reprise their roles for the upcoming episodes, with production anticipated to take place in Rome."
+        ]
+      }
+    ],
+    "facts": [
+      "ChiaroScuro was renewed for Season 2 less than three weeks after its debut.",
+      "The first season consists of eight episodes.",
+      "The series premiered at the Rome Film Fest before arriving on Netflix on November 11th.",
+      "The show debuted at #6 on the Global Non-English TV Top 10 for the week of November 16–22, 2026.",
+      "It pulled in 2.4 million views and 15.5 million hours watched during its chart-topping week.",
+      "The series cracked the daily TV Top 10 in 34 countries."
+    ],
+    "entities": {
+      "people": [
+        "Pierpaolo Spollon",
+        "Andrea Lattanzi",
+        "Jan Maria Michelini",
+        "Matilde Gioli",
+        "Romana Maggiora Vergano",
+        "Aurora Giovinazzo",
+        "Paz Vega",
+        "Alessandro Preziosi"
+      ],
+      "titles": [
+        "ChiaroScuro"
+      ]
+    },
+    "keywords": [
+      "ChiaroScuro Netflix",
+      "ChiaroScuro Season 2",
+      "Pierpaolo Spollon ChiaroScuro",
+      "Andrea Lattanzi ChiaroScuro"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/chiaroscuro-renewed-for-season-2-netflix.jpg",
+        "caption": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:33:11 +0000"
+  },
+  "vpiqxg": {
+    "id": "vpiqxg",
+    "type": "news",
+    "headline": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
+    "dek": "Amazon Music has published its 2026 Delivered report for India, revealing Arijit Singh as the most-streamed artist and massive success for the music of Dhurandhar.",
+    "body": [
+      {
+        "h": "Arijit Singh Leads Artist Rankings",
+        "p": [
+          "Amazon Music has released its Delivered report for India in 2026, highlighting the top performers across artists, tracks, albums, and podcasts. Playback singer Arijit Singh maintained his stronghold at the pinnacle of the music charts, securing his position as the most-streamed artist in the country for the year.",
+          "In addition to leading overall streaming counts, Arijit Singh emerged as the performer whom Indian listeners requested most frequently through Alexa. Following him closely in the top five artist rankings were fellow musicians Pritam and Shashwat Sachdev, lyricist Irshad Kamil, and legendary composer AR Rahman."
+        ]
+      },
+      {
+        "h": "Dhurandhar Soundtrack Conquers Song Charts",
+        "p": [
+          "The music of the film Dhurandhar demonstrated immense popularity throughout the year, placing multiple tracks firmly inside the country's top five most-streamed songs. The Shashwat Sachdev-composed soundtrack proved to be a massive commercial winner on the platform.",
+          "Among the standout tracks from the project were \"Gehra Hua\" featuring Arijit Singh, and \"Ishq Jalakar – Karvaan\". Other notable contributions to the top streaming list included \"Aari Aari\" and \"Jaiye Sajana\", which featured collaborations with artists like Jasmine Sandlas and Satinder Sartaj."
+        ]
+      },
+      {
+        "h": "Album Charts and Soundtracks",
+        "p": [
+          "The dominance of Dhurandhar extended directly into the album rankings provided by the 2026 report. The primary film soundtrack secured the number one position, while its follow-up project, Dhurandhar: The Revenge, captured the second spot on the album chart.",
+          "Other popular albums rounding out the top five included Hanuman Ansh with music by Sadhu Tiwari, Rishi Pathak, Shreyas Dharmadhikari, and Suneel Lodhi. DC by Anirudh Ravichander, Heisenberg, Vedan, and Ashwin Krishna, alongside Tere Ishk Mein by AR Rahman and Irshad Kamil, also made a strong showing."
+        ]
+      },
+      {
+        "h": "Rise of Independent and Regional Music",
+        "p": [
+          "Beyond major cinematic releases, the platform's data underscored the growing footprint of independent and non-film compositions. The Haryanvi track \"Bairan\" by the duo Banjaare successfully carved out a space among mainstream Bollywood hits, alongside independent favorites like \"Khat\" and \"Udi Udi\".",
+          "Regional diversity flourished as well, with Malayalam emerging as a powerful scene through high listener engagement. Notably, \"KALYANI (Remix)\" became the very first Malayalam track to claim a cover feature on the Best of 2026: India playlist."
+        ]
+      },
+      {
+        "h": "Cross-Cultural Collaborations and Women Artists",
+        "p": [
+          "The 2026 streaming data also reflected substantial crossover success, particularly with Punjabi music blending into Bollywood productions. Tamil talents Sai Abhyankkar and Anirudh Ravichander both secured spots among the ten most-listened-to artists across the country.",
+          "Female performers enjoyed notable momentum on the platform as well. Jasmine Sandlas climbed to become the second most-heard artist in India, while Reble from Meghalaya successfully broke into the top five."
+        ]
+      },
+      {
+        "h": "Podcast Highlights on Amazon Music",
+        "p": [
+          "Streaming habits on the platform expanded past musical tracks into spoken-word entertainment. The podcast rankings featured a diverse selection of genres spanning spirituality, true crime, and cultural conversations.",
+          "Stories of Mahabharata captured the top position on the podcast list. It was followed by Raj Shamani's Figuring Out with Raj Shamani, The Desi Crime Podcast, The Sadhguru Podcast – Of Mystics and Mistakes, and Teen Taal by Aaj Tak Radio."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon Music's 2026 report for India names Arijit Singh the most-streamed artist and top Alexa request, while the soundtrack for Dhurandhar dominates both the song and album charts. The year's streaming trends also highlight the rising popularity of independent tracks, regional Malayalam and Tamil music, and spoken-word podcasts."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon Music released its 2026 Delivered report for India on December 1, 2026.",
+      "Arijit Singh is Amazon Music's most-streamed artist in India in 2026.",
+      "Dhurandhar topped the album rankings with Shashwat Sachdev as composer.",
+      "Stories of Mahabharata topped the podcast rankings."
+    ],
+    "entities": {
+      "people": [
+        "Arijit Singh",
+        "Shashwat Sachdev",
+        "Irshad Kamil",
+        "Pritam",
+        "AR Rahman",
+        "Jasmine Sandlas",
+        "Satinder Sartaj",
+        "Armaan Khan",
+        "Shahzad Ali",
+        "Subhadeep Das Chowdhury",
+        "Roshan",
+        "Sahir Ludhianvi",
+        "Sadhu Tiwari",
+        "Rishi Pathak",
+        "Shreyas Dharmadhikari",
+        "Suneel Lodhi",
+        "Anirudh Ravichander",
+        "Heisenberg",
+        "Vedan",
+        "Ashwin Krishna",
+        "Raj Shamani",
+        "Sai Abhyankkar",
+        "Reble"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge",
+        "Hanuman Ansh",
+        "DC",
+        "Tere Ishk Mein",
+        "Stories of Mahabharata",
+        "Figuring Out with Raj Shamani",
+        "The Desi Crime Podcast",
+        "The Sadhguru Podcast – Of Mystics and Mistakes",
+        "Teen Taal"
+      ]
+    },
+    "keywords": [
+      "Arijit Singh Amazon Music 2026",
+      "Dhurandhar soundtrack songs",
+      "Amazon Music Delivered report India",
+      "top streamed artists India 2026"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/amazon.jpg",
+        "caption": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:19:45 +0000"
+  },
+  "13o2dai": {
+    "id": "13o2dai",
+    "type": "news",
+    "headline": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
+    "dek": "The comedian and Celebrity Traitors champion is trading the stage for Scottish historic preservation in his upcoming unscripted series.",
+    "body": [
+      {
+        "h": "First Look and Release Window Confirmed",
+        "p": [
+          "Comedian and television presenter Alan Carr is officially heading to streaming with a brand new renovation series titled Alan Carr Castle Man. Disney+ has confirmed that the much-anticipated program will premiere in spring 2027.",
+          "Accompanying the announcement, the platform revealed the very first official photograph of Carr standing outside his new property alongside his dogs, Rita and George, as production continues across Scotland."
+        ]
+      },
+      {
+        "h": "Inside the Scottish Castle Project",
+        "p": [
+          "The upcoming show will document Carr purchasing and running a historic Scottish fortress as he approaches his 50th birthday. Described by the streamer as a massive leap of faith, the series follows the television star as he transitions from simply visiting heritage properties to building an entire life inside one.",
+          "The property at the center of the project is Ayton Castle, a sprawling 17-bedroom, Grade A-listed estate located in the Scottish Borders."
+        ]
+      },
+      {
+        "h": "Acquisition and Production Team",
+        "p": [
+          "Carr secured the historic Scottish borders property in February after paying a reported three million three hundred thousand pounds for the estate. The inspiration to purchase a castle reportedly took root while he was filming elsewhere in Scotland.",
+          "The unscripted program is being produced for Disney+ by Expectation, the same production company behind the popular agricultural series Clarkson's Farm."
+        ]
+      },
+      {
+        "h": "Inspiration from The Celebrity Traitors",
+        "p": [
+          "The seed for the ambitious real estate venture was planted during Carr's time shooting The Celebrity Traitors at Ardross Castle. The majestic surroundings of the filming location clearly left a lasting, positive impression on the comedian.",
+          "Castle life has already begun spilling over into reality for the presenter, who recently opened Ayton Castle up to the public as an intimate wedding venue."
+        ]
+      },
+      {
+        "h": "Alan Carr's Television Legacy",
+        "p": [
+          "The new Disney+ show arrives on the heels of a major career high for Carr, who emerged as the breakout star and ultimate winner of the BBC's inaugural run of The Celebrity Traitors last year.",
+          "His victory on the reality competition secured eighty-seven thousand five hundred pounds for Neuroblastoma UK, during a grand finale that drew an audience of eleven point one million viewers."
+        ]
+      },
+      {
+        "h": "An Expanding Entertainment Career",
+        "p": [
+          "Long before tackling historic Scottish real estate, Carr built an extensive broadcasting resume across British television. He first gained widespread recognition co-hosting The Friday Night Project before anchoring his own popular chat show, Alan Carr: Chatty Man, on Channel 4.",
+          "In recent years, his television footprint has expanded to include judging duties on RuPaul's Drag Race UK and fronting the interior design competition series Interior Design Masters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alan Carr is set to star in a new Disney+ renovation series titled Alan Carr Castle Man, scheduled to air in spring 2027. The show follows the comedian as he buys and manages Ayton Castle in Scotland, drawing inspiration from his time filming The Celebrity Traitors."
+        ]
+      }
+    ],
+    "facts": [
+      "Alan Carr Castle Man releases on Disney+ in spring 2027",
+      "Alan Carr purchased Ayton Castle in February for 3.3 million pounds",
+      "Ayton Castle is a 17-bedroom, Grade A-listed property in the Scottish Borders",
+      "The series is produced by Expectation",
+      "Alan Carr won the first series of The Celebrity Traitors, securing 87,500 pounds for Neuroblastoma UK",
+      "The Celebrity Traitors final was watched by 11.1 million viewers"
+    ],
+    "entities": {
+      "people": [
+        "Alan Carr",
+        "Rita",
+        "George"
+      ],
+      "titles": [
+        "Alan Carr Castle Man",
+        "The Celebrity Traitors",
+        "Clarkson's Farm",
+        "The Friday Night Project",
+        "Alan Carr: Chatty Man",
+        "RuPaul's Drag Race UK",
+        "Interior Design Masters"
+      ]
+    },
+    "keywords": [
+      "Alan Carr Castle Man",
+      "Alan Carr Disney plus",
+      "Ayton Castle",
+      "The Celebrity Traitors Alan Carr"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/AlanCarrCastleManPhoto-Mark-Mainz-29f6049.jpg?resize=1200%2C630",
+        "caption": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:22:12 GMT"
   }
 };

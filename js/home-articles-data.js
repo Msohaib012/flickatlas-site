@@ -41,6 +41,169 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 01 Dec 2026 14:20:12 +0200"
   },
+  "1l4kh1j": {
+    "id": "1l4kh1j",
+    "type": "news",
+    "headline": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
+    "dek": "Following a successful global streaming debut and strong viewership across Europe, Netflix has officially ordered a second round of the Italian crime-comedy series ChiaroScuro.",
+    "entities": {
+      "people": [
+        "Pierpaolo Spollon",
+        "Andrea Lattanzi",
+        "Jan Maria Michelini",
+        "Matilde Gioli",
+        "Romana Maggiora Vergano",
+        "Aurora Giovinazzo",
+        "Paz Vega",
+        "Alessandro Preziosi"
+      ],
+      "titles": [
+        "ChiaroScuro"
+      ]
+    },
+    "keywords": [
+      "ChiaroScuro Netflix",
+      "ChiaroScuro Season 2",
+      "Pierpaolo Spollon ChiaroScuro",
+      "Andrea Lattanzi ChiaroScuro"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/chiaroscuro-renewed-for-season-2-netflix.jpg",
+        "caption": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:33:11 +0000"
+  },
+  "13o2dai": {
+    "id": "13o2dai",
+    "type": "news",
+    "headline": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
+    "dek": "The comedian and Celebrity Traitors champion is trading the stage for Scottish historic preservation in his upcoming unscripted series.",
+    "entities": {
+      "people": [
+        "Alan Carr",
+        "Rita",
+        "George"
+      ],
+      "titles": [
+        "Alan Carr Castle Man",
+        "The Celebrity Traitors",
+        "Clarkson's Farm",
+        "The Friday Night Project",
+        "Alan Carr: Chatty Man",
+        "RuPaul's Drag Race UK",
+        "Interior Design Masters"
+      ]
+    },
+    "keywords": [
+      "Alan Carr Castle Man",
+      "Alan Carr Disney plus",
+      "Ayton Castle",
+      "The Celebrity Traitors Alan Carr"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/AlanCarrCastleManPhoto-Mark-Mainz-29f6049.jpg?resize=1200%2C630",
+        "caption": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:22:12 GMT"
+  },
+  "vpiqxg": {
+    "id": "vpiqxg",
+    "type": "news",
+    "headline": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
+    "dek": "Amazon Music has published its 2026 Delivered report for India, revealing Arijit Singh as the most-streamed artist and massive success for the music of Dhurandhar.",
+    "entities": {
+      "people": [
+        "Arijit Singh",
+        "Shashwat Sachdev",
+        "Irshad Kamil",
+        "Pritam",
+        "AR Rahman",
+        "Jasmine Sandlas",
+        "Satinder Sartaj",
+        "Armaan Khan",
+        "Shahzad Ali",
+        "Subhadeep Das Chowdhury",
+        "Roshan",
+        "Sahir Ludhianvi",
+        "Sadhu Tiwari",
+        "Rishi Pathak",
+        "Shreyas Dharmadhikari",
+        "Suneel Lodhi",
+        "Anirudh Ravichander",
+        "Heisenberg",
+        "Vedan",
+        "Ashwin Krishna",
+        "Raj Shamani",
+        "Sai Abhyankkar",
+        "Reble"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge",
+        "Hanuman Ansh",
+        "DC",
+        "Tere Ishk Mein",
+        "Stories of Mahabharata",
+        "Figuring Out with Raj Shamani",
+        "The Desi Crime Podcast",
+        "The Sadhguru Podcast – Of Mystics and Mistakes",
+        "Teen Taal"
+      ]
+    },
+    "keywords": [
+      "Arijit Singh Amazon Music 2026",
+      "Dhurandhar soundtrack songs",
+      "Amazon Music Delivered report India",
+      "top streamed artists India 2026"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/amazon.jpg",
+        "caption": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 11:19:45 +0000"
+  },
+  "1crnfth": {
+    "id": "1crnfth",
+    "type": "news",
+    "headline": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
+    "dek": "Advance ticket sales for the upcoming December theatrical showdown reveal that Shraddha Kapoor's Eetha has edged past Salman Khan's Maatrubhumi in initial pre-release figures.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apporva Lakhia",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi May War Rest In Peace",
+        "Eetha",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Eetha advance booking",
+      "Maatrubhumi advance booking collection",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethavsmaatrubhumifeature-21831796122633.jpg",
+        "caption": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 16:29:33 +0530"
+  },
   "25b5e2": {
     "id": "25b5e2",
     "type": "news",
@@ -4626,143 +4789,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 06:09:35 +0000"
-  },
-  "1f7c551": {
-    "id": "1f7c551",
-    "type": "news",
-    "headline": "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
-    "dek": "A brilliant student caught up in an illegal proxy exam scheme finds his future hanging in the balance in the new K-drama The Substitute.",
-    "entities": {
-      "people": [
-        "J Yousuf",
-        "Cha Kang Yoon",
-        "Bae Hyeon Seong",
-        "Javeria"
-      ],
-      "titles": [
-        "The Substitute",
-        "Love in Disguise",
-        "My Mister",
-        "The Whimsical Return",
-        "Wednesday, Thursday, Friday"
-      ]
-    },
-    "keywords": [
-      "The Substitute K drama",
-      "Kang Geon Tae The Substitute",
-      "Nam Jae Yeop Bae Hyeon Seong",
-      "Cha Kang Yoon The Substitute"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/10/22163506/The-Substitute.jpg",
-        "caption": "First Impressions: The Substitute Delivers High-Stakes Academic Rivalry With Morally Grey Characters",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 05:37:45 +0000"
-  },
-  "1jwksqw": {
-    "id": "1jwksqw",
-    "type": "news",
-    "headline": "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon",
-    "dek": "The long-awaited follow-up to the 2016 hit Signal has released its official main trailer, showcasing returning stars and a brand new addition to the cast ahead of its December premiere.",
-    "entities": {
-      "people": [
-        "Kim Hye Soo",
-        "Lee Je Hoon",
-        "Cha Soo Hyun",
-        "Park Hae Young",
-        "Ahn Jae Hong",
-        "Bae Geum Ju",
-        "Kim Eun Hee",
-        "Ahn Tae Jin",
-        "Jo Jin Woong",
-        "Lee Jae Han"
-      ],
-      "titles": [
-        "The Second Signal",
-        "Signal"
-      ]
-    },
-    "keywords": [
-      "The Second Signal",
-      "Kim Hye Soo",
-      "Lee Je Hoon",
-      "Ahn Jae Hong",
-      "Signal"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/ONNOLb_2d.jpg",
-        "caption": "tvN Unveils Main Trailer for The Second Signal Starring Kim Hye Soo and Lee Je Hoon",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 05:37:18 +0000"
-  },
-  "1c258ju": {
-    "id": "1c258ju",
-    "type": "news",
-    "headline": "Hunger Games Prequel Overpowers Focker-in-Law at Thanksgiving Box Office",
-    "dek": "The latest franchise entry secures the top spot over a holiday comedy fourquel, while several other releases make notable domestic box office debuts.",
-    "entities": {
-      "people": [],
-      "titles": [
-        "Hunger Games: Sunrise on the Reaping",
-        "Ballad of Songbirds and Snakes",
-        "Focker-in-Law",
-        "Shrek 5",
-        "Hexed",
-        "Ebenezer",
-        "I Play Rocky",
-        "Hershey"
-      ]
-    },
-    "keywords": [
-      "Hunger Games Sunrise on the Reaping",
-      "Focker-in-Law box office",
-      "Thanksgiving box office weekend",
-      "Hershey movie release"
-    ],
-    "images": [
-      {
-        "url": "https://pyxis.nymag.com/v1/imgs/e8d/20c/da533399762422da8585e340d50b840bfa-focker-in-law.1x.rsocial.w1200.jpg",
-        "caption": "Hunger Games Prequel Overpowers Focker-in-Law at Thanksgiving Box Office",
-        "source": "Vulture"
-      }
-    ],
-    "published": "2026-11-30T05:26:25.986Z"
-  },
-  "1ijdrxo": {
-    "id": "1ijdrxo",
-    "type": "news",
-    "headline": "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
-    "dek": "The 34th annual Hanteo Music Awards has officially locked in its schedule and location, alongside the debut of H-CON 2027.",
-    "entities": {
-      "people": [
-        "R Suhaila"
-      ],
-      "titles": [
-        "Hanteo Music Awards",
-        "H-CON 2027",
-        "Choreo Awards 2026"
-      ]
-    },
-    "keywords": [
-      "Hanteo Music Awards 2026",
-      "H-CON 2027",
-      "Choreo Awards 2026",
-      "Global Music Industry Forum"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/11/30123330/hma-2026.jpg",
-        "caption": "Hanteo Music Awards 2026 Sets Date and Venue for K-Pop Ceremony",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 05:15:58 +0000"
   },
   "n7nby5": {
     "id": "n7nby5",
