@@ -1,6 +1,6 @@
 {
  "bucket": "45",
- "count": 87,
+ "count": 88,
  "titles": {
   "movie:10445": {
    "d": "Shadowlands (1993): Drama/Romance film. Story: C.S. Lewis, a world-renowned writer and professor… See cast, budget $22M, and TMDB rating 6.9/10.",
@@ -1300,6 +1300,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>指尖谋杀 (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 28 November 2026</li><li>Director: Rongfei Guo</li><li>Genres: Drama</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: China</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Zhou Yiran</li><li>Liang Jingkang</li><li>Zhou Fang</li><li>Zeng Mengxue</li><li>Wang Hongwei</li><li>Wu Yuheng</li><li>Xue Xuchun</li><li>Sean Zhang Liang</li></ul>\n</article>",
    "t": "指尖谋杀 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:17645": {
+   "d": "Leave Her to Heaven (1946): Drama/Thriller film. Story: A socialite marries a prominent novelist, which spurs… See cast and TMDB rating 7.5/10.",
+   "img": "https://image.tmdb.org/t/p/w780/xev5ZxcOgXFRRJVgnHBt5fGifwb.jpg",
+   "industry": "world",
+   "k": "Leave Her to Heaven, Leave Her to Heaven movie, Leave Her to Heaven cast, Leave Her to Heaven story, Leave Her to Heaven box office collection, Leave Her to Heaven budget, Leave Her to Heaven review, Leave Her to Heaven rating, Leave Her to Heaven release date, Leave Her to Heaven Drama, Leave Her to Heaven Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Gene Tierney"
+     },
+     {
+      "@type": "Person",
+      "name": "Cornel Wilde"
+     },
+     {
+      "@type": "Person",
+      "name": "Jeanne Crain"
+     },
+     {
+      "@type": "Person",
+      "name": "Vincent Price"
+     },
+     {
+      "@type": "Person",
+      "name": "Mary Philips"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 7.5,
+     "worstRating": 0
+    },
+    "description": "Leave Her to Heaven (1946): Drama/Thriller film. Story: A socialite marries a prominent novelist, which spurs… See cast and TMDB rating 7.5/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "John M. Stahl"
+     }
+    ],
+    "duration": "PT110M",
+    "genre": [
+     "Drama",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/xev5ZxcOgXFRRJVgnHBt5fGifwb.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=17645",
+    "name": "Leave Her to Heaven",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1946-04-07"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=17645"
+   },
+   "modified": "",
+   "published": "2026-12-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Leave Her to Heaven (1946)</h1>\n<p class=\"ssr-lead\">A socialite marries a prominent novelist, which spurs a violent, obsessive, and dangerous jealousy in her.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 7 April 1946</li><li>Runtime: 110 minutes</li><li>Director: John M. Stahl</li><li>Genres: Drama, Thriller, Romance</li><li>Tagline: Hers was the deadliest of the seven sins!</li><li>Certification: NR</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>TMDB rating: 7.5/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Gene Tierney as Ellen Berent Harland</li><li>Cornel Wilde as Richard Harland</li><li>Jeanne Crain as Ruth Berent</li><li>Vincent Price as Russell Quinton</li><li>Mary Philips as Mrs. Berent</li><li>Ray Collins as Glen Robie</li><li>Gene Lockhart as Dr. Saunders</li><li>Reed Hadley as Dr. Mason</li><li>Darryl Hickman as Danny Harland</li><li>Chill Wills as Leick Thome</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: fuboTV, YouTube TV, Criterion Channel, FlixFling</li><li>Rent: Amazon Video, FlixFling</li><li>Buy: Amazon Video, FlixFling</li></ul>\n</article>",
+   "t": "Leave Her to Heaven (1946) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1946"
   },
   "movie:1773345": {
    "d": "The Nights Before Christmas (2026): Romance/Comedy film. Story: When a magical wish traps him in an endless Christmas… See cast.",

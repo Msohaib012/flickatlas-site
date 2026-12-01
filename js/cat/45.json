@@ -1,6 +1,6 @@
 {
  "bucket": "45",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:10445": {
    "backdrop_path": "/nna1FWMle9WUd0lg3qJWog1NBbe.jpg",
@@ -1961,6 +1961,164 @@
    "type": "movie",
    "vote_average": 6.225,
    "vote_count": 51
+  },
+  "movie:17645": {
+   "backdrop_path": "/xev5ZxcOgXFRRJVgnHBt5fGifwb.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Ellen Berent Harland",
+     "n": "Gene Tierney"
+    },
+    {
+     "c": "Richard Harland",
+     "n": "Cornel Wilde"
+    },
+    {
+     "c": "Ruth Berent",
+     "n": "Jeanne Crain"
+    },
+    {
+     "c": "Russell Quinton",
+     "n": "Vincent Price"
+    },
+    {
+     "c": "Mrs. Berent",
+     "n": "Mary Philips"
+    },
+    {
+     "c": "Glen Robie",
+     "n": "Ray Collins"
+    },
+    {
+     "c": "Dr. Saunders",
+     "n": "Gene Lockhart"
+    },
+    {
+     "c": "Dr. Mason",
+     "n": "Reed Hadley"
+    },
+    {
+     "c": "Danny Harland",
+     "n": "Darryl Hickman"
+    },
+    {
+     "c": "Leick Thome",
+     "n": "Chill Wills"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "John M. Stahl"
+   ],
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Romance"
+   ],
+   "id": 17645,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A socialite marries a prominent novelist, which spurs a violent, obsessive, and dangerous jealousy in her.",
+   "popularity": 2.7752,
+   "poster_path": "/aUzQZt2UlaurZ3wlhzVXQb6PQk8.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "YouTube TV"
+    },
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "FlixFling"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+     "name": "fuboTV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+     "name": "YouTube TV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+     "name": "FlixFling",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+     "name": "FlixFling",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+     "name": "FlixFling",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-01",
+   "release_date": "1946-04-07",
+   "revenue": 0,
+   "runtime": 110,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Hers was the deadliest of the seven sins!",
+   "title": "Leave Her to Heaven",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.468,
+   "vote_count": 300
   },
   "movie:177945": {
    "backdrop_path": "/kpBl6nGmRaUKmvASc1S3hB9F71q.jpg",
