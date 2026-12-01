@@ -303514,5 +303514,435 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 11:00:17 GMT"
+  },
+  "1c1ydb4": {
+    "id": "1c1ydb4",
+    "type": "news",
+    "headline": "Netflix Introduces 'Choosing' Playlist Hubs on TV Apps to Match Viewers With Mood-Based Scenes",
+    "dek": "The streaming giant is testing a new television feature that drops users directly into authentic moments from films and series based on emotional categories.",
+    "body": [
+      {
+        "h": "Introduction to the Choosing Feature",
+        "p": [
+          "Netflix has launched a fresh product evaluation called Choosing, a dedicated television interface row designed to eliminate endless scrolling. Instead of presenting a standard grid of static titles, this experimental layout places viewers immediately into an authentic scene taken straight from a production.",
+          "By organizing content around specific emotional atmospheres, the streamer aims to solve the perennial dilemma of deciding what to watch. Users can sample a sequence directly to evaluate whether the vibe suits their current state of mind before committing to the full runtime."
+        ]
+      },
+      {
+        "h": "How the Mood-Based Playlists Operate",
+        "p": [
+          "The interface appears on the homepage under a heading titled Set The Mood alongside a New badge and a descriptive tagline. Beneath this banner, thematic cards group multiple titles together, featuring curated categories such as Throwback anchored by Fear Street: Prom Queen and A Sad Cry led by Kodachrome.",
+          "Unlike traditional promotional trailers that are edited specifically for marketing, Choosing utilizes actual excerpts from the titles. Viewers can easily navigate between various themes, explore different selections, or press the remote control back button to exit the experience entirely."
+        ]
+      },
+      {
+        "h": "Human Curation Versus Artificial Intelligence",
+        "p": [
+          "A key distinction of the Choosing experiment is its reliance on human curation rather than algorithmic automation. Netflix confirmed that its internal teams handpick the thematic groupings, ensuring a deliberate editorial touch behind the scenes.",
+          "This approach contrasts with other recent platform experiments like AI Discover, which utilizes artificial intelligence to generate mood themes on the fly. Furthermore, the specific video excerpts that surface within each category are tailored to individual viewer profiles."
+        ]
+      },
+      {
+        "h": "Global Testing Regions and Accessibility",
+        "p": [
+          "The trial is currently restricted to television applications across nine distinct global markets. Participating regions include the United States, India, Japan, Australia, South Korea, Germany, South Africa, Brazil, and Mexico.",
+          "This rollout represents a significantly broader geographic footprint compared to earlier localized tests. Membership allocation for the trial is handled automatically by the platform, meaning users cannot manually opt in to experience the feature."
+        ]
+      },
+      {
+        "h": "Comparison With Previous Experiments",
+        "p": [
+          "The Choosing interface shares conceptual similarities with the AI Discover tab introduced earlier in November, which also utilizes mood prompts like Something Light and Scare Me. However, Choosing bypasses text lists entirely by letting the video snippet itself drive engagement.",
+          "The format also draws inspiration from Clips, the vertical video feed deployed on mobile applications earlier in the year. By adapting short-form video discovery for the living room television screen and remote control, Netflix continues to refine its navigation mechanics."
+        ]
+      },
+      {
+        "h": "Broader Product Strategy and Engagement Goals",
+        "p": [
+          "This trial forms part of a busy sequence of user interface modifications deployed throughout the year. Previous updates included the return of left-hand navigation menus, a revamped video player layout, trial offers, and website overhauls.",
+          "Industry data pointing to shifting year-over-year viewing metrics highlights the platform's ongoing focus on user retention. Streamlining the journey from the homepage to playback initiation remains a top operational priority for the company."
+        ]
+      },
+      {
+        "h": "Future Outlook and Development Status",
+        "p": [
+          "As with any platform experiment, there is no official guarantee that Choosing will eventually receive a permanent global release. Interface tests often undergo extensive iterations or are shelved entirely based on user behavior and engagement analytics.",
+          "Industry observers note that major platform redesigns typically require many months of testing before transitioning to widespread availability. Whether audiences prefer dropping directly into media moments remains the central question this test intends to answer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix is testing a new television feature called Choosing across nine countries, allowing viewers to browse content through human-curated, mood-based playlist hubs. The experimental row drops users directly into real scenes from titles like Fear Street: Prom Queen and Kodachrome to help them find something to watch faster.",
+          "This initiative follows a series of recent platform experiments aimed at boosting engagement and streamlining the user navigation experience on television devices."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix is testing a new feature called Choosing on TVs in nine countries.",
+      "The nine countries testing Choosing are the United States, India, Japan, Australia, South Korea, Germany, South Africa, Brazil, and Mexico.",
+      "AI Discover launched on November 3rd.",
+      "US viewership was down 3% year-over-year according to Luminate data."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Fear Street: Prom Queen",
+        "Kodachrome"
+      ]
+    },
+    "keywords": [
+      "Netflix Choosing feature",
+      "Netflix mood playlists TV",
+      "Fear Street Prom Queen Netflix",
+      "Kodachrome Netflix mood"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/Netflix-Choosing-Image-1.jpg",
+        "caption": "Netflix Introduces 'Choosing' Playlist Hubs on TV Apps to Match Viewers With Mood-Based Scenes",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 13:00:57 +0000"
+  },
+  "ocuvd9": {
+    "id": "ocuvd9",
+    "type": "news",
+    "headline": "Gotham Awards 2026 Winners: The Invite, Julianne Moore, and John Malkovich Lead the Honors",
+    "dek": "Olivia Wilde's The Invite captured Best Feature while Julianne Moore and John Malkovich secured top acting prizes at the 36th annual Gotham Awards ceremony in New York.",
+    "body": [
+      {
+        "h": "Ceremony Opening and Location",
+        "p": [
+          "The 36th Gotham Awards officially launched the 2026-27 film awards season with a star-studded ceremony held at Cipriani Wall Street in New York City. Industry professionals gathered on Monday night to celebrate independent cinema and recognize standout achievements in storytelling and performances over the past year.",
+          "As the traditional starting gun for the entertainment industry's competitive season, the New York event set a high-profile stage for the celebrated titles and filmmakers. Independent juries comprised of writers, directors, actors, producers, and editors deliberated to select the winners across 11 competitive categories."
+        ]
+      },
+      {
+        "h": "Major Wins for The Invite",
+        "p": [
+          "Olivia Wilde's feature project emerged as a dominant force at the ceremony, securing the coveted Best Feature prize. The production entered the evening leading the field alongside other nominees with four total nods, cementing its strong standing among independent film critics and voters.",
+          "Adding to its impressive tally, the project also saw additional recognition within the performance categories. Penlope Cruz delivered a celebrated contribution that earned her the Outstanding Supporting Performance award for her work in the film."
+        ]
+      },
+      {
+        "h": "Acting Honors and Ties",
+        "p": [
+          "The acting categories featured notable victories, including a tie for the Outstanding Lead Performance honor. Julianne Moore was recognized for her role in The Debut, sharing the winner's circle with John Malkovich, who won for his performance in Wild Horse Nine.",
+          "Additional acting recognition went to Tom Courtenay, who captured the supporting award for his work in Queen at Sea. The diverse spread of winners highlighted strong performances across a wide array of independent features."
+        ]
+      },
+      {
+        "h": "Directing and Writing Awards",
+        "p": [
+          "Directing categories similarly saw shared triumphs, with Andrey Zvyagintsev taking home Best Director for Minotaur. He shared the prize with Jane Schoenbrun, who was jointly honored for Teenage Sex and Death at Camp Miasma.",
+          "In the writing categories, the Best Original Screenplay trophy was awarded to Lee Chang-dong and Oh Jung-mi for Possible Love. Meanwhile, Chuko Esiri triumphed in the Best Adapted Screenplay category for the work on Clarissa."
+        ]
+      },
+      {
+        "h": "International Features and Documentaries",
+        "p": [
+          "Global cinema representation was highlighted by another major category tie for Best International Feature. The honor was shared evenly between Ben’Imana and Possible Love, with the latter securing a second win of the evening for its screenplay.",
+          "In the documentary field, the top prize was presented to A Fox Under a Pink Moon. Meanwhile, Marine Atlan was singled out as the Breakthrough Director for the cinematic direction of La Gradiva."
+        ]
+      },
+      {
+        "h": "Audience Award and Special Tributes",
+        "p": [
+          "The ceremony marked the official return of the Gotham Audience Award following a six-year hiatus. Decided by votes cast directly by Gotham members, the prize was ultimately claimed by La Bola Negra after competing against titles like Project Hail Mary, Michael, Backrooms, The Drama, Obsession, The Invite, and You Can See Everything.",
+          "Special non-competitive honors were also distributed during the evening to celebrate broader career and industry achievements. Danny Boyle accepted the Director Tribute, the animation studio Laika received the Anniversary Tribute, and a Musical Tribute for Michael was accepted by Antoine Fuqua, Graham King, Jaafar Jackson, Colman Domingo, and Nia Long."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 36th Gotham Awards ceremony took place on Monday night at Cipriani Wall Street in New York City, officially kicking off the 2026-27 film awards season. Olivia Wilde's The Invite won Best Feature, while actors like Julianne Moore and John Malkovich earned top acting honors amidst several category ties."
+        ]
+      }
+    ],
+    "facts": [
+      "The 36th Gotham Awards ceremony took place on Monday night, December 1, 2026.",
+      "The event was held at Cipriani Wall Street in New York City.",
+      "Olivia Wilde's The Invite won Best Feature.",
+      "Julianne Moore won Outstanding Lead Performance for The Debut.",
+      "John Malkovich won Outstanding Lead Performance for Wild Horse Nine.",
+      "Tom Courtenay won Outstanding Supporting Performance for Queen at Sea.",
+      "Penlope Cruz won Outstanding Supporting Performance for The Invite.",
+      "Andrey Zvyagintsev won Best Director for Minotaur.",
+      "Jane Schoenbrun won Best Director for Teenage Sex and Death at Camp Miasma.",
+      "Marine Atlan was named Breakthrough Director for La Gradiva.",
+      "Lee Chang-dong and Oh Jung-mi won Best Original Screenplay for Possible Love.",
+      "Chuko Esiri won Best Adapted Screenplay for Clarissa.",
+      "A Fox Under a Pink Moon won the documentary award.",
+      "Ben’Imana and Possible Love tied for Best International Feature.",
+      "La Bola Negra won the Gotham Audience Award."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Wilde",
+        "Julianne Moore",
+        "John Malkovich",
+        "Penlope Cruz",
+        "Tom Courtenay",
+        "Andrey Zvyagintsev",
+        "Jane Schoenbrun",
+        "Lee Chang-dong",
+        "Oh Jung-mi",
+        "Chuko Esiri",
+        "Marine Atlan",
+        "Adia",
+        "Danny Boyle",
+        "Antoine Fuqua",
+        "Graham King",
+        "Jaafar Jackson",
+        "Colman Domingo",
+        "Nia Long"
+      ],
+      "titles": [
+        "The Invite",
+        "The Debut",
+        "Wild Horse Nine",
+        "Queen at Sea",
+        "Minotaur",
+        "Teenage Sex and Death at Camp Miasma",
+        "Ben’Imana",
+        "Possible Love",
+        "Clarissa",
+        "A Fox Under a Pink Moon",
+        "La Gradiva",
+        "Your Mother Your Mother Your Mother",
+        "La Bola Negra",
+        "Project Hail Mary",
+        "Michael",
+        "Backrooms",
+        "The Drama",
+        "Obsession",
+        "You Can See Everything",
+        "All of a Sudden",
+        "Tender Loving Care"
+      ]
+    },
+    "keywords": [
+      "Gotham Awards 2026",
+      "The Invite film",
+      "Julianne Moore The Debut",
+      "John Malkovich Wild Horse Nine"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/gotham-awards-2026-full-list-of-winners-013607695-16x9_0.jpg?VersionId=T3DpoHFnRCylNT84Lh3MQUZlthgU8OBN",
+        "caption": "Gotham Awards 2026 Winners: The Invite, Julianne Moore, and John Malkovich Lead the Honors",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 19:11:20 +0530"
+  },
+  "19oi4ck": {
+    "id": "19oi4ck",
+    "type": "news",
+    "headline": "Spotify Wrapped 2026 Release Date Clues Shared by Impatient Fans",
+    "dek": "As December arrives, music lovers are eagerly hunting for clues regarding the exact drop date of Spotify Wrapped 2026, while rivals like Apple Music have already launched their year-end recaps.",
+    "body": [
+      {
+        "h": "The Anticipation for Spotify Wrapped 2026",
+        "p": [
+          "The arrival of December brings with it a familiar annual tradition for millions of users worldwide: the wait for their personalized music statistics. People everywhere are growing increasingly impatient as the streaming platform has yet to officially release the feature into user accounts or announce an exact debut time.",
+          "A simple update currently greets visitors on the official website, advising them to keep playing their favourite tracks and promising notification when the yearly summary is finally ready. Until then, listeners are directed to look back at their top songs from the previous year."
+        ]
+      },
+      {
+        "h": "Fans Spot a Pattern in Historical Release Dates",
+        "p": [
+          "Observant listeners scouring social media believe they have cracked the code behind the timing of the annual music summary. Based on historical data, enthusiasts on platforms like X have pointed out a recurring weekly trend for the release schedule.",
+          "Many users have voiced their predictions online, arguing that the summary traditionally arrives on a Wednesday following Thanksgiving. Going by past patterns observed since the year 2021, supporters are betting heavily on a December release."
+        ]
+      },
+      {
+        "h": "Looking Back at Previous Launch Schedules",
+        "p": [
+          "Historical data indicates that the yearly recap has historically dropped on varied dates during the late November and early December window. Outlets like Parade have tracked these dates going back a decade to map out the platform's habits.",
+          "For instance, the feature rolled out on December 6 in both 2016 and 2017, shifted slightly to December 5 in 2019, and landed on November 30 in 2022 followed by November 29 in 2023."
+        ]
+      },
+      {
+        "h": "What Listeners Can Expect from the Feature",
+        "p": [
+          "While awaiting the official deployment, users already know generally what kind of content will be included in their personalized breakdown based on company descriptions. The official website promises editorial and customized playlists alongside global toplists.",
+          "These curated lists are designed to celebrate how hundreds of millions of listeners around the planet spent their time streaming audio throughout the entire preceding year."
+        ]
+      },
+      {
+        "h": "Competition Heats Up With Apple Music Replay",
+        "p": [
+          "While Spotify users continue to wait for their statistics, competing services have already rolled out their equivalent annual summaries. Apple Music released its yearly Replay feature, allowing subscribers to view their favorite tracks, artists, and albums of all time.",
+          "This rival release gave audiences an early look at streaming dominance for the year, capturing massive listener metrics well ahead of the competition."
+        ]
+      },
+      {
+        "h": "Drake and Morgan Wallen Dominate Rival Charts",
+        "p": [
+          "The early rollout from competitors highlighted major successes for top global musicians during the tracking period. Drake claimed the title of top artist after landing fifty-five total songs on the Daily Top 100 throughout the year, alongside securing album of the year with his LP ICEMAN.",
+          "Furthermore, the Canadian-born performer secured nine tracks on the top songs global chart, tying directly with Morgan Wallen for the most entries achieved by any single artist."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fans are eagerly anticipating the release of the yearly music streaming recap as December arrives without an official launch date from the platform. Meanwhile, competitor services have already published their annual statistics, highlighting major milestones for artists like Drake."
+        ]
+      }
+    ],
+    "facts": [
+      "Spotify Wrapped 2026 release date is heavily anticipated by fans in December.",
+      "Apple Music Replay was released on November 30.",
+      "Drake had 55 total songs on the Daily Top 100 throughout 2026.",
+      "Drake's LP ICEMAN won album of the year on Apple Music.",
+      "Drake tied with Morgan Wallen for the most entries on Apple Music's Top Songs of 2026: Global chart with nine tracks."
+    ],
+    "entities": {
+      "people": [
+        "Kiesha Dosanjh",
+        "Dave Benett",
+        "Jed Cullen",
+        "Thomas Fuller",
+        "Nick Lee",
+        "Ken Urker",
+        "Vin Diesel",
+        "Paul Walker",
+        "JoJo Siwa",
+        "Chris Hughes",
+        "Craig Hamilton-Parker",
+        "King Charles",
+        "Drake",
+        "Morgan Wallen"
+      ],
+      "titles": [
+        "ICEMAN",
+        "Marvin's Room"
+      ]
+    },
+    "keywords": [
+      "Spotify Wrapped 2026",
+      "Apple Music Replay",
+      "Drake ICEMAN album",
+      "Morgan Wallen top songs"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/bltb0469d7125a88a40/6b0ebf11ace5423e2d9fc24b/spotify-wrapped-2026-teaser.jpeg",
+        "caption": "Spotify Wrapped 2026 Release Date Clues Shared by Impatient Fans",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-12-01T13:51:41.140Z"
+  },
+  "12pubo0": {
+    "id": "12pubo0",
+    "type": "news",
+    "headline": "Suriya's Action Drama 'Scene' Sets Netflix Premiere Date for December 4",
+    "dek": "Following a successful theatrical run, Suriya's high-profile action thriller Scene is officially heading to Netflix in five languages just weeks after its big-screen debut.",
+    "body": [
+      {
+        "h": "Netflix Streaming Announcement",
+        "p": [
+          "The digital debut of Suriya's latest action drama, Scene, has been officially confirmed by Netflix with a streaming premiere scheduled for December 4, 2026. The film will be accessible to audiences in five different languages, expanding its reach significantly beyond its original theatrical markets.",
+          "Prior to the official announcement from the streaming platform, eagle-eyed viewers noticed the release date listed within the app's catalogue, sparking early excitement across digital forums and entertainment portals before the formal confirmation was made public."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Directed by Jithu Madhavan, the narrative centers around a decorated police officer who finds himself on the brink of stepping away from the force. However, his plans for retirement are abruptly halted when an unresolved serial killer case from his past resurfaces.",
+          "To crack the investigation, the weary protagonist enlists the help of an unconventional team, setting off a gripping cat-and-mouse game that forms the core of the high-stakes action drama."
+        ]
+      },
+      {
+        "h": "Cast and Crew Highlights",
+        "p": [
+          "Scene marks a major milestone as Jithu Madhavan's first venture into Tamil cinema, bringing together a diverse and talented ensemble cast. Naslen takes on the challenging role of the antagonist, while Nazriya Nazim stars as the female lead opposite the main protagonist.",
+          "Additionally, the film features special appearances by notable actors Tovino Thomas and Jyothika. The musical score is crafted by Sushin Shyam, and the production is handled by Zhagaram Studios in collaboration with 2D Entertainment."
+        ]
+      },
+      {
+        "h": "Theatrical Box Office Performance",
+        "p": [
+          "The film kicked off its theatrical journey with a powerful opening day collection of 19.15 crores net in India, releasing initially across Tamil and Telugu markets. Its momentum continued to build steadily throughout its theatrical run.",
+          "To date, Scene has accumulated an impressive domestic total of approximately 154.66 crores net, translating to 179.66 crores gross in India. On a global scale, the worldwide cumulative gross stands at an extraordinary 269.21 crores."
+        ]
+      },
+      {
+        "h": "Suriya's 2026 Film Slate",
+        "p": [
+          "Scene holds the distinction of being the third cinematic release for superstar Suriya within the calendar year of 2026. His prolific output this year has kept fans constantly engaged with major theatrical offerings.",
+          "The film has successfully outperformed Vishwanath and Sons, which brought in 122.54 crores net earlier in the year. However, it remains positioned just behind Suriya's blockbuster release Karuppu, which grossed 198.18 crores net domestically and 310.12 crores worldwide."
+        ]
+      },
+      {
+        "h": "Previous Releases Comparison",
+        "p": [
+          "Examining Suriya's recent cinematic outings highlights the varying trajectories of his box office numbers. Vishwanath and Sons debuted with an opening day net of 15.35 crores on August 14, 2026, reaching a lifetime domestic net of 122.54 crores and a worldwide gross of 209.46 crores.",
+          "Earlier projects like Karuppu opened on May 15, 2026, with 15.50 crores net, ultimately achieving blockbuster status with 198.18 crores net in India and 310.12 crores globally. Further back, Retro and Kanguva pulled in opening day figures of 19.25 crores and 24.00 crores respectively."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Suriya's action drama Scene is set to premiere on Netflix on December 4, 2026, in five different languages following its theatrical release. Directed by Jithu Madhavan, the movie has already grossed 269.21 crores worldwide while marking the star's third major release of the year."
+        ]
+      }
+    ],
+    "facts": [
+      "Suriya's Scene will premiere on Netflix on December 4, 2026.",
+      "The film will release in Tamil, Hindi, Telugu, Malayalam and Kannada.",
+      "Scene is directed by Jithu Madhavan.",
+      "Naslen plays the villain and Nazriya Nazim is the female lead.",
+      "Tovino Thomas and Jyothika make special appearances in the film.",
+      "Sushin Shyam composed the music for the Zhagaram Studios and 2D Entertainment production.",
+      "Scene earned an opening day of 19.15 crores net in India.",
+      "The film's domestic total stands at approximately 154.66 crores net and 179.66 crores gross.",
+      "Worldwide cumulative gross for Scene is 269.21 crores.",
+      "Vishwanath and Sons minted 122.54 crores net with an opening day of 15.35 crores.",
+      "Karuppu scored 198.18 crores net and 310.12 crores gross worldwide."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Jithu Madhavan",
+        "Naslen",
+        "Nazriya Nazim",
+        "Tovino Thomas",
+        "Jyothika",
+        "Sushin Shyam",
+        "Christa Lincy",
+        "Sunit Jangir"
+      ],
+      "titles": [
+        "Scene",
+        "Vishwanath and Sons",
+        "Karuppu",
+        "Retro",
+        "Kanguva",
+        "Ramayana",
+        "PS-1",
+        "Coolie",
+        "Vikram",
+        "Bigil"
+      ]
+    },
+    "keywords": [
+      "Scene film Netflix release",
+      "Suriya Scene streaming date",
+      "Jithu Madhavan Scene box office",
+      "Scene Tamil movie 2026"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028840.jpg",
+        "caption": "Suriya's Action Drama 'Scene' Sets Netflix Premiere Date for December 4",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 12:55:03 +0000"
   }
 };
