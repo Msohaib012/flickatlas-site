@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T17:51:48Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 474,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Panchayat 5 Total Episode Count: How Many Episodes Panchayat Season 5 Has? Check UPDATE About Prime Video Show",
-      "Sharad Kapoor Health Update: Actor’s Medical Condition Not Good, Struggles To Walk On His Own; Reveals Friend",
-      "Ebenezer Box Office: How Johnny Depp’s $38 Million Film Compares With Disney’s $190 Million Adaptation",
-      "Sir Michael Caine passes away at 93; family says 'Dark Knight Rises' actor died 'peacefully'",
-      "Deepak Qazir on CINTAA office fight with Deepak Parashar; claims he was hit by 3-4 people at office",
-      "‘Equal partners': Sir Michael Caine's wife Shakira and his daughters were the ‘most important things' to him",
-      "Legendary actor Sir Michael Caine, star of Batman Begins and Inception, dies at 93",
-      "Ramayana box office collection day 27: Ranbir Kapoor and Yash film refuses to slow down even on weekday, earns  ₹1044 crore",
-      "Yeh Prem Mol Liya box office collection day 5: Ayushmann Khurrana and Sharvari's film stays steady, crosses  ₹18 crore",
-      "Kunal Kapoor builds a robot to break in his jeans 24/7, asks fans to name it",
-      "Oscar-winning actor Michael Caine of The Italian Job, The Dark Knight fame dies at 93",
-      "An A+ Actress Wants To Take Over James Bond’s M From Judi Dench (And We Know She Can Rock The Same Haircut)",
-      "Oscar-Winning Actor Michael Caine Has Died At 93",
-      "8 Cool Things in 'GTA 6' More People Should Be Talking About",
-      "Taylor Sheridan’s ‘Landman’ Season 3 Officially Hit With Delay",
-      "Adam Driver’s Kylo Ren Officially Gets Final 2026 Release",
-      "Netflix’s 8-Part Supernatural Thriller Hit 1 Billion Minutes Watched in Just One Week",
-      "Michael Caine Dead at 93",
-      "‘Yellowstone’ Star’s New Serial Killer Thriller Gets Deadly First Trailer",
-      "Alan Ritchson Officially Leaves ‘Reacher’ Behind This Week"
-     ],
-     "updated": [],
-     "count": 456,
-     "detail": "464 stories, 1 duplicates removed, 10 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T18:51:55Z",
     "run_id": "46719421177",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "359 stories, 1 duplicates removed, 77 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T17:54:11Z",
-    "run_id": "46707822033",
+    "run_at": "2026-12-02T16:51:52Z",
+    "run_id": "46929129348",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 525,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Panchayat Season 5 Episode Count and Prime Video Release Details",
-      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
-      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
-      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot"
+      "remembering michael caine the legendary british actor passed away at age 93_ 87507.html",
+      "photos shah rukh khan makes a stylish airport appearance with gauri khan suhana and aryan 87506.html",
+      "aspect filmfare ott awards 2026 when vicky kaushal vikrant massey set the stage ablaze 87504.html",
+      "aspect filmfare ott awards 2026 when abhishek bachchan had a witty piece of advice for married men 87501.html",
+      "overseas advance bookings open up for shah rukh khans king 87503.html",
+      "watch ranbir kapoor teases a possible ad with daughter raha kapoor 87500.html",
+      "filmfare exclusive you should not be blind in love harleen sethi 87502.html",
+      "katrina kaif kiara advani karisma kapoor served legal notice over biscuit brand endorsement 87499.html",
+      "photos kiran rao shares unseen pictures of birthday boy azad with aamir khan 87498.html",
+      "ahmed khan to launch son azaan khan opposite mahima chaudhrys daughter arina 87497.html",
+      "the dirty picture 2 announced film to be inspired by zeenat amans life 87496.html",
+      "tollywoods new baddies sparsh shrivastava raghav juyal gulshan devaiah divyenndu sharma 87494.html",
+      "the take teaser trailer out robert pattinson wont stop at movie roles as he is out to rob banks 87495.html",
+      "rachana shah and rhythm wagholikar pen a note as prime minister honours usha mangeshkar 87493.html",
+      "shah rukh khan reacts after beating ranbir ranveer as indias most popular star of 2026_ 87492.html",
+      "varun tej recuperating to join bhari shoot soon 87491.html",
+      "heres everything you need to know about avengers doomsday cast plot more 87490.html",
+      "samantha ruth prabhu shares adorable photo of baby boy on wedding anniversary 87489.html",
+      "exclusive im looking forward to how genz responds to the film sanjay dutt on munna bhai 87488.html",
+      "photos nick jonas etches each memory and milestone with priyanka chopra jonas 87487.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 370,
+     "detail": "388 stories, 7 duplicates removed, 137 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:52:21Z",
+    "run_id": "46929129348",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T19:51:34Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,28 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T16:52:21Z",
+    "run_id": "46929129348",
+    "status": "success",
+    "checked": {
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 512, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T18:08:32Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1eaz0hw"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2406,27 +2387,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T18:08:14Z",
-    "run_id": "46707822033",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T16:54:27Z",
+    "run_id": "46929129348",
     "status": "success",
     "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2840,19 +2820,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:54:25Z",
+    "run_id": "46929129348",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 769 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3089,35 +3077,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T18:08:32Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Panchayat Season 5 Episode Count and Prime Video Release Details",
-      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
-      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
-      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot",
-      "Tere Mere Darmiyan Episode 2 — Watch Online on HUM TV",
-      "Bano Episode 48 — Watch Online on Geo TV",
-      "Hurmat Episode 18 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3649,34 +3621,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T17:53:29Z",
-    "run_id": "46707822033",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:54:26Z",
+    "run_id": "46929129348",
     "status": "success",
     "checked": {
-     "candidates": 17,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Tere Mere Darmiyan Ep 2",
-      "Bano Ep 48",
-      "Hurmat Ep 18"
+      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
+      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+      "PVR INOX Pictures Secures All-India Distribution Rights for Golmaal 5 in Major Industry Deal"
      ],
-     "updated": [
-      "Hurmat Ep 18",
-      "Bano Ep 48",
-      "Tere Mere Darmiyan Ep 2"
-     ],
-     "count": 6
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3933,19 +3904,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4265,31 +4236,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T17:54:11Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 456 still unprocessed; today by category: movies 11/6, tv_dramas 12/4, episodes 1/2, box_office 13/6, celebrities_events 11/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Panchayat Season 5 Episode Count and Prime Video Release Details",
-      "Legendary Screen Icon Sir Michael Caine Passes Away at 93",
-      "Olivia Colman Expresses Intense Desire to Portray M Opposite Robert Pattinson in Bond 26",
-      "Kunal Kapoor Completes Five-Month Project to Build a Jean-Breaking Robot"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4795,26 +4754,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:52:21Z",
+    "run_id": "46929129348",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 370 still unprocessed; today by category: movies 13/6, tv_dramas 4/4, episodes 2/2, box_office 10/6, celebrities_events 20/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T17:55:30Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5121,24 +5085,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 527,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5483,24 +5442,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 417,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5845,19 +5804,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6107,19 +6071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6354,19 +6318,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6651,19 +6615,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6904,19 +6868,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7146,19 +7110,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7407,6 +7371,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T16:05:50Z",
     "run_id": "46919507052",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7950,16 +7924,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T18:53:14Z",
     "run_id": "46719421177",
     "status": "success",
@@ -8196,19 +8160,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T18:08:39Z",
-    "run_id": "46707822033",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8438,8 +8402,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:54:35Z",
+    "run_id": "46929129348",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T16:05:50Z"
+ "updated_at": "2026-12-02T16:54:35Z"
 }

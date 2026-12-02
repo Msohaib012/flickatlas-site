@@ -314969,5 +314969,422 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 15:33:49 +0000"
+  },
+  "lir6ok": {
+    "id": "lir6ok",
+    "type": "news",
+    "headline": "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+    "dek": "A severe winter storm batters Southern California, leading to a tragic presumed death in Ventura County, widespread flooding, and emergency rescues.",
+    "body": [
+      {
+        "h": "Tragic Mudslide Incident in Ventura County",
+        "p": [
+          "A 72-year-old resident of California is currently presumed dead following a destructive mudslide that struck his residence during a severe weather event. Emergency responders were alerted on Tuesday morning regarding the missing individual, prompting an immediate deployment of firefighters to the location.",
+          "Upon arriving at the property situated in Lake Sherwood within Ventura County, rescue teams found that a tremendous volume of mud had overwhelmed the house. The severe destruction shifted the nature of the emergency response from finding survivors to recovering the missing person."
+        ]
+      },
+      {
+        "h": "Transition from Rescue to Recovery Operations",
+        "p": [
+          "The Ventura County Fire Department confirmed that extensive search efforts failed to locate the victim immediately. By Tuesday afternoon, authorities officially transitioned the mission into a recovery operation as hopes of finding the elderly man alive faded.",
+          "Officials continued their difficult work at the site amidst ongoing environmental hazards. The sheer volume of earth and debris deposited around the home made access extremely challenging for the deployed rescue and recovery personnel."
+        ]
+      },
+      {
+        "h": "Severe Winter Storms Batter Southern California",
+        "p": [
+          "The fatal mudslide occurred as a powerful winter storm system lashed the Southern California region with relentless downpours. The hazardous weather conditions triggered widespread mandatory evacuations and numerous emergency water rescues across both Ventura and Los Angeles counties.",
+          "Local meteorological data highlighted the extreme nature of the precipitation, noting that nearby Thousand Oaks recorded a staggering ten inches of rain. The overwhelming moisture completely saturated the local terrain, setting the stage for dangerous earth movements."
+        ]
+      },
+      {
+        "h": "Impact on Los Angeles County and Infrastructure",
+        "p": [
+          "While Ventura County dealt with severe mudslides, neighboring Los Angeles County faced its own set of weather-related crises, including record-breaking rainfall amounts. The deluge severely disrupted regional infrastructure, causing hundreds of flight delays and cancellations at major transportation hubs like LAX.",
+          "The combination of severe flooding and mudslide warnings severely hampered regional mobility. Residents throughout the affected zones experienced immense disruptions as local agencies struggled to keep up with the continuous emergency calls."
+        ]
+      },
+      {
+        "h": "Challenging Holiday Season for Angelenos",
+        "p": [
+          "The devastating storm compounded a difficult period for local residents, who have recently had to contend with a series of unsettling natural events. In addition to the relentless floods and heavy rains, the region also experienced seismic activity, including a notable earthquake.",
+          "With multiple compounding emergencies testing local infrastructure and emergency services, the holiday season has proven exceptionally stressful. Communities across the affected counties remain on high alert as they assess the damage left behind by the weather."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 72-year-old man in Ventura County is presumed dead after a massive mudslide struck his Lake Sherwood home during a powerful winter storm. Emergency responders transitioned their efforts to a recovery operation as severe weather triggered widespread flooding, water rescues, and flight delays across Southern California."
+        ]
+      }
+    ],
+    "facts": [
+      "A 72-year-old California man is presumed dead after a mudslide hit his home.",
+      "The incident occurred in Lake Sherwood, Ventura County.",
+      "The man was reported missing on Tuesday morning.",
+      "The Ventura County Fire Department transitioned the incident from a rescue operation to a recovery operation by Tuesday afternoon.",
+      "The nearby city of Thousand Oaks saw 10 inches of rain.",
+      "Los Angeles County experienced record-breaking rainfall, causing flight delays at LAX."
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "California mudslide storm",
+      "Ventura County flood",
+      "Lake Sherwood missing man",
+      "Southern California winter storm"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/56/16by9/2026/12/02/56abfafbb1cb42e382950baf791e2522_xl.jpg",
+        "caption": "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-02T07:41:43-08:00"
+  },
+  "37n24w": {
+    "id": "37n24w",
+    "type": "news",
+    "headline": "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+    "dek": "A look back at the remarkable life, legendary career, and enduring cinematic legacy of British acting icon Michael Caine.",
+    "body": [
+      {
+        "h": "Early Life and Working-Class Beginnings",
+        "p": [
+          "Born Maurice Joseph Micklewhite on March 14, 1933, in Rotherhithe, South London, Michael Caine grew up with a deep connection to his working-class roots. His father, Maurice, worked as a porter at Billingsgate Fish Market, while his mother, Ellen, earned a living as a charwoman and cook.",
+          "Despite achieving international stardom and earning two Academy Awards over a career spanning more than six decades, Caine never forgot his humble upbringing. When he was knighted, he chose to use his birth name, Maurice Micklewhite, as a heartfelt tribute to his late father."
+        ]
+      },
+      {
+        "h": "Military Service and Real-Life Perspective",
+        "p": [
+          "Before finding his calling in acting, Caine completed his National Service in the British Army. As an infantryman with the Royal Fusiliers during the Korean War, he was thrust onto the front lines and came face-to-face with death.",
+          "This harrowing experience profoundly altered his understanding of courage and heroism. He realized that true heroes were ordinary men rather than the larger-than-life figures typically depicted on screen, a realization that heavily influenced his approach to character development throughout his career."
+        ]
+      },
+      {
+        "h": "Defining Cinematic Roles of the 1960s and 1970s",
+        "p": [
+          "Caine established himself as a powerhouse of British cinema during the 1960s and 1970s, starring in a string of iconic titles. In the gritty 1971 noir thriller Get Carter, he played a hardened criminal seeking vengeance for his brother's murder.",
+          "He earned his first Academy Award nomination for his charming portrayal of a Cockney chauffeur in Alfie (1966), and cemented his status as a screen icon by playing charismatic career criminal Charlie Croker in The Italian Job (1969). He also stepped into the shoes of spy Harry Palmer across multiple films and earned his second Oscar nomination alongside Laurence Olivier in Sleuth (1972)."
+        ]
+      },
+      {
+        "h": "Acclaimed Performances and Second Oscar",
+        "p": [
+          "Throughout the 1980s and 1990s, Caine continued to deliver unforgettable performances across diverse genres. He won both a BAFTA and a Golden Globe, along with an Oscar nomination, for his work as a disillusioned professor in Educating Rita (1983).",
+          "He finally secured his first Academy Award for Best Supporting Actor playing Elliot in Woody Allen's Hannah and Her Sisters (1986). Later, he captured his second Best Supporting Actor Oscar for his compassionate portrayal of Dr. Wilbur Larch in The Cider House Rules (1999)."
+        ]
+      },
+      {
+        "h": "Collaborations with Christopher Nolan",
+        "p": [
+          "In the later stages of his career, Caine became an essential fixture in films directed by Christopher Nolan, starting with his portrayal of Alfred Pennyworth, the loyal butler to Bruce Wayne, in Batman Begins (2005).",
+          "He reprised the role in The Dark Knight (2008) and The Dark Knight Rises (2012), while also appearing in Nolan's The Prestige, Inception, Interstellar, Dunkirk, and Tenet, cementing a legendary actor-director partnership."
+        ]
+      },
+      {
+        "h": "Personal Life and Lasting Romances",
+        "p": [
+          "Caine's personal life featured remarkable chapters, including the discovery of an elder half-brother named David following his mother's death in 1989. After a first marriage to actress Patricia Haines ended in divorce, Caine found his enduring companion in actress and former beauty queen Shakira Baksh.",
+          "After spotting her in a television advertisement in 1971, he tracked down her number and eventually married her in Las Vegas on January 8, 1973. The couple remained happily married for over five decades and shared a daughter, Natasha."
+        ]
+      },
+      {
+        "h": "Final Years and Final Film",
+        "p": [
+          "Caine's illustrious career came to a fitting close with his final film role in The Great Escaper (2023). In the movie, he portrayed Bernard 'Bernie' Jordan, a real-life World War II veteran who made headlines in 2014 by secretly traveling to France for D-Day anniversary commemorations.",
+          "Passing away at the age of 93, Michael Caine leaves behind an unmatched legacy of cinematic brilliance, humility, and enduring warmth that touched millions around the globe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Legendary British actor Michael Caine has passed away at the age of 93, leaving behind an extraordinary legacy spanning more than six decades in film. From his working-class roots and military service to his two Academy Awards and iconic roles with celebrated directors, Caine remains one of cinema's most cherished figures."
+        ]
+      }
+    ],
+    "facts": [
+      "Michael Caine passed away at age 93.",
+      "He was born Maurice Joseph Micklewhite on March 14, 1933.",
+      "His mother Ellen passed away in 1989.",
+      "He married Shakira Baksh in Las Vegas on January 8, 1973.",
+      "His final film was The Great Escaper (2023)."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Maurice Joseph Micklewhite",
+        "Maurice",
+        "Ellen",
+        "Stanley",
+        "David",
+        "Shakira Caine",
+        "Shakira Baksh",
+        "Patricia Haines",
+        "Dominique",
+        "Nancy Sinatra",
+        "Natalie Wood",
+        "Candice Bergen",
+        "Mike Hodges",
+        "Jackie Chan",
+        "Harry Palmer",
+        "Len Delington",
+        "Sean Connery",
+        "Roger Moore",
+        "Michael Winter",
+        "Alfie Elkins",
+        "Charlie Croker",
+        "Laurence Olivier",
+        "Colonel Kurt Steiner",
+        "John Sturges",
+        "Jack Higgins",
+        "Dr Frank Bryant",
+        "Julie Walters",
+        "Stanley Kubrick",
+        "Elliot",
+        "Hannah",
+        "Mia Farrow",
+        "Woody Allen",
+        "Pierce Brosnan",
+        "Frederick Forsyth",
+        "Lloyd Fellowes",
+        "Dr Wilbur Larch",
+        "Steve Martin",
+        "Marlon Brando",
+        "David Niven",
+        "Shirley Jones",
+        "Alfred Pennyworth",
+        "Bruce Wayne",
+        "Christian Bale",
+        "Christopher Nolan",
+        "Professor Stephen Miles",
+        "Professor Brand",
+        "Sir Michael Crosby",
+        "Bernard 'Bernie' Jordan"
+      ],
+      "titles": [
+        "Get Carter",
+        "The Ipcress File",
+        "Funeral in Berlin",
+        "Billion Dollar Brain",
+        "The Man Who Would Be King",
+        "A Bridge Too Far",
+        "Bullseye!",
+        "Alfie",
+        "The Italian Job",
+        "Sleuth",
+        "The Eagle Has Landed",
+        "Educating Rita",
+        "Blame It On Rio",
+        "Lolita",
+        "Hannah and Her Sisters",
+        "Jaws: The Revenge",
+        "The Fourth Protocol",
+        "Noises Off",
+        "Nothing On",
+        "The Cider House Rules",
+        "Dirty Rotten Scoundrels",
+        "Bedtime Story",
+        "Batman Begins",
+        "The Dark Knight",
+        "The Dark Knight Rises",
+        "The Prestige",
+        "Inception",
+        "Interstellar",
+        "Dunkirk",
+        "Tenet",
+        "In The Great Escaper"
+      ]
+    },
+    "keywords": [
+      "Michael Caine",
+      "Michael Caine death",
+      "Michael Caine career",
+      "The Great Escaper Michael Caine"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/michael-caine1796226333.jpg",
+        "caption": "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T21:17:24+05:30"
+  },
+  "139nxbd": {
+    "id": "139nxbd",
+    "type": "news",
+    "headline": "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+    "dek": "The Pokémon Company has announced a brand new affordable toy collection to celebrate its ongoing 30th anniversary, bringing back the nostalgic Pokémon Kids line styled after the original 1996 releases.",
+    "body": [
+      {
+        "h": "Anniversary Celebrations Continue",
+        "p": [
+          "The thirtieth anniversary of the iconic franchise has brought immense commercial success, particularly within the Trading Card Game. While collectors have rejoiced over the booming market, active players have sometimes struggled to participate due to the overwhelming demand.",
+          "Beyond the card game, The Pokémon Company continues to generate massive revenue as fans anticipate the next major generation arriving soon. The ongoing celebration marks a significant milestone for the entire entertainment property."
+        ]
+      },
+      {
+        "h": "The Return of Pokémon Kids",
+        "p": [
+          "A recent discovery on X revealed that the nostalgic 'Pokémon Kids' toy line is making a comeback to honor the landmark anniversary. Priced affordably at 275 yen or roughly $1.75 USD, the collection is packaged inside a miniature Game Boy box.",
+          "The special release leans heavily into pure nostalgia by focusing completely on Generation 1 characters, mirroring the original merchandise that debuted three decades ago."
+        ]
+      },
+      {
+        "h": "Characters Included in the Lineup",
+        "p": [
+          "The special anniversary set features a total of eleven soft vinyl dolls alongside twenty-four cards. The roster includes beloved fan favorites like Charizard, Pikachu, Raichu, Gengar, Chansey, and Ditto.",
+          "Rounding out the iconic character selection are Eevee, Dragonair, Dragonite, Mew, and a special clear variant of Pikachu for collectors to hunt down."
+        ]
+      },
+      {
+        "h": "Product Details and Availability",
+        "p": [
+          "Official listings from Amazon Japan outline that these anniversary items have been meticulously recreated to mirror the products from 1996. Everything from the modeling down to the packaging designs and included cards references the original historical launch.",
+          "International fans hoping to import the items will find them relatively easy to acquire due to their small physical footprint, with the official launch scheduled in Japan for December 28."
+        ]
+      },
+      {
+        "h": "Looking Ahead to Generation 10",
+        "p": [
+          "Looking forward, the franchise is preparing for the introduction of Generation 10 and the upcoming video game Pokémon Winds Waves. Rumors suggest the new generation could introduce several hundred new creatures when its full Pokédex arrives in 2027.",
+          "The transition to new hardware has also been a focal point, with Pokémon Legends: Z-A running smoothly at a stable framerate on the Switch 2, offering a notable upgrade from previous hardware launches."
+        ]
+      },
+      {
+        "h": "Shifting Focus in the Trading Card Game",
+        "p": [
+          "The upcoming generation changes will inevitably ripple into the Trading Card Game as new creatures take center stage. As fresh favorites cycle in, the crowded competitive field will begin to shift away from older spotlights.",
+          "While awaiting further details from The Pokémon Company, fans continue to celebrate the legacy of the early generations while anticipating the next evolution of the series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pokémon Company has announced a new 30th anniversary Pokémon Kids toy collection priced at 275 yen and launching in Japan on December 28. The nostalgic release features eleven Generation 1 soft vinyl dolls and twenty-four cards packaged inside a Game Boy box.",
+          "This comes alongside broader franchise developments, including anticipation for the upcoming Pokémon Winds Waves video game and Generation 10 set for 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The 30th anniversary of Pokémon features ongoing Trading Card Game success.",
+      "The 'Pokémon Kids' toy line is returning for the anniversary.",
+      "The toys are priced at 275 yen or roughly $1.75 USD.",
+      "The collection is packaged in a Game Boy box.",
+      "There are 11 characters in toy form and 24 cards in all.",
+      "The 11 characters are Charizard, Pikachu, Raichu, Gengar, Chansey, Ditto, Eevee, Dragonair, Dragonite, Mew, and Pikachu (Clear).",
+      "The products are scheduled to release in Japan on December 28.",
+      "Pokémon Winds Waves is expected to arrive in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Chris Carter"
+      ],
+      "titles": [
+        "Pokémon Kids",
+        "Pokémon Legends: Z-A",
+        "Pokémon Winds Waves"
+      ]
+    },
+    "keywords": [
+      "Pokemon Kids toy collection",
+      "Pokemon 30th anniversary",
+      "Pokemon Winds Waves",
+      "Pokemon generation 10 toys"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ash-ketchum-and-pikachu-on-a-pokemon-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:49:48 GMT"
+  },
+  "1dpv8av": {
+    "id": "1dpv8av",
+    "type": "news",
+    "headline": "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
+    "dek": "The superstar was spotted alongside Gauri, Suhana, and Aryan Khan at the airport, joined by close industry friends for a special celebration.",
+    "body": [
+      {
+        "h": "The Star-Studded Arrival",
+        "p": [
+          "Bollywood icon Shah Rukh Khan was recently spotted by shutterbugs arriving at the airport in Udaipur alongside his entire family. The actor made a notable entrance to participate in the upcoming birthday festivities hosted by producer Amritpal Singh Bindra.",
+          "The family's travel appearance immediately grabbed media attention, drawing crowds of onlookers and photographers eager to capture the rare public sighting of the Khan household traveling together."
+        ]
+      },
+      {
+        "h": "Family Portrait in Udaipur",
+        "p": [
+          "Accompanying the superstar on this celebratory trip were his wife Gauri Khan, their daughter Suhana Khan, and their son Aryan Khan. The tight-knit family looked prepared for the festivities as they navigated the airport terminal.",
+          "The presence of the entire immediate family added significant star power to the gathering, turning an ordinary transit into a major media event."
+        ]
+      },
+      {
+        "h": "Airport Fashion Choices",
+        "p": [
+          "For the flight and subsequent arrival, Shah Rukh Khan opted for a relaxed yet signature stylish ensemble. He wore a simple black t-shirt complemented by a matching jacket and finished the look with dark sunglasses.",
+          "His understated yet cool aesthetic has consistently drawn praise from fashion followers, maintaining his reputation as one of the industry's most effortlessly stylish figures."
+        ]
+      },
+      {
+        "h": "Friends and Industry Associates",
+        "p": [
+          "Beyond the immediate family, the traveling party included several familiar faces from the film fraternity. Close friends and industry associates such as Agastya Nanda and Shanaya Kapoor were also spotted accompanying the group.",
+          "Their presence highlighted the collaborative and social nature of the trip, indicating a gathering of close peers within the Bollywood community."
+        ]
+      },
+      {
+        "h": "Celebrating Amritpal Singh Bindra",
+        "p": [
+          "The primary purpose of the Udaipur trip is to attend the milestone birthday celebrations of prominent producer Amritpal Singh Bindra. Bindra is well-connected within the Hindi film industry, often hosting high-profile gatherings.",
+          "Given the stature of the birthday host, the event has drawn a select group of prominent personalities and industry insiders to the historic city."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan traveled to Udaipur with Gauri, Suhana, and Aryan Khan to attend Amritpal Singh Bindra's birthday celebration. The group was also joined by friends including Agastya Nanda and Shanaya Kapoor."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan arrived in Udaipur with his family on December 2, 2026.",
+      "The trip is for producer Amritpal Singh Bindra's birthday celebration.",
+      "Family members present include Gauri Khan, Suhana Khan, and Aryan Khan.",
+      "Friends Agastya Nanda and Shanaya Kapoor also accompanied the group."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Gauri Khan",
+        "Suhana Khan",
+        "Aryan Khan",
+        "Amritpal Singh Bindra",
+        "Agastya Nanda",
+        "Shanaya Kapoor"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Shah Rukh Khan Udaipur airport",
+      "Gauri Khan Suhana Aryan Khan",
+      "Amritpal Singh Bindra birthday",
+      "Shah Rukh Khan family photos"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/photos-shah-rukh-khan-makes-a-stylish-airport-appearance-with-gauri-khan-suhana1796225745.jpg",
+        "caption": "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T21:13:29+05:30"
   }
 };

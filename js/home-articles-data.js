@@ -78,6 +78,142 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 15:50:38 +0000"
   },
+  "139nxbd": {
+    "id": "139nxbd",
+    "type": "news",
+    "headline": "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+    "dek": "The Pokémon Company has announced a brand new affordable toy collection to celebrate its ongoing 30th anniversary, bringing back the nostalgic Pokémon Kids line styled after the original 1996 releases.",
+    "entities": {
+      "people": [
+        "Chris Carter"
+      ],
+      "titles": [
+        "Pokémon Kids",
+        "Pokémon Legends: Z-A",
+        "Pokémon Winds Waves"
+      ]
+    },
+    "keywords": [
+      "Pokemon Kids toy collection",
+      "Pokemon 30th anniversary",
+      "Pokemon Winds Waves",
+      "Pokemon generation 10 toys"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ash-ketchum-and-pikachu-on-a-pokemon-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:49:48 GMT"
+  },
+  "37n24w": {
+    "id": "37n24w",
+    "type": "news",
+    "headline": "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+    "dek": "A look back at the remarkable life, legendary career, and enduring cinematic legacy of British acting icon Michael Caine.",
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Maurice Joseph Micklewhite",
+        "Maurice",
+        "Ellen",
+        "Stanley",
+        "David",
+        "Shakira Caine",
+        "Shakira Baksh",
+        "Patricia Haines",
+        "Dominique",
+        "Nancy Sinatra",
+        "Natalie Wood",
+        "Candice Bergen",
+        "Mike Hodges",
+        "Jackie Chan",
+        "Harry Palmer",
+        "Len Delington",
+        "Sean Connery",
+        "Roger Moore",
+        "Michael Winter",
+        "Alfie Elkins",
+        "Charlie Croker",
+        "Laurence Olivier",
+        "Colonel Kurt Steiner",
+        "John Sturges",
+        "Jack Higgins",
+        "Dr Frank Bryant",
+        "Julie Walters",
+        "Stanley Kubrick",
+        "Elliot",
+        "Hannah",
+        "Mia Farrow",
+        "Woody Allen",
+        "Pierce Brosnan",
+        "Frederick Forsyth",
+        "Lloyd Fellowes",
+        "Dr Wilbur Larch",
+        "Steve Martin",
+        "Marlon Brando",
+        "David Niven",
+        "Shirley Jones",
+        "Alfred Pennyworth",
+        "Bruce Wayne",
+        "Christian Bale",
+        "Christopher Nolan",
+        "Professor Stephen Miles",
+        "Professor Brand",
+        "Sir Michael Crosby",
+        "Bernard 'Bernie' Jordan"
+      ],
+      "titles": [
+        "Get Carter",
+        "The Ipcress File",
+        "Funeral in Berlin",
+        "Billion Dollar Brain",
+        "The Man Who Would Be King",
+        "A Bridge Too Far",
+        "Bullseye!",
+        "Alfie",
+        "The Italian Job",
+        "Sleuth",
+        "The Eagle Has Landed",
+        "Educating Rita",
+        "Blame It On Rio",
+        "Lolita",
+        "Hannah and Her Sisters",
+        "Jaws: The Revenge",
+        "The Fourth Protocol",
+        "Noises Off",
+        "Nothing On",
+        "The Cider House Rules",
+        "Dirty Rotten Scoundrels",
+        "Bedtime Story",
+        "Batman Begins",
+        "The Dark Knight",
+        "The Dark Knight Rises",
+        "The Prestige",
+        "Inception",
+        "Interstellar",
+        "Dunkirk",
+        "Tenet",
+        "In The Great Escaper"
+      ]
+    },
+    "keywords": [
+      "Michael Caine",
+      "Michael Caine death",
+      "Michael Caine career",
+      "The Great Escaper Michael Caine"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/michael-caine1796226333.jpg",
+        "caption": "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T21:17:24+05:30"
+  },
   "38txaf": {
     "id": "38txaf",
     "type": "news",
@@ -116,6 +252,62 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 21:14:20 +0530"
+  },
+  "1dpv8av": {
+    "id": "1dpv8av",
+    "type": "news",
+    "headline": "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
+    "dek": "The superstar was spotted alongside Gauri, Suhana, and Aryan Khan at the airport, joined by close industry friends for a special celebration.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Gauri Khan",
+        "Suhana Khan",
+        "Aryan Khan",
+        "Amritpal Singh Bindra",
+        "Agastya Nanda",
+        "Shanaya Kapoor"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Shah Rukh Khan Udaipur airport",
+      "Gauri Khan Suhana Aryan Khan",
+      "Amritpal Singh Bindra birthday",
+      "Shah Rukh Khan family photos"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/photos-shah-rukh-khan-makes-a-stylish-airport-appearance-with-gauri-khan-suhana1796225745.jpg",
+        "caption": "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T21:13:29+05:30"
+  },
+  "lir6ok": {
+    "id": "lir6ok",
+    "type": "news",
+    "headline": "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+    "dek": "A severe winter storm batters Southern California, leading to a tragic presumed death in Ventura County, widespread flooding, and emergency rescues.",
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "California mudslide storm",
+      "Ventura County flood",
+      "Lake Sherwood missing man",
+      "Southern California winter storm"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/56/16by9/2026/12/02/56abfafbb1cb42e382950baf791e2522_xl.jpg",
+        "caption": "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-02T07:41:43-08:00"
   },
   "11hja63": {
     "id": "11hja63",
@@ -4580,177 +4772,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-01T17:11:42+05:30"
-  },
-  "1u3n4rj": {
-    "id": "1u3n4rj",
-    "type": "news",
-    "headline": "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
-    "dek": "Following a prolonged production schedule marked by injuries and delays, the Rohith VS directorial Tiki Taka has officially locked its arrival in cinemas for early 2027.",
-    "entities": {
-      "people": [
-        "Asif Ali",
-        "Rohith VS",
-        "Naslen",
-        "Wamiqa Gabbi",
-        "Lukman Avaran",
-        "Sanchana Natarajan",
-        "Niyog",
-        "Packiaraj",
-        "Sony Seban",
-        "Chaman Chakko",
-        "Ravi Basrur",
-        "Jis Joy",
-        "Shine Tom Chacko",
-        "Vishnu Agasthya",
-        "Bobby Kurian",
-        "Suresh Gopalan",
-        "Mammootty",
-        "Khalid Rahman"
-      ],
-      "titles": [
-        "Tiki Taka",
-        "Kala",
-        "Adventures of Omanakuttan",
-        "Iblis",
-        "Kottayam Belt",
-        "Mattacherry Mafia"
-      ]
-    },
-    "keywords": [
-      "Asif Ali Tiki Taka",
-      "Tiki Taka release date",
-      "Rohith VS Tiki Taka",
-      "Asif Ali action thriller"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/tiki-taka1796124988.jpg",
-        "caption": "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-01T17:08:42+05:30"
-  },
-  "1l4kh1j": {
-    "id": "1l4kh1j",
-    "type": "news",
-    "headline": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
-    "dek": "Following a successful global streaming debut and strong viewership across Europe, Netflix has officially ordered a second round of the Italian crime-comedy series ChiaroScuro.",
-    "entities": {
-      "people": [
-        "Pierpaolo Spollon",
-        "Andrea Lattanzi",
-        "Jan Maria Michelini",
-        "Matilde Gioli",
-        "Romana Maggiora Vergano",
-        "Aurora Giovinazzo",
-        "Paz Vega",
-        "Alessandro Preziosi"
-      ],
-      "titles": [
-        "ChiaroScuro"
-      ]
-    },
-    "keywords": [
-      "ChiaroScuro Netflix",
-      "ChiaroScuro Season 2",
-      "Pierpaolo Spollon ChiaroScuro",
-      "Andrea Lattanzi ChiaroScuro"
-    ],
-    "images": [
-      {
-        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/chiaroscuro-renewed-for-season-2-netflix.jpg",
-        "caption": "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
-        "source": "What's on Netflix"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 11:33:11 +0000"
-  },
-  "13o2dai": {
-    "id": "13o2dai",
-    "type": "news",
-    "headline": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
-    "dek": "The comedian and Celebrity Traitors champion is trading the stage for Scottish historic preservation in his upcoming unscripted series.",
-    "entities": {
-      "people": [
-        "Alan Carr",
-        "Rita",
-        "George"
-      ],
-      "titles": [
-        "Alan Carr Castle Man",
-        "The Celebrity Traitors",
-        "Clarkson's Farm",
-        "The Friday Night Project",
-        "Alan Carr: Chatty Man",
-        "RuPaul's Drag Race UK",
-        "Interior Design Masters"
-      ]
-    },
-    "keywords": [
-      "Alan Carr Castle Man",
-      "Alan Carr Disney plus",
-      "Ayton Castle",
-      "The Celebrity Traitors Alan Carr"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/AlanCarrCastleManPhoto-Mark-Mainz-29f6049.jpg?resize=1200%2C630",
-        "caption": "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 11:22:12 GMT"
-  },
-  "ntnp2": {
-    "id": "ntnp2",
-    "type": "news",
-    "headline": "Tollywood November Box Office Analysis",
-    "dek": "November brought a mix of surprise hits, franchise powerhouses, and notable setbacks to the Telugu film industry.",
-    "entities": {
-      "people": [
-        "Dulquer Salmaan",
-        "Satvika Veeravalli",
-        "SS Rajamouli",
-        "Ranbir Kapoor",
-        "Suriya",
-        "Dhanush",
-        "Sharwanand",
-        "Naga Chaitanya",
-        "Nandamuri Balakrishna",
-        "Akkineni Nagarjuna"
-      ],
-      "titles": [
-        "Aakasamlo Oka Taara",
-        "Ee Nagaraniki Emaindi",
-        "ENE Repeat",
-        "Ramayana: Part 1",
-        "Scene",
-        "OM",
-        "Pushpa",
-        "Fauzi",
-        "Donga Na Koduku",
-        "Itlu Arjuna",
-        "Bhogi",
-        "Vrushakarma",
-        "Dada",
-        "KING 100"
-      ]
-    },
-    "keywords": [
-      "Aakasamlo Oka Taara",
-      "Ramayana Part 1 box office",
-      "Tollywood November box office",
-      "Dulquer Salmaan Telugu film"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/november-clean-crowd-pleasers-conquer-the-tollywood-box-office1796123285.jpg",
-        "caption": "Tollywood November Box Office Analysis",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-01T16:49:59+05:30"
   },
   "37n7n6": {
     "id": "37n7n6",
