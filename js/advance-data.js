@@ -20,35 +20,35 @@ window.FA_ADVANCE = {
     {
       "date": "2026-12-04",
       "day": "",
-      "collection": 208135
+      "collection": 352879
     }
   ],
   "1475768": [
     {
       "date": "2026-12-04",
       "day": "",
-      "collection": 191231
+      "collection": 359218
     }
   ],
   "1395627": [
     {
       "date": "2026-12-04",
       "day": "",
-      "collection": 47438
+      "collection": 284205
     }
   ],
   "1503283": [
     {
       "date": "2026-12-04",
       "day": "",
-      "collection": 4332
+      "collection": 19377
     }
   ],
   "1596658": [
     {
       "date": "2026-12-04",
       "day": "",
-      "collection": 3085
+      "collection": 38288
     }
   ],
   "1504630": [
@@ -70,6 +70,27 @@ window.FA_ADVANCE = {
       "date": "2026-12-04",
       "day": "",
       "collection": 142525092
+    }
+  ],
+  "1213227": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 80423
+    }
+  ],
+  "1847946": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 5864
+    }
+  ],
+  "1721040": [
+    {
+      "date": "2026-12-04",
+      "day": "",
+      "collection": 2335
     }
   ]
 };

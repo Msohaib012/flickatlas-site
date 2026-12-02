@@ -1,6 +1,6 @@
 {
  "bucket": "09",
- "count": 82,
+ "count": 83,
  "titles": {
   "movie:1002109": {
    "d": "Flashback to the 80s (2026): Comedy/Crime film. Story: Paris, 1980s. When his old cop partner is killed in… See cast and TMDB rating 5.9/10.",
@@ -3897,6 +3897,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Meet Me in St. Louis (1945)</h1>\n<p class=\"ssr-lead\">A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World&#x27;s Fair.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 1945</li><li>Runtime: 114 minutes</li><li>Director: Vincente Minnelli</li><li>Genres: Comedy, Drama, Romance, Family</li><li>Tagline: Glorious love story with music!</li><li>Certification: G</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Trailer</li><li>Budget: $1.71M</li><li>TMDB rating: 7.0/10 (446 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Judy Garland as Esther Smith</li><li>Margaret O&#x27;Brien as &#x27;Tootie&#x27; Smith</li><li>Mary Astor as Anna Smith</li><li>Lucille Bremer as Rose Smith</li><li>Leon Ames as Alonzo Smith</li><li>Tom Drake as John Truett</li><li>Marjorie Main as Katie</li><li>Harry Davenport as Grandpa</li><li>June Lockhart as Lucille Ballard</li><li>Henry H. Daniels Jr. as Lon Smith Jr.</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: Amazon Video</li></ul>\n</article>",
    "t": "Meet Me in St. Louis (1945) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1945"
+  },
+  "movie:940009": {
+   "d": "Ray Gunn (2026): Animation/Science Fiction film. Story: In Metropia, a gigantic city in an alternate future… See cast, budget $150M, and TMDB rating 9.5/10.",
+   "img": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+   "industry": "world",
+   "k": "Ray Gunn, Ray Gunn movie, Ray Gunn cast, Ray Gunn story, Ray Gunn box office collection, Ray Gunn budget, Ray Gunn review, Ray Gunn rating, Ray Gunn release date, Ray Gunn trailer, Ray Gunn Animation, Ray Gunn Science Fiction, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Sam Rockwell"
+     },
+     {
+      "@type": "Person",
+      "name": "Scarlett Johansson"
+     },
+     {
+      "@type": "Person",
+      "name": "Tom Waits"
+     },
+     {
+      "@type": "Person",
+      "name": "Bobby Cannavale"
+     },
+     {
+      "@type": "Person",
+      "name": "Alan Tudyk"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 2,
+     "ratingValue": 9.5,
+     "worstRating": 0
+    },
+    "description": "Ray Gunn (2026): Animation/Science Fiction film. Story: In Metropia, a gigantic city in an alternate future… See cast, budget $150M, and TMDB rating 9.5/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Brad Bird"
+     }
+    ],
+    "duration": "PT120M",
+    "genre": [
+     "Animation",
+     "Science Fiction"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=940009",
+    "name": "Ray Gunn",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-02"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=940009"
+   },
+   "modified": "",
+   "published": "2026-12-02",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Ray Gunn (2026)</h1>\n<p class=\"ssr-lead\">In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 2 December 2026</li><li>Runtime: 120 minutes</li><li>Director: Brad Bird</li><li>Genres: Animation, Science Fiction, Crime, Mystery</li><li>Tagline: The taller the skyscrapers, the longer the shadows.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Official Trailer #2</li><li>Budget: $150M</li><li>TMDB rating: 9.5/10 (2 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sam Rockwell as Raymond Gunn (voice)</li><li>Scarlett Johansson as Venus Nova / Red (voice)</li><li>Tom Waits as Eye-Ra (voice)</li><li>Bobby Cannavale as Arnold Dom (voice)</li><li>Alan Tudyk as Barry Vogel (voice)</li><li>Matt Berry as Francis &#x27;Slugsy&#x27; Xavier (voice)</li><li>Michelle Rodriguez as Roz Dexler (voice)</li><li>Kathryn Hunter as Vanzine Kaluta (voice)</li><li>Faruq Tauheed as Lou Blevins (voice)</li><li>Michael Chernus as Sam Stelfreeze (voice)</li></ul>\n</article>",
+   "t": "Ray Gunn (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:9709": {
    "d": "My Summer of Love (2005): Drama/Romance film. Story: In the Yorkshire countryside, working-class tomboy… See cast and TMDB rating 6.2/10.",

@@ -61085,12 +61085,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Asterix: The Kingdom of Nubia",
     "poster_path": "/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
-    "backdrop_path": "/gFbCOBwB9qEptHJY230sNCsyZfX.jpg",
-    "vote_average": 4.75,
-    "vote_count": 2,
+    "backdrop_path": "/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+    "vote_average": 4.8,
+    "vote_count": 3,
     "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "industry": "world",
-    "popularity": 6.2376,
+    "popularity": 6.2398,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -61255,7 +61255,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Maria, a machine appraiser, brings her unemployed boyfriend, Awan, to inspect a long-abandoned steel factory. Two men still haunt the place: a guard watching for reasons unknown, and a former worker hammering at machines that will never wake.",
     "industry": "world",
-    "popularity": 0.115,
+    "popularity": 0.1192,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -62720,8 +62720,8 @@ window.FA_PUBLISHED = {
   "1841577": {
     "id": 1841577,
     "type": "movie",
-    "title": "Maux de ventre : nos luttes intestines",
-    "poster_path": "/eK916TMkPpp1MgVeK4Szd7GgBBS.jpg",
+    "title": "Les secrets d'une bonne digestion",
+    "poster_path": "/zVp3n3xq0R1LeUemmVC8XHEWdr0.jpg",
     "backdrop_path": "/xrPb62YEmVrCqNU19qQqCcnIfN7.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -62768,7 +62768,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1864,
+    "popularity": 0.2761,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62809,7 +62809,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "This documentary explores how Galina Volchek created a \"Thaw-era\" theater, led the Sovremennik Theatre, staged banned plays, and became the first Soviet theater director to gain international recognition. She stood up to Party officials, defied censorship, and was among the first in the country to train new generations of theater practitioners using methods now known as \"laboratories.\" The film offers a fresh perspective on Volchek’s life, moving beyond the common clichés—long perpetuated in the media—that typically frame the \"destiny of a woman.\" But those clichés have nothing to do with Galina Volchek.",
     "industry": "world",
-    "popularity": 0.2862,
+    "popularity": 0.2867,
     "original_language": "ru",
     "origin_country": [
       "RU"
@@ -62850,7 +62850,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A stinging satirical look at the military industrial complex of the modern day",
     "industry": "world",
-    "popularity": 0.101,
+    "popularity": 0.1557,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -62885,7 +62885,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0675,
+    "popularity": 0.1361,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62917,14 +62917,14 @@ window.FA_PUBLISHED = {
   "1826934": {
     "id": 1826934,
     "type": "movie",
-    "title": "Différents et alors ?",
-    "poster_path": "/gdJVYB7L2XD7Wqx6QAD3a7aYaMA.jpg",
-    "backdrop_path": "/ioUQUl6xhnw6Aig62GWnNSVO72a.jpg",
+    "title": "Tous différents ! (le Doc & le Talk)",
+    "poster_path": "/xOeSm00cr4wx88uNgj54qIXBQBm.jpg",
+    "backdrop_path": "/s8gFGjONQXB8Ne8XwPrOBx86lvL.jpg",
     "vote_average": 7.0,
     "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3671,
+    "popularity": 0.4776,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -62966,7 +62966,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1998,
+    "popularity": 0.5102,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -63089,7 +63089,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After getting laid off from his startup job, Bayu runs an errand for his ex-girlfriend’s wealthy father to retrieve a rare designer bag. When the bag and a borrowed motorcycle are stolen, Bayu embarks on a wild chase across Jakarta alongside a washed-up child star and a hacker friend. Beyond the chaotic twists, Bayu learns to let go of high-society validation and embrace his own self-worth.",
     "industry": "world",
-    "popularity": 0.5606,
+    "popularity": 0.6948,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -63130,7 +63130,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1811,
+    "popularity": 0.2411,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -63165,7 +63165,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0414,
+    "popularity": 0.0445,
     "original_language": "fa",
     "origin_country": [
       "IR"
@@ -63200,7 +63200,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1641,
+    "popularity": 0.28,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -64508,7 +64508,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The story unfolds in a city where the citizens are legally required to dream and sell their dreams to the government. To prevent dissent, the government sprays sleeping gas throughout the city. Upon waking, citizens vomit their dream into plastic bags, and Dream Officers pay them according to the quality of each dream. In this city, lives Sigit, a man who has lost the ability to dream after experiencing a terrible and extremely dangerous dream, one he cannot sell to the regime. To survive, he is forced to steal other people’s dreams.",
     "industry": "world",
-    "popularity": 0.097,
+    "popularity": 0.4602,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -64525,7 +64525,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -64591,13 +64591,13 @@ window.FA_PUBLISHED = {
     "id": 1840639,
     "type": "movie",
     "title": "Le marquis de Sade ou les malheurs de Justine",
-    "poster_path": "/g4VOcimySe73XndUwkzrkyx4zMm.jpg",
+    "poster_path": "/qH1bM0o9HzENCvd1186eHB1FxPV.jpg",
     "backdrop_path": "/uU5vpF2WQkDaDyJ20fxHDWDlxq7.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 7.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3171,
+    "popularity": 0.331,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -64614,7 +64614,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -64686,7 +64686,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "September has set in in a little village of Northern Greece. As the new school year is about to begin, Sofia has to say goodbye to her best friend, who moves to Thessaloniki, and to deal with the responsibilities towards her demanding mother and her ill father.",
     "industry": "world",
-    "popularity": 0.2084,
+    "popularity": 0.2853,
     "original_language": "el",
     "origin_country": [
       "GR"
@@ -64772,7 +64772,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1776,
+    "popularity": 0.1907,
     "original_language": "de",
     "origin_country": [
       "CH"
@@ -64789,7 +64789,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -64851,7 +64851,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1265,
+    "popularity": 0.2057,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -64868,7 +64868,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "L",
@@ -64888,7 +64888,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "30 years ago, a child was born of a virgin woman and drew followers who believed he was the new messiah from the moment of his birth. But twenty-six years later, on her deathbed, his mother revealed a painful truth: he is not divine, but instead a bastard born of a hidden affair.",
     "industry": "world",
-    "popularity": 0.6382,
+    "popularity": 0.2923,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -64905,7 +64905,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID",
       "IE"
@@ -64974,7 +64974,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "How can someone live in the same place for more than ten years without ever leaving? Hidden inside a Baghdad hospital, a group of migrant workers endures a life suspended between confinement and freedom, as years of waiting turn everyday survival into an existential struggle.",
     "industry": "world",
-    "popularity": 0.0709,
+    "popularity": 0.0715,
     "original_language": "ar",
     "origin_country": [
       "IQ"
@@ -64991,7 +64991,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IQ"
     ],
@@ -65016,7 +65016,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Kaikai lives with her grandma, a practitioner of traditional Chinese medicine. As urbanization accelerates and medical regulations tighten, Kaikai’s father urges them to move to the city. Torn between their deep attachment to home, the dependence of their neighbors, and an uncertain future, her grandma decides to pass down the wisdom of “inner vitality” and traditional medicine, preserving both a family legacy and their cultural roots.",
     "industry": "world",
-    "popularity": 0.1092,
+    "popularity": 0.0192,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -65033,7 +65033,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "This is the way the world ends not with a bang but a whimper.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -65057,7 +65057,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Daham and Junhee work as voice actors. From the day Daham takes over Junhee’s role, their world changes.",
     "industry": "world",
-    "popularity": 0.0809,
+    "popularity": 0.0307,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -65074,7 +65074,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "KR"
     ],
@@ -65098,7 +65098,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On the verge of her Ratoh Jaroe dance debut, a passionate female student's dream to perform is jeopardized when she must prove her irregular period is real after being accused of lying during a school-mandated menstruation raid.",
     "industry": "world",
-    "popularity": 0.3051,
+    "popularity": 0.2618,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -65115,7 +65115,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -65139,7 +65139,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In winter, Atsushi, a yakuza, travels to a depopulated port town to find his missing sworn brother, Koga. He arrives at the ruins of a seaside mansion, only to unexpectedly encounter Anna, a woman he once cared for who, like Koga, has fallen into severe drug addiction. Bound to this abandoned estate and a silent, doomed harbor, the three begin to lose themselves in time—playing together as if they have regressed to childhood.",
     "industry": "world",
-    "popularity": 0.1327,
+    "popularity": 0.139,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -65156,7 +65156,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "JP"
     ],
@@ -65180,7 +65180,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.2409,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65197,7 +65197,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -65221,7 +65221,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The lingering echoes of Ratna Asmara and Kay Mander in 1950s Indonesia, during the early years of independence. Drawing on footage from classic Indonesian films, it moves through memory and the archive to restore their obscured presence, reimagining Indonesian cinema and rewriting film history through women’s eyes.",
     "industry": "world",
-    "popularity": 0.1853,
+    "popularity": 0.1329,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -65239,7 +65239,7 @@ window.FA_PUBLISHED = {
       "History"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -65263,7 +65263,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Bahri (27) is set to marry Yulia (23), chosen by his family, when Pia (24), the woman he truly loves, returns with a truth that could shatter everything. What Bahri believed was Pia's betrayal was, in fact, a sacrifice she made to secure the traditional uang jemputan for him. Desperate to undo his family's choice, Bahri chooses to break the sacred premarital vow binding two families and face the consequences.",
     "industry": "world",
-    "popularity": 0.1745,
+    "popularity": 0.1172,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -65281,7 +65281,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -65305,7 +65305,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A time travel romance across past and present, about a webtoon artist desperate for a hit and a palace maid who wants to become a royal concubine, connected by a mysterious cabinet.",
     "industry": "world",
-    "popularity": 0.4732,
+    "popularity": 0.6102,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -65324,7 +65324,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "Our story, connected across 200 years",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "KR"
     ],
@@ -65348,7 +65348,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "“L’Antenne est à nous” was a local television programme funded by the Seine-Saint-Denis Department and broadcast between 1986 and 1994. During those same years, a tramway line was introduced in the department, fifty years after this mode of transport had disappeared from the Île-de-France region. For their reports, the journalists of *L’Antenne est à nous* documented the return of the tramway. The film is made up of footage from the programme, rediscovered in the Departmental Archives.",
     "industry": "world",
-    "popularity": 0.2847,
+    "popularity": 0.13,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65389,7 +65389,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Until we fall apart [D’Andriezenstraat] paints an intimate portrait of a close-knit family that has lived side by side their entire lives, growing old together and continuing to care for one another unconditionally.  In Begijnendijk, everyone knows the Andriezenstraat—a street where ten brothers and sisters have lived side by side for decades. Their houses and backyards form a single whole, just like their lives.  Now that the siblings are between the ages of seventy and ninety, they continue to care for one another unconditionally, even as the close family bond slowly crumbles. The death of their brother Ivo—the first empty house on the street—confronts them with a future in which more and more houses on the street will disappear.",
     "industry": "world",
-    "popularity": 0.0607,
+    "popularity": 0.122,
     "original_language": "nl",
     "origin_country": [
       "BE"
@@ -65430,7 +65430,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A feature-length documentary charting the history and legacy of Adam Zwar and Jason Gann's cult classic 'Wilfred' featuring interviews with cast and creatives involved in the series.",
     "industry": "world",
-    "popularity": 0.7024,
+    "popularity": 0.538,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -65447,7 +65447,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -65471,7 +65471,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2399,
+    "popularity": 0.158,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65488,7 +65488,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "fr"
@@ -65510,7 +65510,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Shifting from her usual comedic angles to an emotionally charged, character-driven drama, the narrative revolves around Esosa and three fiercely loyal women. When a high-stakes crisis threatens the future of a young man they collectively love, their courage, faith, and mutual bonds are pushed to unimaginable limits.",
     "industry": "world",
-    "popularity": 0.5808,
+    "popularity": 0.4657,
     "original_language": "en",
     "origin_country": [
       "NG"
@@ -65528,13 +65528,15 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
-    "spoken_languages": [],
-    "certification": "",
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
     "release_date": "2026-12-02",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 135,
     "providers": [],
     "providers_wtw": []
   },
@@ -65548,7 +65550,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Desperate to rejuvenate himself, Paul seeks a service from a strange man known only as the Provider, who promises a transformational experience.",
     "industry": "world",
-    "popularity": 0.3669,
+    "popularity": 1.5934,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -65565,7 +65567,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "You'll Be a New Man",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CA"
     ],
@@ -65587,7 +65589,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3878,
+    "popularity": 0.4079,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65628,7 +65630,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Director Lee Jeong-joon's distills more than a decade of patient observation, unwavering dedication, and profound ecological insight. Long known as the \"Dolphin Man\" for his commitment to documenting the lives of Jeju's Indo-Pacific bottlenose dolphins, Lee crafts a film that compels us to fundamentally reconsider our relationship with the sea—a space shared by both human and non-human beings.",
     "industry": "world",
-    "popularity": 0.387,
+    "popularity": 0.232,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -65669,7 +65671,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Daisy Maskell investigates the shocking surge in partner abuse among under-30s, and enlists her boyfriend to help her expose the sinister ‘stalkerware’ apps used to spy on victims.",
     "industry": "world",
-    "popularity": 0.125,
+    "popularity": 0.0979,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -65708,7 +65710,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "While discussing their cultures and shared frustrations in Japanese, a Vietnamese and an Indonesian form an unlikely connection as both struggle to define their purpose in a world that offers neither of them clarity.",
     "industry": "world",
-    "popularity": 0.1153,
+    "popularity": 0.0989,
     "original_language": "ja",
     "origin_country": [
       "ID",
@@ -65727,7 +65729,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -65752,7 +65754,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A man falls into begging unintentionally and enjoys it.",
     "industry": "world",
-    "popularity": 0.0564,
+    "popularity": 0.077,
     "original_language": "en",
     "origin_country": [
       "IR"
@@ -65769,7 +65771,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IR"
     ],
@@ -65791,7 +65793,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Edinburgh, 1810. Two female teachers find themselves at the centre of a scandal when one of their pupils accuses them of having a love affair.",
     "industry": "world",
-    "popularity": 1.4355,
+    "popularity": 1.4334,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -65820,7 +65822,7 @@ window.FA_PUBLISHED = {
       "en"
     ],
     "certification": "12",
-    "release_date": "2026-12-02",
+    "release_date": "2026-12-23",
     "date_kind": "release",
     "runtime": 114,
     "providers": [],
@@ -65830,13 +65832,13 @@ window.FA_PUBLISHED = {
     "id": 1598798,
     "type": "movie",
     "title": "Bahr",
-    "poster_path": "/8WRPL0uHEUxOTv65r701hPYNWkA.jpg",
+    "poster_path": "/fBT5ULwed8EerPjuNkFClzZ0l4D.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "It follows a struggling young man facing the pressures of life and unemployment crises in the city of Port Said. Things take a turn when he falls for a girl who works in the circus, while entering into sharp confrontations and unexpected clashes with his opponents.",
     "industry": "world",
-    "popularity": 0.2707,
+    "popularity": 0.2953,
     "original_language": "ar",
     "origin_country": [
       "EG"
@@ -65853,7 +65855,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "A world of waves... a sea of debt.",
-    "status": "Planned",
+    "status": "In Production",
     "production_countries": [
       "EG"
     ],
@@ -65861,9 +65863,9 @@ window.FA_PUBLISHED = {
       "ar"
     ],
     "certification": "",
-    "release_date": "2026-12-02",
+    "release_date": "2027-03-09",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 120,
     "providers": [],
     "providers_wtw": []
   },
@@ -65877,7 +65879,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
     "industry": "world",
-    "popularity": 1.9205,
+    "popularity": 3.0525,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -65899,8 +65901,8 @@ window.FA_PUBLISHED = {
       "Romance",
       "Comedy"
     ],
-    "tagline": "",
-    "status": "Post Production",
+    "tagline": "It's the most wonderful time loop of the year.",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -65924,7 +65926,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "It's back-to-school time, and three-year-old Oona really, really doesn't want to go to school.",
     "industry": "world",
-    "popularity": 0.2576,
+    "popularity": 0.0972,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65939,7 +65941,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -65959,7 +65961,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two middle-aged siblings must navigate sharing custody of their recently divorced dad.",
     "industry": "world",
-    "popularity": 0.7838,
+    "popularity": 1.6028,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -65977,7 +65979,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -73628,13 +73630,13 @@ window.FA_PUBLISHED = {
     "id": 1078446,
     "type": "movie",
     "title": "Violent Night 2",
-    "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-    "backdrop_path": "/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-    "vote_average": 5.8,
-    "vote_count": 2,
+    "poster_path": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+    "backdrop_path": "/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+    "vote_average": 7.1,
+    "vote_count": 4,
     "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "industry": "world",
-    "popularity": 17.5951,
+    "popularity": 28.5432,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75902,6 +75904,867 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Francesca Gardiner"
     ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "344355": {
+    "id": 344355,
+    "type": "tv",
+    "title": "Shubh Shagun Shehnaaiyan",
+    "poster_path": "/lbirEUsrPonstGwfSKOBJgZRFNL.jpg",
+    "backdrop_path": "/dAzzYVBChOjE2dP9Zt0yf1j4L6S.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two sisters find love and destiny when their lives become entwined with the Singh family.",
+    "industry": "bollywood",
+    "popularity": 0.3493,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "U/A 13+",
+    "first_air_date": "2026-11-30",
+    "networks": [
+      "Zee TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "Zee TV",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 1,
+        "air_date": "2026-11-30",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Atif Khan"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1856311": {
+    "id": 1856311,
+    "type": "movie",
+    "title": "Where Cinema Lives On",
+    "poster_path": "/bW3ZEx5uFGhWFbB1nx5evEarVyK.jpg",
+    "backdrop_path": "/2QSmdtSa1i0pMWPQc5tzOCEUXBu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a movie theater, films are only part of the experience. Through screenings, encounters, and shared stories, Cine Líbero Luxardo, in Belém, Brazil, becomes a space for affection, discovery, and memories that span generations. Through the voices of its audience and reflections on its cultural significance, how to comprehend what makes a cinema meaningful to those who inhabit it and why its continued existence matters to the life of a city?",
+    "industry": "world",
+    "popularity": 0.1102,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 200,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "Not every screening ends when the lights come on.",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "L",
+    "release_date": "2026-12-09",
+    "date_kind": "festival",
+    "runtime": 20,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1137888": {
+    "id": 1137888,
+    "type": "movie",
+    "title": "The Man with the Bag",
+    "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "backdrop_path": "/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
+    "vote_average": 3.0,
+    "vote_count": 2,
+    "overview": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+    "industry": "world",
+    "popularity": 16.6294,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "PEVkJHLq4rQ",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Comedy",
+      "Family",
+      "Action"
+    ],
+    "tagline": "Naughty, meet nice.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-02",
+    "date_kind": "release",
+    "runtime": 113,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1855217": {
+    "id": 1855217,
+    "type": "movie",
+    "title": "How To Fix A Leak",
+    "poster_path": "/lcofGYMGL4AWJwB8H4Kabo7k9e8.jpg",
+    "backdrop_path": "/4KTYyswNfH1erZJXrQvhJYBK1PH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "John can't sleep. His house has a leak, and he's determined to find it. He's about to wish he hadn't.",
+    "industry": "world",
+    "popularity": 0.2915,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "15",
+    "release_date": "2026-12-09",
+    "date_kind": "festival",
+    "runtime": 5,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1452168": {
+    "id": 1452168,
+    "type": "movie",
+    "title": "Behemoth!",
+    "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+    "industry": "world",
+    "popularity": 13.4469,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "I6tMFYT9s7E",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 36000000,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "Drama"
+    ],
+    "tagline": "A life. In pieces.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-02",
+    "date_kind": "release",
+    "runtime": 127,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1848163": {
+    "id": 1848163,
+    "type": "movie",
+    "title": "Where Is Home?",
+    "poster_path": "/tnskh8LoU4TtqO0XhnkutHPAi3o.jpg",
+    "backdrop_path": "/1bxkYq9C1rUGa3jxa4U5iqiMKuZ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.156,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "940009": {
+    "id": 940009,
+    "type": "movie",
+    "title": "Ray Gunn",
+    "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "vote_average": 9.5,
+    "vote_count": 2,
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "industry": "world",
+    "popularity": 11.9417,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "oAmCTknTA6I",
+      "name": "Official Trailer #2",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 150000000,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Crime",
+      "Mystery"
+    ],
+    "tagline": "The taller the skyscrapers, the longer the shadows.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-02",
+    "date_kind": "release",
+    "runtime": 120,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1843270": {
+    "id": 1843270,
+    "type": "movie",
+    "title": "Cosmopolítio",
+    "poster_path": "/v2XWwRaJCjLEhUogT03dZCD6Y9L.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3197,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 380,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "L",
+    "release_date": "2026-12-09",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1705147": {
+    "id": 1705147,
+    "type": "movie",
+    "title": "Murder in Saint Didier",
+    "poster_path": "/crF9Wv5SZMBQoVyIHEjk9l8ebiP.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Just days before her wedding to Pierre, fearless police captain Anna sees her plans thrown into chaos when a murder is committed within their circle. Caught between a criminal investigation, family secrets, and romantic turmoil, she must solve the case before she can make it down the aisle.",
+    "industry": "world",
+    "popularity": 1.6583,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime",
+      "Mystery",
+      "TV Movie"
+    ],
+    "tagline": "A wedding and a death",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-11-29",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1830950": {
+    "id": 1830950,
+    "type": "movie",
+    "title": "Juf Braaksel en het meesterbrein",
+    "poster_path": "/m30uXIBKQ8QGpy30A01Z7WtrEFf.jpg",
+    "backdrop_path": "/lI82LMlzIG6I1Cq7DzNBPfZxwJO.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2628,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "nl"
+    ],
+    "certification": "AL",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841905": {
+    "id": 1841905,
+    "type": "movie",
+    "title": "像风一样自由",
+    "poster_path": "/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
+    "backdrop_path": "/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 2.5363,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-11-27",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1809828": {
+    "id": 1809828,
+    "type": "movie",
+    "title": "The Jungle",
+    "poster_path": "/mGz6qPiqOwm0cS07MsVN2gnmDvc.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mariah is stuck in a self-destructive cycle of partying until she reconnects with an old friend who helps her rediscover her identity.",
+    "industry": "world",
+    "popularity": 0.1306,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "It gets worse here every day",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "R",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 18,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1796982": {
+    "id": 1796982,
+    "type": "movie",
+    "title": "Three Weeks Under the Sea",
+    "poster_path": "/qARIF5IPtyr2Xsc1RRQcCajjI8d.jpg",
+    "backdrop_path": "/4KGX4X8Z0HuNMKo3WM38oglgfim.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ukraine after the annexation. Haunted and reckless, Mykhailo returns to bury his father, only to discover that the old man has effectively been a ghost for 20 years. Like Schrödinger's cat, he seems ready to reappear at any moment.",
+    "industry": "world",
+    "popularity": 0.5325,
+    "original_language": "cs",
+    "origin_country": [
+      "CZ",
+      "LT",
+      "PL",
+      "SK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CZ",
+      "SK",
+      "PL",
+      "LT"
+    ],
+    "spoken_languages": [
+      "uk",
+      "ru"
+    ],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 162,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1789499": {
+    "id": 1789499,
+    "type": "movie",
+    "title": "Witching Hour",
+    "poster_path": "/ez4FwHdnOvzfGXye6sQi8NbnM3w.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Anaya awakes in the middle of the night and is entranced by the glow of the television screen.",
+    "industry": "world",
+    "popularity": 0.0502,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "Dreamlike, Blue Lights",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 3,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1781301": {
+    "id": 1781301,
+    "type": "movie",
+    "title": "Women of Sin",
+    "poster_path": "/aCpFfHFR3HDmrvQ8fLfwm7Z1PwX.jpg",
+    "backdrop_path": "/moShTX9ypeencEEAAe8kDypCkCR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0621,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "IR"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1775272": {
+    "id": 1775272,
+    "type": "movie",
+    "title": "True Colours",
+    "poster_path": "/mhXktVOnktUkCu2DyPeIEfRE2ih.jpg",
+    "backdrop_path": "/7oK8yGVNTtHQTpRRxX7lq0d6Xry.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Detective Tom Webourne isn’t your average rugged scrappy looking detective… He has  heightened senses. When the police stumble across a crime scene which they are clueless  about it’s the detective’s time to shine. Will he be able to shed some light and give the police  an idea of what really went down?",
+    "industry": "world",
+    "popularity": 0.1367,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1766184": {
+    "id": 1766184,
+    "type": "movie",
+    "title": "Chateau Moordland",
+    "poster_path": "/lx8okAFVDV93RiPHy50VNoAbvAd.jpg",
+    "backdrop_path": "/mxcELdVYiW5BoCS7SxPJO3XIdrb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When the Meilandjes think they’ve found their dream home in a luxury villa neighborhood, they throw a housewarming party to get to know their new neighbors. The lively party takes a bizarre turn when Martien discovers a body in the wine cellar. Instead of calling the police, Martien and Erica find themselves caught in a tangle of lies and attempts to get rid of the body. When they subsequently try to figure out who committed the murder themselves, virtually everyone in the neighborhood turns out to be a suspect, and the place of their dream retirement slowly turns into a total nightmare. With humor, hysteria, and their own typical charm, the Meilandjes must unmask the killer before they become the next victims themselves.",
+    "industry": "world",
+    "popularity": 0.2936,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": {
+      "key": "9qSYzk61sEk",
+      "name": "Chateau Moordland | trailer | 17 december in de bioscoop",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 1415000,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Mystery"
+    ],
+    "tagline": "Some neighbours are deathly quiet...",
+    "status": "Post Production",
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "nl"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-17",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1751823": {
+    "id": 1751823,
+    "type": "movie",
+    "title": "Tanger blues",
+    "poster_path": "/mXhl3INfIA4UZgKh7vl5Z3ByIot.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3923,
+    "original_language": "fr",
+    "origin_country": [
+      "FR",
+      "MA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR",
+      "MA"
+    ],
+    "spoken_languages": [
+      "fr",
+      "ar"
+    ],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1670376": {
+    "id": 1670376,
+    "type": "movie",
+    "title": "Rewind Barcelona",
+    "poster_path": "/azYGOnT0gP0GDjoZIIM3nK6PHmf.jpg",
+    "backdrop_path": "/dRtgP0SUHcIQNZuzU4PzUlYmzOd.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hascoët, Émile, Léo, and Paul are a rowdy group of teenage skateboarders. They pile into Léo’s mom’s car and drive to Barcelona, the mecca of skateboarding, for their first trip away as almost-adults. They live on vacuum-sealed tortillas, drink warm cans of Lemon Damm, and spend their days and nights at MACBA. The beach might as well not exist, and the Sagrada Família is just something they pass on the way. All that matters is skating, drifting through the city, and burning through those first fragile days of freedom. Ten years later, they try to piece it back together over a few scattered phone calls. The memories are still there, but something has shifted. What once felt infinite now comes back in fragments.",
+    "industry": "world",
+    "popularity": 0.3243,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 86,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1666864": {
+    "id": 1666864,
+    "type": "movie",
+    "title": "Rehearsals for a Revolution",
+    "poster_path": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+    "backdrop_path": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+    "industry": "world",
+    "popularity": 1.6357,
+    "original_language": "fa",
+    "origin_country": [
+      "ES",
+      "CZ"
+    ],
+    "trailer": {
+      "key": "oWofWD4gdbE",
+      "name": "Official US Trailer [Subtitled]",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-02",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CZ",
+      "ES"
+    ],
+    "spoken_languages": [
+      "fa",
+      "en"
+    ],
+    "certification": "PG-13",
+    "release_date": "2026-12-09",
+    "date_kind": "release",
+    "runtime": 101,
     "providers": [],
     "providers_wtw": []
   }

@@ -310987,5 +310987,375 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-02T05:52:01Z"
+  },
+  "1djn4fs": {
+    "id": "1djn4fs",
+    "type": "news",
+    "headline": "Aanand L Rai Faces Legal Battle Over Film Rights",
+    "dek": "Bhanushali Studios Limited has filed a commercial suit against filmmaker Aanand L Rai and Colour Yellow over the unauthorized transfer of streaming rights.",
+    "body": [
+      {
+        "h": "The Core Dispute",
+        "p": [
+          "A major legal conflict has erupted involving filmmaker Aanand L Rai and his production banner, Colour Yellow. The controversy centers around the feature film Nayyi Navelli, which has become the subject of an intense commercial lawsuit in the High Court of Bombay.",
+          "The action was initiated by Bhanushali Studios Limited, a prominent entity claiming ownership of the movie's commercial exploitation rights following a formally structured agreement."
+        ]
+      },
+      {
+        "h": "Allegations of Unauthorized Sales",
+        "p": [
+          "According to the claims brought forward by Bhanushali Studios Limited, the company invested a substantial financial sum amounting to crores of rupees. They maintain that a legally binding term sheet was executed, granting them all exploitation privileges associated with the project.",
+          "Despite this contractual arrangement, the studio contends that Rai and Colour Yellow bypassed them entirely, executing a separate deal to sell the movie's rights to Amazon without prior consultation or consent."
+        ]
+      },
+      {
+        "h": "Financial Discrepancies and Revenue Diversion",
+        "p": [
+          "The grievance extends beyond the mere transfer of rights to include financial transactions. Under the stipulations of the original pact, any capital generated through the distribution of Nayyi Navelli was designated to flow directly into a specific bank account managed by the complainant.",
+          "Instead, the plaintiff asserts that the respondents collected funds directly from Amazon into their own corporate and personal accounts, omitting the complainant from the monetary loop."
+        ]
+      },
+      {
+        "h": "Legal Proceedings and Court Timeline",
+        "p": [
+          "To address these grievances, legal representatives have taken formal steps within the judicial system. Rajneesh Sharma of Juris Counsel confirmed the filing of a comprehensive commercial lawsuit alongside an interim application.",
+          "The legal team has scheduled the matter for a formal hearing before the Bombay High Court during the initial half of December, where preliminary injunctions and fund deposits will be requested."
+        ]
+      },
+      {
+        "h": "Demands for Financial Relief",
+        "p": [
+          "The breach of contract has allegedly inflicted severe monetary damage upon the complainant, totaling crores of rupees in lost revenue and violated proprietary interests.",
+          "Consequently, the legal strategy involves seeking court mandates compelling the respondents to deposit a portion of the contested capital directly with the judiciary while the main litigation proceeds."
+        ]
+      },
+      {
+        "h": "Context and Related Developments",
+        "p": [
+          "While the legal wrangling unfolds in the courtroom, the project itself has experienced contrasting public attention. Earlier responses to the film's festive rollout prompted expressions of deep gratitude from cast members like Yami Gautam Dhar.",
+          "Despite positive feedback from audiences regarding the movie's thematic resonance, the behind-the-scenes ownership dispute continues to overshadow its commercial distribution trajectory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Aanand L Rai and Colour Yellow are facing a commercial suit in the Bombay High Court brought by Bhanushali Studios Limited over the unapproved sale of Nayyi Navelli streaming rights to Amazon. The plaintiff is seeking financial redress and court intervention after alleging that millions in revenue were directly collected by the filmmakers in breach of a prior agreement."
+        ]
+      }
+    ],
+    "facts": [
+      "Aanand L Rai and Colour Yellow face a commercial suit",
+      "Bhanushali Studios Limited approached the Bombay High Court",
+      "Rights of the film Nayyi Navelli were allegedly sold to Amazon without consent",
+      "Rajneesh Sharma represents the complainant through Juris Counsel",
+      "The hearing is set for the first half of December"
+    ],
+    "entities": {
+      "people": [
+        "Aanand L Rai",
+        "Rajneesh Sharma",
+        "Yami Gautam",
+        "Yami Gautam Dhar"
+      ],
+      "titles": [
+        "Nayyi Navelli"
+      ]
+    },
+    "keywords": [
+      "Nayyi Navelli film",
+      "Aanand L Rai legal row",
+      "Bhanushali Studios Limited",
+      "Colour Yellow Amazon rights"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Nayyi-Navelli-–-Aanand-L-Rai-and-Colour-Yellow.jpg",
+        "caption": "Aanand L Rai Faces Legal Battle Over Film Rights",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:27:46 +0200"
+  },
+  "1q2nd80": {
+    "id": "1q2nd80",
+    "type": "news",
+    "headline": "AICWA Doubles Down on Netflix Ban as Pakistan Demands Block on Indian Content",
+    "dek": "The All Indian Cine Workers Association has responded firmly after the Pakistan Telecommunication Authority asked Netflix to remove Indian films and shows, asserting that blood and business cannot mix.",
+    "body": [
+      {
+        "h": "Escalation in Cross-Border Content Row",
+        "p": [
+          "The tensions surrounding cross-border entertainment on global streaming platforms have escalated significantly following a formal intervention by the Pakistan Telecommunication Authority. The regulatory body reached out to Netflix with a request to suspend all Indian films, television dramas, and web series within Pakistan.",
+          "This move was driven by objections over perceived double standards, as Pakistani productions face severe limitations in India while Indian content remains readily accessible to audiences across the border. The authority argued that international streaming services should apply uniform policies to both markets rather than treating them differently."
+        ]
+      },
+      {
+        "h": "AICWA's Unyielding Stance",
+        "p": [
+          "The All Indian Cine Workers Association firmly rejected any notion of reciprocity, stating that commercial interests must take a backseat to national security concerns. Association president Suresh Shyamlal Gupta maintained that there can be no normal relations or cultural exchange while bloodshed continues.",
+          "The film body pointed to past security incidents, including the April 2025 Pahalgam attack where tourists were targeted based on their religion, to justify its hardline position. Representatives argued that Indian screens should not be opened to artists who have publicly criticized India."
+        ]
+      },
+      {
+        "h": "Focus on Jo Bachay Hain Sang Samait Lo",
+        "p": [
+          "At the center of the current controversy is Netflix's upcoming production Jo Bachay Hain Sang Samait Lo, recognized as the platform's first Pakistani original series. The project has drawn intense scrutiny in India ahead of its scheduled global release on December 4.",
+          "The ensemble cast features prominent names such as Fawad Khan, Mahira Khan, Hania Aamir, Sanam Saeed, Maya Ali, Hamza Ali Abbasi, Bilal Ashraf, and Khushhal Khan, alongside lead performances by Ahad Raza Mir and Iqra Aziz."
+        ]
+      },
+      {
+        "h": "Calls for a Permanent Legislative Ban",
+        "p": [
+          "The film association has taken active steps beyond verbal condemnation, addressing a formal communication to Prime Minister Narendra Modi on November 24. The letter urged the government to block the series from being streamed in India and to implement a permanent legal ban on all Pakistani content across cinemas, television channels, and digital platforms.",
+          "Furthermore, the association referenced a May 2025 advisory from the Ministry of Information and Broadcasting that discouraged OTT services from streaming content originating in Pakistan, threatening public demonstrations outside Netflix offices if the guidelines are bypassed."
+        ]
+      },
+      {
+        "h": "Dismissal of Economic Impact Concerns",
+        "p": [
+          "Addressing suggestions that blocking Indian content could severely hurt Netflix's business model, representatives for the Indian film body dismissed the comparison. They emphasized that India represents one of the streaming giant's largest and most lucrative markets, whereas Pakistan's market footprint is comparatively tiny.",
+          "Proponents of the ban reiterated that Indian cinema serves as a vital element of national soft power and must be shielded from external influences, keeping the debate alive as digital platforms navigate complex geopolitical realities."
+        ]
+      },
+      {
+        "h": "Current Status on Streaming Platforms",
+        "p": [
+          "Despite its upcoming international premiere, Jo Bachay Hain Sang Samait Lo has been excluded from Netflix's slate of upcoming releases in India. The platform has chosen to keep the title off its Indian interface while proceeding with its global rollout.",
+          "Neither Netflix nor the primary creators have issued formal public statements regarding the exclusion, leaving the series unavailable to Indian viewers as various industry bodies monitor developments closely."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Pakistan Telecommunication Authority asked Netflix to block Indian films and shows, prompting a sharp response from the All Indian Cine Workers Association, which insisted that blood and business cannot mix. The controversy centers around the upcoming Netflix series Jo Bachay Hain Sang Samait Lo, which will premiere globally on December 4 but remains excluded from Indian screens following calls for a permanent ban."
+        ]
+      }
+    ],
+    "facts": [
+      "The Pakistan Telecommunication Authority approached Netflix to suspend Indian films and shows on December 2, 2026.",
+      "Jo Bachay Hain Sang Samait Lo is set for a global release on December 4.",
+      "AICWA wrote to Prime Minister Narendra Modi on November 24.",
+      "The Ministry of Information and Broadcasting issued an advisory in May 2025.",
+      "The Pahalgam attack occurred in April 2025."
+    ],
+    "entities": {
+      "people": [
+        "Suresh Shyamlal Gupta",
+        "Fawad Khan",
+        "Mahira Khan",
+        "Hania Aamir",
+        "Ahad Raza Mir",
+        "Iqra Aziz",
+        "Sanam Saeed",
+        "Maya Ali",
+        "Hamza Ali Abbasi",
+        "Bilal Ashraf",
+        "Khushhal Khan",
+        "Narendra Modi",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Jo Bachay Hain Sang Samait Lo",
+      "AICWA Netflix ban",
+      "Fawad Khan Mahira Khan",
+      "Pakistan Telecommunication Authority Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Screenshot_2026-11-25_151932_1796189518556_xJ0Z_1796189524897_4vGV_e478c20c-dd42-4dd1-a137-81840313b935_Vy5Z.png",
+        "caption": "AICWA Doubles Down on Netflix Ban as Pakistan Demands Block on Indian Content",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 11:42:30 +0530"
+  },
+  "15higsd": {
+    "id": "15higsd",
+    "type": "news",
+    "headline": "Diljit Dosanjh Bengaluru Concert Triggers Show-Cause Notice to BookMyShow Over Child Safety and Restricted Songs",
+    "dek": "Authorities have served a formal notice to ticketing and promotional giant BookMyShow following alleged regulatory violations during the Punjabi artist's recent live performance at NICE Grounds.",
+    "body": [
+      {
+        "h": "The Bengaluru Concert Under Official Scrutiny",
+        "p": [
+          "Punjabi music sensation Diljit Dosanjh has landed in official complications following his recent musical performance in Bengaluru. The live event, which was hosted at the NICE Grounds venue, attracted immediate official attention after regulatory bodies noted several alleged infractions during the performance.",
+          "The scrutiny centers primarily on the inclusion of specific lyrical content and the integration of a minor on the performance stage. State authorities have stepped in to evaluate whether proper event guidelines and child safety regulations were successfully maintained by the event organizers and promotional partners."
+        ]
+      },
+      {
+        "h": "Show-Cause Notice Issued to BookMyShow",
+        "p": [
+          "The District Child Protection Officer formally issued a show-cause notice directed at BookMyShow, the primary company responsible for promoting the ongoing concert series. This administrative action requires the live entertainment division to deliver a formal written explanation regarding the alleged guideline breaches.",
+          "The ticketing and promotions enterprise has been granted a strict ten-day deadline to furnish their response. Officials have explicitly cautioned that failure to provide a satisfactory justification could result in harsher legal repercussions enforced under the Juvenile Justice Act."
+        ]
+      },
+      {
+        "h": "Prior Warnings and Flagged Musical Tracks",
+        "p": [
+          "Before the concert took place, the District Child Protection Officer had proactively communicated with event organizers to prohibit the performance of specific musical works. Organizers were explicitly instructed to exclude any tracks that could be perceived as glorifying alcohol or substance consumption.",
+          "Despite these prior directives sent prior to the event, reports indicate that multiple flagged songs were performed during the live show. The tracks specifically brought into question by the authorities include popular numbers such as Patiala Pegg, 5 Taara, and Jeeb Vichoo Feem Labbiya."
+        ]
+      },
+      {
+        "h": "Concerns Regarding a Minor on Stage",
+        "p": [
+          "Beyond the lyrical controversy, authorities flagged significant worries regarding a child who was brought up onto the platform during the performance. Video documentation of the event captured the artist dancing alongside the minor amid high-intensity stage production.",
+          "The presence of the youngster under flashing lights and high-decibel acoustic output prompted questions regarding compliance with basic safety protocols. Regulators have demanded a detailed explanation regarding the exact circumstances that allowed the minor to access the staging area."
+        ]
+      },
+      {
+        "h": "Context of the AURA India Tour 2026",
+        "p": [
+          "The Bengaluru event was a major stop within the framework of the performer's extensive multi-city concert series. BookMyShow Live serves as the principal promoter facilitating the ambitious itinerary across the nation.",
+          "As large-scale musical events draw massive crowds and heightened public visibility, regulatory agencies have increasingly intensified their oversight to ensure that performances adhere strictly to local statutes and protection frameworks."
+        ]
+      },
+      {
+        "h": "Potential Legal Consequences",
+        "p": [
+          "The issuance of the official notice establishes a rigorous accountability framework for commercial entertainment promoters. BookMyShow must now demonstrate why preliminary instructions were seemingly overlooked during the execution of the live show.",
+          "Depending on the nature and validity of the written defense submitted within the designated timeframe, the authorities retain the authority to pursue further legal measures under child welfare statutes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BookMyShow received a show-cause notice from the District Child Protection Officer following Diljit Dosanjh's Bengaluru concert at NICE Grounds. The inquiry focuses on the performance of restricted songs and the appearance of a minor on stage during the event."
+        ]
+      }
+    ],
+    "facts": [
+      "Diljit Dosanjh performed at NICE Grounds in Bengaluru.",
+      "The show-cause notice was issued on November 30.",
+      "An earlier communication was issued on November 25.",
+      "BookMyShow was given 10 days to submit a written response.",
+      "Flagged songs included Patiala Pegg, 5 Taara, and Jeeb Vichoo Feem Labbiya.",
+      "The tour is promoted by BookMyShow Live under the name AURA India Tour 2026."
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "AURA India Tour 2026",
+        "Patiala Pegg",
+        "5 Taara",
+        "Jeeb Vichoo Feem Labbiya"
+      ]
+    },
+    "keywords": [
+      "Diljit Dosanjh Bengaluru concert",
+      "BookMyShow notice",
+      "AURA India Tour 2026",
+      "Diljit Dosanjh songs controversy"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/diljitdosanjh-36411796187990.jpg",
+        "caption": "Diljit Dosanjh Bengaluru Concert Triggers Show-Cause Notice to BookMyShow Over Child Safety and Restricted Songs",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:38:37 +0530"
+  },
+  "kwoloy": {
+    "id": "kwoloy",
+    "type": "news",
+    "headline": "Amanda Seyfried Files For Divorce From Thomas Sadoski After Nine Years Of Marriage",
+    "dek": "Actor Amanda Seyfried has officially initiated divorce proceedings against her husband Thomas Sadoski, following their September announcement that they had been living apart.",
+    "body": [
+      {
+        "h": "Official Divorce Filing",
+        "p": [
+          "Hollywood actor Amanda Seyfried has taken the legal step to end her marriage to Thomas Sadoski. Court records from the New York County Supreme Court indicate that the legal action was initiated on November 30.",
+          "The case has been classified as an uncontested matrimonial action, suggesting that both parties are unlikely to dispute the terms of the separation in court."
+        ]
+      },
+      {
+        "h": "Legal Representation",
+        "p": [
+          "For the legal proceedings, Amanda Seyfried has retained the services of divorce attorney Jacqueline Nicole Newman from the firm Berkman Bottger Newman & Schein LLP.",
+          "Meanwhile, court documents show that Thomas Sadoski does not currently have a listed attorney in the records, and the paperwork itself is still pending final processing."
+        ]
+      },
+      {
+        "h": "Prior Separation Announcement",
+        "p": [
+          "The divorce filing comes approximately two months after the couple first publicly confirmed they were ending their relationship. In September, they released a joint statement revealing that they had already been living apart for a period.",
+          "At the time of their September announcement, they expressed that living apart had proven to be a beneficial decision for their family unit, emphasizing mutual enduring support."
+        ]
+      },
+      {
+        "h": "Relationship History And Marriage",
+        "p": [
+          "Amanda Seyfried and Thomas Sadoski originally crossed paths in 2015 while starring together in the off-Broadway play The Way We Get By. Their professional paths crossed again in the 2017 feature film The Last Word.",
+          "After dating for two years, they married in a private countryside ceremony in 2017. Thomas Sadoski famously broke the news of their elopement during a television appearance on The Late Late Show with James Corden."
+        ]
+      },
+      {
+        "h": "Family And Children",
+        "p": [
+          "During their nine-year marriage, the couple welcomed two children together. Their family includes a nine-year-old daughter named Nina.",
+          "They also share a six-year-old son, though the couple has deliberately chosen to keep his name private from the public eye."
+        ]
+      },
+      {
+        "h": "Balancing Career And Family",
+        "p": [
+          "In late 2025, Amanda Seyfried opened up about the logistical challenges of juggling her demanding acting career with raising her two children.",
+          "She noted that 2025 had been an exceptionally busy professional stretch due to the simultaneous releases of her films The Housemaid and The Testament of Ann Lee."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amanda Seyfried has filed for an uncontested divorce from Thomas Sadoski in New York after nine years of marriage. The legal filing follows their September disclosure that they had been living apart for some time."
+        ]
+      }
+    ],
+    "facts": [
+      "Amanda Seyfried filed for divorce from Thomas Sadoski on November 30, 2026.",
+      "The couple was married for nine years after tying the knot in 2017.",
+      "They announced their separation in September before the formal filing.",
+      "They share two children: a nine-year-old daughter named Nina and a six-year-old son.",
+      "Amanda Seyfried is represented by divorce lawyer Jacqueline Nicole Newman."
+    ],
+    "entities": {
+      "people": [
+        "Amanda Seyfried",
+        "Thomas Sadoski",
+        "Jacqueline Nicole Newman",
+        "Nina",
+        "James Corden",
+        "Kimberly Hope",
+        "Shweta Keshri"
+      ],
+      "titles": [
+        "The Way We Get By",
+        "The Last Word",
+        "The Late Late Show with James Corden",
+        "The Housemaid",
+        "The Testament of Ann Lee"
+      ]
+    },
+    "keywords": [
+      "Amanda Seyfried divorce",
+      "Thomas Sadoski",
+      "Amanda Seyfried Thomas Sadoski separation",
+      "The Way We Get By",
+      "The Last Word"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amanda-seyfried--thomas-sadoski-024659373-16x9_0.jpg?VersionId=JBvEFA6tUz9ou3ADKLyoHkkib5Dd.O8.",
+        "caption": "Amanda Seyfried Files For Divorce From Thomas Sadoski After Nine Years Of Marriage",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:17:59 +0530"
   }
 };
