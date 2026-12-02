@@ -124,6 +124,90 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 12:42:37 +0000"
   },
+  "1fze665": {
+    "id": "1fze665",
+    "type": "news",
+    "headline": "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+    "dek": "Filmmaker Anurag Kashyap has openly criticized the commercial milestones of the Hindi film industry, arguing that box-office obsessions and screen monopolisation have severely damaged artistic storytelling.",
+    "entities": {
+      "people": [
+        "Anurag Kashyap",
+        "Aamir Khan",
+        "Mani Ratnam",
+        "Rajinikanth",
+        "Bobby Deol"
+      ],
+      "titles": [
+        "Ghajini",
+        "Haramkhor",
+        "The Lunchbox",
+        "Dacoit: A Love Story",
+        "Bandar"
+      ]
+    },
+    "keywords": [
+      "Anurag Kashyap",
+      "Ghajini",
+      "Bandar Bobby Deol",
+      "The Lunchbox film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136375296,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T18:09:18+05:30"
+  },
+  "i7hofw": {
+    "id": "i7hofw",
+    "type": "news",
+    "headline": "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+    "dek": "Director Karthik Subbaraj reveals that veteran superstar Rajinikanth is keen on taking up a dark, antagonist-driven role in a Madurai-set cinematic project.",
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Karthik Subbaraj",
+        "Sudhir Srinivasan",
+        "Ashwath Marimuthu",
+        "Kamal Haasan",
+        "Simran Bagga",
+        "Raashii Khanna",
+        "Yogi Babu",
+        "Ram Pothineni",
+        "Sreeleela",
+        "Nayanthara",
+        "Keerthy Suresh",
+        "Sananth",
+        "Rishikanth"
+      ],
+      "titles": [
+        "Dharman",
+        "Dorothy",
+        "Retro",
+        "Mahaan",
+        "Jigarthanda DoubleX",
+        "Petta",
+        "KHxRK"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth Karthik Subbaraj",
+      "Rajinikanth villain film",
+      "Madurai based film Rajinikanth",
+      "Dorothy Karthik Subbaraj",
+      "Rajinikanth upcoming movies Dharman"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136375115,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T18:04:14+05:30"
+  },
   "152lknr": {
     "id": "152lknr",
     "type": "news",
@@ -155,6 +239,87 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 17:59:22 +0530"
+  },
+  "1d0p4ew": {
+    "id": "1d0p4ew",
+    "type": "news",
+    "headline": "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+    "dek": "Salman Khan's war drama Maatrubhumi and Shraddha Kapoor's dance biopic Eetha are gearing up for a direct box office showdown on December 4, 2026.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Eetha vs Maatrubhumi",
+      "Maatrubhumi advance booking collection",
+      "Eetha advance booking collection",
+      "Salman Khan Maatrubhumi",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/shraddhavssalmanfeature-42841796214116.jpg",
+        "caption": "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 17:53:38 +0530"
+  },
+  "8kt8rq": {
+    "id": "8kt8rq",
+    "type": "news",
+    "headline": "David Leitch Shares Major Production Timeline Update for Ocean’s 14",
+    "dek": "Director David Leitch has offered new insights into the filming schedule for Ocean’s 14, following recent scheduling comments made by star Brad Pitt.",
+    "entities": {
+      "people": [
+        "George Clooney",
+        "Brad Pitt",
+        "David Leitch",
+        "Kelly McCormick",
+        "Julia Roberts",
+        "Matt Damon",
+        "Don Cheadle",
+        "Grant Heslov",
+        "Bradley Cooper",
+        "Margot Robbie",
+        "Monica Barbaro",
+        "Wagner Moura",
+        "Josh Gad",
+        "Vicky Krieps",
+        "George MacKay",
+        "Omar Sy",
+        "Lauren Ridloff",
+        "Jack Holden"
+      ],
+      "titles": [
+        "Ocean’s 14",
+        "Violent Night 2"
+      ]
+    },
+    "keywords": [
+      "Ocean's 14",
+      "David Leitch",
+      "Brad Pitt",
+      "George Clooney",
+      "Julia Roberts"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/oceans-eleven-1200-1200-675-675-crop-000000.jpg?resize=1200,630",
+        "caption": "David Leitch Shares Major Production Timeline Update for Ocean’s 14",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:00:00 +0000"
   },
   "enoni6": {
     "id": "enoni6",
@@ -4678,109 +4843,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-01T15:01:28+05:30"
-  },
-  "117wgeb": {
-    "id": "117wgeb",
-    "type": "news",
-    "headline": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
-    "dek": "Disney surprises fans with a brand new teaser trailer for Star Wars: Starfighter, featuring Ryan Gosling and directed by Shawn Levy, slated for a May 2027 theatrical release.",
-    "entities": {
-      "people": [
-        "Ryan Gosling",
-        "Shawn Levy",
-        "Amy Adams",
-        "Flynn Gray"
-      ],
-      "titles": [
-        "Star Wars: Starfighter",
-        "Star Wars: Episode IX - The Rise of Skywalker",
-        "The Mandalorian and Grogu",
-        "Hail Mary",
-        "Arrival"
-      ]
-    },
-    "keywords": [
-      "Star Wars Starfighter",
-      "Ryan Gosling Star Wars",
-      "Shawn Levy Star Wars",
-      "Star Wars Starfighter teaser trailer"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/ryan-gosling1796116879.jpg",
-        "caption": "Star Wars: Starfighter Teaser Trailer Drops With Ryan Gosling in Lead",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-01T14:53:06+05:30"
-  },
-  "1aa4821": {
-    "id": "1aa4821",
-    "type": "news",
-    "headline": "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower",
-    "dek": "A comprehensive analysis of 71 independent studies reveals that short-term fasting does not significantly impair cognitive performance in healthy adults.",
-    "entities": {
-      "people": [
-        "David Nield",
-        "Sebastian Moldoveanu",
-        "Christoph Bamberg",
-        "David Moreau",
-        "Kateryna Kon",
-        "Fiona MacDonald"
-      ],
-      "titles": [
-        "Psychological Bulletin",
-        "The Conversation"
-      ]
-    },
-    "keywords": [
-      "Christoph Bamberg David Moreau study",
-      "Psychological Bulletin fasting review",
-      "fasting cognitive performance research",
-      "intermittent fasting brainpower"
-    ],
-    "images": [
-      {
-        "url": "https://www.sciencealert.com/images/2026/11/EmptyPlateWithCutleryPurpleToned-1200x675.png",
-        "caption": "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower",
-        "source": "ScienceAlert"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 09:00:00 +0000"
-  },
-  "ecg4pa": {
-    "id": "ecg4pa",
-    "type": "news",
-    "headline": "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
-    "dek": "Streaming giant Netflix and production partners face a substantial financial penalty from Italy's Ministry of Culture following a controversial anatomical joke in the 2019 action film 6 Underground.",
-    "entities": {
-      "people": [
-        "Michael Bay",
-        "Ryan Reynolds",
-        "Niamh Shackleton",
-        "Michelangelo"
-      ],
-      "titles": [
-        "6 Underground",
-        "The Hunting Wives",
-        "The Body"
-      ]
-    },
-    "keywords": [
-      "6 Underground",
-      "Netflix Italy fine",
-      "Michelangelo David statue joke",
-      "Michael Bay 6 Underground",
-      "Ryan Reynolds Netflix Italy"
-    ],
-    "images": [
-      {
-        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt77b283a66d026891/6b0e8b6ee8b4a7e8e3172899/italian-court-fines-netflix.jpeg",
-        "caption": "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
-        "source": "UNILAD"
-      }
-    ],
-    "published": "2026-12-01T08:58:57.779Z"
   },
   "1c8lleb": {
     "id": "1c8lleb",

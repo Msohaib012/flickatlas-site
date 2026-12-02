@@ -313675,5 +313675,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 12:43:58 +0000"
+  },
+  "i7hofw": {
+    "id": "i7hofw",
+    "type": "news",
+    "headline": "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+    "dek": "Director Karthik Subbaraj reveals that veteran superstar Rajinikanth is keen on taking up a dark, antagonist-driven role in a Madurai-set cinematic project.",
+    "body": [
+      {
+        "h": "A Surprising Creative Aspiration",
+        "p": [
+          "Legendary film icon Rajinikanth has voiced a distinct desire to portray an uncompromised villain on the silver screen. According to recent disclosures by filmmaker Karthik Subbaraj, the veteran actor specifically wants a character who remains bad until the very end, shunning any traditional redemption arc.",
+          "The revelation emerged while the director was speaking at a film festival in Goa, providing fans with an intriguing glimpse into the creative mindset of one of Indian cinema's most celebrated performers."
+        ]
+      },
+      {
+        "h": "The Spark Behind the Idea",
+        "p": [
+          "The conversation about a potential dark role was triggered after Rajinikanth viewed Subbaraj's film 'Dorothy'. Impressed by the viewing experience, the superstar approached the director with a proposition to craft a narrative rooted in the cultural landscape of Madurai.",
+          "Subbaraj noted that while he had previously pitched various Madurai-centric plots to the actor, this specific viewing experience catalyzed a fresh discussion regarding the actor's willingness to embrace a purely antagonistic persona."
+        ]
+      },
+      {
+        "h": "Past Pitching History",
+        "p": [
+          "Before this latest creative realization, Subbaraj had attempted to cast the superstar in earlier ventures. Initial drafts of projects such as 'Mahaan' and 'Jigarthanda DoubleX' were narrated to Rajinikanth, though those specific incarnations did not align with his preferences at the time.",
+          "Nevertheless, the actor ultimately appreciated the completed versions of those films, keeping the door open for future creative collaborations between the two prominent cinematic figures."
+        ]
+      },
+      {
+        "h": "History of Collaboration",
+        "p": [
+          "A potential new venture would mark another milestone in the professional relationship between Rajinikanth and Karthik Subbaraj. The duo previously joined hands for the high-profile film 'Petta', which resonated strongly with audiences.",
+          "Although the filmmaker's recent remarks have sparked widespread curiosity and excitement among fans regarding a reunion, neither the actor nor the director has issued an official announcement confirming a new project."
+        ]
+      },
+      {
+        "h": "Current Professional Commitments",
+        "p": [
+          "At present, Rajinikanth remains busy with several high-profile acting commitments. He is actively filming his upcoming family entertainer 'Dharman', directed by Ashwath Marimuthu and co-produced by Kamal Haasan.",
+          "The ensemble cast of 'Dharman' features actors such as Simran Bagga, Raashii Khanna, Yogi Babu, Sreeleela, and Nayanthara, alongside Ram Pothineni, who is confirmed to portray the primary antagonist."
+        ]
+      },
+      {
+        "h": "Upcoming Milestone Reunions",
+        "p": [
+          "In addition to his ongoing work on 'Dharman', Rajinikanth is slated to star in the tentatively titled project 'KHxRK'. This upcoming venture is particularly notable as it reunites him on screen with Kamal Haasan after nearly four decades.",
+          "Meanwhile, Karthik Subbaraj's most recent directorial effort, 'Dorothy', starred Keerthy Suresh, Sananth, and Rishikanth in the principal lead roles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Karthik Subbaraj revealed that superstar Rajinikanth expressed interest in playing an unredeemable villain in a Madurai-based film after watching 'Dorothy'. While no official project has been announced yet, the actor is currently busy filming 'Dharman' and preparing for 'KHxRK'."
+        ]
+      }
+    ],
+    "facts": [
+      "Karthik Subbaraj directed Dorothy starring Keerthy Suresh, Sananth, and Rishikanth.",
+      "Rajinikanth and Karthik Subbaraj previously worked together on Petta.",
+      "Rajinikanth is currently shooting the family entertainer Dharman directed by Ashwath Marimuthu.",
+      "Dharman is co-produced by Kamal Haasan and features Simran Bagga, Raashii Khanna, Yogi Babu, Ram Pothineni, Sreeleela, and Nayanthara.",
+      "Rajinikanth also has the tentatively titled KHxRK project bringing him and Kamal Haasan together after nearly four decades."
+    ],
+    "entities": {
+      "people": [
+        "Rajinikanth",
+        "Karthik Subbaraj",
+        "Sudhir Srinivasan",
+        "Ashwath Marimuthu",
+        "Kamal Haasan",
+        "Simran Bagga",
+        "Raashii Khanna",
+        "Yogi Babu",
+        "Ram Pothineni",
+        "Sreeleela",
+        "Nayanthara",
+        "Keerthy Suresh",
+        "Sananth",
+        "Rishikanth"
+      ],
+      "titles": [
+        "Dharman",
+        "Dorothy",
+        "Retro",
+        "Mahaan",
+        "Jigarthanda DoubleX",
+        "Petta",
+        "KHxRK"
+      ]
+    },
+    "keywords": [
+      "Rajinikanth Karthik Subbaraj",
+      "Rajinikanth villain film",
+      "Madurai based film Rajinikanth",
+      "Dorothy Karthik Subbaraj",
+      "Rajinikanth upcoming movies Dharman"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136375115,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T18:04:14+05:30"
+  },
+  "1fze665": {
+    "id": "1fze665",
+    "type": "news",
+    "headline": "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+    "dek": "Filmmaker Anurag Kashyap has openly criticized the commercial milestones of the Hindi film industry, arguing that box-office obsessions and screen monopolisation have severely damaged artistic storytelling.",
+    "body": [
+      {
+        "h": "Criticism of the Hindi Film Industry",
+        "p": [
+          "Filmmaker Anurag Kashyap has voiced sharp criticism regarding the Hindi film industry's intense focus on box-office returns. He expressed that milestones such as the Rs 100 crore and Rs 200 crore clubs have inflicted more harm than benefit on cinematic art, shifting the primary focus away from compelling storytelling toward rigid commercial targets.",
+          "Speaking at the Chaaya Literature Festival 2026 in Hyderabad, the director noted that moving away from Mumbai has allowed him to maintain distance from what he perceives as a growing toxicity within mainstream Bollywood circles."
+        ]
+      },
+      {
+        "h": "Shift in Industry Conversations",
+        "p": [
+          "Kashyap reflected on how the general dialogue among industry peers has transformed over the years. According to the filmmaker, conversations that once revolved around deep explorations of cinema, art, literature, and culture have been entirely replaced by superficial metrics centred around monetary success and formulas.",
+          "He emphasised that genuine artistic expression often stems from minority voices rather than mass-market formulas, warning that tailoring all cultural works for mass appeal strips art of its exploratory and diverse nature."
+        ]
+      },
+      {
+        "h": "Earlier Criticisms and Relocation",
+        "p": [
+          "This is not the first time the director has publicly addressed his disillusionment with mainstream commercial pressures. In March 2025, he confirmed to publications that he had relocated from Mumbai due to an atmosphere he described as increasingly toxic, driven by unrealistic pursuits of Rs 500 crore or Rs 800 crore box-office tallies.",
+          "He noted that the traditional creative atmosphere that once nourished independent thought has largely vanished from the central hub of Hindi cinema."
+        ]
+      },
+      {
+        "h": "The Origins of the Milestone Culture",
+        "p": [
+          "Tracing the roots of the box-office race, Kashyap pointed to the release of Aamir Khan starrer 'Ghajini' as the pioneer that established the Rs 100 crore club in domestic net collections. What began as an isolated marketing strategy eventually morphed into a defining standard for commercial viability.",
+          "As a producer, Kashyap recalled his own peak years around 2013 as a period of fruitful collaboration that fostered distinct projects like 'Haramkhor' and 'The Lunchbox', before the industry environment began to disintegrate under mounting financial pressures."
+        ]
+      },
+      {
+        "h": "The Issue of Screen Monopolisation",
+        "p": [
+          "The filmmaker argued that the obsession with hitting specific financial benchmarks has directly fueled the monopolisation of theatrical screens. Major commercial releases frequently occupy the vast majority of available venues, leaving independent and smaller films with virtually no room to find their audiences.",
+          "He highlighted that across multiple languages, there are numerous major releases every year that perpetuate this cycle of intense screen dominance over a large portion of the calendar weeks."
+        ]
+      },
+      {
+        "h": "Dismissing the 'Pan-India' Phenomenon",
+        "p": [
+          "In addition to box-office metrics, Kashyap heavily criticized the modern usage of the term 'pan-India', describing it as a business strategy rather than a genuine cinematic evolution. He pointed out that cross-regional releases have existed for decades through dubbed versions of films by directors like Mani Ratnam and iconic stars like Rajinikanth.",
+          "According to the director, the contemporary moniker has been manufactured primarily by producers and business entities aiming to pool surplus capital from diverse, sometimes opaque, financial sources."
+        ]
+      },
+      {
+        "h": "Recent Directorial Endeavors",
+        "p": [
+          "Amid his ongoing commentary on industry practices, Anurag Kashyap continues to engage with cinema through various acting and directing projects. He was recently seen on screen in 'Dacoit: A Love Story'.",
+          "Additionally, he directed the feature 'Bandar', which starred Bobby Deol in the lead role and was released in June 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anurag Kashyap has criticized the Hindi film industry's focus on Rs 100 crore and Rs 200 crore box-office milestones, stating that commercial targets and screen monopolisation have ruined cinematic storytelling. He also dismissed the modern 'pan-India' label as a producer-driven marketing scam, noting that cross-regional distribution has long been a part of Indian cinema history."
+        ]
+      }
+    ],
+    "facts": [
+      "The Chaaya Literature Festival 2026 took place in Hyderabad.",
+      "Aamir Khan starrer 'Ghajini' was the first Hindi film to cross Rs 100 crore in domestic net collections.",
+      "Anurag Kashyap's peak as a producer occurred around 2013 with films like 'Haramkhor' and 'The Lunchbox'.",
+      "Anurag Kashyap confirmed his departure from Mumbai to The Hindu in March 2025.",
+      "Anurag Kashyap directed 'Bandar', starring Bobby Deol, which was released in June 2026."
+    ],
+    "entities": {
+      "people": [
+        "Anurag Kashyap",
+        "Aamir Khan",
+        "Mani Ratnam",
+        "Rajinikanth",
+        "Bobby Deol"
+      ],
+      "titles": [
+        "Ghajini",
+        "Haramkhor",
+        "The Lunchbox",
+        "Dacoit: A Love Story",
+        "Bandar"
+      ]
+    },
+    "keywords": [
+      "Anurag Kashyap",
+      "Ghajini",
+      "Bandar Bobby Deol",
+      "The Lunchbox film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136375296,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T18:09:18+05:30"
+  },
+  "1d0p4ew": {
+    "id": "1d0p4ew",
+    "type": "news",
+    "headline": "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+    "dek": "Salman Khan's war drama Maatrubhumi and Shraddha Kapoor's dance biopic Eetha are gearing up for a direct box office showdown on December 4, 2026.",
+    "body": [
+      {
+        "h": "The December 4 Box Office Showdown",
+        "p": [
+          "December is kicking off with a major theatrical battle as two distinct titles prepare to arrive in cinemas on December 4, 2026. The clash follows the strong theatrical run of Ramayana, setting high expectations for audience turnouts as the year approaches its final month.",
+          "Trade analysts and industry watchers are closely monitoring presale trends to gauge early viewer interest. With contrasting genres entering the market simultaneously, the competition offers a fascinating test of star pulling power and subject appeal."
+        ]
+      },
+      {
+        "h": "Maatrubhumi: Plot and Background",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi: May War Rest In Peace is positioned as a large-scale war drama. The narrative takes heavy inspiration from the 2020 India-China border clashes, focusing closely on the experiences and trials of Indian soldiers during the confrontation.",
+          "The film features Salman Khan in the lead role, bringing major star power to the patriotic subject matter. Its military backdrop and scale aim to capture the attention of action enthusiasts and audiences seeking high-octane cinematic experiences."
+        ]
+      },
+      {
+        "h": "Eetha: Cast and Cultural Theme",
+        "p": [
+          "In stark contrast, Eetha offers a completely different emotional tone and genre. Fronted by Shraddha Kapoor, the project functions as a dance biopic inspired by the life and legacy of legendary Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar.",
+          "Driven by performance-heavy sequences, cultural backdrops, and musical elements, the film is expected to attract family audiences and fans of traditional Indian performing arts looking for a grounded biographical story."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Advance Booking Numbers",
+        "p": [
+          "According to reports from Sacnilk published on December 2, 2026, Maatrubhumi has generated robust early figures. By 5 pm on December 2, the film successfully sold 64,315 tickets, accumulating Rs 1.45 crore in advance collections.",
+          "These numbers highlight strong momentum for the Salman Khan starrer, helping establish an early foothold in the competitive holiday window leading up to release day."
+        ]
+      },
+      {
+        "h": "Eetha Advance Booking Numbers",
+        "p": [
+          "Meanwhile, Eetha has also drawn solid initial numbers from ticket buyers. By 4 pm on December 2, 2026, the dance biopic sold 49,875 tickets, bringing in Rs 1.39 crore in presales.",
+          "While slightly trailing its competitor in total ticket volume, the figures demonstrate healthy curiosity and consistent support from audiences eager to see Shraddha Kapoor in a biographical role."
+        ]
+      },
+      {
+        "h": "Salman Khan Addresses the Clash",
+        "p": [
+          "Discussing the high-profile collision, Salman Khan revealed in an interview with ABP that he was unaware of the simultaneous release date initially. He expressed regret over the overlapping schedules with Shraddha Kapoor.",
+          "Salman stated that he reached out directly to Shraddha upon realizing the situation. Having watched her grow up, he personally apologized to her for the inadvertent scheduling conflict."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Maatrubhumi has taken an early lead over Eetha in advance bookings for their December 4, 2026 release. Salman Khan expressed regret over the unintended box office clash with Shraddha Kapoor."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi and Eetha release in theatres on December 4, 2026",
+      "Maatrubhumi earned Rs 1.45cr with 64,315 tickets sold by 5 pm on December 2, 2026",
+      "Eetha earned Rs 1.39cr with 49,875 tickets sold by 4 pm on December 2, 2026",
+      "Apoorva Lakhia directs Maatrubhumi",
+      "Salman Khan leads Maatrubhumi and Shraddha Kapoor fronts Eetha"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Eetha vs Maatrubhumi",
+      "Maatrubhumi advance booking collection",
+      "Eetha advance booking collection",
+      "Salman Khan Maatrubhumi",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/shraddhavssalmanfeature-42841796214116.jpg",
+        "caption": "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 17:53:38 +0530"
+  },
+  "8kt8rq": {
+    "id": "8kt8rq",
+    "type": "news",
+    "headline": "David Leitch Shares Major Production Timeline Update for Ocean’s 14",
+    "dek": "Director David Leitch has offered new insights into the filming schedule for Ocean’s 14, following recent scheduling comments made by star Brad Pitt.",
+    "body": [
+      {
+        "h": "Production Schedule Insights",
+        "p": [
+          "Director David Leitch recently provided fresh details regarding the production schedule for the anticipated heist sequel Ocean’s 14. Speaking while attending a Hollywood premiere event, the filmmaker outlined the ambitious timeline required for bringing the project to life on screen.",
+          "Leitch estimated that the upcoming production will demand approximately four months of dedicated filming to capture all necessary sequences. He expressed confidence in the team's ability to execute the vision and deliver a compelling cinematic experience."
+        ]
+      },
+      {
+        "h": "Reconciling Timeline Statements",
+        "p": [
+          "The director's remarks arrived shortly after cast member Brad Pitt offered his own timeline perspectives, noting that principal photography might not commence until late 2027. This projection contrasted with previous studio schedules that had targeted production starts earlier.",
+          "Addressing Pitt's comments with humor at the premiere, producing partner and wife Kelly McCormick responded lightheartedly to the extended timeline. Her remarks underscored the fluid nature of scheduling large-scale Hollywood productions."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Return",
+        "p": [
+          "The upcoming fifth installment of the beloved franchise brings back several iconic original cast members. Alongside Brad Pitt, viewers can expect the return of George Clooney, Julia Roberts, Matt Damon, and Don Cheadle.",
+          "Assembling such a high-profile ensemble presents distinct logistical challenges, which Leitch acknowledged as a complex process. However, he emphasized the unique joy of working within that cinematic world and reuniting the celebrated actors."
+        ]
+      },
+      {
+        "h": "Script Development and Reception",
+        "p": [
+          "Development on the project has been underway for some time, with George Clooney initially teasing the endeavor back in 2023. Clooney also co-wrote the script alongside his long-term collaborator Grant Heslov.",
+          "Cast member Julia Roberts previously shared her positive impressions of the screenplay during a public appearance at the Golden Globes. She noted that she was pleasantly surprised by the strength of the storyline, emphasizing that the cast would not proceed without a quality script."
+        ]
+      },
+      {
+        "h": "Franchise Expansion and Prequels",
+        "p": [
+          "Beyond the main sequel, the cinematic universe continues to expand with separate projects connected to the franchise. Notably, Bradley Cooper is directing an entirely distinct prequel focusing on Danny Ocean’s parents.",
+          "The prequel features a prominent cast including Cooper himself alongside Margot Robbie, Monica Barbaro, Wagner Moura, Josh Gad, Vicky Krieps, George MacKay, Omar Sy, Lauren Ridloff, and Jack Holden."
+        ]
+      },
+      {
+        "h": "Logistical Realities of Production",
+        "p": [
+          "Coordinating the availability of multiple A-list performers remains a primary hurdle for the studio behind the heist franchise. Previous studio plans had anticipated kicking off production in December following a postponement from June.",
+          "Despite these scheduling shifts, the creative team remains committed to delivering a polished film. Leitch noted that while bringing everyone together is difficult, the eventual result will be truly special."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director David Leitch announced that the upcoming heist sequel Ocean’s 14 will require a four-month filming schedule, offering new perspective on earlier scheduling timelines. The project features a returning ensemble cast including George Clooney, Brad Pitt, Julia Roberts, Matt Damon, and Don Cheadle."
+        ]
+      }
+    ],
+    "facts": [
+      "David Leitch estimates a four-month shoot for Ocean’s 14.",
+      "Brad Pitt revealed in November that cameras may not roll until late 2027.",
+      "George Clooney co-wrote the script with Grant Heslov.",
+      "Bradley Cooper is directing a separate Ocean’s prequel starring himself and Margot Robbie."
+    ],
+    "entities": {
+      "people": [
+        "George Clooney",
+        "Brad Pitt",
+        "David Leitch",
+        "Kelly McCormick",
+        "Julia Roberts",
+        "Matt Damon",
+        "Don Cheadle",
+        "Grant Heslov",
+        "Bradley Cooper",
+        "Margot Robbie",
+        "Monica Barbaro",
+        "Wagner Moura",
+        "Josh Gad",
+        "Vicky Krieps",
+        "George MacKay",
+        "Omar Sy",
+        "Lauren Ridloff",
+        "Jack Holden"
+      ],
+      "titles": [
+        "Ocean’s 14",
+        "Violent Night 2"
+      ]
+    },
+    "keywords": [
+      "Ocean's 14",
+      "David Leitch",
+      "Brad Pitt",
+      "George Clooney",
+      "Julia Roberts"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/oceans-eleven-1200-1200-675-675-crop-000000.jpg?resize=1200,630",
+        "caption": "David Leitch Shares Major Production Timeline Update for Ocean’s 14",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:00:00 +0000"
   }
 };

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T14:51:24Z",
-    "run_id": "46672030854",
-    "status": "success",
-    "checked": {
-     "candidates": 513,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "article indias current account deficit at 192 billion dollar in q2 fy27 2 pc of gdp rbi 3163605",
-      "article advance tax december 15 deadline to pay 75 pc of tax liability instalment schedule interest rules and more 3163604",
-      "article ambika soni seeks fir against bhuvan bam over alleged obscene remark at university show 3163511",
-      "article jacqueline fernandez visits shirdi sai baba temple prays for peace for everyone 3163504",
-      "article salman khan opens up about balancing maatrubhumi shoot and fathers hospital visits it was very disturbing 3163526",
-      "article no interest in politics trishas legal team disowns groups formed in her name 3163590",
-      "article traitors mahua moitra targets tmc mps kirti azad sajda ahmed over delimitation bill vote 3163607",
-      "article tanvi sharma scripts history breaks into bwf top 20 to become youngest indian since pv sindhu 3163606",
-      "article cant play only in ipl bcci sets condition for hardik pandyas odi return ahead of 2027 world cup 3163612",
-      "photo gallery ott releases this week panchayat 5 scene dalimb o saathi re latest indian movies films shows web series netflix prime video zee5 3224901",
-      "video delimitation bill news from vote chori to seat chori rjd mps tear copies in lok sabha big row 3224912",
-      "video delimitation bill news mps offered rs 130 cr to vote rohit pawar makes big allegations bjp 3224898",
-      "video delimitation bill news unilateral decisions resignations shock ncpsp over bill support 3224867",
-      "video pm modi hosts lunch for women mps amid delimitation showdown in lok sabha pm modi news 3224863",
-      "video us news 64 year old sikh man beaten choked for 13 minutes in dallas gas station attack 3224899",
-      "another one for the books kareena kapoor shares bts photos from daddy cool with shah rukh khan see pics",
-      "ryan goslings star wars starfighter teaser introduces a new galactic adventure beyond the skywalker saga",
-      "salman khan recalls aamir khans old sinking remark at maatrubhumi event heres what he said",
-      "salman khan recalls shooting maatrubhumi in ladakh says it was his most difficult film heres why",
-      "vin diesel remembers paul walker says completing fast furious without him will be the hardest part"
-     ],
-     "updated": [],
-     "count": 427,
-     "detail": "460 stories, 0 duplicates removed, 53 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T15:51:44Z",
     "run_id": "46683941662",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "367 stories, 1 duplicates removed, 14 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T14:51:57Z",
-    "run_id": "46672030854",
+    "run_at": "2026-12-02T13:51:11Z",
+    "run_id": "46895833991",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 363,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
-      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
-      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
-      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy"
+      "Eetha vs Maatrubhumi Advance Booking Day 1: Salman's War Drama Leads Over Shraddha Starrer In Presales",
+      "Ganga Mai Ki Betiyan Spoiler: Sahana's Death News Shocks Family; Ganga Mai Slaps Siddhu In Anguish",
+      "Vrushakarma Advance Booking: Naga Chaitanya's Film Nears ₹4 Crore In Pre-Sales In India",
+      "How Arnold Schwarzenegger’s Santa Claus Is Different From David Harbor’s Violent Night Character",
+      "Ektaa Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life",
+      "Shraddha seeks Vithoba's blessings at Vitthal-Rukmini temple",
+      "Anurag blames Rs 100 cr club for destroying Bollywood, calls Pan-India scam",
+      "Rajinikanth wants to play a villain who never turns good in Karthik Subbaraj’s next film",
+      "Aamir Khan kisses little Azad's cheek in unseen throwback pic as Kiran Rao celebrates their son's 15th birthday",
+      "Manoj recalls producer running away with Rs 5 lakh, travelling via economy class",
+      "'Maatrubhumi' Vs 'Eetha' advance box office collection report",
+      "Vijayant Kohli recalls Salman urged him to eat from van",
+      "Jr NTR-Trivikram’s ‘God of War’ likely to be delayed",
+      "Vithabai’s daughter challenges Utekar’s claim that ‘EETHA’ is not based on her mother",
+      "'Scam 2010: The Subrata Roy Saga' OTT release: When and where to watch the series",
+      "In 1984, Michael and Shakira Baksh bought their Oxfordshire home; they spent 15 years renovating the property",
+      "In 2020, Pedro Pascal rented an Airbnb for two weeks; in 2026, he's still there",
+      "When does 'Marshals' return?",
+      "Shraddha Kapoor impresses Amitabh Bachchan with her multi-accent talent, Randeep Hooda recreates Shahenshah dialogue in Haryanvi on KBC 18",
+      "Ramayana's Sonia Balani says she didn't know Urmila was Lakshman's wife before landing the role, reveals crying after scenes were cut"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 357,
+     "detail": "363 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T13:52:39Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+      "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+      "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+      "David Leitch Shares Major Production Timeline Update for Ocean’s 14"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T16:52:09Z",
-    "run_id": "46696043137",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T14:52:00Z",
-    "run_id": "46672030854",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T13:52:39Z",
+    "run_id": "46895833991",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2397,27 +2380,30 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T14:07:51Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "19oi4ck",
+      "1c8lleb",
+      "37n7n6"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:51:58Z",
-    "run_id": "46672030854",
-    "status": "success",
-    "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2831,19 +2817,27 @@
      "detail": "+0 new rows, 6 updated rows, 769 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T14:07:29Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3080,32 +3074,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:51:59Z",
-    "run_id": "46672030854",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
-      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
-      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy",
-      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3640,19 +3621,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T14:07:50Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+      "David Leitch Shares Major Production Timeline Update for Ocean’s 14",
+      "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+      "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3917,19 +3911,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T13:51:16Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4249,31 +4250,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:51:56Z",
-    "run_id": "46672030854",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 427 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 1/2, box_office 11/6, celebrities_events 9/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film",
-      "Star Wars: Starfighter Trailer Unveils Ryan Gosling and New Details",
-      "Salman Khan Secures Substantial Overdraft Facility by Pledging Mumbai Real Estate",
-      "Suikoden Episode 9 Arrives With Global Streaming Times and High-Stakes Diplomacy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4779,19 +4768,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T13:52:38Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 357 still unprocessed; today by category: movies 13/6, tv_dramas 4/4, episodes 2/2, box_office 9/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 3/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Rajinikanth Expresses Desire to Play Unredeemable Villain in Potential Collaboration with Karthik Subbaraj",
+      "Anurag Kashyap Slams Rs 100 Crore Club and Labels Pan-India Films a Scam",
+      "Maatrubhumi Takes Early Advance Booking Lead Over Eetha Ahead of December 4 Clash",
+      "David Leitch Shares Major Production Timeline Update for Ocean’s 14"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5098,24 +5099,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:53:59Z",
+    "run_id": "46895833991",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 352,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5460,24 +5463,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
+     "count": 399,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5822,19 +5825,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6084,19 +6092,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6331,19 +6339,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6628,19 +6636,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6881,19 +6889,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7123,19 +7131,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7388,31 +7396,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-30T13:52:43Z",
-    "run_id": "46432510336",
-    "status": "success",
-    "checked": {
-     "candidates": 640,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 627"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7921,19 +7917,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:52:59Z",
+    "run_id": "46895833991",
+    "status": "success",
+    "checked": {
+     "candidates": 638,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 625"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8173,19 +8181,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T14:52:09Z",
-    "run_id": "46672030854",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8415,8 +8423,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T14:08:01Z",
+    "run_id": "46895833991",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-02T13:00:45Z"
+ "updated_at": "2026-12-02T14:08:01Z"
 }
