@@ -312903,5 +312903,391 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-02T10:52:27Z"
+  },
+  "pn4gqh": {
+    "id": "pn4gqh",
+    "type": "news",
+    "headline": "‘Mookuthi Amman 2’ OTT release: When and where to watch Nayanthara starrer online",
+    "dek": "Nayanthara's devotional fantasy action thriller ‘Mookuthi Amman 2’ is making its digital premiere on JioHotstar after concluding its theatrical run.",
+    "body": [
+      {
+        "h": "Theatrical Journey and Digital Transition",
+        "p": [
+          "The devotional fantasy action thriller ‘Mookuthi Amman 2’ initially arrived in cinemas on November 6, enjoying a decent run at the box office before preparing for its rapid digital transition. Audiences who missed catching the movie on the big screen can now experience the high-profile feature directly from the comfort of their homes.",
+          "With its arrival on streaming platforms just weeks after concluding its theatrical exhibitions, the fantasy project broadens its accessibility. Viewers eager for supernatural cinema can tune in to witness the continuation of the franchise."
+        ]
+      },
+      {
+        "h": "Streaming Schedule and Platform Details",
+        "p": [
+          "‘Mookuthi Amman 2’ is scheduled to officially begin streaming on JioHotstar on December 4. This rapid turnaround from cinema halls to digital devices highlights current distribution trends for regional language blockbusters.",
+          "Subscribers of the platform will have complete access to the feature starting from the specified launch date, allowing fans to stream the fantasy adventure at their convenience."
+        ]
+      },
+      {
+        "h": "Plot and Mythological Premise",
+        "p": [
+          "The narrative centers around Shakthi, a regular police constable living alongside her adoptive mother Maala in Chennai. Her routine life gets upended as she suffers from recurring nightmares involving obscure warriors and a settlement named Mailanji.",
+          "During an active investigation, a profound divine presence awakens inside her. Her path crosses with two enigmatic women at a sanctuary, unveiling the history of Bhairavi, a wicked sorceress resurrected after two millennia to enact vengeance against Mookuthi Amman."
+        ]
+      },
+      {
+        "h": "The Antagonist's Dark Quest",
+        "p": [
+          "Aided by dark sorcerers and her reincarnated husband, the resurrected witch Bhairavi plots to offer Shakthi as a sacrifice. The ultimate goal of this ritualistic plan is to absorb immense supernatural capabilities.",
+          "This high-stakes conflict forms the core of the film's action and fantasy elements, pitting ordinary human resilience against ancient mythological forces."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "Leading the project, Nayanthara takes on a demanding dual role that drives the narrative forward. The ensemble cast features Regina Cassandra, Duniya Vijay, Rudhra, Urvashi, Yogi Babu, Sunil, Myna Nandhini, Ramachandra Raju, Abhinaya, and Ineya in pivotal parts.",
+          "Additionally, Khushbu Sundar and Sneha make notable cameo appearances. Functioning as a spiritual sequel to RJ Balaji’s original ‘Mookuthi Amman’, the film is directed by Sundar C."
+        ]
+      },
+      {
+        "h": "Behind the Lens and Musical Score",
+        "p": [
+          "The creative framework of the feature is supported by an experienced technical crew. Hiphop Tamizha has crafted the musical tracks and background score for the project.",
+          "Cinematography duties were managed by Gopi Amarnath, while Fenny Oliver took charge as the editor to shape the final narrative flow."
+        ]
+      },
+      {
+        "h": "Box Office Standing",
+        "p": [
+          "Prior to its digital release, the film completed a 21-day theatrical window. Trade analyst Sacnilk reported that the venture accumulated Rs. 24.85 crore worldwide during this timeframe.",
+          "Furthermore, the India gross mirrors the global total at Rs. 24.85 crore, with the net collection within domestic markets reaching Rs. 21.57 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Nayanthara starrer ‘Mookuthi Amman 2’, directed by Sundar C, is making its digital debut on JioHotstar following a 21-day theatrical run that grossed Rs. 24.85 crore worldwide. Fans can stream the devotional fantasy action thriller starting December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Mookuthi Amman 2 was released in theatres on November 6",
+      "The film begins streaming on JioHotstar on December 4, 2026",
+      "Bhairavi is a witch resurrected after 2,000 years",
+      "Nayanthara plays a dual role in the film",
+      "The film collected Rs. 24.85 crore worldwide after 21 days in theatres",
+      "India net collection reached Rs. 21.57 crore"
+    ],
+    "entities": {
+      "people": [
+        "Nayanthara",
+        "Sundar C",
+        "Maala",
+        "Bhairavi",
+        "Regina Cassandra",
+        "Duniya Vijay",
+        "Rudhra",
+        "Urvashi",
+        "Yogi Babu",
+        "Sunil",
+        "Myna Nandhini",
+        "Ramachandra Raju",
+        "Abhinaya",
+        "Ineya",
+        "Khushbu Sundar",
+        "Sneha",
+        "RJ Balaji",
+        "Hiphop Tamizha",
+        "Gopi Amarnath",
+        "Fenny Oliver"
+      ],
+      "titles": [
+        "Mookuthi Amman 2",
+        "Mookuthi Amman"
+      ]
+    },
+    "keywords": [
+      "Mookuthi Amman 2 OTT release",
+      "Nayanthara Mookuthi Amman 2",
+      "Mookuthi Amman 2 JioHotstar",
+      "Mookuthi Amman 2 box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136367723,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Mookuthi Amman 2’ OTT release: When and where to watch Nayanthara starrer online",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T14:57:39+05:30"
+  },
+  "s0oplw": {
+    "id": "s0oplw",
+    "type": "news",
+    "headline": "LEGO Announces New Dune Shai-Hulud Sandworm Set for January Release",
+    "dek": "LEGO expands its desert collection with an intricate 1,837-piece Dune: Part Two diorama featuring a massive Shai-Hulud and a Paul Atreides minifigure.",
+    "body": [
+      {
+        "h": "Returning to the Desert Planet",
+        "p": [
+          "As anticipation builds for the cinematic continuation of the sci-fi saga, toy manufacturer LEGO is heading back to the harsh landscapes of Arrakis. Following previous merchandise lines, the company has officially revealed its latest model kit, which draws direct inspiration from Denis Villeneuve's acclaimed second cinematic installment.",
+          "Fans of the franchise can secure their copies early through pre-orders ahead of the official retail launch. The collectible kit is scheduled to hit store shelves at the start of the year on January 1st."
+        ]
+      },
+      {
+        "h": "Building the Great Maker",
+        "p": [
+          "The newly unveiled building kit centers around an impressive diorama capturing a dramatic moment from the film. Model builders will use clever assembly techniques to recreate the curving anatomy and immense power of the desert creature bursting through the terrain.",
+          "Constructed from a total of 1,837 pieces, the finished model stands as a substantial display piece. When fully assembled, the sandworm sculpture measures over 8.5 inches in height, 10 inches in width, and 9.5 inches in depth."
+        ]
+      },
+      {
+        "h": "Minifigures and Scale Details",
+        "p": [
+          "To properly emphasize the staggering scale of the creature, the set includes several companion elements. Builders will find two micro ornithopters hovering above the scene alongside a micro spice harvester.",
+          "The kit also features a dedicated minifigure of Paul Atreides, known as Lisan al-Gaib. The figure comes equipped with maker hooks, allowing collectors to pose the character as he prepares to mount the giant desert beast."
+        ]
+      },
+      {
+        "h": "Hidden Secrets and Easter Eggs",
+        "p": [
+          "Beyond the exterior appearance, the building set incorporates several clever interior secrets for fans to uncover. Builders can detach the top section of the sandworm to reveal hidden Easter eggs tucked away inside.",
+          "Among these hidden design choices is a brick-built version of the transformative water of life. The interior design also integrates the House Atreides family crest and custom sand detailing embedded with the famous spice."
+        ]
+      },
+      {
+        "h": "Target Audience and Pricing",
+        "p": [
+          "Positioned firmly as a premium collectible, the kit is marketed toward adult enthusiasts and seasoned brick builders. The packaging and recommended age guidelines designate the set specifically for individuals aged eighteen and older.",
+          "Collectors looking to add this cinematic centerpiece to their displays can purchase the kit for a retail price of $149.99. The package is designed to serve as an ideal gift option for dedicated followers of the cinematic universe."
+        ]
+      },
+      {
+        "h": "Digital Integration and Building Tools",
+        "p": [
+          "To assist builders during the assembly process, the manufacturer has integrated digital support through a dedicated companion application. Users can access the LEGO Builder software to experience a three-dimensional building guide.",
+          "The mobile platform allows hobbyists to rotate digital models, monitor their construction progress, and maintain a digital inventory of their personal brick collections."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "LEGO has unveiled a new 1,837-piece Dune: Part Two building kit featuring a Shai-Hulud sandworm diorama priced at $149.99. The upcoming set releases on January 1st and includes a Paul Atreides minifigure, micro ornithopters, and hidden Easter eggs."
+        ]
+      }
+    ],
+    "facts": [
+      "The LEGO set is inspired by Dune: Part Two.",
+      "The set releases on January 1st.",
+      "The price of the set is $149.99.",
+      "The set contains 1,837 pieces.",
+      "The sandworm measures over 8.5 inches high, 10 inches wide, and 9.5 inches deep.",
+      "The set is intended for ages 18 plus."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Paul Atreides"
+      ],
+      "titles": [
+        "Dune: Part Two",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "LEGO Dune Shai Hulud Sandworm set",
+      "LEGO Dune Part Two",
+      "Paul Atreides LEGO minifigure",
+      "Sandworm of Arrakis LEGO release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/lego-dune-sandworm.jpg",
+        "caption": "LEGO Announces New Dune Shai-Hulud Sandworm Set for January Release",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:22:29 +0000"
+  },
+  "1u55yzk": {
+    "id": "1u55yzk",
+    "type": "news",
+    "headline": "Ektaa Kapoor Announces The Dirty Picture 2 Based on Zeenat Aman",
+    "dek": "On the 15th anniversary of the 2011 hit, Balaji Telefilms has announced a sequel to The Dirty Picture, which will draw inspiration from the life of veteran actress Zeenat Aman.",
+    "body": [
+      {
+        "h": "Sequel Announcement on a Milestone Anniversary",
+        "p": [
+          "Producer Ekta Kapoor has officially confirmed that the critically acclaimed 2011 movie The Dirty Picture is receiving a sequel. Announced by Balaji Telefilms, the upcoming follow-up is titled The Dirty Picture 2.",
+          "The timing of the reveal coincides with the fifteenth anniversary of the original film's release, prompting the production house to share a special retrospective video celebrating its journey and cultural impact."
+        ]
+      },
+      {
+        "h": "Inspiration from a Living Legend",
+        "p": [
+          "What makes this upcoming project particularly notable is its source of inspiration. Reports indicate that the narrative of The Dirty Picture 2 will take cues from the remarkable life of veteran actress Zeenat Aman.",
+          "Ekta Kapoor highlighted this connection in her official statements, noting that the studio is proud to base the new storyline on the experiences of the iconic star."
+        ]
+      },
+      {
+        "h": "Reflecting on the Original Film's Legacy",
+        "p": [
+          "Released in 2011, the original installment left a massive footprint on the industry by exploring the struggles of a woman trying to carve out a place in a male-dominated entertainment world.",
+          "Led by a career-defining performance by Vidya Balan and directed by Milan Luthria, the first film achieved widespread commercial success and critical praise, ultimately capturing three National Film Awards."
+        ]
+      },
+      {
+        "h": "Thematic Tone Set by the Makers",
+        "p": [
+          "Accompanying the announcement, producer Ekta Kapoor shared a statement that hinted at the fierce tone and central attitude of the upcoming sequel.",
+          "Highlighting historical imbalances in the industry, the caption suggested that while the entertainment world had long been dominated by men, powerful women have consistently shaken up the establishment."
+        ]
+      },
+      {
+        "h": "Production Team and Key Collaborators",
+        "p": [
+          "The sequel is moving forward under the Balaji Motion Pictures banner, maintaining the same production house behind the 2011 feature.",
+          "Ekta Kapoor also acknowledged key contributors by tagging her mother and co-producer Shobha Kapoor alongside writer Rajat Arora, who handled the screenplay and dialogues for the first project."
+        ]
+      },
+      {
+        "h": "Unconfirmed Cast and Crew Details",
+        "p": [
+          "Despite the excitement surrounding the announcement, the makers have kept major details under wraps. The director, release date, and overall cast remain undisclosed.",
+          "Additionally, the lead actor chosen to portray the central figure has not yet been revealed, leaving open the question of whether original star Vidya Balan will make any appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Ekta Kapoor and Balaji Telefilms have announced a sequel titled The Dirty Picture 2 on the 15th anniversary of the 2011 hit.",
+          "The upcoming project will draw inspiration from the life of veteran actress Zeenat Aman, though further details regarding the cast and release date are yet to be revealed."
+        ]
+      }
+    ],
+    "facts": [
+      "The Dirty Picture 2 was announced on December 2, 2026.",
+      "The original film The Dirty Picture was released in 2011.",
+      "The original film won three National Film Awards.",
+      "The sequel is inspired by the life of Zeenat Aman.",
+      "The original film starred Vidya Balan, Naseeruddin Shah, Emraan Hashmi, and Tusshar Kapoor.",
+      "The original film was directed by Milan Luthria and produced by Ekta Kapoor and Shobha Kapoor with screenplay and dialogues by Rajat Arora."
+    ],
+    "entities": {
+      "people": [
+        "Ektaa Kapoor",
+        "Zeenat Aman",
+        "Vidya Balan",
+        "Shobha Kapoor",
+        "Rajat Arora",
+        "Milan Luthria",
+        "Naseeruddin Shah",
+        "Emraan Hashmi",
+        "Tusshar Kapoor"
+      ],
+      "titles": [
+        "The Dirty Picture",
+        "The Dirty Picture 2"
+      ]
+    },
+    "keywords": [
+      "The Dirty Picture 2",
+      "Ektaa Kapoor",
+      "Zeenat Aman",
+      "Vidya Balan The Dirty Picture"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136369580,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ektaa Kapoor Announces The Dirty Picture 2 Based on Zeenat Aman",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T15:53:15+05:30"
+  },
+  "1v2vd8x": {
+    "id": "1v2vd8x",
+    "type": "news",
+    "headline": "Fresh GOT7 Romance Speculation Surfaces Online As Netizens Highlight New Alleged Evidence",
+    "dek": "A viral TikTok video draws attention to purported dating clues linking another member of the boy group to a prominent female K-Pop idol.",
+    "body": [
+      {
+        "h": "The Latest Romance Speculation",
+        "p": [
+          "Internet users have recently turned their attention toward a fresh wave of relationship rumors involving another member of the popular boy group GOT7. A compilation video shared widely on TikTok has begun circulating widely, attempting to connect one of the group's members to a well-known female K-Pop idol.",
+          "The circulating clip highlights several purported instances that have convinced certain online observers of a potential romantic connection. While the claims remain entirely unverified, the footage has quickly drawn significant traction across social media platforms."
+        ]
+      },
+      {
+        "h": "Yugyeom and Chungha Linked in Viral Video",
+        "p": [
+          "The specific figures at the center of this latest online chatter are GOT7 member Yugyeom and solo artist Chungha. According to the viral compilation, the two musicians share a bond that goes beyond standard industry friendships.",
+          "The video points to specific moments, such as Chungha attending Yugyeom's live performance after finishing her own professional obligations. Additionally, the footage mentions instances where she and other acquaintances visited him following his military enlistment duties."
+        ]
+      },
+      {
+        "h": "A Longstanding Industry Friendship",
+        "p": [
+          "Background context shows that Yugyeom and Chungha have maintained a friendly relationship over many years within the entertainment sector. Observers note that interactions between veteran idols who debuted around similar times are common.",
+          "However, the creators of the viral content interpret these friendly gestures and public appearances through a romantic lens, framing their association as a private relationship that remains hidden in plain sight."
+        ]
+      },
+      {
+        "h": "Broader Trend Within the Group",
+        "p": [
+          "This new speculation arrives hot on the heels of several other major relationship and life announcements concerning different members of the same boy group. Earlier, fans expressed major shock when GOT7 member Mark Tuan revealed his upcoming marriage through an emotional social media post.",
+          "Following that announcement, fellow member BamBam also found himself swept up in dating rumors after allegedly being spotted holding hands on a date with a popular actress. These consecutive developments have kept the group constantly in the gossip headlines."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Public Response",
+        "p": [
+          "The K-Pop community has responded to these accumulating rumors with a mixture of surprise, curiosity, and skepticism. The comment sections under the viral TikTok video quickly filled up with diverse viewpoints from followers sharing their thoughts.",
+          "While some commenters eagerly entertain the possibility of a romance, others urge caution regarding unverified social media claims. Many supporters have expressed a general sentiment of waiting to see if any further developments emerge."
+        ]
+      },
+      {
+        "h": "Official Stances and Agency Silence",
+        "p": [
+          "As of now, neither Yugyeom nor Chungha, nor their respective management labels, have released any official statements addressing the circulating rumors. Entertainment agencies typically choose not to comment on speculative internet videos unless a formal clarification is deemed necessary.",
+          "Consequently, all claims regarding their alleged relationship remain strictly in the realm of unconfirmed fan speculation rather than verified news."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A viral TikTok video has sparked fresh dating rumors linking GOT7 member Yugyeom and female idol Chungha based on past interactions like concert attendance and visits. This speculation follows recent marriage and dating news involving other group members Mark Tuan and BamBam, though no official statements have been released."
+        ]
+      }
+    ],
+    "facts": [
+      "GOT7 member Mark Tuan announced his upcoming marriage in an emotional post.",
+      "GOT7 member BamBam was allegedly spotted holding hands on a date with a popular actress.",
+      "A viral TikTok video compiled evidence linking Yugyeom and Chungha.",
+      "Chungha attended Yugyeom's concert after completing her schedule.",
+      "Chungha and others visited Yugyeom after his military enlistment.",
+      "No official statements have been given regarding the rumors."
+    ],
+    "entities": {
+      "people": [
+        "Mark Tuan",
+        "BamBam",
+        "Yugyeom",
+        "Chungha"
+      ],
+      "titles": [
+        "GOT7"
+      ]
+    },
+    "keywords": [
+      "Yugyeom Chungha dating rumors",
+      "GOT7 dating news",
+      "Mark Tuan marriage announcement",
+      "BamBam dating rumors"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/FEATURED-IMAGE-2026-12-01T141204.345.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798880400&amp;KeyName=kb&amp;Signature=_3fP9NB-g4FUWIuM-RHsd7JWOAg=",
+        "caption": "Fresh GOT7 Romance Speculation Surfaces Online As Netizens Highlight New Alleged Evidence",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:46:00 +0000"
   }
 };

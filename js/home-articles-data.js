@@ -33,6 +33,37 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-02T10:52:27Z"
   },
+  "1v2vd8x": {
+    "id": "1v2vd8x",
+    "type": "news",
+    "headline": "Fresh GOT7 Romance Speculation Surfaces Online As Netizens Highlight New Alleged Evidence",
+    "dek": "A viral TikTok video draws attention to purported dating clues linking another member of the boy group to a prominent female K-Pop idol.",
+    "entities": {
+      "people": [
+        "Mark Tuan",
+        "BamBam",
+        "Yugyeom",
+        "Chungha"
+      ],
+      "titles": [
+        "GOT7"
+      ]
+    },
+    "keywords": [
+      "Yugyeom Chungha dating rumors",
+      "GOT7 dating news",
+      "Mark Tuan marriage announcement",
+      "BamBam dating rumors"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/FEATURED-IMAGE-2026-12-01T141204.345.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1798880400&amp;KeyName=kb&amp;Signature=_3fP9NB-g4FUWIuM-RHsd7JWOAg=",
+        "caption": "Fresh GOT7 Romance Speculation Surfaces Online As Netizens Highlight New Alleged Evidence",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:46:00 +0000"
+  },
   "1bn187": {
     "id": "1bn187",
     "type": "news",
@@ -79,6 +110,73 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 15:54:38 +0530"
+  },
+  "1u55yzk": {
+    "id": "1u55yzk",
+    "type": "news",
+    "headline": "Ektaa Kapoor Announces The Dirty Picture 2 Based on Zeenat Aman",
+    "dek": "On the 15th anniversary of the 2011 hit, Balaji Telefilms has announced a sequel to The Dirty Picture, which will draw inspiration from the life of veteran actress Zeenat Aman.",
+    "entities": {
+      "people": [
+        "Ektaa Kapoor",
+        "Zeenat Aman",
+        "Vidya Balan",
+        "Shobha Kapoor",
+        "Rajat Arora",
+        "Milan Luthria",
+        "Naseeruddin Shah",
+        "Emraan Hashmi",
+        "Tusshar Kapoor"
+      ],
+      "titles": [
+        "The Dirty Picture",
+        "The Dirty Picture 2"
+      ]
+    },
+    "keywords": [
+      "The Dirty Picture 2",
+      "Ektaa Kapoor",
+      "Zeenat Aman",
+      "Vidya Balan The Dirty Picture"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136369580,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ektaa Kapoor Announces The Dirty Picture 2 Based on Zeenat Aman",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T15:53:15+05:30"
+  },
+  "s0oplw": {
+    "id": "s0oplw",
+    "type": "news",
+    "headline": "LEGO Announces New Dune Shai-Hulud Sandworm Set for January Release",
+    "dek": "LEGO expands its desert collection with an intricate 1,837-piece Dune: Part Two diorama featuring a massive Shai-Hulud and a Paul Atreides minifigure.",
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Paul Atreides"
+      ],
+      "titles": [
+        "Dune: Part Two",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "LEGO Dune Shai Hulud Sandworm set",
+      "LEGO Dune Part Two",
+      "Paul Atreides LEGO minifigure",
+      "Sandworm of Arrakis LEGO release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/lego-dune-sandworm.jpg",
+        "caption": "LEGO Announces New Dune Shai-Hulud Sandworm Set for January Release",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:22:29 +0000"
   },
   "j7bz0d": {
     "id": "j7bz0d",
@@ -190,6 +288,54 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-02T09:51:56Z"
+  },
+  "pn4gqh": {
+    "id": "pn4gqh",
+    "type": "news",
+    "headline": "‘Mookuthi Amman 2’ OTT release: When and where to watch Nayanthara starrer online",
+    "dek": "Nayanthara's devotional fantasy action thriller ‘Mookuthi Amman 2’ is making its digital premiere on JioHotstar after concluding its theatrical run.",
+    "entities": {
+      "people": [
+        "Nayanthara",
+        "Sundar C",
+        "Maala",
+        "Bhairavi",
+        "Regina Cassandra",
+        "Duniya Vijay",
+        "Rudhra",
+        "Urvashi",
+        "Yogi Babu",
+        "Sunil",
+        "Myna Nandhini",
+        "Ramachandra Raju",
+        "Abhinaya",
+        "Ineya",
+        "Khushbu Sundar",
+        "Sneha",
+        "RJ Balaji",
+        "Hiphop Tamizha",
+        "Gopi Amarnath",
+        "Fenny Oliver"
+      ],
+      "titles": [
+        "Mookuthi Amman 2",
+        "Mookuthi Amman"
+      ]
+    },
+    "keywords": [
+      "Mookuthi Amman 2 OTT release",
+      "Nayanthara Mookuthi Amman 2",
+      "Mookuthi Amman 2 JioHotstar",
+      "Mookuthi Amman 2 box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136367723,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Mookuthi Amman 2’ OTT release: When and where to watch Nayanthara starrer online",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T14:57:39+05:30"
   },
   "1djn4fs": {
     "id": "1djn4fs",
@@ -4642,179 +4788,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-01T06:53:12Z"
-  },
-  "i9nnu0": {
-    "id": "i9nnu0",
-    "type": "news",
-    "headline": "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-    "dek": "The Pakistan Telecommunication Authority has asked Netflix to immediately halt streaming of Indian films, web series, and television dramas in response to India's decision to restrict the Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-    "entities": {
-      "people": [
-        "Ahsan Iqbal",
-        "Sherry Rehman",
-        "Narendra Modi"
-      ],
-      "titles": [
-        "Jo Bachay Hain Sang Samait Lo"
-      ]
-    },
-    "keywords": [
-      "Jo Bachay Hain Sang Samait Lo",
-      "Pakistan Telecommunication Authority Netflix",
-      "Netflix India Pakistani series ban",
-      "Ahsan Iqbal Sherry Rehman Netflix"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d8e3e2f036-pta-demands-ban-on-indian-content-305452909-16x9.jpg",
-        "caption": "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-01T06:53:12Z"
-  },
-  "1xcznd8": {
-    "id": "1xcznd8",
-    "type": "news",
-    "headline": "The Curious Case of Mammootty and His Elusive Rs 100-Crore Solo Milestone",
-    "dek": "Despite a legendary five-decade career filled with critical acclaim and creative resurgence, Malayalam superstar Mammootty has famously lacked a solo Rs 100-crore blockbuster as a leading man, a curious box-office gap that recently saw a technical change with O.M: Operation Mole.",
-    "entities": {
-      "people": [
-        "Mammootty",
-        "Dhanush",
-        "Sai Pallavi",
-        "Mohanlal",
-        "Amal Neerad",
-        "Roby Varghese Raj",
-        "Mahesh Narayanan",
-        "Fahadh Faasil",
-        "Kunchacko Boban",
-        "Nayanthara",
-        "Revathi",
-        "Prithviraj Sukumaran",
-        "Jeethu Joseph",
-        "Khalid Rahman",
-        "Adoor Gopalakrishnan",
-        "Nithish Sahadev",
-        "Anuraj OB"
-      ],
-      "titles": [
-        "O.M: Operation Mole",
-        "Bheeshma Parvam",
-        "Rorschach",
-        "Nanpakal Nerathu Mayakkam",
-        "Kaathal: The Core",
-        "Kannur Squad",
-        "Bramayugam",
-        "Turbo",
-        "Kalamkaval",
-        "Patriot",
-        "Twenty:20",
-        "Pulimurugan",
-        "Lucifer",
-        "L2: Empuraan",
-        "Thudarum",
-        "Drishyam 3",
-        "Mattancherry Mafia",
-        "Padayaatra",
-        "Mela",
-        "Falimy"
-      ]
-    },
-    "keywords": [
-      "Mammootty",
-      "Operation Mole",
-      "Patriot film",
-      "Bheeshma Parvam"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mammootty-100-cr-015215531-16x9_0.png?VersionId=2b8lLzVL6_nmvGOD8UMjxkP5WDOjA3RE",
-        "caption": "The Curious Case of Mammootty and His Elusive Rs 100-Crore Solo Milestone",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 12:22:58 +0530"
-  },
-  "l2xw9t": {
-    "id": "l2xw9t",
-    "type": "news",
-    "headline": "2026 Tencent Video Starlight Awards Announces First Wave Lineup",
-    "dek": "Tencent Video has revealed the initial artist lineup for the upcoming Starlight Awards, featuring over 140 stars and a brand-new All Star Week format.",
-    "entities": {
-      "people": [
-        "Tian Xi Wei",
-        "Ju Jing Yi",
-        "Liu Shi Shi",
-        "Zhang Ruo Yun",
-        "Chen Du Ling",
-        "Meng Zi Yi",
-        "Lily Alice"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "2026 Tencent Video Starlight Awards",
-      "Liu Shi Shi Starlight Awards",
-      "Tian Xi Wei Ju Jing Yi",
-      "Tencent Video All Star Week"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/zvvqOO_2d.jpg",
-        "caption": "2026 Tencent Video Starlight Awards Announces First Wave Lineup",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 06:46:23 +0000"
-  },
-  "1gwu202": {
-    "id": "1gwu202",
-    "type": "news",
-    "headline": "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release",
-    "dek": "The makers of the upcoming Tamil film Makkal Kaavalan have released its official trailer, showcasing actor Manikandan in a high-stakes cop drama directed by debutant Santhosh Kumar.",
-    "entities": {
-      "people": [
-        "Manikandan",
-        "Santhosh Kumar",
-        "Vaagai Chandrasekar",
-        "Divya Sripada",
-        "A Venkatesh",
-        "RK Vijaymurugan",
-        "Shanmugam Muthusamy",
-        "Sabumon",
-        "Unnimaya Prasad",
-        "Jenson Dhivakar",
-        "Lallu",
-        "Gemini Mani",
-        "Esakki Raghu",
-        "Nivas K Prasanna",
-        "Pratheepan Selvaratnam",
-        "Arul Moses A",
-        "Pappanadu C Uthayakumar",
-        "Don Ashok"
-      ],
-      "titles": [
-        "Makkal Kaavalan",
-        "Good Night",
-        "Lover",
-        "Kudumbasthan"
-      ]
-    },
-    "keywords": [
-      "Makkal Kaavalan trailer",
-      "Manikandan Makkal Kaavalan",
-      "Makkal Kaavalan release date",
-      "Santhosh Kumar director"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136316641,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Makkal Kaavalan Trailer Highlights Manikandan as a Fearless Cop Ahead of December Release",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-01T12:02:07+05:30"
   },
   "vcxyy": {
     "id": "vcxyy",
