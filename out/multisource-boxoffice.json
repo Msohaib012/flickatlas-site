@@ -2767,7 +2767,13 @@
         }
       },
       "48": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.02,
+        "collection_scope": "india_net",
+        "collection_usd": 2113,
         "date": "2026-12-01",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -2788,7 +2794,10 @@
             "value": 144
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "bollybourse": 0.02
+        }
       },
       "5": {
         "ai_first": false,
@@ -5592,7 +5601,13 @@
         }
       },
       "61": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-01",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
@@ -5611,6 +5626,33 @@
               "filmynewsnetwork": 283
             },
             "value": 283
+          }
+        },
+        "india": true,
+        "sources": {
+          "bollybourse": 0.01
+        }
+      },
+      "62": {
+        "date": "2026-12-02",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 4.1
+            },
+            "value": 4.1
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 1
+            },
+            "value": 1
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 7
+            },
+            "value": 7
           }
         },
         "india": false
@@ -8636,6 +8678,30 @@
         "sources": {
           "filmynewsnetwork": 0.02
         }
+      },
+      "41": {
+        "date": "2026-12-02",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 5.1
+            },
+            "value": 5.1
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 3
+            },
+            "value": 3
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 18
+            },
+            "value": 18
+          }
+        },
+        "india": false
       },
       "5": {
         "ai_first": false,

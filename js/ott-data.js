@@ -3,27 +3,6 @@ window.FA_OTT = {
   "coming": [
     {
       "country": "US",
-      "date": "2026-12-02",
-      "date_kind": "digital",
-      "id": 1422041,
-      "providers": [
-        {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-          "name": "Netflix"
-        }
-      ],
-      "type": "movie"
-    },
-    {
-      "country": "CA",
-      "date": "2026-12-02",
-      "date_kind": "digital",
-      "id": 1820637,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
       "date": "2026-12-03",
       "date_kind": "digital",
       "id": 1616675,
@@ -61,6 +40,27 @@ window.FA_OTT = {
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-02",
+      "date_kind": "digital",
+      "id": 1422041,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-02",
+      "date_kind": "digital",
+      "id": 1820637,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "US",
       "date": "2026-12-01",

@@ -308084,5 +308084,422 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-02T03:34:55+05:30"
+  },
+  "rygmcz": {
+    "id": "rygmcz",
+    "type": "news",
+    "headline": "Scene OTT Release Date: Where And When To Watch Suriya, Nazriya, Naslen's Hit Film Online",
+    "dek": "Suriya, Nazriya Nazim, and Naslen's hit Tamil action comedy thriller Scene is officially arriving on Netflix following a stellar theatrical run.",
+    "body": [
+      {
+        "h": "Introduction To The OTT Premiere",
+        "p": [
+          "The successful Tamil action comedy thriller Scene is officially making its transition to the digital space after concluding a fruitful run in cinemas. Fans who missed watching the entertainer on the big screen can soon stream it from the comfort of their homes.",
+          "Directed by Jithu Madhavan, the film managed to captivate audiences during the festive Diwali season and emerged as one of the prominent commercial successes of the year."
+        ]
+      },
+      {
+        "h": "Streaming Platform And Release Date",
+        "p": [
+          "Scene is scheduled to make its digital debut on Netflix on December 4, 2026. The movie follows a standard four-week theatrical window prior to its arrival on the streaming giant.",
+          "To cater to pan-India audiences, the multilingual release will be available for viewing in Tamil, Telugu, Malayalam, Kannada, and Hindi."
+        ]
+      },
+      {
+        "h": "Plot And Character Details",
+        "p": [
+          "The storyline centers around DSP Inbaraj, portrayed by actor Suriya, who is a visually impaired police officer drawn back into the depths of an unresolved historical case. As he reopens the old investigation, he faces unexpected challenges and a complex team.",
+          "The project also features Nazriya Nazim taking on the role of Maya alongside Naslen, who appears as Eeswaran. The supporting ensemble includes notable names such as Anandaraj, Lal, John Vijay, and Raj Priyan."
+        ]
+      },
+      {
+        "h": "Cast And Crew Milestones",
+        "p": [
+          "This venture marks a significant milestone as it features Nazriya Nazim's return to Tamil cinema after a gap of 12 years. Additionally, it serves as the Tamil cinema debut for director Jithu Madhavan, actor Naslen, and composer Sushin Shyam.",
+          "Jithu Madhavan, known for his earlier Malayalam directorial ventures Romancham and Aavesham, penned and directed the project. The film is jointly produced by Suriya and Jyothika under 2D Entertainment alongside Zhagaram Studios, with editing handled by Ajmal Sabu."
+        ]
+      },
+      {
+        "h": "Box Office Triumph",
+        "p": [
+          "During its time in theatres, Scene performed remarkably well at the box office, crossing Rs 302 crore in worldwide gross collections within a span of 25 days.",
+          "Domestically, the movie accumulated Rs 154.62 crore in India net with domestic gross earnings touching Rs 179.62 crore, establishing itself as one of Suriya's biggest commercial successes and the second-highest-grossing film of his career behind Karuppu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Suriya, Nazriya Nazim, and Naslen's action comedy thriller Scene is heading to Netflix on December 4, 2026, after completing its theatrical run. Directed by Jithu Madhavan, the film crossed Rs 302 crore in worldwide gross collections and will be available to stream in multiple languages."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene releases on Netflix on December 4, 2026",
+      "The film was released in theatres on November 6 during the Diwali season",
+      "Scene crossed Rs 302 crore in worldwide gross collections within 25 days",
+      "Domestic net collection stands at Rs 154.62 crore with domestic gross at Rs 179.62 crore",
+      "Suriya plays DSP Inbaraj, Nazriya Nazim plays Maya, and Naslen plays Eeswaran",
+      "Director Jithu Madhavan, Naslen, and Sushin Shyam make their Tamil cinema debuts"
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Jithu Madhavan",
+        "Anandaraj",
+        "Lal",
+        "John Vijay",
+        "Raj Priyan",
+        "Jyothika",
+        "Sushin Shyam",
+        "Ajmal Sabu",
+        "Mudit Bhatnagar"
+      ],
+      "titles": [
+        "Scene",
+        "Romancham",
+        "Aavesham",
+        "Karuppu"
+      ]
+    },
+    "keywords": [
+      "Scene OTT release date",
+      "Suriya Scene movie Netflix",
+      "Nazriya Nazim Naslen film Scene",
+      "Scene box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156593166,thumbsize-71552,width-1280,height-720,resizemode-75/156593166.jpg",
+        "caption": "Scene OTT Release Date: Where And When To Watch Suriya, Nazriya, Naslen's Hit Film Online",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T00:12:51Z"
+  },
+  "1uc41ng": {
+    "id": "1uc41ng",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Breaks All-Time Lucasfilm Trailer Record with 126 Million Views",
+    "dek": "Ryan Gosling's upcoming franchise entry Star Wars: Starfighter has shattered previous studio records, pulling in massive digital numbers within its first twenty-four hours.",
+    "body": [
+      {
+        "h": "Record-Breaking Debut for Star Wars: Starfighter",
+        "p": [
+          "The entertainment industry has witnessed a major milestone as the latest installment in a legendary sci-fi franchise establishes new benchmarks for digital engagement. Studio data indicates that promotional footage for the upcoming feature generated unprecedented attention immediately following its drop.",
+          "Industry analysts note that this level of initial reach is rare for projects still several months away from their scheduled theatrical debut. The overwhelming wave of digital engagement has positioned the title as one of the most anticipated cinematic events of its release cycle."
+        ]
+      },
+      {
+        "h": "Surpassing Past Franchise Milestones",
+        "p": [
+          "In achieving this feat, the promotional clip surpassed several historical heavyweights from the same universe. Figures provided by industry reports confirm that the new preview outpaced previous franchise titleholders, including major episodic entries released over the past decade.",
+          "The previous record-holder accumulated a slightly lower total during its initial launch window, followed by other notable franchise releases from recent years. This achievement marks a significant shift in audience metrics for the long-running property."
+        ]
+      },
+      {
+        "h": "Cast and Character Details Revealed",
+        "p": [
+          "The newly released footage offered audiences their very first glimpse at the ensemble cast and their respective roles. Ryan Gosling stars in the production as a pilot character named Kade Auberon, who navigates the galaxy in a swift spacecraft.",
+          "Additional cast members introduced in the preview include a young boy portrayed by Flynn Gray, whose mother is played by Amy Adams. The footage also features glimpses of characters played by Matt Smith, Mia Goth, and Dave Bautista as an alien bartender named Derk."
+        ]
+      },
+      {
+        "h": "Dominating Social Media Mentions",
+        "p": [
+          "Beyond traditional video views, the title dominated online conversations across multiple networking platforms. Studio insiders reported a massive count of social media mentions within the first twenty-four hours of availability.",
+          "This volume surpassed other high-profile contemporary releases, including another science-fiction project starring Gosling as well as major blockbuster entries from competing franchises."
+        ]
+      },
+      {
+        "h": "Platform Trends and Rankings",
+        "p": [
+          "The digital footprint of the preview extended to platform-specific charts and trending lists. Following its debut, the clip climbed rapidly on video-sharing platforms and remained high on trending movie trailer rankings a full day later.",
+          "Furthermore, conversation regarding the project claimed the top trending spot on a major social media network for several hours consecutively, demonstrating widespread public interest."
+        ]
+      },
+      {
+        "h": "Significance and Anticipation",
+        "p": [
+          "The extraordinary metrics point to a high degree of curiosity among moviegoers as the rollout continues. Achieving such numbers well ahead of the scheduled theatrical launch date provides a strong indicator of audience enthusiasm.",
+          "This reception is viewed as a positive sign for the studio, particularly following varied box office performances from other recent entries within the broader franchise ecosystem."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Star Wars: Starfighter has broken the all-time Lucasfilm trailer record by garnering 126 million views in its first twenty-four hours across various platforms. The teaser introduced Ryan Gosling as Kade Auberon alongside a cast including Amy Adams, Matt Smith, Mia Goth, and Dave Bautista.",
+          "The project also secured 167,000 social media mentions and topped platform trending lists ahead of its scheduled release in theaters on May 28, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter received 126 million views in 24 hours.",
+      "The previous record-holder was 2017's The Last Jedi with 120 million views.",
+      "The Mandalorian and Grogu received 119 million views.",
+      "The Rise of Skywalker received 112 million views.",
+      "The Force Awakens received 112 million views.",
+      "The teaser trailer was released on November 30, 2026.",
+      "Ryan Gosling plays a pilot character named Kade Auberon.",
+      "Flynn Gray plays a boy sent to Gosling's character.",
+      "Amy Adams plays the mother of the boy.",
+      "Matt Smith and Mia Goth also appear in the film.",
+      "Dave Bautista plays an alien bartender named Derk.",
+      "The film received 167,000 social media mentions in 24 hours.",
+      "Project Hail Mary received 46,000 mentions.",
+      "Jurassic World Rebirth received 163,000 mentions.",
+      "The theatrical release date is May 28, 2027.",
+      "Shawn Levy is the director and producer.",
+      "Jonathan Tropper is the writer.",
+      "Kathleen Kennedy is a producer."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Kade Auberon",
+        "Flynn Gray",
+        "Amy Adams",
+        "Matt Smith",
+        "Mia Goth",
+        "Dave Bautista",
+        "Derk",
+        "Shawn Levy",
+        "Jonathan Tropper",
+        "Kathleen Kennedy",
+        "Matthew Rudoy"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars",
+        "The Boys",
+        "Game of Thrones",
+        "The Last Jedi",
+        "The Mandalorian and Grogu",
+        "The Rise of Skywalker",
+        "The Force Awakens",
+        "Project Hail Mary",
+        "Jurassic World Rebirth"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Starfighter",
+      "Lucasfilm record trailer",
+      "Kade Auberon Star Wars"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ryan-gosling-as-kade-auberon-in-star-wars-starfighter.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars: Starfighter Breaks All-Time Lucasfilm Trailer Record with 126 Million Views",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:47:27 GMT"
+  },
+  "1mymz0k": {
+    "id": "1mymz0k",
+    "type": "news",
+    "headline": "'The Blue Road' Reaches the Top of Netflix Global Chart",
+    "dek": "The Netflix series starring Son Suk Ku and Eita has secured the number one spot on the global non-English chart during its second week on the platform.",
+    "body": [
+      {
+        "h": "Reaching Number One",
+        "p": [
+          "The streaming series has ascended to the top position on the platform's global rankings for non-English television. Data published from the weekly metrics show the production claiming first place.",
+          "The project achieved strong viewership figures, securing 3.6 million views based on total runtime calculations. This surge allowed the title to outperform other international competitors on the service."
+        ]
+      },
+      {
+        "h": "Global Reach and Regional Success",
+        "p": [
+          "Audience engagement expanded significantly across multiple territories during the latest tracking window. The show captured the top ranking in ten different nations.",
+          "Among the regions where it placed first were South Korea, Hong Kong, Indonesia, Kuwait, Saudi Arabia, Singapore, and Vietnam. Furthermore, the programme charted inside the top ten across twenty-nine countries, extending its popularity into the Middle East."
+        ]
+      },
+      {
+        "h": "Comparison With the Premiere Week",
+        "p": [
+          "The current triumph follows a notable ascent from the show's initial launch phase. When it first debuted, the title entered the charts at the seventh position.",
+          "During those opening three days, the project accumulated 2.3 million views while charting in thirteen countries. In its subsequent week, it climbed six spots and doubled its regional footprint."
+        ]
+      },
+      {
+        "h": "Release Timeline",
+        "p": [
+          "The streaming project officially premiered to audiences on November 20. Weekly tracking updates published by the platform subsequently highlighted its performance on December 2.",
+          "The rapid growth in viewership over such a short duration demonstrates strong word-of-mouth momentum for the international release."
+        ]
+      },
+      {
+        "h": "Premise and Setting",
+        "p": [
+          "The narrative is framed against the historical backdrop of the 2002 Korea-Japan World Cup. The plot centers on a collaborative investigation between a Korean detective and a Japanese detective.",
+          "Together, the two investigators attempt to solve a sequence of murders that cross international boundaries."
+        ]
+      },
+      {
+        "h": "Cast and Crew",
+        "p": [
+          "Direction for the series is handled by Han Jun Hee, who oversees the cross-border mystery narrative. The ensemble cast features prominent actors from multiple regions.",
+          "Headlining the project are Son Suk Ku and Eita, alongside co-stars Sakaguchi Kentaro, Choi Sung Eun, Kim Shin Rok, and Jung Jae Young."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The series 'The Blue Road' has climbed to the number one spot on Netflix's global non-English chart with 3.6 million views in its second week. Directed by Han Jun Hee and starring Son Suk Ku and Eita, the show expanded its reach to twenty-nine countries after premiering on November 20."
+        ]
+      }
+    ],
+    "facts": [
+      "The Blue Road reached No. 1 on Netflix's global Top 10 for non-English shows in its second week.",
+      "Netflix released its global Top 10 on December 2, 2026.",
+      "The Blue Road recorded 3.6 million views in its second week.",
+      "The series ranked No. 1 in 10 countries including South Korea, Hong Kong, Indonesia, Kuwait, Saudi Arabia, Singapore and Vietnam.",
+      "The show entered the Top 10 in 29 countries.",
+      "The Blue Road was released on November 20, 2026.",
+      "The series debuted at No. 7 with 2.3 million views over its first three days across 13 countries.",
+      "The series is set against the backdrop of the 2002 Korea-Japan World Cup.",
+      "The Blue Road is directed by Han Jun Hee.",
+      "The cast includes Son Suk Ku, Eita, Sakaguchi Kentaro, Choi Sung Eun, Kim Shin Rok, and Jung Jae Young."
+    ],
+    "entities": {
+      "people": [
+        "Son Suk Ku",
+        "Eita",
+        "Han Jun Hee",
+        "Sakaguchi Kentaro",
+        "Choi Sung Eun",
+        "Kim Shin Rok",
+        "Jung Jae Young",
+        "Hana",
+        "Jeon Do Yeon",
+        "Park Min Young",
+        "Lim Ji Yeon",
+        "Lee Do Hyun",
+        "Sooyoung"
+      ],
+      "titles": [
+        "The Blue Road",
+        "Crash Season 2",
+        "Possible Love",
+        "Soul Judgement of Jiu Chuan",
+        "Nine to Six",
+        "The Glory",
+        "Sunshine Through the Rain"
+      ]
+    },
+    "keywords": [
+      "The Blue Road Netflix",
+      "Son Suk Ku The Blue Road",
+      "The Blue Road global chart",
+      "Han Jun Hee Netflix series"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/3vv0wv_2d.jpg",
+        "caption": "'The Blue Road' Reaches the Top of Netflix Global Chart",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:38:47 +0000"
+  },
+  "me0fo3": {
+    "id": "me0fo3",
+    "type": "news",
+    "headline": "David Leitch Estimates Four Months of Filming for 'Ocean’s 14'",
+    "dek": "Director David Leitch shares production timelines and enthusiasm for the upcoming heist installment featuring returning stars like Brad Pitt and George Clooney.",
+    "body": [
+      {
+        "h": "Director Confirms Shooting Schedule",
+        "p": [
+          "Filmmaker David Leitch has estimated that the production timeline for the highly anticipated \"Ocean’s 14\" will span approximately four months. Addressing the status of the long-awaited project, Leitch expressed absolute commitment to bringing the next chapter of the renowned heist franchise to the screen.",
+          "While production specifics continue to evolve, the creative team remains eager to jump back into the stylish criminal universe. Leitch emphasized that everyone involved is fully dedicated to making sure the film meets expectations and delivers a memorable cinematic experience for fans of the series."
+        ]
+      },
+      {
+        "h": "Production Timeline and Delays",
+        "p": [
+          "The timeline offered by the director follows recent remarks from franchise star Brad Pitt, who indicated that cameras might not begin rolling until late 2027. This schedule reflects ongoing adjustments, as the fifth installment of the \"Ocean’s\" franchise was previously eyed to start shooting much earlier after a prior postponement from June.",
+          "Coordinating the schedules of a massive ensemble cast remains a complex undertaking. Leitch acknowledged that bringing the star-studded cast back together poses logistical challenges, but he noted that the unique energy of working in that world makes the effort worthwhile once everything aligns."
+        ]
+      },
+      {
+        "h": "Returning Cast and Creative Team",
+        "p": [
+          "The upcoming installment is set to feature the return of several major Hollywood heavyweights. Brad Pitt is slated to reprise his fan-favorite role alongside George Clooney, Julia Roberts, Matt Damon, and Don Cheadle.",
+          "Behind the scenes, George Clooney collaborated with Grant Heslov to write the script for \"Ocean’s 14\". Meanwhile, producing partner and wife Kelly McCormick joined Leitch in expressing unwavering optimism about the project's eventual path to the big screen."
+        ]
+      },
+      {
+        "h": "Cast Impressions of the Script",
+        "p": [
+          "Confidence in the new script has been a major driving force for the returning ensemble. Julia Roberts previously shared her initial surprise and ultimate approval after reading the screenplay, noting at an awards event in January that the narrative direction genuinely impressed her.",
+          "Echoing the sentiment that quality comes first, Roberts stressed that the ensemble would only move forward if the story met their high standards. The combination of Clooney's writing and the actors' seal of approval has heightened anticipation for how the narrative will unfold."
+        ]
+      },
+      {
+        "h": "Expanding the Franchise Universe",
+        "p": [
+          "Beyond the main sequence, the broader \"Ocean’s\" cinematic universe continues to expand with other exciting projects. Bradley Cooper is currently directing an \"Ocean’s\" prequel that explores the origins of Danny Ocean's parents.",
+          "Cooper shares the screen in the prequel with Margot Robbie, leading a diverse supporting cast that includes Monica Barbaro, Wagner Moura, Josh Gad, Vicky Krieps, George MacKay, Omar Sy, Lauren Rodloff, and Jack Holden, thereby enriching the franchise's overarching lore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director David Leitch revealed that the upcoming film \"Ocean’s 14\" will take about four months to shoot, with production potentially beginning around late 2027. The project brings back major stars like Brad Pitt and George Clooney, who co-wrote the script, while a separate prequel is also in development."
+        ]
+      }
+    ],
+    "facts": [
+      "David Leitch is set to direct Ocean’s 14.",
+      "Filming for Ocean’s 14 is expected to last about four months.",
+      "Brad Pitt revealed in November that production may not start until late 2027.",
+      "George Clooney and Grant Heslov wrote the script for Ocean’s 14.",
+      "Julia Roberts stated in January at the Golden Globes that she had seen the script and liked it.",
+      "Bradley Cooper is directing an Ocean’s prequel starring himself and Margot Robbie."
+    ],
+    "entities": {
+      "people": [
+        "David Leitch",
+        "Brad Pitt",
+        "Kelly McCormick",
+        "George Clooney",
+        "Grant Heslov",
+        "Julia Roberts",
+        "Matt Damon",
+        "Don Cheadle",
+        "Bradley Cooper",
+        "Margot Robbie",
+        "Monica Barbaro",
+        "Wagner Moura",
+        "Josh Gad",
+        "Vicky Krieps",
+        "George MacKay",
+        "Omar Sy",
+        "Lauren Rodloff",
+        "Jack Holden"
+      ],
+      "titles": [
+        "Ocean’s 14",
+        "Violent Night 2"
+      ]
+    },
+    "keywords": [
+      "Ocean’s 14 movie",
+      "David Leitch Ocean’s 14",
+      "Brad Pitt Ocean’s 14",
+      "George Clooney Ocean’s 14 script"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Amazon-MGM-Photocall-OCEANS-ELEVEN-George-Clooney-Brad-Pitt-2001.-1000.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "David Leitch Estimates Four Months of Filming for 'Ocean’s 14'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:04:37 +0000"
   }
 };
