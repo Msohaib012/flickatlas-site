@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-12-02T03:01:17Z",
+  "generated": "2026-12-02T03:57:08Z",
   "realtime": {
-    "active_users": 18
+    "active_users": 6
   },
   "today": {
-    "users": 29,
-    "pageviews": 31,
-    "sessions": 31,
-    "avg_session_seconds": 4.3
+    "users": 41,
+    "pageviews": 43,
+    "sessions": 43,
+    "avg_session_seconds": 4.0
   },
   "last7": {
-    "users": 532,
-    "pageviews": 651,
-    "sessions": 556,
-    "avg_session_seconds": 16.3
+    "users": 544,
+    "pageviews": 663,
+    "sessions": 567,
+    "avg_session_seconds": 16.2
   },
   "top_pages": [
     {
       "path": "/person",
-      "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 125,
-      "avg_time_seconds": 3.3
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 128,
+      "avg_time_seconds": 3.5
     },
     {
       "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 125,
-      "avg_time_seconds": 3.6
+      "title": "Actor & Filmmaker Profile | FlickAtlas",
+      "views": 127,
+      "avg_time_seconds": 3.3
     },
     {
       "path": "/",
@@ -63,7 +63,7 @@
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 9,
-      "avg_time_seconds": 49.5
+      "avg_time_seconds": 51.0
     },
     {
       "path": "/news/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 518,
-      "users": 499
+      "sessions": 529,
+      "users": 511
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 9,
-      "users": 9
+      "sessions": 10,
+      "users": 10
     },
     {
       "source": "m.facebook.com",
@@ -119,26 +119,26 @@
   "countries": [
     {
       "country": "United States",
-      "users": 139
+      "users": 143
     },
     {
       "country": "Brazil",
-      "users": 56
+      "users": 58
     },
     {
       "country": "Singapore",
-      "users": 44
+      "users": 45
     },
     {
       "country": "Hong Kong",
       "users": 33
     },
     {
-      "country": "India",
-      "users": 31
+      "country": "Vietnam",
+      "users": 32
     },
     {
-      "country": "Vietnam",
+      "country": "India",
       "users": 31
     },
     {
@@ -146,12 +146,12 @@
       "users": 26
     },
     {
-      "country": "United Kingdom",
+      "country": "Germany",
       "users": 26
     },
     {
-      "country": "Germany",
-      "users": 23
+      "country": "United Kingdom",
+      "users": 26
     },
     {
       "country": "Indonesia",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 470
+      "users": 482
     },
     {
       "device": "mobile",

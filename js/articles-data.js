@@ -279015,11 +279015,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yeh Prem Mol Liya",
-      "Ayushmann Khurrana",
-      "Sharvari",
-      "Sooraj Barjatya",
-      "Yeh Prem Mol Liya box office"
+      "Yeh Prem Mol Liya box office collection day 2",
+      "Ayushmann Khurrana Sharvari Yeh Prem Mol Liya",
+      "Sooraj Barjatya Yeh Prem Mol Liya 10 crore",
+      "Yeh Prem Mol Liya India collections"
     ],
     "images": [
       {
@@ -279201,10 +279200,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Dhai Chaal Series",
-      "Gagan Arora Dhai Chaal",
-      "Aadil Zafar Khan",
-      "Dhai Chaal review JioHotstar"
+      "Dhai Chaal series season 1 review",
+      "Gagan Arora Dhai Chaal political drama",
+      "Dhai Chaal campus political drama review",
+      "Dhai Chaal series review"
     ],
     "images": [
       {
@@ -279589,10 +279588,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "See Apple TV series",
-      "Jason Momoa See show",
-      "Steven Knight See series",
-      "Apple TV sci-fi thrillers"
+      "Apple TV sci fi thriller series See",
+      "Jason Momoa Apple TV sci fi series",
+      "See series 24 episodes worldbuilding",
+      "Apple TV dystopian sci fi thriller See"
     ],
     "images": [
       {
@@ -279884,10 +279883,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Remarried Empress",
-      "Shin Min Ah The Remarried Empress",
-      "Disney+ The Remarried Empress",
-      "Jo Soo Won director"
+      "The Remarried Empress Global No 1 status",
+      "The Remarried Empress final episodes",
+      "The Remarried Empress 53 countries",
+      "The Remarried Empress webtoon readership"
     ],
     "images": [
       {
@@ -279973,11 +279972,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "Scarlet Witch",
-      "Wolverine",
-      "Doctor Doom",
-      "VisionQuest"
+      "Anchor beings and nexus beings Avengers Doomsday",
+      "Avengers Doomsday Wolverine Scarlet Witch",
+      "Deadpool and Wolverine anchor being Earth 10005",
+      "Mr Paradox Wolverine anchor being"
     ],
     "images": [
       {
@@ -280193,10 +280191,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gunmaaster G9 box office",
-      "Emraan Hashmi Gunmaaster G9",
-      "Genelia Deshmukh film",
-      "Gunmaaster G9 day 2 collection"
+      "Gunmaaster G9 box office collection day 2",
+      "Emraan Hashmi Genelia Deshmukh Gunmaaster G9",
+      "Gunmaaster G9 domestic net collections",
+      "Gunmaaster G9 collections growth"
     ],
     "images": [
       {
@@ -280290,10 +280288,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Salman Khan airport video",
-      "Maatrubhumi May War Rest In Peace release date",
-      "Salman Khan little fan kiss",
-      "Apoorva Lakhia Maatrubhumi"
+      "Salman Khan Mumbai airport interaction",
+      "Salman Khan security protocols airport",
+      "Salman Khan fan greeting Mumbai airport",
+      "Salman Khan airport security"
     ],
     "images": [
       {
@@ -280401,10 +280399,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Kung Fu Panda 3",
-      "Jackie Chan Kung Fu Panda 3",
-      "Kate Hudson Kung Fu Panda 3",
-      "Kung Fu Panda 3 Netflix"
+      "Kung Fu Panda 3 Netflix December",
+      "Kung Fu Panda 3 Jackie Chan Kate Hudson",
+      "Kung Fu Panda 3 streaming Netflix",
+      "DreamWorks Animation Kung Fu Panda 3"
     ],
     "images": [
       {
@@ -280483,10 +280481,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Witcher 4",
-      "CD Projekt",
-      "Michał Nowakowski",
-      "The Witcher 3 Wild Hunt"
+      "The Witcher 4 development progress CD Projekt",
+      "The Witcher 4 CD Projekt update",
+      "The Witcher 4 developers team size",
+      "CD Projekt The Witcher 4 franchise plans"
     ],
     "images": [
       {
@@ -280577,10 +280575,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Aakasamlo Oka Tara box office",
-      "Dulquer Salmaan Aakasamlo Oka Tara",
-      "Aakasamlo Oka Tara collection day 9",
-      "Aakasamlo Oka Tara worldwide gross"
+      "Aakasamlo Oka Tara box office day 9",
+      "Dulquer Salmaan Aakasamlo Oka Tara 51 crore",
+      "Aakasamlo Oka Tara worldwide gross",
+      "Dulquer Salmaan Starrer box office surge"
     ],
     "images": [
       {
@@ -280657,10 +280655,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Batman Arkham",
-      "LEGO Batman Arkham Knight Batmobile",
-      "Rocksteady Games LEGO set",
-      "LEGO Batman Legacy of the Dark Knight"
+      "Batman Arkham returns January 2027",
+      "Batman Arkham LEGO collaboration",
+      "Batman Arkham Rocksteady Games",
+      "LEGO Batman Arkham set 67009"
     ],
     "images": [
       {
@@ -280760,10 +280758,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Kevin Pietersen Panchayat promo",
-      "Panchayat Season 5 release date",
-      "Prime Video Panchayat web series",
-      "Kranti Devi Manju Devi Panchayat"
+      "Kevin Pietersen Panchayat Season 5 promo",
+      "Panchayat Season 5 Prime Video",
+      "Kevin Pietersen Phulera native Panchayat",
+      "Panchayat Season 5 promotional video"
     ],
     "images": [
       {
@@ -280853,10 +280851,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chicken Shop Date",
-      "Amelia Dimoldenberg",
-      "Esther Perel",
-      "Chicken Shop Date final episode"
+      "Amelia Dimoldenberg final episode Chicken Shop Date",
+      "Chicken Shop Date Esther Perel",
+      "Amelia Dimoldenberg tears Chicken Shop Date",
+      "Chicken Shop Date YouTube interview series"
     ],
     "images": [
       {
@@ -281251,10 +281249,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Namit Malhotra Ramayana game",
-      "Ramayana Part 1 box office",
-      "Nitesh Tiwari Ramayana film",
-      "Ranbir Kapoor Sai Pallavi Yash Ramayana"
+      "Namit Malhotra Ramayana video game",
+      "GTA style Ramayana video game",
+      "Ramayana game Ravana Jatayu",
+      "Namit Malhotra Nitesh Tiwari Ranbir Kapoor"
     ],
     "images": [
       {
@@ -281334,10 +281332,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yami Gautam",
-      "Aditya Dhar",
-      "Yami Gautam birthday",
-      "Yami Gautam husband"
+      "Yami Gautam 38th birthday Aditya Dhar",
+      "Yami Gautam birthday celebration Aditya Dhar",
+      "Yami Gautam and Aditya Dhar married",
+      "Aditya Dhar birthday note Yami Gautam"
     ],
     "images": [
       {
@@ -309719,5 +309717,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-02T07:09:00+05:30"
+  },
+  "8fy5rf": {
+    "id": "8fy5rf",
+    "type": "news",
+    "headline": "Ramayana Box Office Day 27: Nitesh Tiwari's Film Crosses Rs 1044 Crore in India",
+    "dek": "The mythological epic starring Ranbir Kapoor and Yash continues its stellar run at the box office, crossing the coveted Rs 1000 crore milestone domestically on its 27th day.",
+    "body": [
+      {
+        "h": "Box Office Milestone on Day 27",
+        "p": [
+          "The theatrical run of Nitesh Tiwari's directorial venture continues to break records, achieving a significant milestone on its twenty-seventh day. Across 7,873 shows in India, the epic feature brought in 6.75 crore rupees in net collections.",
+          "This latest single-day addition pushed the overall domestic net collection of the movie to an impressive 1,044.90 crore rupees. Trade platform Sacnilk reported this strong hold in ticket sales, highlighting the sustained interest from audiences nearly a month after its theatrical debut."
+        ]
+      },
+      {
+        "h": "Phenomenal Opening and Record-Breaking Weekdays",
+        "p": [
+          "Released around the festive Diwali season, the feature opened to massive numbers with an initial day collection of 64.85 crore rupees in India, marking the fourth biggest opening in Bollywood history. Momentum surged further on Saturday with 69.80 crore rupees, while a massive jump on Monday saw collections hit 107 crore rupees followed by 94 crore rupees on Tuesday.",
+          "The monumental momentum established early on carried through consecutive weeks. The first week closed with 564.60 crore rupees, the second week added 299.15 crore rupees, and the third week brought in 128.35 crore rupees."
+        ]
+      },
+      {
+        "h": "Ticket Price Reductions and Sustained Weekday Stability",
+        "p": [
+          "Faced with a natural dip in numbers during the third week, the producers responded by cutting ticket prices across India. This strategic move paid off, allowing the film to maintain a remarkably sturdy grip on working days.",
+          "In fact, the collections on Tuesday showed a slight upward trend compared to Monday, proving that audiences continue to pack theaters even well into the fourth week of its theatrical exhibition."
+        ]
+      },
+      {
+        "h": "Global Collections and International Footprint",
+        "p": [
+          "Beyond domestic borders, the cinematic epic has pulled in substantial numbers globally. On its twenty-seventh day alone, the overseas market contributed 3 crore rupees, bringing its cumulative international earnings to 618 crore rupees.",
+          "When combining the domestic net total and the overseas revenue, the worldwide box office collection has reached a staggering 1,865.75 crore rupees, placing it within striking distance of the 2000 crore mark."
+        ]
+      },
+      {
+        "h": "Exclusive Bollywood and Indian Cinema Records",
+        "p": [
+          "With domestic earnings surpassing 1000 crore rupees, this release joins an elite group of Indian films to achieve the feat. It is only the fourth Indian film overall, following massive blockbusters like Baahubali 2: The Conclusion, Pushpa 2: The Rule, and Dhurandar 2: The Revenge.",
+          "Among Bollywood releases, it stands as the second film to enter this exclusive club this year, trailing only Dhurandar 2 in reaching the milestone."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Upcoming Theatrical Competition",
+        "p": [
+          "Helmed by director Nitesh Tiwari, the movie features an ensemble cast portraying legendary characters from the epic. Ranbir Kapoor stars as Lord Ram, Yash takes on the role of Ravana, Sai Pallavi appears as Sita, and Ravi Dubey plays Lakshman, alongside supporting appearances by Lara Dutta, Kajal Aggarwal, Arun Govil, Rakul Preet Singh, and Vivek Oberoi.",
+          "As the fourth week continues with 62.45 crore rupees collected domestically so far, attention now turns to how the feature will fare against upcoming releases like Eetha and Matrubhumi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's directorial venture crossed 1044.90 crore rupees in India by its twenty-seventh day, fueled by strategic ticket price cuts and strong weekday holds. With global collections nearing 2000 crore rupees, the film stands as one of the biggest hits in Indian cinema history.",
+          "Featuring a star-studded cast including Ranbir Kapoor and Yash, the mythological epic continues its historic theatrical run amidst upcoming box office competition."
+        ]
+      }
+    ],
+    "facts": [
+      "Day of collection reported: 27th day",
+      "India net collection on day 27: 6.75 crore rupees",
+      "Number of shows on day 27: 7,873 shows",
+      "Total India net collection: 1,044.90 crore rupees",
+      "First day collection in India: 64.85 crore rupees",
+      "Saturday collection: 69.80 crore rupees",
+      "Monday collection: 107 crore rupees",
+      "Tuesday net collection: 94 crore rupees",
+      "First week collection: 564.60 crore rupees",
+      "Second week collection: 299.15 crore rupees",
+      "Third week collection: 128.35 crore rupees",
+      "Overseas collection on day 27: 3 crore rupees",
+      "Total foreign collection: 618 crore rupees",
+      "Worldwide total collection: 1,865.75 crore rupees",
+      "Fourth week collection in India so far: 62.45 crore rupees",
+      "Release date of upcoming competing films: 4th December"
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Kajal Aggarwal",
+        "Arun Govil",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Baahubali 2: The Conclusion",
+        "Pushpa 2: The Rule",
+        "Dhurandar 2: The Revenge",
+        "Eetha",
+        "Matrubhumi"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Ramayana day 27 collection",
+      "Ranbir Kapoor Yash film earnings",
+      "Ramayana 1000 crore club"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0f7843924b8-ramayana-box-office-collection-day-27-024538407-16x9.jpg",
+        "caption": "Ramayana Box Office Day 27: Nitesh Tiwari's Film Crosses Rs 1044 Crore in India",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T03:52:28Z"
+  },
+  "1b49dz1": {
+    "id": "1b49dz1",
+    "type": "news",
+    "headline": "Remembering Michael Caine: A Cinematic Icon Who Defined Generations of Film",
+    "dek": "An affectionate tribute to the legendary screen presence whose extraordinary career spanned over seven decades, capturing his unforgettable performances, personal kindness, and lasting cultural footprint.",
+    "body": [
+      {
+        "h": "The Passing of a Legend",
+        "p": [
+          "The entertainment world mourns the loss of Sir Michael Caine, who passed away peacefully at his home in London surrounded by his family. His manager confirmed the news, noting that the beloved actor departed as he would have wished, in the company of his wife Shakira, Lady Caine, his children, and his grandchildren.",
+          "Tributes immediately poured in from across the global film community, celebrating a giant of cinema whose career stretched across more than seventy years. Known for his inimitable charm, distinctive voice, and effortless screen presence, Caine leaves behind an incomparable legacy on the silver screen."
+        ]
+      },
+      {
+        "h": "Early Days and the Breakthrough in Zulu",
+        "p": [
+          "Born in Rotherhithe in 1933, Caine worked hard through years of theatrical struggle in the early 1950s before his big break arrived. That turning point came when he secured a major role in the historical war epic Zulu, which propelled his name above the title and introduced his undeniable magnetism to audiences everywhere.",
+          "Viewers quickly fell under his spell, captivated by a dangerous yet playful edge that lurked beneath his charismatic exterior. From those formative years onward, he became a fixture of international cinema, commanding attention through a string of unforgettable classic roles."
+        ]
+      },
+      {
+        "h": "Defining Roles Across Seven Decades",
+        "p": [
+          "Caine built a phenomenal filmography that defined generations of moviegoing, starring in iconic projects such as Alfie, The Italian Job, and the Harry Palmer spy thrillers. He later joined cinematic forces with legendary directors on sweeping adventures like The Man Who Would Be King alongside John Huston and Sean Connery.",
+          "His incredible longevity baffled many, but the actor always maintained a simple philosophy regarding his craft. When asked about his secret to staying power, he famously pointed to the importance of the eyes, emphasizing that screen acting relies entirely on authentic connection and maintaining visual focus with scene partners."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Personal Memories",
+        "p": [
+          "Beyond his immense talent on camera, Caine was renowned for his warmth and off-screen generosity. Filmmakers and journalists alike shared fond recollections of his professionalism, humility, and playful sense of humor during grueling production schedules.",
+          "Producer Matthew Vaughn recalled being startled on the set of Harry Brown when he mistook Caine's own voice for a crew member's impression of him. Vaughn also shared a humorous anecdote from Kingsman: The Secret Service, where the accommodating star happily consumed numerous bowls of lentil and bacon soup take after take without a single complaint."
+        ]
+      },
+      {
+        "h": "A Lifesaver on and off the Screen",
+        "p": [
+          "Colleagues frequently recalled how Caine looked out for those around him, occasionally even preventing awkward or volatile situations on location. During a 1984 shoot for the comedy Water in St. Lucia, the observant star quietly tipped off a visiting journalist about an unhappy cast member nearby, steering the writer out of harms way with characteristic thoughtfulness.",
+          "Such gestures cemented his reputation not just as a monumental movie god, but as a genuinely kind human being who valued decency and camaraderie while working under high-pressure studio environments."
+        ]
+      },
+      {
+        "h": "Collaborations and Late-Career Glory",
+        "p": [
+          "In the later chapters of his illustrious career, Caine enjoyed a magnificent resurgence, frequently collaborating with visionary filmmaker Christopher Nolan, who famously referred to him as his lucky charm. These modern masterpieces added further depth to an already staggering resume.",
+          "Whether commanding the screen in high-profile blockbusters or intimate dramas like The Cider House Rules, Caine retained the rare ability to command total audience attention with minimal effort, proving that true cinematic royalty never loses its touch."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sir Michael Caine passed away peacefully at his home in London at the age of ninety-three, leaving behind a monumental cinematic legacy spanning over seven decades. Family, friends, and collaborators across the global film industry have shared heartfelt tributes celebrating his unmatched career, iconic roles, and enduring personal warmth."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died on Tuesday morning at his home in London.",
+      "Caine was born in Rotherhithe in 1933.",
+      "The 1984 comedy Water was filmed in St. Lucia and directed by Dick Clement and Ian La Frenais.",
+      "Caine discussed his acting philosophy during a 1999 interview for The Cider House Rules.",
+      "Caine starred in the 1987 BBC arts program Acting."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Baz Bamigboye",
+        "Shakira",
+        "Christopher Nolan",
+        "Matthew Vaughn",
+        "Billy Connolly",
+        "John Huston",
+        "Sean Connery",
+        "Leonard Rossiter",
+        "Dick Clement",
+        "Ian La Frenais"
+      ],
+      "titles": [
+        "Zulu",
+        "Alfie",
+        "The Italian Job",
+        "The Man Who Would be King",
+        "The Cider House Rules",
+        "Harry Brown",
+        "Kingsman: The Secret Service",
+        "Water",
+        "Acting"
+      ]
+    },
+    "keywords": [
+      "Michael Caine",
+      "Michael Caine death",
+      "Baz Bamigboye Michael Caine",
+      "Sir Michael Caine career"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Michael-Caine-Zulu.jpg?w=1024",
+        "caption": "Remembering Michael Caine: A Cinematic Icon Who Defined Generations of Film",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 02:00:00 +0000"
+  },
+  "1swzzpe": {
+    "id": "1swzzpe",
+    "type": "news",
+    "headline": "Ramayana Surpasses Jailer 2 To Become The Highest-Grossing Non-Malayalam Film In Kerala",
+    "dek": "The mythological epic Ramayana: Part 1 has shattered regional barriers by crossing the 81 crore gross mark in Kerala, overtaking Rajinikanth’s Jailer 2 to set a historic milestone.",
+    "body": [
+      {
+        "h": "Historic Box Office Milestone in Kerala",
+        "p": [
+          "Ramayana: Part 1 has achieved a groundbreaking feat by surging past the 81 crore gross mark at the Kerala box office. This monumental achievement places the film at the number one spot among non-Malayalam releases in a market traditionally ruled by homegrown Malayalam blockbusters and major Tamil or Kannada mass entertainers.",
+          "By crossing this threshold, the mythological epic successfully overtook Rajinikanth’s Jailer 2, which previously held the record with 81 crore. The film accomplished this milestone in 26 days, completely redefining the box office ceiling for non-local languages in the state."
+        ]
+      },
+      {
+        "h": "Setting a New Benchmark for Bollywood",
+        "p": [
+          "The success of Ramayana in Kerala marks a major turning point for Hindi cinema. It stands alone as the first and only Bollywood film ever to enter the Top 10 highest-grossing non-Malayalam films in the state.",
+          "Before this release, no Bollywood film had ever managed to cross even the 20 crore gross mark in Kerala. Ramayana surpassed the previous Hindi record holder, Dhurandhar 2, which earned 19.50 crore, by generating more than four times that amount."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble and Regional Appeal",
+        "p": [
+          "Directed at breaking barriers, the film features a massive star cast including Ranbir Kapoor, Yash, and Sai Pallavi alongside Ravi Dubey, Sunny Deol, and Shobana. The immense popularity of Sai Pallavi and Yash across Kerala played a significant role in driving audiences to theaters.",
+          "Additionally, the presence of veteran actor Shobana in the ensemble and a strong audience reception for the Malayalam-dubbed version turned the project into a genuine local theatrical attraction."
+        ]
+      },
+      {
+        "h": "Rapid Climb to Record-Breaking Numbers",
+        "p": [
+          "The trajectory of the film in southern markets has been exceptionally fast. It became the first Hindi release to cross the 50 crore mark in just 13 days of its theatrical run.",
+          "As its collection climbed past 81 crore, it outperformed several major southern blockbusters in the regional standings, establishing a dominant presence that caught industry observers by surprise."
+        ]
+      },
+      {
+        "h": "Eyeing the 100 Crore Gross Milestone",
+        "p": [
+          "With its current momentum, Ramayana is now heading toward the historic 100 crore gross milestone in Kerala. If it succeeds, it will become the first non-Malayalam film ever to hit that specific target in the state.",
+          "To reach the 100 crore mark, the film needs less than 19 crore more in gross collections, having already surpassed other major titles like Baahubali 2: The Conclusion, KGF: Chapter 2, and Leo."
+        ]
+      },
+      {
+        "h": "Top 10 Non-Malayalam Standings in Kerala",
+        "p": [
+          "The updated regional standings highlight the scale of this achievement. Ramayana currently leads the list with over 81 crore, followed closely by Jailer 2 at 81 crore, Baahubali 2 at 72 crore, and KGF: Chapter 2 at 68.5 crore.",
+          "Further down the top ten are Leo at 60.05 crore, Jailer at 57.8 crore, Kantara Chapter 1 at 55.5 crore, Avatar: The Way Of Water at 41 crore, Vikram at 40.10 crore, and Kalki 2898 AD at 31 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 has surpassed Jailer 2 to become the highest-grossing non-Malayalam film in Kerala by crossing the 81 crore gross mark in 26 days. The Bollywood epic also made history as the first Hindi film to enter the state's top ten non-Malayalam list, setting its sights on the upcoming 100 crore milestone."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 crossed the 81 crore gross mark in Kerala.",
+      "The film surpassed Rajinikanth’s Jailer 2 to become the highest-grossing non-Malayalam film in Kerala.",
+      "The previous Hindi record holder in the state was Dhurandhar 2 at 19.50 crore.",
+      "Ramayana is the first Bollywood film to enter the Top 10 highest-grossing non-Malayalam films in Kerala.",
+      "The film crossed 50 crore in Kerala in 13 days and reached 81+ crore in 26 days.",
+      "Baahubali 2 grossed 72 crore, KGF: Chapter 2 grossed 68.5 crore, and Leo grossed 60.05 crore in Kerala."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Sunny Deol",
+        "Shobana",
+        "Rajinikanth"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana",
+        "Jailer 2",
+        "Dhurandhar 2",
+        "Baahubali 2: The Conclusion",
+        "KGF: Chapter 2",
+        "Leo",
+        "Jailer",
+        "Kantara Chapter 1",
+        "Avatar: The Way Of Water",
+        "Vikram",
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Ramayana film Kerala box office",
+      "Ramayana surpasses Jailer 2",
+      "Ramayana highest grossing non Malayalam film",
+      "Ranbir Kapoor Yash Ramayana Kerala"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-jailer-2-box-office-01.jpg",
+        "caption": "Ramayana Surpasses Jailer 2 To Become The Highest-Grossing Non-Malayalam Film In Kerala",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 02:32:10 +0000"
+  },
+  "10ftuff": {
+    "id": "10ftuff",
+    "type": "news",
+    "headline": "Warren Buffett Passes Away at 96, Leaving Behind Massive Fortune for Family Foundations",
+    "dek": "The legendary investor and billionaire philanthropist has died at the age of 96, with plans for his $157.5 billion fortune to be entirely distributed to four family charities by December 31, 2034.",
+    "body": [
+      {
+        "h": "Passing of a Legendary Investor",
+        "p": [
+          "Warren Buffett, widely recognized as one of the wealthiest individuals globally and the former chief executive officer of Berkshire Hathaway, has passed away at the age of 96 on December 1st.",
+          "At the time of his passing, Forbes recorded his total net worth at an astonishing $157.5 billion, marking the end of a monumental era in international finance and corporate leadership."
+        ]
+      },
+      {
+        "h": "Distribution of Berkshire Hathaway Shares",
+        "p": [
+          "Throughout his life, Buffett established a clear blueprint for his vast wealth, ensuring that every single one of his remaining Berkshire Hathaway shares would be channeled into four distinct family-run foundations.",
+          "According to a November 16 press release issued by Berkshire Hathaway, these transfers are scheduled to reach the designated organizations completely no later than December 31, 2034, with the explicit aim of expanding annual grant distributions."
+        ]
+      },
+      {
+        "h": "The Four Family Foundations",
+        "p": [
+          "The four designated entities include the Sherwood Foundation, managed by his 73-year-old daughter Susan “Susie” Buffett; the Howard G. Buffett Foundation, directed by his 71-year-old son Howard Buffett; the NoVo Foundation, operated by his 68-year-old son Peter Buffett; and the Susan Thompson Buffett Foundation, which carries the name of his late first wife who passed away in 2004.",
+          "Each organization serves a distinct philanthropic mission, ranging from local grants in Nebraska and international aid for marginalized communities to sustainable community development, children's welfare, and educational scholarships."
+        ]
+      },
+      {
+        "h": "Trust in His Children",
+        "p": [
+          "Demonstrating immense confidence in his family, the prominent businessman left the responsibility of distributing these shares entirely in the hands of his three children, noting their decades-long dedication to worthy causes.",
+          "He previously mentioned that his children had reviewed his will prior to signature, and he actively encouraged parents to ensure their offspring fully comprehend testamentary decisions and responsibilities to prevent future confusion."
+        ]
+      },
+      {
+        "h": "Philanthropic Shifts and Legacy",
+        "p": [
+          "While Buffett spent decades partnering with Bill Gates and donating nearly $50 billion to the Gates Foundation over a twenty-year period, he clarified in July that his post-mortem shares would exclusively support his four family foundations.",
+          "In 2010, he also co-established The Giving Pledge to inspire other billionaires to commit at least half of their fortunes to charitable causes, maintaining a lifelong ethos centered on extreme generosity and gratitude."
+        ]
+      },
+      {
+        "h": "Family Tributes and Leadership Succession",
+        "p": [
+          "Following the death of the renowned tycoon, Howard Buffett—who assumed the role of chairman at Berkshire Hathaway in September—shared an emotional public tribute honoring his father's guidance, humor, and enduring legacy.",
+          "Howard emphasized that alongside his deep devotion to family and friends, his father cared profoundly for the continued prosperity of Berkshire Hathaway, expressing confidence that the enterprise remains in exceptionally capable hands."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Billionaire philanthropist and Berkshire Hathaway leader Warren Buffett died at the age of 96 with a net worth of $157.5 billion. His estate is set to be entirely donated to four family-run foundations by the end of 2034, following years of extensive charitable contributions and the establishment of The Giving Pledge."
+        ]
+      }
+    ],
+    "facts": [
+      "Warren Buffett died on Dec. 1 at the age of 96.",
+      "His net worth at the time of death was $157.5 billion according to Forbes.",
+      "His Berkshire Hathaway shares will be donated to four family foundations by December 31, 2034.",
+      "Susan \"Susie\" Buffett is 73 years old.",
+      "Howard Buffett is 71 years old and took over as chairman of Berkshire Hathaway in September.",
+      "Peter Buffett is 68 years old.",
+      "Susan Thompson Buffett died in 2004.",
+      "He donated $5.4 billion to his family foundations this past Thanksgiving.",
+      "He donated almost $50 billion to the Gates Foundation over two decades.",
+      "The Giving Pledge was founded in 2010."
+    ],
+    "entities": {
+      "people": [
+        "Warren Buffett",
+        "Susan \"Susie\" Buffett",
+        "Howard Buffett",
+        "Peter Buffett",
+        "Susan Thompson Buffett",
+        "Bill Gates"
+      ],
+      "titles": [
+        "Sherwood Foundation",
+        "Howard G. Buffett Foundation",
+        "NoVo Foundation",
+        "Susan Thompson Buffett Foundation",
+        "Berkshire Hathaway",
+        "Gates Foundation",
+        "The Giving Pledge"
+      ]
+    },
+    "keywords": [
+      "Warren Buffett",
+      "Berkshire Hathaway",
+      "Warren Buffett fortune",
+      "Howard Buffett"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261201/89fe447b-f541-45bb-bc04-79dac70292bb_1796175362.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Warren Buffett Passes Away at 96, Leaving Behind Massive Fortune for Family Foundations",
+        "source": "E! News"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 02:26:27 GMT"
   }
 };
