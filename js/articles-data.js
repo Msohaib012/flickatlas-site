@@ -310135,5 +310135,401 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 02:26:27 GMT"
+  },
+  "13oe3f8": {
+    "id": "13oe3f8",
+    "type": "news",
+    "headline": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
+    "dek": "Recent updates from the film industry cover significant box office milestones for Ramayana, Yeh Prem Mol Liya, and Gunmaaster G9, alongside behind-the-scenes insights from Jailer 2 and the passing of veteran actor Michael Caine.",
+    "body": [
+      {
+        "h": "Ramayana Continues Strong Worldwide Run",
+        "p": [
+          "The theatrical run of Ramayana, featuring Ranbir Kapoor and Yash, continues to draw massive audiences globally. According to Sacnilk, the film's worldwide gross collection reached ₹1,865.75 crore by Day 27.",
+          "The historical epic maintains a steady performance at the box office weeks after its initial release, cementing its massive commercial standing in the current cinematic landscape."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Box Office Performance",
+        "p": [
+          "Yeh Prem Mol Liya recorded a steady collection during its opening week in theaters. As reported by Sacnilk, the film brought in ₹1.90 crore India net on Day 5.",
+          "This latest single-day collection pushes the movie's cumulative India net to ₹18.25 crore, while its overall worldwide gross stands at ₹33.48 crore."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Steady Box Office Progress",
+        "p": [
+          "Gunmaaster G9 also posted notable figures on its fifth day in cinemas. The film earned ₹1.35 crore India net, which brought its total India net collection to ₹17.50 crore according to Sacnilk tracking.",
+          "With these figures factored in, the movie's cumulative worldwide gross collection has successfully reached ₹21.95 crore as it continues its theatrical run."
+        ]
+      },
+      {
+        "h": "Hrithik Roshan Shares Jailer 2 Insights",
+        "p": [
+          "In celebrity updates, Hrithik Roshan posted behind-the-scenes photographs from the production of Jailer 2. The images offer a closer look at his character, Roddy, in the upcoming project.",
+          "Reflecting on the experience, the actor shared that sharing space with Rajinikanth again after 40 years was a profound honour. He also expressed gratitude to director Nelson Dilipkumar for allowing him to explore a fresh performance style."
+        ]
+      },
+      {
+        "h": "Remembering Veteran Actor Michael Caine",
+        "p": [
+          "The entertainment world mourns the passing of veteran British actor Michael Caine at the age of 93. News of his peaceful death at his London home surrounded by family was shared via PTI and the Associated Press.",
+          "Caine leaves behind an illustrious cinematic legacy spanning several decades, featuring acclaimed performances in Alfie, Educating Rita, The Cider House Rules, and The Dark Knight trilogy."
+        ]
+      },
+      {
+        "h": "Academy Awards and Final Film Role",
+        "p": [
+          "Throughout his celebrated career, Michael Caine earned widespread international acclaim and secured two Academy Awards for Best Supporting Actor. He won for his work in Hannah and Her Sisters in 1986 and The Cider House Rules in 1999.",
+          "His final cinematic appearance was in The Great Escaper in 2023, following which the legendary actor officially announced his retirement from acting."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent industry updates highlight ongoing box office figures for Ramayana, Yeh Prem Mol Liya, and Gunmaaster G9 on December 2, 2026. Additionally, Hrithik Roshan shared set pictures for Jailer 2, while the entertainment community remembered veteran actor Michael Caine following his passing at age 93."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana reached a worldwide gross collection of ₹1,865.75 crore by Day 27.",
+      "Yeh Prem Mol Liya collected ₹1.90 crore India net on Day 5, with a cumulative India net of ₹18.25 crore and worldwide gross of ₹33.48 crore.",
+      "Gunmaaster G9 earned ₹2.35 crore India net on Day 5, taking its total India net to ₹17.50 crore and worldwide gross to ₹21.95 crore.",
+      "Michael Caine passed away at the age of 93 at his London home.",
+      "Michael Caine won two Academy Awards for Best Supporting Actor for Hannah and Her Sisters (1986) and The Cider House Rules (1999).",
+      "Michael Caine's final film role was in The Great Escaper (2023)."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Hrithik Roshan",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "Michael Caine"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Jailer 2",
+        "Alfie",
+        "Educating Rita",
+        "The Cider House Rules",
+        "The Dark Knight",
+        "Hannah and Her Sisters",
+        "The Great Escaper"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya Day 5",
+      "Gunmaaster G9 collection",
+      "Hrithik Roshan Jailer 2 BTS",
+      "Michael Caine passes away"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/hrithikroshanjailer2-61441796184604.jpg",
+        "caption": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 09:47:34 +0530"
+  },
+  "1kmh9qr": {
+    "id": "1kmh9qr",
+    "type": "news",
+    "headline": "Shah Rukh Khan Claims Top Spot on IMDb's Annual Indian Star Ranking for 2026",
+    "dek": "The actor leads the Most Popular Indian Stars and Directors chart ahead of his upcoming release King, while Aditya Dhar takes the top director spot for Dhurandar the Revenge.",
+    "body": [
+      {
+        "h": "The IMDb 2026 Annual Star Rankings",
+        "p": [
+          "Shah Rukh Khan has once again secured the position of India's biggest star, topping the latest annual ranking released by IMDb. Anticipation surrounding his upcoming December 24 release titled King propelled him to the number one spot on the Most Popular Indian Stars and Directors of 2026 chart."
+        ]
+      },
+      {
+        "h": "Top Contenders and Director Standings",
+        "p": [
+          "Following closely behind Shah Rukh Khan on the actor list is Sharvari in second place, with Ranveer Singh, Yash, Ranbir Kapoor, Sara Arjun, Waqima Gabbi, Mamitha Baiju, Alia Bhatt, and Suriya rounding out the remaining top positions.",
+          "On the directorial side of the ranking, Aditya Dhar captured first place for his work on Dhurandar the Revenge. He is followed by a notable lineup of filmmakers including Nitesh Tiwari, Geetu Mohandas, Imtiaz Ali, Priyadarshan, Jeethu Joseph, Arun Matheswaran, Girish A.D., Nelson Dilipkumar, and Jithu Madhavan."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan Responds to the Accolade",
+        "p": [
+          "Expressing his gratitude, Shah Rukh Khan reflected on his enduring bond with his viewers over the decades. He noted that his relationship with the audience stands as the longest-running love story of his career, sustained through both successful and less successful films.",
+          "He added that being named the IMDb Most Popular Indian Star of 2026 serves as a reminder that the love fundamentally belongs to the audience. With King arriving in theatres this Christmas, he expressed hope that the film will bring joy and reciprocate the affection shown to him over the years."
+        ]
+      },
+      {
+        "h": "Sharvari Reflects on a Monumental Year",
+        "p": [
+          "Sharvari, who secured the second position on the actor list, spoke about the significance of the year 2026 in her professional journey. She highlighted her involvement in three distinct films that allowed her to explore different facets of her acting craft.",
+          "Those three projects—Alpha, Main Vaapas Aaunga, and Yeh Prem Mol Liya—provided her with valuable opportunities to collaborate with talented filmmakers throughout the year."
+        ]
+      },
+      {
+        "h": "Insights from IMDb India Leadership",
+        "p": [
+          "Yaminie Patodia, the Head of IMDb India, explained that these year-end rankings spotlight the specific stars and storytellers that global audiences actively search for and explore. She emphasized that the metrics serve as a clear signal of who is capturing public attention.",
+          "Patodia also pointed out that the featured lists bring together diverse cinematic talent from Hindi, Kannada, Malayalam, Tamil, and Telugu industries. This blend of familiar faces and new names demonstrates that viewers continually seek out compelling stories regardless of their origin."
+        ]
+      },
+      {
+        "h": "Methodology Behind the Charts",
+        "p": [
+          "The annual lists compiled by IMDb are derived from the performance of Indian stars on the IMDbPro STARmeter ranking. This particular metric tracks individuals who accumulate the highest number of unique page views across their respective IMDb profiles.",
+          "With a platform that attracts more than 250 million monthly visitors, the resulting data offers a comprehensive look at consumer interest and engagement within the entertainment landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan has claimed the top spot on IMDb's Most Popular Indian Stars and Directors chart for 2026, driven by anticipation for his upcoming December release King. Aditya Dhar similarly topped the director list for Dhurandar the Revenge, with the rankings compiled from IMDbPro STARmeter unique page views across multiple regional film industries."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan is ranked first on the IMDb Most Popular Indian Stars of 2026 chart.",
+      "King is scheduled for release on December 24, 2026.",
+      "Aditya Dhar ranked first on the director list for Dhurandar the Revenge.",
+      "Sharvari is ranked second on the actor list.",
+      "Sharvari's 2026 films include Alpha, Main Vaapas Aaunga, and Yeh Prem Mol Liya.",
+      "Yaminie Patodia is the Head of IMDb India.",
+      "IMDb attracts more than 250 million monthly visitors."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Aditya Dhar",
+        "Sharvari",
+        "Ranveer Singh",
+        "Yash",
+        "Ranbir Kapoor",
+        "Sara Arjun",
+        "Waqima Gabbi",
+        "Mamitha Baiju",
+        "Alia Bhatt",
+        "Suriya",
+        "Nitesh Tiwari",
+        "Geetu Mohandas",
+        "Imtiaz Ali",
+        "Priyadarshan",
+        "Jeethu Joseph",
+        "Arun Matheswaran",
+        "Girish A.D.",
+        "Nelson Dilipkumar",
+        "Jithu Madhavan",
+        "Yaminie Patodia"
+      ],
+      "titles": [
+        "King",
+        "Dhurandar the Revenge",
+        "Alpha",
+        "Main Vaapas Aaunga",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan IMDb 2026",
+      "King film December release",
+      "Aditya Dhar Dhurandar the Revenge",
+      "IMDb Most Popular Indian Stars"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Shah-Rukh-Khan-2026-e1796123120980.jpg?w=1024",
+        "caption": "Shah Rukh Khan Claims Top Spot on IMDb's Annual Indian Star Ranking for 2026",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 04:30:00 +0000"
+  },
+  "k7ejh3": {
+    "id": "k7ejh3",
+    "type": "news",
+    "headline": "Suriya-Starrer Action Comedy Scene Confirms Netflix OTT Premiere Date",
+    "dek": "After completing its theatrical run, Jithu Madhavan's Tamil action comedy Scene is heading to Netflix, available to stream in five languages starting December 4, 2026.",
+    "body": [
+      {
+        "h": "Theatrical Journey Leading to OTT",
+        "p": [
+          "The Tamil action comedy film Scene is preparing for its digital premiere after wrapping up its successful time in cinemas. Having originally debuted on the big screen on November 6, 2026, the feature is now transitioning to the home viewing market.",
+          "Audiences who missed the theatrical run or wish to revisit the feature from the comfort of their homes can soon access the title through digital platforms."
+        ]
+      },
+      {
+        "h": "Platform and Streaming Languages",
+        "p": [
+          "Netflix has officially announced that the multi-starrer project will launch on its platform on December 4, 2026. Viewers will have the option to stream the film in five distinct languages, making it accessible to a pan-Indian audience.",
+          "The digital version will support audio or subtitles in Tamil, Hindi, Telugu, Kannada, and Malayalam, widening its reach across different linguistic regions."
+        ]
+      },
+      {
+        "h": "Starring Cast Members",
+        "p": [
+          "The movie brings together a prominent cast featuring well-known names from both Tamil and Malayalam cinema. Leading the project is actor Suriya, alongside popular Malayalam stars Naslen and Nazriya Nazim.",
+          "In addition to the primary trio, the supporting cast features performances from actors Anandraj, Lal, and Raj Priyan in important roles."
+        ]
+      },
+      {
+        "h": "Directorial Debut and Crew",
+        "p": [
+          "Written and directed by Jithu Madhavan, the project marks several notable debuts within the Tamil film industry, including the director himself, actor Naslen, and music composer Sushin Shyam.",
+          "The behind-the-scenes team includes producers Suriya and Jyotika under their respective banners, Zhagaram Studios and 2D Entertainment, alongside co-producer Jaishree Damodaran and executive producer MP Senthil."
+        ]
+      },
+      {
+        "h": "Technical and Production Team",
+        "p": [
+          "A large roster of technical talents contributed to the making of the film, with Vineeth Augustian handling cinematography and Ajmal Sabu taking charge of editing. The action sequences were choreographed by Chethan D'Souza.",
+          "Additional technical credits feature Vishnu Govind for audiography, Ashwini Kale as production designer, Mashar Hamsa as costume designer, and Ronex Xavier as makeup artist, with Tamil dialogues written by Dravid Selvam."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Tamil action comedy Scene, starring Suriya, Naslen, and Nazriya Nazim, is set to premiere on Netflix on December 4, 2026, following its November theatrical release. Directed by Jithu Madhavan, the multilingual project will be available in Tamil, Hindi, Telugu, Kannada, and Malayalam."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene was released in cinemas on November 6, 2026.",
+      "Scene is scheduled to premiere on Netflix on December 4, 2026.",
+      "The film will be available in Tamil, Hindi, Telugu, Kannada, and Malayalam.",
+      "The film stars Suriya, Naslen, and Nazriya Nazim."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Naslen",
+        "Nazriya Nazim",
+        "Jithu Madhavan",
+        "Jyotika",
+        "Sushin Shyam",
+        "Anandraj",
+        "Lal",
+        "Raj Priyan"
+      ],
+      "titles": [
+        "Scene"
+      ]
+    },
+    "keywords": [
+      "Scene OTT release",
+      "Suriya Scene Netflix",
+      "Naslen Nazriya Nazim movie",
+      "Jithu Madhavan Scene film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/scene-41431796181442.jpg",
+        "caption": "Suriya-Starrer Action Comedy Scene Confirms Netflix OTT Premiere Date",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 08:51:04 +0530"
+  },
+  "1gvar66": {
+    "id": "1gvar66",
+    "type": "news",
+    "headline": "Thor Displays New Yellow Lightning and Powerful Abilities in Avengers: Doomsday TV Spot",
+    "dek": "A newly released Japanese TV spot for Avengers: Doomsday showcases Thor wielding striking yellow lightning against Doctor Doom’s robotic forces, hinting at the return of the Odinforce.",
+    "body": [
+      {
+        "h": "Unprecedented Power in the MCU",
+        "p": [
+          "Marvel Studios has treated fans to a fresh glimpse of the upcoming blockbuster through a Japanese promotional clip. The footage highlights Thor engaging in a fierce battle against Doctor Doom’s army of Sentinels.",
+          "Rather than relying on his familiar blue energy, the God of Thunder is seen channeling striking yellow lightning through Stormbreaker, signaling a major shift in his combat capabilities."
+        ]
+      },
+      {
+        "h": "The Return of the Odinforce",
+        "p": [
+          "Throughout previous appearances in the Marvel Cinematic Universe, Thor’s electrical attacks have traditionally manifested in blue hues. The distinct yellow coloration in this recent footage has naturally sparked intense speculation across online fan communities.",
+          "Many enthusiasts believe this visual change points directly to the awakening of the Odinforce, an immense cosmic power previously wielded by his father, Odin."
+        ]
+      },
+      {
+        "h": "Bringing Back the Warrior Thor",
+        "p": [
+          "Co-director Joe Russo recently shed light on the character's mindset in an interview with CBR. He emphasized that the film recaptures the battle-hardened persona fans witnessed in Avengers: Infinity War.",
+          "The filmmaker noted that they appreciate this particular iteration of the hero—someone who has endured profound loss and actively seeks purpose through intense combat."
+        ]
+      },
+      {
+        "h": "Working with Robert Downey Jr. as Doom",
+        "p": [
+          "Transitioning to this massive crossover event brought unique emotional shifts for the cast members. Chris Hemsworth admitted that stepping onto the set alongside Robert Downey Jr. felt genuinely unsettling.",
+          "After years of sharing the screen with him while Downey portrayed Tony Stark, adjusting to his new antagonistic role as Doctor Doom proved to be a surreal experience."
+        ]
+      },
+      {
+        "h": "High Stakes and Propulsive Pacing",
+        "p": [
+          "In a discussion with SFX magazine, Joe Russo elaborated on the intentional structure of the narrative. The creative team designed the production to feature rapid, relentless momentum from its opening moments.",
+          "He explained that the very first image establishes the highest possible stakes, ensuring the intensity never slows down until the credits roll."
+        ]
+      },
+      {
+        "h": "Grand Storytelling and Big Swings",
+        "p": [
+          "Addressing the overarching trajectory of the franchise, Anthony Russo noted in an interview with Deadline that the film connections will take a different approach compared to previous entries.",
+          "Joe Russo further emphasized that the narrative embraces massive creative risks, promising that the story will carry substantial and lasting ramifications for the entire cinematic universe."
+        ]
+      },
+      {
+        "h": "Release Details and Runtime",
+        "p": [
+          "The promotional clip was officially uploaded by Marvel Japan on December 2, 2026, building immense anticipation as the premiere approaches. The 15-second teaser gives audiences just a small taste of the grand scale to come.",
+          "Avengers: Doomsday is scheduled to hit theaters on December 18, 2026, with an official runtime of 165 minutes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A new Japanese TV spot for Avengers: Doomsday showcases Thor wielding unique yellow lightning against Sentinels, with fan theories linking the visual change to the Odinforce. The directors and cast have teased relentless pacing and grand storytelling for the upcoming theatrical release on December 18, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Marvel Japan uploaded a 15-second TV spot for Avengers: Doomsday on December 2, 2026.",
+      "Avengers: Doomsday is scheduled to hit theaters on December 18, 2026.",
+      "The runtime of Avengers: Doomsday is 165 minutes.",
+      "Chris Hemsworth portrays Thor."
+    ],
+    "entities": {
+      "people": [
+        "Thor",
+        "Doctor Doom",
+        "Odin",
+        "Joe Russo",
+        "Chris Hemsworth",
+        "Robert Downey Jr.",
+        "Anthony Russo",
+        "Tony Stark",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Infinity War"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Thor Avengers Doomsday",
+      "Avengers Doomsday TV spot",
+      "Thor yellow lightning"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/MixCollage-02-Dec-2026-03-33-PM-2875.jpg?resize=1200,630",
+        "caption": "Thor Displays New Yellow Lightning and Powerful Abilities in Avengers: Doomsday TV Spot",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 04:34:20 +0000"
   }
 };

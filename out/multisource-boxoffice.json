@@ -5638,21 +5638,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 4.1
+              "filmynewsnetwork": 3.9
             },
-            "value": 4.1
+            "value": 3.9
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 1
+              "filmynewsnetwork": 5
             },
-            "value": 1
+            "value": 5
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 7
+              "filmynewsnetwork": 50
             },
-            "value": 7
+            "value": 50
           }
         },
         "india": false
@@ -8680,28 +8680,37 @@
         }
       },
       "41": {
+        "ai_first": false,
+        "collection_currency": "USD",
+        "collection_inr_cr": 0.01,
+        "collection_scope": "india_net",
+        "collection_usd": 1057,
         "date": "2026-12-02",
+        "date_disagreed": false,
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 5.1
+              "filmynewsnetwork": 9.7
             },
-            "value": 5.1
+            "value": 9.7
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 3
+              "filmynewsnetwork": 24
             },
-            "value": 3
+            "value": 24
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 18
+              "filmynewsnetwork": 313
             },
-            "value": 18
+            "value": 313
           }
         },
-        "india": false
+        "india": true,
+        "sources": {
+          "filmynewsnetwork": 0.01
+        }
       },
       "5": {
         "ai_first": false,
