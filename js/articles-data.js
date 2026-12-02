@@ -308928,5 +308928,405 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 22:42:07 +0000"
+  },
+  "1vapirh": {
+    "id": "1vapirh",
+    "type": "news",
+    "headline": "Ramayana: Rise of a Legend Hits Rs 1,866 Crore Globally on Day 27",
+    "dek": "Director Nitesh Tiwari's mythological epic maintains solid box office momentum in its fourth week, crossing significant milestones across various language markets.",
+    "body": [
+      {
+        "h": "Fourth-Week Box Office Momentum",
+        "p": [
+          "The theatrical run of Ramayana: Rise of a Legend continued to demonstrate remarkable endurance as it entered its fourth week. On Day 27, the movie brought in Rs 6.75 crore nett within India, showcasing a stable pattern that highlights ongoing audience interest.",
+          "This Tuesday figure represented a notable 23.9 per cent increase compared to the Rs 5.45 crore nett recorded on the preceding Monday. Trade trackers reported 7,873 shows across the country on this day, achieving an overall occupancy rate of 23.0 per cent."
+        ]
+      },
+      {
+        "h": "Domestic Tally and Worldwide Gross",
+        "p": [
+          "With the latest figures added, the cumulative domestic nett collection for the Nitesh Tiwari directorial climbed to Rs 1,044.90 crore over 27 days. Meanwhile, the India gross total reached Rs 1,247.75 crore.",
+          "International markets contributed an additional Rs 3.00 crore on Tuesday, lifting the overseas total to Rs 618.00 crore. Combined with domestic earnings, the worldwide gross for the epic feature touched approximately Rs 1,865.75 crore."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance Breakdown",
+        "p": [
+          "The Hindi version remained the primary driver of domestic revenue, contributing Rs 4.75 crore nett on Day 27 from 6,084 shows at a 23.3 per cent occupancy rate. Across its entire theatrical run, the Hindi language edition accounts for 75.3 per cent of total domestic nett collections, standing at Rs 786.90 crore.",
+          "Regional versions also held their ground firmly across various territories. While the Kannada dub added Rs 50 lakh nett on Day 27, the Malayalam version registered the highest occupancy among all languages at 27.0 per cent across 548 shows, bringing in Rs 70 lakh nett."
+        ]
+      },
+      {
+        "h": "Regional Milestones Led by Kannada Version",
+        "p": [
+          "The Kannada version continued to perform strongly, bolstered by regional appeal and co-producer Yash's star power. Tuesday's haul brought the cumulative 27-year Kannada nett collection closer to its next milestone, solidifying its position as the second-highest-earning language version domestically.",
+          "When looking at the broader language distribution over the 27-day period, Kannada stands at Rs 83.80 crore, Malayalam at Rs 59.30 crore, Telugu at Rs 58.90 crore, and Tamil at Rs 56.00 crore."
+        ]
+      },
+      {
+        "h": "Weekly Progression and Footfalls",
+        "p": [
+          "The film opened strongly with Rs 564.60 crore nett during its eight-day first week. This was followed by Rs 299.15 crore nett in Week 2 and Rs 128.35 crore nett in Week 3.",
+          "As the film progressed into Week 4, it added another Rs 52.80 crore nett across the first five days. Total estimated footfalls for the theatrical run crossed 4.40 crore across a massive count of 4,96,287 shows."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Release Context",
+        "p": [
+          "Released in theatres on November 5, 2026, the big-budget project brings together a prominent cast. Ranbir Kapoor stars as Lord Rama, alongside Sai Pallavi as Goddess Sita, Ravie Dubey as Lakshman, Sunny Deol as Lord Hanuman, and Yash in the role of Ravana.",
+          "The feature is backed by co-producers Yash's Monster Mind Creations and Namit Malhotra's Prime Focus Studios, establishing a massive collaborative effort behind its production and distribution."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Rise of a Legend maintained steady momentum on its twenty-seventh day by collecting Rs 6.75 crore nett in India, pushing its global gross near Rs 1,866 crore. The film continues to perform across multiple language versions, led by strong Hindi contributions and significant regional support."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Rise of a Legend collected Rs 6.75 crore nett in India on Day 27.",
+      "The 27-day domestic nett total reached Rs 1,044.90 crore.",
+      "Worldwide gross reached Rs 1,865.75 crore.",
+      "The film was released in theatres on November 5, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Yash",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Ravie Dubey",
+        "Sunny Deol",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office Day 27",
+      "Ramayana Rise of a Legend collection",
+      "Nitesh Tiwari Ramayana film",
+      "Ranbir Kapoor Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-27-film-mints-rs-1-866-crore--kannada-dub-hits-rs-100-crore-024606434-16x9_0.png?VersionId=GRO7O6tNh89eOCbLhsRi5vi153UJ8tZN",
+        "caption": "Ramayana: Rise of a Legend Hits Rs 1,866 Crore Globally on Day 27",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 07:16:32 +0530"
+  },
+  "1nlz2jz": {
+    "id": "1nlz2jz",
+    "type": "news",
+    "headline": "Warren Buffett, Billionaire Investor and Philanthropist, Passes Away at 96",
+    "dek": "The legendary Berkshire Hathaway leader and global business icon has died peacefully, leaving behind a massive financial legacy and a commitment to giving away his vast fortune.",
+    "body": [
+      {
+        "h": "Passing of a Legend",
+        "p": [
+          "Warren Buffett, widely recognized as one of the wealthiest and most influential individuals on the planet, has died at the age of 96. Berkshire Hathaway announced that the billionaire businessman passed away peacefully on December 1, prompting an outpouring of grief and remembrance from his loved ones, business associates, and admirers across the globe.",
+          "Consistently ranked among the top ten richest people globally since the 1990s, his death marks the end of an era for modern finance. His company issued statements expressing deep sympathies to the Buffett family and acknowledging the millions of lives he touched through his remarkable career and philosophy."
+        ]
+      },
+      {
+        "h": "Early Life and Career Origins",
+        "p": [
+          "Born in Omaha, Nebraska, in 1930, Buffett developed an early aptitude for commerce and investment. He pursued higher education at Columbia Business School, laying the theoretical foundation for his legendary long-term value investing strategy.",
+          "In 1956, he established his investment enterprise known as Buffett Partnership Ltd. This foundational firm eventually acquired Berkshire Hathaway, a struggling textile manufacturer that Buffett systematically converted into a sprawling holding company holding major stakes in corporate giants like Apple and Coca-Cola."
+        ]
+      },
+      {
+        "h": "Philanthropic Legacy",
+        "p": [
+          "Alongside his extraordinary financial achievements, Buffett was deeply devoted to charitable giving. Holding a net worth of $157.5 billion at the time of his passing according to Forbes, he publicly pledged to distribute 99 percent of his accumulated wealth to philanthropic causes.",
+          "His contributions heavily supported initiatives such as the Gates Foundation, established by Bill Gates and Melinda Gates French. His generosity aimed to address pressing global issues through systematic, well-planned endowments."
+        ]
+      },
+      {
+        "h": "The Giving Pledge",
+        "p": [
+          "In 2010, Buffett further cemented his philanthropic impact by co-founding The Giving Pledge. This monumental initiative was designed to challenge the world's wealthiest individuals to commit at least half of their fortunes to charitable organizations and non-profits during their lifetimes or upon death.",
+          "The project successfully inspired a global movement of billionaire philanthropy, shifting the culture of extreme wealth toward active social responsibility and public betterment."
+        ]
+      },
+      {
+        "h": "Family and Leadership Transition",
+        "p": [
+          "Following his passing, members of his family shared heartfelt tributes highlighting his personal warmth alongside his public triumphs. His son, Howard Buffett, who officially assumed the role of chairman of Berkshire Hathaway in September, reflected on his father's foundational role within the family.",
+          "Howard noted that beyond his dedication to Berkshire Hathaway, his father deeply cherished his family and maintained a steady, guiding presence as a father, grandfather, and great-grandfather."
+        ]
+      },
+      {
+        "h": "Future of Berkshire Hathaway",
+        "p": [
+          "Howard Buffett also emphasized his father's enduring commitment to the longevity and stability of the holding company. Warren cared profoundly about ensuring that Berkshire Hathaway would continue to thrive securely long after his departure.",
+          "When Warren stepped down from his chairman position in September 2026, he expressed full confidence in the leadership team, assuring stakeholders that the corporation remained in exceptional hands."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Billionaire investor and philanthropist Warren Buffett passed away peacefully on December 1 at the age of 96, as announced by Berkshire Hathaway. Known for transforming his holding company and accumulating a $157.5 billion net worth, he left behind a legacy of immense corporate success and a lifelong commitment to giving away his wealth through initiatives like The Giving Pledge."
+        ]
+      }
+    ],
+    "facts": [
+      "Warren Buffett died on December 1 at the age of 96.",
+      "He was born in Omaha, Neb. in 1930.",
+      "His net worth at the time of death was $157.5 billion according to Forbes.",
+      "He founded The Giving Pledge in 2010.",
+      "Howard Buffett took over as chairman of Berkshire Hathaway in September."
+    ],
+    "entities": {
+      "people": [
+        "Warren Buffett",
+        "Howard Buffett",
+        "Bill Gates",
+        "Melinda Gates French"
+      ],
+      "titles": [
+        "Berkshire Hathaway"
+      ]
+    },
+    "keywords": [
+      "Warren Buffett",
+      "Berkshire Hathaway",
+      "Howard Buffett",
+      "The Giving Pledge"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261201/43121263-ddaf-4bdd-974f-0d83e454ac64_1796171242.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Warren Buffett, Billionaire Investor and Philanthropist, Passes Away at 96",
+        "source": "E! News"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 00:32:00 GMT"
+  },
+  "17ti2ut": {
+    "id": "17ti2ut",
+    "type": "news",
+    "headline": "Gunmaaster G9 Box Office Day 5: Emraan Hashmi Starrer Collects Rs 17.50 Crore Net",
+    "dek": "Emraan Hashmi's action film Gunmaaster G9 registers a mild recovery on its fifth day in theatres, pushing its cumulative worldwide gross past Rs 21.95 crore.",
+    "body": [
+      {
+        "h": "Day 5 Box Office Recovery",
+        "p": [
+          "The theatrical run of Gunmaaster G9 experienced a modest upward tick on Tuesday, bringing a slight sense of relief to its makers after a sharp decline earlier in the week. The action-packed feature pulled in Rs 2.35 crore net within the domestic market on its fifth day.",
+          "This marginal improvement represents a 9.3 percent growth compared to the preceding day's earnings. While the recovery is relatively small, it demonstrates that the movie retained a portion of its audience heading into the middle of the business week."
+        ]
+      },
+      {
+        "h": "Cumulative Domestic Totals",
+        "p": [
+          "Following the conclusion of its Tuesday screenings, the five-day cumulative net collection for the film inside India climbed to a total of Rs 17.50 crore. Concurrently, the overall domestic gross figure advanced to touch Rs 20.65 crore.",
+          "To achieve these figures throughout its initial five days on the big screen, the feature utilized a massive rollout spanning 35,744 total screenings across the country. Industry trackers note that public response has fluctuated significantly depending on the day of the week."
+        ]
+      },
+      {
+        "h": "Opening Weekend Trajectory",
+        "p": [
+          "Gunmaaster G9 first premiered in cinemas on Friday, November 27, kicking off its theatrical journey with an opening collection of Rs 3.65 crore. The project enjoyed a steady upward momentum over the rest of the weekend, pulling in Rs 4.35 crore on Saturday and peaking at Rs 5 crore on Sunday.",
+          "That strong Sunday performance established the high-water mark for the film's box office run thus far. However, the momentum hit a major roadblock on Monday, when earnings suffered a steep 57 percent drop down to Rs 2.15 crore, setting up Tuesday's crucial rebound."
+        ]
+      },
+      {
+        "h": "Audience Occupancy Trends",
+        "p": [
+          "An analysis of ticket sales across Hindi 2D formats on Tuesday reveals an overall audience occupancy rate of 17.49 percent. Viewer turnout started relatively slow during the early hours but picked up steadily as the day progressed.",
+          "Morning shows registered a modest 7.85 percent occupancy, while afternoon screenings improved to 15.62 percent. Evening slots saw a further rise to 17.77 percent, and night screenings achieved the peak performance of the day with a robust 27.46 percent occupancy."
+        ]
+      },
+      {
+        "h": "International and Worldwide Figures",
+        "p": [
+          "Beyond domestic borders, the movie also added incremental revenue from international territories on Tuesday. Overseas markets contributed an additional Rs 10 lakh to the daily tally, bringing the cumulative international gross to Rs 1.30 crore.",
+          "When combining the domestic gross and overseas earnings, the worldwide gross for Gunmaaster G9 officially reaches Rs 21.95 crore. The vast majority of this financial return continues to stem from the Indian theatrical circuit."
+        ]
+      },
+      {
+        "h": "Ticket Sales and Show Counts",
+        "p": [
+          "According to tracking data provided by Sacnilk, the action drama played across 6,575 individual shows throughout India on Tuesday alone. During these screenings, an estimated 2,07,298 tickets were sold over the course of the day.",
+          "This single-day tally lifted the cumulative ticket sales for the film to a total of 10,76,956 admissions since its Friday premiere, reflecting steady footfalls despite the weekday slump."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Narrative Premise",
+        "p": [
+          "Directed by filmmaker Aditya Datt, Gunmaaster G9 places actor Emraan Hashmi at the center of the narrative as the primary lead. The supporting cast features performances from Genelia Deshmukh, Aparshakti Khurana, Avneet Kaur, and Inayat Verma.",
+          "The storyline centers on an ordinary dairy farmer whose quiet existence is shattered when a dangerous gang targets his family. Forced into a high-stakes race against time, he must unearth a violent past and a forgotten identity to protect his loved ones."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's action drama Gunmaaster G9 collected Rs 2.35 crore net in India on Tuesday, marking a 9.3 percent growth from Monday. This marginal recovery pushes the film's five-day domestic net total to Rs 17.50 crore and its worldwide gross to Rs 21.95 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 collected Rs 2.35 cr net in India on day 5",
+      "Day 5 earnings marked a 9.3% rise compared to Monday's earnings of Rs 2.15 cr",
+      "Five-day India net collection reached Rs 17.50 cr",
+      "India gross stands at Rs 20.65 cr",
+      "Overseas gross on Tuesday was Rs 10 lakh",
+      "Total overseas earnings reached Rs 1.30 cr",
+      "Worldwide gross collection reached Rs 21.95 cr",
+      "The film registered 6,575 shows across India on day 5",
+      "Estimated ticket sales on day 5 were 2,07,298, taking cumulative sales to 10,76,956",
+      "The film opened on Friday, November 27 with Rs 3.65 cr",
+      "Saturday collection was Rs 4.35 cr",
+      "Sunday collection was Rs 5 cr",
+      "Monday collection dropped to Rs 2.15 cr",
+      "Total shows during the first five days reached 35,744",
+      "Tuesday overall occupancy was 17.49%",
+      "Morning occupancy was 7.85%",
+      "Afternoon occupancy was 15.62%",
+      "Evening occupancy was 17.77%",
+      "Night occupancy was 27.46%"
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Aditya Datt",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Avneet Kaur",
+        "Inayat Verma"
+      ],
+      "titles": [
+        "Gunmaaster G9"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office collection",
+      "Emraan Hashmi Gunmaaster G9",
+      "Gunmaaster G9 day 5 earnings",
+      "Gunmaaster G9 India net collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136353017,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunmaaster G9 Box Office Day 5: Emraan Hashmi Starrer Collects Rs 17.50 Crore Net",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T06:01:24+05:30"
+  },
+  "1ljoihk": {
+    "id": "1ljoihk",
+    "type": "news",
+    "headline": "Remembering Sir Michael Caine Through Five Underrated Gems Across His Illustrious Career",
+    "dek": "Following the passing of legendary actor Sir Michael Caine at the age of 93, we look back at five overlooked films from his extensive filmography.",
+    "body": [
+      {
+        "h": "Celebrating a Legendary Screen Icon",
+        "p": [
+          "The entertainment world recently received the sad news that legendary screen icon Sir Michael Caine has passed away at the age of 93. Over an extraordinary career spanning nearly eight decades, Caine established himself as a cinematic titan, anchoring major blockbusters, earning prestigious Academy Awards, and leaving an indelible mark on global culture.",
+          "With such a massive and diverse filmography under his belt, even the most dedicated fans can easily overlook hidden gems in his catalogue. To honor his incredible legacy and lifetime of work, cinephiles have a wonderful opportunity to revisit some of his lesser-known yet brilliant cinematic outings."
+        ]
+      },
+      {
+        "h": "Harry Brown (2009)",
+        "p": [
+          "In this gritty 2009 thriller, Caine stars as a widowed former Royal Marine who takes matters into his own hands after his closest friend is brutally murdered by a violent gang terrorizing his South London neighborhood.",
+          "Caine brings palpable weariness, deep grief, and authentic physical vulnerability to the role. Instead of playing a superhuman action hero, he portrays a man painfully aware of his advanced age during every high-stakes confrontation, adding immense suspense to this powerful late-career lead."
+        ]
+      },
+      {
+        "h": "A Shock to the System (1990)",
+        "p": [
+          "Directed by Jan Egleson, this dark corporate satire features one of Caine's nastiest and most delightfully comedic performances. He portrays Graham Marshall, a frustrated New York executive passed over for a major promotion in favor of a smug younger colleague.",
+          "Pushed to his limits, Graham discovers an unexpected talent for murder, finding that his confidence and professional prospects grow with each escalating crime. Caine's dry narration guides viewers through every petty grievance with wickedly dark humor."
+        ]
+      },
+      {
+        "h": "Without a Clue (1988)",
+        "p": [
+          "This clever twist on classic detective lore reverses the traditional dynamic by making Dr. John Watson the real mastermind behind the crimes. Ben Kingsley plays the brilliant Watson, who hires a boozy, womanizing third-rate actor named Reginald Kincaid to pose publicly as the fictional Sherlock Holmes.",
+          "Caine leans into the physical comedy and chaos of preserving a ridiculous public illusion while battling his own personal vices. His wonderful chemistry with Kingsley creates a brilliant comedic foil throughout the investigation."
+        ]
+      },
+      {
+        "h": "Deathtrap (1982)",
+        "p": [
+          "Adapted from Ira Levin's hit play by director Sidney Lumet, this suspenseful feature casts Caine as Sidney Bruhl, a once-successful Broadway playwright desperate for a major theatrical comeback. When a former student sends him a brilliant new script, Sidney invites the young writer over and weighs the temptation of murder.",
+          "Caine shares the screen with Christopher Reeve, who plays the aspiring writer. The film balances sharp psychological tension with subtle dark humor, anchored by Caine's chillingly casual delivery."
+        ]
+      },
+      {
+        "h": "Play Dirty (1969)",
+        "p": [
+          "Stepping away from traditional European or Pacific theaters, André de Toth's 1969 World War II film follows a British officer with an oil-industry background who is handed command of a hardened crew of ex-convicts.",
+          "Captain Douglas, played by Caine, must navigate the harsh North African desert alongside cynical criminals like Captain Leech, played by Nigel Davenport. Caine's portrayal captures a proud officer who is smart enough to recognize his dangerous dependency on men he resents."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Following the passing of iconic actor Sir Michael Caine at age 93, film enthusiasts are exploring his nearly eight-decade career by revisiting five underrated movies.",
+          "Titles like Harry Brown, A Shock to the System, Without a Clue, Deathtrap, and Play Dirty highlight the incredible range and enduring talent of the celebrated Oscar-winning star."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died at 93.",
+      "Harry Brown was released in 2009.",
+      "A Shock to the System was released in 1990 and directed by Jan Egleson.",
+      "Without a Clue was released in 1988 and stars Ben Kingsley alongside Michael Caine.",
+      "Deathtrap was released in 1982, directed by Sidney Lumet, and stars Christopher Reeve alongside Michael Caine.",
+      "Play Dirty was released in 1969 and directed by André de Toth."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Jan Egleson",
+        "Peter Riegert",
+        "Ben Kingsley",
+        "Reginald Kincaid",
+        "Arthur Conan Doyle",
+        "Laurence Olivier",
+        "Sidney Lumet",
+        "Ira Levin",
+        "Christopher Reeve",
+        "Dyan Cannon",
+        "André de Toth",
+        "Nigel Davenport"
+      ],
+      "titles": [
+        "The Italian Job",
+        "Jaws: The Revenge",
+        "Harry Brown",
+        "A Shock to the System",
+        "Without a Clue",
+        "Deathtrap",
+        "Sleuth",
+        "Play Dirty",
+        "The Dirty Dozen",
+        "The Muppet Christmas Carol",
+        "Youth",
+        "The Dark Knight Trilogy"
+      ]
+    },
+    "keywords": [
+      "Michael Caine underrated movies",
+      "Harry Brown film",
+      "Without a Clue movie",
+      "A Shock to the System Caine",
+      "Deathtrap 1982 film"
+    ],
+    "images": [
+      {
+        "url": "https://www.joblo.com/wp-content/uploads/2026/12/underrated-michael-caine-movies.jpg",
+        "caption": "Remembering Sir Michael Caine Through Five Underrated Gems Across His Illustrious Career",
+        "source": "JoBlo"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 00:32:07 +0000"
   }
 };

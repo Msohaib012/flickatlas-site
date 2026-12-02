@@ -5050,6 +5050,14 @@ window.FA_DAYWISE = {
       "overseas": 316957,
       "shows": 7780,
       "occupancy": 15.2
+    },
+    {
+      "date": "2026-12-01",
+      "day": "Day 27",
+      "collection": 713154,
+      "overseas": 316957,
+      "shows": 7873,
+      "occupancy": 23.0
     }
   ],
   "1607833": [
@@ -5880,7 +5888,9 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-01",
       "day": "Day 5",
-      "collection": 226096
+      "collection": 248283,
+      "shows": 6575,
+      "occupancy": 16.0
     }
   ],
   "1400336": [
