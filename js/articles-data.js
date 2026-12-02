@@ -317129,5 +317129,427 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 19:33:16 +0000"
+  },
+  "mmvaxe": {
+    "id": "mmvaxe",
+    "type": "news",
+    "headline": "Panchayat Season 5 On Prime Video: Everything You Need To Know About Offline Downloads And What To Expect",
+    "dek": "As Prime Video gears up for the release of Panchayat Season 5, fans are eager to dive back into Phulera with offline viewing options, returning cast members, and escalating rural politics.",
+    "body": [
+      {
+        "h": "Return To Phulera With Panchayat Season 5",
+        "p": [
+          "The popular web series Panchayat is returning for its fifth season, generating immense excitement among fans who are eager to revisit the fictional village of Phulera. Prime Video is set to bring back the acclaimed comedy-drama, promising another round of emotional depth, lighthearted humour, and rural conflicts.",
+          "Viewers can look forward to exploring the next chapter of village administration and personal dynamics. The upcoming release has consistently trended as audiences anticipate how the narrative will unfold following the events of previous seasons."
+        ]
+      },
+      {
+        "h": "Plot Expectations And Political Tensions",
+        "p": [
+          "Industry insiders reveal that the fifth season will further intensify the political landscape of Phulera, especially following shifts in local power dynamics. With Banrakas stepping into a stronger position as Pradhanpati, fresh friction is bound to emerge within the village administration.",
+          "At the heart of the story remains Abhishek Tripathi's ongoing journey as Sachivji. Producers have also woven in new characters and unexpected twists to keep viewers engaged while maintaining the signature understated comedy that defines the show."
+        ]
+      },
+      {
+        "h": "Familiar Faces And Returning Cast",
+        "p": [
+          "Fans will be delighted to see their favorite actors reprise their beloved roles in this upcoming installment. Jitendra Kumar is expected to return as the quintessential secretary Abhishek Tripathi, leading the ensemble cast through new administrative hurdles.",
+          "He will be joined by seasoned performers including Raghubir Yadav, Neena Gupta, Chandan Roy, Faisal Malik, Sanvikaa, Durgesh Kumar, and Ashok Pathak. The chemistry among this ensemble has long been hailed as a major pillar of the series' success."
+        ]
+      },
+      {
+        "h": "Production By TVF And Series Format",
+        "p": [
+          "Created and produced by TVF, Panchayat has built its dedicated fanbase on realistic rural storytelling rather than over-the-top dramatic tropes. The show continues to find strength in everyday relationships and authentic village life.",
+          "Season 5 is slated to feature a total of eight episodes. This structured episode count will provide viewers with a comprehensive look at the changing equations and political power struggles within Phulera."
+        ]
+      },
+      {
+        "h": "How To Download Panchayat Season 5 For Offline Viewing",
+        "p": [
+          "For fans planning travel or facing poor internet connectivity, Prime Video offers an offline viewing feature. Users can easily save the entire lineup of episodes directly to their supported devices for uninterrupted entertainment.",
+          "To utilize the feature, viewers must log into the Prime Video app using valid credentials, search for the series, and select the desired season. Tapping the download icon next to individual episodes or the full batch of eight episodes will store them locally."
+        ]
+      },
+      {
+        "h": "Subscription Requirements And Storage Tips",
+        "p": [
+          "Access to Panchayat Season 5 requires a valid, paid subscription to the Prime Video streaming platform, as free downloads are not available. Users must ensure they have an active account to utilize the offline viewing capabilities.",
+          "When managing downloads on Android and Windows applications, the platform allows users to designate specific storage locations. However, the service advises against saving downloaded titles onto external USB-connected drives to ensure optimal playback."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 is heading to Prime Video with eight episodes centering on the political power struggles in Phulera and the return of Jitendra Kumar alongside the main cast. The platform requires a paid subscription to stream or download the episodes for offline viewing."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 features eight episodes.",
+      "Jitendra Kumar returns as Abhishek Tripathi.",
+      "The series is produced by TVF.",
+      "Viewers need a paid subscription to Prime Video to download the episodes."
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Abhishek Ranjit",
+        "Aadesh Chaudhary",
+        "Bhuvan Bam",
+        "Raghubir Yadav",
+        "Neena Gupta",
+        "Chandan Roy",
+        "Faisal Malik",
+        "Sanvikaa",
+        "Durgesh Kumar",
+        "Ashok Pathak"
+      ],
+      "titles": [
+        "Panchayat"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Panchayat 5 Prime Video",
+      "Jitendra Kumar Panchayat",
+      "Panchayat 5 episodes download"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/panchayat5download-46691796242897.jpg",
+        "caption": "Panchayat Season 5 On Prime Video: Everything You Need To Know About Offline Downloads And What To Expect",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 02:14:56 +0530"
+  },
+  "1vjvm70": {
+    "id": "1vjvm70",
+    "type": "news",
+    "headline": "Ramayana: Rise of a Legend Crosses $200M Worldwide Box Office",
+    "dek": "The Indian feature directed by Nitesh Tiwari and produced by Namit Malhotra reaches a major global milestone, claiming the fourth spot among highest-grossing Indian films ever.",
+    "body": [
+      {
+        "h": "Global Milestone Reached",
+        "p": [
+          "The feature production titled Ramayana: Rise of a Legend has successfully surpassed the two hundred million dollar threshold globally. Backed by Prime Focus Studios and Sony, the film has captured significant international attention.",
+          "With a current worldwide gross of $200.77M, the project stands firmly among the most commercially successful Indian motion pictures in cinematic history."
+        ]
+      },
+      {
+        "h": "Standing Among All-Time Giants",
+        "p": [
+          "Following this latest financial milestone, the feature secures its place as the fourth highest-grossing Indian movie globally. It follows Nitesh Tiwari's previous 2016 success Dangal, the 2017 release Baahubali 2: The Conclusion, and the 2024 film Pushpa 2: The Rule.",
+          "The production team behind this epic includes director and co-writer Nitesh Tiwari alongside producer Namit Malhotra, whose contributions have pushed the film into elite global box office territory."
+        ]
+      },
+      {
+        "h": "Domestic and Regional Breakdown",
+        "p": [
+          "Within North America, the feature has achieved $31.56M, making it the highest-grossing Indian film in that domestic market, surpassing Dhurandhar: The Revenge. Meanwhile, India itself accounts for sixty-seven percent of the global total, contributing $134.32M.",
+          "Sony markets alone have pulled in $34.89M, demonstrating strong localized distribution success across multiple territories."
+        ]
+      },
+      {
+        "h": "International Records Broken",
+        "p": [
+          "The movie has established all-time box office records for an Indian release across twenty-six different markets worldwide. Notable country performances include the United Kingdom, Thailand, Indonesia, Nepal, the Netherlands, and Cambodia.",
+          "Additional strong international territories feature the United Arab Emirates and Australia, highlighting a wide geographical appeal for the epic."
+        ]
+      },
+      {
+        "h": "Scale of Release",
+        "p": [
+          "The international rollout reached across more than 130 countries utilizing over 10,000 screens. Furthermore, the project was made available in 17 dubbed languages, marking the widest theatrical distribution ever achieved by an Indian film.",
+          "The narrative itself centers on the prince Rama, the vengeful immortal king Ravana, and the prophecy uniting their paths."
+        ]
+      },
+      {
+        "h": "Holiday Opening Performance",
+        "p": [
+          "The feature originally launched over the Diwali holiday weekend, pulling in $55.7M globally to secure the number two spot behind Godzilla Minus Zero. This debut set a fresh Diwali opening record for an Indian picture with over eleven million tickets sold.",
+          "The primary cast leading this massive release includes Ranbir Kapoor, Yash, and Sai Pallavi."
+        ]
+      },
+      {
+        "h": "Audience Reception and Visual Effects",
+        "p": [
+          "Audiences have responded warmly to the film, granting it a 93% audience score on Rotten Tomatoes along with a five-star PostTrak exit rating from viewers in the United States and Canada.",
+          "Producer Namit Malhotra also heads the Oscar-winning visual effects studio DNEG, which applied its expertise here alongside previous notable projects like Dune, Interstellar, and Inception."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Rise of a Legend has crossed $200 million globally, becoming the fourth highest-grossing Indian film of all time. Directed by Nitesh Tiwari and starring Ranbir Kapoor, Yash, and Sai Pallavi, the movie achieved record-breaking numbers during its Diwali weekend debut."
+        ]
+      }
+    ],
+    "facts": [
+      "Global gross is $200.77M",
+      "North American gross is $31.56M",
+      "India gross is $134.32M",
+      "Sony markets gross is $34.89M",
+      "UK gross is $6.7M",
+      "UAE gross is $5.5M",
+      "Australia gross is $4.9M",
+      "Thailand gross is $2.1M",
+      "Indonesia gross is $1.5M",
+      "Netherlands gross is $620K",
+      "Global debut was $55.7M",
+      "Rotten Tomatoes audience score is 93%"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "Dangal",
+        "Baahubali 2: The Conclusion",
+        "Pushpa 2: The Rule",
+        "Dhurandhar: The Revenge",
+        "Godzilla Minus Zero",
+        "The Odyssey",
+        "Dune",
+        "Interstellar",
+        "Inception"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend",
+      "Ranbir Kapoor Ramayana",
+      "Nitesh Tiwari Ramayana box office",
+      "Ramayana global collection"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDRAMA_SP007.jpg?w=1024",
+        "caption": "Ramayana: Rise of a Legend Crosses $200M Worldwide Box Office",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 20:45:00 +0000"
+  },
+  "h0tlm1": {
+    "id": "h0tlm1",
+    "type": "news",
+    "headline": "Bigg Boss 20 Voting Trends: Qazi Touqeer Leads While Mahhi Vij And Uditi Singh Face Danger",
+    "dek": "As Bigg Boss 20 reaches Week 13, early unofficial voting trends indicate Qazi Touqeer is leading the charts, while Mahhi Vij and Uditi Singh find themselves in the bottom two positions.",
+    "body": [
+      {
+        "h": "Current Stage of the Reality Show",
+        "p": [
+          "Bigg Boss 20 has entered its tense Week 13, bringing the competition closer to the much-anticipated grand finale. With only a few weeks remaining, remaining participants are intensely striving to secure their positions in the top five and avoid the looming threat of elimination.",
+          "The reality series continues to stream on JioHotstar under the hosting of Salman Khan. Following the recent exit of Love Gill in the previous week, the stakes for every remaining contestant have increased significantly."
+        ]
+      },
+      {
+        "h": "Nomination Round and Safe Contestants",
+        "p": [
+          "A recent nomination round has put almost the entire house at risk of eviction. A total of eight participants have been nominated for this week, making audience voting crucial for their survival in the house.",
+          "The nominated housemates include Aamrapali Dubey, Gullu, Scout OP, Mahhi Vij, Yung DSA, Qazi Touqeer, Arishfa Khan, and Uditi Singh. Meanwhile, Captain Kanika Mann stands as the only exception, remaining safe from the current elimination process."
+        ]
+      },
+      {
+        "h": "Early Voting Trends and Leaderboard",
+        "p": [
+          "Unofficial voting trends indicate that Qazi Touqeer is currently receiving the highest number of votes from the audience. His strong lead places him comfortably at the top of the current rankings.",
+          "Behind the leader, Yung DSA and Scout OP are reported to be holding the second and third positions respectively, suggesting a safer standing for them as the voting window progresses toward the deadline."
+        ]
+      },
+      {
+        "h": "Mid-Tier and Bottom Two Contestants",
+        "p": [
+          "In the middle segment of the voting race, Arishfa Khan, Gullu, and Aamrapali Dubey appear to have secured moderate support from viewers, keeping them away from the immediate danger zone for now.",
+          "Conversely, the situation looks critical for Mahhi Vij and Uditi Singh. Early reports place them at the bottom two spots in the voting trends, putting them at the highest risk of facing elimination."
+        ]
+      },
+      {
+        "h": "Voting Schedule and Family Week Context",
+        "p": [
+          "Audience members have until 10 AM on Friday, December 4, to cast their votes and support their favorite contestants through the platform.",
+          "This week's developments unfolded alongside the popular Family Week segment, which brought emotional highlights and notable moments, including Scout's mother praising Gullu and a special revelation from Uditi's mother."
+        ]
+      },
+      {
+        "h": "Season Context and Past Evictions",
+        "p": [
+          "As the current season progresses toward its conclusion, a total of nine contestants have already been eliminated through previous weeks. Past exits include Rohed Khan, Isha Rikhi, Rhiti Tiwari, Aman Gandhi, Nakul Dhull, Mary Kom, Aasif Khan, Manish Goel, and most recently, Love Gill.",
+          "The final outcome of the Week 13 elimination will ultimately depend on official vote counts and the final announcements made during the Weekend Ka Vaar episode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss 20 has entered its thirteenth week with eight contestants nominated for eviction following Love Gill's recent departure. Unofficial voting trends show Qazi Touqeer leading the public poll, while Mahhi Vij and Uditi Singh currently occupy the bottom two positions ahead of the upcoming Weekend Ka Vaar."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 is in Week 13",
+      "Voting lines close at 10 AM on Friday, December 4",
+      "Salman Khan hosts Bigg Boss 20",
+      "Love Gill was evicted last week",
+      "Qazi Touqeer received the highest votes in early trends",
+      "Mahhi Vij and Uditi Singh are in the bottom two",
+      "Kanika Mann is the safe captain this week"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Love Gill",
+        "Aamrapali Dubey",
+        "Gullu",
+        "Scout OP",
+        "Mahhi Vij",
+        "Yung DSA",
+        "Qazi Touqeer",
+        "Arishfa Khan",
+        "Uditi Singh",
+        "Kanika Mann",
+        "Rohed Khan",
+        "Isha Rikhi",
+        "Rhiti Tiwari",
+        "Aman Gandhi",
+        "Nakul Dhull",
+        "Mary Kom",
+        "Aasif Khan",
+        "Manish Goel"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Qazi Touqeer",
+      "Mahhi Vij",
+      "Uditi Singh",
+      "Kanika Mann"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/biggboss20votingtrendsweek13-85821796242169.jpg",
+        "caption": "Bigg Boss 20 Voting Trends: Qazi Touqeer Leads While Mahhi Vij And Uditi Singh Face Danger",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 01:46:46 +0530"
+  },
+  "qh4k80": {
+    "id": "qh4k80",
+    "type": "news",
+    "headline": "Gambit Displays Kinetic Energy Powers in Unexpected Fortnite Crossover Ahead of Avengers: Doomsday",
+    "dek": "The X-Men hero features in a brand new promotional clip for Fortnite Infinite while also gearing up for a major appearance in the upcoming Marvel Cinematic Universe film.",
+    "body": [
+      {
+        "h": "Fortnite Teases Unexpected Crossover",
+        "p": [
+          "Followers of the mutant hero received an early treat when an unexpected promotional clip dropped on social media. The official X account for the popular battle royale game released a brief thirty-second teaser highlighting a fresh chapter for the platform.",
+          "Within this short preview, the mutant character demonstrates his signature ability to charge items with explosive kinetic energy using playing cards. This surprise appearance has sparked widespread speculation across the gaming and film communities alike."
+        ]
+      },
+      {
+        "h": "Upcoming Release and Platform Details",
+        "p": [
+          "Specific details regarding how the X-Men member will integrate into the gameplay mechanics remain under wraps. However, followers anticipate an official reveal directly from Epic Games prior to the launch.",
+          "The next era of the free-to-play shooter, titled Fortnite Infinite, is scheduled to deploy on all supported gaming hardware on December 5, 2026."
+        ]
+      },
+      {
+        "h": "Channing Tatum Returns for Avengers: Doomsday",
+        "p": [
+          "Beyond the digital gaming world, the character is transitioning firmly into the broader cinematic landscape. Channing Tatum will reprise his fan-favorite role as the card-throwing hero, following his previous appearance in the 2024 feature Deadpool Wolverine."
+        ]
+      },
+      {
+        "h": "Dialing Back the Cajun Accent",
+        "p": [
+          "Stepping back into the iconic costume required distinct artistic choices regarding the character's voice. The actor addressed why certain adjustments were made to the signature speech patterns for the upcoming production.",
+          "Tatum explained that authentic Cajun French is extremely difficult for typical audiences to comprehend. Consequently, he opted to speak less of the regional dialect while retaining the core accent for better clarity."
+        ]
+      },
+      {
+        "h": "A Fully Rounded Cinematic Character",
+        "p": [
+          "Marvel Studios president Kevin Feige highlighted that the mutant hero will hold a substantial place in the narrative. During a conversation with Empire, the studio head emphasized that the character stands out significantly.",
+          "Feige noted that while the charm from Deadpool Wolverine remains intact, the upcoming narrative treats the mutant as a fully developed, grounded figure rather than relying solely on comedic relief."
+        ]
+      },
+      {
+        "h": "Massive Ensemble Cast and Crew",
+        "p": [
+          "The forthcoming blockbuster brings together an enormous roster of prominent performers from across the franchise. The ensemble features Robert Downey Jr., Chris Evans, Pedro Pascal, Florence Pugh, Vanessa Kirby, Anthony Mackie, Letitia Wright, Ian McKellen, Paul Rudd, David Harbour, and Chris Hemsworth.",
+          "Guiding the massive superhero event behind the camera, directors Joe and Anthony Russo are steering the production toward its theatrical rollout."
+        ]
+      },
+      {
+        "h": "Theatrical Launch Timeline",
+        "p": [
+          "The intersection of gaming promotions and cinematic marketing highlights the expansive reach of Marvel properties as release day approaches. Anticipation continues to build across multiple entertainment sectors.",
+          "Avengers: Doomsday is officially slated to land in movie theaters globally on December 18, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An unexpected teaser clip for Fortnite Infinite showcases Gambit using his card-based kinetic powers ahead of the upcoming film. Meanwhile, Channing Tatum is set to reprise the role in Avengers: Doomsday with adjusted vocal delivery and a prominent part directed by Joe and Anthony Russo.",
+          "The major Marvel Cinematic Universe crossover event hits theaters on December 18, 2026, supported by an extensive ensemble cast."
+        ]
+      }
+    ],
+    "facts": [
+      "The Fortnite teaser was released on December 2, 2026.",
+      "Fortnite Infinite launches on December 5, 2026.",
+      "Channing Tatum reprises his role as Gambit from Deadpool Wolverine.",
+      "Kevin Feige discussed Gambit's role in Empire.",
+      "Avengers: Doomsday is directed by Joe and Anthony Russo.",
+      "Avengers: Doomsday releases in theaters on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Mintu Kumar Tomar",
+        "Channing Tatum",
+        "Kevin Feige",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Ian McKellen",
+        "Paul Rudd",
+        "David Harbour",
+        "Chris Hemsworth",
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Deadpool Wolverine",
+        "Fortnite Infinite"
+      ]
+    },
+    "keywords": [
+      "Gambit Avengers Doomsday",
+      "Channing Tatum Gambit Fortnite",
+      "Avengers Doomsday release date",
+      "Fortnite Infinite December 2026"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Gambit.jpg?resize=1200,630",
+        "caption": "Gambit Displays Kinetic Energy Powers in Unexpected Fortnite Crossover Ahead of Avengers: Doomsday",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 21:47:52 +0000"
   }
 };
