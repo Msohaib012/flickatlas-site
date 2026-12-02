@@ -316217,5 +316217,448 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 18:13:27 +0000"
+  },
+  "30tp29": {
+    "id": "30tp29",
+    "type": "news",
+    "headline": "Eetha Advance Bookings Surge Past Major Milestones Ahead of December Release",
+    "dek": "Shraddha Kapoor's period drama Eetha locks in a December 4 solo slot after rival films clear the path, backed by a massive distribution deal and rapidly accelerating presales.",
+    "body": [
+      {
+        "h": "Milestone Presales Leading Up to Release",
+        "p": [
+          "Advance booking numbers for the upcoming period drama Eetha have begun to scale significant heights just two days before its official theatrical debut. Tracking portals have been closely monitoring the pre-release figures since ticket windows opened on December 1, noting a rapid acceleration in ticket purchases rather than a plateau.",
+          "According to live data from Sacnilk, the cumulative advance booking gross has surpassed three crore rupees, fueled by sales crossing one lakh tickets. Meanwhile, Koimoi reported a sharp percentage jump in day-one-specific gross collections during the same tracking window across thousands of operational shows nationwide."
+        ]
+      },
+      {
+        "h": "Trade Predictions and Opening Day Projections",
+        "p": [
+          "Industry analysts hold diverse expectations regarding how the film will perform upon its arrival on Friday, December 4, 2026. Conservative estimates place the opening day collections between five and eight crore rupees, pointing toward a solid total for the initial weekend.",
+          "More bullish projections suggest that if current trajectory trends hold, the feature could become another strong double-digit opener for its lead star. Furthermore, trade benchmarks indicate that crossing specific opening-day thresholds would place the production among the highest-earning debuts for female-led Hindi films."
+        ]
+      },
+      {
+        "h": "The Substantial PVR Inox Theatrical Deal",
+        "p": [
+          "The journey to the big screen encountered shifts when Jio Studios exited its distribution agreement for the Indian market in late October. This left the national theatrical rights available weeks before the scheduled premiere.",
+          "Stepping into the vacancy, PVR Inox Pictures committed an estimated eighty to ninety crore rupees for the domestic distribution rights. This financial outlay stands as one of the largest theatrical acquisitions ever secured for a female-driven Hindi cinematic project, guaranteeing widespread screen placement."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Subject Matter",
+        "p": [
+          "The project is steered by director Laxman Utekar and produced by Dinesh Vijan, Karishma Sharma, and Utekar himself, with a musical score composed by Ajay-Atul. Shraddha Kapoor takes on the title role, supported by prominent performances from Randeep Hooda and Nana Patekar.",
+          "Departing from contemporary commercial storytelling, the narrative functions as a period drama focusing on Vithabai Bhau Mang Narayangaonkar, an authentic historical personality tied to Maharashtra's Lavani and Tamasha folk-theatre traditions. The feature also represents the first creative partnership between the lead actress and the director."
+        ]
+      },
+      {
+        "h": "Navigating the December 4 Box Office Clash",
+        "p": [
+          "While initial multi-film competition softened when features like Fauzi and Jaan shifted their schedules to 2027, Eetha still faces a notable same-day competitor on December 4. Salman Khan's action-war project Maatrubhumi: May War Rest in Peace occupies the exact same Friday release date.",
+          "Pre-release tracking places both titles in close proximity on day-one gross advance bookings. This sets up an intriguing box office battle between contrasting cinematic styles appealing to different segments of the viewing audience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's period drama Eetha is heading toward its December 4, 2026 release with rapidly growing advance bookings and a major distribution backing from PVR Inox. The film faces same-day competition from Salman Khan's Maatrubhumi while trade analysts project strong opening numbers based on current presale trajectories."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha releases on Friday, December 4, 2026.",
+      "Advance booking tracking began on December 1, 2026.",
+      "Sacnilk reported cumulative advance booking gross at 3.26 crore on 1.07 lakh tickets.",
+      "PVR Inox committed 80-90 crore for domestic distribution rights.",
+      "The film is directed by Laxman Utekar and stars Shraddha Kapoor, Randeep Hooda, and Nana Patekar."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Ajay-Atul",
+        "Randeep Hooda",
+        "Nana Patekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Prabhas",
+        "Ajay Devgn"
+      ],
+      "titles": [
+        "Eetha",
+        "Stree 2",
+        "Chhaava",
+        "Maatrubhumi: May War Rest in Peace",
+        "Fauzi",
+        "Jaan",
+        "King",
+        "Dune: Part Three",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Eetha advance booking",
+      "Shraddha Kapoor Eetha film",
+      "Eetha box office prediction",
+      "PVR Inox Eetha deal"
+    ],
+    "images": [
+      {
+        "url": "https://showpulp.com/wp-content/uploads/2026/12/shraddha-kapoor.jpg",
+        "caption": "Eetha Advance Bookings Surge Past Major Milestones Ahead of December Release",
+        "source": "ShowPulp"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:35:14 +0000"
+  },
+  "zejbrp": {
+    "id": "zejbrp",
+    "type": "news",
+    "headline": "Robert Pattinson and Denzel Washington Team Up in The Take Teaser Trailer",
+    "dek": "The newly released teaser for The Take showcases Robert Pattinson and Denzel Washington as they plan a high-stakes heist, scheduled to arrive in January 2027.",
+    "body": [
+      {
+        "h": "Teaser Trailer Release",
+        "p": [
+          "The official teaser trailer for the upcoming film The Take has officially debuted, showcasing a thrilling crime drama centered around a dangerous bank robbery. The footage introduces viewers to the high-stakes atmosphere and the ticking clock that dictates the survival of the main characters.",
+          "Bank vaults and financial institutions are depicted as entirely unsafe with the central duo on the loose. The promotional clip immediately establishes the tense tone that will drive the narrative forward."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline revolves around an unconventional heist involving a bank guard, a bank teller, and a master thief. These characters become deeply intertwined in a complex web of dangerous sins and unexpected double crosses.",
+          "A standout moment in the teaser features Denzel Washington sitting Robert Pattinson down to emphasize the critical importance of timing. The dialogue highlights the extremely narrow window of opportunity that begins immediately after the first security box is breached."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "The film features a prominent ensemble cast led by Hollywood heavyweights Robert Pattinson and Denzel Washington alongside Daisy Edgar-Jones. Their first official glimpses together set the stage for intense dramatic performances.",
+          "Additional talented performers rounding out the supporting lineup include Danai Gurira, Sean Harris, Moises Arias, and Justin Kirk, bringing further depth to the unfolding crime narrative."
+        ]
+      },
+      {
+        "h": "Creative Leadership",
+        "p": [
+          "Behind the camera, the project benefits from the direction of Academy Award-nominated filmmaker Fernando Meirelles. His stylistic vision guides the tense pacing of the unconventional bank robbery story.",
+          "The screenplay is penned by Academy Award nominee Simon Kinberg, who crafted the narrative structure detailing the dangerous game played by the guard, the teller, and the master thief."
+        ]
+      },
+      {
+        "h": "Release Strategy",
+        "p": [
+          "Audiences can anticipate the arrival of the movie in January 2027. The distribution plan includes a theatrical run in selected cinemas alongside a streaming release on Netflix.",
+          "This hybrid release approach ensures that fans of the lead actors can experience the suspense either on the big screen or from the comfort of their homes."
+        ]
+      },
+      {
+        "h": "Pattinson Career Momentum",
+        "p": [
+          "The actor has experienced an exceptionally busy year filled with numerous high-profile movie roles and widespread critical hype. His projects throughout 2026 include appearances in The Drama, The Odyssey, and Primetime.",
+          "Furthermore, he was recently confirmed to inherit the iconic mantle of James Bond as the seventh actor to play the spy, following Daniel Craig. He is also set to conclude the year with the release of Dune: Part Three on December 18, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The teaser trailer for The Take has been released, offering a first look at Robert Pattinson and Denzel Washington as they execute a high-stakes bank heist. Directed by Fernando Meirelles and written by Simon Kinberg, the film is scheduled to arrive on Netflix and in selected theatres in January 2027 alongside a stellar supporting cast."
+        ]
+      }
+    ],
+    "facts": [
+      "The teaser trailer for The Take was released on December 1, 2026.",
+      "The film stars Robert Pattinson, Denzel Washington, and Daisy Edgar-Jones.",
+      "The cast also includes Danai Gurira, Sean Harris, Moises Arias, and Justin Kirk.",
+      "The movie is directed by Fernando Meirelles and written by Simon Kinberg.",
+      "The Take will release on Netflix and in selected theatres in January 2027.",
+      "Robert Pattinson was confirmed as the 7th James Bond, succeeding Daniel Craig.",
+      "Robert Pattinson's other 2026 projects include The Drama, The Odyssey, Primetime, and Dune: Part Three releasing on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Robert Pattinson",
+        "Denzel Washington",
+        "Daisy Edgar-Jones",
+        "Danai Gurira",
+        "Sean Harris",
+        "Moises Arias",
+        "Justin Kirk",
+        "Fernando Meirelles",
+        "Simon Kinberg",
+        "Daniel Craig"
+      ],
+      "titles": [
+        "The Take",
+        "The Drama",
+        "The Odyssey",
+        "Primetime",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "The Take teaser trailer",
+      "Robert Pattinson The Take",
+      "Denzel Washington bank heist movie",
+      "The Take Netflix release date"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/the-take-teaser-trailer-out-robert-pattinson-won-t-stop-at-movie-roles-as-he-is1796208959.jpg",
+        "caption": "Robert Pattinson and Denzel Washington Team Up in The Take Teaser Trailer",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T16:28:40+05:30"
+  },
+  "pn7lju": {
+    "id": "pn7lju",
+    "type": "news",
+    "headline": "Golmaal 5 Title Track Being Filmed Without Akshay Kumar and Priyamani",
+    "dek": "The production team of Golmaal 5 has commenced shooting for the comedy franchise's title track in Mumbai, though key cast members Akshay Kumar and Priyamani are notably absent from the sequence.",
+    "body": [
+      {
+        "h": "Title Track Production Underway in Mumbai",
+        "p": [
+          "The creative team behind the fifth installment of the popular comedy franchise has officially commenced filming for the much-anticipated title track. Production activities for this energetic musical sequence have been set up at a college located in South Mumbai.",
+          "While enthusiasm is high among the core members of the cast, insiders have confirmed that the schedule is structured specifically around the main male actors of the series."
+        ]
+      },
+      {
+        "h": "Absence of Akshay Kumar and Priyamani",
+        "p": [
+          "A major talking point surrounding the ongoing song shoot is the exclusion of Akshay Kumar and the leading lady, Priyamani. The actor has been brought on board to portray the primary antagonist in this upcoming cinematic outing.",
+          "Reports indicate that neither the negative lead nor the female lead features in this particular musical number or a previously filmed sequence. This development has surprised some enthusiasts who expected the star to participate in all major promotional numbers."
+        ]
+      },
+      {
+        "h": "Choreography and Visual Elements",
+        "p": [
+          "Acclaimed choreographer Ganesh Acharya has been entrusted with the responsibility of designing the dance steps for the title track. The sequence captures Ajay Devgn alongside his longtime co-stars indulging in their trademark chaotic antics.",
+          "The performers are dressed in matching black and white outfits for the shoot. Production insiders revealed that the schedule was planned for a completion date of December 2."
+        ]
+      },
+      {
+        "h": "Signature Franchise Elements and Props",
+        "p": [
+          "Director Rohit Shetty has incorporated signature visual gags that fans of the franchise have come to expect over the years. This includes the use of custom-made motorcycles designed to accommodate multiple riders simultaneously.",
+          "A modified Royal Enfield Thunderbird featuring an extended seating arrangement and a trike-style rear conversion plays a prominent role in the choreography, keeping with previous traditions of the series."
+        ]
+      },
+      {
+        "h": "Ensemble Cast and Franchise Return",
+        "p": [
+          "The ongoing song sequence features a strong lineup of comedic talent alongside the main lead, including Arshad Warsi, Tusshar Kapoor, Shreyas Talpade, Sharman Joshi, and Kunal Kemmu.",
+          "Notably, this project marks the return of Sharman Joshi to the comedy series for the first time since the initial film, Golmaal – Fun Unlimited, which premiered in 2006."
+        ]
+      },
+      {
+        "h": "Upcoming Promotional Timeline",
+        "p": [
+          "Following the completion of the current song shoot, the marketing campaign is expected to ramp up significantly. Industry reports suggest that the official trailer for the feature will be unveiled to the public on December 18.",
+          "The project serves as the fifth continuation of a highly lucrative comedy brand, following the success of the fourth installment, Golmaal Again, which enjoyed a strong theatrical run after its release in 2017."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "Audiences won't have to wait much longer to see the completed feature on the big screen. The comedy caper is scheduled to make its official theatrical debut on January 8, 2027.",
+          "The collaboration brings together filmmaker Rohit Shetty and actor Ajay Devgn once again to deliver another large-scale commercial comedy experience for holiday theatergoers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Production for the title track of Golmaal 5 is underway in Mumbai under the direction of Rohit Shetty and choreographer Ganesh Acharya. The shoot features Ajay Devgn alongside several returning cast members, while franchise newcomer Akshay Kumar and leading lady Priyamani do not participate in the sequence. The film is slated for a theatrical release on January 8, 2027, following a trailer launch expected in December."
+        ]
+      }
+    ],
+    "facts": [
+      "Golmaal 5 is scheduled for release on January 8, 2027.",
+      "The fourth installment, Golmaal Again, was released in 2017.",
+      "The original film Golmaal – Fun Unlimited was released in 2006.",
+      "The song shoot wraps up on December 2.",
+      "The film's trailer is expected to be unveiled on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Rohit Shetty",
+        "Priyamani",
+        "Arshad Warsi",
+        "Tusshar Kapoor",
+        "Shreyas Talpade",
+        "Sharman Joshi",
+        "Kunal Kemmu",
+        "Ganesh Acharya"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal – Fun Unlimited",
+        "Golmaal Again"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 title track",
+      "Akshay Kumar Golmaal 5",
+      "Ajay Devgn Rohit Shetty",
+      "Golmaal 5 release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156597707,thumbsize-945429,width-1280,height-720,resizemode-75/156597707.jpg",
+        "caption": "Golmaal 5 Title Track Being Filmed Without Akshay Kumar and Priyamani",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T19:52:28Z"
+  },
+  "urynw6": {
+    "id": "urynw6",
+    "type": "news",
+    "headline": "Prime Video Announces February 2027 Premiere for Ballard Season 2",
+    "dek": "The acclaimed crime drama starring Maggie Q returns to Prime Video with eight new episodes dropping all at once.",
+    "body": [
+      {
+        "h": "The Return of Detective Renée Ballard",
+        "p": [
+          "Prime Video has officially locked in the winter return for its hit crime drama series, confirming a launch date alongside fresh first-look promotional images. Maggie Q reprises her leading role as cold case investigator Renée Ballard, bringing her trademark resilience and heart back to the screen.",
+          "The sophomore outing will consist of eight episodes. True to the platform's release pattern for the property, the entire batch of episodes will become available simultaneously across the United Kingdom, the United States, and international territories."
+        ]
+      },
+      {
+        "h": "High Stakes and Dark Secrets in Los Angeles",
+        "p": [
+          "Following a critically lauded freshman run that debuted in July 2025 and secured a perfect rating on Rotten Tomatoes, the upcoming chapter plunges the detective into far more perilous territory. Ballard finds herself personally entangled in a murder investigation while simultaneously tackling a seemingly disconnected cold case.",
+          "This second inquiry ultimately exposes a sinister cult rooted in decades-old crimes. As the protagonist and her department dig deeper, they confront a disturbing web of psychological control and manipulation that threatens to push everyone involved past their breaking point."
+        ]
+      },
+      {
+        "h": "Moral Dilemmas and Creative Leadership",
+        "p": [
+          "Showrunners Michael Alaimo and Kendall Sherwood have teased that the upcoming episodes will test the protagonist's ethical boundaries in unprecedented ways. The primary antagonist presents a unique threat, leveraging psychological danger just as much as physical violence.",
+          "This dynamic forces the investigator to evaluate the true meaning of justice when standard rules and procedures fall short. The creative team has praised the lead actress for grounding the intense narrative with deep emotional resonance and steadfast resolve."
+        ]
+      },
+      {
+        "h": "Familiar Faces and Returning Cast Members",
+        "p": [
+          "Alongside the main star, several key supporting players are confirmed to reprise their roles for the second run. Viewers will see the return of Courtney Taylor, John Carroll Lynch, Rebecca Field, Victoria Moroles, and Amy Hill.",
+          "The presence of these recurring characters ensures continuity within the precinct as the unit navigates the darker alleys and hidden dangers of the city."
+        ]
+      },
+      {
+        "h": "Deepening Ties to the Connelly Crime Universe",
+        "p": [
+          "Fans of the broader literary and television universe created by author Michael Connelly will find plenty of connections to celebrate. Titus Welliver is set to make an appearance as the iconic Harry Bosch, bridging the gap between this spin-off and its predecessor properties.",
+          "Additionally, Mimi Rogers returns as attorney Honey Chandler. The ongoing crossover elements remain a major draw for longtime enthusiasts of the interconnected crime stories."
+        ]
+      },
+      {
+        "h": "Expanding the Ensemble With New Additions",
+        "p": [
+          "The second season also injects fresh blood into the narrative by welcoming a sizable group of guest stars and recurring actors. The expanded roster features Benjamin Bratt, Hector Hugo, Britt Robertson, Ricardo Chavira, and Alexandra Barreto.",
+          "Rounding out the extensive ensemble list are Paul Scheer, Jason Mantzoukas, Ever Carradine, Alison Wright, Madison Thompson, and Hamish Linklater, setting the stage for complex multi-layered storytelling."
+        ]
+      },
+      {
+        "h": "Production Team and Release Schedule",
+        "p": [
+          "The project is brought to life through a collaborative production effort involving Amazon MGM Studios, Fabel Entertainment, and Hieronymus Pictures. Executive producers guiding the venture include Michael Connelly, Michael Alaimo, Kendall Sherwood, Henrik Bastin, Jasmine Russ, and Trish Hofmann.",
+          "Audiences can mark their calendars for Wednesday, 24th February 2027, when all eight installments drop globally on Prime Video."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has scheduled the Season 2 premiere of the crime drama Ballard for Wednesday, 24th February 2027, releasing all eight episodes simultaneously in the UK and US. The upcoming season features Maggie Q returning as Detective Renée Ballard alongside familiar universe crossovers like Titus Welliver and Mimi Rogers.",
+          "The new episodes will follow Ballard as she investigates a murder case and a dangerous cult, supported by a large ensemble cast and a behind-the-scenes team including author Michael Connelly."
+        ]
+      }
+    ],
+    "facts": [
+      "Ballard Season 2 premieres on Wednesday, 24th February 2027",
+      "Season 2 consists of eight new episodes",
+      "Maggie Q stars as Detective Renée Ballard",
+      "The first season launched in July 2025 and earned a 100% Rotten Tomatoes rating",
+      "Titus Welliver returns as Harry Bosch",
+      "Mimi Rogers returns as Honey Chandler",
+      "Showrunners for the season are Michael Alaimo and Kendall Sherwood",
+      "Production companies involved include Amazon MGM Studios, Fabel Entertainment, and Hieronymus Pictures"
+    ],
+    "entities": {
+      "people": [
+        "Maggie Q",
+        "Michael Connelly",
+        "Michael Alaimo",
+        "Kendall Sherwood",
+        "Courtney Taylor",
+        "John Carroll Lynch",
+        "Rebecca Field",
+        "Victoria Moroles",
+        "Amy Hill",
+        "Titus Welliver",
+        "Mimi Rogers",
+        "Benjamin Bratt",
+        "Hector Hugo",
+        "Britt Robertson",
+        "Ricardo Chavira",
+        "Alexandra Barreto",
+        "Paul Scheer",
+        "Jason Mantzoukas",
+        "Ever Carradine",
+        "Alison Wright",
+        "Madison Thompson",
+        "Hamish Linklater",
+        "Henrik Bastin",
+        "Jasmine Russ",
+        "Trish Hofmann",
+        "Dave Elliott"
+      ],
+      "titles": [
+        "Ballard",
+        "Nikita",
+        "Designated Survivor",
+        "Bosch",
+        "The Walking Dead",
+        "Bosch: Legacy",
+        "Law Order",
+        "The Rookie: Feds",
+        "Desperate Housewives",
+        "The League",
+        "The Good Place",
+        "The Handmaid's Tale",
+        "The Americans",
+        "Ozark",
+        "Midnight Mass",
+        "Hercule",
+        "THE ONE PIECE",
+        "Emily in Paris",
+        "Deal Or No Deal",
+        "Geekstorians",
+        "Voltron",
+        "Star Wars: Starfighter"
+      ]
+    },
+    "keywords": [
+      "Ballard Season 2",
+      "Maggie Q",
+      "Prime Video",
+      "Michael Connelly",
+      "Harry Bosch"
+    ],
+    "images": [
+      {
+        "url": "https://www.geektown.co.uk/wp-content/uploads/2026/12/resize_RBCS_S2_FG_201_00030611_Still014.jpg",
+        "caption": "Prime Video Announces February 2027 Premiere for Ballard Season 2",
+        "source": "Geektown"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:35:06 +0000"
   }
 };
