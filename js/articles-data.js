@@ -312139,5 +312139,379 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 07:56:42 +0000"
+  },
+  "8cwtfi": {
+    "id": "8cwtfi",
+    "type": "news",
+    "headline": "Alia Bhatt Shares Parenting Philosophy on Raising Daughter Raha",
+    "dek": "Alia Bhatt recently shared a social media post highlighting her views on raising her daughter Raha, emphasizing the importance of letting girls speak up, question authority, and set their own physical boundaries.",
+    "body": [
+      {
+        "h": "Alia Bhatt's Social Media Post on Motherhood",
+        "p": [
+          "Bollywood actor Alia Bhatt recently gave her followers an insight into her approach to motherhood by sharing a thoughtful social media post. Rather than focusing on traditional obedience, the shared message championed raising a girl who is confident enough to challenge the world and stand up for herself.",
+          "The specific philosophy highlighted that young girls should be permitted to be loud, voice disagreements with adults, and question things that do not make sense. It also underscored that children should have the autonomy to refuse unwanted hugs, prioritizing their comfort and personal boundaries above pleasing others."
+        ]
+      },
+      {
+        "h": "Strong Agreement With the Shared Values",
+        "p": [
+          "By resharing the parenting perspective on Instagram, the actor made her stance crystal clear by adding a straightforward affirmation to the post. She signaled that she strongly resonates with the idea of fostering independence and critical thinking in her child.",
+          "Rather than desiring a child who is timid or too frightened to voice her opinion, the actor indicated a preference for raising a young thinker who might occasionally challenge authority but will never shrink away from defending her own stance."
+        ]
+      },
+      {
+        "h": "Family Background and Household Dynamics",
+        "p": [
+          "The actor married fellow Bollywood star Ranbir Kapoor in an intimate ceremony held at their Mumbai residence in 2022. Later that same year, they welcomed their daughter Raha, eventually introducing her to the public on her first birthday.",
+          "Family members have previously offered a peek into how the couple divides parenting duties. According to actor Neetu Kapoor, Alia acts as the disciplinarian in the household whom the young child listens to and respects, while Ranbir adopts the role of a fun, friend-like father."
+        ]
+      },
+      {
+        "h": "Insights Into Raha's Growing Personality",
+        "p": [
+          "Earlier in June, during an appearance at a New Delhi summit, the mother of one shared delightful details about her daughter's expanding interests and personality. She noted that the young girl displays a keen curiosity for sports and physical activities.",
+          "In addition to athletics, the toddler appears to have inherited a love for the arts. She is reportedly quite filmy, enjoys listening to music, dances eagerly, and picks up steps very quickly, leading her mother to describe her as a natural leader and thinker."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Projects",
+        "p": [
+          "On the professional front, the actor is gearing up for her next major cinematic project titled Love War. The upcoming film is being directed by Sanjay Leela Bhansali and features a stellar lead cast that includes Ranbir Kapoor and Vicky Kaushal.",
+          "This project marks the actor's second collaboration with the acclaimed director, following their successful venture in Gangubai Kathiawadi. Early promotional materials have offered a glimpse of her playing a cabaret dancer, and the film is slated for a theatrical release in January 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood actor Alia Bhatt shared a parenting philosophy on Instagram emphasizing that daughters should be allowed to be loud, disagree with adults, and refuse unwanted hugs. Family dynamics show that she acts as the disciplinarian while Ranbir Kapoor is the fun parent, and the actor's upcoming projects include Sanjay Leela Bhansali's Love War."
+        ]
+      }
+    ],
+    "facts": [
+      "Alia Bhatt shared a post on Instagram about raising daughters on Dec 2, 2026",
+      "Alia Bhatt and Ranbir Kapoor got married in 2022 at their Mumbai residence",
+      "Their daughter Raha was born in 2022 and introduced to the world on her first birthday",
+      "Neetu Kapoor spoke about Alia and Ranbir's parenting styles on Curly Tales",
+      "Alia attended the Amrit Rana 2026 summit in New Delhi in June",
+      "Alia's upcoming film is Love War, directed by Sanjay Leela Bhansali and releasing in January 2027"
+    ],
+    "entities": {
+      "people": [
+        "Alia Bhatt",
+        "Raha Kapoor",
+        "Ranbir Kapoor",
+        "Neetu Kapoor",
+        "Sanjay Leela Bhansali",
+        "Vicky Kaushal",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Love War",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Alia Bhatt",
+      "Raha Kapoor",
+      "Alia Bhatt parenting philosophy",
+      "Love War movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/HWoEeWSboAA5FIQ_1796193265180_F5t9_1796193276399_IIz4_65455b66-a7e7-423c-95cb-92b6b05725fd_H55R.jpg",
+        "caption": "Alia Bhatt Shares Parenting Philosophy on Raising Daughter Raha",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:46:43 +0530"
+  },
+  "fe9q1x": {
+    "id": "fe9q1x",
+    "type": "news",
+    "headline": "Dia Mirza Confirms Original Cast Return for Dhak Dhak 2",
+    "dek": "Actor Dia Mirza has confirmed that if the long-discussed sequel to Dhak Dhak moves forward, the original four lead actors will reprise their respective roles.",
+    "body": [
+      {
+        "h": "Original Cast Set to Return",
+        "p": [
+          "Actor Dia Mirza has indicated that the original lead cast of Dhak Dhak will reunite for its anticipated sequel, Dhak Dhak 2, if the project officially materializes. Although discussions and announcements surrounding a follow-up have circulated since 2024, the film has experienced relatively slow progression.",
+          "Despite the delays, Mirza expressed strong confidence that any upcoming continuation of the story would exclusively feature the original four actors. She noted that the distinct characters, their established universe, and the interpersonal chemistry among the cast members make them irreplaceable for the roles."
+        ]
+      },
+      {
+        "h": "Reflecting on the First Film",
+        "p": [
+          "Released in 2023, the original Dhak Dhak followed a narrative of freedom and self-discovery. The plot centered on four women who embarked on a transformative motorcycle journey to Khardung La.",
+          "The central characters of the original film included Mahi, Uzma, Sky, and Manjari. Tarun Dudeja served as the director for the first installment and has been attached to helm the prospective sequel as well."
+        ]
+      },
+      {
+        "h": "Cast Dynamics and Special Chemistry",
+        "p": [
+          "In a recent discussion with Variety India, Mirza emphasized why retaining the original ensemble is crucial for the franchise's identity. She highlighted the unique energy and collaborative spirit shared by the women on screen.",
+          "According to the actor, the filmmakers recognize the value of this specific dynamic and would not consider replacing the core quartet with anyone else. The shared bond remains a central pillar of the franchise's appeal."
+        ]
+      },
+      {
+        "h": "Mirza's Role in Dr. Hassan",
+        "p": [
+          "Aside from discussions regarding the sequel, Mirza can currently be seen acting in the medical drama series Dr. Hassan. The project features Nawazuddin Siddiqui in the titular lead role alongside her character, Palak Jain.",
+          "The actor expressed her admiration for the source material, noting that she had previously watched the iconic American medical drama House. She praised the Indian adaptation's ability to contextualize hospital dynamics and interpersonal relationships for local audiences."
+        ]
+      },
+      {
+        "h": "Collaborating with Nawazuddin Siddiqui",
+        "p": [
+          "Working alongside Siddiqui was a notable milestone for Mirza, who shared that she had spent over two decades waiting for an opportunity to share screen space with him. She described the acting legend's talent as a major draw for her participation.",
+          "Discussing the on-screen relationship between Dr. Hassan and Palak Jain, Mirza highlighted the unconventional and compelling nature of their equation. She pointed out that their dynamic carries a strong, intriguing undercurrent of history."
+        ]
+      },
+      {
+        "h": "Cultural Roots of the Adaptation",
+        "p": [
+          "Mirza also discussed the narrative approach of Dr. Hassan, expressing happiness over how the episodes were written. She felt the stories were deeply rooted in the shared truths, history, and cultural confluence of the Indian diaspora.",
+          "The adaptation successfully translates familiar hospital drama tropes into a setting that resonates closely with regional contexts and cultural realities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dia Mirza has stated that the original four actors will return for Dhak Dhak 2 if the sequel is made, emphasizing that the makers would not want anyone else in those roles. Meanwhile, Mirza is currently starring in the medical drama series Dr. Hassan alongside Nawazuddin Siddiqui."
+        ]
+      }
+    ],
+    "facts": [
+      "Dia Mirza confirmed the original cast will return for Dhak Dhak 2 if made.",
+      "The original film Dhak Dhak was released in 2023.",
+      "Tarun Dudeja directed the first Dhak Dhak film.",
+      "Dia Mirza stars alongside Nawazuddin Siddiqui in Dr. Hassan.",
+      "The original Dhak Dhak followed four women riding bikes to Khardung La."
+    ],
+    "entities": {
+      "people": [
+        "Dia Mirza",
+        "Ratna Pathak Shah",
+        "Fatima Sana Shaikh",
+        "Sanjana Sanghi",
+        "Tarun Dudeja",
+        "Nawazuddin Siddiqui"
+      ],
+      "titles": [
+        "Dhak Dhak",
+        "Dhak Dhak 2",
+        "Dr. Hassan",
+        "House"
+      ]
+    },
+    "keywords": [
+      "Dia Mirza Dhak Dhak 2",
+      "Dhak Dhak sequel cast",
+      "Tarun Dudeja Dhak Dhak",
+      "Dr Hassan Nawazuddin Siddiqui Dia Mirza"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136363565,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Dia Mirza Confirms Original Cast Return for Dhak Dhak 2",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T12:30:48+05:30"
+  },
+  "1mye6f7": {
+    "id": "1mye6f7",
+    "type": "news",
+    "headline": "Poppy Delevingne Expecting Second Child, Debuts Baby Bump at British Fashion Awards",
+    "dek": "Actress and model Poppy Delevingne announced she is pregnant with her second child while stepping out on the red carpet at The Royal Albert Hall in London.",
+    "body": [
+      {
+        "h": "A Stunning Red Carpet Reveal",
+        "p": [
+          "Poppy Delevingne chose a high-profile setting to share her exciting personal news, debuting her growing baby bump at the British Fashion Awards. The 40-year-old actress and media personality arrived at The Royal Albert Hall in London wearing a striking, form-fitting red dress that put her pregnancy on full display.",
+          "As photographers captured the moment on the red carpet, Delevingne lovingly cradled her stomach. She completed her glamorous look with her blonde locks styled in soft curls and accented the outfit with glitzy silver jewelry, drawing significant attention from attendees and media alike."
+        ]
+      },
+      {
+        "h": "Expanding the Family With Archie Keswick",
+        "p": [
+          "This upcoming arrival will be the second child for Delevingne and her partner, British businessman Archie Keswick. The couple previously welcomed their daughter, Kaia Moon, in May 2025.",
+          "Delevingne and Keswick first took their relationship public in July 2024 at the BST Hyde Park festival. Their romance blossomed after they initially crossed paths at the wedding of mutual friend Jaime Winstone in October 2023."
+        ]
+      },
+      {
+        "h": "Embracing Postpartum Body Positivity",
+        "p": [
+          "Earlier in the year, Delevingne opened up about how motherhood shifted her perspective on her physical appearance following two decades of high-fashion modeling for iconic houses like Burberry and Louis Vuitton. She explained that pregnancy granted her a newfound freedom to step away from strict dieting and exhausting gym routines.",
+          "Reflecting on her first pregnancy with her daughter Kaia, she embraced her daily cravings—notably eating cake every single day—and chose not to pressure herself into quickly 'snapping back.' She proudly noted that her changing figure left her feeling strong and sexy rather than yearning for her past runway frame."
+        ]
+      },
+      {
+        "h": "Discovering the Surprise News",
+        "p": [
+          "The journey to this second pregnancy began unexpectedly during London Fashion Week. While undergoing a fitting for a Burberry show, Delevingne noticed that her wardrobe felt noticeably tighter than usual.",
+          "Sensing that a physical shift was underway, she quickly took a pregnancy test, which confirmed she was expecting. Opting to keep the wonderful news private initially, she and Keswick waited until around the four-month mark before sharing the update with close friends and family members."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ceremony at The Royal Albert Hall",
+        "p": [
+          "The British Fashion Awards proved to be an eventful backdrop for Delevingne's announcement, serving as a major celebration of international and British creative leadership. Hosted by actor Ncuti Gatwa, the annual gala highlights fashion's deep intersections with music, film, sport, and performance.",
+          "Presented by the British Fashion Council, the evening also functions as the organization's primary fundraising vehicle, funneling essential revenue into student scholarships, business mentoring initiatives, and talent development programs across the industry."
+        ]
+      },
+      {
+        "h": "Honoring Industry Icons and Rising Talent",
+        "p": [
+          "Alongside the evening's celebratory atmosphere, several prominent figures received high honors during the ceremony. Jimmy Choo creative director Sandra Choi was recognized with the Special Recognition Award for marking three decades with the brand.",
+          "Additional honorees included photographer and filmmaker Gabriel Moses for the Trailblazer Award, stylist Joe McKenna for the Isabella Blow Award for Fashion Creator, and legendary Japanese designer Yohji Yamamoto, who accepted the Outstanding Achievement Award."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Poppy Delevingne revealed she is pregnant with her second child while debuting her baby bump at the British Fashion Awards in London. The 40-year-old star, who shares daughter Kaia Moon with partner Archie Keswick, proudly showcased her changing physique on the red carpet at The Royal Albert Hall."
+        ]
+      }
+    ],
+    "facts": [
+      "Poppy Delevingne is 40 years old.",
+      "She is pregnant with her second child.",
+      "She debuted her baby bump at the British Fashion Awards on Monday, November 30, 2026.",
+      "The event took place at The Royal Albert Hall in London.",
+      "She shares an 18-month-old daughter named Kaia Moon, born in May 2025, with partner Archie Keswick.",
+      "Poppy and Archie went public with their romance in July 2024 at the BST Hyde Park festival after meeting at Jaime Winstone's wedding in October 2023.",
+      "Ncuti Gatwa is 34 years old and hosted the award ceremony."
+    ],
+    "entities": {
+      "people": [
+        "Poppy Delevingne",
+        "Archie Keswick",
+        "Kaia Moon",
+        "James Cook",
+        "Ncuti Gatwa",
+        "Sandra Choi",
+        "Gabriel Moses",
+        "Joe McKenna",
+        "Yohji Yamamoto",
+        "Awar Odhiang",
+        "Anthony Vaccarello",
+        "Ashley Olsen",
+        "Mary-Kate Olsen",
+        "Haider Ackermann",
+        "Matthieu Blazy",
+        "Michael Rider",
+        "Sarah Burton",
+        "Bleue Burnham",
+        "Jaime Winstone"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Poppy Delevingne",
+      "Poppy Delevingne pregnant",
+      "British Fashion Awards",
+      "Archie Keswick"
+    ],
+    "images": [],
+    "published": "2026-12-02T09:51:56Z"
+  },
+  "2y0r5y": {
+    "id": "2y0r5y",
+    "type": "news",
+    "headline": "Nawazuddin Siddiqui Nearly Passed on Sacred Games Mistaking It for a TV Serial",
+    "dek": "Actor Nawazuddin Siddiqui revealed that he initially resisted joining Netflix India's debut original series Sacred Games, fearing it would pull him back into television before directors Vikramaditya Motwane and Anurag Kashyap persuaded him otherwise.",
+    "body": [
+      {
+        "h": "Initial Hesitation",
+        "p": [
+          "When Nawazuddin Siddiqui was first approached about starring in Sacred Games, his immediate reaction was one of resistance. Having carved out a path in the film industry, he mistook the streaming project for a standard television serial and worried it would derail his movie career."
+        ]
+      },
+      {
+        "h": "Directors Step In",
+        "p": [
+          "Vikramaditya Motwane initially pitched the project to Siddiqui, followed by further persuasion from Anurag Kashyap. They explained the international scale of the platform, noting the show would be released across 190 countries, eventually convincing him after a two to three month deliberation period."
+        ]
+      },
+      {
+        "h": "Playing Ganesh Gaitonde",
+        "p": [
+          "Siddiqui ultimately took on the pivotal role of Ganesh Gaitonde, a formidable and powerful crime boss based in Mumbai. His portrayal became central to the dark and gritty atmosphere of the crime thriller series."
+        ]
+      },
+      {
+        "h": "Skipping the Watch",
+        "p": [
+          "Despite the massive public craze and the overwhelming viewer feedback that followed the release, Siddiqui revealed that he has never actually watched the series himself. The sheer volume of direct audience reactions made him feel he did not need to view it on screen."
+        ]
+      },
+      {
+        "h": "Paving the OTT Path",
+        "p": [
+          "As Netflix's first Indian original series when it premiered in 2018, Sacred Games broke traditional boundaries. Siddiqui noted that the project marked the beginning of India's OTT boom and created new avenues for actors who struggled to secure film roles."
+        ]
+      },
+      {
+        "h": "Background and Cast",
+        "p": [
+          "Co-directed by Vikramaditya Motwane and Anurag Kashyap, the series was adapted from Vikram Chandra's 2006 novel. The narrative follows troubled police officer Sartaj Singh, played by Saif Ali Khan, racing against a twenty-five-day deadline given by Gaitonde."
+        ]
+      },
+      {
+        "h": "Legacy of the Show",
+        "p": [
+          "The crime thriller featured a broad ensemble including Radhika Apte, Pankaj Tripathi, Jitendra Joshi, Kubbra Sait, and Neeraj Kabi across its two seasons, with the second season premiering in 2019."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Nawazuddin Siddiqui nearly turned down a starring role in Netflix's debut Indian series Sacred Games because he mistook it for a television serial. After being persuaded by directors Vikramaditya Motwane and Anurag Kashyap, he accepted the part of crime lord Ganesh Gaitonde, helping launch the rise of OTT platforms in India."
+        ]
+      }
+    ],
+    "facts": [
+      "Sacred Games premiered in 2018 as Netflix's first Indian original series.",
+      "Nawazuddin Siddiqui played the role of Mumbai crime boss Ganesh Gaitonde.",
+      "Vikramaditya Motwane and Anurag Kashyap directed the series.",
+      "The series is based on Vikram Chandra's 2006 novel of the same name.",
+      "Saif Ali Khan played police officer Sartaj Singh.",
+      "The show ran for two seasons, with the second season premiering in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Nawazuddin Siddiqui",
+        "Vikramaditya Motwane",
+        "Anurag Kashyap",
+        "Prakhar Gupta",
+        "Vikram Chandra",
+        "Saif Ali Khan",
+        "Radhika Apte",
+        "Pankaj Tripathi",
+        "Jitendra Joshi",
+        "Kubbra Sait",
+        "Neeraj Kabi",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Sacred Games"
+      ]
+    },
+    "keywords": [
+      "Sacred Games",
+      "Nawazuddin Siddiqui",
+      "Anurag Kashyap",
+      "Vikramaditya Motwane",
+      "Ganesh Gaitonde"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Nawaz_1796197620591_2Yf9_1796197620818_58Vk_3e7355ea-6a0b-4b9d-ac1f-5999cf03d014_wjST.png",
+        "caption": "Nawazuddin Siddiqui Nearly Passed on Sacred Games Mistaking It for a TV Serial",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 13:44:56 +0530"
   }
 };
