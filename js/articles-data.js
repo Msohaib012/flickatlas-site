@@ -311708,5 +311708,436 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-02T07:51:58Z"
+  },
+  "13gp469": {
+    "id": "13gp469",
+    "type": "news",
+    "headline": "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+    "dek": "The legendary British actor, celebrated for a prolific six-decade career across 160 films and two Academy Award victories, has died at his London home at the age of 93.",
+    "body": [
+      {
+        "h": "Passing of a Cinematic Legend",
+        "p": [
+          "Sir Michael Caine, the celebrated British actor and two-time Academy Award winner, passed away on Tuesday, December 1, at his residence in London. He was 93 years old at the time of his passing.",
+          "His family officially shared the news through a statement issued by his representatives at the 42 agency. According to the announcement, he passed away peacefully while surrounded by his wife Shakira, his children, and his grandchildren."
+        ]
+      },
+      {
+        "h": "Early Life and Career Beginnings",
+        "p": [
+          "Born in Rotherhithe, London, on March 14, 1933, the legendary performer built an extraordinary career spanning six decades. Throughout his long tenure in the industry, he appeared in a total of 160 films.",
+          "He initially gained widespread film recognition for portraying the spy Harry Palmer in the 1965 release The Ipcress File. Shortly after, his performance in the 1966 film Alfie earned him his first best actor Oscar nomination."
+        ]
+      },
+      {
+        "h": "Academy Award Triumphs",
+        "p": [
+          "The accomplished actor secured the Academy Award for best supporting actor on two separate occasions during his career. He won his first supporting actor Oscar for his work in Woody Allen's Hannah and Her Sisters in 1986.",
+          "His second win in the same category came in 1999 for his role in The Cider House Rules."
+        ]
+      },
+      {
+        "h": "Extensive Nominations and Accolades",
+        "p": [
+          "In addition to his two winning roles, he received three more best actor nominations from the Academy throughout his illustrious professional journey. These nominations recognized his performances in Sleuth from 1972, Educating Rita from 1983, and The Quiet American from 2002.",
+          "His compelling work in Educating Rita also earned him a prestigious BAFTA Award."
+        ]
+      },
+      {
+        "h": "Memorable Modern Roles",
+        "p": [
+          "While he enjoyed decades of classic cinema success, many younger moviegoers recognized him best for playing Alfred the loyal butler. He famously portrayed the character in Christopher Nolan's acclaimed Batman films, which included The Dark Knight."
+        ]
+      },
+      {
+        "h": "Royal Honors and Retirement",
+        "p": [
+          "Queen Elizabeth II recognized his immense contributions to the arts by appointing him a Commander of the Order of the British Empire, known as a CBE, in 1992. She later honored him further by knighting him in the year 2000.",
+          "Following a legendary life in film, the actor officially announced his retirement from acting in the year 2023."
+        ]
+      },
+      {
+        "h": "Tributes and Cultural Significance",
+        "p": [
+          "Following the announcement of his death, public figures shared their respects and remembered his monumental impact on the industry. UK Culture Secretary Lisa Nandy paid tribute to the veteran star, describing him as a true titan of British cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Two-time Oscar-winning British actor Sir Michael Caine passed away at his London home on Tuesday at the age of 93, surrounded by his family. His illustrious career spanned six decades and 160 films, earning him widespread acclaim, royal honors, and global recognition before his retirement in 2023."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died on Tuesday, December 1, 2026",
+      "He was 93 years old",
+      "He passed away at his London home",
+      "He was born in Rotherhithe, London on March 14, 1933",
+      "He appeared in 160 films across six decades",
+      "He won two best supporting actor Oscars",
+      "He won Oscars for Hannah and Her Sisters (1986) and The Cider House Rules (1999)",
+      "He was appointed CBE in 1992 and knighted in 2000",
+      "He announced his retirement in 2023"
+    ],
+    "entities": {
+      "people": [
+        "Sir Michael Caine",
+        "Shakira",
+        "Harry Palmer",
+        "Woody Allen",
+        "Christopher Nolan",
+        "Queen Elizabeth II",
+        "Lisa Nandy"
+      ],
+      "titles": [
+        "The Ipcress File",
+        "Alfie",
+        "Hannah and Her Sisters",
+        "The Cider House Rules",
+        "Sleuth",
+        "Educating Rita",
+        "The Quiet American",
+        "The Dark Knight"
+      ]
+    },
+    "keywords": [
+      "Sir Michael Caine",
+      "Michael Caine death",
+      "Michael Caine Oscar winner",
+      "Michael Caine London home"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028846.jpg",
+        "caption": "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 03:47:39 +0000"
+  },
+  "1f3ezs": {
+    "id": "1f3ezs",
+    "type": "news",
+    "headline": "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arrive",
+    "dek": "International films have generated approximately Rs 1,588 crore gross in India in 2026, putting Hollywood within touching distance of its biggest annual business since the pandemic.",
+    "body": [
+      {
+        "h": "The Road to a Potential Record-Breaking Year",
+        "p": [
+          "Hollywood is heading into the final month of 2026 with an unusual opportunity in the Indian theatrical market. Following years of struggling to regain pre-pandemic box-office momentum, international cinema is within touching distance of its biggest annual business in the country.",
+          "According to estimates from trade tracker Sacnilk, international films have already generated approximately Rs 1,588 crore gross in India in 2026. This figure comes close to the Rs 1,595 crore collected in 2019, driven back then by Avengers: Endgame."
+        ]
+      },
+      {
+        "h": "Post-Pandemic Slump and Gradual Recovery",
+        "p": [
+          "The trajectory back to peak figures has been progressive rather than immediate. International films brought in roughly Rs 1,230 crore gross in India in 2022, declining to Rs 1,139 crore in 2023 and dipping further to Rs 941 crore in 2024.",
+          "The recovery gathered noticeable pace in 2025 with titles like Avatar: Fire and Ash, F1, Mission: Impossible – The Final Reckoning, and Jurassic World Rebirth. The current 2026 estimate of Rs 1,588 crore marks a major jump from the previous year's Rs 1,403 crore."
+        ]
+      },
+      {
+        "h": "Market Share Versus Total Gross Collections",
+        "p": [
+          "An important distinction exists between matching 2019 collections and reclaiming the exact market share Hollywood once held. The overall Indian theatrical market has expanded considerably over the years.",
+          "While international releases accounted for nearly 14.6 per cent of India's total box office in 2019, their current share sits at approximately 11 per cent. Consequently, even if overall earnings cross Rs 2,000 crore, international films will not command the identical proportion of the market they did seven years ago."
+        ]
+      },
+      {
+        "h": "Top Performing International Titles of 2026",
+        "p": [
+          "A significant portion of the year's international business has stemmed from a select few major releases. Spider-Man: Brand New Day leads the 2026 Hollywood chart in India with an estimated Rs 599.29 crore gross.",
+          "Christopher Nolan's The Odyssey follows at Rs 234.62 crore. Together, these two films account for more than half of the total business generated by international releases so far this year."
+        ]
+      },
+      {
+        "h": "December Blockbusters Await",
+        "p": [
+          "Avengers: Doomsday is scheduled to release in India on December 17, and has already generated heavy interest through advance bookings. Sacnilk reports that the film's four-day opening-weekend advance bookings have generated approximately Rs 79 crore, including block bookings, with actual ticket sales standing at Rs 70.27 crore.",
+          "Dune: Part Three arrives on December 18. While Denis Villeneuve's science-fiction franchise lacks the scale of Marvel fandom in India, earlier films have successfully established an audience for its expansive world and visual spectacle."
+        ]
+      },
+      {
+        "h": "The Final Stretch Toward the Rs 2,000-Crore Mark",
+        "p": [
+          "The arithmetic required to cross Rs 2,000 crore is increasingly favorable. With collections sitting around Rs 1,588 crore, the market needs another Rs 412 crore to push the annual total past the milestone before December 31.",
+          "Exhibitors will also navigate domestic competition during the holiday window, including Shah Rukh Khan's King, which is scheduled to release on December 24."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood is approaching a potential Rs 2,000-crore annual gross in India for 2026, supported by strong performances from titles like Spider-Man: Brand New Day and The Odyssey. Upcoming December releases including Avengers: Doomsday and Dune: Part Three will determine whether international cinema can surpass its pre-pandemic benchmarks."
+        ]
+      }
+    ],
+    "facts": [
+      "International films generated approximately Rs 1,588 crore gross in India in 2026.",
+      "In 2019, international films collected Rs 1,595 crore.",
+      "International films generated approximately Rs 1,230 crore gross in India in 2022.",
+      "International films generated Rs 1,139 crore in 2023.",
+      "International films generated Rs 941 crore in 2024.",
+      "International films generated Rs 1,403 crore in 2025.",
+      "Spider-Man: Brand New Day leads the 2026 Hollywood chart in India with an estimated Rs 599.29 crore gross.",
+      "The Odyssey earned an estimated Rs 234.62 crore.",
+      "Obsession earned Rs 101.02 crore.",
+      "Project Hail Mary earned Rs 89.52 crore.",
+      "Michael earned Rs 83.62 crore.",
+      "Avengers: Doomsday is scheduled to release in India on December 17, 2026.",
+      "Avengers: Doomsday four-day opening-weekend advance bookings generated approximately Rs 79 crore including block bookings, and Rs 70.27 crore excluding blocks.",
+      "The September re-release of Avengers: Endgame collected an estimated Rs 44.88 crore gross in India.",
+      "Dune: Part Three arrives on December 18, 2026.",
+      "Shah Rukh Khan's King is scheduled to release on December 24, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Janani K",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Avatar: Fire and Ash",
+        "F1",
+        "Mission: Impossible – The Final Reckoning",
+        "Jurassic World Rebirth",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Obsession",
+        "Project Hail Mary",
+        "Michael",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Avengers: Doomsday India box office",
+      "Hollywood India collection 2026",
+      "Spider-Man Brand New Day India gross",
+      "Dune Part Three release date India"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/avengers-doomsday-dune-3-023140136-16x9_0.jpg?VersionId=RebJv4Q7lmTQQmmK.nSVr0mJk_8Azsc4",
+        "caption": "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arriv",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 13:52:29 +0530"
+  },
+  "1lnwpni": {
+    "id": "1lnwpni",
+    "type": "news",
+    "headline": "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+    "dek": "Arnold Schwarzenegger stars as a fish-out-of-water Santa Claus in Prime Video's new holiday comedy alongside Alan Ritchson and Awkwafina.",
+    "body": [
+      {
+        "h": "Introduction and Release",
+        "p": [
+          "Arnold Schwarzenegger makes his grand return to the Christmas movie genre with Prime Video's latest offering, The Man with the Bag. Decades after his 1996 holiday project Jingle All the Way, which received mixed reviews initially before gaining a cult following, the legendary actor is back on screens for the festive season.",
+          "The new comedy feature arrived for audiences on December 2, 2026, bringing a fresh holiday narrative to the streaming platform under the direction of Adam Shankman."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline centers on Santa Claus, played by Arnold Schwarzenegger, who loses his magical gift bag after it is stolen. To recover the item, he enlists a thief from the Naughty List to help him navigate the crisis before it is too late.",
+          "Using the stolen bag as a central MacGuffin, the film follows a conventional holiday rescue mission while introducing unique comedic dynamics along the way."
+        ]
+      },
+      {
+        "h": "Schwarzenegger's Santa Performance",
+        "p": [
+          "Transitioning from his iconic action hero roots, Schwarzenegger portrays an older, vastly different version of Santa Claus in this project. This interpretation of Father Christmas is entirely unfamiliar with the human world, having never spent time among humans or consumed non-sweet foods.",
+          "Reviewers note that this portrayal draws strong parallels to Will Ferrell's character in Elf, with much of the humor stemming from Santa's confusion over everyday human customs and his discovery of salty foods for the first time."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Characters",
+        "p": [
+          "Alan Ritchson co-leads the film as Vance, starring alongside Schwarzenegger after gaining recognition for his work in Reacher. While Ritchson delivers strong performances in action roles, critics observed that he occasionally looks less comfortable handling the wholesome tone required here.",
+          "Meanwhile, Awkwafina stars as the eccentric rogue elf responsible for stealing the magical bag. Her over-the-top comedic approach allows her to serve as a distinct and engaging antagonist within the holiday narrative."
+        ]
+      },
+      {
+        "h": "Additional Cast Members",
+        "p": [
+          "The broader ensemble cast features several recognizable faces contributing to the festive chaos and comedic situations throughout the production.",
+          "Actors including Liza Koshey, Kyle Mooney, and Ken Jeong round out the supporting lineup alongside the main leads."
+        ]
+      },
+      {
+        "h": "Production and Genre Tropes",
+        "p": [
+          "Directed by Adam Shankman, the film relies heavily on familiar genre tropes and predictable plot beats typical of standard family holiday movies.",
+          "The script was penned by writer Allan Rice, while the production team includes Alan Ritchson, Dan Spilo, Lawrence Grey, and Reg Tigerman."
+        ]
+      },
+      {
+        "h": "Critical Reception",
+        "p": [
+          "Critical consensus describes the streaming release as an enjoyable mixed bag that successfully leans into Schwarzenegger's charm despite a lack of overall originality.",
+          "Though unlikely to achieve timeless Christmas classic status, the comedy provides lighthearted entertainment and is deemed worth a watch for holiday audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Arnold Schwarzenegger returns to the Christmas genre in Prime Video's The Man with the Bag, playing a naive Santa Claus who teams up with a thief to recover his stolen gift bag. Directed by Adam Shankman and co-starring Alan Ritchson and Awkwafina, the holiday comedy is now available for streaming."
+        ]
+      }
+    ],
+    "facts": [
+      "The Man with the Bag was released on December 2, 2026.",
+      "The film is available to stream on Prime Video.",
+      "Arnold Schwarzenegger previously starred in the 1996 Christmas film Jingle All the Way.",
+      "Adam Shankman directed the film.",
+      "Allan Rice wrote the screenplay."
+    ],
+    "entities": {
+      "people": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina",
+        "Liza Koshey",
+        "Kyle Mooney",
+        "Ken Jeong",
+        "Adam Shankman",
+        "Allan Rice",
+        "Dan Spilo",
+        "Lawrence Grey",
+        "Reg Tigerman",
+        "Neil Jeffries",
+        "Josh Bate",
+        "Will Ferrell"
+      ],
+      "titles": [
+        "The Man with the Bag",
+        "Jingle All the Way",
+        "Reacher",
+        "Elf"
+      ]
+    },
+    "keywords": [
+      "The Man with the Bag film",
+      "Arnold Schwarzenegger Santa Claus",
+      "Prime Video Christmas movie",
+      "Alan Ritchson The Man with the Bag"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arnold-schwarzenegger-as-santa-claus-standing-in-his-sleigh-in-the-man-with-the-bag.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 08:01:19 GMT"
+  },
+  "rhjynq": {
+    "id": "rhjynq",
+    "type": "news",
+    "headline": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
+    "dek": "Bollywood icon Shah Rukh Khan has secured the top spot on IMDb's Most Popular Indian Stars of 2026 ranking, capturing the leading position without a major theatrical release since December 2023 as his upcoming film King approaches its theatrical debut.",
+    "body": [
+      {
+        "h": "A Major Accolade Prior to Theatrical Return",
+        "p": [
+          "Bollywood veteran Shah Rukh Khan has added another remarkable milestone to his illustrious career by securing the number one position on IMDb's Most Popular Indian Stars ranking for 2026. Despite maintaining a relatively quiet presence on the big screen following his last starring role in the December 2023 release Dunki, the actor's immense popularity has remained entirely undiminished. This latest recognition arrives at a crucial juncture, coming just weeks before the actor's much-anticipated theatrical comeback with the upcoming Christmas film King, scheduled to release on December 24, 2026.",
+          "The annual list is compiled using authentic IMDbPro STARmeter data, which tracks real-time page views and global engagement from over 250 million monthly visitors worldwide. Unlike conventional box office metrics that gauge opening weekend collections or critical reviews, the STARmeter ranking directly measures sustained and organic public interest. Khan's return to the pinnacle of this list—having previously achieved the top spot in 2023—highlights his enduring connection with moviegoers across domestic and international territories alike."
+        ]
+      },
+      {
+        "h": "The Star's Personal Reflection on Enduring Affection",
+        "p": [
+          "Reacting to the prestigious accolade, Shah Rukh Khan expressed deep gratitude toward his global fanbase, characterizing his long-standing bond with audiences as the longest-running love story of his professional journey. He emphasized that receiving such overwhelming popularity from individuals who have supported him through both triumphs and less successful cinematic ventures remains a deeply humbling experience.",
+          "The actor noted that the recognition serves as a beautiful reminder that while the films belong to him, the underlying affection has always originated from the public. With his upcoming project King slated for a Christmas premiere, Khan shared his heartfelt hope that the new feature will give his supporters ample reason to smile, celebrate, and reciprocate the decades of devotion shared between the star and his viewers."
+        ]
+      },
+      {
+        "h": "Top Contenders Across Diverse Regional Industries",
+        "p": [
+          "The 2026 IMDb popularity ranking also showcased the increasingly diverse and interconnected landscape of Indian cinema, featuring prominent performers from multiple regional film industries. Following Shah Rukh Khan at the summit, actor Sharvari claimed the second position after maintaining a remarkably busy production schedule with projects such as Alpha, Main Vaapas Aaunga, and Yeh Prem Mol Liya. Meanwhile, Ranveer Singh secured third place following the tremendous commercial success of Dhurandhar: The Revenge.",
+          "Further down the list, notable stars Yash and Ranbir Kapoor occupied the fourth and fifth spots respectively, driven by massive anticipation surrounding their collaborative efforts in Namit Malhotra's large-scale project Ramayana. The broader top ten featured a rich mix of talent, including Sara Arjun at sixth place following her breakthrough work in the Dhurandhar films, Wamiqa Gabbi, Mamitha Baiju representing Malayalam cinema's expanding national footprint, Alia Bhatt, and veteran star Suriya."
+        ]
+      },
+      {
+        "h": "Reflecting on Past Box Office Benchmarks",
+        "p": [
+          "Shah Rukh Khan's current surge in online visibility follows an extraordinary period of commercial revival that began in 2023. During that year, his major theatrical comebacks yielded two unprecedented global blockbusters that completely redefined commercial standards within the Hindi film industry. His action-packed thriller Pathaan amassed an astounding gross of approximately 1055 crore worldwide.",
+          "That phenomenal achievement was quickly followed by Jawan, which pushed boundaries even further by earning around 1160 crore globally. Together, these two mega-hits established towering new benchmarks for the actor's box office pull, proving his unmatched capability to draw massive crowds across diverse geographical markets and setting high expectations for his subsequent cinematic endeavors."
+        ]
+      },
+      {
+        "h": "Anticipation Builds for Siddharth Anand's King",
+        "p": [
+          "Attention within the entertainment sphere has now shifted decisively toward King, an upcoming feature directed by Siddharth Anand. The project marks a significant creative reunion between the filmmaker and Khan following their previous blockbuster collaboration on Pathaan. The film's starry ensemble cast also features Suhana Khan, Deepika Padukone, and Abhishek Bachchan, generating considerable pre-release chatter among fans and industry insiders alike.",
+          "While digital rankings and genuine theatrical demand represent distinct measures of audience engagement, the stellar STARmeter placement provides a strong indicator of consumer curiosity. Observers and enthusiasts are closely monitoring upcoming advance bookings and theatrical trackers to see how this immense online popularity ultimately translates into physical ticket sales upon the film's arrival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood superstar Shah Rukh Khan has topped the IMDb Most Popular Indian Stars ranking for 2026 ahead of his upcoming theatrical release, King, scheduled for December 24, 2026. The STARmeter list, based on global page views, also highlighted actors like Sharvari, Ranveer Singh, Yash, and Ranbir Kapoor, reflecting the broad appeal of Indian cinema across various regional industries."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan topped IMDb's Most Popular Indian Stars of 2026 ranking.",
+      "King is scheduled for release on December 24, 2026.",
+      "Shah Rukh Khan's previous theatrical role was in Dunki in December 2023.",
+      "Sharvari secured second place on the 2026 IMDb ranking.",
+      "Ranveer Singh claimed third place on the ranking.",
+      "Yash and Ranbir Kapoor occupied the fourth and fifth positions.",
+      "Pathaan collected approximately 1055 crore worldwide.",
+      "Jawan earned around 1160 crore worldwide.",
+      "Siddharth Anand is the director of King."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Sharvari",
+        "Ranveer Singh",
+        "Yash",
+        "Ranbir Kapoor",
+        "Namit Malhotra",
+        "Sara Arjun",
+        "Wamiqa Gabbi",
+        "Mamitha Baiju",
+        "Alia Bhatt",
+        "Suriya",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Alpha",
+        "Main Vaapas Aaunga",
+        "Yeh Prem Mol Liya",
+        "Dhurandhar: The Revenge",
+        "Ramayana",
+        "Scene",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan",
+      "King",
+      "IMDbMost Popular Indian Stars",
+      "Shah Rukh Khan King release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028850.jpg",
+        "caption": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 07:56:42 +0000"
   }
 };

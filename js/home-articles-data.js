@@ -31,6 +31,144 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 10:27:46 +0200"
   },
+  "1f3ezs": {
+    "id": "1f3ezs",
+    "type": "news",
+    "headline": "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arrive",
+    "dek": "International films have generated approximately Rs 1,588 crore gross in India in 2026, putting Hollywood within touching distance of its biggest annual business since the pandemic.",
+    "entities": {
+      "people": [
+        "Janani K",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Avatar: Fire and Ash",
+        "F1",
+        "Mission: Impossible – The Final Reckoning",
+        "Jurassic World Rebirth",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Obsession",
+        "Project Hail Mary",
+        "Michael",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Avengers: Doomsday India box office",
+      "Hollywood India collection 2026",
+      "Spider-Man Brand New Day India gross",
+      "Dune Part Three release date India"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/avengers-doomsday-dune-3-023140136-16x9_0.jpg?VersionId=RebJv4Q7lmTQQmmK.nSVr0mJk_8Azsc4",
+        "caption": "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arriv",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 13:52:29 +0530"
+  },
+  "1lnwpni": {
+    "id": "1lnwpni",
+    "type": "news",
+    "headline": "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+    "dek": "Arnold Schwarzenegger stars as a fish-out-of-water Santa Claus in Prime Video's new holiday comedy alongside Alan Ritchson and Awkwafina.",
+    "entities": {
+      "people": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina",
+        "Liza Koshey",
+        "Kyle Mooney",
+        "Ken Jeong",
+        "Adam Shankman",
+        "Allan Rice",
+        "Dan Spilo",
+        "Lawrence Grey",
+        "Reg Tigerman",
+        "Neil Jeffries",
+        "Josh Bate",
+        "Will Ferrell"
+      ],
+      "titles": [
+        "The Man with the Bag",
+        "Jingle All the Way",
+        "Reacher",
+        "Elf"
+      ]
+    },
+    "keywords": [
+      "The Man with the Bag film",
+      "Arnold Schwarzenegger Santa Claus",
+      "Prime Video Christmas movie",
+      "Alan Ritchson The Man with the Bag"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arnold-schwarzenegger-as-santa-claus-standing-in-his-sleigh-in-the-man-with-the-bag.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 08:01:19 GMT"
+  },
+  "rhjynq": {
+    "id": "rhjynq",
+    "type": "news",
+    "headline": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
+    "dek": "Bollywood icon Shah Rukh Khan has secured the top spot on IMDb's Most Popular Indian Stars of 2026 ranking, capturing the leading position without a major theatrical release since December 2023 as his upcoming film King approaches its theatrical debut.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Sharvari",
+        "Ranveer Singh",
+        "Yash",
+        "Ranbir Kapoor",
+        "Namit Malhotra",
+        "Sara Arjun",
+        "Wamiqa Gabbi",
+        "Mamitha Baiju",
+        "Alia Bhatt",
+        "Suriya",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Alpha",
+        "Main Vaapas Aaunga",
+        "Yeh Prem Mol Liya",
+        "Dhurandhar: The Revenge",
+        "Ramayana",
+        "Scene",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan",
+      "King",
+      "IMDbMost Popular Indian Stars",
+      "Shah Rukh Khan King release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028850.jpg",
+        "caption": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 07:56:42 +0000"
+  },
   "1kzjmf2": {
     "id": "1kzjmf2",
     "type": "news",
@@ -610,6 +748,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T03:52:28Z"
+  },
+  "13gp469": {
+    "id": "13gp469",
+    "type": "news",
+    "headline": "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+    "dek": "The legendary British actor, celebrated for a prolific six-decade career across 160 films and two Academy Award victories, has died at his London home at the age of 93.",
+    "entities": {
+      "people": [
+        "Sir Michael Caine",
+        "Shakira",
+        "Harry Palmer",
+        "Woody Allen",
+        "Christopher Nolan",
+        "Queen Elizabeth II",
+        "Lisa Nandy"
+      ],
+      "titles": [
+        "The Ipcress File",
+        "Alfie",
+        "Hannah and Her Sisters",
+        "The Cider House Rules",
+        "Sleuth",
+        "Educating Rita",
+        "The Quiet American",
+        "The Dark Knight"
+      ]
+    },
+    "keywords": [
+      "Sir Michael Caine",
+      "Michael Caine death",
+      "Michael Caine Oscar winner",
+      "Michael Caine London home"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028846.jpg",
+        "caption": "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 03:47:39 +0000"
   },
   "k7ejh3": {
     "id": "k7ejh3",
@@ -4663,138 +4842,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 05:05:00 +0000"
-  },
-  "1s4mupj": {
-    "id": "1s4mupj",
-    "type": "news",
-    "headline": "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
-    "dek": "Amazon MGM Studios has announced a theatrical film continuation of the hit Young Adult series, slated for a June 2027 release directed by franchise creator Jenny Han.",
-    "entities": {
-      "people": [
-        "Sonal Pandya",
-        "Jenny Han",
-        "Sarah Kucserka",
-        "Lola Tung",
-        "Christopher Briney",
-        "Gavin Casalegno",
-        "Sean Kaufman",
-        "Rain Spencer",
-        "Colin Ferguson",
-        "Jackie Chung",
-        "Tom Everett Scott",
-        "Freya Hannan-Mills",
-        "Taylor Swift"
-      ],
-      "titles": [
-        "The Summer I Turned Pretty",
-        "The Summer I Turned Pretty: The Movie",
-        "Shrek 5"
-      ]
-    },
-    "keywords": [
-      "The Summer I Turned Pretty The Movie",
-      "Jenny Han film release date",
-      "Lola Tung Christopher Briney movie",
-      "The Summer I Turned Pretty theatrical release"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156589720,thumbsize-832397,width-1280,height-720,resizemode-75/156589720.jpg",
-        "caption": "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-01T04:51:52Z"
-  },
-  "ds8x6s": {
-    "id": "ds8x6s",
-    "type": "news",
-    "headline": "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join",
-    "dek": "The iconic pop group is allegedly planning a massive comeback tour to celebrate twenty-five years since their formation, with rehearsals expected to begin in March.",
-    "entities": {
-      "people": [
-        "Cheryl",
-        "Nadine Coyle",
-        "Nicola Roberts",
-        "Kimberly Walsh",
-        "Sarah Harding",
-        "Liam Payne",
-        "Will.i.am",
-        "Stacey Solomon",
-        "Alesha Dixon",
-        "Emma Willis",
-        "Tom Jones"
-      ],
-      "titles": [
-        "The Voice",
-        "Pop Stars: The Rivals",
-        "Sound Of The Underground",
-        "The Voice UK",
-        "Strictly Come Dancing"
-      ]
-    },
-    "keywords": [
-      "Girls Aloud",
-      "Cheryl",
-      "Girls Aloud tour",
-      "The Voice UK"
-    ],
-    "images": [],
-    "published": "2026-12-01T04:51:52Z"
-  },
-  "1vlgict": {
-    "id": "1vlgict",
-    "type": "news",
-    "headline": "Ayushmann Khurrana Starrer Yeh Prem Mol Liya Crosses Rs 30 Crore Mark By Day 4",
-    "dek": "Ayushmann Khurrana's latest cinematic outing Yeh Prem Mol Liya continues its steady theatrical run, comfortably outpacing competitor Gunmaaster G9 as total collections surpass the thirty-crore milestone.",
-    "entities": {
-      "people": [
-        "Ayushmann Khurrana"
-      ],
-      "titles": [
-        "Yeh Prem Mol Liya",
-        "Gunmaaster G9"
-      ]
-    },
-    "keywords": [
-      "Yeh Prem Mol Liya box office",
-      "Ayushmann Khurrana Yeh Prem Mol Liya",
-      "Yeh Prem Mol Liya day 4 collection",
-      "Gunmaaster G9 box office"
-    ],
-    "images": [],
-    "published": "Tue, 01 Dec 2026 04:16:33 +0000"
-  },
-  "eshn85": {
-    "id": "eshn85",
-    "type": "news",
-    "headline": "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
-    "dek": "Popular actors Lim Ji Yeon and Wi Ha Joon will headline tvN's upcoming mystery revenge series Alike, scheduled to premiere in 2027.",
-    "entities": {
-      "people": [
-        "Lim Ji Yeon",
-        "Wi Ha Joon",
-        "Kim In Young",
-        "No Young Seob"
-      ],
-      "titles": [
-        "Alike"
-      ]
-    },
-    "keywords": [
-      "Alike tvN drama",
-      "Lim Ji Yeon Alike",
-      "Wi Ha Joon Alike",
-      "Kim In Young No Young Seob"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/L22llD_2d.jpg",
-        "caption": "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 03:37:07 +0000"
   },
   "1y7vq3": {
     "id": "1y7vq3",

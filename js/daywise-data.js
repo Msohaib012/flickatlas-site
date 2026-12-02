@@ -512,9 +512,9 @@ window.FA_DAYWISE = {
       "date": "2026-12-02",
       "day": "Day 41",
       "collection": 1057,
-      "shows": 24,
-      "occupancy": 9.7,
-      "tickets": 313
+      "shows": 36,
+      "occupancy": 9.4,
+      "tickets": 393
     }
   ],
   "1400940": [

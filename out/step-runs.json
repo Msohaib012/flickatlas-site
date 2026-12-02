@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T09:51:40Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": {
-     "candidates": 308,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Golmaal 5 trailer to be unveiled on December 18? Here’s what we know!",
-      "Shubh Shagun Shehnaiyaan Review: Fahmaan Khan, Brinda Dahal's Chemistry And Family Emotions Take Centre Stage",
-      "Randeep Hooda Turns Photographer For Shraddha Kapoor, Captures His Eetha’s Beauty In a Picture-Perfect Moment",
-      "Vrushakarma Early Review: Naga Chaitanya, Meenakshi Chaudhary Starrer Gets Positive Early Feedback",
-      "OM Worldwide Box Office Day 11: Needs Less Than 12 Crore To Enter Dhanush’s Top 3 Grossers",
-      "Hexed Box Office: Beats Disney’s Strange World & Wish In Opening Weekend, But Can It Outgross Them Worldwide?",
-      "Hail Mary vs Cosmic Samson Box Office: Kunchacko Boban’s Film Maintains A Massive Lead Over Sandeep Pradeep’s Superhero Film",
-      "Box Office: Ramayana Becomes 5th Indian Film To Cross $200 Million Club Globally – Here’s Where All Five Films Stand!",
-      "Eetha Box Office Day 1 Advance Booking (3 Days To Go): Shraddha Kapoor Starrer Sells 7.8K Tickets In Limited Shows",
-      "Bollywood Box Office November 2026 Report: Ramayana Anchors The Year’s Best Month, Beats March’s 969.83 Crore!",
-      "Eetha New Song Mirch Masala Out: Shraddha Kapoor & Akshara Singh Bring A Fiery Face-Off",
-      "Hanuman Ansh Actor Reveals 1 Lakh Fee as 453 Cr Blockbuster Finds New OTT Audience",
-      "GCC Box Office: Why the Gulf Matters So Much to Malayalam and Tamil Films",
-      "Ramayana Surpasses Reported Overseas Box Office Targets as Five Southeast Asian Markets Outgross the Middle East",
-      "‘Hanuman Ansh’ actor worked as a food delivery boy, got Rs 1 lakh for playing Neem Karoli Baba",
-      "Poppy Delevingne announces second pregnancy at the British Fashion Awards red carpet",
-      "Naga Chaitanya opens up about parents Nagarjuna and Lakshmi's divorce",
-      "Dave Fenton announces that he’s quitting The Vapors due to Parkinson’s complications",
-      "'Karathey Babu' director Ganesh K Babu expresses concern over the film's delay",
-      "Salman braved freezing temperatures to cross the river in Ladakh"
-     ],
-     "updated": [],
-     "count": 293,
-     "detail": "299 stories, 3 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T10:51:54Z",
     "run_id": "46630584173",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "283 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T09:52:15Z",
-    "run_id": "46620545946",
+    "run_at": "2026-12-02T08:51:52Z",
+    "run_id": "46845066208",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 327,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Anticipated Comedy Sequel Prepares For Grand December Showcase",
-      "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
-      "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
-      "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower"
+      "Aasteen Ka Saanp: AI-Generated Python Becomes Star Of QuickTV's New Thriller",
+      "Isha Ambani Hosts Fairytale-Themed 4th Birthday Party For Twins Aadiya & Krishna; Orry Shares Inside Glimpse",
+      "IIFA 2027: Planning Abu Dhabi Trip? Must-Visit Attractions You Shouldn't Miss- Filmibeat TripTales",
+      "Maatrubhumi Early Review: Will Salman Khan’s War Drama Win Hearts? Check Viral Tweets",
+      "Vrushakarma OTT Release: Where To Watch Naga Chaitanya's Film After Theatrical Run?",
+      "Eetha Controversy: Vithabai's Great-Grandson Seeks To Meet Team Ahead Of Release To Resolve Misunderstandings",
+      "Yeh Rishta Kya Kehlata Hai Written Update December 2: Kabir Wins AbhiMaan’s Trust; Maira’s Engagement Twist",
+      "Hexed Worldwide Box Office: Can It Beat Hoppers & Claim The Crown Of 2026’s Biggest Original Animated Film?",
+      "Maatrubhumi Box Office Day 1 Advance Booking (2 Days To Go): Salman Khan Starrer Jumps 228% In 25 Hours, But Is It Enough?",
+      "Sathyavan Savithiri Box Office: Earns Just 47% Of Keerthy Suresh’s Highest-Grossing Female-Led Film Post-COVID",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Surpasses Anne Hathaway’s Second Biggest Hit Of The Year, The Devil Wears Prada 2",
+      "Virgin Music India Marks Six Years in India as Rito Riba's 'Dilruba Dilnasheen' Becomes a Chartbuster",
+      "Shraddha Kapoor And Randeep Hooda Attend Eetha Music Launch In Mumbai",
+      "Superstar Shah Rukh Khan Tops IMDbPro STARmeter Ranking Ahead of King's Christmas Release",
+      "Love Gill Breaks Silence on ScoutOP and Gullu's Inappropriate Remarks, Reveals Kanika Mann Bond and Her Top 3 in Bigg Boss 20",
+      "Avengers: Doomsday Crosses One Million Advance Ticket Sales Across BookMyShow And District With Over Two Weeks To Go",
+      "Two-Time Oscar-Winning Actor Sir Michael Caine Dies At 93 At His London Home",
+      "Samantha Ruth Prabhu Shares Photo Of Raj Nidimoru With Son Dev On First Anniversary",
+      "Ramya Krishnan names Sai Pallavi as an exception among new-age actors",
+      "Mithun recalls unrealised film with Michael Caine"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 313,
+     "detail": "318 stories, 2 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T08:52:17Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+      "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arrive",
+      "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+      "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T12:51:58Z",
-    "run_id": "46650165883",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,32 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T08:52:17Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": {
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 512, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T10:21:40Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "xj2xso",
-      "qa3ohe",
-      "n7nby5",
-      "cfpyow",
-      "jkgei7"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2397,19 +2374,26 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T08:54:32Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2823,19 +2807,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T08:54:29Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 769 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3072,32 +3064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T10:21:39Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Anticipated Comedy Sequel Prepares For Grand December Showcase",
-      "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
-      "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower",
-      "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3632,19 +3611,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T08:54:31Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+      "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arrive",
+      "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+      "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3916,19 +3908,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4248,31 +4240,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T09:52:15Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 293 still unprocessed; today by category: movies 7/6, tv_dramas 6/4, episodes 0/2, box_office 7/6, celebrities_events 7/5, upcoming_releases 3/4, ott_streaming 2/4, trailers 2/3, awards 2/2, music_ost 1/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Anticipated Comedy Sequel Prepares For Grand December Showcase",
-      "Italian Court Fines Netflix $400k Over Joke About Michelangelo's Statue of David in 6 Underground",
-      "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
-      "Massive Scientific Review Challenges Long-Held Beliefs About Fasting and Brainpower"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4778,34 +4758,31 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "overseas_ai": [
+   },
    {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T09:54:54Z",
-    "run_id": "46620545946",
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T08:52:16Z",
+    "run_id": "46845066208",
     "status": "success",
     "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 313 still unprocessed; today by category: movies 6/6, tv_dramas 3/4, episodes 0/2, box_office 8/6, celebrities_events 11/5, upcoming_releases 2/4, ott_streaming 6/4, trailers 3/3, awards 1/2, music_ost 0/2, viral 0/2"
     },
     "changed": {
      "added": [
-      "Aadarsha Kutumbam House No: 47 - AK47 (1496785)",
-      "Patakka Guddiyan (1803812)",
-      "Tu Hai Meri Kiran (1785611)",
-      "418 (1606527)",
-      "Ranabaali (1389379)",
-      "O.M: Operation Mole (1384528)",
-      "Scene (1402181)"
+      "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
+      "Hollywood Inches Closer to Rs 2,000-Crore Milestone in India as Avengers: Doomsday and Dune: Part Three Prepare to Arrive",
+      "The Man with the Bag Review: Arnold Schwarzenegger Returns to Holiday Films on Prime Video",
+      "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release"
      ],
      "updated": [],
-     "count": 7
+     "count": 4
     },
     "reason": null
-   },
+   }
+  ],
+  "overseas_ai": [
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5112,24 +5089,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 364,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5474,24 +5446,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 431,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5836,19 +5808,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 27,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6098,19 +6075,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6345,19 +6322,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6642,19 +6619,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6895,19 +6872,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7137,19 +7114,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7398,6 +7375,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T07:58:00Z",
     "run_id": "46835982464",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7941,16 +7928,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T10:52:26Z",
     "run_id": "46630584173",
     "status": "skipped",
@@ -8187,19 +8164,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T10:21:49Z",
-    "run_id": "46620545946",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8429,8 +8406,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T08:54:40Z",
+    "run_id": "46845066208",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T07:58:00Z"
+ "updated_at": "2026-12-02T08:54:40Z"
 }

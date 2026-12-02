@@ -2799,6 +2799,30 @@
           "bollybourse": 0.02
         }
       },
+      "49": {
+        "date": "2026-12-02",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 2.3
+            },
+            "value": 2.3
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 13
+            },
+            "value": 13
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 35
+            },
+            "value": 35
+          }
+        },
+        "india": false
+      },
       "5": {
         "ai_first": false,
         "collection_currency": "USD",
@@ -5638,21 +5662,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 3.9
+              "filmynewsnetwork": 3.8
             },
-            "value": 3.9
+            "value": 3.8
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 5
+              "filmynewsnetwork": 10
             },
-            "value": 5
+            "value": 10
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 50
+              "filmynewsnetwork": 94
             },
-            "value": 50
+            "value": 94
           }
         },
         "india": false
@@ -8690,21 +8714,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 9.7
+              "filmynewsnetwork": 9.4
             },
-            "value": 9.7
+            "value": 9.4
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 24
+              "filmynewsnetwork": 36
             },
-            "value": 24
+            "value": 36
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 313
+              "filmynewsnetwork": 393
             },
-            "value": 313
+            "value": 393
           }
         },
         "india": true,
