@@ -308501,5 +308501,432 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 23:04:37 +0000"
+  },
+  "1gpjpcz": {
+    "id": "1gpjpcz",
+    "type": "news",
+    "headline": "Saif Ali Khan Shows Off His 23-Year-Old Sweater While Kareena Kapoor Responds",
+    "dek": "Saif Ali Khan recently posted pictures wearing a sweater he has owned for over two decades, prompting a witty response from his wife Kareena Kapoor Khan.",
+    "body": [
+      {
+        "h": "Wardrobe Nostalgia",
+        "p": [
+          "Actor Saif Ali Khan recently gave his fans a look into his personal wardrobe history by sharing a series of photographs featuring a very special garment. The carousel of images documents his long-standing attachment to a particular sweater that has remained in his closet for twenty-three years.",
+          "The post offers a rare glimpse into different phases of the actor's life through the years. By documenting his journey with the clothing item, the actor highlighted how certain pieces can remain functional and cherished over a very long duration."
+        ]
+      },
+      {
+        "h": "A Timeline Across Decades",
+        "p": [
+          "Among the shared images, some photographs date back to 2004, capturing the actor in the sweater years before he began his relationship with Kareena Kapoor. Other pictures transition into more recent times, showcasing the garment alongside family moments.",
+          "The collection includes glimpses from family holidays and features appearances by his wife Kareena and their sons Taimur and Jeh. This visual timeline emphasizes how the item has accompanied him through various milestones and seasons of life."
+        ]
+      },
+      {
+        "h": "Humorous Caption From the Actor",
+        "p": [
+          "Accompanying the nostalgic photographs, Saif penned a humorous note addressing his reluctance to part ways with the old favourite. He admitted that letting go is not one of his strengths when it comes to this specific piece of clothing.",
+          "He noted that the garment continues to provide a certain comfort and still feels right every time he puts it on. Mentioning the weather permitting usage, he joked that his wife's patience with the sweater is wearing thin."
+        ]
+      },
+      {
+        "h": "Kareena Kapoor's Witty Reaction",
+        "p": [
+          "The post quickly caught the attention of followers and fans, but it was Kareena Kapoor Khan's reaction that truly stole the spotlight. She offered a stylish and supportive take on her husband's loyalty to the vintage piece.",
+          "Reacting directly to the social media share, she commented that true cool has never been about buying new clothes, endorsing his sustainable fashion choice with her characteristic wit."
+        ]
+      },
+      {
+        "h": "Public and Fan Response",
+        "p": [
+          "Social media users and fans flooded the comments section with reactions to the actor's enduring fashion choice. Many appreciated the relatable nature of holding onto a comfortable old item of clothing despite changing trends.",
+          "The lighthearted exchange between the celebrity couple added charm to the post, making it a major talking point for fashion and lifestyle enthusiasts following the family online."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Saif Ali Khan shared Instagram pictures wearing a 23-year-old sweater featuring memories from 2004 onwards with Kareena Kapoor, Taimur, and Jeh. Kareena reacted to the post by stating that true cool is never about buying new clothes."
+        ]
+      }
+    ],
+    "facts": [
+      "Saif Ali Khan shared pictures wearing a 23-year-old sweater on Instagram on Dec 1, 2026.",
+      "The pictures feature photographs dating back to 2004.",
+      "The photos include Kareena Kapoor, Taimur, and Jeh.",
+      "Kareena Kapoor commented on the post: True cool has never been about buying new clothes!"
+    ],
+    "entities": {
+      "people": [
+        "Saif Ali Khan",
+        "Kareena Kapoor",
+        "Taimur",
+        "Jeh",
+        "Jiya Surana",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Saif Ali Khan sweater",
+      "Kareena Kapoor",
+      "Saif Ali Khan 23 year old sweater",
+      "Taimur and Jeh"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/photos-saif-ali-khan-s-23-year-old-sweater-is-still-going-strong-kareena-kapoor1796131333.jpg",
+        "caption": "Saif Ali Khan Shows Off His 23-Year-Old Sweater While Kareena Kapoor Responds",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T18:52:52+05:30"
+  },
+  "1vtxgwk": {
+    "id": "1vtxgwk",
+    "type": "news",
+    "headline": "Tony Gilroy Slams Oscar Decision to Disqualify ‘Behemoth!’ Score",
+    "dek": "The Academy has ruled the original score for Tony Gilroy's film ineligible for the 99th Academy Awards, prompting sharp criticism from the director.",
+    "body": [
+      {
+        "h": "The Academy's Disqualification Ruling",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences has officially ruled the original score for Tony Gilroy's feature film ineligible for the upcoming 99th Academy Awards. Filmmakers received the news just prior to the Thanksgiving holiday, effectively pulling one of the season's most unconventional and ambitious music submissions out of the original score race before preliminary voting by the music branch could begin.",
+          "Despite the score's disqualification, the movie's original song titled 'Your God Is Sleeping' and written by Lukas Frank remains fully eligible for consideration. The sudden exclusion arrived as a major shock to the production team, cutting short their campaign in the primary music category."
+        ]
+      },
+      {
+        "h": "Tony Gilroy's Sharp Critique",
+        "p": [
+          "Director Tony Gilroy did not hold back his frustration regarding the Academy's verdict, labeling the decision as territorial, fear-based, anti-imaginative, and anti-creative. In an exclusive interview, he described the outcome as a frightened choice made by a secretive group of gatekeepers rather than a forward-thinking move.",
+          "While offering his own unvarnished perspective, Gilroy clarified that he was speaking strictly for himself rather than on behalf of Disney, Searchlight, or the nine distinct composers who contributed to the sprawling musical landscape of the feature."
+        ]
+      },
+      {
+        "h": "The Unique Collective Behind the Music",
+        "p": [
+          "Instead of hiring a single composer, Gilroy cast nine different musical artists in the same manner he would cast actors. Credited together as The Behemoth! Collective, the group features Michael Abels, Emily Bear, Lukas Frank, Michael Giacchino, James Newton Howard, Henry Jackman, Nami Melumad, Brandon Roberts, and Alan Silvestri.",
+          "Each composer was assigned a distinct section of the picture, operating independently out of their own individual studios without communicating during the writing phase to preserve their unique creative voices before the final mix."
+        ]
+      },
+      {
+        "h": "Strict Rules Governing Original Scores",
+        "p": [
+          "The primary stumbling block for the production stemmed from Rule Nineteen of the Academy's special rules for the music awards. This regulation defines an eligible original score as a substantial body of dramatic underscoring written specifically for the motion picture by the submitting composer or composers, while explicitly barring scores assembled from the music of more than one creator.",
+          "Furthermore, the rulebook allows for multiple statuettes only in rare circumstances for a tight group of equal collaborators or a recognized band. Because nine composers who are not part of an established band fall outside these rigid parameters, the music branch executive committee ultimately enforced the disqualification."
+        ]
+      },
+      {
+        "h": "A Celebration of the Scoring Stage",
+        "p": [
+          "The decision carries a distinct irony given that the movie itself serves as an elaborate love letter to the Hollywood scoring stage and the hardworking professionals behind film music. Gilroy pointed out that the project celebrates film composers and human musicians in a way few other cinematic works ever have.",
+          "The production's eligibility application outlined strict ground rules established by the collective, which included equal pay and contracts regardless of workload, alphabetical billing across all media, individual approval over arrangers and conductors, and unanimous group agreement on major decisions."
+        ]
+      },
+      {
+        "h": "Broader Industry Reactions and Future Prospects",
+        "p": [
+          "Gilroy expressed deep disappointment that the Academy chose to lean on restrictive rules during an era when the industry should be championing human artists over the looming threat of artificial intelligence. He argued that the branch missed an opportunity to embrace a handmade film featuring nine human writers and 300 Los Angeles musicians.",
+          "Despite the setback at the Oscars, the project's music journey is far from over. The track 'Your God Is Sleeping' remains in contention for original song, and the score continues to qualify for consideration at the Golden Globes and Critics Choice Awards."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences ruled the original score for Tony Gilroy's film ineligible for the 99th Academy Awards because it was crafted by a collective of nine separate composers rather than a single writer or recognized band. Director Tony Gilroy strongly condemned the decision as a fear-based and anti-imaginative verdict by a small group of gatekeepers, though the film's original song remains eligible for contention."
+        ]
+      }
+    ],
+    "facts": [
+      "The Academy of Motion Picture Arts and Sciences deemed the original score for Tony Gilroy's film ineligible for the 99th Academy Awards.",
+      "The filmmakers were informed of the decision just before the Thanksgiving holiday.",
+      "The film's original song 'Your God Is Sleeping', written by Lukas Frank, remains eligible for the Oscars.",
+      "Tony Gilroy is a previous Oscar nominee for writing and directing 'Michael Clayton' in 2007.",
+      "The film is written and directed by Tony Gilroy, who also created the Star Wars drama series 'Andor'.",
+      "The film stars Pedro Pascal, Olivia Wilde, Eva Victor, and Will Arnett.",
+      "The film opened as the centerpiece selection of the New York Film Festival in October.",
+      "The Behemoth! Collective consists of nine composers: Michael Abels, Emily Bear, Lukas Frank, Michael Giacchino, James Newton Howard, Henry Jackman, Nami Melumad, Brandon Roberts, and Alan Silvestri.",
+      "Shortlists in the music categories will be announced on December 15."
+    ],
+    "entities": {
+      "people": [
+        "Tony Gilroy",
+        "Justin Lubin",
+        "Clayton Davis",
+        "Jeon Do-yeon",
+        "Antonio Banderas",
+        "Julianne Moore",
+        "John Malkovich",
+        "Channing Tatum",
+        "Kevin Feige",
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Pedro Pascal",
+        "Alex Serian",
+        "Olivia Wilde",
+        "Eva Victor",
+        "Will Arnett",
+        "Michael Abels",
+        "Emily Bear",
+        "Lukas Frank",
+        "Michael Giacchino",
+        "James Newton Howard",
+        "Henry Jackman",
+        "Nami Melumad",
+        "Brandon Roberts",
+        "Alan Silvestri",
+        "Viviana",
+        "Jonny Greenwood",
+        "Paul Thomas Anderson",
+        "Antonio Sánchez",
+        "Mahler",
+        "Tchaikovsky",
+        "Trent Reznor",
+        "Atticus Ross",
+        "Jon Batiste",
+        "John Finklea",
+        "Dennis Sands",
+        "Jason Ruder",
+        "Bradley Cooper"
+      ],
+      "titles": [
+        "Behemoth!",
+        "Your God Is Sleeping",
+        "Avengers: Doomsday",
+        "The End of the World",
+        "Michael Clayton",
+        "Andor",
+        "The Serian Suite",
+        "There Will Be Blood",
+        "Birdman",
+        "Soul",
+        "Maestro"
+      ]
+    },
+    "keywords": [
+      "Tony Gilroy Behemoth score",
+      "Behemoth Oscar disqualification",
+      "The Behemoth Collective composers",
+      "Behemoth movie original score",
+      "Tony Gilroy Academy Awards"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/10/Behemoth-Pedro-pascal-Tony-gilroy-eva-victor.jpg?crop=240px%2C53px%2C760px%2C427px&#038;resize=1000%2C563",
+        "caption": "Tony Gilroy Slams Oscar Decision to Disqualify ‘Behemoth!’ Score",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:06:26 +0000"
+  },
+  "8u0ugb": {
+    "id": "8u0ugb",
+    "type": "news",
+    "headline": "Seven Major Hollywood Theatrical Releases Planned for December 2026",
+    "dek": "A look ahead at seven anticipated cinematic titles heading to theaters in December 2026, featuring blockbuster franchises, survival dramas, and holiday action.",
+    "body": [
+      {
+        "h": "Introduction to December 2026 Slate",
+        "p": [
+          "The theatrical calendar for December 2026 features a diverse assortment of Hollywood films, ranging from massive multi-universe superhero battles to festive action sequels and intense survival dramas.",
+          "Audiences planning their cinema outings can anticipate a mix of high-stakes science fiction, gripping thrillers, and family-friendly adventures as the year draws to a close."
+        ]
+      },
+      {
+        "h": "Violent Night 2",
+        "p": [
+          "Following the violent events of the original movie, Santa returns to action in Violent Night 2.",
+          "This time, the character played by David Harbour confronts a ruthless crime boss and his henchmen inside a New Jersey shopping mall."
+        ]
+      },
+      {
+        "h": "The Debut",
+        "p": [
+          "The Debut follows a housewife portrayed by Julianne Moore who takes on a part in a local community theatre.",
+          "Guided by an enthusiastic director, she rapidly becomes completely immersed in the artistic process and her new role."
+        ]
+      },
+      {
+        "h": "Above The Below",
+        "p": [
+          "Above The Below centers on three astronauts facing a severe test of survival after their spacecraft crashlands into the middle of the ocean upon returning to Earth.",
+          "With time running out, the characters must make crucial choices to stay alive."
+        ]
+      },
+      {
+        "h": "Josephine",
+        "p": [
+          "In Josephine, an eight-year-old girl accidentally witnesses a crime and becomes a crucial subject in a major legal trial.",
+          "While she bears the heavy burden of her involvement, her parents work tirelessly to comfort her and protect her safety."
+        ]
+      },
+      {
+        "h": "Avengers: Doomsday and Dune: Part Three",
+        "p": [
+          "Avengers: Doomsday finds heroes from various parts of the universe uniting into a pact as the multiverse collapses and they confront Dr. Doom.",
+          "Meanwhile, Dune: Part Three shows Emperor Paul Atreides experiencing a decline in power while managing high political tensions, returning allies, and emerging new threats on the brink of war."
+        ]
+      },
+      {
+        "h": "Jumanji: Open World",
+        "p": [
+          "Jumanji: Open World utilizes the template of the earlier Robin Williams film by having the mysterious jungle escape the game and trap Los Angeles.",
+          "This Dwayne Johnson starrer features wild animals roaming free and widespread chaos taking over the city."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "December 2026 brings seven notable Hollywood theatrical releases, ranging from holiday action and community theatre dramas to massive sci-fi franchise entries.",
+          "Projects like Avengers: Doomsday, Dune: Part Three, and Violent Night 2 highlight a varied slate of cinematic entertainment scheduled for the month."
+        ]
+      }
+    ],
+    "facts": [
+      "December 2026 features seven exciting Hollywood theatrical releases.",
+      "David Harbour stars as Santa in Violent Night 2, taking place in a New Jersey shopping mall.",
+      "Julianne Moore stars as a housewife in The Debut.",
+      "Above The Below follows three astronauts after their spaceship crashlands in the ocean.",
+      "Josephine features an 8-year-old girl who witnesses a crime.",
+      "Avengers: Doomsday features superheroes uniting against Dr. Doom as the multiverse collapses.",
+      "Dune: Part Three features Emperor Paul Atreides facing a fall in power and looming war.",
+      "Jumanji: Open World is a Dwayne Johnson starrer where the jungle takes Los Angeles hostage."
+    ],
+    "entities": {
+      "people": [
+        "David Harbour",
+        "Julianne Moore",
+        "Robin Williams",
+        "Dwayne Johnson",
+        "Dr. Doom",
+        "Paul Atreides"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Violent Night 2",
+        "The Debut",
+        "Above The Below",
+        "Josephine",
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Jumanji"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday December 2026",
+      "Dune Part Three release",
+      "Violent Night 2 David Harbour",
+      "Jumanji Open World Dwayne Johnson"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/thumb/content/2026/dec/7-exciting-hollywood-theatrical-releases-in-december-2026-from-avengers1796128249.jpg?width=720&amp;height=1280",
+        "caption": "Seven Major Hollywood Theatrical Releases Planned for December 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T18:47:31+05:30"
+  },
+  "1kddx8z": {
+    "id": "1kddx8z",
+    "type": "news",
+    "headline": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
+    "dek": "The streaming giant's inaugural Wednesday matchup between the Green Bay Packers and Los Angeles Rams peaked at nearly 20 million viewers while featuring a headline halftime show by U2.",
+    "body": [
+      {
+        "h": "Introduction to Netflix NFL Broadcast",
+        "p": [
+          "Netflix entered new territory by broadcasting the NFL's first-ever Thanksgiving Eve game, drawing a notable average of 16.5 million domestic viewers. This live sports event served as a major test for the subscription streaming service as it continues to expand its footprint in professional football broadcasting.",
+          "The broadcast captured a peak audience of 19.9 million people during the matchup. Nielsen data provided to Netflix underscored the substantial reach achieved during this newly established holiday viewing window."
+        ]
+      },
+      {
+        "h": "Matchup Details and Venue",
+        "p": [
+          "The historic game featured a faceoff between the Green Bay Packers and the Los Angeles Rams. The showdown took place at SoFi Stadium located in Inglewood, California.",
+          "This fixture formed a core part of an expanded broadcasting agreement that secures live NFL content for the platform. The ongoing sports strategy highlights how major digital platforms are securing valuable sports properties."
+        ]
+      },
+      {
+        "h": "Broadcast Agreement and Expansion",
+        "p": [
+          "The Thanksgiving Eve game is part of a larger rights partnership announced in May. This agreement extends all the way through the 2029 season, cementing a long-term commitment to professional football.",
+          "Under the terms of the expanded deal, the regular-season slate has grown significantly. The platform advanced from broadcasting two games in the previous year to five games in the current season."
+        ]
+      },
+      {
+        "h": "Comparison With Prior Ratings",
+        "p": [
+          "While the holiday debut brought in millions, the audience was 11 percent lower than a prior international matchup. Specifically, the Rams-49ers game held in Australia in September attracted 18.5 million viewers.",
+          "Holiday programming remains a primary focus for digital platforms and legacy networks alike. Previous holiday broadcasts on the service achieved high averages, including games on Christmas Day that reached 19.9 million and 27.5 million U.S. viewers."
+        ]
+      },
+      {
+        "h": "Streaming Trends and Industry Context",
+        "p": [
+          "Competitors in the streaming space have experienced similar developmental curves when introducing new holiday game slots. For example, Amazon Prime Video launched a Black Friday game that started with 9.61 million viewers in 2023 before climbing to 16.3 million by 2025.",
+          "These viewership patterns indicate that newly created NFL windows can successfully cultivate larger audiences over time. However, shifts in measurement methodologies over the years must also be accounted for when analyzing long-term growth trends."
+        ]
+      },
+      {
+        "h": "Halftime Entertainment and Social Media",
+        "p": [
+          "Following a recurring promotional strategy, the broadcast paired live sports action with high-profile musical entertainment. Rock band U2 headlined the Wednesday halftime performance at SoFi Stadium.",
+          "This musical tradition follows earlier high-profile holiday halftime acts, including Beyoncé in 2024 and Snoop Dogg in 2025. The entertainment integration helped the broadcast generate 232 million social media impressions, with over 32 million of those impressions driven by U2's set alone."
+        ]
+      },
+      {
+        "h": "Upcoming Sports Schedule",
+        "p": [
+          "The platform's sports calendar remains packed with additional high-profile broadcasts in the near future. The schedule includes a third consecutive Christmas Day doubleheader featuring matchups like Packers-Bears and Bills-Broncos.",
+          "Additional upcoming live programming features a Week 18 game scheduled for January 9. Furthermore, the network is set to air the annual NFL Honors ceremony on February 13, just one day prior to Super Bowl LXI."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix drew an average of 16.5 million viewers for the NFL's first-ever Thanksgiving Eve game between the Green Bay Packers and the Los Angeles Rams at SoFi Stadium. The broadcast featured a halftime performance by U2 and forms part of an expanded rights agreement running through the 2029 season."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix drew an average of 16.5 million U.S. viewers for the NFL's inaugural Thanksgiving Eve game.",
+      "The matchup featured the Green Bay Packers and Los Angeles Rams at SoFi Stadium in Inglewood, Calif.",
+      "The broadcast peaked at 19.9 million viewers.",
+      "The game was part of an expanded NFL rights agreement announced in May running through the 2029 season.",
+      "The platform's regular-season slate increased from two games last year to five this year.",
+      "The Thanksgiving Eve audience was 11% smaller than the 18.5 million viewers for the Rams-49ers game in Australia in September.",
+      "Christmas Day games last year averaged 19.9 million and 27.5 million U.S. viewers.",
+      "Amazon's Black Friday game averaged 9.61 million viewers in 2023 and grew to 16.3 million in 2025.",
+      "U2 headlined the Wednesday halftime show.",
+      "Previous Christmas Day halftime shows featured Beyoncé in 2024 and Snoop Dogg in 2025.",
+      "The game generated 232 million social media impressions, with over 32 million for U2's performance.",
+      "Upcoming games include the Packers-Bears matchup at 1 p.m. ET and Bills-Broncos at 4:30 p.m. ET on Christmas Day.",
+      "A Week 18 game is scheduled for Jan. 9.",
+      "NFL Honors will stream on Feb. 13, the day before Super Bowl LXI."
+    ],
+    "entities": {
+      "people": [
+        "Beyoncé",
+        "Snoop Dogg"
+      ],
+      "titles": [
+        "Super Bowl LXI"
+      ]
+    },
+    "keywords": [
+      "Netflix NFL Thanksgiving Eve game",
+      "Green Bay Packers Los Angeles Rams",
+      "Netflix U2 halftime show",
+      "NFL streaming rights 2029"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/packers-rams-netflix-thanksgiving-eve.jpg",
+        "caption": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 22:42:07 +0000"
   }
 };

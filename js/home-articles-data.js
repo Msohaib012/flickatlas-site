@@ -167,6 +167,82 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-02T04:45:15+05:30"
   },
+  "1vtxgwk": {
+    "id": "1vtxgwk",
+    "type": "news",
+    "headline": "Tony Gilroy Slams Oscar Decision to Disqualify ‘Behemoth!’ Score",
+    "dek": "The Academy has ruled the original score for Tony Gilroy's film ineligible for the 99th Academy Awards, prompting sharp criticism from the director.",
+    "entities": {
+      "people": [
+        "Tony Gilroy",
+        "Justin Lubin",
+        "Clayton Davis",
+        "Jeon Do-yeon",
+        "Antonio Banderas",
+        "Julianne Moore",
+        "John Malkovich",
+        "Channing Tatum",
+        "Kevin Feige",
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Pedro Pascal",
+        "Alex Serian",
+        "Olivia Wilde",
+        "Eva Victor",
+        "Will Arnett",
+        "Michael Abels",
+        "Emily Bear",
+        "Lukas Frank",
+        "Michael Giacchino",
+        "James Newton Howard",
+        "Henry Jackman",
+        "Nami Melumad",
+        "Brandon Roberts",
+        "Alan Silvestri",
+        "Viviana",
+        "Jonny Greenwood",
+        "Paul Thomas Anderson",
+        "Antonio Sánchez",
+        "Mahler",
+        "Tchaikovsky",
+        "Trent Reznor",
+        "Atticus Ross",
+        "Jon Batiste",
+        "John Finklea",
+        "Dennis Sands",
+        "Jason Ruder",
+        "Bradley Cooper"
+      ],
+      "titles": [
+        "Behemoth!",
+        "Your God Is Sleeping",
+        "Avengers: Doomsday",
+        "The End of the World",
+        "Michael Clayton",
+        "Andor",
+        "The Serian Suite",
+        "There Will Be Blood",
+        "Birdman",
+        "Soul",
+        "Maestro"
+      ]
+    },
+    "keywords": [
+      "Tony Gilroy Behemoth score",
+      "Behemoth Oscar disqualification",
+      "The Behemoth Collective composers",
+      "Behemoth movie original score",
+      "Tony Gilroy Academy Awards"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/10/Behemoth-Pedro-pascal-Tony-gilroy-eva-victor.jpg?crop=240px%2C53px%2C760px%2C427px&#038;resize=1000%2C563",
+        "caption": "Tony Gilroy Slams Oscar Decision to Disqualify ‘Behemoth!’ Score",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 23:06:26 +0000"
+  },
   "me0fo3": {
     "id": "me0fo3",
     "type": "news",
@@ -273,6 +349,35 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 22:59:18 GMT"
+  },
+  "1kddx8z": {
+    "id": "1kddx8z",
+    "type": "news",
+    "headline": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
+    "dek": "The streaming giant's inaugural Wednesday matchup between the Green Bay Packers and Los Angeles Rams peaked at nearly 20 million viewers while featuring a headline halftime show by U2.",
+    "entities": {
+      "people": [
+        "Beyoncé",
+        "Snoop Dogg"
+      ],
+      "titles": [
+        "Super Bowl LXI"
+      ]
+    },
+    "keywords": [
+      "Netflix NFL Thanksgiving Eve game",
+      "Green Bay Packers Los Angeles Rams",
+      "Netflix U2 halftime show",
+      "NFL streaming rights 2029"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/packers-rams-netflix-thanksgiving-eve.jpg",
+        "caption": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 22:42:07 +0000"
   },
   "8wjeyn": {
     "id": "8wjeyn",
@@ -1721,6 +1826,77 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-01T19:03:13+05:30"
+  },
+  "1gpjpcz": {
+    "id": "1gpjpcz",
+    "type": "news",
+    "headline": "Saif Ali Khan Shows Off His 23-Year-Old Sweater While Kareena Kapoor Responds",
+    "dek": "Saif Ali Khan recently posted pictures wearing a sweater he has owned for over two decades, prompting a witty response from his wife Kareena Kapoor Khan.",
+    "entities": {
+      "people": [
+        "Saif Ali Khan",
+        "Kareena Kapoor",
+        "Taimur",
+        "Jeh",
+        "Jiya Surana",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Saif Ali Khan sweater",
+      "Kareena Kapoor",
+      "Saif Ali Khan 23 year old sweater",
+      "Taimur and Jeh"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/photos-saif-ali-khan-s-23-year-old-sweater-is-still-going-strong-kareena-kapoor1796131333.jpg",
+        "caption": "Saif Ali Khan Shows Off His 23-Year-Old Sweater While Kareena Kapoor Responds",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T18:52:52+05:30"
+  },
+  "8u0ugb": {
+    "id": "8u0ugb",
+    "type": "news",
+    "headline": "Seven Major Hollywood Theatrical Releases Planned for December 2026",
+    "dek": "A look ahead at seven anticipated cinematic titles heading to theaters in December 2026, featuring blockbuster franchises, survival dramas, and holiday action.",
+    "entities": {
+      "people": [
+        "David Harbour",
+        "Julianne Moore",
+        "Robin Williams",
+        "Dwayne Johnson",
+        "Dr. Doom",
+        "Paul Atreides"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Violent Night 2",
+        "The Debut",
+        "Above The Below",
+        "Josephine",
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Jumanji"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday December 2026",
+      "Dune Part Three release",
+      "Violent Night 2 David Harbour",
+      "Jumanji Open World Dwayne Johnson"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/thumb/content/2026/dec/7-exciting-hollywood-theatrical-releases-in-december-2026-from-avengers1796128249.jpg?width=720&amp;height=1280",
+        "caption": "Seven Major Hollywood Theatrical Releases Planned for December 2026",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T18:47:31+05:30"
   },
   "n1yx9r": {
     "id": "n1yx9r",
@@ -4641,134 +4817,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 30 Nov 2026 23:58:50 +0530"
-  },
-  "8r6dnl": {
-    "id": "8r6dnl",
-    "type": "news",
-    "headline": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
-    "dek": "Musician Shamir Tandon shares the fascinating backstory of how his melody 'Mera Jee Nahi Bhara' found a home in Salman Khan's upcoming feature after sitting in storage for a decade and a half.",
-    "entities": {
-      "people": [
-        "Shamir Tandon",
-        "Salman Khan",
-        "Vishal Mishra",
-        "Shreya Ghoshal",
-        "Vishwadeep Zeest",
-        "Zeyn Shaw",
-        "Abhishree Sen",
-        "Chitrangda Singh"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi: May War Rest In Peace",
-        "Mera Jee Nahi Bhara"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi movie",
-      "Mera Jee Nahi Bhara song",
-      "Shamir Tandon Salman Khan",
-      "Maatrubhumi release date"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136305222,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Composer Shamir Tandon Reveals Salman Khan Selected a 15-Year-Old Track for 'Maatrubhumi'",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-11-30T23:34:57+05:30"
-  },
-  "1y7vq3": {
-    "id": "1y7vq3",
-    "type": "news",
-    "headline": "NCIS: New York Episode 1.08 'Statuario' Press Release and Promotional Photos Released",
-    "dek": "CBS shares details for the upcoming eighth episode of NCIS: New York titled 'Statuario,' featuring a high-stakes investigation and personal developments for the team.",
-    "entities": {
-      "people": [
-        "Addy",
-        "Wyatt"
-      ],
-      "titles": [
-        "NCIS: New York"
-      ]
-    },
-    "keywords": [
-      "NCIS New York Statuario",
-      "NCIS New York episode 8",
-      "NCIS New York press release",
-      "Addy and Wyatt NCIS New York"
-    ],
-    "images": [],
-    "published": "2026-11-30T18:00:00.162+00:00"
-  },
-  "1uii7t3": {
-    "id": "1uii7t3",
-    "type": "news",
-    "headline": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
-    "dek": "Nitesh Tiwari's mythological epic Ramayana continues its strong theatrical run in its fourth week, comfortably outperforming fresh Monday releases Yeh Prem Mol Liya and Gunmaaster G9.",
-    "entities": {
-      "people": [
-        "Sooraj Barjatya",
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Aditya Datt",
-        "Emraan Hashmi",
-        "Genelia Deshmukh",
-        "Aparshakti Khurana",
-        "Nitesh Tiwari",
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash"
-      ],
-      "titles": [
-        "Ramayana",
-        "Yeh Prem Mol Liya",
-        "Gunmaaster G9"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office collection",
-      "Yeh Prem Mol Liya box office",
-      "Gunmaaster G9 collection",
-      "Ramayana vs Yeh Prem Mol Liya"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/11/ramayanvsymplvsg9mondayfeature-65931796061336.jpg",
-        "caption": "Ramayana Outpaces Yeh Prem Mol Liya and Gunmaaster G9 at the Box Office on Monday",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 23:28:07 +0530"
-  },
-  "49n91n": {
-    "id": "49n91n",
-    "type": "news",
-    "headline": "Mysterious Countdown Launches for Standalone King Kong Movie Trailer",
-    "dek": "A cryptic website named Stripes has ignited massive excitement among monster-movie enthusiasts, featuring a countdown timer for an upcoming King Kong teaser and global sighting maps.",
-    "entities": {
-      "people": [
-        "Disita Sikdar"
-      ],
-      "titles": [
-        "Godzilla x Kong: Supernova"
-      ]
-    },
-    "keywords": [
-      "King Kong movie trailer",
-      "Stripes website countdown",
-      "Godzilla x Kong Supernova",
-      "King Kong standalone movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/New-King-Kong-Movie-Trailer-Release-Date-Announced-Ahead-of-Godzilla-x-Kong-Supernova-1.jpg?resize=1200,630",
-        "caption": "Mysterious Countdown Launches for Standalone King Kong Movie Trailer",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 30 Nov 2026 17:50:44 +0000"
   },
   "vcxyy": {
     "id": "vcxyy",

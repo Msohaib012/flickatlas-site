@@ -5,8 +5,8 @@
   "not_due": 136,
   "error": 1
  },
- "queue_total": 358,
- "stories_total": 382,
+ "queue_total": 344,
+ "stories_total": 358,
  "duplicates_removed": 0,
  "categories": {
   "Box Office": 7,
@@ -14,11 +14,11 @@
   "Trailers": 7,
   "Music / OST": 8,
   "Episodes": 3,
-  "Upcoming releases": 2,
-  "OTT / Streaming": 15,
+  "Upcoming releases": 1,
+  "OTT / Streaming": 13,
   "TV & Dramas": 1,
   "Celebrity news & events": 13,
-  "Movies": 286,
+  "Movies": 275,
   "Entertainment viral": 3
  },
  "dropped": {},
@@ -620,10 +620,10 @@
   },
   {
    "source": "The News — Instep",
-   "status": "error",
+   "status": "not_due",
    "new": 0,
    "total": 0,
-   "note": "HTTP 403 (bot-block ho sakta hai)"
+   "note": "12h cadence: check not due"
   },
   {
    "source": "AsianWiki",
@@ -641,10 +641,10 @@
   },
   {
    "source": "DramaWiki (D-Addicts)",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "12h cadence: check not due"
+   "note": "HTTP 415 (bot-block ho sakta hai)"
   },
   {
    "source": "HanCinema",
