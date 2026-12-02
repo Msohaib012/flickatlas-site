@@ -37,6 +37,171 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 18:11:46 +0200"
   },
+  "b6h38p": {
+    "id": "b6h38p",
+    "type": "news",
+    "headline": "Taylor Swift Addresses Eras Tour Follow-Up Rumors and Shares Candid Thoughts in New Profile",
+    "dek": "Pop superstar Taylor Swift recently opened up to Julia Roberts about her future touring plans following the historic success of the Eras Tour.",
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Julia Roberts",
+        "Travis Kelce",
+        "Warren Buffett",
+        "Ireland Baldwin",
+        "Hailey Bieber",
+        "Busy Philipps",
+        "Jason Selvig",
+        "Carey Hart",
+        "Pink"
+      ],
+      "titles": [
+        "You're on Your Own, Kid",
+        "A Kidman Carol"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift",
+      "Eras Tour",
+      "Julia Roberts",
+      "Taylor Swift tour rumors"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/taylor-swift-thr-profile.jpg",
+        "caption": "Taylor Swift Addresses Eras Tour Follow-Up Rumors and Shares Candid Thoughts in New Profile",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:41:40 +0000"
+  },
+  "1ns7m3w": {
+    "id": "1ns7m3w",
+    "type": "news",
+    "headline": "American Idol Alum Bo Bice Reflects on His Decade-Long Hiatus and Personal Transformation",
+    "dek": "Bo Bice opens up about stepping away from the spotlight, overcoming serious health battles, and his upcoming musical comeback with the album Resurrected.",
+    "entities": {
+      "people": [
+        "Bo Bice",
+        "Carrie Underwood",
+        "Caroline Bice",
+        "Merrin",
+        "Ean",
+        "Caleb",
+        "Aidan",
+        "Kelly Clarkson",
+        "Clay Aiken",
+        "Jennifer Hudson",
+        "Katy Perry"
+      ],
+      "titles": [
+        "American Idol",
+        "Resurrected"
+      ]
+    },
+    "keywords": [
+      "Bo Bice",
+      "Bo Bice Resurrected album",
+      "American Idol Bo Bice",
+      "Bo Bice weight loss music comeback"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261202/a7880a48-8902-40de-9c64-bf9dae5073d3_1796215316.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "American Idol Alum Bo Bice Reflects on His Decade-Long Hiatus and Personal Transformation",
+        "source": "E! News"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:38:29 GMT"
+  },
+  "111fwo6": {
+    "id": "111fwo6",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Day 1 Early Prediction: Salman Khan Starrer Projected To Open Under 10 Crore",
+    "dek": "Trade expert Sumit Kadel predicts a slow start for Salman Khan's patriotic war drama Maatrubhumi, with opening day figures estimated between 5 and 7 crore nett.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Sumit Kadel",
+        "Salim Khan"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Heroes",
+        "Jai Ho"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi advance booking",
+      "Sumit Kadel Maatrubhumi prediction",
+      "Maatrubhumi opening day"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiearningfeature-32701796220716.jpg",
+        "caption": "Maatrubhumi Box Office Day 1 Early Prediction: Salman Khan Starrer Projected To Open Under 10 Crore",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:43:59 +0530"
+  },
+  "r37lnv": {
+    "id": "r37lnv",
+    "type": "news",
+    "headline": "Chris Ferguson and Jason Priestley to Receive Tribute Awards at BC Directors Conference",
+    "dek": "The Directors Guild of Canada B.C. District Council is honoring industry figures including Backrooms producer Chris Ferguson and actor-director Jason Priestley at the upcoming event in New Westminster.",
+    "entities": {
+      "people": [
+        "Chris Ferguson",
+        "Jason Priestley",
+        "Nimisha Mukerji",
+        "Kane Parsons",
+        "Osgood Perkins",
+        "Cindy Sampson",
+        "Eric McCormack",
+        "Jeff Norton"
+      ],
+      "titles": [
+        "Backrooms",
+        "Longlegs",
+        "The Monkey",
+        "Wild Cards",
+        "Private Eyes",
+        "Private Eyes West Coast",
+        "Call Me Fitz",
+        "My Life With The Walter Boys",
+        "Offside: The Harold Ballard Story",
+        "65 Red Roses",
+        "Under the Bridge",
+        "Tracker",
+        "FBI",
+        "9-1-1",
+        "You're Safe Now",
+        "Crew Girl"
+      ]
+    },
+    "keywords": [
+      "Chris Ferguson",
+      "Jason Priestley",
+      "Nimisha Mukerji",
+      "Backrooms film",
+      "Directors Guild of Canada BC"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Spotlight-Banner-Image-Jason-Nimisha-Chris.jpg?crop=0px%2C14px%2C1200px%2C672px&#038;resize=1440%2C810",
+        "caption": "Chris Ferguson and Jason Priestley to Receive Tribute Awards at BC Directors Conference",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:00:00 +0000"
+  },
   "10ygb0n": {
     "id": "10ygb0n",
     "type": "news",
@@ -4630,219 +4795,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 10:46:42 +0000"
-  },
-  "180vgdo": {
-    "id": "180vgdo",
-    "type": "news",
-    "headline": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
-    "dek": "Popular YouTuber and comedian Bhuvan Bam faces legal action by Gujarat Police after a performance at Parul University in Vadodara.",
-    "entities": {
-      "people": [
-        "Bhuvan Bam",
-        "PM Patel",
-        "Titu Mama"
-      ],
-      "titles": [
-        "The Lavari Show",
-        "Dhindora"
-      ]
-    },
-    "keywords": [
-      "Bhuvan Bam",
-      "BNS Section 296",
-      "Parul University",
-      "The Lavari Show",
-      "Dhindora Season 2"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/bhuvan_insta_1776416345336_1776416357879_1796118196260_Dj0v_b2e17280-6f2f-405e-a069-0c986c65a333_8t73.jpg",
-        "caption": "Bhuvan Bam Booked Under BNS Section 296 Following University Event Controversy",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 15:31:27 +0530"
-  },
-  "kmn0vb": {
-    "id": "kmn0vb",
-    "type": "news",
-    "headline": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
-    "dek": "The acclaimed British actor will be honored for his extraordinary career contributions at this Sunday's ceremony in London.",
-    "entities": {
-      "people": [
-        "Bill Nighy",
-        "Richard Harris",
-        "Samantha Morton",
-        "Riz Ahmed",
-        "Kristin Scott Thomas",
-        "Daniel Day-Lewis",
-        "Chiwetel Ejiofor",
-        "Julie Walters",
-        "Stephen Graham",
-        "Emily Watson",
-        "Richard Curtis",
-        "David Hare",
-        "Steven Daldry",
-        "David Yates",
-        "Sam Mendes",
-        "Lone Sherfig",
-        "Edgar Wright",
-        "Jonathan Pryce",
-        "Pete Postlethwaite",
-        "Willy Russell",
-        "Joe Penhall",
-        "Neil Hunter",
-        "Tom Hunsinger",
-        "Tim Fywell",
-        "Dodie Smith",
-        "Len Wiseman",
-        "Roger Michel",
-        "Fernando Mereilles",
-        "Ralph Fiennes",
-        "Oliver Hermanus",
-        "Akira Kurosawa",
-        "Kazuo Ishiguro",
-        "Pablo Trapero",
-        "Imelda Staunton",
-        "George Mackay",
-        "Morgan Matthews",
-        "Maisie Williams",
-        "Jason Statham",
-        "Helena Bonham-Carter",
-        "Henry James",
-        "Morton Tyldum",
-        "Damian Harris",
-        "Jared Harris",
-        "Jamie Harris",
-        "Richard Burton",
-        "Peter O'Toole",
-        "Paul Scofield",
-        "Michael Caine",
-        "Anthony Hopkins",
-        "Andrew Scott"
-      ],
-      "titles": [
-        "Love Actually",
-        "Pirates of the Caribbean",
-        "Illuminatus!",
-        "Skylight",
-        "Blue/Orange",
-        "Lawless Heart",
-        "I Capture the Castle",
-        "Underworld",
-        "Shaun of the Dead",
-        "Hot Fuzz",
-        "The World's End",
-        "Enduring Love",
-        "The Constant Gardener",
-        "Harry Potter and the Deathly Hallows: Part 1",
-        "Living",
-        "Ikiru",
-        "Sons",
-        "500 Miles",
-        "Shelter",
-        "Ride or Die",
-        "California Avenue",
-        "The Portrait of a Lady",
-        "Caine",
-        "Ibelin",
-        "A Town Called Nova Scotia",
-        "Elsinore"
-      ]
-    },
-    "keywords": [
-      "Bill Nighy Richard Harris Award",
-      "British Independent Film Awards 2026",
-      "Bill Nighy BIFA",
-      "Richard Harris Award BIFAs"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bill-Nighy_Aliona-Adrianova.jpg?w=821&#038;h=555&#038;crop=1",
-        "caption": "Bill Nighy Set to Receive the Richard Harris Award at the 2026 British Independent Film Awards",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 10:00:00 +0000"
-  },
-  "1lwf9bs": {
-    "id": "1lwf9bs",
-    "type": "news",
-    "headline": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
-    "dek": "Director Apoorva Lakhia shares behind-the-scenes challenges of filming Maatrubhumi in Ladakh, revealing that Salman Khan braved sub-zero icy waters despite warnings from the team.",
-    "entities": {
-      "people": [
-        "Apoorva Lakhia",
-        "Salman Khan",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Mukesh Rishi",
-        "Ankur Bhatia",
-        "Yashpal Sharma",
-        "Daya Shankar Pandey"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi: May War Rest In Peace"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi film",
-      "Apoorva Lakhia",
-      "Salman Khan Ladakh shoot",
-      "Maatrubhumi release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Apoorva-Lakhia-Opens-Up-On-Salman-Khan-Shooting-In-A-Freezing-River-In-Ladakh-For-Maatrubhumi.webp",
-        "caption": "Apoorva Lakhia Recalls Salman Khan Crossing Freezing Rivers in Ladakh for Maatrubhumi",
-        "source": "Bollywood Bubble"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 09:58:27 +0000"
-  },
-  "1aodxr4": {
-    "id": "1aodxr4",
-    "type": "news",
-    "headline": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
-    "dek": "A fresh collaboration spotlights five emerging hip-hop artists from different corners of the country, blending unique native languages with modern beats.",
-    "entities": {
-      "people": [
-        "Jiya Surana",
-        "Mandar Thakur",
-        "Cizzy",
-        "Bhakt",
-        "Irfana",
-        "MNV",
-        "Kraantinaari",
-        "Kareena Kapoor Khan",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "OnePlus Audio Sessions",
-        "Amar Bhai",
-        "One Side",
-        "I'm Tamil",
-        "Dher Kitaaban",
-        "Simple Goal",
-        "Jana Gana Mana",
-        "Daddy Cool"
-      ]
-    },
-    "keywords": [
-      "OnePlus Audio Sessions",
-      "Times Music rap",
-      "Cizzy Amar Bhai",
-      "regional hip-hop India"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/celebrate-regional-music-and-homegrown-talent-with-oneplus-audio-sessions-by1796117299.jpeg",
-        "caption": "OnePlus Audio Sessions By Times Music Champions India's Regional Rap Scene",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-01T15:01:28+05:30"
   },
   "1c8lleb": {
     "id": "1c8lleb",

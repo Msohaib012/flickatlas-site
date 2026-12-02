@@ -314074,5 +314074,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 12:00:00 +0000"
+  },
+  "b6h38p": {
+    "id": "b6h38p",
+    "type": "news",
+    "headline": "Taylor Swift Addresses Eras Tour Follow-Up Rumors and Shares Candid Thoughts in New Profile",
+    "dek": "Pop superstar Taylor Swift recently opened up to Julia Roberts about her future touring plans following the historic success of the Eras Tour.",
+    "body": [
+      {
+        "h": "Rumors of a 2028 Tour",
+        "p": [
+          "In recent times, endless speculation has circulated online regarding Taylor Swift and potential new music or a possible 2028 tour.",
+          "However, her recent statements in a profile interview might bring some disappointment to devotees hoping for another massive concert series in the near future."
+        ]
+      },
+      {
+        "h": "Conversation With Julia Roberts",
+        "p": [
+          "The 36-year-old superstar recently sat down for a candid conversation with Oscar winner Julia Roberts.",
+          "During their discussion, Julia directly asked Taylor if she had any concepts or ideas in mind for how to follow up the unprecedented magnitude of the Eras Tour."
+        ]
+      },
+      {
+        "h": "No Plans for the Future Yet",
+        "p": [
+          "Answering the question candidly, Taylor stated that she currently has no ideas whatsoever regarding a follow-up production.",
+          "She explained that she acknowledges how fortunate she was to experience that specific moment in time and would never assume with hubris that she could simply recreate it."
+        ]
+      },
+      {
+        "h": "Fans Built the Phenomenon",
+        "p": [
+          "Taylor emphasized that while she created one element of the experience, millions of dedicated fans were the ones who truly built the cultural phenomenon.",
+          "She pointed out examples like the tradition of making friendship bracelets inspired by her lyrics in 'You’re on Your Own, Kid' before every single show."
+        ]
+      },
+      {
+        "h": "Sharing Financial Success",
+        "p": [
+          "During the interview, the singer also reflected on the massive financial success of the concert series and the importance of generosity toward her team.",
+          "She noted that when a tour performs exceptionally well financially, everyone involved should benefit directly from that success."
+        ]
+      },
+      {
+        "h": "Rewarding Crew and Staff",
+        "p": [
+          "This philosophy of sharing wealth stems from her parents, who always advised her to make great people feel valued so they want to stick around.",
+          "Reports previously indicated that she handed out substantial bonuses to her crew members, including a widely discussed $100,000 gift to each of her approximately 50 truck drivers."
+        ]
+      },
+      {
+        "h": "Record-Breaking Legacy",
+        "p": [
+          "Following the conclusion of the concert series, her company Taylor Swift Touring confirmed staggering numbers to the New York Times.",
+          "The historic run drew an attendance of 10,168,008 people and sold an astonishing $2,077,618,725 in total tickets, officially cementing it as the bestselling tour of all time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taylor Swift revealed in a profile conversation with Julia Roberts that she has no current plans or ideas for how to follow up the Eras Tour. She credited her fans for turning the concert series into a historic cultural phenomenon that brought in over two billion dollars in total ticket sales.",
+          "Additionally, she discussed her commitment to sharing financial success with her team and crew members after setting a new standard for touring history."
+        ]
+      }
+    ],
+    "facts": [
+      "Taylor Swift is 36 years old.",
+      "Julia Roberts interviewed Taylor Swift for a THR profile.",
+      "The Eras Tour sold $2,077,618,725 in total tickets.",
+      "A total of 10,168,008 people attended the Eras Tour.",
+      "Truck drivers on the tour reportedly received $100,000 bonuses."
+    ],
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Julia Roberts",
+        "Travis Kelce",
+        "Warren Buffett",
+        "Ireland Baldwin",
+        "Hailey Bieber",
+        "Busy Philipps",
+        "Jason Selvig",
+        "Carey Hart",
+        "Pink"
+      ],
+      "titles": [
+        "You're on Your Own, Kid",
+        "A Kidman Carol"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift",
+      "Eras Tour",
+      "Julia Roberts",
+      "Taylor Swift tour rumors"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/taylor-swift-thr-profile.jpg",
+        "caption": "Taylor Swift Addresses Eras Tour Follow-Up Rumors and Shares Candid Thoughts in New Profile",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:41:40 +0000"
+  },
+  "111fwo6": {
+    "id": "111fwo6",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Day 1 Early Prediction: Salman Khan Starrer Projected To Open Under 10 Crore",
+    "dek": "Trade expert Sumit Kadel predicts a slow start for Salman Khan's patriotic war drama Maatrubhumi, with opening day figures estimated between 5 and 7 crore nett.",
+    "body": [
+      {
+        "h": "Introduction to the War Drama",
+        "p": [
+          "Bollywood superstar Salman Khan is preparing for his return to the silver screen in the military uniform with the upcoming patriotic action drama titled Maatrubhumi: May War Rest In Peace. Directed by Apoorva Lakhia and produced by Salman Khan himself, the film focuses on intense battle sequences and a narrative centered around armed forces personnel. Fans have eagerly awaited this project because it places the prominent actor back into a soldier role, bringing substantial scale and dramatic tension to cinemas.",
+          "The theatrical venture features a diverse ensemble cast alongside the lead star. Actors Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw play crucial characters in supporting capacities. Production efforts involved shooting in severely cold climates to capture authentic conditions, aiming to attract audiences who favor large-scale patriotic stories driven by major cinematic names."
+        ]
+      },
+      {
+        "h": "Inspiration from Real-Life Military Events",
+        "p": [
+          "The storyline of the war drama is reported to draw inspiration from actual historical events involving the Indian Army. Specifically, the plot looks back at the 16 Bihar Regiment and its 2020 face-off against the People's Liberation Army of China along the Line of Actual Control. This connection to recent military history provides a foundation of gravity and real-world tension for the cinematic adaptation.",
+          "Salman's character as an Indian Army officer adds to his filmography of military-themed appearances. He has previously portrayed soldiers or defense personnel in cinematic projects like Heroes and Jai Ho, making this upcoming release another addition to his portrayals of patriotic individuals on screen."
+        ]
+      },
+      {
+        "h": "Advance Booking Performance",
+        "p": [
+          "Before the official theatrical launch, the film's creators opened advance ticketing windows to gauge early audience interest. According to data published in Sacnilk, the pre-release ticket sales experienced a somewhat disappointing start, managing to secure a total of Rs 1.53cr from the sale of 67,713 tickets so far.",
+          "This initial ticket uptake indicates cautious interest from moviegoers prior to the full public release. Industry watchers are closely observing whether word-of-mouth recommendations can boost theater attendance once the film officially opens to the general public."
+        ]
+      },
+      {
+        "h": "Trade Expert Opening Day Predictions",
+        "p": [
+          "Film business expert Sumit Kadel has shared his early forecasts regarding the opening day collections for the war drama. According to Kadel's projections, the movie is expected to witness a slow start at the box office, bringing in an estimated Rs 5-7cr nett on its very first day in theaters.",
+          "These early figures suggest that the film will likely fall short of touching the double-digit mark of 10 crore on its opening day. Trade analysts will continue tracking actual ticket sales as the weekend progresses to see how the final figures measure up against these projections."
+        ]
+      },
+      {
+        "h": "Personal Challenges During Production",
+        "p": [
+          "Behind the scenes, the lead actor faced severe emotional hardships while completing the schedule for the project. Salman Khan revealed that finishing the shoot was exceptionally difficult because his father, Salim Khan, was hospitalized due to a brain haemorrhage during that period.",
+          "Describing the grueling routine, the actor shared that he would split his time between shooting, reviewing edits, and visiting the hospital. Balancing professional commitments with personal distress created a deeply disturbing environment, particularly when performing emotional scenes on set while wearing a mask."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi: May War Rest In Peace is heading toward an opening day collection estimated between Rs 5-7cr nett, failing to reach the 10 crore mark according to trade expert Sumit Kadel. The film, directed by Apoorva Lakhia and featuring advance ticket sales of Rs 1.53cr, was filmed under emotionally challenging personal circumstances for the lead actor while his father was hospitalized."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan stars in Maatrubhumi: May War Rest In Peace",
+      "Apoorva Lakhia is the director of the film",
+      "The film's story is inspired by the Indian Army's 16 Bihar Regiment and its 2020 confrontation with China along the Line of Actual Control",
+      "Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw also star in the movie",
+      "Advance booking collections reached Rs 1.53cr with 67,713 tickets sold according to Sacnilk",
+      "Trade expert Sumit Kadel predicts an opening day collection of Rs 5-7cr nett",
+      "Salim Khan was hospitalized due to a brain haemorrhage during the film's production",
+      "The story was published on Wednesday, December 2, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Sumit Kadel",
+        "Salim Khan"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Heroes",
+        "Jai Ho"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi advance booking",
+      "Sumit Kadel Maatrubhumi prediction",
+      "Maatrubhumi opening day"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiearningfeature-32701796220716.jpg",
+        "caption": "Maatrubhumi Box Office Day 1 Early Prediction: Salman Khan Starrer Projected To Open Under 10 Crore",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:43:59 +0530"
+  },
+  "r37lnv": {
+    "id": "r37lnv",
+    "type": "news",
+    "headline": "Chris Ferguson and Jason Priestley to Receive Tribute Awards at BC Directors Conference",
+    "dek": "The Directors Guild of Canada B.C. District Council is honoring industry figures including Backrooms producer Chris Ferguson and actor-director Jason Priestley at the upcoming event in New Westminster.",
+    "body": [
+      {
+        "h": "Event Details and Honorees",
+        "p": [
+          "The Directors Guild of Canada – B.C. District Council has announced its upcoming tribute honorees for the Spotlight: British Columbia Directors Conference. The annual event is scheduled to take place from January 23 to 24 in New Westminster, a suburb of Vancouver.",
+          "Among the prominent entertainment figures set to receive awards are producer Chris Ferguson and veteran actor and director Jason Priestley. Additionally, Nimisha Mukerji has been chosen to pick up the Industry Builder Award during the gala."
+        ]
+      },
+      {
+        "h": "Chris Ferguson Recognized With Trailblazer Award",
+        "p": [
+          "Vancouver-based producer Chris Ferguson, operating through his Oddfellows banner, will be honored with the Trailblazer Award. This recognition follows a major milestone in his career involving the local production of Backrooms, a 10 million dollar shoot adapted by Kane Parsons from his viral YouTube short film series.",
+          "The feature went on to achieve massive global success, pulling in approximately 364 million dollars at the worldwide box office. Following this achievement, Ferguson secured a first look deal with Warner Bros. Picture Group, having previously collaborated with Osgood Perkins on projects like Longlegs and The Monkey."
+        ]
+      },
+      {
+        "h": "Jason Priestley Receives the Spotlight Award",
+        "p": [
+          "Veteran performer Jason Priestley is slated to receive the Spotlight Award for his extensive contributions to television and film. His recent acting credits include starring in Wild Cards for CBC and the CW.",
+          "Priestley also expanded his creative footprint by performing in and directing Private Eyes West Coast, a spinoff of the original Private Eyes series which previously co-starred Cindy Sampson."
+        ]
+      },
+      {
+        "h": "Priestley's Directorial and Production Background",
+        "p": [
+          "Beyond his acting roles, Jason Priestley boasts a robust portfolio as a director and producer across various networks and streaming platforms. He has produced and directed episodes for Call Me Fitz and Netflix's My Life With The Walter Boys.",
+          "His work also extends to the documentary space, having helmed Offside: The Harold Ballard Story prior to his upcoming tribute at the British Columbia conference."
+        ]
+      },
+      {
+        "h": "Nimisha Mukerji Honored As Industry Builder",
+        "p": [
+          "Nimisha Mukerji will accept the Industry Builder Award after building a diverse directing career that began with her feature documentary 65 Red Roses. She has since directed episodes for several major television series, including Hulu's Under the Bridge, Tracker, FBI, and 9-1-1.",
+          "In addition to her television work, Mukerji recently directed the independent horror feature You're Safe Now, which stars Eric McCormack and is scheduled for a release in the year 2027."
+        ]
+      },
+      {
+        "h": "Panels and Masterclasses at the Conference",
+        "p": [
+          "The two-day conference in New Westminster will feature more than just an awards gala, offering professional sessions led by the honorees and industry peers. Jason Priestley is scheduled to participate in a panel discussion exploring the complex dynamics of the actor-director relationship.",
+          "Chris Ferguson will host a dedicated production masterclass sharing insights from his extensive experience. Furthermore, Crew Girl showrunner Jeff Norton is set to take part in a separate panel focusing on indie feature directors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Directors Guild of Canada B.C. District Council is honoring Chris Ferguson, Jason Priestley, and Nimisha Mukerji with tribute awards at its upcoming conference in New Westminster. The event will also feature masterclasses and panel discussions with industry professionals including Jeff Norton."
+        ]
+      }
+    ],
+    "facts": [
+      "The Spotlight: British Columbia Directors Conference takes place from January 23 to 24, 2027.",
+      "The event is held in New Westminster, a suburb of Vancouver.",
+      "Chris Ferguson is receiving the Trailblazer Award.",
+      "Backrooms was produced as a local 10 million dollar shoot.",
+      "Backrooms grossed around 364 million dollars at the global box office.",
+      "Jason Priestley is receiving the Spotlight Award.",
+      "Nimisha Mukerji is receiving the Industry Builder Award.",
+      "You're Safe Now stars Eric McCormack and is set for a 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "Chris Ferguson",
+        "Jason Priestley",
+        "Nimisha Mukerji",
+        "Kane Parsons",
+        "Osgood Perkins",
+        "Cindy Sampson",
+        "Eric McCormack",
+        "Jeff Norton"
+      ],
+      "titles": [
+        "Backrooms",
+        "Longlegs",
+        "The Monkey",
+        "Wild Cards",
+        "Private Eyes",
+        "Private Eyes West Coast",
+        "Call Me Fitz",
+        "My Life With The Walter Boys",
+        "Offside: The Harold Ballard Story",
+        "65 Red Roses",
+        "Under the Bridge",
+        "Tracker",
+        "FBI",
+        "9-1-1",
+        "You're Safe Now",
+        "Crew Girl"
+      ]
+    },
+    "keywords": [
+      "Chris Ferguson",
+      "Jason Priestley",
+      "Nimisha Mukerji",
+      "Backrooms film",
+      "Directors Guild of Canada BC"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Spotlight-Banner-Image-Jason-Nimisha-Chris.jpg?crop=0px%2C14px%2C1200px%2C672px&#038;resize=1440%2C810",
+        "caption": "Chris Ferguson and Jason Priestley to Receive Tribute Awards at BC Directors Conference",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:00:00 +0000"
+  },
+  "1ns7m3w": {
+    "id": "1ns7m3w",
+    "type": "news",
+    "headline": "American Idol Alum Bo Bice Reflects on His Decade-Long Hiatus and Personal Transformation",
+    "dek": "Bo Bice opens up about stepping away from the spotlight, overcoming serious health battles, and his upcoming musical comeback with the album Resurrected.",
+    "body": [
+      {
+        "h": "Stepping Away from the Spotlight",
+        "p": [
+          "Years after finishing as the runner-up to Carrie Underwood on the fourth season of American Idol in 2005, singer Bo Bice made the conscious decision to retreat from the intense glare of the music industry. Navigating a tumultuous period in his personal life, the Southern rocker chose to step back from the frantic pace of fame.",
+          "In an exclusive interview, Bice revealed that he effectively walked away from the mainstream music business for roughly a decade, though he continued to dabble in various musical endeavors here and there to keep his passion alive on his own terms."
+        ]
+      },
+      {
+        "h": "Health Struggles and a Rock-Bottom Moment",
+        "p": [
+          "Before achieving a profound personal transformation, Bice faced harrowing health challenges that left him feeling like a drowning man. He spent years dealing with misdiagnoses, feeling heavily medicated, and suffering while doctors struggled to figure out what was wrong with him.",
+          "Recalling a critical turning point that occurred in the fall, the musician described lying in bed and looking down at his own frail state, realizing he was living like a dead man. This stark awakening pushed him to reevaluate his life and finally break free from years of substance dependence and heavy medication."
+        ]
+      },
+      {
+        "h": "Family Inspiration and Permanent Lifestyle Changes",
+        "p": [
+          "A major catalyst for Bice's spiritual and personal awakening was his daughter Merrin's baptism, which marked a deeply emotional turning point and inspired him to stop lying to himself. He committed to making permanent, life-altering changes by completely cutting out alcohol and chemical substances.",
+          "Alongside his sobriety journey, he altered his physical appearance by cutting his hair and embarking on a successful weight loss journey. As a father of four children—Ean, Caleb, Aidan, and Merrin—he sought to build a healthier, more grounded life for his family."
+        ]
+      },
+      {
+        "h": "Returning to Music With Resurrected",
+        "p": [
+          "With his renewed lease on life, Bice has picked up his guitar and returned to songwriting. He is channeling his experiences into his latest studio album titled Resurrected, which is tentatively scheduled for an April 2027 release.",
+          "Reflecting on his past, the artist noted that he is no longer trying to fruitfully chase external validation or the frantic ghosts of his past. Instead, he aims to embrace new opportunities and make peace with the person he used to be."
+        ]
+      },
+      {
+        "h": "Looking Back at the American Idol Journey",
+        "p": [
+          "Looking back at his origins, Bice admitted that he spent a considerable amount of time trying to run from the defining label of American Idol. However, he emphasized that his distance was never rooted in ingratitude for what was ultimately an incredible and fun ride.",
+          "His story echoes the diverse paths taken by many fellow Idol alumni across different seasons, from Kelly Clarkson and Clay Aiken to Carrie Underwood and Jennifer Hudson, all of whom carved unique niches in entertainment and public life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bo Bice has opened up about his decade-long break from the music industry following years of health struggles, heavy medication, and personal battles. Inspired by a profound turning point and his daughter's baptism, he achieved sobriety, underwent a physical transformation, and is preparing to release his new album Resurrected."
+        ]
+      }
+    ],
+    "facts": [
+      "Bo Bice was the runner-up to Carrie Underwood in 2005 on American Idol.",
+      "Bo Bice stepped away from the music industry for about 10 years.",
+      "Bo Bice announced his breakup from wife Caroline Bice in June after 21 years of marriage.",
+      "Bo Bice has four children named Ean, Caleb, Aidan, and Merrin.",
+      "Bo Bice's upcoming album Resurrected is tentatively slated for an April 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "Bo Bice",
+        "Carrie Underwood",
+        "Caroline Bice",
+        "Merrin",
+        "Ean",
+        "Caleb",
+        "Aidan",
+        "Kelly Clarkson",
+        "Clay Aiken",
+        "Jennifer Hudson",
+        "Katy Perry"
+      ],
+      "titles": [
+        "American Idol",
+        "Resurrected"
+      ]
+    },
+    "keywords": [
+      "Bo Bice",
+      "Bo Bice Resurrected album",
+      "American Idol Bo Bice",
+      "Bo Bice weight loss music comeback"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261202/a7880a48-8902-40de-9c64-bf9dae5073d3_1796215316.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "American Idol Alum Bo Bice Reflects on His Decade-Long Hiatus and Personal Transformation",
+        "source": "E! News"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 14:38:29 GMT"
   }
 };
