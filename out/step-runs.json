@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-01T23:52:29Z",
-    "run_id": "46773518881",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
-      "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
-      "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
-      "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-02T00:12:51Z",
     "run_id": "46776709415",
     "status": "success",
@@ -1488,6 +1465,24 @@
      "updated": [],
      "count": 7,
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T23:31:35Z",
+    "run_id": "46979633945",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
    }
@@ -8365,5 +8360,5 @@
    }
   ]
  },
- "updated_at": "2026-12-02T22:40:49Z"
+ "updated_at": "2026-12-02T23:31:35Z"
 }
