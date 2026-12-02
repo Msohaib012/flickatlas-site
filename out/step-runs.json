@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T16:51:45Z",
-    "run_id": "46696043137",
-    "status": "success",
-    "checked": {
-     "candidates": 470,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Indian Films, Web Series To Get BANNED On Netflix In Pakistan Amid Jo Bachay Hain Sang Samait Lo Controversy?",
-      "Hanuman Ansh: Why Vishal Chaturvedi's Film Failed To Meet Fame As 12th Fail; Laapataa Ladies Post OTT Release",
-      "10 South OTT Releases to Watch This Week: Suriya, Nazriya Nazim starrer Scene to Aniesh, Anaswara Rajan’s Itllu Arjuna",
-      "EXCLUSIVE: Malaika Arora supports Salman Khan's stand against paparazzi for taking vulgar pics, says 'There should be a boundary...'",
-      "Naga Chaitanya on growing up with his mom in Chennai after her split from Nagarjuna Akkineni: ‘I had a normal childhood’",
-      "Did Patriot director Mahesh Narayanan blame himself for Mammootty and Mohanlal starrer's failure? Find out",
-      "Pinkvilla Predicts: First day box office forecast for Shah Rukh Khan's King, final update of Maatrubhumi and Eetha",
-      "Hail Mary Worldwide Box Office: Kunchacko Boban and Suraj Venjaramoodu starrer collects Rs 14 crore in 5 days globally",
-      "Ramayana Kerala Box Office: Ranbir Kapoor, Sai Pallavi & Yash starrer records EXCELLENT hold on 4th Monday, grosses Rs. 81.50 crore in 26 days",
-      "Aakasamlo Oka Tara (AOT) Box Office: Dulquer Salmaan's Telugu film maintains good hold on 2nd Monday, nears Rs 50 crore mark",
-      "Gunmaaster G9 Box Office: Emraan Hashmi and Genelia starrer holds well on 1st Monday, nets Rs 13.50 crore in 4 days",
-      "'Eetha': Vithabai Narayangaonkar's family sends legal notice to makers of Shraddha's film",
-      "Amanda files uncontested divorce from Thomas after nine years of marriage",
-      "Gunmaaster G9 box office collection day 5: Emraan Hashmi, Genelia film crosses  ₹17 crore after dip, lags behind Yeh Prem Mol Liya",
-      "100 Days of Deception ending explained: Did Lee Ga Kyung, Kim Tae Woong, So Ran and Philip live to see Korea's independence in the tragic finale?",
-      "Prior to James Bond, Robert Pattinson plays a charismatic thief who has the task of robbing a bank in The Take. Watch teaser",
-      "I Just Learned The Wild Reason Jennifer Love Hewitt’s Boy Meets World Character Got Killed Off",
-      "I Still Think It's Wild Katniss' Braid Was On The Wrong Side, But Sunrise On The Reaping Got Another Detail JUST Right",
-      "How Scott Pelley Reacted After Being Asked If He Regretted Saying Bari Weiss Was ‘Murdering’ 60 Minutes",
-      "20 Years Later, Bong Joon Ho Reveals the Unexpected Movie That Inspired ’The Host’s Devastating Ending"
-     ],
-     "updated": [],
-     "count": 447,
-     "detail": "461 stories, 1 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T17:51:48Z",
     "run_id": "46707822033",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "395 stories, 1 duplicates removed, 33 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T16:52:09Z",
-    "run_id": "46696043137",
+    "run_at": "2026-12-02T15:52:12Z",
+    "run_id": "46919507052",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 436,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Gunmaaster G9 Box Office Collection Day 5: Emraan Hashmi and Genelia D'Souza Film Crosses ₹17 Crore",
-      "How HBO Gave The Wire’s Omar an Alternate Fate Years Later",
-      "Indian Content Face Potential Ban On Netflix In Pakistan Following Regulatory Dispute",
-      "Reimagining the Original Avengers Team for Modern Cinema"
+      "Why Have Karisma Kapoor, Katrina Kaif & Kiara Advani Received Legal Notices Over A Biscuit Brand? Check REASON",
+      "‘13’ teaser: GV Prakash faces a fight for survival",
+      "Karisma, Katrina, Kiara get consumer court notices over alleged food safety violations by a brand",
+      "'Panchayat' season 5 set for release: When and where to watch, all you need to know",
+      "Sharvari recalls ‘awkward situation’ with Vedang Raina after rumours linked them post breakup with Sunny Kaushal and Khushi Kapoor",
+      "Shabana Azmi reveals she fractured her foot, shares picture from hospital bed as she reviews Aparna Sen's book of photographs",
+      "article anil kapoor on 3 years of animal it allowed me to explore something different 3163613",
+      "article bhagyashree hails passage of womens reservation bill calls it a boost for indias growth 3163693",
+      "article kidz on zee5 reaches 21 million unique viewers in its first year 3163702",
+      "article nora fatehi teases royals season 2 filming locations with new udaipur snapshots 3163690",
+      "article shraddha kapoor gets emotional at pandharpurs vitthal rukmini temple ahead of eetha release 3163723",
+      "article panchayat season 5 cast fees who is the highest paid actor jitendra kumar raghubir yadav or neena gupta 3163579",
+      "article cisf seizes 1350 pregabalin capsules concealed by doha bound passenger at mumbai airport 3163735",
+      "article punjab cm bhagwant mann dedicates 267 aam aadmi pind clinics announces 322 more in january 3163736",
+      "article we never called anyone traitor after delimitation bills defeat in april pm modis sharp dig at congress 3163741",
+      "article india to host england in double header start as icc announces schedule for womens champions trophy 2027 3163738",
+      "article no agenda just food for thought kevin pietersen questions whether india needs a foreign coach 3163731",
+      "photo gallery shah rukh khan king marvel avengers doomsday salman khan maatrubhumi shraddha kapoor eetha denis villeneuve dune part three 5 must watch films in december 2026 3224931",
+      "video delimitation bill passed k annamalai exposes dmk s u turn on bill tamil nadu 59 seats explained 3224964",
+      "video delimitation bill passed rohit pawar quits all ncp sp party posts over delimitation bill row 3224965"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 347,
+     "detail": "359 stories, 1 duplicates removed, 77 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T15:55:14Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+      "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+      "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+      "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T18:52:51Z",
-    "run_id": "46719421177",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T16:59:23Z",
-    "run_id": "46696043137",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T15:55:14Z",
+    "run_id": "46919507052",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2401,27 +2384,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T16:05:44Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "8yjuor",
+      "b6h38p",
+      "19oi4ck",
+      "37n7n6"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T16:59:21Z",
-    "run_id": "46696043137",
-    "status": "success",
-    "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 764 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2835,19 +2822,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:05:21Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3084,32 +3079,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T16:59:22Z",
-    "run_id": "46696043137",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Gunmaaster G9 Box Office Collection Day 5: Emraan Hashmi and Genelia D'Souza Film Crosses ₹17 Crore",
-      "How HBO Gave The Wire’s Omar an Alternate Fate Years Later",
-      "Indian Content Face Potential Ban On Netflix In Pakistan Following Regulatory Dispute",
-      "Reimagining the Original Avengers Team for Modern Cinema"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3642,19 +3624,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:05:43Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+      "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+      "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
+      "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+      "Khushi Episode 81 — Watch Online on HUM TV",
+      "Mera Ghar Episode 16 — Watch Online on ARY Digital"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3913,19 +3910,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T15:54:50Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [
+      "Khushi Ep 81",
+      "Mera Ghar Ep 16"
+     ],
+     "updated": [
+      "Khushi Ep 81",
+      "Mera Ghar Ep 16"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4245,31 +4255,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T16:52:08Z",
-    "run_id": "46696043137",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 447 still unprocessed; today by category: movies 9/6, tv_dramas 11/4, episodes 1/2, box_office 13/6, celebrities_events 10/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 3/3, awards 4/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Gunmaaster G9 Box Office Collection Day 5: Emraan Hashmi and Genelia D'Souza Film Crosses ₹17 Crore",
-      "How HBO Gave The Wire’s Omar an Alternate Fate Years Later",
-      "Indian Content Face Potential Ban On Netflix In Pakistan Following Regulatory Dispute",
-      "Reimagining the Original Avengers Team for Modern Cinema"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4775,19 +4773,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T15:55:13Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 347 still unprocessed; today by category: movies 13/6, tv_dramas 4/4, episodes 2/2, box_office 10/6, celebrities_events 18/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+      "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+      "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+      "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5094,24 +5104,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T15:56:30Z",
+    "run_id": "46919507052",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 434,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5456,24 +5468,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 502,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5818,19 +5830,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6080,19 +6097,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6327,19 +6344,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6624,19 +6641,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6877,19 +6894,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7119,19 +7136,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7384,31 +7401,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-30T15:55:21Z",
-    "run_id": "46454947231",
-    "status": "success",
-    "checked": {
-     "candidates": 640,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 590"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 11
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7917,19 +7922,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-02T15:55:32Z",
+    "run_id": "46919507052",
+    "status": "success",
+    "checked": {
+     "candidates": 638,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 625"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8169,19 +8186,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T16:59:32Z",
-    "run_id": "46696043137",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8411,8 +8428,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T16:05:50Z",
+    "run_id": "46919507052",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-02T14:52:37Z"
+ "updated_at": "2026-12-02T16:05:50Z"
 }

@@ -37,6 +37,224 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 18:11:46 +0200"
   },
+  "8yjuor": {
+    "id": "8yjuor",
+    "type": "news",
+    "headline": "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+    "dek": "Spotify has launched its highly anticipated 2026 Wrapped feature, introducing fresh metrics such as Intro Track, Audio Twin, and Sound Status alongside global year-end streaming champions.",
+    "entities": {
+      "people": [
+        "Bad Bunny",
+        "Drake",
+        "Taylor Swift",
+        "The Weeknd",
+        "Djo",
+        "Dominic Fike",
+        "Sombr",
+        "Benito",
+        "Olivia Rodrigo"
+      ],
+      "titles": [
+        "End of the Beginning",
+        "Babydoll",
+        "Back to Friends",
+        "DeBí TiRAR MáS FOToS",
+        "ARIRANG",
+        "you seem pretty sad for a girl so in love"
+      ]
+    },
+    "keywords": [
+      "Spotify Wrapped 2026",
+      "Bad Bunny Spotify top artist",
+      "Spotify Wrapped new features",
+      "BTS ARIRANG album"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/02/P1040TT7-e1770669543571.jpg?w=1024",
+        "caption": "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:50:38 +0000"
+  },
+  "38txaf": {
+    "id": "38txaf",
+    "type": "news",
+    "headline": "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+    "dek": "Prominent Bollywood actresses Karisma Kapoor, Katrina Kaif, and Kiara Advani have received notices from a consumer commission regarding their promotional campaigns for Priya Gold biscuits.",
+    "entities": {
+      "people": [
+        "Karisma Kapoor",
+        "Katrina Kaif",
+        "Kiara Advani",
+        "Indra Mohan Singh",
+        "Manoj Kumar Agarwal",
+        "Naveen Kumar Agarwal",
+        "Shekhar Agarwal",
+        "Beena Agarwal",
+        "Surya Kumar",
+        "Shrey Agarwal",
+        "Manas Agarwal",
+        "Mohit Traders"
+      ],
+      "titles": [
+        "Priya Gold"
+      ]
+    },
+    "keywords": [
+      "Karisma Kapoor Katrina Kaif Kiara Advani",
+      "Priya Gold biscuits legal notice",
+      "Surya Food and Agro Ltd",
+      "Indra Mohan Singh complaint"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/biscuitd1-83641796226161.jpg",
+        "caption": "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 21:14:20 +0530"
+  },
+  "11hja63": {
+    "id": "11hja63",
+    "type": "news",
+    "headline": "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+    "dek": "Actor Ravi Mohan has launched the official promotional teaser for the horror film '13', directed by Vivek K and starring GV Prakash Kumar alongside a prominent ensemble cast.",
+    "entities": {
+      "people": [
+        "GV Prakash Kumar",
+        "Vivek K",
+        "Ravi Mohan",
+        "Gautham Vasudev Menon",
+        "Adithya Kathir",
+        "Aadhya Prasad",
+        "Bhavya Trikha",
+        "Aishwarya",
+        "Siddhu Kumar",
+        "C.M. Moovendhar",
+        "J.F. Castro",
+        "Nanjil P.S. Robert"
+      ],
+      "titles": [
+        "13"
+      ]
+    },
+    "keywords": [
+      "13 teaser",
+      "GV Prakash 13 movie",
+      "Vivek K director 13",
+      "13 horror thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136382201,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T21:11:40+05:30"
+  },
+  "1jql18x": {
+    "id": "1jql18x",
+    "type": "news",
+    "headline": "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
+    "dek": "The Odyssey, Project Hail Mary, and The Invite frontrunner status emerges as the Kansas City Film Critics Circle marks its 60th founding anniversary with nominations across sixteen cinematic categories.",
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Phil Lord",
+        "Christopher Miller",
+        "Olivia Wilde",
+        "Curry Barker",
+        "Inde Navarrette",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Tom Cruise",
+        "Ryan Gosling",
+        "John Malkovich",
+        "Robert Pattinson",
+        "Andrew Scott",
+        "Emily Blunt",
+        "Rosalind Eleazar",
+        "Julianne Moore"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Project Hail Mary",
+        "The Invite",
+        "Godzilla Minus Zero",
+        "Obsession",
+        "You Can See Everything",
+        "Digger",
+        "Wild Horse Nine",
+        "Primetime",
+        "Elsinore"
+      ]
+    },
+    "keywords": [
+      "Kansas City Film Critics Circle",
+      "The Odyssey film",
+      "Project Hail Mary",
+      "The Invite movie",
+      "James Loutzenhiser Awards"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/kansas.png?fit=2000%2C1600&#038;ssl=1",
+        "caption": "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:33:49 +0000"
+  },
+  "59i5bg": {
+    "id": "59i5bg",
+    "type": "news",
+    "headline": "Khushi Episode 81 — Watch Online on HUM TV",
+    "dek": "Khushi episode 81 aired on 2026-12-02 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/VhUkzxIUkoc/hqdefault.jpg",
+        "caption": "Khushi Episode 81",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-02T15:00:21Z"
+  },
+  "1sj643j": {
+    "id": "1sj643j",
+    "type": "news",
+    "headline": "Mera Ghar Episode 16 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 16 aired on 2026-12-02 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/wHgqinuoalo/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 16",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-02T15:00:09Z"
+  },
   "b6h38p": {
     "id": "b6h38p",
     "type": "news",
@@ -4534,295 +4752,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-01T16:49:59+05:30"
   },
-  "vpiqxg": {
-    "id": "vpiqxg",
-    "type": "news",
-    "headline": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
-    "dek": "Amazon Music has published its 2026 Delivered report for India, revealing Arijit Singh as the most-streamed artist and massive success for the music of Dhurandhar.",
-    "entities": {
-      "people": [
-        "Arijit Singh",
-        "Shashwat Sachdev",
-        "Irshad Kamil",
-        "Pritam",
-        "AR Rahman",
-        "Jasmine Sandlas",
-        "Satinder Sartaj",
-        "Armaan Khan",
-        "Shahzad Ali",
-        "Subhadeep Das Chowdhury",
-        "Roshan",
-        "Sahir Ludhianvi",
-        "Sadhu Tiwari",
-        "Rishi Pathak",
-        "Shreyas Dharmadhikari",
-        "Suneel Lodhi",
-        "Anirudh Ravichander",
-        "Heisenberg",
-        "Vedan",
-        "Ashwin Krishna",
-        "Raj Shamani",
-        "Sai Abhyankkar",
-        "Reble"
-      ],
-      "titles": [
-        "Dhurandhar",
-        "Dhurandhar: The Revenge",
-        "Hanuman Ansh",
-        "DC",
-        "Tere Ishk Mein",
-        "Stories of Mahabharata",
-        "Figuring Out with Raj Shamani",
-        "The Desi Crime Podcast",
-        "The Sadhguru Podcast – Of Mystics and Mistakes",
-        "Teen Taal"
-      ]
-    },
-    "keywords": [
-      "Arijit Singh Amazon Music 2026",
-      "Dhurandhar soundtrack songs",
-      "Amazon Music Delivered report India",
-      "top streamed artists India 2026"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/amazon.jpg",
-        "caption": "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 11:19:45 +0000"
-  },
-  "1aoipms": {
-    "id": "1aoipms",
-    "type": "news",
-    "headline": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
-    "dek": "Anthony and Joe Russo's upcoming Marvel Cinematic Universe crossover spectacle is generating massive pre-release numbers in India, securing a spot among top-grossing Hollywood films purely through advance bookings.",
-    "entities": {
-      "people": [
-        "Anthony Russo",
-        "Joe Russo",
-        "Lee Cronin"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Iron Man 3",
-        "The Amazing Spider-Man 2",
-        "Avengers",
-        "Deadpool 2",
-        "Aquaman",
-        "Venom: The Last Dance",
-        "Jumanji: The Next Level",
-        "Spider-Man: Homecoming",
-        "Captain America: Civil War",
-        "Avengers: Endgame Encore",
-        "Evil Dead Burn",
-        "The Devil Wreads Prada 2",
-        "The Mummy",
-        "Michael",
-        "Project Hail Mary"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday India advance sales",
-      "Avengers Doomsday box office",
-      "Anthony and Joe Russo Avengers Doomsday",
-      "Avengers Doomsday ticket sales India"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/avengers-doomsday-advance-box-office-update-001.jpg",
-        "caption": "Avengers Doomsday India Advance Sales Surpass Major Blockbusters",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 11:11:15 +0000"
-  },
-  "1l3hc5k": {
-    "id": "1l3hc5k",
-    "type": "news",
-    "headline": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
-    "dek": "The 2015 psychological thriller starring Ana de Armas and Keanu Reeves finds a new home on Tubi for free streaming.",
-    "entities": {
-      "people": [
-        "Ana de Armas",
-        "Keanu Reeves",
-        "Lorenza Izzo",
-        "Eli Roth",
-        "Guillermo Amoedo",
-        "Nicolás López",
-        "Marilyn Monroe",
-        "Robert De Niro"
-      ],
-      "titles": [
-        "Knock Knock",
-        "Blonde",
-        "Blade Runner 2049",
-        "John Wick",
-        "Hacks",
-        "Death Game",
-        "Mortal Kombat II"
-      ]
-    },
-    "keywords": [
-      "Knock Knock film",
-      "Ana de Armas Knock Knock",
-      "Keanu Reeves thriller",
-      "Knock Knock streaming Tubi"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/ana-de-armas-at-the-for-louis-vuitton-show-during-paris-fashion-week.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Ana de Armas' R-Rated Thriller 'Knock Knock' Lands on Free Streaming",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 11:00:17 GMT"
-  },
-  "1crnfth": {
-    "id": "1crnfth",
-    "type": "news",
-    "headline": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
-    "dek": "Advance ticket sales for the upcoming December theatrical showdown reveal that Shraddha Kapoor's Eetha has edged past Salman Khan's Maatrubhumi in initial pre-release figures.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Shraddha Kapoor",
-        "Apporva Lakhia",
-        "Vithabai Bhau Mang Narayangaonkar"
-      ],
-      "titles": [
-        "Maatrubhumi May War Rest In Peace",
-        "Eetha",
-        "Ramayana"
-      ]
-    },
-    "keywords": [
-      "Eetha advance booking",
-      "Maatrubhumi advance booking collection",
-      "Shraddha Kapoor Eetha",
-      "Salman Khan Maatrubhumi"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/eethavsmaatrubhumifeature-21831796122633.jpg",
-        "caption": "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 16:29:33 +0530"
-  },
-  "xv5vte": {
-    "id": "xv5vte",
-    "type": "news",
-    "headline": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
-    "dek": "Popular actors Hugh Jackman and Ryan Reynolds surprised fans with a real-life public appearance in New York City, swapping their famous superhero costumes and instantly reigniting intense speculation about a potential appearance in the upcoming blockbuster Avengers: Doomsday.",
-    "entities": {
-      "people": [
-        "Hugh Jackman",
-        "Ryan Reynolds",
-        "Hailee Steinfeld",
-        "Robert Downey Jr.",
-        "Kevin Feige",
-        "Bradley Russell"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Deadpool and Wolverine",
-        "The Odyssey",
-        "House of M",
-        "Star Wars: Starfighter",
-        "Skyblivion"
-      ]
-    },
-    "keywords": [
-      "Hugh Jackman Ryan Reynolds",
-      "Avengers Doomsday",
-      "Deadpool and Wolverine",
-      "Hailee Steinfeld"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/KnWT38F7WuYkseacLGS98Y-1920-80.jpg",
-        "caption": "Hugh Jackman and Ryan Reynolds Step Out in New York Wearing Each Other's Iconic Suits",
-        "source": "Total Film (GamesRadar)"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 10:57:34 +0000"
-  },
-  "25b5e2": {
-    "id": "25b5e2",
-    "type": "news",
-    "headline": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
-    "dek": "High Korea: Under the Influence is set to premiere on Netflix in December 2026, offering an in-depth look at drug trafficking and high-profile scandals in South Korea.",
-    "entities": {
-      "people": [
-        "Park Mi So",
-        "Jung Myung Hoon",
-        "Won Hye Young",
-        "Park Wang Yeol",
-        "Yoo Ah In",
-        "G-Dragon",
-        "T.O.P.",
-        "Seungri",
-        "Jung Joon Young",
-        "Choi Jong Hoon",
-        "Roy Kim",
-        "Eddy Kim",
-        "Yong Jun Hyung",
-        "Lee Jong Hyun"
-      ],
-      "titles": [
-        "High Korea: Under the Influence",
-        "Alive",
-        "Hellbound",
-        "Goodbye Earth",
-        "Squid Game"
-      ]
-    },
-    "keywords": [
-      "High Korea Under the Influence",
-      "Netflix South Korea documentary",
-      "Burning Sun scandal Netflix",
-      "Park Mi So Jung Myung Hoon Won Hye Young",
-      "South Korea drug crime docuseries"
-    ],
-    "images": [
-      {
-        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/high-korea-under-the-influence-netflix-doc-december-2026.jpg",
-        "caption": "Netflix Announces Release Date and Details for South Korean Drug Crime Docuseries",
-        "source": "What's on Netflix"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 10:46:42 +0000"
-  },
-  "1c8lleb": {
-    "id": "1c8lleb",
-    "type": "news",
-    "headline": "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
-    "dek": "Prem Bahadur, an Indian PE teacher working in Russia, has captured attention by revealing his annual salary of over ₹40 lakh along with free housing and meals, while highlighting the realities of working abroad.",
-    "entities": {
-      "people": [
-        "Prem Bahadur",
-        "Trisha Sengupta"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Prem Bahadur",
-      "Indian PE teacher Russia",
-      "Russia teacher salary 40 lakh",
-      "Prem Bahadur destination hackers"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Indian_PE_Teacher_Salary_Russia_Viral_Video_1796114155212_YUNU_1796114155358_866c_514d3f61-13d8-4a67-bc8e-bb5786cb8cfd_wOBb.jpg",
-        "caption": "Indian Physical Education Teacher in Russia Details ₹40 Lakh Annual Package and International Lifestyle",
-        "source": "Hindustan Times — Trending"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 14:18:26 +0530"
-  },
   "37n7n6": {
     "id": "37n7n6",
     "type": "news",
@@ -5599,45 +5528,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-24T15:00:14Z"
-  },
-  "v8fw67": {
-    "id": "v8fw67",
-    "type": "news",
-    "headline": "Mera Ghar Episode 8 — Watch Online on ARY Digital",
-    "dek": "Mera Ghar episode 8 aired on 2026-11-24 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Mera Ghar"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/bE-Lr5qbsFA/hqdefault.jpg",
-        "caption": "Mera Ghar Episode 8",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-11-24T15:00:14Z"
-  },
-  "1q8blpb": {
-    "id": "1q8blpb",
-    "type": "news",
-    "headline": "Bano Episode 40 — Watch Online on Geo TV",
-    "dek": "Bano episode 40 aired on 2026-11-23 — watch the full episode on Geo TV.",
-    "entities": {
-      "titles": [
-        "Bano"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/5X6GID65lwM/hqdefault.jpg",
-        "caption": "Bano Episode 40",
-        "source": "Geo TV"
-      }
-    ],
-    "published": "2026-11-23T17:03:27Z"
   }
 };

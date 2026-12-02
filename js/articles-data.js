@@ -314467,5 +314467,507 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 14:38:29 GMT"
+  },
+  "59i5bg": {
+    "id": "59i5bg",
+    "type": "news",
+    "headline": "Khushi Episode 81 — Watch Online on HUM TV",
+    "dek": "Khushi episode 81 aired on 2026-12-02 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 81 aired on 2026-12-02 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=VhUkzxIUkoc"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Haroon Samia ko batata hai ke usne Mehar ko hostel nahi bheja balkay uski shadi kar di hai, jis par Samia hairan hoti hai. Samia Aamar se kehti hai ke use Mehar ki shadi ka koi ilm nahi tha aur wo bhi is khabar par heran hai. Aamar yeh sun kar pareshan ho jata hai aur Mehar se baat karne ki koshish karta hai, jabkay woh us ki kisi baat ka jawab nahi deti. Samia aur Haroon ke darmiyan bhi is baray mein bahas hoti hai. Doosri taraf, Samia aur Usman ki guftagu hoti hai jahan Usman Samia ko tashalli deta hai ke Haroon sach keh raha ho ga. Is doran, hospital se khabar aati hai ke Saim ko hosh aa gaya hai, jis par ghar wale khush hotay hain. Haroon aur baqi log Saim se milne hospital jatay hain aur Allah ka shukar ada kartay hain. Saim jab hosh mein aata hai toh wo sab se pehle Khushi ke baray mein puchta hai. Khushi ghar mein dua karti hai aur usay jab maloom hota hai ke Saim theek ho gaya hai aur usay hosh aa gaya hai, toh woh khushi se ro parti hai aur Allah ka shukar ada kartay hue sijdah kartay hue nazar aati hai. Episode ke aakhir mein, Saim ghar wapas aa jata hai aur Haroon aur baqi ghar walon ki Saim se milnay ki khwahish hoti hai, jabkay aik suspense ya cliffhanger ke sath episode khatam hota hai jahan Saim aur Khushi ki mukammal mulaqat nahi ho pati aur Haroon mazeed pareshani mein مبتلا nazar aata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 81 aired on 2026-12-02.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=VhUkzxIUkoc",
+      "YouTube views: 238,587.",
+      "Episode summary added 2026-12-02."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/VhUkzxIUkoc/hqdefault.jpg",
+        "caption": "Khushi Episode 81",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-02T15:00:21Z"
+  },
+  "1sj643j": {
+    "id": "1sj643j",
+    "type": "news",
+    "headline": "Mera Ghar Episode 16 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 16 aired on 2026-12-02 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 16 aired on 2026-12-02 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=wHgqinuoalo"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Ahmed college mein hai aur jab woh Samira ko dekhta hai, toh usko lagta hai ke woh akeli aur pareshan hogi. Samira aakar Ahmed ko woh paise wapas deti hai jo usne hospital ke bill ke liye diye the aur kehti hai ke yeh charity kisi aur ko de, uski bhi beekh nahi chahiye. Ahmed pareshan ho jata hai aur yeh sochne lagta hai ke ab wo kabhi samne nahi aayenge. Ghar par, dad aur baki log Samira ki shadi aur uski rukhsati ki baatein kar rahe hote hain jab sabhi ghar aate hain. Phir Ahmed achanak gusse mein aakar kehta hai ke Faryal kisi aur ko pasand karti hai aur uski shadi Shery ke sath karna chahta hai. Sab log hairan reh jate hain aur faryal gusse aur rone lagti hai. Baad mein, Ammi faryal ko samjhati hain aur faryal sabse naraz rehti hai kyunki use lagta hai ke sabhi ko pehle se pata tha ke Shery kisi aur ko pasand karta hai. Episode ka end is baat par hota hai ke dad, Ammi aur Ahmed baith kar yeh baat discuss kar rahe hote hain ke Faryal ke liye kya behtar hai aur kya shadi ke mamlat itne asaan hote hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 16 aired on 2026-12-02.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=wHgqinuoalo",
+      "YouTube views: 2,128.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-02."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/wHgqinuoalo/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 16",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-02T15:00:09Z"
+  },
+  "38txaf": {
+    "id": "38txaf",
+    "type": "news",
+    "headline": "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+    "dek": "Prominent Bollywood actresses Karisma Kapoor, Katrina Kaif, and Kiara Advani have received notices from a consumer commission regarding their promotional campaigns for Priya Gold biscuits.",
+    "body": [
+      {
+        "h": "Consumer Commission Issues Notices",
+        "p": [
+          "Bollywood stars Karisma Kapoor, Katrina Kaif, and Kiara Advani have found themselves in legal trouble following notices issued by the District Consumer Disputes Redressal Commission in Kota. The notices were dispatched on Monday, requiring the actresses and other concerned parties to submit formal responses regarding their association with Priya Gold biscuits.",
+          "The case also directly implicates Surya Food and Agro Ltd, the manufacturing company behind the popular biscuit brand. The commission has set the next hearing for this ongoing matter on December 21, allowing all summoned individuals and entities time to present their replies."
+        ]
+      },
+      {
+        "h": "Nature of the Allegations",
+        "p": [
+          "The formal complaint stems from inspections and raids reportedly conducted by the Food Safety and Standards Authority of India at the manufacturing facility of Surya Food and Agro Ltd. Investigators allegedly discovered severe discrepancies regarding general hygiene, proper pest control, and upkeep of the manufacturing premises.",
+          "Among the most alarming claims in the complaint is the alleged utilization of sacks labelled as cattle feed to source fibre for biscuit production. Furthermore, the complaint asserts that the FSSAI suspended the company's operational licence and granted necessary sanctions for prosecution."
+        ]
+      },
+      {
+        "h": "The Legal Complaint and Petitioner",
+        "p": [
+          "The complaint was officially filed during the first week of November by advocate and senior BJP leader Indra Mohan Singh. His legal argument emphasizes that prominent public figures endorsing consumable goods should bear accountability and face rigorous scrutiny when serious quality concerns arise.",
+          "The legal filing specifically highlights Priya Gold's past promotional campaigns, referencing advertisements featuring the well-known slogan 'Haq Se Maango' and citing the Supreme Court judgment delivered on May 7, 2024."
+        ]
+      },
+      {
+        "h": "Celebrity Endorsement Scrutiny",
+        "p": [
+          "Because biscuits are a food item widely consumed by both young children and adults, the petitioner argued that penalizing the manufacturing company alone is entirely insufficient. He maintains that complete accountability must extend to every single party involved in bringing the product to market.",
+          "To amplify these concerns, the complainant stated that five thousand informational pamphlets detailing the allegations and the specific roles of celebrity endorsers have been printed. These documents are being dispatched to esteemed High Court and Supreme Court judges to encourage them to take suo motu cognisance of the issue."
+        ]
+      },
+      {
+        "h": "Individuals and Entities Named",
+        "p": [
+          "In addition to the three celebrated actresses, the comprehensive legal complaint names several key directors and representatives associated with the manufacturing companies. This list includes Manoj Kumar Agarwal, Naveen Kumar Agarwal, Shekhar Agarwal, Beena Agarwal, and Surya Kumar of Surya Food and Agro Ltd.",
+          "The filing further implicates Surya Fresh Foods director Shrey Agarwal, senior management representative Manas Agarwal, and Mohit Traders, a Kota-based distributor responsible for local supply."
+        ]
+      },
+      {
+        "h": "Current Legal Standing",
+        "p": [
+          "It is important to clarify that receiving these official notices does not legally establish any wrongdoing or assign direct responsibility to Karisma Kapoor, Katrina Kaif, or Kiara Advani. The consumer commission has simply requested their formal responses to the initial complaint.",
+          "At this current stage of the legal process, the commission remains entirely in an information-gathering phase, awaiting official replies from the company, the regional distributor, and the three film stars."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karisma Kapoor, Katrina Kaif, and Kiara Advani received legal notices from a consumer commission in Kota regarding their endorsements of Priya Gold biscuits. The complaint, filed by Indra Mohan Singh, highlights alleged manufacturing and safety violations by Surya Food and Agro Ltd, placing renewed focus on the responsibilities of celebrity endorsers."
+        ]
+      }
+    ],
+    "facts": [
+      "Notices were issued by the District Consumer Disputes Redressal Commission in Kota on Monday.",
+      "The next hearing in the matter is scheduled for December 21.",
+      "The complaint was filed in the first week of November by Indra Mohan Singh.",
+      "The Supreme Court delivered a relevant judgment on May 7, 2024.",
+      "5,000 pamphlets detailing the allegations have been printed."
+    ],
+    "entities": {
+      "people": [
+        "Karisma Kapoor",
+        "Katrina Kaif",
+        "Kiara Advani",
+        "Indra Mohan Singh",
+        "Manoj Kumar Agarwal",
+        "Naveen Kumar Agarwal",
+        "Shekhar Agarwal",
+        "Beena Agarwal",
+        "Surya Kumar",
+        "Shrey Agarwal",
+        "Manas Agarwal",
+        "Mohit Traders"
+      ],
+      "titles": [
+        "Priya Gold"
+      ]
+    },
+    "keywords": [
+      "Karisma Kapoor Katrina Kaif Kiara Advani",
+      "Priya Gold biscuits legal notice",
+      "Surya Food and Agro Ltd",
+      "Indra Mohan Singh complaint"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/biscuitd1-83641796226161.jpg",
+        "caption": "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 21:14:20 +0530"
+  },
+  "8yjuor": {
+    "id": "8yjuor",
+    "type": "news",
+    "headline": "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+    "dek": "Spotify has launched its highly anticipated 2026 Wrapped feature, introducing fresh metrics such as Intro Track, Audio Twin, and Sound Status alongside global year-end streaming champions.",
+    "body": [
+      {
+        "h": "Introduction of Spotify Wrapped 2026",
+        "p": [
+          "Spotify has officially rolled out its 2026 Wrapped feature on Wednesday morning, December 2, signaling the annual tradition where users flood social media with their personal listening statistics. The popular yearly feature showcases individual user milestones including top songs, favorite artists, most-played genres, and total minutes spent listening.",
+          "While the phenomenon has become a cultural staple for music lovers worldwide, the complete experience remains exclusively accessible through the official Spotify mobile application. Users are required to ensure their app is updated to the newest version before tapping the prominent Wrapped banner displayed at the top of the screen."
+        ]
+      },
+      {
+        "h": "Brand New Interactive Features",
+        "p": [
+          "The 2026 edition introduces several innovative metrics designed to give deeper insights into personal audio habits. Among the additions is 'Intro Track,' which reveals the very first song a user played after the clock struck midnight into the new year, complete with the exact timestamp.",
+          "Another fresh feature is 'Your Year as a Book,' a tool that creates a customized book title encapsulating a user's overall listening journey over the past twelve months. Additionally, users can now see a ranking of the top playlists they engaged with throughout the year."
+        ]
+      },
+      {
+        "h": "Audio Twin and Sound Status",
+        "p": [
+          "Spotify has further gamified the experience this year by introducing 'Audio Twin,' an anonymous matching system that pairs users with a listening counterpart somewhere else in the planet based on similar music preferences, complete with a recommended track from that stranger's library.",
+          "Furthermore, listeners are now assigned a 'Sound Status' for the very first time. This feature attributes a relationship status to the user depending on whether they stayed loyal to a tight circle of favorite musicians or spent the year exploring a wide variety of undiscovered artists."
+        ]
+      },
+      {
+        "h": "The Return of User Playlists",
+        "p": [
+          "Alongside the new additions, the platform has brought back its popular automatically generated year-end playlist. This customized compilation features a user's top 100 tracks of the year, ordered sequentially by total play count.",
+          "This returning favorite allows fans to easily revisit the anthems that defined their personal soundtrack over the previous year without needing to manually curate their most-played tracks."
+        ]
+      },
+      {
+        "h": "Global Streaming Giants of 2026",
+        "p": [
+          "The year 2026 proved to be massive for overall audio consumption, with familiar powerhouses dominating the global charts. Bad Bunny, Drake, Taylor Swift, The Weeknd, and BTS finished the year in that exact order as the top-streamed artists worldwide on the platform.",
+          "Meanwhile, individual tracks that accumulated the highest global listen counts included Djo's 'End of the Beginning,' Dominic Fike's 'Babydoll,' and Sombr's 'Back to Friends'."
+        ]
+      },
+      {
+        "h": "Top Performing Albums",
+        "p": [
+          "The year-end data also highlighted the albums that captured the public's attention on a massive scale. Major releases such as Benito's DeBí TiRAR MáS FOToS, BTS' ARIRANG, and Olivia Rodrigo's you seem pretty sad for a girl so in love captured significant listener engagement.",
+          "Each of these standout records achieved the milestone of topping the Billboard 200 at various points throughout the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spotify launched its 2026 Wrapped feature on December 2, bringing new interactive elements like Intro Track, Audio Twin, and Sound Status to mobile app users. Alongside these personalized additions, the platform revealed that Bad Bunny, Drake, Taylor Swift, The Weeknd, and BTS reigned as the top-streamed global artists of the year."
+        ]
+      }
+    ],
+    "facts": [
+      "Spotify launched its 2026 Wrapped feature on Wednesday morning, Dec. 2.",
+      "Bad Bunny, Drake, Taylor Swift, The Weeknd, and BTS finished 2026 as Spotify's top-streamed artists worldwide in that order.",
+      "Djo's 'End of the Beginning', Dominic Fike's 'Babydoll', and Sombr's 'Back to Friends' were the top-streamed songs globally.",
+      "Benito's DeBí TiRAR MáS FOToS, BTS' ARIRANG, and Olivia Rodrigo's you seem pretty sad for a girl so in love topped the Billboard 200 at some point."
+    ],
+    "entities": {
+      "people": [
+        "Bad Bunny",
+        "Drake",
+        "Taylor Swift",
+        "The Weeknd",
+        "Djo",
+        "Dominic Fike",
+        "Sombr",
+        "Benito",
+        "Olivia Rodrigo"
+      ],
+      "titles": [
+        "End of the Beginning",
+        "Babydoll",
+        "Back to Friends",
+        "DeBí TiRAR MáS FOToS",
+        "ARIRANG",
+        "you seem pretty sad for a girl so in love"
+      ]
+    },
+    "keywords": [
+      "Spotify Wrapped 2026",
+      "Bad Bunny Spotify top artist",
+      "Spotify Wrapped new features",
+      "BTS ARIRANG album"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/02/P1040TT7-e1770669543571.jpg?w=1024",
+        "caption": "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:50:38 +0000"
+  },
+  "11hja63": {
+    "id": "11hja63",
+    "type": "news",
+    "headline": "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+    "dek": "Actor Ravi Mohan has launched the official promotional teaser for the horror film '13', directed by Vivek K and starring GV Prakash Kumar alongside a prominent ensemble cast.",
+    "body": [
+      {
+        "h": "Introduction of the Teaser",
+        "p": [
+          "The entertainment industry is buzzing following the launch of the promotional video for the upcoming cinematic project titled '13'. Directed by filmmaker Vivek K, the horror thriller promises to deliver a spine-chilling experience for moviegoers.",
+          "Actor Ravi Mohan officially presented the teaser across his social media profiles, wishing the entire creative crew tremendous success with their upcoming venture."
+        ]
+      },
+      {
+        "h": "Plot Premise and AJ's Dilemma",
+        "p": [
+          "The narrative centers around an ominous supernatural presence that places five close friends in extreme mortal danger. Actor GV Prakash Kumar steps into the shoes of AJ, the central character caught right in the middle of this terrifying predicament.",
+          "AJ is confronted with an agonizing moral choice: he is told that his only pathway to survival involves luring his trusted friends directly into a fatal trap. The footage highlights his inner turmoil as he struggles against the idea of betraying his closest companions."
+        ]
+      },
+      {
+        "h": "Key Dialogue and Atmospheric Tone",
+        "p": [
+          "Throughout the one-minute-and-fifteen-second preview, poignant dialogue emphasizes the profound bond between the characters. AJ reflects on his life, noting that the universe's greatest gift to him has been his loyal friends.",
+          "Dark and unsettling visual sequences build a palpable sense of dread as the group tries to decipher the mysterious occurrences around them. The trailer culminates with a grim realization that their upcoming battle will not be for success, but simply to stay alive."
+        ]
+      },
+      {
+        "h": "Ensemble Cast and Performances",
+        "p": [
+          "In addition to GV Prakash Kumar leading the project, the movie features an impressive ensemble cast in significant roles. Viewers can expect power-packed performances from Gautham Vasudev Menon, Adithya Kathir, Aadhya Prasad, Bhavya Trikha, and Aishwarya.",
+          "The character dynamics between these actors appear vital to the emotional weight of the story, particularly as friendship is tested against the backdrop of supernatural horror."
+        ]
+      },
+      {
+        "h": "Direction and Technical Crew",
+        "p": [
+          "Behind the camera, the film relies on a seasoned technical team to craft its eerie ambiance. The script and direction are handled entirely by Vivek K, ensuring a unified creative vision throughout the production.",
+          "The background score and musical compositions are crafted by Siddhu Kumar, while C.M. Moovendhar manages the cinematography. Editing is overseen by J.F. Castro, and Nanjil P.S. Robert serves as the art director."
+        ]
+      },
+      {
+        "h": "Multilingual Release Strategy",
+        "p": [
+          "To appeal to a broad, pan-Indian audience, the production house Madras Studios has planned a wide release across multiple languages. Fans can look forward to experiencing the thrills in Tamil, Telugu, Malayalam, Kannada, and Hindi.",
+          "While specific plot points regarding the symbolic significance of the number 13 remain tightly under wraps, the extensive linguistic rollout indicates major commercial expectations for the thriller."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The promotional teaser for Vivek K's horror thriller '13' was unveiled by actor Ravi Mohan, showcasing GV Prakash Kumar as AJ in a terrifying battle against supernatural forces. Featuring a supporting cast that includes Gautham Vasudev Menon and Aadhya Prasad, the film is backed by Madras Studios and is slated for a multi-language theatrical release across Tamil, Telugu, Malayalam, Kannada, and Hindi."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Ravi Mohan unveiled the teaser for the film 13.",
+      "The film is directed by Vivek K.",
+      "GV Prakash Kumar plays the lead character named AJ.",
+      "The teaser has a runtime of 1 minute and 15 seconds.",
+      "The cast includes GV Prakash Kumar, Gautham Vasudev Menon, Adithya Kathir, Aadhya Prasad, Bhavya Trikha, and Aishwarya.",
+      "Siddhu Kumar composed the music for the film.",
+      "C.M. Moovendhar handled the cinematography.",
+      "J.F. Castro is the editor of the film.",
+      "Nanjil P.S. Robert is the art director.",
+      "The film is produced by Madras Studios.",
+      "The movie will be released in Tamil, Telugu, Malayalam, Kannada, and Hindi."
+    ],
+    "entities": {
+      "people": [
+        "GV Prakash Kumar",
+        "Vivek K",
+        "Ravi Mohan",
+        "Gautham Vasudev Menon",
+        "Adithya Kathir",
+        "Aadhya Prasad",
+        "Bhavya Trikha",
+        "Aishwarya",
+        "Siddhu Kumar",
+        "C.M. Moovendhar",
+        "J.F. Castro",
+        "Nanjil P.S. Robert"
+      ],
+      "titles": [
+        "13"
+      ]
+    },
+    "keywords": [
+      "13 teaser",
+      "GV Prakash 13 movie",
+      "Vivek K director 13",
+      "13 horror thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136382201,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T21:11:40+05:30"
+  },
+  "1jql18x": {
+    "id": "1jql18x",
+    "type": "news",
+    "headline": "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
+    "dek": "The Odyssey, Project Hail Mary, and The Invite frontrunner status emerges as the Kansas City Film Critics Circle marks its 60th founding anniversary with nominations across sixteen cinematic categories.",
+    "body": [
+      {
+        "h": "Milestone Anniversary and Awards Overview",
+        "p": [
+          "The Kansas City Film Critics Circle has officially revealed its list of nominees for the 61st Annual James Loutzenhiser Awards. Celebrating six decades since its founding, the organization evaluated an extensive selection of movies released in 2026.",
+          "The current slate honors sixteen distinct categories, touching upon major Hollywood studio releases, independent horror projects, international features, and non-fiction documentaries."
+        ]
+      },
+      {
+        "h": "Frontrunners Dominate Top Categories",
+        "p": [
+          "Leading the charge this year are three prominent features: Christopher Nolan's The Odyssey, Phil Lord and Christopher Miller's Project Hail Mary, and Olivia Wilde's The Invite. All three titles secured major nods for Best Picture and the Robert Altman Award for Best Director.",
+          "These frontrunners represent a wide stylistic spectrum ranging from epic historical or mythical tales to outer space adventures and contemporary dramatic storytelling."
+        ]
+      },
+      {
+        "h": "Strong Showing for Genre Cinema",
+        "p": [
+          "Genre filmmaking carved out a notable space among the critical contenders. Godzilla Minus Zero, Obsession, and Project Hail Mary managed to secure recognition in both the primary Best Picture bracket and the Vince Koehler Award for Best Science Fiction, Fantasy or Horror Film.",
+          "Additionally, Curry Barker’s horror film Obsession picked up multiple mentions, including writing and directing credits alongside a lead performance nomination for Inde Navarrette."
+        ]
+      },
+      {
+        "h": "Cross-Genre Documentary Recognition",
+        "p": [
+          "Non-fiction filmmaking broke boundaries by entering the top competitive races. The project You Can See Everything, directed by Nathan Fielder and Lance Oppenheim, earned major bids for Best Picture, Best Director, and Best Documentary.",
+          "This crossover highlights the critical appreciation for unique documentary features competing directly alongside mainstream dramatic narratives."
+        ]
+      },
+      {
+        "h": "Acting and Performance Nominees",
+        "p": [
+          "The acting categories feature a roster of celebrated performers across lead and supporting roles. Nominees for lead acting spots include Tom Cruise for Digger, Ryan Gosling for Project Hail Mary, John Malkovich for Wild Horse Nine, Robert Pattinson for Primetime, and Andrew Scott for Elsinore.",
+          "On the actress side, Emily Blunt, Rosalind Eleazar, Julianne Moore, Inde Navarrette, and Olivia Wilde received nods for their respective feature performances."
+        ]
+      },
+      {
+        "h": "Upcoming Winners Announcement",
+        "p": [
+          "With the nominees now locked in across all sixteen competitive fields, anticipation builds for the final results. The organization has scheduled the official announcement of winners for Sunday, December 6, 2026.",
+          "Filmmakers, actors, and fans await the conclusion of the 61st edition of these historic regional accolades."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Kansas City Film Critics Circle announced nominees for the 61st Annual James Loutzenhiser Awards, celebrating its 60th founding anniversary across 16 categories. Films like The Odyssey, Project Hail Mary, and The Invite lead the nominations for Best Picture and Best Director, with winners set to be revealed on December 6, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "The Kansas City Film Critics Circle announced nominees for the 61st Annual James Loutzenhiser Awards.",
+      "The organization is celebrating the 60th anniversary of its founding.",
+      "The nominations span 16 categories.",
+      "The Odyssey, Project Hail Mary, and The Invite lead this year's nominations.",
+      "Winners will be determined and announced on Sunday, December 6, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Phil Lord",
+        "Christopher Miller",
+        "Olivia Wilde",
+        "Curry Barker",
+        "Inde Navarrette",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Tom Cruise",
+        "Ryan Gosling",
+        "John Malkovich",
+        "Robert Pattinson",
+        "Andrew Scott",
+        "Emily Blunt",
+        "Rosalind Eleazar",
+        "Julianne Moore"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Project Hail Mary",
+        "The Invite",
+        "Godzilla Minus Zero",
+        "Obsession",
+        "You Can See Everything",
+        "Digger",
+        "Wild Horse Nine",
+        "Primetime",
+        "Elsinore"
+      ]
+    },
+    "keywords": [
+      "Kansas City Film Critics Circle",
+      "The Odyssey film",
+      "Project Hail Mary",
+      "The Invite movie",
+      "James Loutzenhiser Awards"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/kansas.png?fit=2000%2C1600&#038;ssl=1",
+        "caption": "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:33:49 +0000"
   }
 };
