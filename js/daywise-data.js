@@ -513,8 +513,8 @@ window.FA_DAYWISE = {
       "day": "Day 41",
       "collection": 1057,
       "shows": 43,
-      "occupancy": 9.3,
-      "tickets": 494
+      "occupancy": 8.9,
+      "tickets": 473
     }
   ],
   "1400940": [

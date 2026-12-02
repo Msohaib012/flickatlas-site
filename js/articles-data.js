@@ -316660,5 +316660,474 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 19:35:06 +0000"
+  },
+  "tf39iw": {
+    "id": "tf39iw",
+    "type": "news",
+    "headline": "Shah Rukh Khan Reflects on Stardom After Topping 2026 Popularity Rankings",
+    "dek": "Shah Rukh Khan secures the number one position on IMDb's Most Popular Indian Star of 2026 list, surpassing major contemporaries like Ranbir Kapoor and Ranveer Singh.",
+    "body": [
+      {
+        "h": "Claiming the Top Spot",
+        "p": [
+          "Shah Rukh Khan has officially achieved the number one rank on IMDb's annual list for India's Most Popular Star of 2026. The actor secured this leading position despite not having a theatrical release during the earlier portion of the year.",
+          "His upcoming action film King is scheduled to hit theaters later this month around Christmas Eve, proving that his immense internet presence and public appeal remain entirely independent of an active release calendar."
+        ]
+      },
+      {
+        "h": "Surpassing Box Office Heavyweights",
+        "p": [
+          "To capture the coveted pole position, the superstar outranked several major industry heavyweights who delivered massive box office hits over the course of the year.",
+          "Contenders who trailed behind Shah Rukh Khan in the rankings included prominent names like Ranveer Singh and Yash, alongside Ranbir Kapoor, both of whom generated substantial box office success with high-profile projects such as Dhurandhar: The Revenge and Ramayana: Part 1."
+        ]
+      },
+      {
+        "h": "A Lifelong Romance with Audiences",
+        "p": [
+          "Responding to the prestigious industry recognition with his characteristic grace and warmth, the actor redirected the credit entirely toward his expansive global fanbase.",
+          "He described his enduring connection with viewers as the longest-running love story of his professional life, acknowledging that his supporters have remained steadfast through both successful cinematic ventures and less fortunate outings."
+        ]
+      },
+      {
+        "h": "Gratitude Across the Decades",
+        "p": [
+          "The veteran star emphasized that genuine popularity stems directly from the individuals who have continuously followed his multi-decade journey in the entertainment industry.",
+          "He remarked that receiving this acknowledgment serves as a wonderful reminder that while individual films belong to him, the underlying affection has always originated from the public."
+        ]
+      },
+      {
+        "h": "Anticipation for King",
+        "p": [
+          "Attention now turns firmly toward the actor's impending holiday release, directed by Siddharth Anand and titled King.",
+          "The upcoming feature is set to hit the big screen on Christmas Eve and features a prominent cast that includes Deepika Padukone alongside Suhana Khan."
+        ]
+      },
+      {
+        "h": "The Broader Top Ten Rankings",
+        "p": [
+          "The rest of the IMDb top ten list featured a diverse mix of established stars and rising talents across the Indian film landscape, highlighting a competitive year for cinema.",
+          "Sharvari captured an impressive second place, with Ranveer Singh taking third, Yash at fourth, and Ranbir Kapoor rounding out the top five positions of the annual ranking."
+        ]
+      },
+      {
+        "h": "Completing the List",
+        "p": [
+          "Additional notable talents also secured their places further down the official 2026 popularity countdown, reflecting wide-ranging audience engagement across different platforms.",
+          "The remaining slots in the top ten were successfully filled by Sara Arjun, Wamiqa Gabbi, Mamitha Baiju, Alia Bhatt, and veteran actor Suriya."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan claimed the number one rank on IMDb's Most Popular Indian Star list for 2026, surpassing actors like Ranbir Kapoor and Ranveer Singh. He responded to the honor by dedicating his success to his fans and discussing his upcoming Christmas Eve release, King."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan is IMDb's Most Popular Indian Star of 2026",
+      "Sharvari secured the second spot on the list",
+      "Ranveer Singh is at number three",
+      "Yash is at number four",
+      "Ranbir Kapoor is at number five",
+      "King releases on Christmas Eve",
+      "King is directed by Siddharth Anand",
+      "King stars Deepika Padukone and Suhana Khan",
+      "Dhurandhar: The Revenge and Ramayana: Part 1 are mentioned as box office blockbusters"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Ranveer Singh",
+        "Yash",
+        "Sharvari",
+        "Sara Arjun",
+        "Wamiqa Gabbi",
+        "Mamitha Baiju",
+        "Alia Bhatt",
+        "Suriya",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Suhana Khan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "King",
+        "Dhurandhar: The Revenge",
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan IMDb Most Popular Indian Star",
+      "Shah Rukh Khan King release date",
+      "Ranbir Kapoor Ranveer Singh 2026 rankings",
+      "IMDb Most Popular Indian Star 2026"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-reacts-after-beating-ranbir-kapoor-yash-and-ranveer-singh-as1796204763.jpg",
+        "caption": "Shah Rukh Khan Reflects on Stardom After Topping 2026 Popularity Rankings",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T15:26:07+05:30"
+  },
+  "7ejydr": {
+    "id": "7ejydr",
+    "type": "news",
+    "headline": "Emily In Paris Season 6 Trailer Confirms Romantic Shakeup And Career Shifts",
+    "dek": "The latest trailer for Emily in Paris season 6 teases a major romantic shakeup, a potential new love interest, and a dramatic career change for Emily Cooper in the final episodes.",
+    "body": [
+      {
+        "h": "The Journey Of Emily Cooper",
+        "p": [
+          "Created by Darren Star, Netflix's romantic comedy series has followed Emily Cooper since her move from Chicago to Paris in 2020. Over five seasons, she has navigated her marketing career alongside a complicated love life, with previous romantic partners including Gabriel, Alfie, and Marcello.",
+          "The narrative explores themes of personal and professional discovery as Emily navigates life, work, and romance in a foreign city. The titular character has traveled to several European destinations over the years, including Rome in season 4."
+        ]
+      },
+      {
+        "h": "Romantic Reunions In Greece",
+        "p": [
+          "Now, Netflix has released a new trailer for Emily in Paris season 6. The footage shows her reuniting with Gabriel in Greece while celebrating Mindy's upcoming wedding.",
+          "The season 5 finale left the door open for Emily and Gabriel to rekindle their relationship after he sent her a postcard from Greece. While the two reunite in the latest trailer, their future together remains uncertain, particularly as Gabriel's career appears to be taking him to another part of the world."
+        ]
+      },
+      {
+        "h": "A Potential New Love Interest",
+        "p": [
+          "The trailer also hints at a potential new romance as Emily says she wants to try something new. Meanwhile, a mysterious man arrives on a motorcycle, with Emily insisting to Mindy that men and women can be friends.",
+          "Whether the newcomer will become another obstacle in Emily and Gabriel's relationship remains to be seen. Interestingly, ScreenRant's review of season 5 praised the series for moving away from repetitive love triangles, but the latest trailer suggests the final season could revisit that familiar storyline."
+        ]
+      },
+      {
+        "h": "Mindy And Alfie's Complicated Dynamics",
+        "p": [
+          "Emily isn't the only one dealing with a complicated love life in season 6. After her brief romance with Alfie in season 5, Mindy accepted Nicolas de Leon's proposal.",
+          "However, with Alfie joining the group in Greece, the love triangle seems far from over. During a toast to Nicolas, Alfie even admits that he knows the bride much better than the groom."
+        ]
+      },
+      {
+        "h": "Resignation At Agence Grateau",
+        "p": [
+          "Aside from her romantic relationships, Emily is also reconsidering her career. Following Princess Jane's takeover of Agence Grateau, the trailer reveals her handing Sylvie her resignation letter.",
+          "Since Emily's career originally brought her to Paris, her decision to leave the agency raises questions about whether she'll remain in the French capital by the end of the series."
+        ]
+      },
+      {
+        "h": "The Final Episodes And Returning Cast",
+        "p": [
+          "Alongside Lily Collins, Lucas Bravo, Ashley Park, and Lucien Laviscount, returning cast and character members include Samuel Arnold as Julien, Bruno Gouery as Luc, William Abadie as Antoine Lambert, and Paul Forman as Nicolas.",
+          "The trailer ends with Gabriel suggesting that the two return to Paris together if a roulette ball lands on 35, once again teasing the possibility of the pair ending up together. With season 6 marking the end of the Netflix series, it remains to be seen whether Emily and Gabriel's on-again, off-again romance will get a happy ending."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released a trailer for Emily in Paris season 6, showcasing a romantic reunion between Emily and Gabriel in Greece alongside a potential new love interest. Additionally, the footage reveals Emily handing Sylvie her resignation letter following Princess Jane's agency takeover as the series heads into its final episodes."
+        ]
+      }
+    ],
+    "facts": [
+      "Emily in Paris was created by Darren Star and premiered in 2020 on Netflix.",
+      "Season 6 marks the final season of the Netflix series.",
+      "Previous romantic partners for Emily include Gabriel, Alfie, and Marcello.",
+      "In the season 6 trailer, Emily reunites with Gabriel in Greece while celebrating Mindy's upcoming wedding.",
+      "Mindy accepted a proposal from Nicolas de Leon after a brief romance with Alfie in season 5.",
+      "Princess Jane took over Agence Grateau, leading Emily to hand Sylvie her resignation letter in the season 6 trailer."
+    ],
+    "entities": {
+      "people": [
+        "Emma Gladstone",
+        "Darren Star",
+        "Emily Cooper",
+        "Lily Collins",
+        "Gabriel",
+        "Lucas Bravo",
+        "Alfie",
+        "Lucien Laviscount",
+        "Marcello",
+        "Eugenio Franceschini",
+        "Mindy",
+        "Ashley Park",
+        "Liz Hersey",
+        "Nicolas de Leon",
+        "Paul Forman",
+        "Princess Jane",
+        "Minnie Driver",
+        "Sylvie",
+        "Philippine Leroy-Beaulieu",
+        "Samuel Arnold",
+        "Julien",
+        "Bruno Gouery",
+        "Luc",
+        "William Abadie",
+        "Antoine Lambert",
+        "Andrew Fleming",
+        "Peter Lauer",
+        "Erin Ehrlich",
+        "Katina Medina Mora",
+        "Jennifer Arnold",
+        "Zoe Cassavetes",
+        "Joe Murphy",
+        "Liz Eney",
+        "Kayla Alpert",
+        "Ali Waller",
+        "Prathi Srinivasan",
+        "Sarah Choi",
+        "Grant Sloss",
+        "Alison Brown",
+        "Lilly Burns",
+        "Tony Hernandez",
+        "Stephen Joel Brown",
+        "Raphaël Benoliel",
+        "Jake Fuller",
+        "Emily Goldwyn",
+        "Michael Amodio",
+        "Shihan Fey"
+      ],
+      "titles": [
+        "Emily in Paris",
+        "Emily in Paris season 6",
+        "Emily in Paris season 5"
+      ]
+    },
+    "keywords": [
+      "Emily in Paris season 6 trailer",
+      "Emily Cooper Gabriel reunion",
+      "Emily in Paris Netflix final episodes",
+      "Emily resigns Agence Grateau"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/emily-and-her-friend-visits-a-bookstore-in-season-6.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Emily In Paris Season 6 Trailer Confirms Romantic Shakeup And Career Shifts",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:12:10 GMT"
+  },
+  "4mvzem": {
+    "id": "4mvzem",
+    "type": "news",
+    "headline": "Emraan Hashmi's Gunmaaster G9 Surpasses Ayushmann Khurrana's Yeh Prem Mol Liya on Day 5 at Box Office",
+    "dek": "Gunmaaster G9 outpaced Yeh Prem Mol Liya on its fifth day in theaters, narrowing the total box office gap between the two films to just Rs 75 lakh.",
+    "body": [
+      {
+        "h": "The Box Office Clash Unfolds",
+        "p": [
+          "The theatrical release on November 27, 2026, initiated a major box office clash between Emraan Hashmi's project and the family drama starring Ayushmann Khurrana. Both features hit cinema screens simultaneously, drawing significant attention from audiences and industry trackers alike. While the early phase of their theatrical run favored one contender heavily, the subsequent weekdays introduced a notable shift in momentum.",
+          "As the theatrical battle progressed past the initial weekend, changing viewer trends began to alter the trajectory of both movies. The competition between these distinct cinematic offerings highlighted how word-of-mouth promotion can heavily influence audience turnout during a crowded release window."
+        ]
+      },
+      {
+        "h": "Initial Weekend Dominance",
+        "p": [
+          "During the opening weekend, the Sooraj Barjatya-directed family drama commanded a clear lead at the ticket counters. Viewers turned out in high numbers for the first few days, establishing a strong early collection total that outpaced the action competitor.",
+          "The feature recorded steady growth through its first three days, starting with Rs 3.75 crore on day one, climbing to Rs 5.25 crore on day two, and peaking at Rs 5.65 crore on day three. This early surge established a comfortable margin over its rival during the crucial opening weekend period."
+        ]
+      },
+      {
+        "h": "Momentum Shift on Day 4 and Day 5",
+        "p": [
+          "A sudden reversal occurred as the weekend concluded, with the family drama experiencing a drop in daily numbers starting on day four. Conversely, the action feature picked up significant steam, driven largely by positive word-of-mouth recommendations from early viewers.",
+          "On day five, the Emraan Hashmi vehicle successfully outperformed its competitor by pulling in Rs 2.35 crore domestically. Meanwhile, the opposing family drama managed Rs 1.90 crore on the same day, marking a crossing of paths that energized trade analysts observing the clash."
+        ]
+      },
+      {
+        "h": "Domestic and Worldwide Totals",
+        "p": [
+          "Following the completion of five days in theaters, the cumulative domestic earnings for the family drama stood at Rs 18.25 crore in India. The action-led challenger trailed closely behind with a domestic total of Rs 17.50 crore, creating a very narrow deficit between the two releases.",
+          "When looking at worldwide gross numbers, the family drama retained a larger lead with a total collection of Rs 33.48 crore globally. The action contender accumulated a worldwide gross of Rs 21.95 crore, leaving a difference of just Rs 75 lakh between their domestic standings."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "The action film features a prominent ensemble cast alongside its lead actor. Directed by Aditya Datt, the project stars Genelia Deshmukh in the female lead role and casts Aparshakti Khurana as the primary antagonist. Additional supporting performances are delivered by Abhishek Singh, Shaad Randhawa, Manish Chaudhari, Ankit Mohan, and Avneet Kaur.",
+          "The competing family drama is directed by Sooraj Barjatya and brings together a large ensemble cast of notable actors. Featured performers include Anupam Kher, Supriya Pathak, Seema Pahwa, Swanand Kirkire, Geeta Agarwal Sharma, Saumya Tandon, Surbhi Tiwari, Shruti Seth, Girish Kulkarni, and Jameel Khan, alongside Shaad Randhawa who appears across industry projects."
+        ]
+      },
+      {
+        "h": "Significance and Outlook",
+        "p": [
+          "The sudden upward trajectory of the action movie on its fifth day points to a potential shift in domestic supremacy. Industry observers note that sustained momentum could allow the Emraan Hashmi starrer to overtake its rival's domestic total entirely in the near future.",
+          "Even though the family drama continues to hold a higher global gross, the narrowing domestic gap proves that late-week resurgence can dramatically alter the outcome of high-profile theatrical battles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's Gunmaaster G9 surpassed Ayushmann Khurrana's Yeh Prem Mol Liya on day five at the box office with collections of Rs 2.35 crore against Rs 1.90 crore. Although the Sooraj Barjatya directorial maintained an overall lead with Rs 18.25 crore domestically and Rs 33.48 crore worldwide compared to the action film's Rs 17.50 crore domestic total, the narrow Rs 75 lakh gap indicates the challenger may soon take the lead domestically."
+        ]
+      }
+    ],
+    "facts": [
+      "Emraan Hashmi's Gunmaaster G9 and Ayushmann Khurrana's Yeh Prem Mol Liya were released on November 27, 2026.",
+      "Gunmaaster G9 earned Rs 2.35 crore on day 5.",
+      "Yeh Prem Mol Liya earned Rs 1.90 crore on day 5.",
+      "Yeh Prem Mol Liya earned Rs 18.25 crore in India after day 5.",
+      "Gunmaaster G9 earned Rs 17.50 crore in India after day 5.",
+      "The gross collection of Gunmaaster G9 is Rs 21.95 crore worldwide.",
+      "Yeh Prem Mol Liya earned Rs 33.48 crore worldwide.",
+      "Yeh Prem Mol Liya day 1 collection was Rs 3.75 crore.",
+      "Yeh Prem Mol Liya day 2 collection was Rs 5.25 crore.",
+      "Yeh Prem Mol Liya day 3 collection was Rs 5.65 crore.",
+      "Yeh Prem Mol Liya day 4 collection was Rs 1.70 crore.",
+      "Gunmaaster G9 day 1 collection was Rs 3.65 crore.",
+      "Gunmaaster G9 day 2 collection was Rs 4.35 crore.",
+      "Gunmaaster G9 day 3 collection was Rs 5 crore.",
+      "Gunmaaster G9 day 4 collection was Rs 2.15 crore."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya",
+        "Aditya Datt",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Abhishek Singh",
+        "Shaad Randhawa",
+        "Manish Chaudhari",
+        "Ankit Mohan",
+        "Avneet Kaur",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Swanand Kirkire",
+        "Geeta Agarwal Sharma",
+        "Saumya Tandon",
+        "Surbhi Tiwari",
+        "Shruti Seth",
+        "Girish Kulkarni",
+        "Jameel Khan",
+        "Sumit Rajguru"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Yeh Prem Mol Liya box office",
+      "Emraan Hashmi Gunmaaster G9",
+      "Ayushmann Khurrana Yeh Prem Mol Liya"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156598211,thumbsize-732048,width-1280,height-720,resizemode-75/156598211.jpg",
+        "caption": "Emraan Hashmi's Gunmaaster G9 Surpasses Ayushmann Khurrana's Yeh Prem Mol Liya on Day 5 at Box Office",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T20:51:32Z"
+  },
+  "xf3wxe": {
+    "id": "xf3wxe",
+    "type": "news",
+    "headline": "Spider-Man: Brand New Day Rerelease Trailer Spoils Extended Version’s Huge MCU Cameo",
+    "dek": "Marvel Studios has inadvertently revealed a major cameo appearance in the upcoming extended cut of Spider-Man: Brand New Day via a new promotional video.",
+    "body": [
+      {
+        "h": "The Rerelease Promo Reveal",
+        "p": [
+          "Marvel Studios has generated immense buzz by dropping a new promotional trailer for the upcoming theatrical rerelease of Spider-Man: Brand New Day. Rather than keeping all of the new material under wraps, the fresh footage explicitly discloses a major cameo appearance that will greet audiences in the extended cut.",
+          "While earlier announcements indicated that Rosario Dawson would feature as Night Nurse in the fresh footage, this latest 15-second teaser goes a step further. It grants viewers a quick look at another heavily anticipated figure from the wider Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "Doctor Strange Enters the Fray",
+        "p": [
+          "The short promotional clip features a brief, panic-stricken glimpse of Benedict Cumberbatch as Doctor Strange. His unexpected appearance in the extended cut signals a direct narrative bridge connecting the web-slinger's solo adventure to upcoming franchise events.",
+          "The newly added sequences and post-credit elements are designed to feed directly into the overarching plot of Avengers: Doomsday, heightening the connectivity between different corners of the cinematic universe."
+        ]
+      },
+      {
+        "h": "Expanded Content and Format",
+        "p": [
+          "Fans heading back to theaters will find that the rerelease of Spider-Man: Brand New Day runs ten minutes longer than the original theatrical cut. The expanded version is scheduled to arrive in cinemas on December 4, 2026, with screenings available in premium large formats.",
+          "In addition to the newly revealed cameos, the footage highlights explosive action set pieces involving Tom Holland's Peter Parker alongside Mark Ruffalo's Hulk, as well as remarks from Florence Pugh's Yelena Belova regarding impending trouble."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "The hit superhero feature is directed by Destin Daniel Cretton. Its expansive ensemble cast features Tom Holland alongside Zendaya, Jacob Batalon, Mark Ruffalo, Florence Pugh, Jon Bernthal, Sadie Sink, Tramell Tillman, and Marisa Tomei.",
+          "The film also incorporates other notable franchise players, with Rosario Dawson reprising elements from the television side and Benedict Cumberbatch stepping in for the crucial tie-in scenes."
+        ]
+      },
+      {
+        "h": "Ties to Avengers: Doomsday",
+        "p": [
+          "Doctor Strange's involvement in the updated sequence acts as a springboard into Avengers: Doomsday, which is slated for its own theatrical release on December 18, 2026. That upcoming blockbuster is directed by Joe and Anthony Russo.",
+          "The massive crossover event boasts a star-studded roster led by Robert Downey Jr., alongside other prominent performers such as Chris Evans and Pedro Pascal."
+        ]
+      },
+      {
+        "h": "Box Office Success",
+        "p": [
+          "Long before securing this upcoming theatrical rerelease, Spider-Man: Brand New Day cemented its status as the highest-grossing blockbuster of 2026. During its initial run, it pulled in over $2.5 billion worldwide against a production budget of $225 million.",
+          "The combination of massive financial success and high demand for additional content prompted Marvel Studios to send the feature back to the big screen with fresh footage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios has released a new trailer for the theatrical rerelease of Spider-Man: Brand New Day that unexpectedly reveals a cameo appearance by Benedict Cumberbatch as Doctor Strange. The extended version, running ten minutes longer than the original cut, arrives in theaters on December 4, 2026, and sets up events for Avengers: Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Tom Holland stars as Peter Parker in Spider-Man: Brand New Day",
+      "Rosario Dawson plays Night Nurse in the movie",
+      "Benedict Cumberbatch cameos as Doctor Strange",
+      "The rerelease hits theaters on December 4, 2026",
+      "The extended version is 10 minutes longer than the original",
+      "Avengers: Doomsday is directed by Joe and Anthony Russo",
+      "Avengers: Doomsday releases on December 18, 2026",
+      "Spider-Man: Brand New Day made over $2.5 billion worldwide on a $225 million budget"
+    ],
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Rosario Dawson",
+        "Benedict Cumberbatch",
+        "Florence Pugh",
+        "Mark Ruffalo",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Zendaya",
+        "Jacob Batalon",
+        "Jon Bernthal",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Marisa Tomei",
+        "Destin Daniel Cretton"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Daredevil"
+      ]
+    },
+    "keywords": [
+      "Spider-Man: Brand New Day",
+      "Tom Holland Spider-Man",
+      "Benedict Cumberbatch Doctor Strange",
+      "Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-03T005350.561.png?resize=1200,630",
+        "caption": "Spider-Man: Brand New Day Rerelease Trailer Spoils Extended Version’s Huge MCU Cameo",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 19:33:16 +0000"
   }
 };

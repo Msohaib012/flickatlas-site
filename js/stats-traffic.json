@@ -1,39 +1,39 @@
 {
   "connected": true,
-  "generated": "2026-12-02T18:53:29Z",
+  "generated": "2026-12-02T20:54:01Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 1
   },
   "today": {
-    "users": 147,
-    "pageviews": 161,
-    "sessions": 149,
-    "avg_session_seconds": 13.0
+    "users": 0,
+    "pageviews": 0,
+    "sessions": 0,
+    "avg_session_seconds": 0
   },
   "last7": {
-    "users": 649,
-    "pageviews": 781,
-    "sessions": 674,
-    "avg_session_seconds": 16.2
+    "users": 662,
+    "pageviews": 810,
+    "sessions": 688,
+    "avg_session_seconds": 18.0
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 155,
-      "avg_time_seconds": 3.5
+      "views": 162,
+      "avg_time_seconds": 3.4
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 152,
-      "avg_time_seconds": 3.4
+      "views": 160,
+      "avg_time_seconds": 3.5
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 28,
-      "avg_time_seconds": 39.3
+      "views": 30,
+      "avg_time_seconds": 45.4
     },
     {
       "path": "/movie",
@@ -44,52 +44,52 @@
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 11,
-      "avg_time_seconds": 37.2
+      "views": 13,
+      "avg_time_seconds": 48.2
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 12.1
+      "views": 11,
+      "avg_time_seconds": 18.4
     },
     {
       "path": "/dramas/",
       "title": "Pakistani Dramas & TV Serials | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 32.4
+      "views": 11,
+      "avg_time_seconds": 46.7
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 48.5
+      "views": 11,
+      "avg_time_seconds": 78.1
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 8.9
+      "views": 11,
+      "avg_time_seconds": 13.9
     },
     {
-      "path": "/movie",
-      "title": "The Swordsman (2020) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+      "path": "/most-awaited/",
+      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
       "views": 9,
-      "avg_time_seconds": 4.0
+      "avg_time_seconds": 16.5
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 634,
-      "users": 614
+      "sessions": 647,
+      "users": 626
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 27,
-      "users": 27
+      "sessions": 28,
+      "users": 28
     },
     {
       "source": "google",
@@ -106,8 +106,8 @@
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 2,
-      "users": 2
+      "sessions": 3,
+      "users": 3
     },
     {
       "source": "facebook.com",
@@ -119,23 +119,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 174
+      "users": 171
     },
     {
       "country": "Brazil",
-      "users": 74
+      "users": 79
     },
     {
       "country": "Singapore",
-      "users": 55
+      "users": 56
     },
     {
       "country": "Hong Kong",
-      "users": 40
+      "users": 42
     },
     {
       "country": "Vietnam",
-      "users": 36
+      "users": 38
     },
     {
       "country": "India",
@@ -147,25 +147,25 @@
     },
     {
       "country": "United Kingdom",
-      "users": 30
+      "users": 31
     },
     {
       "country": "China",
-      "users": 27
+      "users": 28
     },
     {
       "country": "Indonesia",
-      "users": 26
+      "users": 28
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 583
+      "users": 594
     },
     {
       "device": "mobile",
-      "users": 66
+      "users": 68
     }
   ],
   "per_post": {}
