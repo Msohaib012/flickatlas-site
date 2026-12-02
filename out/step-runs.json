@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T06:51:18Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 204,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Lohith Kumar Passes Away: Telugu Actor And Mimicry Artist Dies After Battle With Cancer",
-      "Yeh Rishta Kya Kehlata Hai Written Update December 1: Will Armaan-Abhira Get Ready For Kabir-Maira Engagement?",
-      "The Great Indian Kapil Show S5 Ep 10: Ashutosh Rana & Manoj Bajpayee Prove That Phenomenal Talent Can Make A Dull Show Turn Into A Riot!",
-      "Director arrested in cheating case; paid actor with fake notes",
-      "Actors Tonatiuh, Elizabeth Yu and Ty Simpkins join 'The Absence Of Violet'",
-      "2 Years Later, Netflix's 'Reacher' Replacement Is Already Considered a Classic",
-      "This Batman Film is the Perfect Movie to Watch Around Christmas (Even Though It Isn't a \"Christmas Movie\")",
-      "8 Greatest Mystery Shows Without Detectives, Ranked",
-      "Smaug Meets Hannibal Lecter in the Greatest Book Dragon of the Last 50 Years",
-      "Christopher Nolan’s 116-Minute Crime Thriller Is the Perfect Watch Before It’s Cut From Netflix",
-      "We Officially Ranked Every Star Trek Show",
-      "10 Modern Fantasy Books To Read Before Kicking the Bucket",
-      "Young & Restless Reveals Who Is Leaving or Joining This Week From Nov 30-Dec 4",
-      "CBS News Affiliate Reporter Announces Exit & Reveals Last Day",
-      "New Star Trek 60th Anniversary Release Brings Back The Enterprise",
-      "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
-      "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
-      "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
-      "Brittany Snow & Malin Åkerman On ‘Hunting Wives’ Season 2 Cliffhanger Finale: “I Was Very Upset With Sophie”",
-      "Bulbulay Season 2 Episode 385 | Promo | Nabeel | Ayesha Omar | ARY Digital"
-     ],
-     "updated": [],
-     "count": 194,
-     "detail": "204 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T07:52:01Z",
     "run_id": "46601692691",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "301 stories, 0 duplicates removed, 15 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T06:53:12Z",
-    "run_id": "46593576792",
+    "run_at": "2026-12-02T05:51:17Z",
+    "run_id": "46820065270",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 282,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-      "Brittany Snow and Malin Åkerman React to The Hunting Wives Season 2 Cliffhanger Finale",
-      "Pawan Kalyan Completes Spiritual Vow At Tiruttani Shrine Accompanied By Son Akira Nandan",
-      "Olivia Dean Dominates Apple Music Year-End Charts in Australia for 2026"
+      "FOUR shows for Eetha, just ONE for Maatrubhumi: Dadar single-screen split sparks row ahead of Salman Khan–Shraddha Kapoor clash",
+      "In the 2000s, Warren Buffett went into entertainment and appeared in cameo roles in multiple films",
+      "'Maachis' turns 30: Jimmy Shergill recalls how Gulzar gave him his first acting role",
+      "'Vrushakarma' OTT release update",
+      "Lil Durk will be granted bail on bond after his lawyers can prove that he won’t flee",
+      "Sooraj Barjatya: Even action heroes are somebody’s husband, father and son",
+      "Avengers Doomsday opening scene will set the stakes sky-high; Russo Brothers explain why no Marvel film comes before Secret Wars",
+      "Swanand Kirkire calls Sooraj Barjatya's Yeh Prem Mol Liya an antidote to films like Sandeep Reddy Vanga's Animal",
+      "National Commission for Women takes suo motu cognizance of Bhuvan Bam controversy over obscene act, seeks police report within 7 days",
+      "Hrithik Roshan calls reuniting with Rajinikanth in Jailer 2 after 40 years ‘an honour’, says playing Roddy was a masterclass in surrender",
+      "Sandra Bullock, Hugh Jackman remember Michael Caine; Morgan Freeman calls working with him a life highlight",
+      "The 7 Greatest Thriller Books of the 21st Century, Ranked",
+      "25 Years Later, the Greatest Quote in This Iconic Lord of the Rings Movie Still Lives Rent-Free In Our Heads",
+      "5 LitRPG Books That Will Keep You Hooked Until the Very Last Page",
+      "CBS' Big 'Yellowstone' Reunion Could Ruin What Makes 'Marshals' Work",
+      "Days of Our Lives Star Carson Boatman Gets Real About Johnny’s Exit: ‘I’m a Paranoid Actor’",
+      "Inde Navarrette Has a Very Relatable Problem With Playing GTA 6",
+      "Zendaya Felt ‘Very Motherly’ Toward Dune: Part Three Actors: ‘I Wanted to Protect Them’",
+      "Samuel L. Jackson’s Tribute to Michael Caine Comes With Homage To Maggie Smith",
+      "Ryan Gosling’s Star Wars: Starfighter Trailer Reportedly Breaks a Nearly Decade-Old Record"
      ],
      "updated": [],
-     "count": 4,
-     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+     "count": 267,
+     "detail": "282 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T05:52:01Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decades",
+      "The Box Office Mis-Adventures of 'Cliff Booth': Behind Netflix's Latest Theatrical Experiment",
+      "Bigg Boss Eviction: Love Gill Defends Scout OP, Says He is Innocent",
+      "Amelia Dimoldenberg, Rebecca Mir and Alek Wek Lead Worst-Dressed Stars at Fashion Awards"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T09:52:16Z",
-    "run_id": "46620545946",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T06:53:59Z",
-    "run_id": "46593576792",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T05:52:01Z",
+    "run_id": "46820065270",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2389,27 +2372,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T06:12:39Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "16r7jwx",
+      "1y7vq3",
+      "jkgei7"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T06:53:13Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 794,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 758 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2807,19 +2793,27 @@
      "detail": "+1 new rows, 5 updated rows, 769 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T06:12:18Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 802,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3056,32 +3050,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T06:53:58Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-      "Brittany Snow and Malin Åkerman React to The Hunting Wives Season 2 Cliffhanger Finale",
-      "Pawan Kalyan Completes Spiritual Vow At Tiruttani Shrine Accompanied By Son Akira Nandan",
-      "Olivia Dean Dominates Apple Music Year-End Charts in Australia for 2026"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3615,19 +3596,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T06:12:38Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decades",
+      "The Box Office Mis-Adventures of 'Cliff Booth': Behind Netflix's Latest Theatrical Experiment",
+      "Bigg Boss Eviction: Love Gill Defends Scout OP, Says He is Innocent",
+      "Amelia Dimoldenberg, Rebecca Mir and Alek Wek Lead Worst-Dressed Stars at Fashion Awards"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3899,65 +3893,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T06:52:10Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 518,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 43,
-      "pk_movies": 15
-     },
-     "picked": 20,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Eight Ball (1855376)",
-      "Les archives de l'ombre : Les dossiers secrets d'Hitler (1854439)",
-      "In Sheep's Clothing (1854167)",
-      "Klink (1851966)",
-      "Chinamperos (1848098)",
-      "Belong:  A Poem About Running Away (Formerly Known as The Diary of Ivory Mollusk) (1841570)",
-      "Rat in the Trap (1839909)",
-      "Wickham (1839802)",
-      "Subway City (1831522)",
-      "Cuckoo's Nest (1828761)",
-      "Tranny Jackass (1827061)",
-      "Finding the Beat (1827053)",
-      "E-Revolution (1827051)",
-      "Dare To Be (1827032)",
-      "Ride or Rise (1824559)",
-      "Rewind (1822409)",
-      "Don't Forget the Grand (1822398)",
-      "Sock It to Me: The Legend of George Schlatter (1810582)",
-      "So... Dream! (1804012)",
-      "Jack in the Box (1803548)"
-     ],
-     "updated": [],
-     "count": 20
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4231,31 +4179,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T06:53:12Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 194 still unprocessed; today by category: movies 6/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 5/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 2/3, awards 2/2, music_ost 1/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-      "Brittany Snow and Malin Åkerman React to The Hunting Wives Season 2 Cliffhanger Finale",
-      "Pawan Kalyan Completes Spiritual Vow At Tiruttani Shrine Accompanied By Son Akira Nandan",
-      "Olivia Dean Dominates Apple Music Year-End Charts in Australia for 2026"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4761,19 +4697,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T05:52:00Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 267 still unprocessed; today by category: movies 5/6, tv_dramas 2/4, episodes 0/2, box_office 5/6, celebrities_events 6/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 3/3, awards 1/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decades",
+      "The Box Office Mis-Adventures of 'Cliff Booth': Behind Netflix's Latest Theatrical Experiment",
+      "Bigg Boss Eviction: Love Gill Defends Scout OP, Says He is Innocent",
+      "Amelia Dimoldenberg, Rebecca Mir and Alek Wek Lead Worst-Dressed Stars at Fashion Awards"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5094,24 +5042,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T05:54:40Z",
+    "run_id": "46820065270",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 396,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5456,24 +5406,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 456,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5818,24 +5768,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 77,
+     "count": 22,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6080,24 +6030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6323,6 +6268,16 @@
     "category": "Stats / Health",
     "run_at": "2026-12-02T04:54:49Z",
     "run_id": "46812742614",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6333,71 +6288,6 @@
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T06:52:49Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 50,
-     "valid": 50,
-     "failed": 0,
-     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Tetanus (1824664)",
-      "Maux de ventre : nos luttes intestines (1841577)",
-      "Un sourire en plus : vivre avec la trisomie 21 (1841526)",
-      "Волчек (1841144)",
-      "Numbers Numbers Numbers (1829943)",
-      "Dans sa bulle (1829445)",
-      "Différents et alors ? (1826934)",
-      "顾炎武 (1823092)",
-      "A Strange Bird (1820374)",
-      "Ali’s Wish (1820340)",
-      "One Day for Love (1820246)",
-      "That one beautiful day (1818497)",
-      "VHS I love you (1818425)",
-      "La Paris (1818340)",
-      "V+M (1818253)",
-      "A Room with a Sea View (1817817)",
-      "Idk, you tell me (1815478)",
-      "OBITUARY (1807299)",
-      "Captain West-Flanders (1800682)",
-      "Mr. Joyful (1799586)",
-      "Sun Catcher (1797904)",
-      "Eclipse Protocol: 3I/ATLAS Is Calling (1796071)",
-      "The Price of Staying (1794993)",
-      "best friends (1781106)",
-      "Ice Bros (1771850)",
-      "Gabrielle Apter (1771548)",
-      "¿por qué te vas? (1764525)",
-      "La dernière bobine, Pierre Schoendoerffer et les images perdues de Diên Biên Phu (1839489)",
-      "SKATE BY SKATERS (1839231)",
-      "Santaphobia (1828699)",
-      "Family Guy The Peter Clause (1827764)",
-      "Jagalkorak Tapak Proletariat (1822482)",
-      "Here Comes Her Typhoon (1822473)",
-      "CANDEUR (1819250)",
-      "What a Ghost Can Do (1818282)",
-      "Le case spezzate (1818199)",
-      "Bearer of bad news (1817825)",
-      "Amigo Invisible (1817726)",
-      "From The Soul (1805350)",
-      "A Minha Reputação De Mulherengo É Uma Piada Que Me Fez Rir Amargamente Pelas Dez Mil Noites Que Eu Passei Sozinho (1800514)",
-      "Oh Universe Sing in Reverse (1788626)",
-      "The Afters (1783511)",
-      "Aa dina (1754964)",
-      "Left Hand Pianist (1743604)",
-      "Fear Addiction (1731458)"
-     ],
-     "count": 45
-    },
-    "reason": null
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-12-01T08:23:22Z",
     "run_id": "46601692691",
     "status": "skipped",
@@ -6624,19 +6514,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6877,19 +6767,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7119,19 +7009,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7384,31 +7274,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-30T05:52:28Z",
-    "run_id": "46362272345",
-    "status": "success",
-    "checked": {
-     "candidates": 640,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 626"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7917,24 +7795,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-02T05:53:38Z",
+    "run_id": "46820065270",
+    "status": "success",
+    "checked": {
+     "candidates": 638,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 34; attempt cooldown deferred: 604"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 357,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8169,19 +8054,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T06:54:16Z",
-    "run_id": "46593576792",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8411,8 +8296,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T06:12:48Z",
+    "run_id": "46820065270",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-02T04:54:49Z"
+ "updated_at": "2026-12-02T06:12:48Z"
 }
