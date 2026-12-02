@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-02T11:56:42Z",
+  "generated": "2026-12-02T13:00:43Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 1
   },
   "today": {
-    "users": 121,
-    "pageviews": 134,
-    "sessions": 123,
-    "avg_session_seconds": 13.4
+    "users": 127,
+    "pageviews": 141,
+    "sessions": 129,
+    "avg_session_seconds": 14.4
   },
   "last7": {
-    "users": 623,
-    "pageviews": 754,
-    "sessions": 648,
-    "avg_session_seconds": 16.4
+    "users": 629,
+    "pageviews": 761,
+    "sessions": 654,
+    "avg_session_seconds": 16.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 145,
+      "views": 146,
       "avg_time_seconds": 3.4
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 143,
+      "views": 144,
       "avg_time_seconds": 3.5
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 607,
-      "users": 588
+      "sessions": 613,
+      "users": 594
     },
     {
       "source": "(not set)",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 167
+      "users": 169
     },
     {
       "country": "Brazil",
-      "users": 68
+      "users": 69
     },
     {
       "country": "Singapore",
@@ -134,19 +134,19 @@
       "users": 38
     },
     {
+      "country": "India",
+      "users": 35
+    },
+    {
       "country": "Vietnam",
       "users": 35
     },
     {
-      "country": "India",
-      "users": 34
+      "country": "United Kingdom",
+      "users": 30
     },
     {
       "country": "Germany",
-      "users": 29
-    },
-    {
-      "country": "United Kingdom",
       "users": 29
     },
     {
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 559
+      "users": 564
     },
     {
       "device": "mobile",
-      "users": 64
+      "users": 65
     }
   ],
   "per_post": {}

@@ -313289,5 +313289,391 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 10:46:00 +0000"
+  },
+  "1s29h0h": {
+    "id": "1s29h0h",
+    "type": "news",
+    "headline": "Akshay Kumar and Anees Bazmee Reunite for Comedy Feature Mauja Hi Mauja",
+    "dek": "The hit creative team behind classic comedies sets a theatrical arrival date for their upcoming family entertainer, aiming for a festive seasonal window.",
+    "body": [
+      {
+        "h": "The Return of a Successful Creative Partnership",
+        "p": [
+          "Following past comedic triumphs that achieved massive box office milestones, actor Akshay Kumar and filmmaker Anees Bazmee are joining forces once again. Their previous collaborations cemented their status as a formidable force in the comedy genre, and industry followers have eagerly anticipated their next joint project.",
+          "The newly announced venture promises to deliver another round of lighthearted entertainment, bringing back the signature style of humor that made their earlier movies household favorites across the country."
+        ]
+      },
+      {
+        "h": "Targeting the Shivaji Jayanti Weekend Window",
+        "p": [
+          "Insiders familiar with the development reveal that the upcoming comic caper has locked in a theatrical launch date of February 19, 2027. The makers selected this specific calendar slot to capitalize on the extended holiday benefits surrounding Shivaji Jayanti.",
+          "By securing this particular weekend, the team hopes to establish a strong opening footing at the box office and maintain a clear run in cinemas before major festive holiday competition arrives later in the season."
+        ]
+      },
+      {
+        "h": "A Family-Centric Narrative Style",
+        "p": [
+          "The production is being designed as a wholesome family entertainer packed with humorous situations and memorable punchlines. Creators are confident that the comedic timing and lighthearted tone will resonate deeply with viewers during the late-winter theatrical season.",
+          "The narrative aims to deliver consistent laughs, returning to the style of commercial comedy that first established the director and lead actor as reliable crowd-pleasers."
+        ]
+      },
+      {
+        "h": "Key Cast Members and Production Backing",
+        "p": [
+          "Headlining the feature alongside Akshay Kumar are prominent actresses Vidya Balan and Raashi Khanna, who take on crucial roles within the storyline. Their inclusion adds significant star power to the ensemble cast.",
+          "On the production and distribution side, the film is backed by producer Dil Raju, with PVRInox handling the distribution duties to ensure a wide and organized theatrical rollout across domestic markets."
+        ]
+      },
+      {
+        "h": "Navigating the Box Office Schedule",
+        "p": [
+          "The project shares its release window with another high-profile title, the Ayushmann Khurrana-led production Mupapa, which comes backed by YRF. However, industry insiders downplay the notion of a fierce rivalry.",
+          "Sources characterize the concurrent release as a case of peaceful co-existence between two distinct motion pictures rather than a direct box office battle, noting that both films cater to different audience segments."
+        ]
+      },
+      {
+        "h": "Strategic Holiday Management",
+        "p": [
+          "Producer Dil Raju is also associated with another major upcoming project titled Monster, which is slated to arrive during the subsequent Eid holiday period. Because the same producer oversees both titles, strategic steps are being planned to manage theater allocations carefully.",
+          "If the early content connects well with the public, the production team intends to personally oversee the exhibition terms to ensure neither of the two releases cannibalizes the other's business potential during their respective festival runs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Akshay Kumar and director Anees Bazmee are teaming up for a new family comedy titled Mauja Hi Mauja, scheduled for a theatrical release on February 19, 2027. Produced by Dil Raju and co-starring Vidya Balan and Raashi Khanna, the film aims to benefit from the Shivaji Jayanti weekend while co-existing alongside another release in the same window."
+        ]
+      }
+    ],
+    "facts": [
+      "Akshay Kumar and Anees Bazmee are collaborating on Mauja Hi Mauja.",
+      "Mauja Hi Mauja is scheduled to release on February 19, 2027.",
+      "The film targets the Shivaji Jayanti weekend.",
+      "The film is produced by Dil Raju.",
+      "PVRInox is the distributor for Mauja Hi Mauja.",
+      "The cast includes Akshay Kumar, Vidya Balan, and Raashi Khanna.",
+      "The film shares its release date with the Ayushmann Khurrana led Mupapa."
+    ],
+    "entities": {
+      "people": [
+        "Akshay Kumar",
+        "Anees Bazmee",
+        "Dil Raju",
+        "Ayushmann Khurrana",
+        "Vidya Balan",
+        "Raashi Khanna"
+      ],
+      "titles": [
+        "Welcome",
+        "Singh Is Kinng",
+        "Mauja Hi Mauja",
+        "Monster",
+        "Mupapa"
+      ]
+    },
+    "keywords": [
+      "Mauja Hi Mauja film",
+      "Akshay Kumar Mauja Hi Mauja",
+      "Anees Bazmee film release",
+      "Vidya Balan Raashi Khanna"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Akshay.jpg",
+        "caption": "Akshay Kumar and Anees Bazmee Reunite for Comedy Feature Mauja Hi Mauja",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 18:11:46 +0200"
+  },
+  "1hktp1u": {
+    "id": "1hktp1u",
+    "type": "news",
+    "headline": "Avengers: Doomsday Teased Song Sparks Wild Fan Theories About the End of the MCU",
+    "dek": "A mournful track previewed for Avengers: Doomsday has sent Marvel enthusiasts into a frenzy, with many convinced it signals the ultimate collapse of the cinematic universe.",
+    "body": [
+      {
+        "h": "The Teaser That Shocked the Fandom",
+        "p": [
+          "Marvel Studios has generated immense online speculation following the reveal of a preview track tied to the upcoming blockbuster Avengers: Doomsday. Featuring a haunting rendition of Skeeter Davis's classic tune 'The End of the World' performed by Sienna Spiro, the audio snippet carries an undeniably mournful and foreboding atmosphere.",
+          "As soon as the preview surfaced online, dedicated followers of the franchise immediately began dissecting its implications. The melancholic nature of the vocals combined with the gravity of the film's title has led many to believe that the studio is signaling a massive, franchise-altering tragedy."
+        ]
+      },
+      {
+        "h": "Fueling Multiversal Collapse Theories",
+        "p": [
+          "For quite some time, persistent theories have suggested that Avengers: Doomsday will culminate in the total destruction of the multiverse. According to these popular speculations, the apocalyptic fallout will pave the way for Battleworld—a realm constructed from fractured universe remnants ruled by Doctor Doom—directly setting up the narrative for Avengers: Secret Wars.",
+          "The introduction of this particularly gloomy track has only amplified those preexisting beliefs. Numerous community members view the musical choice as an obvious thematic signifier for an upcoming catastrophic narrative turning point within the overarching superhero saga."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Panic Online",
+        "p": [
+          "Social media platforms quickly flooded with dramatic reactions from anxious viewers attempting to decode the teaser. Comments ranging from 'It's genuinely over' to predictions about final act sequences highlighted the profound impact the short audio clip managed to inflict upon the community.",
+          "Other users pointed out the distinct possibility that the song will accompany the exact moment the universe dissolves or serve as an ominous opening following an incursion event. The overwhelming sentiment among enthusiasts is that the stakes have never felt higher for Earth's mightiest heroes."
+        ]
+      },
+      {
+        "h": "Scheduling and Narrative Gaps",
+        "p": [
+          "Adding further credibility to the doom-laden fan theories is the notable absence of intervening cinematic releases. Audiences have pointed out that leaving a clear gap in the release calendar before the arrival of subsequent crossover events speaks volumes about the permanent structural shift occurring in the narrative.",
+          "This structural scheduling choice reinforces the idea that the unfolding storyline carries massive, irreversible consequences. Viewers are bracing themselves for a narrative pivot unlike anything the sprawling shared universe has attempted before."
+        ]
+      },
+      {
+        "h": "Director Insights and Creative Swings",
+        "p": [
+          "Filmmakers involved with the project have previously hinted at the unprecedented scale and ambition driving these massive crossover chapters. Joe Russo recently emphasized that the creative team is taking very significant narrative swings designed to leave a lasting footprint on the overarching storyline.",
+          "These bold choices are intended to resonate deeply across future projects, justifying the deliberate spacing of the theatrical slate. The overarching philosophy relies on grand, impactful storytelling rather than standard episodic formulas."
+        ]
+      },
+      {
+        "h": "Release Timelines and Anticipation",
+        "p": [
+          "Excitement and anxiety continue to mount as the theatrical debut approaches its scheduled window in mid-December. Fans in the United States can expect the film to arrive on December 18, while UK audiences will secure access slightly earlier on December 16.",
+          "As promotional material trickles out piece by piece, the community remains on high alert for any additional clues regarding the third act. The combination of mystery and high-stakes framing ensures that anticipation remains at an absolute fever pitch."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly teased musical track for Avengers: Doomsday featuring Sienna Spiro covering 'The End of the World' has convinced Marvel fans that the cinematic universe is facing a catastrophic conclusion. The mournful preview has intensified long-standing theories about a multiversal collapse and the creation of Battleworld ahead of Secret Wars. With theatrical releases locked for December, audiences are bracing for major narrative shifts."
+        ]
+      }
+    ],
+    "facts": [
+      "Sienna Spiro performs a cover of Skeeter Davis's song 'The End of the World' for Avengers: Doomsday.",
+      "The song preview was released on December 4, 2026.",
+      "Avengers: Doomsday arrives on December 18 in the US and December 16 in the UK.",
+      "Joe Russo shared that the movies feature big swings and grand storytelling with significant impact on the overarching MCU story."
+    ],
+    "entities": {
+      "people": [
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Joe Russo",
+        "Doctor Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "The Avengers",
+        "Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday official song",
+      "Sienna Spiro The End of the World",
+      "Avengers Doomsday release date",
+      "MCU Battleworld theory"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/9hJ4ZfsxfERgPVtNPZvRmD-1920-80.jpg",
+        "caption": "Avengers: Doomsday Teased Song Sparks Wild Fan Theories About the End of the MCU",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:42:37 +0000"
+  },
+  "152lknr": {
+    "id": "152lknr",
+    "type": "news",
+    "headline": "Koffee With Karan Season 9 Episode 8 Brings New-Gen Stars to the Couch",
+    "dek": "Sharvari, Vedang Raina, and Lakshay join Karan Johar for the eighth episode of Koffee With Karan Season 9 on JioHotstar.",
+    "body": [
+      {
+        "h": "New Generation Stars Take the Couch",
+        "p": [
+          "The popular celebrity chat show Koffee With Karan Season 9 is back with an exciting new installment featuring fresh faces from Bollywood. Rising young talents Sharvari, Vedang Raina, and Lakshay are coming together to share the famous couch for the program's eighth episode.",
+          "As performers from different backgrounds, this trio brings a unique dynamic to the studio. Viewers are particularly curious to see what these actors reveal during their conversation with the host."
+        ]
+      },
+      {
+        "h": "Host Karan Johar Leads the Conversation",
+        "p": [
+          "Filmmaker Karan Johar returns as the host of the celebrity talk show, guiding the young actors through candid discussions and entertaining segments. His signature interviewing style often brings out unexpected revelations from guests.",
+          "The combination of fresh talent and the veteran host has already caught the attention of fans who closely follow every update from the current season."
+        ]
+      },
+      {
+        "h": "Streaming Details and Premiere Schedule",
+        "p": [
+          "For fans eager to catch the latest interaction, the eighth episode of Koffee With Karan Season 9 is scheduled to premiere on Wednesday, December 2, at 7 PM. The series streams exclusively on the OTT platform JioHotstar.",
+          "Audiences can tune in every Wednesday to catch new episodes of the celebrity chat show as they drop on the platform according to the regular weekly schedule."
+        ]
+      },
+      {
+        "h": "A Milestone Season for the Show",
+        "p": [
+          "This particular installment of the long-running talk show carries extra significance for followers of the franchise. Reports indicate that the current run marks a major milestone, as it is expected to bring a 22-year run of Karan Johar's famous chat show to a close.",
+          "The reported conclusion of the series has added to the overall excitement surrounding the remaining episodes. Viewers are increasingly eager to find out which other celebrities might join the host on the iconic couch."
+        ]
+      },
+      {
+        "h": "Offline Viewing and Download Options",
+        "p": [
+          "Viewers looking to watch the eighth episode without an active internet connection can utilize the offline download feature provided by JioHotstar. However, the availability of this option depends on individual subscription plans, specific devices, and download rights.",
+          "Fans can check their mobile or tablet apps to see if the download icon is present next to the episode title. Utilizing Wi-Fi networks for saving content can also help users manage their mobile data usage effectively."
+        ]
+      },
+      {
+        "h": "Steps to Save Content for Offline Playback",
+        "p": [
+          "To check for offline availability, users must first launch and sign in to the JioHotstar application on their smartphone or tablet. Navigating to the search bar allows fans to locate the main page for Koffee With Karan Season 9.",
+          "After finding the show page, users can locate Episode 8 featuring Sharvari, Lakshay, and Vedang Raina. Tapping the download icon initiates the saving process, after which the content can be accessed through the app's downloads section under existing viewing restrictions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sharvari, Vedang Raina, and Lakshay appear as guests on the eighth episode of Koffee With Karan Season 9, hosted by Karan Johar on JioHotstar. The new episode becomes available for streaming and potential offline download on December 2, 2026, amid reports that this season may conclude the show's 22-year run."
+        ]
+      }
+    ],
+    "facts": [
+      "Koffee With Karan Season 9 Episode 8 features Sharvari, Vedang Raina, and Lakshay.",
+      "The episode premieres on December 2, 2026, at 7 PM.",
+      "The show streams exclusively on JioHotstar.",
+      "The chat show is hosted by filmmaker Karan Johar."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Sharvari",
+        "Vedang Raina",
+        "Lakshay"
+      ],
+      "titles": [
+        "Koffee With Karan 9"
+      ]
+    },
+    "keywords": [
+      "Koffee With Karan 9",
+      "Vedang Raina",
+      "Sharvari",
+      "Lakshay",
+      "JioHotstar"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kwk9sharvari-lakshay-vedangepdownloadd1-57391796214346.jpg",
+        "caption": "Koffee With Karan Season 9 Episode 8 Brings New-Gen Stars to the Couch",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 17:59:22 +0530"
+  },
+  "10ygb0n": {
+    "id": "10ygb0n",
+    "type": "news",
+    "headline": "The Prince of Tennis II U-17 World Cup Episode 10 Sets Global Release Amid Tokugawa Collapse Fallout",
+    "dek": "As Japan prepares to face Spain, internal tryouts leave the national roster in chaos following Kazuya Tokugawa's devastating defeat and Kintaro Toyama's tactical trial.",
+    "body": [
+      {
+        "h": "The Stakes of the U-17 World Cup Final Tryouts",
+        "p": [
+          "The selection matches for Japan's national tennis team have taken a brutal turn as the competition reaches its critical stage. Coach Mifune designed these internal tryouts with a single philosophy in mind: true strength is forged in the fire of direct competition rather than quiet practice sessions. By forcing teammates to battle one another for a coveted spot on the roster, the coaching staff aimed to ensure that whoever survived would be entirely ready for the looming World Cup final against Spain.",
+          "However, this high-stakes internal warfare has created significant friction within the squad. Rather than building simple unity, the matches have exposed deep tactical flaws, tested personal relationships, and left key players physically incapacitated just as the tournament approaches its ultimate conclusion."
+        ]
+      },
+      {
+        "h": "Global Streaming Schedule and Release Times for Episode 10",
+        "p": [
+          "Fans around the world eager to see how the team recovers can tune in for the release of episode 10. The episode premieres on TV Tokyo and affiliated networks in Japan at 12:00 a.m. JST on Thursday, 3 December 2026. For international audiences, Crunchyroll provides the subtitled simulcast following a Wednesday pattern that streams the episode roughly an hour and a half after the domestic broadcast.",
+          "Viewers in North America can access the stream at 8:30 a.m. PT or 11:30 a.m. ET on Wednesday, 2 December 2026. European fans will find the episode available at 4:30 p.m. GMT or 5:30 p.m. CET, while audiences in India and Sri Lanka can watch starting at 10:00 p.m. IST on the same day. Additional streaming options in Japan include d Anime Store, U-NEXT, Anime Times, ABEMA, Lemino, Hulu, FOD, and Prime Video."
+        ]
+      },
+      {
+        "h": "Shiraishi Shows No Mercy to Kintaro in Doubles Action",
+        "p": [
+          "One of the most emotionally charged matches on the selection card featured Shitenhoji captain Kuranosuke Shiraishi facing off against his younger teammate, Kintaro Toyama. Despite Kintaro's incredible natural strength and status as the strongest player from Shitenhoji, he remains relatively inexperienced in doubles play. Shiraishi chose to exploit this exact vulnerability, relentlessly targeting Kintaro's known weak spots on the court.",
+          "While onlookers in the gallery expressed shock at the captain's harsh approach, Shiraishi's actions were driven by pragmatic foresight. Having experienced the unpredictable nature of international doubles play himself during previous tournament matches, he refused to coddle his teammate, opting instead to teach him a hard lesson about the structural demands of partner tennis over raw individual instinct."
+        ]
+      },
+      {
+        "h": "Ochi and Mouri Demonstrate Perfect Partnership Harmony",
+        "p": [
+          "In stark contrast to the internal tension of other matches, the pairing of Tsukimitsu Ochi and Jusaburō Mouri showcased the textbook definition of effective doubles teamwork. Ochi, a former captain of Hyotei Academy and the No. 9 player in Japan's first string, relies heavily on his signature Mach serve. Although that powerful serve carries a hidden vulnerability, the opposing masked players H and J quickly discovered that getting past it was nearly impossible due to Mouri's flawless court coverage.",
+          "Mouri utilized his aloof yet masterful approach to erase every gap created by the opposing strategy. The match served as a clear reminder that elite doubles success relies less on individual brilliance and more on two athletes seamlessly covering each other's blind spots."
+        ]
+      },
+      {
+        "h": "Duke Watanabe Shatters Tokugawa's Ashura State",
+        "p": [
+          "The centerpiece of the selection matches was the high-intensity singles showdown between Kazuya Tokugawa and Duke Watanabe. Tokugawa pushed himself into an entirely different dimension of tennis by unleashing his Ashura state, momentarily shifting the momentum of the match in his favor and threatening to secure a definitive victory.",
+          "Duke, the No. 3 player in Japan and a 17-year-old playing in his final high school tournament, responded by unsealing his ultimate power known as the Demon God of Destruction. The ferocious counterattack completely shattered Tokugawa's Ashura, leaving him fallen and unmoving on the court. This catastrophic defeat leaves Tokugawa's physical status and future availability in severe jeopardy."
+        ]
+      },
+      {
+        "h": "Unresolved Questions Heading Into the Next Phase",
+        "p": [
+          "As the series approaches its confirmed 13-episode limit, episode 10 faces the heavy task of resolving several major cliffhangers left behind by the previous broadcast. Chief among these concerns is whether Kazuya Tokugawa will be able to stand up and recover from his devastating loss against Duke Watanabe, or if Japan has permanently lost one of its premier singles competitors.",
+          "Additionally, viewers await confirmation on whether Kintaro Toyama managed to absorb the harsh lessons delivered by his captain's strategic targeting. With the Spanish team waiting in the final, the outcome of Coach Mifune's brutal selection strategy hangs entirely in the balance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts prepares to release its tenth episode globally on Crunchyroll amidst severe roster instability for the Japanese team. Internal selection matches have highlighted tactical weaknesses for players like Kintaro Toyama while resulting in the physical collapse of key ace Kazuya Tokugawa after a brutal defeat against Duke Watanabe. Fans worldwide await the upcoming broadcast to see how the national team will regroup before facing Spain in the final."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode 10 releases on Wednesday, 2 December 2026",
+      "Episode 9 aired on 25 November 2026",
+      "The season is confirmed for 13 episodes in total",
+      "Kazuya Tokugawa is a second-year high school student",
+      "Duke Watanabe is the No. 3 player in Japan's U-17 first string and is 17 years old",
+      "Tsukimitsu Ochi is the No. 9 player in Japan's U-17 first string and a former captain of Hyotei Academy",
+      "TV Tokyo broadcasts the series in Japan at 12:00 a.m. JST on Thursday, 3 December 2026"
+    ],
+    "entities": {
+      "people": [
+        "Saikat Nandy",
+        "Kazuya Tokugawa",
+        "Duke Watanabe",
+        "Kintaro Toyama",
+        "Kuranosuke Shiraishi",
+        "Ryūji Ōmagari",
+        "Yukimura",
+        "Yanagi",
+        "Tanegashima",
+        "Tsukimitsu Ochi",
+        "Jusaburō Mouri",
+        "H",
+        "J",
+        "Byoudouin",
+        "Oni",
+        "Irie",
+        "Tristan",
+        "Timothé",
+        "Ikuto Kimijima",
+        "Coach Mifune"
+      ],
+      "titles": [
+        "The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts",
+        "The Prince of Tennis II",
+        "Dandivine",
+        "Magic Knight Rayearth",
+        "The Detective Is Already Dead",
+        "The Institute",
+        "BLACKPINK"
+      ]
+    },
+    "keywords": [
+      "The Prince of Tennis II episode 10",
+      "Kazuya Tokugawa Duke Watanabe",
+      "Prince of Tennis U-17 World Cup Final Tryouts",
+      "Kintaro Toyama Kuranosuke Shiraishi"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/03/The_New_Prince_of_Tennis_-_Source__Shueisha_83kb.webp",
+        "caption": "The Prince of Tennis II U-17 World Cup Episode 10 Sets Global Release Amid Tokugawa Collapse Fallout",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 12:43:58 +0000"
   }
 };

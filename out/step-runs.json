@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T13:52:35Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 575,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Deepika's Banarasi, Janhvi's Kanjeevaram, Madhuri's Paithani: 10 Bollywood Saree Looks To Bookmark",
-      "Alias Rukmini Early Review: Nithiin, Aafiya Sayed's Film Gets Positive Early Response",
-      "Pawan Singh On Cutting Ties With Family: Even The Family With Billions Of Wealth Has Ups & Downs",
-      "Kangana Ranaut Takes A Dig At Opposition Over Delimitation Bill: 'Acchi Cheez Ko Nafrat Mai Badal Deta Hai'",
-      "Ramayana Hindi Box Office Day 26: Aims To Overtake Pushpa 2 (Hindi) To Become 3rd Highest-Grossing Hindi Film Ever!",
-      "Tedhi Hain Par Meri Hain: Jitendra Kumar & Mahvash Wrap Shooting For Their Upcoming Romantic Comedy",
-      "Paul Walker’s Death Gave Fast & Furious 7 An Emotional Ending – But What Was Originally Planned For Brian O’Conner?",
-      "Suriya's 'Scene' To Stream On Netflix From December 4 In Five Languages",
-      "Jio Studios Seeks All Single-Screen Shows For Salman Khan's Maatrubhumi Over Eetha",
-      "salman khan mortgages his mumbai property for rs 125 crores 87482.html",
-      "photos saif ali khans 23 year old sweater is still going strong kareena kapoor reacts to it 87481.html",
-      "anniversary special a look at priyanka chopra jonas and nick jonas journey together in pictures 87476.html",
-      "7 exciting hollywood theatrical releases in december 2026 from avengers doomsday to dune 3_ 87479.amp",
-      "akshay kumar says nvidia ceo jensen huang would be the perfect collaborator for garam masala 2_ 87480.html",
-      "exclusive sharvari on iconic characters of rani mukerji preity zinta that are the closest to her 87478.html",
-      "salman khan called chitrangda singh taj when they first met actress recalls 87474.html",
-      "asif alis tiki taka locks release date after lengthy production delays 87475.html",
-      "manikandans makkal kaavalan trailer offers a glimpse into a gripping police drama 87473.html",
-      "november clean crowd pleasers conquer the tollywood box office 87472.html",
-      "revisiting aandhi toofan a curry western with bike driving villains 87470.html"
-     ],
-     "updated": [],
-     "count": 410,
-     "detail": "421 stories, 12 duplicates removed, 154 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T14:51:24Z",
     "run_id": "46672030854",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "337 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T13:53:03Z",
-    "run_id": "46660653006",
+    "run_at": "2026-12-02T12:51:59Z",
+    "run_id": "46885171025",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 381,
+     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Netflix Introduces 'Choosing' Playlist Hubs on TV Apps to Match Viewers With Mood-Based Scenes",
-      "Gotham Awards 2026 Winners: The Invite, Julianne Moore, and John Malkovich Lead the Honors",
-      "Spotify Wrapped 2026 Release Date Clues Shared by Impatient Fans",
-      "Suriya's Action Drama 'Scene' Sets Netflix Premiere Date for December 4"
+      "SCOOP: Akshay Kumar and Anees Bazmee to bring Mauja Hi Mauja on February 19; eyes Shivaji Jayanti benefit",
+      "Koffee With Karan 9 Sharvari-Lakshay-Vedang Episode Download In HD: How To Download Ep 8 For Offline Viewing?",
+      "Eetha vs Maatrubhumi Advance Booking Day 1: Salman's War Drama Leads Over Shraddha Starrer In Presales",
+      "Ganga Mai Ki Betiyan Spoiler: Sahana's Death News Shocks Family; Ganga Mai Slaps Siddhu In Anguish",
+      "Koffee With Karan Season 9 Ep8 Release Time: Here’s When Lakshya, Sharvari & Vedang’s Episode Will Stream",
+      "Vrushakarma Advance Booking: Naga Chaitanya's Film Nears ₹4 Crore In Pre-Sales In India",
+      "How Arnold Schwarzenegger’s Santa Claus Is Different From David Harbor’s Violent Night Character",
+      "Ektaa Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life",
+      "Shraddha seeks Vithoba's blessings at Vitthal-Rukmini temple",
+      "Anurag blames Rs 100 cr club for destroying Bollywood, calls Pan-India scam",
+      "Rajinikanth wants to play a villain who never turns good in Karthik Subbaraj’s next film",
+      "Aamir Khan kisses little Azad's cheek in unseen throwback pic as Kiran Rao celebrates their son's 15th birthday",
+      "Manoj recalls producer running away with Rs 5 lakh, travelling via economy class",
+      "'Maatrubhumi' Vs 'Eetha' advance box office collection report",
+      "Vijayant Kohli recalls Salman urged him to eat from van",
+      "Jr NTR-Trivikram’s ‘God of War’ likely to be delayed",
+      "Vithabai’s daughter challenges Utekar’s claim that ‘EETHA’ is not based on her mother",
+      "'Scam 2010: The Subrata Roy Saga' OTT release: When and where to watch the series",
+      "In 1984, Michael and Shakira Baksh bought their Oxfordshire home; they spent 15 years renovating the property",
+      "In 2020, Pedro Pascal rented an Airbnb for two weeks; in 2026, he's still there"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 363,
+     "detail": "367 stories, 1 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T12:52:23Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Akshay Kumar and Anees Bazmee Reunite for Comedy Feature Mauja Hi Mauja",
+      "Avengers: Doomsday Teased Song Sparks Wild Fan Theories About the End of the MCU",
+      "Koffee With Karan Season 9 Episode 8 Brings New-Gen Stars to the Couch",
+      "The Prince of Tennis II U-17 World Cup Episode 10 Sets Global Release Amid Tokugawa Collapse Fallout"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T15:57:50Z",
-    "run_id": "46683941662",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T14:08:45Z",
-    "run_id": "46660653006",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T12:52:23Z",
+    "run_id": "46885171025",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 512, coming 4"
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2392,27 +2375,31 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T13:00:24Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1whoega",
+      "1l3hc5k",
+      "1c8lleb",
+      "37n7n6"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:08:17Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2826,19 +2813,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:00:21Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 769 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3075,32 +3070,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:08:44Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Netflix Introduces 'Choosing' Playlist Hubs on TV Apps to Match Viewers With Mood-Based Scenes",
-      "Gotham Awards 2026 Winners: The Invite, Julianne Moore, and John Malkovich Lead the Honors",
-      "Suriya's Action Drama 'Scene' Sets Netflix Premiere Date for December 4",
-      "Spotify Wrapped 2026 Release Date Clues Shared by Impatient Fans"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3635,26 +3617,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T13:00:23Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers: Doomsday Teased Song Sparks Wild Fan Theories About the End of the MCU",
+      "Koffee With Karan Season 9 Episode 8 Brings New-Gen Stars to the Couch",
+      "The Prince of Tennis II U-17 World Cup Episode 10 Sets Global Release Amid Tokugawa Collapse Fallout",
+      "Akshay Kumar and Anees Bazmee Reunite for Comedy Feature Mauja Hi Mauja"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T13:52:38Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 4 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3919,19 +3907,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4251,31 +4239,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T13:53:02Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 410 still unprocessed; today by category: movies 8/6, tv_dramas 8/4, episodes 0/2, box_office 10/6, celebrities_events 8/5, upcoming_releases 4/4, ott_streaming 6/4, trailers 2/3, awards 4/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Netflix Introduces 'Choosing' Playlist Hubs on TV Apps to Match Viewers With Mood-Based Scenes",
-      "Gotham Awards 2026 Winners: The Invite, Julianne Moore, and John Malkovich Lead the Honors",
-      "Spotify Wrapped 2026 Release Date Clues Shared by Impatient Fans",
-      "Suriya's Action Drama 'Scene' Sets Netflix Premiere Date for December 4"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4781,26 +4757,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T12:52:22Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 363 still unprocessed; today by category: movies 10/6, tv_dramas 4/4, episodes 2/2, box_office 8/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 3/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Akshay Kumar and Anees Bazmee Reunite for Comedy Feature Mauja Hi Mauja",
+      "Avengers: Doomsday Teased Song Sparks Wild Fan Theories About the End of the MCU",
+      "Koffee With Karan Season 9 Episode 8 Brings New-Gen Stars to the Couch",
+      "The Prince of Tennis II U-17 World Cup Episode 10 Sets Global Release Amid Tokugawa Collapse Fallout"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T13:54:25Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5107,24 +5088,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 430,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5469,24 +5445,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 386,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5831,19 +5807,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6088,19 +6069,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 80,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6335,19 +6321,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6632,19 +6618,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6885,19 +6871,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7127,19 +7113,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7388,6 +7374,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T11:56:43Z",
     "run_id": "46875166906",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7931,16 +7927,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T14:52:09Z",
     "run_id": "46672030854",
     "status": "skipped",
@@ -8177,19 +8163,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T14:08:55Z",
-    "run_id": "46660653006",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8419,8 +8405,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T13:00:45Z",
+    "run_id": "46885171025",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T11:56:43Z"
+ "updated_at": "2026-12-02T13:00:45Z"
 }
