@@ -268,6 +268,82 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-11-29",
+      "date_kind": "release",
+      "id": 1776670,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-29",
+      "date_kind": "release",
+      "id": 1773298,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-29",
+      "date_kind": "release",
+      "id": 1773293,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "name": "Hallmark+ Amazon Channel"
+        },
+        {
+          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "name": "Hallmark+ Apple TV channel"
+        },
+        {
+          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "IT",
       "date": "2026-11-29",
       "date_kind": "digital",
@@ -328,11 +404,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-28",
       "date_kind": "digital",
       "id": 1741419,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -504,6 +584,22 @@ window.FA_OTT = {
         {
           "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
           "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
+      "id": 1824693,
+      "providers": [
+        {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
         }
       ],
       "type": "movie"
@@ -3431,11 +3527,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-10-27",
       "date_kind": "digital",
       "id": 1283515,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+          "name": "MGM Plus Roku Premium Channel"
+        },
+        {
+          "logo_path": "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "name": "MGM Plus"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -4361,18 +4465,6 @@ window.FA_OTT = {
     },
     {
       "date": "2026-09-04",
-      "date_kind": "release",
-      "id": 331750,
-      "providers": [
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
-        }
-      ],
-      "type": "tv"
-    },
-    {
-      "date": "2026-09-04",
       "date_kind": "digital",
       "id": 1479832,
       "providers": [
@@ -4511,18 +4603,6 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
-        }
-      ],
-      "type": "tv"
-    },
-    {
-      "date": "2026-08-05",
-      "date_kind": "release",
-      "id": 328817,
-      "providers": [
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-          "name": "Hulu"
         }
       ],
       "type": "tv"

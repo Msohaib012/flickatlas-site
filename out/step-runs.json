@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T03:51:50Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": {
-     "candidates": 208,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "OM Box Office Collection Day 11: Dhanush And Mammootty's Film Crosses ₹125 Crore Worldwide",
-      "Hanuman Ansh Ending Explained: Did Neem Karoli Baba Meet Bhakt Purnanand After 20 Years As Promised – The Last Knock & The Beginning Of Part 2!",
-      "Vithabai's Family Sends Legal Notice To Makers Of Shraddha Kapoor's 'Eetha'",
-      "Taylor Swift to pay USD 133.00 more in taxes due to the new New York City pied-à-terre tax",
-      "‘Doomsday': Russo Bros tease 'highest stakes' opening",
-      "'We used to sit in the edit, shoot, come back and go to the hospital'",
-      "Star Wars Starfighter teaser trailer: Ryan Gosling is a bounty-hunted pilot pulled into a dangerous galactic adventure",
-      "Apoorva Lakhia says Salman Khan crossed a river in freezing cold in Ladakh for Maatrubhumi",
-      "Shraddha Kapoor-starrer Eetha gets UA 16+c certificate from CBFC, Vithabai Narayangaonkar biopic runtime is nearly 3 hours",
-      "HBO Max’s Dark 8-Episode Detective Mystery Is a Masterclass for ‘Sherlock’ Fans",
-      "Netflix’s 7-Part Psychological Miniseries Is a Masterpiece From Start to Finish",
-      "Calvin And Hobbes’ First And Last Comics End The Greatest Comic Strip Debate For Good",
-      "Marvel Just Set Up A Devastating Fantastic Four Twist For Avengers: Doomsday",
-      "Like GOT Season 8, George R.R. Martin’s 10-Part Sci-Fi Horror Had Real Potential",
-      "Vin Diesel & Meadow Walker Pay Tribute To ‘Fast & Furious’ Star Paul Walker 13 Years After His Death",
-      "NBCUniversal Shutting Down Universal Studios Hollywood Tuesday as Storm Threatens L.A.",
-      "These Travel Tuesday Deals Save You Up to 75% Off Last-Minute Flights and Bucket List Vacations Alike",
-      "David Byrne Turned Elon Musk’s Own Words Into a Song – But He’s Not Giving the Tech Mogul a Songwriting Credit",
-      "‘A Kidman Carol’ Off Broadway Review: Nicole and Cate Blanchett Conjure Up 3 Christmas Nightmares in an AMC Theater",
-      "‘The Invite’ Tops The 2026 Gotham Awards Taking Best Feature [Complete List]"
-     ],
-     "updated": [],
-     "count": 189,
-     "detail": "203 stories, 0 duplicates removed, 5 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T04:51:08Z",
     "run_id": "46578636394",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "351 stories, 0 duplicates removed, 12 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T04:51:52Z",
-    "run_id": "46578636394",
+    "run_at": "2026-12-02T02:52:02Z",
+    "run_id": "46798083054",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 310,
+     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
-      "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
-      "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
-      "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join"
+      "OM Box Office Collection Day 12: Dhanush And Mammootty's Film Inches Closer To ₹130 Crore Worldwide",
+      "Box Office: Ramayana Surpasses Jailer 2 To Become The Highest-Grossing Non-Malayalam Film In Kerala – Only Bollywood Film To Enter Top 10!",
+      "Ramayana Overseas Box Office Record: Becomes Highest-Grossing Film In The History Of Indian Cinema Without Phase 2 Release!",
+      "Avengers Doomsday India Box Office Day 1 Advance Booking: Registers 2nd Biggest Hollywood Opening In 2026 – 1 In Every 10 Shows Sold Out!",
+      "‘Harry Potter’: Global release dates, time, episodes, plot and cast revealed",
+      "'Money Heist', 'Lupin' and Chiranjeevi: Megastar finds a connection",
+      "'Golmaal 5' UPDATE: Trailer for Ajay Devgn and Akshay Kumar to be unveiled on THIS date",
+      "'Yeh Prem Mol Liya' day 5: Ayushmann Khurrana, Sharvari's film records 11.8% growth",
+      "Paris accuses estate executor of 'grotesque expenses'",
+      "'Voltron': First teaser reveals cast, story, release date",
+      "Orange County to strip John Wayne's name from airport",
+      "'Scene' BO day 26: Suriya and Naslen's film earns Rs 17 lakh",
+      "Honour that stays in your bones: Hrithik revisits Jailer 2 reunion with Rajinikanth",
+      "‘Hunting Wives’ Star’s 96-Minute Thriller Officially Gets Netflix Release",
+      "5 Psychological Thriller Miniseries That Are 10/10 Masterpieces",
+      "Tyler Perry's $337M Legal Battles End After 2 Dismissals",
+      "Taylor Sheridan's Secret Three-Part Western Series is the Perfect Weekend Binge",
+      "Why A Discovery Of Witches Season 4 Didn't Happen",
+      "Silo: The Syndrome Illness & Potential Cause Explained",
+      "Way of the Warrior Kid Interviews with Chris Pratt, Jude Hill & Jocko Willink"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 298,
+     "detail": "300 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,45 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T02:52:41Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
+      "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star Wars: Starfighter",
+      "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Film",
+      "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action Adaptation"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T05:52:51Z",
-    "run_id": "46585914253",
-    "status": "success",
-    "checked": {
-     "candidates": 491,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 486, coming 5"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T06:53:13Z",
-    "run_id": "46593576792",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1883,45 @@
      "detail": "now 510, coming 4"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T04:53:58Z",
-    "run_id": "46578636394",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T03:01:05Z",
+    "run_id": "46798083054",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
-     "added": [
-      "ktzdxu",
-      "fj4kue",
-      "7oh6t0"
-     ],
+     "added": [],
      "updated": [],
-     "count": 3
+     "count": 0,
+     "detail": "now 512, coming 4"
     },
     "reason": null
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T03:01:05Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 512, coming 4"
+    },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2388,27 +2367,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T04:02:35Z",
-    "run_id": "46571435432",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T03:01:09Z",
+    "run_id": "46798083054",
     "status": "success",
     "checked": {
-     "candidates": 793,
-     "detail": "706 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 760 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2798,19 +2776,27 @@
      "detail": "+0 new rows, 7 updated rows, 767 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T03:01:05Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 802,
+     "detail": "709 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 769 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3047,32 +3033,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T04:53:57Z",
-    "run_id": "46578636394",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Summer I Turned Pretty: The Movie Heading to Theaters in 2027",
-      "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
-      "Lim Ji Yeon and Wi Ha Joon Confirmed as Leads for New tvN Revenge Drama Alike",
-      "Girls Aloud Reportedly Preparing for a Major 2027 Anniversary Tour With Cheryl Confirmed to Join"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3601,19 +3574,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T03:01:08Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
+      "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star Wars: Starfighter",
+      "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Film",
+      "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action Adaptation"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3885,19 +3871,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4217,31 +4203,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T03:52:17Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 189 still unprocessed; today by category: movies 1/6, tv_dramas 2/4, episodes 0/2, box_office 5/6, celebrities_events 3/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 2/3, awards 2/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Star Wars Starfighter Teaser Trailer: Ryan Gosling Stars As A Bounty-Hunted Pilot In New Galactic Adventure",
-      "The Invite Secures Best Feature at the 2026 Gotham Awards",
-      "O.M: Operation Mole Crosses 125 Crore Worldwide As Collections Slow Down On Second Monday",
-      "Shraddha Kapoor's Eetha Receives UA 16+ Certification and Faces Family Legal Notice Ahead of Release"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4747,26 +4721,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T02:52:40Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 298 still unprocessed; today by category: movies 3/6, tv_dramas 1/4, episodes 0/2, box_office 2/6, celebrities_events 2/5, upcoming_releases 2/4, ott_streaming 3/4, trailers 2/3, awards 1/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
+      "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star Wars: Starfighter",
+      "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Film",
+      "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action Adaptation"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T03:54:13Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5093,24 +5072,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 447,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5455,24 +5429,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 41,
+     "count": 391,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5817,19 +5791,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6079,19 +6058,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6326,19 +6305,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6623,22 +6602,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-01T04:54:09Z",
     "run_id": "46578636394",
     "status": "skipped",
@@ -6865,22 +6844,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T03:01:01Z",
+    "run_id": "46798083054",
+    "status": "success",
+    "checked": {
+     "candidates": 1281,
+     "processed": 1281,
+     "succeeded": 1281,
+     "failed": 0,
+     "already_have_providers": 343,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1281
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-01T04:54:09Z",
     "run_id": "46578636394",
     "status": "skipped",
@@ -7107,45 +7097,22 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-01T04:02:58Z",
-    "run_id": "46571435432",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Shah Rukh Khan Surprises Groom And Dances At Udaipur Wedding",
-      "Hexed Movie Review: Hailee Steinfeld Leads Disney's Whimsical Animated Fantasy",
-      "Denis Villeneuve Expresses Disappointment Over Dune Part Three and Avengers Doom",
-      "Tyla and PARTYNEXTDOOR Win Big at the 2026 Soul Train Awards",
-      "Colin Albert Shares Ongoing Fear and Impact After The Trials of Karen Read",
-      "Shah Rukh Khan Shares Why He Embraced His Age in King",
-      "First Breath After Coma Unveils First Looks at JAFF Market",
-      "Ravi Bharwani Returns With Netflix Thriller Secrets",
-      "Six Captivating Crime Dramas Designed for a Quick Weekend Binge",
-      "Diljit Dosanjh Addresses Bomb Threat at Mumbai Concert",
-      "Jermaine Haley, Known to WWE Fans as Bronson Reed, Passes Away at 38",
-      "Jack O'Connell Backed as the Ideal Next James Bond Villain",
-      "Diljit Dosanjh Addresses Bomb Threat at Mumbai Concert",
-      "Shah Rukh Khan and Kareena Kapoor Khan reunite in King second track Daddy Cool",
-      "Sandeep Reddy Vanga Compares Indian Icons to Hollywood Greats"
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-01T04:54:09Z",
     "run_id": "46578636394",
     "status": "skipped",
@@ -7368,6 +7335,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T02:07:34Z",
     "run_id": "46790401680",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7911,16 +7888,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T04:54:09Z",
     "run_id": "46578636394",
     "status": "skipped",
@@ -8157,19 +8124,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T04:03:07Z",
-    "run_id": "46571435432",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8399,8 +8366,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T03:01:18Z",
+    "run_id": "46798083054",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T02:07:34Z"
+ "updated_at": "2026-12-02T03:01:18Z"
 }

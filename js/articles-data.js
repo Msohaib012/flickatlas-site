@@ -309328,5 +309328,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 00:32:07 +0000"
+  },
+  "4pw0a7": {
+    "id": "4pw0a7",
+    "type": "news",
+    "headline": "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
+    "dek": "Popular stars Nam Joo-Hyuk and Han So-Hee have officially signed on to star in the upcoming tvN romantic comedy series Heartbeat.",
+    "body": [
+      {
+        "h": "The Casting Announcement",
+        "p": [
+          "Viewers can look forward to a fresh pairing as actors Nam Joo-Hyuk and Han So-Hee take on the lead roles in the upcoming television project. The series, titled Heartbeat, is slated to broadcast on the tvN network, bringing together two of the industry's most recognizable talents.",
+          "The confirmation of their involvement has generated considerable excitement among fans of Korean dramas, establishing high expectations for the on-screen chemistry between the two lead performers."
+        ]
+      },
+      {
+        "h": "Reuniting the Creative Team",
+        "p": [
+          "Behind the camera, the production brings back key creative talents who previously collaborated on successful television ventures. Director Yoon Jong-Ho and screenwriter Lee Si-Eun are teaming up once again for this project.",
+          "The duo previously worked together on the 2024 tvN drama series Lovely Runner, raising anticipation that their signature style will bring a similar level of engagement to this new venture."
+        ]
+      },
+      {
+        "h": "Exploring the Plot Premise",
+        "p": [
+          "The narrative is structured as a noir romantic-comedy that centers around a unique and mysterious premise. The core of the story revolves around a man who bears an exact physical resemblance to a woman's deceased first love.",
+          "This setup allows the series to blend elements of romance, mystery, and dark comedic undertones as the main characters navigate their complicated connection and hidden histories."
+        ]
+      },
+      {
+        "h": "Meet the Characters",
+        "p": [
+          "Han So-Hee takes on the role of Hong Sa-Rang, who works as a cardiac surgeon and possesses a remarkable supernatural ability. When she makes physical contact with someone, she gains the capacity to witness fragments of that individual's memories.",
+          "Nam Joo-Hyuk portrays Cha Shin-Zo, serving as the chief executive officer of an investment company. While he projects a gentle demeanor outwardly, he simultaneously carries a chilling gaze and a concealed past that he must strictly protect."
+        ]
+      },
+      {
+        "h": "Stepping Into Danger",
+        "p": [
+          "The plot deepens when Hong Sa-Rang crosses paths with Cha Shin-Zo and realizes he is the spitting image of the first love she tragically lost. Despite his contrasting personality and unsettling aura, she finds herself deeply confused.",
+          "Her determination to uncover the truth about his identity pulls her into a perilous and dangerous world, setting off a chain of events that forms the backbone of the drama's suspense."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Timeline",
+        "p": [
+          "Followers of the production will need to exercise patience as the network has scheduled the premiere for a later date. According to the release plans, Heartbeat is set to air in the second half of 2027.",
+          "Further details regarding additional cast members and promotional materials are expected to emerge as the broadcast window draws closer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actors Nam Joo-Hyuk and Han So-Hee have been cast in the upcoming tvN noir romantic-comedy drama series Heartbeat. The show, reuniting director Yoon Jong-Ho and screenwriter Lee Si-Eun, is scheduled to premiere in the second half of 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Nam Joo-Hyuk and Han So-Hee are cast in tvN drama series Heartbeat.",
+      "Director Yoon Jong-Ho and screenwriter Lee Si-Eun previously worked together in the 2024 tvN drama series Lovely Runner.",
+      "Hong Sa-Rang is a cardiac surgeon who can see fragments of people's memories when she touches them.",
+      "Cha Shin-Zo is the CEO of an investment company who looks exactly like Hong Sa-Rang's deceased first love.",
+      "Heartbeat will first air sometime in the second half of 2027."
+    ],
+    "entities": {
+      "people": [
+        "Nam Joo-Hyuk",
+        "Han So-Hee",
+        "Yoon Jong-Ho",
+        "Lee Si-Eun",
+        "Hong Sa-Rang",
+        "Cha Shin-Zo"
+      ],
+      "titles": [
+        "Heartbeat",
+        "Lovely Runner"
+      ]
+    },
+    "keywords": [
+      "Heartbeat tvN drama",
+      "Nam Joo-Hyuk Heartbeat",
+      "Han So-Hee Heartbeat",
+      "Yoon Jong-Ho Lee Si-Eun"
+    ],
+    "images": [
+      {
+        "url": "https://blog.asianwiki.com/wp-content/uploads/2026/12/Hearbeat-SM1.jpg",
+        "caption": "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
+        "source": "AsianWiki"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 02:43:28 +0000"
+  },
+  "w6ganh": {
+    "id": "w6ganh",
+    "type": "news",
+    "headline": "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star Wars: Starfighter",
+    "dek": "The newly released teaser for Star Wars: Starfighter introduces Ryan Gosling as a rogue pilot whose life changes when a mysterious young boy seeks his protection.",
+    "body": [
+      {
+        "h": "Stepping Beyond The Skywalker Legacy",
+        "p": [
+          "A fresh galactic adventure is heading to the screen with the premiere of the first teaser for Star Wars: Starfighter. The upcoming project takes the iconic franchise in a different direction by moving entirely past the well-known Skywalker family saga. Set five years after the events of Star Wars: The Rise of Skywalker, the film explores a galaxy that is still attempting to find its footing.",
+          "Rather than relying on familiar faces and established narratives, the movie introduces a brand-new roster of characters and fresh perspectives. This distinct timeline allows the story to carve out its own unique identity while remaining firmly rooted in the expansive universe that fans have followed for decades."
+        ]
+      },
+      {
+        "h": "Meet Kade Auberon, The Rock Pirate Of Kaneen",
+        "p": [
+          "Hollywood star Ryan Gosling takes the lead in this new journey, starring as Kade Auberon. Described in the official databank as the self-styled Rock Pirate of Kaneen, Kade is a reckless fuel thief and rogue pilot who operates comfortably on the outer edges of the galaxy. He spends his days navigating dangerous asteroid fields aboard his ship, the Makytis, in search of volatile minerals.",
+          "His notorious reputation is firmly established early in the footage. During a brief stop at an alien bar, a patron informs Kade that the Sector Patrol has placed a hefty bounty on his head. Unfazed by the dangerous predicament, the rogue pilot simply responds with supreme confidence, remarking that he is a hot commodity."
+        ]
+      },
+      {
+        "h": "An Unexpected Mission And A Vulnerable Child",
+        "p": [
+          "The rogue's independent lifestyle comes to an abrupt halt with the arrival of Rone, a young boy portrayed by newcomer Flynn Gray. The child approaches Kade with a crucial message, explaining that his mother specifically sent him to find the pilot because she believed he was the only one capable of keeping him safe.",
+          "While the teaser keeps specific details under wraps, brief glimpses of the plot show Rone's mother being pursued by menacing figures wielding red lightsabers. The exact nature of the connection between the adult characters and the reasons behind the mother's desperate choice remain deeply mysterious."
+        ]
+      },
+      {
+        "h": "A Stellar Cast Of New Faces",
+        "p": [
+          "Alongside Ryan Gosling and Flynn Gray, the film features an impressive ensemble cast filled with notable actors. Amy Adams takes on the role of the young boy's endangered mother, though her character details are heavily guarded. Matt Smith joins the production as a threatening antagonist outfitted with cybernetic enhancements.",
+          "Additionally, Mia Goth appears as part of the formidable opposing force making trouble for the protagonists. The talented supporting lineup is further rounded out by performers Aaron Pierre, Simon Bird, Jamael Westman, and Daniel Ings."
+        ]
+      },
+      {
+        "h": "Directorial Vision And Technical Scale",
+        "p": [
+          "The creative vision for this galactic journey is being led by director Shawn Levy. To bring the grand scale of the universe to life on screen, Levy utilized IMAX-certified cameras during production. Furthermore, studio plans indicate that select theatrical screenings will be made available in immersive IMAX 70mm formats.",
+          "The scheduled theatrical release date is set for May 28, 2027, which intentionally coincides with the significant fiftieth anniversary year of the very first Star Wars movie. Meanwhile, eager audiences in India await official announcements regarding local screening dates."
+        ]
+      },
+      {
+        "h": "Unanswered Questions And Force Traditions",
+        "p": [
+          "As fans analyze every frame of the newly dropped footage, speculation continues to grow regarding the deeper plot elements. Hints within the teaser suggest that young Rone might play a role that goes far beyond that of a simple child in need of rescue.",
+          "The appearance of lightsabers and potential connections to the mystical Force have sparked heavy discussions about how Jedi traditions will factor into this post-Skywalker landscape. Simultaneously, Kade Auberon's own shadowy past is expected to catch up with him as he faces a direct collision with destiny."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The first teaser for Star Wars: Starfighter introduces Ryan Gosling as a rogue pilot named Kade Auberon who crosses paths with a young boy seeking protection. Directed by Shawn Levy and featuring a cast including Amy Adams and Matt Smith, the film is set to release in theatres on May 28, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ryan Gosling stars as Kade Auberon, also known as the Rock Pirate of Kaneen.",
+      "Flynn Gray portrays a young boy named Rone.",
+      "Amy Adams plays Rone's mother.",
+      "Matt Smith plays a threatening character with cybernetic enhancements.",
+      "Mia Goth appears as part of the opposing force.",
+      "Aaron Pierre, Simon Bird, Jamael Westman, and Daniel Ings are part of the cast.",
+      "The film is directed by Shawn Levy.",
+      "The movie is set five years after Star Wars: The Rise of Skywalker.",
+      "The film was shot using IMAX-certified cameras with select IMAX 70mm screenings planned.",
+      "The theatrical release date is scheduled for May 28, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Flynn Gray",
+        "Amy Adams",
+        "Matt Smith",
+        "Mia Goth",
+        "Aaron Pierre",
+        "Simon Bird",
+        "Jamael Westman",
+        "Daniel Ings"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars: The Rise of Skywalker"
+      ]
+    },
+    "keywords": [
+      "Star Wars: Starfighter",
+      "Ryan Gosling Star Wars",
+      "Shawn Levy Star Wars",
+      "Kade Auberon",
+      "Star Wars Starfighter teaser"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/01120016/Untitled-Design-10.jpg",
+        "caption": "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star Wars: Starfighter",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-02T02:52:40Z"
+  },
+  "gja9l8": {
+    "id": "gja9l8",
+    "type": "news",
+    "headline": "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Film",
+    "dek": "The acclaimed actor reveals she has been advocating for the role for two decades, while her former co-star Rufus Sewell also expresses interest in joining the franchise.",
+    "body": [
+      {
+        "h": "Olivia Colman's Longstanding Ambition",
+        "p": [
+          "With Robert Pattinson officially attached to star as James Bond, discussions have begun regarding who will fill the other iconic roles in the legendary spy franchise. Among the most vocal individuals interested in participating is Academy Award winner Olivia Colman. During a recent interview with Extra, Colman expressed her deep enthusiasm for the spy series and admitted she has been actively campaigning for a specific part for many years.",
+          "The actor disclosed that she has spent the last twenty years requesting consideration for the role of M during press engagements. Despite her persistent appeals, she jokingly noted that industry decision-makers might not have taken her seriously yet."
+        ]
+      },
+      {
+        "h": "Reaction to Robert Pattinson's Casting",
+        "p": [
+          "When asked about the recent major casting announcement, Colman made it clear that she supports the choice of Robert Pattinson as Agent 007. She shared that she feels thrilled about the direction of the upcoming film.",
+          "Her supportive stance highlights the growing industry chatter surrounding the rebooted project. As casting details continue to trickle out, established performers are openly expressing their excitement to be part of the new era of the franchise."
+        ]
+      },
+      {
+        "h": "Rufus Sewell Joins the Conversation",
+        "p": [
+          "Colman is not the only notable name throwing their hat into the ring for the upcoming James Bond picture. Her Pride and Prejudice co-star Rufus Sewell also voiced his interest in joining the ensemble cast.",
+          "Sewell joked that he could easily portray a villain in the production. Furthermore, the actor humorously suggested that both he and Colman would be willing to work for a reduced salary if they were cast in the movie."
+        ]
+      },
+      {
+        "h": "Historical Legacy of the Role of M",
+        "p": [
+          "The character of M serves as the head of MI6 and has remained a cornerstone of the James Bond series since its inception. In modern cinematic history, the role has been portrayed by several celebrated dramatic actors, carrying significant prestige within the film industry.",
+          "Most recently, Ralph Fiennes held the position, making appearances in 2012's Skyfall, 2015's Spectre, and 2021's No Time to Die. Before Fiennes, Judi Dench defined the character across multiple eras, starting in 1995's GoldenEye alongside Pierce Brosnan and continuing through the transition to Daniel Craig in 2006's Casino Royale."
+        ]
+      },
+      {
+        "h": "Evolution of the Head of MI6 Across Eras",
+        "p": [
+          "Judi Dench's tenure as M spanned seven films, concluding with a final cameo appearance in 2015's Spectre. Her portrayal brought a unique gravitas to the secret service director, establishing a standard for subsequent actors taking on the authority figure.",
+          "Earlier entries in the multi-decade cinematic history featured veteran performers Bernard Lee and Robert Brown in the supervisor position. The potential addition of Olivia Colman would continue the tradition of casting esteemed British talent at the helm of the intelligence agency."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Olivia Colman has expressed her longstanding desire to play M in Robert Pattinson's upcoming James Bond film, revealing two decades of campaigning for the role. Her former co-star Rufus Sewell also humorously expressed interest in joining the project as a villain. The franchise historically features acclaimed actors in the position of the MI6 head, previously played by figures such as Ralph Fiennes and Judi Dench."
+        ]
+      }
+    ],
+    "facts": [
+      "Olivia Colman stated in an Extra interview that she has been begging to play M for 20 years.",
+      "Robert Pattinson is set to play James Bond.",
+      "Rufus Sewell co-starred with Olivia Colman in Pride and Prejudice.",
+      "Ralph Fiennes played M in Skyfall (2012), Spectre (2015), and No Time to Die (2021).",
+      "Judi Dench debuted as M in GoldenEye (1995) and continued through Casino Royale (2006) and Quantum of Solace (2008), with a cameo in Spectre (2015)."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Colman",
+        "Robert Pattinson",
+        "Rufus Sewell",
+        "Ralph Fiennes",
+        "Judi Dench",
+        "Pierce Brosnan",
+        "Daniel Craig",
+        "Bernard Lee",
+        "Robert Brown"
+      ],
+      "titles": [
+        "James Bond",
+        "Pride and Prejudice",
+        "Skyfall",
+        "Spectre",
+        "No Time to Die",
+        "GoldenEye",
+        "Tomorrow Never Dies",
+        "The World Is Not Enough",
+        "Die Another Day",
+        "Casino Royale",
+        "Quantum of Solace"
+      ]
+    },
+    "keywords": [
+      "Olivia Colman James Bond",
+      "Robert Pattinson James Bond",
+      "Rufus Sewell James Bond",
+      "Olivia Colman M role"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/olivia-colman-robert-pattinson-james-bond.jpg?w=1024",
+        "caption": "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Film",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 02:03:59 +0000"
+  },
+  "17zmfo5": {
+    "id": "17zmfo5",
+    "type": "news",
+    "headline": "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action Adaptation",
+    "dek": "The first global teaser for the live-action Voltron adaptation introduces the iconic robotic Lions and a star-studded cast led by Henry Cavill and Sterling K. Brown ahead of its May 2027 release.",
+    "body": [
+      {
+        "h": "First Look at the Live-Action Adaptation",
+        "p": [
+          "The entertainment world has received its first major glimpse into the upcoming live-action cinematic take on a beloved classic franchise. The newly launched teaser trailer showcases the transition of the iconic robotic Lions onto the big screen.",
+          "Audiences are given a taste of the scale and visual style planned for the project, which aims to modernize the legendary elements while preserving the core essence of the original animated series."
+        ]
+      },
+      {
+        "h": "Directorial Vision and Origins",
+        "p": [
+          "The project is under the direction of filmmaker Rawson Marshall Thurber, who also shares co-writing duties for the feature. The narrative draws directly from the foundational Voltron: Defender of the Universe television show.",
+          "Director Thurber has shared that his passion for the property stems from childhood memories, aiming to recreate the exact sense of wonder he felt when discovering the universe for the very first time at age nine."
+        ]
+      },
+      {
+        "h": "Plot and Character Journey",
+        "p": [
+          "The storyline centers on a young protagonist from Earth who finds himself whisked away across interstellar space. He soon learns he holds a pivotal destiny in protecting the cosmos from galactic tyranny.",
+          "To achieve this, he teams up with four separate guardians to pilot distinct robotic beasts. Together, these five individual machines possess the capability to merge into the ultimate fighting machine known as Voltron."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "A prominent roster of performers anchors the production, featuring recognizable faces in key roles. Henry Cavill takes on the character of King Alrin of Altea, bringing a regal presence to the galactic narrative.",
+          "Meanwhile, Sterling K. Brown steps into the antagonist role of Zarkon III, supported by blue alien prosthetics. Additional cast members include Rita Ora as the witch Haggar, along with Daniel Quinn-Toye and Alba Baptista."
+        ]
+      },
+      {
+        "h": "The Five Lion Pilots",
+        "p": [
+          "The core group of guardians responsible for operating the robotic beasts comprises a diverse international lineup of talent. Daniel Quinn-Toye portrays Macallan Bryce, the pilot of the Green Lion.",
+          "Alba Baptista serves as Ava commanding the Black Lion, John Kim takes charge of the Red Lion as Nox, Tharanya Tharan pilots the Blue Lion as Tiki, and Samson Kayo controls the Yellow Lion as Dako."
+        ]
+      },
+      {
+        "h": "Personal Inspiration Behind the Film",
+        "p": [
+          "For the director, stepping behind the camera for this interstellar adventure was also an opportunity to build something special for his own family. Balancing appeal for both young viewers and nostalgic adults was a primary goal.",
+          "The filmmaker noted that creating an experience that would captivate children of various ages provided immense motivation throughout the development and shooting phases of the production."
+        ]
+      },
+      {
+        "h": "Release Timeline and Expectations",
+        "p": [
+          "Fans waiting to experience the epic fantasy adventure on the silver screen will need to exercise patience. The studio has slated the theatrical rollout for May 2027.",
+          "As anticipation builds following the debut of the initial preview footage, anticipation continues to grow across global fandoms eager for more glimpses of the production."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A global teaser trailer for the live-action Voltron adaptation has been unveiled, highlighting its robotic Lions and an ensemble cast featuring Henry Cavill and Sterling K. Brown. Directed by Rawson Marshall Thurber and based on the classic animated series, the epic adventure is scheduled to hit theaters in May 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The Voltron teaser trailer was released on December 2, 2026.",
+      "The film is scheduled to release in May 2027.",
+      "Rawson Marshall Thurber is the director and co-writer of the film.",
+      "Henry Cavill plays King Alrin of Altea.",
+      "Sterling K. Brown plays the villainous Zarkon III.",
+      "Rita Ora plays the witch Haggar."
+    ],
+    "entities": {
+      "people": [
+        "Henry Cavill",
+        "Sterling K. Brown",
+        "Rawson Marshall Thurber",
+        "Rita Ora",
+        "Daniel Quinn-Toye",
+        "Alba Baptista",
+        "John Kim",
+        "Tharanya Tharan",
+        "Samson Kayo"
+      ],
+      "titles": [
+        "Voltron",
+        "Voltron: Defender of the Universe"
+      ]
+    },
+    "keywords": [
+      "Voltron teaser trailer",
+      "Henry Cavill Voltron",
+      "Voltron live action film",
+      "Rawson Marshall Thurber Voltron",
+      "Sterling K. Brown Voltron"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136354026,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action Adaptation",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T07:09:00+05:30"
   }
 };
