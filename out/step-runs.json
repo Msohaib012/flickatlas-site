@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T19:51:10Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 390,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "From The Dark Knight to Inception, ‘lucky charm’ Sir Michael Caine starred in 8 out of 13 Christopher Nolan films",
-      "Timothèe Chalamet Thinks He Can Top Zendaya’s C-3PO Look From Dune (And I Actually Want To See It)",
-      "Hunger Games Fans Want More Prequels. I've Got A Wild Idea",
-      "The Muppets Have Posted A Tribute To Michael Caine After His Passing, And I’m In My Feelings",
-      "25 Years Later, ‘Harry Potter’ Officially Brings Back an Original Movie Star in First Look",
-      "Clayface Digital, 4K UHD, & Blu-ray Release Dates Set With Extra Content & Deleted Scenes",
-      "Ariana Grande’s 2 New Peacock Movies Get Exciting Trailer After Focker In-Law Role",
-      "Violent Night 2 Writers See Santa as the Next James Bond or Batman | Interview",
-      "HBO Max’s Hit Spy TV Show Returns With Even Higher Stakes in The Eastern Gate Season 2 Trailer",
-      "Doctor Who & Teletubbies Star Joins Tilly Norwood’s Company to Create More AI Characters",
-      "3 Beloved Renée Zellweger Movies Stream on Peacock Today",
-      "Jessica Alba & Hayden Christensen’s Nightmare Thriller Movie Streams Today on Netflix",
-      "New 'Sense and Sensibility' Adaptation Officially Sets Streaming Debut 2 Months Later",
-      "Henry Cavill's Long-Awaited Epic Sci-Fi Space Opera Already Has a 19-Minute Debut on Prime",
-      "The Handmaid’s Tale’s Spinoff Release Window Narrows As Filming Eyes Major Milestone",
-      "Today's Wordle Hints & Answer - December 1, 2026 (Puzzle #1991)",
-      "The Gilded Age Starts A New Era For A Character Who Had The Show’s Best Transformation",
-      "The Hunger Games Announces Exciting New Release After Sunrise On The Reaping Box Office Success",
-      "90 Years Later, H.P. Lovecraft's Final Masterpiece Is Getting A New Horror Adaptation",
-      "Harry Bosch Officially Returns In 2027 With A Twist"
-     ],
-     "updated": [],
-     "count": 371,
-     "detail": "390 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T20:51:49Z",
     "run_id": "46742212447",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "569 stories, 3 duplicates removed, 24 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T19:51:34Z",
-    "run_id": "46730898448",
+    "run_at": "2026-12-02T18:52:05Z",
+    "run_id": "46944462998",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 399,
+     "detail": "RSS/Atom items across 137 sources; 11 source(s) errored"
     },
     "changed": {
      "added": [
-      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
-      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
-      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
-      "Advance Tax December 15 Deadline For 75 Percent Liability"
+      "Bigg Boss 20 Family Week HIGHLIGHTS: Why Scout's Mother Praised Gullu? Uditi's Mom Makes A Special Revelation",
+      "Scam 2010 Release Date Announced: When And Where TO Watch Hansal Mehta's New Scam Series? Confirmed UPDATE",
+      "Bhuvan Bam Controversy EXCLUSIVE: Aadesh Chaudhary Says 'Comedy Must Not Become Disrespectful In Name Of...'",
+      "Gujarat HC Grants Interim Relief To Makers Of Telugu Film Fauzi In Trademark Infringement Case",
+      "Jo Bachay Hain Sang Samait Lo: FWICE Writes To I&B Minister For Ban On Pakistani YouTube Channels, Shows",
+      "Panchayat 5 Full Episode Release Schedule: Will All Panchayat Season 5 Eps Release Together Or Weekly? UPDATE",
+      "Bhuvan Bam Dhindora Controversy: Actor Says Sorry After FIR Over Obscene Gesture Row, Says ‘ Dil Se Maafi…’",
+      "'We did not file a case for money': Vithabai Narayangaonkar's daughter on 'Eetha' row",
+      "After Star Wars: Starfighter’s Big Milestone, I'm Wondering If A Franchise Trend Will Fade Away",
+      "Why DWTS’ Alan Bersten And Emma Slater’s Romantic Post Has Left Fans Wondering If They’re Engaged",
+      "10 Challenging Movies You Will Struggle to Finish",
+      "Amazon Is Remaking Beloved Action Movie With Pam Grier & Popular Star Trek Actor",
+      "Violent Night 2 Reviews Reveal Just How Bloody & Gory David Harbour Killer Santa Sequel Is",
+      "‘Release the Bra Cut’: Linda Cardellini Fans Campaign to Have NSFW Scooby-Doo Scene Released",
+      "Olivia Cooke’s New Horror Movie Trailer Teases a Nun’s Dark Obsession",
+      "Tony Gilroy Explains Why Will Arnett Had to Replace David Harbour in New Pedro Pascal Movie",
+      "Netflix’s Hit & Very NSFW Horror Show Gets Great Season 2 Renewal News, Creators Give Statement",
+      "Penélope Cruz Movie Posed to Win Tons of Oscars Finally Hits Netflix Streaming Today",
+      "Maggie Q’s Bosch Spin-off Show Sets Season 2 Streaming Release Date, View First Look",
+      "Marvel’s Iron Man Teaser Offers First Look at New Tony Stark Armor, Trailer Release Date Set"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 378,
+     "detail": "389 stories, 0 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T18:53:06Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Hansal Mehta Announces Release Window for Third Franchise Installment Scam 2010 on Sony LIV",
+      "Bears-Lions Thanksgiving Matchup Sets Historic NFL Viewership Records on CBS",
+      "Panchayat Season 5 Full Episode Release Schedule and Streaming Details",
+      "Pam Grier's 1973 Blaxploitation Classic Coffy Is Getting a Reimagining at Orion Pictures"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T21:52:32Z",
-    "run_id": "46753313726",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,31 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T18:53:06Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": {
+     "candidates": 519,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 515, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T20:34:04Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "87tze0",
-      "1tcxdt9",
-      "58yieb",
-      "1xznruf"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2404,27 +2382,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T20:00:50Z",
-    "run_id": "46730898448",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T18:53:20Z",
+    "run_id": "46944462998",
     "status": "success",
     "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2838,26 +2815,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T20:34:00Z",
-    "run_id": "46730898448",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T18:53:06Z",
+    "run_id": "46944462998",
     "status": "success",
     "checked": {
-     "candidates": 1451,
-     "detail": "released movies without a review; Tavily searches: 1594"
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3087,32 +3065,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T20:34:03Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
-      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
-      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
-      "Advance Tax December 15 Deadline For 75 Percent Liability"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3646,26 +3611,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T18:53:19Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Hansal Mehta Announces Release Window for Third Franchise Installment Scam 2010 on Sony LIV",
+      "Bears-Lions Thanksgiving Matchup Sets Historic NFL Viewership Records on CBS",
+      "Panchayat Season 5 Full Episode Release Schedule and Streaming Details",
+      "Pam Grier's 1973 Blaxploitation Classic Coffy Is Getting a Reimagining at Orion Pictures"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T19:51:14Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3926,19 +3897,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4214,31 +4185,61 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T19:51:33Z",
-    "run_id": "46730898448",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T18:52:36Z",
+    "run_id": "46944462998",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 371 still unprocessed; today by category: movies 11/6, tv_dramas 14/4, episodes 1/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 4/3, awards 4/2, music_ost 2/2, viral 6/2"
+     "candidates": 520,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 45,
+      "pk_movies": 15
+     },
+     "picked": 20,
+     "skipped": 4,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
-      "EastEnders to Broadcast Iconic Den and Angie Christmas Episodes for 40th Anniversary",
-      "Reserve Bank of India Reports Current Account Deficit of $19.2 Billion for Q2 FY27",
-      "Advance Tax December 15 Deadline For 75 Percent Liability"
+      "Kiska Kasoor (344424)",
+      "Sarvagunn Sampann (1436192)",
+      "Bluefish (1653278)",
+      "Castration Movie ⅗ Year of the Hyaena (1528721)",
+      "Blind Love (343277)",
+      "World War II: Behind Enemy Lines (343798)",
+      "Srimathi (1737773)",
+      "How to Dance (1603981)",
+      "Amphibi-Man (1853649)",
+      "The Sami Song of Survival: Indigenous Activism on the Northern Frontier (1571737)",
+      "Orange-Flavoured Wedding (1563891)",
+      "Rosine (1457470)",
+      "Violette (1421967)",
+      "Kronos (1856350)",
+      "Rivals (208921)",
+      "Bad Monkey (130853)"
      ],
      "updated": [],
-     "count": 4
+     "count": 16
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4744,26 +4745,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T18:53:05Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 378 still unprocessed; today by category: movies 14/6, tv_dramas 5/4, episodes 2/2, box_office 12/6, celebrities_events 20/5, upcoming_releases 5/4, ott_streaming 10/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Hansal Mehta Announces Release Window for Third Franchise Installment Scam 2010 on Sony LIV",
+      "Bears-Lions Thanksgiving Matchup Sets Historic NFL Viewership Records on CBS",
+      "Panchayat Season 5 Full Episode Release Schedule and Streaming Details",
+      "Pam Grier's 1973 Blaxploitation Classic Coffy Is Getting a Reimagining at Orion Pictures"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T19:52:52Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5070,24 +5076,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 381,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5432,24 +5433,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 34,
+     "count": 371,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,19 +5795,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6051,19 +6057,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 77,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6298,19 +6309,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6595,19 +6606,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6848,19 +6859,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7090,19 +7101,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7351,6 +7362,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T18:09:46Z",
     "run_id": "46934781972",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7894,16 +7915,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T20:54:39Z",
     "run_id": "46742212447",
     "status": "skipped",
@@ -8135,19 +8146,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 75,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T20:34:16Z",
-    "run_id": "46730898448",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8377,8 +8393,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T18:53:32Z",
+    "run_id": "46944462998",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T18:09:46Z"
+ "updated_at": "2026-12-02T18:53:32Z"
 }

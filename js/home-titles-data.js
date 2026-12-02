@@ -47428,5 +47428,470 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-09",
     "popularity": 1.6357
+  },
+  "344424": {
+    "id": 344424,
+    "type": "tv",
+    "title": "Kiska Kasoor",
+    "poster_path": "/xrsg03tHQybXYHuhimvWOc140vG.jpg",
+    "backdrop_path": "/jYheHFomgdNJUFmdh1Ut6ekry5e.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "One pair of twins, two very different destinies. When Anuj returns from prison after serving time for Aditya's crime, both realize the punishment is far from over. Anuj wants to forget the past, but Aditya cannot let go. An unknown man threatens their lives, while Beauty, the woman Anuj loves, is now Aditya's girlfriend. Can their bond survive the truth?",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-02",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-02",
+    "popularity": 0
+  },
+  "1436192": {
+    "id": 1436192,
+    "type": "movie",
+    "title": "Sarvagunn Sampann",
+    "poster_path": "/oivNoB5LjaWBLZXjRuqOHKHJU6y.jpg",
+    "backdrop_path": "/4NuTkyRvcKtDuoYTnQ9UDaO7AU4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Play by the book in the day and re-define it by night, what makes a perfect woman?",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 1.1631
+  },
+  "1653278": {
+    "id": 1653278,
+    "type": "movie",
+    "title": "Bluefish",
+    "poster_path": "/3800iHKLPlJr0U0yEslMY5wbkXr.jpg",
+    "backdrop_path": "/1owErrDYvhm2J4CBl76PLDwti9T.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Fresh out of prison, Gwang-su, a physically impaired ex-thug, returns to his quiet seaside hometown of Yeongdeok. Hardened by years of violence, he drifts through the harbor town doing odd jobs for a small-time gang involved in a shady redevelopment project. After mistakenly assaulting Yeon-jeon, a mute single mother, Gwang-su is confronted with guilt and the fragile humanity he thought he had lost. As an unlikely bond forms between them, he learns that the redevelopment scheme will force her and her son from their home. Caught between loyalty to the gang and the chance for redemption, Gwang-su must decide whether to remain part of the violence—or risk everything to protect the only people who have shown him kindness.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR",
+      "MY",
+      "ID"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 1.0113
+  },
+  "1528721": {
+    "id": 1528721,
+    "type": "movie",
+    "title": "Castration Movie ⅗ Year of the Hyaena",
+    "poster_path": "/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
+    "backdrop_path": "/pvXrADDDY0kGzLHdVKmHWwkLOUD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Michaela tries to be a good person.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA",
+      "US",
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-02",
+    "popularity": 1.8472
+  },
+  "343277": {
+    "id": 343277,
+    "type": "tv",
+    "title": "Blind Love",
+    "poster_path": "/ocXuVRZsjqUkLS5ei5b202Fqx7j.jpg",
+    "backdrop_path": "/heW8BBM2n7TD3foqIwG8t4aEuka.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When love becomes an obsession, trust turns into a dangerous game. Blind Love is a dark tale of passion, deception, and betrayal, where every heart hides a secret.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-02",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-11-25",
+    "popularity": 0.3004
+  },
+  "343798": {
+    "id": 343798,
+    "type": "tv",
+    "title": "World War II: Behind Enemy Lines",
+    "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+    "backdrop_path": "/eVRhqeZmZwcauTfCKjjISp2ziKw.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-02",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-02",
+    "popularity": 1.82
+  },
+  "1737773": {
+    "id": 1737773,
+    "type": "movie",
+    "title": "Srimathi",
+    "poster_path": "/qhiTtaV29vfqfWP3PIo4pQkXmL3.jpg",
+    "backdrop_path": "/dWke9b0JlaI64h980lZcxNgNJp8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A newlywed woman defies patriarchal traditions when marriage reduces her dreams to endless chores.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-04",
+    "popularity": 0.8546
+  },
+  "1603981": {
+    "id": 1603981,
+    "type": "movie",
+    "title": "How to Dance",
+    "poster_path": "/oE0q0CAYAHjPLzD2iK0Z0YtNAJr.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When every movement is watched, the body finds new ways to express truth and resistance beyond language.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "NL",
+      "GB"
+    ],
+    "production_countries": [
+      "NL",
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 0.1141
+  },
+  "1853649": {
+    "id": 1853649,
+    "type": "movie",
+    "title": "Amphibi-Man",
+    "poster_path": "/55Q6y76f1ODvq9XWxAWRgpvQ5Y7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A sexy EPA agent battles small-town good-ol'-boys as she tries to stop a chemically mutated frog-man from mating with the local womenfolk.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-27",
+    "popularity": 2.0162
+  },
+  "1571737": {
+    "id": 1571737,
+    "type": "movie",
+    "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
+    "poster_path": "/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
+    "backdrop_path": "/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Sami people, mainly found in Russia and Lapland, continue their struggle against oppression and colonialism. For centuries, they have faced institutionalized racism, marginalization, and repression of their culture and language. Through activism, they have gained recognition and respect in recent years, but the struggle is not over. Through art and cultural resilience, the Sami assert their rights to exist and thrive in their ancestral lands.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "FI",
+      "NO",
+      "RU",
+      "SE",
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en",
+      "se",
+      "no",
+      "ru"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 0.4043
+  },
+  "1563891": {
+    "id": 1563891,
+    "type": "movie",
+    "title": "Orange-Flavoured Wedding",
+    "poster_path": "/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+    "backdrop_path": "/6OOdXEQEMsOgcL71MDr84xfdc9M.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The Puig family has seven children. And today is the wedding of the youngest: Jacques. It's March 1978 in a church in a suburb of Nantes. The father isn't attending the wedding; he's been banished from the family. Jacques is marrying Martine, a young woman who lives in the same neighborhood. It's a love match. But can love heal the wounds of childhood?",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 1.26
+  },
+  "1457470": {
+    "id": 1457470,
+    "type": "movie",
+    "title": "Rosine",
+    "poster_path": "/i39Gvf6cWc2iT8ZBqrb110rz5u4.jpg",
+    "backdrop_path": "/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 0.1596
+  },
+  "1421967": {
+    "id": 1421967,
+    "type": "movie",
+    "title": "Violette",
+    "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+    "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "IT",
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "IT",
+      "BE"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-09",
+    "popularity": 2.7989
+  },
+  "1856350": {
+    "id": 1856350,
+    "type": "movie",
+    "title": "Kronos",
+    "poster_path": "/40Aa17t7hU0yAIYhOyqtqVAHSbd.jpg",
+    "backdrop_path": "/zV3FT0UC8rK65alrQpaj5uZNJFn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After her father is killed by a time traveler, a girl takes the time machine and rewinds the clock to save him.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-02",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-08",
+    "popularity": 0.1036
+  },
+  "208921": {
+    "id": 208921,
+    "type": "tv",
+    "title": "Rivals",
+    "poster_path": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+    "backdrop_path": "/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
+    "vote_average": 7.456,
+    "vote_count": 102,
+    "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-02",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2024-10-18",
+    "popularity": 51.3489
+  },
+  "130853": {
+    "id": 130853,
+    "type": "tv",
+    "title": "Bad Monkey",
+    "poster_path": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+    "backdrop_path": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+    "vote_average": 7.2,
+    "vote_count": 245,
+    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-02",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Apple TV",
+        "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Apple TV Amazon Channel",
+        "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2024-08-13",
+    "popularity": 24.3023
   }
 };

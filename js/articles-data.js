@@ -315846,5 +315846,376 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 22:49:36 +0530"
+  },
+  "1p6y3er": {
+    "id": "1p6y3er",
+    "type": "news",
+    "headline": "Hansal Mehta Announces Release Window for Third Franchise Installment Scam 2010 on Sony LIV",
+    "dek": "Filmmaker Hansal Mehta is set to bring the next chapter of the hit crime franchise to Sony LIV in January 2027, focusing on the rise and fall of a major financial empire.",
+    "body": [
+      {
+        "h": "Third Installment Confirmed for January 2027",
+        "p": [
+          "Audiences eagerly awaiting the next chapter of the acclaimed crime franchise can now mark their calendars for a confirmed release window. Filmmaker Hansal Mehta is officially returning with the third iteration of the popular series, titled Scam 2010.",
+          "The upcoming project has locked in a premiere timeframe of January 2027. It will be made available for streaming exclusively on the Sony LIV platform."
+        ]
+      },
+      {
+        "h": "Siddharth Bodke Cast in the Lead Role",
+        "p": [
+          "When the series hits streaming screens, it will feature actor Siddharth Bodke spearheading the narrative as the main lead.",
+          "According to official press communications, Bodke will take on the central responsibility of portraying the figure at the heart of this sprawling financial empire's trajectory."
+        ]
+      },
+      {
+        "h": "Tracing the Subrata Roy Saga",
+        "p": [
+          "Initially announced back in 2024 under the formal title Scam 2010 - The Subrata Roy Saga, the show explores the life and enterprise of the founder of business group Sahara India.",
+          "Creators have framed the narrative as a dust-to-diamonds chronicle, tracking how a vast financial conglomerate was built and subsequently navigated through intense public scrutiny."
+        ]
+      },
+      {
+        "h": "Background of Legal and Regulatory Battles",
+        "p": [
+          "Subrata Roy passed away in November 2023 at the age of 75. During his lifetime, the business group he founded faced multiple regulatory and legal challenges.",
+          "Group firms encountered serious accusations regarding the circumvention of financial regulations through the utilization of Ponzi schemes, forming a key contextual element of the series."
+        ]
+      },
+      {
+        "h": "Controversy and Sahara India's Response",
+        "p": [
+          "The announcement of the biographical crime series did not go without friction. At the time of the initial reveal, representatives for Sahara India stated that aggrieved members were seeking advice to pursue legal action.",
+          "The organization expressed intentions to act against the producer, the director, and all other parties involved in the making of the dramatic television project."
+        ]
+      },
+      {
+        "h": "Plot Logline and Production Details",
+        "p": [
+          "The official logline for the show highlights a journey that began with small savings schemes, which ultimately laid the foundational capital for the massive enterprise.",
+          "Behind the scenes, the series is backed by production houses Birla Studios and Applause Entertainment, bringing together key creative forces to execute Hansal Mehta's vision."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Hansal Mehta is bringing the third chapter of his crime franchise, titled Scam 2010, to Sony LIV in January 2027 with actor Siddharth Bodke in the lead role. The series chronicles the rise and fall of Sahara India founder Subrata Roy, whose business group faced regulatory battles and controversy surrounding its announcement."
+        ]
+      }
+    ],
+    "facts": [
+      "Scam 2010 will release in January 2027.",
+      "The series will stream on Sony LIV.",
+      "Hansal Mehta is the filmmaker behind the series.",
+      "Siddharth Bodke stars in the lead role.",
+      "The show was officially announced in 2024 as Scam 2010 - The Subrata Roy Saga.",
+      "Subrata Roy died in November 2023 at the age of 75.",
+      "The series is produced by Birla Studios and Applause Entertainment."
+    ],
+    "entities": {
+      "people": [
+        "Hansal Mehta",
+        "Siddharth Bodke",
+        "Subrata Roy"
+      ],
+      "titles": [
+        "Scam 2010",
+        "Scam 2010 - The Subrata Roy Saga"
+      ]
+    },
+    "keywords": [
+      "Scam 2010",
+      "Hansal Mehta",
+      "Siddharth Bodke",
+      "Sony LIV",
+      "Subrata Roy Saga"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/scam2010releasedated-57461796235895.jpg",
+        "caption": "Hansal Mehta Announces Release Window for Third Franchise Installment Scam 2010 on Sony LIV",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 23:57:16 +0530"
+  },
+  "74pex": {
+    "id": "74pex",
+    "type": "news",
+    "headline": "Bears-Lions Thanksgiving Matchup Sets Historic NFL Viewership Records on CBS",
+    "dek": "The NFL Thanksgiving Day slate delivered massive numbers, led by CBS with an average of 50.2 million viewers for the Chicago Bears and Detroit Lions game.",
+    "body": [
+      {
+        "h": "Record-Breaking Numbers on CBS",
+        "p": [
+          "Thanksgiving day achieved historic television milestones with professional football broadcasts drawing immense audiences. CBS secured the lead position as an average of 50.2 million viewers tuned in to watch the Chicago Bears triumph over the Detroit Lions, according to Nielsen data.",
+          "The telecast reached an ultimate peak of 66 million viewers during the closing moments of the game. This impressive statistic establishes the highest peak ever recorded for a regular-season game in the history of the National Football League."
+        ]
+      },
+      {
+        "h": "Significant Audience Growth",
+        "p": [
+          "This year's Thanksgiving matchup demonstrated a substantial 34 percent audience increase compared to Thanksgiving Day in 2024. During the previous year, both of these exact same teams faced off in the early window slot.",
+          "The early afternoon broadcast showed a five percent rise over the comparable Packers-Lions matchup from the prior year. This milestone marks the first instance where an early Thanksgiving NFL game surpassed the 50 million viewer threshold."
+        ]
+      },
+      {
+        "h": "Network Milestones and Historical Context",
+        "p": [
+          "CBS remains the sole television network to exceed the 50 million viewer milestone for a regular-season game. The network previously set the record for the most-watched regular-season game with the Chiefs-Cowboys Thanksgiving broadcast.",
+          "Other networks also experienced monumental viewing figures during the holiday lineup. The NFC East showdown featuring the Eagles and the Cowboys brought nearly 49 million viewers to Fox, setting a regular-season record for that network with a peak of 52.6 million viewers."
+        ]
+      },
+      {
+        "h": "Primetime Success Across Networks",
+        "p": [
+          "NBC broadcasted the Chiefs-Bills showdown, which pulled in an average of 39.1 million viewers distributed across NBC, Peacock, and Telemundo. The game reached its peak at 43.6 million viewers during the second quarter of play.",
+          "This strong performance gave NBC its most-watched primetime NFL regular-season game since the year 1990. The diverse spread of platforms contributed to the widespread engagement with holiday football."
+        ]
+      },
+      {
+        "h": "Netflix Enters Thanksgiving Sports",
+        "p": [
+          "Streaming platforms also entered the holiday sports arena for the first time on Thanksgiving eve. Netflix broadcasted the Packers-Rams game to a U.S. audience averaging 16.5 million viewers, based on Nielsen metrics.",
+          "The streaming broadcast achieved a peak audience of 19.9 million viewers. This initial foray into holiday NFL programming highlights the expanding footprint of digital streaming services in live sports broadcasting."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Thanksgiving Day NFL broadcasts achieved record-breaking viewership numbers across multiple networks, led by CBS with 50.2 million viewers for the Bears-Lions game. Additional matchups on Fox, NBC, and Netflix also generated massive audiences and historic network milestones."
+        ]
+      }
+    ],
+    "facts": [
+      "CBS averaged 50.2 million viewers for the Chicago Bears and Detroit Lions game.",
+      "The CBS telecast peaked with 66 million viewers.",
+      "Audience growth was up 34% over Thanksgiving Day 2024.",
+      "Fox drew nearly 49 million viewers for the Eagles and Cowboys game, peaking at 52.6 million.",
+      "NBC averaged 39.1 million viewers for the Chiefs-Bills showdown.",
+      "Netflix averaged 16.5 million viewers for the Packers-Rams game on Thanksgiving eve, peaking at 19.9 million."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Chicago Bears",
+        "Detroit Lions",
+        "Packers",
+        "Rams",
+        "Chiefs",
+        "Bills",
+        "Eagles",
+        "Cowboys"
+      ]
+    },
+    "keywords": [
+      "Bears Lions Thanksgiving NFL",
+      "CBS NFL viewership record",
+      "Thanksgiving football ratings 2026",
+      "Eagles Cowboys Fox game"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Thanksgiving-Day-NFL-Ratings.jpg?w=1000",
+        "caption": "Bears-Lions Thanksgiving Matchup Sets Historic NFL Viewership Records on CBS",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 18:46:52 +0000"
+  },
+  "9qn6t8": {
+    "id": "9qn6t8",
+    "type": "news",
+    "headline": "Panchayat Season 5 Full Episode Release Schedule and Streaming Details",
+    "dek": "Discover how and when you can watch all eight episodes of Panchayat Season 5 on Amazon Prime Video as Phulera welcomes a major shift in power.",
+    "body": [
+      {
+        "h": "Return To Phulera",
+        "p": [
+          "Fans of the hit streaming show Panchayat are eagerly anticipating their return to the fictional village of Phulera. Jitendra Kumar is set to reprise his popular role as Abhishek Tripathi, also known as Sachivji, in the much-awaited fifth season of the series.",
+          "As the new installment generates considerable buzz across the internet, viewers are particularly curious about the streaming plans on Amazon Prime Video and how the platform will roll out the fresh content."
+        ]
+      },
+      {
+        "h": "Binge-Watch Format Confirmed",
+        "p": [
+          "One of the biggest questions surrounding the launch has been whether the platform will use its familiar binge-watch format or opt for a weekly release schedule. Subscribers have wondered if they would receive the entire season in one go or wait for weekly instalments.",
+          "The makers have confirmed that viewers will not need to wait for fresh chapters every week. All episodes are scheduled to premiere together, allowing fans to dive straight into the complete narrative in a single sitting."
+        ]
+      },
+      {
+        "h": "Episode Count And Schedule",
+        "p": [
+          "Panchayat Season 5 will feature a total of eight episodes for its audience to enjoy. Every single episode is slated to arrive on the platform simultaneously on December 3, 2026.",
+          "This uniform release date covers all eight parts of the story, ensuring a seamless viewing experience for everyone eager to catch up with the residents of Phulera."
+        ]
+      },
+      {
+        "h": "Power Dynamics And New Challenges",
+        "p": [
+          "The political drama within the village is far from resolved as the upcoming season introduces a fresh set of challenges for the local residents. A major shift in power dynamics takes center stage as Banrakas steps into the role of the new Pradhanpati.",
+          "This leadership change is anticipated to spark new rivalries, unexpected clashes, and plenty of dramatic moments. It remains to be seen whether the new leader will manage his responsibilities effectively or complicate matters further for the villagers."
+        ]
+      },
+      {
+        "h": "Returning Cast And Characters",
+        "p": [
+          "Alongside Jitendra Kumar, the upcoming season brings back a well-known ensemble of performers. Raghubir Yadav, Neena Gupta, Chandan Roy, and Faisal Malik return alongside several other familiar faces.",
+          "Additional members of the returning cast include Sanvikaa, Durgesh Kumar, and Ashok Pathak, who all reprise their respective roles to keep the village dynamics lively and authentic."
+        ]
+      },
+      {
+        "h": "Behind The Scenes",
+        "p": [
+          "Produced by The Viral Fever, the series continues to explore rural politics through its distinct blend of humor, emotional beats, and personal equations. The shifting leadership is expected to heavily influence interpersonal relationships across Phulera.",
+          "The new season is directed by Deepak Kumar Mishra. Furthermore, the creative team behind the creation of the series includes Deepak Kumar Mishra, Chandan Kumar, and Arunabh Kumar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 is set to premiere all eight of its episodes simultaneously on Amazon Prime Video on December 3, 2026, following a binge-watch format rather than a weekly release. The upcoming season centers on a major shift in village politics as Banrakas becomes the new Pradhanpati, bringing back the core cast led by Jitendra Kumar under the direction of Deepak Kumar Mishra."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 features eight episodes.",
+      "All episodes premiere on December 3, 2026.",
+      "The show streams on Amazon Prime Video.",
+      "Jitendra Kumar plays Abhishek Tripathi.",
+      "Deepak Kumar Mishra directed the season."
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Abhishek Tripathi",
+        "Banrakas",
+        "Raghubir Yadav",
+        "Neena Gupta",
+        "Chandan Roy",
+        "Faisal Malik",
+        "Sanvikaa",
+        "Durgesh Kumar",
+        "Ashok Pathak",
+        "Deepak Kumar Mishra",
+        "Chandan Kumar",
+        "Arunabh Kumar"
+      ],
+      "titles": [
+        "Panchayat",
+        "Panchayat Season 5"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Jitendra Kumar Panchayat",
+      "Panchayat Prime Video",
+      "Deepak Kumar Mishra"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/panchayat5releasedate2026d1-29171796234982.jpg",
+        "caption": "Panchayat Season 5 Full Episode Release Schedule and Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 23:42:26 +0530"
+  },
+  "smo39b": {
+    "id": "smo39b",
+    "type": "news",
+    "headline": "Pam Grier's 1973 Blaxploitation Classic Coffy Is Getting a Reimagining at Orion Pictures",
+    "dek": "Amazon MGM Studios' Orion Pictures is developing a fresh take on the iconic 1973 action film Coffy, with Alice writer and director Krystin Ver Linden signed on to write the screenplay.",
+    "body": [
+      {
+        "h": "Orion Pictures Develops New Coffy Project",
+        "p": [
+          "More than fifty years after the original movie debuted, Amazon MGM Studios' Orion Pictures is moving forward with a reimagining of the 1973 blaxploitation classic Coffy. The project was initially broken by The InSneider and subsequently confirmed by Deadline.",
+          "Specific plot details and creative directions for this new film are currently being kept strictly under wraps by the studio."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Production Team",
+        "p": [
+          "The screenplay for the upcoming reimagining will be written by Krystin Ver Linden. She previously wrote and directed the 2022 feature film Alice.",
+          "Production duties for the new project will be handled by Kimberly Steward and Alex Foster representing K Period Media, alongside Debra Martin Chase working through Martin Chase Productions."
+        ]
+      },
+      {
+        "h": "Status of Casting and Release Schedules",
+        "p": [
+          "As the production remains in its early stages of development, studio executives have not yet revealed any official casting announcements.",
+          "In addition to the lack of cast information, no official release date has been scheduled or made public for the film."
+        ]
+      },
+      {
+        "h": "Looking Back at the 1973 Original",
+        "p": [
+          "The original feature film Coffy was written and directed by Jack Hill and officially released by American International Pictures on May 13, 1973.",
+          "The story famously starred Pam Grier as Flower Child Coffin, an emergency room nurse known as Coffy, who embarks on a violent crusade of vengeance targeting drug dealers, pimps, mobsters, and corrupt officials after her younger sister falls victim to a heroin addiction."
+        ]
+      },
+      {
+        "h": "Pam Grier's Iconic Blaxploitation Legacy",
+        "p": [
+          "Armed with a sawed-off shotgun, concealed weapons, and an intimidating demeanor, Grier's title character became one of the defining heroines of the blaxploitation era.",
+          "The original movie combined action, violence, exploitation elements, and social commentary, cementing Grier's status as an enduring cinematic icon."
+        ]
+      },
+      {
+        "h": "Krystin Ver Linden's Genre Connection",
+        "p": [
+          "Writer Krystin Ver Linden has a demonstrated history with 1970s genre cinema, having drawn heavy inspiration from blaxploitation films for her 2022 directorial debut Alice, which starred Keke Palmer, Common, and Jonny Lee Miller.",
+          "Her previous work on Alice earned her two NAACP Image Award nominations following its premiere in the U.S. Dramatic Competition at the 2022 Sundance Film Festival and subsequent release on Netflix."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM Studios' Orion Pictures is developing a reimagined version of the 1973 classic action film Coffy. Krystin Ver Linden has been tapped to write the screenplay, with Kimberly Steward, Alex Foster, and Debra Martin Chase producing the project.",
+          "While casting details and release dates are currently unannounced, the new film will revisit the famous story originally written and directed by Jack Hill and starring Pam Grier."
+        ]
+      }
+    ],
+    "facts": [
+      "Coffy was released on May 13, 1973.",
+      "The original film was written and directed by Jack Hill.",
+      "Pam Grier starred as the main character Coffy in the 1973 film.",
+      "Krystin Ver Linden directed the 2022 movie Alice.",
+      "Alice starred Keke Palmer, Common, and Jonny Lee Miller.",
+      "Orion Pictures is developing the reimagining of Coffy."
+    ],
+    "entities": {
+      "people": [
+        "Pam Grier",
+        "Krystin Ver Linden",
+        "Jack Hill",
+        "Keke Palmer",
+        "Common",
+        "Jonny Lee Miller",
+        "Kimberly Steward",
+        "Alex Foster",
+        "Debra Martin Chase",
+        "Mae Louise Miller"
+      ],
+      "titles": [
+        "Coffy",
+        "Alice"
+      ]
+    },
+    "keywords": [
+      "Coffy",
+      "Pam Grier",
+      "Krystin Ver Linden",
+      "Orion Pictures",
+      "Alice movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.joblo.com/wp-content/uploads/2026/12/coffy-pam-grier.jpg",
+        "caption": "Pam Grier's 1973 Blaxploitation Classic Coffy Is Getting a Reimagining at Orion Pictures",
+        "source": "JoBlo"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 18:13:27 +0000"
   }
 };

@@ -606,6 +606,22 @@ window.FA_OTT = {
     },
     {
       "date": "2026-11-27",
+      "date_kind": "release",
+      "id": 1853649,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
       "date_kind": "digital",
       "id": 1506401,
       "providers": [
@@ -6187,6 +6203,18 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2024-10-18",
+      "date_kind": "release",
+      "id": 208921,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2024-10-10",
       "date_kind": "release",
       "id": 218347,
@@ -6225,6 +6253,22 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2024-08-13",
+      "date_kind": "release",
+      "id": 130853,
+      "providers": [
+        {
+          "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name": "Apple TV"
+        },
+        {
+          "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name": "Apple TV Amazon Channel"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2024-05-13",
