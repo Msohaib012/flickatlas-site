@@ -307665,5 +307665,424 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-01T15:01:28+05:30"
+  },
+  "1u3n4rj": {
+    "id": "1u3n4rj",
+    "type": "news",
+    "headline": "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
+    "dek": "Following a prolonged production schedule marked by injuries and delays, the Rohith VS directorial Tiki Taka has officially locked its arrival in cinemas for early 2027.",
+    "body": [
+      {
+        "h": "The Long-Awaited Release Date Announcement",
+        "p": [
+          "The makers of the Malayalam action thriller Tiki Taka have officially ended months of uncertainty by announcing its scheduled arrival in cinemas. Fans can expect to see the film on the big screen on March 10, 2027.",
+          "To celebrate the announcement, the production team revealed a brand new poster highlighting lead actor Asif Ali in a rugged, action-oriented persona that has already caught the attention of film enthusiasts."
+        ]
+      },
+      {
+        "h": "Director and Cast Collaboration",
+        "p": [
+          "Tiki Taka marks the third creative partnership between actor Asif Ali and director Rohith VS. The duo previously worked together on Adventures of Omanakuttan and Iblis.",
+          "Aside from Asif Ali, the movie boasts a talented ensemble cast featuring Naslen, Wamiqa Gabbi, Lukman Avaran, and Sanchana Natarajan in significant roles."
+        ]
+      },
+      {
+        "h": "Overcoming Production Obstacles",
+        "p": [
+          "The journey to the big screen has been notably prolonged since production began in 2023. The ambitious nature of the project required strenuous physical performances from the lead cast.",
+          "A major roadblock occurred when Asif Ali suffered a severe anterior cruciate ligament injury during an action sequence. The incident necessitated surgery and a lengthy rehabilitation phase before he could resume filming."
+        ]
+      },
+      {
+        "h": "Adjusting the Shooting Schedule",
+        "p": [
+          "Even after returning to the set, the cast and crew had to navigate careful adjustments. Filming continued in shorter schedules interspersed with frequent breaks to protect the actor from overexertion.",
+          "These necessary precautions ensured that the physically demanding sequences could be completed safely without putting undue strain on the recovering star."
+        ]
+      },
+      {
+        "h": "A Series of Schedule Revisions",
+        "p": [
+          "The project has faced multiple shifting windows since its inception. Initially slated for a Christmas 2025 release, it was subsequently pushed into 2026 before settling on the current March 2027 date.",
+          "These timeline adjustments have only served to build curiosity around the project, which aims to present Asif Ali in a distinctly different light compared to his recent filmography."
+        ]
+      },
+      {
+        "h": "Creative and Technical Crew",
+        "p": [
+          "Behind the camera, the film relies on a story crafted by Packiaraj and a screenplay written by debutant Niyog. The technical crew features cinematographer Sony Seban and editor Chaman Chakko.",
+          "Musical composition is handled by Ravi Basrur. Financially and operationally, the feature is jointly backed by T-Series Films, Panorama Studios, Vellmade Productions, and Adventure Company."
+        ]
+      },
+      {
+        "h": "Asif Ali's Other Professional Commitments",
+        "p": [
+          "While waiting for Tiki Taka to hit cinemas, Asif Ali has remained active with several other ventures. He recently wrapped up shooting for Kottayam Belt, a family thriller directed by Jis Joy.",
+          "Additionally, he is slated to appear in Mattacherry Mafia alongside Mammootty in a project directed by Khalid Rahman, with production expected to commence soon."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Asif Ali's action thriller Tiki Taka, directed by Rohith VS, has locked its theatrical release for March 10, 2027, after facing significant production hurdles including an ACL injury sustained by the lead actor. The film features a prominent cast alongside Asif and follows a series of delays that pushed the project from its original late 2025 window."
+        ]
+      }
+    ],
+    "facts": [
+      "Asif Ali plays a character named John Denver in Tiki Taka.",
+      "The film is directed by Rohith VS.",
+      "Tiki Taka is scheduled to release in cinemas on March 10, 2027.",
+      "Production on Tiki Taka began in 2023.",
+      "Asif Ali sustained a severe anterior cruciate ligament injury during an action sequence.",
+      "The film was originally scheduled to release during Christmas 2025.",
+      "Tiki Taka is jointly produced by T-Series Films, Panorama Studios, Vellmade Productions and Adventure Company."
+    ],
+    "entities": {
+      "people": [
+        "Asif Ali",
+        "Rohith VS",
+        "Naslen",
+        "Wamiqa Gabbi",
+        "Lukman Avaran",
+        "Sanchana Natarajan",
+        "Niyog",
+        "Packiaraj",
+        "Sony Seban",
+        "Chaman Chakko",
+        "Ravi Basrur",
+        "Jis Joy",
+        "Shine Tom Chacko",
+        "Vishnu Agasthya",
+        "Bobby Kurian",
+        "Suresh Gopalan",
+        "Mammootty",
+        "Khalid Rahman"
+      ],
+      "titles": [
+        "Tiki Taka",
+        "Kala",
+        "Adventures of Omanakuttan",
+        "Iblis",
+        "Kottayam Belt",
+        "Mattacherry Mafia"
+      ]
+    },
+    "keywords": [
+      "Asif Ali Tiki Taka",
+      "Tiki Taka release date",
+      "Rohith VS Tiki Taka",
+      "Asif Ali action thriller"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/tiki-taka1796124988.jpg",
+        "caption": "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-01T17:08:42+05:30"
+  },
+  "797zq8": {
+    "id": "797zq8",
+    "type": "news",
+    "headline": "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
+    "dek": "A closer look at how a beloved murder mystery comedy on Hulu achieved five stellar seasons without a single filler episode.",
+    "body": [
+      {
+        "h": "The Versatile Appeal of the Murder Mystery Format",
+        "p": [
+          "The murder mystery remains one of the most flexible formats in television history, allowing creators to experiment freely with tone, plot, and genre framework. Over the decades, television has explored everything from light-hearted cozy classics like Murder She Wrote, Diagnosis Murder, and Columbo to gritty, character-driven studies such as True Detective and Mare of Easttown.",
+          "This immense tonal adaptability has enabled wildly different television properties, including science fiction adventures like The Expanse season 1 and David Lynch’s iconic ABC hit Twin Peaks, to fall under the broader umbrella of murder mystery storytelling."
+        ]
+      },
+      {
+        "h": "The Timing and Satirical Roots of a Global Phenomenon",
+        "p": [
+          "While real-life crimes carry a grim weight, the cultural obsession with true-crime podcasts emerged as prime material for sharp satire by the year 2021. As the COVID-19 pandemic propelled true-crime audio series into a full-blown pop culture sensation, Hulu launched Only Murders in the Building at the ideal moment.",
+          "The series introduced a warm, comedic spin to the subject of amateur investigations, capturing audiences worldwide by blending clever satire with an endearing appreciation for the true-crime genre."
+        ]
+      },
+      {
+        "h": "An Unlikely Trio at the Heart of an Historic Building",
+        "p": [
+          "Only Murders in the Building stars Steve Martin, Martin Short, and Selena Gomez as a mismatched trio of completely unqualified amateur detectives. Their journey begins when a shared fascination with true-crime podcasts compels them to investigate a killing inside their historic New York apartment building.",
+          "Executive produced by This Is Us creator Dan Fogelman and co-created by Steve Martin and John Hoffman, the production balances cozy character comedy with intricate mystery plotting right from its premiere season."
+        ]
+      },
+      {
+        "h": "Sustained Acclaimed Quality Across Five Seasons",
+        "p": [
+          "Following its debut, the subsequent four seasons of Only Murders in the Building continued to receive universal acclaim from critics and audiences alike. Despite shifting locations and expanding casts, the storyline maintained an exceptionally high standard across five seasons over as many years.",
+          "The show's impressive Rotten Tomatoes ratings stand as a testament to its consistent writing, proving that every single episode across its run contributed meaningfully to the overarching narrative without relying on filler."
+        ]
+      },
+      {
+        "h": "An Astounding A-List Ensemble Cast",
+        "p": [
+          "Beyond its core trio, Only Murders in the Building boasts an extraordinary supporting cast featuring legendary performers such as Meryl Streep, Paul Rudd, Zach Galifianakis, Tina Fey, Da'Vine Joy Randolph, Nathan Lane, Shirley MacLaine, Andrea Martin, and Jane Lynch.",
+          "The series further elevated its star power by welcoming industry icons like Mel Brooks, Eugene Levy, and Scott Bakula to make memorable cameo appearances as fictionalized versions of themselves."
+        ]
+      },
+      {
+        "h": "Raising the Bar for Modern Streaming Standards",
+        "p": [
+          "The remarkable consistency of Only Murders in the Building presents a distinct challenge for other star-studded streaming projects, such as Prime Video’s Patricia Cornwell adaptation Scarpetta. Even though competing shows secure incredible talent like Nicole Kidman, Jamie Lee Curtis, Simon Baker, Ariana DeBose, and Bobby Cannavale, reviews have shown that star power alone cannot compensate for flawed plotting.",
+          "Before Hulu's hit series premiered, heavy star lineups might have excused complex or weak writing. Today, however, viewers and critics expect both an elite cast and an airtight narrative with no skippable episodes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hulu's acclaimed series Only Murders in the Building has successfully delivered fifty episodes across five seasons without a single weak installment. Driven by its stellar cast and sharp writing, the show has set a new benchmark for quality in streaming television."
+        ]
+      }
+    ],
+    "facts": [
+      "Only Murders in the Building features fifty episodes across five seasons.",
+      "The series premiered on August 31, 2021.",
+      "The show stars Steve Martin, Martin Short, and Selena Gomez.",
+      "Other cast members include Meryl Streep, Paul Rudd, Zach Galifianakis, Tina Fey, Da'Vine Joy Randolph, Nathan Lane, Shirley MacLaine, Andrea Martin, Jane Lynch, Mel Brooks, Eugene Levy, and Scott Bakula.",
+      "Dan Fogelman serves as an executive producer, and John Hoffman is a co-creator and showrunner.",
+      "Prime Video's Scarpetta features Nicole Kidman, Jamie Lee Curtis, Simon Baker, Ariana DeBose, and Bobby Cannavale."
+    ],
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "Steve Martin",
+        "Martin Short",
+        "Selena Gomez",
+        "Dan Fogelman",
+        "Meryl Streep",
+        "Paul Rudd",
+        "Zach Galifianakis",
+        "Tina Fey",
+        "Da'Vine Joy Randolph",
+        "Nathan Lane",
+        "Shirley MacLaine",
+        "Andrea Martin",
+        "Jane Lynch",
+        "Mel Brooks",
+        "Eugene Levy",
+        "Scott Bakula",
+        "John Hoffman",
+        "Patricia Cornwell",
+        "Nicole Kidman",
+        "Jamie Lee Curtis",
+        "Simon Baker",
+        "Ariana DeBose",
+        "Bobby Cannavale",
+        "David Lynch"
+      ],
+      "titles": [
+        "Only Murders in the Building",
+        "Murder She Wrote",
+        "Diagnosis Murder",
+        "Columbo",
+        "True Detective",
+        "Mare of Easttown",
+        "The Expanse",
+        "Twin Peaks",
+        "This Is Us",
+        "Scarpetta"
+      ]
+    },
+    "keywords": [
+      "Only Murders in the Building",
+      "Steve Martin Only Murders in the Building",
+      "Hulu murder mystery series",
+      "Only Murders in the Building cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-s-glen-in-only-murders-in-the-building.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 01 Dec 2026 22:59:18 GMT"
+  },
+  "1dkoxtz": {
+    "id": "1dkoxtz",
+    "type": "news",
+    "headline": "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
+    "dek": "Following the passing of two-time Oscar winner Michael Caine at the age of 93, public attention has turned back to his remarkable five-decade romance with his wife, Shakira Baksh.",
+    "body": [
+      {
+        "h": "Passing of a Hollywood Icon",
+        "p": [
+          "British actor and two-time Academy Award winner Michael Caine passed away at the age of 93, as confirmed by a statement from his family. He died peacefully at home, surrounded by his loved ones, including his beloved wife Shakira, along with his children and grandchildren.",
+          "Following his death, tributes poured in across social media from Hollywood legends, friends, former co-stars, and members of the Royal Family. Caine left behind an extraordinary career spanning more than six decades, which included six Oscar nominations and two wins."
+        ]
+      },
+      {
+        "h": "A Romance Sparked by a Commercial",
+        "p": [
+          "While his cinematic legacy is vast, the public has also found themselves drawn back to his enduring love story with Shakira Baksh. The romance began in 1971 when Caine spotted Baksh in a television commercial for Brazilian coffee.",
+          "Captivated by her appearance, the actor initially believed she lived in Brazil and contemplated traveling there to find her. A friend soon corrected him, revealing that she actually resided in London just a few miles away."
+        ]
+      },
+      {
+        "h": "Persistence Leads to Romance",
+        "p": [
+          "Despite Caine already being an established film star at the time, Baksh initially turned down his attempts to arrange a meeting. Undeterred, he managed to secure her phone number and called her repeatedly over a ten-day period.",
+          "His persistence finally paid off when she agreed to go on a dinner date with him. The couple fell in love and eventually tied the knot in Las Vegas on January 8, 1973."
+        ]
+      },
+      {
+        "h": "Overcoming Personal Struggles",
+        "p": [
+          "In previous interviews, including one with Radio Times, Caine spoke candidly about how meeting Baksh completely transformed his life. Before their relationship, he battled severe habits, consuming a bottle of vodka and smoking multiple packs of cigarettes daily.",
+          "He openly credited his wife with saving his life, stating that without her he would have likely drunk himself to death. He explained that his heavy drinking stemmed from the intense stress and anxiety of his acting career."
+        ]
+      },
+      {
+        "h": "A Grounding Presence and Confidante",
+        "p": [
+          "Caine often described his wife as his closest confidante and his right-hand man, noting that he shared everything with her. Although he was already famous when they met, he acknowledged that he could not have achieved his level of success without her steady support.",
+          "Together, Michael and Shakira shared a daughter named Natasha. Caine was also a father to Dominique Caine, from his previous marriage to actress Patricia Haines."
+        ]
+      },
+      {
+        "h": "Reflections on Past Hardships",
+        "p": [
+          "The actor had previously taken responsibility for the dissolution of his first marriage to Patricia Haines. He attributed the breakdown to severe financial pressures, early career challenges, and his own immaturity regarding marriage and fatherhood at the time.",
+          "Meeting Shakira brought a profound sense of calm into his chaotic world, allowing him to navigate the demands of global stardom with stability and grace by his side."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Renowned British actor Michael Caine passed away at age 93, prompting widespread tributes and renewed interest in his enduring marriage to Shakira Baksh. The couple met in 1971 and married in Las Vegas in 1973, with Caine frequently crediting his wife for helping him overcome personal struggles and supporting his illustrious career."
+        ]
+      }
+    ],
+    "facts": [
+      "Michael Caine passed away at the age of 93.",
+      "He won two Academy Awards and received six nominations during a career spanning over six decades.",
+      "He married Shakira Baksh in Las Vegas on January 8, 1973.",
+      "Michael and Shakira shared a daughter named Natasha.",
+      "Caine was previously married to actress Patricia Haines, with whom he had a daughter named Dominique Caine."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Shakira",
+        "Shakira Baksh",
+        "Natasha",
+        "Dominique Caine",
+        "Patricia Haines"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Michael Caine",
+      "Shakira Baksh",
+      "Michael Caine death",
+      "Michael Caine wife"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136351805,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T04:45:15+05:30"
+  },
+  "8wjeyn": {
+    "id": "8wjeyn",
+    "type": "news",
+    "headline": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
+    "dek": "Sir Michael Caine, the iconic Oscar-winning British actor renowned for his prolific career spanning over eight decades, has died at the age of 93 at his home in London.",
+    "body": [
+      {
+        "h": "Passing of a Cinema Icon",
+        "p": [
+          "Sir Michael Caine has passed away at the age of 93, leaving behind an unmatched legacy in the global film industry. His family confirmed that the legendary actor died peacefully at his home in London, surrounded by his wife Shakira, his children, and his grandchildren.",
+          "Rising from humble beginnings in London, Caine transformed into one of the most recognizable and prolific performers in cinematic history. His remarkable journey took him from a working-class background to international stardom, earning him two Academy Awards and adoration from millions of fans worldwide."
+        ]
+      },
+      {
+        "h": "A Storied Career Across Decades",
+        "p": [
+          "Throughout an incredible career that spanned eight decades, Caine starred in over 130 films, showcasing an astonishing range that defied easy categorization. From early defining roles in classic features like 'Zulu', 'Alfie', and 'The Italian Job' to later unforgettable performances, he cemented his status as a pillar of British cinema.",
+          "Industry institutions widely recognized his contributions to the arts. BAFTA awarded him two honors, including a Fellowship, which stands as their highest accolade, alongside seven additional nominations. Furthermore, SAG-AFTRA celebrated his lifetime of work, highlighting his enduring impact on generations of moviegoers."
+        ]
+      },
+      {
+        "h": "Tributes From Collaborators and Friends",
+        "p": [
+          "Following the news of his death, numerous Hollywood luminaries and public figures rushed to share heartfelt tributes. Director Christopher Nolan, who worked closely with Caine on several high-profile projects including 'The Dark Knight', released a touching statement reflecting on their two decades of collaboration.",
+          "Nolan praised the actor's extraordinary blend of charisma and rigorous preparation, noting that Caine was always the first to arrive on set and unfailingly ready. Co-stars such as Sandra Bullock, who shared the screen with him in 'Miss Congeniality', remembered his warmth, humor, and deep devotion to his family."
+        ]
+      },
+      {
+        "h": "Memorable Roles and Working-Class Pride",
+        "p": [
+          "Caine famously embraced his roots as a proud working-class hero from London. Fellow actor Mike Myers, who cast Caine as his father in 'Austin Powers in Goldmember', described him as an absolute gentleman and a god in his household.",
+          "Beyond traditional dramas and blockbusters, Caine demonstrated his versatility by appearing in beloved family classics. His charming portrayal of Ebenezer Scrooge in 'The Muppet Christmas Carol' brought Shakespearean precision to a whimsical holiday favorite, captivating yet another generation of viewers."
+        ]
+      },
+      {
+        "h": "Remembrances From Royalty and Peers",
+        "p": [
+          "Prince William, the Prince of Wales and president of BAFTA, issued an official statement honoring Caine as a true giant of the big screen who embodied the very best of British acting talent. Tributes also poured in from fellow actors like Brian Cox, David Oyelowo, and Zach Braff, all expressing gratitude for the opportunity to work alongside such a generous master of his craft.",
+          "Composer Andrew Lloyd Webber shared personal memories of their global travels together, recalling humorous wisdom imparted by the late actor. Comedians, musicians, and broadcasters alike joined in mourning the loss of a universally admired cultural treasure."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Legendary Oscar-winning actor Sir Michael Caine has died at his London home at the age of 93, surrounded by his family. His passing sparked an outpouring of heartfelt tributes from prominent figures across the entertainment industry, including Christopher Nolan, Sandra Bullock, and Prince William, who celebrated his remarkable eight-decade film career and lasting legacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Sir Michael Caine died at the age of 93.",
+      "He passed away at his home in London.",
+      "He won two Academy Awards during his career.",
+      "His career spanned eight decades and over 130 films."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Shakira",
+        "Christopher Nolan",
+        "Sandra Bullock",
+        "Prince William",
+        "Mike Myers",
+        "Brian Cox",
+        "David Oyelowo",
+        "Zach Braff",
+        "Andrew Lloyd Webber",
+        "Benjamin Bratt"
+      ],
+      "titles": [
+        "Alfie",
+        "Educating Rita",
+        "Miss Congeniality",
+        "The Dark Knight",
+        "Zulu",
+        "The Italian Job",
+        "Austin Powers in Goldmember",
+        "The Muppet Christmas Carol",
+        "Come Away",
+        "Going in Style"
+      ]
+    },
+    "keywords": [
+      "Michael Caine",
+      "Michael Caine death",
+      "Christopher Nolan Michael Caine",
+      "Michael Caine tribute"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136349773,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-02T03:34:55+05:30"
   }
 };

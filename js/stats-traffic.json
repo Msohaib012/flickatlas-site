@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-12-01T22:51:46Z",
+  "generated": "2026-12-02T00:09:23Z",
   "realtime": {
-    "active_users": 2
+    "active_users": 1
   },
   "today": {
-    "users": 1,
-    "pageviews": 1,
-    "sessions": 1,
-    "avg_session_seconds": 5.0
+    "users": 10,
+    "pageviews": 12,
+    "sessions": 12,
+    "avg_session_seconds": 4.4
   },
   "last7": {
-    "users": 501,
-    "pageviews": 618,
-    "sessions": 523,
-    "avg_session_seconds": 17.1
+    "users": 513,
+    "pageviews": 632,
+    "sessions": 537,
+    "avg_session_seconds": 16.7
   },
   "top_pages": [
     {
       "path": "/person",
-      "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 113,
-      "avg_time_seconds": 3.2
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 118,
+      "avg_time_seconds": 3.6
     },
     {
       "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 111,
-      "avg_time_seconds": 3.6
+      "title": "Actor & Filmmaker Profile | FlickAtlas",
+      "views": 116,
+      "avg_time_seconds": 3.2
     },
     {
       "path": "/",
@@ -54,6 +54,12 @@
       "avg_time_seconds": 19.1
     },
     {
+      "path": "/movie",
+      "title": "The Swordsman (2020) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+      "views": 9,
+      "avg_time_seconds": 4.0
+    },
+    {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 9,
@@ -70,20 +76,14 @@
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
       "views": 9,
       "avg_time_seconds": 7.2
-    },
-    {
-      "path": "/most-awaited/",
-      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 7,
-      "avg_time_seconds": 19.3
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 485,
-      "users": 468
+      "sessions": 499,
+      "users": 480
     },
     {
       "source": "google",
@@ -119,15 +119,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 129
+      "users": 132
     },
     {
       "country": "Brazil",
-      "users": 54
+      "users": 55
     },
     {
       "country": "Singapore",
       "users": 40
+    },
+    {
+      "country": "Hong Kong",
+      "users": 31
     },
     {
       "country": "India",
@@ -138,30 +142,26 @@
       "users": 30
     },
     {
-      "country": "Hong Kong",
-      "users": 29
+      "country": "China",
+      "users": 25
     },
     {
       "country": "United Kingdom",
       "users": 25
     },
     {
-      "country": "China",
-      "users": 24
-    },
-    {
       "country": "Germany",
-      "users": 22
+      "users": 23
     },
     {
       "country": "Indonesia",
-      "users": 21
+      "users": 22
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 439
+      "users": 451
     },
     {
       "device": "mobile",

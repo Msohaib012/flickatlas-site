@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-11-30T23:52:05Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": {
-     "candidates": 383,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Deepika and Ranveer enjoy family day out with Dua and Devi",
-      "SRK spotted at airport immigration with family - WATCH",
-      "Brooks Nader’s Sister Took A Shot At Baywatch Star’s Love Life After She Got Real About Sarah Jane Dating Pete Davidson",
-      "I Wasn’t Expecting Charlie Cox’s Take On The Idea Of Daredevil Getting Recast",
-      "The Voice Is Making A Scheduling Change Ahead Of Tonight’s Live Episode. Let’s Break Down What’s Coming",
-      "I Didn’t Think I’d Be Into Netflix’s Twist On Cinderella, And Then 2 Cool Things Happened",
-      "'Fire Country' Season 5 Finale Officially Set for Delayed 2027 Return",
-      "‘Lost’ Meets ‘Wayward Pines’ in Netflix’s Near-Perfect Sci-Fi Thriller Series",
-      "3 Best Prime Video Movies To Watch This Week (Nov 30-Dec 4)",
-      "'The Hunger Games' Officially Sets New Streaming Release After ‘Sunrise on the Reaping’",
-      "‘Rogue One’ Director’s Visually Stunning Sci-Fi Movie Officially Exits Hulu in December",
-      "M. Night Shyamalan’s Post-Apocalyptic Sci-Fi Adventure Officially Lands on Prime Video",
-      "Tom Hardy’s Best Thriller Is Officially Being Removed From Free Streaming",
-      "The Fate of Apple TV’s Best Detective Series Has Officially Been Decided",
-      "7 Upcoming Book Adaptations, Ranked",
-      "‘NCIS: New York’ Officially Returns This Week With a Missing Marine Mystery",
-      "The X-Files Spin-off Revival Show Gets Great Update Ahead of Ryan Coogler’s Remake",
-      "Star Trek: Chris Pine & William Shatner Movie Is Now Totally Free to Stream",
-      "All’s Fair Season 2 RT Score Is Even Worse Than Kim Kardashian Show’s First Season",
-      "‘Cold & Dead’: Tony’s Matt Johnson Shares Harsh Critique of Christopher Nolan & The Odyssey"
-     ],
-     "updated": [],
-     "count": 337,
-     "detail": "352 stories, 0 duplicates removed, 31 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T00:51:35Z",
     "run_id": "46548494445",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "346 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T00:52:05Z",
-    "run_id": "46548494445",
+    "run_at": "2026-12-01T23:51:54Z",
+    "run_id": "46773518881",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 436,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Deepika Padukone and Ranveer Singh Step Out for Family Day with Daughters Dua and Devi",
-      "The 36th Annual Gotham Awards Celebrate Independent Cinema with Leading Nominees and Winners",
-      "Pawan Singh's Journey From Bhojpuri Power Star to Bihar Legislative Council",
-      "Johnny Depp’s Ebenezer Scores Rare Box Office Feat in Third Weekend"
+      "Michael Caine's romantic love story with wife Shakira Baksh",
+      "Michael Caine passes away at 93: Hollywood pays tribute",
+      "Michael Caine went from a south London council prefab to a £10 million estate",
+      "What Should Be The MCU’s Next Big Crossover After Secret Wars? I Think Joe Russo’s Idea Makes A Lot Of Sense",
+      "A Disclosure Day Clip Has Sparked A Massive Argument About Whether Steven Spielberg Still Has It",
+      "I Thought You Can See Everything Had A GREAT Critics Score. It Just Got Beat Out By Another A24 Movie",
+      "The BBC’s Gripping British Mystery Series Officially Makes Its Christmas Comeback",
+      "The 7 Best Stephen King Dark Fantasy Books, Ranked",
+      "Forget 'Yellowstone,' These 8 Shows Are Better",
+      "The Sequel to the Smartest Sci-Fi Show You’ll Ever Watch Is Now Free To Stream",
+      "8 Perfect Movies Worth Watching Again and Again",
+      "Taylor Sheridan's 'Yellowstone's Sequel Sets 2027 Return",
+      "Alexander Skarsgård’s R-Rated Romance Is a Digital Hit After Being Removed From 2K Theaters",
+      "Morgan Freeman Salutes Dark Knight Co-Star Michael Caine in Moving Tribute",
+      "Billy Evans Reacts to Amanda Seyfried’s Divorce After You Can See Everything Feud",
+      "Anne Hathaway Drops a Cryptic Movie Tease in First Post Since Baby No. 3",
+      "Popular Hulu Spin-off Show Scores Renewal, FX Boss Promises ‘Even Harder’ Season 2",
+      "Chris Pratt Stars in New Superhero Crossover as Fans Beg For MCU Star-Lord Return",
+      "‘How Lucky Were We?’: Christopher Nolan Pays Heartbreaking Tribute to Batman’s Michael Caine",
+      "Nick Robinson Cast in New Comedy Movie From Spider-Man Director, Plot Details Revealed"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 382,
+     "detail": "406 stories, 0 duplicates removed, 30 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-01T23:52:29Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
+      "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
+      "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
+      "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T01:52:12Z",
-    "run_id": "46556500953",
-    "status": "success",
-    "checked": {
-     "candidates": 490,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 485, coming 5"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T01:00:06Z",
-    "run_id": "46548494445",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-01T23:52:29Z",
+    "run_id": "46773518881",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 514,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 508, coming 6"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2384,27 +2367,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T00:09:15Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "16r7jwx",
+      "1xznruf",
+      "jkgei7"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T00:06:35Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": {
-     "candidates": 786,
-     "detail": "704 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 753 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2794,19 +2780,27 @@
      "detail": "+0 new rows, 5 updated rows, 765 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T00:08:52Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 798,
+     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3043,32 +3037,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T01:00:05Z",
-    "run_id": "46548494445",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Pawan Singh's Journey From Bhojpuri Power Star to Bihar Legislative Council",
-      "Johnny Depp’s Ebenezer Scores Rare Box Office Feat in Third Weekend",
-      "The 36th Annual Gotham Awards Celebrate Independent Cinema with Leading Nominees and Winners",
-      "Deepika Padukone and Ranveer Singh Step Out for Family Day with Daughters Dua and Devi"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3597,19 +3578,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T00:09:14Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
+      "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
+      "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
+      "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3881,19 +3875,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4213,26 +4207,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-11-30T23:52:06Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4738,26 +4725,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-01T23:52:28Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 382 still unprocessed; today by category: movies 12/6, tv_dramas 19/4, episodes 1/2, box_office 14/6, celebrities_events 18/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 6/3, awards 4/2, music_ost 3/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "Asif Ali's Action Thriller Tiki Taka Finally Sets Its Theatrical Release Date",
+      "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
+      "Michael Caine and Shakira Baksh's Enduring Romance Resurfaces Following the Actor's Passing",
+      "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-11-30T23:54:11Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5084,19 +5076,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-01T23:53:56Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5441,24 +5440,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 419,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5803,19 +5802,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 35,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6065,19 +6069,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6312,19 +6316,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6609,19 +6613,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6862,19 +6866,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7104,19 +7108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7369,31 +7373,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-11-29T23:52:18Z",
-    "run_id": "46325471942",
-    "status": "success",
-    "checked": {
-     "candidates": 634,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 617"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7903,19 +7895,31 @@
      "count": 13
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-01T23:52:47Z",
+    "run_id": "46773518881",
+    "status": "success",
+    "checked": {
+     "candidates": 634,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 621"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 13
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8155,19 +8159,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T00:07:14Z",
-    "run_id": "46540138516",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8397,8 +8401,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T00:09:24Z",
+    "run_id": "46773518881",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-01T22:51:47Z"
+ "updated_at": "2026-12-02T00:09:24Z"
 }
