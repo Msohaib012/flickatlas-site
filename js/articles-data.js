@@ -317551,5 +317551,446 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 21:47:52 +0000"
+  },
+  "7awczw": {
+    "id": "7awczw",
+    "type": "news",
+    "headline": "Upcoming Film to Feature AI-Generated Performance by Late Actor Val Kilmer",
+    "dek": "Directors Coerte and John Voorhees reveal that their upcoming feature, 'As Deep as the Grave,' will utilize artificial intelligence to bring Val Kilmer's final intended role to the screen next year.",
+    "body": [
+      {
+        "h": "AI-Generated Performance Slated for Release",
+        "p": [
+          "A forthcoming motion picture featuring an artificial intelligence-generated likeness of the late actor Val Kilmer is scheduled for release next year. The update was shared by the project's director during an appearance at the Reuters NEXT Conference held in New York on Wednesday.",
+          "The creative team behind the production is currently refining the cut, trimming down a four-and-a-half-hour version. The filmmakers have expressed absolute certainty that the feature will reach audiences next year."
+        ]
+      },
+      {
+        "h": "Project Announcement and Family Approval",
+        "p": [
+          "Brothers Coerte and John Voorhees initially announced their work on the production in March. The film carries the official title 'As Deep as the Grave' and moves forward with the full endorsement and blessing of the late actor's children.",
+          "Director and writer Coerte Voorhees expressed strong optimism regarding the final product, describing it as an unexpected treasure. He likened the technological milestone to groundbreaking cinematic moments found in franchises like 'Avatar' or 'Star Wars' by offering audiences a visual experience they have never witnessed before."
+        ]
+      },
+      {
+        "h": "Plot and Setting of the Production",
+        "p": [
+          "The storyline of 'As Deep as the Grave' centers around a group of archaeologists. These characters delve into the rich and complex history of the Navajo people situated in New Mexico.",
+          "The narrative was originally envisioned to feature Val Kilmer in a specific role. The late actor had long desired to portray a Catholic priest within the feature."
+        ]
+      },
+      {
+        "h": "Health Battles and the Actor's Passing",
+        "p": [
+          "Val Kilmer, who gained widespread international acclaim for his memorable work in the 'Top Gun' films, ultimately became too ill to physically take on the role in 'As Deep as the Grave'.",
+          "Following his health struggles, the celebrated star passed away in April 2025. His involvement in the project was preserved through the utilization of advanced synthetic likeness technology."
+        ]
+      },
+      {
+        "h": "Industry Controversy Surrounding Synthetic Performers",
+        "p": [
+          "The growing utilization of artificial intelligence-generated performances has sparked significant debate and controversy across Hollywood. Many working actors harbor deep concerns regarding potential job displacement due to synthetic replacements.",
+          "Additionally, professionals within the industry have raised ethical questions regarding how personal images and likenesses are managed and protected after an individual's death."
+        ]
+      },
+      {
+        "h": "An Ethical Approach to New Technology",
+        "p": [
+          "In response to industry-wide anxieties, the Voorhees brothers have positioned their project as a model for ethical implementation. They maintain that their utilization of the technology respects the legacy of the performer.",
+          "Producer John Voorhees acknowledged that the project represents an early glimpse into a complicated future. He noted that performers and audiences alike will need to navigate these new technological frontiers as the industry continues to lose beloved artists while their digital images endure."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmakers Coerte and John Voorhees announced at the Reuters NEXT Conference that 'As Deep as the Grave' will feature an AI-generated performance by the late Val Kilmer and release next year with his children's blessing. The film follows archaeologists in New Mexico, fulfilling Kilmer's wish to play a priest before his passing in April 2025 amid wider industry debates on synthetic performers."
+        ]
+      }
+    ],
+    "facts": [
+      "Val Kilmer died in April 2025",
+      "Coerte Voorhees and John Voorhees are brothers and filmmakers",
+      "The film is called 'As Deep as the Grave'",
+      "The Reuters NEXT Conference took place in New York on Wednesday",
+      "Val Kilmer starred in the 'Top Gun' films"
+    ],
+    "entities": {
+      "people": [
+        "Val Kilmer",
+        "Coerte Voorhees",
+        "John Voorhees",
+        "Lisa Richwine",
+        "Sarah Mills"
+      ],
+      "titles": [
+        "As Deep as the Grave",
+        "Top Gun",
+        "Avatar",
+        "Star Wars"
+      ]
+    },
+    "keywords": [
+      "Val Kilmer AI performance",
+      "As Deep as the Grave film",
+      "Coerte Voorhees John Voorhees",
+      "Val Kilmer AI movie release"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood_1753008115803_1753008127492.jpeg",
+        "caption": "Upcoming Film to Feature AI-Generated Performance by Late Actor Val Kilmer",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 04:13:28 +0530"
+  },
+  "1jgqldu": {
+    "id": "1jgqldu",
+    "type": "news",
+    "headline": "‘Spider-Man: Brand New Day’ Re-Release Post-Credit Scene Leaks Online and Teases ‘Avengers: Doomsday’ Plot",
+    "dek": "A leaked post-credit sequence from the upcoming cinematic re-release of 'Spider-Man: Brand New Day' has surfaced on the internet, offering an apparent preview of the narrative direction for 'Avengers: Doomsday' involving incursions and character abductions.",
+    "body": [
+      {
+        "h": "The Unexpected Internet Leak",
+        "p": [
+          "Just ahead of its scheduled return to cinema halls, a discussion-heavy post-credit sequence from 'Spider-Man: Brand New Day' has found its way onto the internet. The unexpected arrival of this footage has caught both studio executives and enthusiastic filmgoers by surprise, spreading rapidly across social media platforms before formal enforcement measures could be put into place.",
+          "The timing of the leak, occurring mere hours prior to the official deployment date of December 4, has generated massive online engagement. While certain internet users initially attempted to categorize the moving images as artificially generated fabrication, subsequent actions taken by copyright holders heavily implied the material's legitimacy."
+        ]
+      },
+      {
+        "h": "Inside the Sanctum Sanctorum",
+        "p": [
+          "The leaked recording primarily features prominent magical and mystical figures interacting within the familiar confines of the Sanctum Sanctorum. Doctor Strange and Wong are depicted assessing an ongoing crisis centered around mysterious incursions threatening the stability of the universe.",
+          "During this exchange, Doctor Strange articulates the immense danger posed by an unknown antagonist. He explains to his colleague that he was actively fleeing rather than hiding, noting that whoever is responsible for orchestrating the incursions has begun targeting and abducting individuals powerful enough to mount a defense."
+        ]
+      },
+      {
+        "h": "Direct Ties to 'Avengers: Doomsday'",
+        "p": [
+          "Dialogue within the leaked sequence explicitly references upcoming crossover events, serving as a direct narrative bridge toward 'Avengers: Doomsday'. Strange specifically names characters like Banner and Marvel as part of the targeted group, framing the unfolding catastrophe as an unprecedented threat.",
+          "As the conversation progresses, a sudden flash of green energy breaches the spatial boundaries of the Sanctum. This dramatic visual cue forces Strange to issue an urgent warning regarding the total lack of safety across the universe, effectively setting the stage for future ensemble confrontations."
+        ]
+      },
+      {
+        "h": "Studio Response and Copyright Enforcement",
+        "p": [
+          "In response to the unauthorized dissemination of the footage, major entertainment conglomerates Sony and Marvel initiated swift digital enforcement measures. Numerous accounts sharing the video clips were targeted with formal take-down notices citing copyright infringement.",
+          "The rapid removal of the leaked media by platforms served to validate fan theories regarding its authenticity. Rather than stemming the conversation, the copyright strikes only served to amplify online speculation surrounding the magnitude of the upcoming cinematic crossover."
+        ]
+      },
+      {
+        "h": "Additional Footage in the Re-Release",
+        "p": [
+          "The theatrical re-entry of 'Spider-Man: Brand New Day' is structured to offer more than just a promotional teaser for future installments. Audiences purchasing tickets for the event will be treated to roughly seven to ten minutes of completely novel cinematic material integrated into the runtime.",
+          "Among these additions is a previously deleted sequence featuring Rosario Dawson reprising her role as nurse Claire Temple. This extended cut aims to entice returning ticket buyers back into auditoriums despite having already experienced the original theatrical run."
+        ]
+      },
+      {
+        "h": "Box Office Records and Legacy",
+        "p": [
+          "Even prior to this upcoming cinematic engagement, the feature has achieved monumental commercial success on a global scale. It currently holds the distinction of being the highest-grossing film release of the year 2026, having accumulated worldwide earnings exceeding USD 2.5 billion.",
+          "The strategic decision to deploy a theatrical re-release featuring extra scenes and crucial franchise teasers is expected to further bolster these already historic financial milestones, extending the theatrical footprint of the blockbuster before its eventual home media transition."
+        ]
+      },
+      {
+        "h": "Reinterpreting Earlier Post-Credit Hints",
+        "p": [
+          "The emergence of this new scene also forces a re-evaluation of elements already present in the original theatrical cut. Previously, audiences observed Ned's tracking device malfunctioning and registering a reading located far away from Earth in deep space.",
+          "With the context provided by the conversation between Doctor Strange and Wong regarding missing heroes, fans are now reinterpreting those earlier cosmic breadcrumbs. The leaked dialogue helps unify disparate narrative threads, organizing the overarching plot trajectory leading directly into 'Avengers: Doomsday'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A post-credit scene from the upcoming re-release of 'Spider-Man: Brand New Day' leaked online, featuring Doctor Strange discussing mysterious incursions and the abduction of heroes ahead of 'Avengers: Doomsday'. Studios responded with copyright take-downs while the film prepares for its December 4 return to theaters with additional footage."
+        ]
+      }
+    ],
+    "facts": [
+      "Re-release date is December 4, 2026",
+      "Global box office earnings exceed USD 2.5 billion",
+      "Re-release features 7-10 minutes of additional footage",
+      "Characters involved in the leaked scene include Doctor Strange and Wong"
+    ],
+    "entities": {
+      "people": [
+        "Doctor Strange",
+        "Wong",
+        "Rosario Dawson",
+        "Claire Temple",
+        "Banner",
+        "Marvel",
+        "Ned"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day re-release",
+      "Avengers Doomsday plot leak",
+      "Doctor Strange post credit scene",
+      "Spider-Man Brand New Day box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136394092,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Spider-Man: Brand New Day’ Re-Release Post-Credit Scene Leaks Online and Teases ‘Avengers: Doomsday’ Plot",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T03:48:36+05:30"
+  },
+  "kdgszd": {
+    "id": "kdgszd",
+    "type": "news",
+    "headline": "Starz Sets Premiere Window And Releases Teaser For Power: Origins",
+    "dek": "The latest Power franchise spinoff introduces young versions of James Ghost St. Patrick and Tommy Egan while bringing back Mekai Curtis as Kanan Stark for a March premiere.",
+    "body": [
+      {
+        "h": "March Premiere Window Announced",
+        "p": [
+          "Starz has officially confirmed the release window for its upcoming crime drama series, slating the debut for March. Fans of the expansive television universe can look forward to the new chapter kicking off the upcoming year with significant action and dramatic tension.",
+          "The latest extension of the popular franchise will transport viewers into a fresh time period, focusing closely on the early lives of iconic characters who eventually built massive criminal empires."
+        ]
+      },
+      {
+        "h": "Introducing Young Ghost and Tommy",
+        "p": [
+          "The new installment officially introduces the Power Universe iterations of young James Ghost St. Patrick and Tommy Egan. These pivotal roles are portrayed by actors Spence Moore II and Charlie Mann, respectively.",
+          "Audiences will watch these ambitious young entrepreneurs as they navigate the dangerous streets of New York City, determined to carve out their own legacies and become legends in the game."
+        ]
+      },
+      {
+        "h": "The Return of Kanan Stark",
+        "p": [
+          "Mekai Curtis is officially returning to the franchise to reprise his role as Kanan Stark. His return follows the emotional and heartbreaking storyline witnessed in the series finale of Power Book II: Raising Kanan.",
+          "While Kanan previously interacted with Ghost and Tommy as younger children, the dynamic has completely shifted now that they are all grown up, setting the stage for intense conflicts."
+        ]
+      },
+      {
+        "h": "Teaser Trailer Teases Rising Ambitions",
+        "p": [
+          "A newly released teaser trailer reveals that the former childhood acquaintances are harboring high ambitions that threaten their mentors. Ghost and Tommy are shown plotting to move in on Kanan's empire once he falls.",
+          "The promotional footage also highlights Kanan's fierce protective nature and his readiness to fight back. Kanan explicitly warns that any betrayal will result in him bringing down his entire operation."
+        ]
+      },
+      {
+        "h": "Expansive Cast and Episode Count",
+        "p": [
+          "The first season of the gritty crime drama has been confirmed to consist of 18 episodes. This substantial episode order will give the creators plenty of room to develop the intricate plotlines.",
+          "Alongside the main leads, the extensive ensemble cast features Jennifer Ferrin, Lizzy DeClement, Lenny Platt, Armani Gabriel, Everett Osborne, Jason Dirden, Dominic Rains, Zuri Reed, Leslie Grossman, Camila Perez, and Aaron Dominguez."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Franchise Context",
+        "p": [
+          "The series is spearheaded by creator Sascha Penn, who previously worked on Power Book II: Raising Kanan. The production aims to explore the broader universe in compelling ways while highlighting the unbridled audacity of youth.",
+          "This project marks the fourth spinoff in the overarching franchise, following previous installments like Power Book II: Ghost, Power Book III: Raising Kanan, and Power Book IV: Force."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Starz has scheduled the premiere of Power: Origins for March, featuring Spence Moore II and Charlie Mann as young Ghost and Tommy alongside returning star Mekai Curtis as Kanan Stark. A newly released teaser trailer highlights the escalating tensions and ambitions of the young characters as they eye Kanan's empire across an 18-episode first season."
+        ]
+      }
+    ],
+    "facts": [
+      "Starz set the premiere of Power: Origins for March",
+      "Spence Moore II plays young James Ghost St. Patrick",
+      "Charlie Mann plays Tommy Egan",
+      "Mekai Curtis returns as Kanan Stark",
+      "The first season consists of 18 episodes",
+      "Sascha Penn is from Power Book II: Raising Kanan",
+      "Power: Origins is the fourth spinoff in the Power universe"
+    ],
+    "entities": {
+      "people": [
+        "Rosy Cordero",
+        "Grant Gustin",
+        "Billy Porter",
+        "Tia Mowry",
+        "Bert Kreischer",
+        "Carmela Zumbado",
+        "Chloe Bailey",
+        "Alexander Hodge",
+        "Alice Hewkin",
+        "Anthony Lee Medina",
+        "Travis Fimmel",
+        "Curtis 50 Cent Jackson",
+        "Spence Moore II",
+        "Charlie Mann",
+        "Mekai Curtis",
+        "Jennifer Ferrin",
+        "Lizzy DeClement",
+        "Lenny Platt",
+        "Armani Gabriel",
+        "Everett Osborne",
+        "Jason Dirden",
+        "Dominic Rains",
+        "Zuri Reed",
+        "Leslie Grossman",
+        "Camila Perez",
+        "Aaron Dominguez",
+        "Sascha Penn",
+        "Chi McBride",
+        "Owen Wilson",
+        "Michael Caine",
+        "Michael Sheen",
+        "Jenna Coleman",
+        "Denée Benton"
+      ],
+      "titles": [
+        "Power Origins",
+        "Diplomatic Immunity",
+        "The Ms. Pat Show",
+        "Power Legacy",
+        "Power Book II Raising Kanan",
+        "Black Snow",
+        "Power",
+        "Power Book II Ghost",
+        "Power Book III Raising Kanan",
+        "Power Book IV Force",
+        "Hawaii Five-O",
+        "Boston Public",
+        "Pushing Daisies",
+        "Cliff Booth",
+        "Ramayana Rise Of A Legend",
+        "Loki",
+        "Avengers Doomsday",
+        "Hannah And Her Sisters",
+        "Alfie",
+        "Batman",
+        "Majesty",
+        "Project Hail Mary",
+        "The Body",
+        "How To Kill A Crime Writer",
+        "The Gilded Age"
+      ]
+    },
+    "keywords": [
+      "Power Origins",
+      "Spence Moore II",
+      "Charlie Mann",
+      "Mekai Curtis",
+      "Sascha Penn"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-2.13.25-PM.png?w=1024",
+        "caption": "Starz Sets Premiere Window And Releases Teaser For Power: Origins",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 22:42:03 +0000"
+  },
+  "kpuily": {
+    "id": "kpuily",
+    "type": "news",
+    "headline": "Shah Rukh Khan Arrives in Udaipur With Family as Agastya Nanda Accompanies Suhana Khan",
+    "dek": "Bollywood icon Shah Rukh Khan touched down in Udaipur alongside his family for a high-profile gathering, while Agastya Nanda joined his rumoured partner Suhana Khan at the airport.",
+    "body": [
+      {
+        "h": "Star-Studded Arrival in Udaipur",
+        "p": [
+          "Bollywood icon Shah Rukh Khan recently made a grand and highly anticipated entrance in Udaipur, accompanied by his entire family for an exclusive upcoming event hosted in the historic city. The superstar was spotted exiting the local airport surrounded by a tight security detail, drawing immense attention from onlookers and media personnel alike.",
+          "The Khan family arrival quickly became the talk of the town as cameras flashed to capture the rare public gathering of the family members. Joining the superstar on this trip were his wife Gauri Khan, son Aryan Khan, and daughter Suhana Khan, creating a major buzz across entertainment circles."
+        ]
+      },
+      {
+        "h": "Agastya Nanda and Suhana Khan Spark Attention",
+        "p": [
+          "Adding to the excitement at the airport, Amitabh Bachchan's grandson Agastya Nanda was spotted accompanying Suhana Khan. Video footage from the location showed Agastya leading the way while Suhana followed closely behind her close friend Shanaya Kapoor.",
+          "The public sighting has once again intensified ongoing discussions regarding a potential romance between Agastya and Suhana. The two young actors previously shared screen space in their acting debuts under Zoya Akhtar's directorial project, which initially fueled the widespread speculation."
+        ]
+      },
+      {
+        "h": "Ongoing Romance Rumours and Background",
+        "p": [
+          "Despite continuous media speculation and relentless public interest, neither Agastya nor Suhana has officially confirmed or denied their relationship status. However, observers point out that the pair frequently appear together at various gatherings and social functions.",
+          "Earlier reports had also noted Agastya visiting Suhana overseas in London during her shooting schedule for an upcoming feature film alongside her father. These frequent interactions continue to keep gossip columns active regarding their personal lives."
+        ]
+      },
+      {
+        "h": "Other Bollywood Luminaries Join the Event",
+        "p": [
+          "The Khans were far from the only prominent figures flying into Udaipur for the grand celebration. Several other notable Bollywood celebrities were similarly spotted navigating the local airport terminals.",
+          "Among the familiar faces observed making their way through the arrivals area were star couple Ranbir Kapoor and Alia Bhatt, as well as actor Arjun Kapoor. Their presence further established the gathering as one of the premier celebrity events of the season."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan's Casual Airport Style",
+        "p": [
+          "True to his signature relaxed travel style, Shah Rukh Khan opted for a comfortable yet stylish ensemble for the evening flight. The actor wore a simple black t-shirt paired with classic denim jeans and a cozy sweater.",
+          "Gauri Khan accompanied him closely as the couple navigated the bustling terminal. Security personnel maintained a careful perimeter around the family to ensure a smooth transition to their waiting vehicles."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Commitments",
+        "p": [
+          "Beyond his personal appearances, Shah Rukh Khan is actively preparing for his next major cinematic venture titled 'King'. The action-packed entertainer is being directed by Siddharth Anand and promises high-octane sequences.",
+          "The film is currently slated for a theatrical release on December 24. It is anticipated to face major box office competition during the festive Christmas frame from prominent Hollywood tentpoles."
+        ]
+      },
+      {
+        "h": "Clash at the Holiday Box Office",
+        "p": [
+          "The theatrical rollout for 'King' will test its mettle against two massive international releases over the holiday weekend. Industry watchers are already anticipating the clash with Marvel's 'Avengers: Doomsday'.",
+          "Additionally, Denis Villeneuve's sci-fi epic 'Dune: Part Three' is scheduled to debut around the same holiday window, setting the stage for a dramatic three-way box office showdown."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan and his family arrived in Udaipur for a major celebrity event, accompanied by fellow industry stars like Ranbir Kapoor and Alia Bhatt. Meanwhile, Agastya Nanda joined his rumoured partner Suhana Khan, continuing to spark relationship interest following their debut in 'The Archies'. Professionally, Shah Rukh is gearing up for his upcoming December release 'King', which faces holiday competition from major Hollywood projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan arrived in Udaipur with family on December 3, 2026.",
+      "Agastya Nanda joined Suhana Khan at the airport.",
+      "Suhana Khan and Agastya Nanda debuted together in Zoya Akhtar's 'The Archies'.",
+      "Shah Rukh Khan's 'King' is directed by Siddharth Anand.",
+      "The film 'King' is scheduled for release on December 24."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Gauri Khan",
+        "Aryan Khan",
+        "Suhana Khan",
+        "Shanaya Kapoor",
+        "Agastya Nanda",
+        "Amitabh Bachchan",
+        "Zoya Akhtar",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Arjun Kapoor",
+        "Siddharth Anand",
+        "Denis Villeneuve"
+      ],
+      "titles": [
+        "The Archies",
+        "King",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan Udaipur",
+      "Suhana Khan Agastya Nanda",
+      "Shah Rukh Khan King movie",
+      "Bollywood celebrities Udaipur airport"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136394615,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shah Rukh Khan Arrives in Udaipur With Family as Agastya Nanda Accompanies Suhana Khan",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T04:28:21+05:30"
   }
 };
