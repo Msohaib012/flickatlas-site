@@ -311357,5 +311357,356 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 12:17:59 +0530"
+  },
+  "qokxeb": {
+    "id": "qokxeb",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
+    "dek": "An overview of the box office performance, occupancy trends, and cumulative collections for Ramayana: Part 1 as it progresses through its theatrical run.",
+    "body": [
+      {
+        "h": "Introduction to the Box Office Journey",
+        "p": [
+          "The theatrical run of Ramayana: Part 1 continues to draw attention as industry trackers monitor its ongoing box office performance. Entering its twenty-eighth day in cinemas, the film has sustained a notable presence across multiple regions and languages, capturing the interest of moviegoers nationwide.",
+          "Detailed tracking reports offer insights into how the big-budget feature has performed day by day, highlighting both high-grossing weekends and steady weekday numbers throughout its extended theatrical window."
+        ]
+      },
+      {
+        "h": "Early Opening Weekend Success",
+        "p": [
+          "The feature kicked off its theatrical run with robust numbers, pulling in strong figures on its very first day led by substantial contributions from the Hindi version alongside regional markets like Kannada, Telugu, Tamil, and Malayalam.",
+          "Occupancy rates during the opening days showed strong morning, afternoon, and night showings, setting a high baseline for the film's initial weekly accumulation."
+        ]
+      },
+      {
+        "h": "Week-by-Week Breakdown",
+        "p": [
+          "As the weeks progressed, the feature maintained a steady accumulation of revenue across India. The first week concluded with a massive multi-crore total, driven by standout single-day earnings during the first weekend.",
+          "Subsequent weeks saw gradual normalization of daily figures, yet the cumulative totals continued to climb past significant milestones as regional and Hindi language versions sustained audience footfall."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance",
+        "p": [
+          "The multi-language release strategy allowed the project to tap into diverse demographic segments, with the Hindi belt contributing the lion's share of the net collections.",
+          "Simultaneously, regional markets including Telugu, Kannada, Tamil, and Malayalam contributed steady sums, reflecting widespread appeal across different states."
+        ]
+      },
+      {
+        "h": "Overall Cumulative Earnings",
+        "p": [
+          "By the completion of the twenty-seventh day, the cumulative net collections in India reached an impressive multi-crore figure, accompanied by an even higher gross domestic total.",
+          "International markets also played a substantial role in the overall financial outcome, pulling in notable overseas revenue that significantly boosted the worldwide tally."
+        ]
+      },
+      {
+        "h": "Box Office Verdict",
+        "p": [
+          "Based on the robust financial data and sustained audience turnout compiled from various industry sources and estimates, the official box office verdict for the feature is firmly categorized as a hit.",
+          "While figures remain subject to final producer confirmations, the reported earnings place the title among the notable commercial successes of its release window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 has maintained a strong theatrical presence into its twenty-eighth day, accumulating substantial domestic net and gross collections alongside significant overseas earnings. Driven by multi-language support and high occupancy rates throughout its run, the feature has secured a solid box office hit verdict according to current industry estimates."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 reached Day 28 on December 02, 2026.",
+      "The India net collection up to Day 27 was 1031.2 cr.",
+      "The India gross collection stood at 1216.8 cr.",
+      "Overseas collection reached 64.5 million.",
+      "Worldwide total reached 1826.4 cr."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 box office",
+      "Ramayana Part 1 collections",
+      "Ramayana Part 1 Day 28",
+      "Ramayana Part 1 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIyLBJ1IWYYMFkx965DFrLclRWdVmI75IvIoAUHNJiGcbU68GSTufyKU3C-rYBn2_XHrsM9RVIjE_N2JHN3KJZZWUcV4qMTrB_ALFkc7QDDP3unEOxGPkJEnDk7e4snMjIr6daIVu3x0JWRU6mSIMkSwsK_Rbm6UbPBY3HHTyhiYzHfTHeUmGj-xkMwW0/w1600/ramayana-part-1-day-28-box-office-collection.jpg",
+        "caption": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-02T11:18:49.547+05:30"
+  },
+  "i7d1id": {
+    "id": "i7d1id",
+    "type": "news",
+    "headline": "Madonna makes a stunning return to scripted television in The Studio",
+    "dek": "The Queen of Pop is heading back to scripted television after more than twenty years, appearing in a dramatic teaser for the upcoming second season of the comedy series.",
+    "body": [
+      {
+        "h": "A Surprising Television Comeback",
+        "p": [
+          "Madonna has caught the entertainment world by surprise with her return to scripted television acting. The legendary performer makes a prominent appearance in the newly released promotional footage for the second season of the Hollywood satire comedy series.",
+          "This television appearance marks a significant milestone for the artist, as it is her first major acting return to the medium in more than two decades following her previous guest role in a popular sitcom."
+        ]
+      },
+      {
+        "h": "A Bold Look in the Teaser",
+        "p": [
+          "In the newly debuted promotional footage, the iconic musician is seen wearing a striking sheer black lace ensemble while taking a bow alongside fellow actress Julia Garner. Her wardrobe choices draw heavily from the iconic lingerie-inspired fashion long associated with her legendary live stage wardrobe.",
+          "Later in the teaser, she swaps the gothic-inspired black lace for a sharp blush-pink blazer featuring pronounced shoulders. The footage also indicates that her character engages in a physical confrontation, striking the lead character during an intense scene."
+        ]
+      },
+      {
+        "h": "Joining a Star-Studded Cast",
+        "p": [
+          "The comedy series centers around Seth Rogen playing a chaotic fictional studio executive whose professional life constantly collides with demanding celebrities and corporate pressures. The upcoming season features a massive lineup of returning cast members alongside an extensive roster of famous guest stars.",
+          "The production's penchant for blurring the boundaries between actual Hollywood culture and fictional storytelling provides a fitting backdrop for the music icon's dramatic cameo appearance."
+        ]
+      },
+      {
+        "h": "Connection to the Biopic Project",
+        "p": [
+          "The second season of the show incorporates a fictional biopic storyline, creating an intriguing meta-connection between the music legend and Julia Garner. The actress had previously been chosen to portray the singer in a feature-length biographical film before that project was put on hold.",
+          "Despite earlier production hurdles regarding the biographical film's scale and format, the entertainer has remained deeply committed to bringing her personal life story to the screen."
+        ]
+      },
+      {
+        "h": "Release Schedule and Details",
+        "p": [
+          "The streaming platform officially confirmed the release plans for the upcoming season, scheduling the premiere for March 17, 2027. Fans can expect a total of ten episodes rolling out on a weekly basis through May 19, 2027.",
+          "The combination of a high-profile guest star and an expansive ensemble cast has already generated substantial online discussion ahead of the official spring premiere date."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Madonna has made a surprise return to scripted television after more than twenty years, appearing in a teaser for the second season of The Studio. The series, starring Seth Rogen, is scheduled to premiere on March 17, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Madonna is 68 years old.",
+      "The teaser for The Studio season two was released on December 1, 2026.",
+      "Season two will premiere on March 17, 2027.",
+      "The new season consists of 10 episodes released weekly through May 19, 2027.",
+      "Madonna's last major TV guest role was in 2003 on Will & Grace."
+    ],
+    "entities": {
+      "people": [
+        "Madonna",
+        "Seth Rogen",
+        "Julia Garner",
+        "Kathryn Hahn",
+        "Ike Barinholtz",
+        "Chase Sui Wonders",
+        "Emma Stone",
+        "Paul Rudd",
+        "Donald Glover",
+        "Michael Keaton",
+        "Channing Tatum",
+        "A$AP Rocky",
+        "James Weaver",
+        "Alex Gregory"
+      ],
+      "titles": [
+        "The Studio",
+        "Will & Grace"
+      ]
+    },
+    "keywords": [
+      "Madonna The Studio",
+      "Madonna TV comeback",
+      "The Studio season two",
+      "Seth Rogen Madonna",
+      "Julia Garner Madonna"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/792a3949b1d1-gettyimages-2213619983.jpg",
+        "caption": "Madonna makes a stunning return to scripted television in The Studio",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 05:33:38 GMT"
+  },
+  "e9mhe": {
+    "id": "e9mhe",
+    "type": "news",
+    "headline": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
+    "dek": "Ben Stiller's comedy film Focker In-Law achieves a notable domestic milestone by outperforming Avengers: Endgame Encore in under a week, despite recording the franchise's lowest first Monday.",
+    "body": [
+      {
+        "h": "Introduction to the North American Run",
+        "p": [
+          "The comedy feature Focker In-Law has experienced a modest theatrical rollout over the Thanksgiving holiday period in North America. While it has not emerged as the absolute biggest seasonal blockbuster, its ticket sales continue to generate significant industry discussion.",
+          "The picture has managed to clear notable domestic hurdles within its first week of release, carving out a distinct position despite facing unique box office circumstances."
+        ]
+      },
+      {
+        "h": "First Monday Box Office Numbers",
+        "p": [
+          "During its first Monday in North American cinemas, the comedy project brought in $1.5 million. This figure marks the lowest first Monday performance recorded across the entire film franchise.",
+          "The collection reflected a 73.5 percent drop from the previous Sunday. Industry analysts note, however, that prior installments in the series benefited heavily from holiday-boosted Mondays that artificially inflated those early figures."
+        ]
+      },
+      {
+        "h": "Surpassing Avengers: Endgame Encore",
+        "p": [
+          "In less than seven days of exhibition, Focker In-Law reached a domestic cumulative total of $40.1 million. This six-day haul allowed the comedy to surpass the total North American theatrical run of Avengers: Endgame Encore.",
+          "Avengers: Endgame Encore, which is the theatrical re-release featuring an added post-credits scene tied to Avengers: Doomsday, finished its domestic run with $40.09 million. Outpacing this Marvel Cinematic Universe re-release in under a week provides an encouraging confidence boost for the Ben Stiller comedy."
+        ]
+      },
+      {
+        "h": "Global Box Office Standing",
+        "p": [
+          "Looking at worldwide figures, the Ben Stiller and Robert De Niro starrer has accumulated $61.1 million globally, divided into $40.1 million domestically and $21.0 million internationally.",
+          "However, overtaking Avengers: Endgame Encore on a global scale will require more time. The MCU re-release holds a worldwide total of $143.3 million, meaning the comedy needs to clear an additional margin of more than $80 million globally to match that milestone."
+        ]
+      },
+      {
+        "h": "Plot and Release Background",
+        "p": [
+          "The narrative centres on Henry, the son of characters Greg and Pam Focker. Hilarity and family chaos ensue when Henry decides to marry a strong-willed woman whom he considers his ideal match.",
+          "The feature film made its official theatrical debut on November 25, welcoming audiences into theaters just ahead of the busy holiday weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Focker In-Law recorded the lowest first Monday in its franchise history with $1.5 million in North America, yet surpassed Avengers: Endgame Encore domestically in under a week with a $40.1 million haul. Globally, the Ben Stiller comedy stands at $61.1 million as it continues its theatrical run following its November 25 release."
+        ]
+      }
+    ],
+    "facts": [
+      "Focker In-Law collected $1.5 million on its first Monday at the North American box office.",
+      "The first Monday collection was down 73.5% from Sunday.",
+      "In six days, the film's box office total reached $40.1 million in North America.",
+      "Avengers: Endgame Encore collected $40.09 million at the North American box office.",
+      "Avengers: Endgame Encore collected $143.3 million in its re-release run globally.",
+      "Focker In-Law stands at $61.1 million worldwide, with $40.1 million domestic and $21.0 million international.",
+      "Focker In-Law was released on November 25."
+    ],
+    "entities": {
+      "people": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Ariana Grande",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Focker In-Law",
+        "Avengers: Endgame Encore",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Focker In-Law box office",
+      "Ben Stiller Focker In-Law",
+      "Focker In-Law North America",
+      "Avengers Endgame Encore box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/focker-in-law-north-america-box-office-beats-avengers-endgame-encore-01.jpg",
+        "caption": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 05:42:14 +0000"
+  },
+  "1kzjmf2": {
+    "id": "1kzjmf2",
+    "type": "news",
+    "headline": "PETA Protestor Interrupts Chloe Kelly on British Fashion Awards Red Carpet",
+    "dek": "An anti-wool demonstrator caused a stir at the Royal Albert Hall by disrupting footballer Chloe Kelly's photo opportunity during a high-profile fashion event.",
+    "body": [
+      {
+        "h": "Red Carpet Disruption at the Royal Albert Hall",
+        "p": [
+          "The British Fashion Awards experienced an unexpected moment of chaos when an animal rights demonstrator breached the red carpet area. As sports star Chloe Kelly prepared for her photo session in a sheer outfit, an anti-wool activist suddenly stepped into her frame.",
+          "The individual staged a brief demonstration before event security intervened and escorted them away from the premises. Despite the sudden disruption, the star's planned appearance quickly resumed following the swift removal."
+        ]
+      },
+      {
+        "h": "Protest Message and PETA's Stance",
+        "p": [
+          "The demonstrator carried a visible placard bearing slogans drawing attention to alleged cruelty within the wool manufacturing sector. The message urged industry figures and buyers to abandon animal-derived fleece in favor of alternative materials.",
+          "Elisa Allen, Vice President of Programmes at PETA, elaborated on the organization's mission following the incident. She highlighted the physical toll inflicted on sheep during fleece extraction and advocated for cruelty-free vegan textiles."
+        ]
+      },
+      {
+        "h": "Echoes of Previous Runway Protests",
+        "p": [
+          "This incident marks another high-profile demonstration orchestrated by the same anti-wool activist within the fashion calendar. Earlier in the year, similar disruptions occurred during a major presentation at London Fashion Week.",
+          "During the September event, multiple protestors infiltrated the runway while high-profile attendees watched from the front rows. Those individuals were likewise managed by security teams and led away from the catwalk."
+        ]
+      },
+      {
+        "h": "Star-Studded Gathering in London",
+        "p": [
+          "Aside from the unexpected security breach, the annual ceremony at the Royal Albert Hall attracted numerous prominent figures from entertainment and media. Notable attendees walked the red carpet in elaborate designer attire.",
+          "Among those drawing attention from photographers were former television presenter Maya Jama and actress Michelle Keegan. Their high-fashion appearances highlighted the evening's status as a major fixture in the UK social calendar."
+        ]
+      },
+      {
+        "h": "International Glamour and Notable Arrivals",
+        "p": [
+          "Hollywood figures also made notable appearances at the London venue despite inclement weather conditions outside. Guests utilized umbrellas while navigating the arrivals area ahead of the main ceremony.",
+          "Actresses such as Pamela Anderson and Lily James were among the international names contributing to the evening's aesthetic. Several attendees showcased distinct style choices, ranging from classic evening gowns to contemporary designer pieces."
+        ]
+      },
+      {
+        "h": "Significance of the Fashion Awards",
+        "p": [
+          "Often characterized as the British equivalent of the Met Gala, the annual gala serves as a prominent platform for the global style community. Designers, models, and performers gather to celebrate achievements in creative direction and apparel.",
+          "The combination of avant-garde fashion choices and public demonstrations underscores how major cultural events frequently intersect with contemporary social activism and advocacy campaigns."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A PETA protestor carrying an anti-wool placard interrupted Chloe Kelly's red carpet photo session at the British Fashion Awards at the Royal Albert Hall. The same demonstrator had previously disrupted a fashion presentation in September, before security guards intervened to remove them from the venue."
+        ]
+      }
+    ],
+    "facts": [
+      "Chloe Kelly's red carpet moment was interrupted by a PETA protestor at the British Fashion Awards on Monday night at the Royal Albert Hall.",
+      "The protestor held up a sign reading: 'Sheep beaten. Kicked and Killed for Wool. Don't Buy It.'",
+      "The same anti-wool disruptor previously made it onto the H&M runway at London Fashion Week in September.",
+      "Maya Jama is 32 years old.",
+      "Michelle Keegan is 39 years old.",
+      "Pamela Anderson is 59 years old.",
+      "Lily James is 37 years old."
+    ],
+    "entities": {
+      "people": [
+        "Chloe Kelly",
+        "Elisa Allen",
+        "Maya Jama",
+        "Michelle Keegan",
+        "Pamela Anderson",
+        "Lily James",
+        "Joerg Koch",
+        "Cruz Beckham"
+      ],
+      "titles": [
+        "Love Island"
+      ]
+    },
+    "keywords": [
+      "Chloe Kelly British Fashion Awards",
+      "PETA protest British Fashion Awards",
+      "Chloe Kelly red carpet protest",
+      "British Fashion Awards Royal Albert Hall"
+    ],
+    "images": [],
+    "published": "2026-12-02T07:51:58Z"
   }
 };

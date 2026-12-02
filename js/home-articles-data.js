@@ -31,6 +31,35 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 10:27:46 +0200"
   },
+  "1kzjmf2": {
+    "id": "1kzjmf2",
+    "type": "news",
+    "headline": "PETA Protestor Interrupts Chloe Kelly on British Fashion Awards Red Carpet",
+    "dek": "An anti-wool demonstrator caused a stir at the Royal Albert Hall by disrupting footballer Chloe Kelly's photo opportunity during a high-profile fashion event.",
+    "entities": {
+      "people": [
+        "Chloe Kelly",
+        "Elisa Allen",
+        "Maya Jama",
+        "Michelle Keegan",
+        "Pamela Anderson",
+        "Lily James",
+        "Joerg Koch",
+        "Cruz Beckham"
+      ],
+      "titles": [
+        "Love Island"
+      ]
+    },
+    "keywords": [
+      "Chloe Kelly British Fashion Awards",
+      "PETA protest British Fashion Awards",
+      "Chloe Kelly red carpet protest",
+      "British Fashion Awards Royal Albert Hall"
+    ],
+    "images": [],
+    "published": "2026-12-02T07:51:58Z"
+  },
   "kwoloy": {
     "id": "kwoloy",
     "type": "news",
@@ -199,6 +228,110 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T05:52:01Z"
+  },
+  "qokxeb": {
+    "id": "qokxeb",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
+    "dek": "An overview of the box office performance, occupancy trends, and cumulative collections for Ramayana: Part 1 as it progresses through its theatrical run.",
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Ramayana: Part 1"
+      ]
+    },
+    "keywords": [
+      "Ramayana Part 1 box office",
+      "Ramayana Part 1 collections",
+      "Ramayana Part 1 Day 28",
+      "Ramayana Part 1 earnings"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIyLBJ1IWYYMFkx965DFrLclRWdVmI75IvIoAUHNJiGcbU68GSTufyKU3C-rYBn2_XHrsM9RVIjE_N2JHN3KJZZWUcV4qMTrB_ALFkc7QDDP3unEOxGPkJEnDk7e4snMjIr6daIVu3x0JWRU6mSIMkSwsK_Rbm6UbPBY3HHTyhiYzHfTHeUmGj-xkMwW0/w1600/ramayana-part-1-day-28-box-office-collection.jpg",
+        "caption": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-02T11:18:49.547+05:30"
+  },
+  "e9mhe": {
+    "id": "e9mhe",
+    "type": "news",
+    "headline": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
+    "dek": "Ben Stiller's comedy film Focker In-Law achieves a notable domestic milestone by outperforming Avengers: Endgame Encore in under a week, despite recording the franchise's lowest first Monday.",
+    "entities": {
+      "people": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Ariana Grande",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Focker In-Law",
+        "Avengers: Endgame Encore",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Focker In-Law box office",
+      "Ben Stiller Focker In-Law",
+      "Focker In-Law North America",
+      "Avengers Endgame Encore box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/focker-in-law-north-america-box-office-beats-avengers-endgame-encore-01.jpg",
+        "caption": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 05:42:14 +0000"
+  },
+  "i7d1id": {
+    "id": "i7d1id",
+    "type": "news",
+    "headline": "Madonna makes a stunning return to scripted television in The Studio",
+    "dek": "The Queen of Pop is heading back to scripted television after more than twenty years, appearing in a dramatic teaser for the upcoming second season of the comedy series.",
+    "entities": {
+      "people": [
+        "Madonna",
+        "Seth Rogen",
+        "Julia Garner",
+        "Kathryn Hahn",
+        "Ike Barinholtz",
+        "Chase Sui Wonders",
+        "Emma Stone",
+        "Paul Rudd",
+        "Donald Glover",
+        "Michael Keaton",
+        "Channing Tatum",
+        "A$AP Rocky",
+        "James Weaver",
+        "Alex Gregory"
+      ],
+      "titles": [
+        "The Studio",
+        "Will & Grace"
+      ]
+    },
+    "keywords": [
+      "Madonna The Studio",
+      "Madonna TV comeback",
+      "The Studio season two",
+      "Seth Rogen Madonna",
+      "Julia Garner Madonna"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/792a3949b1d1-gettyimages-2213619983.jpg",
+        "caption": "Madonna makes a stunning return to scripted television in The Studio",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 05:33:38 GMT"
   },
   "15higsd": {
     "id": "15higsd",
@@ -4662,160 +4795,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 03:37:07 +0000"
-  },
-  "82lcsv": {
-    "id": "82lcsv",
-    "type": "news",
-    "headline": "Star Wars Starfighter Teaser Trailer: Ryan Gosling Stars As A Bounty-Hunted Pilot In New Galactic Adventure",
-    "dek": "Directed by Shawn Levy, Star Wars: Starfighter shifts away from the Skywalker saga to follow a rogue pilot protecting a young boy in a new cinematic chapter.",
-    "entities": {
-      "people": [
-        "Ryan Gosling",
-        "Shawn Levy",
-        "Amy Adams",
-        "Flynn Gray",
-        "Matt Smith",
-        "Mia Goth",
-        "Aaron Pierre",
-        "Simon Bird",
-        "Jamael Westman",
-        "Daniel Ings"
-      ],
-      "titles": [
-        "Star Wars: Starfighter",
-        "Star Wars",
-        "The Rise of Skywalker"
-      ]
-    },
-    "keywords": [
-      "Star Wars Starfighter teaser trailer",
-      "Ryan Gosling Star Wars film",
-      "Shawn Levy Star Wars Starfighter",
-      "Star Wars Starfighter release date"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/star-wars-starfighter-ryan-gosling_1796094375056_e7UW_1796094381013_a5oi_2a695fe4-bc02-4859-b567-9c72d80b0c8c_mUyK.png",
-        "caption": "Star Wars Starfighter Teaser Trailer: Ryan Gosling Stars As A Bounty-Hunted Pilot In New Galactic Adventure",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 08:49:06 +0530"
-  },
-  "1645u2f": {
-    "id": "1645u2f",
-    "type": "news",
-    "headline": "The Invite Secures Best Feature at the 2026 Gotham Awards",
-    "dek": "The 36th Annual Gotham Awards kicked off the 2026-2027 Oscar season in Manhattan, with The Invite claiming the top prize.",
-    "entities": {
-      "people": [
-        "Andre Zyvagintsev",
-        "Jane Schoenbrun",
-        "John Malkovich",
-        "Julianne Moore",
-        "Tom Courtney",
-        "Penelope Cruz",
-        "Marine Atlan"
-      ],
-      "titles": [
-        "The Invite",
-        "Minatour",
-        "Teenage Sex And Death at Camp Minasma",
-        "Wild Horse Nine",
-        "The Debut",
-        "Queen at Sea",
-        "A Fox Under A Pink Moon",
-        "Ben'hama",
-        "Possible Love",
-        "Clarissa",
-        "La Gradiva"
-      ]
-    },
-    "keywords": [
-      "The Invite Gotham Awards",
-      "2026 Gotham Awards winners",
-      "The Invite Best Feature",
-      "Gotham Awards Manhattan"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/05/27103056/https___cdn.sanity.io_images_xq1bjtf4_production_38feb2158863ccc02ad61ba316f1bfe030e868ae-3996x2160-1.jpg",
-        "caption": "The Invite Secures Best Feature at the 2026 Gotham Awards",
-        "source": "The Playlist"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 03:17:13 +0000"
-  },
-  "6n3q2i": {
-    "id": "6n3q2i",
-    "type": "news",
-    "headline": "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
-    "dek": "Director Apoorva Lakhia reveals how Salman Khan braved freezing temperatures and low oxygen levels in Ladakh to shoot a demanding river-crossing sequence for his upcoming film Maatrubhumi: May War Rest in Peace.",
-    "entities": {
-      "people": [
-        "Apoorva Lakhia",
-        "Salman Khan",
-        "Chitrangada Singh",
-        "Salma Khan"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest in Peace",
-        "Battle of Galwan"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Apoorva Lakhia Maatrubhumi",
-      "Maatrubhumi May War Rest in Peace",
-      "Chitrangada Singh Maatrubhumi",
-      "Battle of Galwan movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Salman_1796094819975_IlLu_1796094820089_Mvil_9252da8e-2d81-4806-99a1-8a1bcb1ea0b6_7rfL.jpg",
-        "caption": "Apoorva Lakhia Opens Up About Salman Khan's Challenging River-Crossing Sequence in Ladakh for Maatrubhumi",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 08:46:19 +0530"
-  },
-  "xuhj77": {
-    "id": "xuhj77",
-    "type": "news",
-    "headline": "O.M: Operation Mole Crosses 125 Crore Worldwide As Collections Slow Down On Second Monday",
-    "dek": "Starring Dhanush and Mammootty, the spy action thriller O.M: Operation Mole recorded an estimated net collection of ₹1.52 crore on its second Monday, bringing its total worldwide gross to over ₹125 crore.",
-    "entities": {
-      "people": [
-        "Dhanush",
-        "Mammootty",
-        "Sai Pallavi",
-        "Sreeleela",
-        "Naseeruddin Shah",
-        "Indrans",
-        "Rajkumar Periasamy",
-        "Sai Abhyankkar",
-        "Ezhil Arasu K",
-        "R. Kalaivanan"
-      ],
-      "titles": [
-        "O.M: Operation Mole",
-        "OM Chapter 1: Udhiram - The Blood Wood"
-      ]
-    },
-    "keywords": [
-      "OM Box Office Collection",
-      "Dhanush Operation Mole",
-      "OM Day 11 Collection",
-      "Mammootty Operation Mole"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/om-95051796093532.jpg",
-        "caption": "O.M: Operation Mole Crosses 125 Crore Worldwide As Collections Slow Down On Second Monday",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 08:23:15 +0530"
   },
   "1y7vq3": {
     "id": "1y7vq3",
