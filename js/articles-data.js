@@ -315386,5 +315386,465 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-02T21:13:29+05:30"
+  },
+  "1x9i1yc": {
+    "id": "1x9i1yc",
+    "type": "news",
+    "headline": "Bano Episode 49 — Watch Online on Geo TV",
+    "dek": "Bano episode 49 aired on 2026-12-02 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 49 aired on 2026-12-02 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=IYqezdbHVhY"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Shahryar aur Bano apnay naye karobar (food delivery) ka aaghaz karte hain. Bano aik list banati hai aur Shahryar apnay dost Sikandar ki madad se kuch paison ka intezam karta hai taa ke chote pemane par khana tayar karke bheja ja sake. Woh mil kar pehla order tayar karke office mein deliver karte hain jahan unka kaam pasand kiya jata hai.\n\nDoosri taraf, jail mein Shahab aur Farhana ki mulaqat hoti hai jahan Farhana bikhri hui hai kyun ke Shahab jail mein hai aur Bano apnay ghar mein khush hai. Farhana Noor madam se milti hai aur madad maangti hai taa ke Shahab ko riha karwaya ja sake. Noor madam Shahab ko riha karwa deti hain lekin is shart par ke Bano aur Shahryar ko wapas unke ghar bulaya jaye aur unhein khamosh rakha jaye.\n\nNoor madam Bano aur Shahryar ke ghar aati hain aur unhein aur unki saas ko manane ki koshish karti hain ke woh wapas ghar aa jayein. Bano aur Shahryar pehle inkar karte hain kyun ke woh apnay kaam se khush hain, lekin Noor madam ke jazbaati honay aur maafi mangne par woh sab sochne par majboor ho jatay hain, aur episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 49 aired on 2026-12-02.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=IYqezdbHVhY",
+      "YouTube views: 156,576.",
+      "Episode summary added 2026-12-02."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/IYqezdbHVhY/hqdefault.jpg",
+        "caption": "Bano Episode 49",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-02T17:00:30Z"
+  },
+  "1hu916n": {
+    "id": "1hu916n",
+    "type": "news",
+    "headline": "Ramayana box office collection day 28: Ranbir Kapoor and Yash's film slows down in its 4th week, collects ₹1049 crore",
+    "dek": "Nitesh Tiwari's Ramayana has achieved the milestone of crossing the ₹1,000 crore mark at the box office in India, though it is slowing down in its fourth week.",
+    "body": [
+      {
+        "h": "Fourth Week Slowdown",
+        "p": [
+          "Nitesh Tiwari's cinematic adaptation of Ramayana has officially entered its fourth week in theatres. While the movie has maintained an impressive theatrical run since its initial launch, recent figures indicate that box office figures are beginning to slow down considerably as time progresses.",
+          "The feature continues to draw audiences despite facing a dip on weekdays followed by the typical spikes observed on weekends. Even with fresh competition arriving in cinema halls, the project retains a steady hold on ticket windows."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The grand mythological drama features a prominent ensemble cast led by Ranbir Kapoor in the role of Lord Rama. Alongside him, Sai Pallavi essays the character of Sita, Ravi Dubey appears as Lakshmana, and Yash portrays the formidable antagonist Ravana.",
+          "Helmed by director Nitesh Tiwari, the venture adapts Valmiki's ancient epic, chronicling the narrative of Lord Rama and his legendary conflict against the asura king Ravana following the abduction of Sita."
+        ]
+      },
+      {
+        "h": "Milestone Achievement and Total Earnings",
+        "p": [
+          "The big-budget release crossed the massive ₹1,000 crore milestone in domestic collections. According to updates from Sacnilk, the feature accumulated ₹5.05 crore on Wednesday during its fourth week, bringing its grand cumulative collection to ₹1,049.95 crore.",
+          "Earlier weekly breakdowns show that the movie brought in ₹564.60 crore during its opening week, followed by ₹299.15 crore in the second week and ₹128.35 crore in the third week of its theatrical run."
+        ]
+      },
+      {
+        "h": "Record-Breaking Openings",
+        "p": [
+          "Upon hitting the big screen on November 5, the film opened to a staggering ₹64.85 crore in India, securing its place as the fourth-highest opening in the history of Bollywood cinema. Momentum picked up further as the weekend progressed, with a Saturday collection touching ₹69.80 crore.",
+          "The project also logged record-setting weekday figures earlier in its run, earning ₹107 crore net on a Monday and ₹94 crore net on a Tuesday, both standing as unprecedented figures in Indian cinema history."
+        ]
+      },
+      {
+        "h": "Upcoming Competitors and Standing",
+        "p": [
+          "As it progresses through its fourth week, analysts note that the picture is unlikely to hit the ₹2,000 crore domestic milestone due to upcoming slate additions. New titles such as Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi arrived in theatres on December 4, with Shah Rukh Khan's King slated for a December 24 release.",
+          "Currently holding its ground, Ramayana stands as the second-highest-grossing Indian film of all time, with only Dangal positioned ahead of it."
+        ]
+      },
+      {
+        "h": "Meeting With Dignitaries",
+        "p": [
+          "Amid its ongoing box office success, members of the core team traveled to Delhi for an official meeting with Home Minister Amit Shah on November 26. Key figures including Namit Malhotra, Nitesh Tiwari, Sai Pallavi, and Ranbir Kapoor were present.",
+          "The creators subsequently released a video documenting the visit, expressing gratitude for the nationwide appreciation and global reception the cinematic venture has garnered."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nitesh Tiwari's Ramayana has crossed the ₹1,000 crore milestone at the domestic box office, reaching a total collection of ₹1,049.95 crore by its fourth week. Despite slowing down against upcoming theatrical competition, the Ranbir Kapoor and Yash starrer remains the second-highest-grossing Indian film in history."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana crossed the ₹1,000 crore mark at the box office in India.",
+      "The film was released in theatres on November 5.",
+      "Ramayana collected ₹5.05 crore on Wednesday in its fourth week.",
+      "The total collection of the film stands at ₹1,049.95 crore.",
+      "The film collected ₹64.85 crore in India on its first day.",
+      "Saturday collection reached ₹69.80 crore.",
+      "The film earned ₹107 crore net on Monday and ₹94 crore net on Tuesday.",
+      "Ramayana collected ₹564.60 crore in its first week, ₹299.15 crore in its second, and ₹128.35 crore in its third.",
+      "The Ramayana team met Home Minister Amit Shah on November 26.",
+      "Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi release on December 4.",
+      "Shah Rukh Khan's King releases on December 24."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Shah Rukh Khan",
+        "Amit Shah",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Eetha",
+        "Maatrubhumi",
+        "King",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Ramayana collection ₹1049 crore",
+      "Ranbir Kapoor Yash Ramayana",
+      "Nitesh Tiwari Ramayana movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Ramayana_1796231962688_VL8j_1796231962870_bxGm_822e2c1e-1706-4b76-820a-7a644241786f_rOOD.jpg",
+        "caption": "Ramayana box office collection day 28: Ranbir Kapoor and Yash's film slows down in its 4th week, collects ₹1049 crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 22:57:31 +0530"
+  },
+  "n75vnl": {
+    "id": "n75vnl",
+    "type": "news",
+    "headline": "Dune: Part Three World Premiere Officially Delayed",
+    "dek": "The global debut for the concluding chapter of Denis Villeneuve's epic sci-fi trilogy has been officially pushed back.",
+    "body": [
+      {
+        "h": "The Wait for the Epic Conclusion",
+        "p": [
+          "Cinematic calendars are shifting as major winter blockbuster releases adjust their schedules. Among the notable changes is the official delay of the world premiere for the highly anticipated final installment in a landmark modern science fiction series.",
+          "Fans tracking the development of the franchise will need to exercise patience as production timelines adjust. The project represents a massive undertaking for the creative team behind the camera."
+        ]
+      },
+      {
+        "h": "Directorial Vision and Source Material",
+        "p": [
+          "Director Denis Villeneuve has steered the cinematic adaptation of Frank Herbert's classic novels through immense critical and commercial success. Once widely regarded as unfilmable source material, the universe has been brought to vivid life on the big screen.",
+          "For the third film, Villeneuve collaborated with writer Brian K. Vaughan to adapt the narrative arc of Dune Messiah. This particular book famously turns against its central protagonist, a thematic shift that required careful planning from the creative team."
+        ]
+      },
+      {
+        "h": "The Evolution of Paul Atreides",
+        "p": [
+          "Timothée Chalamet reprises his role as Paul Atreides as the character confronts the severe consequences of his ascent to power. Nearly two decades after seizing control of the Imperium, the narrative explores the heavy burdens of leadership and prescience.",
+          "Loglines for the threequel indicate that Emperor Paul Atreides must navigate political maneuvering and a galaxy-wide holy war that threatens a future only he can foresee."
+        ]
+      },
+      {
+        "h": "A Starry Ensemble Cast",
+        "p": [
+          "The upcoming film boasts an expansive roster of notable actors returning to reprise their roles or join the sprawling science fiction universe. Familiar faces anchor the dramatic core of the narrative alongside the lead protagonist.",
+          "Key cast members include Javier Bardem as Stilgar, Rebecca Ferguson as Lady Jessica, Anya Taylor-Joy as Alia Atreides, Florence Pugh as Princess Irulan, Jason Momoa as Hayt, and Zendaya as Chani."
+        ]
+      },
+      {
+        "h": "Box Office Landscape and Competition",
+        "p": [
+          "The rescheduling affects a crowded theatrical window that previously anticipated multiple massive global debuts on the exact same weekend. The December release frame remains one of the most lucrative and competitive periods for the industry.",
+          "Other massive franchise entries, such as Avengers: Doomsday, are also vying for dominance during the same general timeframe, creating a high-stakes environment for major studio releases."
+        ]
+      },
+      {
+        "h": "Legacy of the Franchise",
+        "p": [
+          "Villeneuve's trilogy has redefined modern cinematic science fiction through its distinct visual style, scale, and thematic depth. The decision to delay the final chapter underscores the meticulous care taken to complete the narrative journey properly.",
+          "As audiences await the revised premiere date, anticipation remains exceptionally high for the resolution of Arrakis's sprawling political and spiritual conflicts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The world premiere for Dune: Part Three has been officially delayed, pushing back the conclusion of Denis Villeneuve's science fiction trilogy. The film adapts Dune Messiah and stars Timothée Chalamet as Emperor Paul Atreides alongside a prominent ensemble cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Denis Villeneuve directed the Dune adaptation based on Frank Herbert's novels.",
+      "Brian K. Vaughan co-wrote Dune: Part Three.",
+      "Timothée Chalamet stars as Paul Atreides.",
+      "Javier Bardem plays Stilgar.",
+      "Rebecca Ferguson plays Lady Jessica.",
+      "Anya Taylor-Joy plays Alia Atreides.",
+      "Florence Pugh plays Princess Irulan.",
+      "Jason Momoa plays Hayt.",
+      "Zendaya plays Chani."
+    ],
+    "entities": {
+      "people": [
+        "Jake Hodges",
+        "Selin Hizli",
+        "Rose Ayling-Ellis",
+        "Harlan Coben",
+        "Chelsea Peretti",
+        "Nick Park",
+        "Merlin Crossingham",
+        "Denis Villeneuve",
+        "Frank Herbert",
+        "Brian K. Vaughan",
+        "Timothée Chalamet",
+        "Javier Bardem",
+        "Rebecca Ferguson",
+        "Anya Taylor-Joy",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Zendaya",
+        "Paul Wesley",
+        "Carrie Fisher",
+        "George Lucas"
+      ],
+      "titles": [
+        "Wallace and Gromit: A Vengeance Most Fowl",
+        "Avengers: Doomsday",
+        "Dune",
+        "Dune: Part Three",
+        "Star Trek",
+        "Strange New Worlds",
+        "Star Wars",
+        "A New Hope",
+        "Alien"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three",
+      "Denis Villeneuve",
+      "Timothee Chalamet",
+      "Paul Atreides"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/dune.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Dune: Part Three World Premiere Officially Delayed",
+        "source": "Collider"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 17:45:13 GMT"
+  },
+  "tefdvs": {
+    "id": "tefdvs",
+    "type": "news",
+    "headline": "France 2026 Box Office Surpasses Previous Year Totals Before Final Month",
+    "dek": "French cinema numbers for the year up to November show a strong recovery with 165.5 million entries recorded by the CNC.",
+    "body": [
+      {
+        "h": "France Box Office Overtakes 2025",
+        "p": [
+          "The theatrical market in France has achieved a major milestone for the year, successfully eclipsing its total 2025 performance with an entire month still left in the calendar. Official data published by the National Cinema Centre demonstrated that the territory reached 165.5 million admissions by the conclusion of November.",
+          "This total translates to an approximate gross of €1.2B, which equals roughly $1.3B. The performance stands in stark contrast to the entirety of 2025, which wrapped up with 156.2 million admissions following a challenging period for local theaters."
+        ]
+      },
+      {
+        "h": "Relief for Local Exhibitors and Distributors",
+        "p": [
+          "The robust recovery provides welcome encouragement for French exhibitors and distributors after a difficult 2025. During the prior year, cinema admissions suffered a notable decline of 13.6% when compared against the metrics of 2024.",
+          "Industry stakeholders are now watching to see whether the final figures for the year will match or exceed the 181.5 million admissions recorded back in 2024. Current trajectories suggest a positive outlook as the year approaches its conclusion."
+        ]
+      },
+      {
+        "h": "Year-on-Year Growth Statistics",
+        "p": [
+          "The cumulative results accumulated so far reflect a substantial 22.4% increase when measured against the equivalent timeframe in 2025. Furthermore, the figures indicate a 2.8% growth over the performance seen during the same period in 2024.",
+          "This positive momentum arrives despite a slight dip during the month of November itself, which recorded 13.35 million admissions. During that month, 59 films debuted in French cinemas, compared to 63 titles released during November of the previous year."
+        ]
+      },
+      {
+        "h": "Top Performing Titles and Market Share",
+        "p": [
+          "Leading the theatrical charts for the first eleven months of the year is The Odyssey, which pulled in close to $100M locally. It was followed by Spider-Man: Brand New Day at $86M, Michael at $57M, and The Super Mario Galaxy at $54M.",
+          "Market share remains closely contested between domestic and international offerings. French productions accounted for 41% of admissions through the end of November, trailing just slightly behind U.S. productions, which captured 42% of the market."
+        ]
+      },
+      {
+        "h": "French Cinema Highlights",
+        "p": [
+          "Among domestic releases, the family feature Marsupilami emerged as the top performing local film of the year so far. Distributed by Pathé, the movie grossed $50M to date and features local star Philippe Lacheau alongside Jamel Debbouze and Élodie Fontan.",
+          "November releases also saw strong audience interest for titles such as Hunger Games: Sunrise on Reaping, French comedies Il faut brûler maman, Moulin, and Karma, alongside the Johnny Depp comeback vehicle Scrooge."
+        ]
+      },
+      {
+        "h": "Upcoming December Releases",
+        "p": [
+          "The final month of the year holds strong prospects for sustained box office momentum. Several major international titles are scheduled to arrive in French theaters during December.",
+          "Audiences can anticipate high-profile releases including Avengers: Doomsday, Dune: Part Three, and Jumanji: Open World, which are expected to draw significant crowds before the annual tally is finalized."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "France has surpassed its total 2025 box office admissions before the end of November, recording 165.5 million entries through the National Cinema Centre. Strong performances from top titles like The Odyssey and local hits such as Marsupilami have driven a 22.4% increase over the previous year, with major December releases still to come."
+        ]
+      }
+    ],
+    "facts": [
+      "France 2026 box office reached 165.5 million entries by the end of November.",
+      "The 2026 gross reached roughly €1.2B or $1.3B by the end of November.",
+      "Total admissions for the whole of 2025 were 156.2 million.",
+      "Admissions in 2025 fell by 13.6% against 2024.",
+      "Admissions in 2024 were 181.5 million.",
+      "The 2026 results represent a 22.4% rise against the same period in 2025 and a 2.8% increase against 2024.",
+      "November 2026 recorded 13.35 million admissions.",
+      "Fifty-nine films were released theatrically in France in November 2026 against 63 titles in November 2025.",
+      "French films account for 41% of admissions up until the end of November, against 42% for U.S. productions.",
+      "The Odyssey grossed close to $100M in France.",
+      "Spider-Man: Brand New Day grossed $86M in France.",
+      "Michael grossed $57M in France.",
+      "The Super Mario Galaxy grossed $54M in France.",
+      "Marsupilami delivered a $50M gross to date for Pathé.",
+      "The CNC cinema ticket reference price is €7.42."
+    ],
+    "entities": {
+      "people": [
+        "Melanie Goodfellow",
+        "Yuki Takafumi",
+        "Sophie Erbs",
+        "Myriam Sassine",
+        "Gong Li",
+        "Philippe Lacheau",
+        "Jamel Debbouze",
+        "Élodie Fontan",
+        "Johnny Depp"
+      ],
+      "titles": [
+        "The Violinist",
+        "Marsupilami",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Hunger Games: Sunrise on Reaping",
+        "Il faut brûler maman",
+        "Moulin",
+        "Karma",
+        "Scrooge",
+        "The Odyssey",
+        "Spider-Man: Brand New Day",
+        "Michael",
+        "The Super Mario Galaxy"
+      ]
+    },
+    "keywords": [
+      "France box office 2026",
+      "Marsupilami box office",
+      "The Odyssey France box office",
+      "National Cinema Centre France"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/marsupilami.jpg?w=1000",
+        "caption": "France 2026 Box Office Surpasses Previous Year Totals Before Final Month",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 17:34:11 +0000"
+  },
+  "jfmfj5": {
+    "id": "jfmfj5",
+    "type": "news",
+    "headline": "Kerala Photographer in UAE Wins Ajman Photography Award for Viral Floating Cargo Ship Video",
+    "dek": "Jaseel Peralasseri captured a stunning superior mirage off the coast of Ajman using his mobile phone, turning a casual beach stop into a viral internet sensation recognised by local authorities.",
+    "body": [
+      {
+        "h": "An Unexpected Viral Sensation",
+        "p": [
+          "A 29-year-old Indian photographer living in the United Arab Emirates has captured the internet's attention with a fascinating video of a cargo ship seemingly suspended in mid-air. Jaseel Peralasseri, who originally hails from Kozhikode in Kerala and now resides in Dubai, recorded the unusual optical illusion off the coast of Ajman. What began as a spontaneous fifteen-minute stop at Ajman Beach quickly transformed into a global digital phenomenon.",
+          "The footage showcases a large maritime vessel appearing to hover above the sea, showing a clear, visible gap between the water's surface and the bottom of the hull. Rather than digital manipulation or editing tricks, the baffling visual is the result of a genuine atmospheric event. Known scientifically as a superior mirage, the occurrence happens when specific temperature layers in the atmosphere bend light rays, effectively distorting the true position of distant objects on the horizon."
+        ]
+      },
+      {
+        "h": "Captured on a Mobile Phone",
+        "p": [
+          "Jaseel revealed that the viral footage was not captured on high-end professional cinema gear, but rather on his mobile phone during a brief pause after completing a separate photography assignment in the emirate. Having spent roughly a quarter of an hour at the shoreline, he decided to record the strange horizon before leaving the area.",
+          "Initially, the creator shared the clip as a simple Instagram Story for his followers. Following encouragement from a friend, he reposted the footage as a standard short-form video on the platform. The post rapidly exploded in popularity across social media channels, eventually accumulating upwards of 33 million views and surpassing 1.8 million likes from users worldwide."
+        ]
+      },
+      {
+        "h": "Recognition by the Ajman Government",
+        "p": [
+          "Following the widespread success of the video online, the Ajman Government Media Office formally invited Jaseel to acknowledge his work and contribution to digital media. Najla Abdullah Lootah, who serves as the chairperson of the Ajman Photography Award Organising Committee, praised the creator for spotting a subtle visual anomaly that most casual observers would likely ignore.",
+          "Lootah highlighted that the core mission of the Ajman Photography Award is to inspire both amateur and professional image-makers to explore the emirate and document its unique natural landscapes, urban designs, and cultural elements. The initiative is officially organised by the Ajman Government Media Office in active cooperation with the Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award, featuring a total prize fund of Dh100,000 across its various competitive categories."
+        ]
+      },
+      {
+        "h": "Background and Creative Journey",
+        "p": [
+          "Jaseel brings nearly eight years of hands-on experience within various creative industries to his current work. He is largely self-taught, having learned the fundamentals of photography through instructional tutorials on YouTube before expanding his portfolio into comprehensive visual production services and digital marketing campaigns.",
+          "In search of broader professional horizons and career opportunities, he relocated to the UAE just a year prior to his viral success. His creative dedication has already begun yielding notable milestones; earlier in September 2026, he secured a cash prize of Dh15,000 in a prestigious contest organised by Dubai Culture and HIPA for capturing a striking photograph of a hijabi freestyle footballer suspended mid-air at Al Jaddaf Walk."
+        ]
+      },
+      {
+        "h": "Reflecting on the Unexpected Success",
+        "p": [
+          "Despite dedicating considerable professional time to meticulously planning, shooting, and editing structured content for his clients, Jaseel expressed mild amusement that his most widely viewed work stemmed from an entirely casual, unplanned moment. He admitted that he never anticipated the clip would resonate so deeply with millions of internet users.",
+          "Reflecting on the unexpected trajectory of the mobile phone video, he noted that the experience serves as a reminder of how unpredictable digital content creation can be. His journey from self-taught enthusiast in Kerala to an internationally recognised creator in the Emirates continues to inspire aspiring photographers navigating the modern social media landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 29-year-old Kerala photographer living in the UAE won the Ajman Photography Award after a mobile phone video of a floating cargo ship went viral with over 33 million views. The unusual visual was caused by a natural superior mirage off the coast of Ajman, prompting official recognition from the Ajman Government Media Office."
+        ]
+      }
+    ],
+    "facts": [
+      "Jaseel Peralasseri is 29 years old and hails from Kozhikode, Kerala.",
+      "The viral video features a cargo ship appearing to float off the coast of Ajman due to a superior mirage.",
+      "The video received more than 33 million views and over 1.8 million likes.",
+      "The Ajman Photography Award is organised by the Ajman Government Media Office in cooperation with HIPA, with a total prize fund of Dh100,000.",
+      "In September 2026, Jaseel won Dh15,000 in a competition organised by Dubai Culture and HIPA."
+    ],
+    "entities": {
+      "people": [
+        "Jaseel Peralasseri",
+        "Najla Abdullah Lootah",
+        "Bhavya Sukheja"
+      ],
+      "titles": [
+        "Ajman Photography Award"
+      ]
+    },
+    "keywords": [
+      "Jaseel Peralasseri",
+      "Ajman Photography Award",
+      "floating cargo ship video",
+      "superior mirage Ajman"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/ajman_1796231066488_ooh0_1796231075834_o9xV_c7f00803-7c6a-4e30-976c-0e108eb52a43_XeY4.jpg",
+        "caption": "Kerala Photographer in UAE Wins Ajman Photography Award for Viral Floating Cargo Ship Video",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 22:49:36 +0530"
   }
 };
