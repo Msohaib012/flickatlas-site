@@ -312513,5 +312513,395 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 13:44:56 +0530"
+  },
+  "1bn187": {
+    "id": "1bn187",
+    "type": "news",
+    "headline": "Shruti Haasan Joins Ananya Panday as New 'Bae-st Friend' in Call Me Bae Season 2",
+    "dek": "Makers unveil the official character poster for Shruti Haasan as she boards Prime Video's hit series Call Me Bae for its second season, premiering December 17.",
+    "body": [
+      {
+        "h": "Introduction of the New Bae-st Friend",
+        "p": [
+          "The popular Prime Video web series Call Me Bae is expanding its cast and universe for its sophomore outing. Makers of the show officially unveiled a brand-new character poster introducing actor Shruti Haasan to the ensemble.",
+          "Haasan enters the narrative as the newest addition to protagonist Bella Chowdhary's life, taking on the role of her new 'bae-st friend' in a world already known for its glitz and drama."
+        ]
+      },
+      {
+        "h": "What to Expect in Season 2",
+        "p": [
+          "Viewers first met Bella, affectionately known as Bae, as a South Delhi heiress forced to pick up the pieces and start her life over in Mumbai. Season one followed her navigation of a new city and the creation of a reliable support system inside a newsroom.",
+          "As the story returns, Bae's well-established friendships and her cherished 'Behen Code' will face severe tests. Promotional materials have already hinted at an upcoming love triangle alongside the arrival of Haasan's character, promising increased personal complications."
+        ]
+      },
+      {
+        "h": "Shruti Haasan on Joining the Cast",
+        "p": [
+          "Discussing her involvement in the project, Shruti Haasan shared her excitement about stepping into the universe crafted by director Collin D'Cunha. She noted that the creator successfully built a vibrant environment populated by distinct characters carrying unique traits, humor, and personality.",
+          "Haasan expressed enthusiasm about collaborating with lead star Ananya Panday and exploring the often unpredictable and amusing nature of modern friendships throughout the course of the narrative."
+        ]
+      },
+      {
+        "h": "Teasers and Early Previews",
+        "p": [
+          "Fans received their earliest glimpse of Haasan's integration into the series earlier in the year when a teaser dropped in March. That preliminary footage showcased Bae forming a bond with Haasan's character while simultaneously balancing her career responsibilities and personal affairs.",
+          "Subsequent promotional posters further highlighted the expanding ensemble, bringing Panday together with returning cast members such as Muskkaan Jaferi, Niharika Lyra Dutt, and Varun Sood."
+        ]
+      },
+      {
+        "h": "Returning Cast and Production Team",
+        "p": [
+          "Aside from the fresh additions, several familiar faces are slated to reprise their respective roles for the upcoming episodes. Viewers can expect the return of Vir Das, Gurfateh Pirzada, Vihaan Samat, Lisa Mishra, and Mini Mathur.",
+          "The series was originally created by Ishita Moitra, who contributed to the writing alongside Samina Motlekar, Rohit Nair, and Nittal Chandarana. Production duties are handled by Karan Johar, Adar Poonawalla, and Apoorva Mehta under the Dharmatic Entertainment banner, with Somen Mishra and Collin D'Cunha serving as executive producers."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "The wait for the second season is nearly complete, with the premiere scheduled to arrive on Prime Video on December 17. The upcoming launch marks roughly two years since audiences were first introduced to Bella Chowdhary's journey.",
+          "With new friendships forming, romantic entanglements threatening old bonds, and a larger ensemble cast in play, the second season aims to deliver heightened drama upon its release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shruti Haasan is joining the cast of Call Me Bae Season 2 as Ananya Panday's new friend, with makers releasing her official character poster ahead of the December 17 premiere on Prime Video. The upcoming season will test established friendships and introduce a love triangle alongside returning cast members and creators."
+        ]
+      }
+    ],
+    "facts": [
+      "Shruti Haasan joins Call Me Bae Season 2 as a new friend.",
+      "Call Me Bae Season 2 premieres on Prime Video on December 17.",
+      "Ananya Panday stars as Bella Chowdhary.",
+      "Other returning cast members include Vir Das, Gurfateh Pirzada, Vihaan Samat, Lisa Mishra, and Mini Mathur.",
+      "The series is produced under the Dharmatic Entertainment banner by Karan Johar, Adar Poonawalla, and Apoorva Mehta."
+    ],
+    "entities": {
+      "people": [
+        "Shruti Haasan",
+        "Ananya Panday",
+        "Collin D'Cunha",
+        "Muskkaan Jaferi",
+        "Niharika Lyra Dutt",
+        "Varun Sood",
+        "Vir Das",
+        "Gurfateh Pirzada",
+        "Vihaan Samat",
+        "Lisa Mishra",
+        "Mini Mathur",
+        "Ishita Moitra",
+        "Samina Motlekar",
+        "Rohit Nair",
+        "Nittal Chandarana",
+        "Karan Johar",
+        "Adar Poonawalla",
+        "Apoorva Mehta",
+        "Somen Mishra",
+        "Simran Keswani"
+      ],
+      "titles": [
+        "Call Me Bae"
+      ]
+    },
+    "keywords": [
+      "Call Me Bae season 2",
+      "Shruti Haasan Call Me Bae",
+      "Ananya Panday Call Me Bae 2",
+      "Call Me Bae release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/shruti_haasan_1796206956373_K2BC_1796206956495_LJJm_5a43cf74-3510-47df-a2e1-1e0ee4fcb0ae_Jaz5.png",
+        "caption": "Shruti Haasan Joins Ananya Panday as New 'Bae-st Friend' in Call Me Bae Season 2",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 15:54:38 +0530"
+  },
+  "1ihh8wi": {
+    "id": "1ihh8wi",
+    "type": "news",
+    "headline": "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
+    "dek": "The acclaimed documentary by Yuval Abraham and Rachel Szor will be accessible to global audiences in more than 20 languages starting December 7.",
+    "body": [
+      {
+        "h": "Global Digital Release",
+        "p": [
+          "The Guardian has officially announced that the award-winning documentary NAZA will be streamed for free on its online platform starting December 7. The publication will make the film available to internet users in more than 20 languages.",
+          "As a producer on the project alongside JW Films, the UK-based newspaper aims to provide maximum accessibility. The outlet routinely reaches approximately 120 million unique users every single month."
+        ]
+      },
+      {
+        "h": "Subject Matter and Production",
+        "p": [
+          "Directed by Israeli filmmakers Yuval Abraham and Rachel Szor, the documentary investigates the targeting of civilian locations in Gaza by the Israeli military. Production involved shooting at night from the rooftops of Tel Aviv.",
+          "The documentary delves into the operational systems behind the calculated mass killing of civilians. This military campaign in the Palestinian territory escalated following the October 7 Hamas attacks."
+        ]
+      },
+      {
+        "h": "Title Significance and Meaning",
+        "p": [
+          "The feature takes its title from an acronym utilized by the Israeli military. The term indicates the projected number of civilian casualties expected to result from a specific airstrike.",
+          "Directors Abraham and Szor utilized this terminology to highlight the calculated nature of the military operations documented in their film. The acronym serves as a central theme of the investigative narrative."
+        ]
+      },
+      {
+        "h": "Festival Reception and Box Office",
+        "p": [
+          "NAZA held its world premiere at the Venice Film Festival in September, where it earned a record-breaking 25-minute standing ovation alongside the Special Jury Prize. Following its festival debut, the film drew a worldwide theatrical audience exceeding 1.6 million people.",
+          "These ticket sales establish the feature as one of the most-watched documentary releases of 2026. The initial plans for a free online release were first teased in late September without a specific launch date attached."
+        ]
+      },
+      {
+        "h": "Filmmaker and Publisher Intentions",
+        "p": [
+          "Co-directors Yuval Abraham and Rachel Szor emphasized the urgency of their project, noting that ongoing violence in Gaza necessitates immediate visibility. Their goal in partnering with the Guardian is to strip away all financial barriers for viewers.",
+          "During a panel at the International Documentary Festival Amsterdam earlier in the month, the directors stated they would have preferred an immediate online release following Venice. Katharine Viner, the editor-in-chief of the Guardian, praised the film's undeniable global impact and noted that the digital rollout is made possible through the publication's audience-funded model."
+        ]
+      },
+      {
+        "h": "Accolades and Circuit Recognition",
+        "p": [
+          "Beyond its Venice triumph, the documentary continued an extensive run across international festivals and awards ceremonies. It secured the Audience Award for Best European Film at San Sebastian and Best Political Documentary at the Critics Choice Documentary Awards.",
+          "Additional recognition includes nominations at the European Film Academy Awards and the Cinema Eye Honors. These accolades have cemented the film's status as a critical darling of the 2026 cinematic landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Guardian and co-producers JW Films have scheduled a free online release for the acclaimed Gaza documentary NAZA on December 7, offering the film in over 20 languages. Directed by Yuval Abraham and Rachel Szor, the project has drawn widespread critical acclaim, major festival prizes, and an audience of over 1.6 million theatergoers since its Venice premiere."
+        ]
+      }
+    ],
+    "facts": [
+      "NAZA will be released for free on December 7 in more than 20 languages.",
+      "The Guardian reaches around 120 million unique users a month.",
+      "The film was directed by Yuval Abraham and Rachel Szor.",
+      "NAZA premiered at the Venice Film Festival in September with a 25-minute standing ovation and won the Special Jury Prize.",
+      "The documentary has been seen by a worldwide theatrical audience of more than 1.6 million people in 2026.",
+      "The title NAZA is an acronym used by Israel's military to indicate expected civilian casualties in an airstrike."
+    ],
+    "entities": {
+      "people": [
+        "Yuval Abraham",
+        "Rachel Szor",
+        "Katharine Viner"
+      ],
+      "titles": [
+        "NAZA"
+      ]
+    },
+    "keywords": [
+      "NAZA documentary",
+      "Yuval Abraham Rachel Szor",
+      "Guardian NAZA free release",
+      "NAZA Gaza documentary"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/09/NAZA-Still-Low-res-C-The-Guardian.jpg?w=1024",
+        "caption": "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:00:00 +0000"
+  },
+  "j7bz0d": {
+    "id": "j7bz0d",
+    "type": "news",
+    "headline": "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
+    "dek": "The makers of Gunmaaster G9 have launched a fresh track titled Dil Ke Theatre Meinn, showcasing Avneet Kaur in a glamorous dance sequence alongside Emraan Hashmi.",
+    "body": [
+      {
+        "h": "Introduction of the New Track",
+        "p": [
+          "The creative team behind the theatrical release Gunmaaster G9 has dropped a brand-new musical addition to the film titled Dil Ke Theatre Meinn. This peppy track highlights actress Avneet Kaur in a glamorous avatar as she dances alongside the film's lead actor, Emraan Hashmi, while the movie continues its theatrical run.",
+          "Released to generate further engagement while the feature is still playing in cinemas, the song aims to draw audiences back to the big screen with its high-energy presentation and vibrant choreography."
+        ]
+      },
+      {
+        "h": "The Creative Minds Behind the Music",
+        "p": [
+          "The audio landscape of Dil Ke Theatre Meinn has been crafted by renowned composer Himesh Reshammiya. The vocal delivery is led by Sunidhi Chauhan alongside Keshav Anand, bringing an energetic vibe to the composition.",
+          "Lyrical duties for the track were fulfilled by Manoj Muntashir Shukla, while Meghdeep Bose handled the music production and arrangement, creating a complete package for music lovers."
+        ]
+      },
+      {
+        "h": "Star Cast and Director",
+        "p": [
+          "Gunmaaster G9 is directed by filmmaker Aditya Datt. The project features Emraan Hashmi in the lead role, supported by a prominent cast including Genelia Deshmukh and Aparshakti Khurana.",
+          "The inclusion of Avneet Kaur in this specific dance number adds a fresh dynamic to the film's promotional rollout, highlighting her screen presence alongside the seasoned lead actors."
+        ]
+      },
+      {
+        "h": "A Notable Creative Reunion",
+        "p": [
+          "The release of this film marks a significant nostalgic collaboration within the Hindi film industry. It reunites actor Emraan Hashmi, composer Himesh Reshammiya, and director Aditya Datt.",
+          "The trio previously worked together on the well-known project Aashiq Banaya Aapne, bringing their collaborative history back to the forefront with this new cinematic venture."
+        ]
+      },
+      {
+        "h": "Box Office Standing",
+        "p": [
+          "Commercially, Gunmaaster G9 opened its theatrical journey with 3.65 crores net in India. As it continues its run, the movie has accumulated approximately 17.50 crores net domestically, translating to 20.65 crores gross.",
+          "On the global front, the feature stands at a worldwide gross of 21.95 crores, while industry watchers evaluate how additional promotional assets like the new song might influence future ticket sales."
+        ]
+      },
+      {
+        "h": "Context Among Recent Releases",
+        "p": [
+          "When compared to Emraan Hashmi's past cinematic outings, Gunmaaster G9 trails behind Awarapan 2, which achieved a superhit status with a lifetime domestic net collection of 150.63 crores net.",
+          "However, the current release has already outpaced Ground Zero, which finished at 7.76 crores net, though it remains behind Haq, which concluded its run with 19.86 crores net."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of the theatrical release Gunmaaster G9 have unveiled a new song titled Dil Ke Theatre Meinn featuring Avneet Kaur alongside Emraan Hashmi. Composed by Himesh Reshammiya and sung by Sunidhi Chauhan and Keshav Anand, the track arrives while the Aditya Datt directorial continues its box office run in cinemas."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 released on November 27, 2026.",
+      "The song Dil Ke Theatre Meinn features Avneet Kaur and Emraan Hashmi.",
+      "Himesh Reshammiya composed the music for the track.",
+      "Sunidhi Chauhan and Keshav Anand provided vocals for the song.",
+      "Manoj Muntashir Shukla penned the lyrics.",
+      "Meghdeep Bose produced and arranged the music.",
+      "Aditya Datt directed Gunmaaster G9.",
+      "The film also stars Genelia Deshmukh and Aparshakti Khurana.",
+      "Gunmaaster G9 opened at 3.65 crores net in India.",
+      "The film's India net collection stands at approximately 17.50 crores.",
+      "The worldwide gross for Gunmaaster G9 is 21.95 crores.",
+      "Awarapan 2 collected 150.63 crores net in India.",
+      "Ground Zero closed at 7.76 crores net.",
+      "Haq scored 19.86 crores net."
+    ],
+    "entities": {
+      "people": [
+        "Avneet Kaur",
+        "Himesh Reshammiya",
+        "Sunidhi Chauhan",
+        "Keshav Anand",
+        "Emraan Hashmi",
+        "Aditya Datt",
+        "Genelia Deshmukh",
+        "Aparshakti Khurana",
+        "Manoj Muntashir Shukla",
+        "Meghdeep Bose"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Dil Ke Theatre Meinn",
+        "Aashiq Banaya Aapne",
+        "Awarapan 2",
+        "Ground Zero",
+        "Haq"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9",
+      "Dil Ke Theatre Meinn",
+      "Avneet Kaur",
+      "Emraan Hashmi",
+      "Himesh Reshammiya"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028858.jpg",
+        "caption": "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 10:09:51 +0000"
+  },
+  "enoni6": {
+    "id": "enoni6",
+    "type": "news",
+    "headline": "Kate Moss Honours Late Friend George Michael at London Fashion Awards",
+    "dek": "Supermodel Kate Moss delivered an emotional tribute to George Michael at the Fashion Awards in London, accepting a posthumous special recognition accolade on behalf of the legendary singer.",
+    "body": [
+      {
+        "h": "A Touching Tribute in London",
+        "p": [
+          "Supermodel Kate Moss took to the stage at the annual Fashion Awards in London on Monday to deliver a heartfelt tribute to her longtime friend and neighbour, the late singer George Michael. Standing before an audience of industry insiders and stars, Moss accepted the Posthumous Special Recognition accolade on behalf of the iconic musician.",
+          "The ceremony, held ahead of the approaching tenth anniversary of the singer's passing, served as a poignant reminder of his enduring cultural impact. Moss praised her late friend as the absolute best guy ever, noting that his remarkable artistry and influence continue to resonate deeply within her daily life."
+        ]
+      },
+      {
+        "h": "Decades-Long Friendship and Creative Ties",
+        "p": [
+          "The bond between Kate Moss and George Michael extended far beyond casual acquaintance, rooted deeply in their years as North London neighbours and creative collaborators. Their relationship endured through decades, blending personal warmth with artistic admiration.",
+          "Reflecting on her enduring fondness for his work, the 52-year-old supermodel shared that she still frequently listens to and dances to his music, admitting that she misses him just as much today as she did when he first passed away."
+        ]
+      },
+      {
+        "h": "Fashion Legacy and the Choose Life Phenomenon",
+        "p": [
+          "During her acceptance speech, Moss highlighted how profoundly George Michael changed the fashion landscape. She specifically pointed to the iconic 'Choose Life' T-shirt that he wore in the 1984 Wham! music video for Wake Me Up Before You Go-Go, cementing a timeless streetwear statement.",
+          "His distinct aesthetic choices and effortless style helped bridge the gap between pop music and high fashion, creating trends that reverberated globally and continue to inspire modern designers working in the luxury sector today."
+        ]
+      },
+      {
+        "h": "Music Video Memories",
+        "p": [
+          "Moss also brought a touch of humor to the evening by recalling her near-miss with one of the singer's most famous visual projects. She joked that she missed being cast in the legendary supermodel-filled Freedom! '90 music video by about five minutes, admitting she was completely gutted at the time.",
+          "To make up for the missed opportunity, Michael later cast her in his 2012 music video for White Light, allowing the close friends to collaborate on screen and creating another cherished memory of their creative partnership."
+        ]
+      },
+      {
+        "h": "Remembering George Michael's Life and Career",
+        "p": [
+          "George Michael, whose birth name was Georgios Kyriacos Panayiotou, tragically died in December 2016 at the age of 53 due to heart and liver disease. Alongside Andrew Ridgeley, he formed the phenomenally successful duo Wham! after meeting at school in Hertfordshire, releasing their debut album Fantastic in 1983.",
+          "The duo sold more than 30 million records worldwide with hits like Club Tropicana and Last Christmas before splitting amicably. Michael subsequently launched a stellar solo career, ultimately selling over 100 million records globally before giving his final performance in October 2012."
+        ]
+      },
+      {
+        "h": "Celebrating Industry Excellence at the Awards",
+        "p": [
+          "Presented by the British Fashion Council, the Fashion Awards celebrate the intersection of fashion with music, film, sport, and performance. The star-studded event also spotlighted a major wave of new creative directors at legacy luxury houses alongside various special honourees.",
+          "Notable recipients included Jimmy Choo's creative director Sandra Choi, photographer and filmmaker Gabriel Moses, stylist Joe McKenna, and Japanese designer Yohji Yamamoto. Additionally, the evening functioned as the primary fundraising event for the BFC Foundation to support student scholarships and mentoring."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kate Moss paid tribute to her late friend George Michael at the Fashion Awards in London by accepting a posthumous special recognition accolade on his behalf. The supermodel reflected on their decades-long friendship, his lasting influence on fashion, and his unforgettable musical legacy as the event celebrated global creative talent."
+        ]
+      }
+    ],
+    "facts": [
+      "Kate Moss is 52 years old.",
+      "George Michael died in December 2016 at the age of 53.",
+      "Wham! released their debut album Fantastic in 1983.",
+      "The Fashion Awards took place in London on Monday."
+    ],
+    "entities": {
+      "people": [
+        "Kate Moss",
+        "George Michael",
+        "Andrew Ridgeley",
+        "Sandra Choi",
+        "Gabriel Moses",
+        "Joe McKenna",
+        "Yohji Yamamoto"
+      ],
+      "titles": [
+        "Wake Me Up Before You Go-Go",
+        "Freedom! '90",
+        "White Light",
+        "Fantastic",
+        "Club Tropicana",
+        "Last Christmas"
+      ]
+    },
+    "keywords": [
+      "Kate Moss Fashion Awards",
+      "George Michael tribute",
+      "Kate Moss George Michael friendship",
+      "Fashion Awards London"
+    ],
+    "images": [],
+    "published": "2026-12-02T10:52:27Z"
   }
 };

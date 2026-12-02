@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T11:52:22Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": {
-     "candidates": 265,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Banijay Asia expands BBC Studios partnership to five Southeast Asian markets; The 1% Club, Ghosts and The Great British Bake Off among formats in line for local adaptations",
-      "Eetha vs Maatrubhumi Advance Booking Collection Day 1: Shraddha vs Salman; Who Is Leading The Presales?",
-      "Aadi Anant Box Office Collection Day 19: Ashok Saraf Starrer Becomes 2026’s 9th Successful Marathi Film!",
-      "Box Office: Avengers Doomsday India Advance Sales Roars, Crossing Spider-Man: Homecoming & Captain America: Civil War, Avengers & 6 Biggies!",
-      "Bhuvan Bam booked under BNS Section 296 after University comedy show; cops to examine videos",
-      "Salman takes a dig at himself as he recalls, recalls Aamir's old comment on KWK",
-      "Trisha's seeks blessings at Chamundeshwari temple; rules out political entry",
-      "Director Mysskin REACTS to Keerthy Suresh controversy",
-      "Shruti Haasan says her 13-minute role in D-Day carried greater impact than some full-length roles, does not want to focus on screen time now",
-      "3 years of Animal: Sandeep Reddy Vanga shares BTS session of Ranbir Kapoor preparing for the shoot",
-      "England cricketer Kevin Pietersen sips chai, wears kurta-pyjama in new BTS of Panchayat Season 5, says he had lovely time shooting Phulera promo",
-      "Ayushmann Khurrana backs India’s 2036 Olympics dream with sports icons Mirabai Chanu, Smriti Mandhana in new film",
-      "Arijit Singh is Amazon Music’s most-streamed artiste in 2026; 4 Dhurandhar songs in top 5",
-      "Manoj Bajpayee recalls flying economy while heroine travelled business; producer fled with his Rs 5 lakh",
-      "Real story of Vithabai Narayangaonkar, and why her family is against Shraddha Kapoor’s Eetha",
-      "‘I am such a terrible man’: Scout OP breaks down, blames himself for Love Gill’s Bigg Boss 20 eviction",
-      "‘Anything to see Rocky again’: Ryan Gosling returns to space in Star Wars Starfighter",
-      "Shraddha Kapoor’s Eetha cleared by CBFC, family objects to casteist slur, intimate scenes",
-      "‘Bhai doobte jaa rahe hain’: Salman Khan dismisses Aamir’s comment on box office invincibility",
-      "Yeh Prem Mol Liya box office collection day 4: Ayushmann Khurrana’s film earns over Rs 30 cr, performs better than Gunmaaster G9"
-     ],
-     "updated": [],
-     "count": 248,
-     "detail": "251 stories, 0 duplicates removed, 14 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-01T12:51:11Z",
     "run_id": "46650165883",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "313 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-01T11:52:43Z",
-    "run_id": "46640313590",
+    "run_at": "2026-12-02T10:51:43Z",
+    "run_id": "46865229935",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 372,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
-      "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
-      "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
-      "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere"
+      "Bigg Boss 20 Early Voting Results Week 13: Who Is Lagging In Votes? Check Current Voting Trends - UPDATE",
+      "Eetha Advance Booking Collection Day 1 (Dec 2): Shraddha's Film To Beat Street Dancer 3D Presales Today",
+      "Mookuthi Amman 2 OTT Release Date: When And Where To Watch Nayanthara And Regina Cassandra's Film Online",
+      "Who Is Agu Stanley? Nigerian Creator Makes Mark With Sing Geetham, Bandar, Alliance In 2026",
+      "Maatrubhumi Advance Booking Day 1 (Dec 2): Salman's Fails To Touch 2cr In 24 Hours; Will It Beat KKBKKJ Today?",
+      "Avengers: Doomsday India Box Office Day 1 Advance Booking (15 Days To Go): Eyes Marvel’s 5th Biggest Opening Through Pre-Sales Alone!",
+      "Eetha Box Office Day 1 Advance Booking (2 Days To Go): Shraddha Kapoor Starrer Grows By 182% In 24 Hours!",
+      "Vrushakarma OTT Release Update Raises Questions Over Naga Chaitanya Starrer’s Theatrical Window Ahead Of Release",
+      "India's Top 10 Most-Watched Web Series Of 2026 Feature No Returning Franchises As Fresh Stories Take Over OTT",
+      "Music Composer Indrajit Sharma Aka Tubby, Known For Bhaag Milkha Bhaag, Passes Away",
+      "Gunmaaster G9 New Song 'Dil Ke Theatre Meinn' Out Featuring Avneet Kaur",
+      "Ramayana Pushes Ranbir Kapoor's Average Worldwide Gross Per Film To Over 9 Times His Pre-Animal Benchmark",
+      "Sienna Spiro Covers 'The End Of The World' As Avengers: Doomsday Lead Single",
+      "Maatrubhumi vs Eetha Show Sharing Row, Eetha Gets Four Of Five Shows At Dadar Screen",
+      "Can Ramayana Become The Second-Highest Hindi Grosser Of All Time As It Nears The ₹800 Crore Net Milestone?",
+      "Abbas turns villain in Anil Ravipudi’s ‘January 12 Vidudala’",
+      "'The Dirty Picture 2' is based on Zeenat Aman's life, Ektaa Kapoor announces the sequel: VIDEO",
+      "Sunil Lahri slams people for sharing his old video as Lakshman",
+      "Dia Mirza opens up on DELETED Nawazuddin post",
+      "Nayanthara starrer ‘Mookuthi Amman 2’ OTT release OUT"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 337,
+     "detail": "349 stories, 2 duplicates removed, 23 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-02T10:52:27Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shruti Haasan Joins Ananya Panday as New 'Bae-st Friend' in Call Me Bae Season 2",
+      "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
+      "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
+      "Kate Moss Honours Late Friend George Michael at London Fashion Awards"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-01T13:53:03Z",
-    "run_id": "46660653006",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 508, coming 6"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,32 +1906,27 @@
      "detail": "now 512, coming 4"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-02T10:52:28Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": {
+     "candidates": 516,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 512, coming 4"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-01T12:05:08Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "xj2xso",
-      "qa3ohe",
-      "n7nby5",
-      "cfpyow",
-      "jkgei7"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2394,27 +2371,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T12:04:39Z",
-    "run_id": "46640313590",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-02T10:52:30Z",
+    "run_id": "46865229935",
     "status": "success",
     "checked": {
-     "candidates": 798,
-     "detail": "707 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 765 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2828,19 +2804,27 @@
      "detail": "+0 new rows, 5 updated rows, 770 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T10:52:28Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": {
+     "candidates": 803,
+     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3077,32 +3061,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-01T12:05:07Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
-      "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
-      "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere",
-      "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3637,19 +3608,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-02T10:52:29Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
+      "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
+      "Kate Moss Honours Late Friend George Michael at London Fashion Awards",
+      "Shruti Haasan Joins Ananya Panday as New 'Bae-st Friend' in Call Me Bae Season 2"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3921,19 +3905,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4253,31 +4237,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-01T11:52:43Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 248 still unprocessed; today by category: movies 7/6, tv_dramas 8/4, episodes 0/2, box_office 8/6, celebrities_events 8/5, upcoming_releases 4/4, ott_streaming 3/4, trailers 2/3, awards 3/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Eetha Takes Early Advance Booking Lead Over Maatrubhumi Ahead of December Clash",
-      "Netflix Greenlights Second Season of Italian Crime-Comedy Series ChiaroScuro",
-      "Arijit Singh Tops Amazon Music 2026 Rankings as Dhurandhar Soundtrack Dominates Charts",
-      "Alan Carr Unveils First Look at New Castle Renovation Show Ahead of Disney+ Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4783,26 +4755,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-02T10:52:26Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 337 still unprocessed; today by category: movies 8/6, tv_dramas 4/4, episodes 0/2, box_office 8/6, celebrities_events 14/5, upcoming_releases 2/4, ott_streaming 7/4, trailers 3/3, awards 1/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Shruti Haasan Joins Ananya Panday as New 'Bae-st Friend' in Call Me Bae Season 2",
+      "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
+      "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
+      "Kate Moss Honours Late Friend George Michael at London Fashion Awards"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-01T11:54:13Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5109,24 +5086,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 404,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5471,24 +5443,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 390,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5833,19 +5805,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6095,19 +6072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6342,19 +6319,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6639,19 +6616,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6892,19 +6869,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7134,19 +7111,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7395,6 +7372,16 @@
     "category": "Trending News",
     "run_at": "2026-12-02T10:03:49Z",
     "run_id": "46855061519",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7938,16 +7925,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-01T12:54:59Z",
     "run_id": "46650165883",
     "status": "skipped",
@@ -8184,19 +8161,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-01T12:05:22Z",
-    "run_id": "46640313590",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8426,8 +8403,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-02T10:52:39Z",
+    "run_id": "46865229935",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-02T10:03:49Z"
+ "updated_at": "2026-12-02T10:52:39Z"
 }
