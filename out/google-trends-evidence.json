@@ -1,8 +1,884 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-03T16:03:06.596684Z",
+ "checked_at": "2026-12-03T18:07:58.593834Z",
  "status": "ok",
  "items": [
+  {
+   "q": "kents hill school",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Kents Hill School to close after more than 200 years",
+     "url": "https://wgme.com/news/local/kents-hill-school-to-close-after-more-than-200-years-maine-education-students-teachers"
+    },
+    {
+     "title": "Kents Hill School in Readfield to close June 30",
+     "url": "https://www.centralmaine.com/2026/12/03/kents-hill-school-in-readfield-to-close-june-30/"
+    },
+    {
+     "title": "Kents Hill School to close after more than 200 years of operation in Maine",
+     "url": "https://www.wmtw.com/article/kents-hill-school-closing-maine-200-years/74602414"
+    }
+   ]
+  },
+  {
+   "q": "senator moreno",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+     "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+    },
+    {
+     "title": "US House to vote next week on landmark Chinese car ban",
+     "url": "https://www.reuters.com/world/us/us-house-set-vote-chinese-car-ban-next-week-2026-12-02/"
+    },
+    {
+     "title": "China car ban at the 'one yard line' in Congress",
+     "url": "https://www.politico.com/news/2026/11/26/congress-china-cars-autos-ban-lame-duck-01183667"
+    }
+   ]
+  },
+  {
+   "q": "atlético paso - sevilla",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
+     "url": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/"
+    },
+    {
+     "title": "Partidos de hoy en Copa del Rey: horarios y dónde ver en TV los partidos del jueves 3 de diciembre de 2026",
+     "url": "https://www.marca.com/futbol/copa-rey/2026/12/03/partidos-hoy-copa-rey-horarios-ver-tv-partidos-jueves-3-diciembre-2026.html"
+    },
+    {
+     "title": "Fran Rivera, el gaditano del Atlético Paso que jugó con Isaac y sueña con eliminar al Sevilla FC",
+     "url": "https://www.diariodesevilla.es/sevillafc/fran-rivera-gaditano-atletico-paso-isaac-suena-sevilla_0_2008649020.html"
+    }
+   ]
+  },
+  {
+   "q": "legend of zelda history collection release",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Zelda Officially Drops 3 New Releases Coming December 4",
+     "url": "https://www.cbr.com/legend-of-zelda-official-drops-new-releases-december-4/"
+    },
+    {
+     "title": "The Legend Of Zelda History Collection Officially Releases On December 4",
+     "url": "https://screenrant.com/legend-of-zelda-history-collection-puzzles-december-4/"
+    },
+    {
+     "title": "Tenyo Releases Zelda Anniversary Puzzles in Japan",
+     "url": "https://cwibc.co.id/en/zelda-anniversary-puzzles-collectibles"
+    }
+   ]
+  },
+  {
+   "q": "real ávila - getafe",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Real Ávila vs Getafe de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+     "url": "https://www.dazn.com/es-ES/news/futbol/real-avila-vs-getafe-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/fnaoey5rtcpd1voeif9sz1vtf"
+    },
+    {
+     "title": "Bordalás: “Creerte que eres superior sin demostrarlo en el campo es un error”",
+     "url": "https://www.marca.com/futbol/getafe/2026/12/02/bordalas-creerte-superior-demostrarlo-campo-error.html"
+    },
+    {
+     "title": "Manu Menéndez agita la ilusión copera: “Podemos competir con cualquiera y soñar con eliminar al Getafe”",
+     "url": "https://deportesavila.es/manu-menendez-agita-la-ilusion-copera-podemos-competir-con-cualquiera-y-sonar-con-eliminar-al-getafe"
+    }
+   ]
+  },
+  {
+   "q": "doj immigration officials exit roles",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Key DOJ officials exit roles after judge says she was ordered to reverse rulings",
+     "url": "https://www.washingtonpost.com/immigration/2026/12/02/key-doj-officials-exit-roles-after-judge-says-she-was-ordered-reverse-rulings/"
+    },
+    {
+     "title": "Trump DOJ officials bail after fired judge blows the whistle",
+     "url": "https://www.alternet.org/doj-karen-donoso-stevens/"
+    },
+    {
+     "title": "Trump doesn't have absolute power to fire immigration judges, US judge rules",
+     "url": "https://www.reuters.com/legal/government/trump-doesnt-have-absolute-power-fire-immigration-judges-us-judge-rules-2026-12-01/"
+    }
+   ]
+  },
+  {
+   "q": "taco bell butter chicken chalupa",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Taco Bell Is Bringing This International Favorite to the U.S. For the First Time Ever",
+     "url": "https://www.allrecipes.com/new-taco-bell-butter-chicken-menu-12292815"
+    },
+    {
+     "title": "Taco Bell Is Finally Bringing Its Butter Chicken Menu To The U.S.—Here’s When You Can Try It",
+     "url": "https://www.delish.com/food-news/a74594775/taco-bell-butter-chicken-chalupa-quesadilla-release-date/"
+    },
+    {
+     "title": "Taco Bell launches Global Taco Exchange between U.S. and India",
+     "url": "https://www.nrn.com/quick-service/taco-bell-s-first-ever-global-taco-exchange-launches-dec-10"
+    }
+   ]
+  },
+  {
+   "q": "drag race season 19",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "‘RuPaul’s Drag Race’ Season 19 Cast Photos & Release Date Set At MTV",
+     "url": "https://deadline.com/gallery/rupauls-drag-race-season-19-cast-photos-mtv/"
+    },
+    {
+     "title": "‘RuPaul’s Drag Race’ Season 19 Cast Revealed – Meet the Queens Competing for the Crown in 2027",
+     "url": "https://www.justjared.com/2026/12/03/rupauls-drag-race-season-19-cast-revealed/"
+    },
+    {
+     "title": "‘RuPaul’s Drag Race’ Reveals 14 New Queens for Season 19",
+     "url": "https://www.imdb.com/news/ni66138960/?ref_=nwc_art_perm"
+    }
+   ]
+  },
+  {
+   "q": "alsobrooks",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Jon Stewart rips Democrats for backing Schumer: ‘Yeah. F‑‑‑ ’em all’",
+     "url": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/"
+    },
+    {
+     "title": "Trump Calls Schumer, Hinting at Possible Deals in New Congress",
+     "url": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html"
+    },
+    {
+     "title": "Why Democratic senators chose to stick with Schumer, despite pressure to move on",
+     "url": "https://www.nbcnews.com/politics/congress/democratic-senators-vote-chuck-schumer-pressure-change-rcna612211"
+    }
+   ]
+  },
+  {
+   "q": "blunt rochester",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "BLUNT ROCHESTER: Did I hear you say you didn't prepare the forms? Somebody else did? HUANG: That's correct. Someone in the company helped me prepared them BLUNT ROCHESTER: Okay. That'll be another thing we'll like to take a look at and follow",
+     "url": "https://x.com/atrupar/status/2128541690130571412/video/1"
+    },
+    {
+     "title": "JENSEN HUANG: I've told my wife everything. And that's the most important thing CRAMER: I hope your wife can forgive you, but this isn't about that. This is about national security. Do you still have that security clearance? HUANG: I'm not sure, sir CRAMER: W",
+     "url": "https://x.com/atrupar/status/2128547005559460068/video/1"
+    },
+    {
+     "title": "BANKS: Your general counsel revealed that Nvidia made a secret agreement with the Chinese Communist Party JENSEN HUANG: It wasn't a secret. It was nonpublic BANKS: A nonpublic agreement with the Communist Party? That's how you assess it?",
+     "url": "https://x.com/atrupar/status/2128547885021057084/video/1"
+    }
+   ]
+  },
+  {
+   "q": "agastya nanda",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Ranbir Kapoor and Alia Bhatt make starry appearances in Udaipur; actor greets fans as ‘Ramayana’ crosses",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranbir-kapoor-and-alia-bhatt-make-starry-appearances-in-udaipur-actor-greets-fans-as-ramayana-crosses-usd-200-million-at-global-box-office/articleshow/136397694.cms"
+    },
+    {
+     "title": "Who is Amritpal Singh Bindra, whose 40th birthday brought Bollywood together in Udaipur?",
+     "url": "https://www.indiatoday.in/movies/bollywood/story/who-is-amritpal-singh-bindra-whose-40th-birthday-brought-bollywood-together-in-udaipur-3053344-2026-12-03"
+    },
+    {
+     "title": "Photos: Shah Rukh Khan Makes a Stylish Airport Appearance With Gauri Khan, Suhana and Aryan | Filmfare.com",
+     "url": "https://www.filmfare.com/photos/photos-shah-rukh-khan-makes-a-stylish-airport-appearance-with-gauri-khan-suhana-and-aryan-87506.html"
+    }
+   ]
+  },
+  {
+   "q": "roman kopylov",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
+     "url": "https://www.espn.in/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
+    },
+    {
+     "title": "UFC: Israel Adesanya gets new opponent two days before fight in Riyadh",
+     "url": "https://www.bbc.com/sport/mixed-martial-arts/articles/cqx2xe381kkeo"
+    },
+    {
+     "title": "Updates To UFC Saudi Arabia",
+     "url": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
+    }
+   ]
+  },
+  {
+   "q": "atlético paso vs sevilla",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "García Plaza: “Este tipo de partidos es un deporte diferente”",
+     "url": "https://onefootball.com/es/noticias/garcia-plaza-este-tipo-de-partidos-es-un-deporte-diferente-43884966"
+    },
+    {
+     "title": "“El césped es una alfombra: no le valdrá de excusa al Sevilla”",
+     "url": "https://as.com/futbol/primera/el-cesped-es-una-alfombra-no-le-valdra-de-excusa-al-sevilla-f202612-n/"
+    },
+    {
+     "title": "Partidos de hoy en Copa del Rey: horarios y dónde ver en TV los partidos del jueves 3 de diciembre de 2026",
+     "url": "https://www.marca.com/futbol/copa-rey/2026/12/03/partidos-hoy-copa-rey-horarios-ver-tv-partidos-jueves-3-diciembre-2026.html"
+    }
+   ]
+  },
+  {
+   "q": "rinku singh wife",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Cricketer Rinku Singh And Priya Saroj Twin In Pink For Their Mehendi Ceremony",
+     "url": "https://www.ndtv.com/lifestyle/cricketer-rinku-singh-and-priya-saroj-twin-in-pink-for-their-mehendi-ceremony-12410382"
+    },
+    {
+     "title": "Every vote counts: From haldi ceremonies and hospitals, MPs rush to Delhi to vote on delimitation Bills",
+     "url": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms"
+    },
+    {
+     "title": "Cricketer Rinku Singh and Samajwadi Party MP Priya Saroj’s wedding celebrations are in full swing - India Today",
+     "url": "https://www.indiatoday.in/newsmo/short-videos/cricketer-rinku-singh-and-samajwadi-party-mp-priya-sarojs-wedding-celebrations-are-in-full-swing-3053284-2026-12-03"
+    }
+   ]
+  },
+  {
+   "q": "khushi kapoor",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "\"Zero Awkwardness\": Sharvari On Her Equation With Vicky-Katrina After Breakup With Sunny Kaushal",
+     "url": "https://www.ndtv.com/entertainment/zero-awkwardness-sharvari-on-her-equation-with-vicky-katrina-after-breakup-with-sunny-kaushal-12410335"
+    },
+    {
+     "title": "Koffee with Karan: Vedang Raina confirms breakup with Khushi Kapoor; still picks her to ‘marry’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/koffee-with-karan-vedang-raina-confirms-breakup-with-khushi-kapoor-still-picks-her-to-marry-10988725/"
+    },
+    {
+     "title": "Sharvari Wagh says there is 'zero awkwardness' with Vicky Kaushal and Katrina Kaif; opens up about Sunny",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sharvari-wagh-says-there-is-zero-awkwardness-with-vicky-kaushal-and-katrina-kaif-opens-up-about-sunny-kaushal-break-up/articleshow/136408109.cms"
+    }
+   ]
+  },
+  {
+   "q": "gseb 12th board exam time table 2027",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Gujarat Board Exam Date 2027 (Out) Live Updates; Check STD 10, 12 GSEB Time Table Here",
+     "url": "https://www.shiksha.com/news/boards-gujarat-board-exam-date-2027-out-live-updates-check-std-10-12-gseb-time-table-here-blogId-248294"
+    },
+    {
+     "title": "JAC Class 10 & 12 exams likely to be postponed to March",
+     "url": "https://timesofindia.indiatimes.com/city/ranchi/jac-class-10-12-exams-likely-to-be-postponed-to-march/articleshow/136416815.cms"
+    },
+    {
+     "title": "GSEB Gujarat board Class 10, 12 time table 2027 out; HSC, SSC exams from March 2",
+     "url": "https://news.careers360.com/gseb-gujarat-board-10th-12th-time-table-2027-out-hsc-ssc-exams-from-march-2-vocational-science-arts-general-streams"
+    }
+   ]
+  },
+  {
+   "q": "मोटोरोला",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "मोटोरोला स्मार्टफोन की कीमतों में भारी बढ़ोतरी, जानें नए दाम",
+     "url": "https://www.aajtak.in/india/news/video/motorola-smartphone-prices-hiked-in-india-check-new-rates-ytvd-2712703-2026-12-02"
+    },
+    {
+     "title": "अपकमिंग फोन दिसंबर 2026: ये नए मोबाइल हो सकते हैं इंडिया में लॉन्च, देखें कंफर्म और लीक्ड स्मार्टफोंस की लिस्ट",
+     "url": "https://www.91mobiles.com/hindi/upcoming-phone-launch-in-december-2026-in-india/"
+    },
+    {
+     "title": "Motorola Signature की कीमत भारत में 15,000 रुपये बढ़ी, तीनों वेरिएंट्स हुए महंगे; जानें नई रेट लिस्ट",
+     "url": "https://www.jagran.com/technology/tech-news-motorola-signature-price-hiked-by-rs-15000-in-india-across-all-three-variants-check-new-prices-40455900.html"
+    }
+   ]
+  },
+  {
+   "q": "मयंक यादव",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T17:10:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "भारत बनाम श्रीलंका सीरीज से पहले टीम इंडिया को झटका, तेज गेंदबाज बाहर, हार्दिक पांड्या पर भी सस्पेंस",
+     "url": "https://www.indiatv.in/sports/cricket/india-vs-sri-lanka-series-mayank-yadav-ruled-out-suspense-over-hardik-pandya-2026-12-03-1257840"
+    },
+    {
+     "title": "श्रीलंका सीरीज से बाहर हो सकते हैं मयंक यादव: चयन के लिए उपलब्ध नहीं होंगे, 13 दिसंबर से शुरू होगी 6 मैचों ...",
+     "url": "https://www.bhaskar.com/g/sports/cricket/news/mayank-yadav-bengaluru-injury-treatment-sri-lanka-series-out-139873258.html"
+    },
+    {
+     "title": "'केवल आईपीएल नहीं खेल सकते', हार्दिक पांड्या पर बीसीसीआई की सख्ती; दिया अल्टीमेटम",
+     "url": "https://www.jagran.com/cricket/headlines-hardik-pandya-can-not-play-only-ipl-must-returns-to-odis-bcci-source-40453923.html"
+    }
+   ]
+  },
+  {
+   "q": "मीसा भारती",
+   "traffic": "1000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T16:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "लालू यादव ने बेटी मीसा समेत RJD के तीन सांसदों को भेजा नोटिस, क्रॉस वोटिंग पर मांगा जवाब",
+     "url": "https://www.aajtak.in/bihar/story/rjd-lalu-prasad-yadav-issues-show-cause-notice-to-three-mps-over-delimitation-bill-voting-ntc-apdy-rpti-2713533-2026-12-03"
+    },
+    {
+     "title": "'राहुल को सदन में पानी पिला दिया, अखिलेश भैया ने निभाया धर्म'; क्रॉस वोटिंग पर तेज प्रताप का पहला रिएक्शन",
+     "url": "https://www.jagran.com/bihar/patna-city-tej-pratap-slams-rjd-over-delimitation-bill-cross-voting-40456626.html"
+    },
+    {
+     "title": "राज्यसभा में लालू यादव की पार्टी RJD ने किसे किया वोट? आंकड़ों से समझिए",
+     "url": "https://www.abplive.com/news/india/rajya-sabha-delimitation-bill-pass-whom-lalu-yadav-party-rjd-vote-3222694"
+    }
+   ]
+  },
+  {
+   "q": "iron man game",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-03T16:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "EA’s Long-Awaited ‘Iron Man’ Video Game to Finally Be Released Next Year",
+     "url": "https://www.hollywoodreporter.com/business/digital/marvel-iron-man-video-game-2027-release-date-1236768292/"
+    },
+    {
+     "title": "Marvel's Iron Man Locks In 2027 Release With First Trailer",
+     "url": "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer"
+    },
+    {
+     "title": "EA's Iron Man game finally has a trailer — and a release window",
+     "url": "https://www.empireonline.com/movies/news/marvels-iron-man-trailer-teases-tony-stark-taking-flight-in-eas-long-awaited-superhero-game/"
+    }
+   ]
+  },
+  {
+   "q": "stanley tucci",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Stanley Tucci Eyeing Role in ‘MobLand’ Season 3",
+     "url": "https://variety.com/2026/tv/global/stanley-tucci-mobland-season-3-1236964107/"
+    },
+    {
+     "title": "‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+     "url": "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/"
+    },
+    {
+     "title": "Guy Ritchie’s MobLand Officially Casts New Villain For Season 3",
+     "url": "https://screenrant.com/mobland-season-3-stanley-tucci-casting-report/"
+    }
+   ]
+  },
+  {
+   "q": "nicholas lyndhurst",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "David Jason admits ‘blame’ for ‘feud’ with Only Fools Nicholas Lyndhurst",
+     "url": "https://www.express.co.uk/celebrity-news/2271486/david-jason-admits-blame-feud-only-fools-nicholas-lyndhurst"
+    },
+    {
+     "title": "The Only Fools and Horses actor is be the subject of an interview about the rumours",
+     "url": "https://www.facebook.com/ManchesterEveningNews/posts/the-only-fools-and-horses-actor-is-be-the-subject-of-an-interview-about-the-rumo/1680621624100196/"
+    },
+    {
+     "title": "He had been lined up to star in the show",
+     "url": "https://www.facebook.com/ManchesterEveningNews/posts/he-had-been-lined-up-to-star-in-the-show/1677542857741406/"
+    }
+   ]
+  },
+  {
+   "q": "trump news",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Trump has asked allies about who could replace Hegseth at the Pentagon",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/"
+    },
+    {
+     "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary",
+     "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors"
+    },
+    {
+     "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+     "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth"
+    }
+   ]
+  },
+  {
+   "q": "methodical games",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles",
+     "url": "https://variety.com/2026/gaming/news/halo-new-game-studio-methodical-activision-xbox-1236964249/"
+    },
+    {
+     "title": "Xbox just bought another studio to help rebuild Halo, and Activision is setting a massive goal",
+     "url": "https://www.windowscentral.com/gaming/halo/xbox-and-activision-acquire-methodical-games-to-lead-halo-respawn-and-infinity-ward-alumni-in-tow"
+    },
+    {
+     "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+     "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox"
+    }
+   ]
+  },
+  {
+   "q": "elina svitolina",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Svitolina in fresh controversy as interviewer compares Sabalenka to a man",
+     "url": "https://www.telegraph.co.uk/tennis/2026/12/03/svitolina-controversy-interview-sabalenka-man-monfils/"
+    },
+    {
+     "title": "All the extraordinary moments from Elina Svitolina’s disastrous TV interview",
+     "url": "https://www.independent.co.uk/sport/tennis/elina-svitolina-interview-today-monfils-divorce-sabalenka-b3096010.html"
+    },
+    {
+     "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
+     "url": "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/"
+    }
+   ]
+  },
+  {
+   "q": "vitamin b3 and fatty liver disease",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "A Common Vitamin May Help Fight Fatty Liver Disease in an Unexpected Way",
+     "url": "https://health.yahoo.com/conditions/liver/fatty-liver/articles/common-vitamin-may-help-fight-013824054.html"
+    },
+    {
+     "title": "A common vitamin could help fight fatty liver disease at its roots",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm"
+    }
+   ]
+  },
+  {
+   "q": "helen flanagan",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Helen Flanagan reveals ‘real reason’ she wants to stay single and struggles to find a man after split",
+     "url": "https://www.thesun.co.uk/tvandshowbiz/41253198/helen-flanagan-single-scott-sinclair-split/"
+    },
+    {
+     "title": "Helen Flanagan to join Rita, Sue & Bob Too! on its nationwide tour",
+     "url": "https://northernartsreview.co.uk/north-west/helen-flanagan-to-join-rita-sue-bob-too-on-its-nationwide-tour/"
+    },
+    {
+     "title": "Former Corrie star gives shout-out to Bolton store in Christmas campaign",
+     "url": "https://www.theboltonnews.co.uk/news/26780815.helen-flanagan-gives-bolton-primark-shout-out-festive-campaign/"
+    }
+   ]
+  },
+  {
+   "q": "celine dion",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Celine Dion expresses gratitude to fans and medical team after emotional return to stage",
+     "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/celine-dion-expresses-gratitude-to-fans-and-medical-team-after-emotional-return-to-stage/articleshow/136264883.cms"
+    },
+    {
+     "title": "Admirable singer",
+     "url": "https://www.gulftoday.ae/opinion/2026/11/29/admirable-singer"
+    },
+    {
+     "title": "Céline Dion Reveals What She's Most Grateful for This Thanksgiving After Years of Health Struggles",
+     "url": "https://parade.com/news/celine-dion-reveals-what-shes-most-grateful-for-this-thanksgiving-after-years-of-health-struggles"
+    }
+   ]
+  },
+  {
+   "q": "prince harry royal family security status",
+   "traffic": "10000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:10:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Duke and Duchess of Sussex refused extra police protection",
+     "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo"
+    },
+    {
+     "title": "Prince Harry's bid for publicly funded security in UK rejected",
+     "url": "https://www.bbc.com/news/videos/cm1j6947p35lo"
+    },
+    {
+     "title": "Exclusive: Harry and Meghan to remain in UK after security denied",
+     "url": "https://www.telegraph.co.uk/royal-family/2026/12/03/prince-harry-police-protection-buckingham-palace/"
+    }
+   ]
+  },
+  {
+   "q": "jason lowe joins wrexham coaching staff",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-03T17:10:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Change aplenty as more key calls await Wrexham",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm62p50e85p8o"
+    },
+    {
+     "title": "Ryan Reynolds and Rob Mac appoint new Wrexham coach just days after retirement",
+     "url": "https://talksport.com/football/4745500/ryan-reynolds-rob-mac-wrexham-jason-lowe-phil-parkinson/"
+    },
+    {
+     "title": "Wrexham 1-0 Portsmouth: Callum Doyle extends Phil Parkinson's side unbeaten run in the Championship",
+     "url": "https://www.skysports.com/football/news/13616471/wrexham-1-0-portsmouth-callum-doyle-extends-phil-parkinsons-side-unbeaten-run-in-the-championship"
+    }
+   ]
+  },
+  {
+   "q": "football scores",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T17:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "TSSAA football championship game live updates: BGA vs Lausanne in Division II-AA game",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/tssaa-football-championship-game-live-140057895.html"
+    },
+    {
+     "title": "Battle Ground Academy vs Lausanne Live 03/12/2026",
+     "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2187116"
+    },
+    {
+     "title": "Battle Ground Academy vs. Lausanne Collegiate: How to Watch Tennessee Football Championship Live",
+     "url": "https://www.si.com/high-school/tennessee/battle-ground-academy-vs-lausanne-collegiate-how-to-watch-tennessee-football-championship-live-01m8vkrhkn3a"
+    }
+   ]
+  },
+  {
+   "q": "tiger woods",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T17:00:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Best moments from Tiger Woods' first round at the Hero World Challenge",
+     "url": "https://www.espn.com.au/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge"
+    },
+    {
+     "title": "Hero World Challenge 2026 Golf Leaderboard - PGA Tour - Highlights",
+     "url": "https://www.pgatour.com/tournaments/2026/hero-world-challenge/R2026478/highlights"
+    },
+    {
+     "title": "Tiger Woods says path to ending two-year hiatus 'not an easy road'",
+     "url": "https://www.abc.net.au/news/2026-12-02/tiger-woods-thanks-family-ahead-of-golf-hero-world-challenge/107450086"
+    }
+   ]
+  },
+  {
+   "q": "david jason",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T16:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "David Jason denies 'nasty and false' sex abuse rumours circulating online",
+     "url": "https://www.dailystar.co.uk/news/latest-news/breaking-david-jason-denies-nasty-37942679"
+    },
+    {
+     "title": "David Jason speaks out about ‘false online rumours’ of sexual abuse",
+     "url": "https://www.thetimes.com/uk/media/article/david-jason-false-online-rumours-sexual-abuse-only-fools-and-horses-xl25qzftt"
+    },
+    {
+     "title": "Sir David Jason hits out at online sex abuse smear campaign that has left his TV career 'in tatters' - and insists: 'I'm not a sexual predator'",
+     "url": "https://www.dailymail.com/news/article-16341651/Sir-David-Jason-sex-abuse.html"
+    }
+   ]
+  },
+  {
+   "q": "stock market today",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T16:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+     "url": "https://www.marketscreener.com/news/exchange-traded-funds-equity-futures-lower-pre-bell-thursday-amid-sharp-decline-in-bitcoin-price-ce7851dddc8cf424"
+    },
+    {
+     "title": "Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide",
+     "url": "https://stocksdownunder.com/us-stock-market-falling-today-dow-420-points/"
+    },
+    {
+     "title": "Salesforce, American Express Share Losses Contribute To Dow's 289-Point Drop",
+     "url": "https://www.moomoo.com/news/post/1006585006/salesforce-american-express-share-losses-contribute-to-dow-s-289"
+    }
+   ]
+  },
+  {
+   "q": "tiktok",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T15:20:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "TikTok Shop slated for Australian arrival",
+     "url": "https://www.nine.com.au/lifestyle/money/tiktok-shop-australia-2027-retail-shopping-revolution-20261203-p61h4y.html"
+    },
+    {
+     "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators",
+     "url": "https://newsroom.tiktok.com/tiktok-shop-announced-for-2027?lang=en-AU"
+    },
+    {
+     "title": "TikTok Shop is coming and it’s the ‘wild west’",
+     "url": "https://www.afr.com/companies/retail/tiktok-shop-is-coming-and-it-s-the-wild-west-20261202-p61j10"
+    }
+   ]
+  },
+  {
+   "q": "roman kopylov",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T14:50:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
+     "url": "https://www.espn.com.au/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
+    },
+    {
+     "title": "Updates To UFC Saudi Arabia",
+     "url": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
+    },
+    {
+     "title": "UFC: Israel Adesanya gets new opponent two days before fight in Riyadh",
+     "url": "https://www.bbc.com/sport/mixed-martial-arts/articles/cqx2xe381kkeo"
+    }
+   ]
+  },
+  {
+   "q": "cannes",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T14:00:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Cannes Market Jumps On ‘Obsession’ & ‘Backrooms’ Wave To Launch First Creator Economy Forum For 2027 Edition",
+     "url": "https://deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707/"
+    },
+    {
+     "title": "Creators Returning to Cannes Market",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/cannes-market-creators-film-industry-1236764796/"
+    },
+    {
+     "title": "Cannes’ Marché Du Film To Launch Market For Creator-Led Films",
+     "url": "https://www.netinfluencer.com/cannes-marche-du-film-to-launch-market-for-creator-led-films/"
+    }
+   ]
+  },
+  {
+   "q": "tim cunningham",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T12:40:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Cheers star Tim Cunningham dies, aged 80",
+     "url": "https://www.nine.com.au/entertainment/celebrity/cheers-star-tim-cunningham-dies-aged-80-20261204-p61jqb.html"
+    },
+    {
+     "title": "'Cheers' actor Tim Cunningham dead at 80",
+     "url": "https://www.foxnews.com/entertainment/cheers-actor-tim-cunningham-dead-80"
+    },
+    {
+     "title": "Tim Cunningham, 'Cheers' Barstool Regular Turned Los Angeles High School Baseball Coach, Dies at 80",
+     "url": "https://www.thatericalper.com/2026/12/03/tim-cunningham-cheers-barstool-regular-turned-los-angeles-high-school-baseball-coach-dies-at-80/"
+    }
+   ]
+  },
+  {
+   "q": "hugh grant",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T12:30:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "In 2003, Hugh Grant Danced Through Downing Street in 'Love Actually.' He Later Called Filming the Scene 'Absolute Hell'",
+     "url": "https://graziamagazine.com/us/articles/in-2003-hugh-grant-danced-through-downing-street-in-love-actually-he-later-called-filming-the-scene-absolute-hell-25497/"
+    },
+    {
+     "title": "Prime Video just added 44 new movies — here are the 5 I’m streaming first",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/prime-video-just-added-44-061500505.html"
+    },
+    {
+     "title": "Prime Video just added 44 new movies and the 5 I'm streaming first feature Spider-Man, Brad Pitt and Hugh Grant",
+     "url": "https://www.tomsguide.com/entertainment/prime-video/prime-video-just-added-44-new-movies-here-are-the-5-im-streaming-first"
+    }
+   ]
+  },
+  {
+   "q": "adelaide united vs bg pathum united standings",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-03T12:10:00Z",
+   "observed_at": "2026-12-03T18:07:58.593834Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Reds crash out of ACL 2 with home loss",
+     "url": "https://www.canberratimes.com.au/story/9403026/reds-crash-out-of-acl-2-with-home-loss/"
+    },
+    {
+     "title": "BG Pathum earn vital win against Adelaide United in AFC Champions League Two",
+     "url": "https://www.news.com.au/sport/bg-pathum-earn-vital-win-against-adelaide-united-in-afc-champions-league-two/video/94db418bacfeace0b62fea51fbeab83c"
+    },
+    {
+     "title": "Reds knocked out of Asia",
+     "url": "https://www.theaustralian.com.au/breaking-news/adelaide-united-asian-campaign-ends-after-secondhalf-fightback-falls-short-at-coopers-stadium/news-story/f9169ac37b5b945c3f755bf56aab350d"
+    }
+   ]
+  },
   {
    "q": "jack reed",
    "traffic": "200+",
@@ -634,94 +1510,6 @@
     {
      "title": "UK households handed £25 per week by DWP in December with code on bank statement",
      "url": "https://www.express.co.uk/finance/personalfinance/2270969/uk-households-handed-25-per"
-    }
-   ]
-  },
-  {
-   "q": "tiktok",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T15:20:00Z",
-   "observed_at": "2026-12-03T16:03:06.596684Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "TikTok Shop is coming and it’s the ‘wild west’",
-     "url": "https://www.afr.com/companies/retail/tiktok-shop-is-coming-and-it-s-the-wild-west-20261202-p61j10"
-    },
-    {
-     "title": "TikTok Shop slated for Australian arrival",
-     "url": "https://www.nine.com.au/lifestyle/money/tiktok-shop-australia-2027-retail-shopping-revolution-20261203-p61h4y.html"
-    },
-    {
-     "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators",
-     "url": "https://newsroom.tiktok.com/tiktok-shop-announced-for-2027?lang=en-AU"
-    }
-   ]
-  },
-  {
-   "q": "cannes",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T14:00:00Z",
-   "observed_at": "2026-12-03T16:03:06.596684Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Cannes Market Jumps On ‘Obsession’ & ‘Backrooms’ Wave To Launch First Creator Economy Forum For 2027 Edition",
-     "url": "https://deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707/"
-    },
-    {
-     "title": "Creators Returning to Cannes Market",
-     "url": "https://www.hollywoodreporter.com/movies/movie-news/cannes-market-creators-film-industry-1236764796/"
-    },
-    {
-     "title": "Cannes’ Marché Du Film To Launch Market For Creator-Led Films",
-     "url": "https://www.netinfluencer.com/cannes-marche-du-film-to-launch-market-for-creator-led-films/"
-    }
-   ]
-  },
-  {
-   "q": "tim cunningham",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T12:40:00Z",
-   "observed_at": "2026-12-03T16:03:06.596684Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Cheers star Tim Cunningham dies, aged 80",
-     "url": "https://www.nine.com.au/entertainment/celebrity/cheers-star-tim-cunningham-dies-aged-80-20261204-p61jqb.html"
-    },
-    {
-     "title": "What Was ‘Cheers’ Actor Tim Cunningham’s Cause of Death? He Died at 80",
-     "url": "https://parade.com/news/what-was-cheers-actor-tim-cunninghams-cause-of-death-he-died-at-80"
-    },
-    {
-     "title": "Tim Cunningham, 'Cheers' Barstool Regular Turned Los Angeles High School Baseball Coach, Dies at 80",
-     "url": "https://www.thatericalper.com/2026/12/03/tim-cunningham-cheers-barstool-regular-turned-los-angeles-high-school-baseball-coach-dies-at-80/"
-    }
-   ]
-  },
-  {
-   "q": "hugh grant",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T12:30:00Z",
-   "observed_at": "2026-12-03T16:03:06.596684Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "In 2003, Hugh Grant Danced Through Downing Street in 'Love Actually.' He Later Called Filming the Scene 'Absolute Hell'",
-     "url": "https://graziamagazine.com/us/articles/in-2003-hugh-grant-danced-through-downing-street-in-love-actually-he-later-called-filming-the-scene-absolute-hell-25497/"
-    },
-    {
-     "title": "Prime Video just added 44 new movies — here are the 5 I’m streaming first",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/prime-video-just-added-44-061500505.html"
-    },
-    {
-     "title": "Prime Video just added 44 new movies and the 5 I'm streaming first feature Spider-Man, Brad Pitt and Hugh Grant",
-     "url": "https://www.tomsguide.com/entertainment/prime-video/prime-video-just-added-44-new-movies-here-are-the-5-im-streaming-first"
     }
    ]
   },
@@ -1382,794 +2170,6 @@
     {
      "title": "France vs South Africa LIVE: Nations Championship final 2026 - try-scorers, live text & radio commentary",
      "url": "https://www.bbc.co.uk/sport/rugby-union/live/cq5y1lmgg92rt?page=3"
-    }
-   ]
-  },
-  {
-   "q": "sony ps5 jailbreak exploit news",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T13:30:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
-     "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues"
-    },
-    {
-     "title": "Sony has released the December firmware update for the PlayStation 5 and PS5 Pro.",
-     "url": "https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro"
-    },
-    {
-     "title": "New PS5 Firmware Update Live Now with Even More Security Fixes",
-     "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes"
-    }
-   ]
-  },
-  {
-   "q": "ps5 consoles",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T13:20:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "PS5 stock is running low again – here’s where to buy a console",
-     "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/video-games-consoles/where-to-buy-ps5-stock-uk-b3094489.html"
-    },
-    {
-     "title": "PS5 and PS5 Pro stock live — latest updates on where to buy Sony's console before Christmas",
-     "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dev-02"
-    },
-    {
-     "title": "Refurbished PS5 Pro restock: Sony keeps bringing it back at $849, often around 6pm ET",
-     "url": "https://www.theshortcut.com/p/refurbished-ps5-pro-restock-playstation-direct-849"
-    }
-   ]
-  },
-  {
-   "q": "steve clarke",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T13:00:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Steve Clarke 'one phone call away' from return to management",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o"
-    },
-    {
-     "title": "Steve Clarke awarded University of Glasgow degree for outstanding contribution to football",
-     "url": "https://www.scottishnews.com/articles/steve-clarke-awarded-university-of-glasgow-degree-for-outstanding-contribution-to-football"
-    },
-    {
-     "title": "Steve Clarke 'humbled' by honorary degree by University of Glasgow",
-     "url": "https://www.kilmarnocktoday.co.uk/news/26784886.steve-clarke-gets-honorary-degree-university-glasgow/"
-    }
-   ]
-  },
-  {
-   "q": "steve witkoff",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T12:50:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "38 US lawmakers tell Trump to remove Steve Witkoff from Ukraine peace talks",
-     "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/"
-    },
-    {
-     "title": "Bipartisan US lawmakers urge Trump, Rubio to remove Witkoff from Ukraine talks",
-     "url": "https://aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473"
-    },
-    {
-     "title": "Press Release: Jim Costa and Bill Keating Call for Removal of Steve Witkoff From Ukraine Peace Talks",
-     "url": "https://www.quiverquant.com/news/Press+Release%3A+Jim+Costa+and+Bill+Keating+Call+for+Removal+of+Steve+Witkoff+From+Ukraine+Peace+Talks"
-    }
-   ]
-  },
-  {
-   "q": "bulwark",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T12:40:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "How Sir Michael Caine had the last laugh with his film flops",
-     "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo"
-    },
-    {
-     "title": "Doncaster actor Chris Walker shares memories of meeting Michael Caine",
-     "url": "https://www.bbc.com/news/videos/cqg7lyzpjd09o"
-    },
-    {
-     "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
-     "url": "https://www.theguardian.com/film/2026/dec/03/you-just-see-him-and-smile-guardian-writers-18-favourite-michael-caine-performances"
-    }
-   ]
-  },
-  {
-   "q": "louis bielle-biarrey",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T12:30:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Kurt-Lee Arendse suspendu trois semaines après son plaquage dangereux sur Louis Bielle-Biarrey",
-     "url": "https://www.lequipe.fr/Rugby/Actualites/Kurt-lee-arendse-suspendu-trois-semaines-apres-son-plaquage-dangereux-sur-louis-bielle-biarrey/1748137"
-    },
-    {
-     "title": "On connaît la durée d'absence de Louis Bielle-Biarrey, victime d'une fracture du péroné",
-     "url": "https://www.rugbyrama.fr/2026/12/02/xv-de-france-union-bordeaux-begles-on-connait-la-duree-dabsence-de-louis-bielle-biarrey-victime-dune-fracture-du-perone-contre-lafrique-du-sud-13682065.php"
-    },
-    {
-     "title": "INFO ICI Gironde - Rugby : Louis Bielle-Biarrey vers l'opération, quatre mois d'indisponibilité à prévoir",
-     "url": "https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/info-ici-gironde-louis-bielle-biarrey-vers-l-operation-quatre-mois-d-indisponibilite-a-prevoir-2679875"
-    }
-   ]
-  },
-  {
-   "q": "adelaide united vs bg pathum united standings",
-   "traffic": "2000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T12:10:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Reds crash out of ACL 2 with home loss",
-     "url": "https://www.canberratimes.com.au/story/9403026/reds-crash-out-of-acl-2-with-home-loss/"
-    },
-    {
-     "title": "BG Pathum earn vital win against Adelaide United in AFC Champions League Two",
-     "url": "https://www.news.com.au/sport/bg-pathum-earn-vital-win-against-adelaide-united-in-afc-champions-league-two/video/94db418bacfeace0b62fea51fbeab83c"
-    },
-    {
-     "title": "Reds knocked out of Asia",
-     "url": "https://www.theaustralian.com.au/breaking-news/adelaide-united-asian-campaign-ends-after-secondhalf-fightback-falls-short-at-coopers-stadium/news-story/f9169ac37b5b945c3f755bf56aab350d"
-    }
-   ]
-  },
-  {
-   "q": "taylor swift pregnancy rumours",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T11:40:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Taylor Swift wins Hollywood leadership honor with Oscar in sight",
-     "url": "https://www.reuters.com/business/media-telecom/taylor-swift-wins-hollywood-leadership-honor-with-oscar-sight-2026-12-02/"
-    },
-    {
-     "title": "THR Editor‘s Letter: My Breakfast With Taylor Swift",
-     "url": "https://www.hollywoodreporter.com/news/general-news/thr-editors-letter-breakfast-taylor-swift-1236766006/"
-    },
-    {
-     "title": "Taylor Swift Is Pretty in Pink While in Los Angeles, Plus Julia Roberts, Eiza González, Bryce Dallas Howard and More",
-     "url": "https://people.com/star-tracks-thursday-december-03-2026-new-celebrity-photos-updated-daily-12300402"
-    }
-   ]
-  },
-  {
-   "q": "did kendall date lewis hamilton",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T11:00:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Kim Kardashian Asks Sister Kendall Jenner If She Ever Dated Lewis Hamilton",
-     "url": "https://people.com/kim-kardashian-asks-sister-kendall-jenner-previously-dated-lewis-hamilton-north-west-question-12295442"
-    },
-    {
-     "title": "Did Lewis Hamilton Date Kendall Jenner? Kim Kardashian's Question Puts F1 Star's Past In Spotlight",
-     "url": "https://www.sportscapemagazine.com/blog/did-lewis-hamilton-date-kendall-jenner-kim-kardashian-question"
-    }
-   ]
-  },
-  {
-   "q": "lucy hamilton",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T11:00:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Knockout final a 'dream come true' for Heat wunderkind",
-     "url": "https://www.cricket.com.au/news/4617572/aya-stafford-four-wickets-16-years-old-japan-brisbane-heat-wbbl12-womens-big-bash-highlights-knockout-final-renegades"
-    },
-    {
-     "title": "Ice-cool Hamilton knocks Renegades out in Heat's Super Over win",
-     "url": "https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-renegades-women-vs-brisbane-heat-women-knockout-1543984/match-report"
-    },
-    {
-     "title": "Singing spinner hits right notes for Heat",
-     "url": "https://www.theaustralian.com.au/sport/cricket/brisbane-heat-teen-aya-stafford-stars-in-wbbl-knockout-final-after-backyard-cricket-callup/news-story/6642f5bd4b7437df05d5b3f0e4d1e6d4"
-    }
-   ]
-  },
-  {
-   "q": "caleb poulter",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T10:50:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Former Pie among ex-AFL trio signed to punt in US college football",
-     "url": "https://www.afl.com.au/news/1646678/former-collingwood-magpie-caleb-poulter-among-ex-afl-trio-signed-to-punt-in-us-college-football"
-    },
-    {
-     "title": "Three more ex-AFL talents secure US college football punting opportunities",
-     "url": "https://www.zerohanger.com/three-more-ex-afl-talents-secure-us-college-football-punting-opportunities-carlton-richmond-collingwood-187922/"
-    },
-    {
-     "title": "Former AFL trio revealed in US code switch as ex-Tiger to follow in Fletcher footsteps",
-     "url": "https://www.foxsports.com.au/en-AU/news/american-football/afl-2026-former-players-caleb-poulter-jacob-bauer-harry-lemmey-sign-us-college-punting-deals-news/1frot2ncdzsno1nbmbdt9g2xah"
-    }
-   ]
-  },
-  {
-   "q": "rory mcilroy australian open golf",
-   "traffic": "20000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-03T10:40:00Z",
-   "observed_at": "2026-12-03T14:05:32.964513Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Rory McIlroy: Masters champion struggles as Richard Mansell shares Australian Open lead",
-     "url": "https://www.bbc.com/sport/golf/articles/cqj3kve14k05o"
-    },
-    {
-     "title": "McIlroy and Smith struggled and are still in the hunt. That spells real danger for the Open field",
-     "url": "https://www.smh.com.au/sport/golf/bit-rusty-mcilroy-backing-himself-after-first-shot-had-kingston-heath-crowd-groaning-20261203-p61jdu.html"
-    },
-    {
-     "title": "McIlroy admits to rustiness as Australian Open course bares its 'teeth'",
-     "url": "https://www.abc.net.au/news/2026-12-03/australian-open-golf-rory-mcilroy-kingston-heath/107454726"
-    }
-   ]
-  },
-  {
-   "q": "vladimir guerrero jr",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:40:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Vladimir Guerrero Jr. makes surprise career move amid MLB lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/vladimir-guerrero-jr-makes-surprise-060912741.html"
-    },
-    {
-     "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout",
-     "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/"
-    },
-    {
-     "title": "Toronto Blue Jays: Vladimir Guerrero Jr. Set to Play in LIDOM",
-     "url": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-vladimir-guerrero-jr-set-to-play-in-lidom"
-    }
-   ]
-  },
-  {
-   "q": "coin stock",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "A New Catalyst for Coinbase?",
-     "url": "https://www.fool.com/investing/2026/11/28/a-new-catalyst-for-coinbase/"
-    },
-    {
-     "title": "How Investors Are Reacting To Coinbase Stock After Spot Trading Pickup",
-     "url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-coin/coinbase-global/news/how-investors-are-reacting-to-coinbase-stock-after-spot-trad"
-    },
-    {
-     "title": "Why Coinbase (NASDAQ:COIN) Fell on the S&P 500: Bitcoin Limped Toward Its Worst Month Since 2022",
-     "url": "https://kalkine.com/news/financial/why-coinbase-nasdaqcoin-fell-on-the-sp-500-bitcoin-limped-toward-its-worst-month-since-2022"
-    }
-   ]
-  },
-  {
-   "q": "david corenswet",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Superman’s David Corenswet Proves He Knows More About Star Wars Than You in Hilarious Video",
-     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/superman-david-corenswet-proves-knows-165935368.html"
-    },
-    {
-     "title": "David Corenswet Proves He’s the Ultimate ‘Star Wars’ Fan in Video Viewers Are Calling ‘Adorable’",
-     "url": "https://parade.com/news/david-corenswet-proves-hes-the-ultimate-star-wars-fan-in-video-viewers-are-calling-adorable"
-    },
-    {
-     "title": "Superman David Corenswet Is Now Team Star Wars",
-     "url": "https://cosmicbook.news/corenswet-star-wars"
-    }
-   ]
-  },
-  {
-   "q": "austin weather",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Scattered showers with limited rainfall on Thursday",
-     "url": "https://www.kxan.com/news/warm-temperatures-rain-and-storms-move-in-thursday/"
-    },
-    {
-     "title": "Cold fronts hit San Antonio back-to-back this week. Here's when",
-     "url": "https://www.mysanantonio.com/news/weather/article/cold-front-freeze-tornado-texas-22555341.php"
-    },
-    {
-     "title": "Austin's Thursday Evening Forecast",
-     "url": "https://www.whio.com/weather/austins-thursday-evening-forecast/f8080235-8e17-4c62-a5ff-031a65fa2664/"
-    }
-   ]
-  },
-  {
-   "q": "trump school lunches",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
-     "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html"
-    },
-    {
-     "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-     "url": "https://www.post-gazette.com/health/ultra-processed-food-school-lunches-rfk-jr-usda-PE6ICYWOL3RHAZGLKTAJWJKPGE/"
-    },
-    {
-     "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines"
-    }
-   ]
-  },
-  {
-   "q": "prime video new space opera",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The Expanse Is Returning in 2027, but Not How TV Fans Expected",
-     "url": "https://tech.yahoo.com/gaming/articles/expanse-returning-2027-not-tv-123500169.html"
-    },
-    {
-     "title": "Prime Video's 6-Season Sci-Fi Masterpiece Is Game Of Thrones If It Were A Space Opera",
-     "url": "https://screenrant.com/the-expanse-game-of-thrones-space-opera/"
-    },
-    {
-     "title": "Prime Video's Ambitious Hard Sci-Fi Masterpiece Deserves a Revival 4 Years After Its Death Sentence",
-     "url": "https://movieweb.com/the-expanse-prime-video-deserves-revival/"
-    }
-   ]
-  },
-  {
-   "q": "carson hocevar spire sponsorship deal",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Spire sold out of paint schemes on Hocevar’s car through 2029",
-     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/02/spire-sold-out-of-paint-schemes-on-hocevars-car-through-2029/"
-    },
-    {
-     "title": "Carson Hocevar’s No. 77 sold out of sponsorship for next three seasons",
-     "url": "https://www.jayski.com/2026/12/03/carson-hocevars-no-77-sold-out-of-sponsorship-for-next-three-seasons/"
-    },
-    {
-     "title": "Carson Hocevar’s No. 77 Is Sold Out of Sponsorship Through 2029, Spire CEO Says",
-     "url": "https://sports.yahoo.com/nascar/articles/carson-hocevar-no-77-sold-222500779.html"
-    }
-   ]
-  },
-  {
-   "q": "panw stock",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "How to Play the Fear-Driven Rally in Palo Alto Networks Stock",
-     "url": "https://www.barchart.com/story/news/9088825/how-to-play-the-fear-driven-rally-in-palo-alto-networks-stock"
-    },
-    {
-     "title": "Palo Alto Soars 14%, Cloudflare 10% in a Week on RSA Rumor: Musk Says “I’ve Heard This From a Few People”",
-     "url": "https://www.tikr.com/blog/palo-alto-cloudflare-stocks-rsa-rumor-musk?ref=tikrblog"
-    },
-    {
-     "title": "Why Palo Alto Networks Stock Is Up 10.1% And What's Next",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-palo-alto-networks-stock-001409433.html"
-    }
-   ]
-  },
-  {
-   "q": "ibm stock",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "What Could Lift IBM Stock?",
-     "url": "https://www.trefis.com/stock/ibm/articles/630426/what-could-lift-ibm-stock-2/2026-12-02"
-    },
-    {
-     "title": "IBM climbs around 2.5% after intraday buying drives shares higher",
-     "url": "https://tradersunion.com/news/stocks/show/4512837-ibm-surges-2-51percent-today-to/"
-    },
-    {
-     "title": "Is International Business Machines Stock Underperforming the Nasdaq?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-stock-underperforming-094127602.html"
-    }
-   ]
-  },
-  {
-   "q": "haiti salvadoran soldiers carrefour operation",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-03T11:20:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
-     "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory"
-    },
-    {
-     "title": "Haitians return to neighborhoods reclaimed from gangs",
-     "url": "https://www.yahoo.com/news/world/articles/haitians-return-neighborhoods-reclaimed-gangs-160212647.html"
-    },
-    {
-     "title": "Haiti's security forces raid notorious gang stronghold",
-     "url": "https://www.bbc.com/news/articles/cm3eg0j8v9xzo"
-    }
-   ]
-  },
-  {
-   "q": "രൂപ",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:40:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "മാസം 5,000 രൂപ കേന്ദ്ര പെന്‍ഷന്‍ നേടാം; അടല്‍ പെന്‍ഷന്‍ യോജന കാലാവധി നീട്ടി സര്‍ക്കാര്‍, മലയാളികള്‍ക്കും പ്രവാസികള്‍ക്കും നേട്ടം",
-     "url": "https://malayalam.economictimes.com/personal-finance/personal-finance-news/rs-5000-fixed-income-atal-pension-yojana-extension-kerala-workers-expats/articleshow/136313761.cms"
-    },
-    {
-     "title": "സ്വർണവിലയിൽ വൻ തിരിച്ചുകയറ്റം; വാങ്ങാൻ തിക്കിത്തിരക്ക്",
-     "url": "https://www.manoramaonline.com/business/commodity/2026/12/02/kerala-gold-rate-today-december-2.html"
-    },
-    {
-     "title": "Kerala Goldrate : കുതിച്ചുയർന്ന് സ്വർണവില ; ഒറ്റയടിക്ക് 1,120 രൂപ കൂടി",
-     "url": "https://malayalam.news18.com/news/money/kerala-gold-price-update-3rd-december-2026-know-the-rates-sbs-ws-l-797464.html"
-    }
-   ]
-  },
-  {
-   "q": "পুলিশ",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:40:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "তৃণমূলের অ্যাকাউন্ট মামলায় নয়া মোড়, সুমিতের পর এ বার নজরে দেবরাজ! মুখোমুখি বসিয়ে জেরা করতে চায় পুলিশ",
-     "url": "https://www.anandabazar.com/west-bengal/bidhannagar-police-seek-custody-of-debraj-chakrabarty-after-sumit-roy-in-tmc-bank-account-freeze-case-dgtl/cid/1730568"
-    },
-    {
-     "title": "তৃণমূলের অ্যাকাউন্ট ফ্রিজ় মামলাতেও নাম জড়াল সুমিতের! অভিষেকের আপ্তসহায়ককে জেল হেফজতের নির্দেশ আদালতের",
-     "url": "https://www.anandabazar.com/west-bengal/police-have-moved-court-seeking-custody-of-abhishek-banerjees-pa-sumit-roy-in-connection-with-the-case-involving-the-freezing-of-tmc-accounts-dgtl/cid/1730349"
-    },
-    {
-     "title": "গ্রেফতার থাকাকালীন ফের গ্রেফতার সুমিত রায়! #shorts #jbsbshorts \n\nJa Bolbo Satyi Bolbo | Zee 24 Ghanta | Pew Roy | Bangla News\n\n#jabolbosatyibolbo  #PewRoy #JBSBWithPewRoy #JBSB #Politics #PrimeTime #Zee24Ghanta #Zee24GhantaLive #Zee24GhantaDigital #bengalinews",
-     "url": "https://www.facebook.com/Zee24Ghanta/videos/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AB%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A8-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AB%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%B0%E0%A6%BE%E0%A7%9F-shorts-jbsbshorts-ja-bolbo-satyi-bolbo/2404012193748185/"
-    }
-   ]
-  },
-  {
-   "q": "ಆರ್. ಅಶೋಕ",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:10:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ಬೆಳಗಾವಿಯಲ್ಲಿ ಇಂದಿನಿಂದ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ; ಆರಂಭದಲ್ಲೇ ವಿಜಯೇಂದ್ರ ಹೇಳಿಕೆ ಸಂಚಲನ!",
-     "url": "https://kannada.asianetnews.com/politics/karnataka-winter-session-in-belagavi-from-today-bjp-state-president-vijayendra-first-reaction-rav/articleshow-ufcpsu3"
-    },
-    {
-     "title": "ಬೆಳಗಾವಿ ಅಧಿವೇಶನದ ವೇಳೆ ಬೆಂಗಳೂರು ಜಾತ್ರೆ ಏಕೆ? ನಮಗೂ ರಜೆ ಕೊಡಿ ಎಂದು ಬೇಡಿಕೆ ಇಟ್ಟ ಬಿಜೆಪಿ ಶಾಸಕರು",
-     "url": "https://vijaykarnataka.com/news/bengaluru-city/bengaluru-festival-bjp-leaders-objections-for-the-date/articleshow/136397397.cms"
-    },
-    {
-     "title": "ಚಳಿಗಾಲ ಅಧಿವೇಶನದ ಮೊದಲ ದಿನವೇ ಕತ್ತಲು; 3 ಬಾರಿ ವಿದ್ಯುತ್ ವ್ಯತ್ಯಯ, ಸುವರ್ಣ ವಿಧಾನಸೌಧ ವ್ಯವಸ್ಥೆ ವಿರುದ್ಧ ಶಾಸಕರ ಕಿಡಿ..!",
-     "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/03/belagavi-power-cuts-disrupt-session-first-day"
-    }
-   ]
-  },
-  {
-   "q": "প্রসেনজিৎ চট্টোপাধ্যায়",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:10:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "বৃহস্পতিবার সকালে হঠাৎ ইডি-র দফতরে হাজির প্রসেনজিৎ! তাঁর সংস্থার কিছু নথি জমা দিয়ে বেরোলেন আড়াই ঘণ্টা পর",
-     "url": "https://www.anandabazar.com/entertainment/prosenjit-chatterjee-goes-to-cgo-complex-on-thursday-dgtl/cid/1730543"
-    },
-    {
-     "title": "ফের ইডির দফতরে হাজির প্রসেনজিৎ, রোজ ভ্যালি মামলার পুরনো যোগেই কি নতুন করে তলব?",
-     "url": "https://www.thewall.in/entertainment/prosenjit-chatterjee-appears-before-ed-again-is-it-linked-to-the-rose-valley-scam/tid/210905"
-    },
-    {
-     "title": "ইডির দফতরে প্রসেনজিৎ চট্টোপাধ্যায়! হঠাৎ কীসের জন্য ডাক? নিজেই জানালেন অভিনেতা",
-     "url": "https://bangla.asianetnews.com/entertainment/prosenjit-chatterjee-appears-at-ed-office-why-was-the-actor-summoned-he-reveals-the-reason-himself-anbak/articleshow-hlpd7at"
-    }
-   ]
-  },
-  {
-   "q": "shaurya bhawan",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:10:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Indian Army Headquarters gets a new address as it moves out of historic South Block",
-     "url": "https://www.indiatoday.in/india/story/indian-army-headquarters-moves-south-block-shaurya-bhawan-3051766-2026-12-02"
-    },
-    {
-     "title": "Licensable picture: India: Shaurya Bhawan Indian Army Newly Inaugurated Headquarters",
-     "url": "https://www.reutersconnect.com/item/india-shaurya-bhawan-indian-army-newly-inaugurated-headquarters/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwMzlBSkk"
-    },
-    {
-     "title": "CP Kukreja Architects designs Indian Army’s new headquarters in Delhi",
-     "url": "https://www.constructionworld.in/urban-infrastructure/defence/cp-kukreja-architects-designs-indian-army---s-new-headquarters-in-delhi/101481"
-    }
-   ]
-  },
-  {
-   "q": "rti",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T11:10:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "EC refuses to release dissent notes of 2 election commissioners",
-     "url": "https://www.rediff.com/news/report/ec-refuses-to-release-dissent-notes-of-2-election-commissioners/20261203.htm"
-    },
-    {
-     "title": "Election Commission denies RTI request for records of 14 disagreements by two election commissioners",
-     "url": "https://www.newindianexpress.com/india/2026/Dec/03/election-commission-denies-rti-request-for-records-of-14-disagreements-by-two-election-commissioners"
-    },
-    {
-     "title": "After Taking 68 Days To Reply, ECI Denies Information on Dissent by 2 Election Commissioners Citing Security Exemption!",
-     "url": "https://www.moneylife.in/article/after-taking-68-days-to-reply-eci-denies-information-on-dissent-by-2-election-commissioners-citing-security-exemption/82345.html"
-    }
-   ]
-  },
-  {
-   "q": "ஓய்வூதியம்",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T10:50:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "தனியார் துறை ஊழியர்களின் EPF vs அரசு ஊழியர்களின் GPF: யாருக்கு அதிக வட்டி, அதிக நன்மை? #GPF | #EPFO",
-     "url": "https://www.facebook.com/ZeeTamilNews/posts/%E0%AE%A4%E0%AE%A9%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D-%E0%AE%A4%E0%AF%81%E0%AE%B1%E0%AF%88-%E0%AE%8A%E0%AE%B4%E0%AE%BF%E0%AE%AF%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AE%BF%E0%AE%A9%E0%AF%8D-epf-vs-%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81-%E0%AE%8A%E0%AE%B4%E0%AE%BF%E0%AE%AF%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AE%BF%E0%AE%A9%E0%AF%8D-gpf-%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%95-%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF-%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%95-%E0%AE%A8%E0%AE%A9/1853405340127449/"
-    },
-    {
-     "title": "பிஎஃப் பணத்தை ஓய்வூதியம் போல மாதம் மாதம் பெறும் வசதி",
-     "url": "https://tamil.getlokalapp.com/tamilnadu-news/facility-to-receive-pf-money-monthly-like-a-pension-17497802"
-    },
-    {
-     "title": "எங்கு டிபாசிட் செய்தால் அதிக வட்டியும் பணத்துக்கு பாதுகாப்பும் கிடைக்கும்?",
-     "url": "https://www.dinamalar.com/news/business-thousand-doubts/where-do-you-deposit-to-get-higher-interest-and-money-security/4389743"
-    }
-   ]
-  },
-  {
-   "q": "उत्तर प्रदेश लोक सेवा आयोग",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T10:50:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "UPPSC PCS 2026: 6 दिसंबर को ही होगी पीसीएस परीक्षा, आयोग के फैसले से छात्रों में उबाल, प्रयागराज में रातभर धरना",
-     "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/uppsc-pcs-2026-exam-december-6-prayagraj-student-protest"
-    },
-    {
-     "title": "मऊ में 19 केंद्रों पर पीसीएस के 8581 अभ्यर्थी देंगे परीक्षा, सीसीटीवी से निगरानी",
-     "url": "https://www.jagran.com/uttar-pradesh/mau-in-ma-8581-candidates-will-take-the-pcs-examination-across-19-centers-the-process-will-be-monitored-via-cctv-40455428.html"
-    },
-    {
-     "title": "UPPSC PCS Admit Card 2026: यूपी पीसीएस प्रीलिम्स एडमिट कार्ड जारी, 6 दिसंबर को 75 जिलों में होगी परीक्षा, ऐ...",
-     "url": "https://hindi.news18.com/news/uttar-pradesh/allahabad-uppsc-pcs-prelims-admit-card-2026-released-exam-on-6-december-across-75-districts-check-download-steps-and-guidelines-local18-11025948.html"
-    }
-   ]
-  },
-  {
-   "q": "शेख हसीना",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T10:50:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "शेख़ हसीना लौटीं, तो उनकी फांसी का होगा लाइव टेलीकास्ट: बांग्लादेश पीएम के सहयोगी का दावा",
-     "url": "https://www.bbc.com/hindi/articles/c6d91z9wle5qo"
-    },
-    {
-     "title": "'शेख हसीना के लिए जल्लाद तैयार, दुनिया को लाइव दिखाएंगे फांसी', बांग्लादेशी PM के करीबी का बयान",
-     "url": "https://www.aajtak.in/world/story/sheikh-hasina-execution-livestream-threat-tarique-rahman-aide-bangladesh-ntc-aktw-dskc-2713314-2026-12-03"
-    },
-    {
-     "title": "शेख हसीना की 16 दिसंबर को बांग्लादेश वापसी टली: कहा- फ्लाइट की टिकट नहीं मिली, लेकिन 31 दिसंबर से पहले जरूर...",
-     "url": "https://www.bhaskar.com/g/international/news/sheikh-hasina-bangladesh-return-plan-delayed-statement-139870633.html"
-    }
-   ]
-  },
-  {
-   "q": "சேலம்",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-03T10:40:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "சேலத்தில் ரூ.40 கோடி மதிப்புள்ள 20 கிலோ ஹெராயின் பறிமுதல்..!",
-     "url": "https://www.polimernews.com/districtnews/20-kg-of-heroin-worth-rs-40-crore-seized-in-salem-12861898"
-    },
-    {
-     "title": "சேலம்: பஞ்சாப் கன்டெய்னரில் ரூ. 150 கோடி மதிப்புள்ள 21 கிலோ ஹெராயின்; மடக்கிப்பிடித்த DRI",
-     "url": "https://www.vikatan.com/government-and-politics/salem-21-kg-of-heroin-worth-rs-150-crore-found-in-container-from-punjab"
-    },
-    {
-     "title": "சேலத்தில் லாரியில் கடத்தப்பட்ட ரூ. 100 கோடி ஹெராயின் பறிமுதல்: ஓட்டுநா் உள்பட 2 போ் கைது",
-     "url": "https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/03/heroin-worth-rs-100-crore-being-transported-in-a-lorry-seized-in-salem-2-people-including-the-driver-arrested"
-    }
-   ]
-  },
-  {
-   "q": "russia ukraine",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T11:40:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Rubio warns Ukraine war risks spreading into other countries",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
-    },
-    {
-     "title": "Rubio warns of the Ukraine war ‘metastasizing’ into a wider conflict with ‘unimaginable dangers’",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-nato-russian-missiles-rubio-b3096071.html"
-    },
-    {
-     "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-     "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-    }
-   ]
-  },
-  {
-   "q": "jeff stelling",
-   "traffic": "10000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Celebrity Race Across the World 2026 winners revealed",
-     "url": "https://www.bbc.co.uk/mediacentre/2026/celebrity-race-across-the-world-2026-winners-revealed"
-    },
-    {
-     "title": "Celebrity Race Across the World finale — a typically exciting last dash",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/celebrity-race-across-world-final-finale-review-bbc1-tv-television-x9sctjlnq"
-    },
-    {
-     "title": "BBC Celebrity Race Across the World little-known rule 'exposed' ahead of final",
-     "url": "https://www.walesonline.co.uk/lifestyle/tv/bbc-celebrity-race-across-world-34995875"
-    }
-   ]
-  },
-  {
-   "q": "boxing news",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Malik Scott provides his opinion on Tyson Fury vs. Anthony Joshua",
-     "url": "https://www.dazn.com/en-GB/news/boxing/fury-vs-joshua-trainer-wilder-verdict-heavyweight-prediction/piqr8fczrm041vf0lmtalnvbe"
-    },
-    {
-     "title": "Tony Bellew explains why he has now changed his Tyson Fury vs Anthony Joshua prediction",
-     "url": "https://boxingnewsonline.net/news/bellew-changes-fury-aj/"
-    },
-    {
-     "title": "Tyson Fury talks Anthony Joshua showdown",
-     "url": "https://www.cnn.com/2026/11/30/sport/video/tyson-fury-anthony-joshua-netflix-riddell-cnni-sports-fast"
-    }
-   ]
-  },
-  {
-   "q": "dunbar golf club open qualifying",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-03T11:30:00Z",
-   "observed_at": "2026-12-03T11:56:39.778314Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Regional Qualifying venues",
-     "url": "https://www.theopen.com/latest/regional-qualifying-venues-confirmed-2027"
-    },
-    {
-     "title": "The Open qualifying returns to historic Scottish golf club",
-     "url": "https://www.scotsman.com/sport/the-open-qualifying-returns-to-historic-scottish-golf-club-9388400"
-    },
-    {
-     "title": "Fairhaven GC to host Open regional qualifying and English Men’s County Finals in 2027",
-     "url": "https://www.blackpoolgazette.co.uk/news/fairhaven-gc-to-host-open-regional-qualifying-and-english-mens-county-finals-in-2027-9434369"
     }
    ]
   }

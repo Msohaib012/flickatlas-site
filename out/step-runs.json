@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-02T16:51:52Z",
-    "run_id": "46929129348",
-    "status": "success",
-    "checked": {
-     "candidates": 525,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "remembering michael caine the legendary british actor passed away at age 93_ 87507.html",
-      "photos shah rukh khan makes a stylish airport appearance with gauri khan suhana and aryan 87506.html",
-      "aspect filmfare ott awards 2026 when vicky kaushal vikrant massey set the stage ablaze 87504.html",
-      "aspect filmfare ott awards 2026 when abhishek bachchan had a witty piece of advice for married men 87501.html",
-      "overseas advance bookings open up for shah rukh khans king 87503.html",
-      "watch ranbir kapoor teases a possible ad with daughter raha kapoor 87500.html",
-      "filmfare exclusive you should not be blind in love harleen sethi 87502.html",
-      "katrina kaif kiara advani karisma kapoor served legal notice over biscuit brand endorsement 87499.html",
-      "photos kiran rao shares unseen pictures of birthday boy azad with aamir khan 87498.html",
-      "ahmed khan to launch son azaan khan opposite mahima chaudhrys daughter arina 87497.html",
-      "the dirty picture 2 announced film to be inspired by zeenat amans life 87496.html",
-      "tollywoods new baddies sparsh shrivastava raghav juyal gulshan devaiah divyenndu sharma 87494.html",
-      "the take teaser trailer out robert pattinson wont stop at movie roles as he is out to rob banks 87495.html",
-      "rachana shah and rhythm wagholikar pen a note as prime minister honours usha mangeshkar 87493.html",
-      "shah rukh khan reacts after beating ranbir ranveer as indias most popular star of 2026_ 87492.html",
-      "varun tej recuperating to join bhari shoot soon 87491.html",
-      "heres everything you need to know about avengers doomsday cast plot more 87490.html",
-      "samantha ruth prabhu shares adorable photo of baby boy on wedding anniversary 87489.html",
-      "exclusive im looking forward to how genz responds to the film sanjay dutt on munna bhai 87488.html",
-      "photos nick jonas etches each memory and milestone with priyanka chopra jonas 87487.html"
-     ],
-     "updated": [],
-     "count": 370,
-     "detail": "388 stories, 7 duplicates removed, 137 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-02T17:51:59Z",
     "run_id": "46934781972",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "471 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-02T17:53:44Z",
-    "run_id": "46934781972",
+    "run_at": "2026-12-03T17:52:07Z",
+    "run_id": "47166984215",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 617,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana box office collection day 28: Ranbir Kapoor and Yash's film slows down in its 4th week, collects ₹1049 crore",
-      "Dune: Part Three World Premiere Officially Delayed",
-      "France 2026 Box Office Surpasses Previous Year Totals Before Final Month",
-      "Kerala Photographer in UAE Wins Ajman Photography Award for Viral Floating Cargo Ship Video"
+      "Maatrubhumi Box Office Verdict Prediction (Tarot) EXCLUSIVE: How Will Salman Khan’s Film Perform At BO?",
+      "Rinku Singh-Priya Saroj Wedding: Cricketer Shakes A Leg With His Bride To Be On Shahid's Nagada Nagada",
+      "Confirmed! Salman Khan's Maatrubhumi to CLASH with Shraddha's Eetha, Release Not Postponed- Deets Inside",
+      "Marvel: Celestials vs. Sentinels Explained – What Makes These Two Powerful Forces So Different?",
+      "Salman SILENCES release rumours around 'Maatrubhumi': 'Ek baar jo maine commitment kar di'",
+      "Gwyneth Paltrow's $433 million Goop empire faced layoffs after financial struggles",
+      "'Maatrubhumi' director Apoorva Lakhia SLAMS rumours of Salman's film getting postponed",
+      "Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crawls past  ₹20 crore mark, lags behind Pati Patni Aur Woh Do",
+      "Ramayana box office collection day 29: Ranbir Kapoor and Yash's film barely shows any growth as it completes 4th week in theatres, crosses  ₹1050 crore",
+      "Gunmaaster G9 box office collection day 7: Emraan Hashmi-starrer completes first week with no growth, crosses  ₹20 crore mark",
+      "Salman Khan dismisses rumours that Maatrubhumi is postponed, says that the film will release on December 4 as planned",
+      "Hansal Mehta slams FWICE over demand to ban Pakistani shows, cites poor living conditions on outdoor shoots: ‘Clean toilets before YouTube, Netflix’",
+      "Who is Amritpal Singh Bindra, whose 40th birthday brought Bollywood together in Udaipur?",
+      "Ek baar jo maine commitment...: Salman shuts down Maatrubhumi postponement rumours",
+      "article bhuvan bam apologises after backlash over latest show controversy says something like this will not happen again 3163768",
+      "article dev anands 15th death anniversary remembering evergreen star who taught indian cinema how to stride into the future 3163814",
+      "article samay raina raj shamani to kusha kapila how much are top indian content creators earning 3163701",
+      "article vin diesel pens emotional tribute to michael caine remembers how he treated him like a son 3163813",
+      "article koffee with karan season 9 sharvari wagh reveals if there is any awkwardness with vicky kaushal katrina kaif post breakup with sunny kaushal 3163777",
+      "article opinion decoding uttar pradeshs economic signals what the 31 surge reveals about consumption tax formalization and gst 20 3163841"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 510,
+     "detail": "528 stories, 1 duplicates removed, 89 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-03T17:54:37Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Tarot Reading Predicts Average Box Office Outcome For Salman Khan Starrer Maatrubhumi",
+      "Spotify Launches First U.S. Casa Spotify Hub in Miami",
+      "Cricketer Rinku Singh And MP Priya Saroj Captivate Fans With Pre-Wedding Dance Clip To Nagada Nagada",
+      "A Closer Look at the Banned and Censored Episodes of South Park"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-02T16:52:21Z",
-    "run_id": "46929129348",
-    "status": "success",
-    "checked": {
-     "candidates": 516,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 512, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 521, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-02T16:54:27Z",
-    "run_id": "46929129348",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-03T17:54:37Z",
+    "run_id": "47166984215",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 524,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 521, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2362,27 +2345,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-03T18:08:00Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "dji1yp",
+      "1bl8ebq",
+      "1ylbtz7",
+      "yunmgx",
+      "kpuily"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:54:25Z",
-    "run_id": "46929129348",
-    "status": "success",
-    "checked": {
-     "candidates": 803,
-     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 769 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2796,19 +2784,27 @@
      "detail": "+0 new rows, 6 updated rows, 773 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-03T18:07:56Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 808,
+     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3045,33 +3041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:54:26Z",
-    "run_id": "46929129348",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
-      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
-      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday",
-      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
-      "PVR INOX Pictures Secures All-India Distribution Rights for Golmaal 5 in Major Industry Deal"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3578,19 +3560,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-03T18:07:59Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tarot Reading Predicts Average Box Office Outcome For Salman Khan Starrer Maatrubhumi",
+      "Spotify Launches First U.S. Casa Spotify Hub in Miami",
+      "Cricketer Rinku Singh And MP Priya Saroj Captivate Fans With Pre-Wedding Dance Clip To Nagada Nagada",
+      "A Closer Look at the Banned and Censored Episodes of South Park",
+      "Tere Mere Darmiyan Episode 3 — Watch Online on HUM TV",
+      "Bano Episode 50 — Watch Online on Geo TV"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3858,19 +3855,32 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-03T17:53:44Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 11 new detected"
+    },
+    "changed": {
+     "added": [
+      "Tere Mere Darmiyan Ep 3",
+      "Bano Ep 50"
+     ],
+     "updated": [
+      "Bano Ep 50",
+      "Tere Mere Darmiyan Ep 3"
+     ],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4188,31 +4198,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:52:21Z",
-    "run_id": "46929129348",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 370 still unprocessed; today by category: movies 13/6, tv_dramas 4/4, episodes 2/2, box_office 10/6, celebrities_events 20/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
-      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
-      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
-      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4713,19 +4711,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-03T17:54:36Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 510 still unprocessed; today by category: movies 10/6, tv_dramas 14/4, episodes 1/2, box_office 13/6, celebrities_events 11/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Tarot Reading Predicts Average Box Office Outcome For Salman Khan Starrer Maatrubhumi",
+      "Spotify Launches First U.S. Casa Spotify Hub in Miami",
+      "Cricketer Rinku Singh And MP Priya Saroj Captivate Fans With Pre-Wedding Dance Clip To Nagada Nagada",
+      "A Closer Look at the Banned and Censored Episodes of South Park"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5039,24 +5049,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:55:56Z",
+    "run_id": "47166984215",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 417,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5396,24 +5408,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 18,
+     "count": 473,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5748,19 +5760,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 26,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6010,19 +6027,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6257,19 +6274,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6548,19 +6565,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6801,19 +6818,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7043,19 +7060,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7308,31 +7325,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-01T17:54:31Z",
-    "run_id": "46707822033",
-    "status": "success",
-    "checked": {
-     "candidates": 634,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 620"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7840,19 +7845,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:54:58Z",
+    "run_id": "47166984215",
+    "status": "success",
+    "checked": {
+     "candidates": 641,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 627"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8092,19 +8109,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-02T16:54:35Z",
-    "run_id": "46929129348",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8334,8 +8351,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-03T18:08:08Z",
+    "run_id": "47166984215",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-03T17:00:03Z"
+ "updated_at": "2026-12-03T18:08:08Z"
 }

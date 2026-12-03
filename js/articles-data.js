@@ -324887,5 +324887,478 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 15:36:59 +0000"
+  },
+  "tvkhnw": {
+    "id": "tvkhnw",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 3 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 3 aired on 2026-12-03 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 3 aired on 2026-12-03 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=dBI2AT_AnhE"
+        ]
+      },
+      {
+        "h": "About Tere Mere Darmiyan",
+        "p": [
+          "A new story of love, passion, and destiny is about to unfold. Some bonds are written in fate, while others are made in the heart."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Sana park mein bench par bethi hoti hai aur Behroz uske paas baith kar kehta hai ke woh uski zindagi ke safar ko kam mushkil bana sakta hai aur akela nahi chhod sakta. Behroz ke dost Beerozi ko aam ke parathe khilata hai aur Behroz Sana ke ghar ke baahar usko dekhta rehta hai. Beerozi aur Behroz ki dosti mein Sana ko le kar guftagu hoti hai ke Sana kitni ziddi aur apnay faislon par qaim rehne wali hai. \n\nSana, Amna, aur ghar ke baaqi afraad ke saath baith kar baat karti hai jahan usse Behroz ke rishte ki baat ki jaati hai. Sana kehti hai ke usse thoda waqt chahiye aur woh achanak gusse mein uth kar chali jaati hai. Behroz office mein kaam karte waqt Sana ko phone karta hai aur woh phone par lambi baat karte hain jismein Sana usse kehti hai ke woh school pohoch jaye kyunke wahan event hone wala hai. \n\nBaad mein school mein Beerozi aur Behroz ki phir baat hoti hai jahan Beerozi apne imtehan ke timer ke late hone ki wajah se pareshan hota hai aur Behroz uski taarif karta hai ke woh padhai mein kitna mehnat karta hai aur unki dosti aur gahri ho jaati hai. Episode ke aakhir mein Sana aur Behroz school ki paudiyon par baithe hain aur Behroz se guftagu ke dauran Sana usse puchti hai ke kya woh Behroz ke saath aage badhna chahti hai, aur wahi Behroz ke dost ki gaadi wahan aati hai jisse episode ek naye mod par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 3 aired on 2026-12-03.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=dBI2AT_AnhE",
+      "YouTube views: 16,902.",
+      "TMDB: Tere Mere Darmiyan (id 343608).",
+      "Episode summary added 2026-12-03."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/dBI2AT_AnhE/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 3",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-03T17:00:30Z"
+  },
+  "yqdrfk": {
+    "id": "yqdrfk",
+    "type": "news",
+    "headline": "Bano Episode 50 — Watch Online on Geo TV",
+    "dek": "Bano episode 50 aired on 2026-12-03 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 50 aired on 2026-12-03 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=oPJRU9fBpsk"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bano aur uski saas (Bano ki ammi) ek ghar mein baith kar aapas mein baat karte hain jahan Bano ki saas usse maafi maangti hain aur kehti hain ke usne Bano ke sath bura kiya aur usko wapas apne ghar bulane aayi hain kyunki Farhana ab Bano ke ghar rahegi aur uski dekhbhal karegi. \n\nDusri taraf, Madiha aur Murtaza ek jagah baith kar baat karte hain jahan Madiha Murtaza ko kehti hai ke Bano ki wajah se usko sukoon nahi mil raha aur Murtaza kehta hai ke woh Bano ko nahi chhodega. Noor aur Noman ke darmiyan bhi baat hoti hai jahan Noor Noman se kehti hai ke Bano ko banch karne ke liye Noman ko paise dene honge. \n\nBaad mein, Bano ki saas Madiha ke paas aati hain aur Madiha se kehti hain ke usne sab kuch theek kar diya hai aur Bano ko ghar le aayi hain. Episode ke end mein Madiha Bano ke ghar aati hai aur Bano ke paas baith kar ronay lagti hai aur kehti hai ke usne Bano ko maaf kar diya hai aur Bano ko apne sath le jane ki koshish karti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 50 aired on 2026-12-03.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=oPJRU9fBpsk",
+      "YouTube views: 138,884.",
+      "Episode summary added 2026-12-03."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/oPJRU9fBpsk/hqdefault.jpg",
+        "caption": "Bano Episode 50",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-03T17:00:07Z"
+  },
+  "dji1yp": {
+    "id": "dji1yp",
+    "type": "news",
+    "headline": "Tarot Reading Predicts Average Box Office Outcome For Salman Khan Starrer Maatrubhumi",
+    "dek": "Astrologer and tarot reader Rinhee Suberwal shares exclusive insights on the theatrical trajectory of Salman Khan's upcoming movie Maatrubhumi and its potential impact on his professional journey.",
+    "body": [
+      {
+        "h": "Introduction To The Tarot Prediction",
+        "p": [
+          "Anticipation continues to build around the upcoming cinematic project Maatrubhumi, starring Bollywood superstar Salman Khan. Amid widespread speculation regarding its theatrical run, tarot card reader, astrologer, numerologist, and crystal healer Rinhee Suberwal offered an exclusive evaluation of the film's potential box-office journey.",
+          "Speaking in a detailed conversation with Filmibeat Assistant Editor Aakash Kumar, the mystic analyzed the underlying cosmic energies and tarot spreads surrounding the venture to determine what its release might signify for the leading actor's enduring career."
+        ]
+      },
+      {
+        "h": "Expected Box Office Performance",
+        "p": [
+          "While Salman Khan commands a massive and dedicated fan following capable of driving initial curiosity, the tarot reading suggests that Maatrubhumi is unlikely to emerge as an explosive blockbuster. Instead, the cards point toward an average or mixed commercial response from general audiences.",
+          "The initial excitement generated by the superstar's presence might draw crowds to theaters during opening days. However, sustaining that momentum and translating early curiosity into massive, record-breaking figures could prove challenging according to the esoteric analysis."
+        ]
+      },
+      {
+        "h": "Astrological Influences And Shani Phase",
+        "p": [
+          "The predictions trace these commercial expectations back to current planetary movements affecting the actor, specifically the influence of Shani or Saturn. This cosmic phase is traditionally associated with patience, trials, karmic lessons, and necessary hard work.",
+          "When Saturn plays a prominent role, professional results often require greater effort rather than coming effortlessly as they might have during past career peaks. This phase does not denote a permanent denial of success, but rather points to a transitional period of endurance before stronger professional comebacks can occur."
+        ]
+      },
+      {
+        "h": "Implications For Salman Khan's Career",
+        "p": [
+          "Evaluating whether Maatrubhumi will completely redefine the actor's box-office graph, the reading indicates that this particular venture may not instantly propel him back to absolute supremacy. Rather, it serves as a crucial learning curve and an interim stepping stone.",
+          "The assessment emphasizes that the superstar's cinematic journey is far from over. Future success will heavily depend on exercising patience, selecting appropriate scripts, and prioritizing narratives that forge genuine emotional connections with viewers."
+        ]
+      },
+      {
+        "h": "Clash With Shraddha Kapoor's Eetha",
+        "p": [
+          "Adding to the competitive nature of its theatrical window, Maatrubhumi is projected to face direct box-office competition from Shraddha Kapoor's film Eetha. This clash could introduce significant hurdles, particularly if both titles court the exact same demographic of moviegoers.",
+          "Eetha is anticipated to capture substantial attention as Shraddha Kapoor experiments with a different creative space. Ultimately, positive word-of-mouth and organic audience reactions will dictate which project secures long-term theatrical momentum."
+        ]
+      },
+      {
+        "h": "Final Verdict And Future Outlook",
+        "p": [
+          "Summarizing the esoteric reading, the outcome for Maatrubhumi avoids a definitive flop label while simultaneously dampening expectations of a runaway blockbuster. A moderate, mixed reception remains the most probable commercial milestone.",
+          "Salman Khan retains the inherent capability to stage a powerful professional rebound. Nevertheless, the prevailing Saturnine astrological influences indicate that the pathway toward major triumphs will require a measured amount of time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tarot reader and astrologer Rinhee Suberwal predicts an average box-office outcome for Salman Khan's upcoming film Maatrubhumi due to current Saturn influences. The project faces competitive pressure from Shraddha Kapoor's Eetha, marking a transitional phase for the actor's career."
+        ]
+      }
+    ],
+    "facts": [
+      "Rinhee Suberwal is a tarot card reader, astrologer, numerologist, and crystal healer.",
+      "Aakash Kumar is the Filmibeat Assistant Editor.",
+      "Maatrubhumi stars Salman Khan.",
+      "Eetha stars Shraddha Kapoor."
+    ],
+    "entities": {
+      "people": [
+        "Rinhee Suberwal",
+        "Aakash Kumar",
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Chitrangada Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Rinhee Suberwal tarot",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiverdicttarotpredictionexcld1-32681796318405.jpg",
+        "caption": "Tarot Reading Predicts Average Box Office Outcome For Salman Khan Starrer Maatrubhumi",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 22:51:21 +0530"
+  },
+  "uqrcxi": {
+    "id": "uqrcxi",
+    "type": "news",
+    "headline": "Spotify Launches First U.S. Casa Spotify Hub in Miami",
+    "dek": "Spotify brings its exclusive creator hub to the United States for the first time, establishing a permanent base in Miami for Latin artists and music industry professionals.",
+    "body": [
+      {
+        "h": "U.S. Expansion and Opening Event",
+        "p": [
+          "Spotify has officially introduced its first Casa Spotify hub in the United States, marking the platform's debut in the country. The exclusive space opened in Miami with an invite-only gathering held on Monday, November 30.",
+          "The launch event included live musical performances by Nathy Peluso and Midnight Generation. A notable crowd of industry figures and performers attended the opening night celebration."
+        ]
+      },
+      {
+        "h": "Previous Global Locations",
+        "p": [
+          "The launch in Florida follows earlier international expansions of the initiative. Spotify previously inaugurated its first Casa Spotify location in Bogotá back in 2022.",
+          "Following the Colombian debut, the streaming platform expanded the concept to Buenos Aires the subsequent year before finally bringing the creative hub to the United States."
+        ]
+      },
+      {
+        "h": "Star-Studded Guest List",
+        "p": [
+          "The inaugural Miami opening drew numerous prominent Latin music stars and creators. Among the notable attendees spotted at the venue were Camilo, Ivy Queen, Tainy, and Gente de Zona.",
+          "Evaluna Montaner was also present at the celebration, contributing to the star-studded atmosphere of the exclusive launch event."
+        ]
+      },
+      {
+        "h": "Why Miami Was Chosen",
+        "p": [
+          "Mia Nygren, Spotify's vice president and general manager for Europe and Latin America, highlighted the strategic importance of the city. She pointed out that the location serves as a major intersection for Latin American talent.",
+          "Nygren emphasized that a high volume of music production occurs in the area alongside an intense and passionate fan base, making the choice of location a natural decision."
+        ]
+      },
+      {
+        "h": "Facilities and Exclusive Access",
+        "p": [
+          "Casa Spotify functions strictly as an invite-only space rather than a venue open to the general public. It provides creators with dedicated resources including a recording studio, a content-creating studio, a performance stage, and podcast recording facilities.",
+          "The hub is designed to offer a localized environment where upcoming artists can network, learn, and develop their professional capabilities."
+        ]
+      },
+      {
+        "h": "Workshops and Community Programs",
+        "p": [
+          "Beyond technical facilities, the house hosts curated community gatherings. These scheduled programs encompass educational workshops, artist showcases, song camps, and dedicated fan experiences.",
+          "Nygren described the operation of the house as an unstructured method of giving back to the community and understanding Spotify's role within the broader music ecosystem."
+        ]
+      },
+      {
+        "h": "Location and Short-Term Goals",
+        "p": [
+          "Casa Spotify Miami has established a permanent home at the Sanctuary MiMo located on Biscayne Boulevard. The physical setup anchors the platform directly within the local creator circuit.",
+          "Looking forward, Nygren stated that the immediate objective is ensuring the experiences provided meet the expectations of local artists and help them grow in their careers while feeling a sense of ownership over the space."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spotify has launched its first United States Casa Spotify hub in Miami with an invite-only event on November 30 featuring performances by Nathy Peluso and Midnight Generation. Located permanently at the Sanctuary MiMo on Biscayne Boulevard, the private creative hub offers recording studios and workshops to support local Latin artists and industry professionals."
+        ]
+      }
+    ],
+    "facts": [
+      "Spotify opened its first Casa Spotify in the United States in Miami on November 30.",
+      "The first Casa Spotify opened in Bogotá in 2022, followed by Buenos Aires the next year.",
+      "Casa Spotify Miami is permanently located at the Sanctuary MiMo on Biscayne Boulevard.",
+      "Mia Nygren is the vice president and general manager for Europe and Latin America at Spotify."
+    ],
+    "entities": {
+      "people": [
+        "Nathy Peluso",
+        "Camilo",
+        "Ivy Queen",
+        "Tainy",
+        "Gente de Zona",
+        "Mia Nygren",
+        "Evaluna Montaner",
+        "Midnight Generation"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Casa Spotify Miami",
+      "Spotify U.S. debut Miami",
+      "Nathy Peluso Casa Spotify",
+      "Mia Nygren Spotify Miami"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/nathy-peluso-casa-spotify-cr-getty-images-press-billboard-1800.jpg?w=1024",
+        "caption": "Spotify Launches First U.S. Casa Spotify Hub in Miami",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 17:23:16 +0000"
+  },
+  "1sxfwyb": {
+    "id": "1sxfwyb",
+    "type": "news",
+    "headline": "Cricketer Rinku Singh And MP Priya Saroj Captivate Fans With Pre-Wedding Dance Clip To Nagada Nagada",
+    "dek": "Pre-wedding celebrations for cricketer Rinku Singh and Samajwadi Party MP Priya Saroj are making waves online following a viral video of the couple dancing together.",
+    "body": [
+      {
+        "h": "Pre-Wedding Celebrations Begin Online",
+        "p": [
+          "The wedding festivities for professional cricketer Rinku Singh and Samajwadi Party Member of Parliament Priya Saroj have officially captured public attention across digital platforms. A newly surfaced pre-wedding dance clip has quickly become the primary topic of conversation among admirers and social media users.",
+          "The shared footage showcases the bride-to-be bringing high energy to the floor while dancing to the well-known track Nagada Nagada. After showing off her enthusiastic moves, she warmly encourages Rinku to join her for a dance."
+        ]
+      },
+      {
+        "h": "A Memorable On-Screen Dynamic",
+        "p": [
+          "Initially appearing slightly hesitant and smiling, Rinku soon steps onto the floor to match his partner's festive mood. Their effortless personal chemistry and the joyful family-celebration environment have drawn widespread discussion ahead of their official ceremony in Lucknow.",
+          "The contrasting yet complementary demeanors of the couple have added a distinct charm to the viral moment, shifting public focus toward these relaxed and personal interactions."
+        ]
+      },
+      {
+        "h": "Priya Saroj's Traditional Attire",
+        "p": [
+          "For the dance ceremony, Priya Saroj opted for a striking golden saree featuring intricate embroidery and a broad border, establishing a traditional festive aesthetic. She completed the look with a magenta blouse, complementing necklaces, earrings, and bangles.",
+          "Maintaining a natural style with open hair and soft makeup, Priya balanced a heavily dressed-up bridal function look effortlessly. Her confident and lively dancing remains one of the most shared highlights from the celebrations."
+        ]
+      },
+      {
+        "h": "Rinku Singh's Simple Ensemble",
+        "p": [
+          "Rinku Singh chose a subtle teal blue kurta, keeping his personal style relatively understated compared to Priya's heavily embellished saree. Despite its simplicity, the color choice provided a striking and effective contrast on camera.",
+          "His initial shy smile alongside more reserved dance steps only served to amplify the endearing nature of the video clip for viewers tuning in from home."
+        ]
+      },
+      {
+        "h": "Timeline And Wedding Schedule",
+        "p": [
+          "The couple is officially scheduled to tie the knot on December 4, 2026, at Hotel Ramada, situated along the Lucknow-Kanpur Road. Pre-wedding rituals such as haldi, mehendi, and sangeet took place across December 2 and December 3.",
+          "Additionally, a traditional bhattwahan ritual was conducted at Priya's family home located in Varanasi, marking the commencement of the multi-day matrimonial events."
+        ]
+      },
+      {
+        "h": "Engagement And High-Profile Scale",
+        "p": [
+          "The upcoming union has drawn continuous interest due to the unique combination of Rinku's prominent cricket career and Priya's established political profile. The pair originally got engaged on June 8, 2025, at The Centrum Hotel in Lucknow.",
+          "Current reports indicate that over 2,000 guests are anticipated to participate in the wedding festivities. Plans also feature a limited baraat of approximately 20 individuals traveling from Aligarh, alongside planned arrangements for vegetarian cuisine and traditional Banarasi paan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pre-wedding celebrations for cricketer Rinku Singh and MP Priya Saroj have gained widespread attention online following a viral dance video to the track Nagada Nagada. The couple is set to marry on December 4, 2026, following a series of traditional ceremonies and a previous engagement held in June 2025."
+        ]
+      }
+    ],
+    "facts": [
+      "Rinku Singh and Priya Saroj are getting married on December 4, 2026.",
+      "The wedding venue is Hotel Ramada on the Lucknow-Kanpur Road.",
+      "The couple got engaged on June 8, 2025, at The Centrum Hotel in Lucknow.",
+      "Over 2,000 guests are expected to attend the wedding celebrations.",
+      "A limited baraat of around 20 people may arrive from Aligarh."
+    ],
+    "entities": {
+      "people": [
+        "Rinku Singh",
+        "Priya Saroj",
+        "Shahid"
+      ],
+      "titles": [
+        "Nagada Nagada"
+      ]
+    },
+    "keywords": [
+      "Rinku Singh",
+      "Priya Saroj",
+      "Rinku Singh Priya Saroj Wedding",
+      "Nagada Nagada dance video"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/rinkupriyafeature-31161796316082.jpg",
+        "caption": "Cricketer Rinku Singh And MP Priya Saroj Captivate Fans With Pre-Wedding Dance Clip To Nagada Nagada",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 22:13:58 +0530"
+  },
+  "u8b0t6": {
+    "id": "u8b0t6",
+    "type": "news",
+    "headline": "A Closer Look at the Banned and Censored Episodes of South Park",
+    "dek": "Despite pushing boundaries and mocking public figures for decades, the long-running satirical cartoon South Park has only a handful of banned episodes in its vast catalog.",
+    "body": [
+      {
+        "h": "The History of Satirical Boundaries",
+        "p": [
+          "Since its inception, South Park has thrived on boundary-pushing humor, starting as an animated e-card depicting a violent clash between Jesus and Santa Claus. When the concept transitioned into a primetime television series created by Matt Stone and Trey Parker, it immediately established its ruthless tone by featuring an alien anal probe in its pilot episode. The satirical comedy has continuously targeted celebrities, politicians, and religious figures without hesitation.",
+          "Given the show's provocative nature and unapologetically crude early seasons, it may surprise viewers that very few installments have actually been pulled from rotation. The series relies on an exceptionally rapid production schedule, crafting episodes just weeks before they air on Comedy Central, which often leaves little time for standard network pre-censorship."
+        ]
+      },
+      {
+        "h": "Super Best Friends and Religious Depictions",
+        "p": [
+          "Season 5, episode 3, titled 'Super Best Friends', originally aired without major controversy in July 2001. The narrative parodied groupthink by following Stan as he attempts to rescue his friends from a magician's cult with the help of various religious and fictional icons, including Jesus, Buddha, Moses, and the Prophet Muhammad.",
+          "Years later, when season 14 episodes '200' and '201' faced severe security threats due to their own depiction of the Prophet Muhammad, 'Super Best Friends' was retroactively pulled from streaming platforms and syndication. The episode remains unavailable in its complete, uncensored format online today."
+        ]
+      },
+      {
+        "h": "Cartoon Wars and Freedom of Expression",
+        "p": [
+          "The season 10 two-part special 'Cartoon Wars Part 1' and 'Cartoon Wars Part 2' dealt directly with the global controversy surrounding satirical depictions of the Prophet Muhammad. In the storyline, Cartman attempts to get a fictional episode of Family Guy banned under the guise of defending religious sensibilities, though his true motivation is merely to eliminate a rival show he despises.",
+          "This satirical commentary on artistic freedom and public outrage found inspiration in real-world debates involving newspaper cartoons. To this day, viewers attempting to watch the two-part special on streaming services like HBO Max will find the first part missing from the platform."
+        ]
+      },
+      {
+        "h": "The Legal and Creative Fallout of Episodes 200 and 201",
+        "p": [
+          "Season 14 features the milestone episodes '200' and '201', in which a large group of aggrieved celebrities, led by a parody of Tom Cruise, launch a class-action lawsuit against the town of South Park. The narrative escalated when Cruise demanded help meeting the Prophet Muhammad, leading Comedy Central to heavily censor the final broadcast with bleeps and visual blackouts.",
+          "The handling of these controversial segments caused widespread confusion and even led to the series being banned outright in Sri Lanka due to its satirical portrayals of religious figures like Jesus Christ and Buddha. Physical DVD and Blu-ray releases have included censored versions of these specific episodes, but complete unedited versions remain heavily restricted."
+        ]
+      },
+      {
+        "h": "Practical Censorship in Early Seasons",
+        "p": [
+          "Not all censorship connected to the show stemmed from religious satire or lawsuits. Season 1, episode 5, 'An Elephant Makes Love To A Pig', underwent minor alterations due to safety concerns regarding a scene where Stan is repeatedly harmed and set on fire by his sister Shelley.",
+          "This editing decision was made out of caution following a real-world tragedy attributed to copycat behavior from another animated series. Unlike the religious controversies, this early installment is not genuinely banned and remains fully available for streaming on modern platforms."
+        ]
+      },
+      {
+        "h": "Availability on Physical and Digital Platforms",
+        "p": [
+          "Fans hoping to watch the restricted chapters of the animated comedy face various hurdles depending on their region and preferred medium. While streaming services such as Max and Comedy Central omit the most controversial titles entirely, physical home video releases have occasionally offered alternative solutions.",
+          "Season boxed sets on DVD and Blu-ray generally include the challenged episodes, though significant redactions remain present in the versions distributed to consumers. International territories have also applied their own regional restrictions, altering how global audiences experience the program."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "South Park has maintained a reputation for tackling taboo subjects and mocking prominent public figures throughout its lengthy broadcast history. Despite generating intense backlash and resulting in a small number of banned or censored episodes due to religious depictions and safety concerns, the satirical series continues to be widely celebrated for its fearless commentary."
+        ]
+      }
+    ],
+    "facts": [
+      "South Park has a catalog exceeding 300 episodes.",
+      "There are six banned episodes of South Park.",
+      "Super Best Friends is season 5, episode 3.",
+      "Cartoon Wars Part 1 and Cartoon Wars Part 2 are season 10, episodes 3 and 4.",
+      "Episodes 200 and 201 are season 14, episodes 5 and 6.",
+      "An Elephant Makes Love To A Pig is season 1, episode 5.",
+      "Super Best Friends originally aired in July 2001."
+    ],
+    "entities": {
+      "people": [
+        "Matt Stone",
+        "Trey Parker",
+        "David Blaine",
+        "Tom Cruise",
+        "Kanye West",
+        "Mel Gibson",
+        "Jesse Jackson"
+      ],
+      "titles": [
+        "South Park",
+        "Super Best Friends",
+        "Cartoon Wars Part 1",
+        "Cartoon Wars Part 2",
+        "200",
+        "201",
+        "An Elephant Makes Love To A Pig",
+        "Family Guy",
+        "Beavis and Butt-Head",
+        "The Simpsons",
+        "With Apologies to Jesse Jackson"
+      ]
+    },
+    "keywords": [
+      "South Park banned episodes",
+      "Super Best Friends South Park",
+      "Cartoon Wars South Park",
+      "South Park episodes 200 and 201",
+      "Matt Stone Trey Parker South Park"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tcdsopa_ec087-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Closer Look at the Banned and Censored Episodes of South Park",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 17:30:19 GMT"
   }
 };
