@@ -321659,5 +321659,391 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 07:59:19 GMT"
+  },
+  "fzttub": {
+    "id": "fzttub",
+    "type": "news",
+    "headline": "रामायण 2,000 करोड़ की दहलीज पर, क्या टूटेगा दंगल का रिकॉर्ड?",
+    "dek": "नितेश तिवारी के निर्देशन में बनी फिल्म 'रामायण' ने भारत में एक हजार करोड़ रुपये की कमाई का आंकड़ा पार कर लिया है और अब यह दुनिया भर में दो हजार करोड़ रुपये के ऐतिहासिक मुकाम के बेहद करीब पहुंच चुकी है।",
+    "body": [
+      {
+        "h": "बॉक्स ऑफिस पर रामायण का शानदार सफर",
+        "p": [
+          "रणबीर कपूर और यश की मुख्य भूमिका वाली पौराणिक ड्रामा फिल्म 'रामायण : राइज ऑफ अ लेजेंड' सिनेमाघरों में अपने पहले महीने के सफर के अंतिम चरण में पहुंच चुकी है। इस फिल्म ने घरेलू और अंतरराष्ट्रीय दोनों ही मंचों पर अपनी मजबूत उपस्थिति दर्ज कराई है और बॉक्स ऑफिस के कई बड़े इतिहास को पीछे छोड़ दिया है।",
+          "फिल्म की सिनेमाघरों में लंबी पारी ने इसे भारतीय सिनेमा के इतिहास में एक विशेष स्थान दिला दिया है। अपनी रिलीज के इतने दिनों बाद भी दर्शक इस महाकाव्य को देखने के लिए थिएटर्स का रुख कर रहे हैं, जिससे इसके कलेक्शन में लगातार इजाफा देखने को मिल रहा है।"
+        ]
+      },
+      {
+        "h": "घरेलू बाजार में एक हजार करोड़ का आंकड़ा पार",
+        "p": [
+          "नितेश तिवारी निर्देशित इस फिल्म ने बुधवार दो दिसंबर को भारत में नेट पांच करोड़ पांच लाख रुपये की कमाई दर्ज की। इसके साथ ही देश के भीतर इस फिल्म की कुल नेट कमाई एक हजार उनचास करोड़ पचानवे लाख रुपये तक पहुंच चुकी है।",
+          "भारत के भीतर इस महाकाव्य ड्रामा की कुल ग्रॉस कमाई एक हजार दो सौ तरेपन करोड़ सत्तर लाख रुपये आंकी गई है। हालांकि पिछले कुछ दिनों में इसकी दैनिक आय में थोड़ी सुस्ती जरूर आई है, लेकिन शुरुआती हफ्तों की मजबूत पकड़ ने इसे ऐतिहासिक सफलता दिलाई है।"
+        ]
+      },
+      {
+        "h": "दो हजार करोड़ के वैश्विक मुकाम के करीब",
+        "p": [
+          "घरेलू और विदेशी बाजारों के आंकड़ों को मिलाकर 'रामायण' की कुल वैश्विक ग्रॉस कमाई एक हजार आठ सौ चौहत्तर करोड़ बीस लाख रुपये तक पहुंच गई है। यह आंकड़ा फिल्म को दुनिया भर में सबसे अधिक कमाई करने वाली भारतीय फिल्मों की सूची में बहुत ऊपर ले जाता है।",
+          "फिल्म अब दो हजार करोड़ रुपये के जादुई और बेहद प्रतिष्ठित आंकड़े से केवल दो सौ करोड़ रुपये पीछे है। अंतरराष्ट्रीय स्तर पर मिले शानदार रिस्पांस ने इस पौराणिक फिल्म को इस बड़े मील के पत्थर के करीब लाने में अहम भूमिका निभाई है।"
+        ]
+      },
+      {
+        "h": "दंगल के रिकॉर्ड से फासला",
+        "p": [
+          "फिलहाल यह पौराणिक फिल्म आमिर खान की ब्लॉकबस्टर फिल्म 'दंगल' के बाद दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भारतीय फिल्म बनी हुई है। 'दंगल' ने साल दो हजार सोलह में रिलीज होने के बाद वैश्विक स्तर पर लगभग दो हजार सत्तर करोड़ तीन लाख रुपये कमाए थे।",
+          "आमिर खान की इस फिल्म को चीन के बाजारों से भी अभूतपूर्व लाभ मिला था, जिसके कारण वह दो हजार करोड़ रुपये के पार पहुंच पाई थी। अब 'रामायण' के सामने उसी शीर्ष स्थान को हासिल करने के लिए लगभग दो सौ करोड़ रुपये की अतिरिक्त कमाई करने की चुनौती खड़ी है।"
+        ]
+      },
+      {
+        "h": "कम होती दैनिक आय और चुनौतियां",
+        "p": [
+          "पांचवें हफ्ते में प्रवेश करने के बाद 'रामायण' की दैनिक कमाई की रफ्तार में कुछ कमी दर्ज की गई है। सैकनिल्क के आंकड़ों के अनुसार, बुधवार को फिल्म की भारत में नेट कमाई में पिछले दिन के मुकाबले पच्चीस दशमलव दो प्रतिशत की गिरावट आई है।",
+          "बुधवार को विदेशी बाजारों से दो करोड़ पचास लाख रुपये का कलेक्शन हासिल हुआ, जिससे इसकी कुल इंटरनेशनल ग्रॉस कमाई छह सौ बीस करोड़ पचास लाख रुपये हो गई। घटती हुई रोजमर्रा की कमाई के कारण आमिर खान के रिकॉर्ड को तोड़ना एक कठिन चुनौती साबित हो सकता है।"
+        ]
+      },
+      {
+        "h": "क्या लंबे समय तक टिक पाएगी फिल्म?",
+        "p": [
+          "दो सौ करोड़ रुपये के अंतर को पाटने और दंगल को पीछे छोड़ने के लिए यह जरूरी है कि फिल्म सिनेमाघरों में लंबे समय तक टिकी रहे। हालांकि दर्शक अभी भी इस महाकाव्य को देखने आ रहे हैं, लेकिन बॉक्स ऑफिस पर रोजाना कम होती संख्या इस सफर को मुश्किल बना रही है।",
+          "सिनेमा प्रेमियों और ट्रेड एनालिस्ट्स की नजरें अब इस बात पर टिकी हैं कि क्या यह फिल्म आने वाले दिनों में अपनी पकड़ बनाए रख पाती है या नहीं। आने वाला समय ही यह तय करेगा कि रणबीर कपूर और यश की यह जोड़ी बॉक्स इतिहास में नया नंबर एक स्थान हासिल कर पाती है या नहीं।"
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "नितेश तिवारी के निर्देशन में बनी फिल्म 'रामायण' ने भारत में एक हजार करोड़ रुपये की नेट कमाई का मील का पत्थर पार कर लिया है और वैश्विक स्तर पर एक हजार आठ सौ चौहत्तर करोड़ बीस लाख रुपये से अधिक का कलेक्शन कर लिया है।",
+          "यह पौराणिक ड्रामा वर्तमान में आमिर खान की 'दंगल' के बाद दुनिया की दूसरी सबसे बड़ी भारतीय फिल्म है, जिसे शीर्ष स्थान हासिल करने और दो हजार करोड़ रुपये के आंकड़े तक पहुंचने के लिए लगभग दो सौ करोड़ रुपये और कमाने की आवश्यकता है।"
+        ]
+      }
+    ],
+    "facts": [
+      "नितेश तिवारी की 'रामायण' ने भारत में नेट 1,049.95 करोड़ रुपये कमाए हैं।",
+      "फिल्म ने बुधवार 2 दिसंबर को भारत में नेट 5.05 करोड़ रुपये की कमाई की।",
+      "रामायण की कुल वर्ल्डवाइड ग्रॉस कमाई 1,874.20 करोड़ रुपये तक पहुंच गई है।",
+      "आमिर खान की फिल्म दंगल ने दुनिया भर में लगभग 2,070.3 करोड़ रुपये की कमाई की थी।",
+      "फिल्म को दंगल का रिकॉर्ड तोड़ने के लिए लगभग 200 करोड़ रुपये और कमाने की जरूरत है।"
+    ],
+    "entities": {
+      "people": [
+        "नितेश तिवारी",
+        "रणबीर कपूर",
+        "यश",
+        "आमिर खान"
+      ],
+      "titles": [
+        "रामायण",
+        "दंगल",
+        "रामायण : राइज ऑफ अ लेजेंड"
+      ]
+    },
+    "keywords": [
+      "रामायण बॉक्स ऑफिस",
+      "रणबीर कपूर यश रामायण",
+      "रामायण वर्सेज दंगल",
+      "रामायण वर्ल्डवाइड कलेक्शन"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b10d962efc1b-ramayana-box-office-collection-day-28-035217881-16x9.jpg",
+        "caption": "रामायण 2,000 करोड़ की दहलीज पर, क्या टूटेगा दंगल का रिकॉर्ड?",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T09:52:18Z"
+  },
+  "1dp9ga2": {
+    "id": "1dp9ga2",
+    "type": "news",
+    "headline": "HBO Max Releases First Trailer For I Love LA Season 2 Highlighting Rachel Sennott",
+    "dek": "The hit comedy series is returning for its second season on HBO Max, featuring new love interests and a star-studded guest cast.",
+    "body": [
+      {
+        "h": "The Return of I Love LA",
+        "p": [
+          "Fans of contemporary television comedies have a reason to celebrate as the official countdown to the sophomore season of I Love LA is underway. HBO Max recently released the very first teaser trailer for the upcoming episodes, giving viewers a glimpse at what lies ahead for the main characters. The fresh footage puts a strong spotlight on creator and star Rachel Sennott and hints at complicated romantic developments in her character's future.",
+          "The show has built a loyal following thanks to its sharp humor and realistic depiction of young adulthood. With the arrival of this new preview, anticipation has reached an all-time high as audiences wait to see how the narrative expands upon the foundations laid during the initial run."
+        ]
+      },
+      {
+        "h": "Premise and Logline",
+        "p": [
+          "Viewers can expect more of the engaging storytelling that defined the first outing. According to the official logline provided for the second season, the narrative continues to follow a dedicated and ambitious friend group as they navigate the chaotic realities of life and romance in Los Angeles.",
+          "The challenges of career ambitions, personal growth, and romantic entanglements take center stage. As the characters try to carve out their paths in a demanding city, their friendships are tested and strengthened in equal measure."
+        ]
+      },
+      {
+        "h": "Returning Cast Members",
+        "p": [
+          "Creator Rachel Sennott reprises her central role as Maia for the brand new season. Alongside her, several fan-favorite actors from the original cast are making their much-anticipated return to the screen.",
+          "Odessa A’zion comes back to play Tallulah, while Jordan Firstman returns as Charlie, and True Whitaker steps back into the role of Alani. The chemistry among this core group remains a driving force for the comedy series."
+        ]
+      },
+      {
+        "h": "Guest Cast Additions",
+        "p": [
+          "In addition to the familiar faces, the upcoming season boasts an extensive and impressive lineup of guest stars. The expanded roster brings fresh dynamics to the show as the main characters cross paths with a variety of new personalities.",
+          "The guest cast features notable names such as Josh Hutcherson, Keith David, Lauren Holt, Dylan Arnold, Benjamin Norris, Taron Egerton, Jamie Chung, Lindsay Sloane, Nelson Franklin, Milan Carter, Ray Cham, Jessy Hodges, Michael Rispoli, Gus Heagerty, Katy O’Brian, and Rajat Suresh."
+        ]
+      },
+      {
+        "h": "Release Schedule and Episodes",
+        "p": [
+          "The wait for new content is nearly over, with the season premiere scheduled to debut on Sunday, February 7, 2027, at 10pm ET on HBO. The episode will also be made available for streaming directly on HBO Max.",
+          "The second season consists of a total of eight episodes. These chapters will unfold on a weekly basis, leading up to the dramatic season finale scheduled for Sunday, March 28."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO Max has unveiled the teaser trailer for the second season of I Love LA, created by and starring Rachel Sennott alongside returning cast members Odessa A’zion, Jordan Firstman, and True Whitaker. The eight-episode comedy series premieres on February 7, 2027, featuring an extensive guest cast that includes Josh Hutcherson and Taron Egerton."
+        ]
+      }
+    ],
+    "facts": [
+      "Rachel Sennott created and stars in I Love LA",
+      "Season 2 debuts on Sunday, February 7, 2027 at 10pm ET on HBO",
+      "The season consists of eight episodes",
+      "The season finale airs on Sunday, March 28, 2027",
+      "Returning cast includes Odessa A’zion, Jordan Firstman, and True Whitaker",
+      "Guest cast includes Josh Hutcherson, Taron Egerton, Jamie Chung, and Keith David"
+    ],
+    "entities": {
+      "people": [
+        "Rachel Sennott",
+        "Odessa A’zion",
+        "Jordan Firstman",
+        "True Whitaker",
+        "Josh Hutcherson",
+        "Keith David",
+        "Lauren Holt",
+        "Dylan Arnold",
+        "Benjamin Norris",
+        "Taron Egerton",
+        "Jamie Chung",
+        "Lindsay Sloane",
+        "Nelson Franklin",
+        "Milan Carter",
+        "Ray Cham",
+        "Jessy Hodges",
+        "Michael Rispoli",
+        "Gus Heagerty",
+        "Katy O’Brian",
+        "Rajat Suresh"
+      ],
+      "titles": [
+        "I Love LA"
+      ]
+    },
+    "keywords": [
+      "I Love LA Season 2",
+      "Rachel Sennott I Love LA",
+      "I Love LA trailer",
+      "HBO Max I Love LA"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/i-love-la-season-2.jpg",
+        "caption": "HBO Max Releases First Trailer For I Love LA Season 2 Highlighting Rachel Sennott",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 08:09:03 +0000"
+  },
+  "1b0ozf1": {
+    "id": "1b0ozf1",
+    "type": "news",
+    "headline": "Panchayat Season 5 Review: Jitendra Kumar and Neena Gupta Return in Amazon Prime Video Comedy Drama",
+    "dek": "The acclaimed village-set series Panchayat is back for an eighth-episode fifth season on Amazon Prime Video, bringing new political twists and emotional developments to Phulera.",
+    "body": [
+      {
+        "h": "Return to Phulera and Plot Premise",
+        "p": [
+          "The popular comedy-drama series Panchayat has officially made its return, transporting audiences back to the familiar lanes of Phulera for its fifth installment. Directed by Deepak Kumar Mishra, the eight-episode release continues to explore the everyday chaos, Gram Panchayat issues, and interpersonal relations that made the earlier parts a massive hit.",
+          "Produced by The Viral Fever, the story picks up with a fresh power dynamic in the village. Bhushan Sharma and his wife Kranti Devi have taken over the pradhan positions after winning the election, replacing Brij Bhushan Dubey and Manju Devi."
+        ]
+      },
+      {
+        "h": "Character Struggles and Election Fallout",
+        "p": [
+          "The shift in local leadership leaves Brij Bhushan in a state of severe depression. Fearing the judgments of fellow villagers, he isolates himself at home for months before Manju Devi and Rinki enlist Prahlad Pandey to help lift his spirits.",
+          "Meanwhile, Abhishek Tripathi continues his duties as Sachiv Ji. While he remains central to the administration, he hesitates to approach Rinki's family about their mutual affection because he has yet to clear his MBA interview and secure his future."
+        ]
+      },
+      {
+        "h": "Romance and New Complications",
+        "p": [
+          "A major narrative turning point arises concerning Rinki's romantic future. Although deeply in love with Abhishek, her family remains unaware of their bond and arranges a marriage proposal with DSP Rakesh, prompting Rinki to actively avoid the match.",
+          "These romantic hurdles, alongside unexpected developments engineered by the newly empowered local figures, add fresh layers of complexity to the rural narrative."
+        ]
+      },
+      {
+        "h": "Writing, Humor, and Pacing",
+        "p": [
+          "Penned by writer Chandan Kumar, the series balances organic humor with emotional gravity. The comedy relies on rooted everyday situations rather than forced gags, while the soundtrack matches the rustic atmosphere of the setting.",
+          "Despite its strengths, the show requires patience during its initial episodes. The narrative takes time to establish footing and occasionally gets caught in repetitive loops, pointing to a need for sharper editing and a tighter screenplay."
+        ]
+      },
+      {
+        "h": "Cast Performances and Character Arcs",
+        "p": [
+          "Jitendra Kumar delivers a restrained and sincere performance as Abhishek, knowing precisely when to show emotional restraint and expression. Raghubir Yadav and Neena Gupta maintain their entertaining dynamic as Brij Bhushan and Manju Devi.",
+          "Faisal Malik offers standout comedic moments as Prahlad, while Sanvikaa navigates a distinct character arc for Rinki. Additionally, Durgesh Kumar and Sunita Rajwar finally receive ample screen time to showcase their comic timing as Bhushan and Kranti Devi."
+        ]
+      },
+      {
+        "h": "Critical Reception and Rating",
+        "p": [
+          "Panchayat Season 5 holds a critic rating of 3.5 out of 5 stars. It successfully preserves the core emotional connection and regional charm that built its dedicated fanbase.",
+          "Even though slow initial pacing and repetitive tracks weigh down certain segments, the series retains its heart and delivers an engaging viewing experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 has premiered on Amazon Prime Video with an eight-episode run directed by Deepak Kumar Mishra. The show features returning performances from Jitendra Kumar, Neena Gupta, and Raghubir Yadav while introducing new political dynamics and romantic complications in Phulera."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 has a critic rating of 3.5",
+      "Panchayat Season 5 was released on December 2, 2026",
+      "The series consists of eight episodes",
+      "Deepak Kumar Mishra directed the season",
+      "Chandan Kumar wrote the series",
+      "The Viral Fever produced the show"
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Neena Gupta",
+        "Deepak Kumar Mishra",
+        "Durgesh Kumar",
+        "Sunita Rajwar",
+        "Raghubir Yadav",
+        "Manju Devi",
+        "Sanvikaa",
+        "Faisal Malik",
+        "Chandan Kumar",
+        "DSP Rakesh"
+      ],
+      "titles": [
+        "Panchayat",
+        "Panchayat Season 5"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Jitendra Kumar Panchayat 5",
+      "Panchayat Season 5 review",
+      "Phulera village Panchayat"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156601893,thumbsize-2900173,width-1280,height-720,resizemode-75/156601893.jpg",
+        "caption": "Panchayat Season 5 Review: Jitendra Kumar and Neena Gupta Return in Amazon Prime Video Comedy Drama",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T09:52:18Z"
+  },
+  "1uryr9u": {
+    "id": "1uryr9u",
+    "type": "news",
+    "headline": "Malayalam Action Drama Law And Order Sets December OTT Premiere Date",
+    "dek": "Director Ranjith's Malayalam film Law And Order, starring Prakash Varma and featuring a special appearance by Mammootty, is heading to digital platforms.",
+    "body": [
+      {
+        "h": "Digital Release Schedule",
+        "p": [
+          "The Malayalam action drama Law And Order is officially heading to streaming platforms following its theatrical run in cinemas. Viewers who missed the film during its big-screen run will soon have the opportunity to watch it from home.",
+          "The digital premiere has been scheduled for December 11, 2026. Fans can stream the movie online starting on this date across multiple platforms depending on their geographic location."
+        ]
+      },
+      {
+        "h": "Where To Watch Online",
+        "p": [
+          "Audiences residing within India can catch the digital premiere of Law And Order on the streaming platform ManoramaMAX.",
+          "For viewers located outside of India, the film will be made available simultaneously on the international streaming service Simply South on the exact same date."
+        ]
+      },
+      {
+        "h": "Plot And Character Arc",
+        "p": [
+          "The storyline centers on DYSP Balagopal, an upright and dedicated police officer portrayed by Prakash Varma. His orderly existence shatters when his college-going son Vivek tragically dies by suicide after falling prey to a local drug syndicate operated by brothers Pacha and Chotu.",
+          "Driven by grief and vengeance, Balagopal recruits five young officers named Arun, Benny, Firoz, Biju, and Seban. Together, the team steps outside traditional law enforcement boundaries to dismantle the city's dangerous drug network."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Cameos",
+        "p": [
+          "Prakash Varma anchors the narrative in the lead role, supported by Shersha Sherief who plays the antagonists Pacha and Chotu. The ensemble cast also features Abhirami, Shankar Ramakrishnan, Joy Mathew, Suresh Krishna, V K Prakash, and numerous others.",
+          "Notably, veteran actor Mammootty makes a special appearance in the movie. He reprises his iconic role as Karikkamuri Shanmughan from director Ranjith's 2004 film Black."
+        ]
+      },
+      {
+        "h": "Behind The Camera",
+        "p": [
+          "The film is directed by Ranjith, with the screenplay penned by Udaykrishna. Premachandran A G and Mahasubair served as the producers for the project.",
+          "Technical professionals contributing to the movie include cinematographer Prasanth Raveendran and editor Manoj Kannoth. Biji Bal composed the background score, while Joe Daniel handled the song music."
+        ]
+      },
+      {
+        "h": "Music And Audio Details",
+        "p": [
+          "The official soundtrack of the movie was launched under the Satyam Audios music label. Meanwhile, distribution duties for the audio were managed by Sony Music Entertainment India.",
+          "The trailer for the action drama was edited by Don Max, featuring music composed by Gopi Sundar to build anticipation for the streaming release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Malayalam film Law And Order, directed by Ranjith and starring Prakash Varma, is scheduled to release on ManoramaMAX and Simply South on December 11, 2026. The action drama follows a grieving police officer seeking justice against a drug network, featuring a special appearance by Mammootty."
+        ]
+      }
+    ],
+    "facts": [
+      "Law And Order is directed by Ranjith",
+      "Prakash Varma plays DYSP Balagopal",
+      "Mammootty makes a special appearance as Karikkamuri Shanmughan",
+      "The film releases on ManoramaMAX and Simply South on December 11, 2026",
+      "Udaykrishna wrote the screenplay"
+    ],
+    "entities": {
+      "people": [
+        "Prakash Varma",
+        "Mammootty",
+        "Ranjith",
+        "Udaykrishna",
+        "Shersha Sherief",
+        "Abhirami",
+        "Shankar Ramakrishnan",
+        "Joy Mathew",
+        "Suresh Krishna",
+        "V K Prakash",
+        "Biji Bal",
+        "Joe Daniel",
+        "Don Max",
+        "Gopi Sundar"
+      ],
+      "titles": [
+        "Law And Order",
+        "Black"
+      ]
+    },
+    "keywords": [
+      "Law And Order OTT release",
+      "Mammootty Law And Order",
+      "Prakash Varma Malayalam movie",
+      "ManoramaMAX Law And Order",
+      "Ranjith film release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/lawandorder-88491796286178.jpg",
+        "caption": "Malayalam Action Drama Law And Order Sets December OTT Premiere Date",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:54:02 +0530"
   }
 };
