@@ -288663,10 +288663,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gunmaaster G9 box office",
+      "Gunmaaster G9 Box Office Day 3",
       "Emraan Hashmi Gunmaaster G9",
-      "Gunmaaster G9 day 3 collection",
-      "Yeh Prem Mol Liya box office"
+      "Gunmaaster G9 Rs 12 crore mark",
+      "Genelia Deshmukh action film"
     ],
     "images": [
       {
@@ -289086,10 +289086,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Yeh Prem Mol Liya box office",
+      "Yeh Prem Mol Liya Box Office Day 3",
       "Ayushmann Khurrana Sharvari film",
       "Sooraj Barjatya Yeh Prem Mol Liya",
-      "Yeh Prem Mol Liya collection day 3"
+      "Yeh Prem Mol Liya opening weekend"
     ],
     "images": [
       {
@@ -289277,10 +289277,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Jo Bachay Hain Sang Samait Lo",
-      "AICWA Netflix ban",
-      "Fawad Khan Netflix series",
-      "Jo Bachay Hain Sang Samait Lo release date"
+      "AICWA Narendra Modi Netflix India",
+      "Jo Bachay Hain Sang Samait Lo ban",
+      "All Indian Cine Workers Association",
+      "Pakistani series Netflix India"
     ],
     "images": [
       {
@@ -289369,9 +289369,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Olivia Attwood Love Island host",
-      "Maya Jama leaves Love Island",
-      "Love Island new host 2026",
-      "Olivia Attwood ITV"
+      "Maya Jama Love Island replacement",
+      "Olivia Attwood January filming",
+      "Love Island hosting news"
     ],
     "images": [],
     "published": "2026-11-30T01:51:54Z"
@@ -289458,10 +289458,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana film box office",
-      "Ranbir Kapoor Ramayana collection",
-      "Ramayana beats Baahubali 2",
-      "Nitesh Tiwari Ramayana 25 days"
+      "Ramayana Baahubali 2 box office",
+      "Nitesh Tiwari Ramayana collections",
+      "Ramayana 25-day box office run",
+      "Ramayana Ranbir Kapoor Yash"
     ],
     "images": [
       {
@@ -289561,10 +289561,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday IMAX Korea",
-      "Dune Part Three South Korea release",
-      "Robert Downey Jr Doctor Doom",
-      "Anthony Russo Joe Russo Marvel"
+      "Avengers Doomsday IMAX South Korea",
+      "Avengers Doomsday Dune Part Three",
+      "Walt Disney Company Korea Avengers",
+      "Anthony Russo Joe Russo Avengers Doomsday"
     ],
     "images": [
       {
@@ -289657,10 +289657,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Love Gill Bigg Boss 20",
+      "Love Gill Bigg Boss 20 eviction",
       "Salman Khan Bigg Boss 20",
-      "ScoutOP Love Gill",
-      "Bigg Boss 20 eviction"
+      "Weekend Ka Vaar worst episode",
+      "Love Gill ScoutOP Bigg Boss"
     ],
     "images": [
       {
@@ -289770,10 +289770,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Bodies Netflix miniseries",
-      "Paul Tomalin Bodies show",
-      "Bodies time travel detective series",
-      "Stephen Graham Bodies cast"
+      "Netflix Bodies miniseries",
+      "Bodies crime thriller",
+      "Si Spencer graphic novel Bodies",
+      "Bodies cross-timeline mystery"
     ],
     "images": [
       {
@@ -289872,10 +289872,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "O.M Operation Mole box office",
-      "Dhanush Mammootty movie",
-      "O.M Operation Mole collection Day 10",
-      "Rajkumar Periasamy film"
+      "OM Operation Mole Box Office",
+      "Dhanush Mammootty spy thriller",
+      "Operation Mole Day 10 collection",
+      "OM Operation Mole worldwide gross"
     ],
     "images": [
       {
@@ -289991,10 +289991,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Motorcycle Diarys film",
       "Rishab Shetty Motorcycle Diarys",
-      "Naga Vamsi producer",
-      "Shivaa Chiranthanaa director"
+      "Rishab Shetty adventure film announcement",
+      "Motorcycle Diarys Naga Vamsi",
+      "Rishab Shetty Kantara IFFI"
     ],
     "images": [
       {
@@ -290086,10 +290086,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Good Daughter Peacock",
-      "Karin Slaughter series",
-      "Rose Byrne Meghann Fahy show",
-      "The Good Daughter streaming"
+      "Karin Slaughter streaming hit",
+      "Karin Slaughter limited series",
+      "Peacock TV chart crime thriller",
+      "Karin Slaughter adaptation"
     ],
     "images": [
       {
@@ -290197,11 +290197,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "December 2026 K-dramas",
-      "Gift Netflix K-drama",
-      "Sacred Jewel Ahn Bo-hyun",
-      "The Second Signal sequel",
-      "Tantara Song Hye-kyo Gong Yoo"
+      "December 2026 K-Dramas",
+      "new Korean shows OTT",
+      "Song Hye-Kyo December 2026",
+      "Gift Netflix release"
     ],
     "images": [
       {
@@ -290387,10 +290386,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Families Stone",
-      "Luke Wilson",
-      "Sarah Jessica Parker",
-      "The Family Stone"
+      "Luke Wilson The Families Stone",
+      "Sarah Jessica Parker reunion",
+      "Luke Wilson Ben Stone",
+      "The Families Stone holiday sequel"
     ],
     "images": [
       {
@@ -290482,10 +290481,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Rahma film IFFI",
-      "Faysal Soysal Gandhi Medal",
-      "Yaniv Revach Israel envoy",
-      "Rahma Turkish movie Goa"
+      "Turkish Film Rahma IFFI",
+      "Rahma Gandhi Medal",
+      "Rahma Gaza dedication",
+      "IFFI Goa closing ceremony"
     ],
     "images": [
       {
@@ -297124,10 +297123,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Gilded Age season 4 episode 5",
-      "Peggy Statue of Liberty speech",
-      "George Russell laudanum",
-      "The Gilded Age president dinner"
+      "The Gilded Age Fifth Avenue",
+      "The President Season 4 Episode 5",
+      "The Gilded Age presidential dinner",
+      "Russells and Van Rhijns"
     ],
     "images": [
       {
@@ -319326,5 +319325,374 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 02:43:51 +0000"
+  },
+  "15znevx": {
+    "id": "15znevx",
+    "type": "news",
+    "headline": "Shraddha Kapoor Gets Emotional During Temple Visit Ahead of Eetha Release",
+    "dek": "The actor visited the Shree Vitthal Rukmini Temple in Pandharpur, wearing a traditional Marathi-style peach saree, just days before her upcoming biopic hits screens.",
+    "body": [
+      {
+        "h": "Shraddha Kapoor Visits Pandharpur Temple",
+        "p": [
+          "Actor Shraddha Kapoor travelled to Solapur to offer prayers at the Shree Vitthal Rukmini Temple in Pandharpur. The visit took place shortly before the theatrical debut of her next movie.",
+          "Dressed in a traditional peach-coloured Maharashtrian saree, the performer participated in temple rituals while cameras captured the moments."
+        ]
+      },
+      {
+        "h": "Traditional Outfit and Details",
+        "p": [
+          "The actor's peach saree featured intricate embroidery along the borders and on the blouse sleeves, complete with aqua piping. She draped the garment in the classic Marathi style with a flowing pallu.",
+          "Her traditional styling included a stack of green and gold bangles, gold studs, rings, two gold necklaces, and a customary Maharashtrian nath. She styled her hair in a centre-parted low bun adorned with white flowers and finished her look with an aqua blue chandrakor bindi."
+        ]
+      },
+      {
+        "h": "An Emotional Moment Caught on Camera",
+        "p": [
+          "Photographs from the sacred site captured the actor experiencing deeply emotional moments. One image showed her holding a temple pillar while a tear ran down her cheek.",
+          "Additional pictures depicted her holding prasad and a garland with red kumkum on her forehead, alongside moments of her bowing before the idols of Lord Vithoba and Goddess Rukmini."
+        ]
+      },
+      {
+        "h": "Background of the Film Eetha",
+        "p": [
+          "The actor's upcoming project is a biographical feature titled Eetha, scheduled to land in theatres on December 4. The narrative draws inspiration from Vithabai Narayangaonkar, a renowned Marathi Lavani artist who earned lasting fame as one of the state's most celebrated performers."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Industry Support",
+        "p": [
+          "The published photographs and videos quickly drew significant attention from fans and peers alike. Actor Bhumi Pednekar responded to the post by leaving a heart emoji.",
+          "Supporters filled the comments section with encouraging words, expressing excitement for the film's theatrical arrival, wishing success for her hard work, and offering blessings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor visited the Shree Vitthal Rukmini Temple in Pandharpur dressed in a traditional peach Marathi-style saree to offer prayers ahead of her film Eetha. Photographs captured her growing emotional during the visit, drawing widespread supportive reactions from fans and fellow actor Bhumi Pednekar."
+        ]
+      }
+    ],
+    "facts": [
+      "Shraddha Kapoor visited the Shree Vitthal Rukmini Temple in Pandharpur, Solapur.",
+      "The film Eetha is scheduled to release on December 4.",
+      "Eetha is inspired by Vithabai Narayangaonkar, a well-known Marathi Lavani performer.",
+      "Bhumi Pednekar reacted to the post with a heart emoji."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Ananya Kaushal",
+        "Vithabai Narayangaonkar",
+        "Bhumi Pednekar"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Shraddha Kapoor Eetha",
+      "Shraddha Kapoor Pandharpur temple",
+      "Eetha release date",
+      "Shraddha Kapoor peach saree"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/02/8420-zsdfsr.png",
+        "caption": "Shraddha Kapoor Gets Emotional During Temple Visit Ahead of Eetha Release",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T03:51:36Z"
+  },
+  "1muss7z": {
+    "id": "1muss7z",
+    "type": "news",
+    "headline": "MBC Drops First Teaser Trailer For Healing Romance K-Drama On Your Ground",
+    "dek": "Starring Han Hyo-Joo and Gong Myung, the upcoming series follows a former lawyer working as a sports agent and a baseball pitcher undergoing rehabilitation.",
+    "body": [
+      {
+        "h": "First Look At On Your Ground",
+        "p": [
+          "Broadcasting network MBC has officially released the initial teaser trailer for its upcoming television series titled On Your Ground. The sneak peek gives viewers an early look at the emotional atmosphere and core characters of the project. Fans of Korean dramas can expect a unique narrative centered around sports and personal recovery.",
+          "The newly unveiled footage sets a contemplative tone through character voiceovers and brief glimpses into the lives of the main figures. It highlights the stark contrasts between past glory and present struggles, establishing the central conflict that drives the story forward."
+        ]
+      },
+      {
+        "h": "Plot Synopsis And Core Premise",
+        "p": [
+          "The story revolves around a healing romance between two very different individuals navigating personal and professional crossroads. One central figure is a sports agent who previously practiced law, while the other is a professional baseball player struggling through a lengthy physical recovery.",
+          "Kang Hae-Hwan was once celebrated as a star pitcher in the professional league. However, after experiencing a major setback and enduring two years of rehabilitation, his promising career ground to a halt."
+        ]
+      },
+      {
+        "h": "Character Dynamics And Introductions",
+        "p": [
+          "In the trailer, actor Gong Myung brings Kang Hae-Hwan to life, portraying a man burdened by memories of his glorious past. Dialogue from his character reveals deep frustration, telling others to abandon him and take on a different player instead.",
+          "On the opposite side stands actress Han Hyo-Joo, who takes on the role of Seo Hee-Seung. Having transitioned from a legal career to sports management, she steps in as the dedicated agent assigned to guide Hae-Hwan back to the athletic field."
+        ]
+      },
+      {
+        "h": "Teaser Trailer Highlights",
+        "p": [
+          "The promotional video features compelling dialogue exchanges, beginning with reflections on baseball and past memories from Seo Hee-Seung. Mentions of the undisputed best player and inquiries about Hae-Hwan's whereabouts add mystery and urgency to the narrative.",
+          "As the teaser progresses, Hee-Seung confronts Hae-Hwan to understand his mindset and inner turmoil. The preview culminates in a dramatic declaration of intent where she boldly states that her involvement amounts to a declaration of war."
+        ]
+      },
+      {
+        "h": "Cast And Creative Team Background",
+        "p": [
+          "The series pairs two prominent South Korean actors, Han Hyo-Joo and Gong Myung, in the leading roles. Their on-screen chemistry forms the backbone of this emotional sports drama.",
+          "Supporting the main cast is actor Jo Han-Chul, whose character also features in the promotional narration, alluding to the incredible talent and reputation of the troubled star athlete."
+        ]
+      },
+      {
+        "h": "Broadcast Details And Release Schedule",
+        "p": [
+          "Audiences won't have to wait much longer to watch the complete story unfold on screen. MBC has scheduled the premiere of On Your Ground for December 25, 2026, in South Korea.",
+          "As the broadcast date approaches, fans anticipate further promotional materials, including full-length trailers and official posters that will shed more light on the romance and sports journey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MBC has released a teaser trailer for the upcoming drama On Your Ground, starring Han Hyo-Joo and Gong Myung in a healing romance about a lawyer-turned-sports-agent and a rehabbing pitcher. The series is scheduled to premiere on December 25, 2026, in South Korea."
+        ]
+      }
+    ],
+    "facts": [
+      "On Your Ground is an MBC drama series.",
+      "The series stars Han Hyo-Joo and Gong Myung.",
+      "Jo Han-Chul also appears in the drama.",
+      "Han Hyo-Joo plays a lawyer-turned-sports-agent named Seo Hee-Seung.",
+      "Gong Myung plays a rehabbing star pitcher named Kang Hae-Hwan.",
+      "Kang Hae-Hwan has been rehabbing for two years.",
+      "On Your Ground will first air on December 25, 2026, in South Korea."
+    ],
+    "entities": {
+      "people": [
+        "Han Hyo-Joo",
+        "Gong Myung",
+        "Jo Han-Chul"
+      ],
+      "titles": [
+        "On Your Ground"
+      ]
+    },
+    "keywords": [
+      "On Your Ground",
+      "Han Hyo-Joo On Your Ground",
+      "Gong Myung On Your Ground",
+      "MBC On Your Ground drama"
+    ],
+    "images": [],
+    "published": "Thu, 03 Dec 2026 02:18:32 +0000"
+  },
+  "yf84zx": {
+    "id": "yf84zx",
+    "type": "news",
+    "headline": "Panchayat Season 5 Twitter Review: Romance Takes Center Stage as Fans React to the Latest Phulera Chapter",
+    "dek": "The fifth season of Panchayat has arrived on OTT, shifting its narrative focus toward the romance between Abhishek Tripathi and Rinki while drawing mixed reactions from viewers across social media.",
+    "body": [
+      {
+        "h": "The Return to Phulera",
+        "p": [
+          "The much-anticipated fifth instalment of the acclaimed comedy-drama series has officially premiered, drawing audiences right back into the familiar rural landscape of Phulera. Released on December 3, 2026, the latest episodes immediately began generating substantial online chatter across social media platforms like X, formerly known as Twitter.",
+          "Viewers tuned in eagerly to see how the lives of the village inhabitants had evolved, particularly following the dramatic political shifts that concluded the previous outing. As fans dived into the new content, discussions quickly centered around how the narrative tone has transformed for this latest chapter."
+        ]
+      },
+      {
+        "h": "Focus on Abhishek and Rinki",
+        "p": [
+          "The most prominent talking point among early viewers is the deliberate pivot away from intense village politics toward a more personal narrative. Specifically, the relationship between Panchayat secretary Abhishek Tripathi, widely known as Sachiv Ji, and Rinki has been pushed to the forefront of the story.",
+          "Rather than concentrating solely on local government rivalries, the creators have woven the supporting characters into the fabric of this growing romantic track. Fans noted that this relationship-driven approach gives the eight-episode run a distinct flavor compared to its predecessors."
+        ]
+      },
+      {
+        "h": "Praise for the Romantic Shift",
+        "p": [
+          "Many audience members took to social media to express their admiration for the new storytelling direction. Several reviewers highlighted that the transition toward exploring Sachiv Ji and Rinki's romance felt entirely organic and was executed with remarkable finesse.",
+          "One enthusiastic viewer shared high praise, awarding the season a full five stars and noting that the emotional weight of the finale manages to evoke both laughter and tears. Supporters felt that trading some of the political friction for heartfelt moments breathed fresh life into the show."
+        ]
+      },
+      {
+        "h": "Divided Opinions on Political Drama",
+        "p": [
+          "Despite the warm reception for the romantic elements, the shift in focus has not universally pleased everyone. A segment of the fanbase voiced disappointment over the noticeable reduction in village politics and the familiar adversarial conflicts that previously defined the series.",
+          "Some social media users expressed nostalgia for the sharp political humor and revenge tracks associated with earlier seasons, suggesting that the diminished emphasis on local governance left a gap for those who preferred the satirical administrative commentary."
+        ]
+      },
+      {
+        "h": "Mixed Critical Feedback",
+        "p": [
+          "Critical reactions have naturally varied across different viewer segments, with some pointing out flaws in the pacing and screenplay. One early reviewer awarded a lower rating to the opening episode, arguing that the writing felt somewhat monotonous and relied on repeated jokes.",
+          "While stellar performances from the ensemble cast remained a constant highlight, these contrasting viewpoints demonstrate how bold narrative changes can elicit a wide spectrum of responses from a dedicated audience base."
+        ]
+      },
+      {
+        "h": "Background from Season 4",
+        "p": [
+          "To fully understand the current landscape of Phulera, viewers often look back at the dramatic conclusions of the previous season. Manju Devi, portrayed by Neena Gupta, suffered a notable defeat in the Panchayat elections against Kranti Devi Sharma, played by Sunita Rajwar.",
+          "That electoral upset propelled Kranti Devi's husband, Bhushan Sharma—popularly known as Banrakas—into a position of significant local influence, leaving Brij Bhushan Dubey, played by Raghubir Yadav, to navigate an unfamiliar and challenging administrative reality."
+        ]
+      },
+      {
+        "h": "Enduring Performances",
+        "p": [
+          "Amidst the structural and thematic shifts, the core acting talent continues to anchor the series firmly. Jitendra Kumar reprises his role as the reluctant secretary Abhishek Tripathi, managing his ongoing discontent with the local administration.",
+          "Accompanied by veteran performer Raghubir Yadav and the rest of the talented supporting cast, the actors continue to receive widespread acclaim for their ability to keep viewers emotionally invested in the residents of Phulera."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 premiered on December 3, 2026, bringing audiences back to Phulera with an increased focus on the romance between Abhishek Tripathi and Rinki. While many viewers praised the natural storytelling and emotional depth, others expressed mixed feelings over the reduced emphasis on village politics."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 premiered on December 3, 2026.",
+      "Manju Devi was played by Neena Gupta.",
+      "Kranti Devi Sharma was portrayed by Sunita Rajwar.",
+      "Brij Bhushan Dubey was played by Raghubir Yadav.",
+      "Abhishek Tripathi is played by Jitendra Kumar."
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Raghubir Yadav",
+        "Abhishek Tripathi",
+        "Rinki",
+        "Neena Gupta",
+        "Sunita Rajwar",
+        "Bhushan Sharma",
+        "Brij Bhushan Dubey",
+        "Manju Devi",
+        "Kranti Devi Sharma",
+        "Banrakas"
+      ],
+      "titles": [
+        "Panchayat Season 5",
+        "Panchayat"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Jitendra Kumar Panchayat",
+      "Raghubir Yadav Panchayat",
+      "Abhishek and Rinki romance",
+      "Panchayat season 5 Twitter review"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136396850,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Panchayat Season 5 Twitter Review: Romance Takes Center Stage as Fans React to the Latest Phulera Chapter",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:15:07+05:30"
+  },
+  "sa85qo": {
+    "id": "sa85qo",
+    "type": "news",
+    "headline": "Veteran Actress Shabana Azmi Hospitalised After Suffering Foot Fracture",
+    "dek": "The renowned Bollywood star shared a health update from her hospital bed after missing a book launch event for longtime friend and collaborator Aparna Sen.",
+    "body": [
+      {
+        "h": "Hospitalisation and Health Update",
+        "p": [
+          "Veteran Bollywood actress Shabana Azmi has been admitted to a hospital following a foot fracture. The acclaimed star took to social media to inform her well-wishers about the unexpected medical setback, posting an image of herself resting in her hospital room.",
+          "While she has not yet disclosed the exact circumstances surrounding how the injury occurred, the photograph provided followers with a glimpse into her current recovery period and kept them informed of her health status."
+        ]
+      },
+      {
+        "h": "Missed Book Launch",
+        "p": [
+          "The injury forced the actress to miss a prominent literary event. She had been scheduled to attend the release of a new book of photographs authored by her friend, filmmaker and screenwriter Aparna Sen.",
+          "Unable to be present at the venue, Azmi improvised by sharing a personal version of the book's release from her hospital quarters, posing alongside Sen's work in her hospital bed."
+        ]
+      },
+      {
+        "h": "Creative Collaboration with Aparna Sen",
+        "p": [
+          "Shabana Azmi and Aparna Sen share a long history of professional cooperation and personal friendship. Their artistic partnerships span multiple acclaimed films including Picnic, Sati, 15 Park Avenue, and Sonata.",
+          "In addition to these directorial collaborations, the two have shared the screen as actors, notably in Mrinal Sen's dramatic feature Ek Din Achanak, solidifying a deep bond within the film fraternity."
+        ]
+      },
+      {
+        "h": "Industry Reactions and Wishes",
+        "p": [
+          "Following her social media update, numerous figures from the film industry extended their support and wished the veteran star a swift recovery. Colleagues including Dia Mirza, Richa Chadha, Manish Malhotra, and Aditi Rao Hydari left messages in the comments section.",
+          "The post also drew lighthearted and affectionate remarks from fellow filmmakers. Director Farah Khan offered a humorous query about the accident, while Mira Nair noted a coincidental family injury involving her son, New York City Mayor Zohran Mamdani."
+        ]
+      },
+      {
+        "h": "Recent Cinematic Projects",
+        "p": [
+          "Prior to her hospitalisation, Azmi maintained an active schedule on the professional front. She recently appeared in the Emraan Hashmi starrer Awarapan 2, directed by Nitin Kakkar, where she portrayed the character Nafisa Nawaz alongside cast members Disha Patani and Suvinder Vicky.",
+          "Her recent credits also include the period drama Batwara 1947, directed by Rajkumar Santoshi, featuring a prominent cast that included Sunny Deol, Preity Zinta, and Ali Fazal, with Azmi taking on the role of Mai."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actress Shabana Azmi has been hospitalised due to a foot fracture, forcing her to miss the launch of Aparna Sen's new book of photographs. Friends, fans, and Bollywood colleagues have flooded her social media with wishes for a speedy recovery as she rests in the hospital."
+        ]
+      }
+    ],
+    "facts": [
+      "Shabana Azmi suffered a foot fracture",
+      "Aparna Sen authored the new book of photographs",
+      "Shabana Azmi played Nafisa Nawaz in Awarapan 2",
+      "Rajkumar Santoshi directed Batwara 1947"
+    ],
+    "entities": {
+      "people": [
+        "Shabana Azmi",
+        "Aparna Sen",
+        "Mrinal Sen",
+        "Farah Khan",
+        "Mira Nair",
+        "Zohran Mamdani",
+        "Emraan Hashmi",
+        "Nitin Kakkar",
+        "Disha Patani",
+        "Suvinder Vicky",
+        "Puran Gabbi",
+        "Rajkumar Santoshi",
+        "Sunny Deol",
+        "Preity Zinta",
+        "Ali Fazal",
+        "Karan Deol",
+        "Abhimanyu Singh",
+        "Dia Mirza",
+        "Richa Chadha",
+        "Manish Malhotra",
+        "Aditi Rao Hydari"
+      ],
+      "titles": [
+        "Picnic",
+        "Sati",
+        "15 Park Avenue",
+        "Sonata",
+        "Ek Din Achanak",
+        "Awarapan 2",
+        "Batwara 1947"
+      ]
+    },
+    "keywords": [
+      "Shabana Azmi fractured foot",
+      "Shabana Azmi hospitalised",
+      "Aparna Sen book launch",
+      "Shabana Azmi Awarapan 2"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156601649,thumbsize-376512,width-1280,height-720,resizemode-75/156601649.jpg",
+        "caption": "Veteran Actress Shabana Azmi Hospitalised After Suffering Foot Fracture",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T03:51:36Z"
   }
 };
