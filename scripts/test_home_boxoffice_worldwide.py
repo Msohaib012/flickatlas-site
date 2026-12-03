@@ -513,6 +513,18 @@ class WorldwideEvidenceTests(unittest.TestCase):
                       "the collector step is gated by the pipeline schedule decide step")
         self.assertIn("python3 scripts/home_boxoffice_worldwide.py --run", hourly)
         self.assertIn("HOME_BOXOFFICE_KV_NAMESPACE_ID: 57e209918e1b4fcfbf108c6b6a7cebdd", hourly)
+        # 2026-12-03: KV namespace 57e20991... lives in account fb9d10aa...
+        # (the deploy binding). The collector step must target that account:
+        # the script default (5bccc30e...) made every KV PUT 404 and the
+        # snapshot stayed stale from 2026-11-27.
+        for label, text, marker in (
+            ("standalone", workflow, "Search and review all selected worldwide windows"),
+            ("hourly", hourly, "Homepage worldwide box office (KV snapshot)"),
+        ):
+            block = text.split(marker, 1)[1].split("python3 scripts/home_boxoffice_worldwide.py --run", 1)[0]
+            self.assertIn("CLOUDFLARE_ACCOUNT_ID: fb9d10aa80966f2d08ec47f160e45231", block,
+                          "the %s collector step must target the account holding the KV namespace" % label)
+
         self.assertIn("CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}", hourly,
                       "the KV write reuses the token the deploy step already receives")
         schedule = (ROOT / "scripts/pipeline_schedule.py").read_text()
