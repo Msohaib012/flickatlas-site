@@ -324001,5 +324001,514 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 13:03:31 +0000"
+  },
+  "suy82z": {
+    "id": "suy82z",
+    "type": "news",
+    "headline": "Mera Ghar Episode 17 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 17 aired on 2026-12-03 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 17 aired on 2026-12-03 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=VzH8KMt_9yQ"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Faryal aur Ahmed apne walid ke paas baithte hain, jahan Ahmed aur uske walid Faryal ki shadi aur uski khushi ke baare mein baat karte hain. Faryal pareshan hai kyunke Ahmed ka yeh kehna hai ke Faryal ki khushi kisi aur ke sath hai aur wo kisi aur ko pasand karti hai. Is baat par Faryal kamre mein aakar bohot roti hai aur papers phaadti hai. Dusri taraf, Ahmed aur uske walid office mein baith kar is masle par baat karte hain, aur Ahmed kehta hai ke Faryal aur uske gharwalon ko khud aakar shadi ke liye razamandi deni hogi. Phir Faryal ke ghar wale, jin mein uski bhabhi aur doosre log shamil hain, aakar baat karte hain aur shadi ke liye razamand ho jate hain. Episode ke aakhir mein sab khush nazar aate hain aur Faryal bhi apne walid aur family ke sath khushi ka izhaar karti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 17 aired on 2026-12-03.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=VzH8KMt_9yQ",
+      "YouTube views: 2,377.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-03."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/VzH8KMt_9yQ/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 17",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-03T15:00:33Z"
+  },
+  "ki31pi": {
+    "id": "ki31pi",
+    "type": "news",
+    "headline": "Khushi Episode 82 — Watch Online on HUM TV",
+    "dek": "Khushi episode 82 aired on 2026-12-03 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 82 aired on 2026-12-03 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=OccvLiJMTOI"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Saim aur Khushi ki baatchit dikhayi jaati hai, jahan Saim apnay ghar walon ke sath wapas aa chuka hai aur Khushi se milta hai. Saim aur Khushi apnay rishte ke baare mein baat kartay hain aur Saim apnay office jane ki tayari karta hai. Doosri taraf, Humna ko shaq hota hai jab woh Saim aur Khushi ko ek sath dekhti hai, aur woh confused ho jati hai ke Saim aur Khushi ke darmiyan kya chal raha hai. Humna aik jagah par jaakar ek aurat se milti hai jo Khushi aur Saim ke bare mein baat karti hai aur batati hai ke Khushi aur Saim ki shadi ho chuki hai, jise sun kar Humna ke hosh ud jate hain. Humna ghusse mein ghar wapas aati hai aur Khushi se confront karti hai, jahan woh Khushi ko kehvati hai ke usne Saim se shadi ki hai. Humna bilkul shock reh jati hai aur ro kar kehti hai ke usne apnay hi ghar ki barbadi dekh li hai. Baad mein, Humna ghar walon ko aur Saim ko is haqeeqat ka samna karwati hai, aur sab par yeh sach khul jata hai ke Saim aur Khushi ki shadi ho chuki hai. Aakhir mein, Saim ke khandan wale aur baaki log is khabar se shadeed sadma aur gusse mein aate hain, aur episode aik tense aur emotional cliffhanger par khatam hota hai jahan sabhi characters is shocking khabar ke asar mein hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 82 aired on 2026-12-03.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=OccvLiJMTOI",
+      "YouTube views: 228,698.",
+      "Episode summary added 2026-12-03."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/OccvLiJMTOI/hqdefault.jpg",
+        "caption": "Khushi Episode 82",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-03T15:00:00Z"
+  },
+  "1bl8ebq": {
+    "id": "1bl8ebq",
+    "type": "news",
+    "headline": "Eetha Music Review: Ajay-Atul and Shreya Ghoshal Deliver a Grand Lavani Soundscape",
+    "dek": "A detailed review of the eight-track soundtrack for Eetha, featuring compositions by Ajay-Atul, lyrics by Amitabh Bhattacharya, and stellar vocal performances by Shreya Ghoshal, Sneha Shankar, and others.",
+    "body": [
+      {
+        "h": "Introduction to the Sound of Eetha",
+        "p": [
+          "Maddock Films taps into the rich folk soundscape of Maharashtra for their project, enlisting the renowned composer duo Ajay-Atul to craft the soundtrack. The album captures traditional forms like Tamasha and Lavani, expanding them from rural stages into a grand cinematic setup.",
+          "Rather than relying on generic commercial templates, the album focuses on a deeply rooted and crafted musical identity. It serves as a cohesive listening experience that suits both the dramatic visuals of a major feature film and a casual personal playlist."
+        ]
+      },
+      {
+        "h": "Instrumental Palette and Folk Roots",
+        "p": [
+          "The backbone of the album relies heavily on traditional percussion instruments such as the tabla with ghungroo, halgi, dholki, and dholak. These elements drive the rapid and teasing rhythmic phrases characteristic of authentic Lavani compositions.",
+          "To elevate the folk arrangements, the composers integrate instruments like the sitar, woodwinds, mandolin, and veena. The addition of subtle modern guitar textures bridges traditional folk melodies with contemporary orchestration."
+        ]
+      },
+      {
+        "h": "Opening Showpieces and Vocal Highlights",
+        "p": [
+          "The track Ji Ji Re Ji functions as a grand Lavani showpiece featuring the collaborative vocals of Shreya Ghoshal and Ajay Gogavale. The call-and-response structure mirrors the traditional stage dynamics of a Tamasha performance.",
+          "Sneha Shankar steps in for the track Sindoor Se, bringing a youthful yet intimate classical-leaning warmth to the album. Her unhurried delivery complements the romantic lyricism penned by Amitabh Bhattacharya."
+        ]
+      },
+      {
+        "h": "Theatrical Tensions and Devotional Themes",
+        "p": [
+          "Mirch Masala presents a dramatic face-off between character vocals, featuring Shreya Ghoshal alongside Madhura Datar. This instrument-rich composition utilizes woodwinds, strings, and dueling voices to create high-energy theatrical tension.",
+          "Tracks like Tu Hai Maya and Joganiya lean into philosophical and devotional spaces. Shreya Ghoshal and Ajay Gogavale navigate these spiritual themes with heavy choruses and grand orchestral arrangements."
+        ]
+      },
+      {
+        "h": "Invocations and Vocal Contrast",
+        "p": [
+          "Ganaraya follows the traditional Tamasha convention of beginning a performance with a Ganesh invocation. Led by Ajay Gogavale alongside a 10-voice male choir, the track offers a commanding and festive anthem.",
+          "The album also features contributions from Vishal Mishra on Maii Re and Sukhwinder Singh on Ud Chale. While Mishra brings a softer emotional midpoint, Singh delivers a soaring energy alongside a female choir to close out the collection."
+        ]
+      },
+      {
+        "h": "Overall Artistic Significance",
+        "p": [
+          "Ultimately, the music of Eetha stands out as a serious, craftsmanlike tribute to Lavani and Tamasha traditions. It marries regional folk sensibilities with the high production standards expected of a major Hindi musical production.",
+          "The success of the soundtrack rests largely on Shreya Ghoshal's vocal versatility, the seamless blend of folk and classical elements, and the cohesive thematic writing maintained throughout the eight tracks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The newly reviewed soundtrack for Eetha features eight tracks composed by Ajay-Atul with lyrics by Amitabh Bhattacharya. The album showcases diverse vocal contributions from artists including Shreya Ghoshal, Sneha Shankar, and Ajay Gogavale while celebrating traditional Maharashtrian folk forms."
+        ]
+      }
+    ],
+    "facts": [
+      "The Eetha soundtrack features eight songs.",
+      "Ajay-Atul composed the music for the film.",
+      "Amitabh Bhattacharya wrote the lyrics for the tracks.",
+      "Shreya Ghoshal anchors four of the eight tracks on the album.",
+      "Sneha Shankar is noted for her performances in the previous season of Indian Idol.",
+      "Other vocalists on the album include Ajay Gogavale, Madhura Datar, Vishal Mishra, and Sukhwinder Singh."
+    ],
+    "entities": {
+      "people": [
+        "Ajay-Atul",
+        "Shreya Ghoshal",
+        "Amitabh Bhattacharya",
+        "Ajay Gogavale",
+        "Sneha Shankar",
+        "Shraddha Kapoor",
+        "Madhura Datar",
+        "Vishal Mishra",
+        "Sukhwinder Singh",
+        "Randeep Hooda",
+        "Akshara S",
+        "Lakshman U"
+      ],
+      "titles": [
+        "Eetha",
+        "Ji Ji Re Ji",
+        "Sindoor Se",
+        "Mirch Masala",
+        "Tu Hai Maya",
+        "Joganiya",
+        "Ganaraya",
+        "Maii Re",
+        "Ud Chale",
+        "Yeh Prem Mol Liya",
+        "The Revolutionaries",
+        "Toxic",
+        "Prahaar",
+        "Tujh Mein Basi Meri Jaan"
+      ]
+    },
+    "keywords": [
+      "Eetha music review",
+      "Ajay Atul Eetha songs",
+      "Shreya Ghoshal Eetha album",
+      "Maddock Films Eetha soundtrack"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/eetha-music-review.jpg",
+        "caption": "Eetha Music Review: Ajay-Atul and Shreya Ghoshal Deliver a Grand Lavani Soundscape",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:41:51 +0000"
+  },
+  "12tame8": {
+    "id": "12tame8",
+    "type": "news",
+    "headline": "Inside The King's Trust 50th Anniversary Carol Concert at Westminster Abbey",
+    "dek": "Stars including Lily Collins, Benedict Cumberbatch, and Sir Daniel Day-Lewis gathered at a candlelit Westminster Abbey to commemorate fifty years of The King's Trust.",
+    "body": [
+      {
+        "h": "Setting the Scene at Westminster Abbey",
+        "p": [
+          "A candlelit Westminster Abbey provided the breathtaking backdrop for a star-studded evening on December 2, 2026. Guests and performers gathered to mark the 50th anniversary of The King's Trust, turning a chilly London night into a warm celebration filled with festive cheer and traditional carols.",
+          "The annual event is held in partnership with Cunard, a long-standing supporter that has backed the charity since 2007. This year's milestone anniversary infused the historic venue with a uniquely special atmosphere as attendees filled the pews for the hour-long service."
+        ]
+      },
+      {
+        "h": "Star-Studded Arrivals and Festivities",
+        "p": [
+          "Despite the gloomy weather, notable figures arrived in high spirits. Sir Daniel Day-Lewis made a quiet entrance, exuding an understated coolness, while actress Lily Collins arrived alongside her filmmaker husband Charlie McDowell, pausing for photographs.",
+          "Lily Collins, who recently became an ambassador for the charity, opted for a festive red blazer and trousers. Meanwhile, Benedict Cumberbatch arrived early to rehearse his reading, and Pixie Lott turned heads in a striking green dress accompanied by her husband Oliver Cheshire and their children."
+        ]
+      },
+      {
+        "h": "Special Performances and Readings",
+        "p": [
+          "The evening featured a blend of musical performances and poignant readings. Pixie Lott brought seasonal vibes with a rendition of Last Christmas, and singer Jamie Cullum delighted the audience with his performance of Pure Imagination.",
+          "Other standout moments included Stephen Graham and his wife Hannah Walters delivering a flawless reading of the poem People Need People by Benjamin Zephaniah. Beverley Knight captivated the entire Abbey with her powerful rendition of Silent Night, and Lily Collins recited 'Twas the Night Before Christmas."
+        ]
+      },
+      {
+        "h": "Royal Letters and Celebrity Highlights",
+        "p": [
+          "Among the most memorable highlights of the evening was Sir Daniel Day-Lewis reading an exclusive letter from His Majesty the King. The message emphasized the critical importance of the charity's work during a time when many young people face significant challenges.",
+          "Benedict Cumberbatch also took part by reading an excerpt from How the Grinch Stole Christmas by Dr Seuss alongside King's Trust Young Ambassador Wintana. The actor was joined by his two boys, who sat nearby during the service."
+        ]
+      },
+      {
+        "h": "Legacy and Impact of The King's Trust",
+        "p": [
+          "Founded by HM King Charles III in 1976, the organization has extended its support to more than 1.3 million individuals across the UK. The anniversary concert served as a fitting tribute to five decades of empowering young people and ensuring the charity's lifeblood continues to flow.",
+          "As the evening concluded, celebrities mingled, congratulated one another, and greeted departing guests. Benedict Cumberbatch was spotted with his children on his lap, kindly praising fellow attendees including Lily Collins and Beverley Knight."
+        ]
+      },
+      {
+        "h": "Broadcast Details",
+        "p": [
+          "Although the live concert was not permitted to be filmed for television, fans will be able to experience the magic. A special broadcast hosted by Felicity Kendal is scheduled for Christmas Eve at 7 pm on Magic Classical and the Rayo app."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Celebrities and performers gathered at a candlelit Westminster Abbey on December 2, 2026, to celebrate the 50th anniversary of The King's Trust. The evening featured festive carols, readings by prominent actors, musical performances, and an exclusive letter from His Majesty the King read aloud by Sir Daniel Day-Lewis."
+        ]
+      }
+    ],
+    "facts": [
+      "The King's Trust Carol Concert took place on December 2, 2026.",
+      "The event was held at Westminster Abbey.",
+      "The charity was founded in 1976 by HM King Charles III.",
+      "The King's Trust has supported more than 1.3 million people across the UK.",
+      "Cunard has partnered with the concert since 2007.",
+      "Pixie Lott performed Last Christmas.",
+      "Jamie Cullum performed Pure Imagination.",
+      "Beverley Knight performed Silent Night.",
+      "Sir Daniel Day-Lewis read an exclusive letter from the King.",
+      "Benedict Cumberbatch read an excerpt from How the Grinch Stole Christmas alongside Wintana.",
+      "Stephen Graham and Hannah Walters read People Need People by Benjamin Zephaniah.",
+      "Lily Collins read 'Twas the Night Before Christmas.",
+      "The radio broadcast will air on Christmas Eve at 7 pm on Magic Classical and the Rayo app, hosted by Felicity Kendal."
+    ],
+    "entities": {
+      "people": [
+        "Lily Collins",
+        "Benedict Cumberbatch",
+        "Sir Daniel Day-Lewis",
+        "Ruth Jones",
+        "Jamie Cullum",
+        "Hannah Walters",
+        "Stephen Graham",
+        "Pixie Lott",
+        "Beverley Knight",
+        "YolanDa Brown",
+        "Niyi Akin",
+        "Charlie McDowell",
+        "Oliver Cheshire",
+        "Wintana",
+        "Benjamin Zephaniah",
+        "King Charles III",
+        "Felicity Kendal"
+      ],
+      "titles": [
+        "Emily in Paris",
+        "Last Christmas",
+        "Pure Imagination",
+        "How the Grinch Stole Christmas",
+        "People Need People",
+        "Silent Night",
+        "'Twas the Night Before Christmas"
+      ]
+    },
+    "keywords": [
+      "The King's Trust Carol Concert",
+      "Benedict Cumberbatch",
+      "Lily Collins",
+      "Sir Daniel Day-Lewis",
+      "Westminster Abbey"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/a988bd799604-kingstrust.jpg",
+        "caption": "Inside The King's Trust 50th Anniversary Carol Concert at Westminster Abbey",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:45:42 GMT"
+  },
+  "1ylbtz7": {
+    "id": "1ylbtz7",
+    "type": "news",
+    "headline": "Salman Khan Starrer Maatrubhumi Faces Theatrical Release Uncertainty",
+    "dek": "The theatrical release of Salman Khan and Apoorva Lakhia's project Maatrubhumi: May War Rest in Peace on December 4 is reportedly in doubt following a sudden turn of events.",
+    "body": [
+      {
+        "h": "The Unexpected Delay",
+        "p": [
+          "Followers of the Bollywood actor were met with unexpected news regarding his upcoming project. Reports emerged that the film will no longer arrive in cinemas on the previously scheduled date.",
+          "This sudden hurdle adds yet another layer of unpredictability to a production that has already encountered numerous roadblocks throughout its journey to the big screen."
+        ]
+      },
+      {
+        "h": "Signs of Trouble and Cancelled Events",
+        "p": [
+          "Speculation about the theatrical status began to mount when a special preview scheduled for industry members was abruptly called off.",
+          "Despite the cancellation of the fraternity screening, ticketing platforms continued to process ticket purchases for the public while reports of the stall circulated."
+        ]
+      },
+      {
+        "h": "Origins and Title Changes",
+        "p": [
+          "The feature was originally developed under the title Battle of Galwan. It took inspiration from the military confrontation between Indian and Chinese armed forces that occurred in the Galwan Valley.",
+          "Later in its production cycle, the project underwent a title change to its current moniker, accompanied by rumors that the narrative tone had been softened into a family-oriented drama."
+        ]
+      },
+      {
+        "h": "Production Challenges and Schedule Disruptions",
+        "p": [
+          "Director Apoorva Lakhia previously discussed how the leading man's television hosting responsibilities impacted production. Commitments to television work required trimming the filming schedule in Ladakh by a significant margin.",
+          "Because parts of the outdoor shoot had to be moved to indoor sets, the crew relied on additional computer-generated imagery to complete those sequences, contributing heavily to the overall delay."
+        ]
+      },
+      {
+        "h": "A History of Pushed Release Dates",
+        "p": [
+          "The project has experienced multiple schedule revisions since its inception. Initially slated for an April arrival, it was subsequently pushed back to a later date in November.",
+          "That November date was eventually moved to December 4, a revised plan announced just hours prior to the official promotional trailer launch before this latest setback occurred."
+        ]
+      },
+      {
+        "h": "Current Status and Silence from the Team",
+        "p": [
+          "As the situation continues to develop, an official statement from the producers or studio remains pending. Observers await further clarification on when the project might finally reach audiences.",
+          "Inquiries sent to the director and the lead actor's representatives did not yield an immediate reply before the initial reports were published."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The theatrical release of Maatrubhumi: May War Rest in Peace has been thrown into uncertainty after industry reports indicated it will miss its December 4 date. The production has previously faced scheduling shifts, title alterations, and filming adjustments due to television commitments."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan stars in Maatrubhumi: May War Rest in Peace",
+      "The film was directed by Apoorva Lakhia",
+      "The original release date was December 4",
+      "The project was originally titled Battle of Galwan",
+      "The Ladakh shooting schedule was shortened by 16-17 days"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Rishabh Suri",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi May War Rest in Peace release",
+      "Apoorva Lakhia film delay",
+      "Battle of Galwan movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/logo/maatrubhumi_1796308372733_ZuIs_1796308377266_5QSt_83414b68-cf9a-46c2-b30b-43e292fc7fc8_89uo.jpg",
+        "caption": "Salman Khan Starrer Maatrubhumi Faces Theatrical Release Uncertainty",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 20:03:45 +0530"
+  },
+  "1qw6gyn": {
+    "id": "1qw6gyn",
+    "type": "news",
+    "headline": "HBO Unveils New Images and Plot Details for The Gilded Age Season 4 Episode 6",
+    "dek": "HBO has released thirty brand new promotional photos and official plot information for the upcoming sixth episode of The Gilded Age Season 4.",
+    "body": [
+      {
+        "h": "Upcoming Episode Details Released",
+        "p": [
+          "The network behind the hit historical drama series has given followers a major preview of what is to come in the upcoming Sunday broadcast. Fans awaiting the next chapter of the fourth season can look forward to fresh narrative developments and a large gallery of promotional stills.",
+          "The sixth episode of the current season carries the official title \"The Talk of the Town.\" It is scheduled to premiere on Sunday, December 6, bringing further drama to the lavish period production."
+        ]
+      },
+      {
+        "h": "Official Plot Synopsis",
+        "p": [
+          "According to the logline provided by the network, several major characters will face significant personal and professional hurdles in the upcoming installment.",
+          "Specifically, Bertha and Larry step up to manage George's ongoing business complications. Meanwhile, Marian evaluates her future choices, and Peggy encounters William's acquaintances from Newport."
+        ]
+      },
+      {
+        "h": "Character Dynamics in New Photos",
+        "p": [
+          "The newly published collection of thirty promotional photographs offers visual hints about character interactions in the upcoming chapter. Viewers spotted Dr. Reginald Harris returning to the narrative, sharing a hand-holding moment with Ada in one particular still.",
+          "Another image teases a private setting involving Enid and Oscar, suggesting that their recent experiences at the President's dinner may lead to further joint schemes."
+        ]
+      },
+      {
+        "h": "The Duke and Gladys",
+        "p": [
+          "The network's preview confirms that both the Duke and Gladys will feature prominently in the upcoming television chapter.",
+          "However, specific narrative questions remain unanswered regarding their storyline, including whether the Duke has informed his wife that she cannot bear children."
+        ]
+      },
+      {
+        "h": "Cast and Production Background",
+        "p": [
+          "The historical drama series features a large ensemble cast that brings the late nineteenth-century high-society setting to life. Key actors associated with the program include Carrie Coon, Christine Baranski, Cynthia Nixon, and Dennis Haysbert.",
+          "Additional notable performers credited in the series include Ben Ahlers, Ben Lamb, Blake Ritson, Harry Richardson, and Kelley Curran, contributing to the intricate web of societal drama."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO has shared thirty new promotional images and a plot summary for Season 4, Episode 6 of The Gilded Age, titled \"The Talk of the Town\" and airing on December 6. The preview highlights business troubles, character romances, and returning figures like Dr. Reginald Harris, Ada, the Duke, and Gladys."
+        ]
+      }
+    ],
+    "facts": [
+      "The Gilded Age Season 4 Episode 6 is titled The Talk of the Town",
+      "The episode is scheduled to air on Sunday, December 6",
+      "HBO released 30 brand new photos for the episode",
+      "Bertha and Larry take charge of George's business troubles",
+      "Dr. Reginald Harris is seen holding hands with Ada in a still",
+      "Enid and Oscar share a bedroom moment"
+    ],
+    "entities": {
+      "people": [
+        "Bertha",
+        "Larry",
+        "George",
+        "Marian",
+        "Peggy",
+        "William",
+        "Reginald Harris",
+        "Ada",
+        "Enid",
+        "Oscar",
+        "Gladys",
+        "Ben Ahlers",
+        "Ben Lamb",
+        "Blake Ritson",
+        "Carrie Coon",
+        "Christine Baranski",
+        "Cynthia Nixon",
+        "Dennis Haysbert",
+        "Harry Richardson",
+        "Kelley Curran"
+      ],
+      "titles": [
+        "The Gilded Age"
+      ]
+    },
+    "keywords": [
+      "The Gilded Age",
+      "The Gilded Age Season 4 Episode 6",
+      "The Talk of the Town",
+      "The Gilded Age HBO"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/the-gilded-age-season-4-episode-6.jpg",
+        "caption": "HBO Unveils New Images and Plot Details for The Gilded Age Season 4 Episode 6",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:20:19 +0000"
   }
 };
