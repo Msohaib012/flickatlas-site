@@ -326926,5 +326926,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 21:22:37 +0000"
+  },
+  "1fd3wdn": {
+    "id": "1fd3wdn",
+    "type": "news",
+    "headline": "Marvel Studios Elevates Stephen Broussard and Jonathan Schwartz to Co-Heads of Feature Film",
+    "dek": "Marvel Studios has officially promoted key producers Stephen Broussard and Jonathan Schwartz to co-heads of feature film, cementing leadership roles that will guide the MCU into its upcoming mutant era.",
+    "body": [
+      {
+        "h": "Internal Promotions at Marvel Studios",
+        "p": [
+          "Marvel Studios has announced a significant internal promotion involving two of its primary producers. Stephen Broussard and Jonathan Schwartz have been elevated to the position of co-head of feature film, formalizing responsibilities they have already been handling behind the scenes.",
+          "The promotions went into effect last year though the news remained unreported until recently. Both producers have worked closely with studio head Kevin Feige for nearly two decades while shaping the ongoing trajectory of the cinematic universe."
+        ]
+      },
+      {
+        "h": "Upcoming Projects for the New Co-Heads",
+        "p": [
+          "In their expanded capacities, Broussard and Schwartz are directly overseeing the development of Marvel's upcoming feature film slate. Stephen Broussard is attached to produce the upcoming X-Men and Ghost Rider films slated for release in 2028.",
+          "Meanwhile, Jonathan Schwartz holds producer duties for the highly anticipated crossover events Avengers: Doomsday and Avengers: Secret Wars. Both producers continue to work in direct coordination with Kevin Feige on these major titles."
+        ]
+      },
+      {
+        "h": "Kevin Feige's Official Statement",
+        "p": [
+          "Following the public disclosure of the promotions, Marvel Studios head Kevin Feige released a statement addressing the leadership change. He commended both producers for their long-standing contributions to the studio.",
+          "Feige described Stephen Broussard and Jonathan Schwartz as trusted creative partners throughout the development of the franchise over the past twenty years, noting that the titles formally recognize the heavy leadership duties they have shouldered."
+        ]
+      },
+      {
+        "h": "Broader Structural Reorganization",
+        "p": [
+          "The executive promotions formed just one part of a comprehensive restructuring initiative undertaken by Marvel Studios. As part of this wider organizational shift, comic book publishing operations were brought under the portfolio of Brad Winderbaum.",
+          "Winderbaum's expanded oversight now includes comics alongside his existing responsibilities managing animation and television. Additionally, the comic publication division is being relocated from New York to Los Angeles."
+        ]
+      },
+      {
+        "h": "Pivoting Toward Quality and the Mutant Era",
+        "p": [
+          "The leadership shake-up aligns with a strategic shift at Marvel Studios toward prioritizing quality over sheer volume of releases. Following a period of aimless direction after Avengers: Endgame, the studio is actively regaining momentum.",
+          "This renewed focus is evident in the planning for upcoming tentpole projects leading directly into Avengers: Doomsday and Avengers: Secret Wars. The studio is also preparing for a massive influx of characters as it enters a new storytelling phase."
+        ]
+      },
+      {
+        "h": "Building Toward the Future Slate",
+        "p": [
+          "Marvel Studios is setting the stage for a major transition following the conclusion of its current overarching narrative arcs. The aftermath of Avengers: Secret Wars will officially usher in the franchise's long-awaited mutant era.",
+          "Upcoming 2028 releases such as Ghost Rider, X-Men, and Black Panther III will help anchor this new era. While Secret Wars is expected to reset the timeline, films like Black Panther III indicate that certain elements of continuity from the Infinity and Multiverse Sagas will be preserved."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios has promoted key producers Stephen Broussard and Jonathan Schwartz to co-heads of feature film following a restructuring process that occurred last year. The leadership change accompanies a broader studio reorganization that places comic publishing under Brad Winderbaum and prepares the MCU for its upcoming mutant era."
+        ]
+      }
+    ],
+    "facts": [
+      "Stephen Broussard and Jonathan Schwartz were promoted to co-head of feature film for Marvel Studios.",
+      "Stephen Broussard is set to produce the X-Men and Ghost Rider films in 2028.",
+      "Jonathan Schwartz is set to produce Avengers: Doomsday and Avengers: Secret Wars.",
+      "Brad Winderbaum's portfolio was expanded to include comic publication alongside animation and television.",
+      "Comic publication is moving from New York to Los Angeles.",
+      "Kevin Feige released a statement regarding the promotions."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Stephen Broussard",
+        "Jonathan Schwartz",
+        "Brad Winderbaum",
+        "Anuraag Chatterjee"
+      ],
+      "titles": [
+        "X-Men",
+        "Ghost Rider",
+        "Avengers: Doomsday",
+        "Secret Wars",
+        "Avengers: Secret Wars",
+        "Avengers: Endgame",
+        "Black Panther III"
+      ]
+    },
+    "keywords": [
+      "Stephen Broussard Marvel promotion",
+      "Jonathan Schwartz Marvel",
+      "Kevin Feige statement Marvel Studios",
+      "Avengers Doomsday producers"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Marvel.jpg?resize=1200,630",
+        "caption": "Marvel Studios Elevates Stephen Broussard and Jonathan Schwartz to Co-Heads of Feature Film",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 22:10:27 +0000"
+  },
+  "56hq6z": {
+    "id": "56hq6z",
+    "type": "news",
+    "headline": "Naga Chaitanya Applauds Sparsh Shrivastava for His Role in Vrushakarma",
+    "dek": "Naga Chaitanya has highlighted the dedication and intense physical transformation of his co-star Sparsh Shrivastava in the upcoming film Vrushakarma.",
+    "body": [
+      {
+        "h": "Praise From A Co-Star",
+        "p": [
+          "Naga Chaitanya recently took the time to publicly commend the hard work and dedication of his fellow cast member, Sparsh Shrivastava. During promotional activities leading up to their upcoming project, Chaitanya emphasized how vital it is for actors to recognize the commitment of their peers on set.",
+          "The praise sheds light on the collaborative atmosphere during the production of their new cinematic venture, showcasing mutual respect among the leading actors involved in the high-profile release."
+        ]
+      },
+      {
+        "h": "Stepping Out Of Comfort Zones",
+        "p": [
+          "According to statements made by Naga Chaitanya, Sparsh Shrivastava pushed his creative boundaries significantly for this project. Taking on a complex character featuring distinct shades of grey, Shrivastava ventured far outside his usual artistic comfort zone.",
+          "Chaitanya expressed strong confidence that this bold choice will ultimately earn Shrivastava widespread critical acclaim. He noted that the younger actor's compelling portrayal stands out as a major element for audiences to anticipate."
+        ]
+      },
+      {
+        "h": "Intense Physical Transformation",
+        "p": [
+          "The production of the movie involved substantial physical demands, including several high-octane action sequences highlighted by the creative team. While Naga Chaitanya underwent his own head-to-toe physical transformation, Sparsh Shrivastava committed equally heavily to his part.",
+          "Instead of opting for digital visual effects or relying on a stunt double, Shrivastava chose a much more demanding physical route. He immersed himself completely in developing a monster-like persona through rigorous preparation."
+        ]
+      },
+      {
+        "h": "Prosthetic Makeup And Training",
+        "p": [
+          "A major component of Sparsh Shrivastava's preparation involved enduring extensive daily cosmetic procedures. The actor reportedly sat through six hours of prosthetic makeup sessions every single day to achieve his unique look.",
+          "In addition to the grueling makeup process, Shrivastava engaged in exhaustive rehearsals and underwent specialized animal-flow training to master the physical movements required for his intricate character."
+        ]
+      },
+      {
+        "h": "Director Confidence And Plot Background",
+        "p": [
+          "Director Karthik Varma Dandu has also voiced immense confidence in the casting choice, predicting that Shrivastava will emerge as a massive revelation. The filmmaker believes viewers will be thoroughly discussing the performance once the movie reaches theatres.",
+          "The narrative itself places characters against a fascinating backdrop of ancient secrets and supernatural elements. The plot uniquely blends traditional mystery and adventure with themes rooted in Vedic science."
+        ]
+      },
+      {
+        "h": "Project Release Details",
+        "p": [
+          "Anticipation has steadily built around the treasure-hunt adventure titled Vrushakarma, which marks a major addition to Naga Chaitanya's cinematic filmography. Chaitanya stars in the feature as a character named Arjun.",
+          "The high-scale spectacle is backed by producers BVSN Prasad and Sukumar alongside director Karthik Varma Dandu, with the official theatrical release scheduled for December 4, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya praised co-star Sparsh Shrivastava for his dedicated, grey-shaded role in the upcoming adventure film Vrushakarma, releasing on December 4, 2026. Chaitanya highlighted that Shrivastava endured daily six-hour prosthetic sessions and rigorous physical training without a body double. Director Karthik Varma Dandu also expressed confidence that the performance will captivate audiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Naga Chaitanya plays a treasure hunter named Arjun in Vrushakarma.",
+      "Vrushakarma is directed by Karthik Varma Dandu.",
+      "The film is produced by BVSN Prasad and Sukumar.",
+      "Vrushakarma is scheduled to release on December 4, 2026.",
+      "Sparsh Shrivastava underwent six hours of prosthetic makeup daily for his role.",
+      "Sparsh Shrivastava did not use a body double and underwent animal-flow training."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Sparsh Shrivastava",
+        "Karthik Varma Dandu",
+        "BVSN Prasad",
+        "Sukumar"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Laapataa Ladies"
+      ]
+    },
+    "keywords": [
+      "Naga Chaitanya Vrushakarma",
+      "Sparsh Shrivastava Vrushakarma",
+      "Vrushakarma release date",
+      "Karthik Varma Dandu film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/naga-chaitanya-lauds-sparsh-shrivastava-s-performance-in-vrushakarma1796323072.jpg",
+        "caption": "Naga Chaitanya Applauds Sparsh Shrivastava for His Role in Vrushakarma",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-04T00:11:02+05:30"
+  },
+  "1u2h19l": {
+    "id": "1u2h19l",
+    "type": "news",
+    "headline": "Kylie Jenner Joins Timothee Chalamet for Dune: Part Three After-Party",
+    "dek": "Kylie Jenner opted out of the red carpet for the Dune: Part Three premiere but supported boyfriend Timothee Chalamet at the post-screening celebration.",
+    "body": [
+      {
+        "h": "Supporting the Star from the Back Entrance",
+        "p": [
+          "Kylie Jenner made an appearance to support her boyfriend, Timothee Chalamet, at the grand world premiere of his latest motion picture. Instead of walking the main photo line, the reality television star and makeup mogul chose to bypass the red carpet entirely.",
+          "Arriving discreetly through the rear entrance of the venue in Hollywood, California, she kept a relatively low profile before heading inside to join the festivities."
+        ]
+      },
+      {
+        "h": "Vintage Fashion Statement",
+        "p": [
+          "For the high-profile Hollywood gathering, Jenner selected a striking wardrobe choice that quickly drew attention from fashion observers present at the scene.",
+          "She donned a vintage dress hailing from the Fall and Winter 1983 collections of Comme des Garcons, showcasing her distinct personal style while attending the major cinematic event."
+        ]
+      },
+      {
+        "h": "After-Party PDA and Selfies",
+        "p": [
+          "Following the official screening, the couple moved on to the exclusive post-premiere gathering where they were spotted enjoying each other's company.",
+          "Witnesses at the party observed the pair capturing moments together on their phones with cute selfies, while Chalamet was also seen giving Jenner a sweet kiss on the cheek as they mingled with other invited guests."
+        ]
+      },
+      {
+        "h": "Recent Holiday Context",
+        "p": [
+          "The public outing follows closely on the heels of other personal milestones shared by the celebrity couple during the festive holiday season.",
+          "Chalamet recently confirmed in interviews that he and Jenner spent the Thanksgiving holiday together, noting that the arrangement had deviated slightly from their original plans."
+        ]
+      },
+      {
+        "h": "Plot Details of Dune: Part Three",
+        "p": [
+          "The movie marks the third and final installment in the acclaimed science fiction trilogy directed by Denis Villeneuve.",
+          "The narrative picks up nearly two decades after the character Paul Atreides, played by Chalamet, assumes control of the Imperium as Emperor."
+        ]
+      },
+      {
+        "h": "Conflict and Character Dynamics",
+        "p": [
+          "As the Emperor of the Imperium, Paul Atreides must navigate the heavy political fallout and consequences of his absolute reign.",
+          "The storyline incorporates the return of familiar allies alongside the emergence of fresh adversaries and a dangerous conspiracy, while also tracing his intricate relationship with Chani, portrayed by Zendaya."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "Fans eager to witness the conclusion of the epic sci-fi saga will not have to wait much longer for wide distribution in commercial cinemas.",
+          "The production is scheduled to officially arrive in traditional theaters and IMAX screens globally on December 18, 2026, with select international markets launching screenings a couple of days earlier on December 16."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kylie Jenner skipped the red carpet at the world premiere of Dune: Part Three in Hollywood to support Timothee Chalamet, later joining him for PDA-filled moments at the after-party. The final installment of director Denis Villeneuve's trilogy is set to hit theaters on December 18, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Kylie Jenner is 29 years old.",
+      "Timothee Chalamet is 30 years old.",
+      "The world premiere of Dune: Part Three took place on Wednesday, December 2, 2026.",
+      "The premiere event was held in Hollywood, California.",
+      "Dune: Part Three is scheduled to release in theaters and IMAX on December 18, 2026.",
+      "International screenings for Dune: Part Three begin on December 16, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Kylie Jenner",
+        "Timothee Chalamet",
+        "Denis Villeneuve",
+        "Zendaya",
+        "Paul Atreides",
+        "Chani"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Dune: Part Three",
+      "Kylie Jenner",
+      "Timothee Chalamet",
+      "Denis Villeneuve"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kylie-jenner-at-dune-3-premiere.jpg",
+        "caption": "Kylie Jenner Joins Timothee Chalamet for Dune: Part Three After-Party",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 21:52:36 +0000"
+  },
+  "33gvf8": {
+    "id": "33gvf8",
+    "type": "news",
+    "headline": "Luke Evans Heads Cast of New Disney Sci-Fi Series Based on Spaceship Earth",
+    "dek": "The iconic EPCOT theme park attraction is being adapted into a television series, with Lord of the Rings star Luke Evans leading the ensemble cast for an ordered pilot.",
+    "body": [
+      {
+        "h": "Bringing Theme Park Attractions to the Screen",
+        "p": [
+          "Adapting theme park rides into cinematic or television projects has transformed from a novelty into a major trend for entertainment studios. Past examples like Pirates of the Caribbean and Jungle Cruise proved that beloved attractions could evolve into massive box-office franchises. Other properties, including The Haunted Mansion, have similarly found success by turning park experiences into crowd-favorite films.",
+          "Disney is continuing this tradition by turning its attention toward another legendary location. The latest attraction to receive the screen adaptation treatment is Spaceship Earth, an iconic EPCOT ride known for celebrating human communication and history. A pilot episode for the series has officially been ordered."
+        ]
+      },
+      {
+        "h": "Luke Evans Joins the Ensemble Cast",
+        "p": [
+          "The newly ordered pilot has added significant star power by casting Luke Evans in a leading role. Known for his memorable portrayal of Bard the Bowman in Peter Jackson's Hobbit trilogy, Evans brings extensive fantasy and blockbuster experience to the production.",
+          "Evans joins the project following several notable career milestones, including his first-ever Tony nomination for his Broadway debut in The Rocky Horror Show. He is also set to appear alongside Emilia Clarke in the upcoming Prime Video series Criminal."
+        ]
+      },
+      {
+        "h": "A Talented Supporting Cast and Crew",
+        "p": [
+          "Alongside Luke Evans, the series has announced several other promising cast members for the adaptation. Catherine Laga’aia, who starred in the live-action Moana, is slated to appear alongside Deacon Phillippe from Brother Save Us.",
+          "The ensemble also features musician Maeve Touhey, Ta’imua from Jane Austen's Period Drama, and Freddie O’Donahue of Law & Order: Organized Crime. Behind the camera, the creative team includes Jason Fuchs from IT: Welcome to Derry and Michael Waldron, who penned the pilot script."
+        ]
+      },
+      {
+        "h": "Plot Details for the Pilot",
+        "p": [
+          "The premise of the television pilot mirrors the core themes of the EPCOT ride it is based upon, which takes visitors on a 16-minute historical journey through human communication. The story centers on a small group of teenagers hailing from Earth's past and future.",
+          "After a mission designed to avert an imminent global catastrophe goes wrong, these young characters are forced to team up. Together, they prepare to confront a mysterious and vast threat that spans across time itself."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney has ordered a pilot for a new sci-fi series based on the EPCOT theme park ride Spaceship Earth. Lord of the Rings star Luke Evans leads a cast that includes Catherine Laga’aia and Deacon Phillippe, with a script written by Michael Waldron."
+        ]
+      }
+    ],
+    "facts": [
+      "Luke Evans joined the cast of the Spaceship Earth series.",
+      "A pilot for the show has been ordered.",
+      "Michael Waldron and Jason Fuchs are behind-the-scenes additions, with Waldron writing the pilot.",
+      "Other cast members include Catherine Laga’aia, Deacon Phillippe, Maeve Touhey, Ta’imua, and Freddie O’Donahue."
+    ],
+    "entities": {
+      "people": [
+        "Luke Evans",
+        "Peter Jackson",
+        "Catherine Laga’aia",
+        "Deacon Phillippe",
+        "Maeve Touhey",
+        "Ta’imua",
+        "Freddie O’Donahue",
+        "Jason Fuchs",
+        "Michael Waldron",
+        "Emilia Clarke",
+        "Josh Gad"
+      ],
+      "titles": [
+        "Lord of the Rings",
+        "Pirates of the Caribbean",
+        "Jungle Cruise",
+        "The Haunted Mansion",
+        "Spaceship Earth",
+        "The Hobbit",
+        "Moana",
+        "Brother Save Us",
+        "Jane Austen's Period Drama",
+        "Law & Order: Organized Crime",
+        "IT: Welcome to Derry",
+        "Loki",
+        "The Rocky Horror Show",
+        "Criminal",
+        "Beauty and the Beast",
+        "Weekend in Taipei",
+        "Dracula Untold",
+        "Good Grief"
+      ]
+    },
+    "keywords": [
+      "Spaceship Earth",
+      "Luke Evans",
+      "Disney sci-fi series",
+      "Spaceship Earth TV show"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/spaceship-earth.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Luke Evans Heads Cast of New Disney Sci-Fi Series Based on Spaceship Earth",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 22:00:58 GMT"
   }
 };
