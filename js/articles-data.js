@@ -325360,5 +325360,362 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 17:30:19 GMT"
+  },
+  "uylls2": {
+    "id": "uylls2",
+    "type": "news",
+    "headline": "Kumar Vishwas Shares Sweet and Protective Bond with Daughter Kuhu in Viral Breakfast Video",
+    "dek": "Renowned poet Kumar Vishwas has won the internet's heart once again, thanks to a touching video shared by his younger daughter Kuhu Sharma showing him affectionately persuading her to finish her meal.",
+    "body": [
+      {
+        "h": "A Father's Care",
+        "p": [
+          "Famous poet and public figure Kumar Vishwas, currently celebrating the success of the film Ramayan, has always been known for his poetic eloquence and charismatic stage presence. Beyond his literary achievements, his off-screen persona highlights a deeply affectionate family man. His warm rapport with his daughters frequently captures public attention, offering a glimpse into his life away from the spotlight.",
+          "A heartwarming dynamic between the father and daughter recently emerged online, showcasing a deeply relatable morning routine. The charming exchange between Kumar and his younger daughter resonated strongly with audiences across social media platforms, reminding many of typical household mornings."
+        ]
+      },
+      {
+        "h": "The Viral Breakfast Video",
+        "p": [
+          "The internet buzz began when Kuhu Sharma posted a video on social media capturing a quiet moment at the family's dining table. As breakfast progressed, Kuhu mentioned she had eaten enough and could not consume any more food. True to a parent's instinct, the poet refused to back down, affectionately insisting that she take one more bite.",
+          "The lighthearted persuasion highlights how fathers view their children, regardless of age. In the clip, Kuhu responds that she has reached her limit, sparking a playful and loving banter that quickly endeared the video to fans."
+        ]
+      },
+      {
+        "h": "Playful Banter and Health Concerns",
+        "p": [
+          "Refusing to let her skip proper nutrition, Kumar playfully scolds her for substituting meals with protein shakes before heading out into the world. His witty remarks about her morning habits added a humorous touch to the protective gesture, showcasing their comfortable and loving relationship.",
+          "The touching yet funny interaction struck a chord with viewers, as many fans noted that no matter how old children grow, they remain little ones in their parents' eyes. The genuine concern for her health underscored the deep bond they share."
+        ]
+      },
+      {
+        "h": "Kuhu Sharma's Background",
+        "p": [
+          "Kuhu Sharma maintains an active presence on social media, frequently sharing glimpses of her travels, family moments, and daily life milestones. Her online updates often feature cheerful memories spent alongside her father.",
+          "On the academic front, Kuhu completed her graduation in psychology from King's College in London, successfully building an independent path while remaining close to her family."
+        ]
+      },
+      {
+        "h": "Family Ties and Elder Sister Agrata",
+        "p": [
+          "Kumar Vishwas's elder daughter, Agrata Sharma, is also a familiar name in digital spaces. She pursued her Master of Arts in fashion marketing from England and currently manages a marketing agency named Digital Khidki.",
+          "In 2025, Agrata tied the knot with businessman Pavitra Khandelwal in a grand ceremony hosted at the renowned Leela Palace in Udaipur, Rajasthan, marking a major milestone for the family."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Poet Kumar Vishwas showed his protective fatherly side when he lovingly insisted that his younger daughter Kuhu Sharma finish her breakfast in a video shared on December 3, 2026. The heartwarming internet clip captured their playful morning banter regarding health and nutrition, highlighting the close family bond shared by the prominent literary figure."
+        ]
+      }
+    ],
+    "facts": [
+      "The article was published on December 3, 2026.",
+      "Kumar Vishwas is enjoying the success of the film Ramayan.",
+      "Kuhu Sharma graduated in psychology from King's College in London.",
+      "Agrata Sharma completed her Master of Arts in fashion marketing from England.",
+      "Agrata Sharma runs a marketing agency called Digital Khidki.",
+      "Agrata Sharma married businessman Pavitra Khandelwal in 2025 at the Leela Palace in Udaipur, Rajasthan."
+    ],
+    "entities": {
+      "people": [
+        "Kumar Vishwas",
+        "Kuhu Sharma",
+        "Agrata Sharma",
+        "Pavitra Khandelwal"
+      ],
+      "titles": [
+        "Ramayan"
+      ]
+    },
+    "keywords": [
+      "Kumar Vishwas",
+      "Kuhu Sharma",
+      "Kumar Vishwas daughter",
+      "Agrata Sharma",
+      "Ramayan film success"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b114783505da-kumar-vishwas-kuhu-sharma-father-daughter-bond-034210415-16x9.jpg",
+        "caption": "Kumar Vishwas Shares Sweet and Protective Bond with Daughter Kuhu in Viral Breakfast Video",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T18:52:37Z"
+  },
+  "v91faj": {
+    "id": "v91faj",
+    "type": "news",
+    "headline": "Jodie Foster Recalls Sleeping on a Park Bench in Her Twenties After a Wild Night Out with Movie Castmates",
+    "dek": "During a recent interview, the veteran actress looked back at her early Hollywood days, sharing how a stern warning from a director cured her of all-night partying.",
+    "body": [
+      {
+        "h": "An Unexpected Night Out",
+        "p": [
+          "In her early twenties, veteran actress Jodie Foster found herself in a memorable predicament that ended with her waking up on an outdoor park bench. While shooting a movie at the age of 20, Foster decided to spend the entire night socializing and hanging out with various members of the film's cast and crew.",
+          "The nocturnal adventure left little time for actual sleep, resulting in the young star dozing off outside before having to report for her morning duties. Despite the lack of rest, she arrived promptly on set at 6 a.m. ready to work, much like any routine day in the demanding entertainment industry."
+        ]
+      },
+      {
+        "h": "The Director's Stern Warning",
+        "p": [
+          "That early morning arrival did not go unnoticed by the production's filmmaker. The anonymous director pulled Foster aside to address her exhaustion and behavior, issuing a strict admonishment that left a lasting impression on the developing actress.",
+          "According to Foster, the director bluntly told her that her actions had deeply disappointed everyone involved in the production. The critique hit home hard for the young performer, prompting her to completely alter her late-night habits moving forward."
+        ]
+      },
+      {
+        "h": "Learning from Negative Feedback",
+        "p": [
+          "Reflecting on the incident during her appearance on Josh Smith's Great Chat Show, Foster explained how deeply she internalized the filmmaker's reproach. Because she took the feedback so personally, she vowed never to repeat that kind of behavior again.",
+          "The actress noted that it takes only one piece of harsh constructive criticism or a negative pep talk to steer her firmly back onto a disciplined path. While she frequently receives calming pep talks from friends to manage anxiety, this particular reprimand permanently cured her of all-night escapades."
+        ]
+      },
+      {
+        "h": "Deep Bonds on Film Sets",
+        "p": [
+          "Beyond the memorable bench-sleeping incident, Foster also opened up about the intense camaraderie that develops when working on major film productions. She described the unique environment of making movies as feeling less like working with towering industry figures and more like being trapped in a trench together.",
+          "She fondly compared the shared experience to a collective struggle involving bad food, poor coffee, and collaborative decision-making. To Foster, the absolute best part of the job is working alongside peers who listen and act like supportive parental figures guiding the chaotic process."
+        ]
+      },
+      {
+        "h": "A Lifetime in the Spotlight",
+        "p": [
+          "Foster's journey in the entertainment business began extraordinarily early, entering the industry through television commercials and modeling when she was only three years old. Over the decades, she took on iconic roles in celebrated projects such as Taxi Driver, Catchfire, and Hexed, cementing her status as a Hollywood icon.",
+          "Growing up in front of the camera gave her a profound understanding of fame's various cycles. Yet, her perspective on public attention has shifted dramatically as she has matured and entered a new chapter of her life."
+        ]
+      },
+      {
+        "h": "Stepping Away from the Center of Attention",
+        "p": [
+          "During a separate interview earlier with the Irish Times, Foster shared that turning 60 brought a liberating sense of indifference toward many of the things she worried about at ages 45 or 50. She openly admitted that she no longer has any desire to remain the primary center of attention.",
+          "Instead of chasing the spotlight for herself, the veteran star finds much greater excitement in using her platform to open doors and create new opportunities for other people within the industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jodie Foster revealed during a talk show appearance that she spent a night sleeping on a park bench in her twenties after staying out all night with her movie colleagues. A stern warning from the film's director taught her a valuable lesson, ensuring she never repeated the behavior."
+        ]
+      }
+    ],
+    "facts": [
+      "Jodie Foster is 64 years old.",
+      "The incident occurred when Foster was 20 years old.",
+      "Foster started her career at 3 years old.",
+      "Foster appeared on Josh Smith's Great Chat Show."
+    ],
+    "entities": {
+      "people": [
+        "Jodie Foster",
+        "Josh Smith"
+      ],
+      "titles": [
+        "Taxi Driver",
+        "Catchfire",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "Jodie Foster",
+      "Josh Smith Great Chat Show",
+      "Jodie Foster park bench",
+      "Taxi Driver"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/150862203.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Jodie Foster Recalls Sleeping on a Park Bench in Her Twenties After a Wild Night Out with Movie Castmates",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 12:18:45 -0500"
+  },
+  "12tzzj5": {
+    "id": "12tzzj5",
+    "type": "news",
+    "headline": "Vedang Raina Addresses Relationship Rumors and Breakup With Khushi Kapoor",
+    "dek": "Actor Vedang Raina opened up about his personal life on Koffee with Karan 9, confirming his breakup with Khushi Kapoor and addressing rumors involving Sharvari Wagh and Naomika Saran.",
+    "body": [
+      {
+        "h": "Addressing Personal Life on Koffee With Karan 9",
+        "p": [
+          "Bollywood actor Vedang Raina recently appeared as a guest on Koffee with Karan 9, where he chose to openly discuss his relationship status and put an end to ongoing speculation surrounding his personal life.",
+          "During his appearance on the talk show hosted by Karan Johar, the actor addressed the months-long rumors regarding his romantic life and provided clarity on where he currently stands."
+        ]
+      },
+      {
+        "h": "Confirmation of Breakup With Khushi Kapoor",
+        "p": [
+          "In the episode, Vedang officially confirmed that his relationship with Khushi Kapoor has come to an end, bringing finality to the rumors that had been circulating for months.",
+          "The actor acknowledged the closure of that chapter of his life while speaking candidly about how romantic splits impact not just the couple involved, but also their shared community."
+        ]
+      },
+      {
+        "h": "Navigating Shared Social Circles After a Split",
+        "p": [
+          "Karan Johar questioned Vedang about whether it felt awkward remaining part of the same friend group as Khushi Kapoor following their separation.",
+          "Vedang noted that breakups inevitably affect the entire social circle, explaining that parting ways means stepping away from an entire world of people surrounding the relationship, though people eventually adapt and move forward."
+        ]
+      },
+      {
+        "h": "Clearing the Air on Sharvari Wagh",
+        "p": [
+          "The actor also touched upon the rumors linking him to Sharvari Wagh after they worked together in Main Wapas Aaunga.",
+          "He clarified that they are not in a romantic relationship, mentioning with amusement that they discovered their respective breakups through online reports rather than discussing them directly."
+        ]
+      },
+      {
+        "h": "Responding to Rumors Involving Naomika Saran",
+        "p": [
+          "Aside from Sharvari, Vedang addressed speculation connecting his name to Naomika Saran, the granddaughter of Dimple Kapadia and Rajesh Khanna.",
+          "Reacting to the rumors linking him to his co-stars, the actor humorously remarked that according to the reports, he seems to be dating all of his co-stars."
+        ]
+      },
+      {
+        "h": "Embracing Single Status",
+        "p": [
+          "When explicitly asked about his current relationship status by the host, Vedang stated clearly that he is single.",
+          "By addressing these rumors directly, the actor offered a transparent look into how he handles public speculation and the realities of dating in the film industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vedang Raina appeared on Koffee with Karan 9 to confirm his breakup with Khushi Kapoor and clarify his single status. He also addressed and dismissed dating rumors linking him to Sharvari Wagh and Naomika Saran."
+        ]
+      }
+    ],
+    "facts": [
+      "Vedang Raina appeared on Koffee with Karan 9 on December 3, 2026.",
+      "Vedang confirmed his breakup with Khushi Kapoor.",
+      "Vedang addressed rumors involving Sharvari Wagh after working together in Main Wapas Aaunga.",
+      "Vedang responded to rumors linking him to Naomika Saran, the granddaughter of Rajesh Khanna and Dimple Kapadia."
+    ],
+    "entities": {
+      "people": [
+        "Vedang Raina",
+        "Khushi Kapoor",
+        "Karan Johar",
+        "Sharvari Wagh",
+        "Naomika Saran",
+        "Dimple Kapadia",
+        "Rajesh Khanna"
+      ],
+      "titles": [
+        "Main Wapas Aaunga"
+      ]
+    },
+    "keywords": [
+      "Vedang Raina",
+      "Khushi Kapoor",
+      "Sharvari Wagh",
+      "Naomika Saran",
+      "Koffee with Karan 9"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b1110ff4a90c-khushi-kapoor-vedang-raina-03493451-16x9.jpg",
+        "caption": "Vedang Raina Addresses Relationship Rumors and Breakup With Khushi Kapoor",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T18:52:37Z"
+  },
+  "10mq4j0": {
+    "id": "10mq4j0",
+    "type": "news",
+    "headline": "Zendaya Debuts Striking Pixie-Mullet and Archival Fashion at Dune: Part Three Premiere",
+    "dek": "Hairstylist Coree Moreno and longtime stylist Law Roach pull out all the stops for Zendaya's dramatic look at the Hollywood world premiere of Dune: Part Three.",
+    "body": [
+      {
+        "h": "A Punk-Edged Hair Transformation",
+        "p": [
+          "At the world premiere of Dune: Part Three held at Hollywood's TCL Chinese Theatre, Zendaya immediately turned heads with a daring new haircut. Described by her hairstylist, Coree Moreno, as a hybrid between a pixie and a mullet, the hairstyle introduced a distinct punk edge to the red carpet.",
+          "Moreno aimed to capture a juxtaposition of softness and rebellion. The androgynous style blended a sense of strength with delicate, elongated strands framing the face and the nape of the neck for a sculptural, expressive aesthetic."
+        ]
+      },
+      {
+        "h": "Achieving the Sculptural Look",
+        "p": [
+          "To bring the look to life, Moreno began by blow-drying the actor's hair in alternating directions utilizing the ghd Speed, which injected significant volume and lift into the crown.",
+          "Next, Moreno employed the ghd Sculpt flat iron on small, irregular sections, bending them alternately to establish dimension and separation. The tool also helped shape the fragmented fringe, extended sideburns, and longer nape pieces."
+        ]
+      },
+      {
+        "h": "Archival Fashion Statements",
+        "p": [
+          "Zendaya and her longtime stylist, Law Roach, curated her red carpet wardrobe from the Jean Paul Gaultier archives. Her first custom gown, created by creative director Duran Lantink and inspired by the spring 1999 haute couture collection, featured sand-colored draped fabric accented by oversized mirrored discs down the front.",
+          "She completed the initial ensemble with chunky silver accessories from Chopard alongside warm, smoky eye makeup."
+        ]
+      },
+      {
+        "h": "A Second Metallic Ensemble",
+        "p": [
+          "Later during the event, Zendaya made a second carpet appearance in another custom Gaultier look: a metallic blue, armor-inspired bodysuit detailed with olive-green touches that drew direct inspiration from the Fremen stillsuits featured in Denis Villeneuve's cinematic franchise.",
+          "This dramatic outfit change drew natural comparisons to her widely discussed appearance in an archival Thierry Mugler robot suit during the London premiere of Dune: Part Two in 2024."
+        ]
+      },
+      {
+        "h": "About Dune: Part Three",
+        "p": [
+          "Dune: Part Three is scheduled to hit theaters on December 18, serving as the final chapter in Villeneuve's sci-fi trilogy. The narrative is adapted from Frank Herbert's 1969 novel Dune Messiah.",
+          "The plot takes place roughly two decades after Paul Atreides takes power, placing Zendaya's character Chani at the center of the political intrigue threatening his rising empire."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Legacy",
+        "p": [
+          "Alongside Timothée Chalamet and Zendaya, the upcoming feature boasts an impressive ensemble cast featuring Florence Pugh, Anya Taylor-Joy, Jason Momoa, and franchise newcomer Robert Pattinson.",
+          "The premiere event and its bold fashion choices cement the ongoing cultural impact of the franchise and Zendaya's status as a formidable red-carpet icon."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zendaya debuted a striking pixie-mullet hairstyle and archival Jean Paul Gaultier outfits at the world premiere of Dune: Part Three in Hollywood. The final installment of Denis Villeneuve's trilogy is adapted from Frank Herbert's 1969 novel and arrives in theaters on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "Dec 3, 2026",
+      "December 18",
+      "1969",
+      "2024"
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Coree Moreno",
+        "Law Roach",
+        "Duran Lantink",
+        "Denis Villeneuve",
+        "Frank Herbert",
+        "Timothée Chalamet",
+        "Florence Pugh",
+        "Anya Taylor-Joy",
+        "Jason Momoa",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune Messiah",
+        "Dune: Part Two"
+      ]
+    },
+    "keywords": [
+      "Zendaya Dune Part Three",
+      "Coree Moreno Zendaya hair",
+      "Dune Part Three premiere",
+      "Zendaya pixie mullet"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/zendaya-dune-premiere.png?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Zendaya Debuts Striking Pixie-Mullet and Archival Fashion at Dune: Part Three Premiere",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 17:11:43 +0000"
   }
 };

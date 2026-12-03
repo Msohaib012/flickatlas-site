@@ -5831,6 +5831,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2025-07-24",
+      "date_kind": "release",
+      "id": 1481097,
+      "providers": [
+        {
+          "logo_path": "/cgfAUbWv7QcVkf9LZw07FjnuFv7.png",
+          "name": "Klassiki"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2025-07-21",
       "date_kind": "release",
       "id": 244447,

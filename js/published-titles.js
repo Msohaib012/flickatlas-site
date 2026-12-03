@@ -78545,5 +78545,841 @@ window.FA_PUBLISHED = {
     "runtime": 15,
     "providers": [],
     "providers_wtw": []
+  },
+  "1481097": {
+    "id": 1481097,
+    "type": "movie",
+    "title": "Summer School, 2001",
+    "poster_path": "/pCzo2iNm1uSzi2kpcvLmAd9JVpy.jpg",
+    "backdrop_path": "/cSLRpGk72ZIy09hGKvCmifMKFAV.jpg",
+    "vote_average": 6.556,
+    "vote_count": 9,
+    "overview": "A teenage boy returns to his family after years apart, scarred from being sent to Vietnam while his younger brother stayed in Czechia. After reunion, he faces a distant father, a mother desperate to mend the past, and a brother uneasy about sharing the spotlight. One chaotic summer pushes them to their limits when the younger brother falls from a roof. Between misunderstandings and clumsy family dynamics, they learn that sometimes, healing begins by letting the cracks show.",
+    "industry": "world",
+    "popularity": 0.9515,
+    "original_language": "cs",
+    "origin_country": [
+      "CZ"
+    ],
+    "trailer": {
+      "key": "xkIxi9wxS_U",
+      "name": "Letní škola, 2001 (Dužan Duong, 2025) — Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 890000,
+    "revenue": 189177,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "The first Czech-Viet film.",
+    "status": "Released",
+    "production_countries": [
+      "CZ",
+      "SK"
+    ],
+    "spoken_languages": [
+      "cs",
+      "vi"
+    ],
+    "certification": "12+",
+    "release_date": "2025-07-24",
+    "date_kind": "release",
+    "runtime": 103,
+    "providers": [
+      {
+        "name": "Klassiki",
+        "logo_path": "/cgfAUbWv7QcVkf9LZw07FjnuFv7.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Klassiki",
+        "logo_path": "/cgfAUbWv7QcVkf9LZw07FjnuFv7.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1096831": {
+    "id": 1096831,
+    "type": "movie",
+    "title": "Maserati: The Brothers",
+    "poster_path": "/uMqSH5wp4BaKBPKPv87BTgcg0cQ.jpg",
+    "backdrop_path": "/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
+    "industry": "world",
+    "popularity": 2.8869,
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "GB",
+      "DE"
+    ],
+    "trailer": {
+      "key": "ISYAoVc2f_4",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 100000000,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IT",
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en",
+      "it"
+    ],
+    "certification": "18+",
+    "release_date": "2026-12-03",
+    "date_kind": "release",
+    "runtime": 92,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "288672": {
+    "id": 288672,
+    "type": "tv",
+    "title": "Pride and Prejudice",
+    "poster_path": "/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+    "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "vote_average": 5.5,
+    "vote_count": 6,
+    "overview": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+    "industry": "world",
+    "popularity": 10.6448,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "_A8hp6afV-0",
+      "name": "Meet the Bennets - Official Trailer #2",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-PG",
+    "first_air_date": "2026-12-03",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 6,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2026-12-03",
+        "name": "Limited Series"
+      }
+    ],
+    "created_by": [
+      "Dolly Alderton"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1795186": {
+    "id": 1795186,
+    "type": "movie",
+    "title": "The Kingdom of Rexmonte",
+    "poster_path": "/zVuqMrjo4UvSJq9Jj4JK1thGn9N.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a Sudden Invasion threatens their kingdom, a fractured royal family must face their long-avoided differences in order to protect their denizens, restore the peace, and secure their domain.",
+    "industry": "world",
+    "popularity": 0.1528,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1480672": {
+    "id": 1480672,
+    "type": "movie",
+    "title": "One Minute to Midnight",
+    "poster_path": "/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
+    "backdrop_path": "/focIzK3CnbgAe6SmpQxH0Gj68Nn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As he is about to separate from his partner, with whom he lives in Eastern France, 49-year-old Léo learns of the death of his biological father whom he never knew. Before traveling to Italy to deal with the inheritance, he spends a few days in Paris to take stock of his life. Between conversations with his activist daughter and encounters with ghosts from his past, he begins to question his very existence, and, above all, his relationships with women.",
+    "industry": "world",
+    "popularity": 2.22,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-02",
+    "date_kind": "release",
+    "runtime": 107,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "334379": {
+    "id": 334379,
+    "type": "tv",
+    "title": "Empress of Flames",
+    "poster_path": "/uisfifX5MFwLIGdlG5mP3wTuZFr.jpg",
+    "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+    "industry": "world",
+    "popularity": 2.1602,
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "TH"
+    ],
+    "spoken_languages": [
+      "th"
+    ],
+    "certification": "R21",
+    "first_air_date": "2026-12-03",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 6,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2026-12-03",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1794645": {
+    "id": 1794645,
+    "type": "movie",
+    "title": "Atividade Paranormal: Portal Para o Mundo Fatal",
+    "poster_path": "/n3MFJJj1Glk98mDyhXwBSYnvOyS.jpg",
+    "backdrop_path": "/ioyZhPLYG49hpMNJrRC2fzbe48i.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0997,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "16",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1814949": {
+    "id": 1814949,
+    "type": "movie",
+    "title": "The Pond",
+    "poster_path": "/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+    "backdrop_path": "/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "When a group of life-long friends take a floatplane to a remote lake house to celebrate their terminally ill friend, they are horrified when they discover she's become a vessel for a parasite that threatens to infect the entire group.",
+    "industry": "world",
+    "popularity": 2.5526,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2026-11-26",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1786213": {
+    "id": 1786213,
+    "type": "movie",
+    "title": "A Christmas Cookie Caper: A Puzzle Time Mystery",
+    "poster_path": "/kIFtTfggNx3hl3DN6mmp2ZjtSsx.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a celebrity baker is found unconscious during Winter Haven's 100th Annual Christmas Cookie Challenge, amateur sleuth Vera Vexley races to clear her friend's name. With stolen recipes, hidden secrets and a cryptic crossword clue leading the way, Vera must solve the mystery before Christmas.",
+    "industry": "world",
+    "popularity": 0.8066,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1784668": {
+    "id": 1784668,
+    "type": "movie",
+    "title": "Regarding Memory and Neglect",
+    "poster_path": "/4xmtxFcXkoV8PbeEO1SOrmaBPE5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Brazil, bereaved families from different eras search for the remains of their loved ones and the truth about how they died. In old home movies, the dead come back to life. But even decades later, the authorities would rather keep the facts hidden.",
+    "industry": "world",
+    "popularity": 0.3513,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 86,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1784339": {
+    "id": 1784339,
+    "type": "movie",
+    "title": "Voyage",
+    "poster_path": "/50RzwBnll6iVuzfCriJ8ZCsGUjX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Nature documentary",
+    "industry": "world",
+    "popularity": 0.1109,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "E",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 20,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771024": {
+    "id": 1771024,
+    "type": "movie",
+    "title": "12 Mile: Guiding the Archipelago",
+    "poster_path": "/otHHRO7I3B8xaG5nQHeNRAPIEuK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A documentary film about Prof. Mochtar Kusumaatmadja.",
+    "industry": "world",
+    "popularity": 0.3946,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "SU",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 86,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1750957": {
+    "id": 1750957,
+    "type": "movie",
+    "title": "Limiar-4",
+    "poster_path": "/5BEbpEIB5fzsQLOUtC0r6BiWg42.jpg",
+    "backdrop_path": "/ohcYtzmiIoB6n31N6dqrpxkYxOi.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After waking up in an isolated cell surrounded by a vast ocean, Nora must remember why she is there. With few memories due to trauma, she spends most of her time trying to piece together fragments of her past while dealing with her intrusive cellmate.",
+    "industry": "world",
+    "popularity": 0.1571,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-10",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1733009": {
+    "id": 1733009,
+    "type": "movie",
+    "title": "Breaking the ICE",
+    "poster_path": "/gl4bazfRHuiINhxUgFJmiBLqg3B.jpg",
+    "backdrop_path": "/vZSrHPhYE5DvvnsQguIozmgtJ6m.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A student-produced documentary created by Radio and Television students and faculty at Suffolk County Community College. The film explores the local impacts of ICE enforcement, deportation, and immigration on Long Island communities.",
+    "industry": "world",
+    "popularity": 0.1294,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "A Story of Polar Opposites on Long Island.",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1727974": {
+    "id": 1727974,
+    "type": "movie",
+    "title": "First Cuts are the Deepest",
+    "poster_path": "/tlosCZUb1F74hj1C0MrBlvsl2nq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Filmed over six years across different parts of Thailand, the documentary follows three children as they grow through friendship, loss, confusion, silence, and change during their childhood.",
+    "industry": "world",
+    "popularity": 0.3822,
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "Three Thai children, six years of becoming.",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "th"
+    ],
+    "certification": "PG",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 106,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1721627": {
+    "id": 1721627,
+    "type": "movie",
+    "title": "Skeer",
+    "poster_path": "/2rUi2a6lG7rcCVgPopZdPRReneJ.jpg",
+    "backdrop_path": "/qmw4D6Lu1dxW9DljnHJVpYYrx40.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A broke widower facing eviction with his daughter turns to reckless get-rich-quick schemes that quickly spiral into chaos.",
+    "industry": "world",
+    "popularity": 0.2853,
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 1500000,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "nl"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1655305": {
+    "id": 1655305,
+    "type": "movie",
+    "title": "Watkins Law",
+    "poster_path": "/l85EpJdfrJ9uP3ymXdk21P8cysR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A decade after Jallow's  sexual relationship with his teacher, Miss Watkins, they meet again and are forced to confront the past they never quite escaped.",
+    "industry": "world",
+    "popularity": 0.3973,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 17,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1644597": {
+    "id": 1644597,
+    "type": "movie",
+    "title": "Yolki 13",
+    "poster_path": "/zACvr860cjKyFGKblBybsdGmaut.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The stories of people's destinies, intertwined by genuine New Year's magic and sorcery in one grand story, are told through the serial number of the new installment, a symbol of change and transformation. The hero of one of the short stories, filming of which recently concluded in Moscow, is a wayward businessman named Igor, who finds himself caught in a whirlwind of adventures on New Year's Eve: a fortune teller places a curse on him that can only be lifted by reuniting with his daughter, whose existence Igor has long preferred to forget. He turns to the renowned and fashionable psychic Aleksandr Sheps for help. Furthermore, Igor must discover what truly matters most in life.",
+    "industry": "world",
+    "popularity": 0.9124,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "12+",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1632190": {
+    "id": 1632190,
+    "type": "movie",
+    "title": "My Imaginary Enemy",
+    "poster_path": "/oGDIz1642ocxXghdVqrXu5kkW9t.jpg",
+    "backdrop_path": "/cLAYP7cAMr8bxVak171Gw7RWqep.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Emma, a curious and imaginative nine-year-old girl, loves unicorns, spaceships, and Christmas trees. She lives with her quirky family: her mother Sara, a molecular gastronomy enthusiast; her sharp-witted grandmother Loredana; and her stern father Leo, a science teacher worried about the fantasy world Emma inhabits. Emma’s imaginary friend, Mojito, helps her escape reality, but her parents—on the verge of separation—struggle to understand her. Meanwhile, Bob, Leo’s long-forgotten imaginary friend, reappears, trying to reconnect with him before vanishing forever. The story explores Emma’s journey to find a balance between her dreams, reality, and her family dynamics.",
+    "industry": "world",
+    "popularity": 0.4419,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-03",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "",
+    "release_date": "2026-12-10",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };
