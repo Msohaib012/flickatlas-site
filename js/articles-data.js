@@ -326110,5 +326110,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 19:45:21 GMT"
+  },
+  "htj7ao": {
+    "id": "htj7ao",
+    "type": "news",
+    "headline": "Avengers: Doomsday Smashes India Advance Booking Records With Rs 84.28 Crore Gross",
+    "dek": "Marvel's highly anticipated tentpole has crossed massive pre-sales figures with two weeks still remaining before its official theatrical debut.",
+    "body": [
+      {
+        "h": "Massive Pre-Sales Milestone",
+        "p": [
+          "Avengers: Doomsday has generated immense momentum at the Indian box office, amassing a staggering gross of Rs 84.28 crore in advance bookings as of the afternoon of December 3. This phenomenal figure was achieved with a full fourteen days remaining before the film's official release in the country.",
+          "When excluding blocked seats from the total calculation, the pre-sales stand at Rs 75.56 crore. The massive demand demonstrates the extraordinary excitement surrounding the upcoming Marvel Cinematic Universe tentpole among Indian fans."
+        ]
+      },
+      {
+        "h": "Ticket Sales and Show Counts",
+        "p": [
+          "The superhero spectacle has already moved 13.77 lakh tickets, inclusive of blocked seats, spread across 9,068 total shows. Even without counting the blocked seats, the film successfully sold 12.34 lakh tickets across its advance window.",
+          "A notable portion of these sales, amounting to Rs 2.77 crore, was booked immediately after the 6:00 AM cut-off time. Furthermore, the overall occupancy across all days on sale is currently recorded at 50 per cent, or 44 per cent when excluding blocked seats."
+        ]
+      },
+      {
+        "h": "Extended Weekend and Housefull Screenings",
+        "p": [
+          "Advance bookings currently cover four distinct dates of shows, running from Thursday, December 17, through Sunday, December 20. The pre-sales are currently dominated by opening-day screenings, though the remaining days of the extended opening weekend are steadily adding to the cumulative total.",
+          "Among the thousands of shows scheduled, 621 have already been reported as houseful, while an additional 193 screenings are completely sold out. These metrics point directly toward a record-breaking opening for the blockbuster."
+        ]
+      },
+      {
+        "h": "Metropolitan Lead and Language Breakdown",
+        "p": [
+          "Geographically, Mumbai has emerged as the top-performing city in India for advance collections, raking in a massive gross of Rs 15.18 crore, or Rs 13.21 crore when excluding blocked seats. This strong metropolitan performance significantly bolsters the film's national figures.",
+          "In terms of language preference, English-language screenings are spearheading the demand, pulling in Rs 70.13 crore gross and accounting for 83 per cent of the overall advance earnings from 6,692 shows. Meanwhile, regional versions in Hindi and Tamil are also witnessing a steady surge in bookings."
+        ]
+      },
+      {
+        "h": "Premium Formats and Formats Performance",
+        "p": [
+          "Specialized viewing experiences have also contributed heavily to the pre-sales tally. Premium formats including IMAX, 4DX, Dolby, ICE, and EPIQ have collectively brought in Rs 7.73 crore gross, translating to Rs 6.81 crore net of blocked seats.",
+          "These premium screenings represent roughly 9 per cent of the total advance gross while occupying just 8 per cent of the total showings. Standard 2D shows contributed Rs 38.54 lakh, while standard 3D screenings brought in Rs 32.15 lakh."
+        ]
+      },
+      {
+        "h": "Cast, Direction, and Creative Background",
+        "p": [
+          "The monumental scale of the film is driven by the return of several iconic characters and actors to the Marvel Cinematic Universe. Notably, Robert Downey Jr is back in the franchise, taking on the role of the primary antagonist, Doctor Doom, alongside returning stars like Chris Evans and Chris Hemsworth.",
+          "Helmed by directors Anthony and Joe Russo, the narrative is set to bring together the Avengers, Fantastic Four, and X-Men. Heroes from three distinct universes will confront an existential threat under the direction of the filmmakers behind Avengers: Infinity War and Avengers: Endgame."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has achieved a gross of Rs 84.28 crore in advance bookings across India with 14 days remaining before its release. The film opens in India on December 17, driven by strong English screenings and high ticket sales in metropolitan hubs like Mumbai."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday grossed Rs 84.28 crore in advance bookings in India by the afternoon of December 3, 2026",
+      "The film sold 13.77 lakh tickets across 9,068 shows with 14 days left until its release",
+      "Avengers: Doomsday releases in India on December 17",
+      "Mumbai leads city collections with a gross of Rs 15.18 crore for advance bookings",
+      "English-language screenings contribute 83 per cent of the film's total gross"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Russo",
+        "Joe Russo",
+        "Mimansa Shekhar"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Infinity War",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday advance booking India",
+      "Robert Downey Jr Doctor Doom",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156605727,thumbsize-872576,width-1280,height-720,resizemode-75/156605727.jpg",
+        "caption": "Avengers: Doomsday Smashes India Advance Booking Records With Rs 84.28 Crore Gross",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T20:51:30Z"
+  },
+  "9wotx5": {
+    "id": "9wotx5",
+    "type": "news",
+    "headline": "Dragon Ball Super: Beerus Episode 9 Sets the Stage for Super Saiyan Blue",
+    "dek": "As Goku and Vegeta train away from Earth, the Z Fighters prepare for a fierce showdown in episode 9 of Dragon Ball Super: Beerus.",
+    "body": [
+      {
+        "h": "The Return of Frieza's Army",
+        "p": [
+          "With Goku and Vegeta away training on Beerus's planet, Earth's remaining defenders find themselves facing a massive army of one thousand soldiers led by Frieza. When Gohan dons his tracksuit and adopts a Super Saiyan transformation, the resurrected tyrant is immediately reminded of his initial defeat on the planet Namek.",
+          "This current arc serves as a nostalgic callback to some of the most celebrated moments in Dragon Ball Z, while also offering fans a chance to experience the Golden Frieza Saga with a much-improved presentation."
+        ]
+      },
+      {
+        "h": "Refining the Narrative",
+        "p": [
+          "The original Resurrection 'F' storyline faced considerable criticism from viewers due to uneven animation quality and prolonged subplots. In this updated adaptation, Toei Animation has streamlined the narrative significantly by removing distractions like Captain Ginyu taking over Tagoma's body.",
+          "Instead, Tagoma is dispatched early in the story, allowing Frieza to reach Earth much faster. This structural change cuts straight to the core conflict and builds heavy anticipation for the upcoming battles."
+        ]
+      },
+      {
+        "h": "Release Schedule and Global Timings",
+        "p": [
+          "Episode 9 of Dragon Ball Super: Beerus, titled 'Clash 'F',' is scheduled to broadcast on Fuji TV in Japan before becoming available internationally. Subtitled simulcasts will launch on platforms such as Crunchyroll and Hulu via Disney+, while Netflix subscribers in the United States will experience a six-day delay.",
+          "The episode arrives globally on Sunday, December 6, 2026, hitting time zones like 9:00 AM PST, 12:00 PM EST, and 5:00 PM GMT."
+        ]
+      },
+      {
+        "h": "Dub Timelines and Holiday Breaks",
+        "p": [
+          "Viewers following the English dubbed version will need to exercise additional patience. With Crunchyroll's Thursday releases lagging behind the Japanese broadcast by five episodes, the dub is projected to reach this installment in early January 2027.",
+          "Additionally, a brief scheduling adjustment will affect the start of the new year. The series will skip the first Sunday of January 2027 for the holiday, shifting episode 13 to a later date while keeping all December weekly releases completely uninterrupted."
+        ]
+      },
+      {
+        "h": "Earth's Defenders Hold the Line",
+        "p": [
+          "Following an intense cliffhanger in the previous chapter, Gohan's display of power left Frieza grinning rather than backing down. Meanwhile, Goku continues struggling to lock onto Earth's energy signature from Beerus's planet via Instant Transmission.",
+          "Until Goku and Vegeta can return, fighters like Piccolo, Krillin, Tien, Master Roshi, and Jaco must hold the frontline against an increasingly dangerous antagonist."
+        ]
+      },
+      {
+        "h": "Paving the Way for Major Transformations",
+        "p": [
+          "Beyond the immediate skirmish, anticipation is mounting for the full introduction of Super Saiyan Blue. Following a clean visual overhaul of the Super Saiyan God transformation earlier in the run, recent sparring hints have set lofty expectations for what comes next.",
+          "Episode 9 also marks the exact halfway point of the 19-episode series, giving Toei Animation an opportunity to redeem a historically criticized portion of the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dragon Ball Super: Beerus is approaching its ninth episode with a faster-paced adaptation of the Golden Frieza Saga. As Earth's Z Fighters stand their ground against the tyrant's forces, fans worldwide await the official debut of Super Saiyan Blue."
+        ]
+      }
+    ],
+    "facts": [
+      "Dragon Ball Super: Beerus episode 9 is titled 'Clash 'F''.",
+      "Episode 9 releases on Sunday, December 6, 2026.",
+      "The series runs for a total of 19 episodes.",
+      "Frieza's army consists of 1,000 soldiers."
+    ],
+    "entities": {
+      "people": [
+        "Umair Nakade",
+        "Adam Holmes"
+      ],
+      "titles": [
+        "Dragon Ball Super: Beerus",
+        "Dragon Ball Z"
+      ]
+    },
+    "keywords": [
+      "Dragon Ball Super Beerus episode 9",
+      "Dragon Ball Super Beerus release date",
+      "Golden Frieza Saga",
+      "Super Saiyan Blue Dragon Ball Super Beerus"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dragon-ball-super-beerus-super-saiyan-blue-goku.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Dragon Ball Super: Beerus Episode 9 Sets the Stage for Super Saiyan Blue",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 19:31:21 GMT"
+  },
+  "l08exo": {
+    "id": "l08exo",
+    "type": "news",
+    "headline": "Apoorva Lakhia Addresses Online Abuse and Release Challenges for Maatrubhumi",
+    "dek": "Director Apoorva Lakhia opens up about facing severe backlash from Salman Khan's fans over songs like Teri Sexy Beauty and Madirapan, while praising the superstar's steadfast support during the uncertain production journey of Maatrubhumi: May War Rest in Peace.",
+    "body": [
+      {
+        "h": "Introduction to the Release Hurdles",
+        "p": [
+          "Apoorva Lakhia has addressed the roadblocks surrounding his upcoming directorial project, Maatrubhumi: May War Rest in Peace. The movie, which features one of India's biggest cinematic stars, has recently faced intense speculation regarding its production status and theatrical arrival.",
+          "As the scheduled release date approaches, the filmmaker has shed light on the intense pressure of handling a high-profile venture and the various uncertainties that have plagued the project's journey to the big screen."
+        ]
+      },
+      {
+        "h": "Backlash Over Songs",
+        "p": [
+          "A significant source of friction for the director has come from the audience reception of specific musical numbers. Tracks titled Teri Sexy Beauty and Madirapan drew substantial criticism from listeners who questioned whether celebratory and romantic songs were appropriate for a war-themed movie centered on soldiers and their sacrifices.",
+          "Lakhia noted that the massive fandom associated with the leading actor can sometimes result in harsh online reactions. When certain tracks miss the mark with these followers, the filmmaker acknowledged that he bears the brunt of their digital anger."
+        ]
+      },
+      {
+        "h": "Dealing With Fan Reactions",
+        "p": [
+          "Navigating social media criticism has become part of the territory for Lakhia. He shared that he occasionally responds directly to critics when he has free time on his hands, choosing not to take every single negative remark to heart.",
+          "The director views these direct exchanges as an inevitable part of the experience of collaborating with a major megastar who commands such a passionate and vocal following."
+        ]
+      },
+      {
+        "h": "Salman Khan's Steadfast Support",
+        "p": [
+          "Amid the frustration and speculation regarding whether the film would make it to theatres, Lakhia found reassurance from his leading man and producer. The final days before a premiere involve immense nerves, technical checks for overseas prints, visual effects, and last-minute edits.",
+          "Whenever frustration mounted, the director would message the actor to express his anxiety about the chaotic situation. In response, the star consistently offered comfort, telling him to focus on his creative work while promising to handle the external pressures."
+        ]
+      },
+      {
+        "h": "Reassuring Text Messages",
+        "p": [
+          "The producer's hands-on reassurance played a crucial role in keeping the production afloat during its most stressful phases. Lakhia recalled how the actor routinely told him to stay calm because he was standing right in front of him to absorb the pressure.",
+          "Once administrative and logistical hurdles were successfully cleared, the star would simply text the director with a concise message confirming that the task was complete."
+        ]
+      },
+      {
+        "h": "Cast and Production Details",
+        "p": [
+          "The movie has been backed by Salma Khan under the banner of Salman Khan Films. In addition to the primary star, the project features Chitrangda Singh in a prominent role alongside the leading hero.",
+          "The comprehensive ensemble cast also includes Anoop Bikram Shahi, Mukesh Rishi, Ankur Bhatia, Zeyn Shaw, Abhilash Chaudhary, Jason Tham, Vipin Bhardwaj, Hemant Kher, Prashant Tamang, and several other notable performers."
+        ]
+      },
+      {
+        "h": "Release Speculation and Timeline",
+        "p": [
+          "Maatrubhumi: May War Rest in Peace was originally slated for a theatrical release on December 4, 2026. However, various industry reports and circulating rumors have suggested that the film could potentially face a postponement.",
+          "Despite the swirling speculation about its ultimate arrival in cinemas, the team's ongoing navigation of production milestones continues to keep the project in the industry spotlight."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia has spoken about the online abuse he received from Salman Khan's fans regarding songs like Teri Sexy Beauty and Madirapan in the upcoming film Maatrubhumi: May War Rest in Peace. Despite facing release hurdles and production uncertainties, Lakhia credited the star producer for offering continuous reassurance throughout the stressful journey."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi: May War Rest in Peace is directed by Apoorva Lakhia.",
+      "The film stars Salman Khan and Chitrangda Singh.",
+      "The movie is produced by Salma Khan under Salman Khan Films.",
+      "The controversy involves the songs Teri Sexy Beauty and Madirapan.",
+      "The film features an ensemble cast including Anoop Bikram Shahi, Mukesh Rishi, Ankur Bhatia, Zeyn Shaw, Abhilash Chaudhary, Jason Tham, Vipin Bhardwaj, Hemant Kher, and Prashant Tamang.",
+      "The scheduled theatrical release date was December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Salma Khan",
+        "Chitrangda Singh",
+        "Anoop Bikram Shahi",
+        "Mukesh Rishi",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Abhilash Chaudhary",
+        "Jason Tham",
+        "Vipin Bhardwaj",
+        "Hemant Kher",
+        "Prashant Tamang"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Teri Sexy Beauty",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi",
+      "Apoorva Lakhia",
+      "Salman Khan",
+      "Teri Sexy Beauty",
+      "Chitrangda Singh"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156606966,thumbsize-722296,width-1280,height-720,resizemode-75/156606966.jpg",
+        "caption": "Apoorva Lakhia Addresses Online Abuse and Release Challenges for Maatrubhumi",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T20:51:30Z"
+  },
+  "h7f3jq": {
+    "id": "h7f3jq",
+    "type": "news",
+    "headline": "Tom Hardy's Historical Thriller Series Taboo Emerges As An Underrated Gem",
+    "dek": "Years after its debut, Tom Hardy's gritty historical thriller Taboo continues to captivate viewers, with a second season currently in development.",
+    "body": [
+      {
+        "h": "Tom Hardy's Television Journey",
+        "p": [
+          "While Tom Hardy has built a stellar reputation through major cinematic thrillers and action films, his work on television has cemented his status as a versatile performer. Collaborating with prominent filmmakers like Christopher Nolan and starring in acclaimed movies such as Mad Max: Fury Road and The Revenant, Hardy has simultaneously maintained a strong presence on the small screen.",
+          "His television credits include appearances in Band of Brothers, notable turns in Peaky Blinders, and the Paramount+ hit MobLand. However, among his various small-screen projects, the historical drama series Taboo holds a particularly special place in the actor's career."
+        ]
+      },
+      {
+        "h": "The Origins Of Taboo",
+        "p": [
+          "Taboo was created by Tom Hardy alongside his father, Chip Hardy, based on a shared story concept. The duo developed the series alongside Peaky Blinders creator Steven Knight, with acclaimed filmmaker Ridley Scott serving as an executive producer.",
+          "The narrative follows James Keziah Delaney, an adventurer who returns to England in 1814 after spending twelve years in Africa and being presumed dead. Upon his homecoming, James discovers he has inherited his late father's shipping enterprise, pulling him into a dangerous web of intrigue."
+        ]
+      },
+      {
+        "h": "A Dangerous 1814 London",
+        "p": [
+          "Upon inheriting his father's empire and a powerful deed, James finds himself hunted by the East India Company, the British Crown, and American spies. To protect himself and seek retribution for his father, he plunges deep into London's treacherous criminal underworld.",
+          "The show subverts traditional Regency drama tropes by presenting a filthy, cold, and perilous London. The setting functions almost as a character itself, framing clandestine meetings in soot-darkened alleys and tense confrontations near the Thames docks."
+        ]
+      },
+      {
+        "h": "A Stellar Supporting Cast",
+        "p": [
+          "Tom Hardy anchors the production with his signature brooding menace, portraying James as a protagonist who inspires both fear and support. His performance drives the narrative forward through intense encounters and calculated power struggles.",
+          "Alongside Hardy, the show features an impressive ensemble of veteran and award-winning performers. The supporting cast includes Jessie Buckley, Stephen Graham, Michael Kelly, Tom Hollander, and Jonathan Pryce, whose performances are further elevated by Max Richter's haunting musical score."
+        ]
+      },
+      {
+        "h": "Critical Reception And Audience Scores",
+        "p": [
+          "Upon its initial broadcast, Taboo carved out a distinct niche among crime dramas. It holds a 76 percent critical approval rating on Rotten Tomatoes, reflecting a generally favorable reception from professional reviewers.",
+          "Meanwhile, the series earned a much higher 91 percent audience score, highlighting its strong appeal among general viewers who appreciated its dark atmosphere and complex character dynamics."
+        ]
+      },
+      {
+        "h": "The Long-Awaited Second Season",
+        "p": [
+          "Nearly a decade after the series premiere, Tom Hardy confirmed that a second installment is officially in development. While promoting MobLand season 2, the actor acknowledged that competing professional commitments delayed the continuation of the story.",
+          "Hardy expressed his passion for returning to the project, noting the ambition to create something epic and risk-taking. The upcoming season faces high expectations, particularly regarding how it handles the central mysteries surrounding James's time in Africa."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tom Hardy's historical thriller series Taboo, created alongside Chip Hardy and Steven Knight, is receiving renewed attention as its long-awaited second season moves into development. Despite a modest critical score and a strong audience rating of 91 percent on Rotten Tomatoes, the show remains a standout television project featuring an acclaimed supporting cast and a haunting score by Max Richter."
+        ]
+      }
+    ],
+    "facts": [
+      "Taboo premiered in 2017.",
+      "The series features an audience score of 91 percent on Rotten Tomatoes.",
+      "The critical approval rating for Taboo on Rotten Tomatoes is 76 percent.",
+      "James Keziah Delaney returns to England in 1814 after 12 years in Africa.",
+      "Tom Hardy confirmed that Taboo season 2 is in development."
+    ],
+    "entities": {
+      "people": [
+        "Tom Hardy",
+        "Chip Hardy",
+        "Steven Knight",
+        "Ridley Scott",
+        "Christopher Nolan",
+        "Jessie Buckley",
+        "Stephen Graham",
+        "Michael Kelly",
+        "Tom Hollander",
+        "Jonathan Pryce",
+        "Max Richter"
+      ],
+      "titles": [
+        "Taboo",
+        "Mad Max: Fury Road",
+        "The Revenant",
+        "Band of Brothers",
+        "Peaky Blinders",
+        "MobLand",
+        "Hamnet",
+        "Adolescence",
+        "House of Cards",
+        "The White Lotus",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "Taboo season 2",
+      "Tom Hardy Taboo",
+      "Steven Knight Taboo",
+      "James Keziah Delaney"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-hardy-as-james-keziah-delaney-in-taboo-season-1-episode-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tom Hardy's Historical Thriller Series Taboo Emerges As An Underrated Gem",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 19:00:20 GMT"
   }
 };
