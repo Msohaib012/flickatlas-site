@@ -318892,5 +318892,439 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 01:00:18 GMT"
+  },
+  "xbfh29": {
+    "id": "xbfh29",
+    "type": "news",
+    "headline": "Overseas Advance Bookings Open Up for Shah Rukh Khan's King",
+    "dek": "International ticket sales have officially commenced for Shah Rukh Khan's upcoming action spectacle King, directed by Siddharth Anand and slated for a December 2026 theatrical debut.",
+    "body": [
+      {
+        "h": "International Advance Bookings Commence",
+        "p": [
+          "Global ticket windows for the highly anticipated film King have officially begun accepting reservations across international territories. This development marks a major milestone as the countdown to the movie's theatrical rollout enters its final stages.",
+          "Movie enthusiasts residing outside India can now secure their seats well ahead of the premiere date. International distributors are anticipating robust demand following the opening of these ticket sales."
+        ]
+      },
+      {
+        "h": "Global Distribution and Leadership Remarks",
+        "p": [
+          "Phars Film is serving as the official lead international distributor responsible for bringing the project to overseas screens. The company's leadership highlighted the immense worldwide star power associated with the leading actor.",
+          "According to Ahmad Golchin, Chairman of Phars Film, the global appeal of the protagonist transcends borders, languages, and generations. He noted that launching the ticket reservations is an exciting step toward delivering a memorable theatrical event."
+        ]
+      },
+      {
+        "h": "Creative Collaboration and Production Backing",
+        "p": [
+          "The project brings together major industry heavyweights, being produced by Red Chillies Entertainment in association with Marflix Pictures. Directorial duties are handled by Siddharth Anand, who previously collaborated with the lead star on the blockbuster Pathaan.",
+          "This reunion between the director and the lead actor has injected extra excitement into the marketing campaign. Expectations remain exceptionally high for the high-energy action sequences promised in the film."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Musical Highlights",
+        "p": [
+          "Beyond the main lead, the movie features a massive ensemble cast including Deepika Padukone, Abhishek Bachchan, Anil Kapoor, and Jackie Shroff. Additional prominent names attached to the project include Jaideep Ahlawat and Suhana Khan.",
+          "Musical promotions are already underway, marked by the release of the second track titled Daddy Cool. This specific song reunited the leading actor with Kareena Kapoor Khan for the first time in fifteen years since their last collaboration in Ra.One."
+        ]
+      },
+      {
+        "h": "Context in the Star's Career",
+        "p": [
+          "This project represents the prominent actor's return to the big screen following his previous theatrical release Dunki in 2023. He also made a brief cameo appearance in the satirical comedy series Bads of Bollywood in 2025.",
+          "The series was directed by his son, Aryan Khan, adding another family connection to his recent entertainment ventures. Meanwhile, anticipation continues to build across global fan bases as the release window approaches."
+        ]
+      },
+      {
+        "h": "Release Timing and Holiday Competition",
+        "p": [
+          "The action feature is scheduled to hit cinema halls globally on December 24, 2026. This arrival positions the film squarely in the middle of a busy holiday season for international moviegoers.",
+          "The December release slate also features major global titles such as Avengers Doomsday. Despite heavy competition at the box office, expectations remain strong for a dominant theatrical run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "International advance bookings for Shah Rukh Khan's upcoming film King have officially opened through distributor Phars Film ahead of its December 24, 2026 release. Directed by Siddharth Anand and produced by Red Chillies Entertainment with Marflix Pictures, the high-energy action movie features an extensive ensemble cast and arrives following the actor's last theatrical appearance in Dunki."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan",
+      "Siddharth Anand",
+      "King",
+      "December 2, 2026",
+      "December 24, 2026",
+      "Phars Film",
+      "Ahmad Golchin",
+      "Red Chillies Entertainment",
+      "Marflix Pictures",
+      "Pathaan",
+      "Dunki",
+      "Bads of Bollywood",
+      "Aryan Khan",
+      "Avengers Doomsday",
+      "Daddy Cool",
+      "Kareena Kapoor Khan",
+      "Ra.One",
+      "Deepika Padukone",
+      "Abhishek Bachchan",
+      "Anil Kapoor",
+      "Jackie Shroff",
+      "Jaideep Ahlawat",
+      "Suhana Khan"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Thampi",
+        "Aryan Khan",
+        "Siddharth Anand",
+        "Ahmad Golchin",
+        "Kareena Kapoor Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Suhana Khan",
+        "Katrina Kaif",
+        "Kiara Advani",
+        "Karisma Kapoor",
+        "Ranbir",
+        "Ranveer"
+      ],
+      "titles": [
+        "King",
+        "Avengers Doomsday",
+        "Dunki",
+        "Bads of Bollywood",
+        "Pathaan",
+        "Ra.One"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King",
+      "King overseas advance bookings",
+      "Siddharth Anand King movie",
+      "Shah Rukh Khan December 2026 release"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/overseas-advance-bookings-open-up-for-shah-rukh-khan-s-king1796217791.jpg",
+        "caption": "Overseas Advance Bookings Open Up for Shah Rukh Khan's King",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T18:55:39+05:30"
+  },
+  "rpcffd": {
+    "id": "rpcffd",
+    "type": "news",
+    "headline": "Johnny Depp's Ebenezer Crosses Major Box Office Milestone After Exiting Hundreds of Theaters",
+    "dek": "Despite dropping over 500 screens during the Thanksgiving holiday frame, Johnny Depp's new Christmas Carol adaptation has pushed past $100 million globally and cleared its break-even threshold.",
+    "body": [
+      {
+        "h": "Unexpected Holding Power at the Box Office",
+        "p": [
+          "Losing hundreds of theaters during the busy Thanksgiving holiday stretch typically signals a rapid decline for a theatrical release. Yet, Johnny Depp's newest starring vehicle is proving to be a stubborn exception to traditional box office rules. Even as multiplexes clear out screens to accommodate fresh arrivals, resilient ticket sales in its remaining locations have propelled the Charles Dickens adaptation past a significant financial milestone.",
+          "The holiday drama originally debuted across 3,535 North American venues before expanding slightly to 3,545 screens in its second frame. However, heading into its third week, the film lost 536 locations, dropping its domestic theater count down to 3,009 spots across the region."
+        ]
+      },
+      {
+        "h": "Surging Per-Screen Averages Despite Screen Loss",
+        "p": [
+          "Operating with roughly 15% fewer screens did not stunt the feature's momentum; instead, its domestic weekend gross actually climbed 10% to reach $8.6 million. This increase lifted the average earnings per theater from $2,197 to $2,843, driving the worldwide total past $100 million when incorporating international figures.",
+          "The film currently sits at a global cumulative gross of $108.5 million. This total breaks down into $48.3 million generated domestically alongside $60.2 million secured from various international markets."
+        ]
+      },
+      {
+        "h": "First Major Global Hit Since 2018",
+        "p": [
+          "Crossing the nine-figure global threshold marks a notable career high point for its lead actor. The holiday release officially stands as Johnny Depp's first theatrical project to gross more than $100 million worldwide since the release of Fantastic Beasts: The Crimes of Grindelwald in 2018.",
+          "This achievement follows several years of smaller, independent projects. The current global haul places it nearly 2.9 times its reported $38 million production budget, easily outpacing the traditional industry rule that films need roughly 2.5 times their production costs to cover marketing expenses and theater splits."
+        ]
+      },
+      {
+        "h": "Holiday Season Competition and Comparisons",
+        "p": [
+          "During the competitive Thanksgiving frame, the title held fourth place at the domestic box office. It ranked behind prominent competitors including The Hunger Games: Sunrise on the Reaping, Focker In-Law, and Disney's Hexed.",
+          "When stacked against past theatrical adaptations of the same classic novella, the film outpaces historical entries unadjusted for inflation. While it trails Disney's 2009 animated version starring Jim Carrey, which grossed $315.7 million globally on a $190 million budget, it has earned far more than Bill Murray's 1988 comedy Scrooged and The Muppet Christmas Carol."
+        ]
+      },
+      {
+        "h": "Mixed Critical Reception Versus Strong Audience Approval",
+        "p": [
+          "The picture's staying power arrives in the absence of overwhelming critical praise. Directed by Ti West, the PG-13 release holds a 55% critics' score on Rotten Tomatoes, accompanied by writing from Nathaniel Halpern and production by Emma Watts.",
+          "Regular moviegoers have shown far more enthusiasm than critics. Audiences awarded the feature an A- CinemaScore alongside a 90% verified audience rating, backed by a supporting cast that includes Ian McKellen, Rupert Grint, Daisy Ridley, and Andrea Riseborough."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Window and December Challenges",
+        "p": [
+          "Operating under Paramount's 45-day theatrical window commitment, the movie is slated to remain on the big screen for nearly four additional weeks before transitioning to digital platforms. Maintaining its current screen count will prove difficult as multiplexes prepare for a crowded December lineup.",
+          "Major upcoming competition includes Dune: Part Three and Avengers: Doomsday arriving on December 18, followed by The Angry Birds Movie 3 on December 23, and Jumanji: Open World alongside Werwulf on December 25. Despite this heavy traffic, its festive theme provides a counter-programming edge for audiences seeking a seasonal alternative to major action franchises."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Depp's Ebenezer surpassed $100 million globally, reaching $108.5 million after three weeks in theaters despite losing over 500 screens. Operating on a $38 million production budget, the holiday release has successfully cleared its break-even point and stands as the actor's highest-grossing worldwide release since 2018."
+        ]
+      }
+    ],
+    "facts": [
+      "Ebenezer opened in 3,535 North American theaters before expanding to 3,545 locations in its second weekend.",
+      "The film lost 536 screens in its third week, bringing its domestic count down to 3,009 venues.",
+      "Domestic weekend earnings climbed 10% to $8.6 million despite a 15% drop in locations.",
+      "Per-theater average earnings rose from $2,197 to $2,843.",
+      "The worldwide total stands at $108.5 million, with $48.3 million domestic and $60.2 million international.",
+      "The film's production budget is $38 million.",
+      "It is Johnny Depp's first theatrical release to gross over $100 million worldwide since Fantastic Beasts: The Crimes of Grindelwald in 2018.",
+      "Disney's 2009 animated adaptation starring Jim Carrey grossed $315.7 million worldwide on a $190 million budget.",
+      "Bill Murray's Scrooged grossed $59.5 million and The Muppet Christmas Carol grossed $31.7 million.",
+      "The film holds a 55% critics' score on Rotten Tomatoes, an A- CinemaScore, and a 90% verified audience rating.",
+      "Ebenezer is directed by Ti West, written by Nathaniel Halpern, and produced by Emma Watts.",
+      "The cast includes Johnny Depp, Ian McKellen, Rupert Grint, Daisy Ridley, Andrea Riseborough, Sam Claflin, and Tramell Tillman.",
+      "The film has a runtime of 116 minutes and a PG-13 rating."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Manuel Demegillo",
+        "Jim Carrey",
+        "Bill Murray",
+        "Ti West",
+        "Ian McKellen",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Andrea Riseborough",
+        "Nathaniel Halpern",
+        "Emma Watts",
+        "Sam Claflin",
+        "Tramell Tillman"
+      ],
+      "titles": [
+        "Ebenezer",
+        "Fantastic Beasts: The Crimes of Grindelwald",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Focker In-Law",
+        "Hexed",
+        "Scrooged",
+        "The Muppet Christmas Carol",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "The Angry Birds Movie 3",
+        "Jumanji: Open World",
+        "Werwulf"
+      ]
+    },
+    "keywords": [
+      "Johnny Depp Ebenezer",
+      "Ebenezer box office",
+      "Ebenezer movie Ti West",
+      "Johnny Depp holiday movie 2026"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-18t102512-898.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Johnny Depp's Ebenezer Crosses Major Box Office Milestone After Exiting Hundreds of Theaters",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 02:00:17 GMT"
+  },
+  "1pc0gzn": {
+    "id": "1pc0gzn",
+    "type": "news",
+    "headline": "The Dirty Picture 2 Officially Announced With Inspiration From Zeenat Aman",
+    "dek": "Fifteen years after the release of the original hit, producer Ektaa Kapoor has announced The Dirty Picture 2, drawing creative inspiration from the life and legacy of veteran actress Zeenat Aman.",
+    "body": [
+      {
+        "h": "Sequel Announcement Revealed",
+        "p": [
+          "Producer Ektaa R Kapoor has officially announced the development of The Dirty Picture 2, marking a major expansion of the hit cinematic franchise. The announcement arrived on Wednesday, exactly fifteen years after the original movie first premiered in theatres in 2011.",
+          "The upcoming project will draw its core inspiration from the remarkable life and cinematic journey of veteran Bollywood actress Zeenat Aman. Filmmaker Ektaa Kapoor shared the news through social media to commemorate the milestone anniversary of the franchise."
+        ]
+      },
+      {
+        "h": "Celebrating a Trailblazer",
+        "p": [
+          "In her announcement, producer Ektaa Kapoor highlighted the profound impact of Zeenat Aman on Hindi cinema. She praised the veteran star as an iconic woman who routinely challenged conventional norms during an era when strict societal expectations governed the lives and careers of women.",
+          "The filmmaker explicitly acknowledged Aman's enduring contributions to the film industry, cementing her reputation as one of the most unconventional and daring stars in the history of Indian cinema."
+        ]
+      },
+      {
+        "h": "Legacy of the Original Film",
+        "p": [
+          "The original movie, The Dirty Picture, released in 2011 and was directed by Milan Luthria. Upon its theatrical arrival, the feature achieved massive critical appreciation alongside significant commercial success at the box office.",
+          "Lead actress Vidya Balan delivered a legendary, career-defining performance in the feature, portraying a character inspired by the life of South Indian actress Silk Smitha. Her unforgettable acting won her widespread acclaim and the prestigious National Film Award for Best Actress."
+        ]
+      },
+      {
+        "h": "Zeenat Aman's Iconic Filmography",
+        "p": [
+          "Zeenat Aman remains a deeply celebrated figure within Hindi cinema, known for delivering powerful and memorable performances across multiple decades. Her stellar filmography includes enduring classic titles such as Hare Rama Hare Krishna, Yaadon Ki Baaraat, Don, Satyam Shivam Sundaram, Insaf Ka Tarazu, and Qurbani.",
+          "Throughout her illustrious career, Aman became widely recognized for her bold screen presence, highly distinctive personal style, and fearless selection of unconventional roles that consistently shattered prevailing stereotypes about female characters in mainstream movies."
+        ]
+      },
+      {
+        "h": "A Landmark Anniversary",
+        "p": [
+          "The timing of the sequel announcement on December 2 directly coincides with the exact fifteen-year anniversary of the first film's theatrical debut. Producer Ektaa Kapoor noted that she finally feels ready to tell this new story after waiting a decade and a half.",
+          "Fans and industry observers alike are now looking forward to seeing how the creative team translates the extraordinary, barrier-breaking journey of Zeenat Aman onto the big screen in this upcoming instalment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Ektaa Kapoor has announced The Dirty Picture 2 on Wednesday, exactly fifteen years after the original film premiered in 2011. The upcoming sequel will be inspired by the life and career of veteran actress Zeenat Aman, building on the legacy of the original Milan Luthria-directed hit starring Vidya Balan."
+        ]
+      }
+    ],
+    "facts": [
+      "The Dirty Picture 2 was announced on Wednesday, December 2, 2026.",
+      "The announcement marks 15 years since the original film released in 2011.",
+      "Ektaa R Kapoor is the producer who announced the sequel.",
+      "The film will be inspired by the life of Zeenat Aman.",
+      "The original film was directed by Milan Luthria.",
+      "Vidya Balan starred in the original film and won the National Film Award for Best Actress.",
+      "Zeenat Aman starred in Hare Rama Hare Krishna, Yaadon Ki Baaraat, Don, Satyam Shivam Sundaram, Insaf Ka Tarazu, and Qurbani."
+    ],
+    "entities": {
+      "people": [
+        "Ektaa R Kapoor",
+        "Zeenat Aman",
+        "Milan Luthria",
+        "Vidya Balan",
+        "Silk Smitha"
+      ],
+      "titles": [
+        "The Dirty Picture",
+        "The Dirty Picture 2",
+        "Hare Rama Hare Krishna",
+        "Yaadon Ki Baaraat",
+        "Don",
+        "Satyam Shivam Sundaram",
+        "Insaf Ka Tarazu",
+        "Qurbani"
+      ]
+    },
+    "keywords": [
+      "The Dirty Picture 2",
+      "Zeenat Aman",
+      "Ektaa Kapoor",
+      "Vidya Balan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/collage-website-home-slider-980x514-61796209811.jpg",
+        "caption": "The Dirty Picture 2 Officially Announced With Inspiration From Zeenat Aman",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T16:45:28+05:30"
+  },
+  "13civlt": {
+    "id": "13civlt",
+    "type": "news",
+    "headline": "Hwang In Youp And Nam Ji Hyun Confirmed To Lead Upcoming Office Romance Drama",
+    "dek": "The two actors have officially signed on to star as rival team leaders in the upcoming Monday-Tuesday series titled A Hearty Confession: 183Hz.",
+    "body": [
+      {
+        "h": "Official Casting Confirmation",
+        "p": [
+          "Viewers can look forward to a brand new pairing as actors Hwang In Youp and Nam Ji Hyun have officially been confirmed to star together in an upcoming television series. The casting announcement was made public on December 3, revealing that the two stars will headline the new Monday-Tuesday broadcast.",
+          "The upcoming project is titled A Hearty Confession: 183Hz using its literal translation. Production teams and fans alike have expressed high expectations for the collaborative pairing as preparation for the series gets underway."
+        ]
+      },
+      {
+        "h": "Source Material And Premise",
+        "p": [
+          "The narrative of the series draws its foundation from a popular web novel. At its core, the story functions as an office romance that blends professional ambition with personal tension.",
+          "The plot revolves around two individuals who share a history from eight years prior when one acted as a mentor and the other as a new employee. Now, they are set to cross paths once again as competing team leaders at a fashion platform also named 183Hz."
+        ]
+      },
+      {
+        "h": "Character Details For Baek Seon Ho",
+        "p": [
+          "Hwang In Youp steps into the role of Baek Seon Ho, who serves as the menswear team leader and a managing director at the fashion company. He holds a reputation for his exceptional capability to revive struggling fashion platforms.",
+          "Reflecting on his past dynamic with the female lead, he was previously characterized as an unforgiving mentor who demanded perfection from rookies. Upon their reunion, however, he surprises her by displaying a significantly warmer and more affectionate demeanor."
+        ]
+      },
+      {
+        "h": "Character Details For Go Eun Young",
+        "p": [
+          "Nam Ji Hyun portrays Go Eun Young, a driven professional who utilized her competitive spirit to climb the corporate ladder and become the youngest womenswear team leader.",
+          "The return of her former mentor immediately triggers memories of her early, clumsy days as a rookie employee, causing her initial nervousness. As he begins to validate her professional growth, her emotional stance toward him undergoes a notable shift."
+        ]
+      },
+      {
+        "h": "The Backdrop Of Fashion Platform 183Hz",
+        "p": [
+          "The setting of the series centers around the fictional fashion platform 183Hz. The corporate environment serves as more than just a backdrop for professional rivalry.",
+          "According to production descriptions, the platform captures both the retail thrills of shopping and the subtle, heart-fluttering moments of blossoming workplace romance between the leads."
+        ]
+      },
+      {
+        "h": "Cast Background And Previous Credits",
+        "p": [
+          "Both lead actors bring extensive television experience to the project. Hwang In Youp has previously built a strong following through his memorable performances in True Beauty, Family by Choice, and Dream to You.",
+          "Nam Ji Hyun boasts an equally impressive filmography, having captivated audiences with her work in Suspicious Partner, Good Partner, and To My Beloved Thief, establishing her strong dramatic capabilities."
+        ]
+      },
+      {
+        "h": "Production Expectations And Release Window",
+        "p": [
+          "The creative team behind the series has expressed strong enthusiasm regarding the casting choice, noting that the collaboration forms a dream romance pairing due to the distinct charms of both leads.",
+          "Fans will need to exercise patience as they await the premiere, with the broadcast currently slated to air during the second half of 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hwang In Youp and Nam Ji Hyun are confirmed to star in the upcoming Monday-Tuesday office romance drama A Hearty Confession: 183Hz based on a popular web novel. The story follows former mentor and mentee figures who reunite eight years later as team leaders at a fashion platform, with the series scheduled to air in the second half of 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "December 3",
+      "A Hearty Confession: 183Hz",
+      "Hwang In Youp",
+      "Nam Ji Hyun",
+      "eight years",
+      "second half of 2027"
+    ],
+    "entities": {
+      "people": [
+        "Hwang In Youp",
+        "Nam Ji Hyun",
+        "Baek Seon Ho",
+        "Go Eun Young",
+        "S Nam"
+      ],
+      "titles": [
+        "A Hearty Confession: 183Hz",
+        "True Beauty",
+        "Family by Choice",
+        "Dream to You",
+        "Suspicious Partner",
+        "Good Partner",
+        "To My Beloved Thief"
+      ]
+    },
+    "keywords": [
+      "A Hearty Confession: 183Hz",
+      "Hwang In Youp",
+      "Nam Ji Hyun",
+      "A Hearty Confession drama"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/03112442/hwanginyoup-namjihyun.png",
+        "caption": "Hwang In Youp And Nam Ji Hyun Confirmed To Lead Upcoming Office Romance Drama",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 02:43:51 +0000"
   }
 };

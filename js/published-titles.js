@@ -6770,7 +6770,14 @@ window.FA_PUBLISHED = {
       "Bala SB",
       "Srihari Jagannathan"
     ],
-    "providers": []
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "316970": {
     "id": 316970,
@@ -7095,7 +7102,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Ved Raj"
     ],
-    "providers": []
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "328402": {
     "id": 328402,
@@ -11568,21 +11582,9 @@ window.FA_PUBLISHED = {
     "runtime": 44,
     "providers": [
       {
-        "name": "Disney Plus",
-        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
         "type": "flatrate"
       }
     ]
@@ -34563,12 +34565,6 @@ window.FA_PUBLISHED = {
     ],
     "providers": [
       {
-        "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
         "name": "fuboTV",
         "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
         "region": "US",
@@ -34601,12 +34597,6 @@ window.FA_PUBLISHED = {
       {
         "name": "Spectrum On Demand",
         "logo_path": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
-        "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -67735,7 +67725,14 @@ window.FA_PUBLISHED = {
       "Satish Nair",
       "Nav Nirman Singh"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "718833": {
@@ -71870,7 +71867,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-06",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1602350": {
@@ -74232,7 +74236,14 @@ window.FA_PUBLISHED = {
       "Ravi Dubey",
       "Sargun Mehta"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1564177": {
@@ -75245,7 +75256,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Jed Mercurio"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1831499": {
