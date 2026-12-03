@@ -103,6 +103,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 15:41:51 +0000"
   },
+  "12cmy0u": {
+    "id": "12cmy0u",
+    "type": "news",
+    "headline": "How the Harry Potter Movies Altered Harry and Cho Chang's Romance",
+    "dek": "While Ginny Weasley ultimately won Harry Potter's heart, his romantic journey began elsewhere—though the film adaptations significantly changed the dynamic compared to J.K. Rowling's original novels.",
+    "entities": {
+      "people": [
+        "J.K. Rowling",
+        "Harry Potter",
+        "Ginny Weasley",
+        "Cho Chang",
+        "Cedric Diggory",
+        "Marietta Edgecombe"
+      ],
+      "titles": [
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter Cho Chang romance",
+      "Harry Potter and Ginny Weasley",
+      "J.K. Rowling books movie changes",
+      "Cho Chang Dumbledore Army betrayal"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/harry-potters-first-love-wasnt-ginny-heres-how-the-movie-changes-it-from-the-og-j-k-rowlings-books-01.jpg",
+        "caption": "How the Harry Potter Movies Altered Harry and Cho Chang's Romance",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:36:59 +0000"
+  },
   "1qw6gyn": {
     "id": "1qw6gyn",
     "type": "news",
@@ -149,6 +182,103 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 15:20:19 +0000"
+  },
+  "hoxa6c": {
+    "id": "hoxa6c",
+    "type": "news",
+    "headline": "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+    "dek": "Following its theatrical run in South Korea, the acclaimed revenge thriller directed by Kim Mi Jo arrives on the global streaming platform.",
+    "entities": {
+      "people": [
+        "Lee Jung Eun",
+        "Gong Hyo Jin",
+        "Park So Dam",
+        "Lee Yeon",
+        "Kim Mi Jo",
+        "Byun Yo Han",
+        "Baek Sang Hyun",
+        "Na Hong Jin"
+      ],
+      "titles": [
+        "The Journey to Gyeong-ju",
+        "Hope",
+        "OK Madam 2"
+      ]
+    },
+    "keywords": [
+      "The Journey to Gyeong-ju Netflix",
+      "Lee Jung Eun Gong Hyo Jin Park So Dam",
+      "Kim Mi Jo The Journey to Gyeong-ju",
+      "Byun Yo Han Baek Sang Hyun"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/L22oA3_2d.jpg",
+        "caption": "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:18:18 +0000"
+  },
+  "m9kmnu": {
+    "id": "m9kmnu",
+    "type": "news",
+    "headline": "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+    "dek": "Veteran actor and Rajya Sabha MP Kamal Haasan released his recent parliamentary address, cautioning against a North-South divide, speaking out against the vandalism of fellow Tamil Nadu lawmakers' homes, and advocating for an integrated, secular Indian union.",
+    "entities": {
+      "people": [
+        "Kamal Haasan",
+        "Kanimozhi",
+        "A Raja",
+        "TR Baalu",
+        "Mani Ratnam",
+        "Rajinikanth",
+        "Donald Trump"
+      ],
+      "titles": [
+        "Thug Life",
+        "Dharman",
+        "KHxRK"
+      ]
+    },
+    "keywords": [
+      "Kamal Haasan Parliament speech",
+      "Kamal Haasan North South divide",
+      "Tamil Nadu MPs targeted Parliament",
+      "Kamal Haasan delimitation debate"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136424769,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T20:46:01+05:30"
+  },
+  "blb1li": {
+    "id": "blb1li",
+    "type": "news",
+    "headline": "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+    "dek": "In an unprecedented collaboration, Apple, OpenAI, Anthropic, and other major technology leaders have urged the internet to adopt quantum-resistant encryption immediately.",
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Apple Anthropic OpenAI encryption",
+      "quantum computing security tech giants",
+      "NIST Post-Quantum Cryptography standards",
+      "Silicon Valley joint statement encryption"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/44/16by9/2026/12/03/444a64b024c94ac19d95a9dc2eba3713_xl.jpg",
+        "caption": "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-03T07:07:46-08:00"
   },
   "suy82z": {
     "id": "suy82z",
@@ -4795,185 +4925,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 10:22:29 +0000"
-  },
-  "j7bz0d": {
-    "id": "j7bz0d",
-    "type": "news",
-    "headline": "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
-    "dek": "The makers of Gunmaaster G9 have launched a fresh track titled Dil Ke Theatre Meinn, showcasing Avneet Kaur in a glamorous dance sequence alongside Emraan Hashmi.",
-    "entities": {
-      "people": [
-        "Avneet Kaur",
-        "Himesh Reshammiya",
-        "Sunidhi Chauhan",
-        "Keshav Anand",
-        "Emraan Hashmi",
-        "Aditya Datt",
-        "Genelia Deshmukh",
-        "Aparshakti Khurana",
-        "Manoj Muntashir Shukla",
-        "Meghdeep Bose"
-      ],
-      "titles": [
-        "Gunmaaster G9",
-        "Dil Ke Theatre Meinn",
-        "Aashiq Banaya Aapne",
-        "Awarapan 2",
-        "Ground Zero",
-        "Haq"
-      ]
-    },
-    "keywords": [
-      "Gunmaaster G9",
-      "Dil Ke Theatre Meinn",
-      "Avneet Kaur",
-      "Emraan Hashmi",
-      "Himesh Reshammiya"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028858.jpg",
-        "caption": "Gunmaaster G9 New Track 'Dil Ke Theatre Meinn' Released Featuring Avneet Kaur",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 10:09:51 +0000"
-  },
-  "1gewiny": {
-    "id": "1gewiny",
-    "type": "news",
-    "headline": "Everything We Know About Avengers Doomsday Cast, Plot, and Multiversal Threats",
-    "dek": "A comprehensive look at the upcoming crossover event Avengers Doomsday, detailing the massive ensemble cast, multiversal incursions, and return of iconic characters.",
-    "entities": {
-      "people": [
-        "Siddharth Thampi",
-        "Steve Rogers",
-        "Peggy",
-        "Loki",
-        "Dr. Doom",
-        "Mark Ruffalo",
-        "Elizabeth Olsen",
-        "Kevin Feige",
-        "Tobey Maguire",
-        "Andrew Garfield",
-        "James Marsden",
-        "Kelsey Grammer",
-        "Alan Cumming",
-        "Rebecca Romijn",
-        "Sir Ian McKellen",
-        "Sir Patrick Stewart",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Joseph Quinn",
-        "Ebon Moss-Bachrach",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Anthony Mackie",
-        "Sebastian Stan",
-        "Tom Hiddleston",
-        "Simu Liu",
-        "Paul Rudd",
-        "Robert Downey Jr.",
-        "Michael Caine"
-      ],
-      "titles": [
-        "Avengers Doomsday",
-        "Avengers: Doomsday",
-        "Avengers Endgame: Encore",
-        "VisionQuest",
-        "Spider-Man Brand New Day",
-        "Iron Man",
-        "Spider-Man: No Way Home",
-        "The Marvels"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday cast",
-      "Robert Downey Jr Doctor Doom",
-      "X-Men and Fantastic Four Avengers Doomsday",
-      "Avengers Doomsday plot"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/avengers1796204009.jpg",
-        "caption": "Everything We Know About Avengers Doomsday Cast, Plot, and Multiversal Threats",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-02T15:33:07+05:30"
-  },
-  "1ihh8wi": {
-    "id": "1ihh8wi",
-    "type": "news",
-    "headline": "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
-    "dek": "The acclaimed documentary by Yuval Abraham and Rachel Szor will be accessible to global audiences in more than 20 languages starting December 7.",
-    "entities": {
-      "people": [
-        "Yuval Abraham",
-        "Rachel Szor",
-        "Katharine Viner"
-      ],
-      "titles": [
-        "NAZA"
-      ]
-    },
-    "keywords": [
-      "NAZA documentary",
-      "Yuval Abraham Rachel Szor",
-      "Guardian NAZA free release",
-      "NAZA Gaza documentary"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/09/NAZA-Still-Low-res-C-The-Guardian.jpg?w=1024",
-        "caption": "The Guardian Sets Free Online Launch Date For Award-Winning Gaza Documentary NAZA",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 10:00:00 +0000"
-  },
-  "tf39iw": {
-    "id": "tf39iw",
-    "type": "news",
-    "headline": "Shah Rukh Khan Reflects on Stardom After Topping 2026 Popularity Rankings",
-    "dek": "Shah Rukh Khan secures the number one position on IMDb's Most Popular Indian Star of 2026 list, surpassing major contemporaries like Ranbir Kapoor and Ranveer Singh.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Ranbir Kapoor",
-        "Ranveer Singh",
-        "Yash",
-        "Sharvari",
-        "Sara Arjun",
-        "Wamiqa Gabbi",
-        "Mamitha Baiju",
-        "Alia Bhatt",
-        "Suriya",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Suhana Khan",
-        "Kareena Kapoor Khan"
-      ],
-      "titles": [
-        "King",
-        "Dhurandhar: The Revenge",
-        "Ramayana: Part 1"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan IMDb Most Popular Indian Star",
-      "Shah Rukh Khan King release date",
-      "Ranbir Kapoor Ranveer Singh 2026 rankings",
-      "IMDb Most Popular Indian Star 2026"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-reacts-after-beating-ranbir-kapoor-yash-and-ranveer-singh-as1796204763.jpg",
-        "caption": "Shah Rukh Khan Reflects on Stardom After Topping 2026 Popularity Rankings",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-02T15:26:07+05:30"
   },
   "4hlqyc": {
     "id": "4hlqyc",

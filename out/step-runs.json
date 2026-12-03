@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-02T15:52:12Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 436,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Why Have Karisma Kapoor, Katrina Kaif & Kiara Advani Received Legal Notices Over A Biscuit Brand? Check REASON",
-      "‘13’ teaser: GV Prakash faces a fight for survival",
-      "Karisma, Katrina, Kiara get consumer court notices over alleged food safety violations by a brand",
-      "'Panchayat' season 5 set for release: When and where to watch, all you need to know",
-      "Sharvari recalls ‘awkward situation’ with Vedang Raina after rumours linked them post breakup with Sunny Kaushal and Khushi Kapoor",
-      "Shabana Azmi reveals she fractured her foot, shares picture from hospital bed as she reviews Aparna Sen's book of photographs",
-      "article anil kapoor on 3 years of animal it allowed me to explore something different 3163613",
-      "article bhagyashree hails passage of womens reservation bill calls it a boost for indias growth 3163693",
-      "article kidz on zee5 reaches 21 million unique viewers in its first year 3163702",
-      "article nora fatehi teases royals season 2 filming locations with new udaipur snapshots 3163690",
-      "article shraddha kapoor gets emotional at pandharpurs vitthal rukmini temple ahead of eetha release 3163723",
-      "article panchayat season 5 cast fees who is the highest paid actor jitendra kumar raghubir yadav or neena gupta 3163579",
-      "article cisf seizes 1350 pregabalin capsules concealed by doha bound passenger at mumbai airport 3163735",
-      "article punjab cm bhagwant mann dedicates 267 aam aadmi pind clinics announces 322 more in january 3163736",
-      "article we never called anyone traitor after delimitation bills defeat in april pm modis sharp dig at congress 3163741",
-      "article india to host england in double header start as icc announces schedule for womens champions trophy 2027 3163738",
-      "article no agenda just food for thought kevin pietersen questions whether india needs a foreign coach 3163731",
-      "photo gallery shah rukh khan king marvel avengers doomsday salman khan maatrubhumi shraddha kapoor eetha denis villeneuve dune part three 5 must watch films in december 2026 3224931",
-      "video delimitation bill passed k annamalai exposes dmk s u turn on bill tamil nadu 59 seats explained 3224964",
-      "video delimitation bill passed rohit pawar quits all ncp sp party posts over delimitation bill row 3224965"
-     ],
-     "updated": [],
-     "count": 347,
-     "detail": "359 stories, 1 duplicates removed, 77 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-02T16:51:52Z",
     "run_id": "46929129348",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "482 stories, 1 duplicates removed, 33 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-02T16:52:21Z",
-    "run_id": "46929129348",
+    "run_at": "2026-12-03T16:51:11Z",
+    "run_id": "47155384154",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 471,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Elderly California Man Presumed Dead Following Massive Mudslide Amid Southern California Storms",
-      "Remembering Michael Caine: The Legendary British Actor Passed Away at Age 93",
-      "Pokemon Unveils New 30th Anniversary Collection Featuring Classic Pocket Monsters",
-      "Shah Rukh Khan Steps Out With Family in Udaipur for Amritpal Singh Bindra's Birthday"
+      "Bhuvam Bam Issues Apology Over Obscene & Controversial Remark At Vadodra University",
+      "Mitti De Baway Ep22 Release Time In India: Will Baala Get To Know About Billo's Plan?",
+      "Main Vaapas Aaunga | Imitaz Ali On Diljit's Film Not Chosen As Oscar Entry: Felt Happy Than Disappointed",
+      "Harry Potter’s First Love Wasn’t Ginny – Here’s How The Movie Changes It From The OG J. K. Rowling’s Books",
+      "King Overseas Advance Booking Breakdown: Shah Rukh Khan’s Christmas Biggie Earns $24.5K In A Few Hours, UK & USA Drive 72.21% Of Massive Pre-Sales!",
+      "Eetha Gets Four Of Five Shows At Dadar Single Screen As Salman's Maatrubhumi Gets One",
+      "Joe Russo Says Avengers: Doomsday Opens With 'Highest Stakes You Could Possibly Imagine'",
+      "Namitha says husband Veerendra passed psychological test before marriage",
+      "Rakesh Bedi and Neena Gupta's red carpet hug-and-kiss video divides internet",
+      "Kamal Haasan shares Parliament speech",
+      "Shah Rukh Khan fan clubs plan to buy 1 lakh tickets for ‘King’ on opening day",
+      "‘Ramayana’ set for China release in February 2027, needs Rs 196 crore to beat ‘Dangal’s’ record",
+      "Apoorva Lakhia on why Salman's 'Maatrubhumi' got delayed: 'Bigg Boss came in the middle..'",
+      "Nithiin begins new film with Ram Abbaraju, Nani attends launch",
+      "Vetrimaaran unveils ‘Rajan Vagaiyaraa’ title of Ken Karunas-starrer",
+      "Robert Pattinson says his James Bond audition was like an omerta, did not know he had got the part even eight days before announcement",
+      "Imtiaz Ali says Main Vaapas Aaunga was not made to be in the shortlist for Oscars selection",
+      "Rs 1000-crore film and an Oscar: Nivin Pauly's big dream for Malayalam cinema",
+      "How Salman fan Heera Sohal became his Maatrubhumi co-star",
+      "Kabhi Khushi Kabhie Gham gets a theatrical comeback; fans want a US re-release too"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 445,
+     "detail": "471 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-03T16:52:39Z",
+    "run_id": "47155384154",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+      "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+      "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+      "How the Harry Potter Movies Altered Harry and Cho Chang's Romance"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-02T15:55:14Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 516,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 512, coming 4"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,31 +1896,27 @@
      "detail": "now 521, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-03T16:52:40Z",
+    "run_id": "47155384154",
+    "status": "success",
+    "checked": {
+     "candidates": 524,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 521, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-02T16:05:44Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "8yjuor",
-      "b6h38p",
-      "19oi4ck",
-      "37n7n6"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2367,27 +2345,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:05:21Z",
-    "run_id": "46919507052",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-03T16:59:55Z",
+    "run_id": "47155384154",
     "status": "success",
     "checked": {
-     "candidates": 803,
-     "detail": "710 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 770 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2801,19 +2778,27 @@
      "detail": "+0 new rows, 5 updated rows, 774 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-03T16:59:52Z",
+    "run_id": "47155384154",
+    "status": "success",
+    "checked": {
+     "candidates": 808,
+     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 773 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3050,34 +3035,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:05:43Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
-      "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
-      "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards",
-      "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
-      "Khushi Episode 81 — Watch Online on HUM TV",
-      "Mera Ghar Episode 16 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3585,32 +3555,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-02T15:54:50Z",
-    "run_id": "46919507052",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-03T16:59:54Z",
+    "run_id": "47155384154",
     "status": "success",
     "checked": {
-     "candidates": 16,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Khushi Ep 81",
-      "Mera Ghar Ep 16"
+      "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+      "How the Harry Potter Movies Altered Harry and Cho Chang's Romance",
+      "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+      "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks"
      ],
-     "updated": [
-      "Khushi Ep 81",
-      "Mera Ghar Ep 16"
-     ],
-     "count": 4
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3878,19 +3848,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4208,31 +4178,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-02T15:55:13Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 347 still unprocessed; today by category: movies 13/6, tv_dramas 4/4, episodes 2/2, box_office 10/6, celebrities_events 18/5, upcoming_releases 4/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Karisma Kapoor, Katrina Kaif, and Kiara Advani Face Legal Notice Over Biscuit Brand Advertisements",
-      "Spotify Wrapped 2026 Debuts With New Features Like Audio Twin and Sound Status",
-      "GV Prakash Kumar Faces Supernatural Terror and Ultimate Betrayal in Vivek K's Upcoming Horror Thriller '13'",
-      "Kansas City Film Critics Circle Announces Nominations for the 61st Annual James Loutzenhiser Awards"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4733,26 +4691,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-03T16:52:39Z",
+    "run_id": "47155384154",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 445 still unprocessed; today by category: movies 10/6, tv_dramas 13/4, episodes 1/2, box_office 12/6, celebrities_events 10/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+      "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+      "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+      "How the Harry Potter Movies Altered Harry and Cho Chang's Romance"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-02T15:56:30Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5066,24 +5029,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 502,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5423,24 +5381,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 377,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5775,19 +5733,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6037,19 +6000,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6284,19 +6247,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6575,19 +6538,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6828,19 +6791,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7070,19 +7033,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7331,6 +7294,16 @@
     "category": "Trending News",
     "run_at": "2026-12-03T16:03:17Z",
     "run_id": "47143400718",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7873,16 +7846,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-02T16:54:35Z",
     "run_id": "46929129348",
     "status": "skipped",
@@ -8119,19 +8082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-02T16:05:50Z",
-    "run_id": "46919507052",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8361,8 +8324,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-03T17:00:03Z",
+    "run_id": "47155384154",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-03T16:03:17Z"
+ "updated_at": "2026-12-03T17:00:03Z"
 }

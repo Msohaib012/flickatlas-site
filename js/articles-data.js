@@ -324510,5 +324510,382 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 15:20:19 +0000"
+  },
+  "m9kmnu": {
+    "id": "m9kmnu",
+    "type": "news",
+    "headline": "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+    "dek": "Veteran actor and Rajya Sabha MP Kamal Haasan released his recent parliamentary address, cautioning against a North-South divide, speaking out against the vandalism of fellow Tamil Nadu lawmakers' homes, and advocating for an integrated, secular Indian union.",
+    "body": [
+      {
+        "h": "Addressing the Rajya Sabha on Regional Representation",
+        "p": [
+          "Renowned actor turned politician Kamal Haasan utilized his platform as a Rajya Sabha member to share a comprehensive address delivered in Parliament. His remarks directly tackled escalating concerns regarding the political targeting of lawmakers from Tamil Nadu and the contentious national discourse surrounding upcoming legislative delimitation processes.",
+          "The veteran artist emphasized that fair legislative representation must be preserved across all states. He cautioned lawmakers against driving a permanent wedge between northern and southern territories, pushing instead for constructive policies that reinforce a unified and secular nation."
+        ]
+      },
+      {
+        "h": "Condemning the Targeting of Tamil Nadu Parliamentarians",
+        "p": [
+          "A central focus of the address was the alarming defacement directed at the residential properties belonging to fellow Tamil Nadu parliamentarians Kanimozhi, A Raja, and TR Baalu. Haasan expressed profound shock over these aggressive acts, noting that these political figures were being harassed simply for carrying out their democratic responsibilities.",
+          "He characterized the attacks on these MPs as a direct insult directed at citizens originating from Tamil Nadu. Asserting the state's historical stature, he stated that the people of Tamil Nadu function not merely as ordinary participants in the Indian union, but as foundational protectors and architects of the country."
+        ]
+      },
+      {
+        "h": "Highlighting Tamil Nadu's Historic Contributions and Economic Standing",
+        "p": [
+          "Recalling regional historical milestones, the lawmaker referenced Tamil Nadu's crucial stance during the Emergency era, noting how the state offered a secure haven to individuals persecuted for defending democratic principles. He underscored that despite accounting for six percent of the overall national population, the state consistently generates nearly ten percent of the country's gross domestic product.",
+          "These economic and demographic metrics served to reinforce his argument that progressive states play a vital role in national prosperity. Consequently, he argued that regions demonstrating strong economic performance should never feel penalized for their developmental milestones."
+        ]
+      },
+      {
+        "h": "Navigating the Complexities of the Delimitation Debate",
+        "p": [
+          "Shifting his address toward the ongoing debate over delimitation, Haasan voiced deep apprehension that the legislative restructuring discussions risk engendering a permanent rift between northern and southern regions. He argued that administrative changes should neither penalize states that have successfully channeled resources into healthcare and education, nor make developing states feel deprived of their rightful parliamentary voice.",
+          "He warned against internal friction, remarking that a divided household inevitably falters when brothers engage in conflict. He advocated for balanced policy formulation designed to serve every geographical territory equitably without causing regional alienation."
+        ]
+      },
+      {
+        "h": "Drawing Parallels with the Pan-India Cinema Movement",
+        "p": [
+          "Drawing inspiration from his extensive background in the entertainment industry, the actor highlighted the modern evolution of cross-cultural cinematic reach. He pointed out that contemporary Indian cinema routinely transcends linguistic boundaries, noting that films originating in Tamil Nadu can captivate spectators in Kashmir, while productions from Telugu cinema successfully resonate with audiences in Bihar.",
+          "Haasan urged political leaders to mirror this creative imagination within the realm of governance. By adopting a borderless cultural perspective in policy-making, the nation could foster greater mutual understanding across distinct linguistic groups."
+        ]
+      },
+      {
+        "h": "Reflecting on a Decades-Long Career Across India",
+        "p": [
+          "The acclaimed performer reflected upon his personal journey in the entertainment sector, which spans nearly seven decades after beginning his cinematic work at the tender age of four. Over sixty-seven years, his professional endeavors have taken him across every corner of the country, collaborating with artists working in Hindi, Tamil, Kannada, Malayalam, Telugu, and Bengali languages.",
+          "He shared that households across the nation have embraced him irrespective of linguistic differences, occasionally mispronouncing his name but recognizing his face instantly. He concluded that his fellow countrymen are defined fundamentally as Indians rather than being categorized rigidly by northern or southern geography."
+        ]
+      },
+      {
+        "h": "Democracy, Gerrymandering, and Future Outlook",
+        "p": [
+          "Addressing the concept of gerrymandering during his speech, the legislator pushed back against the notion that map boundary manipulations signal the permanent demise of democratic governance. Citing international examples such as recent mid-term elections, he argued that maps cannot permanently suppress the collective will of voters when a populace decides it is time for change.",
+          "He wrapped up his parliamentary statement by stressing that despite superficial differences in language, culinary traditions, and local histories, India's democratic future belongs collectively to all its inhabitants. He called for the complete dismantling of regional walls to build a smarter, stronger, and more secular society, finishing with expressions of national pride."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rajya Sabha MP and veteran actor Kamal Haasan shared a parliamentary address condemning the vandalism of homes belonging to Tamil Nadu MPs Kanimozhi, A Raja, and TR Baalu. He warned against a growing North-South divide over delimitation and highlighted Tamil Nadu's robust economic and historical contributions to the nation. Drawing on his expansive sixty-seven-year cinematic career, he urged leaders to foster national unity and transcend regional barriers."
+        ]
+      }
+    ],
+    "facts": [
+      "Kamal Haasan is a veteran actor and Rajya Sabha MP.",
+      "The speech was shared by Kamal Haasan on December 3, 2026.",
+      "The residences of Tamil Nadu MPs Kanimozhi, A Raja, and TR Baalu were targeted and defaced.",
+      "Tamil Nadu contributes 9.43% of India's GDP while accounting for 6% of the country's population.",
+      "Kamal Haasan began working in films at the age of four and has spent 67 years in cinema.",
+      "Kamal Haasan's recent film credits include the 2025 movie 'Thug Life' directed by Mani Ratnam."
+    ],
+    "entities": {
+      "people": [
+        "Kamal Haasan",
+        "Kanimozhi",
+        "A Raja",
+        "TR Baalu",
+        "Mani Ratnam",
+        "Rajinikanth",
+        "Donald Trump"
+      ],
+      "titles": [
+        "Thug Life",
+        "Dharman",
+        "KHxRK"
+      ]
+    },
+    "keywords": [
+      "Kamal Haasan Parliament speech",
+      "Kamal Haasan North South divide",
+      "Tamil Nadu MPs targeted Parliament",
+      "Kamal Haasan delimitation debate"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136424769,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Kamal Haasan Delivers Passionate Parliament Address Urging National Unity and Condemning Regional Divides",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T20:46:01+05:30"
+  },
+  "blb1li": {
+    "id": "blb1li",
+    "type": "news",
+    "headline": "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+    "dek": "In an unprecedented collaboration, Apple, OpenAI, Anthropic, and other major technology leaders have urged the internet to adopt quantum-resistant encryption immediately.",
+    "body": [
+      {
+        "h": "An Unprecedented Silicon Valley Alliance",
+        "p": [
+          "In a rare and surprising joint statement, several of the world's most powerful technology companies have come together to issue a serious plea to the entire internet. Major industry rivals have united to urge organizations and internet users alike to adopt advanced encryption methods designed to withstand the looming capabilities of quantum computing.",
+          "The collaborative message was officially published on the website of artificial intelligence firm Anthropic. It signals a remarkable moment of unity among fierce competitors as they address what they view as a critical and shared vulnerability in global digital infrastructure."
+        ]
+      },
+      {
+        "h": "Backing U.S. Government Standards",
+        "p": [
+          "Within their published statement, the tech coalition strongly endorsed official guidance released by the United States government. They urged organizations everywhere to transition toward the specific algorithms outlined in the National Institute of Standards and Technology Post-Quantum Cryptography standards.",
+          "Furthermore, the signatories emphasized the urgent need to accelerate this migration process as quickly as possible. The companies noted that they are actively working behind the scenes to assist governments and various organizations in implementing these crucial security upgrades across the wider internet."
+        ]
+      },
+      {
+        "h": "A Powerful Roster of Tech Heavyweights",
+        "p": [
+          "The joint declaration gathered signatures from virtually all the major heavy hitters operating within Silicon Valley and the broader technology sector. Alongside the initiating trio of Apple, Anthropic, and OpenAI, the document was also formally cosigned by cloud and internet giants such as Amazon, Google, Cloudflare, Microsoft, and Oracle.",
+          "This extensive backing highlights the sheer scale of the potential threat. When companies of this magnitude join forces to warn the public, it underscores the systemic nature of the cybersecurity challenge facing the modern digital ecosystem."
+        ]
+      },
+      {
+        "h": "The Threat of Quantum Computers and Artificial Intelligence",
+        "p": [
+          "While quantum computing technology is still relatively new and developing, the primary concern stems from its eventual intersection with artificial intelligence. Experts fear that as quantum capabilities mature and combine with advanced algorithms, current encryption methods could be broken very soon, leaving traditional data security entirely obsolete.",
+          "Because of these growing vulnerabilities, certain industry leaders have already taken proactive steps. Prominent corporations including Apple, Google, and Microsoft have already begun rolling out post-quantum encryption measures within their own ecosystems to stay ahead of potential exploits."
+        ]
+      },
+      {
+        "h": "Internal Concerns and Broader Safety Warnings",
+        "p": [
+          "This urgent cryptographic guidance arrives on the heels of separate internal warnings from within the artificial intelligence sector itself. Employees at both Anthropic and OpenAI have reportedly raised alarms, stating that there are new, much stronger artificial intelligence models currently in development behind closed doors that they deem unsafe for public consumption.",
+          "These apprehensions contribute to a broader atmosphere of anxiety surrounding rapid technological advancement. Several prominent figures on the tech scene have previously voiced grim estimates regarding the long-term existential risks posed by unchecked artificial intelligence development."
+        ]
+      },
+      {
+        "h": "Broader Industry Concerns About Artificial Intelligence",
+        "p": [
+          "The collective call to action is reflective of a wider, growing chorus of warnings from high-profile leaders regarding the trajectory of advanced technology. Notable figures have frequently expressed alarm, with estimates ranging from massive loss of life to catastrophic societal disruption if proper safeguards are not established.",
+          "As debates continue over the necessity of slowing down artificial intelligence development or declaring states of emergency, the focus on quantum-resistant security demonstrates that the tech industry is grappling with multiple cascading technological threats simultaneously."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple, Anthropic, OpenAI, and other major tech companies issued a rare joint statement urging the internet to adopt quantum-resistant encryption. The coalition backed U.S. government standards to protect against future quantum computing threats, as companies like Apple and Google begin rolling out new security measures amid broader industry concerns over advanced technology."
+        ]
+      }
+    ],
+    "facts": [
+      "Apple, Anthropic, and OpenAI issued a joint statement on encryption.",
+      "The statement was posted to Anthropic's website.",
+      "The coalition urged organizations to move to National Institute of Standards and Technology Post-Quantum Cryptography standards.",
+      "Companies cosigning the statement include Amazon, Google, Cloudflare, Microsoft, and Oracle.",
+      "Apple, Google, and Microsoft have already begun rolling out post-quantum encryption."
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Apple Anthropic OpenAI encryption",
+      "quantum computing security tech giants",
+      "NIST Post-Quantum Cryptography standards",
+      "Silicon Valley joint statement encryption"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/44/16by9/2026/12/03/444a64b024c94ac19d95a9dc2eba3713_xl.jpg",
+        "caption": "Silicon Valley Titans Issue Joint Warning Over Quantum Computing Security Risks",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-03T07:07:46-08:00"
+  },
+  "hoxa6c": {
+    "id": "hoxa6c",
+    "type": "news",
+    "headline": "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+    "dek": "Following its theatrical run in South Korea, the acclaimed revenge thriller directed by Kim Mi Jo arrives on the global streaming platform.",
+    "body": [
+      {
+        "h": "Global Streaming Debut on Netflix",
+        "p": [
+          "The revenge film titled The Journey to Gyeong-ju has officially made its transition to the global streaming platform Netflix. The release takes place following the feature's successful theatrical run in South Korea.",
+          "Audiences around the world can now stream the movie from the comfort of their homes. This digital premiere broadens the reach of the Korean feature after its initial cinematic exhibition."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Premise",
+        "p": [
+          "The storyline centers around a mother and her three daughters who embark on an unusual journey to Gyeongju. Their trip carries a distinct purpose revolving around retribution.",
+          "The core conflict is triggered when the family discovers that the man responsible for the death of their youngest daughter has been released from prison. The narrative blends the high-stakes thrills of a revenge thriller with intense family drama."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "The production features a prominent ensemble cast comprising several well-known Korean actresses. The leading roles are brought to life by Lee Jung Eun, Gong Hyo Jin, Park So Dam, and Lee Yeon.",
+          "Together, these performers portray the interconnected members of the grieving family unit seeking justice. Their collective chemistry drives the emotional core of the feature."
+        ]
+      },
+      {
+        "h": "Directorial Vision",
+        "p": [
+          "The film is guided by the creative vision of director Kim Mi Jo. Under Kim's direction, the project balances the dark themes of vengeance with the complex dynamics of familial grief.",
+          "The stylistic choices in the direction help to merge suspenseful narrative beats with deeply emotional character moments throughout the trip to Gyeongju."
+        ]
+      },
+      {
+        "h": "Byun Yo Han's Villainous Turn",
+        "p": [
+          "Actor Byun Yo Han takes on the menacing role of Baek Sang Hyun, the antagonist who poses a threat to the four women. Notably, the actor chose to take on this villainous character without receiving a fee.",
+          "In related developments, Byun Yo Han was honored as Actor of the Year for Film at the KCA Culture Entertainment Awards."
+        ]
+      },
+      {
+        "h": "Promotional Activities and Social Media Buzz",
+        "p": [
+          "Ahead of the digital launch, cast member Park So Dam utilized social media to build excitement among fans. She shared the official Netflix December film lineup with her followers.",
+          "The promotional post featured an image of the four leading actresses smiling together while wearing matching T-shirts bearing the word FAMILY."
+        ]
+      },
+      {
+        "h": "Broader Netflix December Lineup",
+        "p": [
+          "The arrival of this revenge feature is part of a broader slate of Korean content arriving on the streaming platform during the month of December.",
+          "Other notable titles scheduled in the lineup include Na Hong Jin's Hope, set to stream starting December 9, and OK Madam 2, which arrived on December 2."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The revenge film The Journey to Gyeong-ju has officially arrived on Netflix following its Korean theatrical run. Directed by Kim Mi Jo and starring Lee Jung Eun, Gong Hyo Jin, Park So Dam, and Lee Yeon, the feature follows a mother and her daughters seeking retribution against the man who killed their youngest daughter."
+        ]
+      }
+    ],
+    "facts": [
+      "The Journey to Gyeong-ju is a revenge film directed by Kim Mi Jo.",
+      "The film stars Lee Jung Eun, Gong Hyo Jin, Park So Dam, and Lee Yeon.",
+      "The film arrived on Netflix on December 3, 2026, following its theatrical run in Korea.",
+      "Byun Yo Han plays the villain Baek Sang Hyun and took the role without a fee.",
+      "Byun Yo Han was named Actor of the Year (Film) at the KCA Culture Entertainment Awards.",
+      "Na Hong Jin's Hope streams from December 9.",
+      "OK Madam 2 arrived on December 2."
+    ],
+    "entities": {
+      "people": [
+        "Lee Jung Eun",
+        "Gong Hyo Jin",
+        "Park So Dam",
+        "Lee Yeon",
+        "Kim Mi Jo",
+        "Byun Yo Han",
+        "Baek Sang Hyun",
+        "Na Hong Jin"
+      ],
+      "titles": [
+        "The Journey to Gyeong-ju",
+        "Hope",
+        "OK Madam 2"
+      ]
+    },
+    "keywords": [
+      "The Journey to Gyeong-ju Netflix",
+      "Lee Jung Eun Gong Hyo Jin Park So Dam",
+      "Kim Mi Jo The Journey to Gyeong-ju",
+      "Byun Yo Han Baek Sang Hyun"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/L22oA3_2d.jpg",
+        "caption": "The Revenge Drama 'The Journey to Gyeong-ju' Starring Lee Jung Eun and Gong Hyo Jin Premieres on Netflix",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:18:18 +0000"
+  },
+  "12cmy0u": {
+    "id": "12cmy0u",
+    "type": "news",
+    "headline": "How the Harry Potter Movies Altered Harry and Cho Chang's Romance",
+    "dek": "While Ginny Weasley ultimately won Harry Potter's heart, his romantic journey began elsewhere—though the film adaptations significantly changed the dynamic compared to J.K. Rowling's original novels.",
+    "body": [
+      {
+        "h": "The Awkward Beginnings of Harry's Dating Life",
+        "p": [
+          "Harry Potter's early romantic endeavors were famously awkward, compounded by his nerdy demeanor which often made it appear as though he was completely off the market. Despite these initial hurdles, the eventual romance between Harry and Ginny Weasley earned widespread praise from both traditional readers of J.K. Rowling's book series and fans of the movie adaptations.",
+          "However, Ginny was not the very first person to capture Harry's romantic interest. Long before their relationship blossomed, Cho Chang served as Harry's original crush and romance within the cinematic universe, though their connection ultimately fizzled out under complicated and unfair circumstances."
+        ]
+      },
+      {
+        "h": "Adapting Seven Novels into Feature Films",
+        "p": [
+          "Adapting the massive narrative sprawl of seven distinct J.K. Rowling novels into a cohesive film franchise was an immense challenge for filmmakers. Unfortunately, in the case of Cho Chang, these necessary cinematic adaptations came at a direct cost to her character depth and the authentic portrayal of her romance with the Boy Who Lived.",
+          "Book readers will recall that Harry was instantly smitten upon first seeing Cho. Even though she belonged to Ravenclaw house, Harry went out of his way to impress her, famously achieving success in the Triwizard Cup partly because of her."
+        ]
+      },
+      {
+        "h": "Tragedy and Trauma in a Fragile Relationship",
+        "p": [
+          "During the period when Harry first noticed Cho, she was already in a relationship with Cedric Diggory. Following Cedric's tragic death, the emotional landscape changed drastically for everyone involved, leaving Cho to mourn her fallen boyfriend while Harry struggled to cope with the severe trauma of witnessing the murder firsthand.",
+          "Attempting to build a romance during such a deeply troubled and messed-up period practically guaranteed a bitter ending. Their initial romantic kiss failed to spark any magical feeling, and because the films simultaneously laid subtle groundwork for Harry and Ginny's future connection, audiences were already rooting for Ginny by the time Harry's feelings for Cho became glaringly obvious."
+        ]
+      },
+      {
+        "h": "Shifting the Blame in the Film Adaptation",
+        "p": [
+          "A major discrepancy between the literary source material and the movies involves how Cho is implicated in the downfall of Dumbledore's Army. In the film version, Cho is subjected to a truth spell and inadvertently exposes the secret defense group's activities and locations, causing the organization to fall apart.",
+          "Despite acting completely unintentionally, the damage to her reputation was immediate and severe. The films largely sidelined her character and placed all the blame squarely on her shoulders, whereas the original books provided her with a much richer, independent identity."
+        ]
+      },
+      {
+        "h": "The Truth Behind Dumbledore's Army Betrayal",
+        "p": [
+          "In reality, it was not Cho who betrayed the secret society, but rather her friend, Marietta Edgecombe. Cho merely tried to stand by and support her companion, a loyal gesture that ultimately did not sit well with Harry.",
+          "This crucial narrative shift in the movies made Cho appear to be the antagonist in a relationship that was already collapsing under the weight of grief and external pressures. While the books carefully fleshed out her separate identity beyond simply being Harry's girlfriend, the screen adaptations reduced her narrative importance."
+        ]
+      },
+      {
+        "h": "The Ultimate Fate of Cho Chang",
+        "p": [
+          "As the overarching magical conflict progressed, Harry ultimately chose Ginny Weasley as his permanent partner. Meanwhile, Cho's journey in the overarching story continued independently as she returned to Hogwarts to fight in the final battle.",
+          "The stark differences between the printed page and the silver screen continue to be a notable point of discussion among fandom circles, highlighting how secondary characters can be fundamentally altered during major book-to-screen transitions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Harry Potter film adaptations significantly altered Harry Potter's initial romance with Cho Chang compared to J.K. Rowling's original books. By shifting the blame for the betrayal of Dumbledore's Army onto Cho rather than her friend Marietta Edgecombe, the movies sidelined her character and paved the way for Harry's ultimate relationship with Ginny Weasley."
+        ]
+      }
+    ],
+    "facts": [
+      "Harry Potter's first romance in the series was with Cho Chang.",
+      "Cho Chang was originally dating Cedric Diggory before his death.",
+      "Cho belonged to Ravenclaw house.",
+      "In the movies, Cho was placed under a truth spell and exposed Dumbledore's Army.",
+      "In the books, Cho's friend Marietta Edgecombe was the one who exposed Dumbledore's Army.",
+      "Harry ultimately ended up with Ginny Weasley.",
+      "Cho returned to Hogwarts for the final battle."
+    ],
+    "entities": {
+      "people": [
+        "J.K. Rowling",
+        "Harry Potter",
+        "Ginny Weasley",
+        "Cho Chang",
+        "Cedric Diggory",
+        "Marietta Edgecombe"
+      ],
+      "titles": [
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter Cho Chang romance",
+      "Harry Potter and Ginny Weasley",
+      "J.K. Rowling books movie changes",
+      "Cho Chang Dumbledore Army betrayal"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/harry-potters-first-love-wasnt-ginny-heres-how-the-movie-changes-it-from-the-og-j-k-rowlings-books-01.jpg",
+        "caption": "How the Harry Potter Movies Altered Harry and Cho Chang's Romance",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:36:59 +0000"
   }
 };
