@@ -321254,5 +321254,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 07:48:54 +0000"
+  },
+  "1opk881": {
+    "id": "1opk881",
+    "type": "news",
+    "headline": "Supreme Court Dismisses Petition Seeking Revocation of Certification for 'Ramayana: Rise of a Legend'",
+    "dek": "The apex court has refused to interfere with the certification of the Ranbir Kapoor-starrer, rejecting arguments regarding alleged factual distortions of the epic.",
+    "body": [
+      {
+        "h": "Supreme Court Hearing and Dismissal",
+        "p": [
+          "The highest judicial authority in the country has officially thrown out a petition that aimed to stall the cinematic run of a major theatrical release. A bench consisting of Justices Vikram Nath, Sandeep Mehta, and Aparesh Kumar Singh listened to the arguments before deciding to dismiss the case entirely.",
+          "The legal challenge had specifically targeted the Central Board of Film Certification, demanding that the authority's clearance for the feature film be suspended or revoked. However, the bench declined to grant any relief to the petitioner."
+        ]
+      },
+      {
+        "h": "Allegations of Factual Distortion",
+        "p": [
+          "Counsel representing the petitioner pointed to several specific points of contention within the motion picture. The legal argument claimed there were nine distinct instances where the narrative allegedly diverged from Maharishi Valmiki's traditional text.",
+          "Among the grievances raised in court was the portrayal of the demon king Ravana as a messiah-like figure. Furthermore, the petition took issue with a sequence depicting Shurpanakha disguising herself as Sita."
+        ]
+      },
+      {
+        "h": "Commercial Motives and Legal Relief Sought",
+        "p": [
+          "The lawyer for the petitioner argued that these narrative choices were driven by commercial interests rather than artistic fidelity. The submission cautioned that altering historical or epic accounts for entertainment could convey improper messages to audiences.",
+          "Beyond asking for a total suspension of the CBFC certificate, the petition offered alternative remedies. These included requesting the court to order a re-evaluation of the film under the provisions of the Cinematograph Act, 1952."
+        ]
+      },
+      {
+        "h": "Demands for Deletions and Disclaimers",
+        "p": [
+          "The legal challenge did not stop at certification review. It also urged the judiciary to direct the creators to excise specific scenes and dialogue sequences that supposedly conflicted with the Valmiki Ramayana.",
+          "Additionally, the petition asked for a formal public apology and a clarification from the filmmakers. An alternative proposal suggested mandating prominent disclaimers across all versions and platforms to highlight deviations from the epic text."
+        ]
+      },
+      {
+        "h": "Release Timeline and Star-Studded Cast",
+        "p": [
+          "The feature film at the center of the dispute arrived in cinemas on November 5. It carries the title \"Ramayana: Rise of a Legend\" in overseas territories, while also being known as \"Ramayana: Part 1\" in certain contexts.",
+          "Helmed by director Nitesh Tiwari and backed by producer Namit Malhotra, the cinematic project boasts an ensemble cast. Ranbir Kapoor stars as Lord Rama, alongside Sai Pallavi as Sita and Yash portraying Ravana."
+        ]
+      },
+      {
+        "h": "Extended Ensemble and Production Background",
+        "p": [
+          "The expansive roster of performers features several well-known names from the industry. Actors such as Sunny Deol, Ravie Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh, and Vivek Oberoi are part of the main cast.",
+          "The legal scrutiny surrounding the project highlights the ongoing debates regarding adaptations of classical epics for modern commercial cinema and the oversight provided by certification boards."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Supreme Court dismissed a petition seeking to suspend or revoke the Central Board of Film Certification approval for the movie 'Ramayana: Rise of a Legend'. The petitioner had argued that the film distorted the Valmiki epic through nine specific instances, but the bench of Justices Vikram Nath, Sandeep Mehta, and Aparesh Kumar Singh rejected the plea."
+        ]
+      }
+    ],
+    "facts": [
+      "The Supreme Court dismissed a plea seeking to suspend certification of 'Ramayana: Rise of a Legend' on Dec 3, 2026.",
+      "The bench consisted of Justices Vikram Nath, Sandeep Mehta, and Aparesh Kumar Singh.",
+      "The film was released in theatres on November 5.",
+      "The movie is directed by Nitesh Tiwari and produced by Namit Malhotra.",
+      "The cast includes Ranbir Kapoor, Sai Pallavi, Yash, Sunny Deol, Ravie Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh, and Vivek Oberoi."
+    ],
+    "entities": {
+      "people": [
+        "Vikram Nath",
+        "Sandeep Mehta",
+        "Aparesh Kumar Singh",
+        "Maharishi Valmiki",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Ravie Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "Ramayana: Part 1",
+        "Valmiki Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend film",
+      "Supreme Court Ramayana movie plea",
+      "Ranbir Kapoor Ramayana certification",
+      "CBFC Ramayana movie case"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/1_1752988880768_1752988881613.jpeg",
+        "caption": "Supreme Court Dismisses Petition Seeking Revocation of Certification for 'Ramayana: Rise of a Legend'",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:33:08 +0530"
+  },
+  "1uls8iz": {
+    "id": "1uls8iz",
+    "type": "news",
+    "headline": "Teenager tragically passes away from undiagnosed heart condition at Glasgow concert",
+    "dek": "Seventeen-year-old Ebony Morrice suffered a sudden cardiac arrest at an OVO Hydro arena concert, prompting her grieving family to champion young heart screenings.",
+    "body": [
+      {
+        "h": "Tragic Loss at the OVO Hydro Arena",
+        "p": [
+          "A routine concert outing turned into an unimaginable tragedy when a seventeen-year-old girl collapsed without warning while enjoying a live music performance. The teenager was attending a show featuring US singer-songwriter Alex Warren alongside her mother at the OVO Hydro arena in Glasgow.",
+          "Tragically, she was pronounced dead directly at the venue. The incident occurred just two days before what would have been her eighteenth birthday, leaving her family grappling with the sudden and profound loss of a young life."
+        ]
+      },
+      {
+        "h": "Undiagnosed Heart Condition Discovered",
+        "p": [
+          "Following her passing, it was confirmed that the young teenager had suffered a sudden cardiac arrest triggered by an undiagnosed heart condition. Her family shared that she had previously experienced an episode where she collapsed the year prior.",
+          "At that time, medical professionals evaluated her at a hospital and diagnosed the collapse merely as an uncomplicated faint. No further specialist medical referrals were issued following that initial hospital visit."
+        ]
+      },
+      {
+        "h": "Establishing the Ebs Memorial Fund",
+        "p": [
+          "In the wake of the heartbreak, the teenager's family established the Ebs Memorial Fund. The initiative works alongside the charity Cardiac Risk in the Young to raise vital awareness regarding potentially fatal heart conditions affecting young people.",
+          "The family and organization aim to highlight warning signs and support research that might prevent similar tragedies from occurring to other families in the future."
+        ]
+      },
+      {
+        "h": "The Importance of Early Screening",
+        "p": [
+          "Advocating for preventative healthcare, the family emphasizes that simple medical tests can identify underlying issues before they become fatal. They point out that a standard electrocardiogram test takes only five minutes and can successfully detect developing heart conditions.",
+          "Statistics shared by the supporting charity indicate that approximately twelve young people experience sudden cardiac death every week in the UK, with eighty percent showing no prior warning signs."
+        ]
+      },
+      {
+        "h": "Fundraising and Community Impact",
+        "p": [
+          "The memorial campaign has already achieved significant milestones, raising more than £50,000. These funds are designated to cover the costs of two screening sessions in the teenager's hometown of Fort William.",
+          "This funding will enable approximately four hundred young individuals to receive proactive cardiac screenings in hopes of catching hidden conditions early."
+        ]
+      },
+      {
+        "h": "Calls for Policy Changes",
+        "p": [
+          "Beyond localized fundraising, the family is actively advocating for broader systemic changes. They are calling for electrocardiogram tests to be routinely offered to all individuals in the UK aged between fourteen and thirty-five.",
+          "Their advocacy has already reached political platforms, with the case being raised in the Scottish Parliament where an MSP called for mandatory screenings for young people."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Seventeen-year-old Ebony Morrice tragically passed away from a sudden cardiac arrest caused by an undiagnosed heart condition while attending an Alex Warren concert in Glasgow. In response, her family has launched the Ebs Memorial Fund with Cardiac Risk in the Young to fund local screenings and push for mandatory electrocardiogram tests for young Brits."
+        ]
+      }
+    ],
+    "facts": [
+      "Ebony Morrice passed away at age 17 from a sudden cardiac arrest.",
+      "The incident occurred at the OVO Hydro arena in Glasgow during an Alex Warren concert.",
+      "The family launched the Ebs Memorial Fund in partnership with Cardiac Risk in the Young.",
+      "The campaign has raised over £50,000 to fund screening sessions in Fort William for around 400 young people.",
+      "Approximately 12 young people die from sudden cardiac death every week in the UK, with 80 percent experiencing no prior symptoms."
+    ],
+    "entities": {
+      "people": [
+        "Ebony Morrice",
+        "Alex Warren",
+        "Melanie"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Ebony Morrice",
+      "Alex Warren concert Glasgow",
+      "Ebs Memorial Fund",
+      "Cardiac Risk in the Young"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt34369d844e69b863/6b112546418c800a8d49a33c/ebony_morrice.webp",
+        "caption": "Teenager tragically passes away from undiagnosed heart condition at Glasgow concert",
+        "source": "LADbible"
+      }
+    ],
+    "published": "2026-12-03T08:27:10.520Z"
+  },
+  "v5zrvw": {
+    "id": "v5zrvw",
+    "type": "news",
+    "headline": "Ramayana Worldwide Box Office Day 28: Closing In On The 1900 Crore Milestone",
+    "dek": "Ranbir Kapoor, Yash, and Sai Pallavi starrer Ramayana continues its stellar box office run on day 28, inching remarkably close to a historic worldwide milestone.",
+    "body": [
+      {
+        "h": "Steady Box Office Performance on Day 28",
+        "p": [
+          "The theatrical run of the magnum opus Ramayana remained largely unfazed by new arrivals in theatres, maintaining strong momentum globally. On its fourth Wednesday, the feature film added notable figures to its overall tally, continuing a steady streak that has dominated ticket windows for nearly a month.",
+          "Audiences turned up consistently across domestic and international territories, ensuring the production maintained a firm grip on cinema screens even as it entered its fourth week of exhibition."
+        ]
+      },
+      {
+        "h": "Day 28 Earnings Breakdown",
+        "p": [
+          "On day 28, the movie brought in 5.96 crore within the domestic market, while international territories contributed an additional 2.5 crore. This brought the combined single-day gross collection to 8.46 crore.",
+          "When compared to the 10.97 crore amassed on day 27, this represents a drop of 22.88 percent, which remains a healthy hold for a film in its fourth week."
+        ]
+      },
+      {
+        "h": "Comprehensive Collection Totals",
+        "p": [
+          "With the latest figures added, the grand total for the feature film stands at an impressive 1274.96 crore gross in India, alongside an overseas gross of 621.5 crore. When combined, the worldwide gross collection reaches 1896.46 crore.",
+          "Additionally, the domestic net collection for the title has climbed to 1080.47 crore, further cementing its position among the highest-earning Indian movies ever made."
+        ]
+      },
+      {
+        "h": "Approaching a Historic 1900 Crore Milestone",
+        "p": [
+          "Having accumulated a massive worldwide total of 1896.46 crore, the production requires less than 4 crore more—specifically 3.54 crore—to cross the monumental 1900 crore threshold globally. Industry trackers anticipate this milestone will be officially breached on day 29.",
+          "Achieving this feat will make it only the second Indian film in cinematic history to cross the 1900 crore mark worldwide, adding another remarkable achievement to its ongoing theatrical journey."
+        ]
+      },
+      {
+        "h": "Future Milestones and Overseas Expansion",
+        "p": [
+          "While reaching the 1900 crore mark is expected immediately, industry projections suggest the venture may fall short of touching the 2000 crore milestone during its current run. However, producers are planning a second phase of overseas releases slated for next year.",
+          "This upcoming international rollout could provide the necessary push for the feature to pursue even higher global milestones in the future."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Critical Reception",
+        "p": [
+          "Directed by Nitesh Tiwari, the movie features an ensemble cast including Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Arun Govil, Lara Dutta, Indira Krishnan, Rakul Preet Singh, Sonal Jha, and Vivek Oberoi. It is produced by Namit Malhotra and Yash under Prime Focus Studios, Monster Mind Creations, and DNEG.",
+          "The project hit the big screen on November 5, 2026, and has resonated well with audiences, maintaining a strong 9.1 out of 10 rating on BookMyShow based on more than 563K votes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana grossed 8.46 crore globally on day 28, bringing its cumulative worldwide collection to 1896.46 crore. The film is on the verge of hitting the 1900 crore milestone on day 29, continuing its historic box office run under director Nitesh Tiwari."
+        ]
+      }
+    ],
+    "facts": [
+      "Day of collection report: Day 28",
+      "Day 28 India gross: 5.96 crore",
+      "Day 28 overseas gross: 2.5 crore",
+      "Day 28 total worldwide gross: 8.46 crore",
+      "Day 27 total worldwide gross: 10.97 crore",
+      "Percentage drop from day 27 to day 28: 22.88%",
+      "India net collection: 1080.47 crore",
+      "India gross collection: 1274.96 crore",
+      "Overseas gross collection: 621.5 crore",
+      "Total worldwide gross collection: 1896.46 crore",
+      "Amount needed for 1900 crore milestone: 3.54 crore",
+      "Theatrical release date: November 5, 2026",
+      "BookMyShow rating: 9.1 out of 10 with 563K+ votes"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Ravi Dubey",
+        "Arun Govil",
+        "Lara Dutta",
+        "Indira Krishnan",
+        "Rakul Preet Singh",
+        "Sonal Jha",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar 2",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana worldwide collection",
+      "Ramayana day 28 collection",
+      "Ranbir Kapoor Ramayana movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-worldwide-box-office-day-28-less-than-4-crore-away-from-a-major-milestone.jpg",
+        "caption": "Ramayana Worldwide Box Office Day 28: Closing In On The 1900 Crore Milestone",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 08:00:44 +0000"
+  },
+  "1pwxkgg": {
+    "id": "1pwxkgg",
+    "type": "news",
+    "headline": "Taylor Sheridan's Gritty Spy Thriller Serves as the Ultimate Successor to The Terminal List",
+    "dek": "For fans searching for a brutal, R-rated espionage fix after finishing Prime Video's hit military series, Taylor Sheridan's action-heavy streaming drama offers an ideal alternative.",
+    "body": [
+      {
+        "h": "The Search for Gritty Espionage Drama",
+        "p": [
+          "Audiences following the small screen landscape in 2026 often find themselves hunting for television that matches the uncompromising intensity of Prime Video's military action projects. Shows that capture a high-octane atmosphere while keeping characters grounded in a cynical, gritty reality remain fiercely popular among viewers who prefer unvarnished storytelling over glossy spy tropes.",
+          "While multiple contemporary political thrillers lean into bleak environments, finding a balance between relentless momentum and grounded danger can prove difficult. Many properties featuring high-stakes intelligence missions tend to maintain an idealized view of bureaucratic entities, leaving a noticeable gap for viewers wanting raw, unfiltered action."
+        ]
+      },
+      {
+        "h": "Parallels to The Terminal List",
+        "p": [
+          "Prime Video's military drama starring Chris Pratt as veteran James Reece captured widespread attention by showcasing deep-seated conspiracies involving the military and intelligence apparatus. The series abandoned romanticized tradecraft in favor of an unrelenting, dark look at institutional corruption.",
+          "Matching that particular brand of fast-paced hostility is no small feat. Although various espionage releases share a cynical outlook, few manage to couple that heavy tone with the immediate, visceral punch of pulse-pounding tactical sequences."
+        ]
+      },
+      {
+        "h": "Taylor Sheridan's Unexpected Spy Venture",
+        "p": [
+          "Given the creator's dominant footprint across contemporary television via rural neo-Westerns and historical epics, suggesting a connection between his portfolio and a military revenge saga might seem unexpected at first glance. Most recognizable hits from the prolific writer focus heavily on ranch lands, prison cities, or intergenerational family empires.",
+          "However, long-time admirers of his catalog remember his early background writing tense, drug-trade crime films. That foundational cinematic style directly informs his espionage streaming series, providing an unexpected yet natural pivot into the realm of tactical covert operations."
+        ]
+      },
+      {
+        "h": "Inside the Operational World of Lioness",
+        "p": [
+          "The Paramount+ creation centers on a classified initiative that deploys female operatives undercover to gather intelligence on high-value targets. By embedding themselves close to the loved ones of dangerous international figures, these agents navigate immense personal and professional hazards.",
+          "Led by a powerhouse ensemble featuring prominent actors, the narrative explores the high cost of undercover infiltration. It delivers rapid twists alongside a deeply skeptical perspective regarding the governing bodies pulling the strings behind the scenes."
+        ]
+      },
+      {
+        "h": "A Shared Skepticism Toward Authorities",
+        "p": [
+          "A key element uniting these two gritty properties is their mutual distrust of the intelligence community. Rather than presenting government organizations as infallible protectors, both programs depict bureaucratic forces as deeply compromised and lethal.",
+          "This shared thematic DNA makes the three-season streaming hit an exceptional substitute for viewers who appreciated the uncompromising corruption storylines featured in Pratt's military journey."
+        ]
+      },
+      {
+        "h": "Bridging Western Roots and Tactical Action",
+        "p": [
+          "While audiences might traditionally associate the writer with cowboy hats, prairie dust, and ranch dramas, his venture into high-stakes espionage demonstrates impressive stylistic range. It successfully bridges the gap between grand atmospheric tension and visceral combat choreography.",
+          "For enthusiasts navigating the current television landscape after completing recent military adventures, exploring this action-packed political drama provides an immediate remedy for any lingering gaps in their watchlist."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Taylor Sheridan's streaming action thriller Lioness serves as an ideal substitute for viewers seeking a gritty, R-rated espionage experience following The Terminal List. The Paramount+ series blends intense tactical action with a deeply cynical view of government intelligence agencies, echoing the tone of Jack Carr's literary adaptations despite the creator's more famous background in Western dramas."
+        ]
+      }
+    ],
+    "facts": [
+      "Taylor Sheridan created Lioness",
+      "The Terminal List stars Chris Pratt as James Reece",
+      "Lioness streams on Paramount+",
+      "Lioness features Zoe Saldaña, Nicole Kidman, and Morgan Freeman",
+      "Jack Carr wrote the novel The Terminal List"
+    ],
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Chris Pratt",
+        "James Reece",
+        "Jack Carr",
+        "Zoe Saldaña",
+        "Nicole Kidman",
+        "Morgan Freeman",
+        "Joe McNamara",
+        "Cathal Gunning"
+      ],
+      "titles": [
+        "The Terminal List",
+        "Lioness",
+        "Yellowstone",
+        "1883",
+        "1923",
+        "Mayor of Kingstown",
+        "Landman",
+        "The Madison",
+        "Sicario",
+        "The Agency",
+        "The Asset",
+        "Black Doves",
+        "Slow Horses",
+        "The Night Agent",
+        "Jack Ryan",
+        "Dallas",
+        "Dynasty",
+        "The Big Valley",
+        "Bonanza",
+        "Lonesome Dove"
+      ]
+    },
+    "keywords": [
+      "Lioness spy thriller",
+      "Taylor Sheridan Lioness",
+      "The Terminal List",
+      "Chris Pratt James Reece"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/constance-wu-s-katie-in-the-terminal-list.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Taylor Sheridan's Gritty Spy Thriller Serves as the Ultimate Successor to The Terminal List",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:59:19 GMT"
   }
 };
