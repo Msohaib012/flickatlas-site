@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-03T12:54:40Z",
+  "generated": "2026-12-03T14:05:48Z",
   "realtime": {
-    "active_users": 8
+    "active_users": 12
   },
   "today": {
-    "users": 125,
-    "pageviews": 145,
-    "sessions": 127,
-    "avg_session_seconds": 10.9
+    "users": 148,
+    "pageviews": 168,
+    "sessions": 150,
+    "avg_session_seconds": 9.8
   },
   "last7": {
-    "users": 800,
-    "pageviews": 968,
-    "sessions": 830,
-    "avg_session_seconds": 18.0
+    "users": 823,
+    "pageviews": 991,
+    "sessions": 853,
+    "avg_session_seconds": 17.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 213,
+      "views": 224,
       "avg_time_seconds": 3.3
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 200,
+      "views": 205,
       "avg_time_seconds": 3.8
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 781,
-      "users": 757
+      "sessions": 804,
+      "users": 780
     },
     {
       "source": "google",
@@ -94,8 +94,8 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 23,
-      "users": 22
+      "sessions": 24,
+      "users": 23
     },
     {
       "source": "m.facebook.com",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 207
+      "users": 209
     },
     {
       "country": "Brazil",
-      "users": 96
+      "users": 103
     },
     {
       "country": "Singapore",
@@ -131,15 +131,15 @@
     },
     {
       "country": "Hong Kong",
-      "users": 54
+      "users": 56
     },
     {
       "country": "Vietnam",
-      "users": 44
+      "users": 47
     },
     {
       "country": "Germany",
-      "users": 38
+      "users": 39
     },
     {
       "country": "India",
@@ -147,21 +147,21 @@
     },
     {
       "country": "United Kingdom",
-      "users": 37
+      "users": 38
     },
     {
       "country": "Indonesia",
-      "users": 35
+      "users": 37
     },
     {
       "country": "China",
-      "users": 32
+      "users": 34
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 725
+      "users": 748
     },
     {
       "device": "mobile",

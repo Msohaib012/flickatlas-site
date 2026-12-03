@@ -323237,5 +323237,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 11:00:17 GMT"
+  },
+  "yunmgx": {
+    "id": "yunmgx",
+    "type": "news",
+    "headline": "Eetha vs Maatrubhumi Advance Booking Day 1: Shraddha Kapoor Starrer Edges Past Salman Khan's Film",
+    "dek": "The December box office opens with a close clash between Shraddha Kapoor's dance biopic Eetha and Salman Khan's war drama Maatrubhumi as advance sales begin.",
+    "body": [
+      {
+        "h": "The December Box Office Clash",
+        "p": [
+          "The theatrical calendar for December is kicking off with a high-profile box office face-off between two major titles, Maatrubhumi: May War Rest In Peace and Eetha. Both films have scheduled their theatrical release for December 4, setting up an intense battle for audience attention.",
+          "Advance booking windows have officially opened for both features. This initial phase gives exhibitors and trade trackers a crucial early metric to gauge viewer curiosity following the strong theatrical run of Ramayana."
+        ]
+      },
+      {
+        "h": "Contrasting Cinematic Styles",
+        "p": [
+          "Maatrubhumi, directed by Apoorva Lakhia, is positioned as a large-scale war drama spearheaded by Salman Khan. The narrative reportedly draws inspiration from the 2020 India-China border clashes, focusing heavily on the emotional toll and bravery of Indian soldiers.",
+          "In contrast, Eetha offers a completely different cinematic flavor. Headlined by Shraddha Kapoor, the project is anticipated to be a dance biopic inspired by the lives of Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar, appealing strongly to family audiences and music enthusiasts."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Advance Sales Status",
+        "p": [
+          "Trade reports from Sacnilk indicate that Salman Khan's war drama has secured Rs 3.08 crore in advance ticket sales. This figure corresponds to a total of 1.36 lakh tickets sold as of 7 pm on December 3.",
+          "Despite the massive scale of the production, early presales numbers show a modest start, leaving room for a potential turnaround before the first official screenings."
+        ]
+      },
+      {
+        "h": "Eetha Leads Day 1 Presales",
+        "p": [
+          "Shraddha Kapoor's Eetha has managed to pull ahead in the opening day advance sales race. The film recorded a collection of Rs 3.18 crore with 1.18 lakh tickets sold by 7 pm on December 3, 2026.",
+          "While the ticket count is slightly lower than its competitor, the higher grossing total puts Eetha just ahead in the initial box office standings."
+        ]
+      },
+      {
+        "h": "A Minimal Margin in the Race",
+        "p": [
+          "The current gap between the two competing titles is exceptionally narrow. Both films have experienced a relatively slow start in terms of advance booking totals overall.",
+          "Industry observers are closely monitoring whether Maatrubhumi can leverage evening bookings to close the gap and surpass its rival by the end of the day."
+        ]
+      },
+      {
+        "h": "Salman Khan Addresses the Clash",
+        "p": [
+          "Addressing the unintentional overlap, Salman Khan shared his perspective in an interview with ABP. He mentioned that he was unaware of Shraddha Kapoor's release date when locking in December 4.",
+          "The actor expressed regret over the scheduling conflict, noting that he reached out to Kapoor directly to apologize, emphasizing that he has watched her grow up in the industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi are locked in a tight advance booking battle ahead of their December 4 theatrical release. Eetha leads slightly with Rs 3.18 crore against Maatrubhumi's Rs 3.08 crore in day one presales."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi and Eetha release on December 4, 2026.",
+      "Maatrubhumi is directed by Apoorva Lakhia and stars Salman Khan.",
+      "Eetha stars Shraddha Kapoor and is a dance biopic inspired by Vithabai Bhau Mang Narayangaonkar.",
+      "Maatrubhumi advance booking collection is Rs 3.08 crore from 1.36 lakh tickets sold as of 7 pm on December 3, 2026.",
+      "Eetha advance booking collection is Rs 3.18 crore from 1.18 lakh tickets sold as of 7 pm on December 3, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Ramayana",
+        "Tamasha"
+      ]
+    },
+    "keywords": [
+      "Eetha vs Maatrubhumi",
+      "Shraddha Kapoor Eetha",
+      "Salman Khan Maatrubhumi",
+      "Eetha advance booking"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/shraddhavssalmanfeature1-97241796305382.jpg",
+        "caption": "Eetha vs Maatrubhumi Advance Booking Day 1: Shraddha Kapoor Starrer Edges Past Salman Khan's Film",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 19:15:34 +0530"
+  },
+  "1rfqv1": {
+    "id": "1rfqv1",
+    "type": "news",
+    "headline": "Missing Character Receives Major Revival Moment in Latest Scrubs Episode",
+    "dek": "The Scrubs revival celebrates its 25-year legacy and 200th overall installment by offering a clever off-screen update on a major missing original series regular.",
+    "body": [
+      {
+        "h": "Milestone Episode Honors Series History",
+        "p": [
+          "The popular medical comedy-drama has returned for its revival era, and Season 2 has quickly established itself as a high point for the sitcom. The penultimate episode of the second season serves as a major milestone for the television production. Marking the 200th installment of the show overall, the narrative uses the occasion to look back at its rich history without relying on excessive gimmicks.",
+          "Rather than simply leaning into cheap nostalgia, the milestone chapter weaves its callbacks naturally into the ongoing storylines. Fans tuning into the latest episodes have found plenty of emotional resonance as the staff of Sacred Heart navigates modern medical challenges alongside familiar comedic beats."
+        ]
+      },
+      {
+        "h": "A Tribute to Ted and Familiar Faces",
+        "p": [
+          "A central focus of the milestone episode involves honoring the memory of the late actor Sam Lloyd and the discovered fate of his beloved character, Ted. While the inept lawyer only appears via archive footage, his belated memorial service opens the door for other long-absent figures to be mentioned.",
+          "The gathering of familiar faces provides closure for multiple legacy plotlines while reminding viewers of the deep bonds forged during the original network run. It sets the stage for surprises that directly impact how audiences view the current state of the hospital staff."
+        ]
+      },
+      {
+        "h": "Dr. Kelso's Status in the Revival Era",
+        "p": [
+          "Throughout the original run, Ken Jenkins starred as Dr. Robert Bob Kelso across all nine seasons, though Season 9 was eventually retconned from the official timeline. Prior to the revival, Kelso had retired and returned to medicine elsewhere as a locum tenens doctor.",
+          "While Jenkins has not returned physically for the new episodes, the production has dropped several hints about his character's ongoing existence. Early on, a hospital wing was named after him, his portrait remains on the wall, and dark humor surrounds his off-screen activities, including his wife Enid passing away."
+        ]
+      },
+      {
+        "h": "An Inappropriate Letter from an Old Friend",
+        "p": [
+          "The ultimate confirmation of Kelso's current status arrives when JD reads a letter sent by the former Chief of Medicine during Ted's memorial service. The message brings classic comedic relief by proving that Kelso has not changed at all over the years.",
+          "In the letter, Kelso congratulates Ted on getting what he wanted before inappropriately quoting Martin Luther King Jr. The outrageous message delights the assembled staff and reassures fans that the character's signature cynical wit remains entirely intact."
+        ]
+      },
+      {
+        "h": "Behind the Scenes of Jenkins' Absence",
+        "p": [
+          "In reality, actor Ken Jenkins is 86 years old and has not actively pursued acting roles since 2019. Cast and crew members have publicly confirmed that they reached out to invite Jenkins for a proper on-screen cameo, but the veteran actor chose to remain in retirement.",
+          "The production team has respected his decision, adapting the scripts so that Kelso functions comfortably as an off-screen presence. Given that new characters like Cassie have stepped into similar administrative roles, the show operates smoothly without needing a physical appearance from the former chief."
+        ]
+      },
+      {
+        "h": "Legacy and Future Prospects",
+        "p": [
+          "While a surprise physical cameo would undoubtedly thrill long-time viewers, knowing that Dr. Kelso is still alive and causing trouble off-screen might be the ultimate nod fans receive. The revival successfully balances honoring its past while carving out a distinct identity for its modern iteration.",
+          "As the season moves forward, the integration of legacy elements ensures that the spirit of the original network run lives on. Whether through portraits, letters, or whispered tales, Sacred Heart's most memorable figures continue to cast a long shadow over the current generation of doctors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Scrubs revival celebrated its 200th overall installment with an episode dedicated to honoring its history and the late character Ted. During the memorial service, a letter from Dr. Bob Kelso proved that the former Chief of Medicine is still alive and as inappropriate as ever. Although actor Ken Jenkins remains retired and has not physically appeared in the new season, the clever off-screen tribute satisfied fans looking for legacy connections."
+        ]
+      }
+    ],
+    "facts": [
+      "Scrubs Season 2, Episode 9 is titled My Worthless Peon.",
+      "The episode marks the 200th overall installment of Scrubs.",
+      "Ken Jenkins starred as Dr. Robert Bob Kelso throughout all nine seasons of the original run.",
+      "Ken Jenkins is 86 years old and has not acted since 2019.",
+      "Zach Braff stars as JD."
+    ],
+    "entities": {
+      "people": [
+        "Daniel Bibby",
+        "Sam Lloyd",
+        "Ken Jenkins",
+        "Zach Braff",
+        "Stephanie Koenig",
+        "Bill Lawrence",
+        "Chris Koch",
+        "Gail Mancuso",
+        "Ken Whittingham",
+        "Michael Spiller",
+        "Randall Keenan Winston"
+      ],
+      "titles": [
+        "Scrubs",
+        "My Worthless Peon"
+      ]
+    },
+    "keywords": [
+      "Scrubs revival",
+      "Dr Kelso Scrubs",
+      "Scrubs My Worthless Peon",
+      "Ken Jenkins Scrubs"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/movieweb-featured-image-template-2026-12-02t095700-184.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Missing Character Receives Major Revival Moment in Latest Scrubs Episode",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:00:17 GMT"
+  },
+  "azufyq": {
+    "id": "azufyq",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Draws Polarizing First Reviews Following Pune Screening",
+    "dek": "The upcoming biographical film Eetha has generated split opinions after its pre-release screening in Pune, with Shraddha Kapoor's transformation into legendary Tamasha artist Vithabai sparking intense debate.",
+    "body": [
+      {
+        "h": "Pune Screening Sparks Early Debate",
+        "p": [
+          "The upcoming Hindi cinematic project Eetha held its very first pre-release screening in Pune, drawing immediate and sharply contrasting feedback from initial audiences. Bollywood actor Shraddha Kapoor anchors the feature, stepping into the demanding shoes of historical Tamasha legend Vithabai Bhau Mang Narayangaonkar. Ever since promotional materials began rolling out, this transformation has remained a central talking point across entertainment circles.",
+          "As viewers exited the screening venue, the atmosphere reflected genuine division regarding the overall execution. While a segment of the audience hailed the feature as a triumph of regional storytelling and performance, others expressed outright dissatisfaction, leaving the film's pre-release trajectory surrounded by uncertainty."
+        ]
+      },
+      {
+        "h": "High Praise for Shraddha's Transformation",
+        "p": [
+          "Among those who praised the project, accolades for the lead star were remarkably emphatic. Several attendees took to social media platforms to voice their admiration, with one user declaring themselves entirely speechless after witnessing the performance. According to this viewer, the boundary between actor and subject completely dissolved, creating the illusion of watching Vithabai herself rather than a cinematic recreation.",
+          "Another enthusiastic review awarded the production a rare five-star rating. This particular appraisal highlighted deeply emotional sequences shared between the lead character and her son, which reportedly brought audience members to tears. The interval sequence was similarly singled out as a major theatrical highlight that prompted loud cheers and hooting within the auditorium."
+        ]
+      },
+      {
+        "h": "Pacing and Supporting Cast",
+        "p": [
+          "Audience feedback also touched closely upon the narrative structure and the contributions of the wider ensemble cast. One reviewer noted that while the initial narrative half progressed at a somewhat sluggish pace, the momentum picked up significantly as the story advanced toward its conclusion.",
+          "Alongside the lead star, the feature incorporates notable performances by Randeep Hooda, Nana Patekar, and Mohammed Zeeshan Ayyub. Certain viewers specifically praised the synergy among these actors during the latter half of the screening, indicating plans to revisit theatres for a second viewing."
+        ]
+      },
+      {
+        "h": "Critical Dissension and Harsh Reactions",
+        "p": [
+          "Conversely, the project failed to win over every spectator in attendance. One disgruntled viewer shared a notably scathing critique, claiming that the experience caused such a severe headache that medication was required afterward. This individual dismissed the lead performance entirely, stating that the acting choices failed to resonate on any level.",
+          "Despite the broader narrative complaints, even this critical review managed to salvage a few positive notes. The traditional dance sequences and the underlying musical score received rare pockets of appreciation amidst an otherwise entirely negative assessment of the film's pacing and tone."
+        ]
+      },
+      {
+        "h": "Cultural Backdrop of Tamasha Tradition",
+        "p": [
+          "At the heart of the cinematic narrative lies the rich and vibrant folk art of Maharashtra known as Tamasha. By focusing on the life and legacy of Vithabai Bhau Mang Narayangaonkar, the production aims to shine a spotlight on a historically significant cultural figure who left an indelible mark on traditional regional performance arts.",
+          "The inclusion of these authentic cultural elements, including traditional folk dance numbers and regional musical arrangements, forms a core pillar of the project's identity, though audience reception to how these elements were handled proved just as divisive as the acting."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Release Details",
+        "p": [
+          "The creative vision behind the project is helmed by director Laxman Utekar, who assembled a prominent cast to bring this biographical drama to the big screen. In addition to Shraddha Kapoor, the production features Randeep Hooda, Nana Patekar, and Mohammed Zeeshan Ayyub in key supporting roles.",
+          "Following the conclusion of this initial screening event in Pune on December 2, 2026, the feature is officially scheduled to open in cinemas commercially on December 4, 2026, entering a competitive box-office landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming film Eetha, directed by Laxman Utekar and starring Shraddha Kapoor as Tamasha legend Vithabai Bhau Mang Narayangaonkar alongside Randeep Hooda, Nana Patekar, and Mohammed Zeeshan Ayyub, received mixed reviews following its December 2, 2026 pre-release screening in Pune ahead of its theatrical release on December 4, 2026. While some viewers lauded Kapoor's emotional depth, the dance sequences, and the supporting cast, others criticized the pacing and overall execution.",
+          "These contrasting early opinions highlight a polarized reception regarding the cinematic treatment of Maharashtra's traditional folk culture."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha held its first pre-release screening in Pune on December 2, 2026.",
+      "The film is scheduled to arrive in cinemas on December 4, 2026.",
+      "Laxman Utekar is the director of the film.",
+      "Shraddha Kapoor plays Vithabai Bhau Mang Narayangaonkar.",
+      "The cast includes Randeep Hooda, Nana Patekar, and Mohammed Zeeshan Ayyub."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Laxman Utekar",
+        "Nana Patekar",
+        "Anisha Rao"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha film",
+      "Shraddha Kapoor Eetha",
+      "Eetha reviews Pune",
+      "Vithabai Bhau Mang Narayangaonkar movie",
+      "Laxman Utekar Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shraddha-kapoor-eetha-teaser-113337956-16x9_0.jpg?VersionId=4sCRme2AUuwL83u89vcCn4Qv9uv85Zuw",
+        "caption": "Shraddha Kapoor's Eetha Draws Polarizing First Reviews Following Pune Screening",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 18:15:51 +0530"
+  },
+  "4qn7ur": {
+    "id": "4qn7ur",
+    "type": "news",
+    "headline": "John Malkovich Joins Vince Vaughn in Bad Monkey Season 2",
+    "dek": "Apple TV's sunshine noir series returns for a sophomore run with an expanded cast, an original storyline, and high praise.",
+    "body": [
+      {
+        "h": "Introduction to the Sophomore Run",
+        "p": [
+          "Apple TV's sunshine noir series Bad Monkey returns for its second season, bringing back its unique blend of crime and comedy set in the Florida Keys. Following a well-received first season, the show continues to showcase the talents of its lead star while expanding its scope significantly.",
+          "The upcoming episodes promise a deeper dive into local conspiracies and colorful characters, elevating the overall formula established in the initial outing."
+        ]
+      },
+      {
+        "h": "Cast Additions and Standout Performances",
+        "p": [
+          "The second season introduces several notable actors to the ensemble, most prominently John Malkovich, Caleb Landry Jones, and Yvonne Strahovski. Malkovich steps into the role of a Florida crime boss, bringing his distinct theatrical presence to the narrative.",
+          "Jones and Strahovski deliver layered and compelling performances that enrich the dynamic among the characters, while Sofia Boutella takes on a notable role as an enforcer."
+        ]
+      },
+      {
+        "h": "Vince Vaughn's Return as Andrew Yancy",
+        "p": [
+          "Vince Vaughn reprises his role as Andrew Yancy, leaning further into the character's signature humor and dry wit. The writing team provides Vaughn with ample opportunity to shine as he navigates complex local disputes and eccentric personalities.",
+          "Yancy's journey this season places him at the center of a wide-reaching conspiracy spanning the entire county and state infrastructure."
+        ]
+      },
+      {
+        "h": "Expanding Subplots and Returning Faces",
+        "p": [
+          "Natalie Martinez returns as Dr. Rosa Campensino, receiving a more expansive subplot distinct from Yancy's main investigation. Several recurring actors from the first season, including Charlotte Lawrence and John Ortiz, have also been promoted to main cast status.",
+          "The integration of multiple converging plot threads helps keep the narrative engaging as the various characters cross paths throughout the season."
+        ]
+      },
+      {
+        "h": "A Departure From the Source Material",
+        "p": [
+          "Unlike the first season, which drew directly from Carl Hiaasen's 2013 novel, the second season features an original storyline not based on any specific book in the series. This creative pivot required a fresh approach to the writing and direction.",
+          "Directors David Dobkin and Jeffrey Reiner helm the opening episodes, working alongside a new team of writers to capture Hiaasen's trademark tone without direct source text."
+        ]
+      },
+      {
+        "h": "Future Outlook and Season 3 Announcement",
+        "p": [
+          "The creative gamble of altering the adaptation strategy has seemingly paid off, with early reviews praising the sophomore season as an improvement over the first. The production's momentum is evident as a third season has already been officially announced.",
+          "Plans for the third season indicate a return to the source novels, with an adaptation of Razor Girl slated to follow the events of this current run."
+        ]
+      },
+      {
+        "h": "Release Details and Viewing Information",
+        "p": [
+          "Viewers looking forward to the next chapter of the Florida Keys mystery will not have to wait long. The second season of Bad Monkey is scheduled to premiere on December 2nd on Apple TV."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bad Monkey returns to Apple TV for its second season on December 2nd with Vince Vaughn reprising his role as Andrew Yancy. The new season features an original storyline and adds high-profile cast members like John Malkovich and Yvonne Strahovski, while a third season has already been announced."
+        ]
+      }
+    ],
+    "facts": [
+      "Bad Monkey season two premieres on December 2nd on Apple TV.",
+      "John Malkovich, Caleb Landry Jones, and Yvonne Strahovski join the cast for season 2.",
+      "Vince Vaughn stars as Andrew Yancy.",
+      "Season 2 is an original storyline not based on any of Carl Hiaasen's novels.",
+      "A third season has been announced to adapt the novel Razor Girl."
+    ],
+    "entities": {
+      "people": [
+        "John Malkovich",
+        "Vince Vaughn",
+        "Caleb Landry Jones",
+        "Yvonne Strahovski",
+        "Natalie Martinez",
+        "Carl Hiaasen",
+        "Sofia Boutella",
+        "Alex Maidy"
+      ],
+      "titles": [
+        "Bad Monkey",
+        "Ted Lasso",
+        "Shrinking",
+        "Wild Horse Nine",
+        "Razor Girl"
+      ]
+    },
+    "keywords": [
+      "Bad Monkey season 2",
+      "John Malkovich Bad Monkey",
+      "Vince Vaughn Bad Monkey",
+      "Bad Monkey Apple TV"
+    ],
+    "images": [
+      {
+        "url": "https://www.joblo.com/wp-content/uploads/2026/12/bad-monkey-s2.jpg",
+        "caption": "John Malkovich Joins Vince Vaughn in Bad Monkey Season 2",
+        "source": "JoBlo"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:11:45 +0000"
   }
 };
