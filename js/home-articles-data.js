@@ -32,6 +32,168 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 15:03:18 +0200"
   },
+  "1ke7r20": {
+    "id": "1ke7r20",
+    "type": "news",
+    "headline": "Rakesh Bedi's Viral Birthday Hug And Kiss To Neena Gupta Sparks Online Backlash",
+    "dek": "Veteran actor Rakesh Bedi faces social media scrutiny after a video from his 72nd birthday celebration shows him warmly embracing and kissing his longtime peer Neena Gupta.",
+    "entities": {
+      "people": [
+        "Rakesh Bedi",
+        "Neena Gupta",
+        "Sara Arjun"
+      ],
+      "titles": [
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "Rakesh Bedi Neena Gupta video",
+      "Rakesh Bedi viral video",
+      "Rakesh Bedi 72nd birthday",
+      "Rakesh Bedi Dhurandhar"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b10468cb43f6-rakesh-bedi-trolled-022547507-16x9.jpg",
+        "caption": "Rakesh Bedi's Viral Birthday Hug And Kiss To Neena Gupta Sparks Online Backlash",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T11:52:19Z"
+  },
+  "zeatrr": {
+    "id": "zeatrr",
+    "type": "news",
+    "headline": "Dhinchak Pooja's Viral Songs of the Past That Defined Internet Meme Culture",
+    "dek": "Between 2016 and 2018, internet personality Dhinchak Pooja captured the Indian web space with unusual tracks that spawned countless memes and parodies.",
+    "entities": {
+      "people": [
+        "Dhinchak Pooja",
+        "Pooja जैन"
+      ],
+      "titles": [
+        "Selfie Maine Le Li Aaj",
+        "Dilon Ka Shooter Hai Mera Scooter",
+        "Swag Wali Topi",
+        "Bapu De De Thoda Cash",
+        "Afreen Tu Bewafa Hai",
+        "Bigg Boss 11"
+      ]
+    },
+    "keywords": [
+      "Dhinchak Pooja viral songs",
+      "Selfie Maine Le Li Aaj",
+      "Dilon Ka Shooter Hai Mera Scooter",
+      "Pooja Jain Bigg Boss 11"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0fdc4fc920e-dhinchak-pooja-025230746-16x9.png",
+        "caption": "Dhinchak Pooja's Viral Songs of the Past That Defined Internet Meme Culture",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T11:52:19Z"
+  },
+  "xer7ag": {
+    "id": "xer7ag",
+    "type": "news",
+    "headline": "Tiger Shroff Unveils First Look as an Assassin in 'Hitman: Ek Andekhi Love Story'",
+    "dek": "Actor Tiger Shroff has shared his character poster and release date for 'Hitman: Ek Andekhi Love Story', where he portrays a contract killer whose life takes an unexpected romantic turn.",
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Sachin B Ravi",
+        "Murad Khetani",
+        "Vishal Mishra",
+        "Suniel Shetty",
+        "Amit Sadh",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Raj Mehta",
+        "Remo D'Souza",
+        "Nushrratt Bharuccha",
+        "Abhishek Banerjee",
+        "Pashmina Roshan",
+        "Elvish Yadav"
+      ],
+      "titles": [
+        "Hitman: Ek Andekhi Love Story",
+        "Lag Jaa Gale",
+        "Tenu Leke Jaana"
+      ]
+    },
+    "keywords": [
+      "Tiger Shroff Hitman Ek Andekhi Love Story",
+      "Hitman Ek Andekhi Love Story release date",
+      "Tiger Shroff assassin movie",
+      "Sachin B Ravi Hitman"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136415435,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Tiger Shroff Unveils First Look as an Assassin in 'Hitman: Ek Andekhi Love Story'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T16:46:15+05:30"
+  },
+  "1o9oppm": {
+    "id": "1o9oppm",
+    "type": "news",
+    "headline": "In A Holidaze Review: Netflix Holiday Time-Loop Feature Struggles for Stability",
+    "dek": "Alloy Entertainment brings Christina Lauren's bestselling novel to the screen with a time-loop Christmas rom-com starring Maddie Ziegler, but the execution ultimately feels underbaked.",
+    "entities": {
+      "people": [
+        "Maddie Ziegler",
+        "Rob Lowe",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Andrea Anders",
+        "Graham Phillips",
+        "Tiffany Paulsen",
+        "Christina Hobbs",
+        "Lauren Billings",
+        "Christina Lauren",
+        "Andy Samberg",
+        "Adam Devine",
+        "Christopher Walken",
+        "Bill Murray"
+      ],
+      "titles": [
+        "In A Holidaze",
+        "Work It",
+        "Purple Hearts",
+        "You Are So Not Invited To My Bat Mitzvah",
+        "Holidate",
+        "Love Actually",
+        "Groundhog Day",
+        "West Side Story",
+        "Parks and Recreation",
+        "Happy Gilmore 2",
+        "Ted Lasso",
+        "Yes Day",
+        "Palm Springs",
+        "When We First Met",
+        "Workaholics"
+      ]
+    },
+    "keywords": [
+      "In A Holidaze",
+      "Maddie Ziegler In A Holidaze",
+      "Rob Lowe Netflix movie",
+      "Tiffany Paulsen Holidate"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/in-a-holidaze-netflix-movie-review-1280x720.webp",
+        "caption": "In A Holidaze Review: Netflix Holiday Time-Loop Feature Struggles for Stability",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:09:47 +0000"
+  },
   "qswl0n": {
     "id": "qswl0n",
     "type": "news",
@@ -4789,211 +4951,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 10:38:37 +0530"
-  },
-  "13fzzyt": {
-    "id": "13fzzyt",
-    "type": "news",
-    "headline": "The Box Office Mis-Adventures of 'Cliff Booth': Behind Netflix's Latest Theatrical Experiment",
-    "dek": "Netflix's Once Upon a Time in Hollywood sequel, The Further Mis-Adventures of Cliff Booth, pulled in a muted $4.1M over its five-day opening, reigniting industry debates about the streamer's limited theatrical windows.",
-    "entities": {
-      "people": [
-        "Anthony D'Alessandro",
-        "Brad Pitt",
-        "Quentin Tarantino",
-        "David Fincher",
-        "Rian Johnson",
-        "Alfonso Cuaron",
-        "Ted Sarandos",
-        "Julia Carballada",
-        "Pedro Almodovar",
-        "Dwyane Johnson",
-        "Chris Evans",
-        "Gal Gadot",
-        "Peter Rice",
-        "Bela Bajaria",
-        "Dan Lin",
-        "Doug Belgrad",
-        "Greta Gerwig",
-        "Emma Mackey",
-        "Pamela Abdy",
-        "Michael De Luca",
-        "Zach Cregger",
-        "Scott Stuber"
-      ],
-      "titles": [
-        "The Further Mis-Adventures of Cliff Booth",
-        "Once Upon a Time in Hollywood",
-        "Wake Up Dead Man: A Knives Out Mystery",
-        "Roma",
-        "La Bola Negra",
-        "Parallel Mothers",
-        "Volver",
-        "Kpop Demon Hunters",
-        "Red Notice",
-        "Heart of the Beast",
-        "Moana 2",
-        "Wicked",
-        "Sunrise on the Reaping",
-        "Focker In-Law",
-        "Narnia: The Magician's Nephew",
-        "Resident Evil",
-        "One Battle After Another",
-        "The Bride",
-        "Digger",
-        "A Minecraft Movie",
-        "Sinners",
-        "Weapons",
-        "Barbarian",
-        "The Gilded Age"
-      ]
-    },
-    "keywords": [
-      "Cliff Booth movie",
-      "Netflix theatrical release",
-      "The Further Mis-Adventures of Cliff Booth box office",
-      "Brad Pitt Cliff Booth",
-      "David Fincher Netflix movie"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/10/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0612753.jpg?w=1024",
-        "caption": "The Box Office Mis-Adventures of 'Cliff Booth': Behind Netflix's Latest Theatrical Experiment",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 04:36:08 +0000"
-  },
-  "1gvar66": {
-    "id": "1gvar66",
-    "type": "news",
-    "headline": "Thor Displays New Yellow Lightning and Powerful Abilities in Avengers: Doomsday TV Spot",
-    "dek": "A newly released Japanese TV spot for Avengers: Doomsday showcases Thor wielding striking yellow lightning against Doctor Doom’s robotic forces, hinting at the return of the Odinforce.",
-    "entities": {
-      "people": [
-        "Thor",
-        "Doctor Doom",
-        "Odin",
-        "Joe Russo",
-        "Chris Hemsworth",
-        "Robert Downey Jr.",
-        "Anthony Russo",
-        "Tony Stark",
-        "Vritti Johar"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Infinity War"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Thor Avengers Doomsday",
-      "Avengers Doomsday TV spot",
-      "Thor yellow lightning"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/MixCollage-02-Dec-2026-03-33-PM-2875.jpg?resize=1200,630",
-        "caption": "Thor Displays New Yellow Lightning and Powerful Abilities in Avengers: Doomsday TV Spot",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 04:34:20 +0000"
-  },
-  "1kmh9qr": {
-    "id": "1kmh9qr",
-    "type": "news",
-    "headline": "Shah Rukh Khan Claims Top Spot on IMDb's Annual Indian Star Ranking for 2026",
-    "dek": "The actor leads the Most Popular Indian Stars and Directors chart ahead of his upcoming release King, while Aditya Dhar takes the top director spot for Dhurandar the Revenge.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Aditya Dhar",
-        "Sharvari",
-        "Ranveer Singh",
-        "Yash",
-        "Ranbir Kapoor",
-        "Sara Arjun",
-        "Waqima Gabbi",
-        "Mamitha Baiju",
-        "Alia Bhatt",
-        "Suriya",
-        "Nitesh Tiwari",
-        "Geetu Mohandas",
-        "Imtiaz Ali",
-        "Priyadarshan",
-        "Jeethu Joseph",
-        "Arun Matheswaran",
-        "Girish A.D.",
-        "Nelson Dilipkumar",
-        "Jithu Madhavan",
-        "Yaminie Patodia"
-      ],
-      "titles": [
-        "King",
-        "Dhurandar the Revenge",
-        "Alpha",
-        "Main Vaapas Aaunga",
-        "Yeh Prem Mol Liya"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan IMDb 2026",
-      "King film December release",
-      "Aditya Dhar Dhurandar the Revenge",
-      "IMDb Most Popular Indian Stars"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/Shah-Rukh-Khan-2026-e1796123120980.jpg?w=1024",
-        "caption": "Shah Rukh Khan Claims Top Spot on IMDb's Annual Indian Star Ranking for 2026",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 04:30:00 +0000"
-  },
-  "13oe3f8": {
-    "id": "13oe3f8",
-    "type": "news",
-    "headline": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
-    "dek": "Recent updates from the film industry cover significant box office milestones for Ramayana, Yeh Prem Mol Liya, and Gunmaaster G9, alongside behind-the-scenes insights from Jailer 2 and the passing of veteran actor Michael Caine.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Hrithik Roshan",
-        "Rajinikanth",
-        "Nelson Dilipkumar",
-        "Michael Caine"
-      ],
-      "titles": [
-        "Ramayana",
-        "Yeh Prem Mol Liya",
-        "Gunmaaster G9",
-        "Jailer 2",
-        "Alfie",
-        "Educating Rita",
-        "The Cider House Rules",
-        "The Dark Knight",
-        "Hannah and Her Sisters",
-        "The Great Escaper"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office collection",
-      "Yeh Prem Mol Liya Day 5",
-      "Gunmaaster G9 collection",
-      "Hrithik Roshan Jailer 2 BTS",
-      "Michael Caine passes away"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/hrithikroshanjailer2-61441796184604.jpg",
-        "caption": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 09:47:34 +0530"
   },
   "4hlqyc": {
     "id": "4hlqyc",

@@ -322436,5 +322436,388 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-03T02:25:51-08:00"
+  },
+  "xer7ag": {
+    "id": "xer7ag",
+    "type": "news",
+    "headline": "Tiger Shroff Unveils First Look as an Assassin in 'Hitman: Ek Andekhi Love Story'",
+    "dek": "Actor Tiger Shroff has shared his character poster and release date for 'Hitman: Ek Andekhi Love Story', where he portrays a contract killer whose life takes an unexpected romantic turn.",
+    "body": [
+      {
+        "h": "First Look and Release Date Revealed",
+        "p": [
+          "The entertainment industry witnessed a major reveal as the first look and release date for 'Hitman: Ek Andekhi Love Story' were made public on December 3, 2026. Tiger Shroff steps into the shoes of a contract killer in this upcoming action musical venture.",
+          "Producers officially set the cinematic release for February 26, 2027. Accompanying the character poster release was a teaser caption highlighting the core premise that romance unexpectedly intercepts the protagonist's dangerous path."
+        ]
+      },
+      {
+        "h": "Character Poster Aesthetics",
+        "p": [
+          "The newly shared promotional poster presents the 36-year-old actor with unkempt hair and a full beard, styled in a blazer layered over an unbuttoned white shirt. He clutches a pistol firmly in one hand.",
+          "Set against a backdrop of tall arched windows and scattered loose papers, the visual cues point toward a hazardous career, although specific plot details remain closely guarded by the production team."
+        ]
+      },
+      {
+        "h": "Crew and Cast Details",
+        "p": [
+          "Behind the camera, Sachin B Ravi takes the helm as director for the project. Production responsibilities are shared between Murad Khetani and Bhansali Productions.",
+          "In addition to the leading man, the cast features notable actors Suniel Shetty and Amit Sadh in crucial roles. Meanwhile, composer Vishal Mishra is assigned to craft the musical score for the action musical."
+        ]
+      },
+      {
+        "h": "Broader Professional Lineup",
+        "p": [
+          "Beyond this project, the actor maintains a packed filming schedule with multiple upcoming ventures. He has wrapped production on 'Lag Jaa Gale', an intense revenge action drama directed by Raj Mehta where he embodies an anti-hero character alongside co-stars Janhvi Kapoor and Lakshya, targeting a May 14, 2027 arrival.",
+          "Another ongoing commitment includes an untitled action entertainer directed by Remo D'Souza, featuring Nushrratt Bharuccha, Abhishek Banerjee, Pashmina Roshan, and a feature film debut from YouTuber Elvish Yadav."
+        ]
+      },
+      {
+        "h": "Recent Personal Ordeal",
+        "p": [
+          "The film announcement arrives just weeks following a distressing security incident involving the actor in October. Three individuals on a motorcycle fired shots close to a Juhu football ground where he had been playing.",
+          "Projectiles struck his BMW automobile during the attack, prompting an immediate dash to Nanavati Hospital. While he sustained minimal injuries, his driver and an innocent bystander suffered harm."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tiger Shroff has been revealed as the lead in 'Hitman: Ek Andekhi Love Story', an action musical scheduled for a February 2027 theatrical release. The project, directed by Sachin B Ravi and backed by major producers, follows the actor's recent recovery from an October shooting incident near a Juhu football ground."
+        ]
+      }
+    ],
+    "facts": [
+      "The first look and release date of 'Hitman: Ek Andekhi Love Story' were announced on December 3, 2026.",
+      "The film is scheduled to release in theatres on February 26, 2027.",
+      "Sachin B Ravi is directing the film.",
+      "Murad Khetani and Bhansali Productions are producing the film.",
+      "Vishal Mishra is handling the music.",
+      "Suniel Shetty and Amit Sadh are cast in important roles.",
+      "'Lag Jaa Gale' is scheduled for release on May 14, 2027.",
+      "Tiger Shroff is 36 years old."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Sachin B Ravi",
+        "Murad Khetani",
+        "Vishal Mishra",
+        "Suniel Shetty",
+        "Amit Sadh",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Raj Mehta",
+        "Remo D'Souza",
+        "Nushrratt Bharuccha",
+        "Abhishek Banerjee",
+        "Pashmina Roshan",
+        "Elvish Yadav"
+      ],
+      "titles": [
+        "Hitman: Ek Andekhi Love Story",
+        "Lag Jaa Gale",
+        "Tenu Leke Jaana"
+      ]
+    },
+    "keywords": [
+      "Tiger Shroff Hitman Ek Andekhi Love Story",
+      "Hitman Ek Andekhi Love Story release date",
+      "Tiger Shroff assassin movie",
+      "Sachin B Ravi Hitman"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136415435,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Tiger Shroff Unveils First Look as an Assassin in 'Hitman: Ek Andekhi Love Story'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T16:46:15+05:30"
+  },
+  "1ke7r20": {
+    "id": "1ke7r20",
+    "type": "news",
+    "headline": "Rakesh Bedi's Viral Birthday Hug And Kiss To Neena Gupta Sparks Online Backlash",
+    "dek": "Veteran actor Rakesh Bedi faces social media scrutiny after a video from his 72nd birthday celebration shows him warmly embracing and kissing his longtime peer Neena Gupta.",
+    "body": [
+      {
+        "h": "Birthday Celebration Turns Controversial",
+        "p": [
+          "Renowned television and film artist Rakesh Bedi recently marked his 72nd milestone with a lavish gathering. The event welcomed several prominent faces from the entertainment industry, making it a star-studded affair.",
+          "However, amidst the celebrations, an interaction between the birthday host and his veteran colleague Neena Gupta caught the public eye, quickly turning into a major talking point across digital platforms."
+        ]
+      },
+      {
+        "h": "The Viral Interaction",
+        "p": [
+          "As soon as the veteran actor spotted his longtime friend arriving at the venue, he approached her with visible excitement. He wrapped his arms around her in a tight hug and placed a kiss on her cheek.",
+          "The two then posed together for the assembled paparazzi, smiling for the cameras. While the meeting initially appeared to be a warm reunion between industry peers, certain online viewers interpreted the gesture differently."
+        ]
+      },
+      {
+        "h": "Social Media Backlash And Discomfort Claims",
+        "p": [
+          "Clips from the meeting soon circulated widely on social media platforms, drawing mixed reactions. A section of internet users expressed discomfort over the affectionate display.",
+          "In the footage, the actress can be heard mentioning a pain in her shoulder shortly after the embrace. This prompted critics to argue that she appeared uneasy, sparking an active debate among fans regarding personal boundaries in public."
+        ]
+      },
+      {
+        "h": "Past Controversies Revisited",
+        "p": [
+          "This incident is not the first time the actor's public greetings have invited online scrutiny. A similar debate arose previously during the promotional events for the project 'Dhurandhar', where a video showed him kissing Sara Arjun.",
+          "That prior instance also triggered widespread criticism across social media channels, leading the veteran performer to issue public clarifications regarding his paternal intentions."
+        ]
+      },
+      {
+        "h": "The Actor's Previous Clarifications",
+        "p": [
+          "Addressing the earlier controversy involving Sara Arjun, the artist had explained that his affection towards the younger colleague was purely parental and innocent in nature.",
+          "Despite those prior explanations, the latest footage involving his contemporary has once again thrust his public interactions into the spotlight, reviving discussions on how celebrity greetings are perceived online."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actor Rakesh Bedi celebrated his 72nd birthday with a grand party attended by numerous industry stars. A video capturing his warm hug and kiss with longtime friend Neena Gupta went viral, drawing mixed reactions and discomfort claims from online users, echoing a similar past controversy involving Sara Arjun."
+        ]
+      }
+    ],
+    "facts": [
+      "Rakesh Bedi celebrated his 72nd birthday.",
+      "The event took place around December 2026.",
+      "Rakesh Bedi hugged and kissed Neena Gupta at the party.",
+      "Neena Gupta mentioned a shoulder pain in the video.",
+      "A previous controversy involved Rakesh Bedi and Sara Arjun during the project Dhurandhar."
+    ],
+    "entities": {
+      "people": [
+        "Rakesh Bedi",
+        "Neena Gupta",
+        "Sara Arjun"
+      ],
+      "titles": [
+        "Dhurandhar"
+      ]
+    },
+    "keywords": [
+      "Rakesh Bedi Neena Gupta video",
+      "Rakesh Bedi viral video",
+      "Rakesh Bedi 72nd birthday",
+      "Rakesh Bedi Dhurandhar"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b10468cb43f6-rakesh-bedi-trolled-022547507-16x9.jpg",
+        "caption": "Rakesh Bedi's Viral Birthday Hug And Kiss To Neena Gupta Sparks Online Backlash",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T11:52:19Z"
+  },
+  "1o9oppm": {
+    "id": "1o9oppm",
+    "type": "news",
+    "headline": "In A Holidaze Review: Netflix Holiday Time-Loop Feature Struggles for Stability",
+    "dek": "Alloy Entertainment brings Christina Lauren's bestselling novel to the screen with a time-loop Christmas rom-com starring Maddie Ziegler, but the execution ultimately feels underbaked.",
+    "body": [
+      {
+        "h": "Introduction to the Time-Loop Romance",
+        "p": [
+          "In A Holidaze arrives as the latest holiday romantic comedy offering for Netflix, stemming from a brand new first-look deal with production powerhouse Alloy Entertainment. Known for backing past streamer titles such as Work It, Purple Hearts, and You Are So Not Invited To My Bat Mitzvah, Alloy turns its attention here to a festive narrative blending seasonal warmth with high-concept sci-fi tropes.",
+          "The project is penned and directed by Tiffany Paulsen, who previously handled screenwriting duties for Holidate. The underlying narrative originates from the celebrated writing duo Christina Hobbs and Lauren Billings, widely recognized under the collaborative pen name Christina Lauren and known for their New York Times bestselling novels."
+        ]
+      },
+      {
+        "h": "Premise and the Groundhog Day Connection",
+        "p": [
+          "Often described in promotional circles as a cross between Love Actually and Groundhog Day, the plot centers on a young woman named Mae Jones. Having recently lost her apartment and finding herself single, underemployed, and in her mid-twenties, she embarks on her traditional journey to a snowy Portland cabin where she has spent every Christmas since childhood.",
+          "Accompanying her family of divorced parents and a younger brother are the owners of the holiday residence, the Hollis family. This household includes two sons, Andrew and Theo, who hold significant emotional weight for Mae. Following a disastrous holiday visit filled with missteps, she leaves heartbroken before an accident resets her timeline, thrusting her right back onto the airplane flight heading to the cabin days prior."
+        ]
+      },
+      {
+        "h": "A Notable Cast of Veteran Comedians and Rising Stars",
+        "p": [
+          "The feature boasts a recognizable ensemble cast headlined by Maddie Ziegler, recognized for her work in West Side Story, stepping into the central role of Mae. Supporting her is Rob Lowe, famous from Parks and Recreation, portraying her uncle and confidant Benny. Comedian Patton Oswalt appears as Mae's father Dan, while Jackie Sandler takes on the role of mother Elyse.",
+          "Rounding out the main company are Andrea Anders as Rita and Graham Phillips, known from Yes Day, who steps into the shoes of Andrew. Despite this stacked roster of comedic talent and familiar faces, the movie leans heavily on its primary leads to carry the weight of its repetitive structure."
+        ]
+      },
+      {
+        "h": "Comparing the Narrative to Predecessors",
+        "p": [
+          "The time-loop rom-com subgenre has seen multiple entries over the past decade. Standout examples include the Andy Samberg-led Palm Springs, while other attempts like Netflix's When We First Met starring Adam Devine received mixed critical receptions. The distinction between successful updates of this concept usually lies in the sheer entertainment value found while the protagonist attempts to untangle life's mechanics.",
+          "Unfortunately, despite having a bestselling book as its foundation, the feature tends to wander into predictable and puzzling territory. Instead of keeping audiences fully engaged, the light stakes surrounding Mae's modern urban dilemmas struggle to anchor a narrative driven entirely by cosmic intervention rather than genuine crisis."
+        ]
+      },
+      {
+        "h": "Character Motivations and Thin Stakes",
+        "p": [
+          "Mae's primary dilemma revolves around gathering the courage to voice her long-held romantic feelings and fix the trajectory of her life. However, her problems lack profound gravity; living with a supportive parent while searching for a new job or failing to confess childhood feelings to a lifelong friend does not constitute rock bottom. Consequently, the narrative lacks genuine urgency.",
+          "Furthermore, when the script attempts to show the psychological toll of repeating the same days, it portrays Mae as somewhat mean-spirited rather than delightfully unhinged. Actions such as tripping a child or elbowing strangers in an airport read more as frustrating than humorous, lacking the charming absurdity brought by seasoned comedic leads in similar cinematic exercises."
+        ]
+      },
+      {
+        "h": "Standout Performances and Supporting Laughter",
+        "p": [
+          "While the central romance occasionally struggles to establish deep momentum, the supporting players manage to inject much-needed levity. Rob Lowe delivers crunchy, wanderlust-infused dialogue as Uncle Benny, effortlessly dropping pop-culture references and absorbing the chaos of Mae's time-loop revelations with immense charm.",
+          "Similarly, Patton Oswalt brings natural sarcasm and wit to his role as an exasperated divorced father navigating the holidays alongside his ex-wife. The romantic chemistry between Ziegler and Graham Phillips also provides gentle warmth during quiet moments beneath the Christmas tree, even if the overall balance favors romance far more than comedy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's holiday time-loop feature In A Holidaze adapts the bestselling novel by Christina Lauren under the direction of Tiffany Paulsen and production from Alloy Entertainment. Starring Maddie Ziegler alongside a supporting cast featuring Rob Lowe and Patton Oswalt, the film utilizes a familiar Groundhog Day premise that ultimately yields mixed comedic and romantic results."
+        ]
+      }
+    ],
+    "facts": [
+      "In A Holidaze is a Netflix holiday time-loop movie produced by Alloy Entertainment.",
+      "The film is written and directed by Tiffany Paulsen.",
+      "The story is adapted from authors Christina Hobbs and Lauren Billings, known as Christina Lauren.",
+      "Maddie Ziegler stars as the lead character Mae Jones.",
+      "Rob Lowe plays Mae's uncle and confidant Benny.",
+      "Patton Oswalt portrays Mae's father Dan.",
+      "Jackie Sandler plays Mae's mother Elyse.",
+      "Andrea Anders plays Rita.",
+      "Graham Phillips plays Andrew."
+    ],
+    "entities": {
+      "people": [
+        "Maddie Ziegler",
+        "Rob Lowe",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Andrea Anders",
+        "Graham Phillips",
+        "Tiffany Paulsen",
+        "Christina Hobbs",
+        "Lauren Billings",
+        "Christina Lauren",
+        "Andy Samberg",
+        "Adam Devine",
+        "Christopher Walken",
+        "Bill Murray"
+      ],
+      "titles": [
+        "In A Holidaze",
+        "Work It",
+        "Purple Hearts",
+        "You Are So Not Invited To My Bat Mitzvah",
+        "Holidate",
+        "Love Actually",
+        "Groundhog Day",
+        "West Side Story",
+        "Parks and Recreation",
+        "Happy Gilmore 2",
+        "Ted Lasso",
+        "Yes Day",
+        "Palm Springs",
+        "When We First Met",
+        "Workaholics"
+      ]
+    },
+    "keywords": [
+      "In A Holidaze",
+      "Maddie Ziegler In A Holidaze",
+      "Rob Lowe Netflix movie",
+      "Tiffany Paulsen Holidate"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/in-a-holidaze-netflix-movie-review-1280x720.webp",
+        "caption": "In A Holidaze Review: Netflix Holiday Time-Loop Feature Struggles for Stability",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:09:47 +0000"
+  },
+  "zeatrr": {
+    "id": "zeatrr",
+    "type": "news",
+    "headline": "Dhinchak Pooja's Viral Songs of the Past That Defined Internet Meme Culture",
+    "dek": "Between 2016 and 2018, internet personality Dhinchak Pooja captured the Indian web space with unusual tracks that spawned countless memes and parodies.",
+    "body": [
+      {
+        "h": "The Rise of Cringe-Pop on the Internet",
+        "p": [
+          "Between the years 2016 and 2018, the Indian internet and meme ecosystem experienced a unique phenomenon through the emergence of Dhinchak Pooja, whose real name is Pooja Jain. At a time when digital content was evolving rapidly, her unorthodox musical creations made it impossible for audiences to look away.",
+          "Though today's Gen Z demographic is accustomed to fast-paced Instagram reels and shifting digital trends, the previous era of YouTube was heavily shaped by what became known as cringe-pop. Her distinct vocal delivery, repetitive lyrics, and casual choice of video locations immediately flooded social networks with parodies."
+        ]
+      },
+      {
+        "h": "Selfie Maine Le Li Aaj and Sudden Stardom",
+        "p": [
+          "Released in 2017, Selfie Maine Le Li Aaj stands out as her most widely recognized viral track. The video featured her riding on top of a car and moving through streets while repeatedly chanting the phrase about taking a selfie and wearing a crown.",
+          "Accumulating millions of views, the track became a staple of Indian internet humor. Despite driving listeners to distraction, it propelled her into mainstream visibility so rapidly that she secured a wild-card entry into the reality television show Bigg Boss 11."
+        ]
+      },
+      {
+        "h": "Dilon Ka Shooter Hai Mera Scooter and Traffic Trouble",
+        "p": [
+          "Following the traction of her selfie anthem, she released another track titled Dilon Ka Shooter Hai Mera Scooter, filmed while riding a red scooter through Delhi streets. Notably, she drove the vehicle without wearing a helmet during the video shoot.",
+          "The track drew immense online mockery and eventually caught the attention of the Delhi Traffic Police. Because of operating a motor vehicle without safety gear, authorities issued an official challan against her, adding a real-world consequence to her viral fame."
+        ]
+      },
+      {
+        "h": "Swag Wali Topi and Early Experiments",
+        "p": [
+          "Dating back to the 2015 to 2016 period, Swag Wali Topi was among her earliest uploaded videos. Donning a black cap and colorful sunglasses, she dedicated the project to highlighting her personal sense of style.",
+          "Initial viewership was relatively low, leaving many confused as to whether the video was an elaborate prank or a serious musical attempt. As her overall popularity climbed retroactively, internet users rediscovered this early work to fuel new rounds of joke templates."
+        ]
+      },
+      {
+        "h": "Bapu De De Thoda Cash and Afreen Tu Bewafa Hai",
+        "p": [
+          "In Bapu De De Thoda Cash, she appeared asking her father for funds to afford luxury vehicles and an upscale lifestyle. The simplistic arrangement and direct lyrical appeal struck a chord with youngsters, particularly during the end of the month when pocket money ran dry.",
+          "Venturing beyond upbeat numbers, she also released Afreen Tu Bewafa Hai, a heartbroken ballad addressing betrayal in romance. Her dramatic facial expressions and performance style transformed a supposed tragedy song into an unintentional comedy piece for viewers."
+        ]
+      },
+      {
+        "h": "Legacy in Indian Meme Culture",
+        "p": [
+          "While her creations were never evaluated favorably through conventional music standards, they undeniably left an imprint on the digital landscape. They demonstrated how early internet virality could transform unconventional artists into cultural talking points.",
+          "These viral tracks helped shape the foundation of modern Indian meme culture, proving that catchy simplicity and internet curiosity could outweigh traditional production values during the formative years of social media sharing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Between 2016 and 2018, internet personality Dhinchak Pooja became a viral sensation in India through unique tracks that dominated meme culture and led to a reality television appearance. Her songs, including Selfie Maine Le Li Aaj and Dilon Ka Shooter Hai Mera Scooter, generated widespread parodies while also resulting in a traffic challan for riding without a helmet."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhinchak Pooja's viral songs gained prominence between 2016 and 2018.",
+      "Her real name is Pooja जैन.",
+      "She participated in Bigg Boss 11 as a wild-card entry.",
+      "Selfie Maine Le Li Aaj was released in 2017.",
+      "She received a challan from Delhi Traffic Police for riding a scooter without a helmet while filming Dilon Ka Shooter Hai Mera Scooter."
+    ],
+    "entities": {
+      "people": [
+        "Dhinchak Pooja",
+        "Pooja जैन"
+      ],
+      "titles": [
+        "Selfie Maine Le Li Aaj",
+        "Dilon Ka Shooter Hai Mera Scooter",
+        "Swag Wali Topi",
+        "Bapu De De Thoda Cash",
+        "Afreen Tu Bewafa Hai",
+        "Bigg Boss 11"
+      ]
+    },
+    "keywords": [
+      "Dhinchak Pooja viral songs",
+      "Selfie Maine Le Li Aaj",
+      "Dilon Ka Shooter Hai Mera Scooter",
+      "Pooja Jain Bigg Boss 11"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0fdc4fc920e-dhinchak-pooja-025230746-16x9.png",
+        "caption": "Dhinchak Pooja's Viral Songs of the Past That Defined Internet Meme Culture",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T11:52:19Z"
   }
 };
