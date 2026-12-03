@@ -320071,5 +320071,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 04:11:07 +0000"
+  },
+  "1hvzi7j": {
+    "id": "1hvzi7j",
+    "type": "news",
+    "headline": "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
+    "dek": "Namit Malhotra and Nitesh Tiwari's blockbuster Ramayana is reportedly eyeing a Chinese New Year release window in February 2027, putting Dangal's historic worldwide box office record in direct jeopardy.",
+    "body": [
+      {
+        "h": "Planning A Chinese New Year Debut",
+        "p": [
+          "The theatrical run of Ramayana could soon expand into mainland China as international distributor Sony Pictures has reportedly submitted the epic for censor clearance. Trade analyst Sreedhar Pillai notes that the film is planned for release under the title Ramayana - The Legend of the Prince.",
+          "While a general release window between January and March 2027 is currently under consideration, locking down the Chinese New Year weekend beginning February 6 could vastly amplify its commercial impact. An official announcement regarding the exact calendar date is still pending from the studio."
+        ]
+      },
+      {
+        "h": "The Strategic Importance Of The Spring Festival",
+        "p": [
+          "In China's theatrical landscape, the Spring Festival serves as one of the most lucrative and high-stakes commercial periods of the year. For instance, the 2025 festive season pulled in a massive 9.51 billion yuan over eight days, largely powered by the animated blockbuster Ne Zha 2.",
+          "Even during a slower 2026 holiday stretch, local cinemas registered around 120 million admissions during the nine-day window. However, securing a slot during this high-demand period brings fierce competition, as domestic productions traditionally dominate screens while foreign titles face strict limitations."
+        ]
+      },
+      {
+        "h": "Dangal Record Within Striking Distance",
+        "p": [
+          "A potential release in China places the historic worldwide box office record of Dangal under immediate threat. After completing 28 days in cinemas, the Ranbir Kapoor starrer Ramayana has amassed an estimated ₹1,874.20 crore globally, positioning itself just ₹196.10 crore behind Dangal's lifetime peak of ₹2,070.30 crore.",
+          "Significantly, the Nitesh Tiwari directorial does not need to replicate the unprecedented ₹1,200 crore-plus haul that Dangal secured in China to claim the top spot. Even a modest fraction of that historical performance would comfortably push it past the milestone."
+        ]
+      },
+      {
+        "h": "Shifting Dynamics For Indian Films In China",
+        "p": [
+          "The market for Indian cinema within mainland China has experienced a notable transformation since the extraordinary runs enjoyed by Dangal and Secret Superstar nearly a decade ago. Recent breakthroughs have become exceptionally rare for foreign imports.",
+          "Demonstrating this shift, Vijay Sethupathi's Maharaja emerged as the highest-grossing Indian release in the territory since 2018 with a collection of roughly ₹92 crore. This highlights how modern audience preferences have evolved across the region."
+        ]
+      },
+      {
+        "h": "Global Expansion Beyond Mainland China",
+        "p": [
+          "Before any potential Chinese rollout takes shape, Ramayana continues to pull in steady numbers across its existing theatrical territories. Furthermore, the studio is preparing upcoming international releases in markets such as Japan, Russia, and South Korea.",
+          "Because these additional territories are actively contributing to its global tally, the precise monetary requirement from a China run could shrink even further by the time February arrives, bringing the all-time record closer."
+        ]
+      },
+      {
+        "h": "A Historic Milestone For Nitesh Tiwari",
+        "p": [
+          "If Ramayana successfully crosses the global threshold to become India's highest-grossing film, it will mark a remarkable achievement for filmmaker Nitesh Tiwari. Remarkably, he could find himself breaking his own monumental worldwide box office record.",
+          "Having previously directed Dangal, Tiwari is now poised to potentially eclipse his own benchmark using a vastly different narrative and a completely separate commercial journey to international glory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana is eyeing a Chinese New Year release in February 2027 through distributor Sony Pictures under the title Ramayana - The Legend of the Prince. With worldwide collections reaching ₹1,874.20 crore after 28 days, the film sits just ₹196.10 crore behind Dangal's all-time record."
+        ]
+      }
+    ],
+    "facts": [
+      "December 3, 2026 is the publication date of the original report.",
+      "Ramayana has accumulated an estimated ₹1,874.20 crore worldwide after 28 days.",
+      "Dangal holds a lifetime worldwide collection of ₹2,070.30 crore.",
+      "Ramayana is ₹196.10 crore short of Dangal's lifetime collection.",
+      "The Chinese New Year weekend begins on February 6, 2027.",
+      "Vijay Sethupathi's Maharaja collected approximately ₹92 crore in China.",
+      "The 2025 Chinese Spring Festival generated 9.51 billion yuan in eight days."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Sreedhar Pillai",
+        "Vijay Sethupathi",
+        "Aamir Khan",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana - The Legend of the Prince",
+        "Dangal",
+        "Ne Zha 2",
+        "Secret Superstar",
+        "Maharaja",
+        "Baahubali 2",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana film",
+      "Ramayana box office",
+      "Ramayana Chinese New Year",
+      "Ramayana versus Dangal",
+      "Namit Malhotra Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028866.jpg",
+        "caption": "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 04:30:18 +0000"
+  },
+  "1sk8i03": {
+    "id": "1sk8i03",
+    "type": "news",
+    "headline": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
+    "dek": "Actor Elle Fanning has shared news of her engagement to Rolling Stone executive chairman Gus Wenner following a romantic rooftop proposal after more than three years together.",
+    "body": [
+      {
+        "h": "The Proposal Announcement",
+        "p": [
+          "Actor Elle Fanning has officially announced her engagement to longtime partner Gus Wenner. The 28-year-old shared the happy news on Wednesday through a series of photographs capturing the romantic moment.",
+          "The proposal took place on a flower-filled rooftop illuminated by candles at dusk. Fanning captioned the Instagram post with a single word, forever, showcasing her engagement ring alongside her fiancé."
+        ]
+      },
+      {
+        "h": "Celebrity Reactions and Wishes",
+        "p": [
+          "The engagement post quickly drew a flood of congratulatory messages from prominent figures in the entertainment industry. Friends and fellow celebrities rushed to share their excitement for the couple.",
+          "Among the first to respond was Lily-Rose Depp with an enthusiastic comment. Additional well-wishes poured in from public figures including Hilary Duff, Tan France, and Kylie Jenner."
+        ]
+      },
+      {
+        "h": "Background on Gus Wenner",
+        "p": [
+          "Gus Wenner serves as the executive chairman of Rolling Stone magazine. His prominent role in the publication continues a media legacy established by his father, Jann Wenner, who co-founded the iconic magazine."
+        ]
+      },
+      {
+        "h": "Relationship Timeline",
+        "p": [
+          "The couple's romantic timeline became public when they were spotted holding hands during a dinner outing in New York City on November 4, 2023. They were joined by singer Lorde, actor Annabelle Dexter-Jones, and Theo Wenner.",
+          "That dinner arrived roughly seven months after Fanning's reported split from actor Max Minghella. Fanning and Wenner later made their first major public appearance together at the Golden Globe Awards in January 2024, followed by an Instagram official announcement on Valentine's Day and a Met Gala debut in May 2024."
+        ]
+      },
+      {
+        "h": "Family Approval",
+        "p": [
+          "In September 2025, Fanning discussed her relationship during a joint Vanity Fair interview alongside her sister, Dakota Fanning. During the conversation, she confirmed that Dakota fully approved of Wenner.",
+          "Dakota affectionately described Wenner as the brother she never had. The couple had originally met at an after-party in Las Vegas while Fanning was visiting Paris."
+        ]
+      },
+      {
+        "h": "Recent and Upcoming Film Projects",
+        "p": [
+          "Fanning was most recently seen in the 2026 dystopian film The Hunger Games: Sunrise on the Reaping. Directed by Francis Lawrence, the film is adapted from Suzanne Collins' 2025 novel and marks the sixth instalment in the franchise.",
+          "The actor is also preparing for her next major role in the historical drama The Nightingale. Directed by Michael Morris, the film stars Elle and Dakota Fanning alongside Edmund Donovan, Albrecht Schuch, Shira Haas, and Mark Rylance, with a scheduled United States release on March 19, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Elle Fanning has announced her engagement to Rolling Stone executive chairman Gus Wenner following a flower-filled rooftop proposal. The couple, who have been together for more than three years, shared the news on Instagram alongside support from celebrity friends and family."
+        ]
+      }
+    ],
+    "facts": [
+      "Elle Fanning is 28 years old.",
+      "Elle Fanning announced her engagement on Wednesday, December 3, 2026.",
+      "Gus Wenner is the executive chairman of Rolling Stone magazine and son of co-founder Jann Wenner.",
+      "The couple was first seen together on November 4, 2023, in New York City.",
+      "The Nightingale is scheduled to release in the United States on March 19, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Elle Fanning",
+        "Gus Wenner",
+        "Lily-Rose Depp",
+        "Kylie Jenner",
+        "Hilary Duff",
+        "Tan France",
+        "Jann Wenner",
+        "Lorde",
+        "Annabelle Dexter-Jones",
+        "Theo Wenner",
+        "Max Minghella",
+        "Dakota Fanning",
+        "Francis Lawrence",
+        "Billy Ray",
+        "Michael Lesslie",
+        "Suzanne Collins",
+        "Michael Morris",
+        "Dana Stevens",
+        "Ann Peacock",
+        "Kristin Hannah",
+        "Edmund Donovan",
+        "Albrecht Schuch",
+        "Shira Haas",
+        "Mark Rylance"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Nightingale"
+      ]
+    },
+    "keywords": [
+      "Elle Fanning engaged",
+      "Gus Wenner Rolling Stone",
+      "Elle Fanning Gus Wenner relationship",
+      "The Nightingale film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/elle-fanning-033135754-16x9_0.jpg?VersionId=VqQqj1uvO7LrULzFZSjDzO.WDZjl9pUO",
+        "caption": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 10:17:54 +0530"
+  },
+  "18cmygy": {
+    "id": "18cmygy",
+    "type": "news",
+    "headline": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
+    "dek": "Producers have shared the extensive cast roster for the new historical series starring Bai Lu and Chen Zhe Yuan.",
+    "body": [
+      {
+        "h": "Introduction to the Cast Announcement",
+        "p": [
+          "The production team for the highly anticipated historical series 'Echoes' has officially revealed its complete cast lineup through a series of announcements on social media. Producer Yu Zheng led the rollout, giving fans their very first glimpse at the actors who will bring this complex historical narrative to life.",
+          "With both the male and female rosters now made public, excitement surrounding the project has reached new heights. The dual announcements have highlighted a massive ensemble of talent gathered for the upcoming television drama."
+        ]
+      },
+      {
+        "h": "Male Cast Revelations",
+        "p": [
+          "On December 2, Yu Zheng took to Weibo to formally share the male cast members joining the project. Alongside the headlining male star Chen Zhe Yuan, the announcement featured a notable roster of veteran and contemporary actors.",
+          "The newly confirmed gentlemen joining the production include Feng Shaofeng, Nie Yuan, Gao Mingchen, Qin Tian Yu, Lin Yilun, Xiang Xia, Chang Long, Lu Fang Sheng, Peng Chu Yue, Meng En, Li Zong Hao, and Jin Xu Ze."
+        ]
+      },
+      {
+        "h": "Female Cast and Character Looks",
+        "p": [
+          "The female side of the ensemble was given the spotlight a day earlier, on December 1, establishing the core ladies of the story. Headlined by Bai Lu, the lineup features a powerful mix of dramatic talent and seasoned screen presence.",
+          "Joining Bai Lu in the female cast are Tong Li Ya, Liu Xiao Qing, Yang Rong, He Rui Xian, and Sun Qian. Alongside these announcements, character look photographs were shared for seven prominent leading actors to tease their aesthetic in the series."
+        ]
+      },
+      {
+        "h": "Withheld Visuals and Guest Appearances",
+        "p": [
+          "While several character designs have been published, the production is keeping some surprises under wraps. Yu Zheng noted that he deliberately refrained from sharing photos for every single participant, explaining that certain roles feature special looks that should not be spoiled prematurely.",
+          "Furthermore, the door remains open for additional talent to join the project. Discussions regarding specific guest appearances are still ongoing, which could lead to further additions to the official roster before production concludes."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The narrative centers around a young protagonist named Lu Zhao Xi. Following a startling and ominous dream, she unexpectedly finds herself thrust forward in time by twelve years, discovering that her former home has been reduced to ashes.",
+          "Faced with the mysterious massacre of her entire family, she assumes another person's body and navigates dangerous political layers. She must risk her life to uncover culprits tangled within court conspiracies and palace secrets."
+        ]
+      },
+      {
+        "h": "Intrigue and Creative Team",
+        "p": [
+          "The overarching plot thickens with the introduction of the powerful Regent Tu Yin, who harbors a deep obsession spanning the twelve-year gap. Meanwhile, the stunning Consort Yu of the inner palace shares a fate identical to the heroine.",
+          "Penned entirely by writer Yu Zheng, 'Echoes' brings together a heavy-hitting creative vision. The primary leads, Bai Lu and Chen Zhe Yuan, were officially locked into their roles back in September."
+        ]
+      },
+      {
+        "h": "Production Timeline",
+        "p": [
+          "Preparations and announcements for the series culminated in late autumn, leading up to the official commencement of filming. Cameras officially started rolling on the production in early December.",
+          "As shooting gets underway, eager viewers continue to follow updates regarding the extensive ensemble and the unfolding historical mystery."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Yu Zheng revealed the complete male and female cast lineups for the upcoming historical drama 'Echoes', starring Bai Lu and Chen Zhe Yuan. Filming for the series officially began in early December following earlier lead announcements in September."
+        ]
+      }
+    ],
+    "facts": [
+      "Echoes is an upcoming historical drama written by Yu Zheng.",
+      "The female cast lineup was announced on December 1, 2026.",
+      "The male cast lineup was announced on December 2, 2026.",
+      "Filming for Echoes officially began in early December.",
+      "Bai Lu and Chen Zhe Yuan were officially announced as the lead actors in September."
+    ],
+    "entities": {
+      "people": [
+        "Bai Lu",
+        "Chen Zhe Yuan",
+        "Yu Zheng",
+        "Feng Shaofeng",
+        "Nie Yuan",
+        "Gao Mingchen",
+        "Qin Tian Yu",
+        "Lin Yilun",
+        "Xiang Xia",
+        "Chang Long",
+        "Lu Fang Sheng",
+        "Peng Chu Yue",
+        "Meng En",
+        "Li Zong Hao",
+        "Jin Xu Ze",
+        "Tong Li Ya",
+        "Liu Xiao Qing",
+        "Yang Rong",
+        "He Rui Xian",
+        "Sun Qian",
+        "Lu Zhao Xi",
+        "Tu Yin",
+        "Consort Yu"
+      ],
+      "titles": [
+        "Echoes"
+      ]
+    },
+    "keywords": [
+      "Echoes historical drama",
+      "Bai Lu Chen Zhe Yuan Echoes",
+      "Yu Zheng Echoes cast lineup",
+      "Echoes C-drama news"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/8QQj8m_2d.jpg",
+        "caption": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 04:44:14 +0000"
+  },
+  "1x0sl6n": {
+    "id": "1x0sl6n",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release",
+    "dek": "Malti Inamdar, daughter of the late legendary folk artist Vithabai Narayangaonkar, has put forward three key expectations to the creators of the upcoming biographical project Eetha, while clarifying that her family has no intention of stalling its theatrical run.",
+    "body": [
+      {
+        "h": "The Core of the Dispute",
+        "p": [
+          "The theatrical run of the highly anticipated biographical project Eetha has encountered a fresh round of discussions following appeals from the family of legendary folk artist Vithabai Narayangaonkar. Malti Inamdar, serving as the youngest daughter of the late cultural icon, recently stepped forward to address the creators directly. Through a public video message shared via social media channels, she urged the production team to take the family into confidence before the title reaches general audiences.",
+          "The unfolding situation highlights the delicate balance filmmakers must maintain when adapting the lives of historical figures for the big screen. While biographical projects aim to celebrate extraordinary legacies, they often spark intense scrutiny from surviving relatives who wish to ensure that personal histories and artistic contributions are depicted with accuracy, dignity, and deep cultural respect."
+        ]
+      },
+      {
+        "h": "Calls for a Special Screening",
+        "p": [
+          "At the heart of Malti Inamdar's recent appeal is a straightforward request for a private viewing session. Addressing director Laxman Utekar and actor-producer Anand Ingale, Malti expressed genuine enthusiasm regarding the cinematic tribute to her late mother. However, she emphasized that the family's primary desire is to review the motion picture prior to its wide theatrical distribution.",
+          "By requesting this early screening, the family hopes to evaluate how the narrative handles Vithabai's profound struggles, triumphs, and monumental journey in the realm of traditional folk art. This proactive measure is intended to preemptively address any potential misrepresentations before the broader public experiences the story in cinema halls."
+        ]
+      },
+      {
+        "h": "Addressing Claims and Clearing Stances",
+        "p": [
+          "The discussions gained additional momentum in response to reported remarks from the creative team suggesting the feature might not be directly tied to Vithabai's life story. In her video address, Malti politely urged the director to refrain from making conflicting public statements regarding her mother's identity and connection to the project.",
+          "Simultaneously, she appealed to the wider public to maintain a constructive environment and avoid spreading negativity toward her relatives. Malti reiterated that the household harbors no hostility toward the production team and genuinely wants the broader populace to learn about Vithabai's unmatched dedication to traditional arts."
+        ]
+      },
+      {
+        "h": "The Three Key Demands Outlined",
+        "p": [
+          "Beyond the request for an advance screening, the family has formally placed three primary expectations before the makers of Eetha. The first condition centers on factual integrity, demanding that the narrative authentically portray the major milestones, hardships, and cultural milestones defining Vithabai's storied career.",
+          "The second and third points focus on inclusivity and honor. Malti requested that the filmmakers reach out respectfully to other legal heirs of the family, integrating them meaningfully into promotional campaigns and press events. Furthermore, she stressed that the living descendants who continue to uphold this artistic lineage deserve formal recognition and public respect."
+        ]
+      },
+      {
+        "h": "Clarifying Intentions Regarding Release",
+        "p": [
+          "Despite raising multiple concerns and outlining specific expectations, the family has firmly resolved that they harbor no desire to block or delay the feature's scheduled theatrical arrival. Malti made it abundantly clear that their involvement stems solely from a place of protectiveness over their maternal legacy rather than any pursuit of financial compensation or legal obstruction.",
+          "Their stated objective remains aligned with celebrating the folk icon on a grand scale. By permitting the project to proceed smoothly while advocating for respectful storytelling, the family hopes the feature will successfully inspire new generations to appreciate Maharashtra's rich cultural heritage."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Helmed by director Laxman Utekar, the project is scheduled to make its way to cinemas on December 4. The unfolding discussions have brought additional spotlight to the film's ensemble cast, which boasts prominent names from the entertainment industry.",
+          "Alongside headliner Shraddha Kapoor, the cinematic venture features acclaimed performers such as Randeep Hooda, Akshara Singh, and Nana Patekar in pivotal roles, anchoring high expectations for the dramatic narrative."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Malti Inamdar, daughter of late folk artist Vithabai Narayangaonkar, has requested a special screening of the upcoming film Eetha directed by Laxman Utekar and produced with Anand Ingale. While outlining three demands regarding historical accuracy, family involvement, and legacy recognition, she clarified that the family does not wish to halt the December 4 theatrical release starring Shraddha Kapoor, Randeep Hooda, Akshara Singh, and Nana Patekar."
+        ]
+      }
+    ],
+    "facts": [
+      "Malti Inamdar is the youngest daughter of Vithabai Narayangaonkar.",
+      "Laxman Utekar is the director of the film Eetha.",
+      "Anand Ingale is an actor-producer associated with the film.",
+      "The film Eetha is scheduled to release on December 4.",
+      "The cast of Eetha includes Shraddha Kapoor, Randeep Hooda, Akshara Singh, and Nana Patekar."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Narayangaonkar",
+        "Malti Inamdar",
+        "Laxman Utekar",
+        "Anand Ingale",
+        "Randeep Hooda",
+        "Akshara Singh",
+        "Nana Patekar"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha controversy",
+      "Shraddha Kapoor Eetha film",
+      "Vithabai Narayangaonkar daughter",
+      "Malti Inamdar Laxman Utekar"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethacontroversyshraddhad1-39231796271880.jpg",
+        "caption": "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 09:58:36 +0530"
   }
 };

@@ -32,6 +32,108 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 09:30:27 +0200"
   },
+  "1sk8i03": {
+    "id": "1sk8i03",
+    "type": "news",
+    "headline": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
+    "dek": "Actor Elle Fanning has shared news of her engagement to Rolling Stone executive chairman Gus Wenner following a romantic rooftop proposal after more than three years together.",
+    "entities": {
+      "people": [
+        "Elle Fanning",
+        "Gus Wenner",
+        "Lily-Rose Depp",
+        "Kylie Jenner",
+        "Hilary Duff",
+        "Tan France",
+        "Jann Wenner",
+        "Lorde",
+        "Annabelle Dexter-Jones",
+        "Theo Wenner",
+        "Max Minghella",
+        "Dakota Fanning",
+        "Francis Lawrence",
+        "Billy Ray",
+        "Michael Lesslie",
+        "Suzanne Collins",
+        "Michael Morris",
+        "Dana Stevens",
+        "Ann Peacock",
+        "Kristin Hannah",
+        "Edmund Donovan",
+        "Albrecht Schuch",
+        "Shira Haas",
+        "Mark Rylance"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Nightingale"
+      ]
+    },
+    "keywords": [
+      "Elle Fanning engaged",
+      "Gus Wenner Rolling Stone",
+      "Elle Fanning Gus Wenner relationship",
+      "The Nightingale film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/elle-fanning-033135754-16x9_0.jpg?VersionId=VqQqj1uvO7LrULzFZSjDzO.WDZjl9pUO",
+        "caption": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 10:17:54 +0530"
+  },
+  "18cmygy": {
+    "id": "18cmygy",
+    "type": "news",
+    "headline": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
+    "dek": "Producers have shared the extensive cast roster for the new historical series starring Bai Lu and Chen Zhe Yuan.",
+    "entities": {
+      "people": [
+        "Bai Lu",
+        "Chen Zhe Yuan",
+        "Yu Zheng",
+        "Feng Shaofeng",
+        "Nie Yuan",
+        "Gao Mingchen",
+        "Qin Tian Yu",
+        "Lin Yilun",
+        "Xiang Xia",
+        "Chang Long",
+        "Lu Fang Sheng",
+        "Peng Chu Yue",
+        "Meng En",
+        "Li Zong Hao",
+        "Jin Xu Ze",
+        "Tong Li Ya",
+        "Liu Xiao Qing",
+        "Yang Rong",
+        "He Rui Xian",
+        "Sun Qian",
+        "Lu Zhao Xi",
+        "Tu Yin",
+        "Consort Yu"
+      ],
+      "titles": [
+        "Echoes"
+      ]
+    },
+    "keywords": [
+      "Echoes historical drama",
+      "Bai Lu Chen Zhe Yuan Echoes",
+      "Yu Zheng Echoes cast lineup",
+      "Echoes C-drama news"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/8QQj8m_2d.jpg",
+        "caption": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 04:44:14 +0000"
+  },
   "ukit3m": {
     "id": "ukit3m",
     "type": "news",
@@ -65,6 +167,83 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 04:36:18 +0000"
+  },
+  "1hvzi7j": {
+    "id": "1hvzi7j",
+    "type": "news",
+    "headline": "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
+    "dek": "Namit Malhotra and Nitesh Tiwari's blockbuster Ramayana is reportedly eyeing a Chinese New Year release window in February 2027, putting Dangal's historic worldwide box office record in direct jeopardy.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Sreedhar Pillai",
+        "Vijay Sethupathi",
+        "Aamir Khan",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana - The Legend of the Prince",
+        "Dangal",
+        "Ne Zha 2",
+        "Secret Superstar",
+        "Maharaja",
+        "Baahubali 2",
+        "Dhurandhar 2"
+      ]
+    },
+    "keywords": [
+      "Ramayana film",
+      "Ramayana box office",
+      "Ramayana Chinese New Year",
+      "Ramayana versus Dangal",
+      "Namit Malhotra Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028866.jpg",
+        "caption": "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 04:30:18 +0000"
+  },
+  "1x0sl6n": {
+    "id": "1x0sl6n",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release",
+    "dek": "Malti Inamdar, daughter of the late legendary folk artist Vithabai Narayangaonkar, has put forward three key expectations to the creators of the upcoming biographical project Eetha, while clarifying that her family has no intention of stalling its theatrical run.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Narayangaonkar",
+        "Malti Inamdar",
+        "Laxman Utekar",
+        "Anand Ingale",
+        "Randeep Hooda",
+        "Akshara Singh",
+        "Nana Patekar"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha controversy",
+      "Shraddha Kapoor Eetha film",
+      "Vithabai Narayangaonkar daughter",
+      "Malti Inamdar Laxman Utekar"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethacontroversyshraddhad1-39231796271880.jpg",
+        "caption": "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 09:58:36 +0530"
   },
   "vzs9fl": {
     "id": "vzs9fl",
@@ -4887,189 +5066,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 01 Dec 2026 23:06:26 +0000"
-  },
-  "me0fo3": {
-    "id": "me0fo3",
-    "type": "news",
-    "headline": "David Leitch Estimates Four Months of Filming for 'Ocean’s 14'",
-    "dek": "Director David Leitch shares production timelines and enthusiasm for the upcoming heist installment featuring returning stars like Brad Pitt and George Clooney.",
-    "entities": {
-      "people": [
-        "David Leitch",
-        "Brad Pitt",
-        "Kelly McCormick",
-        "George Clooney",
-        "Grant Heslov",
-        "Julia Roberts",
-        "Matt Damon",
-        "Don Cheadle",
-        "Bradley Cooper",
-        "Margot Robbie",
-        "Monica Barbaro",
-        "Wagner Moura",
-        "Josh Gad",
-        "Vicky Krieps",
-        "George MacKay",
-        "Omar Sy",
-        "Lauren Rodloff",
-        "Jack Holden"
-      ],
-      "titles": [
-        "Ocean’s 14",
-        "Violent Night 2"
-      ]
-    },
-    "keywords": [
-      "Ocean’s 14 movie",
-      "David Leitch Ocean’s 14",
-      "Brad Pitt Ocean’s 14",
-      "George Clooney Ocean’s 14 script"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Amazon-MGM-Photocall-OCEANS-ELEVEN-George-Clooney-Brad-Pitt-2001.-1000.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "David Leitch Estimates Four Months of Filming for 'Ocean’s 14'",
-        "source": "Variety"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 23:04:37 +0000"
-  },
-  "797zq8": {
-    "id": "797zq8",
-    "type": "news",
-    "headline": "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
-    "dek": "A closer look at how a beloved murder mystery comedy on Hulu achieved five stellar seasons without a single filler episode.",
-    "entities": {
-      "people": [
-        "Cathal Gunning",
-        "Steve Martin",
-        "Martin Short",
-        "Selena Gomez",
-        "Dan Fogelman",
-        "Meryl Streep",
-        "Paul Rudd",
-        "Zach Galifianakis",
-        "Tina Fey",
-        "Da'Vine Joy Randolph",
-        "Nathan Lane",
-        "Shirley MacLaine",
-        "Andrea Martin",
-        "Jane Lynch",
-        "Mel Brooks",
-        "Eugene Levy",
-        "Scott Bakula",
-        "John Hoffman",
-        "Patricia Cornwell",
-        "Nicole Kidman",
-        "Jamie Lee Curtis",
-        "Simon Baker",
-        "Ariana DeBose",
-        "Bobby Cannavale",
-        "David Lynch"
-      ],
-      "titles": [
-        "Only Murders in the Building",
-        "Murder She Wrote",
-        "Diagnosis Murder",
-        "Columbo",
-        "True Detective",
-        "Mare of Easttown",
-        "The Expanse",
-        "Twin Peaks",
-        "This Is Us",
-        "Scarpetta"
-      ]
-    },
-    "keywords": [
-      "Only Murders in the Building",
-      "Steve Martin Only Murders in the Building",
-      "Hulu murder mystery series",
-      "Only Murders in the Building cast"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-s-glen-in-only-murders-in-the-building.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Hulu Hit Series Maintained Flawless Quality Across All Fifty Episodes",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 22:59:18 GMT"
-  },
-  "1kddx8z": {
-    "id": "1kddx8z",
-    "type": "news",
-    "headline": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
-    "dek": "The streaming giant's inaugural Wednesday matchup between the Green Bay Packers and Los Angeles Rams peaked at nearly 20 million viewers while featuring a headline halftime show by U2.",
-    "entities": {
-      "people": [
-        "Beyoncé",
-        "Snoop Dogg"
-      ],
-      "titles": [
-        "Super Bowl LXI"
-      ]
-    },
-    "keywords": [
-      "Netflix NFL Thanksgiving Eve game",
-      "Green Bay Packers Los Angeles Rams",
-      "Netflix U2 halftime show",
-      "NFL streaming rights 2029"
-    ],
-    "images": [
-      {
-        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/packers-rams-netflix-thanksgiving-eve.jpg",
-        "caption": "Netflix Pulls in 16.5 Million Viewers for Its First NFL Thanksgiving Eve Game",
-        "source": "TheWrap"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 22:42:07 +0000"
-  },
-  "8wjeyn": {
-    "id": "8wjeyn",
-    "type": "news",
-    "headline": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
-    "dek": "Sir Michael Caine, the iconic Oscar-winning British actor renowned for his prolific career spanning over eight decades, has died at the age of 93 at his home in London.",
-    "entities": {
-      "people": [
-        "Michael Caine",
-        "Shakira",
-        "Christopher Nolan",
-        "Sandra Bullock",
-        "Prince William",
-        "Mike Myers",
-        "Brian Cox",
-        "David Oyelowo",
-        "Zach Braff",
-        "Andrew Lloyd Webber",
-        "Benjamin Bratt"
-      ],
-      "titles": [
-        "Alfie",
-        "Educating Rita",
-        "Miss Congeniality",
-        "The Dark Knight",
-        "Zulu",
-        "The Italian Job",
-        "Austin Powers in Goldmember",
-        "The Muppet Christmas Carol",
-        "Come Away",
-        "Going in Style"
-      ]
-    },
-    "keywords": [
-      "Michael Caine",
-      "Michael Caine death",
-      "Christopher Nolan Michael Caine",
-      "Michael Caine tribute"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136349773,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T03:34:55+05:30"
   },
   "4hlqyc": {
     "id": "4hlqyc",
