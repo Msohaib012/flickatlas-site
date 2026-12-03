@@ -1,26 +1,26 @@
 {
   "connected": true,
-  "generated": "2026-12-02T23:33:36Z",
+  "generated": "2026-12-03T00:24:35Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 3
   },
   "today": {
-    "users": 2,
-    "pageviews": 5,
-    "sessions": 2,
-    "avg_session_seconds": 61.5
+    "users": 6,
+    "pageviews": 11,
+    "sessions": 8,
+    "avg_session_seconds": 18.2
   },
   "last7": {
-    "users": 676,
-    "pageviews": 826,
-    "sessions": 702,
-    "avg_session_seconds": 17.9
+    "users": 682,
+    "pageviews": 834,
+    "sessions": 710,
+    "avg_session_seconds": 17.7
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 167,
+      "views": 172,
       "avg_time_seconds": 3.4
     },
     {
@@ -60,6 +60,12 @@
       "avg_time_seconds": 46.7
     },
     {
+      "path": "/movie",
+      "title": "The Swordsman (2020) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+      "views": 11,
+      "avg_time_seconds": 3.4
+    },
+    {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 11,
@@ -70,20 +76,14 @@
       "title": "Bollywood & Entertainment News | FlickAtlas",
       "views": 11,
       "avg_time_seconds": 13.9
-    },
-    {
-      "path": "/most-awaited/",
-      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 9,
-      "avg_time_seconds": 16.5
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 660,
-      "users": 639
+      "sessions": 667,
+      "users": 644
     },
     {
       "source": "(not set)",
@@ -94,8 +94,8 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 25,
-      "users": 20
+      "sessions": 26,
+      "users": 21
     },
     {
       "source": "m.facebook.com",
@@ -119,7 +119,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 175
+      "users": 177
     },
     {
       "country": "Brazil",
@@ -127,7 +127,7 @@
     },
     {
       "country": "Singapore",
-      "users": 57
+      "users": 58
     },
     {
       "country": "Hong Kong",
@@ -135,7 +135,7 @@
     },
     {
       "country": "Vietnam",
-      "users": 39
+      "users": 40
     },
     {
       "country": "India",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 606
+      "users": 611
     },
     {
       "device": "mobile",
-      "users": 70
+      "users": 71
     }
   ],
   "per_post": {}
