@@ -322819,5 +322819,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-03T11:52:19Z"
+  },
+  "horxt9": {
+    "id": "horxt9",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara OTT Debut Confirmed: Where And When To Watch Dulquer Salmaan And Satvika Veeravalli Film Online",
+    "dek": "Netflix has secured the post-theatrical digital streaming rights for Dulquer Salmaan and Satvika Veeravalli's hit Telugu drama Aakasamlo Oka Tara, which has crossed Rs 70 crore globally.",
+    "body": [
+      {
+        "h": "Netflix Secures Digital Streaming Rights",
+        "p": [
+          "The popular Telugu film Aakasamlo Oka Tara has found its official digital home following its successful theatrical run. Netflix has officially acquired the post-theatrical streaming rights for the project across multiple languages, ensuring a wide reach for audiences waiting to watch the drama online.",
+          "The upcoming digital release will feature audio and subtitle options in Telugu, Tamil, Malayalam, Kannada, and Hindi. Meanwhile, the satellite television broadcast rights for the feature have been secured by Zee Telugu."
+        ]
+      },
+      {
+        "h": "Expected OTT Release Timeline And Window",
+        "p": [
+          "While digital streaming rights are locked in, the makers and the streaming platform have not yet announced an exact premiere date for the online launch. Fans are keeping a close eye on updates regarding when the title will finally drop on the service.",
+          "Most theatrical releases typically adhere to a standard four-window before making their digital debut. Following this usual industry pattern, the feature could potentially arrive on the platform roughly four weeks after its initial theatrical opening."
+        ]
+      },
+      {
+        "h": "Box Office Success And Theatrical Clash",
+        "p": [
+          "Dulquer Salmaan's latest outing opened to a strong response in cinemas following its debut on November 20. Backed by Geetha Arts, the heart-warming drama has continued to pull crowds and recently crossed the Rs 70 crore mark in worldwide box office collections.",
+          "The film achieved this financial milestone despite facing direct competition at the box office against another major release, the clash featuring Dhanush and Mammootty in OM: Operation Mole. Even with the fierce rivalry, the picture maintained steady performance."
+        ]
+      },
+      {
+        "h": "Plot, Themes, And Character Details",
+        "p": [
+          "Directed by filmmaker Pavan Sadineni, the narrative serves as an inspirational drama centered around core themes of family support and personal ambition. The story highlights the hurdles faced by ordinary individuals striving for extraordinary goals against societal pressures.",
+          "Debutante actor Satvika Veeravalli stars as Kalpana, a young woman hailing from a remote village who harbors a deep dream of becoming an astronaut. She encounters heavy social restrictions and patriarchal expectations while pursuing her passion."
+        ]
+      },
+      {
+        "h": "Dulquer Salmaan's Role And Motivation",
+        "p": [
+          "Dulquer Salmaan takes on the character of Krishna, a middle-class mechanic who stands firmly behind his wife's ambitions. He readily supports her goals, even when it requires him to put aside his own personal dreams to help fund her education.",
+          "During a promotional chat show appearance alongside Suma, Dulquer shared his thoughts on the script. Having previously starred in notable Telugu projects like Mahanati and Sita Ramam, he was eager to be part of another compelling regional story after being deeply moved by the narration."
+        ]
+      },
+      {
+        "h": "Cast And Recent Career Background",
+        "p": [
+          "Alongside lead actors Dulquer Salmaan and debutante Satvika Veeravalli, the cast also features prominent actress Shruti Haasan in a key role. Pavan Sadineni helms the project as director, bringing together a fresh combination of performers.",
+          "On the professional front, Dulquer was recently seen in the Malayalam action thriller I'm Game, directed by Nahas Hidhayath and released on September 3. That particular film featured an ensemble cast including Kayadu Lohar and Antony Varghese, though it struggled to make an impact at the box office."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has acquired the post-theatrical streaming rights for the hit Telugu drama Aakasamlo Oka Tara, starring Dulquer Salmaan and debutante Satvika Veeravalli. Although an exact premiere date remains unconfirmed, the film has already crossed Rs 70 crore at the global box office following its November 20 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Aakasamlo Oka Tara released in theatres on November 20",
+      "The film has crossed Rs 70 crore in worldwide box-office collections",
+      "Directed by Pavan Sadineni",
+      "Stars debutante Satvika Veeravalli, Shruti Haasan, and Dulquer Salmaan",
+      "Faced a box-office clash with Dhanush and Mammootty's OM: Operation Mole",
+      "Netflix acquired its post-theatrical streaming rights for Telugu, Tamil, Malayalam, Kannada and Hindi",
+      "Zee Telugu holds the satellite television rights",
+      "Dulquer Salmaan previously appeared in Mahanati (2018) and Sita Ramam (2022)",
+      "Dulquer Salmaan was last seen in the Malayalam film I'm Game, released on September 3"
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Pavan Sadineni",
+        "Shruti Haasan",
+        "Dhanush",
+        "Mammootty",
+        "Kalpana",
+        "Krishna",
+        "Suma",
+        "Nahas Hidhayath",
+        "Kayadu Lohar",
+        "Mysskin",
+        "Antony Varghese",
+        "Samyuktha Viswanathan",
+        "Vinay Forrt",
+        "Kathir"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "OM: Operation Mole",
+        "Mahanati",
+        "Sita Ramam",
+        "I'm Game"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara OTT",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Satvika Veeravalli film",
+      "Aakasamlo Oka Tara Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602707,thumbsize-405336,width-1280,height-720,resizemode-75/156602707.jpg",
+        "caption": "Aakasamlo Oka Tara OTT Debut Confirmed: Where And When To Watch Dulquer Salmaan And Satvika Veeravalli Film Online",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T12:51:38Z"
+  },
+  "19auu3m": {
+    "id": "19auu3m",
+    "type": "news",
+    "headline": "Jeffrey Combs Confirms Interest in Returning for Potential Star Trek Project",
+    "dek": "A beloved Enterprise actor expresses readiness to reprise his role if the proposed series featuring Scott Bakula becomes a reality.",
+    "body": [
+      {
+        "h": "An Enterprise Favorite Expresses Interest",
+        "p": [
+          "A popular actor from the Star Trek universe has indicated complete willingness to return to his classic role should a heavily discussed revival project move forward. Jimmy Markowski of Chaos Trek shared information through a YouTube video revealing that Jeffrey Combs is fully on board to wear blue makeup again and portray Thy'lek Shran if the proposed series gains traction at Skydance.",
+          "The excitement surrounding this potential return stems from ongoing discussions led by former writer and producer Michael Sussman. The conceptual political thriller revolves around the United Federation of Planets and features Scott Bakula returning to his iconic role as President Jonathan Archer alongside his children as they work to preserve the nascent galactic government."
+        ]
+      },
+      {
+        "h": "Reuniting After Two Decades",
+        "p": [
+          "Michael Sussman and Jeffrey Combs recently reconnected at the STLV Trek to Vegas convention, marking their first meeting in twenty years. During this reunion, Sussman shared concept art and detailed the creative vision for the proposed series, placing Combs's character in a senior leadership position as Admiral Shran during the late twenty-second century.",
+          "While writing Star Trek: Enterprise years ago, Sussman embedded foundational lore regarding the political trajectories of Jonathan Archer and the Andorian commander Shran. This background framework ultimately established Archer's eventual ascension to Federation President as official canon within the overarching franchise timeline."
+        ]
+      },
+      {
+        "h": "The History of Shran and Enterprise Season Five",
+        "p": [
+          "Thy'lek Shran established a memorable presence on Star Trek: Enterprise as Captain Archer's most prominent frenemy throughout the series run. Production plans originally slated the character to become a permanent series regular had the network greenlit a fifth season on UPN before the show concluded its original broadcast run.",
+          "Although the planned revival project currently lacks a formal greenlight or signed contract, it boasts extensive world-building developed by its creators. Dedicated supporters have rallied around the concept through grassroots initiatives such as the UNITE4ARCHER campaign, maintaining visibility for the unproduced television pitch."
+        ]
+      },
+      {
+        "h": "Additional Cast Support and Campaign Momentum",
+        "p": [
+          "The momentum behind the proposed revival has drawn interest from other recognizable guest stars from the franchise's history. During the convention circuit, Todd Stashwick voiced playful support for his own character, the Romulan spy Talok, while simultaneously helping amplify the fan-driven movement advocating for Bakula's presidential character.",
+          "Stashwick, recognized for performances in other major science fiction properties, has likewise indicated that he would gladly participate if the project transitions into active production. This growing chorus of original actors demonstrating enthusiasm has significantly boosted morale among longtime franchise followers."
+        ]
+      },
+      {
+        "h": "Future Prospects at Skydance",
+        "p": [
+          "The ultimate fate of the proposed series remains dependent on decisions from Skydance regarding the direction of the television and film catalog. Leadership at the studio has previously explored strategies to appeal to modern viewers by offering a fresh entry point, potentially distancing new productions from decades of established continuity.",
+          "Uncertainty also surrounds the broader television landscape for the franchise as industry mergers approach for major streaming platforms. Despite these corporate transitions, dedicated viewers continue to hope that the political thriller concept can eventually secure a home on television screens."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Jeffrey Combs has expressed complete readiness to reprise his role as Shran if Michael Sussman and Scott Bakula's proposed Star Trek revival project moves forward at Skydance. The political thriller concept, which centers around President Jonathan Archer, has also garnered support from other former guest stars like Todd Stashwick amid ongoing fan campaigns."
+        ]
+      }
+    ],
+    "facts": [
+      "Jeffrey Combs is willing to return as Thy'lek Shran if Star Trek: United moves forward.",
+      "Michael Sussman and Scott Bakula are teaming up on an untitled high-concept detective series for CBS.",
+      "Star Trek: United is a proposed political thriller about President Jonathan Archer.",
+      "Michael Sussman and Jeffrey Combs reunited at STLV: Trek to Vegas in August 2026 after 20 years.",
+      "Todd Stashwick expressed willingness to reprise his role as the Romulan spy Talok.",
+      "Star Trek: Enterprise originally aired on UPN from 2001 to 2005."
+    ],
+    "entities": {
+      "people": [
+        "Scott Bakula",
+        "Michael Sussman",
+        "Jimmy Markowski",
+        "Jeffrey Combs",
+        "Todd Stashwick"
+      ],
+      "titles": [
+        "Star Trek: Enterprise",
+        "Star Trek: United",
+        "Star Trek: Picard",
+        "VisionQuest"
+      ]
+    },
+    "keywords": [
+      "Jeffrey Combs Star Trek United",
+      "Scott Bakula President Archer",
+      "Michael Sussman Star Trek",
+      "Star Trek Enterprise revival",
+      "UNITE4ARCHER campaign"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/shran-with-archer-behind-him-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jeffrey Combs Confirms Interest in Returning for Potential Star Trek Project",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:00:19 GMT"
+  },
+  "1ab8sck": {
+    "id": "1ab8sck",
+    "type": "news",
+    "headline": "Mohanlal Unveils Teaser For Upcoming Malayalam Police Drama Athimanoharam",
+    "dek": "The official teaser for Athimanoharam introduces Mohanlal as Kerala Police officer T S Lovelajan, directed by Tharun Moorthy and slated for a December 24 theatrical release.",
+    "body": [
+      {
+        "h": "First Look At Athimanoharam",
+        "p": [
+          "The makers of the Malayalam film Athimanoharam have released its official teaser, giving audiences a first look at superstar Mohanlal in the role of a law enforcement official. In the promotional clip, the actor is introduced as T S Lovelajan, a member of the Kerala Police.",
+          "This project brings Mohanlal back to the big screen in a prominent uniform role, sparking immediate interest among film enthusiasts who have been awaiting further updates about the upcoming feature."
+        ]
+      },
+      {
+        "h": "Character Introduction And Oath",
+        "p": [
+          "The teaser establishes the character of T S Lovelajan through a formal oath-taking ceremony. This sequence highlights themes centered around professional integrity, duty, and core values within the police force.",
+          "During the oath, the character commits to executing responsibilities without prejudice, favouritism, hatred, or personal vengeance. The framing also emphasizes a dedication to constitutional principles, professional skills, and respecting individual rights and dignity."
+        ]
+      },
+      {
+        "h": "Director And Cast Collaboration",
+        "p": [
+          "Athimanoharam is directed by filmmaker Tharun Moorthy, marking a reunion with Mohanlal following their previous collaboration on the film Thudarum. The creative partnership has already generated considerable anticipation among industry followers.",
+          "In addition to Mohanlal, the movie features Meera Jasmine in the female lead role. The production is backed by producer Ashiq Usman under the banner of Ashiq Usman Productions."
+        ]
+      },
+      {
+        "h": "Audience And Fan Reactions",
+        "p": [
+          "Following its online release, the teaser received positive responses across social media platforms. Viewers expressed high expectations for the movie, with comments praising the collaboration between the lead actor and the director.",
+          "Fans particularly highlighted Mohanlal's expressions in the footage, noting that his subtle gestures and eye movements conveyed strong emotion without relying on exaggerated performances."
+        ]
+      },
+      {
+        "h": "Social Media Hype",
+        "p": [
+          "Numerous internet users shared positive remarks, using phrases like absolute cinema and predicting a strong commercial run for the project. Several fans also quoted the character introduction to signal their excitement.",
+          "The promotional video was shared directly by Mohanlal on his official X account, where he also confirmed the theatrical release schedule for the project."
+        ]
+      },
+      {
+        "h": "Release Details And Plot Secrecy",
+        "p": [
+          "Athimanoharam is scheduled to hit theatres worldwide on December 24, 2026. While the teaser outlines the professional ethos of the protagonist, the creative team has kept the overarching storyline and plot details largely under wraps.",
+          "The promotional material successfully points toward a character-driven police drama that examines the duties and mindset of an officer in the Kerala Police."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The official teaser for Athimanoharam has been released, featuring Mohanlal as Kerala Police officer T S Lovelajan under the direction of Tharun Moorthy. Scheduled for a worldwide theatrical release on December 24, 2026, the Malayalam film also stars Meera Jasmine and has drawn strong positive reactions from fans online."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohanlal plays police officer T S Lovelajan in Athimanoharam.",
+      "The film is directed by Tharun Moorthy.",
+      "Meera Jasmine stars as the female lead.",
+      "Athimanoharam is scheduled to release worldwide in theatres on December 24, 2026.",
+      "The project is backed by Ashiq Usman under Ashiq Usman Productions."
+    ],
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Tharun Moorthy",
+        "Meera Jasmine",
+        "Ashiq Usman",
+        "Raisa Nasreen"
+      ],
+      "titles": [
+        "Athimanoharam",
+        "Thudarum"
+      ]
+    },
+    "keywords": [
+      "Athimanoharam teaser",
+      "Mohanlal police officer",
+      "Tharun Moorthy film",
+      "T S Lovelajan",
+      "Athimanoharam release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602945,thumbsize-524654,width-1280,height-720,resizemode-75/156602945.jpg",
+        "caption": "Mohanlal Unveils Teaser For Upcoming Malayalam Police Drama Athimanoharam",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T12:51:38Z"
+  },
+  "14sno9t": {
+    "id": "14sno9t",
+    "type": "news",
+    "headline": "The Last Stand of Ellen Cole Crowned One of 2026's Biggest Streaming Hits",
+    "dek": "An under-the-radar 2024 action thriller blending John Wick and Yellowstone has officially surged to the top of streaming charts on Paramount+.",
+    "body": [
+      {
+        "h": "A Unique Fusion of Action and Neo-Western",
+        "p": [
+          "The worlds of high-octane action and gritty neo-Western storytelling have collided to produce an unexpected cultural phenomenon in the digital streaming space. By combining the relentless choreography associated with iconic assassin narratives and the rugged ranch landscapes popularized by modern western creators, a new cinematic hybrid has captured the attention of audiences worldwide.",
+          "This distinct tonal blend has successfully resonated with viewers looking for high-energy thrills wrapped in a dusty, rural aesthetic, proving that the marriage of these two distinct genres can yield massive digital success."
+        ]
+      },
+      {
+        "h": "The Rise of The Last Stand of Ellen Cole",
+        "p": [
+          "Originally premiering with minimal fanfare in October 2024, the feature film The Last Stand of Ellen Cole spent a considerable amount of time operating completely under the radar. Despite lacking a conventional critical score on platforms like Rotten Tomatoes, word of mouth slowly turned the picture into a well-kept secret among genre aficionados.",
+          "Now, two years after its initial debut, the production has climbed the digital ranks to secure its place alongside major studio blockbusters as one of the standout streaming hits of 2026."
+        ]
+      },
+      {
+        "h": "An Unlikely Leading Action Hero",
+        "p": [
+          "At the center of this unexpected hit is veteran actress Lin Shaye, known for her work in The Conjuring. Portraying the stubborn ranch owner Ellen Cole, the 82-year-old star delivers a performance as an unconventional protagonist defending her Montana property from ruthless developers.",
+          "While the character relies on an oxygen tank and struggles to stand up from her chair, she quickly demonstrates a ruthless efficiency when forced to protect her home from those foolish enough to challenge her."
+        ]
+      },
+      {
+        "h": "Behind the Camera and On Screen",
+        "p": [
+          "The project was guided by directors Derek Lee and Clif Prowse, who previously worked together on Afflicted. Alongside Lin Shaye, the ensemble cast features performances from Liz Caribel Sierra, Craig Tate, Ty Olsson, Karan Gill, and Hart Bochner.",
+          "The combination of this diverse supporting cast and unique character framing helps set the film apart from standard genre fare, offering a fresh perspective on aged protagonist action stories."
+        ]
+      },
+      {
+        "h": "Dominating the Paramount+ Charts",
+        "p": [
+          "Data from FlixPatrol highlights the remarkable trajectory of the movie, placing it firmly among the most-watched titles on Paramount+. It now shares chart space alongside prominent high-budget releases.",
+          "Its presence on the platform demonstrates that low-budget alternatives can successfully compete with major studio tentpoles when they capture public imagination through strong audience reactions."
+        ]
+      },
+      {
+        "h": "Audience Reception and Comparisons",
+        "p": [
+          "Viewers have flooded the internet with enthusiastic five-star reactions, frequently comparing the production to established action staples such as John Wick, Nobody, and Rambo. Fans have praised the picture as a cool, silly, and slick low-budget adventure.",
+          "This wave of positive community feedback has driven its steady ascent on streaming services throughout the year, cementing its status as a certified sleeper hit."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2024 action thriller The Last Stand of Ellen Cole has been crowned one of the biggest streaming hits of 2026 on Paramount+. Starring 82-year-old Lin Shaye as a stubborn Montana ranch owner, the sleeper hit blends neo-Western and high-octane action elements to win over audiences worldwide."
+        ]
+      }
+    ],
+    "facts": [
+      "The Last Stand of Ellen Cole debuted on October 18, 2024.",
+      "Lin Shaye is 82 years old.",
+      "The film streams on Paramount+ and is featured on FlixPatrol rankings for 2026.",
+      "Directors of the film include Derek Lee and Clif Prowse."
+    ],
+    "entities": {
+      "people": [
+        "Jonathan Fuge",
+        "Taylor Sheridan",
+        "Lin Shaye",
+        "Derek Lee",
+        "Clif Prowse",
+        "Liz Caribel Sierra",
+        "Craig Tate",
+        "Ty Olsson",
+        "Karan Gill",
+        "Hart Bochner",
+        "Edgar Wright",
+        "Tom Cruise",
+        "Brad Pitt",
+        "Tim Walker",
+        "Arnon Milchan",
+        "Ben Pugh",
+        "Chris Ferguson",
+        "Fred Berger",
+        "Marlaina Mah",
+        "Brian Kavanaugh-Jones",
+        "Charlie Morrison",
+        "Sandra Yee Ling",
+        "Andrew Levine",
+        "Michael Schaeffer",
+        "Joshua Horsfield",
+        "Jesse Savath",
+        "Yariv Milchan",
+        "Gemma Levinson",
+        "Laura Wheeler",
+        "David Henning",
+        "Rob Herting"
+      ],
+      "titles": [
+        "John Wick",
+        "Yellowstone",
+        "The Last Stand of Ellen Cole",
+        "The Conjuring",
+        "Afflicted",
+        "Blink Twice",
+        "Greyhound",
+        "War for the Planet of the Apes",
+        "The Road Trip",
+        "Die Hard",
+        "Nobody",
+        "Rambo",
+        "The Running Man",
+        "Mission: Impossible - The Final Reckoning",
+        "Top Gun: Maverick",
+        "World War Z",
+        "Night Hunter",
+        "Avatar Aang: The Last Airbender",
+        "The Naked Gun"
+      ]
+    },
+    "keywords": [
+      "The Last Stand of Ellen Cole",
+      "Lin Shaye action thriller",
+      "Paramount+ streaming hit 2026",
+      "The Last Stand of Ellen Cole Paramount+"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/still-from-the-last-stand-of-ellen-cole.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Last Stand of Ellen Cole Crowned One of 2026's Biggest Streaming Hits",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:00:17 GMT"
   }
 };

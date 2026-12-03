@@ -32,6 +32,87 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 15:03:18 +0200"
   },
+  "1ab8sck": {
+    "id": "1ab8sck",
+    "type": "news",
+    "headline": "Mohanlal Unveils Teaser For Upcoming Malayalam Police Drama Athimanoharam",
+    "dek": "The official teaser for Athimanoharam introduces Mohanlal as Kerala Police officer T S Lovelajan, directed by Tharun Moorthy and slated for a December 24 theatrical release.",
+    "entities": {
+      "people": [
+        "Mohanlal",
+        "Tharun Moorthy",
+        "Meera Jasmine",
+        "Ashiq Usman",
+        "Raisa Nasreen"
+      ],
+      "titles": [
+        "Athimanoharam",
+        "Thudarum"
+      ]
+    },
+    "keywords": [
+      "Athimanoharam teaser",
+      "Mohanlal police officer",
+      "Tharun Moorthy film",
+      "T S Lovelajan",
+      "Athimanoharam release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602945,thumbsize-524654,width-1280,height-720,resizemode-75/156602945.jpg",
+        "caption": "Mohanlal Unveils Teaser For Upcoming Malayalam Police Drama Athimanoharam",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T12:51:38Z"
+  },
+  "horxt9": {
+    "id": "horxt9",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara OTT Debut Confirmed: Where And When To Watch Dulquer Salmaan And Satvika Veeravalli Film Online",
+    "dek": "Netflix has secured the post-theatrical digital streaming rights for Dulquer Salmaan and Satvika Veeravalli's hit Telugu drama Aakasamlo Oka Tara, which has crossed Rs 70 crore globally.",
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Pavan Sadineni",
+        "Shruti Haasan",
+        "Dhanush",
+        "Mammootty",
+        "Kalpana",
+        "Krishna",
+        "Suma",
+        "Nahas Hidhayath",
+        "Kayadu Lohar",
+        "Mysskin",
+        "Antony Varghese",
+        "Samyuktha Viswanathan",
+        "Vinay Forrt",
+        "Kathir"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "OM: Operation Mole",
+        "Mahanati",
+        "Sita Ramam",
+        "I'm Game"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara OTT",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Satvika Veeravalli film",
+      "Aakasamlo Oka Tara Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602707,thumbsize-405336,width-1280,height-720,resizemode-75/156602707.jpg",
+        "caption": "Aakasamlo Oka Tara OTT Debut Confirmed: Where And When To Watch Dulquer Salmaan And Satvika Veeravalli Film Online",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T12:51:38Z"
+  },
   "1ke7r20": {
     "id": "1ke7r20",
     "type": "news",
@@ -193,6 +274,118 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 11:09:47 +0000"
+  },
+  "19auu3m": {
+    "id": "19auu3m",
+    "type": "news",
+    "headline": "Jeffrey Combs Confirms Interest in Returning for Potential Star Trek Project",
+    "dek": "A beloved Enterprise actor expresses readiness to reprise his role if the proposed series featuring Scott Bakula becomes a reality.",
+    "entities": {
+      "people": [
+        "Scott Bakula",
+        "Michael Sussman",
+        "Jimmy Markowski",
+        "Jeffrey Combs",
+        "Todd Stashwick"
+      ],
+      "titles": [
+        "Star Trek: Enterprise",
+        "Star Trek: United",
+        "Star Trek: Picard",
+        "VisionQuest"
+      ]
+    },
+    "keywords": [
+      "Jeffrey Combs Star Trek United",
+      "Scott Bakula President Archer",
+      "Michael Sussman Star Trek",
+      "Star Trek Enterprise revival",
+      "UNITE4ARCHER campaign"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/shran-with-archer-behind-him-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jeffrey Combs Confirms Interest in Returning for Potential Star Trek Project",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:00:19 GMT"
+  },
+  "14sno9t": {
+    "id": "14sno9t",
+    "type": "news",
+    "headline": "The Last Stand of Ellen Cole Crowned One of 2026's Biggest Streaming Hits",
+    "dek": "An under-the-radar 2024 action thriller blending John Wick and Yellowstone has officially surged to the top of streaming charts on Paramount+.",
+    "entities": {
+      "people": [
+        "Jonathan Fuge",
+        "Taylor Sheridan",
+        "Lin Shaye",
+        "Derek Lee",
+        "Clif Prowse",
+        "Liz Caribel Sierra",
+        "Craig Tate",
+        "Ty Olsson",
+        "Karan Gill",
+        "Hart Bochner",
+        "Edgar Wright",
+        "Tom Cruise",
+        "Brad Pitt",
+        "Tim Walker",
+        "Arnon Milchan",
+        "Ben Pugh",
+        "Chris Ferguson",
+        "Fred Berger",
+        "Marlaina Mah",
+        "Brian Kavanaugh-Jones",
+        "Charlie Morrison",
+        "Sandra Yee Ling",
+        "Andrew Levine",
+        "Michael Schaeffer",
+        "Joshua Horsfield",
+        "Jesse Savath",
+        "Yariv Milchan",
+        "Gemma Levinson",
+        "Laura Wheeler",
+        "David Henning",
+        "Rob Herting"
+      ],
+      "titles": [
+        "John Wick",
+        "Yellowstone",
+        "The Last Stand of Ellen Cole",
+        "The Conjuring",
+        "Afflicted",
+        "Blink Twice",
+        "Greyhound",
+        "War for the Planet of the Apes",
+        "The Road Trip",
+        "Die Hard",
+        "Nobody",
+        "Rambo",
+        "The Running Man",
+        "Mission: Impossible - The Final Reckoning",
+        "Top Gun: Maverick",
+        "World War Z",
+        "Night Hunter",
+        "Avatar Aang: The Last Airbender",
+        "The Naked Gun"
+      ]
+    },
+    "keywords": [
+      "The Last Stand of Ellen Cole",
+      "Lin Shaye action thriller",
+      "Paramount+ streaming hit 2026",
+      "The Last Stand of Ellen Cole Paramount+"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/still-from-the-last-stand-of-ellen-cole.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Last Stand of Ellen Cole Crowned One of 2026's Biggest Streaming Hits",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:00:17 GMT"
   },
   "qswl0n": {
     "id": "qswl0n",
@@ -4816,141 +5009,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T05:52:01Z"
-  },
-  "qokxeb": {
-    "id": "qokxeb",
-    "type": "news",
-    "headline": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
-    "dek": "An overview of the box office performance, occupancy trends, and cumulative collections for Ramayana: Part 1 as it progresses through its theatrical run.",
-    "entities": {
-      "people": [
-        "Ankur Baruah"
-      ],
-      "titles": [
-        "Ramayana: Part 1"
-      ]
-    },
-    "keywords": [
-      "Ramayana Part 1 box office",
-      "Ramayana Part 1 collections",
-      "Ramayana Part 1 Day 28",
-      "Ramayana Part 1 earnings"
-    ],
-    "images": [
-      {
-        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIyLBJ1IWYYMFkx965DFrLclRWdVmI75IvIoAUHNJiGcbU68GSTufyKU3C-rYBn2_XHrsM9RVIjE_N2JHN3KJZZWUcV4qMTrB_ALFkc7QDDP3unEOxGPkJEnDk7e4snMjIr6daIVu3x0JWRU6mSIMkSwsK_Rbm6UbPBY3HHTyhiYzHfTHeUmGj-xkMwW0/w1600/ramayana-part-1-day-28-box-office-collection.jpg",
-        "caption": "Ramayana: Part 1 Reaches Day 28 With Massive Total Earnings",
-        "source": "AddaToday"
-      }
-    ],
-    "published": "2026-12-02T11:18:49.547+05:30"
-  },
-  "e9mhe": {
-    "id": "e9mhe",
-    "type": "news",
-    "headline": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
-    "dek": "Ben Stiller's comedy film Focker In-Law achieves a notable domestic milestone by outperforming Avengers: Endgame Encore in under a week, despite recording the franchise's lowest first Monday.",
-    "entities": {
-      "people": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Ariana Grande",
-        "Robert Downey Jr"
-      ],
-      "titles": [
-        "Focker In-Law",
-        "Avengers: Endgame Encore",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Focker In-Law box office",
-      "Ben Stiller Focker In-Law",
-      "Focker In-Law North America",
-      "Avengers Endgame Encore box office"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/focker-in-law-north-america-box-office-beats-avengers-endgame-encore-01.jpg",
-        "caption": "Focker In-Law North America Box Office: Beats Avengers: Endgame Encore Despite Slow First Monday",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 05:42:14 +0000"
-  },
-  "i7d1id": {
-    "id": "i7d1id",
-    "type": "news",
-    "headline": "Madonna makes a stunning return to scripted television in The Studio",
-    "dek": "The Queen of Pop is heading back to scripted television after more than twenty years, appearing in a dramatic teaser for the upcoming second season of the comedy series.",
-    "entities": {
-      "people": [
-        "Madonna",
-        "Seth Rogen",
-        "Julia Garner",
-        "Kathryn Hahn",
-        "Ike Barinholtz",
-        "Chase Sui Wonders",
-        "Emma Stone",
-        "Paul Rudd",
-        "Donald Glover",
-        "Michael Keaton",
-        "Channing Tatum",
-        "A$AP Rocky",
-        "James Weaver",
-        "Alex Gregory"
-      ],
-      "titles": [
-        "The Studio",
-        "Will & Grace"
-      ]
-    },
-    "keywords": [
-      "Madonna The Studio",
-      "Madonna TV comeback",
-      "The Studio season two",
-      "Seth Rogen Madonna",
-      "Julia Garner Madonna"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/792a3949b1d1-gettyimages-2213619983.jpg",
-        "caption": "Madonna makes a stunning return to scripted television in The Studio",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 05:33:38 GMT"
-  },
-  "15higsd": {
-    "id": "15higsd",
-    "type": "news",
-    "headline": "Diljit Dosanjh Bengaluru Concert Triggers Show-Cause Notice to BookMyShow Over Child Safety and Restricted Songs",
-    "dek": "Authorities have served a formal notice to ticketing and promotional giant BookMyShow following alleged regulatory violations during the Punjabi artist's recent live performance at NICE Grounds.",
-    "entities": {
-      "people": [
-        "Diljit Dosanjh"
-      ],
-      "titles": [
-        "AURA India Tour 2026",
-        "Patiala Pegg",
-        "5 Taara",
-        "Jeeb Vichoo Feem Labbiya"
-      ]
-    },
-    "keywords": [
-      "Diljit Dosanjh Bengaluru concert",
-      "BookMyShow notice",
-      "AURA India Tour 2026",
-      "Diljit Dosanjh songs controversy"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/diljitdosanjh-36411796187990.jpg",
-        "caption": "Diljit Dosanjh Bengaluru Concert Triggers Show-Cause Notice to BookMyShow Over Child Safety and Restricted Songs",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 10:38:37 +0530"
   },
   "4hlqyc": {
     "id": "4hlqyc",
