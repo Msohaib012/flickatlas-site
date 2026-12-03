@@ -320886,5 +320886,373 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 05:41:09 +0000"
+  },
+  "17xhq85": {
+    "id": "17xhq85",
+    "type": "news",
+    "headline": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
+    "dek": "Advance booking listings for the upcoming Marvel tentpole Avengers: Doomsday reveal a staggering Rs 10,000 price tag at an Ahmedabad theatre, drawing widespread attention across social media and ticket platforms.",
+    "body": [
+      {
+        "h": "Staggering Advance Booking Rates Emerge",
+        "p": [
+          "Audiences across the country were met with astonishment after online listings showed an exceptionally high rate for seats to the upcoming Hollywood blockbuster. Social media platforms buzzed with user-shared screenshots from booking applications displaying a ten-thousand-rupee charge for a single entry.",
+          "The massive sum quickly drew widespread online discussion, with many observers pointing to the figure as a potential record for officially listed cinema entry in the country. While discussions intensified on digital platforms, watchers noted that the listing represented an initial display rather than a confirmed completed purchase."
+        ]
+      },
+      {
+        "h": "The Ahmedabad PVR Listing",
+        "p": [
+          "Online reports specifically highlighted a major multiplex location at Palladium Mall in Ahmedabad as the source of the remarkable pricing. Digital trackers and shared interface captures indicated that the premium seating tier for the film reached the notable ten-thousand-rupee mark.",
+          "Discussions on communities like Reddit further amplified the sighting, centering around the cinema venue's premium Picture Perfect category. Observers debated whether the high figure reflected an active pricing strategy, an app error, or a temporary interface anomaly."
+        ]
+      },
+      {
+        "h": "Comparison With Other Metropolitan Cities",
+        "p": [
+          "The high-cost trend for the superhero epic was not entirely restricted to a single venue, as premium formats in other major metropolitan hubs also commanded elevated rates. Early shows and luxury seating options in Mumbai had previously been reported crossing four thousand rupees.",
+          "Meanwhile, tier-one alternatives in Delhi-NCR and Bengaluru also registered steep booking rates for early screenings and specialized formats. Regular admission choices, however, remained available at standard price points depending on the theatre and timing."
+        ]
+      },
+      {
+        "h": "Surpassing Previous Cinema Pricing Records",
+        "p": [
+          "If confirmed, a ten-thousand-rupee charge would substantially eclipse previous benchmarks set by high-end multiplex pricing in India. Earlier reports had noted a Navi Mumbai multiplex charging over four thousand rupees for a special screening, which had been treated as a major milestone at the time.",
+          "The new figure towers above other premium ticketing tiers observed over preceding months. Industry observers continue to monitor whether such high brackets will become a regular feature for major global event films."
+        ]
+      },
+      {
+        "h": "Release Details and Directorial Team",
+        "p": [
+          "The much-anticipated Marvel Cinematic Universe entry is helmed by directors Anthony and Joe Russo. The feature is scheduled for an Indian theatrical launch on December 17, arriving a day ahead of its broader global premiere.",
+          "The expansive narrative brings together an extensive roster of characters from across the franchise, including iconic groups like the Avengers, the Fantastic Four, and the X-Men. Notably, Robert Downey Jr is slated to appear in the film as Doctor Doom."
+        ]
+      },
+      {
+        "h": "Contextualizing the Ticket Tracker Data",
+        "p": [
+          "Detailed tracking data for the Ahmedabad region indicates that standard seats at the same PVR location spanned a wider spectrum ranging from one thousand to over three thousand rupees. Overall theatre rates across the city generally moved between lower baseline figures and higher luxury tiers.",
+          "Analysts emphasize that fluctuating prices depend heavily on seat category, timing, and dynamic platform availability. As a result, exact transaction values remain subject to variation based on when and how customers secure their admissions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Advance booking listings for Avengers: Doomsday sparked widespread discussion after a multiplex in Ahmedabad displayed a ticket price of Rs 10,000. While the figure made waves on social media and ticketing apps as a potential record, it remains an unconfirmed listing rather than a completed transaction ahead of the film's December release."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases in India on December 17, 2026",
+      "A ticket was listed at Rs 10,000 at PVR Palladium Mall in Ahmedabad",
+      "The film is directed by Anthony and Joe Russo",
+      "Robert Downey Jr stars as Doctor Doom",
+      "Previous high ticket prices in Mumbai reached about Rs 4,300"
+    ],
+    "entities": {
+      "people": [
+        "Mimansa Shekhar",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday ticket price",
+      "Avengers Doomsday Ahmedabad PVR",
+      "Avengers Doomsday release date India",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602248,thumbsize-970131,width-1280,height-720,resizemode-75/156602248.jpg",
+        "caption": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:52:40Z"
+  },
+  "8anymg": {
+    "id": "8anymg",
+    "type": "news",
+    "headline": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
+    "dek": "Led by Guo Jing Fei, Victoria Song, and Neil Cao, the counterespionage series debuts on CCTV-8 and Youku with a 12-episode run.",
+    "body": [
+      {
+        "h": "Premiere and Broadcast Details",
+        "p": [
+          "The highly anticipated contemporary national security drama titled 'Clandestine Mission' is scheduled to premiere on December 4. Audiences can catch the broadcast starting at 9:25 p.m. CST on CCTV-8, while digital viewers can stream the series simultaneously on Youku.",
+          "Comprising 12 episodes in total, the counterespionage production features runtimes of approximately 45 minutes per episode. The project marks a notable contemporary venture for its principal creative team."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Cast Lineup",
+        "p": [
+          "Renowned filmmaker Zheng Xiao Long, celebrated for his work on 'Empresses in the Palace', takes the helm as chief director for this gripping project. He is joined by co-director Jin Ye to guide the production's vision.",
+          "The star-studded cast features Guo Jing Fei, Victoria Song, and Neil Cao in prominent roles. Additionally, the ensemble includes seasoned performers such as Kara Hui, Huang Jue, and Zhou Dong Yu."
+        ]
+      },
+      {
+        "h": "A Protagonist Trapped by His Past",
+        "p": [
+          "Guo Jing Fei steps into the shoes of the lead character Shen Fang. Years prior, Shen Fang agreed to an overseas security contract in order to finance medical treatments for his ailing father, unknowingly trapping himself in service to a foreign intelligence organization.",
+          "After orchestrating a fake death, Shen Fang relocates to a quiet coastal city where he establishes a tile adhesive business and builds a family. However, his tranquil life shatters when foreign operatives track him down and attempt to force him back into their ranks."
+        ]
+      },
+      {
+        "h": "Family Ties and National Security",
+        "p": [
+          "Faced with pressure from the foreign spy network, Shen Fang ultimately decides to aid national security authorities in dismantling the illicit organization. This places him directly in the middle of a high-stakes espionage conflict.",
+          "Victoria Song portrays Shen Fang's wife, Lin Yan Qi. While she initially projects the image of a mild-mannered homemaker, she operates covertly as a dedicated national security investigator."
+        ]
+      },
+      {
+        "h": "Internal Investigations and Chameleon Spies",
+        "p": [
+          "Neil Cao takes on the role of Song Cong Wen, Lin Yan Qi's younger brother and a deputy section chief. His official investigation unexpectedly brings him onto a path that leads straight to his own brother-in-law.",
+          "Meanwhile, Kara Hui portrays the formidable spy Wu Lan. This antagonist poses a massive threat to the protagonists, utilizing a staggering total of 13 different disguises throughout the narrative."
+        ]
+      },
+      {
+        "h": "Actor Insights on the Production",
+        "p": [
+          "Discussing the emotional and physical weight of his character, leading actor Guo Jing Fei shared insight into his performance approach. He noted that portraying someone in hiding requires a unique internal discipline.",
+          "As Guo Jing Fei described the demanding nature of the part, he remarked that hiding is inherently more difficult than revealing, emphasizing that an actor must maintain a profound strength deep within their bones."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zheng Xiao Long's contemporary national security drama 'Clandestine Mission' premieres on December 4 on CCTV-8 and Youku. The 12-episode series stars Guo Jing Fei, Victoria Song, and Neil Cao, following a former operative caught between foreign spies and a family of secret agents."
+        ]
+      }
+    ],
+    "facts": [
+      "Clandestine Mission premieres on December 4, 2026",
+      "The broadcast starts at 9:25 p.m. CST on CCTV-8",
+      "The series streams simultaneously on Youku",
+      "There are 12 episodes in total",
+      "Each episode is about 45 minutes long",
+      "Zheng Xiao Long is the chief director",
+      "Jin Ye is the co-director",
+      "Guo Jing Fei plays Shen Fang",
+      "Victoria Song plays Lin Yan Qi",
+      "Neil Cao plays Song Cong Wen",
+      "Kara Hui plays Wu Lan",
+      "Wu Lan has 13 different disguises"
+    ],
+    "entities": {
+      "people": [
+        "Zheng Xiao Long",
+        "Guo Jing Fei",
+        "Victoria Song",
+        "Neil Cao",
+        "Kara Hui",
+        "Huang Jue",
+        "Zhou Dong Yu",
+        "Jin Ye",
+        "Shen Fang",
+        "Lin Yan Qi",
+        "Song Cong Wen",
+        "Wu Lan"
+      ],
+      "titles": [
+        "Clandestine Mission",
+        "Empresses in the Palace"
+      ]
+    },
+    "keywords": [
+      "Clandestine Mission",
+      "Zheng Xiao Long",
+      "Guo Jing Fei",
+      "Victoria Song",
+      "Clandestine Mission release date"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/NRRZVE_2d.jpg",
+        "caption": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:38:20 +0000"
+  },
+  "rrrw3g": {
+    "id": "rrrw3g",
+    "type": "news",
+    "headline": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
+    "dek": "Kim Seon-Ho and Bae Suzy return together on screen for the first time in six years, starring in the upcoming Disney+ K-drama Portraits Of Delusion.",
+    "body": [
+      {
+        "h": "The Reunion After Six Years",
+        "p": [
+          "Actors Kim Seon-Ho and Bae Suzy are officially reuniting on screen, marking their first collaboration since they starred together in the popular 2020 romantic drama Start-Up. In that earlier series, Bae Suzy played an aspiring entrepreneur named Seo Dal-mi, while Kim Seon-Ho portrayed a successful investor named Han Ji-pyeong. Their respective characters and dynamic generated strong reactions from viewers during its initial run.",
+          "Now, six years later, the two performers are stepping into an entirely different genre. Moving away from the contemporary entrepreneurial and romantic setting of their previous work, their new project explores a much darker narrative filled with vampires, hidden identities, and supernatural secrets."
+        ]
+      },
+      {
+        "h": "Plot and Setting in 1935 Gyeongseong",
+        "p": [
+          "Portraits Of Delusion is a vampire mystery thriller set against the historical backdrop of 1935 Gyeongseong. The plot follows a painter named Yun I-ho, played by Kim Seon-Ho, who receives an unusual and mysterious commission. He is hired to create a portrait of a woman named Song Jeong-hwa, portrayed by Bae Suzy, who has remained hidden from public view for more than half a century.",
+          "The assignment brings Yun I-ho to the Nammun Hotel, a once-prestigious establishment that has since become associated with unsettling rumors. Upon arrival, he encounters a young and captivating Jeong-hwa instead of the elderly subject he had anticipated, with instructions to imagine her at the age of 70 while painting."
+        ]
+      },
+      {
+        "h": "Trailer Insights and Supernatural Mysteries",
+        "p": [
+          "The newly released trailer provides glimpses of the strange occurrences inside the hotel as Jeong-hwa's enigmatic past begins to come into focus. Her intriguing dialogue, suggesting that hearing her story will reveal a whole world, hints at a much larger mystery waiting to unfold for the painter.",
+          "As Yun I-ho gets drawn deeper into her world, he finds himself confronting long-hidden secrets. The series promises a blend of suspense, psychological intrigue, and supernatural elements."
+        ]
+      },
+      {
+        "h": "Disney+ Release Schedule and Episodes",
+        "p": [
+          "The Korean drama will premiere on Disney+ on January 6, 2027. Unlike shows that release their entire seasons at once, Portraits Of Delusion will follow a staggered release schedule over a period of three weeks.",
+          "The series consists of nine episodes in total. The first four episodes will debut on January 6, followed by three episodes on January 13, and the final two concluding episodes will arrive on January 20."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team Behind the Series",
+        "p": [
+          "Portraits Of Delusion is based on an original webtoon by Hongjacga. The adaptation brings the source material's mystery-driven premise directly to the screen under the direction of Han Jae-rim.",
+          "Director Han Jae-rim is well-known for previous projects such as The 8 Show and Emergency Declaration. The main cast is anchored by Kim Seon-Ho as the painter Yun I-ho and Bae Suzy as the enigmatic Song Jeong-hwa."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kim Seon-Ho and Bae Suzy are reuniting on Disney+ for the vampire mystery thriller Portraits Of Delusion, set in 1935 Gyeongseong. The nine-episode series begins streaming on January 6, 2027, following a staggered release schedule."
+        ]
+      }
+    ],
+    "facts": [
+      "Portraits Of Delusion marks the reunion of Kim Seon-Ho and Bae Suzy after Start-Up in 2020.",
+      "The Disney+ series is set in 1935 Gyeongseong.",
+      "The show is based on a webtoon by Hongjacga and directed by Han Jae-rim.",
+      "The series premieres on January 6, 2027, with a total of nine episodes rolling out across three weeks."
+    ],
+    "entities": {
+      "people": [
+        "Kim Seon-Ho",
+        "Bae Suzy",
+        "Han Jae-rim",
+        "Hongjacga",
+        "Nam Joo-hyuk",
+        "Kang Han-na"
+      ],
+      "titles": [
+        "Portraits Of Delusion",
+        "Start-Up",
+        "The 8 Show",
+        "Emergency Declaration"
+      ]
+    },
+    "keywords": [
+      "Portraits Of Delusion",
+      "Kim Seon-Ho Portraits Of Delusion",
+      "Bae Suzy Disney plus K-drama",
+      "Portraits Of Delusion release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602031,thumbsize-310352,width-1280,height-720,resizemode-75/156602031.jpg",
+        "caption": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:52:40Z"
+  },
+  "lqcu32": {
+    "id": "lqcu32",
+    "type": "news",
+    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
+    "body": [
+      {
+        "h": "Addressing the Internet Speculation",
+        "p": [
+          "Reality television personality and entrepreneur Kim Kardashian has finally spoken out regarding widespread internet rumors suggesting she plans to acquire Princess Diana's legendary black dress. The speculation went viral as fashion enthusiasts across social media debated whether the celebrity would attempt to add the historic garment to her personal fashion archive.",
+          "The discussion gained intense momentum after auction house Sotheby’s revealed plans to put the famous attire on the block. Industry experts have estimated the garment's market value to sit between $150,000 and $300,000 ahead of the official bidding event scheduled for December 9."
+        ]
+      },
+      {
+        "h": "Comments on The Good Buy Podcast",
+        "p": [
+          "Kim addressed the circulating chatter during a guest appearance on the Wednesday, December 2 episode of Harper’s Bazaar podcast titled The Good Buy. When the host inquired about a dream archival runway piece she wishes to own, the television star immediately pointed toward the late royal's garment.",
+          "Recognizing the intense public scrutiny her fashion choices often attract, she remarked during the interview that the public would heavily criticize her for the choice. While she initially stated she was not bidding on the item, she later joked about the possibility of participating in the auction after the interviewer reminded her of the upcoming sale date."
+        ]
+      },
+      {
+        "h": "History of the Revenge Dress",
+        "p": [
+          "The garment in question is the renowned Christina Stambolian creation featuring a fitted silhouette, an off-the-shoulder cut, an asymmetrical hemline, and a flowing chiffon train. Princess Diana famously wore the striking look to a gala hosted at the Serpentine Gallery in London on June 29, 1994.",
+          "That specific evening carries immense historical significance in fashion and royal history. The late royal stepped out in the bold outfit on the exact night her then-husband, King Charles, publicly admitted on national television to being unfaithful during their marriage, thereby confirming ongoing rumors surrounding his affair with Queen Camilla."
+        ]
+      },
+      {
+        "h": "Previous Royal Acquisitions",
+        "p": [
+          "Should Kim eventually pursue the garment and successfully win the auction, it would not mark her first acquisition of historical items previously owned by the late Princess of Wales. Her existing collection already includes significant pieces of royal memorabilia purchased through major auction houses.",
+          "In January 2023, the celebrity acquired Diana's diamond-encrusted amethyst Attallah cross pendant during Sotheby’s annual Royal Noble auction, placing a winning bid of $197,453. She subsequently debuted the pendant publicly while wearing a plunging white Gucci gown at the LACMA Art+Film Gala."
+        ]
+      },
+      {
+        "h": "Upcoming Auction Details",
+        "p": [
+          "The upcoming Sotheby's auction featuring the historic black dress is slated to take place on December 9. Fashion historians and royal watchers alike are closely monitoring the event to see which collector or institution ultimately secures the garment.",
+          "During her podcast appearance, Kim confirmed that she intends to closely monitor the auction results as they unfold live. Whether she places a formal bid or simply watches from afar, the high-profile sale continues to generate immense global interest."
+        ]
+      },
+      {
+        "h": "Other Interview Highlights",
+        "p": [
+          "Aside from discussing royal fashion history and her archival ambitions, the podcast episode touched upon various other aspects of her public wardrobe choices. She reflected on past red carpet appearances, singling out specific Met Gala ensembles that caused physical discomfort during the high-profile fashion events.",
+          "Additionally, the conversation briefly touched upon consumer requests surrounding her beauty and fragrance ventures, demonstrating her continued presence across fashion and lifestyle conversations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kim Kardashian addressed viral internet rumors about bidding on Princess Diana's famous revenge dress during a podcast appearance on December 2. While acknowledging the upcoming Sotheby's auction on December 9, she joked about the speculation and confirmed she will be following the sale after previously purchasing the Attallah cross pendant in 2023."
+        ]
+      }
+    ],
+    "facts": [
+      "Kim Kardashian appeared on Harper’s Bazaar podcast The Good Buy on Wednesday, December 2",
+      "Kim Kardashian is 46 years old",
+      "Princess Diana wore the revenge dress on June 29, 1994 at the Serpentine Gallery in London",
+      "Sotheby's is auctioning the revenge dress on December 9",
+      "The Christina Stambolian dress is valued between $150,000 and $300,000",
+      "Kim Kardashian purchased the Attallah cross pendant for $197,453 in January 2023 at Sotheby's"
+    ],
+    "entities": {
+      "people": [
+        "Kim Kardashian",
+        "Princess Diana",
+        "King Charles",
+        "Queen Camilla",
+        "Christina Stambolian"
+      ],
+      "titles": [
+        "The Good Buy"
+      ]
+    },
+    "keywords": [
+      "Kim Kardashian Princess Diana revenge dress",
+      "Princess Diana revenge dress auction",
+      "Kim Kardashian Sotheby auction",
+      "Christina Stambolian dress"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
+        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
   }
 };

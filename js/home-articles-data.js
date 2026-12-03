@@ -31,6 +31,146 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 10:27:09 +0200"
   },
+  "17xhq85": {
+    "id": "17xhq85",
+    "type": "news",
+    "headline": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
+    "dek": "Advance booking listings for the upcoming Marvel tentpole Avengers: Doomsday reveal a staggering Rs 10,000 price tag at an Ahmedabad theatre, drawing widespread attention across social media and ticket platforms.",
+    "entities": {
+      "people": [
+        "Mimansa Shekhar",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday ticket price",
+      "Avengers Doomsday Ahmedabad PVR",
+      "Avengers Doomsday release date India",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602248,thumbsize-970131,width-1280,height-720,resizemode-75/156602248.jpg",
+        "caption": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:52:40Z"
+  },
+  "rrrw3g": {
+    "id": "rrrw3g",
+    "type": "news",
+    "headline": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
+    "dek": "Kim Seon-Ho and Bae Suzy return together on screen for the first time in six years, starring in the upcoming Disney+ K-drama Portraits Of Delusion.",
+    "entities": {
+      "people": [
+        "Kim Seon-Ho",
+        "Bae Suzy",
+        "Han Jae-rim",
+        "Hongjacga",
+        "Nam Joo-hyuk",
+        "Kang Han-na"
+      ],
+      "titles": [
+        "Portraits Of Delusion",
+        "Start-Up",
+        "The 8 Show",
+        "Emergency Declaration"
+      ]
+    },
+    "keywords": [
+      "Portraits Of Delusion",
+      "Kim Seon-Ho Portraits Of Delusion",
+      "Bae Suzy Disney plus K-drama",
+      "Portraits Of Delusion release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156602031,thumbsize-310352,width-1280,height-720,resizemode-75/156602031.jpg",
+        "caption": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:52:40Z"
+  },
+  "lqcu32": {
+    "id": "lqcu32",
+    "type": "news",
+    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
+    "entities": {
+      "people": [
+        "Kim Kardashian",
+        "Princess Diana",
+        "King Charles",
+        "Queen Camilla",
+        "Christina Stambolian"
+      ],
+      "titles": [
+        "The Good Buy"
+      ]
+    },
+    "keywords": [
+      "Kim Kardashian Princess Diana revenge dress",
+      "Princess Diana revenge dress auction",
+      "Kim Kardashian Sotheby auction",
+      "Christina Stambolian dress"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
+        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
+  },
+  "8anymg": {
+    "id": "8anymg",
+    "type": "news",
+    "headline": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
+    "dek": "Led by Guo Jing Fei, Victoria Song, and Neil Cao, the counterespionage series debuts on CCTV-8 and Youku with a 12-episode run.",
+    "entities": {
+      "people": [
+        "Zheng Xiao Long",
+        "Guo Jing Fei",
+        "Victoria Song",
+        "Neil Cao",
+        "Kara Hui",
+        "Huang Jue",
+        "Zhou Dong Yu",
+        "Jin Ye",
+        "Shen Fang",
+        "Lin Yan Qi",
+        "Song Cong Wen",
+        "Wu Lan"
+      ],
+      "titles": [
+        "Clandestine Mission",
+        "Empresses in the Palace"
+      ]
+    },
+    "keywords": [
+      "Clandestine Mission",
+      "Zheng Xiao Long",
+      "Guo Jing Fei",
+      "Victoria Song",
+      "Clandestine Mission release date"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/NRRZVE_2d.jpg",
+        "caption": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:38:20 +0000"
+  },
   "1qsd10f": {
     "id": "1qsd10f",
     "type": "news",
@@ -4862,164 +5002,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T07:09:00+05:30"
-  },
-  "1ljoihk": {
-    "id": "1ljoihk",
-    "type": "news",
-    "headline": "Remembering Sir Michael Caine Through Five Underrated Gems Across His Illustrious Career",
-    "dek": "Following the passing of legendary actor Sir Michael Caine at the age of 93, we look back at five overlooked films from his extensive filmography.",
-    "entities": {
-      "people": [
-        "Michael Caine",
-        "Jan Egleson",
-        "Peter Riegert",
-        "Ben Kingsley",
-        "Reginald Kincaid",
-        "Arthur Conan Doyle",
-        "Laurence Olivier",
-        "Sidney Lumet",
-        "Ira Levin",
-        "Christopher Reeve",
-        "Dyan Cannon",
-        "André de Toth",
-        "Nigel Davenport"
-      ],
-      "titles": [
-        "The Italian Job",
-        "Jaws: The Revenge",
-        "Harry Brown",
-        "A Shock to the System",
-        "Without a Clue",
-        "Deathtrap",
-        "Sleuth",
-        "Play Dirty",
-        "The Dirty Dozen",
-        "The Muppet Christmas Carol",
-        "Youth",
-        "The Dark Knight Trilogy"
-      ]
-    },
-    "keywords": [
-      "Michael Caine underrated movies",
-      "Harry Brown film",
-      "Without a Clue movie",
-      "A Shock to the System Caine",
-      "Deathtrap 1982 film"
-    ],
-    "images": [
-      {
-        "url": "https://www.joblo.com/wp-content/uploads/2026/12/underrated-michael-caine-movies.jpg",
-        "caption": "Remembering Sir Michael Caine Through Five Underrated Gems Across His Illustrious Career",
-        "source": "JoBlo"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 00:32:07 +0000"
-  },
-  "1nlz2jz": {
-    "id": "1nlz2jz",
-    "type": "news",
-    "headline": "Warren Buffett, Billionaire Investor and Philanthropist, Passes Away at 96",
-    "dek": "The legendary Berkshire Hathaway leader and global business icon has died peacefully, leaving behind a massive financial legacy and a commitment to giving away his vast fortune.",
-    "entities": {
-      "people": [
-        "Warren Buffett",
-        "Howard Buffett",
-        "Bill Gates",
-        "Melinda Gates French"
-      ],
-      "titles": [
-        "Berkshire Hathaway"
-      ]
-    },
-    "keywords": [
-      "Warren Buffett",
-      "Berkshire Hathaway",
-      "Howard Buffett",
-      "The Giving Pledge"
-    ],
-    "images": [
-      {
-        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261201/43121263-ddaf-4bdd-974f-0d83e454ac64_1796171242.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "caption": "Warren Buffett, Billionaire Investor and Philanthropist, Passes Away at 96",
-        "source": "E! News"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 00:32:00 GMT"
-  },
-  "17ti2ut": {
-    "id": "17ti2ut",
-    "type": "news",
-    "headline": "Gunmaaster G9 Box Office Day 5: Emraan Hashmi Starrer Collects Rs 17.50 Crore Net",
-    "dek": "Emraan Hashmi's action film Gunmaaster G9 registers a mild recovery on its fifth day in theatres, pushing its cumulative worldwide gross past Rs 21.95 crore.",
-    "entities": {
-      "people": [
-        "Emraan Hashmi",
-        "Aditya Datt",
-        "Genelia Deshmukh",
-        "Aparshakti Khurana",
-        "Avneet Kaur",
-        "Inayat Verma"
-      ],
-      "titles": [
-        "Gunmaaster G9"
-      ]
-    },
-    "keywords": [
-      "Gunmaaster G9 box office collection",
-      "Emraan Hashmi Gunmaaster G9",
-      "Gunmaaster G9 day 5 earnings",
-      "Gunmaaster G9 India net collection"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136353017,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Gunmaaster G9 Box Office Day 5: Emraan Hashmi Starrer Collects Rs 17.50 Crore Net",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T06:01:24+05:30"
-  },
-  "rygmcz": {
-    "id": "rygmcz",
-    "type": "news",
-    "headline": "Scene OTT Release Date: Where And When To Watch Suriya, Nazriya, Naslen's Hit Film Online",
-    "dek": "Suriya, Nazriya Nazim, and Naslen's hit Tamil action comedy thriller Scene is officially arriving on Netflix following a stellar theatrical run.",
-    "entities": {
-      "people": [
-        "Suriya",
-        "Nazriya Nazim",
-        "Naslen",
-        "Jithu Madhavan",
-        "Anandaraj",
-        "Lal",
-        "John Vijay",
-        "Raj Priyan",
-        "Jyothika",
-        "Sushin Shyam",
-        "Ajmal Sabu",
-        "Mudit Bhatnagar"
-      ],
-      "titles": [
-        "Scene",
-        "Romancham",
-        "Aavesham",
-        "Karuppu"
-      ]
-    },
-    "keywords": [
-      "Scene OTT release date",
-      "Suriya Scene movie Netflix",
-      "Nazriya Nazim Naslen film Scene",
-      "Scene box office collection"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156593166,thumbsize-71552,width-1280,height-720,resizemode-75/156593166.jpg",
-        "caption": "Scene OTT Release Date: Where And When To Watch Suriya, Nazriya, Naslen's Hit Film Online",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T00:12:51Z"
   },
   "4hlqyc": {
     "id": "4hlqyc",

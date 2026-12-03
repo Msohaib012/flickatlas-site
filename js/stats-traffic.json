@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-03T06:54:26Z",
+  "generated": "2026-12-03T08:02:43Z",
   "realtime": {
     "active_users": 4
   },
   "today": {
-    "users": 47,
-    "pageviews": 68,
-    "sessions": 49,
-    "avg_session_seconds": 19.1
+    "users": 73,
+    "pageviews": 93,
+    "sessions": 75,
+    "avg_session_seconds": 15.0
   },
   "last7": {
-    "users": 722,
-    "pageviews": 891,
-    "sessions": 751,
-    "avg_session_seconds": 19.3
+    "users": 748,
+    "pageviews": 916,
+    "sessions": 777,
+    "avg_session_seconds": 18.9
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 190,
+      "views": 200,
       "avg_time_seconds": 3.5
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 178,
+      "views": 181,
       "avg_time_seconds": 3.7
     },
     {
@@ -82,32 +82,32 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 707,
-      "users": 683
+      "sessions": 729,
+      "users": 705
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 26,
-      "users": 21
+      "sessions": 27,
+      "users": 22
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 14,
-      "users": 14
+      "sessions": 19,
+      "users": 18
     },
     {
       "source": "m.facebook.com",
       "medium": "referral",
-      "sessions": 4,
-      "users": 4
+      "sessions": 5,
+      "users": 5
     },
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 3,
-      "users": 3
+      "sessions": 4,
+      "users": 4
     },
     {
       "source": "facebook.com",
@@ -119,39 +119,39 @@
   "countries": [
     {
       "country": "United States",
-      "users": 188
+      "users": 193
     },
     {
       "country": "Brazil",
-      "users": 85
+      "users": 89
     },
     {
       "country": "Singapore",
-      "users": 65
+      "users": 68
     },
     {
       "country": "Hong Kong",
-      "users": 48
+      "users": 52
     },
     {
       "country": "Vietnam",
-      "users": 40
+      "users": 41
     },
     {
       "country": "India",
-      "users": 35
+      "users": 38
     },
     {
       "country": "Germany",
       "users": 34
     },
     {
-      "country": "Indonesia",
-      "users": 32
+      "country": "United Kingdom",
+      "users": 34
     },
     {
-      "country": "United Kingdom",
-      "users": 32
+      "country": "Indonesia",
+      "users": 33
     },
     {
       "country": "China",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 651
+      "users": 674
     },
     {
       "device": "mobile",
-      "users": 71
+      "users": 74
     }
   ],
   "per_post": {}
