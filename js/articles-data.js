@@ -326501,5 +326501,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 19:00:20 GMT"
+  },
+  "12vjoua": {
+    "id": "12vjoua",
+    "type": "news",
+    "headline": "Salman Khan Returns With War Drama Maatrubhumi Amid Mounting Box Office Pressure",
+    "dek": "As Salman Khan gears up for his first release of 2026 with Maatrubhumi: May War Rest In Peace, industry experts analyze the major shift in his box office trajectory over the last decade.",
+    "body": [
+      {
+        "h": "Introduction to Maatrubhumi",
+        "p": [
+          "Salman Khan is gearing up for his first theatrical release of the year with the war drama titled Maatrubhumi: May War Rest In Peace. Directed by Apoorva Lakhia, the film is centered around the India-China combat at the Line of Actual Control (LOC) that took place in 2020.",
+          "The project holds special significance for the leading man, as it marks the third time he portrays an Indian army officer on the silver screen, following his previous roles in Heroes and Jai Ho."
+        ]
+      },
+      {
+        "h": "Cast and Production Details",
+        "p": [
+          "Alongside the superstar, the movie features an ensemble cast including Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw playing pivotal roles in the narrative.",
+          "Beyond his acting duties, Salman Khan has also taken on the role of producer for the feature, turning it into one of the most widely anticipated cinematic arrivals of 2026."
+        ]
+      },
+      {
+        "h": "A Decade of Box Office Struggle",
+        "p": [
+          "This release arrives at a very critical juncture for the actor, who was once famously regarded as a box office blockbuster machine. For nearly a decade, however, he has struggled to deliver a true superhit.",
+          "The last major blockbuster attached to his name was the 2017 release Tiger Zinda Hai. Since then, his theatrical slate has faced a noticeably different commercial reality."
+        ]
+      },
+      {
+        "h": "Recent Theatrical Releases",
+        "p": [
+          "Over the past several years, eight different films starring the actor have hit theatres, including Race 3, Bharat, Dabangg 3, Radhe Your Most Wanted Bhai, Antim The Final Truth, Kisi Ka Bhai Kisi Ki Jaan, Tiger 3, and Sikandar.",
+          "While Tiger 3 managed to pull off decent business despite receiving mixed reviews, almost all of his recent ventures have encountered severe struggles at the box office."
+        ]
+      },
+      {
+        "h": "Expert Insights on Changing Hype",
+        "p": [
+          "Discussing the massive shift in the superstar's box office trajectory, film business expert Rohit Jaiswal offered insights during an exclusive conversation. He pointed out that excessive exposure through television platforms like Bigg Boss has diluted the actor's theatrical hype.",
+          "Furthermore, Jaiswal noted that audiences have evolved past pure action films, now expecting stronger storytelling, acting depth, and novelty, adding that poor script selection has contributed to his ongoing downfall."
+        ]
+      },
+      {
+        "h": "Advance Booking Challenges",
+        "p": [
+          "As it reaches theatres, Maatrubhumi is facing a direct box office clash with Shraddha Kapoor's film Eetha. This competitive window has been accompanied by a disappointing opening response in advance bookings.",
+          "The war drama managed to rake in Rs 3.58 crore through the sale of 1.59 lakh tickets for its opening day, marking one of the lowest pre-sale figures for the actor in recent times."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan is launching his first film of 2026, the Apoorva Lakhia-directed war drama Maatrubhumi, which focuses on the 2020 India-China LOC combat. Industry experts attribute his recent box office struggles to overexposure and changing audience preferences, resulting in low advance booking collections of Rs 3.58 crore ahead of its clash with Eetha."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi: May War Rest In Peace is directed by Apoorva Lakhia.",
+      "The film is based on India-China combat at the LOC in 2020.",
+      "Salman Khan plays an Indian army officer for the third time onscreen.",
+      "Other cast members include Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw.",
+      "Salman Khan's last blockbuster hit was Tiger Zinda Hai in 2017.",
+      "He has had 8 theatrical releases since Tiger Zinda Hai.",
+      "Advance booking for Maatrubhumi brought in Rs 3.58 with 1.59 lakh tickets sold for the opening day.",
+      "Maatrubhumi faces a box office clash with Shraddha Kapoor's Eetha."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Rohit Jaiswal",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Heroes",
+        "Jai Ho",
+        "Tiger Zinda Hai",
+        "Race 3",
+        "Bharat",
+        "Dabangg 3",
+        "Radhe Your Most Wanted Bhai",
+        "Antim The Final Truth",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Tiger 3",
+        "Sikandar",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi May War Rest In Peace",
+      "Apoorva Lakhia Maatrubhumi film",
+      "Salman Khan box office struggle"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiexcfeature-44001796332837.jpg",
+        "caption": "Salman Khan Returns With War Drama Maatrubhumi Amid Mounting Box Office Pressure",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 02:52:20 +0530"
+  },
+  "1q47jwy": {
+    "id": "1q47jwy",
+    "type": "news",
+    "headline": "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
+    "dek": "Sony Pictures' upcoming sequel Jumanji: Open World hits box office tracking with projections between $45 million and $47 million, gearing up for a festive season launch.",
+    "body": [
+      {
+        "h": "Box Office Projections",
+        "p": [
+          "As Sony Pictures prepares to roll out Jumanji: Open World, tracking services have placed early estimates for its opening weekend between $45 million and $47 million. The film is scheduled to launch theatrically on December 25, which falls on a Friday.",
+          "Studio executives anticipate strong performance numbers from this debut range. Given the holiday frame and historical patterns, the production team looks forward to sustained ticket sales extending through New Year's weekend and deeper into January."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "The upcoming film marks the final chapter in the trilogy that began with the 2017 hit Jumanji: Welcome to the Jungle. Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, and Alex Wolff return to reprise their respective roles.",
+          "Director Jake Kasdan returns to helm the project, having also directed the two previous entries. Kasdan co-wrote the screenplay alongside Jeff Pinkner and Scott Rosenberg, while producing duties are shared by Matt Tolmach, Kasdan, Dwayne Johnson, Dany Garcia, and Hiram Garcia."
+        ]
+      },
+      {
+        "h": "Fresh Narrative Direction",
+        "p": [
+          "Director Jake Kasdan noted that the creative team focused heavily on discovering a storyline untouched by the preceding movies. The plot of Open World centers on the video game's heroes breaking free of their console and unleashing chaos upon the real world.",
+          "This premise draws inspiration from the original 1995 feature starring Robin Williams, which adapted the children's book by Chris Van Allsburg. By modernizing that classic concept of the game invading the real world, the filmmakers aimed to refresh the narrative while maintaining continuity with the family and kids featured in the modern trilogy."
+        ]
+      },
+      {
+        "h": "Honoring Franchise Legacy",
+        "p": [
+          "Balancing a fresh narrative with deep respect for the 1995 classic was a primary objective for the writing team. Kasdan expressed pride in honoring the cinematic history that started the entire phenomenon without directly copying its execution.",
+          "The filmmakers remained cautious about recreating the exact formula of the original adaptation. Instead, they sought to carve out a unique space for the current characters while acknowledging the large shadow cast by the original movie."
+        ]
+      },
+      {
+        "h": "Holiday Box Office Competition",
+        "p": [
+          "The sequel faces a crowded theatrical marketplace during the festive season. It arrives in theaters roughly a week after major high-profile December 18 openings, including Marvel Studios' Avengers: Doomsday and Warner Bros.' Dune: Part Three.",
+          "Additional holiday slate competitors include Werwulf, Mr. Irrelevant, and The Angry Birds Movie 3, which launches a couple of days early on December 23."
+        ]
+      },
+      {
+        "h": "Overcoming Major Rivals",
+        "p": [
+          "Despite sharing the holiday corridor with blockbusters dubbed 'Dunesday,' the production team remains confident. Both previous modern entries successfully found substantial audiences despite competing against massive Star Wars releases during their respective runs.",
+          "Kasdan voiced strong support for the competing holiday blockbusters while emphasizing that his movie provides an entirely different cinematic experience for theatergoers looking for variety."
+        ]
+      },
+      {
+        "h": "Concluding the Trilogy",
+        "p": [
+          "Addressing the future of the property, Kasdan maintained that this project definitively concludes the current iteration of the franchise. While acknowledging audience skepticism toward anything billed as a final entry, the director affirmed his satisfaction with ending the series here.",
+          "The earlier installments, Jumanji: Welcome to the Jungle and Jumanji: The Next Level, collectively accumulated $1.7 billion at the worldwide box office, setting a high bar for the closing chapter."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sony Pictures' upcoming sequel Jumanji: Open World has entered tracking with projected opening weekend collections between $45 million and $47 million ahead of its December 25 release. Directed by Jake Kasdan and starring Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan, the film serves as the final installment in the trilogy while drawing inspiration from the 1995 original."
+        ]
+      }
+    ],
+    "facts": [
+      "Jumanji: Open World releases theatrically on December 25, 2026",
+      "NRG projects an opening weekend range of $45 million to $47 million",
+      "Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, and Alex Wolff reprise their roles",
+      "Jumanji: Welcome to the Jungle debuted in 2017",
+      "Jumanji: The Next Level released as a sequel in 2019",
+      "The first two modern Jumanji films collected a combined $1.7 billion at the global box office",
+      "Welcome to the Jungle had a three-day domestic opening of $37.1 million and reached $968 million worldwide",
+      "The Next Level had a three-day domestic opening of $59.2 million and reached $803.9 million worldwide",
+      "The 1995 feature version starred Robin Williams and adapted Chris Van Allsburg's 1981 children's book",
+      "Jake Kasdan co-wrote Jumanji: Open World with Jeff Pinkner and Scott Rosenberg",
+      "Producers of the film include Matt Tolmach, Jake Kasdan, Dwayne Johnson, Dany Garcia, and Hiram Garcia",
+      "Avengers: Doomsday and Dune: Part Three open on December 18, 2026",
+      "The Angry Birds Movie 3 opens on December 23, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gajewski",
+        "Karen Gillan",
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Alex Wolff",
+        "Jake Kasdan",
+        "Matt Tolmach",
+        "Dany Garcia",
+        "Hiram Garcia",
+        "Jeff Pinkner",
+        "Scott Rosenberg",
+        "Robin Williams",
+        "Chris Van Allsburg",
+        "Stephen Broussard",
+        "Jonathan Schwartz",
+        "Siena Agudong",
+        "Yvette Nicole Brown",
+        "Michael Caine",
+        "Woody Allen",
+        "Rihanna",
+        "Borys Kit",
+        "Aaron Couch"
+      ],
+      "titles": [
+        "Jumanji: Open World",
+        "Jumanji: Welcome to the Jungle",
+        "Jumanji",
+        "Disclosure Day",
+        "Cupertino",
+        "Cliff Booth",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Werwulf",
+        "Mr. Irrelevant",
+        "The Angry Birds Movie 3",
+        "Carrie",
+        "Sidelined",
+        "Extraction 3",
+        "Bliss",
+        "Club Kid"
+      ]
+    },
+    "keywords": [
+      "Jumanji Open World",
+      "Jake Kasdan Jumanji sequel",
+      "Jumanji Open World box office tracking",
+      "Dwayne Johnson Jumanji Open World"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/L1050980-Edit-2-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 21:26:28 +0000"
+  },
+  "c2c58t": {
+    "id": "c2c58t",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 89: Uditi Singh Apologises To Qazi Touqeer Over Flirting Remark",
+    "dek": "Episode 89 of Bigg Boss 20 brought emotional family reunions, unexpected sacrifices, and a much-needed conversation between Uditi Singh and Qazi Touqeer.",
+    "body": [
+      {
+        "h": "Uditi Singh Clears The Air With Qazi Touqeer",
+        "p": [
+          "In the latest installment of the reality show, tensions between Uditi Singh and Qazi Touqeer reached a turning point when Uditi decided to approach her fellow housemate. She wanted to address the fallout that occurred after she used the word flirting to describe his behavior. Although Qazi initially ignored her and showed no interest in a conversation, Uditi persisted and successfully cleared the air.",
+          "Prior to the apology, the matter had become a point of discussion among other contestants. Uditi had previously shared her concerns with Mahhi and Scout, feeling that Qazi was ignoring her mother due to the accusation. Mahhi offered a different perspective, noting that Qazi would never intentionally disrespect a contestant's mother. Meanwhile, Qazi had discussed the issue with Yung, Amrapali, and Arishfa, seeking to understand why his praise had provoked such a reaction from Uditi."
+        ]
+      },
+      {
+        "h": "Kanika Makes The Ultimate Captaincy Sacrifice",
+        "p": [
+          "Family week brought heavy emotional waves into the house, starting with a difficult choice presented to Kanika. Big Boss offered her an ultimatum: retain her captaincy or meet her father, Kamal. Without hesitation, Kanika chose to give up her leadership position to welcome her father inside.",
+          "The reunion proved deeply emotional for both, with Kanika revealing she was hugging her father for the very first time. Kamal expressed immense pride in her gameplay and overall performance. To add to the joy of the visit, Kamal brought gajar ka halwa for everyone, sparking a playful scramble among the contestants to grab the sweet treat."
+        ]
+      },
+      {
+        "h": "Gullu Welcomes Subedar Suraj Singh",
+        "p": [
+          "The warmth continued as Gullu received the opportunity to welcome his grandfather, Subedar Suraj Singh, into the house. The contestants greeted him with great enthusiasm and spent quality time interacting with the veteran family member.",
+          "During his visit, Subedar Suraj Singh shared his observations about the housemates. Amrapali and Arishfa took the chance to complain to him about Gullu frequently picking fights. While he playfully suggested that Amrapali could pursue a career in politics, he also offered some constructive advice to his grandson, pointing out that Gullu's game performance needed improvement."
+        ]
+      },
+      {
+        "h": "Heartwarming Moments And Musical Cheers",
+        "p": [
+          "Amid the various discussions and strategic reflections, the atmosphere inside the house remained lively. Qazi entertained Subedar Suraj Singh by singing a song for him, showcasing a lighter side to the housemates despite ongoing rivalries and previous misunderstandings.",
+          "On the other hand, the emotional weight of family visits affected other contestants as well. Arishfa grew tearful as she bid an emotional farewell to her mother, highlighting the poignant nature of the special episodes."
+        ]
+      },
+      {
+        "h": "Background And Context Of Bigg Boss 20",
+        "p": [
+          "As Bigg Boss 20 progresses past its eighty-eighth installment into Episode 89, the dynamics among the contestants continue to shift dramatically. The introduction of family members serves as a crucial emotional checkpoint for the players, often altering their strategies and healing fractured relationships within the house.",
+          "The reality television format frequently relies on these personal visits to test the mental resilience of the participants. By stripping away their defenses and introducing external perspectives, the show pushes contestants to confront their interpersonal conflicts directly, much like Uditi and Qazi did."
+        ]
+      },
+      {
+        "h": "Significance Of The Recent House Developments",
+        "p": [
+          "The resolution between Uditi and Qazi marks an important step toward restoring harmony in the game. Misunderstandings regarding remarks on behavior can often isolate players, making direct communication essential for team dynamics and personal peace inside the rigorous environment.",
+          "Furthermore, Kanika's sacrifice underscores the personal stakes involved in the competition. Trading a position of power for a fleeting moment with a family member demonstrates that emotional bonds often outweigh tactical advantages for the housemates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 89 of Bigg Boss 20 featured Uditi Singh apologising to Qazi Touqeer to resolve their misunderstanding over a flirting remark. The episode also highlighted emotional family entries, including Kanika sacrificing her captaincy to meet her father Kamal, and Gullu welcoming his grandfather Subedar Suraj Singh."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 Episode 89 aired on December 3, 2026.",
+      "Uditi Singh apologised to Qazi Touqeer over a flirting remark.",
+      "Kanika sacrificed her captaincy to meet her father, Kamal.",
+      "Gullu welcomed his grandfather, Subedar Suraj Singh, into the house.",
+      "Kamal brought gajar ka halwa for the contestants.",
+      "Mahhi, Scout, Yung, Amrapali, and Arishfa are also contestants mentioned in the episode."
+    ],
+    "entities": {
+      "people": [
+        "Uditi Singh",
+        "Qazi Touqeer",
+        "Kanika",
+        "Kamal",
+        "Gullu",
+        "Subedar Suraj Singh",
+        "Mahhi",
+        "Scout",
+        "Yung",
+        "Amrapali",
+        "Arishfa"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Episode 89",
+      "Uditi Singh Qazi Touqeer",
+      "Kanika captaincy sacrifice",
+      "Subedar Suraj Singh Bigg Boss"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607371,thumbsize-218072,width-1280,height-720,resizemode-75/156607371.jpg",
+        "caption": "Bigg Boss 20 Episode 89: Uditi Singh Apologises To Qazi Touqeer Over Flirting Remark",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T21:45:41Z"
+  },
+  "ubniai": {
+    "id": "ubniai",
+    "type": "news",
+    "headline": "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs",
+    "dek": "Entertainment giant Walt Disney Company shakes up its board of directors, naming former retail executive Doug McMillon as Bob Iger exits and Maria Elena Lagomasino concludes her tenure.",
+    "body": [
+      {
+        "h": "Boardroom Transition at Disney",
+        "p": [
+          "The Walt Disney Company has officially announced significant changes to the composition of its board of directors. Former Walmart president and chief executive officer Doug McMillon is joining the entertainment conglomerate as a new director. This leadership shift comes as former Disney chief Bob Iger prepares to step down from the board upon the conclusion of his term.",
+          "Regulatory disclosures submitted via an SEC filing outlined the upcoming transition timeline. While McMillon prepares to step into his new capacity, the conglomerate's governance structure continues to evolve through scheduled exits and term limits."
+        ]
+      },
+      {
+        "h": "Exit of Bob Iger and Maria Elena Lagomasino",
+        "p": [
+          "Bob Iger's ongoing tenure on the entertainment enterprise's board is scheduled to officially conclude on December 31, 2026. His departure marks another notable milestone in the ongoing leadership evolution at the top levels of the company.",
+          "Additionally, the board determined not to renominate Maria Elena Lagomasino for re-election as a director at the upcoming 2027 annual shareholders meeting. This decision aligns directly with the established tenure policy outlined in the corporate governance guidelines of the enterprise."
+        ]
+      },
+      {
+        "h": "Tenure and Effective Dates",
+        "p": [
+          "Maria Elena Lagomasino has maintained a continuous presence on the Disney board since her appointment in December 2015. Her official departure from the board will take effect concurrently with the election of directors at the 2027 annual shareholders meeting.",
+          "Meanwhile, Doug McMillon's appointment as a director is scheduled to officially become effective on February 2, 2027, bringing his extensive retail industry background directly into the entertainment sector."
+        ]
+      },
+      {
+        "h": "Executive Perspective on McMillon's Background",
+        "p": [
+          "Disney leadership emphasized that McMillon brings decades of customer-focused expertise directly to the boardroom. The corporate selection reflects a strategic emphasis on long-term performance, ongoing growth initiatives, and maximizing shareholder value.",
+          "James Gorman, the chairman of Disney, praised the incoming director in an official statement as an accomplished and widely respected leader. Gorman noted that McMillon successfully navigated one of the largest global corporations through major transformational change."
+        ]
+      },
+      {
+        "h": "McMillon's Retail Legacy",
+        "p": [
+          "Doug McMillon originally launched his extensive career at retail giant Walmart back in 1984 starting out as an hourly associate. He eventually rose through the corporate ranks to lead the organization as president and CEO starting in February 2014 until his retirement on January 31, 2026.",
+          "His educational background includes earning a bachelor's degree in accounting from the University of Arkansas followed by achieving an MBA from the University of Tulsa."
+        ]
+      },
+      {
+        "h": "Incoming Director Comments",
+        "p": [
+          "Expressing enthusiasm for his new role, Doug McMillon shared his long-standing admiration for the entertainment enterprise. He highlighted the exceptional storytelling, creativity, ambition, and overall excellence that define the brand.",
+          "McMillon added that joining the board is a genuine honor and stated his eagerness to collaborate with leadership and fellow directors to support the continued success of the organization."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney has appointed former Walmart CEO Doug McMillon to its board of directors effective February 2, 2027. The transition accompanies the departure of Bob Iger at the end of December 2026 and the planned exit of long-serving board member Maria Elena Lagomasino."
+        ]
+      }
+    ],
+    "facts": [
+      "Doug McMillon is the former president and CEO of Walmart.",
+      "Bob Iger's term on Disney's board ends on December 31, 2026.",
+      "Maria Elena Lagomasino has served on Disney's board since December 2015.",
+      "Doug McMillon's appointment is effective February 2, 2027.",
+      "Doug McMillon started at Walmart in 1984 as an hourly associate."
+    ],
+    "entities": {
+      "people": [
+        "Doug McMillon",
+        "Bob Iger",
+        "Maria Elena Lagomasino",
+        "James Gorman"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Doug McMillon Disney board",
+      "Bob Iger Disney exit",
+      "Maria Elena Lagomasino Disney",
+      "Walmart CEO Doug McMillon"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Doug-McMillon-Bob-Iger.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 21:22:37 +0000"
   }
 };
