@@ -322045,5 +322045,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 13:54:02 +0530"
+  },
+  "1ko6q2i": {
+    "id": "1ko6q2i",
+    "type": "news",
+    "headline": "Tiger Shroff To Lead Action Romance Hitman Under Bhansali Productions And Cine1 Studios",
+    "dek": "Bhansali Productions and Murad Khetani’s Cine1 Studios are joining forces for the first time on the upcoming romantic drama Hitman, starring Tiger Shroff and directed by Sachin B Ravi.",
+    "body": [
+      {
+        "h": "An Unprecedented Collaboration",
+        "p": [
+          "A major new cinematic partnership has formed as Bhansali Productions and Murad Khetani’s Cine1 Studios combine their creative forces for the very first time. This collaborative effort brings together two prominent banners to craft a major motion picture venture.",
+          "At the center of this newly announced production is actor Tiger Shroff, who has been locked in to play the main protagonist. This project marks a significant milestone in the performer's career as he takes on a leading role under Sanjay Leela Bhansali’s banner for the first time."
+        ]
+      },
+      {
+        "h": "Introducing Hitman",
+        "p": [
+          "The freshly announced cinematic venture has been officially titled Hitman. Billed primarily as a romantic drama, the feature aims to blend deep emotional storytelling with high-octane sequences.",
+          "While romance serves as the core foundation, the narrative incorporates strong elements of action and passion. Industry insiders and promotional descriptions indicate that the movie intends to deliver a grand theatrical experience."
+        ]
+      },
+      {
+        "h": "First-Look Poster Reveal",
+        "p": [
+          "To mark the official announcement, the creative team released the project's very first promotional poster. The visual gives audiences an initial peek into the atmospheric world built for the feature.",
+          "In the newly revealed artwork, the lead star appears dressed in a striking white suit while firmly gripping a firearm. This styling hints at the gritty action components integrated into the storyline while showcasing the lead in a fresh persona."
+        ]
+      },
+      {
+        "h": "Creative Leadership And Direction",
+        "p": [
+          "The responsibility of steering the project has been handed over to director Sachin B Ravi. His vision will guide the unfolding of this dramatic and action-packed narrative on the silver screen.",
+          "On the production front, the venture is jointly backed by Murad Khetani and Bhansali Productions. Their combined expertise aims to elevate the scale and presentation of the romantic feature."
+        ]
+      },
+      {
+        "h": "Musical And Emotional Depth",
+        "p": [
+          "Beyond the visual thrills and dramatic turns, the production is characterized as a musical love story. Music is expected to play a crucial role in enhancing the emotional resonance of the narrative.",
+          "The creators are striving to strike a careful balance between intense interpersonal drama and large-scale cinematic spectacle, ensuring that audiences receive a multifaceted theatrical journey."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "Eager fans have already been given a concrete timeline for when the project will hit public view. The makers have officially locked in a theatrical release date.",
+          "Hitman is scheduled to arrive in cinema halls on February 26, 2027. This gives the production team ample time to complete filming and post-production work."
+        ]
+      },
+      {
+        "h": "Expanding Career Horizons",
+        "p": [
+          "Taking on this role allows the lead actor to diversify his cinematic portfolio by stepping into a distinct collaborative environment. Working with a prestigious banner introduces a fresh professional association for him.",
+          "As anticipation builds following the initial poster drop, trade analysts and moviegoers alike will be keeping a close eye on further developments regarding the film's cast and musical score."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bhansali Productions and Murad Khetani’s Cine1 Studios are partnering for the first time on the romantic action drama Hitman, starring Tiger Shroff and directed by Sachin B Ravi. The film's first-look poster features the actor in a white suit holding a gun, and the project is scheduled for a theatrical release on February 26, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Tiger Shroff stars in Hitman",
+      "Bhansali Productions and Cine1 Studios are collaborating for the first time",
+      "Murad Khetani is a producer through Cine1 Studios",
+      "Sachin B Ravi is directing the film",
+      "Hitman is scheduled for release on February 26, 2027"
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Sanjay Leela Bhansali",
+        "Murad Khetani",
+        "Sachin B Ravi"
+      ],
+      "titles": [
+        "Hitman",
+        "Jahaan – The Last Gift"
+      ]
+    },
+    "keywords": [
+      "Tiger Shroff Hitman",
+      "Bhansali Productions Cine1 Studios",
+      "Hitman release date 2027",
+      "Sachin B Ravi Hitman"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.50.42.jpeg",
+        "caption": "Tiger Shroff To Lead Action Romance Hitman Under Bhansali Productions And Cine1 Studios",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 15:03:18 +0200"
+  },
+  "kl61j6": {
+    "id": "kl61j6",
+    "type": "news",
+    "headline": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
+    "dek": "Early reviews for Denis Villeneuve's sci-fi epic have arrived following its world premiere, drawing comparisons to legendary trilogies like The Lord of the Rings and The Godfather Part II.",
+    "body": [
+      {
+        "h": "The Return to Arrakis and World Premiere Buzz",
+        "p": [
+          "The sci-fi epic has finally made its debut, with the world premiere sparking widespread discussion across the entertainment industry. Set nineteen years after the events of the previous film, the story follows Paul Atreides as the emperor of the known universe.",
+          "With the initial screenings completed, early reactions have trickled online, showcasing a strong mix of overwhelming praise and minor reservations regarding the narrative direction of the conclusion."
+        ]
+      },
+      {
+        "h": "Praise for Visionary Direction and Scale",
+        "p": [
+          "Many critics have championed the film as an astonishing visual spectacle that successfully captures an impossible-to-adapt narrative. Supporters have hailed Denis Villeneuve's work as a towering achievement in modern cinema.",
+          "Reviewers highlighted the massive scale, immersive technical craft, and a standout musical score by Hans Zimmer that leaves audiences energized as the credits roll."
+        ]
+      },
+      {
+        "h": "Comparisons to Cinematic Masterpieces",
+        "p": [
+          "Enthusiastic early commentary has placed the trilogy alongside some of the greatest cinematic accomplishments in film history. Several writers explicitly compared the weight and ambition of the finale to The Lord of the Rings and The Godfather Part II.",
+          "Observers noted that the ambitious three-film arc now feels cohesive, operating as one complete story anchored by visionary direction."
+        ]
+      },
+      {
+        "h": "Standout Performances Across the Cast",
+        "p": [
+          "Timothée Chalamet has drawn widespread acclaim for delivering a raw and powerful performance as Paul Atreides, with many calling it his finest work in the series. Zendaya, Anya Taylor-Joy, and Florence Pugh were also singled out as a formidable trifecta of warriors.",
+          "Additionally, Robert Pattinson received significant attention for his role, with multiple critics suggesting he steals the show."
+        ]
+      },
+      {
+        "h": "Dissenting Voices and Narrative Criticism",
+        "p": [
+          "Not all reactions were entirely positive, as some reviewers voiced concerns about the pacing and structural development. A subset of critics felt the story became thin and rushed by the end.",
+          "One perspective described the narrative as maddeningly diluted toward the conclusion, arguing that the ambitious scope ultimately struggled to maintain its momentum."
+        ]
+      },
+      {
+        "h": "Global Theatrical Release Schedule",
+        "p": [
+          "Fans waiting to experience the conclusion on the big screen will not have to wait much longer. The film is scheduled to arrive in UK cinemas on December 16, followed by US theaters on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Early reactions to Denis Villeneuve's upcoming sci-fi epic have surfaced following its world premiere, generating a divisive mix of glowing praise and narrative criticism. While supporters celebrate the film as an epic masterpiece comparable to legendary cinematic trilogies, others have raised concerns about its pacing and story development ahead of its December theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Paul Atreides is emperor of most of the known universe in Dune 3.",
+      "Dune 3 takes place 19 years after the previous film.",
+      "Dune 3 arrives in UK cinemas from December 16.",
+      "Dune 3 arrives in US theaters from December 18."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Jordan Farley",
+        "Hoai-Tran Bui",
+        "Rachel Leishman",
+        "Hans Zimmer",
+        "Erik Davis",
+        "Robert Pattinson",
+        "Scott Menzel",
+        "David Ehrlich",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Florence Pugh",
+        "Fay Watson"
+      ],
+      "titles": [
+        "Dune 3",
+        "Dune: Messiah",
+        "The Lord of the Rings",
+        "Dune: Part Three",
+        "The Godfather Part II",
+        "Mortal Kombat",
+        "Star Wars: Starfighter"
+      ]
+    },
+    "keywords": [
+      "Dune 3 first reactions",
+      "Denis Villeneuve Dune Part Three",
+      "Timothée Chalamet Dune 3",
+      "Robert Pattinson Dune 3"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZEUVoNwNP9T3gikKt2xRRj-1920-80.jpg",
+        "caption": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 09:38:48 +0000"
+  },
+  "qswl0n": {
+    "id": "qswl0n",
+    "type": "news",
+    "headline": "Suriya-Starrer Action Comedy 'Scene' Locks December OTT Premiere Date on Netflix",
+    "dek": "Director Jithu Madhavan's multilingual action comedy Scene is heading to digital platforms, offering viewers multiple language options starting early December.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The Tamil action comedy film Scene is officially making its transition to digital streaming following its theatrical run last month. Audiences who missed the cinematic release can soon watch the project from the comfort of their homes.",
+          "Netflix has scheduled the digital premiere for December 4, 2026. While exact hourly schedules can vary, the title is anticipated to become accessible starting at midnight on the scheduled date."
+        ]
+      },
+      {
+        "h": "Multilingual Release Strategy",
+        "p": [
+          "To cater to a broad audience base across different regions, the feature will launch in five distinct audio versions. Viewers can stream the project in Tamil, Hindi, Telugu, Kannada, and Malayalam.",
+          "This diverse language availability ensures that fans from various linguistic backgrounds can enjoy the collaborative project in their preferred dialect."
+        ]
+      },
+      {
+        "h": "Cast and Character Lineup",
+        "p": [
+          "The movie brings together a notable ensemble of performers hailing from both the Tamil and Malayalam film industries. Headlining the project are prominent actors Suriya, Naslen, and Nazriya Nazim.",
+          "Supporting the main cast are additional performers including Anandraj, Lal, and Raj Priyan, who also take on key roles in the narrative."
+        ]
+      },
+      {
+        "h": "Direction and Creative Leadership",
+        "p": [
+          "The project is written and directed by Jithu Madhavan. This release marks a significant milestone as it represents the Tamil directorial debut for the filmmaker.",
+          "In addition to directing, Madhavan brings his creative vision to the action comedy genre, blending various cinematic styles into a cohesive feature."
+        ]
+      },
+      {
+        "h": "Production Backing and Crew",
+        "p": [
+          "Production duties for the feature were handled by Suriya and Jyotika under their respective banners, Zhagaram Studios and 2D Entertainment. Jaishree Damodaran contributed as the co-producer.",
+          "The technical department features several notable debuts and experienced professionals, including Sushin Shyam working on his first Tamil film as a music composer."
+        ]
+      },
+      {
+        "h": "Theatrical Background",
+        "p": [
+          "Before making its way to digital platforms, the feature initially opened in cinemas on November 6, 2026. The theatrical run established its initial audience base.",
+          "Following the completion of its box office window, the film transitions to its scheduled streaming home on subscription video-on-demand services."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Tamil action comedy Scene, directed by Jithu Madhavan and starring Suriya, Naslen, and Nazriya Nazim, is set for a Netflix release on December 4, 2026. Produced by Suriya and Jyotika, the multilingual title will be accessible in Tamil, Hindi, Telugu, Kannada, and Malayalam following its November theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene released in theatres on November 6, 2026",
+      "Scene is scheduled to premiere on Netflix on December 4, 2026",
+      "The film will be available in Tamil, Hindi, Telugu, Kannada, and Malayalam",
+      "The film stars Suriya, Naslen, and Nazriya Nazim",
+      "Jithu Madhavan directed the film",
+      "Suriya and Jyotika produced the film under Zhagaram Studios and 2D Entertainment"
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Naslen",
+        "Nazriya Nazim",
+        "Jithu Madhavan",
+        "Sushin Shyam",
+        "Jyotika",
+        "Anandraj",
+        "Lal",
+        "Raj Priyan",
+        "Jaishree Damodaran"
+      ],
+      "titles": [
+        "Scene"
+      ]
+    },
+    "keywords": [
+      "Scene movie Netflix release",
+      "Suriya Scene OTT date",
+      "Jithu Madhavan Scene film",
+      "Naslen Nazriya Nazim Scene"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/scene-85881796294306.jpg",
+        "caption": "Suriya-Starrer Action Comedy 'Scene' Locks December OTT Premiere Date on Netflix",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 16:09:31 +0530"
+  },
+  "1vzxr8d": {
+    "id": "1vzxr8d",
+    "type": "news",
+    "headline": "Late General Hospital Actor Larry Poindexter Cause of Death Confirmed",
+    "dek": "Medical examiner reveals the official cause of death for General Hospital star Larry Poindexter following a tragic pedestrian accident in Los Angeles.",
+    "body": [
+      {
+        "h": "Official Medical Examiner Findings",
+        "p": [
+          "The Los Angeles County Medical Examiner has officially determined the precise medical cause of death for well-known television actor Larry Poindexter. According to official reports, the performer passed away due to complications arising from pulmonary thromboembolism and deep vein thrombosis.",
+          "Both of these dangerous medical conditions involve severe blood clots capable of triggering fatal blockages within the circulatory system. These internal complications were directly tied to the physical trauma the actor sustained during a collision last month."
+        ]
+      },
+      {
+        "h": "Details of the Pedestrian Collision",
+        "p": [
+          "Investigators noted that the veteran performer also suffered from various sequelae of blunt force trauma. This classification encompasses a wide range of immediate or long-term bodily effects triggered by the immense physical impact of being struck by a vehicle.",
+          "The manner of death was officially classified by authorities as an accident. The tragic event took place in Studio City, where the actor was struck by a car while attempting to cross the street."
+        ]
+      },
+      {
+        "h": "Timeline of the November Incident",
+        "p": [
+          "The accident occurred on November 13, leaving the actor with severe injuries that required immediate emergency intervention. Bystanders and paramedics rushed him to a nearby hospital for urgent medical care.",
+          "Despite intensive efforts by medical professionals to treat his injuries, the actor succumbed to his condition days later while receiving care at the hospital."
+        ]
+      },
+      {
+        "h": "Police Investigation and Driver Status",
+        "p": [
+          "Law enforcement officials from the Los Angeles Police Department investigated the circumstances surrounding the collision shortly after it occurred. Authorities confirmed that no criminal investigation was initiated because the driver involved stayed at the scene.",
+          "Furthermore, the motorist fully cooperated with responding officers throughout the preliminary inquiry. Instead of filing a criminal case, police documented the incident through a standard traffic collision report."
+        ]
+      },
+      {
+        "h": "Daytime Television and Soap Opera Legacy",
+        "p": [
+          "The late actor enjoyed a robust and recognizable career in the entertainment industry, earning widespread acclaim for his work on daytime television. He was notably celebrated for his memorable roles on popular soap operas such as General Hospital and Days of our Lives.",
+          "His distinct on-screen presence made him a familiar face to generations of daytime drama enthusiasts who followed his extensive television journey over the decades."
+        ]
+      },
+      {
+        "h": "Prime-Time Appearances and Guest Roles",
+        "p": [
+          "Beyond his daytime soap success, the versatile performer built an impressive resume filled with guest appearances and recurring roles across numerous hit primetime television series.",
+          "Viewers could spot him in prominent shows like S.W.A.T, JAG, The Mentalist, Friends, and The Lincoln Lawyer, showcasing his range across various genres from sitcoms to legal dramas."
+        ]
+      },
+      {
+        "h": "Remembering His Life and Career",
+        "p": [
+          "The passing of the seasoned television star at the age of 66 marked a profound loss for his fans, colleagues, and the wider television community. His contributions to both daytime and primetime programming left a lasting impression on viewers.",
+          "Friends, family, and devoted television audiences continue to remember his decades-long dedication to the craft of acting through the extensive body of work he left behind."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "General Hospital star Larry Poindexter died at the age of 66 from blood clots and blunt force trauma following a pedestrian accident in Studio City on November 13. The L.A. County Medical Examiner ruled the death accidental, and police confirmed the driver fully cooperated at the scene without facing criminal charges."
+        ]
+      }
+    ],
+    "facts": [
+      "Larry Poindexter died at age 66.",
+      "The accident occurred on November 13 in Studio City.",
+      "The cause of death was pulmonary thromboembolism, deep vein thrombosis, and blunt force trauma.",
+      "The manner of death was ruled an accident.",
+      "The driver remained at the scene and fully cooperated with the Los Angeles Police Department."
+    ],
+    "entities": {
+      "people": [
+        "Larry Poindexter"
+      ],
+      "titles": [
+        "General Hospital",
+        "Days of our Lives",
+        "S.W.A.T",
+        "JAG",
+        "The Mentalist",
+        "Friends",
+        "The Lincoln Lawyer"
+      ]
+    },
+    "keywords": [
+      "Larry Poindexter",
+      "General Hospital star Larry Poindexter",
+      "Larry Poindexter cause of death",
+      "Larry Poindexter accident Studio City"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/13/16by9/2026/11/19/13d827d416b54d199cdee0530b644d45_xl.jpg",
+        "caption": "Late General Hospital Actor Larry Poindexter Cause of Death Confirmed",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-03T02:25:51-08:00"
   }
 };
