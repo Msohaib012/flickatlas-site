@@ -323620,5 +323620,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 13:11:45 +0000"
+  },
+  "1p5jsp1": {
+    "id": "1p5jsp1",
+    "type": "news",
+    "headline": "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
+    "dek": "Discover a curated list of five movies and web series available on streaming platforms that dive into unplanned pregnancies, surrogacy, and life-altering choices.",
+    "body": [
+      {
+        "h": "Introduction to Pregnancy Themes on OTT",
+        "p": [
+          "Unplanned pregnancies have the power to entirely shift relationship dynamics, alter long-term career aspirations, and push individuals into making choices they never anticipated. Across various streaming services, storytelling has frequently turned to these sudden turning points to examine human vulnerability.",
+          "From managing young romance to confronting societal pressures, cinematic narratives showcase how these pivotal moments force characters to deal with profound responsibility, uncertainty, and the complexities of modern parenthood."
+        ]
+      },
+      {
+        "h": "Teen Tigada on Zee 5",
+        "p": [
+          "Centred around a college romance involving an aspiring cricketer and a singer, Teen Tigada presents a fresh take on unexpected youth pregnancy. The plot places their relationship and future goals under immense strain when an unplanned baby arrives.",
+          "With personal ambitions hanging in the balance, the couple must learn how to handle responsibility, make vital sacrifices, and rely on one another as they navigate uncharted territory."
+        ]
+      },
+      {
+        "h": "Badnaam Gali on Zee 5",
+        "p": [
+          "Starring Patralekhaa and Divyendu Sharma, Badnaam Gali follows a surrogate woman who faces local gossip and harsh moral judgement simply for being pregnant while unmarried. The narrative highlights pervasive societal prejudice.",
+          "As an unconventional relationship takes shape, the feature challenges traditional viewpoints regarding motherhood, social acceptance, and community standards."
+        ]
+      },
+      {
+        "h": "Badhaai Ho on JioHotstar",
+        "p": [
+          "Badhaai Ho brings a mix of humour and heart to an unusual premise when a middle-aged couple discovers they are expecting another child. The sudden news turns the household upside down.",
+          "Led by Ayushmann Khurrana, Neena Gupta, and Gajraj Rao, the story explores family embarrassment, generational dynamics, social judgment, and the right to find happiness at any stage of life."
+        ]
+      },
+      {
+        "h": "Good Newwz on Amazon Prime Video",
+        "p": [
+          "Good Newwz revolves around two couples attempting to start families through IVF who face a chaotic situation due to a sperm mix-up. Their samples are accidentally exchanged.",
+          "Featuring Akshay Kumar, Kareena Kapoor Khan, Diljit Dosanjh, and Kiara Advani, the movie turns an accidental mix-up into an emotional and comical exploration of relationships and parenthood."
+        ]
+      },
+      {
+        "h": "Mimi on Netflix",
+        "p": [
+          "Mimi stars Kriti Sanon as an aspiring actress who agrees to become a surrogate for an international couple to fund her personal dreams. Complications arise when the couple rejects the child after unforeseen circumstances.",
+          "Co-starring Pankaj Tripathi, the film examines sacrifice, unexpected bonds between a mother and child, and the adjustment required for a completely unplanned life path."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A selection of five films and web series available on various OTT platforms highlights how unplanned pregnancies and surrogacy lead to life-changing choices. Titles such as Teen Tigada, Badnaam Gali, Badhaai Ho, Good Newwz, and Mimi explore these themes through comedy, drama, and romance."
+        ]
+      }
+    ],
+    "facts": [
+      "Teen Tigada streams on Zee 5",
+      "Badnaam Gali stars Patralekhaa and Divyendu Sharma and streams on Zee 5",
+      "Badhaai Ho stars Ayushmann Khurrana, Neena Gupta, and Gajraj Rao and streams on JioHotstar",
+      "Good Newwz stars Akshay Kumar, Kareena Kapoor Khan, Diljit Dosanjh, and Kiara Advani and streams on Amazon Prime Video",
+      "Mimi stars Kriti Sanon and Pankaj Tripathi and streams on Netflix",
+      "Story first published on Thursday, December 3, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Divya Dutta",
+        "Manoj Bajpayee",
+        "Patralekhaa",
+        "Divyendu Sharma",
+        "Ayushmann Khurrana",
+        "Neena Gupta",
+        "Gajraj Rao",
+        "Akshay Kumar",
+        "Kareena Kapoor Khan",
+        "Diljit Dosanjh",
+        "Kiara Advani",
+        "Kriti Sanon",
+        "Pankaj Tripathi"
+      ],
+      "titles": [
+        "Teen Tigada",
+        "Badnaam Gali",
+        "Badhaai Ho",
+        "Good Newwz",
+        "Mimi",
+        "Last Man In Tower"
+      ]
+    },
+    "keywords": [
+      "Teen Tigada",
+      "Badhaai Ho",
+      "Good Newwz",
+      "Mimi",
+      "Badnaam Gali"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/teentigadabadhaaihomimi-49131796302575.jpg",
+        "caption": "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 18:27:56 +0530"
+  },
+  "1b7cctq": {
+    "id": "1b7cctq",
+    "type": "news",
+    "headline": "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
+    "dek": "The Mister Fantastic actor shared hilarious behind-the-scenes details from the upcoming Marvel blockbuster, describing a massive cast of heroes lounging in robes and smoking between takes.",
+    "body": [
+      {
+        "h": "A Surreal Day on Set",
+        "p": [
+          "Filming a massive cinematic event like Avengers: Doomsday brings together an enormous assembly of characters from across the Marvel universe. Recently, actor Pedro Pascal offered fans a humorous look into what goes on behind closed doors during production. Speaking about his experiences on set, he painted a vivid picture of the massive scale involved in bringing the upcoming feature to life.",
+          "The sheer magnitude of the project means that standard day-to-day operations can sometimes feel completely disconnected from Hollywood glamour. Instead of a polished, high-tech studio environment, the atmosphere often resembles a makeshift temporary community filled with some of the most recognizable faces in modern cinema."
+        ]
+      },
+      {
+        "h": "Cinder Blocks and Concrete Lots",
+        "p": [
+          "The absurdity of the situation hit Pascal when he needed to take a private phone call while his trailer was occupied by friends watching television loudly. Seeking quiet, he stepped outside into a massive empty lot functioning as a holding area for the talent.",
+          "With no folding chairs available, the star found himself sitting on a humble cinder block. From this low vantage point, he had an unobstructed view of the sprawling temporary settlement where hundreds of millions of dollars in superhero talent gathered between camera setups."
+        ]
+      },
+      {
+        "h": "Superheroes in Bathrobes",
+        "p": [
+          "From his makeshift seat, the actor observed a scene straight out of a bizarre comedy. Cast members from various franchises wandered about the lot, appearing completely detached from their epic on-screen personas.",
+          "Some performers were caught halfway out of costume, wearing casual bathrobes, sneaking a cigarette, or stepping outside just to make phone calls. The overall vibe felt less like a tense cinematic production and more like a bizarre celebrity retreat for Avengers and X-Men alike."
+        ]
+      },
+      {
+        "h": "Embracing the Go-Go Boots",
+        "p": [
+          "Pascal quickly realized that his own appearance fit right into the eccentric landscape. While surveying the colorful characters around him, he acknowledged the sheer ridiculousness of his own wardrobe.",
+          "Clad in light-blue tights, white go-go boots, and a comfortable hoodie, he embraced his place in the ensemble. The actor noted that wearing such distinctive garments made him feel like a true member of the exclusive superhero club."
+        ]
+      },
+      {
+        "h": "Joining an Iconic Ensemble",
+        "p": [
+          "Taking on the role of Reed Richards places the performer alongside actors who have spent decades defining the superhero genre. Reports indicate he was particularly thrilled to interact with the original X-Men cast members on set.",
+          "Despite previously joking about the physical discomfort and unusual appearance of the Fantastic Four's signature light-blue suits, joining such a historic crossover event remains a notable milestone in his diverse career."
+        ]
+      },
+      {
+        "h": "More Behind-the-Scenes Antics",
+        "p": [
+          "The production has already generated plenty of entertaining stories from other cast members. Anthony Mackie famously managed to infiltrate Robert Downey Jr.'s elaborate base camp by offering pizza as a bribe.",
+          "Additionally, Alan Cumming lightheartedly joked about accidentally causing minor injuries to Pascal while filming physical sequences involving Nightcrawler, proving that off-camera bonding was a major part of the experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pedro Pascal shared humorous behind-the-scenes details from the set of Avengers: Doomsday, comparing the sprawling star-studded location to a trailer park. The actor recounted sitting on a cinder block while watching various Marvel and X-Men stars wander around in bathrobes and partial costumes."
+        ]
+      }
+    ],
+    "facts": [
+      "Pedro Pascal plays Reed Richards, also known as Mister Fantastic, in Avengers: Doomsday.",
+      "Avengers: Doomsday is scheduled to arrive in theaters on December 18, 2026.",
+      "Anthony Mackie bribed Robert Downey Jr. with pizza to sneak into his on-set base camp.",
+      "Alan Cumming accidentally injured Pedro Pascal during the filming of scenes involving Nightcrawler."
+    ],
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Anthony Mackie",
+        "Robert Downey Jr.",
+        "Alan Cumming",
+        "Jimmy Fallon",
+        "James Marsden",
+        "Ryan LaBee"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Tonight Show Starring Jimmy Fallon",
+        "The Mandalorian",
+        "The Last of Us",
+        "Game of Thrones",
+        "House of the Dragon",
+        "Love is Blind",
+        "Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Pedro Pascal Avengers Doomsday",
+      "Marvel trailer park set",
+      "Avengers Doomsday cast behind the scenes",
+      "Mister Fantastic costume"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/R5TGY2NxXFpVErJyCZwcjm-2000-80.jpg",
+        "caption": "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:44:37 +0000"
+  },
+  "nxpimc": {
+    "id": "nxpimc",
+    "type": "news",
+    "headline": "Humari Radha Twist: Girdhar Mocks Radha's Education",
+    "dek": "Radha faces humiliation and financial hurdles as Girdhar ridicules her educational background on Anmol TV's Humari Radha.",
+    "body": [
+      {
+        "h": "Radha Takes Charge of Her Life",
+        "p": [
+          "In the ongoing narrative of Anmol TV's fiction series Humari Radha, the protagonist Radha has decided to step up and achieve financial independence. This crucial shift occurs after Girdhar steps back from taking responsibility for the education of their son, Kian.",
+          "Realizing that depending on Girdhar is no longer a viable option for securing her child's future, Radha resolves to earn her own livelihood and forge an independent identity."
+        ]
+      },
+      {
+        "h": "Launching the Achar-Papad Business",
+        "p": [
+          "To manage household expenses and provide properly for Kian, Radha plans to launch her very own achar-papad business. Building something from scratch is rarely smooth, and her path to self-reliance is quickly filled with obstacles.",
+          "Shanaya emerges as a major roadblock in her journey, attempting to disrupt her plans and even conspiring to send Kian away to a boarding school."
+        ]
+      },
+      {
+        "h": "Standing Up for Kian",
+        "p": [
+          "Faced with the threat of losing her son to a boarding school, Radha refuses to back down. She makes it explicitly clear that she will not let anyone take Kian away from her.",
+          "While she tries to rally support and manage her responsibilities, Girdhar continues to dismiss her concerns entirely, offering zero assistance or encouragement."
+        ]
+      },
+      {
+        "h": "Girdhar's Cruel Insult Over Education",
+        "p": [
+          "Tensions escalate further when Girdhar resorts to mocking Radha's educational qualifications. He ridicules her for not being highly educated, dealing a deep emotional blow to her self-esteem.",
+          "This humiliation happens precisely when Radha is trying hard to build a legitimate business and secure a dignified future for her child."
+        ]
+      },
+      {
+        "h": "Simaran Kaur Speaks Out on the Track",
+        "p": [
+          "Actor Simaran Kaur, who plays the role of Radha, shared her thoughts on this difficult narrative twist. She noted that Girdhar making fun of Radha's lack of higher education is deeply unfair.",
+          "Kaur emphasized that an individual's educational qualifications should never serve as a tool to undermine or disrespect them, especially within the context of a relationship."
+        ]
+      },
+      {
+        "h": "Value Beyond Academic Degrees",
+        "p": [
+          "Elaborating further, Simaran Kaur highlighted that lacking the opportunity to pursue higher education does not strip a person of their intelligence, capabilities, or inner drive.",
+          "She pointed out that the current track powerfully demonstrates how a woman's true worth should never be measured strictly by the academic degrees she holds."
+        ]
+      },
+      {
+        "h": "About Anmol TV and Broadcast Details",
+        "p": [
+          "Humari Radha holds the distinction of being the very first original fiction show launched by Anmol TV, which operates as a Free-to-Air Hindi general entertainment channel under Zee Entertainment Enterprises Limited.",
+          "Viewers can tune in to watch fresh episodes of Humari Radha every single day at 9:30 PM, exclusively on Anmol TV."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Radha attempts to achieve financial independence by starting an achar-papad business after Girdhar refuses to fund their son Kian's education. Amidst interference from Shanaya and hurtful mockery from Girdhar regarding her education, actor Simaran Kaur defends her character's worth beyond academic degrees."
+        ]
+      }
+    ],
+    "facts": [
+      "Humari Radha is Anmol TV's first original fiction show.",
+      "Anmol TV is a Free-to-Air Hindi general entertainment channel from Zee Entertainment Enterprises Limited.",
+      "Humari Radha airs every day at 9:30 PM on Anmol TV.",
+      "Simaran Kaur plays Radha and Akshay Mhatre plays Girdhar.",
+      "The story was published on Thursday, December 3, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Simaran Kaur",
+        "Akshay Mhatre",
+        "Radha",
+        "Girdhar",
+        "Kian",
+        "Shanaya"
+      ],
+      "titles": [
+        "Humari Radha"
+      ]
+    },
+    "keywords": [
+      "Humari Radha",
+      "Simaran Kaur",
+      "Akshay Mhatre",
+      "Humari Radha Anmol TV"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/humariradhatwistnewd-89671796301058.jpg",
+        "caption": "Humari Radha Twist: Girdhar Mocks Radha's Education",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 18:03:00 +0530"
+  },
+  "1qim2fi": {
+    "id": "1qim2fi",
+    "type": "news",
+    "headline": "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality",
+    "dek": "The star of the hit Prime Video series reveals he is nearly finished filming the upcoming fifth season, promising fans a story that outdoes previous installments in scale and physical hardship.",
+    "body": [
+      {
+        "h": "Production Nears Completion for Reacher Season 5",
+        "p": [
+          "As anticipation builds for the continuation of the popular book-to-screen adaptation, lead actor Alan Ritchson has provided a fresh status report on the production of Reacher Season 5. While promoting his holiday film release titled The Man with the Bag, the actor discussed his hectic schedule and the transition between different acting projects.",
+          "During a conversation that took place in early December, Ritchson confirmed he had only a couple of days of principal photography left before wrapping up work on the upcoming television episodes. This puts the production right on the verge of completion, signaling a major milestone for the streaming series as it moves deeper into post-production."
+        ]
+      },
+      {
+        "h": "Stepping Up the Action and Brutality",
+        "p": [
+          "Viewers who thought the physical confrontations in earlier chapters could not possibly get any more intense are in for a significant shock. According to the leading man, the upcoming episodes feature a scale of brutality and physical challenges for the protagonist that far surpasses anything featured in past seasons.",
+          "Reflecting on previous memorable moments, such as the intense showdown with Paulie or the knife fight from the prior year, the star emphasized that the character's suffering reaches entirely new heights. This escalation in danger promises an even more harrowing journey for the wandering veteran."
+        ]
+      },
+      {
+        "h": "Adapting Lee Child's Novel Make Me",
+        "p": [
+          "The narrative direction for the upcoming episodes draws directly from the source material penned by author Lee Child. Specifically, the production brings the compelling plot of the novel Make Me to life on the small screen, translating its suspenseful pages into visual action.",
+          "In this storyline, the wandering hero arrives at a location known as Mother’s Rest. There, he crosses paths with a woman named Michelle Chang, who initially mistakes him for her missing partner in a private investigation firm, sparking a sprawling mystery."
+        ]
+      },
+      {
+        "h": "A Journey Across the United States",
+        "p": [
+          "The ensuing plot takes the characters on a high-stakes journey stretching across various locations in the United States. As they investigate the unfolding mystery, the path eventually leads them back to the very town where the adventure originally began.",
+          "Within this central setting, the protagonist must face what is described as the absolute worst nightmare imaginable. The narrative stakes are set higher than ever before, promising a tense viewing experience for dedicated fans of the franchise."
+        ]
+      },
+      {
+        "h": "Building on Past Successes",
+        "p": [
+          "The streaming adaptation has consistently garnered attention for its high-octane fight sequences and faithful translation of literary action tropes. With each successive installment, the creative team has aimed to reinvent the stakes and keep the audience guessing about how the hero will survive.",
+          "While awaiting the premiere of the new episodes on Prime Video, followers of the franchise can revisit the first four seasons. Those earlier chapters are currently available for streaming on the platform, allowing viewers to trace the protagonist's perilous journey from the beginning."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alan Ritchson provided a production update for the Prime Video series Reacher, stating that filming for Season 5 is nearly complete. The upcoming episodes adapt the book Make Me and promise a level of brutality and physical challenge for the main character that surpasses all previous seasons."
+        ]
+      }
+    ],
+    "facts": [
+      "Alan Ritchson is the lead actor of Reacher.",
+      "Season 5 adapts Lee Child's book Make Me.",
+      "The character Michelle Chang is featured in the storyline.",
+      "The story involves a location called Mother's Rest.",
+      "The conversation regarding production took place on December 1."
+    ],
+    "entities": {
+      "people": [
+        "Alan Ritchson",
+        "Lee Child",
+        "Michelle Chang",
+        "Paulie"
+      ],
+      "titles": [
+        "Reacher",
+        "The Man with the Bag",
+        "Make Me"
+      ]
+    },
+    "keywords": [
+      "Alan Ritchson Reacher Season 5",
+      "Reacher Season 5 Make Me",
+      "Alan Ritchson Make Me",
+      "Reacher Season 5 production"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/XNSnYPfpjdqRUid2iMkJEC-2000-80.jpg",
+        "caption": "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:03:31 +0000"
   }
 };

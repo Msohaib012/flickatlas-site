@@ -34,6 +34,47 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 19:15:34 +0530"
   },
+  "1b7cctq": {
+    "id": "1b7cctq",
+    "type": "news",
+    "headline": "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
+    "dek": "The Mister Fantastic actor shared hilarious behind-the-scenes details from the upcoming Marvel blockbuster, describing a massive cast of heroes lounging in robes and smoking between takes.",
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Anthony Mackie",
+        "Robert Downey Jr.",
+        "Alan Cumming",
+        "Jimmy Fallon",
+        "James Marsden",
+        "Ryan LaBee"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Tonight Show Starring Jimmy Fallon",
+        "The Mandalorian",
+        "The Last of Us",
+        "Game of Thrones",
+        "House of the Dragon",
+        "Love is Blind",
+        "Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Pedro Pascal Avengers Doomsday",
+      "Marvel trailer park set",
+      "Avengers Doomsday cast behind the scenes",
+      "Mister Fantastic costume"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/R5TGY2NxXFpVErJyCZwcjm-2000-80.jpg",
+        "caption": "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:44:37 +0000"
+  },
   "4qn7ur": {
     "id": "4qn7ur",
     "type": "news",
@@ -72,6 +113,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 13:11:45 +0000"
+  },
+  "1qim2fi": {
+    "id": "1qim2fi",
+    "type": "news",
+    "headline": "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality",
+    "dek": "The star of the hit Prime Video series reveals he is nearly finished filming the upcoming fifth season, promising fans a story that outdoes previous installments in scale and physical hardship.",
+    "entities": {
+      "people": [
+        "Alan Ritchson",
+        "Lee Child",
+        "Michelle Chang",
+        "Paulie"
+      ],
+      "titles": [
+        "Reacher",
+        "The Man with the Bag",
+        "Make Me"
+      ]
+    },
+    "keywords": [
+      "Alan Ritchson Reacher Season 5",
+      "Reacher Season 5 Make Me",
+      "Alan Ritchson Make Me",
+      "Reacher Season 5 production"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/XNSnYPfpjdqRUid2iMkJEC-2000-80.jpg",
+        "caption": "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 13:03:31 +0000"
   },
   "1ko6q2i": {
     "id": "1ko6q2i",
@@ -143,6 +217,52 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 13:00:17 GMT"
+  },
+  "1p5jsp1": {
+    "id": "1p5jsp1",
+    "type": "news",
+    "headline": "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
+    "dek": "Discover a curated list of five movies and web series available on streaming platforms that dive into unplanned pregnancies, surrogacy, and life-altering choices.",
+    "entities": {
+      "people": [
+        "Divya Dutta",
+        "Manoj Bajpayee",
+        "Patralekhaa",
+        "Divyendu Sharma",
+        "Ayushmann Khurrana",
+        "Neena Gupta",
+        "Gajraj Rao",
+        "Akshay Kumar",
+        "Kareena Kapoor Khan",
+        "Diljit Dosanjh",
+        "Kiara Advani",
+        "Kriti Sanon",
+        "Pankaj Tripathi"
+      ],
+      "titles": [
+        "Teen Tigada",
+        "Badnaam Gali",
+        "Badhaai Ho",
+        "Good Newwz",
+        "Mimi",
+        "Last Man In Tower"
+      ]
+    },
+    "keywords": [
+      "Teen Tigada",
+      "Badhaai Ho",
+      "Good Newwz",
+      "Mimi",
+      "Badnaam Gali"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/teentigadabadhaaihomimi-49131796302575.jpg",
+        "caption": "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 18:27:56 +0530"
   },
   "1ab8sck": {
     "id": "1ab8sck",
@@ -260,6 +380,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 18:15:51 +0530"
+  },
+  "nxpimc": {
+    "id": "nxpimc",
+    "type": "news",
+    "headline": "Humari Radha Twist: Girdhar Mocks Radha's Education",
+    "dek": "Radha faces humiliation and financial hurdles as Girdhar ridicules her educational background on Anmol TV's Humari Radha.",
+    "entities": {
+      "people": [
+        "Simaran Kaur",
+        "Akshay Mhatre",
+        "Radha",
+        "Girdhar",
+        "Kian",
+        "Shanaya"
+      ],
+      "titles": [
+        "Humari Radha"
+      ]
+    },
+    "keywords": [
+      "Humari Radha",
+      "Simaran Kaur",
+      "Akshay Mhatre",
+      "Humari Radha Anmol TV"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/humariradhatwistnewd-89671796301058.jpg",
+        "caption": "Humari Radha Twist: Girdhar Mocks Radha's Education",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 18:03:00 +0530"
   },
   "1ke7r20": {
     "id": "1ke7r20",
@@ -4838,157 +4991,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 02 Dec 2026 08:01:19 GMT"
   },
-  "rhjynq": {
-    "id": "rhjynq",
-    "type": "news",
-    "headline": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
-    "dek": "Bollywood icon Shah Rukh Khan has secured the top spot on IMDb's Most Popular Indian Stars of 2026 ranking, capturing the leading position without a major theatrical release since December 2023 as his upcoming film King approaches its theatrical debut.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Sharvari",
-        "Ranveer Singh",
-        "Yash",
-        "Ranbir Kapoor",
-        "Namit Malhotra",
-        "Sara Arjun",
-        "Wamiqa Gabbi",
-        "Mamitha Baiju",
-        "Alia Bhatt",
-        "Suriya",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "Alpha",
-        "Main Vaapas Aaunga",
-        "Yeh Prem Mol Liya",
-        "Dhurandhar: The Revenge",
-        "Ramayana",
-        "Scene",
-        "Pathaan",
-        "Jawan"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan",
-      "King",
-      "IMDbMost Popular Indian Stars",
-      "Shah Rukh Khan King release"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028850.jpg",
-        "caption": "Shah Rukh Khan Claims IMDbPro STARmeter Crown Ahead of Highly Anticipated Christmas Release",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 07:56:42 +0000"
-  },
-  "1kzjmf2": {
-    "id": "1kzjmf2",
-    "type": "news",
-    "headline": "PETA Protestor Interrupts Chloe Kelly on British Fashion Awards Red Carpet",
-    "dek": "An anti-wool demonstrator caused a stir at the Royal Albert Hall by disrupting footballer Chloe Kelly's photo opportunity during a high-profile fashion event.",
-    "entities": {
-      "people": [
-        "Chloe Kelly",
-        "Elisa Allen",
-        "Maya Jama",
-        "Michelle Keegan",
-        "Pamela Anderson",
-        "Lily James",
-        "Joerg Koch",
-        "Cruz Beckham"
-      ],
-      "titles": [
-        "Love Island"
-      ]
-    },
-    "keywords": [
-      "Chloe Kelly British Fashion Awards",
-      "PETA protest British Fashion Awards",
-      "Chloe Kelly red carpet protest",
-      "British Fashion Awards Royal Albert Hall"
-    ],
-    "images": [],
-    "published": "2026-12-02T07:51:58Z"
-  },
-  "8cwtfi": {
-    "id": "8cwtfi",
-    "type": "news",
-    "headline": "Alia Bhatt Shares Parenting Philosophy on Raising Daughter Raha",
-    "dek": "Alia Bhatt recently shared a social media post highlighting her views on raising her daughter Raha, emphasizing the importance of letting girls speak up, question authority, and set their own physical boundaries.",
-    "entities": {
-      "people": [
-        "Alia Bhatt",
-        "Raha Kapoor",
-        "Ranbir Kapoor",
-        "Neetu Kapoor",
-        "Sanjay Leela Bhansali",
-        "Vicky Kaushal",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Love War",
-        "Gangubai Kathiawadi"
-      ]
-    },
-    "keywords": [
-      "Alia Bhatt",
-      "Raha Kapoor",
-      "Alia Bhatt parenting philosophy",
-      "Love War movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/HWoEeWSboAA5FIQ_1796193265180_F5t9_1796193276399_IIz4_65455b66-a7e7-423c-95cb-92b6b05725fd_H55R.jpg",
-        "caption": "Alia Bhatt Shares Parenting Philosophy on Raising Daughter Raha",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 12:46:43 +0530"
-  },
-  "fe9q1x": {
-    "id": "fe9q1x",
-    "type": "news",
-    "headline": "Dia Mirza Confirms Original Cast Return for Dhak Dhak 2",
-    "dek": "Actor Dia Mirza has confirmed that if the long-discussed sequel to Dhak Dhak moves forward, the original four lead actors will reprise their respective roles.",
-    "entities": {
-      "people": [
-        "Dia Mirza",
-        "Ratna Pathak Shah",
-        "Fatima Sana Shaikh",
-        "Sanjana Sanghi",
-        "Tarun Dudeja",
-        "Nawazuddin Siddiqui"
-      ],
-      "titles": [
-        "Dhak Dhak",
-        "Dhak Dhak 2",
-        "Dr. Hassan",
-        "House"
-      ]
-    },
-    "keywords": [
-      "Dia Mirza Dhak Dhak 2",
-      "Dhak Dhak sequel cast",
-      "Tarun Dudeja Dhak Dhak",
-      "Dr Hassan Nawazuddin Siddiqui Dia Mirza"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136363565,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Dia Mirza Confirms Original Cast Return for Dhak Dhak 2",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T12:30:48+05:30"
-  },
   "4hlqyc": {
     "id": "4hlqyc",
     "type": "news",
@@ -5797,31 +5799,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-24T17:00:06Z"
-  },
-  "1rlnk8c": {
-    "id": "1rlnk8c",
-    "type": "news",
-    "headline": "Hurmat Episode 16 — Watch Online on HUM TV",
-    "dek": "Hurmat episode 16 aired on 2026-11-24 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Hurmat"
-      ],
-      "people": [
-        "Dananeer Mobeen",
-        "Shahveer Jaffery",
-        "Ali Tahir",
-        "Javed Sheikh",
-        "Anoushay Abbasi"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/3NlwtBLQNAw/hqdefault.jpg",
-        "caption": "Hurmat Episode 16",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-11-24T16:25:08Z"
   }
 };
