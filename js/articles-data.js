@@ -320486,5 +320486,405 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 09:58:36 +0530"
+  },
+  "1kz0062": {
+    "id": "1kz0062",
+    "type": "news",
+    "headline": "Avengers: Doomsday Shatters Records as Movie Tickets Hit Rs. 10,000",
+    "dek": "Multiplexes in Mumbai and Ahmedabad have taken cinematic pricing to unprecedented heights, listing single tickets for the upcoming superhero blockbuster at an astonishing Rs. 10,000.",
+    "body": [
+      {
+        "h": "An Unprecedented Pricing Milestone",
+        "p": [
+          "The craze surrounding the upcoming superhero saga Avengers: Doomsday has reached extraordinary levels weeks before its actual premiere. Exhibitors and multiplexes are rewriting the conventional rules of film ticket pricing in India, driven by massive fan demand. Rates have climbed so sharply that they have easily surpassed previous highs set by major titles like Ramayana and Dhurandhar The Revenge.",
+          "On December 2, a major threshold was breached when select cinemas listed individual movie tickets for a staggering Rs. 10,000. This sudden leap has astonished industry experts and moviegoers alike, transforming how high premium cinema ticketing can go."
+        ]
+      },
+      {
+        "h": "Midnight and Early Morning Screenings in Mumbai",
+        "p": [
+          "In Mumbai, PVR Lower Parel scheduled an extensive lineup of shows for the film, featuring numerous options in both 2D and 3D formats. The schedule accommodates viewers around the clock, with early morning screenings starting as early as 2:25 am, alongside various daytime and late-night slots.",
+          "For specific dates including Thursday, December 17, Saturday, December 19, and Sunday, December 20, recliner seats across all 13 listed shows are priced at Rs. 10,000 each. This means that patrons opting for a late-night or early morning 2:25 am show in a recliner seat must pay the exact same peak rate."
+        ]
+      },
+      {
+        "h": "Variations Across December Dates",
+        "p": [
+          "While most dates see blanket pricing across multiple slots, Friday, December 18 presents a slight variation. Aside from the 3:25 am screening in the 3D format, recliner tickets for virtually every other screening across both 2D and 3D versions touch the Rs. 10,000 mark.",
+          "The sheer consistency of these high rates highlights how aggressively premium seating is being monetized for the high-profile Hollywood release."
+        ]
+      },
+      {
+        "h": "Ahmedabad Multiplex Joins the Trend",
+        "p": [
+          "Mumbai is not the only urban center experiencing these extreme rates. On December 2, PVR Palladium Mall in Ahmedabad also listed tickets at the Rs. 10,000 price point.",
+          "Unlike the Mumbai location where recliners commanded the top fee, the Ahmedabad theater priced its standard recliner seats at a lower Rs. 3,200. Instead, it was the exclusive 'Picture Perfect' category that carried the staggering Rs. 10,000 charge per ticket."
+        ]
+      },
+      {
+        "h": "Viral Social Media Backlash and Quick Sellouts",
+        "p": [
+          "Screenshots capturing the high ticket costs at PVR Palladium Mall circulated rapidly across social media platforms on the night of December 2. Initially, many online observers were unaware that a Mumbai cinema had simultaneously breached the exact same financial barrier.",
+          "By the morning of December 3, a recheck of the booking portal for the Ahmedabad multiplex revealed that regular auditorium shows were no longer available, leaving only Luxe category slots listed for prospective buyers."
+        ]
+      },
+      {
+        "h": "The Mechanism of Dynamic Pricing",
+        "p": [
+          "Industry insiders have clarified that this phenomenon is the result of dynamic pricing models. Adopted initially in 2023 and fully implemented by 2024, this strategy causes ticket prices to rise automatically as auditoriums fill up during rapid booking phases for major titles.",
+          "Comparing the system to airline or railway reservation portals, trade experts note that savvy cinegoers have begun rushing to secure their seats early before the escalating demand makes them financially inaccessible."
+        ]
+      },
+      {
+        "h": "Previous Milestones and Future Expectations",
+        "p": [
+          "Just weeks prior, on November 17, reports highlighted that Cinepolis Seawoods in Navi Mumbai had priced a 12:01 am 4DX show of the same film at Rs. 4,300. At that time, it stood as the most expensive ticket in India, marking the first time a single seat crossed the Rs. 4,000 barrier.",
+          "Trade analysts admit that while they anticipated ticket values to eventually cross Rs. 5,000, reaching the Rs. 10,000 mark within a fortnight of release exceeded all expectations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Multiplexes in Mumbai and Ahmedabad have listed single movie tickets for Avengers: Doomsday at an unprecedented Rs. 10,000 due to high demand and dynamic pricing strategies. The staggering rates apply to early morning slots as well as prime screenings ahead of the film's December release, shattering previous industry records."
+        ]
+      }
+    ],
+    "facts": [
+      "Tickets for Avengers: Doomsday were listed for Rs. 10,000.",
+      "The pricing trend was observed at PVR Lower Parel in Mumbai and PVR Palladium Mall in Ahmedabad.",
+      "Tickets went on sale on December 2.",
+      "PVR Lower Parel listed 13 shows across 2D and 3D formats.",
+      "Cinepolis Seawoods in Navi Mumbai previously priced a ticket at Rs. 4,300 on November 17.",
+      "Dynamic pricing strategy was introduced in 2023 and became full-fledged in 2024."
+    ],
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Stephen McFeely"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Ramayana",
+        "Dhurandhar The Revenge"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday ticket price",
+      "Avengers Doomsday Rs 10000 ticket",
+      "PVR Lower Parel Avengers Doomsday",
+      "PVR Palladium Ahmedabad ticket price"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Avengers-1.jpg",
+        "caption": "Avengers: Doomsday Shatters Records as Movie Tickets Hit Rs. 10,000",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 10:27:09 +0200"
+  },
+  "7gwuvv": {
+    "id": "7gwuvv",
+    "type": "news",
+    "headline": "Jun Hyun Moo, Jang Do Yeon, and RESCENE's Minami to Host the 2026 MBC Entertainment Awards",
+    "dek": "The upcoming year-end ceremony has officially announced its star-studded presenter lineup, combining veteran hosting talent with a rising variety breakout.",
+    "body": [
+      {
+        "h": "Official Hosting Announcement",
+        "p": [
+          "Broadcasting network MBC has officially confirmed the celebrity lineup selected to helm the upcoming year-end celebration. The network announced that the trio of public figures will lead the ceremony to honor the top variety programming and television personalities of the year.",
+          "The event aims to celebrate the entertainers who brought laughter and entertainment to audiences throughout the broadcast season."
+        ]
+      },
+      {
+        "h": "Jun Hyun Moo Returns for Ninth Consecutive Year",
+        "p": [
+          "A familiar face to viewers will once again anchor the annual gala as a master of ceremonies. The seasoned television personality continues his impressive tenure leading the network's major year-end broadcast.",
+          "His reliable presence has become a staple of the program, marking his ninth straight year taking on hosting duties for the prestigious event."
+        ]
+      },
+      {
+        "h": "Jang Do Yeon Joins for Back-to-Back Years",
+        "p": [
+          "Teaming up alongside the lead presenter is another widely recognized television personality known for her sharp wit and engaging conversational style.",
+          "This appearance marks her second consecutive year partnering up to guide the night's festivities, bringing her trademark humor back to the main stage."
+        ]
+      },
+      {
+        "h": "Minami Steps Into the Spotlight",
+        "p": [
+          "Adding a fresh dynamic to the hosting trio is a breakout performer known for climbing back up the music charts and proving her versatility.",
+          "Following successful appearances across various broadcast content and variety programs, expectations are high for the energy she will bring alongside her co-hosts."
+        ]
+      },
+      {
+        "h": "Chemistry and Anticipation",
+        "p": [
+          "The combination of experienced veterans and a fresh new face has generated significant excitement among fans of the network's variety shows.",
+          "Observers anticipate that the trio will blend seamless professionalism with entertaining interactions throughout the celebratory broadcast."
+        ]
+      },
+      {
+        "h": "Event Schedule and Broadcast Details",
+        "p": [
+          "Viewers won't have to wait long to see the confirmed presenters take the stage for the year-end festivities.",
+          "The program is scheduled to air live on December 29 at 8:50 p.m. KST, rounding out the year's television highlights."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jun Hyun Moo, Jang Do Yeon, and RESCENE's Minami have been officially named as the hosts for the 2026 MBC Entertainment Awards. The event is scheduled to broadcast on December 29 at 8:50 p.m. KST to honor the year's top variety programs and entertainers."
+        ]
+      }
+    ],
+    "facts": [
+      "Jun Hyun Moo, Jang Do Yeon, and RESCENE's Minami are the hosts for the 2026 MBC Entertainment Awards.",
+      "The announcement was made by MBC on December 3.",
+      "Jun Hyun Moo is hosting the MBC Entertainment Awards for the ninth consecutive year.",
+      "Jang Do Yeon is hosting alongside Jun Hyun Moo for the second year in a row.",
+      "The 2026 MBC Entertainment Awards will be broadcast on December 29 at 8:50 p.m. KST."
+    ],
+    "entities": {
+      "people": [
+        "Jun Hyun Moo",
+        "Jang Do Yeon",
+        "Minami"
+      ],
+      "titles": [
+        "2026 MBC Entertainment Awards",
+        "I Live Alone",
+        "Point of Omniscient Interfere",
+        "Radio Star",
+        "Director's Arena",
+        "Home Alone"
+      ]
+    },
+    "keywords": [
+      "2026 MBC Entertainment Awards",
+      "Jun Hyun Moo",
+      "Jang Do Yeon",
+      "RESCENE Minami"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/03152000/2026-mbc-entertainment.jpg",
+        "caption": "Jun Hyun Moo, Jang Do Yeon, and RESCENE's Minami to Host the 2026 MBC Entertainment Awards",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 06:47:54 +0000"
+  },
+  "a9pf18": {
+    "id": "a9pf18",
+    "type": "news",
+    "headline": "Ramayana Hits $200 Million Globally While Yeh Prem Mol Liya and Gunmaaster G9 Continue Steady Runs",
+    "dek": "Major updates from the entertainment world highlight phenomenal global milestones for Ramayana: Rise of a Legend alongside Day 6 box office figures for recent releases and a high-profile Hollywood engagement.",
+    "body": [
+      {
+        "h": "Ramayana Reaches Global Milestone",
+        "p": [
+          "The cinematic epic Ramayana: Rise of a Legend has officially powered past the significant $200 million threshold in worldwide earnings. Industry tracking highlighted this achievement in a recent report, cementing the title among the elite tier of highest-grossing Indian features globally.",
+          "The production benefits from a stellar lead cast featuring Ranbir Kapoor, Yash, and Sai Pallavi, whose collective star power continues to draw massive audiences to theaters worldwide."
+        ]
+      },
+      {
+        "h": "Domestic Box Office Performance for Ramayana",
+        "p": [
+          "On its twenty-eighth day in domestic cinemas, the film pulled in an additional ₹5.05 crore in net collections within India. This steady stream of ticket sales brings the cumulative domestic net tally to an impressive ₹1,049.95 crore.",
+          "Combined with international receipts, the overarching worldwide gross for the epic has climbed to ₹1,874.20 crore, demonstrating remarkable box office stamina nearly a month into its theatrical run."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Completes Six Days",
+        "p": [
+          "Ayushmann Khurrana's latest big-screen outing, Yeh Prem Mol Liya, has wrapped up its first six days following its November 27 debut. The drama added ₹1.40 crore to its domestic net earnings on its sixth day.",
+          "These figures push the film's total India net collection to ₹19.65 crore, while its overall worldwide gross stands at a respectable ₹35.63 crore as it enters its second week in theaters."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Box Office Update",
+        "p": [
+          "Emraan Hashmi's action-heavy vehicle Gunmaaster G9, which also launched on November 27, has maintained a parallel trajectory at the box office. The movie secured ₹1.75 crore in India net collections on its sixth day.",
+          "This latest single-day boost elevates the feature's cumulative domestic net to ₹19.25 crore, complemented by a worldwide gross accumulation of ₹24.10 crore."
+        ]
+      },
+      {
+        "h": "Elle Fanning Announces Engagement",
+        "p": [
+          "In international celebrity news, Hollywood actor Elle Fanning revealed her engagement to Gus Wenner, the former CEO of Rolling Stone magazine. The Maleficent actor shared the announcement on social media alongside photographs showcasing her engagement ring and a simple caption.",
+          "The pair previously made headlines together during their red carpet debut at the Golden Globe Awards."
+        ]
+      },
+      {
+        "h": "Upcoming Projects for Fanning",
+        "p": [
+          "The engagement news arrives amidst a busy period for the performer, who recently secured her first Academy Award nomination for her role in Sentimental Value.",
+          "Looking ahead, fans can expect to see her share the screen with her sister Dakota Fanning in Sony Pictures' upcoming feature, The Nightingale."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent entertainment developments highlight major box office triumphs for Ramayana: Rise of a Legend alongside steady six-day collections for Yeh Prem Mol Liya and Gunmaaster G9. Additionally, Hollywood actor Elle Fanning announced her engagement to former Rolling Stone CEO Gus Wenner."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana crossed the $200 million mark at the global box office according to a December 2 report by Deadline.",
+      "Ramayana collected ₹5.05 crore India net on Day 28.",
+      "Ramayana cumulative India net collection reached ₹1,049.95 crore and worldwide gross reached ₹1,874.20 crore.",
+      "Yeh Prem Mol Liya earned ₹1.40 crore India net on Day 6.",
+      "Yeh Prem Mol Liya total India net reached ₹19.65 crore and worldwide gross reached ₹35.63 crore.",
+      "Gunmaaster G9 collected ₹1.75 crore India net on Day 6.",
+      "Gunmaaster G9 cumulative India net reached ₹19.25 crore and worldwide gross reached ₹24.10 crore.",
+      "Yeh Prem Mol Liya and Gunmaaster G9 were released on November 27.",
+      "Elle Fanning announced her engagement to Gus Wenner.",
+      "Elle Fanning received her first Academy Award nomination for Sentimental Value.",
+      "Elle Fanning will star alongside Dakota Fanning in The Nightingale."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ayushmann Khurrana",
+        "Emraan Hashmi",
+        "Elle Fanning",
+        "Gus Wenner",
+        "Dakota Fanning"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Maleficent",
+        "Sentimental Value",
+        "The Nightingale"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya Day 6",
+      "Gunmaaster G9 box office",
+      "Elle Fanning engagement Gus Wenner"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ramayana-43001796274170.jpg",
+        "caption": "Ramayana Hits $200 Million Globally While Yeh Prem Mol Liya and Gunmaaster G9 Continue Steady Runs",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 11:18:19 +0530"
+  },
+  "1kplyvr": {
+    "id": "1kplyvr",
+    "type": "news",
+    "headline": "December 2026 Poised to Become India's Biggest Box Office Month",
+    "dek": "With massive releases like Avengers: Doomsday, Dune: Part Three, and Shah Rukh Khan's King lining up, the Indian theatrical market is eyeing a historic 2000 crore monthly record.",
+    "body": [
+      {
+        "h": "An Ambitious 2000 Crore Target",
+        "p": [
+          "The Indian theatrical market is setting its sights on an extraordinary milestone for the final stretch of the year. Industry projections indicate that December 2026 could generate upwards of 2000 crore in gross box office revenue.",
+          "This follows a robust year marked by strong performances from titles like Dhurandhar 2, Jailer 2, and Namit Malhotra's Ramayana, giving exhibitors high hopes for a record-shattering finish."
+        ]
+      },
+      {
+        "h": "Historical Benchmarks and Comparisons",
+        "p": [
+          "To understand the magnitude of this projection, one must look at previous December performances. December 2024 brought in approximately 1900 crore fueled by Pushpa 2, while December 2023 delivered about 1800 crore.",
+          "The current target of 2000 crore would surpass the 2024 benchmark by 5 percent. However, unlike prior periods dominated by a single massive blockbuster, this month relies on a diverse multi-industry slate."
+        ]
+      },
+      {
+        "h": "Early December Openers Face Mixed Hype",
+        "p": [
+          "The month's theatrical calendar kicks off on December 4 with several high-profile arrivals. These include Salman Khan's Maatrubhumi, Shraddha Kapoor's Eetha, and Naga Chaitanya's Vrushakarma in the Telugu market.",
+          "Despite Salman Khan's massive following, Maatrubhumi recorded a modest advance booking of just 2.25 crore gross by the morning of December 3. Meanwhile, Prabhas' Fauzi was postponed from its anticipated December release window."
+        ]
+      },
+      {
+        "h": "The Mid-Month Hollywood Spectacle",
+        "p": [
+          "The box office momentum shifts dramatically in the middle of the month with back-to-back Hollywood releases. Avengers: Doomsday arrives on December 17, followed immediately by Denis Villeneuve's Dune: Part Three on December 18.",
+          "Avengers: Doomsday has already pulled in an impressive 84 crore gross in advance bookings across its first four show dates. Together, Marvel's crossover event and the science-fiction sequel are expected to target the 1000-plus crore bracket in India."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan's Christmas Arrival",
+        "p": [
+          "Adding to the heavy competition, Shah Rukh Khan's King is scheduled for a Christmas release on December 24. Directed by Siddharth Anand, the film follows the actor's major successes with Pathaan and Jawan.",
+          "King will have only eight days to contribute to the official December calendar collections. It also faces direct competition from Nandamuri Balakrishna's Dada in the Telugu sector, making screen distribution a crucial factor."
+        ]
+      },
+      {
+        "h": "Screen Allocation and Multiplex Challenges",
+        "p": [
+          "With multiple tentpole films sharing the marquee, urban multiplexes face a complex puzzle regarding show allocations. Overlapping audiences for Hollywood giants and Bollywood stars mean that screens will be tightly contested.",
+          "Industry stakeholders emphasize that sustained audience footfalls across consecutive weekends will be vital to achieving the ambitious 2000 crore goal rather than relying on isolated opening days."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Exhibition industry forecasts suggest December 2026 could become India's highest-grossing box office month with a projected 2000 crore in revenue. The ambitious target relies on a packed calendar featuring early December titles, major mid-month Hollywood releases, and Shah Rukh Khan's Christmas film King."
+        ]
+      }
+    ],
+    "facts": [
+      "December 2026 is projected to generate over 2000 crore gross in Indian theatrical revenue.",
+      "December 2024 generated around 1900 crore in Indian theatrical revenue.",
+      "December 2023 delivered approximately 1800 crore in Indian theatrical revenue.",
+      "Maatrubhumi registered 2.25 crore gross in opening-day advance bookings as of December 3 morning.",
+      "Avengers: Doomsday accumulated approximately 84 crore gross in advance bookings across its first four show dates as of December 3 morning.",
+      "Avengers: Doomsday releases in India on December 17, 2026.",
+      "Dune: Part Three releases in India on December 18, 2026.",
+      "King releases on December 24, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Shah Rukh Khan",
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Naga Chaitanya",
+        "Prabhas",
+        "Denis Villeneuve",
+        "Siddharth Anand",
+        "Nandamuri Balakrishna"
+      ],
+      "titles": [
+        "Dhurandhar 2",
+        "Jailer 2",
+        "Ramayana",
+        "King",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Pushpa 2",
+        "Maatrubhumi",
+        "Eetha",
+        "Vrushakarma",
+        "Fauzi",
+        "Pathaan",
+        "Jawan",
+        "Dada"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "King Shah Rukh Khan release",
+      "December 2026 box office India",
+      "Maatrubhumi Salman Khan advance booking"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028871.jpg",
+        "caption": "December 2026 Poised to Become India's Biggest Box Office Month",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 05:41:09 +0000"
   }
 };
