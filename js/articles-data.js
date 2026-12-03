@@ -325717,5 +325717,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 17:11:43 +0000"
+  },
+  "10d256f": {
+    "id": "10d256f",
+    "type": "news",
+    "headline": "Bhuvan Bam Net Worth: Inside Dhindora 2 Actor's Reported Rs 122 Crore Empire",
+    "dek": "As Bhuvan Bam faces public scrutiny following a comedy show controversy, reports regarding his massive net worth, luxury assets, and career journey have resurfaced online.",
+    "body": [
+      {
+        "h": "The Rise of India's Prominent Digital Star",
+        "p": [
+          "Bhuvan Bam began his creative path as a freeform musician performing at local venues and bars in Delhi, where he initially earned a modest income of Rs 5,000 per month. Growing up in the capital after being born in Gujarat, he later launched his path-breaking YouTube channel titled BB Ki Vines in 2015. Through this platform, he captured the attention of audiences nationwide and eventually transformed from an independent creator into one of India's most recognized digital personalities.",
+          "Over the years, his tremendous online success paved the way for a smooth transition into mainstream acting and entertainment projects. He established his acting credentials through notable roles across various digital series and short films, steadily expanding his footprint in the Indian entertainment industry."
+        ]
+      },
+      {
+        "h": "Breakdown of Reported Net Worth and Income Sources",
+        "p": [
+          "Recent media discussions have highlighted financial reports estimating Bhuvan's total wealth at approximately Rs 122 crore, positioning him among the country's wealthiest digital content creators. According to financial publications, his diverse revenue streams primarily draw from online video advertisements, prominent acting assignments, and lucrative commercial brand endorsements.",
+          "Industry insights indicate that a significant portion of his yearly revenue originates from video monetization on his primary YouTube platform, supplemented by promotional campaigns across multiple consumer categories and retail markets."
+        ]
+      },
+      {
+        "h": "Acting Ventures and Digital Projects",
+        "p": [
+          "Expanding beyond his foundational web sketches, Bhuvan ventured into formal acting by making his debut in the short film Plus Minus alongside Divya Dutta. He subsequently starred in several prominent streaming projects that further cemented his standing in the digital fiction space.",
+          "His filmography includes multi-episode projects and series such as Dhindora, Taaza Khabar, Rafta Rafta, and The Revolutionaries. More recently, his popular project Dhindora 2 has been made available for streaming on Netflix."
+        ]
+      },
+      {
+        "h": "Luxury Car Collection and High-End Vehicles",
+        "p": [
+          "Reports detailing his personal assets reveal an impressive collection of luxury automobiles housed in his garage. Among his most prized possessions is a Land Rover Defender 110 HSE, carrying an estimated valuation of Rs 1.49 crore.",
+          "In addition to the premium SUV, his automotive portfolio features a high-end BMW X3, with market prices typically ranging between Rs 68.50 lakh and Rs 87.50 lakh."
+        ]
+      },
+      {
+        "h": "Real Estate Holdings in South Delhi",
+        "p": [
+          "In the real estate sector, the actor-creator reportedly owns a substantial four-bedroom residential property located in Greater Kailash Part 3 within South Delhi. Registration details concerning the transaction emerged in the year 2023.",
+          "The built-up area of this dream home spans 2,233 square feet, thoughtfully designed to encompass multiple bedrooms, a living area, a dining space, and a kitchen."
+        ]
+      },
+      {
+        "h": "Recent Comedy Show Controversy and Legal Action",
+        "p": [
+          "The digital star recently found himself at the center of public attention due to an ongoing controversy surrounding a live performance. An FIR was formally registered against him at the Waghodia police station following allegations concerning controversial remarks and objectionable actions during a comedy event titled Lavari.",
+          "The performance took place at Parul University in the state of Gujarat, drawing sharp criticism from various groups and triggering extensive online discussions."
+        ]
+      },
+      {
+        "h": "Public Apology and Expressions of Regret",
+        "p": [
+          "Following the backlash and subsequent legal filings regarding his stage performance, Bhuvan issued a public apology to address the situation. He expressed sincere remorse for causing distress to his supporters and vowed that similar incidents would not happen again.",
+          "Addressing the audience and his followers, he stated that he never wished to disappoint those who supported him throughout his journey, acknowledging the hurt caused and asking for forgiveness from the heart."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports regarding actor and content creator Bhuvan Bam's estimated Rs 122 crore net worth have resurfaced online alongside details of his luxury properties and vehicle collection. This renewed attention coincides with legal developments and a public apology stemming from controversial remarks made during a comedy show performance in Gujarat."
+        ]
+      }
+    ],
+    "facts": [
+      "Bhuvan Bam's reported net worth is Rs 122 crore.",
+      "Bhuvan Bam was born on January 22, 1994, in Gujarat.",
+      "He launched his YouTube channel BB Ki Vines in 2015.",
+      "He previously earned Rs 5,000 per month performing locally in Delhi.",
+      "His vehicles include a Land Rover Defender 110 HSE worth Rs 1.49 crore and a BMW X3 priced between Rs 68.50 lakh and Rs 87.50 lakh.",
+      "He owns a 2,233 sq ft four-bedroom bungalow in Greater Kailash Part 3, South Delhi, registered in 2023.",
+      "An FIR was registered against him at Waghodia police station after a comedy show titled Lavari at Parul University, Gujarat.",
+      "Dhindora 2 is streaming on Netflix."
+    ],
+    "entities": {
+      "people": [
+        "Bhuvan Bam",
+        "Divya Dutta",
+        "Nirali Kanabar"
+      ],
+      "titles": [
+        "Plus Minus",
+        "Dhindora",
+        "Taaza Khabar",
+        "Rafta Rafta",
+        "The Revolutionaries",
+        "Dhindora 2",
+        "BB Ki Vines",
+        "Lavari"
+      ]
+    },
+    "keywords": [
+      "Bhuvan Bam net worth",
+      "BB Ki Vines",
+      "Dhindora 2",
+      "Bhuvan Bam controversy"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156605353,thumbsize-816403,width-1280,height-720,resizemode-75/156605353.jpg",
+        "caption": "Bhuvan Bam Net Worth: Inside Dhindora 2 Actor's Reported Rs 122 Crore Empire",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T19:52:39Z"
+  },
+  "femrqm": {
+    "id": "femrqm",
+    "type": "news",
+    "headline": "Survivor 51 Castoff Cristian Chavez Discusses Sharonda Cox's Betrayal and Holding Carter Krull's Idol",
+    "dek": "Human resources executive Cristian Chavez reflects on his exit from Survivor 51, trusting Sharonda Cox, and leaving the game with a hidden immunity idol in his pocket.",
+    "body": [
+      {
+        "h": "The Exit and the Target on His Back",
+        "p": [
+          "Getting eliminated from Survivor 51 as a massive strategic threat presented a complex mix of emotions for Cristian Chavez. The human resources executive from Salt Lake City acknowledged that leaving the game under such circumstances felt like both a blessing and a curse. Members of the Helicopter Alliance, which included Sharonda Cox, Jelly Loblack, and Devin Way, spent significant time arguing over who deserved the credit for orchestrating his ouster.",
+          "Despite falling just short of the end, Chavez felt a sense of pride in his overall gameplay. He noted that he possessed the power to alter his fate and attempted to make decisions using every piece of information available to him at the time."
+        ]
+      },
+      {
+        "h": "Trusting Sharonda Cox and the Idol Dilemma",
+        "p": [
+          "One of the major turning points in Chavez's game was his decision to trust Sharonda Cox instead of playing the hidden immunity idol belonging to Carter Krull. Chavez explained that he chose to share information about Carter's idol with Sharonda as a strategic maneuver to extract it from Carter's pocket and secure it for himself. He viewed Carter as a liability because Carter had been telling others that they were primary allies.",
+          "Although hindsight made him question sharing the details with Sharonda twice, Chavez maintained that he had worked alongside her daily and shared information throughout the season. When he arrived at Ponderosa and revealed to Carter that he had still held the idol, Carter simply shook his head and remarked, 'Oh, Cristian.'"
+        ]
+      },
+      {
+        "h": "Eric Macksoud's Extra Vote and Strategic Risks",
+        "p": [
+          "Reflecting further on past weeks in the competition, Chavez addressed a moment when he gifted an extra vote to Eric Macksoud, only to discover that it expired unused that same night. Chavez admitted feeling frustrated upon learning that Macksoud had not utilized the advantage, especially since he had given up everything he had to protect his position.",
+          "At the time, Chavez worried that Macksoud might vote against him during Tribal Council, making the transfer of the extra vote a calculated risk to steer votes elsewhere and build mutual trust. Looking back, he felt the underlying strategy still aligned with his goal of pushing his game forward."
+        ]
+      },
+      {
+        "h": "A Rare Shot in the Dark Moment",
+        "p": [
+          "Chavez's journey also included a successful Shot in the Dark outcome, which placed him among an exclusive group of players in the reality series' history. Achieving a safe result tied him with previous contestants who successfully navigated the random draw in earlier seasons, creating a memorable milestone for his run.",
+          "He joked about the frequency with which he discussed the moment after the episode aired, noting that friends even incorporated fortune cookies with 'safe' and 'not safe' messages into a watch party. Beyond the statistics, Chavez expressed pride in helping shield allies while navigating multiple moving parts during that specific Tribal Council."
+        ]
+      },
+      {
+        "h": "Rigging the Rock Draw",
+        "p": [
+          "Beyond traditional strategy, Chavez revealed a hidden, sneaks side to his gameplay that viewers did not immediately catch on television. He admitted to secretly rigging a rock draw so that he and specific friends would not have to leave on a journey.",
+          "His intention was to remain in camp alongside players like Kilby and Lewis Kelly to foster stronger relationships instead of letting them travel away from the group. Chavez reasoned that if other allies went on the journey, they would likely relay the details upon returning anyway, making the tactical manipulation of the rock draw a net positive for his social standing."
+        ]
+      },
+      {
+        "h": "Personal Growth and Post-Show Reflection",
+        "p": [
+          "Since leaving the harsh environment of the competition, Chavez has noticed a positive shift in his personal confidence. Dealing with public criticism taught him to take outside opinions in stride while staying true to his own perspective on the experience.",
+          "He emphasized a personal philosophy of finding beauty, fun, and happiness even when facing difficult circumstances, carrying those lessons forward into his everyday life after the show."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cristian Chavez reflected on his exit from Survivor 51, discussing his choice to trust Sharonda Cox and his decision not to play Carter Krull's hidden immunity idol. He also opened up about Eric Macksoud leaving an extra vote unused, joining a select group with his Shot in the Dark result, and secretly rigging a rock draw during his time on the show."
+        ]
+      }
+    ],
+    "facts": [
+      "Cristian Chavez is a human resources executive from Salt Lake City.",
+      "The Helicopter Alliance included Sharonda Cox, Jelly Loblack, and Devin Way.",
+      "Carter Krull held a hidden immunity idol that Cristian Chavez possessed at the time of his elimination.",
+      "Eric Macksoud received an extra vote from Cristian Chavez that ultimately expired unused.",
+      "Cristian Chavez became one of four players in the show's history to receive a safe result with their Shot in the Dark."
+    ],
+    "entities": {
+      "people": [
+        "Cristian Chavez",
+        "Sharonda Cox",
+        "Jelly Loblack",
+        "Devin Way",
+        "Carter Krull",
+        "Eric Macksoud",
+        "Danny Kilby",
+        "Kristin Flickinger",
+        "Jaime Lynn Ruiz",
+        "Kaleb Gebrewold",
+        "Mary Zheng",
+        "Lewis Kelly",
+        "Marcus James Dixon"
+      ],
+      "titles": [
+        "Survivor",
+        "Survivor 51",
+        "House of the Dragon"
+      ]
+    },
+    "keywords": [
+      "Cristian Chavez Survivor",
+      "Survivor 51 exit interview",
+      "Sharonda Cox Survivor",
+      "Carter Krull idol Survivor"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/SRVR_5111_SG_0060.jpeg?w=650",
+        "caption": "Survivor 51 Castoff Cristian Chavez Discusses Sharonda Cox's Betrayal and Holding Carter Krull's Idol",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 19:01:11 +0000"
+  },
+  "k39i4v": {
+    "id": "k39i4v",
+    "type": "news",
+    "headline": "Bigg Boss 20 Family Week: Gullu's Grandfather Enters the House with Special Gifts and Advice",
+    "dek": "Gullu receives an emotional surprise on Bigg Boss 20 as his grandfather enters the house during Family Week, bringing ghee, milk, and words of wisdom from his Army background.",
+    "body": [
+      {
+        "h": "An Emotional Family Week on Bigg Boss 20",
+        "p": [
+          "The atmosphere inside the Bigg Boss 20 house shifted dramatically from intense competition and conflicts to overwhelming emotion. During Episode 89, the reality show hosted its much-anticipated Family Week, offering contestants a chance to reunite with their loved ones after spending 13 weeks isolated from the outside world.",
+          "This special phase of the season consistently delivers the most touching television moments, and this year was no exception. Among the various reunions, the entry of contestant Gullu's grandfather stood out as a particularly heartwarming highlight for both the housemates and viewers."
+        ]
+      },
+      {
+        "h": "A Heartwarming Reunion for Gullu",
+        "p": [
+          "For Gullu, the visit provided a deeply personal and comforting connection to home. Reconnecting with someone who has played a foundational role in his life offered him immense emotional strength during the grueling reality show schedule.",
+          "The interaction allowed the contestant to pause and reflect on his personal journey, sharing a moment of pure affection and nostalgia with a cherished family member inside the heavily guarded television set."
+        ]
+      },
+      {
+        "h": "Sharing Roots and Military Background",
+        "p": [
+          "During the conversation, Gullu's grandfather took the opportunity to recount stories from the past. He walked the audience and housemates through various experiences that helped shape Gullu into the person he is today.",
+          "Adding a distinct personal touch, the elder family member also spoke about his own background serving in the Army. This revelation gave the other contestants and viewers a clear glimpse into the family's core values, discipline, and roots."
+        ]
+      },
+      {
+        "h": "Wisdom Balanced with Affection",
+        "p": [
+          "While the meeting was filled with immense pride and visible love for his grandson, the grandfather maintained a balance of honesty and guidance. He did not hesitate to offer constructive advice regarding Gullu's gameplay and behavior.",
+          "This blend of unconditional support and straightforward wisdom gave Gullu a fresh perspective on how to approach the remainder of his journey inside the Bigg Boss house."
+        ]
+      },
+      {
+        "h": "Traditional Care with Ghee and Milk",
+        "p": [
+          "Demonstrating the quintessential care typical of grandparents, Gullu's visitor brought along traditional items for him and the rest of the house. The gesture included bringing ghee and milk.",
+          "This simple yet relatable offering added a layer of warmth and domestic comfort to the otherwise high-pressure environment of a television reality competition."
+        ]
+      },
+      {
+        "h": "Boosting Morale for the Days Ahead",
+        "p": [
+          "Family visits on reality programs often serve as a vital psychological boost for contestants. For Gullu, the combination of nostalgia, encouragement, and affectionate scolding provided much-needed mental comfort.",
+          "Armed with new insights and the reassurance of his family's backing, Gullu received a renewed sense of purpose to navigate the upcoming challenges in Bigg Boss 20."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "During Episode 89 of Bigg Boss 20, contestant Gullu experienced a touching family reunion when his grandfather entered the house after 13 weeks of separation. The visit featured heartfelt memories, stories from an Army background, practical advice, and a sweet delivery of ghee and milk."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 featured its Family Week in Episode 89.",
+      "Contestants spent 13 weeks in the house before the family visits.",
+      "Gullu's grandfather entered the Bigg Boss house with ghee and milk.",
+      "The grandfather shared background details about his service in the Army.",
+      "The story was published on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Gullu",
+        "Kushal Tanwar"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Gullu Bigg Boss",
+      "Bigg Boss 20 Episode 89",
+      "Bigg Boss Family Week"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/gullufamilyweekbiggboss20grandfather-33731796324957.jpg",
+        "caption": "Bigg Boss 20 Family Week: Gullu's Grandfather Enters the House with Special Gifts and Advice",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 00:39:33 +0530"
+  },
+  "d8s0ya": {
+    "id": "d8s0ya",
+    "type": "news",
+    "headline": "Why Every Single Episode Of This 93-Part Fantasy Series On Netflix Is Worth Watching",
+    "dek": "Running across six seasons from 2016 to 2021, this urban fantasy crime drama features Tom Ellis and Lauren German, and stands out as a rare series where every installment matters.",
+    "body": [
+      {
+        "h": "Netflix's Strong Fantasy Catalog",
+        "p": [
+          "Netflix has cultivated a vast library of acclaimed original television productions over the years. Alongside recognized hits like Dark, Ozark, Adolescence, and The Haunting of Hill House, the platform has achieved immense success within the fantasy genre.",
+          "From original concepts like Stranger Things and Ragnarok to adaptations such as The Witcher, Arcane, and Shadow and Bone, the streaming service has consistently delivered compelling speculative storytelling to global audiences."
+        ]
+      },
+      {
+        "h": "The Unique Premise of Lucifer",
+        "p": [
+          "Falling into the latter category of standout fantasy adaptations is Lucifer, developed by Tom Kapinos. The show is an alternate version of the DC Comics character created by Neil Gaiman, Sam Keith, and Mike Dringenberg.",
+          "The story centers on Lucifer Morningstar, the archangel cast out of Heaven who spent millennia punishing sinners in Hell. Growing tired of his eternal duties, he abandons his throne to live in Los Angeles, where he operates a nightclub."
+        ]
+      },
+      {
+        "h": "An Unlikely Partnership With the LAPD",
+        "p": [
+          "Lucifer finds himself drawn into a murder investigation where he meets Detective Chloe Decker, played by Lauren German. Possessing the unique ability to compel people to reveal their deepest desires, he uses this talent to assist law enforcement.",
+          "He ultimately becomes a consultant for the LAPD, working closely alongside Chloe, who famously serves as the only human immune to his persuasive powers. Over time, the pair develop a deep bond while confronting celestial threats."
+        ]
+      },
+      {
+        "h": "Blending Crime, Drama, and Humor",
+        "p": [
+          "What sets the series apart from traditional fantasy shows is its genre-bending formula. It seamlessly combines police procedural elements with supernatural drama, comedy, and urban fantasy tropes.",
+          "The narrative places heavy emphasis on the title character's human side and accumulated trauma. This rich character depth allows the series to maintain a high level of quality throughout its run."
+        ]
+      },
+      {
+        "h": "The Fox Cancellation and #SaveLucifer",
+        "p": [
+          "Despite its strong premise, the series faced a major hurdle following its third season. In 2018, Fox decided to cancel the program, citing ratings-based reasons after a three-season run.",
+          "Co-showrunner Joe Henderson urged fans to voice their support, sparking the viral campaign known as the #SaveLucifer movement. This widespread fan mobilization successfully convinced Netflix to pick up the show for three additional seasons."
+        ]
+      },
+      {
+        "h": "Creative Freedom and Evolution on Netflix",
+        "p": [
+          "Moving to Netflix brought significant changes to the production, granting the creative team greater freedom free from traditional network constraints. The series evolved to become darker and more mature.",
+          "Netflix also tightened the seasonal structures, reducing filler episodes in favor of overarching plots. Viewers additionally praised the improved visual style and elevated production values that accompanied the platform change."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lucifer ran for six seasons between 2016 and 2021, originating on Fox before being rescued by Netflix following its cancellation. Across its 93 episodes, the urban fantasy series starring Tom Ellis and Lauren German maintained exceptional quality and became a defining title in Netflix's streaming catalog."
+        ]
+      }
+    ],
+    "facts": [
+      "Lucifer ran for six seasons from 2016 to 2021.",
+      "The show has a total of 93 episodes.",
+      "Fox canceled Lucifer after three seasons in 2018.",
+      "Tom Kapinos developed the series.",
+      "Tom Ellis plays Lucifer Morningstar and Lauren German plays Chloe Decker.",
+      "The show is based on the DC Comics character created by Neil Gaiman, Sam Keith, and Mike Dringenberg."
+    ],
+    "entities": {
+      "people": [
+        "Adrienne Tyler",
+        "Guillermo del Toro",
+        "Tom Kapinos",
+        "Neil Gaiman",
+        "Sam Keith",
+        "Mike Dringenberg",
+        "Tom Ellis",
+        "Lauren German",
+        "Jo Henderson",
+        "Joe Henderson"
+      ],
+      "titles": [
+        "Dark",
+        "Ozark",
+        "Adolescence",
+        "The Haunting of Hill House",
+        "Stranger Things",
+        "Ragnarok",
+        "The Witcher",
+        "Arcane",
+        "Shadow and Bone",
+        "Lucifer"
+      ]
+    },
+    "keywords": [
+      "Lucifer Netflix fantasy series",
+      "Tom Ellis Lucifer Morningstar",
+      "SaveLucifer campaign Joe Henderson",
+      "Lucifer Chloe Decker LAPD"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tom-welling-in-lucifer.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Every Single Episode Of This 93-Part Fantasy Series On Netflix Is Worth Watching",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 19:45:21 GMT"
   }
 };

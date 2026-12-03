@@ -1,45 +1,45 @@
 {
   "connected": true,
-  "generated": "2026-12-03T18:52:53Z",
+  "generated": "2026-12-03T20:30:56Z",
   "realtime": {
-    "active_users": 11
+    "active_users": 8
   },
   "today": {
-    "users": 227,
-    "pageviews": 264,
-    "sessions": 229,
-    "avg_session_seconds": 11.2
+    "users": 0,
+    "pageviews": 0,
+    "sessions": 0,
+    "avg_session_seconds": 0
   },
   "last7": {
-    "users": 902,
-    "pageviews": 1087,
-    "sessions": 932,
-    "avg_session_seconds": 17.3
+    "users": 936,
+    "pageviews": 1118,
+    "sessions": 968,
+    "avg_session_seconds": 16.8
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 258,
+      "views": 273,
       "avg_time_seconds": 3.3
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 223,
-      "avg_time_seconds": 3.9
+      "views": 232,
+      "avg_time_seconds": 4.0
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 40,
-      "avg_time_seconds": 65.1
+      "views": 36,
+      "avg_time_seconds": 66.8
     },
     {
       "path": "/movie",
       "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
-      "views": 20,
-      "avg_time_seconds": 121.8
+      "views": 21,
+      "avg_time_seconds": 116.7
     },
     {
       "path": "/ott/",
@@ -82,20 +82,20 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 880,
-      "users": 855
+      "sessions": 914,
+      "users": 887
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 28,
-      "users": 27
+      "sessions": 29,
+      "users": 28
     },
     {
       "source": "google",
       "medium": "organic",
       "sessions": 27,
-      "users": 22
+      "users": 23
     },
     {
       "source": "m.facebook.com",
@@ -119,53 +119,53 @@
   "countries": [
     {
       "country": "United States",
-      "users": 231
+      "users": 239
     },
     {
       "country": "Brazil",
-      "users": 114
+      "users": 121
     },
     {
       "country": "Singapore",
-      "users": 86
+      "users": 89
     },
     {
       "country": "Hong Kong",
-      "users": 59
+      "users": 63
     },
     {
       "country": "Vietnam",
-      "users": 49
-    },
-    {
-      "country": "United Kingdom",
-      "users": 44
+      "users": 50
     },
     {
       "country": "Germany",
-      "users": 42
+      "users": 45
     },
     {
       "country": "Indonesia",
-      "users": 42
+      "users": 45
     },
     {
-      "country": "India",
-      "users": 40
+      "country": "United Kingdom",
+      "users": 45
     },
     {
       "country": "China",
-      "users": 39
+      "users": 43
+    },
+    {
+      "country": "India",
+      "users": 41
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 824
+      "users": 861
     },
     {
       "device": "mobile",
-      "users": 78
+      "users": 75
     }
   ],
   "per_post": {}
