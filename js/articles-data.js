@@ -317992,5 +317992,445 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-03T04:28:21+05:30"
+  },
+  "1k9oaou": {
+    "id": "1k9oaou",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Trailer Breaks Lucasfilm Records with 126 Million Views in 24 Hours",
+    "dek": "Ryan Gosling and director Shawn Levy's upcoming film Star Wars: Starfighter sets a monumental viewing milestone, outperforming previous franchise entries and sparking massive social media buzz.",
+    "body": [
+      {
+        "h": "Record-Breaking Debut for Lucasfilm",
+        "p": [
+          "The newly released trailer for Star Wars: Starfighter has established a remarkable milestone by securing 126 million views globally within its first 24 hours online. According to insights shared by Disney insiders, this incredible achievement makes it the most-watched preview in the entire history of Lucasfilm and the Star Wars franchise.",
+          "The massive viewing figures reflect intense global anticipation as the legendary sci-fi property approaches its milestone 50th anniversary year. Fans everywhere have rushed to digital platforms to catch the first glimpse of the upcoming theatrical release."
+        ]
+      },
+      {
+        "h": "Surpassing Past Franchise Giants",
+        "p": [
+          "To claim its historic top spot, the Starfighter preview easily eclipsed several major predecessors within the expansive space franchise. It surpassed this year's trailer for The Mandalorian and Grogu, which pulled in 119 million views, as well as The Last Jedi, which achieved 120 million views back in 2017.",
+          "Other notable releases on the historical list include The Rise of Skywalker and The Force Awakens, both of which garnered 112 million views during their respective opening 24-hour windows. This trajectory demonstrates sustained and growing audience appetite for theatrical adventures."
+        ]
+      },
+      {
+        "h": "An Original Narrative Beyond the Skywalker Saga",
+        "p": [
+          "Unlike many previous theatrical entries tied directly to established legacy characters and multi-generational storylines, this project charts a completely fresh course. Helmed by director Shawn Levy, the movie introduces a standalone narrative featuring entirely original characters who exist completely apart from the Skywalker Saga.",
+          "This creative direction follows the theatrical run of The Mandalorian and Grogu, which served to bring the franchise back to cinema screens following The Rise of Skywalker. Starfighter aims to expand the universe by exploring uncharted territories and fresh faces."
+        ]
+      },
+      {
+        "h": "Meet Kade Auberon and the Star-Studded Cast",
+        "p": [
+          "The preview footage gives audiences their very first look at leading actor Ryan Gosling stepping into the role of space pilot Kade Auberon. His character is tasked with protecting a young boy portrayed by young actor Flynn Gray.",
+          "In addition to the central duo, the ensemble cast features prominent names including Mia Goth, Matt Smith, and Amy Adams. Further adding to the excitement, viewer highlights include Dave Bautista appearing as an alien bartender alongside classic space Jawas and thrilling laser spacecraft battles."
+        ]
+      },
+      {
+        "h": "Aural Landscapes and Social Media Frenzy",
+        "p": [
+          "The visual spectacle of the footage is paired with a soaring, adventurous orchestral score composed by Thomas Newman, enhancing the epic tone of the journey. This audio-visual combination has heavily contributed to an explosion of online conversations across various digital networks.",
+          "The Hollywood Reporter noted that the preview generated an impressive 167,000 social media mentions, comfortably outpacing major contemporary titles like Project Hail Mary, The Mandalorian and Grogu, and Jurassic World: Rebirth."
+        ]
+      },
+      {
+        "h": "Trending Status and 50th Anniversary Plans",
+        "p": [
+          "Immediately following its launch, the franchise trended heavily on X, holding the platform's top spot for a continuous six hours with nine related terms dominating the charts all day. The preview also secured the No. 2 position on YouTube's trending movie trailers chart.",
+          "Disney and Lucasfilm have structured plans to celebrate the movie's arrival alongside the franchise's upcoming 50th anniversary. These celebrations are set to include special events, merchandise rollouts, re-releases, and a massive fan convention scheduled to take place in Los Angeles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The first trailer for Star Wars: Starfighter achieved a record-breaking 126 million views in 24 hours, making it the most-watched Lucasfilm preview in history. Directed by Shawn Levy and starring Ryan Gosling, the standalone film is scheduled to arrive in theaters on May 28, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter trailer garnered 126 million views in its first 24 hours.",
+      "The film is scheduled to arrive in theaters on May 28, 2027.",
+      "The movie is directed by Shawn Levy and stars Ryan Gosling.",
+      "The trailer generated 167,000 social media mentions.",
+      "The Last Jedi trailer in 2017 had 120 million views in its first 24 hours.",
+      "The Mandalorian and Grogu trailer had 119 million views.",
+      "The Rise of Skywalker and The Force Awakens both got 112 million views in their first 24 hours."
+    ],
+    "entities": {
+      "people": [
+        "Shawn Levy",
+        "Ryan Gosling",
+        "Flynn Gray",
+        "Mia Goth",
+        "Matt Smith",
+        "Amy Adams",
+        "Dave Bautista",
+        "Thomas Newman"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "The Mandalorian and Grogu",
+        "The Last Jedi",
+        "The Rise of Skywalker",
+        "The Force Awakens",
+        "Project Hail Mary",
+        "Jurassic World: Rebirth"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Starfighter",
+      "Shawn Levy Star Wars",
+      "Star Wars Starfighter views",
+      "Kade Auberon actor"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156600528,thumbsize-783664,width-1280,height-720,resizemode-75/156600528.jpg",
+        "caption": "Star Wars: Starfighter Trailer Breaks Lucasfilm Records with 126 Million Views in 24 Hours",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T00:52:18Z"
+  },
+  "btqw0w": {
+    "id": "btqw0w",
+    "type": "news",
+    "headline": "Owen Wilson Confirms His Return as Mobius in Avengers: Doomsday",
+    "dek": "The Loki star reveals he will join the massive ensemble of the upcoming Marvel blockbuster, bringing his TVA analyst character to the big screen.",
+    "body": [
+      {
+        "h": "Joining the Blockbuster Cast",
+        "p": [
+          "Owen Wilson has officially verified that he will reprise his role as Mobius in the upcoming Marvel Cinematic Universe feature Avengers: Doomsday. Speaking to GQ, the actor shared his excitement about stepping out of the Disney+ series and interacting with other legendary heroes.",
+          "Wilson noted that his television work was tightly focused on Tom Hiddleston's character, giving him limited interaction with the broader cinematic universe. Participating in the upcoming film allowed him to finally share the screen with a wider array of iconic franchise figures."
+        ]
+      },
+      {
+        "h": "Background on Mobius and the TVA",
+        "p": [
+          "The actor portrayed the Time Variance Authority analyst across eleven episodes of the streaming series Loki between 2021 and 2023. His character's primary duties involved tracking dangerous time criminals and recruiting variants to help preserve timeline stability.",
+          "After discovering systemic corruption within the TVA, Mobius dedicated his efforts to protecting the multiverse. Prior to this upcoming blockbuster appearance, he also featured in a post-credit sequence for the 2023 film Ant-Man and the Wasp: Quantumania, as well as an extended 2026 version of Avengers: Endgame."
+        ]
+      },
+      {
+        "h": "Connecting With Past Co-Stars",
+        "p": [
+          "Ever since Tom Hiddleston was confirmed to appear in the new ensemble feature, followers of the franchise speculated whether his television co-stars would join him. Hiddleston has portrayed the mischievous god since 2012, building a deep connection with the audience.",
+          "Wilson acknowledged that his involvement remained largely under wraps during production, leaving viewers to wonder how a temporal analyst would factor into the overarching narrative. The secrecy surrounding his role heightened anticipation across the fan community."
+        ]
+      },
+      {
+        "h": "A Massive Ensemble Cast",
+        "p": [
+          "The upcoming crossover film brings together an unprecedented collection of heroes from across cinematic history. Alongside Earth's mightiest heroes, the narrative incorporates characters from the Fantastic Four and the Thunderbolts.",
+          "Furthermore, multiple beloved mutants from the X-Men franchise are slated to participate. Figures such as Cyclops, Magneto, Beast, Nightcrawler, Mystique, and Gambit will join the fray for this monumental event."
+        ]
+      },
+      {
+        "h": "Final X-Men Appearance for Patrick Stewart",
+        "p": [
+          "Among the mutant contingent, Sir Patrick Stewart is set to make his final performance as Professor X. This milestone adds historical weight to the feature as long-running cinematic universes converge.",
+          "These diverse factions must unite to confront the formidable threat posed by Doctor Doom. The resulting confrontation promises to be a massive cinematic spectacle uniting disparate corners of comic book history."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Audiences in the United Kingdom will be able to experience the monumental crossover when it arrives in cinemas on 16 December. Excitement continues to build as details about the plot and character interactions slowly emerge.",
+          "With so many established properties colliding, the project represents one of the most ambitious collaborative efforts in modern superhero cinema history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Owen Wilson has verified his upcoming appearance as Mobius in Avengers: Doomsday during an interview with GQ. The actor will transition from the Disney+ series Loki to the star-studded cinematic feature scheduled for release on 16 December."
+        ]
+      }
+    ],
+    "facts": [
+      "Owen Wilson played Mobius for 11 episodes in Loki between 2021 and 2023",
+      "Avengers: Doomsday is set to be released in the UK on 16 December",
+      "Tom Hiddleston has played Loki since 2012",
+      "Mobius featured in an Ant-Man and the Wasp: Quantumania post-credit scene in 2023",
+      "Mobius was part of Avengers Endgame: Encore in 2026"
+    ],
+    "entities": {
+      "people": [
+        "Owen Wilson",
+        "Tom Hiddleston",
+        "Patrick Stewart",
+        "Doctor Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Loki",
+        "Ant-Man and the Wasp: Quantumania",
+        "Avengers: Endgame",
+        "Avengers Endgame: Encore"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Owen Wilson",
+      "Mobius Loki",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/owen-wilson-as-mobius-loki-season-2-651ff06543235.jpg?crop=0.805xw:0.886xh;0,0&amp;resize=1200:*",
+        "caption": "Owen Wilson Confirms His Return as Mobius in Avengers: Doomsday",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 23:50:00 +0000"
+  },
+  "pouz68": {
+    "id": "pouz68",
+    "type": "news",
+    "headline": "Ramayana: Rise of a Legend Day 28 Box Office: Ranbir Kapoor and Yash Starrer Nears the Rs 2,000 Crore Milestone",
+    "dek": "The epic drama 'Ramayana: Rise of a Legend' continues its box office journey on day 28, bringing in steady collections across India and overseas.",
+    "body": [
+      {
+        "h": "Day 28 Collection Overview",
+        "p": [
+          "The theatrical run of 'Ramayana: Rise of a Legend' proceeded through Wednesday, December 2, adding further revenue to its massive totals. The cinematic venture brought in Rs 5.05 crore net domestically across 7,851 screenings. With this latest single-day addition, the film inches progressively closer to the coveted Rs 2,000 crore worldwide gross milestone.",
+          "Industry trackers noted a moderate decline in domestic numbers compared to the preceding day. Nonetheless, the consistent ticket sales demonstrate that audiences are still showing up in theaters nearly a month after the initial release date."
+        ]
+      },
+      {
+        "h": "Domestic Net and Gross Breakdowns",
+        "p": [
+          "The domestic net earnings for the feature reached a cumulative total of Rs 1,049.95 crore. Meanwhile, the overall India gross figure stands at an impressive Rs 1,253.70 crore. Ticket sales crossed a notable threshold, with hundreds of thousands of admissions recorded on the 28th day alone.",
+          "International markets also continued to feed into the global tally. The overseas sector contributed an additional amount on Wednesday, lifting the total international gross collection to a substantial figure and bolstering the worldwide gross toward the upcoming milestone."
+        ]
+      },
+      {
+        "h": "Language-Wise Performance and Hindi Dominance",
+        "p": [
+          "The Hindi version remained the primary driver of domestic revenue, securing the lion's share of Wednesday's earnings. Exhibited across thousands of shows, the Hindi language cut generated the vast majority of the day's total net numbers, cementing its leading status in the country.",
+          "Regional versions also maintained a steady presence at the box office. The Malayalam, Tamil, Kannada, and Telugu editions all contributed to the cumulative domestic business, proving that the multi-language release strategy successfully engaged diverse linguistic markets across India."
+        ]
+      },
+      {
+        "h": "Cumulative Language Contributions",
+        "p": [
+          "Looking at the broader trajectory across all territories, the Hindi version holds the highest overall domestic net collection, representing a massive percentage of the total domestic yield. Its widespread appeal across northern and central circuits anchors the financial performance.",
+          "Among the other linguistic formats, the Kannada version claimed the second-highest cumulative net collection, followed by the Malayalam, Telugu, and Tamil editions. Although a noticeable gap exists between the top earner and the regional contributors, every version has played a role in pushing the lifetime domestic total upward."
+        ]
+      },
+      {
+        "h": "Weekly Revenue Trajectory",
+        "p": [
+          "Analyzing the weekly progression reveals a standard cooling-off period following an explosive opening frame. The first week established a remarkably high benchmark before subsequent weeks experienced natural downward adjustments in net and gross earnings.",
+          "Despite percentage drops in weekly business moving from the opening frame into the second, third, and fourth weeks, the absolute volume of earnings remained robust enough to sustain a lengthy theatrical lifespan."
+        ]
+      },
+      {
+        "h": "Occupancy Rates Across Formats",
+        "p": [
+          "Screen occupancy on the 28th day varied depending on the format and the region. The Hindi 3D and 2D versions recorded distinct attendance percentages throughout morning, afternoon, evening, and night shows, reflecting steady trickle-in audiences.",
+          "Regional formats like the Tamil 3D and Kannada 3D screenings registered notable overall occupancy percentages, with evening shows generally drawing some of the healthier turnouts for those specific versions."
+        ]
+      },
+      {
+        "h": "Cast and Ensemble",
+        "p": [
+          "The grand scale of the project is supported by a high-profile ensemble cast. The main narrative features prominent performances by Ranbir Kapoor, Yash, and Sai Pallavi in leading capacities.",
+          "The extensive supporting lineup features notable actors such as Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, and Rakul Preet Singh, all of whom contribute to the sweeping execution of the epic adaptation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The film 'Ramayana: Rise of a Legend' earned Rs 5.05 crore net in India on its 28th day, bringing its domestic net total to Rs 1,049.95 crore and its worldwide gross closer to the Rs 2,000 crore mark. Led by Ranbir Kapoor, Yash, and Sai Pallavi, the multi-language release continues to draw audiences across its Hindi, Kannada, Malayalam, Tamil, and Telugu versions."
+        ]
+      }
+    ],
+    "facts": [
+      "The film earned Rs 5.05 cr net in India on day 28.",
+      "Day 28 fell on Wednesday, December 2.",
+      "The film played across 7,851 shows on day 28.",
+      "Worldwide gross has climbed to Rs 1,874.20 cr.",
+      "Cumulative domestic net earnings reached Rs 1,049.95 cr.",
+      "India gross total stands at Rs 1,253.70 cr.",
+      "Overseas market added Rs 2.50 cr on Wednesday.",
+      "International gross collection has reached Rs 620.50 cr.",
+      "Overall ticket sales have reached 44,286,562.",
+      "Hindi version collected Rs 3.25 cr from 6,064 shows on day 28.",
+      "Malayalam version collected Rs 65 lakh from 547 shows on day 28.",
+      "Tamil version added Rs 60 lakh through 656 shows on day 28.",
+      "Kannada version earned Rs 45 lakh from 412 shows on day 28.",
+      "Telugu version contributed Rs 10 lakh across 172 shows on day 28.",
+      "Hindi cumulative India net collection reached Rs 790.15 cr.",
+      "Kannada cumulative net collection stands at Rs 84.25 cr.",
+      "Malayalam cumulative net collection stands at Rs 59.95 cr.",
+      "Telugu cumulative collection stands at Rs 59 cr.",
+      "Tamil cumulative collection stands at Rs 56.60 cr."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend box office",
+      "Ramayana day 28 collection",
+      "Ranbir Kapoor Yash Ramayana movie",
+      "Ramayana Rise of a Legend earnings"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136395643,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ramayana: Rise of a Legend Day 28 Box Office: Ranbir Kapoor and Yash Starrer Nears the Rs 2,000 Crore Milestone",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T05:49:14+05:30"
+  },
+  "12koi8n": {
+    "id": "12koi8n",
+    "type": "news",
+    "headline": "The Hunger Games Prequel Sunrise on the Reaping Surpasses Dune at the Global Box Office",
+    "dek": "Lionsgate continues its strong theatrical run as the latest dystopian franchise entry overtakes Denis Villeneuve's sci-fi epic after a strong ten-day opening.",
+    "body": [
+      {
+        "h": "A Major Milestone for Lionsgate",
+        "p": [
+          "Lionsgate is experiencing a powerful resurgence at the box office following a period of well-documented commercial struggles. The studio recently delivered its highest-grossing film of all time with the Antoine Fuqua-directed Michael Jackson biopic, Michael, which cleared the one billion dollar threshold globally and surpassed the peak of the original Hunger Games quartet.",
+          "Building on this momentum, the studio has returned to its crown jewel dystopian franchise. The latest prequel entry has quickly accumulated significant international numbers, demonstrating that the studio's major tentpole strategy is paying off across multiple genres."
+        ]
+      },
+      {
+        "h": "Returning to the Dystopian Roots",
+        "p": [
+          "The sci-fi franchise originally kicked off in 2012, adapting the bestselling literary works written by Suzanne Collins. While the 2023 release The Hunger Games: The Ballad of Songbirds Snakes experienced a slight commercial dip, the new installment has bridged generational gaps successfully.",
+          "The newest film has drawn strong interest from both older millennials who grew up reading the novels and younger Gen Z viewers who inherited the fandom. This broad demographic appeal has helped fuel its rapid ticket sales during the opening weeks."
+        ]
+      },
+      {
+        "h": "Exploring the Origins of Haymitch Abernathy",
+        "p": [
+          "Titled The Hunger Games: Sunrise on the Reaping, this new cinematic chapter serves as the second consecutive prequel in the series. The narrative focuses on the origin story of Haymitch Abernathy, a fan-favorite figure famously portrayed by Woody Harrelson in the initial film adaptations.",
+          "Stepping into the central role of young Haymitch is newcomer Joseph Zada. The production team hopes this casting choice will mirror the trajectory of Jennifer Lawrence, whose career was launched into superstardom by the original movies."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Creative Team",
+        "p": [
+          "Direction for Sunrise on the Reaping was handled by Francis Lawrence, who has helmed every installment in the cinematic series except for the very first film. His return ensures visual and stylistic continuity with the established universe.",
+          "The project continues the tradition of adapting Suzanne Collins' expanded literary universe, maintaining the grim aesthetic and survival themes that defined the earlier cinematic adaptations."
+        ]
+      },
+      {
+        "h": "Mixed Critical Reception Versus High Audience Approval",
+        "p": [
+          "While commercial returns have been remarkably strong, the film has encountered a comparatively muted critical response upon release. It holds a sixty-seven percent approval rating on Rotten Tomatoes.",
+          "The critical consensus notes that while the prequel retreads familiar territory, it does so sturdily enough to keep the odds in the franchise's favor. In sharp contrast, audience reception has been exceptionally enthusiastic, reflected in a verified ninety-four percent score on the platform."
+        ]
+      },
+      {
+        "h": "Global Box Office Milestones",
+        "p": [
+          "The feature has brought in nearly four hundred and twenty million dollars worldwide within its first ten days in theaters. This swift commercial climb has allowed it to surpass the lifetime totals of other major sci-fi properties, including Denis Villeneuve's Dune.",
+          "The impressive ten-day haul highlights the enduring drawing power of the intellectual property, proving that audiences remain eager for more stories set within Panem."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lionsgate's latest dystopian prequel, The Hunger Games: Sunrise on the Reaping, has grossed nearly $420 million worldwide in 10 days, surpassing Dune at the global box office. Directed by Francis Lawrence and starring Joseph Zada, the film has achieved high audience enthusiasm despite mixed critical reviews."
+        ]
+      }
+    ],
+    "facts": [
+      "Denis Villeneuve’s Dune officially loses box office rank to Sunrise on the Reaping.",
+      "Lionsgate previously released the Michael Jackson biopic Michael, directed by Antoine Fuqua.",
+      "The Hunger Games franchise began in 2012 and is based on books by Suzanne Collins.",
+      "The previous prequel The Hunger Games: The Ballad of Songbirds Snakes was released in 2023.",
+      "Sunrise on the Reaping is the second prequel in a row and tells the origin story of Haymitch Abernathy.",
+      "Woody Harrelson played Haymitch Abernathy in the original quartet of movies.",
+      "Jennifer Lawrence was launched to stardom by the original Hunger Games movies.",
+      "Joseph Zada plays Haymitch in Sunrise on the Reaping.",
+      "Francis Lawrence directed all but the first film in the series.",
+      "Sunrise on the Reaping holds a 67% critics' score and a 94% audience score on Rotten Tomatoes.",
+      "Sunrise on the Reaping has grossed nearly $420 million worldwide in 10 days of release."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Rohan Naahar",
+        "Francois Ozon",
+        "David Fincher",
+        "Antoine Fuqua",
+        "Suzanne Collins",
+        "Woody Harrelson",
+        "Jennifer Lawrence",
+        "Joseph Zada",
+        "Whitney Peak",
+        "Mckenna Grace",
+        "Francis Lawrence",
+        "Michael Jackson",
+        "Austin Butler",
+        "Florence Pugh",
+        "Christopher Walken",
+        "David Lynch",
+        "Alejandro Jodorowsky",
+        "Hans Zimmer",
+        "Christopher Nolan",
+        "George Miller",
+        "Anya Taylor-Joy",
+        "Chris Hemsworth",
+        "Ridley Scott",
+        "Luke Scott",
+        "Shinichiro Watanabe",
+        "Keanu Reeves"
+      ],
+      "titles": [
+        "Dune",
+        "Sunrise on the Reaping",
+        "Michael",
+        "The Hunger Games",
+        "The Hunger Games: The Ballad of Songbirds Snakes",
+        "The Matrix",
+        "Mad Max",
+        "Blade Runner",
+        "Star Wars",
+        "Tenet",
+        "Furiosa: A Mad Max Saga",
+        "Blade Runner 2049",
+        "Dune: Part Two",
+        "Andor",
+        "Fight Club",
+        "eXistenZ"
+      ]
+    },
+    "keywords": [
+      "The Hunger Games Sunrise on the Reaping",
+      "Sunrise on the Reaping box office",
+      "Joseph Zada Haymitch Abernathy",
+      "Francis Lawrence Hunger Games",
+      "Lionsgate Michael and Hunger Games"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/maysilee.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "The Hunger Games Prequel Sunrise on the Reaping Surpasses Dune at the Global Box Office",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 00:00:12 GMT"
   }
 };
