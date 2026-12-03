@@ -318432,5 +318432,465 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 00:00:12 GMT"
+  },
+  "1gewiny": {
+    "id": "1gewiny",
+    "type": "news",
+    "headline": "Everything We Know About Avengers Doomsday Cast, Plot, and Multiversal Threats",
+    "dek": "A comprehensive look at the upcoming crossover event Avengers Doomsday, detailing the massive ensemble cast, multiversal incursions, and return of iconic characters.",
+    "body": [
+      {
+        "h": "The Multiversal Crisis Unfolds",
+        "p": [
+          "The theatrical horizon is heating up as the release of Avengers Doomsday approaches, bringing immense anticipation among global audiences. This upcoming installment is shaping up to deliver an unprecedented cinematic scale, drawing upon cinematic collaborations and narratives that trace back twenty-six years.",
+          "At the core of the brewing conflict are catastrophic incursions threatening the very stability of the Multiverse. End-credit sequences from Avengers Endgame: Encore suggest that Steve Rogers and Peggy might bear some responsibility due to Steve's prolonged stay outside the timeline, risking temporal pruning."
+        ]
+      },
+      {
+        "h": "Doctor Doom and Time Tampering",
+        "p": [
+          "Additional end-credit scenes hint at the TVA witnessing universes colliding and firing missiles at each other for survival. The Fantastic Four even make an appearance at Steve and Peggy's doorstep during promotional material.",
+          "Speculation points toward the tampering with time by the Avengers as the catalyst for Dr. Doom's wrath and appearance, though the exact universe origin of this version of Dr. Doom remains unconfirmed. Further scenes across other projects tease that characters like The Hulk and Scarlet Witch could potentially be recruited by the antagonist."
+        ]
+      },
+      {
+        "h": "Expanding the Cinematic Universe",
+        "p": [
+          "The foundation of the Marvel Cinematic Universe began long ago with Iron Man, but recent projects have aggressively expanded boundary lines. The introduction of alternate wall-crawlers in Spider-Man: No Way Home proved that the creative teams were willing to merge entirely different franchises into canon.",
+          "With Avengers Doomsday, this approach reaches a massive peak. Heroes from three completely distinct universes will unite on screen to combat an extraordinary danger, utilizing characters and history dating back to the year 2000."
+        ]
+      },
+      {
+        "h": "The Return of Classic X-Men",
+        "p": [
+          "Nostalgia plays a major role in the upcoming spectacle, featuring the grand return of foundational characters from the original X-Men movies. Fans will see the reunion of mutants like Cyclops, Beast, Nightcrawler, and Mystique.",
+          "In addition to them, cinematic powerhouses like Magneto and Professor X are slated to make their presences felt, blending cinematic history with current storylines in a way never before attempted on this scale."
+        ]
+      },
+      {
+        "h": "The Fantastic Four Join the Fight",
+        "p": [
+          "Alongside the mutant forces, the much-anticipated introduction of the Fantastic Four brings a fresh dynamic to the Marvel lineup. The team features Mr. Fantastic, Invisible Woman, Johnny Storm, and The Thing.",
+          "These iconic characters will fight side by side with the core Avengers roster, combining scientific brilliance, elemental powers, and brute strength against the looming threat of the multiverse collapsing."
+        ]
+      },
+      {
+        "h": "A Massive Ensemble Cast",
+        "p": [
+          "The sheer volume of familiar faces returning for this cinematic event is staggering. Chris Evans reprises his iconic role as Steve Rogers alongside a loyal team featuring Thor, the new Cap, Winter Soldier, Loki, Shang-Chi, and Ant-Man.",
+          "Adding to the immense excitement is the much-anticipated return of Robert Downey Jr. to the Marvel Cinematic Universe, this time taking on the mantle of the formidable villain Doctor Doom."
+        ]
+      },
+      {
+        "h": "International Release Details",
+        "p": [
+          "Celebrating the massive international audience for the franchise, the film received a special theatrical rollout in India ahead of its official United States premiere date. Indian fans gained access to the feature starting on December 17.",
+          "To cater to the diverse regional audience across the country, the feature was made available in multiple linguistic formats including English, Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday is approaching its release with a massive ensemble cast that spans multiple cinematic universes, including the original X-Men and the Fantastic Four. The plot revolves around multiversal incursions and time tampering linked to characters like Steve Rogers, while Robert Downey Jr. returns to the MCU as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday is releasing with anticipation, drawing on 26 years of cinematic collaborations.",
+      "End-credits in Avengers Endgame: Encore show Loki appearing at Steve Rogers and Peggy's door.",
+      "The Marvel Cinematic Universe began with Iron Man as its first official entry.",
+      "Spider-Man: No Way Home brought Tobey Maguire and Andrew Garfield into the canon.",
+      "X-Men characters appearing include Cyclops, Beast, Nightcrawler, Mystique, Magneto, and Professor X.",
+      "Fantastic Four members include Mr. Fantastic, Invisible Woman, Johnny Storm, and The Thing.",
+      "Returning MCU actors include Chris Evans, Chris Hemsworth, Anthony Mackie, Sebastian Stan, Tom Hiddleston, Simu Liu, and Paul Rudd.",
+      "Robert Downey Jr. returns to the MCU as Doctor Doom.",
+      "The Marvels fans in India received a theatrical release on December 17, a day ahead of the USA.",
+      "The film is available in English, Hindi, Tamil, and Telugu."
+    ],
+    "entities": {
+      "people": [
+        "Siddharth Thampi",
+        "Steve Rogers",
+        "Peggy",
+        "Loki",
+        "Dr. Doom",
+        "Mark Ruffalo",
+        "Elizabeth Olsen",
+        "Kevin Feige",
+        "Tobey Maguire",
+        "Andrew Garfield",
+        "James Marsden",
+        "Kelsey Grammer",
+        "Alan Cumming",
+        "Rebecca Romijn",
+        "Sir Ian McKellen",
+        "Sir Patrick Stewart",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Paul Rudd",
+        "Robert Downey Jr.",
+        "Michael Caine"
+      ],
+      "titles": [
+        "Avengers Doomsday",
+        "Avengers: Doomsday",
+        "Avengers Endgame: Encore",
+        "VisionQuest",
+        "Spider-Man Brand New Day",
+        "Iron Man",
+        "Spider-Man: No Way Home",
+        "The Marvels"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday cast",
+      "Robert Downey Jr Doctor Doom",
+      "X-Men and Fantastic Four Avengers Doomsday",
+      "Avengers Doomsday plot"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/avengers1796204009.jpg",
+        "caption": "Everything We Know About Avengers Doomsday Cast, Plot, and Multiversal Threats",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-02T15:33:07+05:30"
+  },
+  "1lhlwxe": {
+    "id": "1lhlwxe",
+    "type": "news",
+    "headline": "Andrew Scott Starrer Elsinore Scores Major Box Office Boost",
+    "dek": "Actor Andrew Scott's emotional drama Elsinore achieves significant theatrical growth following widespread critical acclaim and strong audience interest over the Thanksgiving weekend.",
+    "body": [
+      {
+        "h": "The Race For The Academy Awards",
+        "p": [
+          "The theatrical landscape is currently shifting as the 99th Academy Awards approach, sparking intense speculation over which contenders will secure nominations and wins. Following in the footsteps of previous winners, industry watchers and film critics are carefully monitoring standout performances that could dominate the upcoming awards season.",
+          "Among the prominent contenders in the Best Actor race are several well-known Hollywood figures. Performances in various high-profile projects have positioned multiple leading men at the forefront of the discussion as voters begin to evaluate the cinematic year."
+        ]
+      },
+      {
+        "h": "Andrew Scott Stands Out In Elsinore",
+        "p": [
+          "While veteran actors command attention, Sherlock and Fleabag star Andrew Scott emerges as a major force in the category for his work in Elsinore. Scott takes on the role of historical stage and screen performer Ian Charleson in a feature that has captured the attention of critics.",
+          "Early reviews have singled out Scott's portrayal for high praise. Critics describe his work in the film as deeply authentic and emotionally resonant, leaving a lasting impact on viewers long after the screening concludes."
+        ]
+      },
+      {
+        "h": "Box Office Expansion And Growth",
+        "p": [
+          "The strong critical reception has directly translated into commercial momentum for the feature. Capitalizing on the growing word-of-mouth praise, the distribution team widened the project's theatrical footprint significantly.",
+          "After initially opening in a very limited number of locations, the feature expanded its reach substantially over the Thanksgiving holiday weekend. This strategic rollout resulted in a massive surge in box office returns."
+        ]
+      },
+      {
+        "h": "Crossing The Million Dollar Milestone",
+        "p": [
+          "As ticket sales accumulated following the wider release, total earnings crossed a notable financial threshold. The production has now surpassed the one million dollar mark in total box office revenue.",
+          "Industry analysts anticipate that these figures will continue to rise in the coming weeks. Plans are already underway to introduce the feature to an even larger number of screens during the subsequent weekend."
+        ]
+      },
+      {
+        "h": "Creative Team Behind The Project",
+        "p": [
+          "The creative forces steering the production bring considerable talent to the screen. The directorial duties were handled by Simon Stone, whose vision guides the emotional tone of the narrative.",
+          "Meanwhile, the script was crafted by writer Stephen Beresford. Together, the director and writer shaped the biographical drama that has now become a focal point of awards season conversations."
+        ]
+      },
+      {
+        "h": "Broader Awards Competition",
+        "p": [
+          "The path to the Oscars remains highly competitive, with numerous other acclaimed titles vying for recognition. Major projects directed by celebrated filmmakers feature performances from established stars across the industry.",
+          "Despite stiff competition from epics and festival winners alike, the strong response to independent and dramatic features highlights the diverse tastes of voters as the voting window draws nearer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Andrew Scott's acclaimed drama Elsinore achieved a significant box office boost after expanding its theater count following strong critical reviews. The film surpassed one million dollars in earnings and positions Scott as a major contender for the upcoming Academy Awards."
+        ]
+      }
+    ],
+    "facts": [
+      "Andrew Scott stars as Ian Charleson in Elsinore.",
+      "Elsinore debuted on November 20 in 6 locations.",
+      "The film expanded to 135 theaters last weekend.",
+      "Elsinore achieved a 108% boost in box office performance.",
+      "Total box office earnings have surpassed $1 million.",
+      "Simon Stone directed Elsinore.",
+      "Stephen Beresford wrote Elsinore."
+    ],
+    "entities": {
+      "people": [
+        "Andrew Scott",
+        "Ian Charleson",
+        "Simon Stone",
+        "Stephen Beresford",
+        "John Malkovich",
+        "Martin McDonagh",
+        "Matt Damon",
+        "Christopher Nolan",
+        "Robert Pattinson",
+        "Sebastian Stan",
+        "Tom Cruise",
+        "Therese Lacson",
+        "Michael B. Jordan"
+      ],
+      "titles": [
+        "Elsinore",
+        "Wild Horse Nine",
+        "The Odyssey",
+        "Primetime",
+        "Fjord",
+        "Digger",
+        "Parasite",
+        "Everything Everywhere All at Once"
+      ]
+    },
+    "keywords": [
+      "Andrew Scott Elsinore",
+      "Elsinore box office boost",
+      "Andrew Scott Ian Charleson",
+      "Elsinore Simon Stone"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/elsinore-andrew-scott.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Andrew Scott Starrer Elsinore Scores Major Box Office Boost",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 01:45:12 GMT"
+  },
+  "1mvm0k5": {
+    "id": "1mvm0k5",
+    "type": "news",
+    "headline": "Chi McBride, Beloved Star of Hawaii Five-0 and Boston Public, Passes Away at 65",
+    "dek": "Veteran Hollywood actor Chi McBride, recognized for iconic television and film performances across a three-decade career, has died at the age of 65 in Los Angeles.",
+    "body": [
+      {
+        "h": "Sudden Passing of a Television Icon",
+        "p": [
+          "Veteran Hollywood actor Chi McBride has passed away at the age of 65. Known widely for his memorable television roles and commanding screen presence, his sudden death has left the entertainment community in profound shock.",
+          "According to statements shared by his son Courtney, the passing was completely unexpected. Authorities and family members noted that he passed away in Los Angeles, while the exact cause of death had not been publicly disclosed as of Wednesday evening, December 2."
+        ]
+      },
+      {
+        "h": "From Billing Clerk to Showbiz Success",
+        "p": [
+          "Before establishing himself as a household name on television, McBride walked a unique path into the entertainment industry. He initially worked as a billing clerk for AT&T before finding his breakthrough in the arts.",
+          "His first notable wave of public attention came after he recorded a comedic parody track about professional boxer Mike Tyson titled 'Basically, He's the Champ'. Following a brief stint with an R&B group named Covert, he transitioned fully into acting during the 1990s."
+        ]
+      },
+      {
+        "h": "Defining Television Roles Across Decades",
+        "p": [
+          "McBride became a familiar face on television screens through guest appearances and recurring characters in major 1990s hits, including 'The Fresh Prince of Bel-Air' and 'In Living Color'. His first major television breakthrough arrived with 'The John Larroquette Show'.",
+          "He later cemented his status as a television veteran by starring in acclaimed series such as 'Boston Public', 'Pushing Daisies', and 'House'. His longest-tenured television role was playing Captain Lou Grover in the CBS police procedural drama 'Hawaii Five-0', a character he portrayed for approximately seven years from 2013 to 2020."
+        ]
+      },
+      {
+        "h": "Memorable Ventures Into Hollywood Cinema",
+        "p": [
+          "Beyond his extensive television resume, McBride built a robust career in major Hollywood feature films. He shared the screen with top-tier movie stars in several notable box-office productions.",
+          "His cinematic credentials included a role in the action thriller 'Gone in 60 Seconds' starring Nicolas Cage, Steven Spielberg's acclaimed drama 'The Terminal' alongside Tom Hanks, and the science-fiction blockbuster 'I, Robot' opposite Will Smith."
+        ]
+      },
+      {
+        "h": "Heartfelt Tributes From Hollywood Colleagues",
+        "p": [
+          "Following the news of his passing, numerous peers, showrunners, and industry organizations shared emotional tributes online. Filmmaker Bryan Fuller posted fond memories praising McBride's warmth, humor, and infectious laughter on set.",
+          "Showrunner Dara Resnik recalled working with him on 'Pushing Daisies' when she was a young writer, emphasizing that McBride taught her valuable lessons about professional conduct and kindness. The official SAG-AFTRA organization also honored his legacy, noting that he had been a proud union member since 1992."
+        ]
+      },
+      {
+        "h": "A Lasting Legacy in Entertainment",
+        "p": [
+          "McBride's career spanned more than three decades, leaving an indelible mark on both network television and studio cinema. His ability to seamlessly transition from gritty dramatic policeman to warm comedic partner made him a respected figure among directors and fellow actors alike.",
+          "He is remembered not only for his extensive credits—which also included appearances in 'Suits' and 'Law & Order: Special Victims Unit'—but for the genuine mentorship and camaraderie he extended to younger writers and crew members throughout his journey."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran Hollywood actor Chi McBride has passed away at the age of 65 in Los Angeles, with his son confirming the death was unexpected. Recognized for iconic roles in shows like 'Hawaii Five-0' and 'Boston Public' as well as films like 'I, Robot', McBride leaves behind a celebrated three-decade career that prompted widespread tributes from industry colleagues."
+        ]
+      }
+    ],
+    "facts": [
+      "Chi McBride passed away at the age of 65",
+      "His son is named Courtney",
+      "He died in Los Angeles",
+      "His death was reported on Wednesday evening, December 2, 2026",
+      "He worked as a billing clerk for AT&T before acting",
+      "He recorded a parody song about Mike Tyson titled 'Basically, He's the Champ'",
+      "He played Captain Lou Grover in 'Hawaii Five-0' from 2013 to 2020",
+      "He became a SAG-AFTRA member in 1992"
+    ],
+    "entities": {
+      "people": [
+        "Chi McBride",
+        "Courtney",
+        "Mike Tyson",
+        "Bryan Fuller",
+        "Dara Resnik",
+        "Chad Creasey",
+        "Nicolas Cage",
+        "Steven Spielberg",
+        "Tom Hanks",
+        "Will Smith"
+      ],
+      "titles": [
+        "Hawaii Five-0",
+        "Boston Public",
+        "Pushing Daisies",
+        "The Fresh Prince of Bel-Air",
+        "In Living Color",
+        "The John Larroquette Show",
+        "House",
+        "Suits",
+        "Law & Order: Special Victims Unit",
+        "Gone in 60 Seconds",
+        "The Terminal",
+        "I, Robot",
+        "Pete's Dragon"
+      ]
+    },
+    "keywords": [
+      "Chi McBride Hawaii Five-0",
+      "Chi McBride passes away",
+      "Boston Public Chi McBride",
+      "Chi McBride death unexpected"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136396884,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chi McBride, Beloved Star of Hawaii Five-0 and Boston Public, Passes Away at 65",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T07:10:16+05:30"
+  },
+  "buy4yp": {
+    "id": "buy4yp",
+    "type": "news",
+    "headline": "Why Reacher Season 5 Is the Turning Point the Prime Video Hit Needs",
+    "dek": "Following minor cracks in the fourth season and the breakout success of the Neagley spinoff, Prime Video's Reacher is primed for a creative refresh in its fifth outing.",
+    "body": [
+      {
+        "h": "The Foundation and Rise of Prime Video's Hit",
+        "p": [
+          "Based on the famous novels by Lee Child, the television adaptation of Reacher launched on Prime Video with an immensely strong literary foundation. Over the course of its first four seasons, the show defied expectations to become a massive commercial and critical juggernaut for the streaming platform.",
+          "Such immense popularity has allowed Amazon to secure early renewals. The series has already been officially greenlit through season 6, ensuring that audiences will have plenty more adventures featuring the towering protagonist."
+        ]
+      },
+      {
+        "h": "Early Signs of Franchise Fatigue in Season 4",
+        "p": [
+          "Despite its stellar reputation, the fourth season of Reacher revealed the first subtle cracks in the franchise's armor. It earned the show's lowest Rotten Tomatoes audience score and joint-lowest critics score to date, proving that familiarity might finally be breeding fatigue.",
+          "While season 4 still delivered fantastic action sequences, memorable supporting players, and an unforgettable climactic showdown, its pacing and reliance on mystery suffered. Relying too heavily on a standard formula began to overshadow the creation of a truly compelling narrative arc."
+        ]
+      },
+      {
+        "h": "The Rise of the Neagley Spinoff",
+        "p": [
+          "Further emphasizing the need for creative evolution, the recent Neagley solo series captured widespread attention. Hailed by many as 2026's best release within the broader Reacher universe, it even managed to occasionally outshine the main series.",
+          "The triumph of the Neagley spinoff demonstrates that the franchise can thrive beyond the immediate presence of Jack Reacher himself. It also serves as a clear signal that injecting fresh perspectives into the property keeps audiences deeply engaged."
+        ]
+      },
+      {
+        "h": "Adapting Lee Child's Outlier Novel Make Me",
+        "p": [
+          "To combat formulaic storytelling, Reacher season 5 is turning to Lee Child's novel Make Me as its source material. On the surface, the book is an unusual choice because it is widely considered an outlier that diverges significantly from typical literary adventures starring Big Jack.",
+          "Being such a unique entry in the book series makes Make Me the ideal antidote for a television show that has started falling into predictable traps. Its distinct tonal qualities and plot structure provide the exact medicine the streaming adaptation requires."
+        ]
+      },
+      {
+        "h": "Darker Tones and Grounded Villains",
+        "p": [
+          "Tonally, the narrative of Make Me recalls the small-town atmosphere of Margrave seen in season 1, but dives much deeper into genuine horror territory. It leans heavily into the dark underbelly that defines the world surrounding the protagonist.",
+          "Furthermore, the upcoming season will pit Alan Ritchson's character against adversaries who are dangerous yet refreshingly grounded. Unlike the untouchable international arms dealers, gangsters, and terrorists of past seasons, the masterminds behind this conspiracy offer a stark and grounded contrast."
+        ]
+      },
+      {
+        "h": "Potential for Michelle Chang's Return",
+        "p": [
+          "Among the book series' various love interests, Michelle Chang stands out as a rare figure who is referenced again in a subsequent story. This creates an organic opening for the Prime Video adaptation to integrate Chang as a recurring presence.",
+          "With season 6 already confirmed and Neagley busy with her own projects, developing a genuine relationship between Chang and the titular hero could introduce a lasting dynamic that anchors the next chapter of the story."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video's hit series Reacher faces mounting pressure to innovate following minor creative dips in its fourth season and the breakout success of the Neagley spinoff. By adapting Lee Child's unique novel Make Me for season 5, the show aims to revitalize its formula through a darker tone and grounded villains.",
+          "With renewals already secured through season 6, these upcoming narrative shifts offer a timely opportunity to keep the streaming franchise fresh and critically robust."
+        ]
+      }
+    ],
+    "facts": [
+      "Lee Child wrote the book series behind the show.",
+      "The series streams on Prime Video.",
+      "Reacher has been renewed through to season 6.",
+      "Season 4 received the show's lowest Rotten Tomatoes audience score and joint-lowest critics score.",
+      "The Neagley spinoff was widely hailed as a 2026 release.",
+      "Season 5 will adapt Lee Child's book Make Me.",
+      "Alan Ritchson stars as Jack Reacher.",
+      "Nick Santora is the showrunner."
+    ],
+    "entities": {
+      "people": [
+        "Craig Elvy",
+        "Lee Child",
+        "Alan Ritchson",
+        "Maria Sten",
+        "Nick Santora",
+        "Cait Duffy",
+        "Michael J. Gutierrez",
+        "Lillian L Wang",
+        "Scott Sullivan",
+        "Nora Jobling",
+        "Sam Hill",
+        "Gary Fleder",
+        "Omar Madha",
+        "Carol Banker",
+        "Julian Holmes",
+        "Lin Oeding",
+        "M.J. Bassett",
+        "Norberto Barba",
+        "Stephen Surjik",
+        "Thomas Vincent",
+        "Jack Reacher",
+        "Frances Neagley",
+        "Hackett",
+        "Michelle Chang"
+      ],
+      "titles": [
+        "Reacher",
+        "Make Me"
+      ]
+    },
+    "keywords": [
+      "Reacher season 5",
+      "Lee Child Make Me",
+      "Alan Ritchson Reacher",
+      "Prime Video Reacher season 4"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/alan-ritchson-as-reacher-being-interrogated.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Reacher Season 5 Is the Turning Point the Prime Video Hit Needs",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 01:00:18 GMT"
   }
 };
