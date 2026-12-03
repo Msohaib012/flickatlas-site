@@ -1,6 +1,6 @@
 {
  "bucket": "16",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:10216": {
    "backdrop_path": "/q5q8kXiPH0oOBfMXwXIC0koe3uV.jpg",
@@ -3615,6 +3615,126 @@
    "type": "movie",
    "vote_average": 6.629,
    "vote_count": 960
+  },
+  "movie:25516": {
+   "backdrop_path": "/ytQ9bT5TuDbSIXgmOC1wy49dkpM.jpg",
+   "budget": 3750000,
+   "cast": [
+    {
+     "c": "Rohit Mehra",
+     "n": "Hrithik Roshan"
+    },
+    {
+     "c": "Nisha Malhotra",
+     "n": "Preity Zinta"
+    },
+    {
+     "c": "Sonia Mehra",
+     "n": "Rekha"
+    },
+    {
+     "c": "Jadoo",
+     "n": "Indravardhan Purohit"
+    },
+    {
+     "c": "Bittu Sardar",
+     "n": "Anuj Pandit Sharma"
+    },
+    {
+     "c": "Priya Sharma",
+     "n": "Hansika Motwani"
+    },
+    {
+     "c": "Bunty",
+     "n": "Mohit Makkad"
+    },
+    {
+     "c": "Aslam",
+     "n": "Jay Choksi"
+    },
+    {
+     "c": "Chhotu",
+     "n": "Omkar Purohit"
+    },
+    {
+     "c": "Pranitha",
+     "n": "Pranita Bishnoi"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "U",
+   "date_kind": "release",
+   "director": [
+    "Rakesh Roshan"
+   ],
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "id": 25516,
+   "industry": "bollywood",
+   "origin_country": [
+    "IN"
+   ],
+   "original_language": "hi",
+   "overview": "A developmentally disabled boy's life changes after he encounters an extraterrestrial being.",
+   "popularity": 2.073,
+   "poster_path": "/2iJVauDYcYxRRGciTmAOSjiATf9.jpg",
+   "production_countries": [
+    "IN"
+   ],
+   "providers": [
+    {
+     "name": "Zee5"
+    },
+    {
+     "name": "VI movies and tv"
+    },
+    {
+     "name": "Ultraplaybox Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+     "name": "Zee5",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+     "name": "VI movies and tv",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/dxmkK4ObaJzcVD4xhML0FiXGxYN.png",
+     "name": "Ultraplaybox Amazon Channel",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-03",
+   "release_date": "2003-08-08",
+   "revenue": 10000000,
+   "runtime": 165,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "hi"
+   ],
+   "status": "Released",
+   "tagline": "You are not alone.",
+   "title": "Koi... Mil Gaya",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.992,
+   "vote_count": 299
   },
   "movie:259316": {
    "backdrop_path": "/8Qsr8pvDL3s1jNZQ4HK1d1Xlvnh.jpg",

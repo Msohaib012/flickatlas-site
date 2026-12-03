@@ -1,6 +1,6 @@
 {
  "bucket": "39",
- "count": 73,
+ "count": 74,
  "titles": {
   "movie:1019939": {
    "backdrop_path": "/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
@@ -6088,6 +6088,110 @@
    "type": "movie",
    "vote_average": 6.983,
    "vote_count": 382
+  },
+  "movie:534939": {
+   "backdrop_path": "/1W4RNWR1bGCiD8cEU9I61oSiGf8.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Jaime Jiménez",
+     "n": "Jose Coronado"
+    },
+    {
+     "c": "Marcos",
+     "n": "Pol Monen"
+    },
+    {
+     "c": "Carmen",
+     "n": "Ana Wagener"
+    },
+    {
+     "c": "Andrea",
+     "n": "Ester Expósito"
+    },
+    {
+     "c": "Sara",
+     "n": "Asia Ortega"
+    },
+    {
+     "c": "Inspectora Moreno",
+     "n": "Sauce Ena"
+    },
+    {
+     "c": "Albino",
+     "n": "Gonzalo Hermoso"
+    },
+    {
+     "c": "Raúl",
+     "n": "Sergio Castellanos"
+    },
+    {
+     "c": "Manolo",
+     "n": "Luis Bermejo"
+    },
+    {
+     "c": "Pedro",
+     "n": "Marco H. Medina"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "18+",
+   "date_kind": "release",
+   "director": [
+    "Miguel Ángel Vivas"
+   ],
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "id": 534939,
+   "industry": "world",
+   "origin_country": [
+    "ES"
+   ],
+   "original_language": "es",
+   "overview": "Jaime, a doctor who lives in Seville, finds his life radically changed when his son is left fighting for his life after being beaten up during a robbery. The feelings of pain and helplessness soon change to feelings of hate and anger, converting a good dad into a dehumanised man.",
+   "popularity": 1.0928,
+   "poster_path": "/8EmuDLfSLg6kaWFj2wheBxXd8NL.jpg",
+   "production_countries": [
+    "ES"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-03",
+   "release_date": "2018-11-09",
+   "revenue": 414202,
+   "runtime": 103,
+   "source": "catalogue",
+   "spoken_languages": [
+    "es",
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Your Son",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.778,
+   "vote_count": 300
   },
   "movie:537739": {
    "backdrop_path": "/mpHUz9wz3C5MNWcVVHPYOJ6bbqi.jpg",

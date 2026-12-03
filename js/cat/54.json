@@ -1,6 +1,6 @@
 {
  "bucket": "54",
- "count": 83,
+ "count": 84,
  "titles": {
   "movie:1015154": {
    "backdrop_path": "/i0YlPmyAfjxWJczVqK0MP88XKU4.jpg",
@@ -1185,6 +1185,125 @@
    "type": "movie",
    "vote_average": 7.194,
    "vote_count": 409
+  },
+  "movie:13554": {
+   "backdrop_path": "/6v594uUI5VOBjdlxiV0d6EOjvW.jpg",
+   "budget": 6100000,
+   "cast": [
+    {
+     "c": "Buck Weaver",
+     "n": "John Cusack"
+    },
+    {
+     "c": "Charles Comiskey",
+     "n": "Clifton James"
+    },
+    {
+     "c": "Arnold Rothstein",
+     "n": "Michael Lerner"
+    },
+    {
+     "c": "Bill Burns",
+     "n": "Christopher Lloyd"
+    },
+    {
+     "c": "Kid Gleason",
+     "n": "John Mahoney"
+    },
+    {
+     "c": "Hap Felsch",
+     "n": "Charlie Sheen"
+    },
+    {
+     "c": "Eddie Cicotte",
+     "n": "David Strathairn"
+    },
+    {
+     "c": "'Shoeless' Joe Jackson",
+     "n": "D. B. Sweeney"
+    },
+    {
+     "c": "Swede Risberg",
+     "n": "Don Harvey"
+    },
+    {
+     "c": "Chick Gandil",
+     "n": "Michael Rooker"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "John Sayles"
+   ],
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "id": 13554,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Buck Weaver and Hap Felsch are young idealistic players on the Chicago White Sox, a pennant-winning team owned by Charles Comiskey -  a penny-pinching, hands-on manager who underpays his players and treats them with disdain. And when gamblers and hustlers discover that Comiskey's demoralized players are ripe for a money-making scheme, one by one the team members agree to throw the World Series. But when the White Sox are defeated, a couple of sports writers smell a fix and a national scandal explodes, ripping the cover off America's favorite pastime.",
+   "popularity": 2.37,
+   "poster_path": "/9nh0w2C9h9KfJb0OsVg65O65b5s.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-03",
+   "release_date": "1988-09-02",
+   "revenue": 5700000,
+   "runtime": 120,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "When the cheering stopped, there were... Eight Men Out.",
+   "title": "Eight Men Out",
+   "trailer": {
+    "key": "A1NFDfHL-D8",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.832,
+   "vote_count": 300
   },
   "movie:1356454": {
    "backdrop_path": "/vaYQhikryKYPOs86rULXIACOCYi.jpg",
