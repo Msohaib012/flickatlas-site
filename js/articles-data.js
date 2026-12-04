@@ -336686,5 +336686,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 01:27:07 +0530"
+  },
+  "nj5c9e": {
+    "id": "nj5c9e",
+    "type": "news",
+    "headline": "Dhurandhar Marks Its One-Year Anniversary After Historic Box Office Run",
+    "dek": "Celebrating twelve months since its theatrical arrival, Aditya Dhar's action drama starring Ranveer Singh looks back at the monumental records and milestones it established in Indian cinema.",
+    "body": [
+      {
+        "h": "Introduction to a Milestone Anniversary",
+        "p": [
+          "It has officially been one year since Ranveer Singh stepped onto the big screen as Hamza Ali Mazari in the blockbuster feature Dhurandhar. Released on December 5, 2025, the movie completely altered the landscape of Hindi cinema through an extraordinary theatrical journey. As the project completes its first anniversary, industry watchers and fans are reflecting on the massive commercial heights it achieved.",
+          "Directed by filmmaker Aditya Dhar, the feature far exceeded standard commercial expectations to become a dominant cultural force. The widespread appeal of the production redefined what contemporary Bollywood titles could accomplish at ticket windows both domestically and internationally. Its incredible reception set a remarkably high bar for subsequent cinematic ventures."
+        ]
+      },
+      {
+        "h": "Shattering the Rs 800 Crore Domestic Barrier",
+        "p": [
+          "Among its most notable achievements, the production made history by becoming the very first Bollywood release to cross the monumental Rs 800 crore mark in India net collections. This feat underscored the immense pulling power of the lead actor and the compelling nature of the narrative crafted by the director. Reaching this financial tier established an entirely new benchmark for domestic earnings in the Hindi film industry.",
+          "The milestone demonstrated strong word-of-mouth promotion and repeated viewing habits among audiences across the country. Such unprecedented figures had previously been thought unattainable for standard Bollywood theatrical runs, marking a defining moment for domestic box office potential."
+        ]
+      },
+      {
+        "h": "Rapid Accumulation and Consistency",
+        "p": [
+          "Speed was another defining factor of the theatrical rollout, with the film racing past the Rs 500 crore India net threshold in a mere 16 days. Although this rapid pace was later eclipsed by its own follow-up project, Dhurandhar: The Revenge, reaching half a thousand crores in just five days, the original timeline remained astonishingly quick for standard releases.",
+          "Furthermore, the title achieved the rare distinction of recording 28 consecutive days of pulling in more than Rs 10 crore daily in India net collections. This sustained momentum highlighted rare audience consistency, ensuring theaters remained packed week after week without suffering typical mid-run drops."
+        ]
+      },
+      {
+        "h": "International Triumph Despite Restrictions",
+        "p": [
+          "Beyond domestic borders, the venture proved exceptionally strong in overseas territories throughout 2025. It emerged as the highest-grossing Indian film in international markets for that year, cementing the global star power of the leading man.",
+          "What made this overseas triumph particularly remarkable was that it happened entirely without any release in the Gulf region. Overcoming the lack of screenings in those key territories through phenomenal performance in other global pockets highlighted the widespread demand for the project."
+        ]
+      },
+      {
+        "h": "Surpassing A-Rated Records Globally",
+        "p": [
+          "The project also etched its name into the history books regarding adult-certified cinema. By surpassing previous benchmarks set by Animal, it climbed to become the highest-grossing A-rated Indian film worldwide, before its sequel later pushed that ceiling even higher.",
+          "This global triumph for an adult-certified production proved that mature storytelling, when paired with high production values and intense action, could capture massive worldwide audiences on an unprecedented scale."
+        ]
+      },
+      {
+        "h": "Legacy and Impact on Future Releases",
+        "p": [
+          "Looking back at the past twelve months, the influence of the film on subsequent cinematic strategies is undeniable. It proved that Hindi cinema could conquer multiple financial hurdles simultaneously, inspiring studios to aim higher with large-scale action productions.",
+          "The benchmarks set during this theatrical run continue to serve as a yardstick for upcoming blockbusters. Fans and industry analysts alike view the anniversary not just as a celebration of past numbers, but as a turning point for commercial ambitions in Indian filmmaking."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dhurandhar is celebrating its one-year anniversary after releasing on December 5, 2025, and setting major box office benchmarks for Hindi cinema. The Ranveer Singh starrer directed by Aditya Dhar became the first Bollywood film to cross Rs 800 crore net in India while also emerging as the highest-grossing overseas Indian film of 2025 despite lacking a Gulf release."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar released on December 5, 2025",
+      "Ranveer Singh played Hamza Ali Mazari",
+      "Aditya Dhar directed Dhurandhar",
+      "Dhurandhar crossed Rs 500 crore in India net in 16 days",
+      "Dhurandhar earned Rs 800 crore net in India",
+      "Dhurandhar recorded 28 consecutive days of Rs 10 crore-plus India nett",
+      "Dhurandhar surpassed Animal as the highest-grossing A-rated Indian film worldwide"
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge",
+        "Animal"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar",
+      "Ranveer Singh",
+      "Aditya Dhar",
+      "Dhurandhar box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/04/2763018-dhurandhar-5.jpg",
+        "caption": "Dhurandhar Marks Its One-Year Anniversary After Historic Box Office Run",
+        "source": "DNA India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T21:52:02Z"
+  },
+  "1p1u4ri": {
+    "id": "1p1u4ri",
+    "type": "news",
+    "headline": "Idris Elba Steps Into the World of Espionage With New Spy Novel Exiles",
+    "dek": "After years of fan speculation linking him to the iconic role of 007, Idris Elba is officially entering the espionage genre by co-authoring a brand-new spy novel.",
+    "body": [
+      {
+        "h": "Stepping Into the World of Espionage",
+        "p": [
+          "For quite some time, entertainment enthusiasts have debated the possibility of actor Idris Elba taking on the legendary cinematic role of James Bond. While those discussions ultimately led elsewhere, it appears the acclaimed performer has found a different avenue to leave his distinct mark on the spy thriller genre. Instead of portraying Ian Fleming's famous MI6 agent on screen, Elba is expanding his creative footprint into literature.",
+          "The connection to espionage storytelling is not entirely unfamiliar territory for the actor. His memorable portrayal of John Luther in Luther: The Fallen Sun featured distinct undercover and investigative elements that echoed classic spy adventures, particularly during tense sequences involving clandestine operations and rugged foreign terrain."
+        ]
+      },
+      {
+        "h": "Collaborating on a New Literary Venture",
+        "p": [
+          "The exciting book project brings together Elba and co-author Adam Hamdy to introduce an entirely fresh narrative universe. During an appearance on the morning program Today, Elba officially showcased the striking cover of their upcoming collaboration, generating significant buzz among literary and film fans alike.",
+          "The publication process is being managed by Bantam, which has scheduled the official release for mid-2027. Readers in the United Kingdom will be able to purchase the book slightly earlier in late May, while audiences in the United States can expect copies to hit shelves shortly thereafter."
+        ]
+      },
+      {
+        "h": "Unfolding the Plot in Mauritius",
+        "p": [
+          "The narrative centers around an MI6 operative named Joe Kane, who is dispatched to the scenic island nation of Mauritius. His mission involves looking into a violent assault directed at one of his fellow intelligence colleagues.",
+          "Upon arrival, Kane discovers that local law enforcement officers have already secured a formal confession from a suspect. However, neither Kane nor a sharp local investigator named Aliana Baptiste feels fully convinced that authorities have apprehended the actual perpetrator."
+        ]
+      },
+      {
+        "h": "A Fresh Perspective on Modern Africa",
+        "p": [
+          "A key goal for the authors involves shaping a narrative that highlights contemporary African settings and themes. This creative choice intentionally sets the storyline apart from traditional mid-century spy tales.",
+          "By focusing on modern contexts, the novel aims to give its central operative a fundamentally different relationship with the continent compared to the historical backdrop found in classic espionage literature."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Idris Elba is officially entering the espionage genre by co-authoring a new spy novel titled Exiles alongside Adam Hamdy. The book follows MI6 operative Joe Kane as he investigates an attack in Mauritius and is scheduled for release in May 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Idris Elba appeared on Today on November 30 to showcase the cover of his spy novel Exiles.",
+      "Exiles was co-written by Idris Elba and Adam Hamdy.",
+      "The book will be released in the UK on May 20, 2027, and in the US on May 25, 2027, courtesy of Bantam.",
+      "The story follows MI6 operative Joe Kane and Mauritian detective Aliana Baptiste investigating an attack in Mauritius."
+    ],
+    "entities": {
+      "people": [
+        "Idris Elba",
+        "Adam Hamdy",
+        "Ian Fleming",
+        "Andy Serkis",
+        "Joe Kane",
+        "Aliana Baptiste"
+      ],
+      "titles": [
+        "Luther: The Fallen Sun",
+        "Exiles"
+      ]
+    },
+    "keywords": [
+      "Idris Elba Exiles spy novel",
+      "Idris Elba Adam Hamdy book",
+      "Exiles release date 2027",
+      "Joe Kane MI6 novel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/luther-idris-elba.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Idris Elba Steps Into the World of Espionage With New Spy Novel Exiles",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 20:46:12 GMT"
+  },
+  "d4bab0": {
+    "id": "d4bab0",
+    "type": "news",
+    "headline": "Robert Downey Jr's Dance at CCXP Triggers Fan Frenzy for Avengers: Doomsday",
+    "dek": "Robert Downey Jr energized the crowd at CCXP in São Paulo by breaking into a dance, leading an ensemble cast to promote Avengers: Doomsday ahead of its December 2026 release.",
+    "body": [
+      {
+        "h": "CCXP Convention Appearance",
+        "p": [
+          "The cast of Avengers: Doomsday delivered a memorable convention experience during Marvel Day at CCXP in São Paulo, Brazil. Attendees flooded the venue to catch a glimpse of the major stars scheduled to appear on stage.",
+          "The gathering served as a massive promotional stop for the upcoming Marvel Cinematic Universe project, generating intense excitement among international comic book film enthusiasts."
+        ]
+      },
+      {
+        "h": "Robert Downey Jr's Viral Dance",
+        "p": [
+          "Robert Downey Jr surprised the audience by breaking into a brief dance move during the fan event. The lighthearted moment immediately drew massive cheers from the assembled crowd inside the convention center.",
+          "Clips of the actor's spontaneous choreography quickly circulated across social media platforms through videos captured by attendees, driving high engagement online."
+        ]
+      },
+      {
+        "h": "Exclusive Footage Revealed",
+        "p": [
+          "In addition to the cast interactions, fans present at the venue received an exclusive first look at previously unseen preview material from the film. The special screening heightened anticipation for the narrative direction of the project.",
+          "The preview offered a glimpse into what audiences can expect when the massive superhero feature finally hits theaters globally."
+        ]
+      },
+      {
+        "h": "Star-Studded Marvel Panel",
+        "p": [
+          "The special convention appearance featured a large group of prominent actors alongside Robert Downey Jr. The lineup included Pedro Pascal, Anthony Mackie, Letitia Wright, Simu Liu, and Rebecca Romijn.",
+          "The star power on stage reflected the immense scale of the upcoming production, highlighting the collaborative effort behind the highly anticipated franchise entry."
+        ]
+      },
+      {
+        "h": "Directorial and Production Team",
+        "p": [
+          "Behind the scenes, the project brings back Anthony and Joe Russo to direct the superhero epic. Their return to the director's chair has added substantial credibility and fan confidence to the production.",
+          "Kevin Feige, Louis D'Esposito, and Jonathan Schwartz are attached as producers to oversee the large-scale Marvel Studios release."
+        ]
+      },
+      {
+        "h": "Expansive Ensemble Cast",
+        "p": [
+          "The massive cast list features numerous returning and new actors across the franchise. The roster includes Chris Evans, Chris Hemsworth, Paul Rudd, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, and Ian McKellen.",
+          "Additional ensemble members comprise Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, and David Harbour."
+        ]
+      },
+      {
+        "h": "Indian Theatrical Release Plans",
+        "p": [
+          "The film is scheduled to arrive in Indian cinemas on 17 December 2026, marking a release date that precedes the official US opening by one day.",
+          "Indian audiences will be able to experience the feature in English, Hindi, Tamil, and Telugu, with additional screenings available in Marvel Presented In Infinity Vision and other premium formats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Downey Jr surprised fans at CCXP in São Paulo by dancing on stage alongside fellow cast members of Avengers: Doomsday. The event featured exclusive preview footage and highlighted the film's scheduled December 2026 theatrical release across multiple languages and premium formats."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr returned to the Marvel Cinematic Universe as Doctor Doom.",
+      "The event took place at CCXP in São Paulo, Brazil.",
+      "Avengers: Doomsday will release in Indian cinemas on 17 December 2026.",
+      "The film will be available in English, Hindi, Tamil, and Telugu.",
+      "Anthony and Joe Russo are returning as directors."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Pedro Pascal",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Simu Liu",
+        "Rebecca Romijn",
+        "Anthony Russo",
+        "Joe Russo",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Paul Rudd",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Ian McKellen",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr",
+      "CCXP",
+      "Marvel Cinematic Universe"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/avengersdoomsdayfilm-68811796417146.jpg",
+        "caption": "Robert Downey Jr's Dance at CCXP Triggers Fan Frenzy for Avengers: Doomsday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 02:16:07 +0530"
+  },
+  "11cdvyk": {
+    "id": "11cdvyk",
+    "type": "news",
+    "headline": "Courteney Cox to Portray Serial Killer Dorothea Puente in Upcoming Netflix Limited Series",
+    "dek": "The Friends star is attached to lead and executive produce a new documentary-style dramatic series centering on the notorious 1980s Sacramento murderer.",
+    "body": [
+      {
+        "h": "The New Netflix Project",
+        "p": [
+          "Courteney Cox has signed on to headline an upcoming limited drama series currently in development at Netflix. The project centers on the notorious serial killer and fraudster Dorothea Puente, with Cox taking on the title role.",
+          "In addition to leading the cast as the central figure, the well-known actress will also serve as an executive producer on the program."
+        ]
+      },
+      {
+        "h": "Creative Team and Production",
+        "p": [
+          "The limited series originates from Jenny Bicks, who is handling writing and serving as showrunner, alongside former NBCUniversal television chief Susan Rovner and Rachel Kaplan.",
+          "The production of the show is backed by Paramount Television Studios, which currently operates under Warner Bros. Television Studios."
+        ]
+      },
+      {
+        "h": "Subject Matter and Narrative Style",
+        "p": [
+          "The narrative explores the crimes of Dorothea Puente, a prolific older female serial killer who carried out her murders in Sacramento during the 1980s.",
+          "The program is structured in a documentary style, adopting a chilling and darkly comedic tone that traces events from her initial murder in the early 1980s through a cross-California chase in 1988 that concluded in Los Angeles."
+        ]
+      },
+      {
+        "h": "Background on the Real-Life Case",
+        "p": [
+          "Puente operated a boarding house where she regularly posed as a landlady while targeting elderly and mentally disabled residents in her care.",
+          "She faced trial for nine first-degree murder charges and was ultimately convicted of killing three individuals in 1993."
+        ]
+      },
+      {
+        "h": "Broader Industry Context",
+        "p": [
+          "This television venture arrives alongside another competing project about the same figure, with Geena Davis attached to star as Dorothea Puente in an HBO drama developed by Joshua Michael Stern and Michael Rosenbaum.",
+          "The casting announcement also follows closely on the heels of Netflix acquiring Evil Genius, a true-crime thriller feature directed by Cox that stars Patricia Arquette and David Harbour."
+        ]
+      },
+      {
+        "h": "Key Executive Producers and Collaborators",
+        "p": [
+          "Jenny Bicks brings prior executive producer experience from shows such as Welcome to Flatch, Men In Trees, The Big C, and Divorce, alongside her current work writing The Nanny Diaries for Netflix.",
+          "Additional executive producers on the series include Susan Rovner, Rachel Kaplan, and former NBCUniversal unscripted executive Rod Aissa."
+        ]
+      },
+      {
+        "h": "Cox's Television and Film Background",
+        "p": [
+          "Cox is widely recognized for her starring role in Friends, her portrayal of Gale Weathers in the Scream film franchise, and her television work in ABC comedy Cougar Town and Starz horror comedy Shining Vale.",
+          "In connection with her career representation, the actress is managed by Brillstein Partners and WME."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Courteney Cox will star as serial killer Dorothea Puente in a new documentary-style limited series in development at Netflix. The project is executive produced by Cox alongside Jenny Bicks, Susan Rovner, and Rachel Kaplan, and is produced by Paramount Television Studios."
+        ]
+      }
+    ],
+    "facts": [
+      "Courteney Cox is set to star as Dorothea Puente in a new limited drama series at Netflix.",
+      "The series is produced by Paramount Television Studios under Warner Bros. Television Studios.",
+      "Dorothea Puente was a serial killer who operated in Sacramento in the 1980s.",
+      "Puente was tried for nine first-degree murder charges and convicted of killing three people in 1993.",
+      "Geena Davis is attached to a separate Dorothea Puente project in the works at HBO.",
+      "Netflix recently acquired the true-crime thriller feature Evil Genius directed by Courteney Cox."
+    ],
+    "entities": {
+      "people": [
+        "Courteney Cox",
+        "Dorothea Puente",
+        "Jenny Bicks",
+        "Susan Rovner",
+        "Rachel Kaplan",
+        "Geena Davis",
+        "Joshua Michael Stern",
+        "Michael Rosenbaum",
+        "Patricia Arquette",
+        "David Harbour",
+        "Rod Aissa",
+        "Padma Lakshmi"
+      ],
+      "titles": [
+        "Dorothea",
+        "Sex and the City",
+        "Evil Genius",
+        "Welcome to Flatch",
+        "Men In Trees",
+        "The Big C",
+        "Divorce",
+        "The Nanny Diaries",
+        "America's Culinary Cup",
+        "Bella from Barneys",
+        "Friends",
+        "Scream",
+        "Cougar Town",
+        "Shining Vale"
+      ]
+    },
+    "keywords": [
+      "Courteney Cox Dorothea",
+      "Dorothea Puente Netflix series",
+      "Jenny Bicks Netflix show",
+      "Courteney Cox serial killer"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/split-image-1500-1.jpg?w=1024",
+        "caption": "Courteney Cox to Portray Serial Killer Dorothea Puente in Upcoming Netflix Limited Series",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 20:45:00 +0000"
   }
 };
