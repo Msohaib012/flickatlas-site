@@ -333140,5 +333140,400 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 12:22:56 +0000"
+  },
+  "16lhv1b": {
+    "id": "16lhv1b",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+    "dek": "Shraddha Kapoor returns to the big screen after a two-year hiatus with the musical biographical drama Eetha, facing off against Salman Khan's Maatrubhumi at the box office.",
+    "body": [
+      {
+        "h": "Opening Day Box Office Figures",
+        "p": [
+          "Shraddha Kapoor's latest cinematic outing, Eetha, generated ₹ 3.81 crore net in India by 6 pm on its release day. The musical biography is currently locked in a close box office race with Salman Khan's Maatrubhumi, which brought in ₹ 3.85 crore during the same timeframe.",
+          "Industry tracking anticipates that Eetha will secure a total opening-day collection between ₹ 8 crore and ₹ 10 crore net across India. Despite the pre-release anticipation and hype, these numbers fall significantly short of Shraddha Kapoor's previous major successes such as Stree 2 and Tu Jhoothi Main Makkaar."
+        ]
+      },
+      {
+        "h": "Comparison With Past Releases",
+        "p": [
+          "The opening numbers for Eetha are substantially lower than what fans witnessed with Kapoor's earlier blockbusters, notably Stree 2, which hauled ₹ 60 crore, and Tu Jhoothi Main Makkaar, which debuted with ₹ 15.73 crore.",
+          "In addition, the film's figures trail behind director Laxman Utekar's previous historical action venture, Chhaava, which pulled off an opening day collection of ₹ 31 crore at the box office."
+        ]
+      },
+      {
+        "h": "Placement Among Women-Led Films",
+        "p": [
+          "Despite trailing her personal bests, Eetha is positioned to rank among the highest-opening women-led films in the country. Other notable openers in this category include Gangubai Kathiawadi at ₹ 10.50 crore, Alpha at ₹ 9.25 crore, and Raazi at ₹ 7.53 crore.",
+          "Additional comparable women-led openings feature The Kerala Story with ₹ 8.04 crore, Veere Di Wedding at ₹ 10.7 crore, and Crew matching Alpha at ₹ 9.25 crore on their respective opening days."
+        ]
+      },
+      {
+        "h": "Plot and Cultural Roots",
+        "p": [
+          "Directed by Laxman Utekar and produced under the banner of Maddock Films, Eetha is a biographical drama deeply embedded in Maharashtra's traditional tamasha and lavani performance arts. The narrative draws inspiration from the legendary life of Vithabai Narayangaonkar.",
+          "The storyline follows a resilient woman who chooses to defy conventional societal norms and overcome massive odds to secure a permanent place in history. Shraddha Kapoor takes on the mantle of playing this iconic lavani and tamasha artiste on screen."
+        ]
+      },
+      {
+        "h": "Cast and Crew Performances",
+        "p": [
+          "Alongside Shraddha Kapoor, the film features Randeep Hooda and Mohammed Zeeshan Ayyub in vital supporting roles. While the lead performance drew mixed feedback—with some viewers lauding it as career-best work and others critiquing the dialogue delivery—the supporting actors earned widespread praise.",
+          "Critics pointed out shortcomings in the screenplay, yet the musical score composed by Ajay-Atul succeeded in making a lasting and memorable impact on the audiences who watched the film."
+        ]
+      },
+      {
+        "h": "Shraddha Kapoor's Perspective",
+        "p": [
+          "Addressing the media at the film's trailer launch event, Shraddha Kapoor expressed immense pride in being associated with the project. She emphasized that she does not measure her worth through box office records or numbers.",
+          "She further remarked that the industry requires quality stories regardless of whether they are traditionally categorized as women-oriented or men-oriented, dismissing such divisions as a narrow way of thinking."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor returned after a two-year break with Eetha, directed by Laxman Utekar, yielding ₹ 3.81 crore net by 6 pm on day one and competing directly with Salman Khan's Maatrubhumi. While reviews and the screenplay received mixed reactions, the musical biographical drama stands to join the ranks of prominent women-led film openings."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha collected ₹ 3.81 crore net in India by 6 pm on day 1.",
+      "Maatrubhumi collected ₹ 3.85 crore by 6 pm.",
+      "Eetha is expected to open with ₹ 8- ₹ 10 crore net in India.",
+      "Stree 2 opened with ₹ 60 crore.",
+      "Tu Jhoothi Main Makkaar opened with ₹ 15.73 crore.",
+      "Chhaava opened with ₹ 31 crore.",
+      "Gangubai Kathiawadi opened with ₹ 10.50 crore.",
+      "Alpha opened with ₹ 9.25 crore.",
+      "Raazi opened with ₹ 7.53 crore.",
+      "The Kerala Story opened with ₹ 8.04 crore.",
+      "Veere Di Wedding opened with ₹ 10.7 crore.",
+      "Crew opened with ₹ 9.25 crore.",
+      "The film released on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Ajay-Atul",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Stree 2",
+        "Tu Jhoothi Main Makkaar",
+        "Chhaava",
+        "Gangubai Kathiawadi",
+        "Alpha",
+        "Raazi",
+        "The Kerala Story",
+        "Veere Di Wedding",
+        "Crew"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Laxman Utekar Eetha",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Shraddha__1796383741930_qQtw_1796383742176_ZsqO_985b06f8-ba6c-4973-b3fa-833396b1b312_qWDW.png",
+        "caption": "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:17:07 +0530"
+  },
+  "ygv1cp": {
+    "id": "ygv1cp",
+    "type": "news",
+    "headline": "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+    "dek": "The Marvel star was speaking with a news outlet during a promotional appearance when an unidentified person leaped over the barricade, prompting swift intervention from security personnel.",
+    "body": [
+      {
+        "h": "The Incident in Australia",
+        "p": [
+          "A promotional event for the upcoming blockbuster in Australia turned chaotic when an uninvited individual breached the security barriers and rushed toward the stage. The incident unfolded on Friday while the prominent actor, known for portraying the iconic superhero Thor within the expansive Marvel Cinematic Universe, was engaged in an interview.",
+          "As the individual advanced rapidly past the restricted perimeter, nearby protection officers reacted instantly. They tackled the trespasser directly to the ground, neutralizing the potential threat before further escalation could occur in front of the gathered onlookers."
+        ]
+      },
+      {
+        "h": "Interview Interrupted",
+        "p": [
+          "The sudden breach occurred while the performer was speaking with 10 News entertainment editor Angela Bishop. The unexpected rush created immediate pandemonium at the venue, leaving media personnel and attendees startled by the aggressive approach.",
+          "Bishop later described the ordeal as a frightening experience, noting that the individual was actively lunging toward the actor. During the commotion, the journalist sustained a hit to her chin, while her cameraman suffered bruises on his back from the individual climbing over personnel."
+        ]
+      },
+      {
+        "h": "Calm Response from the Actor",
+        "p": [
+          "Despite the alarming nature of the sudden outburst, the Marvel star maintained a remarkably composed demeanor throughout the episode. Raising his hands, he attempted to de-escalate the tension by vocalizing caution to the approaching individual.",
+          "Reflecting on the chaotic moment afterward, the actor humorously quipped that he initially mistook the aggressive lunge for an eccentric display of affection or a misguided attempt at a cuddle before realizing the reality of the situation."
+        ]
+      },
+      {
+        "h": "Gratitude and Security Intervention",
+        "p": [
+          "In the immediate aftermath of the security breach, media representatives and crew members expressed deep appreciation for the swift actions taken by the venue's protection detail. The on-site guards were commended for executing their duties promptly and preventing a worse outcome.",
+          "The journalist involved publicly thanked the actor for looking out for her safety during the scuffle. Meanwhile, local broadcasting coverage referred to the unidentified male trespasser as a serial pest whose identity remains withheld."
+        ]
+      },
+      {
+        "h": "Broader Industry Precedents",
+        "p": [
+          "This alarming occurrence draws sharp parallels to previous security lapses during major cinematic promotional tours. A notable incident took place last year during the global press tour for another major release, when an individual rushed toward a primary cast member at a premiere.",
+          "In that prior case, the offender was successfully apprehended, identified subsequently as Johnson Wen, and eventually handed a brief prison sentence of nine days for the breach, highlighting ongoing security concerns for high-profile public gatherings."
+        ]
+      },
+      {
+        "h": "Global Tour Context",
+        "p": [
+          "The Australian gathering served as the inaugural stop for an extensive international promotional circuit for the highly anticipated ensemble film. Representatives for the major studios and the actor have not issued formal statements regarding the breach.",
+          "The feature film central to the promotional tour is scheduled to hit cinema screens globally later in the month, generating massive fan anticipation despite the unexpected disruption during its kick-off event."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An unidentified individual breached security barriers at a promotional event in Australia and charged at actor Chris Hemsworth while he was being interviewed. Security personnel quickly subdued the trespasser, while the actor maintained his composure and ensured the safety of those nearby during the sudden disturbance."
+        ]
+      }
+    ],
+    "facts": [
+      "The incident occurred on Friday, Dec 4, 2026.",
+      "The event took place in Australia.",
+      "Chris Hemsworth was speaking to 10 News entertainment editor Angela Bishop.",
+      "Avengers: Doomsday opens in theaters Dec. 18, 2026.",
+      "Ariana Grande was rushed at by Johnson Wen during the Wicked: For Good press tour in Singapore, resulting in a nine-day prison sentence."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Angela Bishop",
+        "Johnson Wen",
+        "Ariana Grande"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Wicked: For Good"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Avengers Doomsday Australia",
+      "Chris Hemsworth charged at event",
+      "Avengers Doomsday Australia press tour",
+      "Angela Bishop Chris Hemsworth interview"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/chris-hemsworth.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 11:41:17 +0000"
+  },
+  "8a8j11": {
+    "id": "8a8j11",
+    "type": "news",
+    "headline": "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+    "dek": "A special MCOCA court in Mumbai has denied bail to Harpal Singh, citing his alleged involvement in the planning and conspiracy behind the 2024 attack outside actor Salman Khan's residence.",
+    "body": [
+      {
+        "h": "Court Rejects Bail Plea",
+        "p": [
+          "A special MCOCA court has officially turned down the bail application submitted by Harpal Singh. He is one of the individuals accused in connection with the firearms incident that targeted Bollywood actor Salman Khan's home.",
+          "During the recent proceedings, the presiding judge evaluated the details presented by the prosecution. The court noted that the available facts point directly to his alleged participation in the conspiracy and planning stages of the attack."
+        ]
+      },
+      {
+        "h": "Arguments From the Defense",
+        "p": [
+          "Legal representation for Harpal Singh maintained his innocence during the hearing. The defense argued that he had been wrongfully implicated in the criminal proceedings.",
+          "Despite these arguments and the defense's submission, the court chose to dismiss the application after reviewing all the material presented before the bench."
+        ]
+      },
+      {
+        "h": "The Galaxy Apartment Firing Incident",
+        "p": [
+          "The case stems from a high-profile security breach that occurred on April 14, 2024. Two individuals riding a motorcycle arrived outside Galaxy Apartment in Bandra, Mumbai, and discharged firearms before fleeing the scene.",
+          "The unexpected shooting triggered a massive law enforcement response and a wide-ranging investigation. Investigators subsequently identified multiple suspects linked to the unfolding conspiracy."
+        ]
+      },
+      {
+        "h": "Alleged Gang Involvement",
+        "p": [
+          "According to submissions from the prosecution, the shooting was orchestrated as part of a larger criminal plot. Authorities attribute the operation to an organized syndicate led by Lawrence Bishnoi and Anmol Bishnoi.",
+          "Investigators allege that the network operated with coordinated precision, targeting high-profile figures and executing carefully planned intimidation tactics."
+        ]
+      },
+      {
+        "h": "Specific Allegations Against Harpal Singh",
+        "p": [
+          "Court records and investigative findings detail specific accusations against Harpal Singh, who is also known by alternative names such as Harry and Pali Hardeep Singh.",
+          "Allegations suggest he maintained active communication with other suspects, provided financial assistance, and helped coordinate logistics for the crime. He is further accused of transmitting photographs and video footage of the actor's residence to the gunmen and other syndicate members."
+        ]
+      },
+      {
+        "h": "Anmol Bishnoi's Surrender Plea",
+        "p": [
+          "In a related development earlier in the year, Anmol Bishnoi approached a special court in Mumbai with a formal plea. He requested permission to surrender to the authorities.",
+          "According to his filing submitted in July, the request was made with the stated intention of facilitating a fair trial and pursuing legal justice."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A special MCOCA court rejected the bail application of Harpal Singh due to his alleged role in the conspiracy behind the 2024 firing incident outside Salman Khan's Mumbai residence. The prosecution alleges that the attack was tied to an organized criminal gang, while legal proceedings and investigations into the matter remain ongoing."
+        ]
+      }
+    ],
+    "facts": [
+      "The bail rejection occurred on December 4, 2026.",
+      "The firing incident took place on April 14, 2024.",
+      "The incident happened outside Galaxy Apartment in Bandra, Mumbai.",
+      "Special Judge Satyanarayan R. Navander rejected the bail plea.",
+      "Anmol Bishnoi moved a plea to surrender in July."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Harpal Singh",
+        "Satyanarayan R. Navander",
+        "Lawrence Bishnoi",
+        "Anmol Bishnoi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salman Khan house firing case",
+      "Harpal Singh bail plea",
+      "Special MCOCA court",
+      "Lawrence Bishnoi gang"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136451964,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T17:06:09+05:30"
+  },
+  "1febq9d": {
+    "id": "1febq9d",
+    "type": "news",
+    "headline": "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh",
+    "dek": "The annual celebration of creative excellence during the Singapore Media Festival spotlighted standout regional titles, awarding major honors to Singaporean animation The Violinist and Prime Video investigative series Raakh.",
+    "body": [
+      {
+        "h": "Celebrating Excellence at the Asian Academy Creative Awards",
+        "p": [
+          "The creative landscape of the region celebrated a major gathering as the Asian Academy Creative Awards announced its latest slate of winners. Held annually as a prominent part of the Singapore Media Festival, the event honors extraordinary storytelling, technical execution, and performances across television, streaming, and film. This year's ceremony brought international attention to remarkable productions originating from various countries, highlighting the diverse talents driving modern entertainment forward.",
+          "Industry professionals and creators gathered to witness regional competitors vie for top honors across numerous specialized categories. From gripping crime investigations to beautifully crafted animated features, the awards underscored the growing global appeal and high production standards of Asian cinema and television. The ceremony proved to be a competitive arena, with multiple nations securing impressive tallies of trophies."
+        ]
+      },
+      {
+        "h": "Major Triumphs for Singaporean and Indian Productions",
+        "p": [
+          "Singapore enjoyed a stellar showing at the ceremony, capturing a total of seven wins and finishing just behind Japan, which claimed eight. Among the standout local achievements was the animated feature The Violinist, which clinched both Best Feature Film and Best Animation. Co-directed by Ervin Han and Raúl García, the film is a collaborative effort involving Robot Playground Media, TV On Producciones, and Altri Occhi. The narrative centers on a woman's emotional journey to find her long-lost love following their separation during World War II.",
+          "Meanwhile, India secured a prestigious win in the episodic category with Prime Video's investigative crime series Raakh taking home Best Drama Series. Produced by Endemol Shine India, the gritty series is set in 1978 and stars Sonali Bendre, Ali Fazal, and Aamir Bashir. The plot follows a dedicated police officer leading an intensive nationwide manhunt after two teenage siblings vanish in New Delhi. Additionally, Prime Video's The Family Man Season 3 earned the title of Best Original Production By A Streamer."
+        ]
+      },
+      {
+        "h": "Acting Honors and Tight Regional Competitions",
+        "p": [
+          "The acting categories featured fierce competition and notable achievements across different territories. In the leading performance races, Japan's Yuki Yamada claimed Best Actor In A Lead Role for his work in Swords Over Plowshares after winning a tense tie-break vote against host nation Singapore's Bai Yu. Japan secured a double win in the major acting categories as Non earned Best Actress In A Leading Role for her performance in Miss King.",
+          "Other regional acting winners included Taiwan's Kuo Shu-Yao, who won Best Actor/Actress In A Comedy Role for The Accidental Influencer: Love Me If You Dare. In the supporting categories, the Philippines celebrated Mon Confiado winning Best Actor In A Supporting Role for Savageland, while Thailand's Namtan Tipnaree Weerawatnodom received the award for Best Actress In A Supporting Role for her work."
+        ]
+      },
+      {
+        "h": "Directing and Technical Excellence Across Asia",
+        "p": [
+          "Directing and technical achievements were heavily recognized throughout the diverse winners list. Kazutaka Watanabe earned Best Direction (Scripted) for Chiruran: Shinsengumi Requiem, while Nurhanisham Muhammad captured the Feature Film directing prize for Malam Terlarang, also known as Forbidden Night, representing Malaysia through Astro Shaw and Infinitus Productions.",
+          "Technical mastery was similarly celebrated, with contributions in cinematography, editing, and visual effects receiving accolades. Notable technical mentions included Tetsuo Nagata winning Best Cinematography (Fiction) for the project 120 Bahadur, and Alice in Borderland Season 3 taking home awards for visual effects and editing through the work of Tomofumi Akahane and Tsuyoshi Imai respectively."
+        ]
+      },
+      {
+        "h": "Broader Category Winners and Global Impact",
+        "p": [
+          "The expansive list of category winners reflected the rich variety of storytelling formats proliferating across different platforms. From short-form content and micro-dramas to documentary series and non-scripted entertainment, creators from Chinese Mainland, Hong Kong SAR, Korea, Australia, and other territories were honored for their unique contributions. Shows like Strange Chronicles of Tang and Inside Unit 731: Japan's Secret Human Experiments added further prestige to their respective studios.",
+          "The ceremony also acknowledged broader industry contributions, granting the Global Impact Award to Xu Kai from the Chinese Mainland. These diverse awards reinforce the event's ongoing role in fostering cross-border appreciation and connecting regional creators with broader international audiences through festivals and streaming platforms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Asian Academy Creative Awards, held during the Singapore Media Festival, recognized top regional talent with Singaporean animated feature The Violinist and Prime Video's Indian crime series Raakh taking home major awards. The ceremony featured competitive wins across acting, directing, and technical categories for countries including Japan, Taiwan, and the Philippines.",
+          "Japan led the overall wins with eight trophies, while host nation Singapore closely followed with seven. The event highlighted the breadth of quality content being produced across streaming services, television networks, and film studios in Asia."
+        ]
+      }
+    ],
+    "facts": [
+      "Singapore secured seven wins at the Asian Academy Creative Awards.",
+      "Japan won eight awards at the event.",
+      "The Violinist won Best Feature Film and Best Animation.",
+      "Raakh won Best Drama Series.",
+      "The Family Man Season 3 won Best Original Production By A Streamer.",
+      "Yuki Yamada won Best Actor In A Lead Role for Swords Over Plowshares.",
+      "Non won Best Actress In A Leading Role for Miss King.",
+      "Mon Confiado won Best Actor In A Supporting Role for Savageland."
+    ],
+    "entities": {
+      "people": [
+        "Jesse Whittock",
+        "Ervin Han",
+        "Raúl García",
+        "Sonali Bendre",
+        "Ali Fazal",
+        "Aamir Bashir",
+        "Yuki Yamada",
+        "Bai Yu",
+        "Non",
+        "Kuo Shu-Yao",
+        "Mon Confiado",
+        "Namtan Tipnaree Weerawatnodom",
+        "Kazutaka Watanabe",
+        "Nurhanisham Muhammad",
+        "Xu Kai"
+      ],
+      "titles": [
+        "The Violinist",
+        "Raakh",
+        "The Family Man Season 3",
+        "Swords Over Plowshares",
+        "Miss King",
+        "The Accidental Influencer: Love Me If You Dare",
+        "Savageland",
+        "Chiruran: Shinsengumi Requiem",
+        "Malam Terlarang",
+        "120 Bahadur",
+        "Alice in Borderland Season 3",
+        "Strange Chronicles of Tang",
+        "Inside Unit 731: Japan's Secret Human Experiments"
+      ]
+    },
+    "keywords": [
+      "The Violinist film",
+      "Raakh Prime Video",
+      "Asian Academy Creative Awards",
+      "Sonali Bendre Raakh",
+      "The Family Man Season 3"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/The-Violinist-and-Raakh.png?w=1024",
+        "caption": "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:03:57 +0000"
   }
 };

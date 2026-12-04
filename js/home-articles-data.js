@@ -84,6 +84,61 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 17:49:59 +0530"
   },
+  "1febq9d": {
+    "id": "1febq9d",
+    "type": "news",
+    "headline": "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh",
+    "dek": "The annual celebration of creative excellence during the Singapore Media Festival spotlighted standout regional titles, awarding major honors to Singaporean animation The Violinist and Prime Video investigative series Raakh.",
+    "entities": {
+      "people": [
+        "Jesse Whittock",
+        "Ervin Han",
+        "Raúl García",
+        "Sonali Bendre",
+        "Ali Fazal",
+        "Aamir Bashir",
+        "Yuki Yamada",
+        "Bai Yu",
+        "Non",
+        "Kuo Shu-Yao",
+        "Mon Confiado",
+        "Namtan Tipnaree Weerawatnodom",
+        "Kazutaka Watanabe",
+        "Nurhanisham Muhammad",
+        "Xu Kai"
+      ],
+      "titles": [
+        "The Violinist",
+        "Raakh",
+        "The Family Man Season 3",
+        "Swords Over Plowshares",
+        "Miss King",
+        "The Accidental Influencer: Love Me If You Dare",
+        "Savageland",
+        "Chiruran: Shinsengumi Requiem",
+        "Malam Terlarang",
+        "120 Bahadur",
+        "Alice in Borderland Season 3",
+        "Strange Chronicles of Tang",
+        "Inside Unit 731: Japan's Secret Human Experiments"
+      ]
+    },
+    "keywords": [
+      "The Violinist film",
+      "Raakh Prime Video",
+      "Asian Academy Creative Awards",
+      "Sonali Bendre Raakh",
+      "The Family Man Season 3"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/The-Violinist-and-Raakh.png?w=1024",
+        "caption": "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:03:57 +0000"
+  },
   "j3p6u": {
     "id": "j3p6u",
     "type": "news",
@@ -149,6 +204,113 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 11:53:17 +0000"
+  },
+  "16lhv1b": {
+    "id": "16lhv1b",
+    "type": "news",
+    "headline": "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+    "dek": "Shraddha Kapoor returns to the big screen after a two-year hiatus with the musical biographical drama Eetha, facing off against Salman Khan's Maatrubhumi at the box office.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Ajay-Atul",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Stree 2",
+        "Tu Jhoothi Main Makkaar",
+        "Chhaava",
+        "Gangubai Kathiawadi",
+        "Alpha",
+        "Raazi",
+        "The Kerala Story",
+        "Veere Di Wedding",
+        "Crew"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Laxman Utekar Eetha",
+      "Salman Khan Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Shraddha__1796383741930_qQtw_1796383742176_ZsqO_985b06f8-ba6c-4973-b3fa-833396b1b312_qWDW.png",
+        "caption": "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:17:07 +0530"
+  },
+  "ygv1cp": {
+    "id": "ygv1cp",
+    "type": "news",
+    "headline": "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+    "dek": "The Marvel star was speaking with a news outlet during a promotional appearance when an unidentified person leaped over the barricade, prompting swift intervention from security personnel.",
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Angela Bishop",
+        "Johnson Wen",
+        "Ariana Grande"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Wicked: For Good"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Avengers Doomsday Australia",
+      "Chris Hemsworth charged at event",
+      "Avengers Doomsday Australia press tour",
+      "Angela Bishop Chris Hemsworth interview"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/chris-hemsworth.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 11:41:17 +0000"
+  },
+  "8a8j11": {
+    "id": "8a8j11",
+    "type": "news",
+    "headline": "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+    "dek": "A special MCOCA court in Mumbai has denied bail to Harpal Singh, citing his alleged involvement in the planning and conspiracy behind the 2024 attack outside actor Salman Khan's residence.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Harpal Singh",
+        "Satyanarayan R. Navander",
+        "Lawrence Bishnoi",
+        "Anmol Bishnoi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salman Khan house firing case",
+      "Harpal Singh bail plea",
+      "Special MCOCA court",
+      "Lawrence Bishnoi gang"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136451964,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T17:06:09+05:30"
   },
   "s0kkao": {
     "id": "s0kkao",
@@ -4501,155 +4663,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-03T09:52:18Z"
-  },
-  "kl61j6": {
-    "id": "kl61j6",
-    "type": "news",
-    "headline": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
-    "dek": "Early reviews for Denis Villeneuve's sci-fi epic have arrived following its world premiere, drawing comparisons to legendary trilogies like The Lord of the Rings and The Godfather Part II.",
-    "entities": {
-      "people": [
-        "Denis Villeneuve",
-        "Jordan Farley",
-        "Hoai-Tran Bui",
-        "Rachel Leishman",
-        "Hans Zimmer",
-        "Erik Davis",
-        "Robert Pattinson",
-        "Scott Menzel",
-        "David Ehrlich",
-        "Timothée Chalamet",
-        "Zendaya",
-        "Anya Taylor-Joy",
-        "Florence Pugh",
-        "Fay Watson"
-      ],
-      "titles": [
-        "Dune 3",
-        "Dune: Messiah",
-        "The Lord of the Rings",
-        "Dune: Part Three",
-        "The Godfather Part II",
-        "Mortal Kombat",
-        "Star Wars: Starfighter"
-      ]
-    },
-    "keywords": [
-      "Dune 3 first reactions",
-      "Denis Villeneuve Dune Part Three",
-      "Timothée Chalamet Dune 3",
-      "Robert Pattinson Dune 3"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/ZEUVoNwNP9T3gikKt2xRRj-1920-80.jpg",
-        "caption": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
-        "source": "Total Film (GamesRadar)"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 09:38:48 +0000"
-  },
-  "1uls8iz": {
-    "id": "1uls8iz",
-    "type": "news",
-    "headline": "Teenager tragically passes away from undiagnosed heart condition at Glasgow concert",
-    "dek": "Seventeen-year-old Ebony Morrice suffered a sudden cardiac arrest at an OVO Hydro arena concert, prompting her grieving family to champion young heart screenings.",
-    "entities": {
-      "people": [
-        "Ebony Morrice",
-        "Alex Warren",
-        "Melanie"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Ebony Morrice",
-      "Alex Warren concert Glasgow",
-      "Ebs Memorial Fund",
-      "Cardiac Risk in the Young"
-    ],
-    "images": [
-      {
-        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt34369d844e69b863/6b112546418c800a8d49a33c/ebony_morrice.webp",
-        "caption": "Teenager tragically passes away from undiagnosed heart condition at Glasgow concert",
-        "source": "LADbible"
-      }
-    ],
-    "published": "2026-12-03T08:27:10.520Z"
-  },
-  "1kz0062": {
-    "id": "1kz0062",
-    "type": "news",
-    "headline": "Avengers: Doomsday Shatters Records as Movie Tickets Hit Rs. 10,000",
-    "dek": "Multiplexes in Mumbai and Ahmedabad have taken cinematic pricing to unprecedented heights, listing single tickets for the upcoming superhero blockbuster at an astonishing Rs. 10,000.",
-    "entities": {
-      "people": [
-        "Joe Russo",
-        "Stephen McFeely"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Ramayana",
-        "Dhurandhar The Revenge"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday ticket price",
-      "Avengers Doomsday Rs 10000 ticket",
-      "PVR Lower Parel Avengers Doomsday",
-      "PVR Palladium Ahmedabad ticket price"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Avengers-1.jpg",
-        "caption": "Avengers: Doomsday Shatters Records as Movie Tickets Hit Rs. 10,000",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 10:27:09 +0200"
-  },
-  "1uryr9u": {
-    "id": "1uryr9u",
-    "type": "news",
-    "headline": "Malayalam Action Drama Law And Order Sets December OTT Premiere Date",
-    "dek": "Director Ranjith's Malayalam film Law And Order, starring Prakash Varma and featuring a special appearance by Mammootty, is heading to digital platforms.",
-    "entities": {
-      "people": [
-        "Prakash Varma",
-        "Mammootty",
-        "Ranjith",
-        "Udaykrishna",
-        "Shersha Sherief",
-        "Abhirami",
-        "Shankar Ramakrishnan",
-        "Joy Mathew",
-        "Suresh Krishna",
-        "V K Prakash",
-        "Biji Bal",
-        "Joe Daniel",
-        "Don Max",
-        "Gopi Sundar"
-      ],
-      "titles": [
-        "Law And Order",
-        "Black"
-      ]
-    },
-    "keywords": [
-      "Law And Order OTT release",
-      "Mammootty Law And Order",
-      "Prakash Varma Malayalam movie",
-      "ManoramaMAX Law And Order",
-      "Ranjith film release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/lawandorder-88491796286178.jpg",
-        "caption": "Malayalam Action Drama Law And Order Sets December OTT Premiere Date",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 13:54:02 +0530"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T14:51:07Z",
-    "run_id": "47131348585",
-    "status": "success",
-    "checked": {
-     "candidates": 389,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Teen Tigada, Badhaai Ho, Mimi: 5 Films & Web Series About Pregnancy And Life-Changing Choices To Watch On OTT",
-      "Humari Radha Twist: Major Insult For Radha As Girdhar Mocks Her Educational Qualifications In Anmol TV Show",
-      "Eetha First Review: Shraddha Kapoor's Film Termed As Electrifying; A Women-Centric Movie With Strong...",
-      "Mitti De Baway Ep22 Release Date In India: Will Wahaj-Mahira's Show's New Episode Be Delayed For Premiere?",
-      "Samantha Ruth Prabhu Shares Postpartum Recovery Update Two Weeks After Welcoming Baby Boy Dev",
-      "Dada Box Office: Where Will It Stand Among Tollywood’s Top 10 Openers Of 2026?",
-      "Vrushakarma vs Alias Rukmini Box Office Day 1 Advance Booking: Naga Chaitanya Starrer Leads By 61% In Gross Collections",
-      "Hail Mary Box Office Day 7: Surpasses The Lifetime Collections Of I, Nobody & Kattalan!",
-      "Spider-Man: Brand New Day North America Box Office: Eyes The No. 1 Spot This Weekend With Its Re-Release!",
-      "Eetha Box Office Day 1 Prediction: Shraddha Kapoor Eyes Her 10th Biggest Bollywood Opening, With A Chance To Secure 8th Place!",
-      "November 2026 North America Box Office: The Hunger Games: Sunrise On The Reaping Dominates With 30% Of The Monthly Gross!",
-      "Manoj Bajpayee EXPLAINS why he hasn't worked with SRK since 'Veer-Zaara': 'Our worlds are different'",
-      "Nivin Pauly dreams of Rs 1000 cr film and Oscar for Malayalam cinema: 'It will happen'",
-      "Samantha Ruth Prabhu shares first postpartum picture, opens up about recovery",
-      "Hansal Mehta questions FWICE over demand to curb Pakistani content: 'Clean the toilets before'",
-      "Rajan Vagaiyaraa: Vetrimaaran reunites with Ken Karunas after Asuran and Vidhuthalai Part 2 for gangster drama",
-      "2 weeks postpartum, Samantha Ruth Prabhu says she's grateful for what her body has carried her through; there's no medal for faster recovery",
-      "Swara Bhasker supports husband Fahad Ahmad's NCP (SP) resignation over delimitation bill, says daughter Raabiyaa would be proud of his integrity",
-      "Delhi High Court allows Sanjay Dutt's liquor brand to use 'Never Give In' tagline",
-      "They abuse the sh*t out of me: Maatrubhumi director on Salman fans, song backlash"
-     ],
-     "updated": [],
-     "count": 378,
-     "detail": "389 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T15:52:01Z",
     "run_id": "47143400718",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "398 stories, 0 duplicates removed, 17 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T14:52:01Z",
-    "run_id": "47131348585",
+    "run_at": "2026-12-04T13:51:06Z",
+    "run_id": "47347737741",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 393,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
-      "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
-      "Humari Radha Twist: Girdhar Mocks Radha's Education",
-      "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality"
+      "Eetha OTT Release Date, Platform: Here’s When Shraddha Kapoor’s Eetha Is Likely To Stream Online - UPDATE",
+      "Mayan Box Office Collection Day 2 Prediction: Jayasurya's Film Eyes Another ₹3 Crore+ Day In Kerala",
+      "Eetha Box Office Collection: Hit or Flop, Budget, Records; Everything To Know About Shraddha Kapoor's Film",
+      "Alias Rukmini X Review: Great Acting, Preachy & Predictable- Netizens Share Thoughts On Nithiin’s Latest Film",
+      "The Man With The Bag Ending Explained: How Does Arnold Schwarzenegger’s Santa Save Christmas With Vance?",
+      "Vrushakarma North America Box Office: Needs 94% More Earnings Than Thandel To Achieve Breakeven",
+      "Vrushakarma X Review: Weak Screenplay, Sparsh Shrivastava Delivers & AI Slop Climax- Netizens Have Mixed Response To Naga Chaitanya Starrer",
+      "OM Box Office Collection Day 14: Likely To Finish Its Run As Dhanush’s 4th Highest-Grossing Film In India",
+      "Yeh Prem Mol Liya Opening Week Box Office: Ayushmann Khurrana and Sharvari starrer collects Rs 19 crore in 7 days",
+      "Ramayana India Box Office Collections: Ranbir Kapoor and Yash starrer smashes Rs 58 crore in Week 4, nets Rs 1012 crore in 29 days",
+      "Salman Khan house firing case: Court rejects accused's bail plea",
+      "Eetha box office collection day 1 (live updates): Shraddha Kapoor's film leads the box office clash with Salman Khan's Maatrubhumi",
+      "Maatrubhumi box office collection day 1 (live updates): Salman Khan film collects only  ₹2 crore so far, lags behind Eetha",
+      "Divyanka Tripathi and Vivek Dahiya open up about miscarriage before welcoming twins to Parineeti Chopra",
+      "Exclusive | Inside Rinku Singh and Priya Saroj's wedding in Lucknow: Ivory sherwani, maroon lehnga, Kuldeep, Yuzi as baraatis and a starry reception",
+      "Train review: Vijay Sethupathi's thriller high on eccentricity, low on balance",
+      "Find me in every lifetime: Sonam Kapoor's loving anniversary wish for husband Anand",
+      "Quentin Tarantino Officially Reconsiders His 10-Movie Retirement Rule",
+      "10 Netflix Original Shows That Became Streaming Smashes After One Season",
+      "The 6 Most Bingeable Sci-Fi Shows You Can Finish in a Weekend"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 380,
+     "detail": "393 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1489,27 +1466,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T13:51:59Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+      "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+      "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+      "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T15:54:10Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 524,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 521, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1923,26 +1905,27 @@
      "detail": "now 538, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T14:52:04Z",
-    "run_id": "47131348585",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T13:51:59Z",
+    "run_id": "47347737741",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 541,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 538, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2426,27 +2409,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T13:57:02Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "ygv1cp",
+      "189u4lr",
+      "v91faj",
+      "139nxbd",
+      "gja9l8",
+      "1vtxgwk",
+      "eopce3",
+      "1h05f38"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T14:52:02Z",
-    "run_id": "47131348585",
-    "status": "success",
-    "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2860,19 +2851,27 @@
      "detail": "+0 new rows, 5 updated rows, 778 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T13:57:00Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 813,
+     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3109,32 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T14:52:03Z",
-    "run_id": "47131348585",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
-      "Humari Radha Twist: Girdhar Mocks Radha's Education",
-      "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality",
-      "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3667,19 +3653,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T13:57:01Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+      "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+      "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh",
+      "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3942,19 +3941,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T13:51:10Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4275,31 +4281,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T14:52:00Z",
-    "run_id": "47131348585",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 378 still unprocessed; today by category: movies 8/6, tv_dramas 13/4, episodes 0/2, box_office 12/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 3/3, awards 2/2, music_ost 0/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Five Films and Shows Exploring Unexpected Pregnancies and Decisions to Watch on OTT",
-      "Pedro Pascal Compares Avengers: Doomsday Set to a Chaotic Super-Powered Trailer Park",
-      "Humari Radha Twist: Girdhar Mocks Radha's Education",
-      "Alan Ritchson Shares Production Update for Reacher Season 5 and Teases Extreme Brutality"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4804,19 +4798,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T13:51:58Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 380 still unprocessed; today by category: movies 8/6, tv_dramas 9/4, episodes 0/2, box_office 12/6, celebrities_events 9/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Shraddha Kapoor's Eetha Clashes With Salman Khan's Maatrubhumi on Opening Day",
+      "Chris Hemsworth Rushed by Individual During Avengers: Doomsday Promotional Stop in Australia",
+      "Special MCOCA Court Rejects Bail for Accused in Salman Khan House Firing Case",
+      "Asian Academy Creative Awards Honor Regional Talent With Top Wins For The Violinist and Raakh"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5130,24 +5136,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 381,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5492,24 +5493,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 26,
+     "count": 395,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5854,19 +5855,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 16,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6116,19 +6122,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6363,19 +6369,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6660,19 +6666,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6913,19 +6919,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7155,19 +7161,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7416,6 +7422,16 @@
     "category": "Trending News",
     "run_at": "2026-12-04T13:09:31Z",
     "run_id": "47337997796",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7957,16 +7973,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-03T16:03:17Z",
     "run_id": "47143400718",
     "status": "skipped",
@@ -8203,19 +8209,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T14:52:21Z",
-    "run_id": "47131348585",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8445,8 +8451,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T13:57:10Z",
+    "run_id": "47347737741",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-04T13:09:31Z"
+ "updated_at": "2026-12-04T13:57:10Z"
 }
