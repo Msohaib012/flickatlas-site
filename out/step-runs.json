@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T18:51:14Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": {
-     "candidates": 510,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "kumar vishwas daughter kuhu sharma loving bond made fans emotional feeded breakfast showers fathers love tmova 2711746 2026 12 03",
-      "vedang raina dating rajesh khanna grand daughter naomika saran after breakup with khushi kapoor break silence tmovb 2713085 2026 12 03",
-      "dhurandhar gehra hua song top chart arijit singh leads artists 2026 tmovg dskc 2713206 2026 12 03",
-      "kunickaa sadanand calls misa bharti pappu yadav coward reacts 9 mps cross voting delimitation bill tmova dskc 2713452 2026 12 03",
-      "pakistan most watched netflix india content dhurandhar safed sagar huq list tmovg dskc 2713223 2026 12 03",
-      "salman khan confirmed matrubhoomi movie not postponed release update tmova dskc 2713507 2026 12 03",
-      "sanjay dutt won court case liquor brand tigerfire lawrence school never give in tagline tmova dskc 2713503 2026 12 03",
-      "shraddha kapoor eetha movie first review fans got emotional audience gave mixed reactions tmova dskc 2713469 2026 12 03",
-      "swara bhaskar got emotional over fahad ahmad resigns from ncp due to delimitation bill tmova dskc 2713410 2026 12 03",
-      "zendaya dune 3 method dressing most memorable looks red carpet moment tmovg 2713270 2026 12 03",
-      "abu salem monica bedi interfaith marriage nikaah rahul mahajan reveal truth love story tihar jail 3 divorce tmovb 2713293 2026 12 03",
-      "rahul mahajan emotional reveal chacha pravin shot father pramod mahajan murder family feud tihar jail tmovb dskc 2713159 2026 12 03",
-      "mannat 2 actress tanvi dogra married with boyfriend jeevansh chadha newlyweds first photo emotional tmovb 2713002 2026 12 03",
-      "sanjay singh criticized over false promises and behavior in political row ytvd 2713297 2026 12 03",
-      "Confirmed! Salman Khan's Maatrubhumi to CLASH with Shraddha's Eetha, Release Not Postponed- Deets Inside",
-      "Marvel: Celestials vs. Sentinels Explained – What Makes These Two Powerful Forces So Different?",
-      "Salman SILENCES release rumours around 'Maatrubhumi': 'Ek baar jo maine commitment kar di'",
-      "Gwyneth Paltrow's $433 million Goop empire faced layoffs after financial struggles",
-      "'Maatrubhumi' director Apoorva Lakhia SLAMS rumours of Salman's film getting postponed",
-      "Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crawls past  ₹20 crore mark, lags behind Pati Patni Aur Woh Do"
-     ],
-     "updated": [],
-     "count": 501,
-     "detail": "510 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T19:52:00Z",
     "run_id": "47189411899",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "403 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T18:52:38Z",
-    "run_id": "47178329725",
+    "run_at": "2026-12-04T17:51:47Z",
+    "run_id": "47391318787",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 546,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Kumar Vishwas Shares Sweet and Protective Bond with Daughter Kuhu in Viral Breakfast Video",
-      "Jodie Foster Recalls Sleeping on a Park Bench in Her Twenties After a Wild Night Out with Movie Castmates",
-      "Vedang Raina Addresses Relationship Rumors and Breakup With Khushi Kapoor",
-      "Zendaya Debuts Striking Pixie-Mullet and Archival Fashion at Dune: Part Three Premiere"
+      "Ratanpur Ka Raaz OTT Release: When And Where To Watch WAMINDIA's AI Horror Series",
+      "Maatrubhumi Critics REVIEW: Half-Baked, Salman Khan's Below Average Performance. Film Is Washout On Day 1",
+      "Ramayana box office collection day 30: Ranbir Kapoor, Yash film shows signs of slowing as Maatrubhumi, Eetha hit screens",
+      "Bombay High Court directs Ministry on film certificate over Vithabai Narayangaonkar case",
+      "Karen Gillan Kicked Off Jumanji’s Press Tour In Shorts (Of Course), But Her Killer Shoes Caught My Eye",
+      "Skydance Canceled All The Star Trek Shows, But Brent Spiner Heard ‘Whispers’ One Might Come Back",
+      "Amanda Seyfried Opened Up About Talking To Elizabeth Holmes For The First Time",
+      "I Didn’t Have Taylor Swift And MGK Doing The Soulja Boy Dance On My 2026 Bingo Card",
+      "Wheel Of Fortune’s ‘Meatloaf Donuts’ Moment Went So Viral Jimmy Kimmel Took A Break From Trump To Talk About It",
+      "New Rocky Movie Officially Removed From 100+ Theaters",
+      "DC’s ‘Clayface’ Officially Removed From More Than 3,000 Theaters Before Digital Release",
+      "The Most Perfect Movie of Every Genre in the 2000s",
+      "Ryan Reynolds’ New Disney+ Series Reveals a Wild Survival Race in New Clip",
+      "Robert Eggers’ Next Gothic Horror Officially Unveils a Terrifying New Look at Willem Dafoe",
+      "John Wick Director’s Heist Movie Officially Removed From Nearly 3,000 Theaters Ahead of Digital Debut",
+      "NCIS Is Officially No. 1 on Streaming",
+      "Julia Fox & Maya Hawke’s Very NSFW Sex Comedy Movie Streams on Peacock Today",
+      "‘Worth the Wait’: Avengers: Doomsday’s First 16 Minutes Has Fans Losing Their Minds",
+      "Nicole Kidman and Sandra Bullock’s Witchy Comeback Gets Major HBO Max Update",
+      "Backrooms 2 Update Reveals Massive Payday Kane Parsons Will Make for Horror Sequel"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 506,
+     "detail": "529 stories, 1 duplicates removed, 17 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1489,27 +1466,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T17:56:33Z",
+    "run_id": "47391318787",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
+      "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
+      "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
+      "Avengers: Doomsday First 16 Minutes Leave Fans Stunned"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T19:52:40Z",
-    "run_id": "47189411899",
-    "status": "success",
-    "checked": {
-     "candidates": 525,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 522, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1923,33 +1905,27 @@
      "detail": "now 538, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T17:56:33Z",
+    "run_id": "47391318787",
+    "status": "success",
+    "checked": {
+     "candidates": 541,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 538, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T18:52:46Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "12tzzj5",
-      "dji1yp",
-      "1bl8ebq",
-      "1ylbtz7",
-      "yunmgx",
-      "kpuily"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2434,27 +2410,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T18:52:39Z",
-    "run_id": "47178329725",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T18:02:47Z",
+    "run_id": "47391318787",
     "status": "success",
     "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2868,19 +2843,27 @@
      "detail": "+0 new rows, 5 updated rows, 778 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T18:02:43Z",
+    "run_id": "47391318787",
+    "status": "success",
+    "checked": {
+     "candidates": 813,
+     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3117,32 +3100,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T18:52:45Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Kumar Vishwas Shares Sweet and Protective Bond with Daughter Kuhu in Viral Breakfast Video",
-      "Jodie Foster Recalls Sleeping on a Park Bench in Her Twenties After a Wild Night Out with Movie Castmates",
-      "Vedang Raina Addresses Relationship Rumors and Breakup With Khushi Kapoor",
-      "Zendaya Debuts Striking Pixie-Mullet and Archival Fashion at Dune: Part Three Premiere"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3673,19 +3643,37 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T18:02:46Z",
+    "run_id": "47391318787",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
+      "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
+      "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
+      "Avengers: Doomsday First 16 Minutes Leave Fans Stunned",
+      "Tere Mere Darmiyan Episode 4 — Watch Online on HUM TV",
+      "Bano Episode 51 — Watch Online on Geo TV",
+      "Aangan Episode 19 — Watch Online on HUM TV",
+      "Nashtar Episode 39 — Watch Online on Geo TV",
+      "Dar-E-Nijaat Episode 36 — Watch Online on ARY Digital"
+     ],
+     "updated": [],
+     "count": 9,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3942,64 +3930,38 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T18:51:49Z",
-    "run_id": "47178329725",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T17:55:25Z",
+    "run_id": "47391318787",
     "status": "success",
     "checked": {
-     "candidates": 519,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 45,
-      "pk_movies": 14
-     },
-     "picked": 20,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
+     "candidates": 18,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 12 new detected"
     },
     "changed": {
      "added": [
-      "Summer School, 2001 (1481097)",
-      "Maserati: The Brothers (1096831)",
-      "Pride and Prejudice (288672)",
-      "The Kingdom of Rexmonte (1795186)",
-      "One Minute to Midnight (1480672)",
-      "Empress of Flames (334379)",
-      "Atividade Paranormal: Portal Para o Mundo Fatal (1794645)",
-      "The Pond (1814949)",
-      "A Christmas Cookie Caper: A Puzzle Time Mystery (1786213)",
-      "Regarding Memory and Neglect (1784668)",
-      "Voyage (1784339)",
-      "12 Mile: Guiding the Archipelago (1771024)",
-      "Limiar-4 (1750957)",
-      "Breaking the ICE (1733009)",
-      "First Cuts are the Deepest (1727974)",
-      "Skeer (1721627)",
-      "Watkins Law (1655305)",
-      "Yolki 13 (1644597)",
-      "My Imaginary Enemy (1632190)"
+      "Tere Mere Darmiyan Ep 4",
+      "Bano Ep 51",
+      "Aangan Ep 19",
+      "Nashtar Ep 39",
+      "Dar-E-Nijaat Ep 36"
      ],
-     "updated": [],
-     "count": 19
+     "updated": [
+      "Dar-E-Nijaat Ep 36",
+      "Nashtar Ep 39",
+      "Bano Ep 51",
+      "Aangan Ep 19",
+      "Tere Mere Darmiyan Ep 4"
+     ],
+     "count": 10
     },
     "reason": null
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4275,31 +4237,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T18:52:37Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 501 still unprocessed; today by category: movies 10/6, tv_dramas 14/4, episodes 1/2, box_office 13/6, celebrities_events 15/5, upcoming_releases 6/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Kumar Vishwas Shares Sweet and Protective Bond with Daughter Kuhu in Viral Breakfast Video",
-      "Jodie Foster Recalls Sleeping on a Park Bench in Her Twenties After a Wild Night Out with Movie Castmates",
-      "Vedang Raina Addresses Relationship Rumors and Breakup With Khushi Kapoor",
-      "Zendaya Debuts Striking Pixie-Mullet and Archival Fashion at Dune: Part Three Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4804,19 +4754,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T17:56:32Z",
+    "run_id": "47391318787",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 506 still unprocessed; today by category: movies 15/6, tv_dramas 11/4, episodes 0/2, box_office 13/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
+      "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
+      "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
+      "Avengers: Doomsday First 16 Minutes Leave Fans Stunned"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5130,24 +5092,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 357,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5492,24 +5449,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 43,
+     "count": 657,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5854,24 +5811,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 78,
+     "count": 23,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6116,19 +6073,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6363,19 +6320,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6660,19 +6617,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6913,19 +6870,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7155,19 +7112,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7416,6 +7373,16 @@
     "category": "Trending News",
     "run_at": "2026-12-04T17:03:40Z",
     "run_id": "47380447985",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7957,21 +7924,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 83,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-03T20:30:56Z",
     "run_id": "47189411899",
     "status": "skipped",
@@ -8203,19 +8155,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T18:52:56Z",
-    "run_id": "47178329725",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8445,8 +8397,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T18:02:57Z",
+    "run_id": "47391318787",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-04T17:03:40Z"
+ "updated_at": "2026-12-04T18:02:57Z"
 }

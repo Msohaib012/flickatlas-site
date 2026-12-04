@@ -334766,5 +334766,662 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 15:42:38 +0000"
+  },
+  "1petfeb": {
+    "id": "1petfeb",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 4 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 4 aired on 2026-12-04 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 4 aired on 2026-12-04 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=QcRLI6iMfDs"
+        ]
+      },
+      {
+        "h": "About Tere Mere Darmiyan",
+        "p": [
+          "A new story of love, passion, and destiny is about to unfold. Some bonds are written in fate, while others are made in the heart."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Saina aur Behroz ki dosti gehrai mein badal rahi hai, jabke Behroz Saina ke behad kareeb aane ki koshish kar raha hai. Saina ki behan aur Behroz ke darmiyan bhi kuch guftagu hoti hai jahan Saina ki pasand aur uske jazbaat ka zikar hota hai. Saina ki ammi aur baqi family ke sath ek dinner table par kuch tension aur sawal-jawab hote hain jab Saina ki phone call ka zikar hota hai. \n\nBaad mein, Saina aur Behroz ek mela ya amusement park mein waqt guzaarte hain jahan woh ice cream khate hain aur ek doosre ke sath khush nazar aate hain. Lekin agle hi lamhe, wahan aik aur character (Saina ka manzoor-e-nazar ya mukhalif) aa jata hai jo dono ke darmiyan misunderstandings paida karta hai aur Behroz ke jhoot ya asliyat ko samne laane ki koshish karta hai. \n\nEpisode ke aakhir mein, raat ki baarish ke dauran ek garam behas hoti hai jahan sach aur jhoot ki baatein khul kar samne aati hain, aur episode aik gahre emotional cliffhanger aur tension ke sath khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 4 aired on 2026-12-04.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=QcRLI6iMfDs",
+      "YouTube views: 14,675.",
+      "TMDB: Tere Mere Darmiyan (id 343608).",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/QcRLI6iMfDs/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 4",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-04T17:00:23Z"
+  },
+  "1lb2ei4": {
+    "id": "1lb2ei4",
+    "type": "news",
+    "headline": "Bano Episode 51 — Watch Online on Geo TV",
+    "dek": "Bano episode 51 aired on 2026-12-04 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 51 aired on 2026-12-04 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=JMXRx_iLwTw"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bano aur uske ghar walon ke mukhtalif jazbati aur mushkil halaat dikhaye gaye hain. Bano aur uske khandan ki khushiyan us waqt khatre mein par jati hain jab doctor ke zariye yeh pata chalta hai ke Bano ki pregnancy mein peqeclampsia jaisi sangin bimari ki alamat hain, jisse bachhe aur bano dono ki jaan ko khatra ho sakta hai. Yeh sunkar Murtaza aur bano ka khandan bohot pareshan ho jata hai. Murtaza apni pareshani chupane ki koshish karta hai aur apnon ke samne behtar dikhne ka natak karta hai, lekin andar se woh bohot darr aur gham mein hai. Dusri taraf, Meherun-Nisa apni zid par qaim rehti hai aur Bano ko le kar apni taraf se faisle karne ki koshish karti hai, jisse baki ghar walon se bhi takraar hoti hai. Episode ke ek ahem hisse mein, Shahmeer aur Bano ke rishte ki haqeeqat par mazeed baat hoti hai, aur khandan ke andar bano ki sehat ko lekar fikar aur dar ka mahol mazeed ghera ho jata hai. Episode ishi tension aur agle ane wale khatrat ke ehsas ke sath aage barhta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 51 aired on 2026-12-04.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=JMXRx_iLwTw",
+      "YouTube views: 125,270.",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/JMXRx_iLwTw/hqdefault.jpg",
+        "caption": "Bano Episode 51",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-04T17:00:07Z"
+  },
+  "1vn0cys": {
+    "id": "1vn0cys",
+    "type": "news",
+    "headline": "Aangan Episode 19 — Watch Online on HUM TV",
+    "dek": "Aangan episode 19 aired on 2026-12-04 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Aangan Episode 19 aired on 2026-12-04 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=Vhkwbv-3_d0"
+        ]
+      },
+      {
+        "h": "About Aangan",
+        "p": [
+          "Set before 1940s, a Hindustani family that was divided mercilessly before the partition of Pakistan by the unfortunate time incidents."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Aaliya aur Chammi ke ghar walon ki taraf se Chammi ki shaadi ki tayyariyon ka aaghaz hota hai. Ghar ki buzurg aur baki khawateen mil kar ubtan lagati hain aur rasmon ke dauran gaane bajate hain. Aaliya aur Chammi ke beech kuch jazbati aur gehre lamhe dekhne ko milte hain, jahan Aaliya Chammi ko tasalli deti hai jab woh apne aanay walay waqt aur shaadi ke khayal se pareshan hoti hai. Aaliya khud ko Chammi ki shaadi ki tayyariyon mein poori tarah shamil rakhti hai aur uske sath waqt bitati hai, halankey dono ke dil mein alag tarah ki beqarari hoti hai. Is beech, ghar ke dusre fard bhi shaadi ki rasmon mein masroof nazar aate hain aur mahol mein ek taraf khushi aur dusri taraf gharelu kashmakash ka aasar rehta hai. Episode ke aakhir mein shaadi ke liye mehmaano ki aamad aur rasmon ka silsila jari rehta hai, aur aane wale dinon ke liye suspense aur jazbati tanav barqarar rehta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Aangan Episode 19 aired on 2026-12-04.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=Vhkwbv-3_d0",
+      "YouTube views: 123,127.",
+      "TMDB: Aangan (id 90172).",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Aangan"
+      ],
+      "people": [
+        "Ahad Raza Mir",
+        "Sonya Husyn",
+        "Sajal Ali",
+        "Mawra Hocane",
+        "Ahsan Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Vhkwbv-3_d0/hqdefault.jpg",
+        "caption": "Aangan Episode 19",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-04T16:00:28Z"
+  },
+  "z0lpd1": {
+    "id": "z0lpd1",
+    "type": "news",
+    "headline": "Nashtar Episode 39 — Watch Online on Geo TV",
+    "dek": "Nashtar episode 39 aired on 2026-12-04 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Nashtar Episode 39 aired on 2026-12-04 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=oTVGWegyQ_8"
+        ]
+      },
+      {
+        "h": "About Nashtar",
+        "p": [
+          "Shah Dawood, the arrogant heir to a powerful landowning family, clashes with Bareera Aijaz, a principled university student who refuses to bow to his authority. Forced into an unexpected marriage, their constant battles gradually give way to respect and love. But when Tamseel, Shah’s longtime admirer, refuses to accept Bareera, their fragile relationship is put to the ultimate test. Can Shah and Bareera overcome jealousy, family pressure, and their differences to find lasting love?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bareera aur Daud ke darmiyan kashmakash jari rehti hai. Bareera apne ghar wapas aane ki zid karti hai jabke Daud use rukne ko kehta hai aur kehta hai ke woh subh hi shahar ja sakti hai. Bareera gusse aur nafrat ka izhar karti hai aur kehti hai ke uska dil Daud ko kabhi qabool nahi karega. Dusri taraf Tamseel aur Daud ke sath mil kar ek plan banate hain jiske tehat Bareera aur Daud ki zindagiyon mein mazeed pareshaniyan paida ki ja saken. Tamseel Daud ko kuch videos bhejti hai jisme Bareera aur kisi aur shakhs ke sath dikhaya gaya hai taqke Daud ko shak ho aur woh Bareera se door ho jaye. Daud jab woh videos dekhta hai toh woh behad pareshan aur gusse mein aa jata hai. Episode ke aakhir mein Daud wohi tasveerin apne phone par dubara dekhta hai aur gehre soch aur gham mein doob jata hai, jis se ek naya cliffhanger paida hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Nashtar Episode 39 aired on 2026-12-04.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=oTVGWegyQ_8",
+      "YouTube views: 586,991.",
+      "TMDB: Nashtar (id 332312).",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Nashtar"
+      ],
+      "people": [
+        "Danish Taimoor",
+        "Anmol Baloch",
+        "Naeema Butt"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/oTVGWegyQ_8/hqdefault.jpg",
+        "caption": "Nashtar Episode 39",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-04T16:00:18Z"
+  },
+  "z3r0ga": {
+    "id": "z3r0ga",
+    "type": "news",
+    "headline": "Dar-E-Nijaat Episode 36 — Watch Online on ARY Digital",
+    "dek": "Dar-E-Nijaat episode 36 aired on 2026-12-04 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Dar-E-Nijaat Episode 36 aired on 2026-12-04 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=LYZLFGhWIBU"
+        ]
+      },
+      {
+        "h": "About Dar-E-Nijaat",
+        "p": [
+          "Some stories begin with love. Some are tested by loss. And some are remembered for the courage it takes to forgive."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Shada ki maa aur masi shadi ke baad Shada ke kapde aur zewar uske sasural bhijwate hain. Shada ko uske sasural mein khana khilane ki koshish ki jati hai magar woh kuch nahi khati. Shada ko purane din aur apne maa-baap yaad aate hain. Kishwar khala aur baqi sab Shada ko zabardasti khana khilane ki koshish karte hain. \n\nShada ko bukhar ho jata hai aur Kishwar khala uske paas baithti hain. Baad mein, jab Shada apne sasural ke aangan mein hoti hai, Aman wahan wapas aa jata hai. Shada use dekh kar khush ho jati hai aur dono gale milte hain. Aman Shada se kehta hai ke woh uske bagair nahi reh sakta tha aur woh use apne sath city le jana chahta hai. Shada use yaad dilati hai ke woh shadi shuda hai aur uski maa uski shadi ki taiyariyan kar rahi hain. Aman kehta hai ke woh is sab se anjan tha aur agar Shada chahti hai toh woh use bhaga kar le jayega. Shada soch mein pad jati hai jab Aman kehta hai ke agar woh thori ghairat dikhati toh shayad ye sab na hota. Episode yahan khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Dar-E-Nijaat Episode 36 aired on 2026-12-04.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=LYZLFGhWIBU",
+      "YouTube views: 704,945.",
+      "TMDB: Dar-E-Nijaat (id 328722).",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Dar-E-Nijaat"
+      ],
+      "people": [
+        "Sheheryar Munawar Siddiqui",
+        "Dur-e-Fishan Saleem",
+        "Nameer Nawaz Khan",
+        "Faran Tahir",
+        "Romaisa Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/LYZLFGhWIBU/hqdefault.jpg",
+        "caption": "Dar-E-Nijaat Episode 36",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-04T16:00:17Z"
+  },
+  "aob06x": {
+    "id": "aob06x",
+    "type": "news",
+    "headline": "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
+    "dek": "The Bombay High Court has instructed the Ministry to review representations concerning the film certificate of the project based on the legendary Lavani artist Vithabai Narayangaonkar within six weeks.",
+    "body": [
+      {
+        "h": "Bombay High Court Directs Ministry",
+        "p": [
+          "The Bombay High Court has stepped into an ongoing dispute regarding the biographical cinematic project centered on the renowned Lavani performer Vithabai Narayangaonkar. In a recent development, the judiciary has formally instructed the Ministry to examine and issue a final decision regarding the film's certification.",
+          "Authorities have been granted a timeframe of six weeks to review the representations submitted by the aggrieved parties. This judicial directive sets a strict deadline for the government bodies to address the contentious certificate status of the movie."
+        ]
+      },
+      {
+        "h": "Legal Steps Taken by the Family",
+        "p": [
+          "Advocate Nikhil Kamble, representing the family of Vithabai Narayangaonkar, has detailed the formal legal measures undertaken to challenge the production. Legal representations were actively submitted to relevant film and broadcasting authorities demanding the immediate suspension of the movie's censor certificate.",
+          "The family's legal strategy focuses on compelling regulatory bodies to re-evaluate how the project was cleared for exhibition, given the grievances raised by the descendants of the iconic cultural figure."
+        ]
+      },
+      {
+        "h": "Focus on Dignity Over Monetary Claims",
+        "p": [
+          "Advocate Nikhil Kamble emphasized that the primary motivation behind the family's legal crusade is the preservation of Vithabai's honor and legacy. The descendants have firmly rejected any pursuit of financial compensation or monetary claims in this matter.",
+          "Instead, the core objective of the family's petitions is to ensure proper respect is afforded to Vithabai Narayangaonkar's revered name, preventing any perceived exploitation or dishonor of her historical contribution to traditional arts."
+        ]
+      },
+      {
+        "h": "Discrepancies in Promotional Descriptions",
+        "p": [
+          "A central argument presented in the legal challenge involves the promotional material tied to the cinematic project. The family's representatives noted significant discrepancies within the film's marketing descriptions that explicitly link the narrative to Vithabai's personal life.",
+          "These promotional claims have become a primary bone of contention, as the family argues that the fictionalized or dramatized elements do not accurately or respectfully reflect her true life story as experienced by her kin."
+        ]
+      },
+      {
+        "h": "Background of the Cultural Icon",
+        "p": [
+          "Vithabai Narayangaonkar remains an immortalized figure within the traditional folk art landscape of Lavani and Tamasha. Her immense contributions to regional performing arts have cemented her status as a legendary cultural pioneer.",
+          "Because of her towering stature in traditional Maharashtrian folk performance, any cinematic adaptation bearing her name naturally commands intense public scrutiny and deep emotional investment from her admirers and descendants alike."
+        ]
+      },
+      {
+        "h": "Significance of the Judicial Intervention",
+        "p": [
+          "The intervention by the Bombay High Court marks a crucial turning point for biographical filmmaking and artistic liberties in relation to historical personalities. It highlights the delicate balance between creative expression and the moral rights of families protecting a relative's legacy.",
+          "By ordering the Ministry to render a decision within a specific window, the court ensures accountability and provides a formal platform for the family's grievances to be officially evaluated by the state."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Bombay High Court instructed the Ministry to decide on representations regarding the film certificate for the Vithabai Narayangaonkar project within six weeks. Advocate Nikhil Kamble noted that the family seeks respect for her name rather than monetary claims while pointing out discrepancies in the film's promotional descriptions."
+        ]
+      }
+    ],
+    "facts": [
+      "The Bombay High Court directed the Ministry to decide on the film certificate matter within six weeks.",
+      "Advocate Nikhil Kamble detailed the legal steps taken by Vithabai Narayangaonkar's family.",
+      "Representations were made to film and broadcasting authorities to suspend the movie's certificate.",
+      "The family seeks respect for Vithabai's name and rejected monetary claims.",
+      "Discrepancies were noted in the film's promotional descriptions linking it to her life."
+    ],
+    "entities": {
+      "people": [
+        "Vithabai Narayangaonkar",
+        "Nikhil Kamble"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Vithabai Narayangaonkar",
+      "Bombay High Court film certificate",
+      "Nikhil Kamble",
+      "Lavani dancer film dispute"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/video/202612/bombayhcordersfilmcertificatedecision-s0-original-sixteen-to-nine.jpg?VersionId=pK_rjwWThYqz3Whyz.oxEJg.GNll8yqc",
+        "caption": "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 23:09:58 +0530"
+  },
+  "ewi18s": {
+    "id": "ewi18s",
+    "type": "news",
+    "headline": "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
+    "dek": "As the hit Starz drama prepares to air its final season after a four-year hiatus, star Nicco Annan discusses bringing the groundbreaking nonbinary character to life, the cultural impact of the series, and his extensive theatrical background.",
+    "body": [
+      {
+        "h": "The End of an Era for P-Valley",
+        "p": [
+          "Starz hit drama series P-Valley is returning for its third and final season, bringing to a close a unique chapter in contemporary television. The show, which first premiered six years ago, has captured audiences with its gritty and vibrant depiction of a Mississippi strip club called The Pynk. For lead actor Nicco Annan, who plays the memorable strip-club owner Uncle Clifford, stepping back into the role for the final time is accompanied by a mixture of deep gratitude, anticipation, and reluctance to let go.",
+          "The journey to the screen has been long, marked by a four-year gap between the second and third seasons due to industry strikes and other production delays. Despite the lengthy hiatus, Annan notes that the passion and energy surrounding the series have never faded. Instead, the downtime acted as a gestation period where the show's core themes and cultural impact had time to settle deeply into the zeitgeist."
+        ]
+      },
+      {
+        "h": "From Stage to Screen: The Evolution of Uncle Clifford",
+        "p": [
+          "The character of Uncle Clifford originated in the play Pussy Valley, written by Pulitzer Prize-winning creator Katori Hall. Nicco Annan has been tied to the role since a 2009 reading, portraying the nonbinary character on stage for years before bringing her to television. This rare opportunity to inhabit a single character across different mediums and iterations has allowed for profound character development.",
+          "Annan credits his extensive theatrical training and past performances in plays like The Colored Museum, The Vietnamization of New Jersey, and The Lisbon Traviata for preparing him to tackle the complexity of Uncle Clifford. He views his work on the show as a continuation of a rich theatrical lineage of queer characters, demanding every ounce of his artistic range."
+        ]
+      },
+      {
+        "h": "Deep Cultural Impact and Fan Connections",
+        "p": [
+          "Over the years, P-Valley and Uncle Clifford have sparked vital conversations about queer identity, representation, and humanity. Annan frequently hears from viewers whose lives have been transformed by the show, including a gang member who found the courage to come out to his father and an individual who reevaluated their perspective on the LGBTQ community.",
+          "The cultural resonance extends beyond everyday viewers, drawing praise from veteran actors and industry peers alike. Renowned performers such as Judith Light have expressed deep admiration for Annan's work, praising the authenticity and emotional weight he brings to a character who defies traditional television tropes."
+        ]
+      },
+      {
+        "h": "Expanding Worlds and New Pressures at The Pynk",
+        "p": [
+          "In the upcoming third season, Uncle Clifford faces entirely new pressures as The Pynk expands its operations, introducing fresh personalities and heightened conflicts. Alongside these business challenges, the narrative highlights a trailblazing portrait of queer love as Clifford lives out her romance with the previously closeted rapper Lil Murda.",
+          "Series creator Katori Hall has consistently woven social and political commentary into the fabric of the narrative. Annan believes that the new season arrives right on time, continuing the show's tradition of addressing complex societal themes through sharp, scrappy, and unapologetic storytelling."
+        ]
+      },
+      {
+        "h": "Physicality and Artistic Demands",
+        "p": [
+          "Playing a character as larger-than-life as Uncle Clifford requires a delicate balance of grand theatrics and grounded emotional truth. Annan has often compared the rigor of the role to performing classical works like Shakespeare's King Lear, noting that it demands both physical endurance and emotional vulnerability.",
+          "Season three pushes those physical boundaries even further through dance and performance elements. With Uncle Clifford's history of taking dance classes across the train tracks with her father informing the character's roots, the final season showcases her navigating new choreography, swinging poles, and Twerk Town pedestals."
+        ]
+      },
+      {
+        "h": "Looking Forward Beyond the Final Season",
+        "p": [
+          "Although Starz has slated the upcoming episodes as the final season, Annan remains confident that the spirit of P-Valley will endure. He envisions potential future iterations or spin-offs, drawing inspiration from the widespread fan devotion that saw viewers of all backgrounds dressing up as Uncle Clifford for Halloween.",
+          "As he prepares for the next chapter of his career, Annan acknowledges the high bar set by the series. Whether he eventually steps into another role as complex as Uncle Clifford or explores new creative avenues, he leaves the show knowing his blood, sweat, and tears were poured into a truly historic television project."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nicco Annan discusses his role as Uncle Clifford as P-Valley prepares for its third and final season on Starz after a four-year hiatus. Created by Katori Hall, the critically acclaimed series explores queer love, identity, and life at a Mississippi strip club while earning numerous accolades.",
+          "Annan reflects on his long journey with the character, the profound impact the show has had on audiences, and the rigorous physical and emotional demands required to bring the nonbinary strip-club owner to life."
+        ]
+      }
+    ],
+    "facts": [
+      "P-Valley is ending with its third season at Starz.",
+      "Nicco Annan plays the nonbinary strip-club owner Uncle Clifford.",
+      "Katori Hall created P-Valley, adapting it from her play Pussy Valley.",
+      "J. Alphonse Nicholson plays the character Lil Murda.",
+      "The third season premiere follows a four-year hiatus since the season two finale.",
+      "Nicco Annan won an NAACP Image Award and received a Spirit Award nomination for his work in the series."
+    ],
+    "entities": {
+      "people": [
+        "Nicco Annan",
+        "Katori Hall",
+        "J. Alphonse Nicholson",
+        "George C. Wolfe",
+        "Christopher Durang",
+        "Terrence McNally",
+        "Judith Light",
+        "Tamra Davis",
+        "Mick Jagger",
+        "Lenny Kravitz"
+      ],
+      "titles": [
+        "P-Valley",
+        "Pussy Valley",
+        "Claws",
+        "Snowfall",
+        "Widow's Bay",
+        "The Colored Museum",
+        "The Vietnamization of New Jersey",
+        "The Lisbon Traviata",
+        "Who's the Boss?",
+        "Ugly Betty",
+        "Game of Thrones"
+      ]
+    },
+    "keywords": [
+      "Nicco Annan P-Valley",
+      "Uncle Clifford season three",
+      "P-Valley final season Starz",
+      "Katori Hall Pussy Valley"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Nicco_Annon_8177131F.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:13:20 +0000"
+  },
+  "1njfbs": {
+    "id": "1njfbs",
+    "type": "news",
+    "headline": "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
+    "dek": "Salman Khan's latest war drama Maatrubhumi: May War Rest In Peace faces a disappointing start at the box office and receives negative reviews from critics.",
+    "body": [
+      {
+        "h": "Critical Reception and Overview",
+        "p": [
+          "Salman Khan's latest cinematic outing, Maatrubhumi: May War Rest In Peace, has opened to overwhelmingly negative reviews from critics and audiences alike. Despite heavy promotional campaigns and high expectations, the war drama has been labeled a colossal disaster, failing to leave any meaningful impression upon its release.",
+          "Industry experts noted that heavy promotions cannot save a project when the underlying content falls short of basic standards. The film's tagline, \"May War Rest In Peace,\" was deemed relevant to current times, but the final execution failed to match the gravity of its subject matter."
+        ]
+      },
+      {
+        "h": "Taran Adarsh's Rating and Critique",
+        "p": [
+          "Prominent trade analyst Taran Adarsh awarded the film 1.5 stars out of 5, dismissing it as half-baked. While acknowledging that the filmmakers chose a relevant subject, Adarsh noted that the overall outcome remained underwhelming and inconsistent.",
+          "He specifically pointed out that the first half suffered from weak writing and patchy execution. Furthermore, he criticized the inclusion of five songs at regular intervals and unnecessary family sequences that completely derailed the narrative flow."
+        ]
+      },
+      {
+        "h": "Execution Flaws and Bright Spots",
+        "p": [
+          "Adarsh mentioned that several sequences featured characters speaking in their local languages and English. While subtitles were provided, he suggested that a Hindi voiceover would have given those specific portions much more emotional impact.",
+          "On a positive note, the critic highlighted that interactions between Salman Khan and the Chinese officer were genuinely engaging. However, he felt the action sequences were overly stretched and that the climax lacked the necessary punch."
+        ]
+      },
+      {
+        "h": "Performances and Direction",
+        "p": [
+          "Director Apoorva Lakhia managed to handle certain portions well, but the material ultimately failed to soar. Critics agreed that Salman Khan remained the film's biggest asset, praising his undeniable screen presence despite the weak script.",
+          "Meanwhile, other cast members, including Chitrangda Singh, failed to leave any significant impact. Reviewers urged Salman to select superior scripts that do justice to his immense stardom and unconditional fan following."
+        ]
+      },
+      {
+        "h": "Komal Nahta and Subhash K Jha's Verdict",
+        "p": [
+          "Trade analyst Komal Nahta described Salman Khan's portrayal of Colonel Sandeep as ordinary and below average. Nahta stated that there was nothing in the performance to either shout or dance about, calling the acting average at best.",
+          "Film critic Subhash K Jha classified Maatrubhumi as a complete washout on its opening day. The harsh assessments compounded the film's troubles as it struggled heavily at the ticket counters."
+        ]
+      },
+      {
+        "h": "Disappointing Box Office Numbers",
+        "p": [
+          "The negative critical consensus directly impacted the film's commercial prospects on opening day. Maatrubhumi failed to cross the Rs 10-crore mark, making it a major disappointment for a star who typically commands massive opening numbers.",
+          "In recent years, Salman Khan's opening day collections have fluctuated. While Tiger 3 pulled in ₹44.5 crore in 2023 and Sikandar collected ₹30.06 crore in 2025, other recent releases like Antim and Kisi Ka Bhai Kisi Ki Jaan have also encountered soft openings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi: May War Rest In Peace suffered a major setback on its release day, facing harsh reviews from critics like Taran Adarsh and Komal Nahta. The film failed to cross the Rs 10-crore mark at the box office, reflecting a disappointing opening for the star."
+        ]
+      }
+    ],
+    "facts": [
+      "Taran Adarsh gave Maatrubhumi 1.5 stars out of 5",
+      "Subhash K Jha called the film a washout on day one",
+      "Komal Nahta described Salman Khan's performance as below average",
+      "Maatrubhumi failed to cross the Rs 10-crore mark on day one",
+      "Sikandar minted 30.06 crore on its first day in 2025",
+      "Tiger 3 collected 44.5 crore in 2023",
+      "Bharat collected 42.3 crore in 2019",
+      "Sultan collected 36.54 crore in 2016"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Taran Adarsh",
+        "Apoorva Lakhia",
+        "ChitrangdaSingh",
+        "Komal Nahta",
+        "Subhash K Jha"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Sikandar",
+        "Tiger 3",
+        "Bharat",
+        "Sultan",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Antim",
+        "Dabangg 3",
+        "Race 3",
+        "Tiger Zinda Hai",
+        "Tubelight"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi movie review",
+      "Salman Khan Maatrubhumi box office",
+      "Taran Adarsh Maatrubhumi review",
+      "Maatrubhumi day 1 collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumicriticsreview-38961796399855.jpg",
+        "caption": "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 21:52:54 +0530"
+  },
+  "1ufxrey": {
+    "id": "1ufxrey",
+    "type": "news",
+    "headline": "Avengers: Doomsday First 16 Minutes Leave Fans Stunned",
+    "dek": "Marvel Studios recently screened 16 exclusive minutes of Avengers: Doomsday on a global tour, sparking massive excitement among fans.",
+    "body": [
+      {
+        "h": "Exclusive Footage Sparks Frenzy",
+        "p": [
+          "Marvel Studios recently gave audiences a special preview by screening the first 16 minutes of Avengers: Doomsday during a global tour event. The early look generated massive excitement, leaving attendees completely amazed by what they witnessed.",
+          "Social media platforms quickly filled with glowing comments from viewers who attended the preview. Many declared the sequence to be worth the wait, while others boldly predicted that the upcoming superhero epic could become the greatest film in the Marvel Cinematic Universe."
+        ]
+      },
+      {
+        "h": "Global Theatrical Release Schedule",
+        "p": [
+          "Avengers: Doomsday is scheduled to hit theaters worldwide on December 18, 2026. However, moviegoers in select international markets will have the chance to experience the blockbuster even earlier.",
+          "According to release information, audiences in countries such as Brazil, Italy, Norway, Portugal, Hungary, Hong Kong, Mexico, the United Kingdom, and France will be able to watch the film starting on December 16, 2026."
+        ]
+      },
+      {
+        "h": "Production Delays and Quality Improvements",
+        "p": [
+          "The highly anticipated Marvel entry was initially slated for a May 2026 premiere. However, studio executives decided to push back the launch to ensure superior overall quality.",
+          "The delay allowed the production team to incorporate extra scenes and execute thorough reshoots, ensuring the final cinematic product meets high expectations."
+        ]
+      },
+      {
+        "h": "Plot and Universe Collisions",
+        "p": [
+          "While full story details remain tightly under wraps, the narrative will center around fan-favorite heroes originating from three distinct universes. These characters find themselves on a dangerous collision course triggered by an Incursion event.",
+          "The primary antagonist threatening these interconnected realities will be Doctor Doom, setting up high-stakes conflict across multiple worlds."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "The blockbuster features a massive lineup of returning and new performers spanning various franchises. Robert Downey Jr. steps into the role of the primary antagonist, Doctor Doom.",
+          "The ensemble cast also includes Chris Evans returning as Steve Rogers, Pedro Pascal as Reed Richards, Vanessa Kirby as Sue Storm, Chris Hemsworth as Thor, Anthony Mackie as Sam Wilson, Simu Liu as Shang-Chi, Mark Ruffalo as Bruce Banner, and Ian McKellen as Magneto."
+        ]
+      },
+      {
+        "h": "Directors at the Helm",
+        "p": [
+          "The epic superhero venture is directed by Joe and Anthony Russo, who return to guide the sprawling ensemble. Their previous work within the superhero franchise established a reputation for handling large-scale narrative crossovers.",
+          "With the directors at the helm and a massive roster of characters, anticipation for the December theatrical rollout continues to reach new heights."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios previewed 16 minutes of Avengers: Doomsday on a global tour, drawing enthusiastic reactions from fans ahead of its December 2026 release. Directed by Joe and Anthony Russo, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases worldwide on December 18, 2026",
+      "Select markets receive early access on December 16, 2026",
+      "Joe and Anthony Russo are directing the film",
+      "Robert Downey Jr. stars as Doctor Doom",
+      "The cast includes Chris Evans, Pedro Pascal, Vanessa Kirby, Chris Hemsworth, Anthony Mackie, Simu Liu, Mark Ruffalo, and Ian McKellen"
+    ],
+    "entities": {
+      "people": [
+        "Mintu Kumar Tomar",
+        "Rayyan",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Simu Liu",
+        "Mark Ruffalo",
+        "Ian McKellen",
+        "Denis Villeneuve",
+        "Sebastian Stan",
+        "Sydney Sweeney",
+        "Nicole Kidman",
+        "Sandra Bullock"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Euphoria"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr Doctor Doom",
+      "Joe and Anthony Russo",
+      "Pedro Pascal Reed Richards"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Avengers-Doomsday-16-minute-footage.jpg?resize=1200,630",
+        "caption": "Avengers: Doomsday First 16 Minutes Leave Fans Stunned",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:45:18 +0000"
   }
 };
