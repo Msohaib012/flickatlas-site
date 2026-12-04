@@ -332352,5 +332352,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:42:57 +0000"
+  },
+  "1p2ai7s": {
+    "id": "1p2ai7s",
+    "type": "news",
+    "headline": "Manoj Manchu Revealed as Villain Ajay Vardhan Kalinga in Nandamuri Balakrishna's 'Dada'",
+    "dek": "The makers of the upcoming action drama Dada have released the first look of Manoj Manchu as the main antagonist, alongside details about the film's cast, crew, and scheduled theatrical release.",
+    "body": [
+      {
+        "h": "First Look Unveiled",
+        "p": [
+          "The promotional campaign for the upcoming Telugu action drama Dada has officially introduced actor Manoj Manchu in his villainous role. The creators revealed his character poster on social media, sparking immediate interest among fans and cinegoers.",
+          "Manoj portrays a primary antagonist named Ajay Vardhan Kalinga. The newly shared promotional image showcases the actor striding forward with confidence while donning a dark maroon double-breasted suit paired with layered gold chains and sunglasses."
+        ]
+      },
+      {
+        "h": "Character Details and Aesthetics",
+        "p": [
+          "According to the production team, the character of Ajay Vardhan Kalinga is envisioned as a royal heir possessing an unpredictable mindset. His unpredictable nature and independent thinking make him a formidable adversary in the narrative.",
+          "The background of the first-look poster features industrial structures, a vintage automobile, and a dark SUV, hinting at a gritty setting. In the image, the actor holds a handgun in one hand and a metal rod in the other, emphasizing his intense persona."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast",
+        "p": [
+          "Headlined by Nandamuri Balakrishna, Dada boasts a vast and diverse ensemble cast representing multiple film industries. Kajal Aggarwal has been finalized to play the female lead opposite the primary star.",
+          "The supporting roster features notable performers including Samuthirakani, Sarath Kumar, Abhimanyu Singh, Upendra Limaye, Manish Wadhwa, and Swasika. Additionally, Bollywood actress Nargis Fakhri joins the project in a special capacity."
+        ]
+      },
+      {
+        "h": "Music and Promotional Tracks",
+        "p": [
+          "The musical score for the venture is composed by Thaman, who has crafted the soundtrack for the film. Promotional rollout has already begun with musical assets reaching the audience.",
+          "Recently, the production house launched the lyrical video for the opening track, titled Dada Dhamaka. This special number features Nargis Fakhri showcasing her dance moves in a prominent sequence."
+        ]
+      },
+      {
+        "h": "Technical Crew and Direction",
+        "p": [
+          "The film is directed by Gopichand Malineni, marking his second collaboration with the lead actor following their previous venture Veera Simha Reddy. The technical department comprises seasoned professionals handling various facets of production.",
+          "Arvind S Kashyap serves as the cinematographer, while AS Prakash acts as the production designer and Navin Nooli manages editing duties. Sai Madhav Burra has penned the dialogues, and the action sequences are coordinated by the stunt directors Ram Lakshman, Ravi Varma, and Vvenkat."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "Anticipation remains high for the project as it brings together a notable combination of creative talent and commercial stars. The action drama is locked for a worldwide theatrical premiere.",
+          "Audiences will be able to experience the film on the big screen when it arrives in cinemas globally on December 24, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of the upcoming action drama Dada have unveiled the first look of actor Manoj Manchu as the main antagonist, Ajay Vardhan Kalinga. Directed by Gopichand Malineni and starring Nandamuri Balakrishna, the film features a large ensemble cast and is scheduled for a worldwide theatrical release on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Manoj Manchu plays the villain Ajay Vardhan Kalinga in Dada.",
+      "The film is directed by Gopichand Malineni and stars Nandamuri Balakrishna.",
+      "Kajal Aggarwal is the female lead.",
+      "Other cast members include Samuthirakani, Sarath Kumar, Abhimanyu Singh, Upendra Limaye, Manish Wadhwa, Swasika, and Nargis Fakhri.",
+      "Thaman composed the music for the film.",
+      "The first song is titled Dada Dhamaka.",
+      "Dada is scheduled to release in theatres worldwide on December 24, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Manoj Manchu",
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Ajay Vardhan Kalinga",
+        "Kajal Aggarwal",
+        "Samuthirakani",
+        "Sarath Kumar",
+        "Abhimanyu Singh",
+        "Upendra Limaye",
+        "Manish Wadhwa",
+        "Swasika",
+        "Nargis Fakhri",
+        "Thaman",
+        "Arvind S Kashyap",
+        "AS Prakash",
+        "Navin Nooli",
+        "Sai Madhav Burra",
+        "Ram Lakshman",
+        "Ravi Varma",
+        "Vvenkat"
+      ],
+      "titles": [
+        "Dada",
+        "Veera Simha Reddy",
+        "Dada Dhamaka"
+      ]
+    },
+    "keywords": [
+      "Dada film",
+      "Manoj Manchu Dada",
+      "Nandamuri Balakrishna Dada",
+      "Ajay Vardhan Kalinga",
+      "Gopichand Malineni Dada"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136448406,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Manoj Manchu Revealed as Villain Ajay Vardhan Kalinga in Nandamuri Balakrishna's 'Dada'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T15:19:58+05:30"
+  },
+  "gfl2f1": {
+    "id": "gfl2f1",
+    "type": "news",
+    "headline": "Lana Del Rey Unveils First-Ever Holiday Song 'Calico Christmas'",
+    "dek": "The acclaimed singer-songwriter has surprised fans with a festive new track featuring piano and jingle bells, alongside announcements regarding upcoming musical projects.",
+    "body": [
+      {
+        "h": "The Debut of 'Calico Christmas'",
+        "p": [
+          "Lana Del Rey has released her very first holiday song, titled 'Calico Christmas'. The newly dropped track leans heavily into traditional seasonal aesthetics, bringing a warm and festive atmosphere to her distinct musical style.",
+          "Acoustic piano chords form the foundation of the song, accompanied by a heavy layer of classic jingle bells to set a cheerful mood for listeners."
+        ]
+      },
+      {
+        "h": "Festive Imagery and Lyrics",
+        "p": [
+          "Throughout the single, the singer-songwriter explores cozy holiday themes, name-dropping festive staples like velvet stockings, pancakes, and candy canes.",
+          "In the chorus, she sings about comfort and connection during the winter season: 'This holiday, things will be great / Home is wherever you rest your head, babe,' adding wishes for finding a path through the winter celebrations alongside family, friends, and the stars."
+        ]
+      },
+      {
+        "h": "Social Media Announcement",
+        "p": [
+          "The artist first teased the surprise release on Instagram on a Tuesday, marking the arrival of the month of December with news of upcoming projects.",
+          "She expressed excitement about wrapping up her current album work in the most festive way possible, telling her followers that she had thoroughly enjoyed working on the holiday tune."
+        ]
+      },
+      {
+        "h": "Collaborators and Production",
+        "p": [
+          "Behind the scenes, the track was produced by Lana Del Rey in collaboration with Drew Erickson, Tyler Johnson, and Chris Tompkins.",
+          "Additionally, songwriting credits are shared by her husband, Jeremy Dufrene, and fellow songwriter Jessie Jo Dillon, rounding out the creative team."
+        ]
+      },
+      {
+        "h": "Upcoming Album Projects",
+        "p": [
+          "In her social media announcement, the singer revealed that she has plenty of additional news on the horizon, noting that she has two albums on the way.",
+          "These upcoming releases include an album titled 'Stove' as well as a companion record compiled from extra material gathered during the recording process. Exact release dates for these projects have not yet been shared."
+        ]
+      },
+      {
+        "h": "Broader Production Collaborations",
+        "p": [
+          "While 'Calico Christmas' features a specific set of producers, Del Rey's broader upcoming album cycle involves other notable industry names.",
+          "Producers reported to be working on these upcoming musical projects include Drew Erickson, frequent collaborator Jack Antonoff, and Luke Laird."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lana Del Rey has dropped her first holiday song, 'Calico Christmas', featuring production from contributors including Drew Erickson and writing credits from her husband Jeremy Dufrene. The release accompanies announcements regarding two upcoming albums, including a record titled 'Stove'."
+        ]
+      }
+    ],
+    "facts": [
+      "Date: Dec 4, 2026",
+      "Song: Calico Christmas",
+      "Artist: Lana Del Rey",
+      "Producers: Drew Erickson, Tyler Johnson, Chris Tompkins",
+      "Songwriters / credits: Jeremy Dufrene, Jessie Jo Dillon",
+      "Upcoming albums: Stove and a companion album"
+    ],
+    "entities": {
+      "people": [
+        "Lana Del Rey",
+        "Ellise Shafer",
+        "Neil Krug",
+        "Drew Erickson",
+        "Tyler Johnson",
+        "Chris Tompkins",
+        "Jeremy Dufrene",
+        "Jessie Jo Dillon",
+        "Jack Antonoff",
+        "Luke Laird"
+      ],
+      "titles": [
+        "Calico Christmas",
+        "Stove",
+        "Wuthering Heights",
+        "Dune 3",
+        "Lawrence of Arabia",
+        "Mrs. Doubtfire",
+        "Amanda the Adventurer",
+        "Harry Potter",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Lana Del Rey Calico Christmas",
+      "Calico Christmas holiday song",
+      "Lana Del Rey new album Stove",
+      "Jeremy Dufrene songwriting credits"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/lana-del-rey.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Lana Del Rey Unveils First-Ever Holiday Song 'Calico Christmas'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:54:32 +0000"
+  },
+  "1bj37up": {
+    "id": "1bj37up",
+    "type": "news",
+    "headline": "Salman Khan's War Drama Maatrubhumi Hits Theaters Amid High Expectations",
+    "dek": "Directed by Apoorva Lakhia, the military action feature explores frontline conflicts involving Indian soldiers and Chinese forces, releasing to a mixed reception from viewers.",
+    "body": [
+      {
+        "h": "The Grand Arrival of Maatrubhumi",
+        "p": [
+          "The theatrical debut of the war drama Maatrubhumi stands as a major cinematic event for the industry in the year 2026. Prior to its arrival, the project generated significant discussion across digital platforms, particularly following the launch of its promotional trailer.",
+          "Despite earlier rumors regarding a potential delay in the release schedule, the feature successfully secured its theatrical premiere date, drawing considerable attention from moviegoers and industry observers alike."
+        ]
+      },
+      {
+        "h": "Plot and Historical Backdrop",
+        "p": [
+          "The narrative centers directly upon the intense military confrontations between the Indian armed forces and Chinese troops that took place in the year 2020. The storyline aims to capture the gritty realities of combat in hostile territorial environments.",
+          "Audience members receive a dramatized perspective of frontline defense, highlighting the strategic tensions and tactical engagements experienced by military personnel stationed in high-altitude zones."
+        ]
+      },
+      {
+        "h": "Cast and Creative Leadership",
+        "p": [
+          "Helmed by director Apoorva Lakhia, the production features superstar Salman Khan stepping into the role of an Indian Army officer. This cinematic venture marks the maiden professional association between the leading actor and the filmmaker.",
+          "The ensemble cast also incorporates notable performances from Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw. For Chitrangada Singh, this project similarly establishes her first collaborative effort alongside the male lead."
+        ]
+      },
+      {
+        "h": "Production Scale and Financial Investment",
+        "p": [
+          "Industry trade analyst Rohit Jaiswal reported that the financial backing for the production reached a substantial budget of Rs 200cr. Financing and logistical planning supported extensive shooting schedules in demanding locations.",
+          "Production teams traveled to rugged, high-altitude regions situated in Ladakh as well as urban settings in Mumbai to capture the required atmospheric aesthetic for the war narrative."
+        ]
+      },
+      {
+        "h": "Initial Audience Reception and Early Critiques",
+        "p": [
+          "Upon reaching the silver screen, the feature encountered a polarized wave of feedback from the public. A significant portion of viewers categorized the cinematic outing as a major disappointment.",
+          "Discussions among fans frequently targeted perceived shortcomings within the narrative structure, the overarching screenplay, and the execution of specific acting performances."
+        ]
+      },
+      {
+        "h": "Opening Day Box Office Projections",
+        "p": [
+          "Trade experts Rohit Jaiswal and Sumit Kadel shared early estimates suggesting the title would secure between Rs 7-8.5cr on its first day in theaters. These figures formed the basis for initial commercial tracking.",
+          "Meeting these anticipated collection markers was viewed as critical for establishing the commercial trajectory of the film during its first weekend in the market."
+        ]
+      },
+      {
+        "h": "Commercial Milestones and Box Office Records",
+        "p": [
+          "Projections regarding the opening day earnings indicated that the title might register the lowest starting figures for the lead actor across a five-year span.",
+          "Achieving eventual commercial success remains dependent on the feature surpassing its substantial production costs during its extended theatrical run, though final outcomes hinge entirely on sustained audience turnout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi, directed by Apoorva Lakhia, released on December 4, 2026, with a production budget of Rs 200cr. The film portrays the 2020 military conflict between Indian and Chinese forces, opening to mixed reviews and projected first-day collections of Rs 7-8.5cr."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date is December 4, 2026",
+      "Budget is Rs 200cr",
+      "Opening day collection is expected between Rs 7-8.5cr",
+      "Conflict setting is the year 2020"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Rohit Jaiswal",
+        "Sumit Kadel"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi budget",
+      "Apoorva Lakhia film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumihitorflopfeature-85661796378496.jpg",
+        "caption": "Salman Khan's War Drama Maatrubhumi Hits Theaters Amid High Expectations",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 15:33:58 +0530"
+  },
+  "fqzxb9": {
+    "id": "fqzxb9",
+    "type": "news",
+    "headline": "Beyond Paradise Season 5 Promises Bigger Episodes, Massive Stunts, and Guest Stars",
+    "dek": "Lead actor Kris Marshall has shared exciting details about the upcoming fifth season of the BBC One drama, following the completion of filming.",
+    "body": [
+      {
+        "h": "Filming Wraps for Season 5",
+        "p": [
+          "Lead actor Kris Marshall has offered fans an exciting preview of what to expect when the popular BBC One drama returns for its fifth installment. Speaking recently on television, the star revealed that production on the new episodes officially wrapped following a late-night final shoot that concluded at one in the morning.",
+          "Reflecting on the grueling yet rewarding schedule, Marshall admitted he was still processing the end of production. However, his enthusiasm for the upcoming chapter of the coastal detective series remained palpable during his appearance."
+        ]
+      },
+      {
+        "h": "A Bigger Budget and Massive Stunts",
+        "p": [
+          "According to the leading man, the creative team behind the show has elevated every aspect of production for the fifth outing. Marshall noted that the production seems to have stretched its financial resources significantly, resulting in a much grander scale overall.",
+          "Viewers can look forward to significantly larger episodes packed with impressive stunts and intricate criminal cases. The actor teased that these elements will push the boundaries of what fans typically expect from the cozy mystery format."
+        ]
+      },
+      {
+        "h": "Surprise Guest Stars on the Horizon",
+        "p": [
+          "Alongside the larger-scale action and ambitious stunts, the upcoming season will feature notable guest appearances. While keeping specific plot details under wraps, Marshall confirmed that several major stars are set to appear throughout the run.",
+          "The addition of high-profile guest actors adds another layer of anticipation for dedicated viewers who follow the series closely as it continues its successful broadcast run on BBC One."
+        ]
+      },
+      {
+        "h": "Familiar Faces Return to Shipton Abbott",
+        "p": [
+          "The upcoming fifth run follows the earlier confirmation that the central cast members will reprise their beloved roles. Kris Marshall continues his role as DI Humphrey Goodman, the brilliant investigator who relocated from Saint Marie to the coastal town of Shipton Abbott in Devon.",
+          "He is joined once again by familiar regulars, including Sally Bretton portraying Martha Lloyd and Zahra Ahmadi taking on the role of DS Esther Williams within the local police force."
+        ]
+      },
+      {
+        "h": "Festive Special Highlights",
+        "p": [
+          "Before the fifth season arrives in 2027, audiences were treated to the 2026 Christmas special, which became available on BBC iPlayer and aired on BBC One. The holiday mystery revolves around a peculiar case where a man dressed as Father Christmas falls from a roof after being spotted by a young girl.",
+          "Comedian and actor Johnny Vegas joined the cast as a guest star in the festive episode, portraying an injured suspect linked to a series of robberies while evidence complicates the investigation."
+        ]
+      },
+      {
+        "h": "Previous Season Context",
+        "p": [
+          "The momentum for the program remains strong following the broadcast of season 4 earlier in the year. Those prior storylines featured memorable cases, such as a novelist who seemingly predicted their own demise and an investigation involving a supposed vengeful mermaid.",
+          "Alongside these eccentric local mysteries, the personal lives of the main characters continued to evolve, particularly the ongoing married life of Humphrey and Martha."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kris Marshall has revealed that the fifth season of Beyond Paradise will feature bigger episodes, massive stunts, and surprise guest stars when it returns in 2027. The update follows the completion of a late-night filming schedule and arrives alongside the broadcast of the show's 2026 Christmas special."
+        ]
+      }
+    ],
+    "facts": [
+      "Kris Marshall stars as DI Humphrey Goodman in Beyond Paradise.",
+      "Beyond Paradise season 5 is scheduled to return in 2027.",
+      "Filming for season 5 wrapped following a night shoot ending at 1am.",
+      "Sally Bretton stars as Martha Lloyd and Zahra Ahmadi stars as DS Esther Williams.",
+      "The 2026 Christmas special aired on BBC One and is available on BBC iPlayer.",
+      "Johnny Vegas guest stars as a suspect in the 2026 Christmas special."
+    ],
+    "entities": {
+      "people": [
+        "Kris Marshall",
+        "Sally Bretton",
+        "Zahra Ahmadi",
+        "Johnny Vegas",
+        "DI Humphrey Goodman",
+        "Martha Lloyd",
+        "DS Esther Williams"
+      ],
+      "titles": [
+        "Beyond Paradise",
+        "Death in Paradise",
+        "The One Show"
+      ]
+    },
+    "keywords": [
+      "Beyond Paradise season 5",
+      "Kris Marshall Beyond Paradise",
+      "Beyond Paradise Christmas special",
+      "Johnny Vegas Beyond Paradise"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/03/beyond-paradise-season-4-kris-marshall-sally-bretton-ee5bc10.jpg?resize=1200%2C630",
+        "caption": "Beyond Paradise Season 5 Promises Bigger Episodes, Massive Stunts, and Guest Stars",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:16:53 GMT"
   }
 };

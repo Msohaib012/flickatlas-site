@@ -105,6 +105,42 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 10:30:17 +0000"
   },
+  "fqzxb9": {
+    "id": "fqzxb9",
+    "type": "news",
+    "headline": "Beyond Paradise Season 5 Promises Bigger Episodes, Massive Stunts, and Guest Stars",
+    "dek": "Lead actor Kris Marshall has shared exciting details about the upcoming fifth season of the BBC One drama, following the completion of filming.",
+    "entities": {
+      "people": [
+        "Kris Marshall",
+        "Sally Bretton",
+        "Zahra Ahmadi",
+        "Johnny Vegas",
+        "DI Humphrey Goodman",
+        "Martha Lloyd",
+        "DS Esther Williams"
+      ],
+      "titles": [
+        "Beyond Paradise",
+        "Death in Paradise",
+        "The One Show"
+      ]
+    },
+    "keywords": [
+      "Beyond Paradise season 5",
+      "Kris Marshall Beyond Paradise",
+      "Beyond Paradise Christmas special",
+      "Johnny Vegas Beyond Paradise"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/03/beyond-paradise-season-4-kris-marshall-sally-bretton-ee5bc10.jpg?resize=1200%2C630",
+        "caption": "Beyond Paradise Season 5 Promises Bigger Episodes, Massive Stunts, and Guest Stars",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:16:53 GMT"
+  },
   "g5k8p0": {
     "id": "g5k8p0",
     "type": "news",
@@ -147,6 +183,136 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:08:42 +0000"
+  },
+  "1bj37up": {
+    "id": "1bj37up",
+    "type": "news",
+    "headline": "Salman Khan's War Drama Maatrubhumi Hits Theaters Amid High Expectations",
+    "dek": "Directed by Apoorva Lakhia, the military action feature explores frontline conflicts involving Indian soldiers and Chinese forces, releasing to a mixed reception from viewers.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Rohit Jaiswal",
+        "Sumit Kadel"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi budget",
+      "Apoorva Lakhia film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumihitorflopfeature-85661796378496.jpg",
+        "caption": "Salman Khan's War Drama Maatrubhumi Hits Theaters Amid High Expectations",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 15:33:58 +0530"
+  },
+  "gfl2f1": {
+    "id": "gfl2f1",
+    "type": "news",
+    "headline": "Lana Del Rey Unveils First-Ever Holiday Song 'Calico Christmas'",
+    "dek": "The acclaimed singer-songwriter has surprised fans with a festive new track featuring piano and jingle bells, alongside announcements regarding upcoming musical projects.",
+    "entities": {
+      "people": [
+        "Lana Del Rey",
+        "Ellise Shafer",
+        "Neil Krug",
+        "Drew Erickson",
+        "Tyler Johnson",
+        "Chris Tompkins",
+        "Jeremy Dufrene",
+        "Jessie Jo Dillon",
+        "Jack Antonoff",
+        "Luke Laird"
+      ],
+      "titles": [
+        "Calico Christmas",
+        "Stove",
+        "Wuthering Heights",
+        "Dune 3",
+        "Lawrence of Arabia",
+        "Mrs. Doubtfire",
+        "Amanda the Adventurer",
+        "Harry Potter",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "Lana Del Rey Calico Christmas",
+      "Calico Christmas holiday song",
+      "Lana Del Rey new album Stove",
+      "Jeremy Dufrene songwriting credits"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/lana-del-rey.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Lana Del Rey Unveils First-Ever Holiday Song 'Calico Christmas'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:54:32 +0000"
+  },
+  "1p2ai7s": {
+    "id": "1p2ai7s",
+    "type": "news",
+    "headline": "Manoj Manchu Revealed as Villain Ajay Vardhan Kalinga in Nandamuri Balakrishna's 'Dada'",
+    "dek": "The makers of the upcoming action drama Dada have released the first look of Manoj Manchu as the main antagonist, alongside details about the film's cast, crew, and scheduled theatrical release.",
+    "entities": {
+      "people": [
+        "Manoj Manchu",
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Ajay Vardhan Kalinga",
+        "Kajal Aggarwal",
+        "Samuthirakani",
+        "Sarath Kumar",
+        "Abhimanyu Singh",
+        "Upendra Limaye",
+        "Manish Wadhwa",
+        "Swasika",
+        "Nargis Fakhri",
+        "Thaman",
+        "Arvind S Kashyap",
+        "AS Prakash",
+        "Navin Nooli",
+        "Sai Madhav Burra",
+        "Ram Lakshman",
+        "Ravi Varma",
+        "Vvenkat"
+      ],
+      "titles": [
+        "Dada",
+        "Veera Simha Reddy",
+        "Dada Dhamaka"
+      ]
+    },
+    "keywords": [
+      "Dada film",
+      "Manoj Manchu Dada",
+      "Nandamuri Balakrishna Dada",
+      "Ajay Vardhan Kalinga",
+      "Gopichand Malineni Dada"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136448406,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Manoj Manchu Revealed as Villain Ajay Vardhan Kalinga in Nandamuri Balakrishna's 'Dada'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T15:19:58+05:30"
   },
   "tvhohp": {
     "id": "tvhohp",
@@ -4522,146 +4688,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 07:59:19 GMT"
-  },
-  "17xhq85": {
-    "id": "17xhq85",
-    "type": "news",
-    "headline": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
-    "dek": "Advance booking listings for the upcoming Marvel tentpole Avengers: Doomsday reveal a staggering Rs 10,000 price tag at an Ahmedabad theatre, drawing widespread attention across social media and ticket platforms.",
-    "entities": {
-      "people": [
-        "Mimansa Shekhar",
-        "Anthony Russo",
-        "Joe Russo",
-        "Robert Downey Jr"
-      ],
-      "titles": [
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday ticket price",
-      "Avengers Doomsday Ahmedabad PVR",
-      "Avengers Doomsday release date India",
-      "Robert Downey Jr Doctor Doom"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156602248,thumbsize-970131,width-1280,height-720,resizemode-75/156602248.jpg",
-        "caption": "Avengers Doomsday Advance Bookings Spark Debate Over Record-Breaking Rs 10,000 Ticket Price in Ahmedabad",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T07:52:40Z"
-  },
-  "rrrw3g": {
-    "id": "rrrw3g",
-    "type": "news",
-    "headline": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
-    "dek": "Kim Seon-Ho and Bae Suzy return together on screen for the first time in six years, starring in the upcoming Disney+ K-drama Portraits Of Delusion.",
-    "entities": {
-      "people": [
-        "Kim Seon-Ho",
-        "Bae Suzy",
-        "Han Jae-rim",
-        "Hongjacga",
-        "Nam Joo-hyuk",
-        "Kang Han-na"
-      ],
-      "titles": [
-        "Portraits Of Delusion",
-        "Start-Up",
-        "The 8 Show",
-        "Emergency Declaration"
-      ]
-    },
-    "keywords": [
-      "Portraits Of Delusion",
-      "Kim Seon-Ho Portraits Of Delusion",
-      "Bae Suzy Disney plus K-drama",
-      "Portraits Of Delusion release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156602031,thumbsize-310352,width-1280,height-720,resizemode-75/156602031.jpg",
-        "caption": "Portraits Of Delusion OTT Release: Kim Seon-Ho and Bae Suzy Reunite in Disney+ Vampire Thriller",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T07:52:40Z"
-  },
-  "lqcu32": {
-    "id": "lqcu32",
-    "type": "news",
-    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
-    "entities": {
-      "people": [
-        "Kim Kardashian",
-        "Princess Diana",
-        "King Charles",
-        "Queen Camilla",
-        "Christina Stambolian"
-      ],
-      "titles": [
-        "The Good Buy"
-      ]
-    },
-    "keywords": [
-      "Kim Kardashian Princess Diana revenge dress",
-      "Princess Diana revenge dress auction",
-      "Kim Kardashian Sotheby auction",
-      "Christina Stambolian dress"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
-        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
-  },
-  "8anymg": {
-    "id": "8anymg",
-    "type": "news",
-    "headline": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
-    "dek": "Led by Guo Jing Fei, Victoria Song, and Neil Cao, the counterespionage series debuts on CCTV-8 and Youku with a 12-episode run.",
-    "entities": {
-      "people": [
-        "Zheng Xiao Long",
-        "Guo Jing Fei",
-        "Victoria Song",
-        "Neil Cao",
-        "Kara Hui",
-        "Huang Jue",
-        "Zhou Dong Yu",
-        "Jin Ye",
-        "Shen Fang",
-        "Lin Yan Qi",
-        "Song Cong Wen",
-        "Wu Lan"
-      ],
-      "titles": [
-        "Clandestine Mission",
-        "Empresses in the Palace"
-      ]
-    },
-    "keywords": [
-      "Clandestine Mission",
-      "Zheng Xiao Long",
-      "Guo Jing Fei",
-      "Victoria Song",
-      "Clandestine Mission release date"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/NRRZVE_2d.jpg",
-        "caption": "Director Zheng Xiao Long Launches Contemporary National Security Drama 'Clandestine Mission'",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 07:38:20 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",
