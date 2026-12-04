@@ -333535,5 +333535,361 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 12:03:57 +0000"
+  },
+  "108m3k1": {
+    "id": "108m3k1",
+    "type": "news",
+    "headline": "Makkal Kaavalan Movie Review: Manikandan Delivers a Powerful Performance in a Slow-Burn Caste Drama",
+    "dek": "Director Santhosh Kumar brings a hard-hitting narrative on identity erasure and caste discrimination to theatres, anchored by Manikandan and Divya Sripada.",
+    "body": [
+      {
+        "h": "Introduction to Makkal Kaavalan",
+        "p": [
+          "Makkal Kaavalan, which translates to 'people's protector' in Tamil, arrived in theatres on December 4, 2026. Directed by Santhosh Kumar, the cop drama features Manikandan and Divya Sripada in lead roles and explores themes of social identity and systemic oppression.",
+          "The slow-burn narrative centers on an honest police officer who confronts constant humiliation due to his birth name, prompting viewers to consider the heavy toll of societal prejudice."
+        ]
+      },
+      {
+        "h": "Censor Board Objections and Identity Erasure",
+        "p": [
+          "A notable aspect surrounding the film's release involves objections raised by the censor board regarding the protagonist's name, Ambedkar, which serves as a direct reference to Dr BR Ambedkar. Consequently, references to his name were muted, and his name card was blurred within the feature.",
+          "Paradoxically, the efforts to enforce this erasure only served to highlight the absence of the name more loudly, amplifying the central theme of identity suppression tackled by the director."
+        ]
+      },
+      {
+        "h": "Plot and Character Conflict",
+        "p": [
+          "In the film, Manikandan plays Ambedkar, a trainee sub-inspector posted in a village plagued by four warring factions. Each faction worships a different deity and remains constantly at loggerheads, looking for opportunities to antagonize rival groups.",
+          "As an upright officer attempting to do his job sincerely, Ambedkar encounters intense resistance not only from local dominant caste members but also from his own senior officers who belong to these warring factions."
+        ]
+      },
+      {
+        "h": "Narrative Structure and Repetition",
+        "p": [
+          "The Santhosh Kumar-directorial wastes little time in establishing its primary conflict regarding caste injustice and discrimination within the police apparatus. Manikandan's grounded performance immediately draws audiences in and builds instant empathy for his situation.",
+          "However, the script repeatedly emphasizes the protagonist's suffering throughout the first half without significantly advancing the plot, creating a sense of deja vu before a crucial village scuffle alters the narrative momentum."
+        ]
+      },
+      {
+        "h": "Political Resonance and Screenplay Shortfalls",
+        "p": [
+          "Makkal Kaavalan successfully highlights the harsh reality that individuals from oppressed castes face resistance at every step. The story underlines the necessity of marching forward not just for oneself, but for past and future generations.",
+          "Despite its strong political messaging, the screenplay relies heavily on familiar narrative beats seen in other films dealing with caste politics, preventing the overall treatment from offering a truly distinctive cinematic voice."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Performances",
+        "p": [
+          "Manikandan forms the absolute backbone of the project, inhabiting the role of a man stomped on since childhood with total conviction and emotional weight. His performance elevates the material significantly.",
+          "He is ably supported by an ensemble cast that includes Venkatesh, Unnimaya Prasad, Vijay Murugan, Jenson Diwaker, and Lallu, all of whom contribute to the village-setting atmosphere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Santhosh Kumar's Makkal Kaavalan released in theatres on December 4, 2026, starring Manikandan as an honest police officer facing caste discrimination and censor board objections over his character's name. While the cop drama delivers a potent message on identity and social injustice, its familiar narrative approach ultimately limits its overall impact."
+        ]
+      }
+    ],
+    "facts": [
+      "Makkal Kaavalan released in theatres on December 4, 2026.",
+      "The film was directed by Santhosh Kumar.",
+      "Manikandan and Divya Sripada star in the film.",
+      "The censor board objected to the protagonist's name, Ambedkar.",
+      "The supporting cast includes Venkatesh, Unnimaya Prasad, Vijay Murugan, Jenson Diwaker, and Lallu."
+    ],
+    "entities": {
+      "people": [
+        "Manikandan",
+        "Santhosh Kumar",
+        "Divya Sripada",
+        "Dr BR Ambedkar",
+        "Venkatesh",
+        "Unnimaya Prasad",
+        "Vijay Murugan",
+        "Jenson Diwaker",
+        "Lallu",
+        "Janani K"
+      ],
+      "titles": [
+        "Makkal Kaavalan"
+      ]
+    },
+    "keywords": [
+      "Makkal Kaavalan review",
+      "Manikandan Makkal Kaavalan movie",
+      "Santhosh Kumar cop drama",
+      "Makkal Kaavalan caste politics"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/makkal-kaavalan-review-041244817-16x9_0.jpg?VersionId=Gu8_.Au8__PwlznT2O4ytx0JOwr4mNwU",
+        "caption": "Makkal Kaavalan Movie Review: Manikandan Delivers a Powerful Performance in a Slow-Burn Caste Drama",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 19:43:43 +0530"
+  },
+  "1visq1i": {
+    "id": "1visq1i",
+    "type": "news",
+    "headline": "Nocturne Stars Tease Big Revelations and Chaos in Apple TV Thriller's Final Episodes",
+    "dek": "As the Apple TV crime thriller approaches its conclusion, lead actors Liev Schreiber and Zazie Beetz discuss the intense character backstories, the pivotal breakout in Episode 7, and what lies ahead.",
+    "body": [
+      {
+        "h": "The Turning Point of Episode 7",
+        "p": [
+          "The Apple TV series Nocturne reaches a critical juncture in its seventh episode, delivering an explosive breakout that shatters the established status quo. The narrative escalation leaves a trail of bodies in its wake and forces serial killer Jurek Walter to take FBI Agent Saga Bauer with him. For protagonist Jonah Lynn, learning the identity of the person helping Jurek on the outside provides no easy answers for the turbulent road ahead.",
+          "Based on the international best-selling novel The Sandman by Lars Kepler, the streaming thriller stars Liev Schreiber as ex-soldier and former homicide detective Jonah Lynn, alongside Zazie Beetz as FBI Agent Saga Bauer. Jonah previously helped capture Jurek at great personal cost to his career and family, remaining convinced that the killer had an accomplice. Sending Saga undercover into a psychiatric hospital housing unit was his only path to uncovering the truth, but the operation spiraled dangerously out of control."
+        ]
+      },
+      {
+        "h": "Shaping the Characters and Nordic Noir Tone",
+        "p": [
+          "Zazie Beetz took on an executive producer role early in the development of Nocturne, allowing her to actively shape Saga Bauer's evolution. Collaborating closely with the writers, Beetz worked to establish a distinct separation between Saga's undercover persona and her true self, utilizing long notes and creative discussions to guide the character's arc.",
+          "Liev Schreiber drew inspiration for Jonah Lynn by meeting with homicide detectives in Pittsburgh during his first week of prep. Immersing himself in the stark realities of law enforcement helped him capture the hardened mindset of someone routinely exposed to the worst of humanity, mirroring the chilling isolation found in the source material's Nordic noir aesthetic."
+        ]
+      },
+      {
+        "h": "Building Backstories Across Distance",
+        "p": [
+          "Despite spending much of the narrative separated—with Jonah running down leads while Saga remains locked inside the institution—the actors maintained a strong throughline for their characters. Prior to shooting their separation, Schreiber and Beetz spent extensive time developing and sharing detailed backstories, establishing the history of their families and relationships to ground their daily decisions.",
+          "This thematic distance also extended to the physical staging of key interactions. During scenes where Jonah and Saga communicated from opposite sides of a hospital wall, the production utilized earwigs to create an intimate vocal dynamic, allowing the actors to simulate being inside each other's heads despite the physical barrier."
+        ]
+      },
+      {
+        "h": "Redefining the Monster",
+        "p": [
+          "The dynamic between the investigators and serial killer Jurek Walter, played by Stephen Graham, shifts as the characters encounter one another. While Jonah remains steadfast in his pursuit of answers and views the stakes as entirely existential, Saga's perspective is tested through direct contact.",
+          "Encountering Jurek up close introduces a sense of humanity that complicates how Saga views him, though her primary motivation continues to be avenging her pain rather than offering forgiveness. The performances bridge the gap between the chilling specter of a killer and the reality of facing him."
+        ]
+      },
+      {
+        "h": "Staging the Institutional Breakout",
+        "p": [
+          "Shooting the multi-layered sequences leading up to the breakout required substantial physical stamina from the cast. Beetz noted the shifting tone of the production, transitioning from a standard procedural feel within the institution to high-energy survival scenes involving fake coughing, hyperventilating, and navigating simulated fire hazards.",
+          "For Schreiber, watching the narrative blow up in Episode 7 felt akin to watching a classic cartoon character ignite dynamite. The sequence opened the door to shocking new revelations, including the discovery of Jurek's twin family member, Nikolai, offering a thrilling showcase for Stephen Graham's dual performance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Stars Liev Schreiber and Zazie Beetz recently discussed the pivotal seventh episode of the Apple TV thriller Nocturne, highlighting an explosive breakout and deep character backstories. The interview sheds light on the adaptation of Lars Kepler's novel, the logistical challenges of filming isolated scenes, and what viewers can expect from the remaining twists."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode 7 of Nocturne features an explosive breakout.",
+      "Liev Schreiber plays ex-soldier and former homicide detective Jonah Lynn.",
+      "Zazie Beetz plays FBI Agent Saga Bauer.",
+      "Stephen Graham plays serial killer Jurek Walter.",
+      "The series is based on the international best-selling novel The Sandman by Lars Kepler."
+    ],
+    "entities": {
+      "people": [
+        "Christina Radish",
+        "Lars Kepler",
+        "Jonah Lynn",
+        "Liev Schreiber",
+        "Jurek Walter",
+        "Stephen Graham",
+        "Saga Bauer",
+        "Zazie Beetz",
+        "Chelsea Adelaine Hassler",
+        "Karl Anders",
+        "Rory Culkin",
+        "Nikolai"
+      ],
+      "titles": [
+        "Nocturne",
+        "The Sandman",
+        "The Muppets",
+        "Fraggle Rock"
+      ]
+    },
+    "keywords": [
+      "Nocturne Apple TV",
+      "Liev Schreiber Nocturne",
+      "Zazie Beetz Nocturne",
+      "Stephen Graham Jurek Walter",
+      "Nocturne Episode 7 reveal"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/nocturne_photo_010207.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Nocturne Stars Tease Big Revelations and Chaos in Apple TV Thriller's Final Episodes",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:00:12 GMT"
+  },
+  "1ccrxhw": {
+    "id": "1ccrxhw",
+    "type": "news",
+    "headline": "Actor Rishikanth Issues Urgent Warning Regarding Impostors and Fake Social Media Accounts",
+    "dek": "Tamil film actor Rishikanth has taken to the internet to caution his supporters about fraudulent profiles operating under his name, simultaneously publishing his verified contact handles.",
+    "body": [
+      {
+        "h": "Addressing Impostor Profiles Online",
+        "p": [
+          "Tamil actor Rishikanth has formally alerted the public about malicious online activity involving individuals impersonating him across various digital platforms. The performer noted that impostors have been actively exploiting his name without his authorization.",
+          "These unauthorized profiles went as far as confirming his attendance at gatherings and meetings, causing confusion among supporters and event organizers alike."
+        ]
+      },
+      {
+        "h": "Statement Emphasizes Unauthorized Commitments",
+        "p": [
+          "In a public statement released on his verified profiles, Rishikanth detailed how fraudulent actors were speaking on his behalf. He stressed that any announcements regarding his schedule made outside his verified channels are entirely fabricated.",
+          "The actor urged followers to exercise extreme caution and verify any claims through legitimate channels before placing their trust in unverified communications."
+        ]
+      },
+      {
+        "h": "Publishing Official Social Media Handles",
+        "p": [
+          "To clear up any ambiguity, Rishikanth explicitly listed his authentic online coordinates for his fanbase and professional associates. He designated Instagram and X, formerly known as Twitter, under the handle @iam_rishikanth as his primary networks.",
+          "Additionally, he confirmed his official Facebook presence operates through the page @iamrishikanth, advising everyone to disregard any other pages bearing his moniker."
+        ]
+      },
+      {
+        "h": "Security Warning on Contact Numbers",
+        "p": [
+          "Beyond online profiles, the actor cautioned against trusting telephone numbers or alternative communication modes claiming direct association with him. He made it clear that unauthorized agents do not speak for his personal or career engagements.",
+          "For all legitimate business inquiries and personal correspondence, Rishikanth directed interested parties to utilize exclusively his designated email addresses and aforementioned official handles."
+        ]
+      },
+      {
+        "h": "Gratitude for Recent Cinematic Success",
+        "p": [
+          "Amidst the security warnings, the performer took a moment to express his deep appreciation for the warm reception given to his recent cinematic works. He thanked supporters for the backing they demonstrated toward Motha Rathiri and Dorothy.",
+          "He emphasized that the steadfast loyalty shown by audiences over the past three months was a shared achievement belonging to both him and his supporters."
+        ]
+      },
+      {
+        "h": "Reflecting on Promotional Tours and Future Projects",
+        "p": [
+          "Rishikanth acknowledged the wonderful interactions he experienced during promotional tours and theatre visits, along with the numerous kind messages he received from well-wishers. He noted that these connections have been profoundly meaningful.",
+          "Looking forward, the actor revealed that several engaging projects are currently in development. Production houses are expected to release official announcements regarding these upcoming ventures in the near future."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Rishikanth warned the public about fraudulent social media accounts falsely representing him and confirming unauthorized event appearances. He shared his verified handles for Instagram, X, and Facebook while cautioning fans against relying on unverified communication channels. Additionally, he thanked audiences for supporting Dorothy and Motha Rathiri before teasing upcoming professional projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Rishikanth is a Tamil actor known for Dorothy and Motha Rathiri.",
+      "The warning regarding fake social media accounts was issued on Friday, December 4, 2026.",
+      "His official Instagram and X handle is @iam_rishikanth.",
+      "His official Facebook handle is @iamrishikanth."
+    ],
+    "entities": {
+      "people": [
+        "Rishikanth"
+      ],
+      "titles": [
+        "Dorothy",
+        "Motha Rathiri"
+      ]
+    },
+    "keywords": [
+      "Dorothy actor Rishikanth",
+      "Rishikanth fake social media accounts",
+      "Rishikanth official handles",
+      "Motha Rathiri Dorothy Rishikanth"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136457175,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Actor Rishikanth Issues Urgent Warning Regarding Impostors and Fake Social Media Accounts",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T19:48:20+05:30"
+  },
+  "4cvvbj": {
+    "id": "4cvvbj",
+    "type": "news",
+    "headline": "Tom Cruise and Alejandro González Iñárritu Collaboration Digger Becomes Historic Box Office Bomb",
+    "dek": "Warner Bros. faces a staggering financial loss following the disappointing box office performance of the Tom Cruise vehicle Digger, directed by Alejandro González Iñárritu.",
+    "body": [
+      {
+        "h": "The Creative Partnership",
+        "p": [
+          "When Tom Cruise announced his first project following the conclusion of his iconic Mission: Impossible franchise, moviegoers had immense expectations. Teaming up with acclaimed director Alejandro González Iñárritu, Cruise stepped away from saving the world from fantastical perils to anchor a narrative exploring personal accountability and inner turmoil. Given their celebrated backgrounds, this collaboration generated substantial anticipation across the entertainment industry.",
+          "Historically, Cruise built a reputation for working with visionary auteurs like Paul Thomas Anderson and Stanley Kubrick. Transitioning from high-octane blockbuster stunts to a more character-driven yet ambitious canvas with Iñárritu promised a compelling evolution for the veteran actor. Unfortunately, the resulting cinematic output transformed from an artistic gamble into a major financial ordeal for the studio backing it."
+        ]
+      },
+      {
+        "h": "Financial Fallout and Write-Downs",
+        "p": [
+          "Recent industry reports concerning Warner Bros. executive departures have brought the severe financial toll of the project to light. Industry analyses indicate that the feature is slated to trigger a massive write-down of $245 million for the studio. This staggering deficit closely aligns with earlier projections from October that estimated a loss of approximately $250 million once all theatrical returns were accounted for.",
+          "The sheer scale of these fiscal consequences places the film in an unenviable position regarding studio ledgers. As executive leadership shifts at Warner Bros., the massive economic impact of this picture remains a central talking point regarding modern blockbuster economics and shifting audience appetites."
+        ]
+      },
+      {
+        "h": "Theatrical Performance Metrics",
+        "p": [
+          "Box office tracking data paints a grim picture of the film's commercial run in cinemas. According to metrics from The Numbers, global ticket sales for the feature reached a meager $51.05 million. Out of that total worldwide gross, domestic audiences contributed a mere $18.25 million.",
+          "These figures highlight a profound disconnect between the high-profile talent involved and ticket-buying audiences. Despite the immense star power carrying the marquee, moviegoers largely stayed away from theaters, leading to disastrous overall grosses that failed to sustain the project's massive financial backing."
+        ]
+      },
+      {
+        "h": "Budgets and Marketing Expenditures",
+        "p": [
+          "The financial ruin was further exacerbated by hefty upfront costs required to mount the production. Initially, the film was assigned a substantial production budget of $125 million. However, subsequent industry reporting revealed that those expenses may have ballooned as high as $180 million during filming.",
+          "Compounding those rising production expenditures, Warner Bros. invested an additional $100 million solely into marketing campaigns. Pouring such vast sums into promotion created an insurmountable hurdle for a feature that ultimately captured only a fraction of its required earnings at the box office."
+        ]
+      },
+      {
+        "h": "Industry Significance and Legacy",
+        "p": [
+          "The commercial failure of this venture serves as a stark reminder of the unpredictable nature of theatrical investments, even when backing top-tier talent. While Cruise has spent decades delivering massive commercial hits, this particular outing underscores how high-budget auteur-driven projects can sometimes miss the mark with mainstream consumers entirely.",
+          "As Hollywood analyzes the aftermath of these historic losses, studios are likely to reevaluate how they greenlight and finance mega-budget gambles. The extraordinary deficit stands as a cautionary tale in contemporary box office history, illustrating the severe risks involved when high production costs collide with lukewarm audience reception."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Warner Bros. is facing a massive $245 million write-down due to the box office failure of Digger, starring Tom Cruise and directed by Alejandro González Iñárritu. The movie grossed just $51.05 million worldwide against a substantial production and marketing spend, cementing its status as a historic financial loss for the studio."
+        ]
+      }
+    ],
+    "facts": [
+      "Tom Cruise and Alejandro González Iñárritu collaborated on the movie Digger.",
+      "Warner Bros. faces a $245 million write-down.",
+      "October projections estimated a $250 million loss.",
+      "The film made $51.05 million worldwide.",
+      "Domestic audiences contributed $18.25 million.",
+      "The production budget was originally $125 million and reported as high as $180 million.",
+      "Warner Bros. spent $100 million on marketing."
+    ],
+    "entities": {
+      "people": [
+        "Tom Cruise",
+        "Alejandro González Iñárritu",
+        "Michael De Luca",
+        "Pam Abdy"
+      ],
+      "titles": [
+        "Digger",
+        "Mission: Impossible"
+      ]
+    },
+    "keywords": [
+      "Tom Cruise Digger movie",
+      "Alejandro Gonzalez Inarritu Digger",
+      "Warner Bros box office bomb",
+      "Digger box office loss"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/tom-cruise-1-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tom Cruise and Alejandro González Iñárritu Collaboration Digger Becomes Historic Box Office Bomb",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:00:12 GMT"
   }
 };

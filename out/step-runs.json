@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T15:52:01Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 515,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bhuvam Bam Issues Apology Over Obscene & Controversial Remark At Vadodra University",
-      "Mitti De Baway Ep22 Release Time In India: Will Baala Get To Know About Billo's Plan?",
-      "Main Vaapas Aaunga | Imitaz Ali On Diljit's Film Not Chosen As Oscar Entry: Felt Happy Than Disappointed",
-      "Eetha Music Review: Ajay-Atul Bring Tamasha Home As Shreya Ghoshal Channels Her Goddess Mode – 8 Songs, One Queen & A Lavani Storm You Can’t Ignore!",
-      "Harry Potter’s First Love Wasn’t Ginny – Here’s How The Movie Changes It From The OG J. K. Rowling’s Books",
-      "King Overseas Advance Booking Breakdown: Shah Rukh Khan’s Christmas Biggie Earns $24.5K In A Few Hours, UK & USA Drive 72.21% Of Massive Pre-Sales!",
-      "Salman Khan's 'Maatrubhumi' December 4 Release In Doubt, No Official Word Yet",
-      "Eetha Gets Four Of Five Shows At Dadar Single Screen As Salman's Maatrubhumi Gets One",
-      "Joe Russo Says Avengers: Doomsday Opens With 'Highest Stakes You Could Possibly Imagine'",
-      "Namitha says husband Veerendra passed psychological test before marriage",
-      "Rakesh Bedi and Neena Gupta's red carpet hug-and-kiss video divides internet",
-      "Kamal Haasan shares Parliament speech",
-      "Shah Rukh Khan fan clubs plan to buy 1 lakh tickets for ‘King’ on opening day",
-      "‘Ramayana’ set for China release in February 2027, needs Rs 196 crore to beat ‘Dangal’s’ record",
-      "Apoorva Lakhia on why Salman's 'Maatrubhumi' got delayed: 'Bigg Boss came in the middle..'",
-      "Nithiin begins new film with Ram Abbaraju, Nani attends launch",
-      "Vetrimaaran unveils ‘Rajan Vagaiyaraa’ title of Ken Karunas-starrer",
-      "Salman Khan's Maatrubhumi: May War Rest in Peace not releasing in theatres anymore on December 4?",
-      "Robert Pattinson says his James Bond audition was like an omerta, did not know he had got the part even eight days before announcement",
-      "Imtiaz Ali says Main Vaapas Aaunga was not made to be in the shortlist for Oscars selection"
-     ],
-     "updated": [],
-     "count": 471,
-     "detail": "482 stories, 1 duplicates removed, 33 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T16:51:11Z",
     "run_id": "47155384154",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "393 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T15:54:10Z",
-    "run_id": "47143400718",
+    "run_at": "2026-12-04T14:51:39Z",
+    "run_id": "47358226730",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 470,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Eetha Music Review: Ajay-Atul and Shreya Ghoshal Deliver a Grand Lavani Soundscape",
-      "Inside The King's Trust 50th Anniversary Carol Concert at Westminster Abbey",
-      "Salman Khan Starrer Maatrubhumi Faces Theatrical Release Uncertainty",
-      "HBO Unveils New Images and Plot Details for The Gilded Age Season 4 Episode 6"
+      "EXCLUSIVE! Dhai Chaal Star Vikram Sharma On His Career Goals: I've Always Tried To Be A Good Person And…",
+      "Yeh Rishta Kya Kehlata Hai Written Update December 4: Bhairavi Cancels Maira-Kabir Engagement Venue - TWIST",
+      "Jo Bachay Hain Sang Samait Lo X Review: Is Fawad, Sanam & Mahira's Netflix Series Worth Hype? Check Tweets",
+      "Box Office: Only One Avengers Movie Failed To Beat Its Predecessor’s Worldwide Haul – Can You Guess Which One?",
+      "Dune 3 Box Office: Races Past $35M In North American Pre-Sales, Leaves Dune 2 & The Odyssey Behind",
+      "‘Dorothy’ actor Rishikanth warns fans about fake social media accounts",
+      "‘Family Pack’: Sree Vishnu’s film wraps up shoot",
+      "Imran Khan hints at something special amid 'Leave India' notice to him",
+      "Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions",
+      "Sukumar praises Naga Chaitanya’s vision behind ‘Vrushakarma’",
+      "Eetha review: Shraddha Kapoor gets the moves right in this engaging yet overextended musical drama",
+      "Diary of a Wimpy Kid Christmas The Getaway is a sweet reminder of the beautiful chaos that makes a family trip worthwhile | Review",
+      "Javed Akhtar takes a sarcastic dig at Gautam Gambhir, wonders if Rinku Singh took head coach's ‘permission’ to marry Priya Saroj",
+      "Aditya Dhar hints at re-releasing Ranveer Singh-starrer Dhurandhar in theatres after franchise's  ₹3000 crore success",
+      "Katrina Kaif and Vicky Kaushal make their first public appearance with Vihaan, shield son from cameras",
+      "Makkal Kaavalan review: Manikandan's cop drama makes a point, misses a punch",
+      "Hope Rinku took Gambhir's permission: Javed Akhtar's savage cricket jibe",
+      "Actor Imran Khan hints at something special after protest controversy, fans in frenzy",
+      "There’s A Specific Order The Dune Cast Thinks You Should See Dunesday (And I Agree)",
+      "Amy Poehler Admits To Peeking At Awards Winners When Holding The Envelope (And I Would Do The Same)"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 430,
+     "detail": "443 stories, 1 duplicates removed, 27 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1489,27 +1466,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T14:52:43Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Makkal Kaavalan Movie Review: Manikandan Delivers a Powerful Performance in a Slow-Burn Caste Drama",
+      "Nocturne Stars Tease Big Revelations and Chaos in Apple TV Thriller's Final Episodes",
+      "Actor Rishikanth Issues Urgent Warning Regarding Impostors and Fake Social Media Accounts",
+      "Tom Cruise and Alejandro González Iñárritu Collaboration Digger Becomes Historic Box Office Bomb"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T16:52:40Z",
-    "run_id": "47155384154",
-    "status": "success",
-    "checked": {
-     "candidates": 524,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 521, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1923,31 +1905,27 @@
      "detail": "now 538, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T14:52:43Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 541,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 538, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T16:03:08Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1bl8ebq",
-      "1ylbtz7",
-      "yunmgx",
-      "111fwo6"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2435,27 +2413,31 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T14:57:59Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "v91faj",
+      "139nxbd",
+      "gja9l8",
+      "eopce3"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T16:03:03Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2869,19 +2851,27 @@
      "detail": "+0 new rows, 5 updated rows, 778 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:57:56Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 813,
+     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,34 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T16:03:07Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Eetha Music Review: Ajay-Atul and Shreya Ghoshal Deliver a Grand Lavani Soundscape",
-      "Inside The King's Trust 50th Anniversary Carol Concert at Westminster Abbey",
-      "Salman Khan Starrer Maatrubhumi Faces Theatrical Release Uncertainty",
-      "HBO Unveils New Images and Plot Details for The Gilded Age Season 4 Episode 6",
-      "Mera Ghar Episode 17 — Watch Online on ARY Digital",
-      "Khushi Episode 82 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3676,32 +3651,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T15:52:56Z",
-    "run_id": "47143400718",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T14:57:58Z",
+    "run_id": "47358226730",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 17",
-      "Khushi Ep 82"
+      "Makkal Kaavalan Movie Review: Manikandan Delivers a Powerful Performance in a Slow-Burn Caste Drama",
+      "Nocturne Stars Tease Big Revelations and Chaos in Apple TV Thriller's Final Episodes",
+      "Tom Cruise and Alejandro González Iñárritu Collaboration Digger Becomes Historic Box Office Bomb",
+      "Actor Rishikanth Issues Urgent Warning Regarding Impostors and Fake Social Media Accounts"
      ],
-     "updated": [
-      "Khushi Ep 82",
-      "Mera Ghar Ep 17"
-     ],
-     "count": 4
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3958,19 +3933,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4291,31 +4266,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T15:54:09Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 471 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 1/2, box_office 12/6, celebrities_events 9/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Eetha Music Review: Ajay-Atul and Shreya Ghoshal Deliver a Grand Lavani Soundscape",
-      "Inside The King's Trust 50th Anniversary Carol Concert at Westminster Abbey",
-      "Salman Khan Starrer Maatrubhumi Faces Theatrical Release Uncertainty",
-      "HBO Unveils New Images and Plot Details for The Gilded Age Season 4 Episode 6"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4820,26 +4783,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T14:52:42Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 430 still unprocessed; today by category: movies 9/6, tv_dramas 10/4, episodes 0/2, box_office 13/6, celebrities_events 10/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Makkal Kaavalan Movie Review: Manikandan Delivers a Powerful Performance in a Slow-Burn Caste Drama",
+      "Nocturne Stars Tease Big Revelations and Chaos in Apple TV Thriller's Final Episodes",
+      "Actor Rishikanth Issues Urgent Warning Regarding Impostors and Fake Social Media Accounts",
+      "Tom Cruise and Alejandro González Iñárritu Collaboration Digger Becomes Historic Box Office Bomb"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T15:55:30Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5146,24 +5114,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:53:59Z",
+    "run_id": "47358226730",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 70,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 509,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5508,24 +5478,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 356,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5870,19 +5840,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6132,19 +6107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6379,19 +6354,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6676,19 +6651,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6929,19 +6904,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7171,19 +7146,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7436,31 +7411,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-02T15:55:32Z",
-    "run_id": "46919507052",
-    "status": "success",
-    "checked": {
-     "candidates": 638,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 13; attempt cooldown deferred: 625"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7967,19 +7930,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:53:04Z",
+    "run_id": "47358226730",
+    "status": "success",
+    "checked": {
+     "candidates": 645,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 630"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8219,19 +8194,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-03T16:03:17Z",
-    "run_id": "47143400718",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8461,8 +8436,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T14:58:09Z",
+    "run_id": "47358226730",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-04T13:57:10Z"
+ "updated_at": "2026-12-04T14:58:09Z"
 }
