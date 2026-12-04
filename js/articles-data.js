@@ -335423,5 +335423,444 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 17:45:18 +0000"
+  },
+  "19yq9h": {
+    "id": "19yq9h",
+    "type": "news",
+    "headline": "Horror Series From Dominates Streaming Charts With Massive Viewership on Netflix",
+    "dek": "The acclaimed MGM+ horror thriller has captured massive audiences on Netflix, dominating Nielsen charts and leaving massive network hits behind.",
+    "body": [
+      {
+        "h": "A New Streaming Phenomenon",
+        "p": [
+          "Netflix has a long track record of reviving overlooked television programs and turning them into massive global streaming hits. Shows like Suits previously found unprecedented life after hitting the platform, and now a critically acclaimed horror title is following a remarkably similar trajectory. Originally originating on MGM+, the highly rated genre series has taken over viewing charts since arriving on Netflix in October.",
+          "Boasting a high critical approval score, the chilling production has pulled in millions of devoted viewers and generated billions of minutes watched. Even amid competition from a wave of fresh streaming originals, it continues to hold the top spot on weekly measurement charts with ease."
+        ]
+      },
+      {
+        "h": "Nielsen Chart Domination",
+        "p": [
+          "Recent figures released by Nielsen highlight the staggering scale of the show's popularity in the United States. For the week spanning November 16 through November 22, the title reigned supreme as the most-watched program in the country, accumulating 1.266 billion minutes watched.",
+          "This strong performance follows closely behind previous weekly totals of 1.685 billion minutes for November 2 through November 8, and 1.545 billion minutes for November 9 through November 15. Across those three weeks alone, the program amassed nearly 4.5 billion minutes of viewing time, contributing to an overall total of nearly 137 million hours since its initial Netflix debut on October 19."
+        ]
+      },
+      {
+        "h": "Outperforming Massive Library Titles",
+        "p": [
+          "What makes these viewing metrics particularly remarkable is the limited library size compared to long-running network giants. While shows with hundreds of episodes usually dominate streaming charts, this horror hit achieves its numbers with a total of just 30 episodes available on Netflix.",
+          "For perspective, network veterans like Grey's Anatomy pulled in 814 million minutes across an enormous library of 473 episodes, while The Big Bang Theory generated 776 million minutes across 279 episodes. Furthermore, the MGM+ export even outpaced Netflix's own brand-new horror drama, The Body, which secured second place with 948 million minutes."
+        ]
+      },
+      {
+        "h": "Premise and Creative Team",
+        "p": [
+          "For viewers just discovering the project, the narrative revolves around the residents of an inescapable, mysterious town that traps every traveler who happens to stumble into it. Surviving the isolation is only half the battle, as inhabitants must also protect themselves from terrifying entities that emerge from the surrounding woods after dark.",
+          "The creative team behind the production includes creator John Griffin, alongside seasoned genre veterans. Notable names attached to the project include Lost alumni Jack Bender and Jeff Pinkner, as well as high-profile producers like the Russo brothers."
+        ]
+      },
+      {
+        "h": "Cast and Character Details",
+        "p": [
+          "The ensemble cast is anchored by recognizable faces from acclaimed television history. Lost veteran Harold Perrineau leads the cast in the role of Boyd Stevens, helping guide the terrified townsfolk through their impossible daily struggles.",
+          "Other key members of the cast include Catalina Sandino Moreno as Tabitha Matthews, alongside performers like Avery Konrad. Their compelling performances have helped anchor the eerie, suspenseful atmosphere that keeps audiences hooked episode after episode."
+        ]
+      },
+      {
+        "h": "Future Outlook and Final Season",
+        "p": [
+          "Despite the explosive success on Netflix, the long-term future of the series has already been mapped out by its original home. Back in April, MGM+ renewed the horror thriller for a fifth and final season, long before it achieved its current viral status on the streaming giant.",
+          "The fourth season aired during the spring to strong reviews and remains exclusive to MGM+, while the upcoming fifth and final season is anticipated to premiere in 2027. While Netflix has previously extended shows beyond their initial plans, there is currently no indication that this narrative will continue past its fifth season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The horror series From has become a major streaming sensation on Netflix, pulling in nearly 4.5 billion minutes across three weeks in November according to Nielsen data. Despite having only 30 episodes available on the platform, the MGM+ show outperformed massive network mainstays and cemented its place as the most-watched title in the United States."
+        ]
+      }
+    ],
+    "facts": [
+      "From has a 96% Rotten Tomatoes rating",
+      "The series arrived on Netflix on October 19",
+      "From amassed 1.266 billion minutes watched for the week of November 16–22",
+      "The show recorded 1.685 billion minutes for the week of November 2–8",
+      "The show recorded 1.545 billion minutes for the week of November 9–15",
+      "Netflix currently carries 30 episodes of From",
+      "Grey's Anatomy generated 814 million minutes watched across 473 episodes",
+      "The Big Bang Theory pulled in 776 million minutes across 279 episodes",
+      "The Body finished in second place on Nielsen's overall chart with 948 million minutes watched",
+      "Harold Perrineau stars in the series",
+      "John Griffin created the series",
+      "MGM+ renewed the horror series for a fifth and final season in April",
+      "The fifth season is expected to arrive in 2027"
+    ],
+    "entities": {
+      "people": [
+        "Harold Perrineau",
+        "John Griffin",
+        "Jack Bender",
+        "Jeff Pinkner",
+        "Catalina Sandino Moreno",
+        "Avery Konrad"
+      ],
+      "titles": [
+        "From",
+        "Suits",
+        "Grey's Anatomy",
+        "The Big Bang Theory",
+        "The Body",
+        "Lost",
+        "Manifest"
+      ]
+    },
+    "keywords": [
+      "From Netflix",
+      "From Nielsen ratings",
+      "Harold Perrineau From",
+      "John Griffin From"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/from-netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Horror Series From Dominates Streaming Charts With Massive Viewership on Netflix",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:45:01 GMT"
+  },
+  "bh9e15": {
+    "id": "bh9e15",
+    "type": "news",
+    "headline": "Chandigarh Police Summon Annu Kapoor and Amit Jani Over Kheer Lok Film Complaint",
+    "dek": "Actor Annu Kapoor and producer Amit Jani have been summoned by Chandigarh Police to record their statements regarding a complaint filed by a follower of Sant Rampal.",
+    "body": [
+      {
+        "h": "Police Summons Issued",
+        "p": [
+          "Chandigarh Police have officially issued notices to actor Annu Kapoor, film producer Amit Jani, and one other individual, requiring them to participate in an ongoing official inquiry. The authorities have instructed the trio to present themselves and record their respective statements.",
+          "The scheduled appearance is set for December 12 at 11 am in Chandigarh. This police action stems directly from a formal complaint lodged by a devoted follower of Sant Rampal."
+        ]
+      },
+      {
+        "h": "Origin of the Complaint",
+        "p": [
+          "The legal and police scrutiny follows a complaint filed on a Thursday by a devotee of Sant Rampal. The grievance emerged ahead of the theatrical release of the upcoming motion picture associated with the summoned figures.",
+          "Authorities from the Sub-Division East office of Chandigarh Police handled the issuance of the official notices, prompting the creators and leading actors to address the concerns raised in the grievance."
+        ]
+      },
+      {
+        "h": "Overview of Kheer Lok",
+        "p": [
+          "The controversy centers around the upcoming cinematic project titled Kheer Lok, which brings together Annu Kapoor and Amit Jani for a major collaboration. The movie is directed by filmmaker Bharat S Shrinate.",
+          "The feature film boasts an extensive cast including Puneet Vasishtha, Varun Buddhadev, Atharva Vishwakarma, Simmi Dixit, and Nikkita Yadav in various prominent roles, backed by production house Jani Firefox Films."
+        ]
+      },
+      {
+        "h": "Plot Premise and Maker Stance",
+        "p": [
+          "According to the creative team behind the production, Kheer Lok is designed as a dramatic exploration examining how public trust can potentially be exploited under the guise of religious faith.",
+          "In light of the sensitivities surrounding the project, the makers have emphasized their respect for all religious beliefs and freedom of worship, clarifying that the narrative aims no offense toward any specific faith, sect, or community."
+        ]
+      },
+      {
+        "h": "Character Portrayals and Teaser Launch",
+        "p": [
+          "Within the storyline of the upcoming feature, veteran actor Annu Kapoor will essay the specific character known as Tatvadarshi Maharaj.",
+          "Building anticipation for the project, the production team officially unveiled the teaser for the film on a Friday, offering audiences a preliminary look at the dramatic themes explored on screen."
+        ]
+      },
+      {
+        "h": "Release Timeline and Background",
+        "p": [
+          "The theatrical release for Kheer Lok has been officially scheduled to take place in cinemas in April 2027.",
+          "As the inquiry date approaches, the cast and crew find themselves navigating both promotional milestones for their upcoming release and the administrative requirements of the Chandigarh Police summons."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chandigarh Police have issued notices to actor Annu Kapoor and producer Amit Jani to appear for an inquiry on December 12 following a complaint by a Sant Rampal devotee. The upcoming film Kheer Lok, directed by Bharat S Shrinate, features Kapoor as Tatvadarshi Maharaj and is scheduled for an April 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Annu Kapoor",
+      "Amit Jani",
+      "Sant Rampal",
+      "December 12",
+      "11 am",
+      "Kheer Lok",
+      "Bharat S Shrinate",
+      "Puneet Vasishtha",
+      "Varun Buddhadev",
+      "Atharva Vishwakarma",
+      "Simmi Dixit",
+      "Nikkita Yadav",
+      "Jani Firefox Films",
+      "Tatvadarshi Maharaj",
+      "April 2027"
+    ],
+    "entities": {
+      "people": [
+        "Annu Kapoor",
+        "Amit Jani",
+        "Sant Rampal",
+        "Bharat S Shrinate",
+        "Puneet Vasishtha",
+        "Varun Buddhadev",
+        "Atharva Vishwakarma",
+        "Simmi Dixit",
+        "Nikkita Yadav"
+      ],
+      "titles": [
+        "Kheer Lok"
+      ]
+    },
+    "keywords": [
+      "Annu Kapoor Kheer Lok",
+      "Amit Jani police complaint",
+      "Chandigarh Police Sant Rampal",
+      "Kheer Lok film release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/04/8586-annu-kapoor-and-stuff.png",
+        "caption": "Chandigarh Police Summon Annu Kapoor and Amit Jani Over Kheer Lok Film Complaint",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T18:52:37Z"
+  },
+  "1c8xa1t": {
+    "id": "1c8xa1t",
+    "type": "news",
+    "headline": "Violent Night 2 Brings Holiday Action With Strong Preview Figures",
+    "dek": "The R-rated Universal sequel starring David Harbour and Kristen Bell pulls in $950,000 during Thursday night previews across North America.",
+    "body": [
+      {
+        "h": "Preview Night Success",
+        "p": [
+          "The holiday season box office is receiving a heavy dose of action as Violent Night 2 begins its theatrical run. Distributed by Universal Pictures, the R-rated feature brought in $950,000 from Thursday night preview screenings across 2,700 screens in North America.",
+          "Industry analysts are tracking the film for an opening weekend gross between $10 million and $12 million. This positions the action-comedy sequel solidly among competitive weekend releases."
+        ]
+      },
+      {
+        "h": "Cast and Production Details",
+        "p": [
+          "David Harbour returns to lead the project as a combat-ready iteration of Santa Claus. He is joined by Kristen Bell, who steps into the role of an equally formidable Mrs. Claus.",
+          "The production budget for this installment stands at $25 million, marking a slight increase from its predecessor. The creative team hopes to capture the profitable trajectory established by the first movie."
+        ]
+      },
+      {
+        "h": "Looking Back at the First Film",
+        "p": [
+          "Four years ago, the original Violent Night emerged as a surprise low-budget triumph for the studio. It launched domestically with $13 million before finishing its run with $50 million in North America and $76 million globally.",
+          "That initial project was produced on a modest budget of $20 million. Its commercial longevity proved that audiences had an appetite for festive, action-driven counter-programming."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "Critical reception highlights the film's embrace of heightened violence and dark humor. Reviewers note that the narrative spends considerable time establishing its supporting cast and criminal elements.",
+          "A lengthy prologue introduces a London gangster operating in suburban New Jersey. This villainous plotline connects to familial tensions and underworld confrontations that set the stage for the main event."
+        ]
+      },
+      {
+        "h": "Weekend Box Office Landscape",
+        "p": [
+          "The overall box office is currently dominated by holdovers and new genre competitors. The Hunger Games: Sunrise on the Reaping is projected to secure the number one position for a third consecutive week with roughly $25 million.",
+          "Violent Night 2 is facing direct competition from other new releases on the charts. It shares its projected $10 million to $12 million weekend bracket with Focker In-Law and Disney's animated feature Hexed, which is aiming for $8 million to $10 million."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Universal's R-rated sequel Violent Night 2 earned $950,000 in Thursday previews across 2,700 North American screens and is projected to debut with $10 million to $12 million. Starring David Harbour and Kristen Bell, the $25 million production follows the low-budget success of the original film as it competes against other seasonal theatrical releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Dec 4, 2026",
+      "$950,000 preview earnings",
+      "2,700 North American screens",
+      "$10 million to $12 million expected debut",
+      "David Harbour stars as Santa Claus",
+      "Kristen Bell stars as Mrs. Claus",
+      "$25 million production budget",
+      "First movie opened with $13 million",
+      "First movie made $50 million domestically and $76 million worldwide",
+      "First movie budget was $20 million",
+      "The Hunger Games: Sunrise on the Reaping expected to make around $25 million in its third week"
+    ],
+    "entities": {
+      "people": [
+        "Jordan Moreau",
+        "David Harbour",
+        "Inde Navarrette",
+        "Amanda Seyfried",
+        "Sylvester Stallone",
+        "Matt Johnson",
+        "Christopher Nolan",
+        "Steven Spielberg",
+        "Guy Lodge",
+        "Bob Mason",
+        "Jared Harris",
+        "Michael Caine",
+        "Ashton Cressman",
+        "Nicolas Cage",
+        "John Madden",
+        "David O. Russell",
+        "Chris Pratt",
+        "Emma Watson",
+        "Vin Diesel",
+        "Pamela Anderson",
+        "Michael Cera",
+        "Seth Rogen",
+        "Elizabeth Holmes",
+        "Billy Evans",
+        "Chris Hemsworth",
+        "Lana Del Rey",
+        "Kane Parsons",
+        "Raye",
+        "Beyoncé",
+        "Andrew Wallenstein",
+        "David Ellison",
+        "Ben Affleck"
+      ],
+      "titles": [
+        "Violent Night 2",
+        "Hunger Games: Sunrise on the Reaping",
+        "Your Mother Your Mother Your Mother",
+        "Furious",
+        "The Odyssey",
+        "Violent Night",
+        "Focker In-Law",
+        "Hexed",
+        "Madden",
+        "Pride and Prejudice",
+        "The Hunchback, Soul of Paris",
+        "Way of the Warrior Kid",
+        "The Body",
+        "Harry Potter",
+        "Avengers: Doomsday",
+        "Calico Christmas",
+        "Backrooms",
+        "Where Is My Husband!",
+        "La Bola Negra",
+        "East of Eden",
+        "The Diplomat"
+      ]
+    },
+    "keywords": [
+      "Violent Night 2 film",
+      "Violent Night 2 box office",
+      "David Harbour Violent Night 2",
+      "Violent Night 2 previews"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/MCDVINI_UV059.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Violent Night 2 Brings Holiday Action With Strong Preview Figures",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:12:54 +0000"
+  },
+  "1244wtg": {
+    "id": "1244wtg",
+    "type": "news",
+    "headline": "Eetha Movie Review: Shraddha Kapoor Delivers a Career-Defining Performance in Laxman Utekar's Period Drama",
+    "dek": "Laxman Utekar brings the captivating world of Marathi Tamasha and Lavani to the silver screen with Eetha, featuring a powerhouse lead performance by Shraddha Kapoor.",
+    "body": [
+      {
+        "h": "Introduction and Opening Sequence",
+        "p": [
+          "The newly released musical drama Eetha immediately establishes its emotional weight and dramatic tone from its very first sequence. Directed by filmmaker Laxman Utekar, the narrative commences with the protagonist, Eetha Bai, going through labor in her dressing room while roaring crowds cheer for her performance outside.",
+          "Immediately after giving birth to her child, she steps directly onto the stage to perform, setting an uncompromising standard for the trials that will follow. This striking opening sets the stage for a sprawling emotional journey that spans four decades of a dedicated artist's life."
+        ]
+      },
+      {
+        "h": "Plot and Socio-Economic Struggles",
+        "p": [
+          "The film traces the arduous life of Eetha, who emerges from a humble background marked by severe adversity. Coming from a lower-class family devoid of formal education or assets, she and her father are unceremoniously banished from their native village.",
+          "Faced with few options for survival, Eetha turns to dance as her primary lifeline. Over time, she ascends to fame and fortune, assembling a trusted team that functions as a family while she navigates romance, marriage, and ultimate betrayal when her husband abandons her during her pregnancy."
+        ]
+      },
+      {
+        "h": "Shraddha Kapoor's Standout Performance",
+        "p": [
+          "Shraddha Kapoor anchors the entire production with a tour-de-force portrayal that critics are calling career-defining. She seamlessly transitions from an explosive, high-energy dancer to a resilient single mother fighting against insurmountable odds.",
+          "Her dedication shines through every aspect of the role, including her linguistic finesse, emotional delivery, intricate choreography, and a gripping concluding speech that leaves a lasting impression on the viewer."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Character Dynamics",
+        "p": [
+          "Beyond the central performance, the movie boasts a strong supporting roster. Randeep Hooda takes on a calculating, ambitious character with a larger-than-life persona, marking a departure from roles he has attempted previously.",
+          "Mohammed Zeeshan Ayyub portrays a steadfast friend who injects energy into Eetha's darkest periods, while Siddharth Jadhav serves as a quiet, reassuring pillar of strength. The cast is further rounded out by Ishtiyak Khan, Anant Joshi, Akshara Singh, and Ulka Gupta."
+        ]
+      },
+      {
+        "h": "Music and Artistic Direction",
+        "p": [
+          "The musical score, crafted by the composer duo Ajay-Atul, captures the authentic soul and rhythmic essence of traditional Lavani. Their compositions bring a fresh texture and mood that are further amplified by Shraddha Kapoor's complex dance routines.",
+          "Complementing the score are sharp, poignant dialogues delivered effectively by the cast, ensuring that the period setting feels both grounded and deeply resonant for contemporary audiences."
+        ]
+      },
+      {
+        "h": "Direction and Production Vision",
+        "p": [
+          "Director Laxman Utekar demonstrates a firm grasp of period storytelling, allowing individual characters enough room to breathe and evolve within their respective spaces. The film highlights the historical hardships and triumphs of regional performers.",
+          "Backed by production houses Maddock Films and Kathputli Creations, the project takes a bold step toward illuminating less-known cultural aspects of Maharashtra through mainstream cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eetha is a musical period drama directed by Laxman Utekar and starring Shraddha Kapoor alongside Randeep Hooda and Mohammed Zeeshan Ayyub. The film chronicles four decades in the life of a Marathi Tamasha and Lavani artist, drawing critical acclaim for its lead performances, music by Ajay-Atul, and exploration of cultural history."
+        ]
+      }
+    ],
+    "facts": [
+      "Published date: December 04, 2026",
+      "Director: Laxman Utekar",
+      "Running time: 2h52m",
+      "Rating: 4",
+      "Production companies: Maddock Films and Kathputli Creations",
+      "Cast members: Shraddha Kapoor, Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, Anant Joshi, Akshara Singh, Ulka Gupta",
+      "Music directors: Ajay-Atul"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Akshara Singh",
+        "Ulka Gupta",
+        "Ajay-Atul",
+        "Priyanka Gupta"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha movie review",
+      "Shraddha Kapoor Eetha",
+      "Laxman Utekar Eetha film",
+      "Eetha cast and music"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/04/8546-photo-2026-12-04-01-10-01-1.jpg",
+        "caption": "Eetha Movie Review: Shraddha Kapoor Delivers a Career-Defining Performance in Laxman Utekar's Period Drama",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T18:52:37Z"
   }
 };

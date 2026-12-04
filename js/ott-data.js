@@ -67,6 +67,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1771556,
+      "providers": [
+        {
+          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "name": "Zee5"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "IN",
       "date": "2026-12-04",
       "date_kind": "digital",
@@ -113,6 +125,18 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1828498,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 1591961,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {

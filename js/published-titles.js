@@ -80345,5 +80345,794 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1810697": {
+    "id": 1810697,
+    "type": "movie",
+    "title": "Killer Twist",
+    "poster_path": "/f1W3UKDSIzvi94uUPka7eqOzl9m.jpg",
+    "backdrop_path": "/1NDBwiNV6n2NhxJQw0BLG1qa4OO.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Two lowly kidnappers accidentally kidnap the wrong man and are forced to run away and face the deadly consequences.",
+    "industry": "bollywood",
+    "popularity": 0.2864,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Action",
+      "Drama"
+    ],
+    "tagline": "Love and trust are injurious to health.",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-04",
+    "date_kind": "release",
+    "runtime": 19,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1591961": {
+    "id": 1591961,
+    "type": "movie",
+    "title": "My Crazy Feminist Girlfriend",
+    "poster_path": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+    "backdrop_path": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "overview": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+    "industry": "world",
+    "popularity": 17.0657,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "kDRfF7H4B7Q",
+      "name": "My Crazy Feminist Girlfriend | Official Trailer | Netflix",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-03",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "300451": {
+    "id": 300451,
+    "type": "tv",
+    "title": "Clandestine Mission",
+    "poster_path": "/a0ABnUtcrpT0KGFQWCj3lFotNvl.jpg",
+    "backdrop_path": "/jEzsxAfQqk2DeiRVIQX6YGReDuw.jpg",
+    "vote_average": 6.3,
+    "vote_count": 3,
+    "overview": "After faking his death to escape an overseas security organization, a telecommunications sales representative is recruited to help national security authorities investigate the \"Qingwu Plan.\"",
+    "industry": "world",
+    "popularity": 2.5924,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": {
+      "key": "OBM5rBf0Frs",
+      "name": "【Official Trailer】When warmth and betrayal carry the same weight,they choose what is right.🔥| YOUKU",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-04",
+    "networks": [
+      "Youku"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "Youku",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 12,
+        "air_date": "2026-12-04",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1847976": {
+    "id": 1847976,
+    "type": "movie",
+    "title": "Love Cocktail",
+    "poster_path": "/mALY9XgfWcqoAclEOIrIxv0ebER.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.2824,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "A",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771556": {
+    "id": 1771556,
+    "type": "movie",
+    "title": "Tandob",
+    "poster_path": "/ww5qVplfi42yc1YkkPny1Njhw1a.jpg",
+    "backdrop_path": "/P6Ref7bjdHGaYLVn3Ufq1ho2N9.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A murder unfolds right before Joyee's eyes , making her the killer's next target. What follows is a terrifying game of cat and mouse , where survival means staying one step ahead. Who will win this deadly game ? Joyee or the killers.",
+    "industry": "bollywood",
+    "popularity": 1.2984,
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "0fdGk0BJfkw",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "certification": "U/A 13+",
+    "release_date": "2026-12-04",
+    "date_kind": "release",
+    "runtime": 124,
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1847816": {
+    "id": 1847816,
+    "type": "movie",
+    "title": "Bhootham Preytham",
+    "poster_path": "/2tZBud16kUkVMd1xiZmbeS3h73Z.jpg",
+    "backdrop_path": "/yWUZVJtyZJoWRr4DcpCVC6N6qGS.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.1248,
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1842730": {
+    "id": 1842730,
+    "type": "movie",
+    "title": "Twenty One Pilots Live In London: All Points East",
+    "poster_path": "/jxe9y5AuPc5zm1Krg8Z3vTkEfyj.jpg",
+    "backdrop_path": "/tfb0lz7rXzmuGmKXoIH03lYU6o3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Twenty One Pilots from All Points East London, August 2026. Experience the sold-out show through the eyes of the 50,000 in attendance. Join the band and fans around the world in celebrating three years of touring coming to an end.",
+    "industry": "world",
+    "popularity": 0.21,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music"
+    ],
+    "tagline": "Watch Twenty One Pilots close a two album cycles and three years of touring.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1842604": {
+    "id": 1842604,
+    "type": "movie",
+    "title": "the eternal sunshine diaries: the making of the tour",
+    "poster_path": "/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+    "backdrop_path": "/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+    "industry": "world",
+    "popularity": 0.9265,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841655": {
+    "id": 1841655,
+    "type": "movie",
+    "title": "Raiden",
+    "poster_path": "/teZDCOnHBRpxNDrHQtqNQA2FBMT.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 2021, Tokyo is under a state of emergency. While massive social shifts unfold around him, Leo (Taisei Sakai)—a young man adrift without a job, a home, or even a smartphone—spends his days consumed by romance, jealousy, self-absorption, and aimless conversations with friends. Caught between a friend diving into social activism, an uncompromising activist, and a university professor resistant to change, Leo struggles to define his place in a world he barely understands, masking his insecurities behind endless, hollow chatter in front of three women: his devoted ex-girlfriend, a patient female friend, and Anna, an aspiring actress he falls for at first sight. Five years later in 2026, revisiting Leo's memories reveals not a bygone era, but a lingering sense of stagnation that continues to define modern society.",
+    "industry": "world",
+    "popularity": 0.2101,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "緊急事態宣言下、東京を漂う青年と、三人の女たち。",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 96,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841459": {
+    "id": 1841459,
+    "type": "movie",
+    "title": "The Poetry of Trees",
+    "poster_path": "/JgxWgA19sw65N3RpLWjKaEhFC0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Dawn goes on a first date with Brian, and all sorts of unexpected emotions bubble up for them.",
+    "industry": "world",
+    "popularity": 0.2072,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "Sometimes a first date can be a second chance.",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "festival",
+    "runtime": 6,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1839065": {
+    "id": 1839065,
+    "type": "movie",
+    "title": "Horizon of Events",
+    "poster_path": "/yWxSyXoZuvZxR2STTRFaXGxCbl2.jpg",
+    "backdrop_path": "/lfy5YVcfXePnjs14p5SLuB8ZXy7.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Lilith and Eva begin to experience strange alterations in reality that defy all explanation. In their search for answers, they uncover a potential link between these phenomena and EVENTUM—a sect, a remnant of the Third Reich, that collaborated with Salvadoran authorities during the 1930s and 1940s. What begins as an investigation soon leads them into a web of forbidden experiments and forces whose nature lies beyond human comprehension.",
+    "industry": "world",
+    "popularity": 0.076,
+    "original_language": "es",
+    "origin_country": [
+      "SV"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 1000,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Horror"
+    ],
+    "tagline": "EVENTUM",
+    "status": "In Production",
+    "production_countries": [
+      "SV"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1830881": {
+    "id": 1830881,
+    "type": "movie",
+    "title": "The Golden Snowflake Heist",
+    "poster_path": "/w0EYWbPKomPLxVKtq15tSgGVgD3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On Christmas Eve, a powerful jewelry tycoon and his family attend an exclusive auction aboard a luxurious yacht, hoping to reclaim the Golden Snowflake, a priceless family heirloom that has been lost for years.  However, the glamorous evening takes a dangerous turn when a gang of robbers storms the yacht, seizes control, and seals off every escape route. What was meant to be a perfect festive celebration quickly descends into a high-stakes fight for survival.  Will the precious heirloom find its way back to its rightful owners?",
+    "industry": "world",
+    "popularity": 0.4901,
+    "original_language": "vi",
+    "origin_country": [
+      "VN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Action",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "VN"
+    ],
+    "spoken_languages": [
+      "vi"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 85,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1828539": {
+    "id": 1828539,
+    "type": "movie",
+    "title": "Questo e molto altro ho sognato",
+    "poster_path": "/2wGyO8fYIslCsT603UxSJpH3d5B.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0622,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1827794": {
+    "id": 1827794,
+    "type": "movie",
+    "title": "Escondites",
+    "poster_path": "/qpqB74TNyVte9qbR3KtzeP56LrN.jpg",
+    "backdrop_path": "/iqdn0zh8jvSBFEmuNMeWXZ92Le2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1446,
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr",
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824968": {
+    "id": 1824968,
+    "type": "movie",
+    "title": "Birth in words",
+    "poster_path": "/xGM5ifzr31MMO7Tf3iJMUEcnAmQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A childbirth with audio description. A unique experience for Daniel and Rafaela, both with visual impairment. The documentary reflects on the presence of audio description, a resource that translates images to words in the life of people with disabilities - and, with audio description as an intrinsic language, provokes sighted people about the importance of accessibility.",
+    "industry": "world",
+    "popularity": 0.0646,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "L",
+    "release_date": "2026-12-11",
+    "date_kind": "festival",
+    "runtime": 14,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824565": {
+    "id": 1824565,
+    "type": "movie",
+    "title": "As Good As Dead 2",
+    "poster_path": "/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+    "industry": "world",
+    "popularity": 0.4715,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "Ivw_abJcLQI",
+      "name": "As Good as Dead 2 | Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 101,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1821985": {
+    "id": 1821985,
+    "type": "movie",
+    "title": "Arikomban",
+    "poster_path": "/nFJGL9P1UZeYY3JPWqBrx8FvBUx.jpg",
+    "backdrop_path": "/lR4B91hAdOAuTlYRVLCuFCgfUQf.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Deep in the wilderness, a tribal village faces an unexpected battle for survival when a mighty wild elephant enters their world.",
+    "industry": "bollywood",
+    "popularity": 0.3372,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1803748": {
+    "id": 1803748,
+    "type": "movie",
+    "title": "Dreams",
+    "poster_path": "/8ZNjK6Eu4LCf3XEtmQ6DptQ32qR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young woman navigates her reality through her dreams.",
+    "industry": "world",
+    "popularity": 0.0883,
+    "original_language": "en",
+    "origin_country": [
+      "BB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-04",
+    "source": "tmdb",
+    "budget": 350,
+    "revenue": 0,
+    "genres": [
+      "Fantasy"
+    ],
+    "tagline": "Dreams are supposed to be soft things.",
+    "status": "Post Production",
+    "production_countries": [
+      "BB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
   }
 };
