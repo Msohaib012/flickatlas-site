@@ -1,6 +1,6 @@
 {
  "bucket": "73",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:1024773": {
    "backdrop_path": "/dp0rdbGSbZTyWumnbWspXQp87hA.jpg",
@@ -2403,6 +2403,121 @@
    "type": "movie",
    "vote_average": 6.013,
    "vote_count": 113
+  },
+  "movie:14073": {
+   "backdrop_path": "/dwdH8HykILUADCIupGsqjcq1ygv.jpg",
+   "budget": 5800000,
+   "cast": [
+    {
+     "c": "Jalaluddin Mohammad Akbar",
+     "n": "Hrithik Roshan"
+    },
+    {
+     "c": "Rajkumari Jodhaa Bai",
+     "n": "Aishwarya Rai Bachchan"
+    },
+    {
+     "c": "Rajkumar Sujamal",
+     "n": "Sonu Sood"
+    },
+    {
+     "c": "Raja Bharmal",
+     "n": "Kulbhushan Kharbanda"
+    },
+    {
+     "c": "Rani Padmavati",
+     "n": "Suhasini Mulay"
+    },
+    {
+     "c": "Shamsuddin Atka Khan",
+     "n": "Raza Murad"
+    },
+    {
+     "c": "Mallika Hamida Banu Begum",
+     "n": "Poonam Sinha"
+    },
+    {
+     "c": "Chugtai Khan",
+     "n": "Rajesh Vivek"
+    },
+    {
+     "c": "Todar Mal",
+     "n": "Pramod Moutho"
+    },
+    {
+     "c": "Maham Anga",
+     "n": "Ila Arun"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "UA",
+   "date_kind": "release",
+   "director": [
+    "Ashutosh Gowariker"
+   ],
+   "genres": [
+    "Romance",
+    "History",
+    "Drama"
+   ],
+   "id": 14073,
+   "industry": "bollywood",
+   "origin_country": [
+    "IN"
+   ],
+   "original_language": "hi",
+   "overview": "A sixteenth century love story about a marriage of alliance that gave birth to true love between a Mughal emperor and a Rajput princess.",
+   "popularity": 2.4168,
+   "poster_path": "/gPjgeywFNTlh9IUuXWy85nn4h8J.jpg",
+   "production_countries": [
+    "IN"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-04",
+   "release_date": "2008-02-15",
+   "revenue": 28700000,
+   "runtime": 213,
+   "source": "catalogue",
+   "spoken_languages": [
+    "hi",
+    "ur"
+   ],
+   "status": "Released",
+   "tagline": "Love knows no religion.",
+   "title": "Jodhaa Akbar",
+   "trailer": {
+    "key": "5B_X2xOBpFc",
+    "name": "Official Trailer (English Subtitles)",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.268,
+   "vote_count": 300
   },
   "movie:1437873": {
    "backdrop_path": "/uGnlhs7kcSBInWuTfIezpkzYEQ9.jpg",

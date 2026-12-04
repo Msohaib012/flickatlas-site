@@ -1,6 +1,6 @@
 {
  "bucket": "52",
- "count": 75,
+ "count": 76,
  "titles": {
   "movie:10052": {
    "backdrop_path": "/kM9D0sVUiaOclaw1dLNm6a2jEG7.jpg",
@@ -1236,6 +1236,203 @@
    "type": "movie",
    "vote_average": 6.5,
    "vote_count": 336
+  },
+  "movie:13752": {
+   "backdrop_path": "/ji8AsF2vqsg88LzbOXakGGbRXSC.jpg",
+   "budget": 6500000,
+   "cast": [
+    {
+     "c": "Max Manus",
+     "n": "Aksel Hennie"
+    },
+    {
+     "c": "Ida Nikoline 'Tikken' Lindebrække",
+     "n": "Agnes Kittelsen"
+    },
+    {
+     "c": "Gregers Gram",
+     "n": "Nicolai Cleve Broch"
+    },
+    {
+     "c": "Kolbein Lauring",
+     "n": "Christian Rubeck"
+    },
+    {
+     "c": "Sykesøster Liv",
+     "n": "Julia Bache-Wiig"
+    },
+    {
+     "c": "Jens Christian Hauge",
+     "n": "Kyrre Haugen Sydness"
+    },
+    {
+     "c": "Sigurd Jacobsen",
+     "n": "Eirik Evjen"
+    },
+    {
+     "c": "Gunnar Sønsteby",
+     "n": "Knut Joner"
+    },
+    {
+     "c": "Lars Emil Erichsen",
+     "n": "Jakob Oftebro"
+    },
+    {
+     "c": "Roy Nilsen",
+     "n": "Pål Sverre Hagen"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "M",
+   "date_kind": "release",
+   "director": [
+    "Espen Sandberg",
+    "Joachim Rønning"
+   ],
+   "genres": [
+    "History",
+    "War",
+    "Action",
+    "Crime"
+   ],
+   "id": 13752,
+   "industry": "world",
+   "origin_country": [
+    "DK",
+    "NO"
+   ],
+   "original_language": "no",
+   "overview": "Max Manus is a Norwegian 2008 biographic war film based on the real events of the life of resistance fighter Max Manus (1914–96), after his contribution in the Winter War against the Soviet Union. The story follows Manus through the outbreak of World War II in Norway until peacetime in 1945.",
+   "popularity": 1.3761,
+   "poster_path": "/v9Z7CUGW1Q5L8GdGH3rY5SkU72L.jpg",
+   "production_countries": [
+    "NO",
+    "DK",
+    "DE"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Viaplay Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+     "name": "fuboTV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/eP8ouMk5uIDebPWNto76rNstMqE.png",
+     "name": "Viaplay Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-04",
+   "release_date": "2008-12-18",
+   "revenue": 0,
+   "runtime": 118,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "no",
+    "de",
+    "fi",
+    "ru"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Max Manus: Man of War",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.09,
+   "vote_count": 300
   },
   "movie:14052": {
    "backdrop_path": "/84J4XwvJ0tb7pmgqLQ87TgQHnyN.jpg",

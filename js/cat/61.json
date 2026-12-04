@@ -1,6 +1,6 @@
 {
  "bucket": "61",
- "count": 69,
+ "count": 70,
  "titles": {
   "movie:10361": {
    "backdrop_path": "/lhiLBuFJcRC0wkjsj04vfAfZWPm.jpg",
@@ -5681,6 +5681,113 @@
    "type": "movie",
    "vote_average": 7.0,
    "vote_count": 394
+  },
+  "movie:43361": {
+   "backdrop_path": "/oSU98IDxfeR8q6IimvKaLmkorro.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Fernando Rivoli, the White Sheik",
+     "n": "Alberto Sordi"
+    },
+    {
+     "c": "Wanda Giardino Cavalli",
+     "n": "Brunella Bovo"
+    },
+    {
+     "c": "Ivan Cavalli",
+     "n": "Leopoldo Trieste"
+    },
+    {
+     "c": "Cabiria, the Prostitute",
+     "n": "Giulietta Masina"
+    },
+    {
+     "c": "Dottore Fortuna, the Photonovel's Director",
+     "n": "Ernesto Almirante"
+    },
+    {
+     "c": "Felga, the Photonovel's Gipsy",
+     "n": "Lilia Landi"
+    },
+    {
+     "c": "Marilena Alba Vellardi",
+     "n": "Fanny Marchiò"
+    },
+    {
+     "c": "Rita Rivoli, Fernando's Wife",
+     "n": "Gina Mascetti"
+    },
+    {
+     "c": "Assunta, Cabiria's Colleague",
+     "n": "Jole Silvani"
+    },
+    {
+     "c": "Furio",
+     "n": "Enzo Maggio"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Federico Fellini"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "id": 43361,
+   "industry": "world",
+   "origin_country": [
+    "IT"
+   ],
+   "original_language": "it",
+   "overview": "In Italy, small-town newlyweds Wanda and Ivan Cavalli embark on their honeymoon in the big city of Rome. Ivan dutifully wants to keep appointments with family and church, but Wanda is only interested in meeting her favorite photo-strip star known as \"The White Sheik\". While Wanda impetuously sneaks away to locate the object of her affections, disconsolate Ivan tries his hardest to keep up appearances with the couple's relatives.",
+   "popularity": 1.2183,
+   "poster_path": "/kyO9tTwiD4zsQKqMicP2AVxglww.jpg",
+   "production_countries": [
+    "IT"
+   ],
+   "providers": [
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "Studiocanal Presents Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-04",
+   "release_date": "1952-09-27",
+   "revenue": 0,
+   "runtime": 83,
+   "source": "catalogue",
+   "spoken_languages": [
+    "it"
+   ],
+   "status": "Released",
+   "tagline": "A Very Funny Picture by Federico Fellini",
+   "title": "The White Sheik",
+   "trailer": {
+    "key": "6dvi0d5mT3U",
+    "name": "The White Sheik - Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.147,
+   "vote_count": 300
   },
   "movie:49361": {
    "backdrop_path": "/93Q0oOm0j3WHbEAB6S6JBjtVScj.jpg",

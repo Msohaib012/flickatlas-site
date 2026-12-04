@@ -1,6 +1,6 @@
 {
  "bucket": "55",
- "count": 91,
+ "count": 92,
  "titles": {
   "movie:1002155": {
    "backdrop_path": "/jLvNVWqyfvaMaYrOwtuVmNaGGXQ.jpg",
@@ -4671,6 +4671,221 @@
    "type": "movie",
    "vote_average": 6.197,
    "vote_count": 304
+  },
+  "movie:26955": {
+   "backdrop_path": "/zUnF9O3Wy8XVtz9GXgouA4k8Gu2.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Hong Jong-du",
+     "n": "Sul Kyung-gu"
+    },
+    {
+     "c": "Han Gong-ju",
+     "n": "Moon So-ri"
+    },
+    {
+     "c": "Hong Jong-il",
+     "n": "Ahn Nae-sang"
+    },
+    {
+     "c": "Hong Jong-sae",
+     "n": "Ryoo Seung-wan"
+    },
+    {
+     "c": "Han Sang-shik",
+     "n": "Son Byung-ho"
+    },
+    {
+     "c": "Mrs. Hong",
+     "n": "Kim Jin-goo"
+    },
+    {
+     "c": "Jong-sae's Wife",
+     "n": "Chu Gwi-jeong"
+    },
+    {
+     "c": "Han Sang-sik's Wife",
+     "n": "Yoon Ga-hyun"
+    },
+    {
+     "c": "Woman Neighbor",
+     "n": "Park Myung-shin"
+    },
+    {
+     "c": "Woman Neighbor's Husband",
+     "n": "Park Kyung-geun"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "IIB",
+   "date_kind": "release",
+   "director": [
+    "Lee Chang-dong"
+   ],
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "id": 26955,
+   "industry": "world",
+   "origin_country": [
+    "KR"
+   ],
+   "original_language": "ko",
+   "overview": "A young man released from prison visits the widow of the man he killed drunk-driving and becomes infatuated with his cerebral palsy-stricken daughter.",
+   "popularity": 2.4617,
+   "poster_path": "/aaajiBpeBVbVwovpSQKaMfKRGKw.jpg",
+   "production_countries": [
+    "KR"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "MUBI"
+    },
+    {
+     "name": "MUBI Amazon Channel"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    },
+    {
+     "name": "Film Movement Plus"
+    },
+    {
+     "name": "Film Movement Plus Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+     "name": "MUBI",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+     "name": "MUBI Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+     "name": "Netflix Standard with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/c8H4Jp8qInInqkPSryR80rb7jYO.png",
+     "name": "Film Movement Plus",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png",
+     "name": "Film Movement Plus Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+     "name": "Plex",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-04",
+   "release_date": "2002-08-09",
+   "revenue": 0,
+   "runtime": 132,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ko"
+   ],
+   "status": "Released",
+   "tagline": "Love knows.",
+   "title": "Oasis",
+   "trailer": {
+    "key": "QzGMhla2-G0",
+    "name": "Trailer [Subtitled]",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.7,
+   "vote_count": 301
   },
   "movie:28055": {
    "backdrop_path": "/6eW84lUWSJ09OuWTCNOmTY1i2Cm.jpg",

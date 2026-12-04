@@ -1,6 +1,6 @@
 {
  "bucket": "21",
- "count": 106,
+ "count": 107,
  "titles": {
   "movie:1010821": {
    "d": "Groot Takes a Bath (2022): Animation/Family film. Story: Everybody needs some alone time to relax and wash up… See cast and TMDB rating 7.1/10.",
@@ -4263,6 +4263,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Man of Steel (2013)</h1>\n<p class=\"ssr-lead\">A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 14 June 2013</li><li>Runtime: 143 minutes</li><li>Director: Zack Snyder</li><li>Genres: Action, Adventure, Science Fiction</li><li>Tagline: You are not alone.</li><li>Certification: UA</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United Kingdom, United States</li><li>Official trailer: Official 4K Trailer</li><li>Budget: $225M</li><li>TMDB rating: 6.7/10 (16824 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Henry Cavill as Clark Kent / Kal-El</li><li>Amy Adams as Lois Lane</li><li>Michael Shannon as General Zod</li><li>Diane Lane as Martha Kent</li><li>Russell Crowe as Jor-El</li><li>Antje Traue as Faora-Ul</li><li>Harry Lennix as General Swanwick</li><li>Richard Schiff as Dr. Emil Hamilton</li><li>Christopher Meloni as Colonel Nathan Hardy</li><li>Kevin Costner as Jonathan Kent</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Netflix, Amazon Prime Video, JioHotstar, Amazon Prime Video with Ads</li><li>Rent: Apple TV Store, YouTube, Amazon Video</li><li>Buy: Apple TV Store, YouTube</li></ul>\n</article>",
    "t": "Man of Steel (2013) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2013"
+  },
+  "movie:500921": {
+   "d": "Between Worlds (2018): Mystery/Thriller film. Story: Joe, a down-on-his-luck truck driver haunted by the… See cast and TMDB rating 4.9/10.",
+   "img": "https://image.tmdb.org/t/p/w780/6KAUxgR0A7lIoDnEHwv0MZIohQ9.jpg",
+   "industry": "world",
+   "k": "Between Worlds, Between Worlds movie, Between Worlds cast, Between Worlds story, Between Worlds box office collection, Between Worlds budget, Between Worlds review, Between Worlds rating, Between Worlds release date, Between Worlds trailer, Between Worlds Mystery, Between Worlds Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Nicolas Cage"
+     },
+     {
+      "@type": "Person",
+      "name": "Franka Potente"
+     },
+     {
+      "@type": "Person",
+      "name": "Penelope Mitchell"
+     },
+     {
+      "@type": "Person",
+      "name": "Garrett Clayton"
+     },
+     {
+      "@type": "Person",
+      "name": "Hopper Penn"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 4.9,
+     "worstRating": 0
+    },
+    "description": "Between Worlds (2018): Mystery/Thriller film. Story: Joe, a down-on-his-luck truck driver haunted by the… See cast and TMDB rating 4.9/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Maria Pulera"
+     }
+    ],
+    "duration": "PT90M",
+    "genre": [
+     "Mystery",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/6KAUxgR0A7lIoDnEHwv0MZIohQ9.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=500921",
+    "name": "Between Worlds",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2018-12-21"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=500921"
+   },
+   "modified": "",
+   "published": "2026-12-04",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Between Worlds (2018)</h1>\n<p class=\"ssr-lead\">Joe, a down-on-his-luck truck driver haunted by the memory of his deceased wife and child, meets Julie, a spiritually gifted woman who enlists his help in a desperate effort to find the lost soul of her comatose daughter. But the spirit of Joe&#x27;s dead wife proves stronger, possessing the young woman&#x27;s body and determined to settle her unfinished business with the living.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 21 December 2018</li><li>Runtime: 90 minutes</li><li>Director: Maria Pulera</li><li>Genres: Mystery, Thriller, Fantasy</li><li>Tagline: Vengeance is born in hell.</li><li>Certification: R</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Official trailer: Official Trailere</li><li>TMDB rating: 4.9/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Nicolas Cage as Joe</li><li>Franka Potente as Julie</li><li>Penelope Mitchell as Billie</li><li>Garrett Clayton as Mike</li><li>Hopper Penn as Rick</li><li>Lydia Hearst as Mary</li><li>Nailim Sanchez as Jasmine</li><li>Richard Pait as Larry</li><li>Brit Shaw as Lettie</li><li>David Lee Smith as Kirby</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Amazon Prime Video, Amazon Prime Video with Ads</li></ul>\n</article>",
+   "t": "Between Worlds (2018) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2018"
   },
   "movie:50321": {
    "d": "Mars Needs Moms (2011): Adventure/Animation film. Story: When Martians suddenly abduct his mom, mischievous… See cast, budget $150M, and TMDB rating 6.0/10.",

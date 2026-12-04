@@ -1,6 +1,6 @@
 {
  "bucket": "31",
- "count": 75,
+ "count": 76,
  "titles": {
   "movie:101731": {
    "backdrop_path": "/fM4TVNg27IBCYAz8FUiLefWck1p.jpg",
@@ -6648,6 +6648,151 @@
    "type": "movie",
    "vote_average": 7.063,
    "vote_count": 477
+  },
+  "movie:64131": {
+   "backdrop_path": "/sRY16xQIV5lHL1yTotyqPyyjsju.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Anna",
+     "n": "Juliette Binoche"
+    },
+    {
+     "c": "Alex",
+     "n": "Denis Lavant"
+    },
+    {
+     "c": "Marc",
+     "n": "Michel Piccoli"
+    },
+    {
+     "c": "Hans",
+     "n": "Hans Meyer"
+    },
+    {
+     "c": "Lise",
+     "n": "Julie Delpy"
+    },
+    {
+     "c": "The American",
+     "n": "Carroll Brooks"
+    },
+    {
+     "c": "Boris",
+     "n": "Hugo Pratt"
+    },
+    {
+     "c": "Young Mother",
+     "n": "Mireille Perrier"
+    },
+    {
+     "c": "Charlie",
+     "n": "Serge Reggiani"
+    },
+    {
+     "c": "Thomas",
+     "n": "Jérôme Zucca"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Leos Carax"
+   ],
+   "genres": [
+    "Drama",
+    "Romance",
+    "Crime"
+   ],
+   "id": 64131,
+   "industry": "world",
+   "origin_country": [
+    "FR",
+    "CH"
+   ],
+   "original_language": "fr",
+   "overview": "Two aging crooks are given two weeks to repay a debt to a woman named The American. They recruit their recently deceased partner's son to help them break into a laboratory and steal the vaccine against STBO, a sexually transmitted disease that is sweeping the country. It's spread by having sex without emotional involvement, and most of its victims are teenagers who make love out of curiosity rather than commitment.",
+   "popularity": 2.1282,
+   "poster_path": "/yjUmAFx8Z3E0K1IUpQSyUilL5P9.jpg",
+   "production_countries": [
+    "FR"
+   ],
+   "providers": [
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "Curzon Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-04",
+   "release_date": "1986-11-26",
+   "revenue": 0,
+   "runtime": 119,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "Love that burns fast but lasts forever.",
+   "title": "Mauvais Sang",
+   "trailer": {
+    "key": "r_nJz2KTKIk",
+    "name": "Trailer [Subtitled]",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.088,
+   "vote_count": 300
   },
   "movie:661231": {
    "backdrop_path": "/oZtoyj3rhOST8FUtIXUqblIYmCv.jpg",
