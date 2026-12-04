@@ -333891,5 +333891,520 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 14:00:12 GMT"
+  },
+  "11dt235": {
+    "id": "11dt235",
+    "type": "news",
+    "headline": "Khushi Episode 83 — Watch Online on HUM TV",
+    "dek": "Khushi episode 83 aired on 2026-12-04 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 83 aired on 2026-12-04 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=x2mYHlEJi24"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Khushi ro rahi hoti hai kyunke uski saas Rukhana aur baqi ghar wale uss se naraz hain. Saim Khushi ko tasalli deta hai ke sab theek ho jayega aur uss se kehta hai ke woh logon ki parwah karna chhod de. \n\nBaad mein, Rukhana aur Sameera ki baat cheet hoti hai jahan Rukhana bachi khone ke gham mein behaal hoti hai aur ro rahi hoti hai. Uske baad Saim Khushi ko apne ghar le aata hai, jahan sab upset hote hain. Khushi aur Saim ke darmiyan thodi behes hoti hai kyunke Khushi ko lagta hai ke Saim pehle jaisa nahi raha aur woh uss se baat nahi karta. \n\nEk aur scene mein, Rukhana aur Sameera baith kar baat karte hain aur Saim bhi wahan hota hai. Rukhana kehti hai ke Ammar ko Lahore bhejna theek nahi tha kyunke agar woh yahan hota toh sab theek kar deta, lekin ab sab kuch kharab ho chuka hai. Episode ka ikhtitam is manzar par hota hai ke Khushi ghar mein aati hai aur sabse milne ki koshish karti hai, lekin sab ka rawaiya uss ke sath sangeen aur narazgi wala hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 83 aired on 2026-12-04.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=x2mYHlEJi24",
+      "YouTube views: 220,525.",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/x2mYHlEJi24/hqdefault.jpg",
+        "caption": "Khushi Episode 83",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-04T15:00:16Z"
+  },
+  "dkdp7c": {
+    "id": "dkdp7c",
+    "type": "news",
+    "headline": "Mera Ghar Episode 18 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 18 aired on 2026-12-04 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 18 aired on 2026-12-04 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=emByhLkQYXE"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Mera Ghar ke is episode mein, Maryam aur Ahmed ki behes shuru hoti hai jab Ahmed usko kehta hai ke usne Shari ke rishte se inkar wali baat Maha ko bata di hai aur iska Shari ki zindagi par asar par sakta hai. Maryam gusse mein aa jati hai aur kehti hai ke agar Shari aur Maha ki shadi nahi hoti to uska jeena mushkil ho jayega. Farhanda aur Aapi ki baatcheet ke doran, Aapi usko tasalli deti hai ke woh sab theek kar degi. Iffra aur Shari ki phone par baat hoti hai jahan Iffra usse poochti hai ke usne jo designs maange the woh mil gaye ya nahi. Shari aur Maryam ki aapas mein guftagu hoti hai jahan Shari udas lagta hai. Akhir mein, Farhanda aur Aapi ki phir baat hoti hai jahan woh kehti hain ke ab sab theek ho gaya hai aur shadi ki baat aage badhegi. Episode yahan khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 18 aired on 2026-12-04.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=emByhLkQYXE",
+      "YouTube views: 2,194.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-04."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/emByhLkQYXE/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 18",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-04T15:00:15Z"
+  },
+  "g7zhl7": {
+    "id": "g7zhl7",
+    "type": "news",
+    "headline": "Director Aditya Dhar Hints at Potential Re-Release of Dhurandhar for First Anniversary",
+    "dek": "As the blockbuster action drama approaches its one-year milestone, filmmaker Aditya Dhar has teased a possible theatrical return following its historic commercial run.",
+    "body": [
+      {
+        "h": "A Hint at a Grand Theatrical Return",
+        "p": [
+          "Filmmaker Aditya Dhar has sparked widespread speculation about bringing his blockbuster feature back to the big screen. As the first anniversary of the film approaches, the director shared a social media post that strongly suggested the possibility of a theatrical re-release.",
+          "Addressing his followers online, Dhar posed a direct question about returning the movie to cinemas. The hint has immediately caught the attention of moviegoers who supported the project during its initial theatrical run."
+        ]
+      },
+      {
+        "h": "Looking Back at Yami Gautam's Prior Post",
+        "p": [
+          "The filmmaker's anniversary reflection specifically referenced an online statement made by his wife, Yami Gautam, exactly one year prior. During the initial release window, she had publicly addressed and dismissed attempts by certain quarters to manufacture negativity surrounding the project.",
+          "Dhar recalled how her optimistic perspective during a period of uncertainty ultimately proved correct. The subsequent box office triumph of the film fully vindicated those early expressions of hope against industry skepticism."
+        ]
+      },
+      {
+        "h": "Initial Opening and Massive Box Office Success",
+        "p": [
+          "Upon its original premiere in December 2025, the picture launched with a strong domestic opening day collection of 28 crore net in India. Powered by overwhelming positive word of mouth, it steadily expanded its footprint across movie theaters nationwide.",
+          "Over the course of its theatrical run, the feature accumulated an astounding worldwide lifetime gross exceeding 1,300 crore. These figures solidified its status as a defining commercial milestone of modern Indian cinema."
+        ]
+      },
+      {
+        "h": "Launching a Multi-Crore Cinematic Franchise",
+        "p": [
+          "The unprecedented triumph of the original installment fundamentally shifted the career trajectory of its leading man. It also established a robust commercial foundation for an expansive entertainment franchise.",
+          "Combined earnings from the property and its follow-up chapters have ultimately propelled the overall franchise past the massive benchmark of 3,000 crore in global ticket sales."
+        ]
+      },
+      {
+        "h": "Expanding the Story With The Revenge",
+        "p": [
+          "The narrative momentum continued earlier in the year with the March 2026 premiere of the sequel. That subsequent installment pushed the overarching brand to even greater financial heights at the box office.",
+          "Together, both chapters have created an interconnected narrative universe that resonates deeply with action drama enthusiasts across the country."
+        ]
+      },
+      {
+        "h": "A Fresh Perspective for Audiences",
+        "p": [
+          "A prospective re-release offers a unique viewing dynamic for patrons who have already experienced the continuation. Having full familiarity with how the plot evolves across both entries changes the contextual depth of the original narrative.",
+          "Revisiting the introductory chapter with complete knowledge of its overarching connections could provide fans with an entirely renewed appreciation for the storytelling craft."
+        ]
+      },
+      {
+        "h": "Current Status and Fan Anticipation",
+        "p": [
+          "Despite the strong hints dropped by the director, official details regarding scheduling or confirmed dates remain unannounced. It is yet to be clarified whether both motion pictures might be paired together for a simultaneous theatrical comeback.",
+          "Nevertheless, the online tease has ignited significant enthusiasm among supporters waiting for official updates from the production team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Aditya Dhar has hinted at a potential theatrical re-release of his blockbuster film ahead of its first anniversary, reflecting on the project's journey from initial skepticism to historic box office triumph. The original feature grossed over 1,300 crore worldwide following a 28 crore net domestic opening day in December 2025, eventually paving the way for a massive franchise that includes its sequel, Dhurandhar: The Revenge."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar released on December 5, 2025",
+      "The film opened with 28 crore net in India",
+      "Worldwide lifetime collection exceeded 1300 crore",
+      "Dhurandhar: The Revenge released in March 2026",
+      "The franchise has grossed over 3000 crore worldwide",
+      "Aditya Dhar posted his hint on December 4, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Aditya Dhar",
+        "Yami Gautam",
+        "Ranveer Singh"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar re-release",
+      "Aditya Dhar Dhurandhar",
+      "Ranveer Singh Dhurandhar box office",
+      "Dhurandhar anniversary"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028909.jpg",
+        "caption": "Director Aditya Dhar Hints at Potential Re-Release of Dhurandhar for First Anniversary",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 15:31:58 +0000"
+  },
+  "18x5cle": {
+    "id": "18x5cle",
+    "type": "news",
+    "headline": "Melissa McCarthy Debuts Dramatic Weight Loss in Green Gown",
+    "dek": "The Emmy-winning actress showcased her remarkable slimdown on the red carpet at the Paley Honors Fall Gala.",
+    "body": [
+      {
+        "h": "Red Carpet Appearance",
+        "p": [
+          "Melissa McCarthy captured public attention at the Paley Honors Fall Gala held in Beverly Hills, California, on a Thursday evening. The acclaimed actress stepped onto the red carpet displaying a dramatic weight loss transformation in a striking emerald green gown. Her striking appearance quickly drew the gaze of photographers and attendees alike as she posed for cameras at the high-profile industry gathering.",
+          "The standout outfit featured a figure-hugging silhouette, sharp shoulders, and long sleeves crafted by Zhivago, retailing at $390. To finish her sophisticated look, the performer added a belted waistline, a sizable gold clutch purse, and stacked silver hoop earrings while wearing her hair styled neatly back into a bun."
+        ]
+      },
+      {
+        "h": "The Barbra Streisand Controversy",
+        "p": [
+          "This glamorous outing follows public commentary from two years prior when Barbra Streisand sparked intense media speculation regarding McCarthy's appearance. In April 2024, the legendary singer posted a blunt public inquiry directly in an Instagram comment section asking whether the actress had taken Ozempic.",
+          "Streisand subsequently removed the remarks and shared an explanation through Instagram Stories, stating she intended to deliver a compliment because McCarthy appeared wonderful, adding that she had forgotten the world was reading the online exchange."
+        ]
+      },
+      {
+        "h": "Reactions and Public Response",
+        "p": [
+          "Rather than fueling any online feud, McCarthy calmly deflected the controversy by expressing deep admiration for the veteran singer in an interview with TMZ, calling her a treasure.",
+          "Despite ongoing public curiosity and media estimates from outlets like the Daily Mail suggesting she shed between 75 and 95 pounds, the Oscar nominee has never officially confirmed or denied utilizing any specific weight-loss medications."
+        ]
+      },
+      {
+        "h": "Historical Weight Loss Journey",
+        "p": [
+          "Over the course of her prominent career, the Gilmore Girls alum has frequently been open about navigating various body sizes and experimenting with different health strategies. Back during her earlier television days on Gilmore Girls, she undertook an all-liquid diet that successfully resulted in a 70-pound weight drop, though it left her feeling starved and exhausted.",
+          "Later in 2015, she managed to drop an additional 50 pounds through a more relaxed mindset. She explained to Life Style that easing up on strict pressures and avoiding overly rigid routines bizarrely proved to be an effective tactic for her well-being."
+        ]
+      },
+      {
+        "h": "Career Context and Recent Projects",
+        "p": [
+          "Alongside her red carpet appearances and body positivity discussions, McCarthy continues to maintain an active presence in the entertainment industry with various high-profile acting roles. She stars alongside Clive Owen in an upcoming Netflix drama where the two actors portray the parents of JonBenét Ramsey.",
+          "Her extensive Hollywood resume spans major television hits and feature films, earning her prestigious accolades such as Emmy wins and Golden Globe and Oscar nominations over the years."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Melissa McCarthy showcased a dramatic weight loss transformation while wearing an emerald green Zhivago gown at the Paley Honors Fall Gala in Beverly Hills. The appearance follows previous online curiosity sparked by Barbra Streisand in 2024, though the actress has historically kept details of her fitness routines private."
+        ]
+      }
+    ],
+    "facts": [
+      "Melissa McCarthy is 56 years old.",
+      "The Paley Honors Fall Gala took place in Beverly Hills, California, on a Thursday.",
+      "The Zhivago gown worn by Melissa McCarthy cost $390.",
+      "Barbra Streisand commented on Melissa McCarthy's appearance in April 2024.",
+      "Barbra Streisand is 84 years old.",
+      "Daily Mail estimated Melissa McCarthy's weight loss to be between 75 and 95 pounds.",
+      "Melissa McCarthy lost 70 pounds on an all-liquid diet during her Gilmore Girls days.",
+      "Melissa McCarthy dropped 50 pounds in 2015."
+    ],
+    "entities": {
+      "people": [
+        "Melissa McCarthy",
+        "Barbra Streisand",
+        "Clive Owen",
+        "JonBenét Ramsey",
+        "Xavier Collin",
+        "Faye",
+        "Dave Starbuck",
+        "Khloé Kardashian",
+        "Zendaya",
+        "Hilary Duff",
+        "Taylor Swift",
+        "Travis Kelce",
+        "Charlie Sheen",
+        "Delilah",
+        "Tanginique",
+        "Chris Hemsworth",
+        "Courtney Stodden",
+        "Dr. Drew"
+      ],
+      "titles": [
+        "Gilmore Girls",
+        "Avengers: Doomsday",
+        "Trinity"
+      ]
+    },
+    "keywords": [
+      "Melissa McCarthy weight loss",
+      "Melissa McCarthy Paley Honors Fall Gala",
+      "Melissa McCarthy emerald dress",
+      "Melissa McCarthy Barbra Streisand Ozempic"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/maccarthy-24.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Melissa McCarthy Debuts Dramatic Weight Loss in Green Gown",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:22:47 -0500"
+  },
+  "1m5ibpg": {
+    "id": "1m5ibpg",
+    "type": "news",
+    "headline": "Train Twitter Review: Audience Reactions and Complete Guide to Vijay Sethupathi's Action Thriller",
+    "dek": "Vijay Sethupathi and Mysskin team up for the action-thriller Train, hitting theaters on December 4, 2026. Read about early viewer reactions, the intense plot, and the star-studded cast.",
+    "body": [
+      {
+        "h": "Theatrical Arrival and First Impressions",
+        "p": [
+          "Vijay Sethupathi headlines the action thriller Train, which officially arrived in cinemas on December 4, 2026. Directed by Mysskin, the film has immediately drawn considerable attention across social media platforms.",
+          "Early audiences heading into theaters have been eager to share their immediate thoughts, creating a wave of online discourse regarding the collaboration between the celebrated actor and director."
+        ]
+      },
+      {
+        "h": "Audience Reactions on Social Media",
+        "p": [
+          "Social media feeds have filled with diverse perspectives from viewers who caught the opening shows. Several users highlighted the swift pacing of the screenplay, commending how the engaging narrative maintains tension throughout.",
+          "Praise was also directed toward the extended cinematic shots, lead performances, and striking cinematography, though critical voices offered varied takes, with one viewer suggesting the climax fight sequence could have been omitted entirely."
+        ]
+      },
+      {
+        "h": "Plot Overview and Character Journey",
+        "p": [
+          "The story centres on Chandrababu, a former officer dealing with deep grief, addiction, and personal struggles following the death of his wife. While traveling on an overnight train to Chennai carrying a memorial sapling, a crisis unfolds as fellow passengers suffer mysterious injuries and the locomotive loses its brakes.",
+          "Drafted by authorities to investigate, Chandrababu uncovers a sinister plot orchestrated by a pharmaceutical tycoon named Rohit involving a deadly virus. This transforms a routine journey into a high-stakes survival mission that restores the protagonist's will to live."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Alongside Vijay Sethupathi, the movie features an ensemble supporting cast including Nassar, Dimple Hayathi, Jayaram, Narain, Bhavana, Sampath Raj, Yugi Sethu, and KS Ravikumar in prominent roles.",
+          "Additionally, Shruti Haasan makes a special cameo appearance, adding further star power to the cinematic venture."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Technical Crew",
+        "p": [
+          "The production is backed by Kalaipuli S. Thanu under the V. Creations banner. Mysskin takes on multiple creative responsibilities, serving as both the director and the musical composer for the project.",
+          "On the technical side, Fowzia Fathima managed the cinematography duties, while Sri Watson oversaw the editing process to shape the final theatrical cut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Sethupathi's action thriller Train, directed by Mysskin, released in theaters on December 4, 2026, to mixed early Twitter reviews and substantial audience discussion. The film follows a grief-stricken former officer navigating a runaway train conspiracy, featuring an ensemble cast and music by the director himself."
+        ]
+      }
+    ],
+    "facts": [
+      "Train was released in theaters on December 4, 2026.",
+      "The film stars Vijay Sethupathi in the lead role.",
+      "Mysskin directed and composed the music for Train.",
+      "Kalaipuli S. Thanu produced the film under V. Creations."
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Mysskin",
+        "Chandrababu",
+        "Rohit",
+        "Nassar",
+        "Dimple Hayathi",
+        "Jayaram",
+        "Narain",
+        "Bhavana",
+        "Sampath Raj",
+        "Yugi Sethu",
+        "KS Ravikumar",
+        "Shruti Haasan",
+        "Kalaipuli S. Thanu",
+        "Fowzia Fathima",
+        "Sri Watson"
+      ],
+      "titles": [
+        "Train"
+      ]
+    },
+    "keywords": [
+      "Train film",
+      "Vijay Sethupathi Train",
+      "Mysskin Train movie",
+      "Train Twitter review"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/975711866_train-release-webp.webp",
+        "caption": "Train Twitter Review: Audience Reactions and Complete Guide to Vijay Sethupathi's Action Thriller",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 20:53:19 +0530"
+  },
+  "z4j4zs": {
+    "id": "z4j4zs",
+    "type": "news",
+    "headline": "Jax Taylor Provides Encouraging Health Update Following Kidney Cancer Surgery",
+    "dek": "The reality television personality celebrated two years of sobriety and positive pathology results after undergoing a major procedure to remove a kidney tumor.",
+    "body": [
+      {
+        "h": "Celebrating A Major Milestone",
+        "p": [
+          "Reality television personality Jax Taylor recently marked a significant personal milestone by celebrating two years of continuous sobriety. Alongside his soberversary, the former reality star shared uplifting news regarding his ongoing recovery from a recent health scare.",
+          "Marking the occasion with close friends and loved ones, Taylor expressed deep gratitude for the unwavering support he received throughout his challenging ordeal. Photographs shared from the gathering highlighted a celebratory dinner and a commemorative keychain honoring his journey."
+        ]
+      },
+      {
+        "h": "Positive Pathology Results",
+        "p": [
+          "The celebration followed the arrival of encouraging medical reports indicating that Taylor's pathology tests returned with clear margins. This news provided immense relief to the television personality after weeks of uncertainty surrounding his diagnosis.",
+          "The medical evaluation confirmed that the surgical intervention successfully addressed the issue, allowing the star to look forward to a healthier future surrounded by his support system."
+        ]
+      },
+      {
+        "h": "Uncovering The Diagnosis",
+        "p": [
+          "Taylor initially shocked fans when he revealed that he had been privately battling kidney cancer over the course of several months. What initially appeared to be a routine medical issue eventually led to the shocking discovery of a tumor on his left kidney.",
+          "The star admitted that keeping the diagnosis secret plunged him into a dark period filled with anxiety and exhausting anticipation. The mental toll of knowing a tumor was growing while attempting to maintain a normal routine proved to be the most difficult obstacle."
+        ]
+      },
+      {
+        "h": "Surgery And Complications",
+        "p": [
+          "Prior to sharing his public update, Taylor underwent an extensive five-hour surgical procedure to completely remove the malignant growth. Doctors discovered that the tumor was significantly larger than initial expectations had suggested.",
+          "Although the operation was successful, his hospital discharge was temporarily delayed due to post-surgical complications. Physically, the reality star experienced considerable soreness from the surgical incisions while processing the ordeal."
+        ]
+      },
+      {
+        "h": "Strong Support System",
+        "p": [
+          "Throughout the frightening medical crisis, Taylor relied heavily on a dedicated network of friends and family. His girlfriend, Lori Krebs, remained constantly by his side to provide comfort and stability.",
+          "Insiders close to the couple noted that navigating such a severe health challenge ultimately strengthened their bond and deepened their mutual appreciation for one another."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jax Taylor celebrated two years of sobriety and received clear pathology results following a five-hour surgery to remove a kidney tumor. The reality star navigated a private cancer battle with the support of his girlfriend and loved ones after initially discovering the mass during medical evaluations."
+        ]
+      }
+    ],
+    "facts": [
+      "Jax Taylor is 47 years old.",
+      "Jax Taylor announced his kidney cancer diagnosis on November 19, 2024.",
+      "Jax Taylor underwent a five-hour surgery to remove a tumor on his left kidney.",
+      "Jax Taylor celebrated two years of sobriety on December 3, 2024."
+    ],
+    "entities": {
+      "people": [
+        "Jax Taylor",
+        "Lori Krebs",
+        "Colin Egglesfield",
+        "Gerry Turner",
+        "Ariana Madix",
+        "Christina Applegate",
+        "Jim Beaver",
+        "Marcia Cross",
+        "Dustin Hoffman",
+        "Hugh Jackman",
+        "Camille Grammer",
+        "Gordon Ramsay",
+        "Cobie Smulders",
+        "Dr. Drew Pinsky",
+        "Brooke Burke",
+        "Michael C. Hall",
+        "Michelle Monaghan",
+        "Ewan McGregor",
+        "Sheryl Crow",
+        "Michael Douglas",
+        "Edie Falco",
+        "Anderson Cooper",
+        "Kylie Minogue",
+        "Barry Watson",
+        "Maura Tierney",
+        "Sharon Osbourne",
+        "Robert De Niro",
+        "Robin Roberts",
+        "Lance Armstrong",
+        "Melissa Etheridge",
+        "Julia Sweeney",
+        "Cynthia Nixon"
+      ],
+      "titles": [
+        "Vanderpump Rules",
+        "Special Forces",
+        "The Valley",
+        "All My Children",
+        "The Golden Bachelor",
+        "Up All Night",
+        "The Boys",
+        "Supernatural",
+        "Desperate Housewives",
+        "X-Men",
+        "Real Housewives of Beverly Hills",
+        "Avengers: Age of Ultron",
+        "Dancing with the Stars",
+        "Dexter",
+        "Moulin Rogue",
+        "7th Heaven",
+        "ER",
+        "The Osbournes",
+        "America's Got Talent",
+        "Good Morning America",
+        "Saturday Night Live",
+        "God Said Ha!",
+        "Sex and the City"
+      ]
+    },
+    "keywords": [
+      "Jax Taylor",
+      "Jax Taylor cancer diagnosis",
+      "Jax Taylor kidney cancer",
+      "Jax Taylor sobriety"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261119/2106aa91-c0a8-4104-8aa4-ac979160aa60_1795126169.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Jax Taylor Provides Encouraging Health Update Following Kidney Cancer Surgery",
+        "source": "E! News"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 15:31:51 GMT"
   }
 };
