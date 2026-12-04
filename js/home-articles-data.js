@@ -112,6 +112,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 14:32:38 +0530"
   },
+  "vrjzbq": {
+    "id": "vrjzbq",
+    "type": "news",
+    "headline": "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner",
+    "dek": "New details emerge about Nick Reiner's background of threats, his schizoaffective disorder diagnosis, and his upcoming malpractice lawsuit against his psychiatrist.",
+    "entities": {
+      "people": [
+        "Nick Reiner",
+        "Rob Reiner",
+        "Michele Reiner",
+        "Alan Jackson",
+        "Romy Reiner"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nick Reiner",
+      "Rob Reiner",
+      "Michele Reiner",
+      "Alan Jackson",
+      "Nick Reiner schizoaffective disorder"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/01/16by9/2026/12/03/01eb2677439d40f0925230fa2b21aa60_xl.jpg",
+        "caption": "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-04T01:00:30-08:00"
+  },
   "1tprnp9": {
     "id": "1tprnp9",
     "type": "news",
@@ -160,6 +191,52 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 14:27:38 +0530"
+  },
+  "aliunx": {
+    "id": "aliunx",
+    "type": "news",
+    "headline": "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
+    "dek": "Tamil star Ajith Kumar's racing documentary directed by AL Vijay, titled Gladiators – In Pursuit of Challenges, is officially slated for a worldwide theatrical release during Pongal 2027.",
+    "entities": {
+      "people": [
+        "Ajith Kumar",
+        "AL Vijay",
+        "Suresh Chandra",
+        "GV Prakash Kumar",
+        "Shalini",
+        "Anoushka",
+        "Aadvik",
+        "Magizh Thirumeni",
+        "Adhik Ravichandran",
+        "Unni Mukundan",
+        "Sreeleela",
+        "Parthiban",
+        "Redin Kingsley",
+        "Sunil",
+        "Prabhu"
+      ],
+      "titles": [
+        "Gladiators",
+        "Good Bad Ugly",
+        "Vidaamuyarchi",
+        "Dare Devil"
+      ]
+    },
+    "keywords": [
+      "Gladiators film release date",
+      "Ajith Kumar racing documentary",
+      "AL Vijay Gladiators 2027",
+      "Ajith Kumar Racing",
+      "Gladiators In Pursuit of Challenges"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Ajith_Kumar_Gladiators_1796371604890_a8J0_1796371618536_kfFh_6a44c824-5a45-4d99-a890-190dbbf2756e_nSjs.jpg",
+        "caption": "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:25:39 +0530"
   },
   "pv5rh7": {
     "id": "pv5rh7",
@@ -438,6 +515,41 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 09:22:35 +0200"
+  },
+  "157nxdk": {
+    "id": "157nxdk",
+    "type": "news",
+    "headline": "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages",
+    "dek": "The eldest member of BTS, Kim Seokjin, marked his 34th birthday with his fellow bandmates during their ARIRANG World Tour concert in Bangkok, featuring humorous notes and heartfelt fan interactions.",
+    "entities": {
+      "people": [
+        "Jin",
+        "Kim Seokjin",
+        "SUGA",
+        "Jimin",
+        "Jungkook",
+        "V",
+        "Srijita Sen"
+      ],
+      "titles": [
+        "Butter",
+        "ARIRANG World Tour"
+      ]
+    },
+    "keywords": [
+      "Jin 34th birthday",
+      "BTS Bangkok concert",
+      "Kim Seokjin ARIRANG World Tour",
+      "BTS members celebrate Jin birthday"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/jin-bts1796366323.jpg",
+        "caption": "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-04T12:46:17+05:30"
   },
   "1u731w1": {
     "id": "1u731w1",
@@ -4558,142 +4670,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 05:41:09 +0000"
-  },
-  "1sk8i03": {
-    "id": "1sk8i03",
-    "type": "news",
-    "headline": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
-    "dek": "Actor Elle Fanning has shared news of her engagement to Rolling Stone executive chairman Gus Wenner following a romantic rooftop proposal after more than three years together.",
-    "entities": {
-      "people": [
-        "Elle Fanning",
-        "Gus Wenner",
-        "Lily-Rose Depp",
-        "Kylie Jenner",
-        "Hilary Duff",
-        "Tan France",
-        "Jann Wenner",
-        "Lorde",
-        "Annabelle Dexter-Jones",
-        "Theo Wenner",
-        "Max Minghella",
-        "Dakota Fanning",
-        "Francis Lawrence",
-        "Billy Ray",
-        "Michael Lesslie",
-        "Suzanne Collins",
-        "Michael Morris",
-        "Dana Stevens",
-        "Ann Peacock",
-        "Kristin Hannah",
-        "Edmund Donovan",
-        "Albrecht Schuch",
-        "Shira Haas",
-        "Mark Rylance"
-      ],
-      "titles": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Nightingale"
-      ]
-    },
-    "keywords": [
-      "Elle Fanning engaged",
-      "Gus Wenner Rolling Stone",
-      "Elle Fanning Gus Wenner relationship",
-      "The Nightingale film"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/elle-fanning-033135754-16x9_0.jpg?VersionId=VqQqj1uvO7LrULzFZSjDzO.WDZjl9pUO",
-        "caption": "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 10:17:54 +0530"
-  },
-  "18cmygy": {
-    "id": "18cmygy",
-    "type": "news",
-    "headline": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
-    "dek": "Producers have shared the extensive cast roster for the new historical series starring Bai Lu and Chen Zhe Yuan.",
-    "entities": {
-      "people": [
-        "Bai Lu",
-        "Chen Zhe Yuan",
-        "Yu Zheng",
-        "Feng Shaofeng",
-        "Nie Yuan",
-        "Gao Mingchen",
-        "Qin Tian Yu",
-        "Lin Yilun",
-        "Xiang Xia",
-        "Chang Long",
-        "Lu Fang Sheng",
-        "Peng Chu Yue",
-        "Meng En",
-        "Li Zong Hao",
-        "Jin Xu Ze",
-        "Tong Li Ya",
-        "Liu Xiao Qing",
-        "Yang Rong",
-        "He Rui Xian",
-        "Sun Qian",
-        "Lu Zhao Xi",
-        "Tu Yin",
-        "Consort Yu"
-      ],
-      "titles": [
-        "Echoes"
-      ]
-    },
-    "keywords": [
-      "Echoes historical drama",
-      "Bai Lu Chen Zhe Yuan Echoes",
-      "Yu Zheng Echoes cast lineup",
-      "Echoes C-drama news"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/8QQj8m_2d.jpg",
-        "caption": "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 04:44:14 +0000"
-  },
-  "ukit3m": {
-    "id": "ukit3m",
-    "type": "news",
-    "headline": "Zendaya Shines With Two Distinct Looks at Hollywood Premiere",
-    "dek": "The acclaimed star turned heads at the red carpet debut of her latest science fiction epic.",
-    "entities": {
-      "people": [
-        "Zendaya",
-        "Denis Villeneuve",
-        "Paul Atreides",
-        "Chani",
-        "Timothee Chalamet"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Dune",
-        "Dune 3"
-      ]
-    },
-    "keywords": [
-      "Zendaya",
-      "Dune: Part Three",
-      "Denis Villeneuve",
-      "TCL Chinese Theatre"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-dune-part-3-premiere.jpg",
-        "caption": "Zendaya Shines With Two Distinct Looks at Hollywood Premiere",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 04:36:18 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",

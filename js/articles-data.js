@@ -331704,5 +331704,279 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 14:43:07 +0500"
+  },
+  "aliunx": {
+    "id": "aliunx",
+    "type": "news",
+    "headline": "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
+    "dek": "Tamil star Ajith Kumar's racing documentary directed by AL Vijay, titled Gladiators – In Pursuit of Challenges, is officially slated for a worldwide theatrical release during Pongal 2027.",
+    "body": [
+      {
+        "h": "Gladiators Release Announcement",
+        "p": [
+          "Tamil star Ajith Kumar is bringing his real-life passion for car racing to the big screen with an upcoming documentary titled Gladiators – In Pursuit of Challenges. The release schedule was officially confirmed by his manager Suresh Chandra and the official racing team, Ajith Kumar Racing, announcing that the feature will hit theatres worldwide during the Pongal festival in 2027.",
+          "Accompanying the announcement was a striking promotional poster showcasing Ajith wearing his racing helmet with a visible emotional expression, set against a backdrop of zooming race cars. While the exact calendar day has not been finalized yet, the confirmation has given fans a definitive window for the theatrical arrival."
+        ]
+      },
+      {
+        "h": "Director AL Vijay and Behind-the-Scenes Production",
+        "p": [
+          "The project is directed by filmmaker AL Vijay, who has spent considerable time accompanying Ajith Kumar directly to various racing circuits to capture authentic footage. This collaboration bridges the gap between Ajith's cinematic legacy and his competitive racing career.",
+          "The documentary first surfaced publicly in May through a motion poster, though eager fans had previously pieced together its existence upon spotting the director trackside. Subsequent posters arrived in August, followed by exclusive fan premieres coinciding with the trailer release in September."
+        ]
+      },
+      {
+        "h": "Music and Family Insights in the Trailer",
+        "p": [
+          "The musical score for Gladiators has been handled by GV Prakash Kumar, adding an orchestral layer to the high-speed racing sequences. The promotional trailer also offered intimate glimpses into the actor's personal life.",
+          "Appearances by Ajith's wife Shalini, along with their children Anoushka and Aadvik, highlight the emotional support system behind his dangerous hobby. Shalini candidly shared in the trailer how she experiences nervousness watching him on the track, yet chooses to support his lifelong dreams wholeheartedly."
+        ]
+      },
+      {
+        "h": "Ajith Kumar's Return to Motorsport",
+        "p": [
+          "Ajith famously returned to professional car racing in 2024, stepping back onto the track after a prolonged hiatus that had been dedicated entirely to his thriving film career. His ability to balance strenuous racing schedules with cinematic commitments has become a notable aspect of his recent years.",
+          "The actor has maintained a structured approach, signaling that he prefers to participate in racing circuits during specific parts of the year and reserves the off-racing season for filming movie projects."
+        ]
+      },
+      {
+        "h": "Recent Films and Future Projects",
+        "p": [
+          "Before pivoting focus toward this documentary release, Ajith was seen on the silver screen in 2025 starring in Magizh Thirumeni’s Vidaamuyarchi and Adhik Ravichandran’s Good Bad Ugly. His professional slate continues to expand alongside his racing endeavors.",
+          "In August of this year, the actor officially signed on for a new feature titled Dare Devil, to be directed by Adhik Ravichandran. The production venture is backed by Shalini under the banner of Bravehearts Production LLP, with a grand launch ceremony held in Chennai last November featuring an ensemble cast."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ajith Kumar's racing documentary Gladiators – In Pursuit of Challenges, directed by AL Vijay, has officially locked in a worldwide theatrical release for Pongal 2027. The project showcases the actor's return to professional motorsport alongside interviews and family insights, complementing his ongoing cinematic commitments."
+        ]
+      }
+    ],
+    "facts": [
+      "Ajith Kumar returned to car racing in 2024.",
+      "Gladiators – In Pursuit of Challenges is directed by AL Vijay.",
+      "The documentary is scheduled for a worldwide release on Pongal 2027.",
+      "Suresh Chandra and Ajith Kumar Racing announced the release date.",
+      "The motion poster for Gladiators was released in May.",
+      "GV Prakash Kumar is composing the music for the documentary.",
+      "Ajith's wife Shalini and children Anoushka and Aadvik appear in the trailer.",
+      "Ajith starred in Vidaamuyarchi and Good Bad Ugly in 2025.",
+      "Ajith signed on for a new film titled Dare Devil directed by Adhik Ravichandran."
+    ],
+    "entities": {
+      "people": [
+        "Ajith Kumar",
+        "AL Vijay",
+        "Suresh Chandra",
+        "GV Prakash Kumar",
+        "Shalini",
+        "Anoushka",
+        "Aadvik",
+        "Magizh Thirumeni",
+        "Adhik Ravichandran",
+        "Unni Mukundan",
+        "Sreeleela",
+        "Parthiban",
+        "Redin Kingsley",
+        "Sunil",
+        "Prabhu"
+      ],
+      "titles": [
+        "Gladiators",
+        "Good Bad Ugly",
+        "Vidaamuyarchi",
+        "Dare Devil"
+      ]
+    },
+    "keywords": [
+      "Gladiators film release date",
+      "Ajith Kumar racing documentary",
+      "AL Vijay Gladiators 2027",
+      "Ajith Kumar Racing",
+      "Gladiators In Pursuit of Challenges"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Ajith_Kumar_Gladiators_1796371604890_a8J0_1796371618536_kfFh_6a44c824-5a45-4d99-a890-190dbbf2756e_nSjs.jpg",
+        "caption": "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:25:39 +0530"
+  },
+  "157nxdk": {
+    "id": "157nxdk",
+    "type": "news",
+    "headline": "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages",
+    "dek": "The eldest member of BTS, Kim Seokjin, marked his 34th birthday with his fellow bandmates during their ARIRANG World Tour concert in Bangkok, featuring humorous notes and heartfelt fan interactions.",
+    "body": [
+      {
+        "h": "Concert Celebrations in Bangkok",
+        "p": [
+          "The global sensation BTS recently marked a special milestone for their eldest member, Kim Seokjin, widely known as Jin. The celebrations took place during the group's performance in Bangkok on December 3, aligning with the kickoff of their ongoing ARIRANG World Tour.",
+          "Fellow band members ensured the occasion was filled with high energy, blending musical performances with lighthearted chaos on stage to honor the birthday boy."
+        ]
+      },
+      {
+        "h": "On-Stage Surprises and Tiara Moment",
+        "p": [
+          "During the concert festivities, Jin was unexpectedly presented with a tiara on stage. Bandmates SUGA and Jimin took charge of crowning the singer, creating a memorable visual for the thousands of fans in attendance.",
+          "The playful gesture immediately drew loud cheers from the audience, highlighting the close bond shared among the members of the world-famous music group."
+        ]
+      },
+      {
+        "h": "Heartfelt Address to the ARMY",
+        "p": [
+          "Taking a moment to speak directly to the crowd, Jin expressed his genuine excitement at spending his birthday performing live on a stage he cherishes alongside his supporters.",
+          "He conveyed deep appreciation for the continuous affection shown by the fandom, promising to maintain his dedication and work even harder for them in the future."
+        ]
+      },
+      {
+        "h": "Cheeky Notes During Butter",
+        "p": [
+          "The birthday antics escalated during the group's rendition of their hit track Butter. Members Jungkook and V surprised Jin by holding up a customized scrapbook filled with humorous birthday messages.",
+          "Jungkook's inscribed page jokingly declared, I am your gift today, while V's message humorously stated, You so sexy, delighting both the birthday recipient and the roaring stadium audience."
+        ]
+      },
+      {
+        "h": "Backstage Cake and Balloon Setup",
+        "p": [
+          "Away from the main stage, the festivities continued behind the scenes. Jin utilized his Instagram account to upload photos showcasing his backstage celebration.",
+          "The pictures featured a decorated cake and large balloons arranged to spell out HBD JIN, accompanied by the singer's own witty caption reading, Happy birthday bro (me)."
+        ]
+      },
+      {
+        "h": "Gratitude on Weverse",
+        "p": [
+          "Extending his appreciation beyond the concert venue, Jin posted a dedicated note to the ARMY on Weverse. He thanked the community for their persistent love.",
+          "In his message, the artist described his supporters as the absolute greatest blessing in his life, cementing the connection between the star and his followers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BTS member Jin celebrated his 34th birthday on December 4 during the group's Bangkok concert on December 3, receiving a tiara, cheeky scrapbook notes from bandmates, and a backstage cake. He expressed his gratitude to the ARMY both on stage and through online platforms like Instagram and Weverse."
+        ]
+      }
+    ],
+    "facts": [
+      "Jin's 34th birthday is on December 4",
+      "The celebration began during the ARIRANG World Tour concert in Bangkok on December 3",
+      "SUGA and Jimin crowned Jin with a tiara on stage",
+      "Jungkook and V held up a scrapbook with birthday messages during the performance of Butter",
+      "Jungkook's page read I'm your gift today",
+      "V's message read You so sexy",
+      "Jin shared backstage pictures with a cake and balloons spelling out HBD JIN on Instagram with the caption Happy birthday bro (me)"
+    ],
+    "entities": {
+      "people": [
+        "Jin",
+        "Kim Seokjin",
+        "SUGA",
+        "Jimin",
+        "Jungkook",
+        "V",
+        "Srijita Sen"
+      ],
+      "titles": [
+        "Butter",
+        "ARIRANG World Tour"
+      ]
+    },
+    "keywords": [
+      "Jin 34th birthday",
+      "BTS Bangkok concert",
+      "Kim Seokjin ARIRANG World Tour",
+      "BTS members celebrate Jin birthday"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/jin-bts1796366323.jpg",
+        "caption": "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-04T12:46:17+05:30"
+  },
+  "vrjzbq": {
+    "id": "vrjzbq",
+    "type": "news",
+    "headline": "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner",
+    "dek": "New details emerge about Nick Reiner's background of threats, his schizoaffective disorder diagnosis, and his upcoming malpractice lawsuit against his psychiatrist.",
+    "body": [
+      {
+        "h": "Background of Threats",
+        "p": [
+          "Before the tragic killings of Rob and Michele Reiner, their son Nick Reiner reportedly had an extensive history of making threats toward his family members. According to multiple sources with direct knowledge of the situation, Nick frequently directed violent threats at his household whenever he experienced bouts of anger. While these alarming outbursts were sometimes aimed specifically at Rob and Michele, relatives initially brushed them off. Many in the family mistakenly believed that Nick was merely acting out rather than presenting a genuine physical danger.",
+          "This pattern of behavior highlights a troubling escalation that ultimately culminated in tragedy. Sources indicate that the threats were not isolated incidents but rather part of a long-term pattern of hostility that went unheeded until it was too late."
+        ]
+      },
+      {
+        "h": "Medical History and Medication Changes",
+        "p": [
+          "Around the year 2020, Nick Reiner received a diagnosis of schizoaffective disorder. This complex mental health condition combines symptoms of schizophrenia, such as hallucinations, delusions, and disorganized thinking, alongside mood disorder manifestations like severe depression and mania. For a time, Nick managed to remain stable while taking his prescribed medications.",
+          "However, complications arose roughly a month before the killings when Nick began complaining to his psychiatrist about weight gain linked to his drug regimen. In response to these concerns, the psychiatrist altered his medications. Following this adjustment, Nick quickly spiraled out of control, exhibiting increasingly erratic and dangerous behaviors."
+        ]
+      },
+      {
+        "h": "Upcoming Malpractice Lawsuit",
+        "p": [
+          "In the wake of the tragedy, legal developments continue to unfold regarding Nick's medical care. Reports indicate that Nick plans to file a malpractice lawsuit against his psychiatrist the following week. The upcoming legal action alleges negligence and claims that the medical professional failed to warn Rob and Michele Reiner that Nick posed a danger to them.",
+          "Sources close to the situation note that both Rob and Michele were deeply alarmed by Nick's shifting behavior, with Michele being particularly vocal about her concerns. Despite recognizing that issues existed with the newly prescribed medications, the family reportedly never received any direct warning from the psychiatrist regarding imminent threats to their safety."
+        ]
+      },
+      {
+        "h": "Defense Strategy and Legal Arguments",
+        "p": [
+          "Nick Reiner's defense attorney, Alan Jackson, addressed the history of threats tied to the case. Jackson stated that while he was personally unfamiliar with those specific threats, such a history would actually serve to support Nick's defense in the ongoing murder trial by further underscoring the severity of his mental illness.",
+          "Jackson emphasized that visible warning signs were ignored when the medication change occurred a month prior to the murders. He described a young man who deteriorated publicly while under the care of trusted professionals, raising questions as to why medical experts failed to intervene."
+        ]
+      },
+      {
+        "h": "Broader Family and Legal Aftermath",
+        "p": [
+          "The fallout from the deaths of Rob and Michele Reiner extends beyond the criminal proceedings and upcoming lawsuits. Additional developments surrounding the family include the sale of the house where Romy Reiner had been living, as well as rare public appearances by the children of Rob and Michele to honor their late parents.",
+          "Furthermore, financial details have surfaced indicating that Nick Reiner is set to receive prison commissary funds sourced from a trust fund, illustrating the multifaceted legal and personal aftermath of the tragedy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nick Reiner reportedly made numerous threats against his family before killing Rob and Michele Reiner, though relatives initially dismissed the behavior. Nick, who was diagnosed with schizoaffective disorder in 2020, experienced a severe mental health spiral after his psychiatrist changed his medications a month prior to the killings due to weight gain concerns. Consequently, Nick's legal team is preparing a malpractice lawsuit against the psychiatrist while utilizing the history of mental illness as part of the defense in his murder trial."
+        ]
+      }
+    ],
+    "facts": [
+      "Nick Reiner was diagnosed with schizoaffective disorder around 2020.",
+      "Nick's psychiatrist changed his medications a month before the killings due to weight gain complaints.",
+      "Nick plans to file a malpractice lawsuit against his psychiatrist the following week.",
+      "Alan Jackson is Nick Reiner's defense attorney."
+    ],
+    "entities": {
+      "people": [
+        "Nick Reiner",
+        "Rob Reiner",
+        "Michele Reiner",
+        "Alan Jackson",
+        "Romy Reiner"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nick Reiner",
+      "Rob Reiner",
+      "Michele Reiner",
+      "Alan Jackson",
+      "Nick Reiner schizoaffective disorder"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/01/16by9/2026/12/03/01eb2677439d40f0925230fa2b21aa60_xl.jpg",
+        "caption": "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-04T01:00:30-08:00"
   }
 };
