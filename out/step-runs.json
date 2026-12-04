@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-03T21:45:42Z",
-    "run_id": "47209676701",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Returns With War Drama Maatrubhumi Amid Mounting Box Office Pressure",
-      "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
-      "Bigg Boss 20 Episode 89: Uditi Singh Apologises To Qazi Touqeer Over Flirting Remark",
-      "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-03T22:52:20Z",
     "run_id": "47221544189",
     "status": "success",
@@ -1489,6 +1466,24 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T20:49:13Z",
+    "run_id": "47412616609",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1926,28 +1921,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T21:58:18Z",
-    "run_id": "47209676701",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "c2c58t",
-      "k39i4v",
-      "12tzzj5",
-      "kpuily"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2438,6 +2411,23 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T20:49:15Z",
+    "run_id": "47412616609",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3127,29 +3117,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-03T21:58:17Z",
-    "run_id": "47209676701",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Returns With War Drama Maatrubhumi Amid Mounting Box Office Pressure",
-      "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
-      "Bigg Boss 20 Episode 89: Uditi Singh Apologises To Qazi Touqeer Over Flirting Remark",
-      "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-03T22:52:26Z",
     "run_id": "47221544189",
     "status": "success",
@@ -3682,6 +3649,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T20:49:14Z",
+    "run_id": "47412616609",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8475,5 +8460,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04T20:33:58Z"
+ "updated_at": "2026-12-04T20:49:15Z"
 }
