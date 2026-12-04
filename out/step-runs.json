@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T20:51:09Z",
-    "run_id": "47200229689",
-    "status": "success",
-    "checked": {
-     "candidates": 332,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "naga chaitanya lauds sparsh shrivastavas performance in vrushakarma 87534.html",
-      "Marilyn Monroe's autopsy doctor Thomas Noguchi revealed what troubled him",
-      "crypto crash bitcoin plunges over 11 hits 2 year low amid quantum security fears article 156605720",
-      "ahaan panday reveals nephew river made his post surgery healing easy fans react to actors heartwarming caption article 156606281",
-      "kheer lok controversy annu kapoor amit jani chandigarh police notice sant rampal article 156607263",
-      "maatrubhumi director apoorva lakhia salman khan film release songs teri sexy beauty madirapan backlash article 156606861",
-      "maatrubhumi postponed salman khan starrer to not release on december 4 amid objection over drunk soldier scenes article 156606689",
-      "maatrubhumi punjab haryana hc questions salman khan film over soldiers drinking scenes article 156605566",
-      "maatrubhumi release update salman khan quashes postponement rumours with ek baar jo maine commitment kar di article 156607121",
-      "rakul preet singh jackky bhagnani attend assam cm himanta biswas daughter sukanyas engagement reception pics article 156607256",
-      "avengers doomsday advance booking collection india 84 crore marvel article 156605409",
-      "florence pugh on avengers doomsday dune 3 clash dunesday article 156605742",
-      "marvel iron man game trailer 2027 release mcu avengers doomsday secret wars connection article 156607429",
-      "spider man brand new day post credits scene explained leaked doctor strange wong connection with avengers doomsday article 156606562",
-      "team doom avengers doomsday theory explained doctor strange captain marvel hulk scarlet witch article 156607091",
-      "jungkook love is blind release review lyrics fan reactions bts code kunst prankster article 156606118",
-      "jungkooks love is blind out bts maknae turns hopeless romantic in new single code kunst prankstar article 156605191",
-      "gentleman turns 33 kt kunjamon accuses shankar of running away after two hits recalls gifting car house article 156603931",
-      "samantha ruth prabhu shares first postpartum pic days after welcoming son dev feeling grateful article 156605104",
-      "2026 indian tv weddings jennifer winget to mohsin khan celebs who tied the knot this year article 156605083"
-     ],
-     "updated": [],
-     "count": 318,
-     "detail": "332 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T21:44:55Z",
     "run_id": "47209676701",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "496 stories, 1 duplicates removed, 42 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T20:51:31Z",
-    "run_id": "47200229689",
+    "run_at": "2026-12-04T19:51:56Z",
+    "run_id": "47412452401",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 486,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers: Doomsday Smashes India Advance Booking Records With Rs 84.28 Crore Gross",
-      "Dragon Ball Super: Beerus Episode 9 Sets the Stage for Super Saiyan Blue",
-      "Apoorva Lakhia Addresses Online Abuse and Release Challenges for Maatrubhumi",
-      "Tom Hardy's Historical Thriller Series Taboo Emerges As An Underrated Gem"
+      "Bigg Boss 20 Family Week: Gullu's Grandfather Makes Halwa, Performs Push-Ups. Why He Got Emotional?",
+      "Aditya Gadhvi India Tour 2027: Gotilo Concert Dates, Cities, Venues, Where To Buy Tickets Online",
+      "Bigg Boss 20 Highlights Episode 90: Kanika Mann's Father Calls Her 'Bada Star' During Emotional Family Week",
+      "Netflix’s Pride & Prejudice Just Dropped, And Reviews Are In Agreement About Mr. Darcy And Elizabeth’s Chemistry",
+      "I Don't Like Netflix's New World War II Movie As Much As I Should (& I Blame Saving Private Ryan)",
+      "Jim Caviezel’s New Action Movie Officially Removed From More Than 2,000 Theaters",
+      "Elsinore: Why the Final Shot Was So Difficult to Film",
+      "41 Years Later, a Forgotten Star Wars Series Officially Lands on Free Streaming",
+      "‘Tracker’ Officially Expands Reenie’s Backstory Ahead of 6-Week Removal From Schedule",
+      "Maika Monroe’s Terrifying Horror Movie With Sequel on the Way Is Now Streaming for Free",
+      "My Name Is Earl Alum Jaime Pressly Arrested After Alleged L.A. Crash",
+      "Goodbye Harlan Coben, Netflix's New 6-Part Replacement Officially Unveils Twisted First Trailer",
+      "The Real Reason 'Fire Country,' 'Sheriff Country,' and 'Boston Blue' Won't Air on CBS This Week",
+      "The Forgotten Sci-Fi Thriller Roger Ebert Hailed as \"Truly Alien\" Sets New Release 33 Years Later",
+      "Prime Video's 7-Part Crime Thriller Makes 'Reacher' Feel Small",
+      "Doctor Who's Christopher Eccleston Officially Plays A Villain In BBC's New Crime Thriller",
+      "Law & Order: SVU Season 28 Trailer Unveils First Look At Major Reunion After 8 Years",
+      "10 Greatest Peanuts Strips Of The 1990s",
+      "Paramount's 21-Year-Old Fantasy Franchise Doesn't Have A Single Bad Entry",
+      "Marvel Officially Confirms 2 More Powerful Characters For Avengers: Doomsday"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 295,
+     "detail": "299 stories, 0 duplicates removed, 187 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1489,27 +1466,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T19:52:55Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
+      "Zendaya, Beyoncé, and Anne Hathaway Crowned for the Best Red Carpet Looks of 2026",
+      "Special MCOCA Court Denies Bail to Harpal Singh in Salman Khan 2024 Firing Case",
+      "Top 5 Indian Web Series of 2026: ‘Made in India – A Titan Story’ Leads With Exceptional Storytelling"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T21:45:42Z",
-    "run_id": "47209676701",
-    "status": "success",
-    "checked": {
-     "candidates": 525,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 522, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1923,26 +1905,27 @@
      "detail": "now 540, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T20:53:45Z",
-    "run_id": "47200229689",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T19:52:55Z",
+    "run_id": "47412452401",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 543,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 540, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2429,27 +2412,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T20:33:49Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1ufxrey",
+      "48qcp5",
+      "1u2h19l",
+      "1b0ozf1",
+      "vzs9fl",
+      "1f3ezs",
+      "1lnwpni",
+      "i9nnu0"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T20:53:42Z",
-    "run_id": "47200229689",
-    "status": "success",
-    "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 773 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2863,19 +2854,27 @@
      "detail": "+0 new rows, 5 updated rows, 778 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T19:57:56Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 813,
+     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3105,32 +3104,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T20:33:45Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 1554,
+     "detail": "released movies without a review; Tavily searches: 1786"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T20:53:44Z",
-    "run_id": "47200229689",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Tom Hardy's Historical Thriller Series Taboo Emerges As An Underrated Gem",
-      "Avengers: Doomsday Smashes India Advance Booking Records With Rs 84.28 Crore Gross",
-      "Dragon Ball Super: Beerus Episode 9 Sets the Stage for Super Saiyan Blue",
-      "Apoorva Lakhia Addresses Online Abuse and Release Challenges for Maatrubhumi"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3666,19 +3659,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T20:33:48Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
+      "Zendaya, Beyoncé, and Anne Hathaway Crowned for the Best Red Carpet Looks of 2026",
+      "Special MCOCA Court Denies Bail to Harpal Singh in Salman Khan 2024 Firing Case",
+      "Top 5 Indian Web Series of 2026: ‘Made in India – A Titan Story’ Leads With Exceptional Storytelling"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3947,19 +3953,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T19:52:00Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 18,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 7 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4279,31 +4292,19 @@
      "count": 18
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T20:51:30Z",
-    "run_id": "47200229689",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 318 still unprocessed; today by category: movies 11/6, tv_dramas 17/4, episodes 2/2, box_office 14/6, celebrities_events 16/5, upcoming_releases 6/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Smashes India Advance Booking Records With Rs 84.28 Crore Gross",
-      "Dragon Ball Super: Beerus Episode 9 Sets the Stage for Super Saiyan Blue",
-      "Apoorva Lakhia Addresses Online Abuse and Release Challenges for Maatrubhumi",
-      "Tom Hardy's Historical Thriller Series Taboo Emerges As An Underrated Gem"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4808,19 +4809,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T19:52:54Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 295 still unprocessed; today by category: movies 16/6, tv_dramas 11/4, episodes 0/2, box_office 14/6, celebrities_events 18/5, upcoming_releases 5/4, ott_streaming 9/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
+      "Zendaya, Beyoncé, and Anne Hathaway Crowned for the Best Red Carpet Looks of 2026",
+      "Special MCOCA Court Denies Bail to Harpal Singh in Salman Khan 2024 Firing Case",
+      "Top 5 Indian Web Series of 2026: ‘Made in India – A Titan Story’ Leads With Exceptional Storytelling"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5134,24 +5147,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 391,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5496,24 +5504,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 15,
+     "count": 403,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5858,19 +5866,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 50,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6120,19 +6133,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6367,19 +6380,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6664,19 +6677,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6917,19 +6930,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7159,19 +7172,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7420,6 +7433,16 @@
     "category": "Trending News",
     "run_at": "2026-12-04T18:57:14Z",
     "run_id": "47401988736",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7961,16 +7984,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-03T21:58:26Z",
     "run_id": "47209676701",
     "status": "skipped",
@@ -8207,19 +8220,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T20:53:53Z",
-    "run_id": "47200229689",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8449,8 +8462,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T20:33:58Z",
+    "run_id": "47412452401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-04T18:57:14Z"
+ "updated_at": "2026-12-04T20:33:58Z"
 }

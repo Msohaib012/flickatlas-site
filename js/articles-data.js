@@ -335862,5 +335862,408 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-04T18:52:37Z"
+  },
+  "u5m3c3": {
+    "id": "u5m3c3",
+    "type": "news",
+    "headline": "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
+    "dek": "Jamie Dornan stars as identical twin brothers in Netflix's upcoming six-episode British thriller miniseries, which premieres on January 1, 2027.",
+    "body": [
+      {
+        "h": "Introduction to The Twin",
+        "p": [
+          "Netflix has officially released the first twisted trailer and initial images for its upcoming six-part thriller miniseries, The Twin. Starring Jamie Dornan in dual roles as identical twin brothers, the British production is slated to arrive on the streaming platform on January 1, 2027.",
+          "The project has been in development for quite some time, with Dornan first becoming attached to the streaming platform's venture nearly two years prior in 2024. During its early stages of development, the series was known by the working title The Undertow before ultimately settling on its current name."
+        ]
+      },
+      {
+        "h": "Origins and Adaptation Background",
+        "p": [
+          "The upcoming Netflix release functions as an adaptation of the 2019 Norwegian crime drama titled Twin. The original foreign-language series starred Kristofer Hivju in the dual roles of identical twins Erik and Adam and was set against the scenic backdrop of Norway's Lofoten Islands.",
+          "While the original television run consisted of eight episodes spanning 45 minutes each, Netflix's new iteration trims the episode count down to six parts. Furthermore, the creative team relocated the primary setting from Norway to the rugged and atmospheric landscape of the Scottish Highlands."
+        ]
+      },
+      {
+        "h": "Cast and Character Dynamics",
+        "p": [
+          "Alongside Jamie Dornan's demanding performance portraying both twin brothers, the series features actress Mackenzie Davis in a leading role. Davis, recognized for her work in Speak No Evil, takes on the character of Nicola, forming a central part of the intense narrative.",
+          "The official narrative follows Nicola as she endures a stifling and loveless marriage to Adam, played by Dornan. Her existence shifts drastically when Adam's estranged identical twin brother, Lee, also played by Dornan, reappears, bringing back a tangled romantic history."
+        ]
+      },
+      {
+        "h": "Plot Synopsis and Secrets",
+        "p": [
+          "A split-second catastrophe and a fatal accident force Nicola into action as she attempts to safeguard her children. Over the span of a single week, Lee and Nicola find themselves thrust together, desperately struggling to preserve an intricate web of falsehoods.",
+          "Despite lingering romantic feelings between them that refuse to be ignored, both characters understand they are living on borrowed time. The newly unveiled footage showcases various action-packed sequences, teasing a complicated love triangle and hinting at Lee assuming his brother's identity."
+        ]
+      },
+      {
+        "h": "Jamie Dornan's Busy Schedule",
+        "p": [
+          "Following his breakout recognition from Fifty Shades of Grey, Jamie Dornan has continuously expanded his resume across diverse cinematic and television genres. His past credits include roles in the 2018 film Robin Hood, Trolls World Tour, and the television project The Tourist.",
+          "The actor demonstrates no intentions of slowing down, balancing multiple upcoming television and film releases for the year 2027. Aside from Netflix's thriller, his 2027 slate features Apple TV's series 12 12 12 and the feature project The Lord of the Rings: The Hunt for Gollum."
+        ]
+      },
+      {
+        "h": "Trailer Release and Promotion",
+        "p": [
+          "The newly debuted promotional trailer offers viewers a tantalizing preview without giving away too much of the overarching plot. It highlights the sudden return of Lee to his brother's life alongside a confrontation that alters the trajectory of the story.",
+          "With the premiere arriving in less than a month from the trailer's release date, Netflix has paired the video footage with a collection of first-look production stills. The marketing push positions the show as a major streaming event for the beginning of the new year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has unveiled the official trailer and first-look images for its upcoming six-part British thriller series The Twin, starring Jamie Dornan in dual roles alongside Mackenzie Davis. Set in the Scottish Highlands and premiering on January 1, 2027, the miniseries adapts the 2019 Norwegian crime drama Twin and follows a dangerous web of secrets, lies, and a complicated love triangle after a fatal accident.",
+          "Dornan, who was first attached to the project in 2024 when it was known as The Undertow, continues a busy career slate that includes several other 2027 releases."
+        ]
+      }
+    ],
+    "facts": [
+      "The Twin premieres on January 1, 2027",
+      "The series consists of 6 episodes",
+      "Jamie Dornan plays identical twin brothers",
+      "Mackenzie Davis stars alongside Jamie Dornan",
+      "The show is an adaptation of the 2019 Norwegian crime drama Twin",
+      "The original series starred Kristofer Hivju",
+      "The Netflix series was previously titled The Undertow when Dornan was first attached in 2024",
+      "The setting for the Netflix adaptation is the Scottish Highlands"
+    ],
+    "entities": {
+      "people": [
+        "Jamie Dornan",
+        "Mackenzie Davis",
+        "Kristofer Hivju",
+        "Danielle Forte"
+      ],
+      "titles": [
+        "The Twin",
+        "Twin",
+        "The Undertow",
+        "Fifty Shades of Grey",
+        "Robin Hood",
+        "Trolls World Tour",
+        "The Tourist",
+        "12 12 12",
+        "The Lord of the Rings: The Hunt for Gollum",
+        "Speak No Evil"
+      ]
+    },
+    "keywords": [
+      "The Twin Netflix series",
+      "Jamie Dornan The Twin",
+      "The Twin release date",
+      "Mackenzie Davis The Twin"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/thetwin-001-png-1.webp?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 19:28:43 GMT"
+  },
+  "b0t4qq": {
+    "id": "b0t4qq",
+    "type": "news",
+    "headline": "Zendaya, Beyoncé, and Anne Hathaway Crowned for the Best Red Carpet Looks of 2026",
+    "dek": "From themed premieres to major galas, Variety rounds up the thirty top fashion moments of the year featuring global superstars and breakout trendsetters.",
+    "body": [
+      {
+        "h": "The Top Tier Fashion Statements",
+        "p": [
+          "The red carpets of 2026 delivered an incredible array of fashion moments, highlighted by theme dressing, daring gowns, and standout debuts. Variety compiled a definitive list of the thirty best red carpet looks of the year, sparking immediate debate among fashion enthusiasts worldwide.",
+          "Claiming the top spot was Zendaya, whose breathtaking angel-wings ensemble from Matières Fécales, paired with Chopard diamond jewelry at the New York City premiere of The Odyssey, soared above all competition."
+        ]
+      },
+      {
+        "h": "Icons and Superstars Lead the Charge",
+        "p": [
+          "Music and film royalty made massive impressions on the year's fashion circuit. Beyoncé channeled living art at the Met Gala in an exquisite Olivier Rousteing gown and cape accompanied by Chopard jewels.",
+          "Nicole Kidman also turned heads with a witchy, body-hugging lacey Atelier Versace gown at the Los Angeles premiere of Practical Magic 2."
+        ]
+      },
+      {
+        "h": "Maternal Glow and Pregnancy Style",
+        "p": [
+          "Anne Hathaway proved that pregnancy style can be profoundly chic. While promoting multiple projects throughout the year including The Odyssey, Verity, The Devil Wears Prada 2, and The End of Oak Street, her standout look was a custom baby-blue Dior gown worn to the London premiere of The Odyssey.",
+          "Her graceful appearances while expecting her third child with husband Adam Shulman captured the admiration of fashion critics everywhere."
+        ]
+      },
+      {
+        "h": "Breakout Fashionistas and New Faces",
+        "p": [
+          "A new wave of fashion icons also made their mark on the red carpets in 2026. Rising stars such as Hudson Williams, Connor Storrie, and Chase Infiniti quickly established themselves as major style forces.",
+          "Chase Infiniti stunned at the Met Gala in a trompe l'œil Thom Browne dress inspired by Alexandros of Antioch’s second-century-BC Venus de Milo statue, while Connor Storrie turned heads in a sleeveless Saint Laurent polka dot top following the release of Heated Rivalry."
+        ]
+      },
+      {
+        "h": "Gala Glamour and Daring Choices",
+        "p": [
+          "High-profile events like the Academy Museum Gala, the Vanity Fair Oscar party, and the Cannes Film Festival offered fertile ground for sartorial risks. Jennifer Lawrence opted for a sheer Givenchy gown at the Golden Globes, while Demi Moore wore a striking Balenciaga gown with pillow sleeves at Cannes.",
+          "Other memorable mentions included Michael B. Jordan in a chocolate brown Tom Ford tuxedo, Andrew Garfield in a Gucci suit accented by an orchid pin, and Anya Taylor-Joy sparkling in a five-piece Maison Margiela ensemble accessorized with Tiffany diamond brooches at the Dune: Part Three world premiere."
+        ]
+      },
+      {
+        "h": "Music Stars Shine on the Carpet",
+        "p": [
+          "Recording artists brought their distinct theatrical flair to cinematic and music events alike. Miley Cyrus celebrated her Hollywood Walk of Fame star in vintage Versace, and Sabrina Carpenter looked fetching in Dior.",
+          "Meanwhile, Taylor Swift brought elegant simplicity to the CMA Awards in a bright yellow Oscar de la Renta design, and Charli xcx stepped out of her signature black attire for a Vivienne Westwood gown at the Los Angeles premiere of Wuthering Heights."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Variety has released its comprehensive countdown of the thirty best red carpet looks of 2026, highlighting major style moments from Hollywood premieres, film festivals, and high-profile galas. The list celebrates a diverse mix of veteran superstars like Zendaya, Beyoncé, Nicole Kidman, and Anne Hathaway alongside exciting emerging fashion figures."
+        ]
+      }
+    ],
+    "facts": [
+      "Zendaya ranked number one for her angel-wings ensemble at the New York City premiere of The Odyssey.",
+      "Beyoncé wore an Olivier Rousteing gown and cape with Chopard jewels at the Met Gala.",
+      "Anne Hathaway was pregnant with her and husband Adam Shulman's third child while promoting multiple films in 2026.",
+      "Nicole Kidman wore an Atelier Versace gown at the Los Angeles premiere of Practical Magic 2."
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Beyoncé",
+        "Anne Hathaway",
+        "Nicole Kidman",
+        "Adam Shulman",
+        "Hudson Williams",
+        "Connor Storrie",
+        "Chase Infiniti",
+        "Jennifer Lawrence",
+        "Demi Moore",
+        "Michael B. Jordan",
+        "Andrew Garfield",
+        "Anya Taylor-Joy",
+        "Miley Cyrus",
+        "Sabrina Carpenter",
+        "Taylor Swift",
+        "Charli xcx"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Practical Magic 2",
+        "Verity",
+        "The Devil Wears Prada 2",
+        "The End of Oak Street",
+        "Heated Rivalry",
+        "Dune: Part Three",
+        "Wuthering Heights"
+      ]
+    },
+    "keywords": [
+      "Zendaya The Odyssey red carpet",
+      "Beyonce Met Gala 2026",
+      "Anne Hathaway Dior gown",
+      "Nicole Kidman Practical Magic 2",
+      "best red carpet looks 2026"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Best-Red-Carpet-Looks-of-2026.jpg?crop=0px%2C2px%2C1920px%2C1080px&#038;resize=1000%2C563",
+        "caption": "Zendaya, Beyoncé, and Anne Hathaway Crowned for the Best Red Carpet Looks of 2026",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 19:15:04 +0000"
+  },
+  "1vcn5hs": {
+    "id": "1vcn5hs",
+    "type": "news",
+    "headline": "Special MCOCA Court Denies Bail to Harpal Singh in Salman Khan 2024 Firing Case",
+    "dek": "A special MCOCA court in Mumbai has turned down the bail plea of Harpal Singh, citing his alleged involvement in providing financial, logistical, and reconnaissance support for the 2024 attack outside Salman Khan's residence.",
+    "body": [
+      {
+        "h": "Court Rejects Bail Plea",
+        "p": [
+          "A special MCOCA court in Mumbai has officially rejected the bail application filed by accused Harpal Singh, also known as Harry or Pali Hardeep Singh. Special Judge Satyanarayan R. Navander delivered the ruling during the recent hearing regarding the ongoing 2024 firing case.",
+          "The decision marks another legal setback for the individuals linked to the high-profile security breach and targeted shooting incident in Mumbai."
+        ]
+      },
+      {
+        "h": "Details of the 2024 Incident",
+        "p": [
+          "The security breach and shooting occurred on April 14, 2024, outside Galaxy Apartment, the Bandra residence of Bollywood actor Salman Khan. Two individuals riding a motorcycle arrived at the location, discharged firearms, and subsequently fled the scene before authorities could apprehend them.",
+          "The brazen daylight-style attack immediately triggered massive security concerns and drew intense media scrutiny across the country."
+        ]
+      },
+      {
+        "h": "Alleged Role of the Accused",
+        "p": [
+          "According to the prosecution, Harpal Singh played a crucial part in the conspiracy by offering financial support and logistical assistance to the primary shooters. Investigators also claim he maintained active communication channels with the attackers and other core members of the criminal syndicate.",
+          "Furthermore, court findings indicate that the accused gathered and transmitted photographs and video footage of the actor's home to the shooters and syndicate leaders, directly aiding the preparation for the crime."
+        ]
+      },
+      {
+        "h": "Gang Involvement and Defense Claims",
+        "p": [
+          "The prosecution maintains that the shooting was executed under a larger conspiracy orchestrated by organized criminal figures Lawrence Bishnoi and Anmol Bishnoi. These connections underline the gravity of the charges brought against the various individuals implicated in the case.",
+          "Meanwhile, the defense lawyer representing the accused argued before the court that his client is entirely innocent and has been wrongly framed within the scope of the ongoing investigation."
+        ]
+      },
+      {
+        "h": "Developments Involving Anmol Bishnoi",
+        "p": [
+          "In July, Anmol Bishnoi submitted a plea before a special court in Mumbai requesting to surrender in connection with the residence firing case, citing the interest of a fair trial. At the time, he was held in Delhi's Tihar Jail.",
+          "Anmol Bishnoi had been deported from the United States in November 2025 and subsequently arrested by the National Investigation Agency. He faced warrants across multiple criminal matters, including the attack outside the Bollywood star's home."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A special MCOCA court in Mumbai rejected the bail application of Harpal Singh due to his alleged role in providing financial, logistical, and reconnaissance support for the 2024 firing outside Salman Khan's Bandra residence. The prosecution linked the attack to an organized criminal syndicate led by Lawrence Bishnoi and Anmol Bishnoi, while the defense maintained the accused was falsely implicated."
+        ]
+      }
+    ],
+    "facts": [
+      "The bail application of Harpal alias Harry alias Pali Hardeep Singh was rejected by a special MCOCA court in Mumbai.",
+      "Special Judge Satyanarayan R. Navander presided over the hearing.",
+      "The firing incident occurred outside Salman Khan's Bandra residence, Galaxy Apartment, on April 14, 2024.",
+      "Anmol Bishnoi moved a surrender plea in July while being held in Delhi's Tihar Jail.",
+      "Anmol Bishnoi was deported from the United States in November 2025 and arrested by the National Investigation Agency."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Harpal Singh",
+        "Harry",
+        "Pali Hardeep Singh",
+        "Satyanarayan R. Navander",
+        "Lawrence Bishnoi",
+        "Anmol Bishnoi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salman Khan firing case",
+      "Harpal Singh bail",
+      "MCOCA court Mumbai",
+      "Anmol Bishnoi Lawrence Bishnoi"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/10/26/4008-salman-khan.jpg",
+        "caption": "Special MCOCA Court Denies Bail to Harpal Singh in Salman Khan 2024 Firing Case",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T19:52:55Z"
+  },
+  "1bk2pac": {
+    "id": "1bk2pac",
+    "type": "news",
+    "headline": "Top 5 Indian Web Series of 2026: ‘Made in India – A Titan Story’ Leads With Exceptional Storytelling",
+    "dek": "Filmfare highlights the top five Indian web series of 2026, with the entrepreneurial drama 'Made in India – A Titan Story' leading the way for its cultural and commercial impact.",
+    "body": [
+      {
+        "h": "A Landmark Year for Streaming Entertainment",
+        "p": [
+          "The year 2026 has proven to be a remarkable period for Indian streaming entertainment, driven by compelling narratives, powerful performances, and ambitious storytelling that have redefined the digital landscape. Among the diverse array of digital offerings capturing audience attention, specific projects have managed to stand out for their exceptional quality and wide-ranging cultural significance.",
+          "Critics and audiences alike have witnessed a surge in high-caliber productions across genres, ranging from intense crime thrillers to deeply emotional human dramas and historical tributes. These standout releases have collectively elevated the standards of online content in India, paving the way for more diverse and cinematic storytelling on television and OTT platforms."
+        ]
+      },
+      {
+        "h": "Made in India – A Titan Story Leads the Pack",
+        "p": [
+          "Headlining the list of top 2026 web series is 'Made in India – A Titan Story', an inspiring business drama that celebrates Indian entrepreneurship, ambition, and nation-building. Directed by Robbie Grewal and created and produced by Prabhleen Sandhu under the banner of Almighty Motion Picture, the series has emerged as one of the most distinguished releases of the year.",
+          "The production transforms a corporate success story into an emotional human journey, highlighting visionary leadership, perseverance, and the remarkable process of building a prominent homegrown brand. Through its cinematic finesse and compelling narrative, the series brings an essential chapter of India's entrepreneurial legacy directly to the screen."
+        ]
+      },
+      {
+        "h": "Unprecedented Economic and Cultural Impact",
+        "p": [
+          "What truly sets 'Made in India – A Titan Story' apart from standard entertainment offerings is its reported influence beyond the screen. The series has reportedly contributed to renewed consumer interest and significant commercial momentum for the brand, with claims of sales growth amounting to several thousand crores.",
+          "If substantiated, this commercial outcome represents a potentially unprecedented milestone in Indian entertainment history. It demonstrates how powerful storytelling can effectively influence consumer sentiment, strengthen brand legacy, and generate tangible economic value in the real world."
+        ]
+      },
+      {
+        "h": "Taskaree Delivers Gripping Crime Thriller Suspense",
+        "p": [
+          "Securing its spot among the year's top series is 'Taskaree', a gripping crime thriller distinguished by its engaging narrative, palpable suspense, and deep exploration of smuggling networks. Directed by Neeraj Pandey, the project features a notable ensemble cast.",
+          "The cast of 'Taskaree' includes Emraan Hashmi, Sharad Kelkar, Nandish Sandhu, Anurag Sinha, Amruta Khanvilkar, and Zoya Afroz, among others, who collectively bring intensity and depth to the suspenseful criminal underworld depicted in the story."
+        ]
+      },
+      {
+        "h": "Operation Safed Sagar Honors Military History",
+        "p": [
+          "Another standout release on the 2026 list is 'Operation Safed Sagar', a powerful war drama that serves as a tribute to courage, patriotism, and ultimate sacrifice. The series brings a crucial chapter of Indian military history to the forefront by detailing the Indian Air Force’s real 1999 Kargil War mission.",
+          "Directed by Oni Sen, the series follows the Golden Arrows squadron as they execute high-risk air strikes. The production stars Jimmy Shergill, Siddharth, Vinay Pathak, Manu Rishi Chadha, and Abhay Verma, among others, capturing the gravity of the historical events."
+        ]
+      },
+      {
+        "h": "Musafir Cafe and Matka King Complete the Top 5",
+        "p": [
+          "Rounding out the top five Indian web series of 2026 are 'Musafir Cafe' and 'Matka King'. 'Musafir Cafe' offers a refreshing and emotionally resonant exploration of modern relationships, companionship, and human complexities, starring Vikrant Massey, Mahima Makwana, and Vedika Pinto.",
+          "Meanwhile, 'Matka King' transports viewers to 1960s Mumbai as an ambitious period crime drama exploring the fascinating worlds of ambition, power, and fortune. It features a stellar cast including Vijay Varma, Kritika Kamra, and Sai Tamhankar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmfare has released its list of the top five Indian web series of 2026, highlighting 'Made in India – A Titan Story' as the leading title due to its celebration of entrepreneurship and reported commercial impact. The curated list also includes the crime thriller 'Taskaree', the military war drama 'Operation Safed Sagar', the relationship-focused 'Musafir Cafe', and the period crime drama 'Matka King'."
+        ]
+      }
+    ],
+    "facts": [
+      "Made in India – A Titan Story is directed by Robbie Grewal.",
+      "Made in India – A Titan Story is created and produced by Prabhleen Sandhu under Almighty Motion Picture.",
+      "Taskaree is directed by Neeraj Pandey and stars Emraan Hashmi, Sharad Kelkar, Nandish Sandhu, Anurag Sinha, Amruta Khanvilkar, and Zoya Afroz.",
+      "Operation Safed Sagar is directed by Oni Sen and stars Jimmy Shergill, Siddharth, Vinay Pathak, Manu Rishi Chadha, and Abhay Verma.",
+      "Musafir Cafe stars Vikrant Massey, Mahima Makwana, and Vedika Pinto.",
+      "Matka King is set in 1960s Mumbai and stars Vijay Varma, Kritika Kamra, and Sai Tamhankar.",
+      "The article was published by Filmfare on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Robbie Grewal",
+        "Prabhleen Sandhu",
+        "Neeraj Pandey",
+        "Emraan Hashmi",
+        "Sharad Kelkar",
+        "Nandish Sandhu",
+        "Anurag Sinha",
+        "Amruta Khanvilkar",
+        "Zoya Afroz",
+        "Oni Sen",
+        "Jimmy Shergill",
+        "Siddharth",
+        "Vinay Pathak",
+        "Manu Rishi Chadha",
+        "Abhay Verma",
+        "Vikrant Massey",
+        "Mahima Makwana",
+        "Vedika Pinto",
+        "Vijay Varma",
+        "Kritika Kamra",
+        "Sai Tamhankar"
+      ],
+      "titles": [
+        "Made in India – A Titan Story",
+        "Taskaree",
+        "Operation Safed Sagar",
+        "Musafir Cafe",
+        "Matka King"
+      ]
+    },
+    "keywords": [
+      "Made in India A Titan Story",
+      "Top 5 Indian Web Series 2026",
+      "Taskaree web series",
+      "Operation Safed Sagar series",
+      "Matka King 1960s Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/top-5-indian-web-series-of-2026-made-in-india-a-titan-story-leads-with1796301524.jpeg",
+        "caption": "Top 5 Indian Web Series of 2026: ‘Made in India – A Titan Story’ Leads With Exceptional Storytelling",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-04T12:30:32+05:30"
   }
 };
