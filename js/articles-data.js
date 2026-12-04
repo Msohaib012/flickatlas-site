@@ -336265,5 +336265,426 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-04T12:30:32+05:30"
+  },
+  "14ptaw7": {
+    "id": "14ptaw7",
+    "type": "news",
+    "headline": "Tiger Shroff Announces New Film Hitman With Suniel Shetty And Sanjana Sanghi",
+    "dek": "Actor Tiger Shroff stars in the upcoming romantic drama Hitman, directed by Sachin B Ravi and slated for a theatrical release in February 2027.",
+    "body": [
+      {
+        "h": "The New Project Announcement",
+        "p": [
+          "Actor Tiger Shroff has officially revealed his upcoming romantic drama titled Hitman, which is scheduled to hit cinema halls on February 26, 2027. Along with the title, the creative team has released the very first poster to give audiences an early look.",
+          "The promotional rollout featured a tagline shared by the makers on social media, emphasizing the romantic and intense undertones of the narrative."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "The movie features a star-studded cast led by Tiger Shroff, alongside notable performers Suniel Shetty and Sanjana Sanghi. Directional duties for the project have been handed to Sachin B Ravi.",
+          "The first-look poster provides a preliminary peek into the cinematic universe of the feature, pointing toward a storyline that intertwines deep affection, high drama, and kinetic action."
+        ]
+      },
+      {
+        "h": "Production Partnerships",
+        "p": [
+          "This upcoming venture represents a historic collaboration between two major banners. Specifically, it marks the very first time Bhansali Productions and Murad Khetani's Cine1 Studios are joining forces for a feature film, as confirmed by official press statements.",
+          "Additionally, the musical score for the motion picture has been crafted by composer Vishal Mishra."
+        ]
+      },
+      {
+        "h": "Background and Context",
+        "p": [
+          "This new cinematic announcement follows closely after a notable event involving Tiger Shroff. Over a month prior to the reveal, the actor was present during a shooting incident near a football ground situated in the Juhu locality of Mumbai on October 18.",
+          "While the leading man managed to escape the situation completely unhurt, two other individuals—his driver and a local bystander—sustained injuries during the unfortunate occurrence."
+        ]
+      },
+      {
+        "h": "Recent Career and Timeline",
+        "p": [
+          "The upcoming project also serves as a significant return to the silver screen for the lead actor. His most recent appearance before this announcement was in Baaghi 4, a project that debuted more than a year prior in 2025.",
+          "Fans and industry watchers have been eagerly awaiting his next major theatrical outing since that release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Tiger Shroff has announced his upcoming romantic drama Hitman, directed by Sachin B Ravi and co-starring Suniel Shetty and Sanjana Sanghi, with a theatrical release set for February 26, 2027. The project brings together Bhansali Productions and Cine1 Studios for their first joint venture, featuring music by Vishal Mishra and following the actor's last appearance in 2025's Baaghi 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Tiger Shroff's upcoming romantic drama is titled Hitman.",
+      "The film is set to release in theatres on February 26, 2027.",
+      "The movie marks the first collaboration between Bhansali Productions and Murad Khetani's Cine1 Studios.",
+      "Suniel Shetty and Sanjana Sanghi star alongside Tiger Shroff.",
+      "The film is directed by Sachin B Ravi.",
+      "A firing incident occurred outside a football ground in Mumbai's Juhu area on October 18, where Tiger Shroff escaped unhurt while his driver and a bystander sustained injuries.",
+      "Tiger Shroff was last seen in Baaghi 4, released in 2025.",
+      "The music for the film was composed by Vishal Mishra."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Suniel Shetty",
+        "Sanjana Sanghi",
+        "Sachin B Ravi",
+        "Murad Khetani",
+        "Vishal Mishra"
+      ],
+      "titles": [
+        "Hitman",
+        "Baaghi 4"
+      ]
+    },
+    "keywords": [
+      "Hitman film",
+      "Tiger Shroff Hitman",
+      "Suniel Shetty Sanjana Sanghi",
+      "Sachin B Ravi Director"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/tigershroffhitman1-60261796415904.jpg",
+        "caption": "Tiger Shroff Announces New Film Hitman With Suniel Shetty And Sanjana Sanghi",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 01:56:49 +0530"
+  },
+  "9v66jw": {
+    "id": "9v66jw",
+    "type": "news",
+    "headline": "Abbott Elementary Marks Its 100th Episode With a Major Character Evolution",
+    "dek": "The hit workplace sitcom Abbott Elementary reached its landmark 100th episode milestone, using a trip to Disneyland to highlight how far Principal Ava has evolved since season one.",
+    "body": [
+      {
+        "h": "Reaching a Milestone at Abbott Elementary",
+        "p": [
+          "The acclaimed workplace comedy Abbott Elementary recently delivered its milestone 100th episode, bringing significant changes and memorable moments for its beloved characters. Following a brief hiatus, season 6 returned with episode 7, titled “100,” which offered viewers a mix of comedic situations and deep emotional growth. The milestone installment successfully balanced major plot threads while keeping the signature humor of the mockumentary format intact.",
+          "While much of the anticipation heading into the episode surrounded a potential romantic development between key staff members, a quieter subplot stole the spotlight. The milestone episode used a special school trip to showcase how much the central cast has grown together over the years, proving that the series remains as sharp and character-driven as ever."
+        ]
+      },
+      {
+        "h": "The Disneyland Excursion and Step Team Victory",
+        "p": [
+          "The events leading up to the historic episode began when Principal Ava and Janine successfully coached the school's step team to a major victory. Their collaborative effort in the previous episode, “Competition,” solidified their partnership and earned the entire team an all-expenses-paid trip to Disneyland. The group of chaperons making the magical journey included Ava, Janine, Gregory, Jacob, Melissa, Barb, and Mr. Johnson.",
+          "However, the celebratory atmosphere was laced with underlying tension for at least one staff member. Gregory had planned to use the Disneyland trip as the backdrop to propose to Janine, though his nerves nearly got the better of him. Juggling these romantic anxieties while managing a group of excited students provided plenty of comedic friction throughout the park excursion."
+        ]
+      },
+      {
+        "h": "Principal Ava's Secret Disney Obsession",
+        "p": [
+          "Amidst the ongoing romantic suspense, Principal Ava's behavior at the theme park revealed a surprising side of her personality. Initially, Ava tried to deny having any enthusiasm for the resort, attempting to maintain her usual tough exterior in front of her colleagues. However, she eventually confessed to the documentary camera crew that she is a secret \"Disney Adult\" with massive, ambitious plans for her time in the park.",
+          "Her dedication to the secret passion went to hilarious extremes when she attempted to secure a princess makeover. Despite the strict cut-off age of 12 for the attraction, Ava went to desperate lengths to participate, struggling to keep her genuine excitement hidden from the people around her."
+        ]
+      },
+      {
+        "h": "Hints of Vulnerability in Earlier Seasons",
+        "p": [
+          "The revelation that Ava harbors a hidden passion for theme parks serves as a sweet reminder that her harsh demeanor is largely a front. Long-time viewers might recall earlier hints of her softer side, dating all the way back to season 1, episode 9, titled \"Step Class.\" In that early installment, Janine discovered that Ava had skipped a step performance simply to care for her ailing grandmother.",
+          "Over the multi-season run of the show, these occasional glimpses behind the curtain have made Ava a far more nuanced figure. Instead of remaining a flat antagonist, her character has gained layers of complexity that allow the audience to root for her despite her status as an unconventional and demanding boss."
+        ]
+      },
+      {
+        "h": "A Lack of Reaction Highlights Workplace Growth",
+        "p": [
+          "Perhaps the most telling aspect of Ava's secret coming to light was how her colleagues responded to the news. Rather than mocking her mercilessly, the teachers showed a complete lack of teasing, and the revelation came as no major shock to the viewers either. Her coworkers felt no pressing need to defend themselves against her, signaling a fundamental shift in workplace dynamics.",
+          "Although Ava remains blunt and occasionally difficult, she has shed the outright bullying behavior that defined her character in the first and second seasons. This mellowed attitude was also evident in season 6's Halloween episode, where she did not attempt to throw uninvited colleagues out of her party. Her secret was ultimately safe because her peers no longer felt the need to tear her down."
+        ]
+      },
+      {
+        "h": "Broader Character Dynamics and Legacy",
+        "p": [
+          "The evolution of Principal Ava mirrors broader improvements in the show's ensemble dynamics, such as the deepening friendship between Jacob and Gregory. What started out as a somewhat strained pairing transformed into a genuinely two-sided relationship. These careful narrative choices have consistently elevated the quality of the sitcom over its multi-season run.",
+          "Reaching one hundred episodes is a rare feat for modern network television comedies, and Abbott Elementary has used this milestone to reflect on its core cast. By honoring past continuity while pushing character arcs forward, the series continues to cement its legacy as a modern classic of the mockumentary format."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Abbott Elementary celebrated its milestone 100th episode with a special Disneyland excursion earned by the school's step team. During the trip, Principal Ava's secret identity as a Disney Adult was revealed to the documentary crew, highlighting her multi-season character transformation from a harsh bully to a more nuanced and accepted boss. Her colleagues' lack of mockery underscored how much their workplace relationships have matured since the show's early seasons."
+        ]
+      }
+    ],
+    "facts": [
+      "Abbott Elementary reached its 100th episode with season 6, episode 7, titled \"100.\"",
+      "Principal Ava and Janine previously coached the school step team to victory in season 6, episode 6, \"Competition.\"",
+      "The prize for winning the step competition was an all-expenses-paid trip to Disneyland for the team and chaperons.",
+      "Gregory planned to propose to Janine during the Disneyland trip.",
+      "Ava admitted to the documentary camera crew that she is a Disney Adult.",
+      "Ava previously missed a step class performance in season 1, episode 9, \"Step Class,\" to take care of her grandmother."
+    ],
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "Janelle James",
+        "Quinta Brunson",
+        "Justin Halpern",
+        "Patrick Schumacker",
+        "Tyler James Williams",
+        "Randall Einhorn",
+        "Jennifer Celotta",
+        "Jaime Eliezer Karas",
+        "Riley Dufurrena",
+        "Garrett Werner",
+        "Joya McCrory",
+        "Kate Peterman",
+        "Justin Tan",
+        "Brittani Nichols",
+        "Ava Coleman",
+        "Chad Morton",
+        "Rebekka Pesqueira",
+        "Brian Rubenstein"
+      ],
+      "titles": [
+        "Abbott Elementary",
+        "Criminal Minds"
+      ]
+    },
+    "keywords": [
+      "Abbott Elementary 100th episode",
+      "Principal Ava Disney Adult",
+      "Abbott Elementary season 6 episode 7",
+      "Abbott Elementary Disneyland"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/janelle-james-ava-and-william-stanford-davis-s-mr-johnson-in-abbott-elementary.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Abbott Elementary Marks Its 100th Episode With a Major Character Evolution",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 20:00:19 GMT"
+  },
+  "km7h42": {
+    "id": "km7h42",
+    "type": "news",
+    "headline": "Campus Beats: Grand Finale OTT Release Date Announced by Prime Video",
+    "dek": "The final chapter of the youth-centric dance drama series is set to premiere on December 9, bringing back the core cast for the ultimate conclusion.",
+    "body": [
+      {
+        "h": "The Arrival of the Grand Finale",
+        "p": [
+          "The popular youth drama is ready to wrap up its narrative journey as Prime Video drops the trailer for its final season. Audiences have eagerly followed the blend of high-energy dance sequences, competitive campus dynamics, and tangled emotional threads across previous runs. The upcoming release marks the culmination of an engaging story arc that captured viewers with its unique mix of performing arts and youthful drama.",
+          "As the countdown begins for the December 9 premiere, fans are gearing up for the ultimate resolution of plotlines that have kept them hooked. The platform has ensured widespread accessibility for the conclusion, allowing loyal followers to stream the episodes without hassle."
+        ]
+      },
+      {
+        "h": "Streaming Details and Platform Access",
+        "p": [
+          "Viewers looking forward to the final chapter can tune into Prime Video starting December 9. Additionally, the MX Original series will also be accessible through the MX Player by Prime Video Android app, ensuring that the audience can catch all the drama on their preferred devices.",
+          "The decision to stream the final episodes for free broadens the reach of the franchise, letting long-time supporters witness the conclusion of their favorite characters' arcs without subscription barriers."
+        ]
+      },
+      {
+        "h": "Teasing Secrets and Unresolved Relationships",
+        "p": [
+          "The newly released promotional footage hints at a dramatic and intense closing run, featuring major confrontations and emotional crossroads. A central turning point involves Sumer identifying Netra as Naina, a revelation that threatens to unearth deep-seated secrets from the past.",
+          "Meanwhile, the dynamic between Ishaan and Netra continues to occupy the spotlight as they navigate lingering feelings and fresh obstacles. The narrative also reunites the original ensemble, placing renewed focus on camaraderie, competitive friction, romance, and the art of dance."
+        ]
+      },
+      {
+        "h": "Cast and Production Team",
+        "p": [
+          "Behind the camera, the series is directed by Palki Malhotra and backed by the production house Banijay Asia. Their collaborative effort has steered the franchise from its inception to its final chapter.",
+          "In front of the camera, the show brings back its recognizable lead and supporting actors. Shantanu Maheshwari and Shruti Sinha headline the cast as Ishaan and Netra, supported by Paras Kalnawat, Sahaj Singh, and Niyati Fatnani as the narrative ties up loose ends."
+        ]
+      },
+      {
+        "h": "Reflections From the Lead Actors",
+        "p": [
+          "Shantanu Maheshwari reflected on his extensive tenure playing Ishaan, noting how the character played a meaningful role in his personal and professional growth as both an actor and a dancer. He expressed appreciation for the chance to explore different facets of the role over multiple seasons.",
+          "Similarly, Shruti Sinha highlighted the personal evolution of her character, describing Netra's journey as a tale of resilience, self-discovery, and growth. She emphasized that the affectionate response from viewers made the experience even more rewarding as the series approaches its finish line."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has released the trailer for Campus Beats: Grand Finale, scheduled to premiere on December 9 as a free stream. The final season brings back lead actors Shantanu Maheshwari and Shruti Sinha alongside the original cast under the direction of Palki Malhotra."
+        ]
+      }
+    ],
+    "facts": [
+      "Campus Beats: Grand Finale premieres on December 9",
+      "The series streams on Prime Video and the MX Player by Prime Video Android app",
+      "Palki Malhotra is the director of the show",
+      "Banijay Asia is the production company",
+      "Shantanu Maheshwari plays Ishaan",
+      "Shruti Sinha plays Netra",
+      "Paras Kalnawat, Sahaj Singh, and Niyati Fatnani star in the series"
+    ],
+    "entities": {
+      "people": [
+        "Shantanu Maheshwari",
+        "Shruti Sinha",
+        "Palki Malhotra",
+        "Paras Kalnawat",
+        "Sahaj Singh",
+        "Niyati Fatnani"
+      ],
+      "titles": [
+        "Campus Beats",
+        "Campus Beats: Grand Finale"
+      ]
+    },
+    "keywords": [
+      "Campus Beats Grand Finale",
+      "Shantanu Maheshwari Campus Beats",
+      "Shruti Sinha Netra Naina",
+      "Palki Malhotra Banijay Asia"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/campusbeatsfinale-44041796416378.jpg",
+        "caption": "Campus Beats: Grand Finale OTT Release Date Announced by Prime Video",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 02:06:50 +0530"
+  },
+  "nbhv3a": {
+    "id": "nbhv3a",
+    "type": "news",
+    "headline": "Spotify Wrapped 2026 Reveals Bairan by Banjaare As India's Most Streamed Song",
+    "dek": "Spotify Wrapped 2026 highlights a major shift in Indian listening habits as Haryanvi track Bairan by Banjaare takes the top spot, while Arijit Singh remains the most streamed artist.",
+    "body": [
+      {
+        "h": "A Landmark Year for Regional Music on Spotify",
+        "p": [
+          "The release of Spotify Wrapped 2026 has revealed a significant shift in how audiences across India consume audio entertainment. Breaking away from decades of Bollywood dominance, regional sounds and independent artists have captured the spotlight.",
+          "For the very first time, a Haryanvi track has emerged as the most-streamed song of the year across the entire country, signaling that listeners are actively seeking out diverse linguistic cultures."
+        ]
+      },
+      {
+        "h": "Bairan by Banjaare Takes the Crown",
+        "p": [
+          "The track Bairan by Banjaare clinched the number one spot on the most-streamed songs list for 2026. This milestone marks a watershed moment for Haryanvi pop music, proving its widespread appeal beyond local boundaries.",
+          "The annual listening report points out that seven out of the top ten songs this year originated outside the traditional film soundtrack ecosystem, showcasing the growing strength of independent music creators."
+        ]
+      },
+      {
+        "h": "Geographic Expansion of Haryanvi and Regional Pop",
+        "p": [
+          "Haryanvi music has broken out of its traditional listening strongholds to capture audiences in major metropolitan areas and northern hubs. The report notes strong growth across cities like Delhi, Jaipur, Indore, Bhopal, Meerut, and Kanpur.",
+          "Additionally, cities such as Pune, Mumbai, and Ahmedabad have recorded a noticeable rise in listenership for these regional sounds, establishing Bairan as the defining track of India's streaming year."
+        ]
+      },
+      {
+        "h": "Arijit Singh Extends His Reign at the Top",
+        "p": [
+          "Even with the rapid rise of regional pop and non-film tracks, Arijit Singh maintained his powerhouse status by securing the position of India's most-streamed artist for the eighth consecutive year.",
+          "Following closely behind him in the artist rankings are Pritam at number two, Shreya Ghoshal at three, A.R. Rahman at four, and Anirudh Ravichander at five, alongside enduring legendary voices like Alka Yagnik and Udit Narayan."
+        ]
+      },
+      {
+        "h": "Top Tracks and Albums Dominating the Charts",
+        "p": [
+          "The top songs list for 2026 features a diverse mix of releases, with Bairan by Banjaare leading ahead of tracks like Gehra Hua and Arz Kiya Hai. Meanwhile, the albums chart highlights that film soundtracks still hold strong affection among Indian listeners.",
+          "Shashwat Sachdev led the album category with Dhurandhar taking the top position and Dhurandhar The Revenge securing the third spot, while Saiyaara claimed the second rank."
+        ]
+      },
+      {
+        "h": "International Reach of Indian Artists",
+        "p": [
+          "Beyond domestic consumption, the Spotify Wrapped 2026 data emphasizes that Indian music is achieving greater penetration on the global stage. International streams of Indian artists registered a 15 percent increase compared to the previous year.",
+          "Regional genres like Punjabi pop, Tamil music, and Malayalam tracks continue to expand their international footprint, with notable popularity reaching into Gulf cities and various global urban centers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spotify Wrapped 2026 revealed that the Haryanvi track Bairan by Banjaare became India's most-streamed song of the year, breaking traditional Bollywood dominance.",
+          "Arijit Singh retained his position as the top artist for the eighth consecutive year while regional genres and non-film tracks surged across domestic and international markets."
+        ]
+      }
+    ],
+    "facts": [
+      "Spotify Wrapped 2026 is the eighth edition of the annual listening report in India.",
+      "Bairan by Banjaare is the first Haryanvi song to become India's most-streamed track of the year.",
+      "Seven of the top 10 songs this year come from outside the film industry.",
+      "Arijit Singh is India's most-streamed artist on Spotify for the eighth consecutive year.",
+      "International streams of Indian artists rose 15% year on year.",
+      "Shashwat Sachdev led the albums chart with Dhurandhar at No. 1 and Dhurandhar The Revenge at No. 3."
+    ],
+    "entities": {
+      "people": [
+        "Arijit Singh",
+        "Pritam",
+        "Shreya Ghoshal",
+        "A.R. Rahman",
+        "Anirudh Ravichander",
+        "Alka Yagnik",
+        "Udit Narayan",
+        "Sachin-Jigar",
+        "Irshad Kamil",
+        "Amitabh Bhattacharya",
+        "Shashwat Sachdev",
+        "Armaan Khan",
+        "Anuv Jain",
+        "Navjot Ahuja",
+        "Aditya Rikhari",
+        "Kushagra",
+        "Bharath",
+        "Saaheal",
+        "Jawad Ahmad",
+        "Shaarib Toshi",
+        "Gajendra Verma",
+        "Mitta Ror",
+        "Swara Verma",
+        "Paresh Pahuja",
+        "Shiv Tandan",
+        "Meghdeep Bose",
+        "Tanishk Bagchi",
+        "Vishal Mishra",
+        "Sachet-Parampara",
+        "Mithoon",
+        "Ankit Tiwari",
+        "Jeet Gannguli",
+        "Karan Aujla",
+        "Ikky",
+        "Sai Abhyankkar",
+        "Rishi Rich",
+        "Manoj Muntashir"
+      ],
+      "titles": [
+        "Bairan",
+        "Gehra Hua",
+        "Arz Kiya Hai",
+        "Khat",
+        "Sahiba",
+        "Finding Her",
+        "Samjhawan",
+        "Mann Mera",
+        "Sheesha",
+        "Aakhya Mai Aakh Ghali Jo Bairan",
+        "Dooron Dooron",
+        "Dhurandhar",
+        "Saiyaara",
+        "Dhurandhar The Revenge",
+        "Aashiqui 2",
+        "P-POP CULTURE",
+        "Dude",
+        "Ek Villain",
+        "Half Girlfriend",
+        "ARIRANG",
+        "Karuppu"
+      ]
+    },
+    "keywords": [
+      "Bairan by Banjaare",
+      "Spotify Wrapped 2026",
+      "Arijit Singh Spotify",
+      "Haryanvi song Spotify India"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/arijitsinghspotify-47431796414141.jpg",
+        "caption": "Spotify Wrapped 2026 Reveals Bairan by Banjaare As India's Most Streamed Song",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 01:27:07 +0530"
   }
 };
