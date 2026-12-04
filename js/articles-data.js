@@ -337539,5 +337539,95 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 22:29:42 GMT"
+  },
+  "c0szqs": {
+    "id": "c0szqs",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 90: Jay Bhanushali and Mahhi Vij Reunite On Screen, Discuss Divorce",
+    "dek": "During Episode 90 of Bigg Boss 20, Jay Bhanushali entered the house to surprise Mahhi Vij alongside their children, leading to an emotional exchange regarding their separation and mutual support.",
+    "body": [
+      {
+        "h": "An Emotional Family Reunion",
+        "p": [
+          "Episode 90 of Bigg Boss 20 delivered one of its most poignant moments as Jay Bhanushali made a surprise entrance into the reality show house. He was accompanied by the couple's children, creating a deeply touching atmosphere for Mahhi Vij.",
+          "The actress could not hold back her tears upon seeing her family. She immediately broke down while reuniting with her children Tara, Khushi, and Rajveer inside the house."
+        ]
+      },
+      {
+        "h": "Frank Discussion on Their Divorce",
+        "p": [
+          "Beyond the joyful reunion with their kids, Jay and Mahhi sat down for a remarkably candid discussion concerning their ongoing divorce proceedings. The estranged couple shared thoughts on parting ways publicly.",
+          "During this honest dialogue, they noted that the genuine reasons behind their separation would remain private. They remarked that no outsider would ever truly grasp the complete story of their decision."
+        ]
+      },
+      {
+        "h": "Acknowledging Mutual Strength",
+        "p": [
+          "Despite their marital separation, both Jay and Mahhi emphasized that they continue to act as each other's primary pillar of strength. They exchanged warm words of appreciation for one another.",
+          "Their conversation demonstrated an ongoing foundation of respect and mutual support. This interaction gave viewers a deeper look into their relationship away from standard headlines."
+        ]
+      },
+      {
+        "h": "Interacting with the Housemates",
+        "p": [
+          "Jay also spent quality time mingling with the rest of the contestants in the house. He offered observations on individual gameplay strategies during his appearance.",
+          "Specifically, Jay praised the dynamic between Mahhi and Amrapali. He expressed that had the two female contestants teamed up from the start, they would have been virtually unbeatable."
+        ]
+      },
+      {
+        "h": "Gratitude Toward Qazi",
+        "p": [
+          "During his time on the premises, Jay made sure to thank fellow contestant Qazi for looking after Mahhi throughout the season. He recognized the care she received inside the house.",
+          "To elevate the mood further, Jay requested Qazi to perform a song. The soulful musical presentation added even more emotion to an already memorable family week."
+        ]
+      },
+      {
+        "h": "Children's Perspective on the Dynamic",
+        "p": [
+          "The visit also brought to light how the family has adapted outside the show. Their daughter shared that Jay is doing much better now.",
+          "She mentioned that he regularly communicates with them and visits their home even amidst the ongoing divorce context."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bigg Boss 20 Episode 90 featured a surprise family reunion when Jay Bhanushali visited Mahhi Vij and their children inside the house. The estranged couple candidly discussed their divorce while affirming that they remain each other's enduring strength."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 Episode 90 aired on December 4, 2026",
+      "Jay Bhanushali visited the Bigg Boss 20 house with children Tara, Khushi, and Rajveer",
+      "Jay thanked Qazi for taking care of Mahhi throughout the season",
+      "Jay praised the gameplay of Mahhi and Amrapali"
+    ],
+    "entities": {
+      "people": [
+        "Jay Bhanushali",
+        "Mahhi Vij",
+        "Tara",
+        "Khushi",
+        "Rajveer",
+        "Qazi",
+        "Amrapali"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Episode 90",
+      "Jay Bhanushali Mahhi Vij divorce",
+      "Mahhi Vij Bigg Boss 20",
+      "Jay Bhanushali Bigg Boss visit"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156614222,thumbsize-180351,width-1280,height-720,resizemode-75/156614222.jpg",
+        "caption": "Bigg Boss 20 Episode 90: Jay Bhanushali and Mahhi Vij Reunite On Screen, Discuss Divorce",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T23:51:21Z"
   }
 };
