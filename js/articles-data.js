@@ -331307,5 +331307,402 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 08:00:59 +0000"
+  },
+  "1gobzij": {
+    "id": "1gobzij",
+    "type": "news",
+    "headline": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
+    "dek": "Actor Imran Khan has announced that he will be sharing news about his next project next week, marking his first social media update about his professional plans since his recent legal and immigration dispute in Mumbai.",
+    "body": [
+      {
+        "h": "The Social Media Announcement",
+        "p": [
+          "Actor Imran Khan has recently used social media to share a message of gratitude with his followers, while also teasing a brand new professional venture. The announcement marks his very first public update regarding his upcoming career plans since he became embroiled in a legal and immigration controversy stemming from a protest demonstration in Mumbai.",
+          "In a series of digital slides posted to his official account, the actor reflected on the passing year and expressed sincere appreciation for the continuous support he has received from the public. He emphasized how much that backing means to him and revealed that he chose to channel those warm feelings into creating something entirely fresh and unexpected."
+        ]
+      },
+      {
+        "h": "Awaiting Further Details Next Week",
+        "p": [
+          "While the actor refrained from divulging any specific plot points or conceptual details about the mysterious undertaking, his teaser has immediately generated significant anticipation among his loyal fan base. Many of his supporters have been eagerly awaiting a major return to the screen, and this upcoming reveal promises to shed light on his next creative direction.",
+          "The timeline provided in his social media slides points toward an announcement scheduled for the following week. This upcoming reveal comes at a notable time for the performer, who has gradually been making his way back into the public eye after a prolonged hiatus from full-scale acting roles."
+        ]
+      },
+      {
+        "h": "Background on the Citizenship and Protest Controversy",
+        "p": [
+          "The actor's recent professional tease follows closely on the heels of a serious legal situation that unfolded roughly two months prior. On October 10, the performer was detained alongside his partner Lekha Washington and his cousin Zayn Marie Khan during a public demonstration in Mumbai.",
+          "The group had gathered to participate in a protest calling for specific electoral reforms as well as the resignation of Chief Election Commissioner Gyanesh Kumar. Following the demonstration, political figures raised formal complaints claiming that the participants had breached established immigration regulations."
+        ]
+      },
+      {
+        "h": "Legal Proceedings and Court Relief",
+        "p": [
+          "In the wake of the demonstration, the Foreigners Regional Registration Office issued an official notice directing the actor, who holds United States citizenship alongside an Overseas Citizen of India card, to depart the country by October 28. In response, legal representatives challenged the directive within the jurisdiction of the Bombay High Court.",
+          "On November 2, the high court granted him permission to maintain his residence in India pending the outcome of the ongoing legal review, with a subsequent hearing listed for December 7. This interim relief was granted after the performer formally submitted an unconditional apology and provided a written undertaking promising to refrain from participating in or instigating future protests."
+        ]
+      },
+      {
+        "h": "Overview of Acting Career and Recent Work",
+        "p": [
+          "The performer originally established himself as a prominent leading man with his debut feature Jaane Tu... Ya Jaane Na in the year 2008, where he starred opposite Genelia D'Souza. Although he took on several leading roles in the years that followed, he eventually stepped back from the active film industry for nearly a decade, with his final theatrical lead role arriving in Nikkhil Advani's Katti Batti in 2015.",
+          "In recent times, he has begun stepping back into the industry fold, including a brief appearance in Vir Das's Happy Patel: Khatarnak Jasoos. Furthermore, he has previously confirmed an official return to leading roles through Danish Aslam's upcoming Netflix romantic comedy Adhure Hum Adhure Tum, which also features cast members Bhumi Pednekar and Gurfateh Pirzada."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Imran Khan has announced plans to share details about a new project next week while thanking his fans for their support on social media. This follows a recent citizenship and immigration dispute in Mumbai stemming from his detention at an October protest alongside Lekha Washington and Zayn Marie Khan. After challenging an FRRO departure notice in the Bombay High Court with an unconditional apology, he was granted temporary relief to stay in India until a December 7 hearing."
+        ]
+      }
+    ],
+    "facts": [
+      "Imran Khan will share news about a new project next week.",
+      "Imran Khan was detained during a protest in Mumbai on October 10.",
+      "Lekha Washington and Zayn Marie Khan were detained alongside Imran Khan.",
+      "The protest called for electoral reforms and the resignation of Chief Election Commissioner Gyanesh Kumar.",
+      "Kirit Somaiya filed a complaint alleging immigration rules violation.",
+      "The FRRO directed Imran Khan to leave India by October 28.",
+      "Imran Khan is a US citizen and an Overseas Citizen of India cardholder.",
+      "The Bombay High Court allowed him to stay in India until the hearing on December 7.",
+      "Imran Khan made his debut with Jaane Tu... Ya Jaane Na in 2008.",
+      "His last theatrical release as a leading actor was Katti Batti in 2015.",
+      "He made a brief appearance in Happy Patel: Khatarnak Jasoos in 2026."
+    ],
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Vir Das",
+        "Lekha Washington",
+        "Zayn Marie Khan",
+        "Gyanesh Kumar",
+        "Kirit Somaiya",
+        "Genelia D'Souza",
+        "Nikkhil Advani",
+        "Danish Aslam",
+        "Bhumi Pednekar",
+        "Gurfateh Pirzada",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Happy Patel: Khatarnak Jasoos",
+        "Jaane Tu... Ya Jaane Na",
+        "Katti Batti",
+        "Adhure Hum Adhure Tum"
+      ]
+    },
+    "keywords": [
+      "Imran Khan new project",
+      "Imran Khan citizenship row",
+      "Imran Khan Mumbai protest",
+      "Happy Patel Khatarnak Jasoos"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Imran_1796374477468_KaVz_1796374477675_Gq0J_0827c199-ed22-42f9-8371-8803f8552ba8_jTWO.jpg",
+        "caption": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:32:38 +0530"
+  },
+  "1tprnp9": {
+    "id": "1tprnp9",
+    "type": "news",
+    "headline": "Pride and Prejudice Netflix Review: A Drab and Uninspired Modern Adaptation",
+    "dek": "The latest six-episode adaptation of Jane Austen's timeless novel on Netflix struggles with lifeless performances, weak scripting, and a complete lack of chemistry between its leads.",
+    "body": [
+      {
+        "h": "Introduction to the Modern Adaptation",
+        "p": [
+          "Following previous attempts like Persuasion with Dakota Johnson, Netflix has returned to the well of Jane Austen classics with a new six-episode adaptation of Pride and Prejudice. Created by Dolly Alderton, known for her memoir Everything I Know About Love, the series aimed to bring a fresh perspective to the beloved literary work.",
+          "However, critics have pointed out that the show fails to capture the biting satire and intricate social observations that make the original text endure. Instead of a vibrant retelling, the production emerges as a drab and unfunny affair that squanders the potential of its high-profile cast."
+        ]
+      },
+      {
+        "h": "The Miscasting of Major Roles",
+        "p": [
+          "Central to the adaptation's shortcomings is the casting of its primary romantic leads, Emma Corrin as Elizabeth Bennet and Jack Lowden as Mr Darcy. Despite both being recognized as promising young British actors, they share virtually no romantic tension or emotional ache throughout the narrative.",
+          "Jack Lowden's portrayal of Mr Darcy has been heavily criticized as wooden and uninspired, lacking the brooding depth established by previous actors in the role. Similarly, Emma Corrin's Elizabeth fails to project the necessary feistiness and sparkling wit expected from the iconic heroine."
+        ]
+      },
+      {
+        "h": "Exploring the Bennet Family Dynamics",
+        "p": [
+          "The story follows the arrival of wealthy bachelors in the neighborhood, sparking Mrs Bennet's relentless campaign to secure marriages for her five daughters. Freya Mavor plays the modest eldest sister Jane, while Hopey Parish appears as the quiet middle child Mary.",
+          "Rounding out the siblings are Hollie Avery as Kitty and Rhea Norwood as the youngest sister Lydia. Unfortunately, the supporting sisters are given poorly written arcs that leave them with very little substance to work with across the episodes."
+        ]
+      },
+      {
+        "h": "Narrative Flaws and Direction",
+        "p": [
+          "Directed by Euros Lyn, the series struggles with a sluggish pace and limp scenes where characters exchange brief dialogue before fading into the background. The script lacks a clear trajectory and rhythmic depth, preventing any meaningful character development.",
+          "Even characters like Charles Bingley, played by Daryl McCormack, are relegated to minor supporting functions with very little screen presence or narrative impact, leaving the broader neighborhood interactions feeling hollow."
+        ]
+      },
+      {
+        "h": "Olivia Colman Steals the Show",
+        "p": [
+          "Amidst the widespread narrative fatigue, Oscar-winner Olivia Colman delivers a standout performance as the anxious and high-strung Mrs Bennet. She injects the character with a sharp, prickly humor that towers over the rest of the ensemble.",
+          "Colman grounds her performance in the reality of a mother navigating economic vulnerability, culminating in a radiant monologue where she throws accusations right back at her critics. Her portrayal effectively shifts the emotional weight of the series toward the maternal struggle."
+        ]
+      },
+      {
+        "h": "A Lack of Energy and Spark",
+        "p": [
+          "Ultimately, the adaptation plods along without capturing the enduring relevance and romantic tension of Austen's writing. The interactions between the central couple remain listless and devoid of genuine passion even during close conversations.",
+          "Viewers are left with a production that feels surprisingly clueless and unappealing, making it a difficult watch for fans who cherish the rich emotional layers of the original 19th-century novel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The new Netflix adaptation of Pride and Prejudice created by Dolly Alderton and directed by Euros Lyn has received poor reviews for its drab tone and lack of chemistry between leads Emma Corrin and Jack Lowden. While the six-episode series struggles with weak scripting and miscast major roles, Olivia Colman's standout performance as Mrs Bennet serves as the sole bright spot."
+        ]
+      }
+    ],
+    "facts": [
+      "The new adaptation of Pride and Prejudice is a six-episode series released on Netflix.",
+      "The series was created by Dolly Alderton and directed by Euros Lyn.",
+      "Emma Corrin stars as Elizabeth Bennet and Jack Lowden stars as Mr Darcy.",
+      "Olivia Colman plays Mrs Bennet.",
+      "Freya Mavor plays Jane Bennet.",
+      "Hopey Parish plays Mary Bennet.",
+      "Hollie Avery plays Kitty Bennet.",
+      "Rhea Norwood plays Lydia Bennet.",
+      "Daryl McCormack plays Charles Bingley."
+    ],
+    "entities": {
+      "people": [
+        "Emma Corrin",
+        "Jack Lowden",
+        "Olivia Colman",
+        "Rufus Sewell",
+        "Freya Mavor",
+        "Daryl McCormack",
+        "Louis Partridge",
+        "Fiona Shaw",
+        "Dolly Alderton",
+        "Dakota Johnson",
+        "Hopey Parish",
+        "Hollie Avery",
+        "Rhea Norwood",
+        "Euros Lyn",
+        "Colin Firth",
+        "Matthew Macfadyen",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Pride and Prejudice",
+        "Persuasion",
+        "The Crown",
+        "Slow Horses",
+        "Everything I Know About Love"
+      ]
+    },
+    "keywords": [
+      "Pride and Prejudice Netflix review",
+      "Emma Corrin Pride and Prejudice",
+      "Jack Lowden Mr Darcy",
+      "Dolly Alderton Pride and Prejudice",
+      "Olivia Colman Mrs Bennet"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/pride_and_prejudice_1796370507378_ihX0_1796370507542_dewB_bd46df44-3d25-487f-8ec2-c4004dfa48bb_47YM.jpg",
+        "caption": "Pride and Prejudice Netflix Review: A Drab and Uninspired Modern Adaptation",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:27:38 +0530"
+  },
+  "12b56us": {
+    "id": "12b56us",
+    "type": "news",
+    "headline": "Emma Watson Becomes Emotional Honouring Director Chris Columbus at Walk of Fame Ceremony",
+    "dek": "The actor made a rare public appearance to celebrate the filmmaker who cast her as Hermione Granger, crediting him with changing her life and protecting her childhood.",
+    "body": [
+      {
+        "h": "A Rare Public Appearance",
+        "p": [
+          "Actor Emma Watson stepped out for a rare public appearance to celebrate filmmaker Christopher Columbus as he received a major career honour. The event marked a poignant moment for the star, who has largely stayed away from the spotlight in recent times. Her presence underscored the deep professional and personal bond she shares with the director who launched her international career.",
+          "The celebration brought together key figures from the entertainment industry to honour Columbus's lasting contributions to cinema. Attendees gathered to watch the filmmaker receive his official star, commemorating decades of successful storytelling and iconic cinematic achievements."
+        ]
+      },
+      {
+        "h": "The Life-Changing Casting Choice",
+        "p": [
+          "Christopher Columbus played a definitive role in shaping Watson's future when he cast her as Hermione Granger at the tender age of nine. At the time, she was an overexcitable, nerdy tomboy with strong opinions and a passion for the source material. The director recognized her unique potential amidst thousands of hopefuls, fundamentally altering the trajectory of her life.",
+          "This casting decision placed her alongside fellow young leads Daniel Radcliffe and Rupert Grint. Together, the trio stepped into roles that would define a generation of fantasy cinema, bringing beloved literary characters to life on the global stage."
+        ]
+      },
+      {
+        "h": "An Emotional Tribute",
+        "p": [
+          "While addressing the crowd during the ceremony, Watson grew visibly emotional and came close to tears. She reflected on how the filmmaker completely turned her world upside down by offering her the opportunity of a lifetime. Acknowledging her evolution as a performer, she stated that she is the actor she is today directly because of his early guidance.",
+          "She struggled to articulate the profound impact he had on her formative years, describing the experience of paying tribute to someone so influential as an immense challenge. Her heartfelt words captured the depth of gratitude she continues to hold for the director's foundational support."
+        ]
+      },
+      {
+        "h": "Protecting a Childhood on Set",
+        "p": [
+          "Beyond professional guidance, Watson commended Columbus for his exceptional care and patience while working with child actors. She noted that he understood that young stars require a duty of care that extends far beyond the immediate production needs of a film. He actively ensured she maintained a sense of normalcy amidst the overwhelming chaos of sudden fame.",
+          "The filmmaker deliberately made space for her to simply be a child, allowing her to play with his own kids. This thoughtful approach shielded her from the harsher realities of early stardom and provided a protective environment during a uniquely intense period of her life."
+        ]
+      },
+      {
+        "h": "Finding Friendship and Support",
+        "p": [
+          "Working on a massive fantasy franchise meant navigating a set that was largely dominated by boys. To help ease this imbalance, Columbus's family offered a welcoming space that introduced Watson to valuable peer connections. His daughter Eleanor became her primary source of female companionship during the demanding production schedule.",
+          "Watson emphasized how deeply she relied on that specific friendship while growing up in the public eye. Having Eleanor nearby served as a crucial anchor, offering warmth and camaraderie in the middle of an otherwise overwhelming cinematic journey."
+        ]
+      },
+      {
+        "h": "A Legacy of Cinematic Classics",
+        "p": [
+          "Christopher Columbus cemented his status in film history by directing the first two installments of the wizarding franchise, beginning with the 2001 release followed by the 2002 sequel. Based on the bestselling novels by JK Rowling, these pictures introduced audiences worldwide to Hogwarts School of Witchcraft and Wizardry.",
+          "In addition to his fantasy work, Columbus is widely celebrated for directing other enduring family classics such as Home Alone, Home Alone 2: Lost in New York, and Mrs. Doubtfire. His latest accolade placed his official marker in the Motion Pictures category."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emma Watson became emotional while honouring director Chris Columbus at his Hollywood Walk of Fame ceremony, crediting him with changing her life after he cast her in the fantasy franchise at age nine. She praised his dedication to protecting her childhood and providing essential support alongside fellow speakers like Macaulay Culkin. The acclaimed filmmaker received his career star for his extensive contributions to motion pictures."
+        ]
+      }
+    ],
+    "facts": [
+      "Emma Watson attended a Hollywood Walk of Fame ceremony for director Chris Columbus.",
+      "Chris Columbus directed the first two Harry Potter films, Harry Potter and the Philosopher’s Stone and Harry Potter and the Chamber of Secrets.",
+      "Emma Watson was cast as Hermione Granger at nine years old.",
+      "Daniel Radcliffe played Harry Potter and Rupert Grint played Ron Weasley.",
+      "Chris Columbus's daughter Eleanor provided female friendship for Watson on set.",
+      "The first Harry Potter film was released in 2001 and the second in 2002.",
+      "Chris Columbus also directed Home Alone, Home Alone 2: Lost in New York, and Mrs. Doubtfire.",
+      "Chris Columbus received the 2,865th star on the Hollywood Walk of Fame in the Motion Pictures category.",
+      "Emma Watson and Macaulay Culkin were among the speakers at the ceremony."
+    ],
+    "entities": {
+      "people": [
+        "Emma Watson",
+        "Chris Columbus",
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Eleanor",
+        "JK Rowling",
+        "Macaulay Culkin"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher’s Stone",
+        "Harry Potter and the Chamber of Secrets",
+        "Home Alone",
+        "Home Alone 2: Lost in New York",
+        "Mrs. Doubtfire"
+      ]
+    },
+    "keywords": [
+      "Emma Watson Chris Columbus Walk of Fame",
+      "Emma Watson Harry Potter director tribute",
+      "Chris Columbus Hollywood Walk of Fame",
+      "Emma Watson Hermione Granger casting"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Emma_1796352566022_KgGS_1796352566167_7m0K_12f55428-ee3f-4056-8b51-90ce5a446441_ptvX.jpg",
+        "caption": "Emma Watson Becomes Emotional Honouring Director Chris Columbus at Walk of Fame Ceremony",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:56:32 +0530"
+  },
+  "tvhohp": {
+    "id": "tvhohp",
+    "type": "news",
+    "headline": "Federal Constitutional Court Suspends Sindh High Court Order on Karachi DHA Tax Exemption",
+    "dek": "The Federal Constitutional Court has intervened in a long-standing fiscal dispute, suspending a high court directive that mandated a tax exemption certificate for Karachi DHA.",
+    "body": [
+      {
+        "h": "The Court Intervention",
+        "p": [
+          "The Federal Constitutional Court has officially put a hold on a previous judicial directive that required the issuance of a tax exemption certificate to the Defence Housing Authority in Karachi. A three-judge bench of the apex court, headed by Justice Ali Baqar Najafi, took up the appeal filed by the Revenue Division secretary.",
+          "During the recent hearing, the bench formally issued a notice to the respondent, marking a significant development in the multi-year legal saga surrounding the taxation status of the prominent housing authority."
+        ]
+      },
+      {
+        "h": "Origins of the Dispute",
+        "p": [
+          "The underlying controversy traces back to May 28, 2010, when Karachi DHA initially submitted an official application seeking a tax exemption certificate. The organization contended that it operated as a non-profit entity and should therefore be absolved of tax burdens under specific sections of the Income Tax Ordinance of 2001.",
+          "However, tax authorities formally rejected the application in March 2014, concluding that the housing authority failed to satisfy the rigid statutory requirements mandated for non-profit organizations under the existing fiscal laws."
+        ]
+      },
+      {
+        "h": "Appeals and High Court Ruling",
+        "p": [
+          "Following the initial departmental rejection, the housing authority pursued multiple tiers of administrative appeals. Both an appeal before the Inland Revenue commissioner and subsequent revision proceedings yielded dismissals by August 2015.",
+          "Dissatisfied with these administrative outcomes, the organization petitioned the Sindh High Court in 2015. On March 10, 2026, the high court ultimately decided the matter in favor of the housing authority, directing tax administrators to issue the contested exemption certificate."
+        ]
+      },
+      {
+        "h": "Arguments Before the Apex Court",
+        "p": [
+          "Challenging the high court outcome, Senior Counsel Hafiz Ehsaan Ahmad Khokhar represented the Federal Board of Revenue and the Revenue Division secretary. The counsel argued that the high court judgment directly conflicted with the constitutional framework and relevant provisions of the Income Tax Ordinance, 2001.",
+          "Furthermore, the legal team contended that the organization operates primarily as a commercial and revenue-generating entity, pointing out that tax authorities at various levels had consistently ruled against its eligibility for non-profit tax relief."
+        ]
+      },
+      {
+        "h": "Constitutional and Jurisdictional Concerns",
+        "p": [
+          "The appellant counsel emphasized that the high court exceeded its constitutional parameters by granting relief that was never explicitly sought or pleaded in the original petition. According to the legal arguments, this action violated Articles 165A and 199(1A) of the Constitution.",
+          "Counsel noted that the 26th Constitutional Amendment introduced explicit restrictions against high courts exercising powers beyond the explicit confines of a filed application, citing previous rulings to reinforce the limits of constitutional jurisdiction."
+        ]
+      },
+      {
+        "h": "Strict Interpretation of Tax Exemption",
+        "p": [
+          "The legal representation for the tax authorities also addressed the reliance on older legislative texts, asserting that the high court mistakenly depended on provisions tied to the repealed Income Tax Ordinance of 1979 rather than current standards.",
+          "Reiterating foundational principles of tax jurisprudence, the counsel stressed that tax exemptions require a strict interpretation of the law, placing the complete legal burden on the taxpayer to establish clear statutory entitlement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Federal Constitutional Court has suspended a Sindh High Court order that previously directed the issuance of a tax exemption certificate to Karachi DHA. The ongoing legal battle centers on whether the housing authority qualifies as a non-profit organization under modern tax ordinances."
+        ]
+      }
+    ],
+    "facts": [
+      "The Federal Constitutional Court suspended the Sindh High Court order on December 4, 2026.",
+      "The Sindh High Court had originally directed the issuance of the tax exemption certificate on March 10, 2026.",
+      "Justice Ali Baqar Najafi headed the three-judge bench of the FCC.",
+      "Karachi DHA first submitted its application for tax exemption on May 28, 2010.",
+      "The tax department rejected the application on March 14, 2014.",
+      "The Income Tax Ordinance of 2001 and the repealed Income Tax Ordinance of 1979 were cited in the proceedings."
+    ],
+    "entities": {
+      "people": [
+        "Ali Baqar Najafi",
+        "Hafiz Ehsaan Ahmad Khokhar"
+      ],
+      "titles": [
+        "Income Tax Ordinance, 2001",
+        "Income Tax Ordinance, 1979"
+      ]
+    },
+    "keywords": [
+      "Karachi DHA tax exemption",
+      "Federal Constitutional Court Pakistan",
+      "Sindh High Court tax ruling",
+      "Federal Board of Revenue",
+      "Justice Ali Baqar Najafi"
+    ],
+    "images": [
+      {
+        "url": "https://i.dawn.com/large/2026/07/09075224338e698.webp",
+        "caption": "Federal Constitutional Court Suspends Sindh High Court Order on Karachi DHA Tax Exemption",
+        "source": "Dawn — Images/ICON"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:43:07 +0500"
   }
 };
