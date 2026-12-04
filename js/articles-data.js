@@ -332756,5 +332756,389 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:16:53 GMT"
+  },
+  "1em82jk": {
+    "id": "1em82jk",
+    "type": "news",
+    "headline": "MTV Roadies 21 Episode 15 Release Time and Details Revealed",
+    "dek": "Fans gear up for the latest episode of MTV Roadies 21, titled Roadies Rebirth, featuring the exciting OGs versus NewGs format and high-stakes gang battles.",
+    "body": [
+      {
+        "h": "Auditions Conclude and Gang Battles Begin",
+        "p": [
+          "The intensive audition rounds for MTV Roadies 21 wrapped up two weeks ago, allowing the chosen participants to formally enter the competition phase last week. Attention has now fully pivoted toward intense gang battles, where hopefuls engage in rigorous challenges and vie against opposing factions to secure the ultimate championship trophy.",
+          "Subtitled Roadies Rebirth, this ongoing installment introduces an entirely renewed platform designed to challenge the physical endurance, mental fortitude, and psychological resolve of every participant involved in the race."
+        ]
+      },
+      {
+        "h": "The Unique OGs Versus NewGs Format",
+        "p": [
+          "This year's edition of the popular reality competition brings a distinct dynamic structured around a clash between veteran figures and newer faces. The setup divides leadership duties across two separate factions, creating an immediate sense of rivalry before the tasks even begin.",
+          "Experienced leaders rely on their historical familiarity with the format, while the newer captains introduce alternative perspectives and strategies to outmaneuver their opponents during the grueling challenges."
+        ]
+      },
+      {
+        "h": "Meet the Host and Gang Leaders",
+        "p": [
+          "Rannvijay Singha returns to guide the season in his familiar hosting role, overseeing the conflicts and triumphs of the participants. Six distinct Gang Leaders take command of the teams, split evenly into two rival camps.",
+          "The OG team consists of Nikhil Chinapa, Neha Dhupia, and Prince Narula. Meanwhile, the NewGs faction is represented by Abhishek Malhan, also known as Fukra Insaan, alongside Bani J and Baseer Ali."
+        ]
+      },
+      {
+        "h": "Demanding Tasks and Team Dynamics",
+        "p": [
+          "Leadership in this competition requires carefully evaluating potential team members to find the optimal combination of personal confidence, distinct personality, and raw talent. Leaders must assemble well-rounded units capable of handling unpredictable scenarios.",
+          "Once established, the gangs encounter demanding obstacles engineered to test physical capabilities and cooperative synergy. Ongoing rivalries and looming eliminations guarantee constant pressure for both the captains and their subordinates."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Streaming Information",
+        "p": [
+          "Episode 15 of MTV Roadies 21, also known as Roadies Rebirth, is scheduled to broadcast today at 7 PM on MTV. Followers who miss the initial television telecast can catch the installment digitally.",
+          "Online viewing is available through JioHotstar following the completion of the live TV broadcast. The reality series maintains a routine of releasing new content twice a week."
+        ]
+      },
+      {
+        "h": "Weekly Release Pattern for Fans",
+        "p": [
+          "Viewers can expect fresh instalments to arrive consistently on television every Friday and Saturday evening at the 7 PM time slot. This recurring schedule ensures that supporters receive two weekly opportunities to track ongoing rivalries.",
+          "The scheduled frequency keeps the audience engaged with the unfolding twists, tactical maneuvers, and dramatic confrontations between the competing factions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MTV Roadies 21, subtitled Roadies Rebirth, has shifted its focus to gang battles following the conclusion of its audition rounds. Hosted by Rannvijay Singha, the season features two groups of leaders consisting of Nikhil Chinapa, Neha Dhupia, Prince Narula, Abhishek Malhan, Bani J, and Baseer Ali.",
+          "Episode 15 premieres today at 7 PM on MTV and will be available on JioHotstar after the television broadcast, maintaining a twice-a-week schedule every Friday and Saturday."
+        ]
+      }
+    ],
+    "facts": [
+      "MTV Roadies 21 is also called Roadies Rebirth.",
+      "The audition rounds concluded the week before last.",
+      "Rannvijay Singha is the host.",
+      "Nikhil Chinapa, Neha Dhupia, and Prince Narula form the OG team.",
+      "Abhishek Malhan (Fukra Insaan), Bani J, and Baseer Ali represent the NewGs.",
+      "Episode 15 airs today at 7 PM on MTV.",
+      "Episodes are available online on JioHotstar after the TV broadcast.",
+      "New episodes arrive every Friday and Saturday at 7 PM."
+    ],
+    "entities": {
+      "people": [
+        "Rannvijay Singha",
+        "Prince Narula",
+        "Neha Dhupia",
+        "Nikhil Chinappa",
+        "Abhishek Malhan",
+        "Fukra Insaan",
+        "Bani J",
+        "Baseer Ali"
+      ],
+      "titles": [
+        "MTV Roadies 21",
+        "Roadies Rebirth"
+      ]
+    },
+    "keywords": [
+      "MTV Roadies 21",
+      "Roadies Rebirth",
+      "Rannvijay Singha",
+      "Fukra Insaan",
+      "MTV Roadies Episode 15"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mtvroadies21rebirthep1timed1-65001796386654.jpg",
+        "caption": "MTV Roadies 21 Episode 15 Release Time and Details Revealed",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:49:59 +0530"
+  },
+  "veugm9": {
+    "id": "veugm9",
+    "type": "news",
+    "headline": "Mark Rober Unveils Principal Persona in Netflix Trailer for 'Schooled!'",
+    "dek": "The former NASA engineer showcases outrageous experiments and a unique competition format in the first trailer for his upcoming Netflix series.",
+    "body": [
+      {
+        "h": "First Look at the New Netflix Series",
+        "p": [
+          "A fresh promotional clip has arrived for the upcoming Netflix program titled 'Schooled!'. The preview gives audiences a glimpse into a very unconventional educational institution.",
+          "Front and center in the footage is science personality and creator Mark Rober. He steps into the role of the facility's principal, guiding viewers through a chaotic environment."
+        ]
+      },
+      {
+        "h": "Inside the Unconventional Academy",
+        "p": [
+          "Describing the project, Rober notes that the setting resembles a regular school in name only. The trailer showcases various wacky experiments conducted across the premises.",
+          "Visuals in the clip highlight a Slip 'n Slide running down a locker corridor, a massive foaming model volcano inside a classroom, and go-karts racing through the yard."
+        ]
+      },
+      {
+        "h": "The Contestants and Grand Prize",
+        "p": [
+          "The production adopts a competition format that brings together seven different teams of young innovators. These smart students gather in a fully equipped laboratory to construct, deconstruct, and detonate various projects.",
+          "Contestants tackle outrageous challenges and unexpected twists while racing toward graduation. The ultimate victor secures a college education alongside an apprenticeship at CrunchLabs."
+        ]
+      },
+      {
+        "h": "Release Schedule and Structure",
+        "p": [
+          "The entire nine-episode run is split into two distinct parts for its platform debut. Part 1, consisting of four episodes, arrives on Netflix on January 1.",
+          "Following right after, Part 2 brings the remaining five episodes to the streaming service on January 8."
+        ]
+      },
+      {
+        "h": "Creative Team and Executive Producers",
+        "p": [
+          "Mark Rober serves as both host and executive producer for the project, which is produced through his studio CrunchLabs. His massive digital footprint includes over 77 million YouTube subscribers.",
+          "Additional executive producers lending their expertise to the show include Jimmy Kimmel, Daniel Calin, Scott Lewers, and Scott Lonker."
+        ]
+      },
+      {
+        "h": "Background on Previous Projects",
+        "p": [
+          "The science educator's prior Netflix credits include 'CrunchLabs', where he addressed wild science challenges, and 'Camp CrunchLabs', a space-inspired competition program.",
+          "Expressing enthusiasm for the new venture, Rober highlighted his desire to give young minds a massive platform for their creative ideas."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mark Rober has released the official trailer for his upcoming Netflix competition series 'Schooled!', where he plays a high-energy school principal overseeing youth science experiments. The nine-episode show premieres its first part on January 1, followed by the second part on January 8."
+        ]
+      }
+    ],
+    "facts": [
+      "Mark Rober plays a school principal in the Netflix series Schooled!",
+      "The show features seven teams competing across nine episodes",
+      "Part 1 drops on January 1 with four episodes",
+      "Part 2 drops on January 8 with five episodes",
+      "Mark Rober has more than 77 million YouTube subscribers",
+      "Jimmy Kimmel, Daniel Calin, Scott Lewers, and Scott Lonker are executive producers"
+    ],
+    "entities": {
+      "people": [
+        "Mark Rober",
+        "Jimmy Kimmel",
+        "Daniel Calin",
+        "Scott Lewers",
+        "Scott Lonker"
+      ],
+      "titles": [
+        "Schooled!",
+        "CrunchLabs",
+        "Camp CrunchLabs"
+      ]
+    },
+    "keywords": [
+      "Mark Rober Schooled Netflix",
+      "Schooled Netflix trailer",
+      "CrunchLabs Schooled series",
+      "Mark Rober principal show"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Mark-Rober-Schooled-Netflix.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Mark Rober Unveils Principal Persona in Netflix Trailer for 'Schooled!'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 11:53:17 +0000"
+  },
+  "j3p6u": {
+    "id": "j3p6u",
+    "type": "news",
+    "headline": "Gunmaaster G9 First Week Box Office Collections Disappoint",
+    "dek": "Emraan Hashmi and Genelia starrer Gunmaaster G9 wraps up its first week with Rs 18.60 crore nett at the Indian box office and is declared a flop.",
+    "body": [
+      {
+        "h": "Opening Week Financial Performance",
+        "p": [
+          "The theatrical run of Gunmaaster G9 has officially commenced on a discouraging note at the Indian box office. Starring prominent actors Emraan Hashmi and Genelia, the movie concluded its initial seven-day run by accumulating a total of Rs 18.60 crore nett.",
+          "Trade trackers noted that the feature began its journey on a subdued scale. Although it managed a brief stabilization during the early part of the week, collections eventually tapered off significantly as the days progressed."
+        ]
+      },
+      {
+        "h": "Day-by-Day Collection Breakdown",
+        "p": [
+          "The commercial trajectory of Gunmaaster G9 started with an opening day collection of Rs 3.00 crore. The numbers saw a marginal upward movement over the weekend, bringing in Rs 4.00 crore on the second day and reaching its peak at Rs 4.50 crore on the third day.",
+          "Following the weekend, the earnings witnessed a sharp decline. The film collected Rs 2.00 crore on day four, matching that figure on day five, before slipping further to Rs 1.60 crore on day six and finishing the first week with Rs 1.50 crore on the seventh day."
+        ]
+      },
+      {
+        "h": "Cast and Director Information",
+        "p": [
+          "Gunmaaster G9 brings together a fresh lead pairing featuring Emraan Hashmi and Genelia in the central roles. Their star power was heavily relied upon to draw audiences into the cinema halls during the release period.",
+          "The directorial reins of the project were handled by Aditya Datt, who steered the production through its theatrical release. Despite the involvement of a recognized cast and director, the feature struggled to sustain momentum in front of ticket buyers."
+        ]
+      },
+      {
+        "h": "Audience Reception and Word-of-Mouth",
+        "p": [
+          "A primary factor attributed to the sluggish performance of Gunmaaster G9 is the average word-of-mouth circulating among regular moviegoers. Industry analysts point out that more favorable audience reactions could have altered the commercial outcome.",
+          "Because public sentiment remained lukewarm, ticket sales failed to pick up the necessary pace after the initial weekend. This lack of organic promotion through positive viewer recommendations heavily impacted the film's trajectory."
+        ]
+      },
+      {
+        "h": "Future Projections and Lifetime Outlook",
+        "p": [
+          "Current market trends suggest that Gunmaaster G9 might experience a slight surge in numbers during its second weekend in theaters. Projections indicate that the total theatrical run could wrap up around Rs 30 crore nett.",
+          "Before reaching the end of its commercial lifespan, the production is expected to close near the Rs 23 to 25 crore range based on adjusted tracking figures. These analytical estimates reflect the general sentiment of trade trackers rather than certified accounting statements."
+        ]
+      },
+      {
+        "h": "Competitive Landscape at the Box Office",
+        "p": [
+          "The path ahead for Gunmaaster G9 remains challenging as it encounters fresh competition in cinemas. Starting from the current weekend, the feature faces rivalry from newly arriving titles in the marketplace.",
+          "Among the notable competitors entering the box office arena alongside or just after its release are Maatrubhumi and Eetha. Observers will be closely monitoring how these competing releases affect footfall in the coming days."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gunmaaster G9, starring Emraan Hashmi and Genelia and directed by Aditya Datt, wrapped up its first week with Rs 18.60 crore nett at the Indian box office. Driven by average word-of-mouth, the film has turned out to be a flop and faces ongoing competition from titles like Maatrubhumi and Eetha."
+        ]
+      }
+    ],
+    "facts": [
+      "Emraan Hashmi and Genelia starrer Gunmaaster G9 collected Rs 18.60 crore nett in its first week.",
+      "Day 1 collection was Rs 3.00 crore.",
+      "Day 2 collection was Rs 4.00 crore.",
+      "Day 3 collection was Rs 4.50 crore.",
+      "Day 4 collection was Rs 2.00 crore.",
+      "Day 5 collection was Rs 2.00 crore.",
+      "Day 6 collection was Rs 1.60 crore.",
+      "Day 7 collection was Rs 1.50 crore.",
+      "The film is directed by Aditya Datt."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Genelia",
+        "Aditya Datt"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9",
+      "Emraan Hashmi",
+      "Genelia",
+      "Gunmaaster G9 box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/2014359645_1826904043_avneet-gunmaaster-webp.webp",
+        "caption": "Gunmaaster G9 First Week Box Office Collections Disappoint",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 17:31:15 +0530"
+  },
+  "110jt2b": {
+    "id": "110jt2b",
+    "type": "news",
+    "headline": "Netflix Reveals First Trailer and January Premiere Date for Italian Thriller Series Turn Of Fate",
+    "dek": "The upcoming high-profile project starring Pierfrancesco Favino gets an official global launch date along with its first look.",
+    "body": [
+      {
+        "h": "Introduction to Turn Of Fate",
+        "p": [
+          "Netflix has officially unveiled the premiere date and the first trailer for its upcoming premium thriller series titled Turn Of Fate, which is also known by its original title Némesi. This high-profile project marks a major scripted addition to the streamer's Italian line-up and promises a dangerous game of deception and hidden truths.",
+          "Fans and enthusiasts of international thrillers can look forward to diving into this suspenseful narrative very soon, as the streaming platform has slated the global release for January 27th, 2027."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The story of Turn Of Fate centers around a wealthy individual named Tommaso Moresco, who finds himself in an unimaginable nightmare when he is accused of murdering his wife, Gloria. The serious allegations set off a chain of events that thrusts his life into intense scrutiny and public peril.",
+          "To handle his defense, lawyer Daria Potenza steps in to represent him. However, as Daria digs deeper into the case and investigates the surrounding circumstances, she uncovers a series of unexpected truths that prove nothing is as it initially seems."
+        ]
+      },
+      {
+        "h": "Starring Pierfrancesco Favino",
+        "p": [
+          "The primary global draw of the series is veteran, award-winning actor Pierfrancesco Favino, who takes on the pivotal role of the wealthy accused husband, Tommaso Moresco. Favino boasts an extensive career featuring performances in top Italian movies as well as prominent international appearances.",
+          "His previous work with the streaming platform includes a role in one of Netflix's earliest original series, Marco Polo. Additionally, he appeared as a costar in the Maria Callas biopic titled Maria, which was distributed by the streamer in numerous territories."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Characters",
+        "p": [
+          "Joining the lead actor is Barbara Ronchi, who portrays defense attorney Daria Potenza. The 44-year-old actress brings plenty of screen experience, having previously costarred in the long-running procedural Imma Tattarani and earned awards for her work in the films September and Kidnapped.",
+          "Ronchi is no stranger to the platform, having previously starred as Antalia in the witch fantasy drama Black Moon during its single-season run in 2020. The cast also features pop star and actress Élodie, who plays Gloria and is taking on one of her first on-screen credits and her very first role in a regular television series after previous supporting appearances in Burning Hearts and Fuori."
+        ]
+      },
+      {
+        "h": "Production and Creative Team",
+        "p": [
+          "Behind the camera and on the page, Turn Of Fate boasts an experienced creative team. The scripts for the project were written by Alessandro Fabbri, Ludovica Rampoldi, and Stefano Sardo, while the directing duties were handled by Piero Messina.",
+          "Production on the series officially kicked off in March of 2025 in Italy, meaning the shoot has long since wrapped. The narrative is structured to run for 6 episodes, though Netflix has not yet confirmed whether the project will be classified strictly as a miniseries or if it is intended to be a close-ended story."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has announced that the Italian thriller series Turn Of Fate will premiere globally on January 27th, 2027, accompanied by its first trailer. The six-episode project stars Pierfrancesco Favino and Barbara Ronchi, following a complex murder mystery written by Alessandro Fabbri, Ludovica Rampoldi, and Stefano Sardo."
+        ]
+      }
+    ],
+    "facts": [
+      "Turn Of Fate is also known as Némesi.",
+      "The global release date is January 27th, 2027.",
+      "Pierfrancesco Favino stars as Tommaso Moresco.",
+      "Barbara Ronchi plays lawyer Daria Potenza.",
+      "Élodie plays Gloria.",
+      "Production started in March of 2025 in Italy.",
+      "The series will run for 6 episodes.",
+      "The writers are Alessandro Fabbri, Ludovica Rampoldi, and Stefano Sardo.",
+      "The director is Piero Messina."
+    ],
+    "entities": {
+      "people": [
+        "Pierfrancesco Favino",
+        "Gloria",
+        "Daria Potenza",
+        "Barbara Ronchi",
+        "Antalia",
+        "Élodie",
+        "Alessandro Fabbri",
+        "Ludovica Rampoldi",
+        "Stefano Sardo",
+        "Piero Messina",
+        "Tommaso Moresco"
+      ],
+      "titles": [
+        "Turn Of Fate",
+        "Némesi",
+        "Marco Polo",
+        "Maria",
+        "Imma Tattarani",
+        "September",
+        "Kidnapped",
+        "Black Moon",
+        "Fuori",
+        "Burning Hearts"
+      ]
+    },
+    "keywords": [
+      "Turn Of Fate",
+      "Pierfrancesco Favino",
+      "Barbara Ronchi",
+      "Netflix Turn Of Fate"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/01/NEMESI-101-Unit-00116R2.jpg",
+        "caption": "Netflix Reveals First Trailer and January Premiere Date for Italian Thriller Series Turn Of Fate",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:22:56 +0000"
   }
 };
