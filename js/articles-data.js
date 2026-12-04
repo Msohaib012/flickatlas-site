@@ -334406,5 +334406,365 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 15:31:51 GMT"
+  },
+  "7mcw6a": {
+    "id": "7mcw6a",
+    "type": "news",
+    "headline": "Salman Khan Breaks Silence on Women Reservation Bills as Maatrubhumi Faces Legal Trouble",
+    "dek": "Amid ongoing legal hurdles concerning the song Madirapan and the theatrical release of Maatrubhumi, actor Salman Khan took to social media to celebrate the parliamentary clearance of the Delimitation and women reservation bills.",
+    "body": [
+      {
+        "h": "Salman Khan Addresses Parliament Bill",
+        "p": [
+          "Bollywood actor Salman Khan has finally spoken out on social media, choosing to focus on legislative milestones rather than the immediate legal controversy surrounding his latest cinematic venture. While his movie faces significant hurdles in reaching audiences, the superstar directed his attention toward the recent legislative success in Parliament regarding women empowerment.",
+          "The actor highlighted how the core themes of his project align with the broader national conversation surrounding women participation in governance and society. By shifting the spotlight to landmark political developments, his statement resonated with supporters of gender representation."
+        ]
+      },
+      {
+        "h": "Connecting Film Themes to Legislative Success",
+        "p": [
+          "In a public statement shared on social media, the actor explicitly linked the narrative of his feature to the concept of Matrushakti. He expressed delight at the increasing momentum behind women empowerment across the country, offering words of encouragement and support.",
+          "This commentary coincided with significant parliamentary activity, arriving just after key legislative measures associated with gender quotas and electoral boundaries received clearance. The timing underscored a broader thematic alignment between the cinematic messaging and real-world policy updates."
+        ]
+      },
+      {
+        "h": "The Legal Dispute Over Madirapan",
+        "p": [
+          "Despite the optimistic tone of the actor statement, the feature has encountered major roadblocks in its theatrical run due to intense scrutiny over a specific musical sequence. The track in question features military personnel in uniform celebrating with drinks, drawing sharp criticism and subsequent legal action.",
+          "A petition filed by a Chandigarh-based associate professor initiated the controversy, leading the Punjab and Haryana High Court to intervene. The judicial directive mandates that the disputed track be withheld from all platforms, effectively halting public screenings until the next scheduled court date."
+        ]
+      },
+      {
+        "h": "Legal Strategy and Upcoming Court Battles",
+        "p": [
+          "Makers of the project have strongly defended their creative choices, arguing that the sequence has been misinterpreted and taken completely out of context. They have also emphasized that the production successfully secured official certification from the censor board prior to its theatrical rollout.",
+          "Facing the prospect of continued screening restrictions, the film team is refusing to back down quietly. Sources indicate that Salman Khan and his representatives are preparing to challenge the high court directives by taking the matter directly to the Supreme Court."
+        ]
+      },
+      {
+        "h": "Parliamentary Milestones and Women Quota",
+        "p": [
+          "The legislative developments referenced by the actor include the Delimitation Second Bill, a crucial constitutional amendment linked to women reservation, and accompanying Union Territories amendments. These proposed framework changes are designed to guarantee a substantial legislative quota for women in assemblies and expand overall parliamentary seat counts.",
+          "The passing of these bills marks a historic shift in national policy aimed at transforming political representation. Observers noted that the timing of these governance reforms coincided with the release window of several high-profile cultural discussions."
+        ]
+      },
+      {
+        "h": "A Troubled Production Journey",
+        "p": [
+          "The journey of getting the film onto the big screen has been remarkably protracted, characterized by multiple scheduling shifts long before the current legal obstacles arose. Originally titled Battle of Galwan, the feature drew initial inspiration from the 2020 military standoff between Indian and Chinese forces in the Galwan Valley.",
+          "The release calendar underwent continuous revisions throughout the year, shifting from an initial April target through June, August, and November slots before finally landing in cinemas on December 4. Directed by Apoorva Lakhia, the war drama features Salman Khan alongside co-star Chitrangda Singh."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan addressed the parliamentary clearance of the women reservation and delimitation bills on social media, linking them to the themes of his latest release, Maatrubhumi. Meanwhile, the film itself remains stalled in theatres following a high court order over objections to its Madirapan song, prompting the makers to plan an appeal to the Supreme Court."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan posted on X on Friday, December 4, 2026.",
+      "The Delimitation and women reservation bills were cleared by Parliament on December 3, 2026.",
+      "The Punjab and Haryana High Court set the next hearing for December 11, 2026.",
+      "The film was earlier titled Battle of Galwan and is inspired by the 2020 Galwan Valley clash.",
+      "The film is directed by Apoorva Lakhia and stars Salman Khan and Chitrangda Singh."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Madirapan",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Madirapan song controversy",
+      "Maatrubhumi legal row",
+      "Delimitation Bill Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/salman-khan--maatrubhumi--delimitation-bill-040230583-16x9_0.jpg?VersionId=OpsjpslbCQz05qlmIs7Clv58hlXK1gPy",
+        "caption": "Salman Khan Breaks Silence on Women Reservation Bills as Maatrubhumi Faces Legal Trouble",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 20:33:14 +0530"
+  },
+  "1siydbx": {
+    "id": "1siydbx",
+    "type": "news",
+    "headline": "Brittany Mahomes Calls Out Paige DeSorbo Over Podcast Food Allergy Jokes",
+    "dek": "An unexpected war of words broke out online after Brittany Mahomes publicly criticized Summer House alum Paige DeSorbo for making light of dining out with severe food allergies.",
+    "body": [
+      {
+        "h": "The Podcast Remark That Sparked Controversy",
+        "p": [
+          "A casual comment made on a popular entertainment podcast quickly escalated into a public disagreement involving prominent public figures. The friction began when reality television personality Paige DeSorbo shared her frustrations regarding restaurant outings during an episode of the Giggly Squad show, which she hosts alongside Hannah Berner. During the segment, DeSorbo lightheartedly complained that managing dietary restrictions at a dining table creates unnecessary inconveniences for everyone present.",
+          "Rather than treating the topic lightly, DeSorbo expressed strong annoyance toward individuals who communicate dietary needs while eating out with friends or family. Her remarks suggested that accommodating these medical constraints negatively impacts the social atmosphere of a group gathering. These remarks circulated widely online, eventually catching the attention of other high-profile social media users who viewed the statements through a very different lens."
+        ]
+      },
+      {
+        "h": "Brittany Mahomes Responds With Severe Concern",
+        "p": [
+          "Among those who encountered the podcast clip was Brittany Mahomes, who felt compelled to publicly condemn the remarks on her personal social media channels. Utilizing her Instagram Stories, the soon-to-be mother of four reshared a critical post denouncing the commentary and emphasized the genuine medical dangers associated with severe food restrictions. She stressed that trivializing such conditions overlooks the fatal risks many individuals face daily.",
+          "The public figure made it clear that humor should not come at the expense of physical safety or medical vulnerability. By sharing her perspective, she aimed to draw broader attention to the seriousness of health conditions that require constant vigilance, arguing that public statements minimizing these realities are entirely inappropriate for audiences to hear."
+        ]
+      },
+      {
+        "h": "Personal Family Experiences With Severe Allergies",
+        "p": [
+          "The topic holds profound personal significance for Mahomes, whose own household has directly experienced the terrifying reality of severe dietary reactions. As a mother, she has navigated frightening medical emergencies involving her young children. Her oldest child manages sensitivities to milk, eggs, and peanuts, making food safety an ongoing priority within their home environment.",
+          "Recalling a particularly harrowing incident from a previous year, Mahomes described rushing her young son Bronze to an emergency room after he developed sudden hives and welts from peanut exposure. That frightening episode left a lasting impression on the parents, heightening their awareness and cementing why they advocate so passionately for greater understanding and caution regarding allergen safety."
+        ]
+      },
+      {
+        "h": "Public Reaction and Divided Social Media Opinions",
+        "p": [
+          "As word of the online disagreement spread, social media users quickly formed sharply contrasting opinions regarding the exchange. Many followers rallied behind Mahomes, praising her for utilizing her substantial platform to advocate for safety and education surrounding medical conditions. These supporters echoed the sentiment that food sensitivities represent a matter of life and death rather than a punchline.",
+          "Conversely, a significant portion of the audience rushed to defend the podcast host, arguing that the comments were delivered purely within the realm of comedy and stand-up banter. These defenders suggested that listeners should not interpret casual remarks from entertainment personalities as malicious attacks, viewing the backlash as an overreaction to routine entertainment commentary."
+        ]
+      },
+      {
+        "h": "Context Surrounding the Public Figures",
+        "p": [
+          "The unexpected clash brought together two very different corners of the celebrity and pop culture landscape. Paige DeSorbo gained widespread recognition through her appearances on reality television programs such as Summer House, alongside her growing presence in the digital podcasting space. Her comedic style often relies on relatable everyday grievances and exaggerated social commentary.",
+          "On the other side of the exchange, Brittany Mahomes frequently commands headlines through her high-profile marriage to professional athlete Patrick Mahomes and her active presence across social media platforms. Balancing family life with public scrutiny, she frequently shares personal updates, parenting milestones, and occasional responses to public discourse with her large following."
+        ]
+      },
+      {
+        "h": "Broader Awareness and Ongoing Discussions",
+        "p": [
+          "The unexpected exchange ultimately ignited a wider cultural conversation regarding how public figures address sensitive health topics. While some viewed the incident as a minor disagreement over comedic boundaries, others saw it as a valuable opportunity to promote empathy for families dealing with chronic health management.",
+          "As digital communities continue to debate the limits of humor versus sensitivity, the episode highlights the swiftness with which casual commentary can transform into significant public discourse. Both personalities continue to manage their respective platforms while their followers remain divided on the appropriate boundaries of comedy when discussing medical realities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Brittany Mahomes criticized Summer House alum Paige DeSorbo after the podcaster joked that dealing with food allergies while dining out ruins the evening for everyone. Mahomes, whose children suffer from severe allergies and who previously had to rush her son to the emergency room following a peanut reaction, condemned the remarks as insensitive and dangerous. While many social media users supported Mahomes and emphasized the life-and-death nature of allergies, others defended DeSorbo by arguing the comments were meant purely as comedy."
+        ]
+      }
+    ],
+    "facts": [
+      "Paige DeSorbo is 34 years old.",
+      "Paige DeSorbo co-hosts the Giggly Squad podcast with Hannah Berner.",
+      "Brittany Mahomes is pregnant with her fourth child with husband Patrick Mahomes.",
+      "Brittany and Patrick Mahomes have three children: Sterling, Bronze, and Golden.",
+      "In 2023, Brittany and Patrick Mahomes rushed their son Bronze to the emergency room due to an allergic reaction from peanuts."
+    ],
+    "entities": {
+      "people": [
+        "Brittany Mahomes",
+        "Paige DeSorbo",
+        "Hannah Berner",
+        "Patrick Mahomes",
+        "Sterling",
+        "Bronze",
+        "Golden"
+      ],
+      "titles": [
+        "Summer House",
+        "Giggly Squad"
+      ]
+    },
+    "keywords": [
+      "Brittany Mahomes Paige DeSorbo",
+      "Giggly Squad podcast allergies",
+      "Summer House Paige DeSorbo food allergies",
+      "Brittany Mahomes children food allergies"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/150975342.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Brittany Mahomes Calls Out Paige DeSorbo Over Podcast Food Allergy Jokes",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:17:23 -0500"
+  },
+  "3oenx4": {
+    "id": "3oenx4",
+    "type": "news",
+    "headline": "BTS Celebrates Jin's 34th Birthday With Tiara, Water Fight, and Scrapbook Surprises During ARIRANG Bangkok Concert",
+    "dek": "Bangkok Day 1 of the ARIRANG World Tour turned into a chaotic and affectionate birthday celebration for BTS member Jin, featuring royal crowns, stage banter, and a playful water battle with Jungkook.",
+    "body": [
+      {
+        "h": "Opening Night Festivities in Bangkok",
+        "p": [
+          "The first day of the BTS ARIRANG World Tour in Bangkok quickly transformed into a lively birthday party for member Jin, who marked his 34th birthday on December 4. Staying true to the group's dynamic, the celebration mixed affectionate tributes with plenty of mischief.",
+          "From onstage crowning moments to unexpected pranks, the band ensured that the eldest member's special day was unforgettable for the thousands of fans in attendance."
+        ]
+      },
+      {
+        "h": "The Struggle to Crown Princess Seokjin",
+        "p": [
+          "Suga and Jimin led an onstage ceremony to place a tiara on Jin, giving the eldest member his own royal treatment. However, the moment provided immediate comedic relief when all six members tried and failed to properly secure the headpiece during their first attempt.",
+          "Amused concertgoers quickly embraced the moment, playfully noting that the tiara perfectly suited the self-proclaimed Princess Seokjin and adding another memorable chapter to the group's tour traditions."
+        ]
+      },
+      {
+        "h": "Cheeky Scrapbook Messages During Butter",
+        "p": [
+          "During the performance of Butter, Jungkook and V surprised Jin by holding up a scrapbook filled with personalized birthday greetings. Jungkook's page declared that he was the day's gift, while V's note playfully called his bandmate sexy.",
+          "Jin responded by turning the page to reveal his own self-celebratory message reading Happy birthday to me, drawing laughter and adoration from the crowd as he cheerfully managed his own party."
+        ]
+      },
+      {
+        "h": "Stage Hijinks and Water Battle",
+        "p": [
+          "The birthday boy's antics continued during Love Is Not Over when Jin quietly approached Jungkook, who was sitting on the stage enjoying the music, and snatched his water bottle. After splashing some water on Jungkook, Jin discarded the rest to prevent retaliation.",
+          "Jungkook immediately fought back by grabbing two more bottles and chasing Jin across the stage. The spontaneous water fight delighted fans, showcasing the classic, unserious chemistry shared by the members."
+        ]
+      },
+      {
+        "h": "A Hilarious Speech and Touching Promise",
+        "p": [
+          "Later in the evening, Jin addressed the audience while recounting the teasing he faced from his peers on stage. He joked that Jungkook told him to make a funny face while Taehyung suggested he take his pants off, affectionately labeling the pair as weirdos.",
+          "Shifting to a sincere tone, Jin concluded his remarks by thanking the fandom for their unwavering support and promising to continue working hard as Seokjin for all of them."
+        ]
+      },
+      {
+        "h": "Online Tributes and Tour Milestones",
+        "p": [
+          "The celebrations extended beyond the stadium as Jin shared backstage photos on Instagram with a self-congratulatory caption. Bandmates RM and V also marked the occasion by posting goofy pictures of Jin on their Instagram stories.",
+          "So far, members Jungkook, RM, Jimin, and Jin have all celebrated their birthdays either directly during or alongside the ongoing ARIRANG World Tour."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BTS celebrated Jin's 34th birthday during the opening night of their ARIRANG World Tour in Bangkok on December 4. The event featured a failed tiara crowning, cheeky scrapbook messages during Butter, a spontaneous water fight with Jungkook, and heartfelt messages shared both onstage and on Instagram."
+        ]
+      }
+    ],
+    "facts": [
+      "Jin turned 34 on December 4, 2026.",
+      "The celebration took place on Day 1 of the ARIRANG Bangkok concert.",
+      "Jungkook and V held up a scrapbook during Butter.",
+      "RM and V wished Jin via Instagram stories."
+    ],
+    "entities": {
+      "people": [
+        "Jin",
+        "Jungkook",
+        "V",
+        "Suga",
+        "Jimin",
+        "RM",
+        "Seokjin",
+        "Taehyung"
+      ],
+      "titles": [
+        "ARIRANG Bangkok",
+        "ARIRANG World Tour",
+        "Butter",
+        "Love Is Not Over"
+      ]
+    },
+    "keywords": [
+      "BTS ARIRANG Bangkok concert",
+      "Jin 34th birthday",
+      "BTS Jin Bangkok",
+      "Jin Jungkook water fight"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607818,thumbsize-728353,width-1280,height-720,resizemode-75/156607818.jpg",
+        "caption": "BTS Celebrates Jin's 34th Birthday With Tiara, Water Fight, and Scrapbook Surprises During ARIRANG Bangkok Concert",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T16:52:57Z"
+  },
+  "48qcp5": {
+    "id": "48qcp5",
+    "type": "news",
+    "headline": "Robert Downey Jr. and Pedro Pascal Share Sneak Peek of Avengers: Doomsday in Brazil",
+    "dek": "Disney shares a new preview for the upcoming Avengers sequel as cast members discuss the massive scale of the film.",
+    "body": [
+      {
+        "h": "The Sneak Peek Release",
+        "p": [
+          "Disney has released a brief new preview for the upcoming Avengers sequel as the theatrical premiere approaches later this month. The fresh footage gives fans an early look at key characters including Thor, Victor von Doom, and Reed Richards in action."
+        ]
+      },
+      {
+        "h": "Cast Interview in Brazil",
+        "p": [
+          "Key cast members Robert Downey Jr., Pedro Pascal, Letitia Wright, and Anthony Mackie participated in a special interview on Good Morning America while in Brazil. The group discussed the promotional journey and shared insights about working on the massive superhero crossover event."
+        ]
+      },
+      {
+        "h": "Dialogue Teases Conflict",
+        "p": [
+          "The newly revealed footage features an intense exchange between Reed Richards and Victor von Doom. Mister Fantastic demands to know if Doctor Doom is responsible for a catastrophic event, prompting the response that there is a greater plan at play."
+        ]
+      },
+      {
+        "h": "Promoting an Unseen Film",
+        "p": [
+          "During the interview, co-host Sam Champion asked the actors about the unique experience of promoting a feature film that most of them had not yet fully viewed. Robert Downey Jr. humorously quipped that he contractually prefers to keep his fellow cast members in the dark, though he noted his own viewing was simply a result of schedule alignments."
+        ]
+      },
+      {
+        "h": "Actor Reactions to the Scale",
+        "p": [
+          "The remaining cast members shared their initial impressions of the production and its immense scope. Letitia Wright expressed her excitement, Pedro Pascal stated that he loved the experience, and Anthony Mackie admitted that the final project turned out even bigger than he had originally anticipated."
+        ]
+      },
+      {
+        "h": "Directors and Ensemble Cast",
+        "p": [
+          "The fifth installment in the Avengers franchise is directed by Anthony Russo and Joe Russo. The film brings together an unprecedented ensemble featuring characters from the broader Marvel Cinematic Universe and Multiverse, including the Avengers, the Wakandan forces, the New Avengers, the Fantastic Four, and the X-Men."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney revealed a new preview for Avengers: Doomsday featuring Thor, Victor von Doom, and Reed Richards ahead of its theatrical debut on December 18. Cast members Robert Downey Jr., Pedro Pascal, Letitia Wright, and Anthony Mackie discussed the massive scale of the Anthony and Joe Russo-directed film during a Good Morning America interview in Brazil."
+        ]
+      }
+    ],
+    "facts": [
+      "The fifth Avengers movie is titled Avengers: Doomsday.",
+      "The film is scheduled to be released in theaters on December 18.",
+      "The movie is directed by Anthony Russo and Joe Russo.",
+      "Robert Downey Jr., Pedro Pascal, Letitia Wright, and Anthony Mackie appeared for a Good Morning America interview in Brazil."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Letitia Wright",
+        "Anthony Mackie",
+        "Sam Champion",
+        "Anthony Russo",
+        "Joe Russo",
+        "Chris Hemsworth"
+      ],
+      "titles": [
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr",
+      "Pedro Pascal",
+      "Anthony Russo Joe Russo"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/doom-victor.jpg",
+        "caption": "Robert Downey Jr. and Pedro Pascal Share Sneak Peek of Avengers: Doomsday in Brazil",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 15:42:38 +0000"
   }
 };

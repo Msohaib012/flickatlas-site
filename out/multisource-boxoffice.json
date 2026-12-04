@@ -2928,21 +2928,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 1.9
+              "filmynewsnetwork": 2.5
             },
-            "value": 1.9
+            "value": 2.5
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 19
+              "filmynewsnetwork": 22
             },
-            "value": 19
+            "value": 22
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 63
+              "filmynewsnetwork": 101
             },
-            "value": 63
+            "value": 101
           }
         },
         "india": false
@@ -5794,9 +5794,9 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 93.9
+              "filmynewsnetwork": 64.1
             },
-            "value": 93.9
+            "value": 64.1
           },
           "shows": {
             "sources": {
@@ -5806,9 +5806,9 @@
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 123
+              "filmynewsnetwork": 84
             },
-            "value": 123
+            "value": 84
           }
         },
         "india": false
