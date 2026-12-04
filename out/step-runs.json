@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T05:51:07Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 331,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "aamir khan kiran rao son azad celebrate 15th birthday transformation emotional post fans shocking reaction tmovb 2712928 2026 12 03",
-      "cricketer arshdeep singh samreen kaur romantic vacation new zealand marriage soon photos tmovb 2712273 2026 12 02",
-      "kashmera shah 54th birthday killed in bikini top look emotional krushna abhishek shared didnt invite govinda for sunita ahuja tmova 2712671 2026 12 02",
-      "kumar vishwas 2 daughters kuhu sharma agrata sharma iit delhi london graduate proud father gets emotional tmovf 2712134 2026 12 02",
-      "bollywood to hollywood king to avengers list of top 5 movies releasing in december 2026 tmovg dskc 2712320 2026 12 02",
-      "hanuman ansh facing backlash after ott release user ask why 450 crore collection tmovg dskc 2712936 2026 12 03",
-      "rakesh bedi kissed neena gupta gave tight hug viral video made users uncomfortable tmova dskc 2712710 2026 12 02",
-      "ramayana box office day 28 collection rupees 200 crore short to beat dangal tmovg dskc 2712805 2026 12 03",
-      "panchayat season 5 review neena gupta jitendra kumar series impresses lacks origin story tmovj dskc 2712792 2026 12 03",
-      "michael caine christopher nolan emotional tribute lucky charm tmovg dskc 2712076 2026 12 02",
-      "michael caine love story wife shakira coffee ad indian origin rttm strc 2712139 2026 12 02",
-      "comedian abijit ganguly clarifies he is alive after bjp mp abhijit gangopadhyay death tmovg dskc 2712186 2026 12 02",
-      "cricketer shikhar dhawan wife sophie shine talks about cultural differences punjabi irish marriage video tmova dskc 2712727 2026 12 03",
-      "dhinchak pooja five viral songs indian meme culture gen z must try srss smsr 2712276 2026 12 02",
-      "pak dar e nijaat abu bakar not a green flag sheheryar munawar spill beans zaryab crush tmova dskc 2712732 2026 12 03",
-      "youtuber bhuvan bam offers dil se maafi parul university controversy show backlash tmovg dskc 2712788 2026 12 03",
-      "balika vadhu actress smita bansal remmaried shared romantic photos with husband took 20 years to say yes got emotional tmova 2712728 2026 12 03",
-      "poonam pandey demands to legalise prostitution no to second marriage fans reacted troll tmovb 2712072 2026 12 02",
-      "shehnaaz gill emotional tribute to sidharth shukla dressed as bride in red suit mehendi connection tmova 2712633 2026 12 02",
-      "tv actress pallavi purohit no kids after 15 year of marriage didnt regret child adoption lavish life tmovb 2712131 2026 12 02"
-     ],
-     "updated": [],
-     "count": 321,
-     "detail": "330 stories, 0 duplicates removed, 1 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T06:51:59Z",
     "run_id": "47053132080",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "284 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T05:51:33Z",
-    "run_id": "47045525365",
+    "run_at": "2026-12-04T05:51:57Z",
+    "run_id": "47276817094",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 375,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
-      "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
-      "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
-      "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release"
+      "BREAKING: Teaser of Vedang Raina and Akshay Kumar’s niece Naomika Saran’s Jaan Hai Tu Meri attached with Eetha; expected to clash with Naagzilla on Valentine's Day 2027",
+      "EXCLUSIVE: Salman Khan's Maatrubhumi was issued a show-cause notice by Government; notice now WITHDRAWN, matter CLOSED",
+      "China’s objection, Army’s reservations, Rs. 120 cr + at stake and a last-minute intervention by Rajnath Singh: The INSIDE story of how Salman Khan SAVED Maatrubhumi",
+      "Kabhi Khushi Kabhie Gham to re-release in theatres on December 11, 2026, ahead of 25th anniversary",
+      "Maatrubhumi X Review: Is Salman's War Drama A Heartwarming Watch or A Waste Of Time? Check Tweets",
+      "Rinku Singh-Priya Saroj Wedding: King Star Shah Rukh Khan Arrives In Udaipur For Cricketer's Big Day",
+      "Devi Mahathme X Review: What Audiences Are Saying About Rangayana Raghu Starrer Film",
+      "Vidya Balan Reacts To Ektaa Kapoor Announcing The Dirty Picture 2; Says 'It's Not A Sequel'",
+      "Eetha Box Office Day 1 Prediction EXC: Shraddha To Get Her Lowest Opening In Post COVID 19 Era",
+      "Maatrubhumi Box Office Day 1 Prediction EXC: Salman’s Film To Mint 3 Times Less Than Sikandar’s Opening",
+      "Train X Review: What Audiences Are Saying About Vijay Sethupathi And Shruti Haasan's Film",
+      "Focker In-Law Worldwide Box Office: Surpasses Olivia Wilde’s Critically Acclaimed Comedy The Invite In Just A Week",
+      "Maatrubhumi Box Office Day 1 Advance Booking (Final): Records Salman Khan’s Lowest Opening-Day Pre-Sales Post-COVID!",
+      "Maatrubhumi Movie Review Quicker: Salman Khan Goes Full Bhai Mode In This War Drama – 3 Thoughts From The First Half!",
+      "Eetha Movie Review Quicker: Shraddha Kapoor Promises To Set Misaal & 3 Thoughts I Have Within 15 Minutes Of Watching This Grand Musical Beauty!",
+      "Robert Downey Jr. And Avengers: Doomsday Cast Surprise CCXP Brazil With New Footage",
+      "I&B Ministry Withdraws Show-Cause Notice On Salman Khan's Maatrubhumi, Matter Closed",
+      "Maatrubhumi vs Eetha Final Advance Booking: Higher Ticket Prices Give Eetha an Edge Despite Fewer Tickets Sold",
+      "Salman Khan Confirms Maatrubhumi Releases On December 4, Denies Delay Rumours",
+      "Ramayana Box Office: Ranbir Kapoor and Yash Eye Second-Fastest Entry Into ₹800 Crore Hindi Net Club"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 362,
+     "detail": "366 stories, 2 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T05:52:40Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Reaches Rs 1,881 Crore Worldwide on Day 29, Closing in on Dangal",
+      "Salman Khan Starrer 'Maatrubhumi: May War Rest In Peace' Opens To Glowing Social Media Reviews",
+      "A Knight of the Seven Kingdoms Returns to Gaming Ahead of Season 2",
+      "Teaser of Vedang Raina and Naomika Saran's Jaan Hai Tu Meri Attached With Eetha"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T05:51:33Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 524,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 521, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,28 +1906,27 @@
      "detail": "now 528, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T05:52:41Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 531,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 528, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T06:00:34Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1f3ezs"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2391,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T06:12:09Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "a3jeih",
+      "1b0ozf1",
+      "1kz0062",
+      "b6h38p",
+      "8wjeyn",
+      "58yieb",
+      "1l3hc5k"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T06:00:24Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2832,27 @@
      "detail": "+0 new rows, 5 updated rows, 777 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T06:12:06Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 812,
+     "detail": "714 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 777 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,32 +3089,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T06:00:33Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release",
-      "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
-      "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
-      "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3652,19 +3635,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T06:12:08Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Reaches Rs 1,881 Crore Worldwide on Day 29, Closing in on Dangal",
+      "A Knight of the Seven Kingdoms Returns to Gaming Ahead of Season 2",
+      "Teaser of Vedang Raina and Naomika Saran's Jaan Hai Tu Meri Attached With Eetha",
+      "Salman Khan Starrer 'Maatrubhumi: May War Rest In Peace' Opens To Glowing Social Media Reviews"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3934,19 +3930,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4267,31 +4263,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T05:51:32Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 321 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 0/2, box_office 5/6, celebrities_events 5/5, upcoming_releases 3/4, ott_streaming 0/4, trailers 2/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Targets Chinese New Year Theatrical Launch As Dangal Record Nears",
-      "Elle Fanning Announces Engagement to Rolling Stone Executive Chairman Gus Wenner",
-      "Upcoming Historical Drama 'Echoes' Reveals Star-Studded Cast Lineup",
-      "Shraddha Kapoor's Eetha Faces Fresh Demands From Vithabai Narayangaonkar's Family Ahead of Release"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4797,26 +4781,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T05:52:40Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 362 still unprocessed; today by category: movies 6/6, tv_dramas 2/4, episodes 0/2, box_office 4/6, celebrities_events 1/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Reaches Rs 1,881 Crore Worldwide on Day 29, Closing in on Dangal",
+      "Salman Khan Starrer 'Maatrubhumi: May War Rest In Peace' Opens To Glowing Social Media Reviews",
+      "A Knight of the Seven Kingdoms Returns to Gaming Ahead of Season 2",
+      "Teaser of Vedang Raina and Naomika Saran's Jaan Hai Tu Meri Attached With Eetha"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T05:52:52Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5123,24 +5112,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T05:54:14Z",
+    "run_id": "47276817094",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 67,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 415,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5485,24 +5476,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 431,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5847,19 +5838,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6109,19 +6105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6356,19 +6352,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6647,19 +6643,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6900,19 +6896,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7142,19 +7138,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7407,31 +7403,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-02T05:53:38Z",
-    "run_id": "46820065270",
-    "status": "success",
-    "checked": {
-     "candidates": 638,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 34; attempt cooldown deferred: 604"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 13
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7938,19 +7922,31 @@
      "count": 10
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-04T05:53:15Z",
+    "run_id": "47276817094",
+    "status": "success",
+    "checked": {
+     "candidates": 644,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 29; attempt cooldown deferred: 615"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8190,19 +8186,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-03T06:00:48Z",
-    "run_id": "47045525365",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8432,8 +8428,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T06:12:21Z",
+    "run_id": "47276817094",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-04T04:54:47Z"
+ "updated_at": "2026-12-04T06:12:21Z"
 }

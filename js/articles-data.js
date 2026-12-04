@@ -329739,5 +329739,436 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 03:04:07 +0000"
+  },
+  "1gphrdd": {
+    "id": "1gphrdd",
+    "type": "news",
+    "headline": "Ramayana Reaches Rs 1,881 Crore Worldwide on Day 29, Closing in on Dangal",
+    "dek": "Nitesh Tiwari's Ramayana enters its fifth weekend with a global total of Rs 1,881.45 crore, securing the second spot among India's highest-grossing films.",
+    "body": [
+      {
+        "h": "Milestone Achieved After Twenty-Nine Days",
+        "p": [
+          "Nitesh Tiwari's directorial venture Ramayana has officially crossed the twenty-nine-day mark at the box office, wrapping up its fourth week with remarkable numbers. The epic feature has accumulated a total domestic nett collection of Rs 1,054.35 crore in India. Its steady journey through the ticket counters highlights its strong appeal among audiences, carrying forward an impressive momentum into its fifth weekend.",
+          "The theatrical run has seen the film dominate screens across the country since its release. Week by week, the feature maintained substantial numbers, concluding its fourth week alone with Rs 62.25 crore nett. This consistent performance has cemented its place as one of the major box-office successes of recent times."
+        ]
+      },
+      {
+        "h": "Breakdown of Domestic Earnings",
+        "p": [
+          "A detailed look at the weekly domestic collections reveals the trajectory of the film in the Indian market. During its opening week, the title brought in an astounding Rs 564.60 crore nett. As it moved into the second week, it added another Rs 299.15 crore nett to its tally.",
+          "The third week experienced a natural drop, yet still yielded a healthy Rs 128.35 crore nett. By the end of the fourth week, the feature pulled in Rs 62.25 crore nett, pushing its cumulative domestic collection past the thousand-crore milestone to reach Rs 1,054.35 crore."
+        ]
+      },
+      {
+        "h": "Global Standings and Worldwide Gross",
+        "p": [
+          "On the international front, Ramayana has performed exceptionally well, grossing a massive Rs 1,881.45 crore globally within twenty-nine days. This worldwide surge has propelled the film into the second position among the highest-grossing Indian films in history.",
+          "In achieving this milestone, the movie surpassed several heavy-hitting blockbusters, including Dhurandhar 2, Baahubali 2, Pushpa 2, and RRR. Its strong overseas figures have contributed significantly to its status as a monumental commercial success."
+        ]
+      },
+      {
+        "h": "Chasing the Ultimate Record Held by Dangal",
+        "p": [
+          "Despite its stellar run and second-place global ranking, Ramayana still trails behind Aamir Khan's Dangal, which continues to hold the top spot as the highest-grossing Indian film worldwide with a staggering collection of Rs 2,070.30 crore.",
+          "There remains a gap of Rs 188.55 crore separating Ramayana from the all-time record. Although the gap is sizable, the film's continued box-office presence keeps the possibility of breaking the record alive as it progresses further into its theatrical run."
+        ]
+      },
+      {
+        "h": "Domestic Box Office Rankings",
+        "p": [
+          "While the film sits comfortably in second place on the global list, its standing at the domestic box office places it at third rank in terms of India nett collections. Pushpa 2 currently leads the domestic charts with Rs 1,234.10 crore, followed by Dhurandhar 2 at Rs 1,149.30 crore.",
+          "Ramayana stands right behind them with its Rs 1,054.35 crore nett. However, given its steady hold at ticket windows during its fifth weekend, projections suggest it could surpass the top domestic contenders soon."
+        ]
+      },
+      {
+        "h": "Star Cast and Upcoming Competitors",
+        "p": [
+          "The grand feature boasts a prominent cast, featuring Ranbir Kapoor as Lord Rama, Sai Pallavi as Goddess Sita, Yash as Ravana, and Ravi Dubey as Laxman. Their performances have been a significant draw for audiences filling cinema halls.",
+          "As Ramayana enters a new weekend, it is slated to face fresh competition in the Hindi market. Upcoming releases like Maatrubhumi and Eetha, starring Salman Khan and Shraddha Kapoor respectively, are expected to contend for screen space and potentially influence ticket sales."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has reached a global collection of Rs 1,881.45 crore by its twenty-nine-day mark, securing the second position among India's highest-grossing films worldwide. While it successfully outpaced multiple blockbusters, it remains Rs 188.55 crore behind Aamir Khan's Dangal as it heads into its fifth weekend amidst upcoming theatrical competition."
+        ]
+      }
+    ],
+    "facts": [
+      "Rs 1,881.45 crore worldwide collection in 29 days",
+      "Rs 188.55 crore behind Dangal",
+      "Rs 1,054.35 crore total domestic nett collection after 29 days",
+      "Week 1 domestic collection was Rs 564.60 crore",
+      "Week 2 domestic collection was Rs 299.15 crore",
+      "Week 3 domestic collection was Rs 128.35 crore",
+      "Week 4 domestic collection was Rs 62.25 crore",
+      "Dangal worldwide collection is Rs 2,070.30 crore",
+      "Pushpa 2 domestic collection is Rs 1,234.10 crore",
+      "Dhurandhar 2 domestic collection is Rs 1,149.30 crore"
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Aamir Khan",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Ravi Dubey",
+        "Salman Khan",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dangal",
+        "Dhurandhar 2",
+        "Baahubali 2",
+        "Pushpa 2",
+        "RRR",
+        "Dhurandhar",
+        "KGF 2",
+        "Jawan",
+        "Pathan",
+        "Kalki 2898 AD",
+        "Kantara Chapter 1",
+        "Maatrubhumi",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana worldwide collection",
+      "Ramayana Day 29",
+      "Nitesh Tiwari Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-29-rs-1-881-crore-worldwide-dangal-still-rs-188-crore-away-043839781-16x9_0.jpg?VersionId=uZgAsVCwxP1M_Hq7AEhiL3zkn65Sr6S3",
+        "caption": "Ramayana Reaches Rs 1,881 Crore Worldwide on Day 29, Closing in on Dangal",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:10:53 +0530"
+  },
+  "7hy91u": {
+    "id": "7hy91u",
+    "type": "news",
+    "headline": "Salman Khan Starrer 'Maatrubhumi: May War Rest In Peace' Opens To Glowing Social Media Reviews",
+    "dek": "Audience reactions on Twitter point to an overwhelming response for the war drama directed by Apoorva Lakhia, with particular praise directed at Salman Khan's intense performance and action sequences.",
+    "body": [
+      {
+        "h": "Early Audience Reactions And Release Buzz",
+        "p": [
+          "Salman Khan's latest cinematic outing, titled 'Maatrubhumi: May War Rest In Peace', has officially landed in cinemas following initial scheduling uncertainties. Fans of the superstar rushed to early morning screenings on Friday, creating an energetic atmosphere across various theatres.",
+          "Social media platforms quickly flooded with positive viewer feedback, indicating that the war drama has successfully connected with audiences from its very first day."
+        ]
+      },
+      {
+        "h": "Praise For The Star's Entry And Screen Presence",
+        "p": [
+          "A major focal point of the initial audience reviews centers around Salman Khan's powerful entry sequence. Moviegoers reported electric scenes inside auditoriums, noting that fans flooded to the front of the screen during his introduction.",
+          "Viewers highlighted his unmatched dedication and screen presence, with many expressing that his performance carries a strong emotional weight throughout the narrative."
+        ]
+      },
+      {
+        "h": "Surprise Elements And Narrative Progression",
+        "p": [
+          "Several audience members admitted they entered the cinema with minimal expectations, only to be thoroughly impressed by how the plot unfolded. While the opening segments received solid appreciation, reviewers singled out the second half as a standout element.",
+          "The storytelling reportedly elevates the viewing experience through deep emotional resonance and themes of patriotism, leaving a lasting impression on those who watched the early shows."
+        ]
+      },
+      {
+        "h": "War Sequences And Climax Reactions",
+        "p": [
+          "The technical and dramatic execution of the war elements also garnered widespread acclaim online. Netizens described the battle sequences as spine-chilling and praised the film for being bold, gripping, and uncompromising.",
+          "The climax, in particular, drew comparisons to a stadium-like atmosphere due to the deafening reactions from crowds inside the cinema halls, cementing the movie as a must-watch event."
+        ]
+      },
+      {
+        "h": "Comparison To Previous Stardom",
+        "p": [
+          "Many social media users drew parallels between this project and the actor's past work, specifically noting that his intense, fierce avatar rivals his acclaimed performance in 'Tiger Zinda Hai'.",
+          "Some enthusiastic fans went as far as calling this release one of his finest professional achievements to date, praising the director for pulling off a career-best presentation."
+        ]
+      },
+      {
+        "h": "Background And Real-Life Inspiration",
+        "p": [
+          "Directed by Apoorva Lakhia, 'Maatrubhumi: May War Rest In Peace' features Chitrangada Singh alongside the lead star in a prominent role. The cinematic project draws inspiration from the real-life 2020 Galwan Valley clash between Chinese and Indian forces.",
+          "Within the film's plot, Khan portrays Bikkumalla Santosh Babu, who lost his life alongside nineteen other soldiers belonging to the 16 Bihar Regiment during the border skirmish. The movie was previously known under the working title 'Battle of Galwan' before its official renaming."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama 'Maatrubhumi: May War Rest In Peace' has received enthusiastic Twitter reviews following its Friday release. Directed by Apoorva Lakhia and co-starring Chitrangada Singh, the film depicts the 2020 Galwan Valley clash and features Salman as Bikkumalla Santosh Babu."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi: May War Rest In Peace released in cinemas on Friday following a postponement confusion on Thursday evening.",
+      "The film is directed by Apoorva Lakhia.",
+      "Salman Khan stars in the film alongside Chitrangada Singh.",
+      "The story is based on the 2020 Galwan Valley clash between Indian and Chinese troops.",
+      "Salman Khan portrays Bikkumalla Santosh Babu, who died alongside 19 other soldiers of the 16 Bihar Regiment.",
+      "The movie was previously titled Battle of Galwan."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Bikkumalla Santosh Babu"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Tiger Zinda Hai",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Apoorva Lakhia war drama",
+      "Maatrubhumi Twitter reviews",
+      "Maatrubhumi Galwan Valley"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136440780,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Salman Khan Starrer 'Maatrubhumi: May War Rest In Peace' Opens To Glowing Social Media Reviews",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T10:36:00+05:30"
+  },
+  "6k5anv": {
+    "id": "6k5anv",
+    "type": "news",
+    "headline": "A Knight of the Seven Kingdoms Returns to Gaming Ahead of Season 2",
+    "dek": "Fans of the popular George R.R. Martin universe can dive into new content this December as Game of Thrones: Legends launches its latest season while anticipation builds for the television spinoff's upcoming return.",
+    "body": [
+      {
+        "h": "New Season Launch Details",
+        "p": [
+          "Followers of the acclaimed fantasy franchise have a fresh reason to celebrate with the arrival of new gaming content slated for early December. Specifically, the mobile experience Game of Thrones: Legends is rolling out its latest Kingsroad season on December 7, welcoming back familiar elements from the beloved universe.",
+          "Titled \"Hedge Knight’s Squire,\" the update forms a major part of the publisher's late-year schedule. It provides players with a dedicated window to explore fresh challenges and unlock exclusive content before the calendar flips."
+        ]
+      },
+      {
+        "h": "Event Schedule and Duration",
+        "p": [
+          "The upcoming content drop is structured to keep players engaged throughout the holiday period. The special season officially begins on December 7 and runs continuously until January 4, giving participants roughly a month to complete various tasks.",
+          "During this four-week span, users can progress through a series of daily and weekly trials. Successfully navigating these challenges grants access to a variety of standard and premium rewards designed to enhance gameplay."
+        ]
+      },
+      {
+        "h": "Unlocking Rewards and Egg",
+        "p": [
+          "Among the primary highlights for franchise enthusiasts is the opportunity to acquire specific character upgrades. Most notably, players can earn Legendary Champion Shards dedicated to Egg.",
+          "However, obtaining these particular shards requires participation in the season's premium Goldroad Pass. Additional progression incentives include summoning tokens, specialized equipment, skill books, and essential upgrade resources."
+        ]
+      },
+      {
+        "h": "Character Mechanics and Synergy",
+        "p": [
+          "The character of Egg first appeared within the puzzle title earlier in the year, specifically in February. His in-game abilities are purposefully designed to complement his traveling companion, Ser Duncan the Tall.",
+          "Beyond healing teammates and clearing away negative status conditions, Egg grants distinct defensive and stamina advantages directly to Dunk. This mechanic mirrors the close partnership featured in the source material and television adaptation."
+        ]
+      },
+      {
+        "h": "Broader Holiday Event Lineup",
+        "p": [
+          "The arrival of the new season coincides with a heavily packed schedule of additional holiday events within the title. Four distinct quest timelines are scheduled to roll out sequentially over the course of December.",
+          "These include themed events such as Assault on Rook’s Rest, Robb’s War, Battle of the Bastards, and a dedicated focus on House of the Dragon running toward the end of the month."
+        ]
+      },
+      {
+        "h": "Additional Summons and Items",
+        "p": [
+          "In addition to the main quest tracks, players can access three separate summoning opportunities throughout the month. These are titled \"Child of the Forest,\" \"Hold the Door,\" and \"Knight of Summer.\"",
+          "These particular additions highlight recognizable figures from across the broader universe, including Hodor, the Night King, Sandor Clegane, and the spinoff's antagonist, Aerion Brightflame. Furthermore, characters like Talisa Stark and Bran Stark are receiving new iconic items."
+        ]
+      },
+      {
+        "h": "Television Spinoff Outlook",
+        "p": [
+          "While the digital update provides plenty of activity for the winter holidays, fans are also keeping a close eye on future television developments. Recent updates from season two director Andrea Harkin indicate that the next chapter of the fantasy spinoff might arrive as early as February.",
+          "That potential timeline builds upon previous network confirmations pointing toward a 2027 debut. With the upcoming episodes set to adapt George R.R. Martin's The Sworn Sword, enthusiasts have multiple reasons to stay engaged with the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Game of Thrones: Legends is launching its new \"Hedge Knight’s Squire\" season on December 7, offering players character shards for Egg and various holiday-themed events through January 4. Meanwhile, anticipation for the television spinoff continues to grow following director updates pointing toward a potential February release window for its second season."
+        ]
+      }
+    ],
+    "facts": [
+      "A Knight of the Seven Kingdoms returns to Game of Thrones: Legends on December 7, 2026.",
+      "The new Kingsroad season is titled Hedge Knight’s Squire.",
+      "The season runs from December 7 through January 4.",
+      "Egg originally made his Legends debut in February 2026.",
+      "Season 2 director Andrea Harkin narrowed the television release window down to February."
+    ],
+    "entities": {
+      "people": [
+        "Nicholas Becher",
+        "George R.R. Martin",
+        "Andrea Harkin",
+        "Ser Duncan the Tall",
+        "Egg",
+        "Hodor",
+        "Night King",
+        "Sandor Clegane",
+        "Aerion Brightflame",
+        "Talisa Stark",
+        "Bran Stark"
+      ],
+      "titles": [
+        "A Knight of the Seven Kingdoms",
+        "Game of Thrones",
+        "The Sworn Sword",
+        "Game of Thrones: Legends",
+        "Assault on Rook’s Rest",
+        "Robb’s War",
+        "Battle of the Bastards",
+        "House of the Dragon",
+        "Child of the Forest",
+        "Hold the Door",
+        "Knight of Summer"
+      ]
+    },
+    "keywords": [
+      "A Knight of the Seven Kingdoms",
+      "Game of Thrones Legends",
+      "Hedge Knights Squire",
+      "Egg",
+      "Andrea Harkin"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/egg-is-screaming-that-dunk-is-alive-in-a-knight-of-the-seven-kingdoms.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Knight of the Seven Kingdoms Returns to Gaming Ahead of Season 2",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 05:00:18 GMT"
+  },
+  "1e7kmy2": {
+    "id": "1e7kmy2",
+    "type": "news",
+    "headline": "Teaser of Vedang Raina and Naomika Saran's Jaan Hai Tu Meri Attached With Eetha",
+    "dek": "The promotional teaser for the upcoming romantic drama Jaan Hai Tu Meri has been attached to theatrical prints of Eetha, signaling a potential box office showdown in early 2027.",
+    "body": [
+      {
+        "h": "The Theatrical Tradition of Maddock Films",
+        "p": [
+          "Major film studios frequently utilize their current theatrical successes to generate excitement for upcoming slates. Following a well-established practice, production banner Maddock Films has attached promotional assets for multiple upcoming projects to the theatrical release of the Shraddha Kapoor-starrer Eetha.",
+          "Moviegoers purchasing tickets for Eetha are treated to a first look at several forthcoming titles from the studio. This strategy builds immediate curiosity among audiences sitting in cinema halls before the promotional material becomes widely accessible online."
+        ]
+      },
+      {
+        "h": "Unveiling Jaan Hai Tu Meri",
+        "p": [
+          "Among the promotional assets playing in theaters alongside Eetha is the teaser for the upcoming romantic project Jaan Hai Tu Meri. The preview gives audiences their initial glimpse into a passionate love story infused with dramatic sequences and action elements.",
+          "The project pairs actor Vedang Raina alongside newcomer Naomika Saran, marking her formal entry into the film industry. The direction of the film is handled by Jagdeep Sidhu, with musical compositions crafted by Vishal Mishra."
+        ]
+      },
+      {
+        "h": "Notable Lineage and Background",
+        "p": [
+          "The theatrical debut of Naomika Saran has drawn significant attention due to her distinguished family connections within the entertainment industry. She is the daughter of former actress Rinke Khanna and the granddaughter of iconic stars Rajesh Khanna and Dimple Kapadia.",
+          "Furthermore, she is the niece of prominent actor Akshay Kumar. Her introduction to cinema through Jaan Hai Tu Meri places her firmly in the spotlight as one of the most talked-about newcomers of her generation."
+        ]
+      },
+      {
+        "h": "Teaser Details and Censor Certification",
+        "p": [
+          "Clocking in at one minute and thirty-eight seconds, the promotional teaser provides a substantial look at the film's tone and visual style. The Central Board of Film Certification has cleared the preview, granting it a U/A 16+ rating.",
+          "Following standard practices by the production house, the teaser remains exclusive to cinema screens for its initial days in release. Digital publication across online platforms typically occurs shortly after the theatrical window begins."
+        ]
+      },
+      {
+        "h": "Anticipated Valentine Week Clash",
+        "p": [
+          "While a precise release day was not explicitly stated, promotional flashes pointing toward Valentine Week suggest a targeted arrival around February 12, 2027. This scheduling places the romantic feature on a direct collision course with competitive releases during a lucrative holiday period.",
+          "Should this release window hold firm, the film will face off against competing holiday spectacles at the box office, setting up a high-stakes weekend for exhibitors and moviegoers alike."
+        ]
+      },
+      {
+        "h": "The Counter-Programming Rivalry",
+        "p": [
+          "The primary competitor in this projected holiday showdown is the fantasy comedy titled Naagzilla. That project stars Kartik Aaryan in the role of a shape-shifting naag alongside supporting actor Ravi Kishan.",
+          "Naagzilla is directed by Mrighdeep Singh Lamba and backed through a joint production partnership between Karan Johar's Dharma Productions and Mahaveer Jain Films, making the anticipated holiday clash a battle between major industry banners."
+        ]
+      },
+      {
+        "h": "Additional Theatrical Attachments",
+        "p": [
+          "Alongside the romantic feature, prints of Eetha also feature promotional material for other studio properties. Audiences catch a preview for the upcoming heist drama Chor Nikal Ke Bhaga 2.",
+          "That sequel features performances by Yami Gautam and Sunny Kaushal and is slated for an upcoming streaming premiere on Netflix scheduled for December 17."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The theatrical release of Eetha features the promotional teaser for Jaan Hai Tu Meri, marking the acting debut of Naomika Saran alongside Vedang Raina. The film is produced by Maddock Films, directed by Jagdeep Sidhu, and is anticipated to arrive during Valentine Week in February 2027, where it could clash with Kartik Aaryan's Naagzilla."
+        ]
+      }
+    ],
+    "facts": [
+      "Vedang Raina and Naomika Saran star in Jaan Hai Tu Meri.",
+      "Naomika Saran is the daughter of Rinke Khanna, granddaughter of Rajesh Khanna and Dimple Kapadia, and niece of Akshay Kumar.",
+      "Jaan Hai Tu Meri is directed by Jagdeep Sidhu and produced by Maddock Films.",
+      "The teaser of Jaan Hai Tu Meri is 1 minute and 38 seconds long and received a U/A 16+ certificate from the CBFC.",
+      "The film features music by Vishal Mishra and also stars Jimmy Sheirgill.",
+      "Naagzilla stars Kartik Aaryan and Ravi Kishan, and is directed by Mrighdeep Singh Lamba.",
+      "Chor Nikal Ke Bhaga 2 stars Yami Gautam and Sunny Kaushal and premieres on Netflix on December 17."
+    ],
+    "entities": {
+      "people": [
+        "Vedang Raina",
+        "Naomika Saran",
+        "Akshay Kumar",
+        "Rinke Khanna",
+        "Rajesh Khanna",
+        "Dimple Kapadia",
+        "Jagdeep Sidhu",
+        "Vishal Mishra",
+        "Jimmy Sheirgill",
+        "Kartik Aaryan",
+        "Ravi Kishan",
+        "Mrighdeep Singh Lamba",
+        "Karan Johar",
+        "Mahaveer Jain",
+        "Shraddha Kapoor",
+        "Dinesh Vijan",
+        "Yami Gautam",
+        "Sunny Kaushal"
+      ],
+      "titles": [
+        "Jaan Hai Tu Meri",
+        "Eetha",
+        "Naagzilla",
+        "Chor Nikal Ke Bhaga 2",
+        "Cocktail 2",
+        "Fukrey"
+      ]
+    },
+    "keywords": [
+      "Vedang Raina Jaan Hai Tu Meri",
+      "Naomika Saran debut film",
+      "Jaan Hai Tu Meri teaser Eetha",
+      "Kartik Aaryan Naagzilla clash"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Teaser-of-Vedang-Raina-and-Akshay-Kumar.jpg",
+        "caption": "Teaser of Vedang Raina and Naomika Saran's Jaan Hai Tu Meri Attached With Eetha",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:35:38 +0200"
   }
 };
