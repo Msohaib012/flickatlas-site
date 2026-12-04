@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T23:51:58Z",
-    "run_id": "47230997850",
-    "status": "success",
-    "checked": {
-     "candidates": 344,
-     "detail": "RSS/Atom items across 137 sources; 9 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "'Eetha' vs 'Maatrubhumi' advance booking report",
-      "My Favorite LOTR Location Was Finally Featured In Rings Of Power. Elrond’s Actor Was As Excited About It As Me",
-      "‘The Incredibles’ Director’s New Sci-Fi Detective Movie Officially Wins Big With Critics",
-      "Mark Wahlberg’s New R-Rated Crime Thriller Officially Lands on Streaming This Week",
-      "‘Warhammer 40K’ Officially Returns Ahead of Henry Cavill’s Prime Video Series",
-      "NBC's ‘Law & Order: SVU’ Officially Reveals Deleted Scene From Episode 600",
-      "9 American Detective Shows To Watch if You Love Agatha Christie",
-      "Heidi Klum Shares NSFW First Look at New Lingerie Shoot With Daughter Leni",
-      "Sydney Sweeney Drops NSFW Video Showing Off New Lingerie Collection",
-      "MCU Fan-Favorite Addresses Unexpected Return 4 Years After Her Character's Death",
-      "Steve Rogers & Sam Wilson’s Joint Captain America Status In Avengers: Doomsday Explained By Anthony Mackie",
-      "Marvel's Most Underrated Series Just Went On Sale With A Major Discount",
-      "8-Part British Detective Series With All-Star Cast Is The Perfect Murder Mystery",
-      "Brandon Sanderson's Upcoming Sci-Fi Series Can Last 10 Seasons If Given The Chance",
-      "Marvel Officially Announces New Deadpool Crossover",
-      "Channing Tatum’s Gambit Gets Massive Power Upgrade & Professor X Fights Doom In New Avengers: Doomsday Footage",
-      "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)",
-      "Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years —  ‘I Kind of Broke Down; It Caught Me Unawares’ — and What the Future Holds for Fans",
-      "Producer Stacia Peters on Her Career Pivot into Launching Healthcare Concierge Service T.O.P. Elite Care",
-      "Pedro Pascal Says Margot Robbie Accidentally Insulted His ‘Behemoth!’ Cello Practice: “It Sounds So Awful!”"
-     ],
-     "updated": [],
-     "count": 299,
-     "detail": "305 stories, 0 duplicates removed, 39 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-04T00:52:07Z",
     "run_id": "47238975293",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "305 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-04T00:52:38Z",
-    "run_id": "47238975293",
+    "run_at": "2026-12-04T22:52:33Z",
+    "run_id": "47441717758",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 559,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "'Ramayana: Rise of a Legend' Crosses Rs 1,881 Crore Worldwide on Day 29 as Supreme Court Dismisses Certification Petition",
-      "YouTube Secures Exclusive Five-Year Rights to Broadcast the Oscars Starting in 2029",
-      "Marvel and Electronic Arts Reveal New Iron Man Video Game Ahead of 2027 Release",
-      "Avengers: Secret Wars Principal Photography Officially Underway At Pinewood Studios"
+      "The Angry Birds Movie 3 Cast Revealed: MrBeast, Emma Myers, Maitreyi Ramakrishnan Join. India Release Date Is",
+      "makkal kaavalan review a conventional social drama with a compelling central conflict 87558.html",
+      "train review a promising premise that struggles to stay on track 87557.html",
+      "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+      "akshara singh eetha emotional knee injury lavani dance shraddha kapoor shares photos tmovg 2714052 2026 12 04",
+      "irfan pathan wife safa all black stunning look failed shilpa shetty nora fatehi salman khan maatrubhumi tmovh 2714473 2026 12 04",
+      "annu kapoor movie kheerlok legal trouble rampal resemblance tmovj dskc 2714263 2026 12 04",
+      "himanta biswa sarma daughter sukanya met kartik aaryan amid wedding engagement news old photo goes viral tmova dskc 2713543 2026 12 04",
+      "kajol reveals couldnt see shah rukh khan expressions blurry vision without glasses tmova dskc 2714360 2026 12 04",
+      "salman khan maatrubhumi screening female fan suddenly kissed actor got uncomfortable video tmovh dskc 2714400 2026 12 04",
+      "salman khans legal team challenge maatrubhumi madirapan song ban punjab haryana high court supreme court tmovj rptc 2714252 2026 12 04",
+      "mimi chakraborty traditional bengali wedding danced in mehndi husband siddharth dutta face reveal romantic chemistry tmovh 2714374 2026 12 04",
+      "youtuber payal gaming bought lavish home grah pravesh puja three storey building photos family emotional tmovh 2714197 2026 12 04",
+      "cricketer rinku singh weds priya saroj youtuber shivani kumari danced brother wedding baraat video emotional tmovh dskc 2714153 2026 12 04",
+      "mira nair emotional speech son zohran mamdani called herself nepo mom kiss video tmova dskc 2714238 2026 12 04",
+      "sambhavna seth celebrated twin sixth months birthday little daughter steals limelight actress emotional tmovh 2714310 2026 12 04",
+      "amitabh bachchans bungalow jalsa receives bomb threat mumbai police on high alert ytvd 2714274 2026 12 04",
+      "pooja is set to surrender today ytvd 2713856 2026 12 04",
+      "bihar board 2027 exam dates out for class 10 12 check complete schedule article 156611805",
+      "amid diljit dosanjh alcohol song row sunidhi chauhan slams double standards rules should apply to everyone article 156613477"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 345,
+     "detail": "363 stories, 1 duplicates removed, 196 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T22:53:19Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Maatrubhumi Day 1 Box Office Collection: Salman Khan Starrer Opens At Rs 6.75 Crore",
+      "Marshals Showrunner Shares Optimistic Season 3 Update as Current Episodes Wrap Filming",
+      "The Angry Birds Movie 3 Unveils Star-Studded Voice Cast and Character Posters Ahead of India Release",
+      "Sony Unveils First Teaser And Poster For Spider-Man: Beyond the Spider-Verse"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-04T01:51:47Z",
-    "run_id": "47246878407",
-    "status": "success",
-    "checked": {
-     "candidates": 526,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 523, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,32 +1900,27 @@
      "detail": "now 540, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T22:53:19Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 543,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 540, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-04T00:55:39Z",
-    "run_id": "47238975293",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "w525re",
-      "c2c58t",
-      "k39i4v",
-      "pouz68",
-      "1hu916n"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2428,27 +2405,30 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T23:02:31Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "5l0oyo",
+      "1xs4g5z",
+      "1u2h19l"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T00:06:57Z",
-    "run_id": "47230997850",
-    "status": "success",
-    "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 774 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2862,19 +2842,27 @@
      "detail": "+0 new rows, 5 updated rows, 778 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T23:02:27Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 813,
+     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3111,32 +3099,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-04T00:55:39Z",
-    "run_id": "47238975293",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "YouTube Secures Exclusive Five-Year Rights to Broadcast the Oscars Starting in 2029",
-      "Marvel and Electronic Arts Reveal New Iron Man Video Game Ahead of 2027 Release",
-      "Avengers: Secret Wars Principal Photography Officially Underway At Pinewood Studios",
-      "'Ramayana: Rise of a Legend' Crosses Rs 1,881 Crore Worldwide on Day 29 as Supreme Court Dismisses Certification Petition"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3667,19 +3642,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T23:02:30Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Sony Unveils First Teaser And Poster For Spider-Man: Beyond the Spider-Verse",
+      "Maatrubhumi Day 1 Box Office Collection: Salman Khan Starrer Opens At Rs 6.75 Crore",
+      "Marshals Showrunner Shares Optimistic Season 3 Update as Current Episodes Wrap Filming",
+      "The Angry Birds Movie 3 Unveils Star-Studded Voice Cast and Character Posters Ahead of India Release"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3955,19 +3943,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4287,31 +4275,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T23:52:31Z",
-    "run_id": "47230997850",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 299 still unprocessed; today by category: movies 15/6, tv_dramas 19/4, episodes 2/2, box_office 16/6, celebrities_events 19/5, upcoming_releases 6/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "‘Eetha’ Leads Salman Khan’s ‘Maatrubhumi’ in Opening Day Advance Bookings",
-      "Anthony Mackie Clarifies Steve Rogers And Sam Wilson Dynamics In Avengers: Doomsday",
-      "Understanding Team Doom: The MCU Fan Theory Linking Doctor Strange, Hulk, Scarlet Witch, and Captain Marvel",
-      "Marvel Announces The Marvel Universe Kills Deadpool Crossover Event"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4816,26 +4792,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T22:53:18Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 345 still unprocessed; today by category: movies 16/6, tv_dramas 14/4, episodes 0/2, box_office 16/6, celebrities_events 19/5, upcoming_releases 8/4, ott_streaming 10/4, trailers 4/3, awards 3/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Maatrubhumi Day 1 Box Office Collection: Salman Khan Starrer Opens At Rs 6.75 Crore",
+      "Marshals Showrunner Shares Optimistic Season 3 Update as Current Episodes Wrap Filming",
+      "The Angry Birds Movie 3 Unveils Star-Studded Voice Cast and Character Posters Ahead of India Release",
+      "Sony Unveils First Teaser And Poster For Spider-Man: Beyond the Spider-Verse"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T23:53:52Z",
-    "run_id": "47230997850",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5142,24 +5123,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T22:54:44Z",
+    "run_id": "47441717758",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 71,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 407,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5504,24 +5487,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 452,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5866,19 +5849,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 22,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6128,19 +6116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6375,19 +6363,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6672,19 +6660,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6925,19 +6913,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7167,19 +7155,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7432,31 +7420,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-02T23:51:37Z",
-    "run_id": "46998217260",
-    "status": "success",
-    "checked": {
-     "candidates": 638,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 624"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7963,19 +7939,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-04T22:53:45Z",
+    "run_id": "47441717758",
+    "status": "success",
+    "checked": {
+     "candidates": 646,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 629"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8215,19 +8203,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-04T00:07:15Z",
-    "run_id": "47230997850",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8457,8 +8445,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T23:02:40Z",
+    "run_id": "47441717758",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-04T21:57:19Z"
+ "updated_at": "2026-12-04T23:02:40Z"
 }
