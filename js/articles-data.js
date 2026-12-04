@@ -298637,11 +298637,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Pawan Singh",
-      "Pawan Singh biography",
-      "Pawan Singh MLC Bihar",
-      "Lollipop Lagelu singer",
-      "Pawan Singh political journey"
+      "Pawan Singh Bihar Legislative Council",
+      "Pawan Singh Bhojpuri singer",
+      "Pawan Singh journey to politics",
+      "Pawan Singh Arrah Bihar"
     ],
     "images": [
       {
@@ -298833,10 +298832,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gunmaaster G9 box office collection",
-      "Emraan Hashmi Genelia Deshmukh film",
-      "Gunmaaster G9 Monday collection",
-      "Gunmaaster G9 day 4 collection"
+      "Gunmaaster G9 box office day 4",
+      "Emraan Hashmi Gunmaaster G9 collection",
+      "Gunmaaster G9 Monday dip",
+      "Gunmaaster G9 domestic net"
     ],
     "images": [
       {
@@ -298931,8 +298930,8 @@ window.FA_ARTICLES = {
     "keywords": [
       "Aakasamlo Oka Tara box office",
       "Dulquer Salmaan Aakasamlo Oka Tara",
-      "Aakasamlo Oka Tara collection",
-      "Im Game box office"
+      "Aakasamlo Oka Tara 64 crore",
+      "Dulquer Salmaan Telugu drama"
     ],
     "images": [
       {
@@ -299022,10 +299021,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Star Wars Starfighter trailer",
-      "Ryan Gosling Star Wars",
-      "Kade Auberon Starfighter",
-      "Star Wars Starfighter Disney"
+      "Ryan Gosling Star Wars Starfighter",
+      "Star Wars Starfighter trailer moment",
+      "Ryan Gosling crotch-grab Star Wars",
+      "Star Wars Starfighter Disney trailer"
     ],
     "images": [
       {
@@ -299111,9 +299110,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Cosmic Samson box office",
-      "Hail Mary box office collection",
-      "Sandeep Pradeep film",
-      "Kunchacko Boban movie"
+      "Hail Mary Malayalam movie",
+      "Sandeep Pradeep Kunchacko Boban films",
+      "Cosmic Samson Hail Mary weekday drop"
     ],
     "images": [
       {
@@ -299213,9 +299212,8 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Bigg Boss 20 Episode 86",
-      "Love Gill ScoutOP",
+      "Love Gill Bigg Boss 20",
       "Bigg Boss 20 family week",
-      "Kanika Mann captaincy",
       "Salman Khan Bigg Boss 20"
     ],
     "images": [
@@ -299309,10 +299307,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Dune 3 premiere weather delay",
-      "Timothee Chalamet Zendaya Dune 3",
-      "Dune: Part Three Los Angeles premiere",
-      "Denis Villeneuve Dune 3 cast"
+      "Dune Part Three cast Los Angeles",
+      "Timothee Chalamet Zendaya Dune",
+      "Dune Part Three SiriusXM Studios",
+      "Dune Part Three premiere delay"
     ],
     "images": [
       {
@@ -299442,11 +299440,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Panchayat Season 5",
-      "O Saathi Re",
-      "Pride and Prejudice Netflix",
-      "Trinity Netflix",
-      "The Man with the Bag"
+      "new OTT releases this week",
+      "Panchayat Season 5 streaming",
+      "O Saathi Re streaming platform",
+      "Trinity Netflix release"
     ],
     "images": [
       {
@@ -299532,10 +299529,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chae Jong Hyeop",
-      "Unnamed Lamp",
-      "Unnamed Lamp drama",
-      "Chae Jong Hyeop historical drama"
+      "Chae Jong Hyeop Unnamed Lamp",
+      "Unnamed Lamp KBS2 drama",
+      "Chae Jong Hyeop historical drama",
+      "Unnamed Lamp cast"
     ],
     "images": [
       {
@@ -299624,10 +299621,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
+      "Ryan Gosling Star Wars Starfighter",
       "Star Wars Starfighter teaser trailer",
-      "Ryan Gosling Star Wars film",
       "Shawn Levy Star Wars Starfighter",
-      "Star Wars Starfighter release date"
+      "Ryan Gosling bounty-hunted pilot"
     ],
     "images": [
       {
@@ -299735,9 +299732,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "The Invite Gotham Awards",
-      "2026 Gotham Awards winners",
-      "The Invite Best Feature",
-      "Gotham Awards Manhattan"
+      "36th Annual Gotham Awards",
+      "The Invite best feature",
+      "Gotham Awards Manhattan winners"
     ],
     "images": [
       {
@@ -299822,10 +299819,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "OM Box Office Collection",
-      "Dhanush Operation Mole",
-      "OM Day 11 Collection",
-      "Mammootty Operation Mole"
+      "OM Operation Mole box office",
+      "Dhanush Mammootty OM Operation Mole",
+      "OM Operation Mole 125 crore",
+      "Operation Mole second Monday collections"
     ],
     "images": [
       {
@@ -299922,10 +299919,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha film",
-      "Shraddha Kapoor Eetha",
-      "Vithabai Narayangaonkar biopic",
-      "Eetha CBFC certificate"
+      "Shraddha Kapoor Eetha film",
+      "Eetha UA 16+ certification",
+      "Laxman Utekar Eetha movie",
+      "Shraddha Kapoor Vithabai Narayangaonkar"
     ],
     "images": [
       {
@@ -300129,11 +300126,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Apoorva Lakhia Maatrubhumi",
+      "Salman Khan Maatrubhumi river-crossing",
+      "Apoorva Lakhia Salman Khan Ladakh",
       "Maatrubhumi May War Rest in Peace",
-      "Chitrangada Singh Maatrubhumi",
-      "Battle of Galwan movie"
+      "Salman Khan Maatrubhumi shoot"
     ],
     "images": [
       {
@@ -300213,10 +300209,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Alike tvN drama",
-      "Lim Ji Yeon Alike",
-      "Wi Ha Joon Alike",
-      "Kim In Young No Young Seob"
+      "Lim Ji Yeon Wi Ha Joon Alike",
+      "Alike tvN revenge drama",
+      "Lim Ji Yeon new tvN drama",
+      "Wi Ha Joon Alike cast"
     ],
     "images": [
       {
@@ -328940,5 +328936,407 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 02:36:12 GMT"
+  },
+  "3xmmm": {
+    "id": "3xmmm",
+    "type": "news",
+    "headline": "Supreme Court Dismisses Legal Challenge Against Ranbir Kapoor's Ramayana",
+    "dek": "The apex court declines to entertain a petition alleging character distortions and commercial misuse of the ancient text in the recent cinematic release.",
+    "body": [
+      {
+        "h": "Supreme Court Rejects Legal Plea",
+        "p": [
+          "The highest judicial authority in India has formally dismissed a petition that sought to challenge the narrative choices of a major cinematic production. The legal action targeted the cinematic adaptation of the ancient epic, arguing that the project featured inaccurate portrayals of traditional source material.",
+          "A judicial panel evaluated the grievance and decided against moving forward with the case. The decision effectively shuts down attempts to stall or penalize the creators through this particular legal avenue."
+        ]
+      },
+      {
+        "h": "Details of the Petitioner's Claims",
+        "p": [
+          "The legal challenge was brought forward by an individual named Manoj Singh Thakur against the Union of India. The petitioner argued that the film strayed significantly from the traditional accounts found within the Valmiki Ramayana, pointing out numerous discrepancies that allegedly disrespected the epic.",
+          "Legal representation for the petitioner compiled a structured list highlighting specific plot departures. These points formed the core of the argument presented before the judges during the hearing."
+        ]
+      },
+      {
+        "h": "Specific Objections Raised in Court",
+        "p": [
+          "Among the contested elements, the petitioner's counsel pointed to nine distinct instances that supposedly contradicted established narratives. Particular emphasis was placed on unusual character depictions, such as the presentation of Ravana and other figures from the sacred text.",
+          "The court submissions outlined claims that certain key figures were cast in roles that inverted their traditional morality or standing. The arguments drew upon oral histories passed down through generations to support the contested points."
+        ]
+      },
+      {
+        "h": "Allegations of Commercial Distortion",
+        "p": [
+          "Beyond narrative complaints, the petitioner argued that the alterations were implemented deliberately for financial gain. The lawyer representing the case suggested that modifying sacred text for box office appeal sets a negative precedent.",
+          "The legal team asserted that the project risked misleading audiences by presenting altered storylines under the guise of an authentic adaptation, urging judicial intervention to curb such practices."
+        ]
+      },
+      {
+        "h": "Judicial Response and Bench Details",
+        "p": [
+          "The bench presiding over the matter consisted of Justices Vikram Nath, Sandeep Mehta, and Aparesh Kumar Singh. After reviewing the arguments, the justices declined to entertain the petition.",
+          "The bench chose not to grant relief or issue notices based on the submitted grievances, bringing a swift end to the proceedings initiated by the petitioner."
+        ]
+      },
+      {
+        "h": "Cast and Crew Behind the Adaptation",
+        "p": [
+          "The film at the center of the controversy is directed by Nitesh Tiwari and hit theater screens. The star-studded cast features prominent actors in pivotal roles, including Ranbir Kapoor as Rama, Sai Pallavi as Sita, and Yash as Ravana.",
+          "During the legal proceedings, the film's production side was represented by a robust team of advocates, ensuring their interests were defended against the challenge."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Supreme Court has rejected a petition filed by Manoj Singh Thakur challenging the film Ramayana for alleged character distortions and commercial misuse of the Valmiki text. The bench comprising Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh refused to entertain the plea, leaving the theatrical release directed by Nitesh Tiwari and starring Ranbir Kapoor, Sai Pallavi, and Yash unaffected."
+        ]
+      }
+    ],
+    "facts": [
+      "The Supreme Court of India rejected a petition challenging the film Ramayana.",
+      "The petition was filed by Manoj Singh Thakur against the Union of India.",
+      "The bench comprised Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh.",
+      "The hearing took place on Thursday, December 3.",
+      "The petitioner's counsel highlighted nine instances of alleged contradiction.",
+      "The film was released in theatres on November 5.",
+      "The movie is directed by Nitesh Tiwari.",
+      "The cast includes Ranbir Kapoor as Rama, Sai Pallavi as Sita, and Yash as Ravana.",
+      "The producers were represented by advocates Ameet Naik, Madhu Gadodia, Mahesh Agarwal, Chirag, Aryan Garg, and Amartya Modi."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Nitesh Tiwari",
+        "Manoj Singh Thakur",
+        "Vikram Nath",
+        "Sandeep Mehta",
+        "Aparesh Kumar Singh",
+        "Ameet Naik",
+        "Madhu Gadodia",
+        "Mahesh Agarwal",
+        "Chirag",
+        "Aryan Garg",
+        "Amartya Modi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Valmiki Ramayana"
+      ]
+    },
+    "keywords": [
+      "Ramayana film Supreme Court",
+      "Ranbir Kapoor Ramayana",
+      "Manoj Singh Thakur petition",
+      "Nitesh Tiwari Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/SC-rejects-petition-againts-Ramayana.jpeg",
+        "caption": "Supreme Court Dismisses Legal Challenge Against Ranbir Kapoor's Ramayana",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 08:51:06 +0200"
+  },
+  "ndlm88": {
+    "id": "ndlm88",
+    "type": "news",
+    "headline": "Avengers: Doomsday Trailer Reveals the True Identity of Endgame's N00bmaster69 in Fortnite Crossover",
+    "dek": "Marvel has settled a seven-year-old mystery from Avengers: Endgame by tying the infamous gamer tag N00bmaster69 to a familiar MCU face through a new Fortnite promotional trailer.",
+    "body": [
+      {
+        "h": "Unraveling a Seven-Year-Old Gaming Mystery",
+        "p": [
+          "Marvel Studios has finally addressed a lingering question that originated in the 2019 blockbuster Avengers: Endgame. For nearly seven years, fans have wondered who exactly was hiding behind the gamertag N00bmaster69, the unseen online player who relentlessly harassed Korg before Thor stepped in to issue a stern virtual warning.",
+          "That memorable comedic interaction quickly became one of the most frequently quoted gags from the film. Now, a promotional campaign for an upcoming cinematic crossover has looped back to that running joke, giving audiences a surprising answer regarding the true owner of the notorious account."
+        ]
+      },
+      {
+        "h": "A Virtual Showdown in Fortnite",
+        "p": [
+          "The long-awaited reveal took place within a promotional Fortnite match featuring actors Chris Hemsworth and Simu Liu. The two Marvel stars squared off inside the popular video game to build excitement for the upcoming Avengers: Doomsday crossover event.",
+          "During the match, Hemsworth continued to insist that the N00bmaster69 account was nothing more than a scripted invention for the movies. However, Liu playfully pushed back against that claim, teasing that the gamertag actually belonged to a prominent online streamer."
+        ]
+      },
+      {
+        "h": "The Surprising Connection to Chris Evans",
+        "p": [
+          "As the virtual gameplay continued, Liu dramatically grabbed Mjolnir mid-match and declared himself worthy of wielding the hammer. Hemsworth muttered in response that it seemed everyone was able to lift the legendary weapon these days.",
+          "Liu then dropped the pivotal revelation, claiming that N00bmaster69 was simply a fictional character designed to continuously defeat Hemsworth's character. When Hemsworth questioned how Liu could possibly possess that insider knowledge, Liu cited Chris Evans as the confidential source of his information."
+        ]
+      },
+      {
+        "h": "Simu Liu Steps Into the N00bmaster69 Role",
+        "p": [
+          "Following the revelation, the Shang-Chi actor abruptly announced that he had a prior commitment and exited the match. He then donned the specific skin of N00bmaster69, delivering a cheeky twist that caught many viewers entirely off guard.",
+          "The lighthearted sketch played on the humorous dynamic between MCU actors while also nodding to other surprising casting shifts within the franchise, such as the Iron Man actor stepping into the role of Doctor Doom."
+        ]
+      },
+      {
+        "h": "Fortnite Infinite and the Avengers: Doomsday Crossover",
+        "p": [
+          "The official Avengers social media channels announced the collaboration with a specific caveat clarifying that N00bmaster69 will not actually make an appearance in the upcoming film. Instead, the crossover arrives as part of Fortnite Infinite: Battle Royale.",
+          "The launch date for this massive gaming update falls on December 5, marking a major reboot for the game that officially retires the long-running chapter system following the conclusion of Chapter 7."
+        ]
+      },
+      {
+        "h": "Promotional Buildup and Key Character Appearances",
+        "p": [
+          "Doctor Doom serves as the central anchor for the Fortnite crossover, appearing in his movie armor alongside prominent heroes like Thor, Cyclops, and Loki in the official key art for the event. Meanwhile, the theatrical release of Avengers: Doomsday is scheduled for December 18.",
+          "Additional promotional footage has highlighted other character interactions, including Simu Liu's Shang-Chi battling Gambit on a bus, and Hemsworth's Thor greeting the expanded roster with the bewildered remark that he does not recognize half of the new team members."
+        ]
+      },
+      {
+        "h": "Wider Marketing Campaign Across Global Platforms",
+        "p": [
+          "The recent gaming push is part of a much broader, highly visible promotional rollout for the upcoming Marvel film. Prior to the Fortnite integration, mysterious sightings of Doctor Doom were reported across Google searches.",
+          "Further marketing efforts spanned unconventional locations, including a prominent display at the Las Vegas Sphere and a special crossover appearance during WWE's Disney World takeover event."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel used a new Fortnite promotional trailer featuring Chris Hemsworth and Simu Liu to playfully answer a lingering mystery from Avengers: Endgame regarding the true identity of N00bmaster69. The crossover coincides with the launch of Fortnite Infinite on December 5, building anticipation for the theatrical release of Avengers: Doomsday on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Endgame was released in 2019.",
+      "Chris Hemsworth and Simu Liu appeared in a Fortnite promotional trailer.",
+      "Fortnite Infinite: Battle Royale launches on December 5.",
+      "Avengers: Doomsday is releasing on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Simu Liu",
+        "Chris Evans",
+        "Devanshi Basu"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Fortnite",
+        "Shang-Chi"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday Fortnite trailer",
+      "N00bmaster69 identity Endgame",
+      "Chris Hemsworth Simu Liu Fortnite",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-04T085950.406.webp?resize=1200,630",
+        "caption": "Avengers: Doomsday Trailer Reveals the True Identity of Endgame's N00bmaster69 in Fortnite Crossover",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 03:33:56 +0000"
+  },
+  "jpag2b": {
+    "id": "jpag2b",
+    "type": "news",
+    "headline": "Eetha OTT Release Platform: Where To Watch Shraddha Kapoor's Biographical Musical Drama Online",
+    "dek": "Shraddha Kapoor's biographical musical drama Eetha heads to Netflix after its theatrical run, tracing the life of legendary Tamasha artist Vithabai Bhau Mang Narayangaonkar.",
+    "body": [
+      {
+        "h": "Theatrical Debut And Digital Plans",
+        "p": [
+          "Shraddha Kapoor's new biographical musical drama titled Eetha has arrived on the big screen, bringing an engaging real-life story to audiences. While the feature makes its grand theatrical debut on December 4, 2026, many viewers are already looking forward to its eventual digital release.",
+          "Fans who prefer experiencing cinema from the comfort of their homes have been curious about the streaming destination. Industry expectations point toward a digital premiere on Netflix once the movie concludes its cinema run."
+        ]
+      },
+      {
+        "h": "Discovering The Streaming Destination",
+        "p": [
+          "The streaming platform's identity was revealed through trailer credits displayed during theatrical screenings of other films. This visible link in the promo indicates that Netflix will serve as the official digital home for the biographical feature.",
+          "Although the online premiere details have begun circulating, the exact streaming date has not received official confirmation from the makers yet, leaving audiences waiting for a definitive announcement."
+        ]
+      },
+      {
+        "h": "Expected OTT Release Timeline",
+        "p": [
+          "Following its exclusive theatrical window starting December 4, 2026, the film is anticipated to make its way to the internet. Hindi language releases typically maintain an eight-week gap between theatrical and digital premieres.",
+          "Depending on individual distribution arrangements and release strategies, viewers might expect the title to land on the streaming platform around late January 2027 if it adheres to the standard timeline."
+        ]
+      },
+      {
+        "h": "Plot And Real-Life Inspiration",
+        "p": [
+          "Directed by Laxman Utekar, the 2026 Hindi feature is a biographical musical drama that spans four decades. The narrative follows the extraordinary journey of legendary Marathi folk performer Vithabai Bhau Mang Narayangaonkar.",
+          "Famously known as the Empress of Tamasha, Vithabai's story explores her humble beginnings, her struggles against social prejudice, personal heartbreaks, and her immense sacrifices to preserve traditional folk theatre."
+        ]
+      },
+      {
+        "h": "Memorable Moments And Production",
+        "p": [
+          "The film highlights remarkable episodes from the protagonist's life, including her fierce determination to continue performing on stage even after going into labor backstage during a live show.",
+          "The project is backed by producers Maddock Films and Kathputli Creations. It features a musical score composed by Ajay-Atul, lyrics penned by Amitabh Bhattacharya, and choreography designed by Vaibhavi Merchant."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Technical Details",
+        "p": [
+          "Shraddha Kapoor leads the ensemble as the iconic folk artist, supported by a talented cast that includes Randeep Hooda, Nana Patekar, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Akshara Singh, Ishtiyak Khan, Anant Joshi, and Ulka Gupta.",
+          "The Central Board of Film Certification has granted the film a UA 16+ rating. The feature carries an approximate runtime of 2 hours and 52 minutes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor stars in the biographical musical drama Eetha directed by Laxman Utekar, which releases in theatres on December 4, 2026. Trailer credits indicate that Netflix will serve as the film's digital streaming home following its theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha releases in theatres on December 4, 2026.",
+      "Shraddha Kapoor stars as Vithabai Bhau Mang Narayangaonkar.",
+      "The film is directed by Laxman Utekar.",
+      "Netflix is expected to stream the film after its theatrical run.",
+      "The runtime is approximately 2 hours and 52 minutes.",
+      "The film has a UA 16+ certification."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Nana Patekar",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Akshara Singh",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Ulka Gupta",
+        "Ajay-Atul",
+        "Amitabh Bhattacharya",
+        "Vaibhavi Merchant"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha OTT release platform",
+      "Shraddha Kapoor Eetha film",
+      "Eetha Netflix streaming",
+      "Vithabai Bhau Mang Narayangaonkar movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156606847,thumbsize-222852,width-1280,height-720,resizemode-75/156606847.jpg",
+        "caption": "Eetha OTT Release Platform: Where To Watch Shraddha Kapoor's Biographical Musical Drama Online",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T03:52:36Z"
+  },
+  "a3jeih": {
+    "id": "a3jeih",
+    "type": "news",
+    "headline": "Panchayat Season 5 Receives Tremendous Praise on Social Media as Viewers Hail It as the Best Installment Yet",
+    "dek": "Fans and critics are flooding X with glowing reviews for the fifth season of Panchayat, starring Jitendra Kumar and Neena Gupta on Amazon Prime Video.",
+    "body": [
+      {
+        "h": "The Return of Phulera",
+        "p": [
+          "The beloved comedy-drama series Panchayat has officially returned for its fifth season, bringing audiences back to the charming fictional village of Phulera. The latest instalment continues to explore the familiar blend of rural politics, interpersonal drama, and everyday humor that has captivated audiences since the show's inception.",
+          "Viewers are once again reunited with the iconic ensemble cast led by Jitendra Kumar, Neena Gupta, and Raghubir Yadav. The release on Amazon Prime Video has immediately generated immense online buzz, establishing the series firmly back into the cultural conversation."
+        ]
+      },
+      {
+        "h": "Social Media Reaction and Fan Praise",
+        "p": [
+          "Social media platforms, particularly X, have been flooded with enthusiastic responses from viewers praising the writing, emotional depth, and performances. Many fans have gone so far as to label Season 5 as the finest installment of the series so far, highlighting its heartwarming entertainment value.",
+          "Netizens have expressed deep emotional connections to the residents of Phulera, noting that the storytelling feels lived-in rather than merely watched. Several users remarked on the overwhelming nostalgia the new episodes bring, comparing the release of each season to the anticipation of childhood summer holidays."
+        ]
+      },
+      {
+        "h": "Political Shifts in Phulera",
+        "p": [
+          "The narrative picks up in the aftermath of local election results, bringing significant leadership changes to the village. Bhushan Sharma and Kranti Devi have taken over the roles of Pradhan and Pradhan-Pati, displacing the previous leaders Brij Bhushan Dubey and Manju Devi.",
+          "These political shifts create friction as Brij Bhushan struggles to cope with his defeat and retreats from public life. Meanwhile, Abhishek Tripathi continues his duties as the village secretary while Madhav assumes the new responsibility of Up-Pradhan."
+        ]
+      },
+      {
+        "h": "Romance and Relationship Challenges",
+        "p": [
+          "Alongside political maneuvering, romantic developments take center stage in the fifth season. The dynamic between Rinki and Abhishek Tripathi faces new trials when Rinki receives an unexpected marriage proposal from DSP Rakesh.",
+          "While her family evaluates the prospective match, Abhishek remains hesitant to approach them about his own feelings because he has not yet cleared his MBA interview. This romantic tension adds an engaging layer of personal conflict to the narrative."
+        ]
+      },
+      {
+        "h": "Cast and Character Dynamics",
+        "p": [
+          "The returning cast members continue to deliver standout performances that anchor the series in authenticity. Faisal Malik reprises his role as Prahlad Pandey, stepping in to help Manju Devi and Rinki when they grow concerned about Brij Bhushan's withdrawal from society.",
+          "The chemistry among the primary actors remains a core strength of the show, keeping viewers heavily invested in the personal trials and triumphs of the Phulera community."
+        ]
+      },
+      {
+        "h": "Looking Toward the Future",
+        "p": [
+          "Discussion among the fanbase has already turned toward the eventual conclusion of the series. Some enthusiastic viewers have suggested that the show only requires one more season to reach a natural and satisfying narrative ending.",
+          "For now, audiences are thoroughly enjoying the current offerings on Amazon Prime Video, celebrating the continuation of one of India's most popular contemporary streaming series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Panchayat Season 5 has officially premiered on Amazon Prime Video to an overwhelmingly positive response from fans on X. The latest episodes showcase major political shifts in Phulera alongside new romantic hurdles for Abhishek and Rinki, prompting viewers to call it the best season yet."
+        ]
+      }
+    ],
+    "facts": [
+      "Panchayat Season 5 was released on Amazon Prime Video on December 3, 2026.",
+      "Season 4 came out in 2025.",
+      "Bhushan Sharma and Kranti Devi take over as Pradhan and Pradhan-Pati.",
+      "Brij Bhushan Dubey and Manju Devi are replaced following the election results.",
+      "Abhishek Tripathi continues working as the village secretary.",
+      "Madhav takes up the position of Up-Pradhan.",
+      "Rinki receives a marriage proposal from DSP Rakesh."
+    ],
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Neena Gupta",
+        "Raghubir Yadav",
+        "Faisal Malik",
+        "Durgesh Kumar",
+        "Sunita Rajwar",
+        "Sanvikaa",
+        "Abhishek Tripathi",
+        "Manju Devi",
+        "Bhushan Sharma",
+        "Kranti Devi",
+        "Brij Bhushan Dubey",
+        "Madhav",
+        "Rinki",
+        "Prahlad Pandey",
+        "DSP Rakesh"
+      ],
+      "titles": [
+        "Panchayat"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Jitendra Kumar Panchayat",
+      "Neena Gupta Panchayat",
+      "Panchayat Amazon Prime Video",
+      "Phulera village Panchayat"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156605794,thumbsize-947694,width-1280,height-720,resizemode-75/156605794.jpg",
+        "caption": "Panchayat Season 5 Receives Tremendous Praise on Social Media as Viewers Hail It as the Best Installment Yet",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T03:52:36Z"
   }
 };
