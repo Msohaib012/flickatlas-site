@@ -331978,5 +331978,379 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-04T01:00:30-08:00"
+  },
+  "g5k8p0": {
+    "id": "g5k8p0",
+    "type": "news",
+    "headline": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Run",
+    "dek": "Headlined by Ranbir Kapoor, Yash, and Sai Pallavi, the magnum opus has crossed the 1903 crore mark globally on its 29th day.",
+    "body": [
+      {
+        "h": "Milestone Achieved on Day 29",
+        "p": [
+          "The theatrical run of Ramayana continues to shatter records as the epic feature reaches its 29th day. On the fifth Thursday, the big-budget project crossed a major global financial threshold, cementing its place in cinema history.",
+          "Despite questions regarding its box-office success definitions, the feature has accumulated numerous achievements. Entering the 1900-crore club stands out as its most significant feat during the initial theatrical window."
+        ]
+      },
+      {
+        "h": "Global and Domestic Numbers",
+        "p": [
+          "During day 29, the Bollywood production brought in 5.31 crore within domestic markets, while international territories contributed an additional 2 crore. This brought the combined global gross for the single day to 7.31 crore.",
+          "The fourth week alone accounted for 100.67 crore globally. Total domestic gross figures currently sit at 1280.27 crore, while overseas markets have contributed 623.5 crore to the overall tally."
+        ]
+      },
+      {
+        "h": "Comprehensive Collection Breakdown",
+        "p": [
+          "A detailed look at the financial metrics reveals specific totals across various categories. The domestic net collection has reached 1084.97 crore.",
+          "When factoring in domestic gross alongside international earnings, the cumulative worldwide gross stands at an impressive 1903.77 crore."
+        ]
+      },
+      {
+        "h": "Historical Significance and Dangal Comparison",
+        "p": [
+          "By crossing the 1900 crore milestone on day 29, the feature became the very first Indian film to achieve this level during its initial phase of release. While Dangal previously crossed this threshold, it required a second theatrical phase utilizing the Chinese market.",
+          "At present, the film holds the position of the second-highest-grossing Indian movie globally. It requires an additional 166.53 crore to surpass the all-time record currently held by Dangal."
+        ]
+      },
+      {
+        "h": "Top Grossing Indian Films Worldwide",
+        "p": [
+          "The upper echelon of global Indian grossers features several notable titles. Dangal leads the list with 2070.3 crore, followed closely by Ramayana at 1903.77 crore.",
+          "Other prominent features in the top tier include Dhurandhar 2 at 1850.88 crore, Baahubali 2 at 1788.06 crore, and Pushpa 2 at 1764.85 crore."
+        ]
+      },
+      {
+        "h": "Contenders and Lower Ranks",
+        "p": [
+          "Further down the list of top grossers are titles like Dhurandhar with 1354.9 crore and RRR holding 1275.51 crore. KGF Chapter 2, Jawan, and Pathaan also secure positions within the top ten global earners.",
+          "The sustained momentum of the cast and crew's project highlights the changing landscape of global box office milestones for domestic cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has made history on its 29th day by becoming the first Indian film to enter the 1900 crore club during its initial theatrical run. Headlined by Ranbir Kapoor, Yash, and Sai Pallavi, the feature reached a worldwide gross of 1903.77 crore, positioning it as the second-highest-grossing Indian film of all time behind Dangal."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana reached the 1900 crore club worldwide on its 29th day, which was a fifth Thursday.",
+      "The film grossed 5.31 crore in India and 2 crore internationally on day 29, totaling 7.31 crore globally.",
+      "The fourth-week collection of the film was 100.67 crore.",
+      "Total domestic gross stands at 1280.27 crore, with an India net of 1084.97 crore.",
+      "Overseas gross collection is 623.5 crore, bringing the total worldwide gross to 1903.77 crore.",
+      "Dangal holds the top spot among Indian grossers worldwide with 2070.3 crore.",
+      "The film needs 166.53 crore more to beat Dangal's worldwide record."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Allu Arjun"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dangal",
+        "Dhurandhar 2",
+        "Baahubali 2",
+        "Pushpa 2",
+        "Dhurandhar",
+        "RRR",
+        "KGF Chapter 2",
+        "Jawan",
+        "Pathaan",
+        "Kantara"
+      ]
+    },
+    "keywords": [
+      "Ramayana",
+      "Ramayana box office",
+      "Ranbir Kapoor Yash Sai Pallavi",
+      "Ramayana worldwide collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-worldwide-box-office-day-29-makes-history-as-first-indian-film-to-enter-1900-crore-club-in-its-first-phase-of-release.jpg",
+        "caption": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Run",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:08:42 +0000"
+  },
+  "1xs4g5z": {
+    "id": "1xs4g5z",
+    "type": "news",
+    "headline": "Zendaya Refers to Tom Holland as Her Husband Publicly for the First Time",
+    "dek": "During a recent video appearance, actor Zendaya accidentally used the term husband while talking about her phone lock screen, giving fans a glimpse into her married life.",
+    "body": [
+      {
+        "h": "The Accidental Public Reveal",
+        "p": [
+          "Hollywood actor Zendaya has given fans a direct window into her private life by publicly referring to Tom Holland as her husband for the first time. The casual reference came to light during a promotional video appearance for Vogue.",
+          "While showcasing the various items stored inside her Louis Vuitton bag, Zendaya pulled out her smartphone and began describing the picture featured on her display. She mentioned that her husband and their two dogs were pictured together looking very cute."
+        ]
+      },
+      {
+        "h": "Details of Their Pets and Lock Screen",
+        "p": [
+          "The actor elaborated on the image, identifying their two dogs as Phil, a pocket bully, and Noon, a mini schnauzer. She explained that the photograph typically captures all three of them together in a single frame.",
+          "Zendaya later clarified a minor detail regarding her actual configuration, noting that her true home screen features a photograph of her grandmother instead, though the comment about her spouse quickly captured public attention."
+        ]
+      },
+      {
+        "h": "Balancing Stardom and Private Life",
+        "p": [
+          "Despite immense public curiosity, Zendaya has consistently maintained boundaries regarding her relationship with Tom. In an earlier interview on a podcast, she acknowledged the deep parasocial investment from fans who watched them grow up together on screen.",
+          "She expressed an understanding of this public interest but emphasized her desire to preserve certain aspects of her life. Keeping moments private allows both actors to protect the genuine joy within their family and relationship."
+        ]
+      },
+      {
+        "h": "Tom Holland's Earlier Comments",
+        "p": [
+          "Tom had previously addressed their marital status and relationship in several interviews earlier in the year. When asked about viral AI-generated wedding images, he spoke openly about what Zendaya means to him.",
+          "He previously referred to her as his best friend, finding immense comfort and support in her presence amidst the grueling demands of their high-profile entertainment careers before using the term husband publicly himself."
+        ]
+      },
+      {
+        "h": "A Look Back at Their Journey",
+        "p": [
+          "The couple initially crossed paths back in 2016 on the set of a major superhero production where Tom portrayed Peter Parker and Zendaya made her debut as the character MJ. Years of dating rumors finally culminated in public confirmation in 2021.",
+          "Speculation regarding an engagement intensified after a holiday proposal, followed by reports from stylists and sources confirming that the private wedding ceremony took place in Surrey, England."
+        ]
+      },
+      {
+        "h": "Current Career and Upcoming Projects",
+        "p": [
+          "Aside from personal milestones, Zendaya continues to focus heavily on her prominent acting career. She is currently occupied with promoting her upcoming cinematic release.",
+          "Her work schedule keeps her at the center of Hollywood attention, even as details regarding her personal life occasionally slip out during routine promotional appearances."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zendaya referred to Tom Holland as her husband for the first time publicly during a Vogue video appearance while describing her phone background. The couple, who met in 2016 and married privately in England, continue to balance intense public interest with a desire to keep their personal lives protected."
+        ]
+      }
+    ],
+    "facts": [
+      "Zendaya called Tom Holland her husband publicly for the first time during a Vogue video released on December 3, 2026.",
+      "The couple's two dogs are named Phil and Noon.",
+      "Zendaya and Tom Holland met in 2016 on the sets of Spider-Man: Homecoming.",
+      "They reportedly celebrated their wedding privately in Surrey, England, on August 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Tom Holland",
+        "Law Roach",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Spider-Man: Homecoming",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Zendaya Tom Holland husband",
+      "Zendaya Vogue video husband",
+      "Tom Holland Zendaya married",
+      "Zendaya pets Phil and Noon"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Emmys_1796373566019_IUaI_1796373566151_o5Nj_991c581c-1d33-43d7-af1a-41a1d3773250_UCgE.jpg",
+        "caption": "Zendaya Refers to Tom Holland as Her Husband Publicly for the First Time",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 16:05:34 +0530"
+  },
+  "1gvpk5b": {
+    "id": "1gvpk5b",
+    "type": "news",
+    "headline": "Why Chicago Med, Fire, and P.D. Did Not Air New Episodes This Week",
+    "dek": "NBC's popular One Chicago lineup was bumped from the schedule this week due to a major holiday broadcast, but the shows will soon return.",
+    "body": [
+      {
+        "h": "The One Chicago Absence on December 2",
+        "p": [
+          "Viewers tuning in for fresh instalments of their favourite medical, fire, and police dramas were met with disappointment when NBC left Chicago Med, Chicago Fire, and Chicago P.D. off the schedule.",
+          "This programming shift marked another week without new entries from the franchise, continuing a brief hiatus that had already kept the shows off the air for two consecutive weeks."
+        ]
+      },
+      {
+        "h": "Holiday Special Takes Over Primetime",
+        "p": [
+          "The reason behind the absence of the One Chicago dramas was NBC's broadcast of the annual Christmas in Rockefeller Center special.",
+          "The 94th edition of the holiday event took precedence in the Wednesday time slot, featuring the traditional tree lighting ceremony in New York City."
+        ]
+      },
+      {
+        "h": "Star-Studded Musical Performances",
+        "p": [
+          "The holiday celebration was hosted by Cynthia Erivo and offered viewers a wide array of festive musical acts.",
+          "Performers during the evening included Kelly Clarkson, Alanis Morissette, Brad Paisley, Wynonna Judd, Kirk Franklin, Alex Warren, EJAE, JYT, and the Radio City Rockettes."
+        ]
+      },
+      {
+        "h": "Midseason Finale Schedule",
+        "p": [
+          "Fans will not have to wait much longer for the franchise to resume its regular storytelling, as the shows are slated to return on December 9, 2026.",
+          "On this date, NBC will air the holiday midseason finales for all three dramas, marking the final night of new episodes for the franchise before the end of the year."
+        ]
+      },
+      {
+        "h": "Upcoming Winter Break",
+        "p": [
+          "Following the midseason finales on December 9, Chicago Med, Chicago Fire, and Chicago P.D. will embark on a three-week holiday break.",
+          "The hiatus means that audiences will need to wait until the new year before the next batch of fresh stories hits television screens."
+        ]
+      },
+      {
+        "h": "Return Date and Crossover Plans",
+        "p": [
+          "The following new episodes for the franchise are officially scheduled to air on Wednesday, January 6, 2027.",
+          "Furthermore, NBC has lined up a special three-show crossover event for January 13, 2027, bringing the medical, fire, and police storylines together in a single broadcast just one week after the series resume."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "NBC preempted the One Chicago Wednesday lineup on December 2 to air the Christmas in Rockefeller Center special. The three dramas will return for their midseason finales before taking a three-week holiday break and returning in January with a crossover event."
+        ]
+      }
+    ],
+    "facts": [
+      "NBC did not broadcast new episodes of Chicago Med, Chicago Fire, and Chicago P.D. on December 2, 2026.",
+      "The 94th Annual Christmas in Rockefeller Center special was hosted by Cynthia Erivo.",
+      "The three dramas are scheduled to return on December 9, 2026, for their holiday midseason finales.",
+      "The next new episodes after the break will air on Wednesday, January 6, 2027.",
+      "A crossover event featuring all three shows is scheduled for January 13, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Disheeta Maheshwari",
+        "Cynthia Erivo",
+        "Kelly Clarkson",
+        "Alanis Morissette",
+        "Brad Paisley",
+        "Wynonna Judd",
+        "Kirk Franklin",
+        "Alex Warren",
+        "EJAE",
+        "JYT"
+      ],
+      "titles": [
+        "Chicago Med",
+        "Chicago Fire",
+        "Chicago P.D.",
+        "Christmas in Rockefeller Center"
+      ]
+    },
+    "keywords": [
+      "Chicago Med",
+      "Chicago Fire",
+      "Chicago PD",
+      "Christmas in Rockefeller Center"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-20.jpg?resize=1200,630",
+        "caption": "Why Chicago Med, Fire, and P.D. Did Not Air New Episodes This Week",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:30:17 +0000"
+  },
+  "s0kkao": {
+    "id": "s0kkao",
+    "type": "news",
+    "headline": "Mayan – Beyond The Shadows Box Office Day 1: Jayasurya’s Film Opens 4.7x Higher Than His Previous Film Titans",
+    "dek": "Jayasurya returns to the big screen with Mayan – Beyond The Shadows, securing a strong opening day despite an initial slow start.",
+    "body": [
+      {
+        "h": "Introduction To The New Release",
+        "p": [
+          "Jayasurya has returned to theatres with his third film of the year, Mayan – Beyond The Shadows. This fantasy Malayalam project follows a successful run with Aadu 3 and an unsuccessful box office stint with Titans.",
+          "The supernatural mystery thriller was helmed by director Jithin K. Jose. Even though pre-release buzz remained limited, the movie managed to ignite interest at the ticket counters."
+        ]
+      },
+      {
+        "h": "Opening Day Collections And Occupancy",
+        "p": [
+          "Morning shows for the fantasy film started with limited occupancy. However, audience turnout increased significantly by the evening, resulting in packed screenings.",
+          "The feature accumulated 3.05 crore net within India on its first day, translating to 3.6 crore in gross collections. Across 968 shows, it recorded a 63 percent overall occupancy rate."
+        ]
+      },
+      {
+        "h": "Comparison With Previous Ventures",
+        "p": [
+          "Jayasurya's earlier 2026 film Titans suffered an underwhelming start and closed its theatrical run with 3.83 crore net in India. Remarkably, Mayan collected nearly 80 percent of that entire lifetime total on its very first day.",
+          "Although it did not surpass the massive start of Aadu 3, which had opened at 5.95 crore net in India, Mayan secured its place as the actor's second-biggest opener of the year."
+        ]
+      },
+      {
+        "h": "Plot And Cast Details",
+        "p": [
+          "The Malayalam supernatural mystery thriller centers on a grieving police officer. While investigating a missing-husband case, the protagonist uncovers elements of ancient black magic, soul transmigration, and assumed identities.",
+          "Alongside lead actor Jayasurya, the project features performances by Aiswarya Raj and Nyla Usha."
+        ]
+      },
+      {
+        "h": "Word Of Mouth And Franchise Plans",
+        "p": [
+          "Despite a subdued beginning, the film benefited greatly from positive word of mouth that spread rapidly among viewers. Audiences largely praised the feature as it picked up momentum.",
+          "Positioned as the opening installment of a planned franchise, the release is anticipated to maintain its upward trajectory through the opening weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Jayasurya is back in cinemas with the supernatural mystery thriller Mayan – Beyond The Shadows, directed by Jithin K. Jose. Despite a quiet start, positive word of mouth drove the film to earn 3.05 crore net in India on its opening day across 968 shows, establishing it as his second-biggest opener of 2026 behind Aadu 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan – Beyond The Shadows released on 2026-12-04.",
+      "Jayasurya is the lead actor of the film.",
+      "Jithin K. Jose is the director of the film.",
+      "The film earned 3.05 crore net in India on Day 1.",
+      "The gross collection on Day 1 was 3.6 crore.",
+      "The film registered 63 percent overall occupancy across 968 shows on Day 1.",
+      "Titans earned a lifetime total of 3.83 crore net in India.",
+      "Aadu 3 opened at 5.95 crore net in India.",
+      "Aiswarya Raj and Nyla Usha star in the film."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Jithin K. Jose",
+        "Aiswarya Raj",
+        "Nyla Usha"
+      ],
+      "titles": [
+        "Mayan – Beyond The Shadows",
+        "Aadu 3",
+        "Titans"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows box office",
+      "Jayasurya Mayan film Day 1 collection",
+      "Mayan Beyond The Shadows Malayalam movie",
+      "Jithin K Jose Mayan"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/mayan-beyond-the-shadows-box-office-day-1-jayasuryas-film-opens-4-7x-higher-than-his-previous-film-titans.jpg",
+        "caption": "Mayan – Beyond The Shadows Box Office Day 1: Jayasurya’s Film Opens 4.7x Higher Than His Previous Film Titans",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 10:42:57 +0000"
   }
 };
