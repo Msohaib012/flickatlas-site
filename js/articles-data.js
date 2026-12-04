@@ -329338,5 +329338,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-04T03:52:36Z"
+  },
+  "14g6q6k": {
+    "id": "14g6q6k",
+    "type": "news",
+    "headline": "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+    "dek": "Salman Khan has officially confirmed that his upcoming war drama Maatrubhumi will release as scheduled on December 4, dismissing widespread online rumours of a delay.",
+    "body": [
+      {
+        "h": "Addressing the Delay Rumours",
+        "p": [
+          "Salman Khan has officially cleared the air regarding persistent speculations about the postponement of his upcoming cinematic project. Addressing his fans and industry chatter, the superstar confirmed that the movie is moving forward without any changes to its schedule.",
+          "The announcement came as a major relief to supporters eagerly waiting to watch the feature on the big screen. By taking matters into his own hands, the actor successfully halted the wave of uncertainty circulating across digital platforms."
+        ]
+      },
+      {
+        "h": "The December 4 Arrival",
+        "p": [
+          "Contrary to claims made on social media, the film is arriving in cinema halls tomorrow as originally planned. This sets up a direct box office clash with Shraddha Kapoor's Eetha.",
+          "The confirmation guarantees that audiences will get to experience the war drama on the designated Friday date. Fans immediately celebrated the update across multiple online channels."
+        ]
+      },
+      {
+        "h": "Social Media Clarification",
+        "p": [
+          "Taking to his official X handle on Thursday evening, the leading man addressed the postponement reports directly. He quoted his iconic movie dialogue to prove his dedication to the release timeline.",
+          "The actor wrote that once a commitment is made, he refuses to listen even to himself. He further added playful wordplay mentioning the date four and bringing festive flair to his social media post."
+        ]
+      },
+      {
+        "h": "Speculation and Industry Buzz",
+        "p": [
+          "Before the star's personal clarification, several industry experts claimed that the makers had chosen to delay the theatrical run. Rumours even suggested the war feature might be completely shelved due to multiple past delays and extensive reshoots.",
+          "Observers had pointed to objections regarding the central subject matter as the primary cause for the perceived postponement. However, the lead actor's direct statement put all such speculation to rest."
+        ]
+      },
+      {
+        "h": "Legal Trouble Over Song Scenes",
+        "p": [
+          "The movie has faced significant backlash and legal complications surrounding specific visual elements in its musical track titled Madirapan. Critics and petitioners raised concerns over the depiction of uniformed defence personnel.",
+          "A Chandigarh-based social activist filed a Public Interest Litigation against the project, taking strong exception to the portrayal of soldiers consuming alcohol. This legal hurdle added fuel to the existing rumours of a delay."
+        ]
+      },
+      {
+        "h": "High Court Scrutiny",
+        "p": [
+          "The Punjab and Haryana High Court formally raised questions regarding the controversial song sequences. A division bench comprising Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor questioned the creative choices made by the producers.",
+          "During the hearing, the court questioned how the defence forces could be depicted merely enjoying themselves and drinking. The bench specifically asked whether such a representation aligns with the national interest."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Background",
+        "p": [
+          "Directed by Apoorva Lakhia, the feature stars Chitrangada Singh alongside Salman Khan in the leading roles. It has been mounted under the production banner of Salman Khan Films.",
+          "Creatively, the venture serves as a fictionalised retelling of the historical Galwan Valley clash. The creative team has navigated multiple challenges leading up to its opening weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan used his iconic dialogue on X to dismiss rumours about the postponement of his upcoming film Maatrubhumi. The superstar confirmed its December 4 release despite legal trouble and High Court scrutiny over a song."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan confirmed Maatrubhumi will release on December 4, 2026.",
+      "Maatrubhumi clashes at the box office with Shraddha Kapoor's Eetha.",
+      "The Punjab and Haryana High Court questioned the makers over the song Madirapan.",
+      "A Chandigarh-based social activist filed a PIL against the film.",
+      "The division bench included Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor.",
+      "The film is directed by Apoorva Lakhia and stars Chitrangada Singh opposite Salman Khan.",
+      "Maatrubhumi is produced under Salman Khan Films and is a fictionalised account of the Galwan Valley clash."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Simran Khan",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Maatrubhumi",
+      "Madirapan song",
+      "Apoorva Lakhia"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607122,thumbsize-630454,width-1280,height-720,resizemode-75/156607122.jpg",
+        "caption": "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T04:52:16Z"
+  },
+  "17gqk2x": {
+    "id": "17gqk2x",
+    "type": "news",
+    "headline": "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+    "dek": "Director Vetri Maaran's newly revealed teaser for 'Rajan Vagaiyaraa' has drawn unexpected criticism and harsh social media backlash, with fans comparing its quality to a low-budget web series.",
+    "body": [
+      {
+        "h": "Surprise Project Announcement",
+        "p": [
+          "Renowned filmmaker Vetri Maaran recently caught the Tamil cinema audience off guard by unveiling an entirely new venture while simultaneously managing his ongoing cinematic commitments. While deep into production on his highly anticipated feature Arasan starring Silambarasan TR, the director announced this parallel undertaking titled Rajan Vagaiyaraa. The project introduces Ken Karunas in the leading role, building upon the young actor's prior recognition in the youth-oriented entertainer Youth."
+        ]
+      },
+      {
+        "h": "Teaser Release and Plot Glimpse",
+        "p": [
+          "To build early anticipation, the creative team launched a title teaser meant to offer a foundational preview of the narrative. The promotional video depicts Ken Karunas alongside a band of young men traveling on motorcycles on a mission to rescue his girlfriend, who appears to have been taken into police custody. Although the concept aimed to establish an intense tone, the execution immediately sparked a wave of intense scrutiny and unfavorable comparisons across digital platforms."
+        ]
+      },
+      {
+        "h": "Social Media Backlash and Comparisons",
+        "p": [
+          "Shortly after its premiere, the teaser became the target of severe trolling, with several viewers drawing unfavorable parallels to basic YouTube short films and independent web series. Critics specifically targeted the clip's color grading, visual framing, and overall aesthetic choices. Many social media users argued that the production lacked the cinematic standard typically associated with the filmmaker's previous cinematic landmarks."
+        ]
+      },
+      {
+        "h": "Shadow of Vada Chennai",
+        "p": [
+          "A central point of contention among disappointed fans involved comparisons to Vetri Maaran's acclaimed masterwork Vada Chennai. Commentators contrasted the distinct soul and high-level hype of the earlier classic with the current promotional material, which some claimed completely killed the anticipated vibe. Discontented viewers expressed fear that the new venture might undermine the gritty authenticity established in the director's prior universe."
+        ]
+      },
+      {
+        "h": "Concerns Over Character Legacy",
+        "p": [
+          "The online discourse also highlighted specific worries regarding the representation of characters tied to the broader cinematic lore. Several comments specifically pleaded with the creative team to protect the larger-than-life persona of the character Rajan from being diminished. Critics questioned whether the new storyline would genuinely honor the powerful impression that previous associations with the name had left upon the audience."
+        ]
+      },
+      {
+        "h": "Divided Opinions on the Director's Slate",
+        "p": [
+          "Beyond technical complaints, some social media users directed frustration at Vetri Maaran for juggling an overwhelming number of films at once, mockingly dubbing him Announcement Maaran. Conversely, loyal supporters rushed to defend the glimpse, highlighting Ken Karunas's physical transformation since Youth and praising Sai Abhyankkar's background score as a clear high point of the preview."
+        ]
+      },
+      {
+        "h": "Multiple Ongoing Commitments",
+        "p": [
+          "The discussion surrounding the teaser also brought renewed attention to the director's crowded production calendar. Alongside Rajan Vagaiyaraa and the Silambarasan TR vehicle Arasan—which ties directly into the Vada Chennai universe—Vetri Maaran is also attached to the long-delayed Vaadivaasal starring Suriya, which has not yet commenced filming. These overlapping schedules have led to questions regarding which title will ultimately make it to cinema screens first."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Vetri Maaran released a new title teaser for his upcoming project Rajan Vagaiyaraa starring Ken Karunas. The promotional video faced heavy online trolling and comparisons to a YouTube short film, though supporters praised the music and the lead actor's transformation."
+        ]
+      }
+    ],
+    "facts": [
+      "Vetri Maaran is directing 'Rajan Vagaiyaraa'.",
+      "The film stars Ken Karunas.",
+      "Ken Karunas previously appeared in the youth entertainer 'Youth'.",
+      "Vetri Maaran is also working on 'Arasan' starring Silambarasan TR.",
+      "'Arasan' connects to the 'Vada Chennai' universe.",
+      "Vetri Maaran has a long-awaited project titled 'Vaadivaasal' starring Suriya.",
+      "Sai Abhyankkar composed music for the teaser."
+    ],
+    "entities": {
+      "people": [
+        "Vetri Maaran",
+        "Ken Karunas",
+        "Silambarasan TR",
+        "Sai Abhyankkar",
+        "Suriya"
+      ],
+      "titles": [
+        "Rajan Vagaiyaraa",
+        "Arasan",
+        "Youth",
+        "Vada Chennai",
+        "Vaadivaasal"
+      ]
+    },
+    "keywords": [
+      "Rajan Vagaiyaraa teaser",
+      "Vetri Maaran Rajan Vagaiyaraa",
+      "Ken Karunas Rajan Vagaiyaraa",
+      "Vetri Maaran new film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136438636,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T08:31:09+05:30"
+  },
+  "1obxm6h": {
+    "id": "1obxm6h",
+    "type": "news",
+    "headline": "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+    "dek": "The Malayalam action drama Law And Order, directed by Ranjith and starring Prakash Varma with a special appearance by Mammootty, is heading to digital platforms following its theatrical run.",
+    "body": [
+      {
+        "h": "Digital Premiere Details",
+        "p": [
+          "The Malayalam action drama Law And Order is officially preparing for its digital premiere after completing its time in theaters. Fans of Malayalam cinema who missed the film during its theatrical run will soon have the opportunity to stream it from the comfort of their homes.",
+          "The movie is scheduled to begin streaming on December 11, 2026. Viewers located within India can catch the crime thriller on the ManoramaMAX streaming platform, while audiences living overseas will be able to access it via Simply South."
+        ]
+      },
+      {
+        "h": "Cast and Crew Overview",
+        "p": [
+          "Law And Order is directed by filmmaker Ranjith and features a script penned by Udaykrishna. The production brings together a diverse group of familiar faces from the Malayalam film industry, establishing a robust ensemble cast.",
+          "The movie stars Prakash Varma, widely recognized for his work in Thudarum, in a prominent role. Additionally, veteran actor Mammootty makes a special appearance, reprising his iconic character Karikkamuri Shanmughan from the 2004 film Black."
+        ]
+      },
+      {
+        "h": "Extended Ensemble Cast",
+        "p": [
+          "Alongside the lead actors, the film features performances by Abhirami, Shankar Ramakrishnan, Joy Mathew, and Suresh Krishna. The supporting roster also includes Johny Antony, V K Prakash, and Shersha Sherief.",
+          "Further rounding out the extensive character lineup are Bobby Kurian, Bheeman Raghu, Devan, and Ajay Vasudev, adding depth to the crime drama's various subplots and narrative conflicts."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Premise",
+        "p": [
+          "The storyline centers primarily on DYSP Balagopal, a police officer whose personal life has been severely impacted by the tragic loss of his son to the illegal drug trade. Driven by grief and a sense of duty, he resolves to fight the escalating menace.",
+          "To combat the crisis, Balagopal teams up with a group of young police officers to confront Pacha, a ruthless drug dealer operating out of Kochi. Their ongoing efforts spark an increasingly violent confrontation, eventually drawing Karikkamuri Shanmughan into the unfolding events."
+        ]
+      },
+      {
+        "h": "Music and Technical Credits",
+        "p": [
+          "The technical execution of Law And Order relies on cinematography handled by Prasanth Raveendran and editing managed by Manoj Kannoth. These departments work together to shape the visual pacing of the police investigation.",
+          "On the musical front, Biji Bal composed the film's atmospheric background score, while Joe Daniel provided additional music contributions. Furthermore, Gopi Sundar was responsible for crafting the score featured in the official promotional trailer."
+        ]
+      },
+      {
+        "h": "Critical Reception and Review",
+        "p": [
+          "Despite its action-oriented premise and the inclusion of a recognizable cast, Law And Organization was met with a poor critical response upon its release. ETimes awarded the film a rating of one star out of five, highlighting a heavy reliance on conventional storytelling methods.",
+          "The exclusive review noted that the production attempted to recreate the style of older action dramas by emphasizing police camaraderie and larger-than-life figures, but concluded that the formula ultimately felt outdated without updated writing and attitudes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Malayalam action drama Law And Order, directed by Ranjith and starring Prakash Varma alongside a special appearance by Mammootty, is scheduled for its OTT release on December 11, 2026. The film will stream on ManoramaMAX in India and Simply South internationally, following a theatrical run that received a poor one-star review from ETimes."
+        ]
+      }
+    ],
+    "facts": [
+      "Law And Order releases on OTT on December 11, 2026.",
+      "The film streams on ManoramaMAX in India and Simply South overseas.",
+      "Ranjith directed the film and Udaykrishna wrote the script.",
+      "Mammootty reprises his character Karikkamuri Shanmughan from the 2004 movie Black.",
+      "ETimes awarded the film one star out of five."
+    ],
+    "entities": {
+      "people": [
+        "Mammootty",
+        "Prakash Varma",
+        "Ranjith",
+        "Udaykrishna",
+        "Abhirami",
+        "Shankar Ramakrishnan",
+        "Joy Mathew",
+        "Suresh Krishna",
+        "Johny Antony",
+        "V K Prakash",
+        "Shersha Sherief",
+        "Bobby Kurian",
+        "Bheeman Raghu",
+        "Devan",
+        "Ajay Vasudev",
+        "Prasanth Raveendran",
+        "Manoj Kannoth",
+        "Biji Bal",
+        "Joe Daniel",
+        "Gopi Sundar"
+      ],
+      "titles": [
+        "Law And Order",
+        "Thudarum",
+        "Black"
+      ]
+    },
+    "keywords": [
+      "Law And Order OTT release",
+      "Mammootty Law And Order",
+      "Prakash Varma movie",
+      "Ranjith director Malayalam"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136438922,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T08:52:24+05:30"
+  },
+  "1deb7cf": {
+    "id": "1deb7cf",
+    "type": "news",
+    "headline": "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards",
+    "dek": "CJ ENM announced that the TVING series 'The Legend of Kitchen Soldier' claimed the Best Comedy title at the 2026 Asian Academy Creative Awards held in Singapore.",
+    "body": [
+      {
+        "h": "A Major International Win in Singapore",
+        "p": [
+          "The popular TVING series 'The Legend of Kitchen Soldier,' featuring actor Park Ji Hoon in the lead role, has earned the prestigious Best Comedy honor at the 2026 Asian Academy Creative Awards. CJ ENM shared the news on December 4, noting that the international ceremony took place in Singapore on December 3 local time.",
+          "The production triumphed on the global stage after beating out intense competition. This year's regional and international rounds featured 335 national winners hailing from 18 distinct countries and regions, competing fiercely across 39 separate categories."
+        ]
+      },
+      {
+        "h": "The Journey From National Winner to Global Finalist",
+        "p": [
+          "Before claiming the grand victory at the international final, the series proved its mettle domestically. In October, the show was designated as South Korea's national winner in a pair of distinct fields, securing nominations for both Best Comedy and Best Streaming Original Production.",
+          "That initial domestic success paved the way for the project to advance into the wider international competition. Its ultimate triumph in Singapore highlights the growing global appeal and creative strength of contemporary Korean streaming content."
+        ]
+      },
+      {
+        "h": "Blending Military Life With Gaming and Cooking",
+        "p": [
+          "Crafted by production powerhouse Studio Dragon, the winning series utilizes a unique narrative structure. It creatively merges the gritty realities of military life with culinary arts and interactive video game mechanics.",
+          "The plot revolves around a young man named Kang Seong Jae, portrayed by Park Ji Hoon. Seeking an escape from a difficult reality, he enters the military, only to encounter a strange virtual quest window during his service. Fulfilling missions as a kitchen soldier gradually exposes hidden secrets within the base."
+        ]
+      },
+      {
+        "h": "Creative Vision and Core Themes",
+        "p": [
+          "Discussing the artistic goals behind the project, Studio Dragon Chief Producer Kim Tae Hoon explained the intent of the narrative. The creators wanted to spotlight themes of individual growth and the establishment of human connections.",
+          "By setting the story within the unique environment of the military and utilizing cooking as a universal device, the team hoped to deliver a comforting tale about facing challenges and forging bonds."
+        ]
+      },
+      {
+        "h": "A Continuing Wave of Accolades",
+        "p": [
+          "This latest international trophy adds to an already impressive run of recognition for the streaming hit. Earlier in the year, the production made significant waves at the 5th Blue Dragon Series Awards held in July.",
+          "At that ceremony, the show captured the coveted Best Drama prize. Individual talent was also recognized, with Yoon Kyung Ho securing the Best Supporting Actor award and IVE member Ahn Yu Jin taking home the OST Popularity Award."
+        ]
+      },
+      {
+        "h": "Strong Year for Leading Man Park Ji Hoon",
+        "p": [
+          "The award further cements a remarkably successful period for the show's star. Beyond his acclaimed work in television, Park Ji Hoon also drew massive theatrical audiences this year.",
+          "The actor pulled in a staggering 16 million moviegoers through his performance in the cinematic feature 'The King's Warden,' demonstrating his versatility and strong box-office pull across both screens."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The TVING series 'The Legend of Kitchen Soldier,' starring Park Ji Hoon and produced by Studio Dragon, won Best Comedy at the 2026 Asian Academy Creative Awards in Singapore. After previously being named a Korean national winner in October, the show triumphed among hundreds of international entries. This adds to its earlier wins at the 5th Blue Dragon Series Awards, capping off a stellar year for the series and its lead actor."
+        ]
+      }
+    ],
+    "facts": [
+      "Park Ji Hoon stars in 'The Legend of Kitchen Soldier'",
+      "The series won Best Comedy at the 2026 Asian Academy Creative Awards",
+      "CJ ENM announced the win on December 4, 2026",
+      "The ceremony was held in Singapore on December 3",
+      "335 national winners from 18 countries and regions competed across 39 categories",
+      "The show was selected in October as Korea's national winner in Best Comedy and Best Streaming Original Production",
+      "Studio Dragon produced the series",
+      "Character name is Kang Seong Jae, played by Park Ji Hoon",
+      "Studio Dragon CP is Kim Tae Hoon",
+      "The series won Best Drama at the 5th Blue Dragon Series Awards in July",
+      "Yoon Kyung Ho won Best Supporting Actor at the 5th Blue Dragon Series Awards",
+      "IVE's Ahn Yu Jin won the OST Popularity Award at the 5th Blue Dragon Series Awards",
+      "Park Ji Hoon drew 16 million moviegoers this year with 'The King's Warden'"
+    ],
+    "entities": {
+      "people": [
+        "Park Ji Hoon",
+        "Kim Tae Hoon",
+        "Yoon Kyung Ho",
+        "Ahn Yu Jin"
+      ],
+      "titles": [
+        "The Legend of Kitchen Soldier",
+        "The King's Warden"
+      ]
+    },
+    "keywords": [
+      "Park Ji Hoon",
+      "The Legend of Kitchen Soldier",
+      "Asian Academy Creative Awards",
+      "Studio Dragon",
+      "The King's Warden"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/ONN0DL_2d.jpg",
+        "caption": "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 03:04:07 +0000"
   }
 };

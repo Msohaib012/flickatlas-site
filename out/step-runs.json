@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T04:51:43Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": {
-     "candidates": 329,
-     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "SCOOP: Shah Rukh Khan mania returns with King; over 1 lakh fans come together for first day shows across India",
-      "Eetha Controversy: Shraddha Kapoor's Film In Trouble? Vithabai Narayangaonkar's Daughter Lists 3 Major Demands",
-      "Mayan X Review: What Audiences Are Saying About Jayasurya Starrer Mystery Thriller Film",
-      "OM Box Office Collection Day 13: Dhanush And Mammootty's Film Crosses ₹131 Crore Worldwide",
-      "Ramayana Eyes Chinese New Year Release As Dangal's Historic Worldwide Box Office Record Comes Under Threat",
-      "Scene Star Suriya Shines As The Only Tamil Male Lead In IMDb's Most Popular Indian Stars Of 2026",
-      "Joe Russo Says Doctor Doom Is A Powerful Sorcerer In 'Avengers: Doomsday'",
-      "Reason behind Brad-Angelina's court settlement revealed?",
-      "Hiphop Tamizha Aadhi rejects car as a reward for 'Meesaya Murukku 2' success",
-      "'He's a good liar': 'Zendaya on Robert Pattinson",
-      "THIS 'Panchayat' actress faced skin tone bias",
-      "Pa Ranjith reveals reason behind Manikandan's 'Makkal Kaavalan' censor delay",
-      "Netflix ordered to pay $455,000 over a joke",
-      "Ranbir-Alia make a starry appearance at Udaipur airport- WATCH",
-      "Sameera Reddy reveals why she hid grey hair",
-      "Taylor Swift on married life, wedding privacy, AI and the freedom to make music her way",
-      "Exclusive | Singer Rito Riba on Indian Idol rejection to viral success of Dilruba Dilnasheen: It’s very surreal; I never thought it would go this big",
-      "Lakshya reveals he was a gym trainer at 17, struggled with English at Bollywood parties; recalls PR advice to date someone ‘relevant’",
-      "Student of the Year After Dark casting director Kavish Sinha says star kids are most hardworking, explains why they have more to lose | Interview",
-      "FWICE writes to I&B ministry seeking ban on Pakistani dramas on YouTube, says shows remain accessible amid Jo Bachay Hain Sang Samait Lo row"
-     ],
-     "updated": [],
-     "count": 308,
-     "detail": "314 stories, 0 duplicates removed, 15 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-03T05:51:07Z",
     "run_id": "47045525365",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "289 stories, 0 duplicates removed, 17 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-03T04:52:05Z",
-    "run_id": "47038188962",
+    "run_at": "2026-12-04T04:51:10Z",
+    "run_id": "47269491987",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 284,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan Mania Returns As Over 1 Lakh Fans Prepare For First-Day Screenings Of King",
-      "Zendaya Shines With Two Distinct Looks at Hollywood Premiere",
-      "Looking Back At The Stylish Red Carpet Moments Ahead Of The Aspect Filmfare OTT Awards 2026",
-      "Arnold Schwarzenegger Evaluates Potential Future Collaboration With Alan Ritchson After Christmas Project"
+      "Eetha Overseas Review: Shraddha Kapoor Delivers An Astounding Performance But The Climax Is....",
+      "Vrushakarma X Review: What Audiences Are Saying About Naga Chaitanya And Meenakshi Chaudhary's Film",
+      "Did you know? Kashika was the first choice for 'Mirch Masala' in 'Eetha' alongside Shraddha",
+      "Taylor Swift fuels pregnancy buzz with baggy sweater look- WATCH",
+      "'Law And Order' OTT release: When and where to watch",
+      "Vetri Maaran's 'Rajan Vagaiyaraa' teaser faces brutal trolling from fans",
+      "Ahaan Panday shares throwback photos with nephew River while wearing a sling, months after undergoing major shoulder surgery",
+      "Aditya Roy Kapur starts filming gritty love story Parwaana with Tara Sutaria, T-Series announces 2027 theatrical release",
+      "James Bond’s Robert Pattinson Breaks Silence on Secretive Mafia-Like 007 Auditions",
+      "3 Best New Paramount+ Series To Binge-Watch This Weekend (December 4–6, 2026)",
+      "Michael Fassbender Hopes Netflix’s ‘Kennedy’ Has Longevity Of ‘The Crown’ As U.S. Political Dynasty’s Story Gets “More Emotionally Rich Over Time”",
+      "Princess Diana’s “Revenge Dress” Heading to Auction, With $150K Starting Bid",
+      "Willie Geist Calls ‘Morning Joe’ Exit ‘Bittersweet’ After 20 Years: ‘They Put Me on Air’",
+      "Elsbeth - Hold Out For a Hero (4.07) - Rate the Episode!",
+      "Law & Order: SVU - Untouchable (28.07) - Rate the Episode!",
+      "Wedding Photoshoot ❤️‍🔥📷 #laganlagi #wedding #shorts",
+      "US links Pakistani in Brazil to human smuggling network",
+      "Chief Election Com­missioner seeks electoral inclusion of persons with disabilities",
+      "Mubarak Ho! Tum Phuppo Banne Wali Ho! 🥳❤️ || Bano || Har Pal Geo",
+      "Sheryar Meri Baat Samajhne Ko Taiyar Nahi...! #Gulbahar #SanamSaeed #EmmadIrfani"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 277,
+     "detail": "284 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-04T04:52:17Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+      "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+      "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+      "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-03T04:52:06Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": {
-     "candidates": 524,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 521, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,29 +1906,27 @@
      "detail": "now 528, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-04T04:52:17Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": {
+     "candidates": 531,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 528, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-03T04:54:20Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "yf84zx",
-      "mmvaxe"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2413,27 +2393,26 @@
      "count": 5
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T04:54:16Z",
-    "run_id": "47038188962",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-04T04:54:40Z",
+    "run_id": "47269491987",
     "status": "success",
     "checked": {
-     "candidates": 808,
-     "detail": "713 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+1 new rows, 5 updated rows, 773 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2847,19 +2826,27 @@
      "detail": "+0 new rows, 5 updated rows, 777 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T04:54:38Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": {
+     "candidates": 812,
+     "detail": "714 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 5,
+     "detail": "+0 new rows, 5 updated rows, 777 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3096,33 +3083,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-03T04:54:19Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Arnold Schwarzenegger Evaluates Potential Future Collaboration With Alan Ritchson After Christmas Project",
-      "Shah Rukh Khan Mania Returns As Over 1 Lakh Fans Prepare For First-Day Screenings Of King",
-      "Zendaya Shines With Two Distinct Looks at Hollywood Premiere",
-      "Looking Back At The Stylish Red Carpet Moments Ahead Of The Aspect Filmfare OTT Awards 2026",
-      "Salman Khan Considers Grand Mumbai Premiere for Maatrubhumi, Marking a Seven-Year First for the Star"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3656,19 +3629,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-04T04:54:39Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+      "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards",
+      "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+      "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3938,19 +3924,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4271,31 +4257,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-03T04:52:04Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 308 still unprocessed; today by category: movies 4/6, tv_dramas 3/4, episodes 0/2, box_office 4/6, celebrities_events 4/5, upcoming_releases 2/4, ott_streaming 0/4, trailers 2/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Mania Returns As Over 1 Lakh Fans Prepare For First-Day Screenings Of King",
-      "Zendaya Shines With Two Distinct Looks at Hollywood Premiere",
-      "Looking Back At The Stylish Red Carpet Moments Ahead Of The Aspect Filmfare OTT Awards 2026",
-      "Arnold Schwarzenegger Evaluates Potential Future Collaboration With Alan Ritchson After Christmas Project"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4801,19 +4775,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-04T04:52:16Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 277 still unprocessed; today by category: movies 5/6, tv_dramas 2/4, episodes 0/2, box_office 3/6, celebrities_events 1/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+      "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+      "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+      "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5127,24 +5113,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 377,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5489,24 +5470,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 401,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5851,19 +5832,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 16,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6113,19 +6099,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6360,19 +6346,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6651,19 +6637,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6904,19 +6890,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7146,19 +7132,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7411,6 +7397,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7948,16 +7944,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-03T06:00:48Z",
     "run_id": "47045525365",
     "status": "skipped",
@@ -8194,19 +8180,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-03T04:54:28Z",
-    "run_id": "47038188962",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8436,8 +8422,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-04T04:54:47Z",
+    "run_id": "47269491987",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-04T04:06:19Z"
+ "updated_at": "2026-12-04T04:54:47Z"
 }

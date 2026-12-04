@@ -42,6 +42,42 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 08:51:06 +0200"
   },
+  "14g6q6k": {
+    "id": "14g6q6k",
+    "type": "news",
+    "headline": "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+    "dek": "Salman Khan has officially confirmed that his upcoming war drama Maatrubhumi will release as scheduled on December 4, dismissing widespread online rumours of a delay.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Simran Khan",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan",
+      "Maatrubhumi",
+      "Madirapan song",
+      "Apoorva Lakhia"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607122,thumbsize-630454,width-1280,height-720,resizemode-75/156607122.jpg",
+        "caption": "Salman Khan Quashes Maatrubhumi Postponement Rumours With Iconic Commitment Dialogue",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T04:52:16Z"
+  },
   "a3jeih": {
     "id": "a3jeih",
     "type": "news",
@@ -160,6 +196,124 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 03:33:56 +0000"
+  },
+  "1obxm6h": {
+    "id": "1obxm6h",
+    "type": "news",
+    "headline": "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+    "dek": "The Malayalam action drama Law And Order, directed by Ranjith and starring Prakash Varma with a special appearance by Mammootty, is heading to digital platforms following its theatrical run.",
+    "entities": {
+      "people": [
+        "Mammootty",
+        "Prakash Varma",
+        "Ranjith",
+        "Udaykrishna",
+        "Abhirami",
+        "Shankar Ramakrishnan",
+        "Joy Mathew",
+        "Suresh Krishna",
+        "Johny Antony",
+        "V K Prakash",
+        "Shersha Sherief",
+        "Bobby Kurian",
+        "Bheeman Raghu",
+        "Devan",
+        "Ajay Vasudev",
+        "Prasanth Raveendran",
+        "Manoj Kannoth",
+        "Biji Bal",
+        "Joe Daniel",
+        "Gopi Sundar"
+      ],
+      "titles": [
+        "Law And Order",
+        "Thudarum",
+        "Black"
+      ]
+    },
+    "keywords": [
+      "Law And Order OTT release",
+      "Mammootty Law And Order",
+      "Prakash Varma movie",
+      "Ranjith director Malayalam"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136438922,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Law And Order OTT Release Announced: Where to Watch Mammootty and Prakash Varma's Crime Thriller Online",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T08:52:24+05:30"
+  },
+  "1deb7cf": {
+    "id": "1deb7cf",
+    "type": "news",
+    "headline": "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards",
+    "dek": "CJ ENM announced that the TVING series 'The Legend of Kitchen Soldier' claimed the Best Comedy title at the 2026 Asian Academy Creative Awards held in Singapore.",
+    "entities": {
+      "people": [
+        "Park Ji Hoon",
+        "Kim Tae Hoon",
+        "Yoon Kyung Ho",
+        "Ahn Yu Jin"
+      ],
+      "titles": [
+        "The Legend of Kitchen Soldier",
+        "The King's Warden"
+      ]
+    },
+    "keywords": [
+      "Park Ji Hoon",
+      "The Legend of Kitchen Soldier",
+      "Asian Academy Creative Awards",
+      "Studio Dragon",
+      "The King's Warden"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/ONN0DL_2d.jpg",
+        "caption": "Park Ji Hoon Starrer 'The Legend of Kitchen Soldier' Takes Home Best Comedy at Asian Academy Creative Awards",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 03:04:07 +0000"
+  },
+  "17gqk2x": {
+    "id": "17gqk2x",
+    "type": "news",
+    "headline": "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+    "dek": "Director Vetri Maaran's newly revealed teaser for 'Rajan Vagaiyaraa' has drawn unexpected criticism and harsh social media backlash, with fans comparing its quality to a low-budget web series.",
+    "entities": {
+      "people": [
+        "Vetri Maaran",
+        "Ken Karunas",
+        "Silambarasan TR",
+        "Sai Abhyankkar",
+        "Suriya"
+      ],
+      "titles": [
+        "Rajan Vagaiyaraa",
+        "Arasan",
+        "Youth",
+        "Vada Chennai",
+        "Vaadivaasal"
+      ]
+    },
+    "keywords": [
+      "Rajan Vagaiyaraa teaser",
+      "Vetri Maaran Rajan Vagaiyaraa",
+      "Ken Karunas Rajan Vagaiyaraa",
+      "Vetri Maaran new film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136438636,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vetri Maaran's 'Rajan Vagaiyaraa' Teaser Faces Brutal Trolling and YouTube Comparisons",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T08:31:09+05:30"
   },
   "mov6v6": {
     "id": "mov6v6",
@@ -4660,181 +4814,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-03T03:48:36+05:30"
-  },
-  "qh4k80": {
-    "id": "qh4k80",
-    "type": "news",
-    "headline": "Gambit Displays Kinetic Energy Powers in Unexpected Fortnite Crossover Ahead of Avengers: Doomsday",
-    "dek": "The X-Men hero features in a brand new promotional clip for Fortnite Infinite while also gearing up for a major appearance in the upcoming Marvel Cinematic Universe film.",
-    "entities": {
-      "people": [
-        "Mintu Kumar Tomar",
-        "Channing Tatum",
-        "Kevin Feige",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Pedro Pascal",
-        "Florence Pugh",
-        "Vanessa Kirby",
-        "Anthony Mackie",
-        "Letitia Wright",
-        "Ian McKellen",
-        "Paul Rudd",
-        "David Harbour",
-        "Chris Hemsworth",
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Deadpool Wolverine",
-        "Fortnite Infinite"
-      ]
-    },
-    "keywords": [
-      "Gambit Avengers Doomsday",
-      "Channing Tatum Gambit Fortnite",
-      "Avengers Doomsday release date",
-      "Fortnite Infinite December 2026"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Gambit.jpg?resize=1200,630",
-        "caption": "Gambit Displays Kinetic Energy Powers in Unexpected Fortnite Crossover Ahead of Avengers: Doomsday",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 21:47:52 +0000"
-  },
-  "4mvzem": {
-    "id": "4mvzem",
-    "type": "news",
-    "headline": "Emraan Hashmi's Gunmaaster G9 Surpasses Ayushmann Khurrana's Yeh Prem Mol Liya on Day 5 at Box Office",
-    "dek": "Gunmaaster G9 outpaced Yeh Prem Mol Liya on its fifth day in theaters, narrowing the total box office gap between the two films to just Rs 75 lakh.",
-    "entities": {
-      "people": [
-        "Emraan Hashmi",
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Sooraj Barjatya",
-        "Aditya Datt",
-        "Genelia Deshmukh",
-        "Aparshakti Khurana",
-        "Abhishek Singh",
-        "Shaad Randhawa",
-        "Manish Chaudhari",
-        "Ankit Mohan",
-        "Avneet Kaur",
-        "Anupam Kher",
-        "Supriya Pathak",
-        "Seema Pahwa",
-        "Swanand Kirkire",
-        "Geeta Agarwal Sharma",
-        "Saumya Tandon",
-        "Surbhi Tiwari",
-        "Shruti Seth",
-        "Girish Kulkarni",
-        "Jameel Khan",
-        "Sumit Rajguru"
-      ],
-      "titles": [
-        "Gunmaaster G9",
-        "Yeh Prem Mol Liya"
-      ]
-    },
-    "keywords": [
-      "Gunmaaster G9 box office",
-      "Yeh Prem Mol Liya box office",
-      "Emraan Hashmi Gunmaaster G9",
-      "Ayushmann Khurrana Yeh Prem Mol Liya"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156598211,thumbsize-732048,width-1280,height-720,resizemode-75/156598211.jpg",
-        "caption": "Emraan Hashmi's Gunmaaster G9 Surpasses Ayushmann Khurrana's Yeh Prem Mol Liya on Day 5 at Box Office",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T20:51:32Z"
-  },
-  "1vjvm70": {
-    "id": "1vjvm70",
-    "type": "news",
-    "headline": "Ramayana: Rise of a Legend Crosses $200M Worldwide Box Office",
-    "dek": "The Indian feature directed by Nitesh Tiwari and produced by Namit Malhotra reaches a major global milestone, claiming the fourth spot among highest-grossing Indian films ever.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Nitesh Tiwari",
-        "Namit Malhotra"
-      ],
-      "titles": [
-        "Ramayana: Rise of a Legend",
-        "Dangal",
-        "Baahubali 2: The Conclusion",
-        "Pushpa 2: The Rule",
-        "Dhurandhar: The Revenge",
-        "Godzilla Minus Zero",
-        "The Odyssey",
-        "Dune",
-        "Interstellar",
-        "Inception"
-      ]
-    },
-    "keywords": [
-      "Ramayana Rise of a Legend",
-      "Ranbir Kapoor Ramayana",
-      "Nitesh Tiwari Ramayana box office",
-      "Ramayana global collection"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDRAMA_SP007.jpg?w=1024",
-        "caption": "Ramayana: Rise of a Legend Crosses $200M Worldwide Box Office",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 20:45:00 +0000"
-  },
-  "mmvaxe": {
-    "id": "mmvaxe",
-    "type": "news",
-    "headline": "Panchayat Season 5 On Prime Video: Everything You Need To Know About Offline Downloads And What To Expect",
-    "dek": "As Prime Video gears up for the release of Panchayat Season 5, fans are eager to dive back into Phulera with offline viewing options, returning cast members, and escalating rural politics.",
-    "entities": {
-      "people": [
-        "Jitendra Kumar",
-        "Abhishek Ranjit",
-        "Aadesh Chaudhary",
-        "Bhuvan Bam",
-        "Raghubir Yadav",
-        "Neena Gupta",
-        "Chandan Roy",
-        "Faisal Malik",
-        "Sanvikaa",
-        "Durgesh Kumar",
-        "Ashok Pathak"
-      ],
-      "titles": [
-        "Panchayat"
-      ]
-    },
-    "keywords": [
-      "Panchayat Season 5",
-      "Panchayat 5 Prime Video",
-      "Jitendra Kumar Panchayat",
-      "Panchayat 5 episodes download"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/panchayat5download-46691796242897.jpg",
-        "caption": "Panchayat Season 5 On Prime Video: Everything You Need To Know About Offline Downloads And What To Expect",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 02:14:56 +0530"
   },
   "1hu916n": {
     "id": "1hu916n",
