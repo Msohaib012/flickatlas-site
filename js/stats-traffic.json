@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-04T02:04:13Z",
+  "generated": "2026-12-04T03:01:53Z",
   "realtime": {
-    "active_users": 6
+    "active_users": 7
   },
   "today": {
-    "users": 87,
-    "pageviews": 86,
-    "sessions": 87,
-    "avg_session_seconds": 4.5
+    "users": 115,
+    "pageviews": 112,
+    "sessions": 115,
+    "avg_session_seconds": 4.1
   },
   "last7": {
-    "users": 1074,
-    "pageviews": 1254,
-    "sessions": 1104,
-    "avg_session_seconds": 15.3
+    "users": 1102,
+    "pageviews": 1280,
+    "sessions": 1132,
+    "avg_session_seconds": 15.0
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 328,
+      "views": 335,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 265,
+      "views": 271,
       "avg_time_seconds": 4.1
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1046,
-      "users": 1021
+      "sessions": 1072,
+      "users": 1047
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 35,
-      "users": 34
+      "sessions": 38,
+      "users": 37
     },
     {
       "source": "google",
@@ -119,27 +119,27 @@
   "countries": [
     {
       "country": "United States",
-      "users": 280
+      "users": 289
     },
     {
       "country": "Brazil",
-      "users": 145
+      "users": 150
     },
     {
       "country": "Singapore",
-      "users": 102
+      "users": 107
     },
     {
       "country": "Hong Kong",
-      "users": 75
+      "users": 77
     },
     {
       "country": "Vietnam",
-      "users": 54
+      "users": 56
     },
     {
       "country": "Indonesia",
-      "users": 53
+      "users": 55
     },
     {
       "country": "United Kingdom",
@@ -147,21 +147,21 @@
     },
     {
       "country": "China",
-      "users": 49
+      "users": 50
     },
     {
       "country": "Germany",
-      "users": 49
+      "users": 50
     },
     {
       "country": "India",
-      "users": 41
+      "users": 42
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 995
+      "users": 1023
     },
     {
       "device": "mobile",

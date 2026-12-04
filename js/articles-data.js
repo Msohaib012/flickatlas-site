@@ -328539,5 +328539,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 00:36:14 GMT"
+  },
+  "5zqno4": {
+    "id": "5zqno4",
+    "type": "news",
+    "headline": "Apoorva Lakhia Explains How Salman Khan's Bigg Boss 19 Stint Impacted Maatrubhumi",
+    "dek": "Director Apoorva Lakhia reveals that Salman Khan's hosting commitments for Bigg Boss 19 caused a disruption in the shooting schedule of Maatrubhumi: May War Rest in Peace, trimming the Ladakh shoot and requiring heavy CGI work.",
+    "body": [
+      {
+        "h": "The Release and Initial Plans",
+        "p": [
+          "Salman Khan’s latest cinematic venture, Maatrubhumi: May War Rest in Peace, officially hit the silver screen on December 4. While audiences finally got to watch the film, its journey to the theatres was met with various scheduling hurdles.",
+          "Initially, the makers had targeted an April theatrical release. However, production timelines shifted significantly as other professional commitments entered the picture for the film's lead star."
+        ]
+      },
+      {
+        "h": "The Bigg Boss Interference",
+        "p": [
+          "Director Apoorva Lakhia addressed the topic during an interview, clarifying that production had actually wrapped up by December of the previous year. He explained that Salman Khan’s responsibilities hosting the reality television show Bigg Boss 19 interrupted the filming process.",
+          "Because hosting required Salman to be stationed in Mumbai for the show, the creative team had to drastically alter their shooting itinerary."
+        ]
+      },
+      {
+        "h": "Truncated Ladakh Schedule",
+        "p": [
+          "The shift in plans resulted in a shortened Ladakh schedule. The production team had to cut down 16 to 17 days of outdoor shooting in the region.",
+          "Consequently, portions of the film that were meant to be captured on real locations had to be moved indoors to a controlled studio environment."
+        ]
+      },
+      {
+        "h": "Increased Reliance on Visual Effects",
+        "p": [
+          "Moving the production from actual outdoor locations to a studio setting created a ripple effect for the post-production crew.",
+          "The shift demanded a much higher volume of visual effects and computer-generated imagery to replicate the intended atmosphere, which ultimately required additional time to execute properly."
+        ]
+      },
+      {
+        "h": "Salman Dismisses Postponement Rumours",
+        "p": [
+          "Shortly before the scheduled arrival, fresh reports suggested the war drama might face further delays. Salman Khan quickly took to social media platform X to put those rumours to rest.",
+          "The actor reaffirmed his dedication to the project and confirmed to fans that the theatrical rollout would proceed as planned on December 4."
+        ]
+      },
+      {
+        "h": "About the War Drama",
+        "p": [
+          "Maatrubhumi: May War Rest in Peace is directed by Apoorva Lakhia and produced under the banner of Salman Khan Films by Salma Khan.",
+          "The star-studded cast features Salman Khan and Chitrangda Singh in lead roles, alongside performers Zeyn Shaw, Ankur Bhatia, and Abhilash Chaudhary."
+        ]
+      },
+      {
+        "h": "Inspiration and Legacy",
+        "p": [
+          "Previously known under the title Battle of Galwan, the narrative draws direct inspiration from the June 2020 military clash between Indian and Chinese forces in the Galwan Valley.",
+          "The feature focuses heavily on the bravery and sacrifices made by soldiers, as well as the emotional toll that armed conflict leaves on their families."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia clarified that Salman Khan's hosting duties for Bigg Boss 19 led to a shortened Ladakh schedule for Maatrubhumi: May War Rest in Peace. The schedule change required studio filming and extra visual effects work, though Salman ultimately dismissed rumours of a postponement ahead of the December 4 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi: May War Rest in Peace released in theatres on December 4.",
+      "The film was initially planned for an April release.",
+      "Director Apoorva Lakhia stated that production wrapped in December.",
+      "The Ladakh schedule was cut short by 16-17 days due to Bigg Boss 19.",
+      "Bigg Boss 19 premiered on JioHotstar on August 24, 2025, and concluded on December 7, 2025.",
+      "Salman Khan dismissed postponement rumours on X on December 3.",
+      "The film was previously titled Battle of Galwan.",
+      "The movie is inspired by the June 2020 clash in the Galwan Valley.",
+      "The film is produced by Salma Khan under Salman Khan Films.",
+      "The cast includes Salman Khan, Chitrangda Singh, Zeyn Shaw, Ankur Bhatia, and Abhilash Chaudhary."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Salma Khan",
+        "Chitrangda Singh",
+        "Zeyn Shaw",
+        "Ankur Bhatia",
+        "Abhilash Chaudhary",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Maatrubhumi",
+        "Bigg Boss 19",
+        "Battle of Galwan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Apoorva Lakhia Maatrubhumi",
+      "Salman Khan Bigg Boss 19",
+      "Maatrubhumi release date",
+      "Battle of Galwan movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/salman_1796349216874_f2wg_1796349216988_2pXC_016fdd46-738e-480e-8670-7dbf30956349_jnOW.png",
+        "caption": "Apoorva Lakhia Explains How Salman Khan's Bigg Boss 19 Stint Impacted Maatrubhumi",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 07:41:51 +0530"
+  },
+  "3hfw8b": {
+    "id": "3hfw8b",
+    "type": "news",
+    "headline": "Johnny Depp's New Fantasy Film Ebenezer Surpasses Global Box Office Milestone",
+    "dek": "Johnny Depp's latest movie Ebenezer has crossed the $100 million mark worldwide in just two weeks, marking a major commercial rebound for the actor.",
+    "body": [
+      {
+        "h": "A Major Comeback Milestone",
+        "p": [
+          "Johnny Depp has achieved his first major box office success in eight years as his newest fantasy feature crosses a significant global milestone within just two weeks of release. The commercial momentum demonstrates that fans have eagerly turned out for his return to mainstream cinema.",
+          "Early pre-release audience testing showed particularly strong enthusiasm for Depp's portrayal of the famous literary curmudgeon. This warm reception suggests that general ticket buyers are ready to move past the controversies that impacted his career over the past decade."
+        ]
+      },
+      {
+        "h": "Background on Previous Projects",
+        "p": [
+          "The star's previous high-profile venture was the 2018 fantasy prequel Fantastic Beasts: The Crimes of Grindelwald. That production finished its global run with over $650 million against a $200 million budget, though it drew mixed reactions from critics and viewers alike.",
+          "Depp originally portrayed the villainous character Grindelwald in the Wizarding World franchise and was slated to reprise his role in the subsequent sequel. However, studio executives requested his departure following personal disputes, leading him to focus on European indie features for a period."
+        ]
+      },
+      {
+        "h": "Production Details and Direction",
+        "p": [
+          "The current fantasy project is directed by horror filmmaker Ti West, celebrated for his acclaimed X slasher trilogy. West brings a fresh directorial perspective to this latest cinematic retelling of Charles Dickens' holiday classic A Christmas Carol.",
+          "Unlike previous high-cost adaptations of the famous novella, such as the Jim Carrey performance-capture version that cost $150 million, this new iteration was produced on a comparatively modest financial footprint of $40 million."
+        ]
+      },
+      {
+        "h": "Current Box Office Performance",
+        "p": [
+          "Over the past weekend, the feature officially cleared the coveted $100 million threshold at the worldwide box office. Its cumulative global gross currently sits at $108 million, with nearly $50 million of that total coming from domestic ticket sales.",
+          "The film initially opened in slightly more than 3,500 domestic locations and continues to play across roughly 3,000 theaters nationwide for audiences seeking holiday-themed entertainment."
+        ]
+      },
+      {
+        "h": "Critical and Audience Reception",
+        "p": [
+          "Critical reception for the project has been mixed, reflected by a Rotten Tomatoes critics score resting at 55 percent. Reviewers have offered varied perspectives on the stylistic choices and narrative execution of the holiday adaptation.",
+          "In contrast to the critical response, general viewers have embraced the picture enthusiastically. The audience score on the same review aggregator currently holds a Verified Hot rating of 90 percent."
+        ]
+      },
+      {
+        "h": "Future Projects for the Star",
+        "p": [
+          "Following the resolution of certain legal battles, Depp has steadily stepped back into mainstream Hollywood projects. Ebenezer represents just the opening chapter of this revived phase in his long acting career.",
+          "Looking ahead, the actor is attached to star in Day Drinker, a supernatural action thriller inspired by John Wick style storytelling and directed by Marc Webb. He is also reportedly considering a potential return to his career-defining Pirates of the Caribbean franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Johnny Depp's latest fantasy film Ebenezer has crossed $100 million at the global box office within two weeks, marking his first major box office hit in eight years. Directed by Ti West and made on a $40 million budget, the holiday adaptation has resonated strongly with general audiences despite mixed critical reviews."
+        ]
+      }
+    ],
+    "facts": [
+      "Johnny Depp's comeback movie took two weeks to pass the global box office milestone.",
+      "Fantastic Beasts: The Crimes of Grindelwald was released in 2018.",
+      "Fantastic Beasts: The Crimes of Grindelwald grossed a little more than $650 million against a $200 million budget.",
+      "Day Drinker is directed by Marc Webb.",
+      "Ti West directed Ebenezer and is coming off the X trilogy.",
+      "Ebenezer has a budget of $40 million.",
+      "Ebenezer hit the $100 million mark at the global box office over the past weekend.",
+      "Ebenezer current global haul stands at $108 million.",
+      "Nearly $50 million of Ebenezer's haul has come from the domestic market.",
+      "Ebenezer Rotten Tomatoes critics score is 55%.",
+      "Ebenezer audience score is 90%.",
+      "Ebenezer opened in a little more than 3,500 locations and plays in around 3,000 theaters nationwide.",
+      "Ebenezer release date is November 13, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Johnny Depp",
+        "Rohan Naahar",
+        "John Wick",
+        "Marc Webb",
+        "Jim Carrey",
+        "Charles Dickens",
+        "Ti West",
+        "Ian McKellen",
+        "Sam Claflin",
+        "Tramell Tillman"
+      ],
+      "titles": [
+        "Fantastic Beasts: The Crimes of Grindelwald",
+        "Fantastic Beasts: The Secrets of Dumbledore",
+        "Day Drinker",
+        "Pirates of the Caribbean",
+        "A Christmas Carol",
+        "X",
+        "Ebenezer"
+      ]
+    },
+    "keywords": [
+      "Johnny Depp Ebenezer",
+      "Ebenezer box office",
+      "Ti West Ebenezer movie",
+      "Johnny Depp comeback film"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/johnny-depp.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Johnny Depp's New Fantasy Film Ebenezer Surpasses Global Box Office Milestone",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 01:45:12 GMT"
+  },
+  "1nsgpyd": {
+    "id": "1nsgpyd",
+    "type": "news",
+    "headline": "Meghan Markle Shares Sneak Peek of Family Life With Rare Fireplace Photograph",
+    "dek": "The Duchess of Sussex reveals a framed family picture featuring Prince Harry, Prince Archie, and Princess Lilibet during a promotional video for her lifestyle brand.",
+    "body": [
+      {
+        "h": "The Promotional Video Reveal",
+        "p": [
+          "Meghan Markle recently gave followers an unexpected glimpse into her private home life while highlighting a new product offering from her lifestyle brand. In a promotional clip showcasing a pinot noir originating from California's Russian River Valley, the Duchess of Sussex opened a bottle, poured a glass, and paused to appreciate the aroma before smiling at someone off-camera.",
+          "While the focus of the footage was meant to be the wine release, observant viewers quickly shifted their attention to the background details. Positioned directly above a mantelpiece featuring a lit brand candle was a prominent framed image capturing the attention of royal watchers."
+        ]
+      },
+      {
+        "h": "A Closer Look at the Family Portrait",
+        "p": [
+          "The striking black-and-white photograph displayed over the fireplace depicts a tender moment between Meghan Markle and Prince Harry. In the picture, the Duchess is dressed in a white gown and shares a kiss with her husband against a scenic vineyard backdrop.",
+          "Crucially, the wider frame of the photograph includes their two young children, Prince Archie and Princess Lilibet. The kids can be seen exploring the surrounding landscape in the background, offering a candid look at their family dynamic away from formal public duties."
+        ]
+      },
+      {
+        "h": "Prior Social Media Appearance",
+        "p": [
+          "This particular vineyard image is not entirely new to the public eye, having made a previous appearance on social media. Meghan Markle originally shared the photograph on Instagram back in September as part of a birthday tribute dedicated to Prince Harry.",
+          "That initial celebratory post featured a collection of pictures highlighting the Duke of Sussex, which included several previously unseen candid moments of the family enjoying private time together."
+        ]
+      },
+      {
+        "h": "Growing Up in California",
+        "p": [
+          "Prince Archie, who is now 7 years old, and Princess Lilibet, aged 5, are growing up largely away from the intense spotlight of the British media. Their rare appearances in family snapshots like this one offer supporters a window into their childhood.",
+          "The relaxed outdoor setting of the vineyard portrait highlights the family's lifestyle in the United States, where they have chosen to cultivate a quieter environment for their children."
+        ]
+      },
+      {
+        "h": "Upcoming Festive Radio Appearance",
+        "p": [
+          "In addition to her lifestyle brand ventures, Meghan Markle is gearing up for a special festive broadcast on Magic Radio. She is scheduled to host a curated edition of the programme titled Perfect Playlist on December 7.",
+          "During this holiday special, the Duchess will share a selection of her favorite Christmas songs. The broadcast is anticipated to give listeners a unique musical window into the seasonal traditions enjoyed by the Sussex household."
+        ]
+      },
+      {
+        "h": "Milestone Return to the UK",
+        "p": [
+          "The upcoming radio hosting stint marks a significant professional milestone. It represents Meghan Markle's first UK-based engagement since she, Prince Harry, and their children relocated to California in the year 2020.",
+          "Having moved away six years ago, the family made a return trip to the United Kingdom in August, paving the way for this latest professional and media appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Meghan Markle featured a family photograph above her fireplace in a promotional video for her lifestyle brand's pinot noir. The black-and-white picture captures her kissing Prince Harry alongside Prince Archie and Princess Lilibet, matching an image previously posted for his birthday. Additionally, she is preparing to host a festive radio special in December, marking her first UK engagement since moving to California in 2020."
+        ]
+      }
+    ],
+    "facts": [
+      "Meghan Markle shared a family photo in a promotional video for a pinot noir from California's Russian River Valley.",
+      "The photo features Meghan Markle, Prince Harry, Prince Archie, and Princess Lilibet.",
+      "The same image was previously shared on Instagram in September for Prince Harry's birthday.",
+      "Prince Archie is 7 years old and Princess Lilibet is 5 years old.",
+      "Meghan Markle will host a special edition of Magic Radio's Perfect Playlist on December 7.",
+      "The Sussex family moved to California in 2020.",
+      "The family returned to the UK in August."
+    ],
+    "entities": {
+      "people": [
+        "Meghan Markle",
+        "Prince Harry",
+        "Prince Archie",
+        "Princess Lilibet"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Meghan Markle family photo",
+      "Prince Harry children",
+      "Prince Archie Princess Lilibet",
+      "Meghan Markle Magic Radio"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136437816,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Meghan Markle Shares Sneak Peek of Family Life With Rare Fireplace Photograph",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T07:42:40+05:30"
+  },
+  "mov6v6": {
+    "id": "mov6v6",
+    "type": "news",
+    "headline": "Deborah Ann Woll Joins Prime Video's God of War Adaptation as Faye",
+    "dek": "The Daredevil star is officially set to reprise her video game role as Faye, bringing continuity to the upcoming live-action PlayStation series.",
+    "body": [
+      {
+        "h": "Prime Video Announces Major Casting Update",
+        "p": [
+          "Prime Video has revealed a significant casting addition for its upcoming live-action television adaptation of the legendary Sony PlayStation franchise, God of War. Daredevil star Deborah Ann Woll is officially joining the project to portray Faye, the wife of protagonist Kratos and mother of Atreus.",
+          "Woll is not a newcomer to the role, having previously provided both the voice work and motion-capture performance for Faye in God of War: Ragnarök as well as the upcoming spin-off God of War Laufey. Her official casting serves as a direct bridge between the interactive games and the upcoming television series."
+        ]
+      },
+      {
+        "h": "Bridging Games and Live-Action Media",
+        "p": [
+          "The decision to bring back Woll is seen as a major win for fans of the franchise, signaling that the production team values close attention to detail and continuity. By utilizing actors from the source material, the series aims to foster a strong connection between different storytelling mediums.",
+          "Other cast members with ties to the franchise have also been associated with the production, demonstrating an openness to incorporating the original talent. This approach rewards the performers who originally brought these beloved video game characters to life."
+        ]
+      },
+      {
+        "h": "Producers' Vision and Creative Leadership",
+        "p": [
+          "Reports indicate that Woll was the primary choice for the producers to embody Faye in the live-action format. Series showrunner Ronald D. Moore and executive producer Asad Qizilbash are known fans of the game who recognize the emotional depth Woll initially delivered to the character.",
+          "This adaptation method mirrors approaches seen in other major game-to-television projects, such as HBO's adaptation of The Last of Us, where select original cast members were brought in to reprise their iconic roles for the screen."
+        ]
+      },
+      {
+        "h": "The Critical Importance of Faye's Character",
+        "p": [
+          "Within the narrative structure of 2018's God of War, Faye stands out as one of the most pivotal figures despite never physically appearing onscreen alive. The story initiates right after her death, with Kratos and Atreus preparing her funeral pyre to fulfill her final wishes.",
+          "Her secret identity and personal history drive the overarching narrative of Kratos' Norse saga. Beyond her role as a devoted wife and mother, Faye was a formidable warrior in her own right, a trait that becomes increasingly apparent as the franchise unfolds."
+        ]
+      },
+      {
+        "h": "Kratos' Redemption Arc and Faye's Influence",
+        "p": [
+          "Following the turbulent events of the original Greek game trilogy, Kratos finds a measure of peace through Faye, who guides him toward a better path. Her presence and legacy are central to exploring whether a historically violent and vengeful individual can truly escape a troubled past.",
+          "Because Faye is such an essential component of Kratos' character arc, securing the right actress for the live-action adaptation was critical. Woll's prior experience with the character makes her return particularly fitting for television audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has cast Deborah Ann Woll as Faye in its live-action God of War series, allowing the actress to reprise her motion-capture and voice role from the PlayStation games. The production choice highlights a commitment to honoring the original source material and its performers.",
+          "Faye remains a foundational character to the emotional and narrative journey of Kratos and Atreus in the Norse saga."
+        ]
+      }
+    ],
+    "facts": [
+      "Deborah Ann Woll is joining Prime Video's God of War adaptation as Faye.",
+      "Faye is the wife of Kratos and mother of Atreus.",
+      "Woll previously provided motion-capture and voice work for Faye in God of War: Ragnarök and God of War Laufey.",
+      "Ronald D. Moore is the series showrunner.",
+      "Asad Qizilbash is an executive producer on the project."
+    ],
+    "entities": {
+      "people": [
+        "Deborah Ann Woll",
+        "Dave Bautista",
+        "Callum Vinson",
+        "Ryan Hurst",
+        "Alistair Duncan",
+        "Ronald D. Moore",
+        "Asad Qizilbash",
+        "Troy Baker",
+        "Ashley Johnson",
+        "Merle Dandridge",
+        "Jeffrey Wright"
+      ],
+      "titles": [
+        "God of War",
+        "God of War: Ragnarök",
+        "God of War Laufey",
+        "The Last of Us",
+        "Daredevil",
+        "The Rings of Power",
+        "One Piece",
+        "The Witcher",
+        "Percy Jackson"
+      ]
+    },
+    "keywords": [
+      "God of War television series",
+      "Deborah Ann Woll God of War",
+      "Prime Video God of War",
+      "Faye God of War adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/09/god-of-war-ragnarock-kratos.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Deborah Ann Woll Joins Prime Video's God of War Adaptation as Faye",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 02:36:12 GMT"
   }
 };

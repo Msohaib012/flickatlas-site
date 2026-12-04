@@ -3641,7 +3641,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-28",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-09-25",
     "popularity": 63.3714
   },
@@ -34909,7 +34922,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-20",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Rakuten Viki",
+        "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-11-20",
     "popularity": 4.4036
   },
@@ -40882,7 +40902,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-25",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-02",
     "popularity": 3.0525
   },
@@ -44883,7 +44910,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-29",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 3.9809
   },
@@ -46993,7 +47027,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-02",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-02",
     "popularity": 16.6294
   },
@@ -47598,7 +47645,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-02",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-02",
     "popularity": 1.82
   },

@@ -53,7 +53,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-02",
       "date_kind": "digital",
       "id": 1422041,
@@ -61,9 +60,53 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        },
+        {
+          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name": "Netflix Standard with Ads"
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2026-12-02",
+      "date_kind": "release",
+      "id": 1137888,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-02",
+      "date_kind": "release",
+      "id": 1588626,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-02",
+      "date_kind": "release",
+      "id": 343798,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
     },
     {
       "country": "CA",
@@ -520,6 +563,18 @@ window.FA_OTT = {
         {
           "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
           "name": "fuboTV"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
+      "id": 1841173,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -1235,6 +1290,18 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2026-11-20",
+      "date_kind": "release",
+      "id": 203483,
+      "providers": [
+        {
+          "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+          "name": "Rakuten Viki"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-11-20",
