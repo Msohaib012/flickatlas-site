@@ -50,6 +50,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 10:35:38 +0200"
   },
+  "ndi84h": {
+    "id": "ndi84h",
+    "type": "news",
+    "headline": "How Netflix Rebuilt a 1960s Sci-Fi Classic into a Modern Masterpiece",
+    "dek": "Discover how the 28-episode streaming adaptation of Lost in Space redefined a legendary television franchise for a new generation of viewers.",
+    "entities": {
+      "people": [
+        "Molly Parker",
+        "Toby Stephens",
+        "Parker Posey",
+        "Taylor Russell",
+        "Mina Sundwall",
+        "Maxwell Jenkins",
+        "Jonathan Harris",
+        "Irwin Allen"
+      ],
+      "titles": [
+        "Lost in Space"
+      ]
+    },
+    "keywords": [
+      "Lost in Space Netflix",
+      "Molly Parker Lost in Space",
+      "Parker Posey Lost in Space",
+      "Lost in Space reboot episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/toby-stephens-as-john-robinson-in-lost-in-space.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Netflix Rebuilt a 1960s Sci-Fi Classic into a Modern Masterpiece",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 07:46:18 GMT"
+  },
   "qui6yh": {
     "id": "qui6yh",
     "type": "news",
@@ -115,6 +150,46 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 09:22:35 +0200"
+  },
+  "1u731w1": {
+    "id": "1u731w1",
+    "type": "news",
+    "headline": "Eetha Box Office Day 1 Advance Booking (Final): Wraps Up With A 74% Jump In The Last 18 Hours!",
+    "dek": "Shraddha Kapoor's Eetha wrapped up its final day 1 advance bookings with a notable 74% surge in the final hours, securing over a lakh ticket sales and targeting a decent box office start.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Stree 2",
+        "Chhaava"
+      ]
+    },
+    "keywords": [
+      "Eetha box office",
+      "Shraddha Kapoor Eetha advance booking",
+      "Eetha day 1 collection",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/eetha-box-office-day-1-advance-booking-final-001.jpg",
+        "caption": "Eetha Box Office Day 1 Advance Booking (Final): Wraps Up With A 74% Jump In The Last 18 Hours!",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 06:54:57 +0000"
   },
   "3p34xs": {
     "id": "3p34xs",
@@ -203,6 +278,77 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 08:51:06 +0200"
+  },
+  "fjivbz": {
+    "id": "fjivbz",
+    "type": "news",
+    "headline": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+    "dek": "Authorities in Mumbai and Gujarat are investigating a fresh email warning of a potential attack on veteran actor Amitabh Bachchan's residence between December 12 and December 31.",
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "Kaun Banega Crorepati 18"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Jalsa bomb threat",
+      "Mumbai Police Jalsa security",
+      "Jalsa threat email December",
+      "Amitabh Bachchan house threat"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bigbthreatfeature-38971796366361.jpg",
+        "caption": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:10:45 +0530"
+  },
+  "1mm0dke": {
+    "id": "1mm0dke",
+    "type": "news",
+    "headline": "Drake Announces Fortnite Virtual Concert As Captain X",
+    "dek": "The OVO rapper confirms his first live performance in three years will take place inside Epic Games' battle royale title on Saturday.",
+    "entities": {
+      "people": [
+        "Drake",
+        "Kai Cenat",
+        "Lil Wayne",
+        "Marshmello",
+        "Travis Scott",
+        "Eminem",
+        "Madison Beer",
+        "Addison Rae",
+        "Olivia Rodrigo",
+        "LISA",
+        "Chappell Roan",
+        "CYRIL",
+        "Bad Bunny",
+        "Taylor Swift"
+      ],
+      "titles": [
+        "Fortnite",
+        "Hotline Bling"
+      ]
+    },
+    "keywords": [
+      "Drake Fortnite concert",
+      "Captain X Fortnite",
+      "Drake Out of Time live event",
+      "Drake Fortnite December 5"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/02/2089852875-e1770920504696.jpg?w=1024",
+        "caption": "Drake Announces Fortnite Virtual Concert As Captain X",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 06:27:55 +0000"
   },
   "189u4lr": {
     "id": "189u4lr",
@@ -4575,194 +4721,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 02:00:17 GMT"
   },
-  "1lhlwxe": {
-    "id": "1lhlwxe",
-    "type": "news",
-    "headline": "Andrew Scott Starrer Elsinore Scores Major Box Office Boost",
-    "dek": "Actor Andrew Scott's emotional drama Elsinore achieves significant theatrical growth following widespread critical acclaim and strong audience interest over the Thanksgiving weekend.",
-    "entities": {
-      "people": [
-        "Andrew Scott",
-        "Ian Charleson",
-        "Simon Stone",
-        "Stephen Beresford",
-        "John Malkovich",
-        "Martin McDonagh",
-        "Matt Damon",
-        "Christopher Nolan",
-        "Robert Pattinson",
-        "Sebastian Stan",
-        "Tom Cruise",
-        "Therese Lacson",
-        "Michael B. Jordan"
-      ],
-      "titles": [
-        "Elsinore",
-        "Wild Horse Nine",
-        "The Odyssey",
-        "Primetime",
-        "Fjord",
-        "Digger",
-        "Parasite",
-        "Everything Everywhere All at Once"
-      ]
-    },
-    "keywords": [
-      "Andrew Scott Elsinore",
-      "Elsinore box office boost",
-      "Andrew Scott Ian Charleson",
-      "Elsinore Simon Stone"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/elsinore-andrew-scott.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Andrew Scott Starrer Elsinore Scores Major Box Office Boost",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 01:45:12 GMT"
-  },
-  "yf84zx": {
-    "id": "yf84zx",
-    "type": "news",
-    "headline": "Panchayat Season 5 Twitter Review: Romance Takes Center Stage as Fans React to the Latest Phulera Chapter",
-    "dek": "The fifth season of Panchayat has arrived on OTT, shifting its narrative focus toward the romance between Abhishek Tripathi and Rinki while drawing mixed reactions from viewers across social media.",
-    "entities": {
-      "people": [
-        "Jitendra Kumar",
-        "Raghubir Yadav",
-        "Abhishek Tripathi",
-        "Rinki",
-        "Neena Gupta",
-        "Sunita Rajwar",
-        "Bhushan Sharma",
-        "Brij Bhushan Dubey",
-        "Manju Devi",
-        "Kranti Devi Sharma",
-        "Banrakas"
-      ],
-      "titles": [
-        "Panchayat Season 5",
-        "Panchayat"
-      ]
-    },
-    "keywords": [
-      "Panchayat Season 5",
-      "Jitendra Kumar Panchayat",
-      "Raghubir Yadav Panchayat",
-      "Abhishek and Rinki romance",
-      "Panchayat season 5 Twitter review"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136396850,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Panchayat Season 5 Twitter Review: Romance Takes Center Stage as Fans React to the Latest Phulera Chapter",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T07:15:07+05:30"
-  },
-  "1mvm0k5": {
-    "id": "1mvm0k5",
-    "type": "news",
-    "headline": "Chi McBride, Beloved Star of Hawaii Five-0 and Boston Public, Passes Away at 65",
-    "dek": "Veteran Hollywood actor Chi McBride, recognized for iconic television and film performances across a three-decade career, has died at the age of 65 in Los Angeles.",
-    "entities": {
-      "people": [
-        "Chi McBride",
-        "Courtney",
-        "Mike Tyson",
-        "Bryan Fuller",
-        "Dara Resnik",
-        "Chad Creasey",
-        "Nicolas Cage",
-        "Steven Spielberg",
-        "Tom Hanks",
-        "Will Smith"
-      ],
-      "titles": [
-        "Hawaii Five-0",
-        "Boston Public",
-        "Pushing Daisies",
-        "The Fresh Prince of Bel-Air",
-        "In Living Color",
-        "The John Larroquette Show",
-        "House",
-        "Suits",
-        "Law & Order: Special Victims Unit",
-        "Gone in 60 Seconds",
-        "The Terminal",
-        "I, Robot",
-        "Pete's Dragon"
-      ]
-    },
-    "keywords": [
-      "Chi McBride Hawaii Five-0",
-      "Chi McBride passes away",
-      "Boston Public Chi McBride",
-      "Chi McBride death unexpected"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136396884,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Chi McBride, Beloved Star of Hawaii Five-0 and Boston Public, Passes Away at 65",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T07:10:16+05:30"
-  },
-  "buy4yp": {
-    "id": "buy4yp",
-    "type": "news",
-    "headline": "Why Reacher Season 5 Is the Turning Point the Prime Video Hit Needs",
-    "dek": "Following minor cracks in the fourth season and the breakout success of the Neagley spinoff, Prime Video's Reacher is primed for a creative refresh in its fifth outing.",
-    "entities": {
-      "people": [
-        "Craig Elvy",
-        "Lee Child",
-        "Alan Ritchson",
-        "Maria Sten",
-        "Nick Santora",
-        "Cait Duffy",
-        "Michael J. Gutierrez",
-        "Lillian L Wang",
-        "Scott Sullivan",
-        "Nora Jobling",
-        "Sam Hill",
-        "Gary Fleder",
-        "Omar Madha",
-        "Carol Banker",
-        "Julian Holmes",
-        "Lin Oeding",
-        "M.J. Bassett",
-        "Norberto Barba",
-        "Stephen Surjik",
-        "Thomas Vincent",
-        "Jack Reacher",
-        "Frances Neagley",
-        "Hackett",
-        "Michelle Chang"
-      ],
-      "titles": [
-        "Reacher",
-        "Make Me"
-      ]
-    },
-    "keywords": [
-      "Reacher season 5",
-      "Lee Child Make Me",
-      "Alan Ritchson Reacher",
-      "Prime Video Reacher season 4"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/alan-ritchson-as-reacher-being-interrogated.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why Reacher Season 5 Is the Turning Point the Prime Video Hit Needs",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 01:00:18 GMT"
-  },
   "1x9i1yc": {
     "id": "1x9i1yc",
     "type": "news",
@@ -4866,105 +4824,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 02 Dec 2026 14:41:40 +0000"
-  },
-  "8wjeyn": {
-    "id": "8wjeyn",
-    "type": "news",
-    "headline": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
-    "dek": "Sir Michael Caine, the iconic Oscar-winning British actor renowned for his prolific career spanning over eight decades, has died at the age of 93 at his home in London.",
-    "entities": {
-      "people": [
-        "Michael Caine",
-        "Shakira",
-        "Christopher Nolan",
-        "Sandra Bullock",
-        "Prince William",
-        "Mike Myers",
-        "Brian Cox",
-        "David Oyelowo",
-        "Zach Braff",
-        "Andrew Lloyd Webber",
-        "Benjamin Bratt"
-      ],
-      "titles": [
-        "Alfie",
-        "Educating Rita",
-        "Miss Congeniality",
-        "The Dark Knight",
-        "Zulu",
-        "The Italian Job",
-        "Austin Powers in Goldmember",
-        "The Muppet Christmas Carol",
-        "Come Away",
-        "Going in Style"
-      ]
-    },
-    "keywords": [
-      "Michael Caine",
-      "Michael Caine death",
-      "Christopher Nolan Michael Caine",
-      "Michael Caine tribute"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136349773,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Michael Caine Passes Away at 93: Christopher Nolan, Sandra Bullock, and Global Stars Remember the Screen Legend",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-02T03:34:55+05:30"
-  },
-  "58yieb": {
-    "id": "58yieb",
-    "type": "news",
-    "headline": "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
-    "dek": "Reflecting on the legendary actor's frequent collaborations with director Christopher Nolan across eight celebrated feature films.",
-    "entities": {
-      "people": [
-        "Sir Michael Caine",
-        "Christopher Nolan",
-        "Aubrey Plaza",
-        "Tom Hardy",
-        "Jack Lowden",
-        "Dr Wilbur Larch",
-        "Bernard Bernie Jordan",
-        "Santanu Das"
-      ],
-      "titles": [
-        "The Dark Knight",
-        "Inception",
-        "Batman Begins",
-        "The Prestige",
-        "The Dark Knight Rises",
-        "Interstellar",
-        "Dunkirk",
-        "Tenet",
-        "Oppenheimer",
-        "The Odyssey",
-        "Battle of Britain",
-        "Miss Congeniality",
-        "Bewitched",
-        "Children of Men",
-        "The Quiet American",
-        "The Cider House Rules",
-        "The Great Escaper"
-      ]
-    },
-    "keywords": [
-      "Sir Michael Caine",
-      "Christopher Nolan",
-      "The Dark Knight Trilogy",
-      "Michael Caine films",
-      "Inception"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/michael_caine_1796147056350_SzVG_1796147056563_lho7_6da739d1-05bd-4e82-81dc-0dbd096194a1_pn7a.jpg",
-        "caption": "Sir Michael Caine's Iconic Partnership With Christopher Nolan",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 23:34:00 +0530"
   },
   "4hlqyc": {
     "id": "4hlqyc",
@@ -5527,6 +5386,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-28T15:00:31Z"
+  },
+  "1djcvf5": {
+    "id": "1djcvf5",
+    "type": "news",
+    "headline": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
+    "dek": "A new Channel 4 documentary featuring disgraced broadcaster Huw Edwards has triggered widespread fury, drawing sharp condemnation from Downing Street and child protection campaigners.",
+    "entities": {
+      "people": [
+        "Huw Edwards",
+        "Andy Burnham",
+        "Patrick Forbes",
+        "Martin Clunes",
+        "Rebecca Sayce"
+      ],
+      "titles": [
+        "Huw Edwards - Guilty",
+        "Coronation Street",
+        "EastEnders",
+        "Emmerdale",
+        "Chicken Shop Date",
+        "The Traitors",
+        "Legends"
+      ]
+    },
+    "keywords": [
+      "Huw Edwards documentary",
+      "Channel 4 Huw Edwards",
+      "Huw Edwards Guilty",
+      "Downing Street Huw Edwards",
+      "Patrick Forbes director"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/7fffbe2b-0b0b-49c0-bfa0-f41cf460bd4e.jpg?crop=1.00xw:0.369xh;0,0.0432xh&amp;resize=1200:*",
+        "caption": "Downing Street Slams Channel 4 Over Controversial Huw Edwards Documentary",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Fri, 27 Nov 2026 21:50:00 +0000"
   },
   "u0kvup": {
     "id": "u0kvup",

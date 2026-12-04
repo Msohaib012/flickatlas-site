@@ -330557,5 +330557,389 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-04T06:53:16Z"
+  },
+  "fjivbz": {
+    "id": "fjivbz",
+    "type": "news",
+    "headline": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+    "dek": "Authorities in Mumbai and Gujarat are investigating a fresh email warning of a potential attack on veteran actor Amitabh Bachchan's residence between December 12 and December 31.",
+    "body": [
+      {
+        "h": "Alert Raised Over Threat to Jalsa",
+        "p": [
+          "Gujarat Police have officially alerted the Mumbai Police department after receiving an electronic mail containing a warning directed at Amitabh Bachchan's famous Mumbai home, Jalsa. The message specifically claimed that the property could face a security threat during the final weeks of December, prompting a swift notification cascade between state law enforcement agencies.",
+          "The communication landed on a Friday, after which the Mumbai Police Control Room immediately initiated protocols to review the digital message. Investigators are actively examining the electronic trails, attempting to pinpoint the sender's origin and evaluate whether the stated warning poses any legitimate danger to the premises."
+        ]
+      },
+      {
+        "h": "Focus on Sender and Device Origins",
+        "p": [
+          "Security officials are currently analyzing the technical specifications of the incoming message, including the server or digital device utilized to transmit the text. Authorities are also cross-referencing this specific message with previous threat communications that have targeted other high-profile locations across Mumbai over recent weeks.",
+          "As of now, law enforcement personnel have not released any definitive details regarding the identity of the sender or the underlying motives driving the recurring warnings. Investigations remain ongoing to determine the source of the communication."
+        ]
+      },
+      {
+        "h": "Significance of the Juhu Property",
+        "p": [
+          "Located in the prominent Juhu neighborhood of Mumbai, Jalsa stands as one of the most recognizable residences belonging to the legendary actor. The bungalow frequently draws crowds of admirers who gather outside its gates to catch a glimpse of the superstar, heightening the public profile of the location.",
+          "Because of the intense public attention surrounding Amitabh Bachchan and his iconic home, any security threat naming the property automatically triggers an immediate and thorough response from local police forces to ensure safety in the surrounding area."
+        ]
+      },
+      {
+        "h": "Precedent of Prior Threat Messages",
+        "p": [
+          "This incident marks another addition to a series of similar electronic warnings naming Bachchan's home. In recent weeks, Jalsa has been referenced multiple times alongside other prominent Mumbai landmarks in messages warning of potential hostile actions.",
+          "Although police agencies have treated all such alerts with high seriousness, previous thorough searches and security checks conducted at the named locations did not uncover any suspicious objects or hazardous materials."
+        ]
+      },
+      {
+        "h": "Broader Target List in Earlier Emails",
+        "p": [
+          "Earlier threat emails received by authorities have pointed toward a variety of critical city locations beyond just the actor's residence. Past messages reportedly mentioned the Mumbai Mayor's office at the Brihanmumbai Municipal Corporation headquarters, the metro network, and the Mahalaxmi Racecourse where singer Diljit Dosanjh was scheduled to perform on November 27.",
+          "Additional rounds of correspondence sent weeks earlier also referenced civic offices, banks, courts in Mumbai and Pune, and the Chhatrapati Shivaji Maharaj International Airport. Security personnel and bomb detection squads previously checked several of these premises, though no suspicious materials were found."
+        ]
+      },
+      {
+        "h": "Recent Incidents and Ongoing Work",
+        "p": [
+          "On November 6, a separate threat message sent to the Bombay High Court also explicitly mentioned Jalsa, alongside the Worli Racecourse and the Bombay Stock Exchange, prompting an independent investigation by Mumbai Police.",
+          "Despite the ongoing security checks and the latest email alert, Amitabh Bachchan has not released any public statements regarding the matter. The veteran actor continues to maintain his professional schedule, working on commitments such as Kaun Banega Crorepati 18 while law enforcement verifies the current warning."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gujarat Police alerted Mumbai Police after an email threatened Amitabh Bachchan's bungalow, Jalsa, with a potential attack between December 12 and December 31. Law enforcement is investigating the origin of the message, which follows a series of earlier unverified threats targeting various high-profile locations across Mumbai and Pune."
+        ]
+      }
+    ],
+    "facts": [
+      "Gujarat Police received the email on Friday, December 4, 2026.",
+      "The email threatened an attack on Jalsa between December 12 and December 31.",
+      "Diljit Dosanjh was scheduled to perform at Mahalaxmi Racecourse on November 27.",
+      "A separate threat email was received by the Bombay High Court on November 6.",
+      "Amitabh Bachchan continues to work on Kaun Banega Crorepati 18."
+    ],
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "Kaun Banega Crorepati 18"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Jalsa bomb threat",
+      "Mumbai Police Jalsa security",
+      "Jalsa threat email December",
+      "Amitabh Bachchan house threat"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bigbthreatfeature-38971796366361.jpg",
+        "caption": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:10:45 +0530"
+  },
+  "1mm0dke": {
+    "id": "1mm0dke",
+    "type": "news",
+    "headline": "Drake Announces Fortnite Virtual Concert As Captain X",
+    "dek": "The OVO rapper confirms his first live performance in three years will take place inside Epic Games' battle royale title on Saturday.",
+    "body": [
+      {
+        "h": "The Long-Awaited Return",
+        "p": [
+          "Hip-hop superstar Drake has officially confirmed that he will stage a major virtual concert inside the popular video game Fortnite. The event, scheduled for Saturday, December 5, marks a massive milestone for the artist as his first live performance in three years. Fans and gamers alike have expressed immense excitement across social media following the sudden confirmation.",
+          "The rapper shared the exciting news directly with his followers on Instagram. Emphasizing the length of his absence from the live stage, he encouraged his massive fanbase to log into the game ahead of the scheduled 2 p.m. ET start time."
+        ]
+      },
+      {
+        "h": "Part Of The Out Of Time Finale",
+        "p": [
+          "The upcoming performance serves as a central component of Out of Time, which is Epic Games' major live event designed to conclude the current chapter of the game. Players eager to catch the spectacle can access it through the designated Out of Time playlist found within the Discover section across multiple platforms, including consoles, PC, and mobile devices.",
+          "Epic Games has structured the show as a one-time-only occurrence. This approach mirrors previous blockbuster virtual events that have historically drawn millions of concurrent players into the digital landscape for unique, unrepeatable entertainment experiences."
+        ]
+      },
+      {
+        "h": "Decoding Captain X",
+        "p": [
+          "The official confirmation brings an end to weeks of intense speculation regarding a mysterious, masked character known as Captain X. Epic Games had been teasing this figure for quite some time through various promotional stunts, leaving players guessing about the identity behind the mask.",
+          "Clues appeared in unexpected places leading up to the reveal. The masked figure made appearances on Kai Cenat's stream as well as at a live concert featuring Lil Wayne. Additionally, a prominent billboard in Toronto displayed the Out Of Time Live In Fortnite date alongside a virtual depiction of Drake's custom Rolex watch, solidifying fan theories."
+        ]
+      },
+      {
+        "h": "Visuals And Teasers",
+        "p": [
+          "Drake leaned heavily into his own celebrated artistic history when helping to build anticipation for the event. Promotional clips featured his silhouette dancing in a manner that directly referenced the James Turrell-inspired light boxes from his iconic Hotline Bling music video.",
+          "The clever visual nod immediately caught the attention of longtime supporters. By tying his current virtual venture back to his classic visual catalog, the rapper successfully bridged his past creative milestones with this modern gaming activation."
+        ]
+      },
+      {
+        "h": "Fortnite's Musical Legacy",
+        "p": [
+          "This upcoming concert adds another major chapter to Fortnite's decade-long history of blending video games with high-profile music crossovers. The tradition began back in 2019 with Marshmello's groundbreaking virtual set, which set a new standard for interactive digital entertainment.",
+          "Over the years, the platform has hosted numerous legendary musical acts. Notable highlights include Travis Scott's Astronomical event in 2020, an appearance by Eminem in 2023, and contributions from modern pop and hip-hop stars such as Madison Beer, Addison Rae, Olivia Rodrigo, LISA, Chappell Roan, and CYRIL."
+        ]
+      },
+      {
+        "h": "Dominating The Charts",
+        "p": [
+          "The Fortnite collaboration caps off a commercially dominant year for the OVO artist throughout 2026. He successfully finished the year as the top Hot 100 songwriter and captured top honors on Billboard's year-end R&B/hip-hop chart.",
+          "Furthermore, his massive streaming presence remained unmatched. He was crowned the most-streamed artist on Apple Music for the second consecutive year and secured a strong placement among Spotify's top global artists on the platform's Wrapped summary alongside Bad Bunny and Taylor Swift."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Drake has confirmed that he will perform his first live show in three years inside Fortnite on Saturday, December 5, at 2 p.m. ET. The performance serves as the finale for Epic Games' Out of Time live event, officially unmasking the artist as the mysterious Captain X after weeks of widespread fan speculation and teasers."
+        ]
+      }
+    ],
+    "facts": [
+      "Drake will perform inside Fortnite on Saturday, December 5.",
+      "The concert starts at 2 p.m. ET.",
+      "This is Drake's first show in three years.",
+      "The event is part of Epic Games' Out of Time live event.",
+      "Captain X was teased on Kai Cenat's stream and at a Lil Wayne concert.",
+      "A Toronto billboard teased the event with a virtual version of Drake's custom Rolex.",
+      "Marshmello performed the game's first in-house concert in 2019.",
+      "Travis Scott performed the Astronomical event in 2020.",
+      "Eminem appeared in the game in 2023.",
+      "Drake was named the most-streamed artist on Apple Music for the second consecutive year in 2026."
+    ],
+    "entities": {
+      "people": [
+        "Drake",
+        "Kai Cenat",
+        "Lil Wayne",
+        "Marshmello",
+        "Travis Scott",
+        "Eminem",
+        "Madison Beer",
+        "Addison Rae",
+        "Olivia Rodrigo",
+        "LISA",
+        "Chappell Roan",
+        "CYRIL",
+        "Bad Bunny",
+        "Taylor Swift"
+      ],
+      "titles": [
+        "Fortnite",
+        "Hotline Bling"
+      ]
+    },
+    "keywords": [
+      "Drake Fortnite concert",
+      "Captain X Fortnite",
+      "Drake Out of Time live event",
+      "Drake Fortnite December 5"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/02/2089852875-e1770920504696.jpg?w=1024",
+        "caption": "Drake Announces Fortnite Virtual Concert As Captain X",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 06:27:55 +0000"
+  },
+  "1u731w1": {
+    "id": "1u731w1",
+    "type": "news",
+    "headline": "Eetha Box Office Day 1 Advance Booking (Final): Wraps Up With A 74% Jump In The Last 18 Hours!",
+    "dek": "Shraddha Kapoor's Eetha wrapped up its final day 1 advance bookings with a notable 74% surge in the final hours, securing over a lakh ticket sales and targeting a decent box office start.",
+    "body": [
+      {
+        "h": "Introduction to Eetha's Opening",
+        "p": [
+          "Shraddha Kapoor starrer Eetha has officially arrived in theaters across India, sparking interest for its performance at the domestic box office. Although initial pre-sales started off at a slower pace, the feature experienced a strong surge during its final hours, posting solid figures on the board. By crossing the milestone of one lakh pre-sold tickets, the project established a stable momentum heading into its opening day.",
+          "The theatrical release has managed to capture the attention of moviegoers nationwide, establishing a firm footing despite a competitive cinematic landscape. Early responses to the feature have leaned toward the positive side, creating anticipation for continuous foot traffic at ticket counters."
+        ]
+      },
+      {
+        "h": "Securing Screen Count and Showcasing",
+        "p": [
+          "In the battle for theatrical screen space, the film carved out a distinct presence even while sharing the window with Salman Khan's Maatrubhumi. This release marks another collaboration between Shraddha Kapoor and Maddock Films following their previous success on Stree 2, while also pairing the actress with director Laxman Utekar after Chhaava.",
+          "Because of these prominent associations, the feature secured a robust total of 9,250 shows distributed across the country. Industry observers noted that this allocation is quite healthy given the thematic nature of the project, supported by a standard average ticket price of 257 rupees."
+        ]
+      },
+      {
+        "h": "Advance Booking Gross and Ticket Numbers",
+        "p": [
+          "According to the definitive figures compiled for the opening day pre-sales, Eetha succeeded in selling 1.03 lakh tickets, which excludes any blocked seats. Out of this overall count, major national cinema chains including PVR Inox and Cinepolis accounted for 41.3 thousand tickets.",
+          "When translated into monetary metrics, the pre-sales accumulated a gross total of 2.57 crore at the Indian box office. In terms of net collections, this figure equates to 2.18 crore before accounting for walk-in audiences throughout the day."
+        ]
+      },
+      {
+        "h": "Late Surge and Percentage Jump",
+        "p": [
+          "The final advance booking figures were locked in following an update released at roughly 7:30 am IST. When measured against the preceding checkpoint at 1:30 pm on the prior day, the feature demonstrated a remarkable 74.83% acceleration over the span of 18 hours.",
+          "Prior to this final spurt, pre-sales stood at a gross of 1.47 crore. The sharp climb to 2.57 crore highlights a significant last-minute push from audiences eager to secure their seats for opening day."
+        ]
+      },
+      {
+        "h": "Targeting a Decent Box Office Start",
+        "p": [
+          "Beyond pre-sales contributions, the production is anticipated to draw continuous crowds through direct over-the-counter ticket purchases. This expectation is largely driven by favorable early reactions pouring in from initial screenings across the nation.",
+          "Consequently, market analysts project an opening net collection falling between 7 and 10 crore. Achieving this range would be deemed a respectable debut, laying down a solid foundation for further growth over the opening weekend."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Details",
+        "p": [
+          "Eetha is backed financially and creatively by producers Dinesh Vijan, Laxman Utekar, and Karishma Sharma. The film is a joint venture under the banners of Maddock Films and Kathputli Creations.",
+          "Alongside the lead actress, the ensemble cast features Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi playing crucial supporting roles within the narrative."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's Eetha finished its opening day pre-sales with 1.03 lakh ticket sales after a 74.83% jump in its final 18 hours. The film grossed 2.57 crore in advance bookings and is targeting a decent net opening between 7 and 10 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date: 2026-12-04",
+      "Total pre-sold tickets: 1.03 lakh",
+      "National chain ticket sales: 41.3K",
+      "Gross advance collection: 2.57 crore",
+      "Net advance collection: 2.18 crore",
+      "Percentage jump: 74.83%",
+      "Previous gross checkpoint: 1.47 crore",
+      "Total shows allocated: 9,250",
+      "Average ticket price: 257 rupees",
+      "Expected opening net collection: 7-10 crore"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Stree 2",
+        "Chhaava"
+      ]
+    },
+    "keywords": [
+      "Eetha box office",
+      "Shraddha Kapoor Eetha advance booking",
+      "Eetha day 1 collection",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/eetha-box-office-day-1-advance-booking-final-001.jpg",
+        "caption": "Eetha Box Office Day 1 Advance Booking (Final): Wraps Up With A 74% Jump In The Last 18 Hours!",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 06:54:57 +0000"
+  },
+  "ndi84h": {
+    "id": "ndi84h",
+    "type": "news",
+    "headline": "How Netflix Rebuilt a 1960s Sci-Fi Classic into a Modern Masterpiece",
+    "dek": "Discover how the 28-episode streaming adaptation of Lost in Space redefined a legendary television franchise for a new generation of viewers.",
+    "body": [
+      {
+        "h": "A Landmark Sci-Fi Reboot",
+        "p": [
+          "The streaming era has yielded numerous revivals, but few match the ambitious scope and sustained quality of Netflix's science fiction adventure series that debuted in 2018. Spanning 28 episodes across its run, the production stands as a premier example of how to modernize a cherished television property without losing the spirit of the original material.",
+          "For enthusiasts of futuristic storytelling and space mysteries, the program has earned a reputation as an essential hidden gem within the platform's extensive catalog. Its gripping narrative and high production values make it an engaging watch from start to finish."
+        ]
+      },
+      {
+        "h": "Origins and Critical Acclaim",
+        "p": [
+          "Drawing inspiration from the 1965 television classic created by Irwin Allen, the modern adaptation elevates the source material to new heights. While the original broadcast spanned 84 episodes through the late sixties and garnered a pair of Emmy nominations, the contemporary iteration achieves even greater heights with critics and audiences alike.",
+          "The series boasts a strong 84 percent score on Rotten Tomatoes, highlighted by a flawless 100 percent rating for its third and final season. This reception underscores the creative success of translating a nostalgic television staple into a prestige streaming venture."
+        ]
+      },
+      {
+        "h": "Reinventing the Robinson Family",
+        "p": [
+          "At the core of the narrative is the Robinson family, a colony unit whose unexpected crash-landing on an uncharted alien world sets the survival story in motion. Rather than retaining the more traditional and idyllic dynamics of the past, the writers infused each family member with emotional complexity and crucial narrative duties.",
+          "John Robinson, portrayed by Toby Stephens, brings invaluable military discipline and combat experience as a former Navy SEAL. Meanwhile, Maureen Robinson, played by Molly Parker, serves as the engineering expert and decisive leader guiding the group through continuous environmental hazards."
+        ]
+      },
+      {
+        "h": "Elevated Roles for the Younger Generation",
+        "p": [
+          "Unlike the original 1960s broadcast where the children often took a backseat in narrative focus, the streaming version establishes every younger member as vital to collective survival. Eldest daughter Judy, played by Taylor Russell, tends to essential medical needs on their perilous journey.",
+          "Mina Sundwall brings emotional depth and creativity to the middle child, Penny, while the youngest son, Will, played by Maxwell Jenkins, forms a profound bond with an enigmatic alien machine. Every individual choice carries life-or-death consequences on their trek toward Alpha Centauri."
+        ]
+      },
+      {
+        "h": "Transforming Iconic Characters",
+        "p": [
+          "Beyond the primary family unit, the series reimagines several memorable figures from the franchise's history. Parker Posey steps into the role of the primary antagonist, adopting the secret identity of criminal June Harris to manipulate the colonists for her own survival.",
+          "This modern interpretation replaces the classic portrayal by Jonathan Harris, injecting psychological tension and duplicity into the daily struggles of the stranded space travelers."
+        ]
+      },
+      {
+        "h": "A New Origin for the Robot",
+        "p": [
+          "Perhaps the most dramatic creative overhaul involves the mechanical companion that accompanies the family into the cosmos. While the original iteration functioned primarily as a human-built utility device with comedic elements, the updated version features distinct extraterrestrial origins.",
+          "This shift ties the character directly into a broader alien mythology, elevating the emotional stakes and turning a familiar television trope into a gateway for cosmic mystery."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's 28-episode adaptation of Lost in Space successfully modernizes the classic 1965 television series through complex character development and high-stakes survival storytelling. Backed by strong critical praise including an 84 percent Rotten Tomatoes score, the streaming hit reimagines the Robinson family and iconic elements like the Robot for a new generation."
+        ]
+      }
+    ],
+    "facts": [
+      "Lost in Space premiered in 2018 on Netflix.",
+      "The series spans 28 episodes.",
+      "The original 1965 series ran for 84 episodes and received 2 Emmy nominations.",
+      "The Netflix adaptation holds an 84% Rotten Tomatoes score with a 100% third season score.",
+      "The cast includes Molly Parker, Toby Stephens, Parker Posey, Taylor Russell, Mina Sundwall, and Maxwell Jenkins."
+    ],
+    "entities": {
+      "people": [
+        "Molly Parker",
+        "Toby Stephens",
+        "Parker Posey",
+        "Taylor Russell",
+        "Mina Sundwall",
+        "Maxwell Jenkins",
+        "Jonathan Harris",
+        "Irwin Allen"
+      ],
+      "titles": [
+        "Lost in Space"
+      ]
+    },
+    "keywords": [
+      "Lost in Space Netflix",
+      "Molly Parker Lost in Space",
+      "Parker Posey Lost in Space",
+      "Lost in Space reboot episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/toby-stephens-as-john-robinson-in-lost-in-space.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Netflix Rebuilt a 1960s Sci-Fi Classic into a Modern Masterpiece",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 07:46:18 GMT"
   }
 };
