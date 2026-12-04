@@ -50,6 +50,118 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 10:35:38 +0200"
   },
+  "qui6yh": {
+    "id": "qui6yh",
+    "type": "news",
+    "headline": "Inside Salman Khan's Last-Minute Battle to Save Maatrubhumi from Being Banned",
+    "dek": "Discover how superstar Salman Khan navigated diplomatic hurdles, military objections, and a massive financial stake to secure the release of his film Maatrubhumi.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Rajnath Singh",
+        "Apoorva Lakhia",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Rajnath Singh Maatrubhumi",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Salman-Khan-SAVED-Maatrubhumi.jpg",
+        "caption": "Inside Salman Khan's Last-Minute Battle to Save Maatrubhumi from Being Banned",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:23:01 +0200"
+  },
+  "h0pp6v": {
+    "id": "h0pp6v",
+    "type": "news",
+    "headline": "Kabhi Khushi Kabhie Gham Gears Up For Grand Theatrical Re-Release Ahead Of Silver Jubilee",
+    "dek": "Karan Johar's iconic family drama is heading back to cinema screens across major chains like PVR INOX to commemorate its upcoming 25th anniversary.",
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Amitabh Bachchan",
+        "Jaya Bachchan",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Hrithik Roshan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham",
+        "Bad Newz"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "Karan Johar",
+      "Dharma Productions",
+      "Kabhi Khushi Kabhie Gham re-release"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/K3G-Re-Releasing.jpeg",
+        "caption": "Kabhi Khushi Kabhie Gham Gears Up For Grand Theatrical Re-Release Ahead Of Silver Jubilee",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:22:35 +0200"
+  },
+  "3p34xs": {
+    "id": "3p34xs",
+    "type": "news",
+    "headline": "Michael Fassbender Stars as Joe Kennedy Sr. in Upcoming Netflix Series Kennedy",
+    "dek": "Actor Michael Fassbender and showrunner Sam Shaw discuss the upcoming eight-episode Netflix drama Kennedy, exploring the rise and complex dynamics of America’s most famous political dynasty.",
+    "entities": {
+      "people": [
+        "Michael Fassbender",
+        "Joe Kennedy Sr.",
+        "Sam Shaw",
+        "Fred Logevall",
+        "John F. Kennedy",
+        "Robert Kennedy",
+        "Laura Donnelly",
+        "Rose Kennedy",
+        "Thomas Vinterberg",
+        "Nick Robinson",
+        "Joshuah Melnick"
+      ],
+      "titles": [
+        "Kennedy",
+        "Masters of Sex",
+        "Manhattan",
+        "Days of Our Lives",
+        "The Bold and the Beautiful",
+        "JFK: Coming of Age in the American Century",
+        "Succession",
+        "Love Story : John F. Kennedy Jr. Carolyn Bessette",
+        "The Crown"
+      ]
+    },
+    "keywords": [
+      "Michael Fassbender Kennedy",
+      "Kennedy Netflix series",
+      "Joe Kennedy Sr show",
+      "Sam Shaw Kennedy drama"
+    ],
+    "images": [
+      {
+        "url": "https://media.vanityfair.com/photos/6b10d839b73e79483049207c/16:9/w_1280,c_limit/VF-kennedy&#x27;s-4.png",
+        "caption": "Michael Fassbender Stars as Joe Kennedy Sr. in Upcoming Netflix Series Kennedy",
+        "source": "Vanity Fair"
+      }
+    ],
+    "published": "2026-12-04T06:53:16Z"
+  },
   "3xmmm": {
     "id": "3xmmm",
     "type": "news",
@@ -91,6 +203,42 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 08:51:06 +0200"
+  },
+  "189u4lr": {
+    "id": "189u4lr",
+    "type": "news",
+    "headline": "Sienna Spiro Releases Stunning Cover of End of the World for Avengers Doomsday Soundtrack",
+    "dek": "British newcomer Sienna Spiro finishes 2026 by delivering a haunting rendition of the 1962 Skeeter Davis classic for the upcoming Marvel film Avengers: Doomsday.",
+    "entities": {
+      "people": [
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Omer Fedi",
+        "Larry Gold",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Visitor",
+        "Die on This Hill",
+        "Great Expectation"
+      ]
+    },
+    "keywords": [
+      "Sienna Spiro End of the World",
+      "Avengers Doomsday soundtrack",
+      "Sienna Spiro music",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/sienna-spiro-end-of-the-world.jpg",
+        "caption": "Sienna Spiro Releases Stunning Cover of End of the World for Avengers Doomsday Soundtrack",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 05:38:49 +0000"
   },
   "7hy91u": {
     "id": "7hy91u",
@@ -4614,189 +4762,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 01:00:18 GMT"
-  },
-  "1k9oaou": {
-    "id": "1k9oaou",
-    "type": "news",
-    "headline": "Star Wars: Starfighter Trailer Breaks Lucasfilm Records with 126 Million Views in 24 Hours",
-    "dek": "Ryan Gosling and director Shawn Levy's upcoming film Star Wars: Starfighter sets a monumental viewing milestone, outperforming previous franchise entries and sparking massive social media buzz.",
-    "entities": {
-      "people": [
-        "Shawn Levy",
-        "Ryan Gosling",
-        "Flynn Gray",
-        "Mia Goth",
-        "Matt Smith",
-        "Amy Adams",
-        "Dave Bautista",
-        "Thomas Newman"
-      ],
-      "titles": [
-        "Star Wars: Starfighter",
-        "The Mandalorian and Grogu",
-        "The Last Jedi",
-        "The Rise of Skywalker",
-        "The Force Awakens",
-        "Project Hail Mary",
-        "Jurassic World: Rebirth"
-      ]
-    },
-    "keywords": [
-      "Star Wars Starfighter trailer",
-      "Ryan Gosling Starfighter",
-      "Shawn Levy Star Wars",
-      "Star Wars Starfighter views",
-      "Kade Auberon actor"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156600528,thumbsize-783664,width-1280,height-720,resizemode-75/156600528.jpg",
-        "caption": "Star Wars: Starfighter Trailer Breaks Lucasfilm Records with 126 Million Views in 24 Hours",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T00:52:18Z"
-  },
-  "pouz68": {
-    "id": "pouz68",
-    "type": "news",
-    "headline": "Ramayana: Rise of a Legend Day 28 Box Office: Ranbir Kapoor and Yash Starrer Nears the Rs 2,000 Crore Milestone",
-    "dek": "The epic drama 'Ramayana: Rise of a Legend' continues its box office journey on day 28, bringing in steady collections across India and overseas.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Sunny Deol",
-        "Ravi Dubey",
-        "Lara Dutta",
-        "Arun Govil",
-        "Kajal Aggarwal",
-        "Rakul Preet Singh"
-      ],
-      "titles": [
-        "Ramayana: Rise of a Legend"
-      ]
-    },
-    "keywords": [
-      "Ramayana Rise of a Legend box office",
-      "Ramayana day 28 collection",
-      "Ranbir Kapoor Yash Ramayana movie",
-      "Ramayana Rise of a Legend earnings"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136395643,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Ramayana: Rise of a Legend Day 28 Box Office: Ranbir Kapoor and Yash Starrer Nears the Rs 2,000 Crore Milestone",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-03T05:49:14+05:30"
-  },
-  "12koi8n": {
-    "id": "12koi8n",
-    "type": "news",
-    "headline": "The Hunger Games Prequel Sunrise on the Reaping Surpasses Dune at the Global Box Office",
-    "dek": "Lionsgate continues its strong theatrical run as the latest dystopian franchise entry overtakes Denis Villeneuve's sci-fi epic after a strong ten-day opening.",
-    "entities": {
-      "people": [
-        "Denis Villeneuve",
-        "Rohan Naahar",
-        "Francois Ozon",
-        "David Fincher",
-        "Antoine Fuqua",
-        "Suzanne Collins",
-        "Woody Harrelson",
-        "Jennifer Lawrence",
-        "Joseph Zada",
-        "Whitney Peak",
-        "Mckenna Grace",
-        "Francis Lawrence",
-        "Michael Jackson",
-        "Austin Butler",
-        "Florence Pugh",
-        "Christopher Walken",
-        "David Lynch",
-        "Alejandro Jodorowsky",
-        "Hans Zimmer",
-        "Christopher Nolan",
-        "George Miller",
-        "Anya Taylor-Joy",
-        "Chris Hemsworth",
-        "Ridley Scott",
-        "Luke Scott",
-        "Shinichiro Watanabe",
-        "Keanu Reeves"
-      ],
-      "titles": [
-        "Dune",
-        "Sunrise on the Reaping",
-        "Michael",
-        "The Hunger Games",
-        "The Hunger Games: The Ballad of Songbirds Snakes",
-        "The Matrix",
-        "Mad Max",
-        "Blade Runner",
-        "Star Wars",
-        "Tenet",
-        "Furiosa: A Mad Max Saga",
-        "Blade Runner 2049",
-        "Dune: Part Two",
-        "Andor",
-        "Fight Club",
-        "eXistenZ"
-      ]
-    },
-    "keywords": [
-      "The Hunger Games Sunrise on the Reaping",
-      "Sunrise on the Reaping box office",
-      "Joseph Zada Haymitch Abernathy",
-      "Francis Lawrence Hunger Games",
-      "Lionsgate Michael and Hunger Games"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/maysilee.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "The Hunger Games Prequel Sunrise on the Reaping Surpasses Dune at the Global Box Office",
-        "source": "Collider"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 00:00:12 GMT"
-  },
-  "btqw0w": {
-    "id": "btqw0w",
-    "type": "news",
-    "headline": "Owen Wilson Confirms His Return as Mobius in Avengers: Doomsday",
-    "dek": "The Loki star reveals he will join the massive ensemble of the upcoming Marvel blockbuster, bringing his TVA analyst character to the big screen.",
-    "entities": {
-      "people": [
-        "Owen Wilson",
-        "Tom Hiddleston",
-        "Patrick Stewart",
-        "Doctor Doom"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Loki",
-        "Ant-Man and the Wasp: Quantumania",
-        "Avengers: Endgame",
-        "Avengers Endgame: Encore"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Owen Wilson",
-      "Mobius Loki",
-      "Avengers Doomsday release date"
-    ],
-    "images": [
-      {
-        "url": "https://hips.hearstapps.com/hmg-prod/images/owen-wilson-as-mobius-loki-season-2-651ff06543235.jpg?crop=0.805xw:0.886xh;0,0&amp;resize=1200:*",
-        "caption": "Owen Wilson Confirms His Return as Mobius in Avengers: Doomsday",
-        "source": "Digital Spy"
-      }
-    ],
-    "published": "Wed, 02 Dec 2026 23:50:00 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",

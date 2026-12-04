@@ -1,6 +1,6 @@
 {
  "bucket": "31",
- "count": 90,
+ "count": 91,
  "titles": {
   "movie:101731": {
    "d": "The Magic of Belle Isle (2012): Drama/Comedy film. Story: In an effort to tap into his original talent, a… See cast and TMDB rating 7.0/10.",
@@ -1712,6 +1712,41 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Wizard and Knight (2026)</h1>\n<p class=\"ssr-lead\">Animated short film by Calgarian animator Mo Ramsay.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 November 2026</li><li>Runtime: 8 minutes</li><li>Director: Mo Ramsay</li><li>Genres: Animation</li><li>Original language: English</li><li>Production countries: Canada</li></ul>\n</article>",
    "t": "Wizard and Knight (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1828131": {
+   "d": "NH 99 (2026): Horror/Comedy film. See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/fqPnOMCBwfxhYLs4LmoYgNoVYqc.jpg",
+   "industry": "bollywood",
+   "k": "NH 99, NH 99 movie, NH 99 cast, NH 99 story, NH 99 box office collection, NH 99 budget, NH 99 review, NH 99 rating, NH 99 release date, NH 99 Horror, NH 99 Comedy, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "NH 99 (2026): Horror/Comedy film. See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Amar Raj Chauhan"
+     }
+    ],
+    "genre": [
+     "Horror",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/fqPnOMCBwfxhYLs4LmoYgNoVYqc.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1828131",
+    "name": "NH 99",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1828131"
+   },
+   "modified": "",
+   "published": "2026-12-04",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>NH 99 (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Amar Raj Chauhan</li><li>Genres: Horror, Comedy, Adventure</li><li>Tagline: The Mystery of 45.</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Status: In Production</li></ul>\n</article>",
+   "t": "NH 99 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:18331": {

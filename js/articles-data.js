@@ -330170,5 +330170,392 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:35:38 +0200"
+  },
+  "qui6yh": {
+    "id": "qui6yh",
+    "type": "news",
+    "headline": "Inside Salman Khan's Last-Minute Battle to Save Maatrubhumi from Being Banned",
+    "dek": "Discover how superstar Salman Khan navigated diplomatic hurdles, military objections, and a massive financial stake to secure the release of his film Maatrubhumi.",
+    "body": [
+      {
+        "h": "The Turbulent Path to Release",
+        "p": [
+          "The theatrical rollout of the Salman Khan-starrer Maatrubhumi has been fraught with extraordinary hurdles since its very inception. Even as the project prepared to greet audiences, a series of unforeseen obstacles threatened to halt its journey completely. Industry insiders were left stunned by the rapid sequence of events that unfolded behind closed doors.",
+          "While fans eagerly anticipated the arrival of the movie, severe complications arose at the highest levels of governance. The unfolding drama involved international diplomatic friction and domestic security concerns, creating a tense atmosphere just days before the scheduled premiere."
+        ]
+      },
+      {
+        "h": "Diplomatic Friction and Military Concerns",
+        "p": [
+          "Sources revealed that international pressure materialized when China raised formal objections regarding the feature film. Simultaneously, the Indian Army expressed distinct reservations about the project's content, prompting government officials to seriously contemplate calling off the premiere altogether.",
+          "Despite the heavy cloud of uncertainty hanging over the production, the lead actor maintained a calm and composed demeanor publicly. He interacted warmly with press members, giving little away about the high-stakes political negotiations occurring behind the scenes."
+        ]
+      },
+      {
+        "h": "Direct Appeals to Government Leadership",
+        "p": [
+          "Refusing to let the project perish, the superstar initiated direct discussions with key figures in the administration. He sought a personal audience with Defence Minister Rajnath Singh to clarify misunderstandings and advocate for the motion picture.",
+          "During these crucial meetings, the actor emphasized that the production had already complied with all official directives. Necessary modifications had been completed prior to securing a formal censor certificate from the Central Board of Film Certification."
+        ]
+      },
+      {
+        "h": "Massive Financial Stakes on the Line",
+        "p": [
+          "The financial repercussions of a potential cancellation would have been catastrophic for everyone involved. The core budget of the feature film exceeded one hundred crores, representing a monumental investment in modern commercial cinema.",
+          "In addition to the core expenses, an extra twenty crores had already been funneled into promotional materials, advertising, and distribution prints. A permanent ban would have meant flushing those promotional funds down the drain alongside the primary production costs."
+        ]
+      },
+      {
+        "h": "Honoring the Armed Forces",
+        "p": [
+          "Throughout the diplomatic crisis, the lead star consistently reiterated the core theme of the project. He stressed that the narrative fundamentally celebrates the valor of the Indian Army and actively champions the message of national peace.",
+          "This thematic core formed the bedrock of his appeal to government authorities, arguing that suppressing a creative work that honors soldiers counteracts the very message of patriotism the story seeks to spread."
+        ]
+      },
+      {
+        "h": "The Midnight Clearance",
+        "p": [
+          "The relentless advocacy ultimately yielded results at the eleventh hour. On the night of December 3, mere hours before cinemas were set to screen the first shows, the Defence Minister granted official clearance.",
+          "This eleventh-hour approval averted a massive commercial disaster and allowed the feature to open in theaters on December 4. Insiders noted that the star moved heaven and earth during a grueling forty-eight-hour window to achieve this outcome."
+        ]
+      },
+      {
+        "h": "Dismissing Rumors of Publicity Stunts",
+        "p": [
+          "As reports of the potential cancellation circulated, skeptics and certain media segments suggested the drama was merely a manufactured marketing ploy. Industry sources firmly rejected these allegations, noting that the lead actor has never resorted to such tactics.",
+          "Only those closest to the production understood the genuine stress and bureaucratic battles fought over the preceding two days. The successful premiere stands as a testament to those tireless behind-the-scenes efforts rather than any promotional strategy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan successfully secured the theatrical release of Maatrubhumi on December 4 after overcoming objections from China and reservations from the Indian Army. Following a direct meeting with Defence Minister Rajnath Singh, the film received a last-minute go-ahead on the night of December 3, protecting an investment exceeding one hundred and twenty crores.",
+          "Despite speculation regarding a publicity stunt, insiders confirmed that the superstar navigated intense behind-the-scenes negotiations to ensure the patriotic feature finally reached the big screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi releases on December 4.",
+      "China objected to the release of the film last weekend.",
+      "The Indian Army had reservations about the film.",
+      "Salman Khan met Defence Minister Rajnath Singh.",
+      "The Central Board of Film Certification (CBFC) issued a censor certificate.",
+      "Rs. 20 crores were spent on prints and advertising.",
+      "The film has more than Rs. 100 crores invested in making it.",
+      "The Defence Minister gave the go-ahead on the night of December 3."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Rajnath Singh",
+        "Apoorva Lakhia",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Rajnath Singh Maatrubhumi",
+      "Maatrubhumi release date"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Salman-Khan-SAVED-Maatrubhumi.jpg",
+        "caption": "Inside Salman Khan's Last-Minute Battle to Save Maatrubhumi from Being Banned",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:23:01 +0200"
+  },
+  "189u4lr": {
+    "id": "189u4lr",
+    "type": "news",
+    "headline": "Sienna Spiro Releases Stunning Cover of End of the World for Avengers Doomsday Soundtrack",
+    "dek": "British newcomer Sienna Spiro finishes 2026 by delivering a haunting rendition of the 1962 Skeeter Davis classic for the upcoming Marvel film Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "Breakout Star Joins Major Marvel Film",
+        "p": [
+          "Sienna Spiro has established herself as one of the most prominent breakout music stars of 2026. She is wrapping up the year by performing the lead single for one of the largest motion pictures scheduled for release.",
+          "The twenty-one-year-old British newcomer has officially released her cover of the classic nineteen-sixty-two song originally performed by Skeeter Davis. This new version serves as part of the official soundtrack for the highly anticipated blockbuster film Avengers: Doomsday."
+        ]
+      },
+      {
+        "h": "Release Timelines and Schedules",
+        "p": [
+          "While eager fans can stream and listen to the single immediately, the full companion soundtrack album is scheduled to drop globally on December 11, 2026.",
+          "Following the rollout of the soundtrack, the feature film itself is set to arrive in movie theaters a week later on December 18, 2026."
+        ]
+      },
+      {
+        "h": "Collaborators Behind the Track",
+        "p": [
+          "The newly released cover version was produced by Omer Fedi, bringing a distinct auditory atmosphere to the track. Additionally, the string arrangements for the song were expertly handled by Larry Gold.",
+          "Both Fedi and Gold previously collaborated with the young vocalist on her critically acclaimed debut album titled Visitor, which features notable tracks such as Die on This Hill and Great Expectation."
+        ]
+      },
+      {
+        "h": "Artist Expresses Gratitude and Excitement",
+        "p": [
+          "Sienna Spiro shared her enthusiasm about participating in such a massive cinematic project. In a published statement, she expressed that it is an incredible honor to be included in an iconic film franchise.",
+          "She added that she deeply loves the original track and Skeeter Davis as an artist. Furthermore, she expressed immense happiness regarding her own recorded version, praising how the band sounds on the final cut."
+        ]
+      },
+      {
+        "h": "Directors Praise the Haunting Rendition",
+        "p": [
+          "The filmmakers behind the blockbuster project have closely followed the singer's rapid ascent. Anthony and Joe Russo voiced their admiration for the vocalist as her career has grown.",
+          "The directors noted that Doomsday tells a deeply emotional story, and they highlighted how the singer successfully captured all of that profound sentiment within her haunting musical performance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sienna Spiro has released her cover of Skeeter Davis's 1962 song The End of the World for the Avengers: Doomsday soundtrack, ahead of the album and film releases in December 2026. The track was produced by Omer Fedi with string arrangements by Larry Gold, receiving high praise from directors Anthony and Joe Russo."
+        ]
+      }
+    ],
+    "facts": [
+      "Sienna Spiro is a 21-year-old British newcomer and breakout music star of 2026.",
+      "She recorded a cover of Skeeter Davis's 1962 song The End of the World.",
+      "The song is part of the soundtrack for the movie Avengers: Doomsday.",
+      "The soundtrack is set for release on December 11, 2026.",
+      "The movie hits theaters on December 18, 2026.",
+      "The cover was produced by Omer Fedi with string arrangements by Larry Gold.",
+      "Omer Fedi and Larry Gold previously worked on Sienna Spiro's debut album Visitor.",
+      "Visitor features songs like Die on This Hill and Great Expectation.",
+      "Anthony and Joe Russo are the directors of Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Omer Fedi",
+        "Larry Gold",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Visitor",
+        "Die on This Hill",
+        "Great Expectation"
+      ]
+    },
+    "keywords": [
+      "Sienna Spiro End of the World",
+      "Avengers Doomsday soundtrack",
+      "Sienna Spiro music",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/sienna-spiro-end-of-the-world.jpg",
+        "caption": "Sienna Spiro Releases Stunning Cover of End of the World for Avengers Doomsday Soundtrack",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 05:38:49 +0000"
+  },
+  "h0pp6v": {
+    "id": "h0pp6v",
+    "type": "news",
+    "headline": "Kabhi Khushi Kabhie Gham Gears Up For Grand Theatrical Re-Release Ahead Of Silver Jubilee",
+    "dek": "Karan Johar's iconic family drama is heading back to cinema screens across major chains like PVR INOX to commemorate its upcoming 25th anniversary.",
+    "body": [
+      {
+        "h": "The Grand Return To Cinema Screens",
+        "p": [
+          "Audiences will soon get another chance to experience a beloved cinematic classic on the big screen as Dharma Productions officially announces a special theatrical re-release. The iconic family drama directed by Karan Johar is scheduled to return to theatres on December 11, 2026, giving fans an opportunity to celebrate its upcoming milestone in a proper theatrical environment.",
+          "Major cinema chains, including PVR INOX, have already confirmed that they will host screenings for the movie. This return allows newer generations of filmgoers to witness the grand production design and emotional storytelling the way it was originally meant to be seen."
+        ]
+      },
+      {
+        "h": "Timing And Anniversary Details",
+        "p": [
+          "The newly scheduled theatrical rollout is strategically planned to arrive just three days before the picture completes twenty-five years since its initial premiere. Back in 2001, the feature officially arrived in cinemas on December 14, making this upcoming mid-December window a fitting tribute to its enduring legacy.",
+          "Dharma Productions shared an enthusiastic statement with fans, expressing excitement about bringing the Raichand household back to where they belong. The announcement taps into the ongoing trend of reviving older cinematic hits on the silver screen."
+        ]
+      },
+      {
+        "h": "Filmmaker's Vision And Prior Hints",
+        "p": [
+          "Director Karan Johar had previously dropped hints about bringing his celebrated directorial venture back to cinemas for its landmark silver jubilee. While promoting another project at a trailer launch event in June 2024, the filmmaker openly praised the growing industry trend of bringing vintage hits back to ticket windows, calling the concept fantastic.",
+          "His enthusiasm for the movement ultimately materialized into this official confirmation, much to the delight of cinephiles who have continued to cherish the feature over the decades through television broadcasts and digital platforms."
+        ]
+      },
+      {
+        "h": "An All-Star Cast Of Characters",
+        "p": [
+          "Upon its initial premiere in December 2001, the production boasted a massive ensemble cast featuring some of the biggest names in the film industry. The narrative brought together powerhouse performers such as Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor Khan in unforgettable leading roles.",
+          "The core storyline centered heavily around the affluent Raichand family, deeply exploring complex themes of domestic conflict between a stern patriarch and his adopted son, alongside emotional reconciliation, unconditional love, and the profound importance of belonging."
+        ]
+      },
+      {
+        "h": "Iconic Music And Memorable Soundtracks",
+        "p": [
+          "Beyond its stellar performances and lavish visual scale, the movie achieved massive acclaim for its unforgettable musical score. Composed collaboratively by Jatin-Lalit, Sandesh Shandilya, and Aadesh Shrivastava, the soundtrack produced timeless anthems that captured the hearts of millions.",
+          "Tracks such as Bole Chudiyan, Suraj Hua Maddham, Say Shava Shava, and You Are My Soniya became cultural touchstones. To this day, these popular melodies remain permanent fixtures at weddings, festivals, and festive celebrations across various communities."
+        ]
+      },
+      {
+        "h": "Pop Culture Legacy And Accolades",
+        "p": [
+          "Kareena Kapoor Khan's portrayal of the flamboyant character Pooja Sharma, widely nicknamed Poo, transformed into a massive pop-culture phenomenon. Her distinct fashion choices, trendsetting wardrobe, and snappy dialogue delivery continue to inspire internet memes and remain culturally relevant today.",
+          "The feature also triumphed during awards season, securing five trophies at the 47th Filmfare Awards. Notably, Kajol won the prize for Best Actress, while Jaya Bachchan earned the accolade for Best Supporting Actress."
+        ]
+      },
+      {
+        "h": "Recent Promotional Reunions",
+        "p": [
+          "The upcoming theatrical comeback also arrives on the heels of a delightful promotional reunion featuring select members of the core team. Hrithik Roshan, Kareena Kapoor Khan, and Karan Johar previously reunited for a special Airbnb experience hosted in Mumbai.",
+          "That experiential event cleverly recreated various immersive elements of the cinematic Raichand household, including a dedicated showcase celebrating Poo's iconic wardrobe, further cementing the title's permanent place in contemporary nostalgia."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dharma Productions has announced that Karan Johar's 2001 blockbuster Kabhi Khushi Kabhie Gham will return to theatres on December 11, 2026, ahead of its 25th anniversary. Major chains like PVR INOX will screen the family drama, allowing fans to relive the music, performances, and memorable moments of the Raichand family on the big screen."
+        ]
+      }
+    ],
+    "facts": [
+      "Kabhi Khushi Kabhie Gham re-releases in theatres on December 11, 2026.",
+      "The film celebrates its 25th anniversary.",
+      "The movie originally released on December 14, 2001.",
+      "PVR INOX has confirmed screenings.",
+      "The film stars Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor Khan.",
+      "Music was composed by Jatin-Lalit, Sandesh Shandilya, and Aadesh Shrivastava.",
+      "The film won five awards at the 47th Filmfare Awards."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Amitabh Bachchan",
+        "Jaya Bachchan",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Hrithik Roshan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham",
+        "Bad Newz"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham",
+      "Karan Johar",
+      "Dharma Productions",
+      "Kabhi Khushi Kabhie Gham re-release"
+    ],
+    "images": [
+      {
+        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/K3G-Re-Releasing.jpeg",
+        "caption": "Kabhi Khushi Kabhie Gham Gears Up For Grand Theatrical Re-Release Ahead Of Silver Jubilee",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 09:22:35 +0200"
+  },
+  "3p34xs": {
+    "id": "3p34xs",
+    "type": "news",
+    "headline": "Michael Fassbender Stars as Joe Kennedy Sr. in Upcoming Netflix Series Kennedy",
+    "dek": "Actor Michael Fassbender and showrunner Sam Shaw discuss the upcoming eight-episode Netflix drama Kennedy, exploring the rise and complex dynamics of America’s most famous political dynasty.",
+    "body": [
+      {
+        "h": "Introduction to the Dynasty and Cast",
+        "p": [
+          "Michael Fassbender steps into the shoes of patriarch Joe Kennedy Sr. for the upcoming Netflix drama series titled Kennedy. Scheduled to debut on March 25, 2027, the eight-episode show offers an intimate look at the legendary American political family.",
+          "Before joining the production, Fassbender admitted to having limited knowledge of the broader family history outside of John F. Kennedy and Robert Kennedy. Meanwhile, series showrunner Sam Shaw notes that while older generations hold powerful associations with the name, younger audiences may be less familiar with the specific historical details."
+        ]
+      },
+      {
+        "h": "Historical Inspiration and Showrunner Vision",
+        "p": [
+          "Showrunner Sam Shaw drew heavy inspiration from Fred Logevall’s 2020 Pulitzer Prize-winning biography JFK: Coming of Age in the American Century. Describing the historical roots as a dramatic family saga rather than a standard political thriller, Shaw compares the family's cultural footprint to modern social media phenomena.",
+          "Rather than producing a conventional powdered-wig historical docudrama, the creative team aimed to portray real human beings living in a present-tense setting. The narrative explores how Joe Kennedy Sr. utilized media and image-making to model Jack Kennedy as the original movie star politician."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Patriarchal Pressure",
+        "p": [
+          "Fassbender characterizes his role as a fiercely driven father who pushed his sons to the absolute limit. However, the actor differentiates his interpretation from a traditional tyrant like Logan Roy from Succession, pointing instead to correspondence that reveals a desire for his children to present an idealized image to the public.",
+          "The actor also addresses historical misconceptions surrounding his character, noting that despite rumors that Joe Kennedy was a bootlegger, historical reading reveals that was never the case. Shaw compares the industrialist to a mix of a Rockefeller, Elon Musk, and P.T. Barnum."
+        ]
+      },
+      {
+        "h": "Portraying the Kennedy Women and Siblings",
+        "p": [
+          "Tony-nominated actress Laura Donnelly takes on the role of Rose Kennedy, who married Joe in 1914 despite opposition from her father, Boston mayor John F. Fitzgerald. The series also highlights politically savvy female family members such as Kick and Rosemary, who often remained on the sidelines of traditional historical accounts.",
+          "The production features a glamorous cast portraying competitive siblings, including Nick Robinson as Joe Kennedy Jr. and newcomer Joshuah Melnick as a fresh-faced Jack Kennedy. Producers purposely cast a fresh face for Jack to emphasize a journey of self-invention away from intense family expectations."
+        ]
+      },
+      {
+        "h": "Directorial Direction and Tone",
+        "p": [
+          "Oscar-winning filmmaker Thomas Vinterberg directs both the opening and closing episodes of the eight-part drama. The creative team deliberately avoided sensational tabloid approaches in favor of a truthful representation.",
+          "While acknowledging the complicated nature of having a family history belong to the public domain, the creators hope audiences will recognize familiar human choices beneath the heavy layers of American mythology."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Michael Fassbender will star as Joe Kennedy Sr. in the upcoming eight-episode Netflix drama Kennedy, premiering on March 25, 2027. Created by Sam Shaw and directed in part by Thomas Vinterberg, the series explores the rise and private dynamics of the famous American political family."
+        ]
+      }
+    ],
+    "facts": [
+      "Kennedy debuts on Netflix on March 25, 2027.",
+      "The drama series consists of eight episodes.",
+      "Michael Fassbender plays Joe Kennedy Sr.",
+      "Fred Logevall wrote the 2020 book JFK: Coming of Age in the American Century.",
+      "Joe Kennedy married Rose in 1914.",
+      "Thomas Vinterberg directs the opening and closing episodes."
+    ],
+    "entities": {
+      "people": [
+        "Michael Fassbender",
+        "Joe Kennedy Sr.",
+        "Sam Shaw",
+        "Fred Logevall",
+        "John F. Kennedy",
+        "Robert Kennedy",
+        "Laura Donnelly",
+        "Rose Kennedy",
+        "Thomas Vinterberg",
+        "Nick Robinson",
+        "Joshuah Melnick"
+      ],
+      "titles": [
+        "Kennedy",
+        "Masters of Sex",
+        "Manhattan",
+        "Days of Our Lives",
+        "The Bold and the Beautiful",
+        "JFK: Coming of Age in the American Century",
+        "Succession",
+        "Love Story : John F. Kennedy Jr. Carolyn Bessette",
+        "The Crown"
+      ]
+    },
+    "keywords": [
+      "Michael Fassbender Kennedy",
+      "Kennedy Netflix series",
+      "Joe Kennedy Sr show",
+      "Sam Shaw Kennedy drama"
+    ],
+    "images": [
+      {
+        "url": "https://media.vanityfair.com/photos/6b10d839b73e79483049207c/16:9/w_1280,c_limit/VF-kennedy&#x27;s-4.png",
+        "caption": "Michael Fassbender Stars as Joe Kennedy Sr. in Upcoming Netflix Series Kennedy",
+        "source": "Vanity Fair"
+      }
+    ],
+    "published": "2026-12-04T06:53:16Z"
   }
 };

@@ -1,6 +1,6 @@
 {
  "bucket": "54",
- "count": 99,
+ "count": 100,
  "titles": {
   "movie:1015154": {
    "d": "Fireflies at El Mozote (2025): Action/Drama film. Story: A boy seeks revenge after surviving El Mozote… See cast and TMDB rating 8.7/10.",
@@ -1298,10 +1298,10 @@
    "year": "2008"
   },
   "movie:1645554": {
-   "d": "Dalimb (2026): Drama film. Story: Upcoming Hindi film. See cast and release date 4 December 2026.",
-   "img": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg",
+   "d": "Dalimb (2026): Drama/Mystery film. Story: Every clue uncovers a new question as a father races… See cast and release date 4 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
    "industry": "bollywood",
-   "k": "Dalimb, Dalimb movie, Dalimb cast, Dalimb story, Dalimb box office collection, Dalimb budget, Dalimb review, Dalimb rating, Dalimb release date, Dalimb Drama, Indian movies, FlickAtlas",
+   "k": "Dalimb, Dalimb movie, Dalimb cast, Dalimb story, Dalimb box office collection, Dalimb budget, Dalimb review, Dalimb rating, Dalimb release date, Dalimb trailer, Dalimb Drama, Dalimb Mystery, Indian movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -1323,17 +1323,19 @@
       "name": "Kavin Dave"
      }
     ],
-    "description": "Dalimb (2026): Drama film. Story: Upcoming Hindi film. See cast and release date 4 December 2026.",
+    "description": "Dalimb (2026): Drama/Mystery film. Story: Every clue uncovers a new question as a father races… See cast and release date 4 December 2026.",
     "director": [
      {
       "@type": "Person",
       "name": "Priya Aven"
      }
     ],
+    "duration": "PT123M",
     "genre": [
-     "Drama"
+     "Drama",
+     "Mystery"
     ],
-    "image": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg",
+    "image": "https://image.tmdb.org/t/p/w780/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1645554",
     "name": "Dalimb",
     "releasedEvent": {
@@ -1344,8 +1346,7 @@
    },
    "modified": "",
    "published": "2026-12-03",
-   "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Dalimb (2026)</h1>\n<p class=\"ssr-lead\">Upcoming Hindi film</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 December 2026</li><li>Director: Priya Aven</li><li>Genres: Drama</li><li>Tagline: The Myth</li><li>Certification: A</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jitendra Kumar</li><li>Priya Bapat</li><li>Kshitish Date</li><li>Kavin Dave</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Dalimb (2026)</h1>\n<p class=\"ssr-lead\">Every clue uncovers a new question as a father races against time to find his missing child.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 December 2026</li><li>Runtime: 123 minutes</li><li>Director: Priya Aven</li><li>Genres: Drama, Mystery, Thriller</li><li>Tagline: The Myth</li><li>Certification: A</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Official trailer: Dalimb | Official Trailer | Hindi Zee 5 Original | Jitendra Kumar, Priya Bapat | Premieres 4th Dec</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jitendra Kumar</li><li>Priya Bapat</li><li>Kshitish Date</li><li>Kavin Dave</li></ul>\n</article>",
    "t": "Dalimb (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
@@ -1684,6 +1685,62 @@
    "t": "Life 2.0 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1815854": {
+   "d": "Mr & Mrs Grey (2026): Drama/Mystery film. Story: Beneath the surface of Chahat and Manav’s marriage… See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/zLQaHRQoNp3ajngC6YTauNes3Pv.jpg",
+   "industry": "bollywood",
+   "k": "Mr & Mrs Grey, Mr & Mrs Grey movie, Mr & Mrs Grey cast, Mr & Mrs Grey story, Mr & Mrs Grey box office collection, Mr & Mrs Grey budget, Mr & Mrs Grey review, Mr & Mrs Grey rating, Mr & Mrs Grey release date, Mr & Mrs Grey Drama, Mr & Mrs Grey Mystery, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Vivek Oberoi"
+     },
+     {
+      "@type": "Person",
+      "name": "Nithya Menen"
+     },
+     {
+      "@type": "Person",
+      "name": "Shreya Sharma"
+     },
+     {
+      "@type": "Person",
+      "name": "Ashish Vidhyarthi"
+     }
+    ],
+    "description": "Mr & Mrs Grey (2026): Drama/Mystery film. Story: Beneath the surface of Chahat and Manav’s marriage… See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Ankur Pajni"
+     },
+     {
+      "@type": "Person",
+      "name": "Vishal Ranjan Mishra"
+     }
+    ],
+    "genre": [
+     "Drama",
+     "Mystery"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/zLQaHRQoNp3ajngC6YTauNes3Pv.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1815854",
+    "name": "Mr & Mrs Grey",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1815854"
+   },
+   "modified": "",
+   "published": "2026-12-04",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Mr &amp; Mrs Grey (2026)</h1>\n<p class=\"ssr-lead\">Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur. Because in their world, nothing is black or white. Everything is Grey.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Ankur Pajni, Vishal Ranjan Mishra</li><li>Genres: Drama, Mystery, Thriller</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Vivek Oberoi</li><li>Nithya Menen</li><li>Shreya Sharma</li><li>Ashish Vidhyarthi</li></ul>\n</article>",
+   "t": "Mr & Mrs Grey (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1816354": {
    "d": "Eye Contact (2026): Horror/Thriller film. Story: A criminology student requests to interview a man… See cast and release date 13 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/7JMUE4YmkMkcSdLUNS5lq3dGwPA.jpg",
@@ -1890,7 +1947,7 @@
    },
    "modified": "",
    "published": "2026-11-27",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Knife Still Walks (2026)</h1>\n<p class=\"ssr-lead\">The Knife Still Walks begins with Cipo’otay, the knife-bearing age grade. Through Calaw Amoy, Namoh Lohok and fellow community members, the film enters ceremonies and everyday life. Gathering firewood, preparing fish, sharing meat and guiding younger members: a knife once connected an entire body of knowledge learned through working together. As young people leave to work elsewhere and their time at home grows shorter, transmission faces new distances. The knife is still carried. How can the responsibilities it holds continue in life today?</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 December 2026</li><li>Director: Fuday Ciyo</li><li>Genres: Documentary</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: TW</li><li>Status: Post Production</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Knife Still Walks (2026)</h1>\n<p class=\"ssr-lead\">The Knife Still Walks begins with Cipo’otay, the knife-bearing age grade. Through Calaw Amoy, Namoh Lohok and fellow community members, the film enters ceremonies and everyday life. Gathering firewood, preparing fish, sharing meat and guiding younger members: a knife once connected an entire body of knowledge learned through working together. As young people leave to work elsewhere and their time at home grows shorter, transmission faces new distances. The knife is still carried. How can the responsibilities it holds continue in life today?</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 December 2026</li><li>Director: Fuday Ciyo</li><li>Genres: Documentary</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: TW</li></ul>\n</article>",
    "t": "The Knife Still Walks (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

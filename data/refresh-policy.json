@@ -135,8 +135,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-03T18:52:56Z",
-   "last_attempt": "2026-12-03T18:52:56Z",
+   "last_success": "2026-12-04T06:54:19Z",
+   "last_attempt": "2026-12-04T06:54:19Z",
    "status": "success"
   },
   "trending_worldwide": {
@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-04T00:52:08Z",
-   "last_attempt": "2026-12-04T00:52:08Z",
+   "last_success": "2026-12-04T06:51:43Z",
+   "last_attempt": "2026-12-04T06:51:43Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -237,8 +237,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-04T00:55:37Z",
-   "last_attempt": "2026-12-04T00:55:37Z",
+   "last_success": "2026-12-04T06:54:00Z",
+   "last_attempt": "2026-12-04T06:54:00Z",
    "status": "success"
   },
   "filmibeat_boxoffice": {
@@ -511,8 +511,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-03T18:52:56Z",
-   "last_attempt": "2026-12-03T18:52:56Z",
+   "last_success": "2026-12-04T06:54:19Z",
+   "last_attempt": "2026-12-04T06:54:19Z",
    "status": "success"
   },
   "stats_pipeline": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-04T00:55:51Z",
-   "last_attempt": "2026-12-04T00:55:51Z",
+   "last_success": "2026-12-04T06:54:19Z",
+   "last_attempt": "2026-12-04T06:54:19Z",
    "status": "success"
   },
   "stats_health": {
@@ -541,8 +541,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-03T06:54:30Z",
-   "last_attempt": "2026-12-03T06:54:30Z",
+   "last_success": "2026-12-04T06:54:19Z",
+   "last_attempt": "2026-12-04T06:54:19Z",
    "status": "success"
   },
   "metadata_refresh": {
@@ -553,8 +553,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-03T06:54:30Z",
-   "last_attempt": "2026-12-03T06:54:30Z",
+   "last_success": "2026-12-04T06:54:19Z",
+   "last_attempt": "2026-12-04T06:54:19Z",
    "status": "success"
   },
   "providers_backfill": {
@@ -579,9 +579,9 @@
     17
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-01T06:52:10Z",
-   "last_attempt": "2026-12-03T18:51:49Z",
-   "status": "failed"
+   "last_success": "2026-12-04T06:52:06Z",
+   "last_attempt": "2026-12-04T06:52:06Z",
+   "status": "success"
   },
   "keywords_refresh": {
    "hours_utc": [

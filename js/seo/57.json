@@ -1,6 +1,6 @@
 {
  "bucket": "57",
- "count": 96,
+ "count": 97,
  "titles": {
   "movie:1007757": {
    "d": "Swapped (2026): Adventure/Animation film. Story: A small woodland creature and a majestic bird, two… See cast, budget $7, review 7/10, and TMDB rating 8.8/10.",
@@ -2166,6 +2166,50 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Dead Weight (2002)</h1>\n<p class=\"ssr-lead\">After winning the lottery, a convict must chase down the warden who has his winning ticket.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 10 April 2002</li><li>Runtime: 107 minutes</li><li>Director: Alain Berbérian, Frédéric Forestier</li><li>Genres: Comedy</li><li>Certification: PG-13</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France, United Kingdom</li><li>TMDB rating: 5.8/10 (421 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Benoît Poelvoorde as Francis Reggio</li><li>Gérard Lanvin as Gérard Moltès</li><li>José Garcia as Mustapha Amel, aka &quot;The Turk&quot;</li><li>Djimon Hounsou as Detective Youssouf</li><li>Rossy de Palma as Pauline Reggio</li><li>Jean Benguigui as Saddam</li><li>Gary Tiplady as Requin, the Giant</li><li>Gérard Darmon as Kowalski</li><li>Stomy Bugsy as Malian guy</li><li>Marco Prince as Malian guy</li></ul>\n</article>",
    "t": "Dead Weight (2002) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2002"
+  },
+  "movie:1857257": {
+   "d": "Emilio (2026): Documentary/Comedy film. Story: Blurring the line between fiction and reality… See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/1AzfoqUDkzXRUMw2tCPuWE33E6x.jpg",
+   "industry": "world",
+   "k": "Emilio, Emilio movie, Emilio cast, Emilio story, Emilio box office collection, Emilio budget, Emilio review, Emilio rating, Emilio release date, Emilio Documentary, Emilio Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Luke Busemeyer"
+     },
+     {
+      "@type": "Person",
+      "name": "Emilio Estevez"
+     }
+    ],
+    "description": "Emilio (2026): Documentary/Comedy film. Story: Blurring the line between fiction and reality… See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Luke Busemeyer"
+     }
+    ],
+    "genre": [
+     "Documentary",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/1AzfoqUDkzXRUMw2tCPuWE33E6x.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1857257",
+    "name": "Emilio",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1857257"
+   },
+   "modified": "",
+   "published": "2026-12-04",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Emilio (2026)</h1>\n<p class=\"ssr-lead\">Blurring the line between fiction and reality, &quot;Emilio&quot; is a documentary tracking an independent filmmaker&#x27;s absurd attempts to hunt down actor Emilio Estevez, leading to a journey of self discovery.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Luke Busemeyer</li><li>Genres: Documentary, Comedy, Drama</li><li>Tagline: &quot;Documentary&#x27;s Moby Dick&quot;</li><li>Certification: NR</li><li>Original language: English</li><li>Production countries: United States</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luke Busemeyer as Self</li><li>Emilio Estevez as Self (Archive Footage)</li></ul>\n</article>",
+   "t": "Emilio (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:2057": {
    "d": "Original Sin (2001): Thriller/Drama film. Story: A young man is plunged into a life of subterfuge… See cast, budget $42M, and TMDB rating 6.2/10.",

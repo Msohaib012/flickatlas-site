@@ -34092,10 +34092,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Maatrubhumi:  May War Rest in Peace",
     "poster_path": "/si4RdbdCGZSy39N2EzN8dabszim.jpg",
-    "backdrop_path": "/p1VCtvROMZ0g60UqMeTY2e7MTUX.jpg",
+    "backdrop_path": "/lC2rOfqGGFhPHSQ4xrsGd14CajZ.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
+    "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
     "industry": "bollywood",
     "original_language": "hi",
     "origin_country": [
@@ -34112,7 +34112,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 2.4364
+    "popularity": 4.1586
   },
   "340064": {
     "id": 340064,
@@ -40988,7 +40988,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 1.3294
+    "popularity": 2.4124
   },
   "1653298": {
     "id": 1653298,
@@ -41069,7 +41069,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.2394
+    "popularity": 0.3346
   },
   "1690098": {
     "id": 1690098,
@@ -41119,7 +41119,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.3066
+    "popularity": 0.2794
   },
   "1677441": {
     "id": 1677441,
@@ -41173,7 +41173,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.3872
+    "popularity": 0.4535
   },
   "1355885": {
     "id": 1355885,
@@ -41227,7 +41227,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.3216
+    "popularity": 0.3665
   },
   "1316347": {
     "id": 1316347,
@@ -41282,7 +41282,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.0959
+    "popularity": 0.2296
   },
   "1715686": {
     "id": 1715686,
@@ -41341,7 +41341,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.1513
+    "popularity": 0.249
   },
   "1401334": {
     "id": 1401334,
@@ -41395,7 +41395,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-03",
-    "popularity": 0.3041
+    "popularity": 0.3764
   },
   "1770183": {
     "id": 1770183,
@@ -42040,7 +42040,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 2.1402
+    "popularity": 1.6482
   },
   "1596658": {
     "id": 1596658,
@@ -42064,10 +42064,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.9275
+    "popularity": 2.1121
   },
   "1847946": {
     "id": 1847946,
@@ -42091,10 +42091,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1359
+    "popularity": 0.3235
   },
   "1480665": {
     "id": 1480665,
@@ -42134,7 +42134,7 @@ window.FA_PUBLISHED = {
     "id": 233732,
     "type": "tv",
     "title": "All the Love Our Hearts Carry",
-    "poster_path": "/jKfdaZm6UmciTygqkZwRXSVURUj.jpg",
+    "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
     "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -42155,7 +42155,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-04",
-    "popularity": 5.0388
+    "popularity": 5.2931
   },
   "1489396": {
     "id": 1489396,
@@ -42179,10 +42179,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.8607
+    "popularity": 2.3283
   },
   "1395627": {
     "id": 1395627,
@@ -42192,7 +42192,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
     "industry": "bollywood",
     "original_language": "te",
     "origin_country": [
@@ -42206,10 +42206,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.927
+    "popularity": 3.0904
   },
   "1846354": {
     "id": 1846354,
@@ -42233,10 +42233,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0194
+    "popularity": 0.0927
   },
   "1316999": {
     "id": 1316999,
@@ -42293,7 +42293,7 @@ window.FA_PUBLISHED = {
     "id": 1713050,
     "type": "movie",
     "title": "Alias Rukmini",
-    "poster_path": "/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
+    "poster_path": "/uPjaz6v4Ti8GZQQFihK1rjrFH3A.jpg",
     "backdrop_path": "/zM8b3Zq2dAswk4kpGYvG9Y2A0Bb.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -42311,10 +42311,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.3813
+    "popularity": 2.7621
   },
   "1836748": {
     "id": 1836748,
@@ -42332,10 +42332,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1782
+    "popularity": 0.1934
   },
   "1732479": {
     "id": 1732479,
@@ -42372,7 +42372,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -42386,10 +42386,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.3018
+    "popularity": 3.0275
   },
   "1833178": {
     "id": 1833178,
@@ -42414,10 +42414,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.2519
+    "popularity": 0.5897
   },
   "1522435": {
     "id": 1522435,
@@ -42444,7 +42444,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.7628
+    "popularity": 1.7095
   },
   "1828989": {
     "id": 1828989,
@@ -42466,10 +42466,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.2753
+    "popularity": 0.2611
   },
   "1503283": {
     "id": 1503283,
@@ -42479,7 +42479,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "A simple man is determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a leader he never sought to be. As the battle intensifies, the price of resistance mounts, and the line between an ordinary man and a people's hero begins to disappear.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -42493,10 +42493,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.9472
+    "popularity": 1.8015
   },
   "1828498": {
     "id": 1828498,
@@ -42516,10 +42516,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0909
+    "popularity": 0.1283
   },
   "1848397": {
     "id": 1848397,
@@ -42593,10 +42593,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.838
+    "popularity": 1.1563
   },
   "1848948": {
     "id": 1848948,
@@ -42615,13 +42615,15 @@ window.FA_PUBLISHED = {
     "production_countries": [
       "DE"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "de"
+    ],
     "published_at": "2026-11-27",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
-    "release_date": "2026-12-04",
-    "popularity": 0
+    "release_date": "2026-11-27",
+    "popularity": 0.3491
   },
   "1590752": {
     "id": 1590752,
@@ -42654,11 +42656,11 @@ window.FA_PUBLISHED = {
     "id": 1569041,
     "type": "movie",
     "title": "Padayaatra",
-    "poster_path": "/iYHKS5AgfzAulkFWEPraUO7pkbr.jpg",
+    "poster_path": "/AgFM1BxXqTDMD453y9w7A9w8ZZz.jpg",
     "backdrop_path": "/oZF81cFqfmJ9BmssRlKGYuDtvHk.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "It is the story of an individual's experiments with truth - a doctor who wants to live an ethical life in his profession and also as a human being. Dr Devadas comes from a poor family. His widowed mother had to put up with a lot of struggles to educate him and make him a doctor. True to his humble beginnings and struggles in life.",
     "industry": "bollywood",
     "original_language": "ml",
     "origin_country": [
@@ -42671,11 +42673,11 @@ window.FA_PUBLISHED = {
       "ml"
     ],
     "published_at": "2026-11-27",
-    "date_kind": "release",
+    "date_kind": "festival",
     "status": "Post Production",
     "providers": [],
-    "release_date": "2026-12-04",
-    "popularity": 0.8258
+    "release_date": "2026-12-11",
+    "popularity": 1.0705
   },
   "1827408": {
     "id": 1827408,
@@ -42699,10 +42701,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.6619
+    "popularity": 0.5936
   },
   "1610933": {
     "id": 1610933,
@@ -42754,16 +42756,16 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.5683
+    "popularity": 0.4238
   },
   "1825528": {
     "id": 1825528,
     "type": "movie",
     "title": "The Island of Two Faces: Nusakambangan",
-    "poster_path": "/by9TV2lN1Vz1y1Ezpj2gvH6tBOV.jpg",
+    "poster_path": "/44CoUMZf7vPDFuVj9ujIfALi7bW.jpg",
     "backdrop_path": "/AqvC3DGKdu8bHm6aBld4UOcRiqb.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -42781,10 +42783,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1842
+    "popularity": 0.7084
   },
   "1763356": {
     "id": 1763356,
@@ -42808,10 +42810,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.4461
+    "popularity": 0.476
   },
   "1824733": {
     "id": 1824733,
@@ -42840,7 +42842,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0916
+    "popularity": 0.1624
   },
   "1721040": {
     "id": 1721040,
@@ -42864,10 +42866,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.4083
+    "popularity": 0.6865
   },
   "1823948": {
     "id": 1823948,
@@ -42891,10 +42893,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.268
+    "popularity": 0.3996
   },
   "1539084": {
     "id": 1539084,
@@ -42916,10 +42918,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3689
+    "popularity": 0.6512
   },
   "1821540": {
     "id": 1821540,
@@ -42942,10 +42944,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3894
+    "popularity": 0.0953
   },
   "1736395": {
     "id": 1736395,
@@ -42967,10 +42969,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3024
+    "popularity": 0.225
   },
   "1821512": {
     "id": 1821512,
@@ -42995,10 +42997,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0347
+    "popularity": 0.0553
   },
   "1754328": {
     "id": 1754328,
@@ -43022,10 +43024,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.299
+    "popularity": 0.6957
   },
   "1821498": {
     "id": 1821498,
@@ -43050,10 +43052,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.019
+    "popularity": 0.0376
   },
   "1793000": {
     "id": 1793000,
@@ -43128,10 +43130,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3033
+    "popularity": 0.3563
   },
   "1599181": {
     "id": 1599181,
@@ -44719,7 +44721,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3935
+    "popularity": 0.2709
   },
   "1852438": {
     "id": 1852438,
@@ -47541,7 +47543,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.1631
+    "popularity": 1.0955
   },
   "1653278": {
     "id": 1653278,
@@ -47688,7 +47690,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-04",
-    "popularity": 0.8546
+    "popularity": 1.0565
   },
   "1603981": {
     "id": 1603981,
@@ -47994,10 +47996,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Dalimb",
     "poster_path": "/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Upcoming Hindi film",
+    "overview": "Every clue uncovers a new question as a father races against time to find his missing child.",
     "industry": "bollywood",
     "original_language": "hi",
     "origin_country": [
@@ -48014,7 +48016,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.8222
+    "popularity": 2.3334
   },
   "1858488": {
     "id": 1858488,
@@ -48999,5 +49001,551 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-10",
     "popularity": 0.4419
+  },
+  "281722": {
+    "id": 281722,
+    "type": "tv",
+    "title": "O Saathi Re",
+    "poster_path": "/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+    "backdrop_path": "/iiaiTcXraRQ8QfOgMLSHciZxlXn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-04",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-04",
+    "popularity": 2.617
+  },
+  "1859335": {
+    "id": 1859335,
+    "type": "movie",
+    "title": "Le Grand Rendez-Vous de la Fédération Wallonie-Bruxelles 2026",
+    "poster_path": "/esTW1Tgta8giSszbMka9ElRSs6F.jpg",
+    "backdrop_path": "/mUtqOWWcl4iDmp942c9CHgvzAi8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "BE",
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr",
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.2135
+  },
+  "1379537": {
+    "id": 1379537,
+    "type": "movie",
+    "title": "The Gallerist",
+    "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "backdrop_path": "/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "FR"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 10.2708
+  },
+  "1318314": {
+    "id": 1318314,
+    "type": "movie",
+    "title": "Irandu Vaanam",
+    "poster_path": "/7G71CQINlT9lFlT9xxTrwdqnUfs.jpg",
+    "backdrop_path": "/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 1.0365
+  },
+  "1752428": {
+    "id": 1752428,
+    "type": "movie",
+    "title": "Paathira Kurukkan",
+    "poster_path": "/tru2W9xDeHLejVNRCwoLv1Umw38.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely alliance sparks a chain of humorous misadventures as they try to escape.",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.9121
+  },
+  "1859290": {
+    "id": 1859290,
+    "type": "movie",
+    "title": "Gospel pour 100 voix au Dôme de Paris",
+    "poster_path": "/dwVZsYevyochocZpvMJbiCFP1h8.jpg",
+    "backdrop_path": "/4Lh7XSq646i2hp9rLlxO9kTNnTk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "en",
+      "fr"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.0388
+  },
+  "1519780": {
+    "id": 1519780,
+    "type": "movie",
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "backdrop_path": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA",
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 4.4392
+  },
+  "1619638": {
+    "id": 1619638,
+    "type": "movie",
+    "title": "Idupu Kayitham",
+    "poster_path": "/Q60YgcCSgXy9BIuk6GSpbNBIcc.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.8329
+  },
+  "1857257": {
+    "id": 1857257,
+    "type": "movie",
+    "title": "Emilio",
+    "poster_path": "/1AzfoqUDkzXRUMw2tCPuWE33E6x.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Blurring the line between fiction and reality, \"Emilio\" is a documentary tracking an independent filmmaker's absurd attempts to hunt down actor Emilio Estevez, leading to a journey of self discovery.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.3837
+  },
+  "1455247": {
+    "id": 1455247,
+    "type": "movie",
+    "title": "I See Buildings Fall like Lightning",
+    "poster_path": "/qoHvMUCuSwdtSZZQpLrZebjVXHg.jpg",
+    "backdrop_path": "/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 2.8408
+  },
+  "1815854": {
+    "id": 1815854,
+    "type": "movie",
+    "title": "Mr & Mrs Grey",
+    "poster_path": "/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg",
+    "backdrop_path": "/zLQaHRQoNp3ajngC6YTauNes3Pv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur.  Because in their world, nothing is black or white. Everything is Grey.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.9316
+  },
+  "1856544": {
+    "id": 1856544,
+    "type": "movie",
+    "title": "Vadamanjuviratu",
+    "poster_path": "/v3LpkyD1PDwMl7VXC4Xtnx2YgJd.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When the killing of a temple cow sparks a bitter feud between Veerapatti and Valayapatti, Sangili and his friends organize a Vadamanju Virattu festival to restore peace. After rivals dismiss their initial win, Sangili is challenged to conquer the arena using a bull from Veerapatti.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.4275
+  },
+  "1534221": {
+    "id": 1534221,
+    "type": "movie",
+    "title": "A Long Winter",
+    "poster_path": "/wj4CICdz6ikL37KzFG3D5MNk4LC.jpg",
+    "backdrop_path": "/xdW7S5tc4D3lM53k5UbtWUhQh45.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his mother disappears during the first blizzard of the season, a young man refuses to give up hope as one long Colorado winter reshapes his relationship with his father and his understanding of the man he is becoming.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [
+      "GB",
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-15",
+    "popularity": 2.1847
+  },
+  "1404362": {
+    "id": 1404362,
+    "type": "movie",
+    "title": "Mr. Bhaarath",
+    "poster_path": "/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two siblings share a unique bond where, according to their zodiac signs, any good fortune experienced by one is believed to be reflected in the other's life. Believing in this connection, they decide to get married at the same time. However, their plans take an unexpected turn when one sibling's childish behavior creates a series of complications, leading to emotional and family conflicts that put both weddings at risk.",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.7168
+  },
+  "1849729": {
+    "id": 1849729,
+    "type": "movie",
+    "title": "Geng Gila Gila",
+    "poster_path": "/v5Z2VjefATnB98zmM254C4TLwxx.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.8637
+  },
+  "1596282": {
+    "id": 1596282,
+    "type": "movie",
+    "title": "The Friend's House is Here",
+    "poster_path": "/zo4rofwJQqdQPrjzA3bA4UVXCIK.jpg",
+    "backdrop_path": "/7bzDjzSAXifVddAt2v85PtYQ7eg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, directors Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "fa"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 2.002
+  },
+  "1826744": {
+    "id": 1826744,
+    "type": "movie",
+    "title": "Thevar",
+    "poster_path": "/6U8MkwIrqPxk3tN8zM7DeCajcX9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Three young people from diverse backgrounds pursue their dreams until a mystical statue rumored to have miraculous powers disrupts their paths, sparking a chain of comedic and magical happenings.",
+    "industry": "bollywood",
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.6439
+  },
+  "1848186": {
+    "id": 1848186,
+    "type": "movie",
+    "title": "llora, mi niño",
+    "poster_path": "/82LknFmixbX24FI4D1p55PVji4x.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "CL"
+    ],
+    "production_countries": [
+      "CL"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.1178
+  },
+  "1780359": {
+    "id": 1780359,
+    "type": "movie",
+    "title": "Jão: Tales from the Void",
+    "poster_path": "/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
+    "backdrop_path": "/xPUukLKoGhcV3zBWPKbBqtX9QuC.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Surrounded by his closest friends, family and pets, Jão prepares for his return to the stage after a long break and the loss of his father.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt",
+      "en"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-03",
+    "popularity": 0.52
+  },
+  "1828131": {
+    "id": 1828131,
+    "type": "movie",
+    "title": "NH 99",
+    "poster_path": "/fqPnOMCBwfxhYLs4LmoYgNoVYqc.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-04",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.34
   }
 };
