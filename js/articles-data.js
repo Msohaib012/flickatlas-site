@@ -327309,5 +327309,412 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 22:00:58 GMT"
+  },
+  "13usiiv": {
+    "id": "13usiiv",
+    "type": "news",
+    "headline": "‘Eetha’ Leads Salman Khan’s ‘Maatrubhumi’ in Opening Day Advance Bookings",
+    "dek": "Shraddha Kapoor’s ‘Eetha’ edges past Salman Khan’s ‘Maatrubhumi: May War Rest in Peace’ in advance booking collections ahead of their Friday theatrical clash.",
+    "body": [
+      {
+        "h": "The Box Office Clash Begins",
+        "p": [
+          "A major box office showdown has officially commenced as Shraddha Kapoor’s film 'Eetha' and Salman Khan’s starrer 'Maatrubhumi: May War Rest in Peace' hit the big screens on December 4. Both highly anticipated titles arrived in theatres simultaneously, drawing immense attention from trade analysts and moviegoers alike across the country.",
+          "In the initial phase of pre-release sales, the competitive landscape between the two projects has proven remarkably tight. While Shraddha's feature has captured the upper hand in terms of total monetary collections, the Salman Khan vehicle has managed to move a higher volume of individual admissions."
+        ]
+      },
+      {
+        "h": "Advance Booking Numbers for 'Eetha'",
+        "p": [
+          "According to the latest pre-release sales figures, 'Eetha' accumulated Rs 3.77 crore in gross collections, which adjusts to Rs 2.30 crore when excluding blocked seats. This monetary total was generated through the sale of 1.43 lakh tickets, dropping to 88,579 admissions without block seats, spread across 9,076 total shows.",
+          "Geographically, Mumbai emerged as the strongest performing city for the film, contributing an impressive Rs 67.77 lakh to its opening day advance tally. All recorded pre-release transactions for the feature originated entirely from Hindi-language screenings."
+        ]
+      },
+      {
+        "h": "Theatrical Allocation and Format Share",
+        "p": [
+          "Beyond raw figures, 'Eetha' secured formidable show allocations in key exhibition hubs like Mumbai. At a prominent single-screen theatre located in Dadar West, the film captured four out of five Friday slots, including both coveted prime evening times, leaving only a single show for its competitor.",
+          "Furthermore, a multiplex located in Kurla assigned its premium large-format screen exclusively to 'Eetha'. Despite this strong placement, ultra-premium formats like IMAX, 4DX, Dolby, ICE, and EPIQ accounted for a negligible share under one percent, registering a modest Rs 36,460 in advance bookings."
+        ]
+      },
+      {
+        "h": "Advance Booking Metrics for 'Maatrubhumi'",
+        "p": [
+          "Challenging closely, 'Maatrubhumi' registered Rs 3.59 crore in gross advance ticket sales, equating to Rs 2.27 crore if block seats are excluded. The production successfully distributed 1.60 lakh tickets overall, or 1.06 lakh excluding block seats, across a wider footprint of 9,431 shows.",
+          "Regionally, the National Capital Region spearheaded the city-wise collections for Salman's starrer with Rs 53.70 lakh. Maharashtra stood as the top-contributing state at Rs 54.83 lakh, closely followed by strong performances in Delhi and Karnataka."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Format Limitations",
+        "p": [
+          "Helmed by director Laxman Utekar, 'Eetha' features an ensemble supporting cast including Randeep Hooda, Nana Patekar, and Siddharth Jadhav alongside its lead star. The production relies strictly on traditional viewing formats for its primary opening day numbers.",
+          "Conversely, 'Maatrubhumi' is directed by Apoorva Lakhia and pairs Salman Khan with co-star Chitrangada Singh. Notably, the film currently lacks pre-release sales in premium cinematic formats for its opening day, keeping its entire advance tally grounded in regular Hindi presentations."
+        ]
+      },
+      {
+        "h": "Clearing Release Rumours",
+        "p": [
+          "The journey to the big screen for 'Maatrubhumi' faced unexpected hurdles when unconfirmed speculation suggested the project might abandon its scheduled December 4 launch date. Such rumours caused brief anxiety among fans waiting for the star-studded action drama.",
+          "Salman Khan swiftly dismantled the chatter by addressing the public directly on X. Quoting his famous cinematic dialogue about commitment, he reassured audiences that the release was firmly locked in for December 4 to bring extra sparkle to the festive box office."
+        ]
+      },
+      {
+        "h": "Outlook and Audience Reception",
+        "p": [
+          "With 'Eetha' currently holding a slight monetary lead in gross pre-release figures, the ongoing box office race remains wide open. Industry observers are keeping a close watch on how the daily tallies fluctuate as weekend audiences pour into auditoriums.",
+          "Ultimately, organic word of mouth will likely serve as the deciding factor. Positive viewer reactions inside cinemas will dictate which of the two major releases manages to secure long-term supremacy over the opening weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor’s 'Eetha' and Salman Khan’s 'Maatrubhumi' locked horns in a major box office battle upon their December 4 theatrical release. Pre-release sales showed 'Eetha' ahead in gross collections, while 'Maatrubhumi' sold a higher volume of tickets, setting the stage for an intense weekend showdown driven by audience word of mouth."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha and Maatrubhumi released in theatres on December 4, 2026.",
+      "Eetha collected Rs 3.77 crore gross in advance bookings.",
+      "Maatrubhumi collected Rs 3.59 crore gross in advance bookings.",
+      "Eetha was directed by Laxman Utekar.",
+      "Maatrubhumi was directed by Apoorva Lakhia."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Nana Patekar",
+        "Siddharth Jadhav",
+        "Apoorva Lakhia",
+        "Chitrangada Singh"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest in Peace"
+      ]
+    },
+    "keywords": [
+      "Eetha advance booking collection",
+      "Maatrubhumi box office clash",
+      "Shraddha Kapoor Eetha film",
+      "Salman Khan Maatrubhumi movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136436616,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Eetha’ Leads Salman Khan’s ‘Maatrubhumi’ in Opening Day Advance Bookings",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T04:19:42+05:30"
+  },
+  "1nc514u": {
+    "id": "1nc514u",
+    "type": "news",
+    "headline": "Anthony Mackie Clarifies Steve Rogers And Sam Wilson Dynamics In Avengers: Doomsday",
+    "dek": "Marvel Cinematic Universe star Anthony Mackie offers insight into how Sam Wilson and Steve Rogers will operate together when they reunite in the upcoming blockbuster Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "The Return Of Two Captain Americas",
+        "p": [
+          "The Marvel Cinematic Universe is preparing for a massive character reunion as the franchise barrels toward its next major cinematic events. Following the conclusion of the Infinity Saga, the overarching narrative shifted significantly during the Multiverse Saga, leading to Sam Wilson officially stepping into the role of Captain America. With the upcoming release of Avengers: Doomsday, fans are eager to see how the franchise handles the dynamic between the current holder of the shield and his predecessor.",
+          "During an interview at CCXP 2026, actor Anthony Mackie discussed what it means to finally have Sam Wilson and Steve Rogers operating in the same space again. Pointing to the comic book source material as a primary blueprint, Mackie expressed his enthusiasm for watching the two characters fight side by side. The reunion marks a notable milestone since their emotional farewell during the conclusion of 2019's Endgame."
+        ]
+      },
+      {
+        "h": "Convincing Chris Evans To Return",
+        "p": [
+          "Bringing Chris Evans back into the fold as Steve Rogers was no small feat for Marvel Studios. Speaking at CinemaCon earlier in the year, the veteran actor explained that the studio had approached him with various concepts over the years following his departure from the role. Evans maintained that he would only agree to a comeback if a compelling narrative justification existed, emphasizing that Avengers: Doomsday provides a legitimate reason for the heroes to seek out Steve Rogers once more.",
+          "Elaborating on previous pitches, Evans revealed that studio executives had previously attempted to pitch a storyline where his character would transition into the moniker of Nomad rather than remaining Captain America. Although he found the initial pitches to be well-crafted, the timing ultimately did not align with his personal creative outlook at that stage of his career."
+        ]
+      },
+      {
+        "h": "Solidifying The Captain America Mantle",
+        "p": [
+          "Amid discussions regarding Evans' return, Anthony Mackie has continuously clarified the state of the shield within the Marvel Cinematic Universe. While speaking to media outlets at San Diego Comic-Con 2026, Mackie pointed directly to the comic book canon to emphasize that Sam Wilson retains the title of Captain America. He noted that within the established lore, Steve Rogers eventually assumes alternative identities such as Nomad.",
+          "The distinction ensures that while both heroes occupy prominent roles in the narrative, the physical and symbolic weight of the shield remains firmly with Sam Wilson. This balance allows the film to honor past legacies while continuing to push the current generation of heroes forward into uncharted territory."
+        ]
+      },
+      {
+        "h": "Future Appearances And Beyond Doomsday",
+        "p": [
+          "The appearance of Chris Evans in Avengers: Doomsday will not serve as a one-off cameo for the actor. Confirmation has already arrived that Evans will continue his involvement in the franchise by participating in Avengers: Secret Wars, ensuring a prolonged presence as the Multiverse Saga moves toward its climax.",
+          "Helmed by directors Anthony and Joe Russo, the upcoming slate of Avengers films is slated to feature an expansive cast of characters, including Robert Downey Jr. as Doctor Doom. Avengers: Doomsday is scheduled to land in theaters on December 18, with the subsequent chapter, Avengers: Secret Wars, following on December 17, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anthony Mackie discussed how Sam Wilson and Steve Rogers will interact side by side in Avengers: Doomsday, referencing comic book dynamics. Chris Evans returns as Steve Rogers after turning down prior pitches like playing Nomad, while confirming he will also appear in Avengers: Secret Wars."
+        ]
+      }
+    ],
+    "facts": [
+      "Anthony Mackie discussed Avengers: Doomsday at CCXP 2026.",
+      "Chris Evans spoke about returning to the MCU at CinemaCon earlier this year.",
+      "Avengers: Doomsday opens in theaters on December 18, 2026.",
+      "Avengers: Secret Wars is set to arrive in theaters on December 17, 2027.",
+      "Anthony and Joe Russo are directing Avengers: Secret Wars."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Mackie",
+        "Chris Evans",
+        "Jordan Williams",
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr."
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Endgame",
+        "Captain America"
+      ]
+    },
+    "keywords": [
+      "Anthony Mackie Avengers Doomsday",
+      "Chris Evans Steve Rogers Nomad",
+      "Sam Wilson Captain America MCU",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/untitled-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Anthony Mackie Clarifies Steve Rogers And Sam Wilson Dynamics In Avengers: Doomsday",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 23:36:28 GMT"
+  },
+  "1nr3s43": {
+    "id": "1nr3s43",
+    "type": "news",
+    "headline": "Understanding Team Doom: The MCU Fan Theory Linking Doctor Strange, Hulk, Scarlet Witch, and Captain Marvel",
+    "dek": "A popular fan theory suggests that Doctor Doom might be assembling a secret force of powerful MCU heroes ahead of Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "The Origins of Team Doom",
+        "p": [
+          "A compelling fan theory is circulating among Marvel enthusiasts regarding a potential secret force known as Team Doom. According to this speculation, some of the most formidable characters in the Marvel Cinematic Universe could be captured, manipulated, or recruited by Doctor Doom before the events of Avengers: Doomsday unfold. While Marvel has not officially confirmed the existence of this team, various bonus scenes and theatrical re-releases have fueled significant discussion.",
+          "The concept suggests that Doctor Doom is not merely planning to destroy realities on his own. Instead, he appears to be executing a tactical strategy by targeting specific individuals whose extraordinary abilities could otherwise pose a threat to his grand multiverse designs."
+        ]
+      },
+      {
+        "h": "Clues from Recent Post-Credits Scenes",
+        "p": [
+          "Speculation around Team Doom intensified following bonus sequences attached to theatrical re-releases and series finales. The re-release of Avengers: Endgame featured an added post-credits scene showing Doctor Doom locating Bruce Banner in an underground bunker, strongly implying that the Hulk had been intercepted.",
+          "Additionally, the finale of VisionQuest reportedly depicted Doom awakening Scarlet Witch and claiming her reality-altering powers for himself. These pieces, combined with ongoing leaks, suggest a deliberate pattern of abductions targeting the universe's primary defenders."
+        ]
+      },
+      {
+        "h": "The Spider-Man: Brand New Day Connection",
+        "p": [
+          "Further fuel for the theory emerged from a reported post-credits sequence in the theatrical re-release of Spider-Man: Brand New Day. In this scene, Doctor Strange and Wong return to the Sanctum Sanctorum following a severe disturbance in the fabric of reality.",
+          "A visibly shaken Doctor Strange exits the Mirror Dimension to warn Wong that the multiverse is collapsing. He reveals he has been fleeing from the person responsible for the incursions, naming himself, Banner, and Captain Marvel as targets before a green portal heralds Doom's arrival."
+        ]
+      },
+      {
+        "h": "Why These Specific Heroes?",
+        "p": [
+          "Each hero linked to the Team Doom theory brings a unique and dangerous capability to the table. The Hulk offers immense physical strength paired with Bruce Banner's scientific intellect, making him a formidable asset for both combat and navigating multiversal crises.",
+          "Meanwhile, Captain Marvel possesses cosmic energy that could allow her to confront Doom directly. Doctor Strange brings mastery over magic and deep experience with alternate realities, while Scarlet Witch holds the terrifying capacity to alter reality itself."
+        ]
+      },
+      {
+        "h": "Connection to Latverian Witches",
+        "p": [
+          "Beyond the captured heroes, reports indicate a connection between Doctor Doom's magical forces in Avengers: Doomsday and Latverian witches. These mystical figures could potentially support Doom's dark magic endeavors.",
+          "While the witches might aid his magical operations, the captured heroes appear designated to help him control or reshape the multiverse. However, exact details regarding how these magical elements intersect with the detained Avengers remain unconfirmed."
+        ]
+      },
+      {
+        "h": "Implications for Avengers: Doomsday",
+        "p": [
+          "The notable absence of several major heroes from promotional materials for Avengers: Doomsday lines up intriguingly with the Team Doom narrative. These characters might be missing from the heroes' side because Doom has imprisoned them or forced them into servitude.",
+          "Whether they ultimately serve as hostages, unwilling weapons, or pawns, their predicament sets up high stakes. The central conflict may evolve beyond a simple battle against a powerful adversary into a desperate rescue mission to save their closest allies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Recent theatrical re-release scenes and streaming finales have sparked the 'Team Doom' fan theory for Avengers: Doomsday. Leaks indicate that Doctor Doom is hunting powerful characters like Doctor Strange, the Hulk, Scarlet Witch, and Captain Marvel to neutralize opposition and control the multiverse."
+        ]
+      }
+    ],
+    "facts": [
+      "The Spider-Man: Brand New Day post-credits scene reportedly features Doctor Strange and Wong.",
+      "The theatrical re-release of Avengers: Endgame featured an added post-credits scene with Doctor Doom finding Bruce Banner.",
+      "The VisionQuest finale reportedly depicted Doom awakening Scarlet Witch.",
+      "Team Doom is a fan theory suggesting Doctor Doom captures Doctor Strange, Captain Marvel, Hulk, and Scarlet Witch."
+    ],
+    "entities": {
+      "people": [
+        "Doctor Doom",
+        "Doctor Strange",
+        "Wong",
+        "Bruce Banner",
+        "Scarlet Witch",
+        "Captain Marvel",
+        "Wanda"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "VisionQuest",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Team Doom",
+      "Avengers Doomsday",
+      "Doctor Strange",
+      "Scarlet Witch",
+      "Captain Marvel"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607247,thumbsize-815076,width-1280,height-720,resizemode-75/156607247.jpg",
+        "caption": "Understanding Team Doom: The MCU Fan Theory Linking Doctor Strange, Hulk, Scarlet Witch, and Captain Marvel",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T23:52:31Z"
+  },
+  "cxvrl6": {
+    "id": "cxvrl6",
+    "type": "news",
+    "headline": "Marvel Announces The Marvel Universe Kills Deadpool Crossover Event",
+    "dek": "Marvel Comics has officially confirmed a brand-new five-issue limited series titled The Marvel Universe Kills Deadpool, flipping the script on Wade Wilson by putting him in a desperate fight for survival against dozens of heroes and villains.",
+    "body": [
+      {
+        "h": "Marvel Announces New Crossover Event",
+        "p": [
+          "Marvel Comics has officially confirmed a brand-new five-issue limited series that puts Wade Wilson at the center of a brutal battle for survival. Instead of hunting down his home universe as he has done in previous iconic runs, the Merc With a Mouth is now transformed into the hunted prey.",
+          "The upcoming project brings back the original creative team behind the legendary 2012 storyline, promising fans another high-stakes, action-packed narrative filled with iconic heroes and villains seeking payback."
+        ]
+      },
+      {
+        "h": "The Creative Minds Behind The Series",
+        "p": [
+          "The upcoming five-issue limited series reunites writer Cullen Bunn and illustrator Dalibor Talajić. The duo previously collaborated on the original 2012 comic run titled Deadpool Kills the Marvel Universe.",
+          "Their partnership established a distinct tone of chaotic violence and dark humor, which paved the way for multiple subsequent installments exploring alternative timeline massacres."
+        ]
+      },
+      {
+        "h": "Flipping The Script On Wade Wilson",
+        "p": [
+          "For years, stories within this subgenre featured lethal protagonists systematically hunting down entire timelines of characters. Titles featuring Deadpool, the Punisher, and Squirrel Girl popularized this trope across comic history.",
+          "This new chapter inverts the classic formula. A massive coalition of characters turns the tables, forcing Deadpool to fight entirely on the defensive against an entire world out for his blood."
+        ]
+      },
+      {
+        "h": "A Massive Coalition Seeks Payback",
+        "p": [
+          "A huge roster of famous Marvel heroes and villains has teamed up to settle the score with Wade Wilson. The coalition features everyone from Captain America and Spider-Man to Jeff the Land Shark and Namor.",
+          "The involvement of traditionally pure-hearted heroes like Captain America and Daredevil raises intense questions about what could possibly drive them to approve such a fierce assault against the Merc With a Mouth."
+        ]
+      },
+      {
+        "h": "Spiritual Successor To Previous Runs",
+        "p": [
+          "The upcoming title serves as the spiritual successor to previous installments by Bunn and Talajić. This includes 2017's Deadpool Kills the Marvel Universe Again and 2025's Deadpool Kills the Marvel Universe One Last Time, which was initially promoted as the final chapter.",
+          "Like its predecessors, the new series exists as a standalone, non-canon alternate reality independent of mainline Earth-616 continuity and the original Earth-12101 timeline."
+        ]
+      },
+      {
+        "h": "A John Wick Style Survival Gauntlet",
+        "p": [
+          "Given Wade Wilson's unparalleled healing factor and extreme passion for violence, he serves as an ideal protagonist for a survival-focused action plot. Fans can expect a narrative akin to a John Wick story.",
+          "Deadpool must use every ounce of his superhuman strength, agility, and regeneration abilities to stay alive as a legion of assassins closes in on him."
+        ]
+      },
+      {
+        "h": "Release Details And Availability",
+        "p": [
+          "The first issue of the limited series is scheduled to be available on March 3 from Marvel Comics. Readers can expect the five-issue run to deliver intense confrontations across its publication timeline.",
+          "The project continues the enduring legacy of the character created by Fabian Nicieza and Rob Liefeld, whose first appearance took place in The New Mutants #98."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Comics has officially announced The Marvel Universe Kills Deadpool, a five-issue limited series written by Cullen Bunn and illustrated by Dalibor Talajić. The standalone alternate-reality story inverts previous crossover tropes by making Wade Wilson the hunted prey in a survival gauntlet against characters like Captain America and Spider-Man, with the first issue arriving on March 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Cullen Bunn wrote The Marvel Universe Kills Deadpool.",
+      "Dalibor Talajić illustrated The Marvel Universe Kills Deadpool.",
+      "The Marvel Universe Kills Deadpool is a five-issue limited series.",
+      "The first issue of The Marvel Universe Kills Deadpool releases on March 3.",
+      "Deadpool first appeared in The New Mutants #98.",
+      "Deadpool was created by Fabian Nicieza and Rob Liefeld.",
+      "Deadpool Kills the Marvel Universe was released in 2012.",
+      "Deadpool Kills the Marvel Universe Again was released in 2017.",
+      "Deadpool Kills the Marvel Universe One Last Time was released in 2025."
+    ],
+    "entities": {
+      "people": [
+        "Cullen Bunn",
+        "Dalibor Talajić",
+        "Fabian Nicieza",
+        "Rob Liefeld",
+        "Wade Wilson",
+        "Captain America",
+        "Spider-Man",
+        "Jeff the Land Shark",
+        "Namor",
+        "Daredevil",
+        "Joe Kelly",
+        "Daniel Way",
+        "Gerry Duggan",
+        "Cody Ziglar",
+        "Ryan Reynolds",
+        "Hugh Jackman",
+        "Dafne Keen",
+        "Laura Kinney",
+        "Channing Tatum",
+        "Gambit",
+        "Wesley Snipes",
+        "Blade",
+        "Jennifer Garner",
+        "Elektra",
+        "Chris Evans",
+        "Johnny Storm",
+        "Punisher",
+        "Thanos",
+        "Squirrel Girl"
+      ],
+      "titles": [
+        "The New Mutants",
+        "Deadpool and Deadpool 2",
+        "Deadpool Wolverine",
+        "The Marvel Universe Kills Deadpool",
+        "Deadpool Kills the Marvel Universe",
+        "Deadpool Kills the Marvel Universe Again",
+        "Deadpool Kills the Marvel Universe One Last Time",
+        "Despicable Deadpool",
+        "X-Men Origins: Wolverine",
+        "Deadpool"
+      ]
+    },
+    "keywords": [
+      "The Marvel Universe Kills Deadpool",
+      "Cullen Bunn",
+      "Dalibor Talajić",
+      "Deadpool Kills the Marvel Universe"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/wade-wilson-unsheathes-his-swords-in-deadpool-wolverine-mcu-promo-art.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Announces The Marvel Universe Kills Deadpool Crossover Event",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 23:03:02 GMT"
   }
 };

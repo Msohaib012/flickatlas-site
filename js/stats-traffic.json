@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-03T22:52:35Z",
+  "generated": "2026-12-04T00:07:14Z",
   "realtime": {
-    "active_users": 5
+    "active_users": 10
   },
   "today": {
-    "users": 21,
-    "pageviews": 21,
-    "sessions": 21,
-    "avg_session_seconds": 5.7
+    "users": 42,
+    "pageviews": 42,
+    "sessions": 42,
+    "avg_session_seconds": 5.3
   },
   "last7": {
-    "users": 1008,
-    "pageviews": 1189,
-    "sessions": 1037,
-    "avg_session_seconds": 16.0
+    "users": 1029,
+    "pageviews": 1210,
+    "sessions": 1058,
+    "avg_session_seconds": 15.8
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 304,
+      "views": 313,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 249,
+      "views": 254,
       "avg_time_seconds": 4.1
     },
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 981,
-      "users": 956
+      "sessions": 1002,
+      "users": 977
     },
     {
       "source": "(not set)",
@@ -119,19 +119,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 260
+      "users": 265
     },
     {
       "country": "Brazil",
-      "users": 135
+      "users": 137
     },
     {
       "country": "Singapore",
-      "users": 97
+      "users": 101
     },
     {
       "country": "Hong Kong",
-      "users": 68
+      "users": 70
     },
     {
       "country": "Vietnam",
@@ -143,15 +143,15 @@
     },
     {
       "country": "United Kingdom",
-      "users": 49
+      "users": 50
+    },
+    {
+      "country": "Germany",
+      "users": 47
     },
     {
       "country": "China",
       "users": 46
-    },
-    {
-      "country": "Germany",
-      "users": 45
     },
     {
       "country": "India",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 930
+      "users": 950
     },
     {
       "device": "mobile",
-      "users": 78
+      "users": 79
     }
   ],
   "per_post": {}
