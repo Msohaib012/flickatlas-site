@@ -17,12 +17,12 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-04T04:54:33Z",
-   "last_run": "2026-12-04T04:54:33Z",
+   "last_attempt_at": "2026-12-04T08:55:24Z",
+   "last_run": "2026-12-04T08:55:24Z",
    "last_status": "success",
-   "last_success": "2026-12-04T04:54:33Z",
+   "last_success": "2026-12-04T08:55:24Z",
    "consecutive_failures": 0,
-   "detail": "validated 237 rows; 1 staging files changed"
+   "detail": "validated 238 rows; 1 staging files changed"
   },
   "moviemint_boxoffice": {
    "last_attempt_at": "2026-12-04T03:59:31Z",
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-04T06:54:00Z"
+ "updated_at": "2026-12-04T08:55:24Z"
 }

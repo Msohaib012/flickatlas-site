@@ -330941,5 +330941,371 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 07:46:18 GMT"
+  },
+  "pv5rh7": {
+    "id": "pv5rh7",
+    "type": "news",
+    "headline": "The Hunger Games: Sunrise On The Reaping Surpasses Resident Evil's Biggest Global Haul",
+    "dek": "The latest installment in The Hunger Games franchise is closing in on the $500 million global milestone after outperforming the highest-grossing Resident Evil film worldwide in less than 20 days.",
+    "body": [
+      {
+        "h": "Global Box Office Milestones",
+        "p": [
+          "The theatrical run of The Hunger Games: Sunrise on the Reaping continues to demonstrate exceptional strength at the box office. Studio revenues are rapidly climbing as the blockbuster sets its sights firmly on the coveted half-billion-dollar threshold.",
+          "Industry tracking indicates that the feature will officially cross the $500 million milestone over the upcoming weekend. This performance effectively restores the cinematic franchise to its previous heights following the release of The Ballad of Songbirds & Snakes."
+        ]
+      },
+      {
+        "h": "Domestic Dominance and Midweek Numbers",
+        "p": [
+          "Domestically, the feature maintains an unchallenged position at the number one spot in local box office rankings. Recent daily figures highlight sustained audience enthusiasm even after initial holiday periods concluded.",
+          "During its second Wednesday, the movie secured a notable collection of 43.4 million, marking a 77.6% drop from a preceding holiday-boosted Wednesday. This performance stands as the second-biggest second Wednesday in the franchise's history and ranks as the second-biggest second Wednesday of all time for live-action post-Thanksgiving releases."
+        ]
+      },
+      {
+        "h": "Current Earnings Breakdown",
+        "p": [
+          "Official data compiled by Box Office Mojo places the North American gross for the film at $243.1 million, while specific summary metrics list the domestic haul slightly higher at $243.2 million.",
+          "International markets have contributed an additional $187.5 million to the total revenue. Combined with domestic returns, the worldwide cumulative gross for the picture has successfully ascended past the $430.7 million mark."
+        ]
+      },
+      {
+        "h": "Overtaking Resident Evil's Record",
+        "p": [
+          "A major milestone was recently reached when the movie surpassed the worldwide lifetime haul of the highest-grossing title in the Resident Evil franchise. That recent video game adaptation, directed by Zach Cregger, previously established a benchmark with over $420.3 million collected globally.",
+          "By overtaking this figure, The Hunger Games prequel has cemented its commercial status. The film is now positioned just $70 million shy of hitting its next major global objective."
+        ]
+      },
+      {
+        "h": "Climbing the 2026 Global Rankings",
+        "p": [
+          "The impressive financial trajectory has pushed the title to the edge of exclusive global charts for the calendar year. Observers note that the picture is on the verge of breaking directly into the top ten highest-grossing films worldwide for 2026.",
+          "This achievement is expected to be finalized over the weekend as ticket sales continue to accumulate across domestic and international territories alike."
+        ]
+      },
+      {
+        "h": "Plot and Release Background",
+        "p": [
+          "Set in the dystopian nation of Panem, the narrative transports audiences back to events occurring 24 years prior to the original mainline films. The plot unfolds directly on the morning of the reaping for the 50th Hunger Games, historically recognized as the Second Quarter Quell.",
+          "The feature made its official theatrical debut to audiences on November 20, quickly sparking heavy commercial interest worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Hunger Games: Sunrise on the Reaping has surpassed the highest-grossing Resident Evil movie worldwide with a total global collection of $430.7 million. The film is currently projected to cross the $500 million milestone over the upcoming weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "The film was released on November 20.",
+      "The domestic box office collection stands at $243.1 million or $243.2 million depending on data sources.",
+      "International box office collection is $187.5 million.",
+      "Worldwide box office collection has reached $430.7 million.",
+      "The movie collected 43.4 million on its 2nd Wednesday.",
+      "The Resident Evil reboot directed by Zach Cregger collected over $420.3 million worldwide.",
+      "The story is set 24 years before the original The Hunger Games during the 50th Hunger Games or Second Quarter Quell."
+    ],
+    "entities": {
+      "people": [
+        "Zach Cregger"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "The Ballad of Songbirds & Snakes",
+        "Resident Evil",
+        "The Hunger Games"
+      ]
+    },
+    "keywords": [
+      "The Hunger Games Sunrise on the Reaping box office",
+      "Sunrise on the Reaping worldwide collection",
+      "Zach Cregger Resident Evil box office",
+      "The Hunger Games Sunrise on the Reaping movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/the-hunger-games-sunrise-on-the-reaping-worldwide-box-office-surpasses-the-biggest-resident-evil-movie-ever-in-less-than-20-days.jpg",
+        "caption": "The Hunger Games: Sunrise On The Reaping Surpasses Resident Evil's Biggest Global Haul",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 08:41:14 +0000"
+  },
+  "1wm9lat": {
+    "id": "1wm9lat",
+    "type": "news",
+    "headline": "'Nocturne' Episode 7 Unveils Shocking Twin Twist as Stephen Graham Discusses Playing Nikolai",
+    "dek": "Stephen Graham opens up about the massive revelation in Episode 7 of the Apple TV series, detailing the challenges of portraying both Jurek and his secret twin brother, Nikolai.",
+    "body": [
+      {
+        "h": "The Jaw-Dropping Twist of Episode 7",
+        "p": [
+          "The Apple TV psychological thriller series Nocturne has left viewers reeling once again following the release of its seventh episode, titled 'Grey Skies.' Following closely on the heels of a heartbreaking death in Episode 6, this latest installment escalated the tension with a flurry of explosive developments.",
+          "Among the chaos at Riverside Psychiatric Hospital, where Jurek set fire to his cell and broke out, the narrative took an unexpected turn regarding the serial killer's mysterious past and his accomplices."
+        ]
+      },
+      {
+        "h": "Uncovering the Secret Accomplice",
+        "p": [
+          "The episode initially flashed back to the day Jonah, played by Liev Schreiber, was attacked by Jurek's unknown associate. Security footage later directed Jonah toward a pickup truck loaded with scrap metal, matching a vehicle previously spotted by Sally near her home.",
+          "This trail ultimately led Jonah straight to a remote junkyard. There, he came face-to-face with the elusive accomplice, who was revealed to be Jurek's long-hidden twin brother, Nikolai."
+        ]
+      },
+      {
+        "h": "A Major Draw for Stephen Graham",
+        "p": [
+          "Actor Stephen Graham admitted that this monumental twin twist was one of the primary reasons he was initially drawn to the project. He noted that executing the dual role was exceptionally difficult to film, yet it provided a deeply rewarding creative challenge.",
+          "The storyline draws inspiration from the novels written by Lars Kepler. In this narrative framework, the Walter brothers share a dark motivation tied to seeking justice for the tragic death of their late father."
+        ]
+      },
+      {
+        "h": "Deconstructing the Persona of Jurek and Nikolai",
+        "p": [
+          "Graham explained that the sensitive, caring, and loving demeanor previously displayed by Jurek was actually an act. Jurek carefully studied and mirrored his brother Nikolai to project a sympathetic persona that would win people over.",
+          "Beneath that carefully constructed facade lies a much darker reality. According to Graham, viewers get rare glimpses of the genuine, menacing individual hidden inside Jurek as the narrative progresses."
+        ]
+      },
+      {
+        "h": "Physicality and Emotional Depth",
+        "p": [
+          "The complex performance required extensive physical and emotional preparation throughout the season. Graham's ability to layer his portrayal of a captive serial killer with the existence of a second character added a whole new dimension to the series.",
+          "Liev Schreiber praised his co-star's remarkable commitment and accessibility on set. Schreiber highlighted how compelling it was to act opposite an actor willing to explore such deep, dark psychological territory."
+        ]
+      },
+      {
+        "h": "Frozen in Time",
+        "p": [
+          "Schreiber also offered insights into the psychological makeup of the twins, suggesting that their emotional development froze in childhood around the time they lost their father.",
+          "He pointed out chilling details, such as Nikolai's unsettling laughter upon discovering that Agent Quinn was an undercover cop, reflecting a deeply fractured and arrested development."
+        ]
+      },
+      {
+        "h": "Looking Ahead in the Season",
+        "p": [
+          "With only four episodes remaining in the current season, the stakes have never been higher for the characters involved. The introduction of Nikolai changes the entire dynamic of the investigation.",
+          "Audiences can stream new episodes of the thriller every Friday on Apple TV as the remaining mysteries surrounding the Walter brothers continue to unravel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 7 of the Apple TV series Nocturne introduced a major twist by revealing that the serial killer Jurek has a twin brother named Nikolai, who served as his mystery accomplice. Actor Stephen Graham discussed the immense challenges of playing both roles, while co-star Liev Schreiber praised the psychological depth brought to the narrative."
+        ]
+      }
+    ],
+    "facts": [
+      "Nocturne Episode 7 is titled Grey Skies.",
+      "Jurek's twin brother is named Nikolai.",
+      "Stephen Graham plays both Jurek and Nikolai in the series.",
+      "Liev Schreiber plays the character Jonah in the series.",
+      "The series is inspired by novels written by Lars Kepler.",
+      "New episodes of Nocturne air Fridays on Apple TV."
+    ],
+    "entities": {
+      "people": [
+        "Stephen Graham",
+        "Liev Schreiber",
+        "Lars Kepler"
+      ],
+      "titles": [
+        "Nocturne"
+      ]
+    },
+    "keywords": [
+      "Nocturne Episode 7",
+      "Stephen Graham Nocturne",
+      "Jurek twin brother Nikolai",
+      "Liev Schreiber Nocturne"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/stephen-graham.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "'Nocturne' Episode 7 Unveils Shocking Twin Twist as Stephen Graham Discusses Playing Nikolai",
+        "source": "Decider"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 03:00:00 -0500"
+  },
+  "829sfg": {
+    "id": "829sfg",
+    "type": "news",
+    "headline": "Ramayana Surpasses $200 Million Worldwide Milestone on Day 29",
+    "dek": "The epic fantasy continues its triumphant theatrical journey, crossing significant earnings landmarks nearly a month after its grand premiere.",
+    "body": [
+      {
+        "h": "Global Milestone Achieved",
+        "p": [
+          "The theatrical run of Ramayana has officially surpassed the $200 million mark in international gross earnings. Nearly a month after making its way to cinemas, the movie continues to demonstrate considerable commercial stamina across international territories.",
+          "Despite minor fluctuations in daily earnings, audience enthusiasm remains notably resilient. The venture continues to command significant attention from moviegoers around the globe."
+        ]
+      },
+      {
+        "h": "Domestic Collections Breakdown",
+        "p": [
+          "On its twenty-ninth day in theaters, the feature brought in a collective sum of Rs 4.5 crores across all domestic language variants. This brings the cumulative domestic gross tally to an impressive Rs. 1,259.26 crores from the Indian market alone.",
+          "The Hindi version contributed the largest share with Rs. 2.9 crores, followed by the Tamil language run at Rs. 60 lakhs. Meanwhile, the Malayalam version earned Rs. 50 lakhs, the Kannada version brought in Rs. 40 lakhs, and the Telugu version added Rs. 10 lakhs to the day's total."
+        ]
+      },
+      {
+        "h": "Climbing the All-Time Ranks",
+        "p": [
+          "Demonstrating immense box office dominance, the feature has steadily outpaced several major cinematic milestones over its four-week run. By its eighteenth day, it surpassed the lifetime earnings of Dhurandhar at Rs. 1,307.35 crores.",
+          "Furthermore, by its twenty-fourth day, the blockbuster had outpaced several massive sequels including Pushpa: The Rule - Part 2, Bahubali 2: The Conclusion, and Dhurandhar: The Revenge."
+        ]
+      },
+      {
+        "h": "Chasing the Top Spot",
+        "p": [
+          "The overall worldwide gross currently stands at an astounding Rs 1,881.45 crores. The production now has its sights firmly set on the highest-grossing Indian film of all time, Dangal, which holds the top position with Rs. 2,070.03 crores.",
+          "With its current trajectory, the cinematic epic is solidifying its legacy among the most commercially successful Indian releases in history."
+        ]
+      },
+      {
+        "h": "Upcoming International Expansion",
+        "p": [
+          "Although a gradual decline in daily collections has become visible as weeks have progressed, additional theatrical expansion is still on the horizon. The feature is scheduled to premiere in several key international territories, including China, Japan, South Korea, and Russia, during the first quarter of 2027.",
+          "These upcoming global market debuts could provide a fresh boost to the overall international tally in the coming months."
+        ]
+      },
+      {
+        "h": "OTT Release Rumors Addressed",
+        "p": [
+          "Recent speculation regarding an early digital streaming premiere was quickly put to rest by producer Namit Malhotra. He clarified that the team wants viewers to fully enjoy the grand scale, audio design, and visual effects on the big screen.",
+          "Malhotra confirmed that the title will not transition to digital platforms for several months, ensuring a prolonged theatrical window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has officially crossed $200 million in worldwide gross collections by its twenty-ninth day in theaters, accumulating Rs. 1,259.26 crores domestically. Producer Namit Malhotra has dismissed early OTT release rumors, while the film eyes upcoming international markets in early 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Day 29 was December 3, 2026.",
+      "Release date was November 5, 2026.",
+      "Worldwide gross collection is over $200 million or Rs 1,881.45 crores.",
+      "Total domestic gross collection from India is Rs. 1,259.26 crores.",
+      "Day 29 collection was Rs 4.5 crores.",
+      "Hindi version collection on Day 29 was Rs. 2.9 crores.",
+      "Tamil version collection on Day 29 was Rs. 60 lakhs.",
+      "Malayalam version collection on Day 29 was Rs. 50 lakhs.",
+      "Kannada version collection on Day 29 was Rs. 40 lakhs.",
+      "Telugu version collection on Day 29 was Rs. 10 lakhs.",
+      "On Day 18, Ramayana crossed past Dhurandhar at Rs. 1,307.35 crores.",
+      "Dangal holds the top spot with Rs. 2,070.03 crores.",
+      "Namit Malhotra is the producer of Ramayana."
+    ],
+    "entities": {
+      "people": [
+        "Namit Malhotra",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar",
+        "Pushpa: The Rule - Part 2",
+        "Bahubali 2: The Conclusion",
+        "Dhurandhar: The Revenge",
+        "Dangal"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana worldwide collection",
+      "Namit Malhotra Ramayana",
+      "Ramayana Day 29 collection"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/day-29-ramayana-crosses-200-million-in-worldwide-gross-collection1796369962.jpeg",
+        "caption": "Ramayana Surpasses $200 Million Worldwide Milestone on Day 29",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-04T13:13:40+05:30"
+  },
+  "1bh5awi": {
+    "id": "1bh5awi",
+    "type": "news",
+    "headline": "New Trailer Drops for Upcoming Korean Drama 'Gift' Starring Kim Woo Bin and Seo Eun Soo",
+    "dek": "A fresh preview has been released for the upcoming tvN series Gift, highlighting a coach who gains a supernatural ability regarding baseball talent.",
+    "body": [
+      {
+        "h": "Introduction to the New Trailer",
+        "p": [
+          "A brand new preview video has been released for the upcoming television series Gift, generating excitement among fans of Korean dramas. The promotional clip offers viewers an extended look at the narrative and character dynamics before the show's official broadcast.",
+          "As anticipation builds across social media and drama portals, this latest trailer provides essential clues about the tone and premise of the upcoming program."
+        ]
+      },
+      {
+        "h": "Starring Cast and Notable Credits",
+        "p": [
+          "The upcoming series features a prominent leading cast, including Kim Woo Bin, who is recognized for his prior work in Genie, Make a Wish. He is joined by co-star Seo Eun Soo, known for her appearance in Made in Korea 2.",
+          "Both actors bring considerable star power to the project, elevating expectations for their performances and on-screen chemistry within the sports-themed narrative."
+        ]
+      },
+      {
+        "h": "Plot Premise and Supernatural Twist",
+        "p": [
+          "The story centers on a professional baseball coach, played by Kim Woo Bin, who experiences a life-altering accident. Following this incident, he unexpectedly acquires a unique supernatural ability that allows him to evaluate any individual's baseball capabilities with just a single glance.",
+          "Moving away from his professional career, he eventually takes on a new role coaching the worst high school baseball team in the region, setting the stage for dramatic transformations and personal growth."
+        ]
+      },
+      {
+        "h": "Conflict and Team Dynamics",
+        "p": [
+          "Upon taking charge of the struggling high school squad, the protagonist immediately finds himself clashing with the players and fellow members of the coaching staff.",
+          "These initial frictions and competitive disagreements form a core part of the dramatic tension, showcasing the difficult journey of turning a losing team around."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Platform",
+        "p": [
+          "Fans will not have to wait long to watch the series unfold, as Gift is officially scheduled to premiere on December 5, 2026.",
+          "The drama will air on the television network tvN, making it readily accessible for viewers tuning in to the broadcast channel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A new trailer has been released for the upcoming Korean drama Gift, which stars Kim Woo Bin and Seo Eun Soo. The series follows a professional baseball coach who gains the ability to see a person's baseball talent after an accident and begins coaching a struggling high school team, with a scheduled premiere on December 5 on tvN."
+        ]
+      }
+    ],
+    "facts": [
+      "Published date is December 4, 2026",
+      "Starring Kim Woo Bin and Seo Eun Soo",
+      "Kim Woo Bin previously starred in Genie, Make a Wish",
+      "Seo Eun Soo previously starred in Made in Korea 2",
+      "Scheduled to premiere on December 5 on tvN"
+    ],
+    "entities": {
+      "people": [
+        "Kim Woo Bin",
+        "Seo Eun Soo",
+        "Kay"
+      ],
+      "titles": [
+        "Gift",
+        "Genie, Make a Wish",
+        "Made in Korea 2"
+      ]
+    },
+    "keywords": [
+      "Gift kdrama trailer",
+      "Kim Woo Bin Gift drama",
+      "Seo Eun Soo Made in Korea 2",
+      "Gift tvN premiere date"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/kdramakisses.com/wp-content/uploads/2026/10/Gift-Kim-Woo-Bin-2.jpg?fit=400%2C225&ssl=1",
+        "caption": "New Trailer Drops for Upcoming Korean Drama 'Gift' Starring Kim Woo Bin and Seo Eun Soo",
+        "source": "Kdrama Kisses"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 08:00:59 +0000"
   }
 };

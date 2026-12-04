@@ -2928,21 +2928,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 0.3
+              "filmynewsnetwork": 1.8
             },
-            "value": 0.3
+            "value": 1.8
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 4
+              "filmynewsnetwork": 11
             },
-            "value": 4
+            "value": 11
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 1
+              "filmynewsnetwork": 16
             },
-            "value": 1
+            "value": 16
           }
         },
         "india": false
@@ -5788,6 +5788,30 @@
         "sources": {
           "bollybourse": 0.01
         }
+      },
+      "64": {
+        "date": "2026-12-04",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 100.0
+            },
+            "value": 100.0
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 1
+            },
+            "value": 1
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 84
+            },
+            "value": 84
+          }
+        },
+        "india": false
       },
       "7": {
         "ai_first": false,
@@ -8882,9 +8906,9 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 10.1
+              "filmynewsnetwork": 9.4
             },
-            "value": 10.1
+            "value": 9.4
           },
           "shows": {
             "sources": {
@@ -8894,9 +8918,9 @@
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 44
+              "filmynewsnetwork": 41
             },
-            "value": 44
+            "value": 41
           }
         },
         "india": false
