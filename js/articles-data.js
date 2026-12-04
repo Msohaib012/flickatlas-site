@@ -327716,5 +327716,387 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 23:03:02 GMT"
+  },
+  "vwwtnr": {
+    "id": "vwwtnr",
+    "type": "news",
+    "headline": "'Ramayana: Rise of a Legend' Crosses Rs 1,881 Crore Worldwide on Day 29 as Supreme Court Dismisses Certification Petition",
+    "dek": "The Ranbir Kapoor and Yash starrer recorded steady earnings on its twenty-ninth day in theaters, even as the Supreme Court cleared the film's certification and theatrical release following legal challenges.",
+    "body": [
+      {
+        "h": "Day 29 Box Office Performance",
+        "p": [
+          "The theatrical run of 'Ramayana: Rise of a Legend' continued on Thursday, December 3, recording a modest decline in its daily collections. Headlined by Ranbir Kapoor and Yash, the feature earned Rs 4.50 crore in net domestic collections across 7,741 screenings.",
+          "This latest single-day figure reflects a 9.1% drop compared to the previous day's collection of Rs 4.95 crore. Despite the downward trend typical of a film in its fifth week, the project maintained notable numbers across multiple languages."
+        ]
+      },
+      {
+        "h": "Language-Wise Contributions and Occupancy",
+        "p": [
+          "According to Sacnilk data, the Hindi version generated the highest domestic share for Thursday, bringing in Rs 2.90 crore from 6,028 shows. The Tamil version followed with Rs 60 lakh across 638 screenings, while the Malayalam version contributed Rs 50 lakh from 473 shows.",
+          "Additionally, the Kannada version added Rs 40 lakh from 440 shows, and the Telugu version brought in Rs 10 lakh across 162 screenings, achieving an average collection of Rs 5,813 per show. Regional occupancy figures varied, with Malayalam leading at 24.8%, followed by Tamil at 17.9%, Telugu at 15.7%, Kannada at 14.4%, and Hindi at 11.4%."
+        ]
+      },
+      {
+        "h": "Cumulative Domestic Net and Gross Earnings",
+        "p": [
+          "The cumulative domestic net collection for 'Ramayana: Rise of a Legend' has now reached Rs 1,054.35 crore, with domestic gross earnings standing at Rs 1,258.95 crore. The opening week brought in Rs 564.60 crore net and Rs 675.05 crore gross.",
+          "Subsequent weeks saw gradual percentage drops, with the second week adding Rs 299.15 crore net, the third week contributing Rs 128.35 crore net, and the fourth week adding Rs 62.25 crore net."
+        ]
+      },
+      {
+        "h": "Regional Share of Domestic Net Collections",
+        "p": [
+          "The Hindi version remains the primary driver of the domestic box office, accumulating a cumulative net of Rs 792.95 crore, which accounts for 75.2% of the entire India total.",
+          "Among other language markets, Kannada stands at Rs 84.65 crore (8%), Malayalam contributes Rs 60.45 crore, Telugu has earned Rs 59.10 crore, and the Tamil version's cumulative total reaches Rs 57.20 crore."
+        ]
+      },
+      {
+        "h": "Global Gross and International Market Standings",
+        "p": [
+          "In international territories, the film added Rs 2 crore on Thursday, pushing its cumulative overseas gross collection to Rs 622.50 crore. Domestic markets account for 66.9% of the total worldwide gross, while international regions represent the remaining 33.1%.",
+          "Combined with overseas figures, the worldwide gross for the Ranbir Kapoor and Yash starrer has successfully crossed the Rs 1,881.45 crore milestone."
+        ]
+      },
+      {
+        "h": "Supreme Court Dismisses Certification Challenge",
+        "p": [
+          "Alongside its box office milestones, the movie drew legal attention following a challenge to its certification and theatrical release. A three-judge Supreme Court bench comprising Justices Vikram Nath, Sandeep Mehta, and Aparesh Kumar Singh dismissed the petition.",
+          "The legal challenge had been filed by Manoj Singh Thakur against the Central Board of Film Certification, with counsel arguing that the film's narrative diverged from the Valmiki Ramayana across nine specific points, notably objecting to the portrayal of Ravana as a messiah and Surpanakha disguising herself as Sita."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Rise of a Legend earned Rs 4.50 crore on its twenty-ninth day, bringing its total domestic net collection to Rs 1,054.35 crore and worldwide gross past Rs 1,881 crore. Simultaneously, the Supreme Court dismissed a petition challenging the film's certification and depiction of traditional characters.",
+          "The project continues to hold strong theatrical screenings across multiple regional languages led by its Hindi version."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Rise of a Legend earned Rs 4.50 cr on day 29 in India net collections across 7,741 shows.",
+      "The film's cumulative India net collection reached Rs 1,054.35 cr.",
+      "Worldwide gross reached Rs 1,881.45 cr.",
+      "The Supreme Court bench comprised Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh.",
+      "Manoj Singh Thakur filed the petition against the certification granted by the Central Board of Film Certification."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Vikram Nath",
+        "Sandeep Mehta",
+        "Aparesh Kumar Singh",
+        "Manoj Singh Thakur"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend box office",
+      "Ranbir Kapoor Yash film collections",
+      "Ramayana Supreme Court petition",
+      "Ramayana day 29 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136436972,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Ramayana: Rise of a Legend' Crosses Rs 1,881 Crore Worldwide on Day 29 as Supreme Court Dismisses Certification Petitio",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T05:46:02+05:30"
+  },
+  "jzf58b": {
+    "id": "jzf58b",
+    "type": "news",
+    "headline": "YouTube Secures Exclusive Five-Year Rights to Broadcast the Oscars Starting in 2029",
+    "dek": "The Academy of Motion Picture Arts and Sciences shifts its flagship awards show to YouTube in a $415 million deal, stepping away from its decades-long partnership with Disney.",
+    "body": [
+      {
+        "h": "The Groundbreaking Transition to YouTube",
+        "p": [
+          "The Academy of Motion Picture Arts and Sciences has reached a major agreement to move its premier Hollywood awards ceremony to YouTube. Under the terms of the new agreement, YouTube will pay $415 million over a five-year period beginning in 2029 for the exclusive worldwide broadcasting rights to the Oscars.",
+          "This arrangement concludes a lengthy historical relationship between the Academy and Disney, which has handled the telecast for five decades across ABC, Hulu, and foreign broadcast markets."
+        ]
+      },
+      {
+        "h": "Financial Breakdown and Valuation Shifts",
+        "p": [
+          "The financial structure of the new partnership averages $83 million annually for the video platform. This figure represents a notable reduction compared to the previous contract with Disney, which concludes in 2028 with a final payout of $149 million for that year alone.",
+          "Despite the lower total payout, the Academy embraced a strategy centered on flexibility and future positioning amidst evolving landscapes for both television broadcasting and live awards ceremonies."
+        ]
+      },
+      {
+        "h": "Sponsorship Control and Venue Changes",
+        "p": [
+          "By accepting a smaller upfront payment from YouTube, the Academy gains direct control over its own sponsorships, a domain previously managed entirely by Disney. Additionally, the organization secures a larger share of revenue from the venue naming agreement.",
+          "The telecast is also set to transition to a new location in downtown Los Angeles at LA Live. This venue change will incorporate more than 1,000 additional premium seats for the live audience."
+        ]
+      },
+      {
+        "h": "Expanding Global Reach and Year-Round Programming",
+        "p": [
+          "Starting in 2029, global audiences will be able to watch the main Oscars ceremony, red carpet broadcasts, behind-the-scenes segments, and Governors Ball access completely free of charge on the platform.",
+          "Beyond the primary event, the partnership includes comprehensive coverage for numerous related Academy initiatives, such as the Governors Awards, the Oscars Nominations Announcement, the Oscars Nominees Luncheon, the Student Academy Awards, the Scientific and Technical Awards, interviews, educational programs, and podcasts."
+        ]
+      },
+      {
+        "h": "The Shifting Landscape of Awards Show Viewership",
+        "p": [
+          "The transition arrives as traditional television ratings for awards broadcasts continue to experience a prolonged decline. Recent figures indicate that the 2026 Oscars drew just under 18 million viewers in the United States across Disney platforms, marking a 9% drop from the prior year.",
+          "Given these downward viewership trends, the escalated costs under the former Disney arrangement may no longer have aligned with sustainable financial realities for the broadcast partners."
+        ]
+      },
+      {
+        "h": "YouTube Evolution into Live Broadcasting",
+        "p": [
+          "Securing the Oscars represents a massive milestone for YouTube as it aggressively expands its footprint beyond user-uploaded videos into live sports, its growing subscription service, and curated creator content adapted for traditional television screens.",
+          "YouTube will maintain the ability to sell commercials during the broadcast while actively supporting various Academy events and programs year-round to foster deeper global engagement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "YouTube has secured a five-year, $415 million agreement starting in 2029 to broadcast the Oscars globally for free, replacing the Academy's longstanding partnership with Disney. The new deal grants the organization greater control over sponsorships and venue revenue while expanding coverage across multiple year-round Academy events and initiatives."
+        ]
+      }
+    ],
+    "facts": [
+      "YouTube will pay $415 million over five years starting in 2029.",
+      "The deal averages $83 million a year for exclusive worldwide rights.",
+      "Disney will pay $149 million in 2028 for the final year of its deal.",
+      "Disney handled the show for 50 years.",
+      "The 2026 Oscars drew just under 18 million viewers in the U.S.",
+      "Viewership for the 2026 Oscars was down 9% from the previous year.",
+      "The new location for the telecast is LA Live in downtown Los Angeles, adding over 1,000 additional premium seats."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Oscars",
+        "Student Academy Awards",
+        "Scientific and Technical Awards",
+        "Governors Awards"
+      ]
+    },
+    "keywords": [
+      "YouTube Oscars deal",
+      "Academy of Motion Picture Arts and Sciences",
+      "Oscars broadcasting rights 2029",
+      "Disney Oscars contract"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2025/12/Oscars-Youtube-1.jpg?w=1024",
+        "caption": "YouTube Secures Exclusive Five-Year Rights to Broadcast the Oscars Starting in 2029",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 00:34:02 +0000"
+  },
+  "w525re": {
+    "id": "w525re",
+    "type": "news",
+    "headline": "Marvel and Electronic Arts Reveal New Iron Man Video Game Ahead of 2027 Release",
+    "dek": "Electronic Arts and Motive Studio have debuted the first trailer for an original Iron Man video game, drawing on over six decades of comic book lore while sparking fresh excitement among Marvel enthusiasts.",
+    "body": [
+      {
+        "h": "First Trailer Debuts for Electronic Arts' Iron Man Project",
+        "p": [
+          "Marvel and Electronic Arts have officially pulled back the curtain on an upcoming video game dedicated to the armored superhero, releasing its very first trailer. Developed by Motive Studio, the project invites players to step directly into the shoes of iconic inventor Tony Stark as he takes flight to confront emerging global threats. The initial footage highlights a globetrotting adventure that spans multiple distinct locations.",
+          "Rather than sticking to a single fixed setting, the gameplay will transport users from urban environments like Chicago to the heights of the SHIELD helicarrier and beyond. This expansive approach aims to capture the grand scale of Stark's adventures as a prominent global protector."
+        ]
+      },
+      {
+        "h": "An Original Narrative Rooted in Comic Book History",
+        "p": [
+          "Motive Studio has designed the title to feature an entirely original story that digs deep into more than sixty years of Iron Man comics and established lore. The plot will trace Stark's intricate evolution from a brilliant technology creator into the fully armored superhero known worldwide.",
+          "Players will split their time between intense combat sequences in the suit and complex engineering work inside the laboratory. The experience is being built as a single-player AAA title targeted specifically at current-generation platforms."
+        ]
+      },
+      {
+        "h": "Familiar Faces and Formidable Villains",
+        "p": [
+          "The newly revealed narrative will not rely solely on the protagonist, incorporating a rich supporting cast drawn directly from the hero's extensive mythology. Trusted allies including Pepper Potts, Rhodey, and Obadiah Stane are all slated to make appearances during the campaign.",
+          "At the same time, Stark will be forced to match wits and power against dangerous adversaries. The trailer confirms that iconic comic antagonists such as Madame Masque and Blizzard will stand in the hero's path."
+        ]
+      },
+      {
+        "h": "Suit Customization and Four-Quadrant Combat",
+        "p": [
+          "A core mechanic of the upcoming title revolves around the creation and personalization of Iron Man's armor. Users will be given the freedom to experiment with various suit iterations, specialized weapons, and unique abilities to suit their preferred tactical approach, with assistance from J.A.R.V.I.S.",
+          "To bring the aerial combat to life, Motive Studio has implemented a four-quadrant combat system designed to seamlessly connect flight and fighting. Players can fluidly switch between rapid dodging, hovering strikes, aerial assaults, and close-quarters hand-to-hand combat while mastering repulsor-powered movement."
+        ]
+      },
+      {
+        "h": "Timing Coincides with Major Cinematic Milestones",
+        "p": [
+          "The timing of the game's announcement arrives as the wider Marvel Cinematic Universe prepares for massive multi-film events like Avengers: Doomsday and Avengers: Secret Wars. While the interactive project is not officially tied to the cinematic continuity, the return of Iron Man to the spotlight has fueled plenty of fan discussion.",
+          "Adding a layer of intrigue, Robert Downey Jr., who famously portrayed Tony Stark in the cinematic universe, is returning to the franchise for Doomsday in the role of Doctor Doom. Even though the video game operates independently from these upcoming films, the renewed focus on Stark's legacy has generated intense curiosity."
+        ]
+      },
+      {
+        "h": "Platforms and Upcoming Direct Presentation",
+        "p": [
+          "The upcoming project is currently scheduled for release in 2027 and is being developed for PlayStation 5, Xbox Series X|S, and PC. Fans won't have to wait too much longer for deeper insights into the development process.",
+          "Electronic Arts and Motive Studio have lined up a dedicated presentation titled Marvel's Iron Man Direct for January 20, which will stream live on both YouTube and Disney+ to provide further updates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Electronic Arts and Motive Studio have revealed the first trailer for an upcoming single-player Iron Man video game slated for a 2027 release on PlayStation 5, Xbox Series X|S, and PC. The original story draws on decades of comic lore to feature characters like Pepper Potts and Madame Masque while arriving alongside major cinematic developments for the brand."
+        ]
+      }
+    ],
+    "facts": [
+      "The Iron Man video game trailer was revealed on December 3, 2026.",
+      "The game is developed by Motive Studio and published in collaboration with Electronic Arts.",
+      "The title is planned for release in 2027 for PlayStation 5, Xbox Series X|S, and PC.",
+      "A dedicated Marvel's Iron Man Direct presentation is scheduled for January 20 on YouTube and Disney+."
+    ],
+    "entities": {
+      "people": [
+        "Mimansa Shekhar",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Marvel Iron Man game",
+      "EA Iron Man video game trailer",
+      "Motive Studio Iron Man 2027",
+      "Tony Stark game release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156607490,thumbsize-639792,width-1280,height-720,resizemode-75/156607490.jpg",
+        "caption": "Marvel and Electronic Arts Reveal New Iron Man Video Game Ahead of 2027 Release",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T00:52:37Z"
+  },
+  "ud9vyx": {
+    "id": "ud9vyx",
+    "type": "news",
+    "headline": "Avengers: Secret Wars Principal Photography Officially Underway At Pinewood Studios",
+    "dek": "Production for the massive Marvel Cinematic Universe Phase 6 finale has kicked off under the direction of Joe and Anthony Russo, setting the stage for a December 2027 theatrical launch.",
+    "body": [
+      {
+        "h": "Production Kickoff Confirmed",
+        "p": [
+          "Principal photography for Avengers: Secret Wars has officially commenced. Production is currently underway at Pinewood Studios, where directors Joe and Anthony Russo are spearheading the ambitious Marvel Cinematic Universe project.",
+          "This milestone puts cameras rolling nearly a full year ahead of the film's scheduled theatrical debut. The confirmation dispels earlier speculation of potential delays and reassures fans awaiting the conclusion of the current multi-year storyline."
+        ]
+      },
+      {
+        "h": "Directors And Creative Vision",
+        "p": [
+          "Filmmakers Joe and Anthony Russo are back at the helm of Marvel Studios to direct the massive crossover event. The creative team aims to deliver an entirely unique cinematic experience that pushes the boundaries of the superhero genre.",
+          "Joe Russo noted that the production is designed to take major risks and surprise audiences. According to the director, the goal is to leave viewers walking out of theaters feeling like they have witnessed something completely unprecedented."
+        ]
+      },
+      {
+        "h": "The Multiverse Saga Conclusion",
+        "p": [
+          "Avengers: Secret Wars serves as the final installment of Phase 6 in the Marvel Cinematic Universe. This epic feature acts as a direct sequel to Avengers: Doomsday and represents the culmination of the sweeping Multiverse Saga that began in Phase 4 back in 2021.",
+          "Marvel Studios head Kevin Feige has highlighted the distinct nature of the project. Feige pointed to the original comics to describe the film's setting, noting that the characters and worlds packed onto a singular planet offer an imaginative scope unlike anything previously brought to the screen."
+        ]
+      },
+      {
+        "h": "Returning Cast Members",
+        "p": [
+          "While Disney and Marvel Studios have yet to issue a complete cast list for the ongoing shoot, several high-profile actors are already locked in for the 2027 release. Robert Downey Jr. is set to reprise his role as Victor von Doom after bringing the character to life in Avengers: Doomsday.",
+          "Additional franchise veterans returning for the sequel include Chris Evans, Letitia Wright as Black Panther, Simu Liu as Shang-Chi, and Florence Pugh as Black Widow. Furthermore, the core stars of The Fantastic Four: First Steps will cross paths with Earth's Mightiest Heroes and the X-Men."
+        ]
+      },
+      {
+        "h": "New Additions And Mystery Roles",
+        "p": [
+          "Alongside familiar faces, the upcoming epic introduces fresh talent to the sprawling ensemble. Deadline reported that Noah Jupe secured a mystery role in the feature, though specifics regarding his character remain tightly under wraps.",
+          "Reports have also pointed to Sadie Sink potentially appearing in the film following her portrayal of Jean Grey. However, neither Marvel nor Disney has officially confirmed or denied these casting rumors at this early stage of production."
+        ]
+      },
+      {
+        "h": "Release Timeline",
+        "p": [
+          "Avengers: Secret Wars is slated to open in theaters on December 17, 2027. The project stands as a major tentpole for Walt Disney Studios Motion Pictures and Marvel Studios.",
+          "With filming now active at Pinewood Studios, anticipation continues to build across the fan community as the final pieces of the Multiverse Saga fall into place."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Principal photography for Avengers: Secret Wars has officially kicked off at Pinewood Studios under directors Joe and Anthony Russo. The Phase 6 finale, set for a December 17, 2027 theatrical release, will feature returning stars like Robert Downey Jr. and Chris Evans alongside fresh faces in a unique cinematic world."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Secret Wars is scheduled to open on December 17, 2027.",
+      "Principal photography has started at Pinewood Studios.",
+      "Joe and Anthony Russo are directing Avengers: Secret Wars.",
+      "Robert Downey Jr. will reprise his role as Victor von Doom / Doctor Doom.",
+      "Noah Jupe landed a mystery role in the film.",
+      "Kevin Feige serves as a producer for the film."
+    ],
+    "entities": {
+      "people": [
+        "Andy Behbakht",
+        "Joe Russo",
+        "Anthony Russo",
+        "Robert Downey Jr.",
+        "Victor von Doom",
+        "Kevin Feige",
+        "Chris Evans",
+        "Steve Rogers",
+        "Letitia Wright",
+        "Simu Liu",
+        "Florence Pugh",
+        "Noah Jupe",
+        "Sadie Sink",
+        "Jean Grey",
+        "Jack Kirby",
+        "Stan Lee",
+        "Stephen McFeely",
+        "Pedro Pascal",
+        "Reed Richards",
+        "Vanessa Kirby",
+        "Sue Storm",
+        "Ebon Moss-Bachrach",
+        "Ben Grimm",
+        "Jonathan Schwartz",
+        "Louis D'Esposito"
+      ],
+      "titles": [
+        "Avengers: Secret Wars",
+        "Avengers: Doomsday",
+        "The Showrunner Whisperer",
+        "The Flash Podcast",
+        "Multiverse of Color",
+        "DC TV Podcasts",
+        "The Fantastic Four: First Steps",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Secret Wars filming",
+      "Avengers Secret Wars release date",
+      "Joe and Anthony Russo Secret Wars",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Avengers: Secret Wars Principal Photography Officially Underway At Pinewood Studios",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 00:23:52 GMT"
   }
 };

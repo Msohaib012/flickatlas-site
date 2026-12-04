@@ -28,6 +28,18 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1737773,
+      "providers": [
+        {
+          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "name": "Zee5"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-03",
       "date_kind": "digital",
