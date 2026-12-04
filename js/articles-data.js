@@ -328098,5 +328098,446 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 00:23:52 GMT"
+  },
+  "1bq64gg": {
+    "id": "1bq64gg",
+    "type": "news",
+    "headline": "New Friday OTT Releases On December 4, 2026: Six Movies and Shows Head to Netflix, JioHotstar and More",
+    "dek": "Discover the fresh lineup of six movies and shows hitting streaming platforms on December 4, 2026, ranging from romantic dramas and crime thrillers to historical action and business competition series.",
+    "body": [
+      {
+        "h": "Introduction to the December 4 Lineup",
+        "p": [
+          "The first Friday of December brings an exciting batch of new films and series to various popular streaming platforms. Spanning genres like romance, psychological suspense, family dynamics, and historical action adventures, the slate offers plenty of variety for home viewers.",
+          "With a total of six titles premiering across different services, audiences can choose from romantic entanglements, dark crime comedies, folk artist struggles, regional coming-of-age tales, entrepreneurial competitions, and foreign period dramas."
+        ]
+      },
+      {
+        "h": "O Saathi Re Arrives on Netflix",
+        "p": [
+          "Created by Imtiaz Ali, the romantic drama O Saathi Re premieres on Netflix on December 4, 2026. The narrative features Aditi Rao Hydari as Roshni, Avinash Tiwary as Karan, and Arjun Rampal as an individual tied up in their complex dynamic.",
+          "When Karan finds out about his wife's affair, their marriage moves toward a formal separation. However, this choice dredges up buried feelings, old insecurities, and unexpected emotional sparks about the potential of love anew."
+        ]
+      },
+      {
+        "h": "Scene Brings Crime and Dark Humor to Netflix",
+        "p": [
+          "Directed by Jithu Madhavan, the Tamil movie Scene lands on Netflix on December 4, 2026. It stars Suriya in the role of Inbaraj, a police officer who conceals failing eyesight while hunting an eccentric killer named Eeswaran, played by Naslen.",
+          "Aided by a quirky team featuring Maya, played by Nazriya Nazim, Inbaraj looks into a crime echoing an older unsolved mystery. The feature blends dark comedy with a unique spin on conventional cat-and-mouse tropes."
+        ]
+      },
+      {
+        "h": "Pitch To Get Rich Season 2 Debuts on JioHotstar",
+        "p": [
+          "For fans of entrepreneurial reality programming, Pitch To Get Rich Season 2 debuts on JioHotstar on December 4, 2026. Twenty aspiring fashion label owners compete for a massive investment pool valued at Rs 100 crore.",
+          "Contenders must present runway shows and business plans to a panel of expert judges consisting of Akshay Kumar, Karan Johar, Malaika Arora, Masaba Gupta, and Ashneer Grover, who test their market viability."
+        ]
+      },
+      {
+        "h": "Dalimb Premieres on ZEE5",
+        "p": [
+          "The psychological thriller Dalimb drops on ZEE5 on December 4, 2026, starring Jitendra Kumar as Suraaj, a folk musician. His world shatters after his young son disappears under mysterious conditions.",
+          "Tensions escalate further when a suspected murderer breaks out of police custody, triggering a search spearheaded by an officer portrayed by Priya Bapat, blurring the lines between local folklore and grim reality."
+        ]
+      },
+      {
+        "h": "Summer Holidays Lands on SonyLIV",
+        "p": [
+          "Set in rural Andhra Pradesh's Godavari landscape, the Telugu family drama Summer Holidays becomes available on SonyLIV on December 4, 2026. It follows RV, a young boy from Hyderabad played by Arun Dev, visiting his grandmother's village.",
+          "He strikes up an unexpected friendship with KV, a local boy played by Rohan Roy facing financial strains at home. The project highlights childhood bonds, rural life, and contrasting backgrounds."
+        ]
+      },
+      {
+        "h": "Sacred Jewel Streams on Amazon Prime Video",
+        "p": [
+          "Transporting audiences back to the year 1258 during the Mongol invasion of Goryeo, the historical action-romance Sacred Jewel arrives on Amazon Prime Video on December 4, 2026. It stars Ahn Bo-hyun as Baek Gyul alongside Claudia Kim.",
+          "A band of warriors takes on the perilous mission of tracking down a sacred relic meant to safeguard the kingdom, pushing their courage and loyalty to the limit across war-torn terrains."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Six new movies and shows are launching across major OTT platforms on December 4, 2026, offering a diverse array of genres for audiences. The lineup features notable titles such as O Saathi Re, Scene, Pitch To Get Rich Season 2, Dalimb, Summer Holidays, and Sacred Jewel."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date for the new OTT titles is December 4, 2026.",
+      "O Saathi Re and Scene release on Netflix.",
+      "Pitch To Get Rich Season 2 releases on JioHotstar.",
+      "Dalimb releases on ZEE5.",
+      "Summer Holidays releases on SonyLIV.",
+      "Sacred Jewel releases on Amazon Prime Video.",
+      "Pitch To Get Rich Season 2 features an investment pool worth Rs 100 crore."
+    ],
+    "entities": {
+      "people": [
+        "Arpita Sarkar",
+        "Imtiaz Ali",
+        "Aditi Rao Hydari",
+        "Avinash Tiwary",
+        "Arjun Rampal",
+        "Jithu Madhavan",
+        "Suriya",
+        "Naslen",
+        "Nazriya Nazim",
+        "Jitendra Kumar",
+        "Priya Bapat",
+        "Arun Dev",
+        "Rohan Roy",
+        "Ahn Bo-hyun",
+        "Claudia Kim",
+        "Akshay Kumar",
+        "Karan Johar",
+        "Malaika Arora",
+        "Masaba Gupta",
+        "Ashneer Grover"
+      ],
+      "titles": [
+        "O Saathi Re",
+        "Scene",
+        "Pitch To Get Rich Season 2",
+        "Dalimb",
+        "Summer Holidays",
+        "Sacred Jewel"
+      ]
+    },
+    "keywords": [
+      "O Saathi Re",
+      "Scene movie",
+      "Pitch To Get Rich Season 2",
+      "Dalimb ZEE5",
+      "Sacred Jewel Amazon Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156605738,thumbsize-288366,width-1280,height-720,resizemode-75/156605738.jpg",
+        "caption": "New Friday OTT Releases On December 4, 2026: Six Movies and Shows Head to Netflix, JioHotstar and More",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T01:51:46Z"
+  },
+  "1kf8qdp": {
+    "id": "1kf8qdp",
+    "type": "news",
+    "headline": "Jennifer Aniston's The Morning Show Sets Premiere Date for Fifth and Final Season",
+    "dek": "Apple TV has officially announced the release schedule for the final season of its hit workplace drama starring Jennifer Aniston and Reese Witherspoon.",
+    "body": [
+      {
+        "h": "Final Season Release Date Announced",
+        "p": [
+          "Apple TV has officially locked in the premiere details for the upcoming fifth season of its hit drama series, The Morning Show. The final season is scheduled to debut on March 31, 2027.",
+          "Viewers can expect weekly episode rollouts leading up to the series finale. The final broadcast for the show is slated to air on May 26, 2027."
+        ]
+      },
+      {
+        "h": "Background of the Apple TV Hit",
+        "p": [
+          "The workplace drama series first launched back in November 2019 as one of the platform's inaugural original titles. It centers on the intense behind-the-scenes dynamics of a fictional morning news program.",
+          "Jennifer Aniston and Reese Witherspoon lead the ensemble cast as rival co-hosts navigating high-stakes media environments. Aniston also serves as a producer on the critically acclaimed program."
+        ]
+      },
+      {
+        "h": "Tackling Real-World Headlines",
+        "p": [
+          "Throughout its four-season run, the program has consistently integrated major real-world events into its narrative arcs. Storylines have addressed prominent topics such as the #MeToo movement and the COVID-19 pandemic.",
+          "Other significant headline-grabbing events featured on the show include the Capitol insurrection, Russia's invasion of Ukraine, and complex corporate buyouts within the media industry."
+        ]
+      },
+      {
+        "h": "New Additions to the Cast",
+        "p": [
+          "The fifth and final season will introduce several high-profile additions to the ensemble. Television veterans joining the cast include Jeff Daniels and Jesse Williams.",
+          "Additional new recurring or starring talent for the final episodes features Renee Rapp, Lizzy Caplan, and Sean Hayes alongside the returning core cast."
+        ]
+      },
+      {
+        "h": "An Accomplished Award History",
+        "p": [
+          "The streaming hit has earned widespread critical acclaim and numerous major industry nominations across its multi-season run. Recognition includes multiple Primetime Emmy Award nods and Golden Globe nominations.",
+          "Key cast members have also secured notable individual wins for their performances, including acting accolades for both Jennifer Aniston and Billy Crudup during prior seasons."
+        ]
+      },
+      {
+        "h": "Legacy Among Launch Titles",
+        "p": [
+          "When it debuted in 2019, the show served as a cornerstone launch title alongside other early Apple TV programs like See and Dickinson. Its conclusion marks the end of an era for the streamer's original launch lineup.",
+          "While this flagship drama prepares to wrap up, the platform continues to expand its catalog with other acclaimed series like Severance, Ted Lasso, and The Studio."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple TV has confirmed that its hit drama The Morning Show will conclude with its upcoming fifth season, premiering on March 31, 2027. The final season will consist of weekly episodes ending on May 26, 2027, wrapping up an eight-year run for the streaming service's original launch series."
+        ]
+      }
+    ],
+    "facts": [
+      "The Morning Show Season 5 premieres on March 31, 2027.",
+      "The final episode of Season 5 airs on May 26, 2027.",
+      "The series originally debuted on November 1, 2019.",
+      "Season 5 will feature new cast members Jeff Daniels, Jesse Williams, Renee Rapp, Lizzy Caplan, and Sean Hayes."
+    ],
+    "entities": {
+      "people": [
+        "Jennifer Aniston",
+        "Reese Witherspoon",
+        "Jeff Daniels",
+        "Jesse Williams",
+        "Renee Rapp",
+        "Lizzy Caplan",
+        "Sean Hayes",
+        "Billy Crudup",
+        "Mark Duplass",
+        "Nicole Beharie",
+        "Karen Pittman",
+        "Steve Carell",
+        "Gugu Mbatha-Raw",
+        "Néstor Carbonell",
+        "Greta Lee",
+        "Julianna Margulies",
+        "Jon Hamm",
+        "Marion Cotillard"
+      ],
+      "titles": [
+        "The Morning Show",
+        "Friends",
+        "The Break-Up",
+        "Horrible Bosses",
+        "We're the Millers",
+        "The Newsroom",
+        "Grey's Anatomy",
+        "The Sex Lives of College Girls",
+        "Masters of Sex",
+        "Will Grace",
+        "Almost Famous",
+        "Creep",
+        "42",
+        "The Americans",
+        "The Office",
+        "Loki",
+        "Lost",
+        "Past Lives",
+        "ER",
+        "Mad Men",
+        "La Vie En Rose",
+        "See",
+        "Dickinson",
+        "For All Mankind",
+        "The Studio",
+        "Severance",
+        "Ted Lasso"
+      ]
+    },
+    "keywords": [
+      "The Morning Show",
+      "Jennifer Aniston",
+      "The Morning Show Season 5",
+      "Apple TV"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/the-morning-show-jennifer-aniston-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jennifer Aniston's The Morning Show Sets Premiere Date for Fifth and Final Season",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 00:03:18 GMT"
+  },
+  "6lq7m0": {
+    "id": "6lq7m0",
+    "type": "news",
+    "headline": "Gunmaaster G9 and Yeh Prem Mol Liya Wrap Up First Week at Box Office",
+    "dek": "Emraan Hashmi's action outing and Ayushmann Khurrana and Sharvari's family drama complete their first week in theatres with steady collections.",
+    "body": [
+      {
+        "h": "Box Office Showdown at the End of Week One",
+        "p": [
+          "As both films completed their initial seven-day run in cinema halls, daily earnings experienced a noticeable downward trend. Despite the drop across the board, the Ayushmann Khurrana and Sharvari starrer managed a softer descent compared to its competitor.",
+          "Emraan Hashmi's action-heavy feature wrapped up its opening week with solid figures, while remaining a prominent conversation piece among Bollywood ticket-buyers."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Day 7 and Cumulative Totals",
+        "p": [
+          "On its seventh day in theatres, the Emraan Hashmi vehicle brought in a domestic net collection of Rs 1.50 crore. This latest daily intake pushed the film's overall first-week domestic net total to Rs 20.75 crore across its theatrical run.",
+          "On the international front, the production added a modest sum from overseas territories, helping lift its worldwide gross earnings to a total of Rs 25.95 crore by the end of Thursday."
+        ]
+      },
+      {
+        "h": "Daily Trajectory and Occupancy Rates for Gunmaaster G9",
+        "p": [
+          "The seventh-day performance represented a 14.3 percent dip from the previous day's numbers, playing across thousands of shows nationwide. Audience occupancy for the Hindi version varied across time slots, starting lower in the morning before peaking during the night screenings.",
+          "Looking back at its opening week trajectory, the film started strong on Friday, saw a weekend jump, experienced a significant weekday dip, and stabilized before closing out its first week."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Holds the Lead",
+        "p": [
+          "Leading the box office race between the two releases, the romantic family drama starring Ayushmann Khurrana and Sharvari brought in Rs 1.30 crore domestically on its seventh day. This marginal drop brought its cumulative domestic net total to Rs 20.95 crore.",
+          "Stronger overseas performance significantly bolstered the film's global standing, pushing its worldwide gross collection comfortably ahead to reach a total of Rs 37.43 crore by the end of week one."
+        ]
+      },
+      {
+        "h": "Screenings and Occupancy for Yeh Prem Mol Liya",
+        "p": [
+          "The Sooraj Barjatya directorial maintained steady theater counts and recorded an overall occupancy rate in its Hindi language screenings on Thursday. Evening and afternoon shows captured the highest viewer turnout for the family drama.",
+          "Ticket sales crossed the million mark cumulatively by the close of Thursday, reflecting solid sustained interest from family audiences following its weekend peak."
+        ]
+      },
+      {
+        "h": "Critical Reception and Background",
+        "p": [
+          "Directed by veteran filmmaker Sooraj Barjatya, 'Yeh Prem Mol Liya' arrived in cinemas as a traditional Hindi romantic family drama, earning a positive three-star rating from reviewers upon release.",
+          "Both films continue to draw diverse audiences to theaters, showcasing contrasting box office patterns between action-led narratives and family-oriented romantic dramas during their opening weeks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Emraan Hashmi's 'Gunmaaster G9' and the Ayushmann Khurrana-Sharvari starrer 'Yeh Prem Mol Liya' completed their first week in cinemas on December 3. While both titles witnessed weekday dips in their daily earnings, 'Yeh Prem Mol Liya' maintained the overall box office lead with higher worldwide gross collections."
+        ]
+      }
+    ],
+    "facts": [
+      "Gunmaaster G9 earned Rs 1.50 cr on day 7",
+      "Gunmaaster G9 week one total is Rs 20.75 cr",
+      "Gunmaaster G9 worldwide gross is Rs 25.95 cr",
+      "Yeh Prem Mol Liya collected Rs 1.30 cr on day 7",
+      "Yeh Prem Mol Liya domestic net total is Rs 20.95 cr",
+      "Yeh Prem Mol Liya worldwide gross is Rs 37.43 cr",
+      "Date of report is December 04, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Yeh Prem Mol Liya collection",
+      "Emraan Hashmi Gunmaaster G9",
+      "Ayushmann Khurrana Sharvari film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136437006,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunmaaster G9 and Yeh Prem Mol Liya Wrap Up First Week at Box Office",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-04T05:57:12+05:30"
+  },
+  "arpa6f": {
+    "id": "arpa6f",
+    "type": "news",
+    "headline": "Rian Johnson Steps Away from Streaming Giants to Bring His Next Feature Back to Traditional Movie Theaters",
+    "dek": "After striking a massive deal with Netflix for two sequels, filmmaker Rian Johnson is pivoting back to exclusive theatrical releases because he misses the communal viewing experience.",
+    "body": [
+      {
+        "h": "The Shift Back to the Big Screen",
+        "p": [
+          "Filmmaker Rian Johnson is officially turning his attention away from streaming-first models to ensure his next directorial venture lands squarely in movie theaters. While the details of his upcoming project remain tightly under wraps and lack a distributor, the creator has confirmed that his primary focus going forward is the traditional cinematic environment."
+        ]
+      },
+      {
+        "h": "The Massive Netflix Agreement",
+        "p": [
+          "Back in 2021, Johnson entered into a landmark $450 million partnership with Netflix. The high-profile pact tasked him with writing and directing two follow-ups to his breakout whodunit hit Knives Out. That original 2019 film had shattered expectations by pulling in roughly $311 million worldwide against a modest $40 million budget, earning widespread critical praise alongside an impressive Rotten Tomatoes score."
+        ]
+      },
+      {
+        "h": "Streaming Success Versus Theatrical Limits",
+        "p": [
+          "The sequels born from the lucrative streaming arrangement, Glass Onion in 2022 and Wake Up Dead Man in 2025, achieved massive viewership numbers upon hitting the platform, instantly claiming the number one spot. However, their limited theatrical runs sparked friction between traditional creatives and streaming executives. Glass Onion managed only a one-week run across roughly 600 global cinemas, while its successor received a slightly extended two-week window."
+        ]
+      },
+      {
+        "h": "Pushing for Extended Screenings",
+        "p": [
+          "Despite Johnson actively lobbying for wider and longer theatrical distribution so that more fans could experience the mystery unfold collectively, the two-week cap remained fixed. Although he expressed immense gratitude toward the folks at Netflix and acknowledged that the streaming platform propelled his films into cultural phenomena on a rocket-ship scale, the restrictions ultimately altered his career priorities."
+        ]
+      },
+      {
+        "h": "Combatting Digital Fatigue",
+        "p": [
+          "The director noted that the modern habit of scrolling through rapid clips and short stories on mobile devices has negatively impacted the way people consume media at home, describing the trend as increasingly deadening. This digital fatigue reinforced his desire to craft stories meant specifically for communal audiences gathered in a darkened auditorium."
+        ]
+      },
+      {
+        "h": "Thriving Cinema Landscapes",
+        "p": [
+          "The timing aligns with a resilient theatrical marketplace, highlighted by a historic 2026 summer box office and standout independent projects that demonstrate public enthusiasm for moviegoing. This ongoing momentum provides an ideal backdrop for Johnson as he develops his next creative chapter away from exclusive streaming debuts."
+        ]
+      },
+      {
+        "h": "A Storied Directorial Background",
+        "p": [
+          "Before crafting the cable-knit sweater aesthetic of his famous mystery franchise, Johnson built an acclaimed career with titles like Brick, The Brothers Bloom, Looper, and Star Wars: The Last Jedi. His writing talents have also earned him two Academy Award nominations for Best Original Screenplay and Best Adapted Screenplay."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Rian Johnson is returning to traditional theatrical releases for his next movie after previously completing a $450 million streaming deal with Netflix for two sequels. Although he appreciated the massive cultural reach his streaming films achieved, the limited theater windows convinced him to prioritize communal viewing experiences for future projects."
+        ]
+      }
+    ],
+    "facts": [
+      "In 2021, Rian Johnson made a $450 million deal with Netflix for two sequels.",
+      "Knives Out earned nearly $311 million worldwide on a $40 million budget in 2019.",
+      "Glass Onion was released in 2022 with a one-week run in about 600 theaters worldwide.",
+      "Wake Up Dead Man was released in 2025 with a two-week theatrical run.",
+      "Rian Johnson was born on December 17, 1973.",
+      "Rian Johnson directed Star Wars: The Last Jedi in 2017 and Looper in 2012."
+    ],
+    "entities": {
+      "people": [
+        "Rian Johnson",
+        "Madigan Will",
+        "Josh O Connor",
+        "Daniel Craig"
+      ],
+      "titles": [
+        "Knives Out",
+        "Glass Onion",
+        "Wake Up Dead Man",
+        "Star Wars: The Last Jedi",
+        "Looper",
+        "Brick",
+        "The Brothers Bloom",
+        "Rear Window",
+        "Materialists",
+        "The Wrong Girls",
+        "Bridgerton",
+        "Obsession",
+        "The Odyssey",
+        "Fleabag",
+        "Wicker"
+      ]
+    },
+    "keywords": [
+      "Rian Johnson",
+      "Knives Out",
+      "Wake Up Dead Man",
+      "Glass Onion",
+      "Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/12/chris-evans-in-knives-out.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Rian Johnson Steps Away from Streaming Giants to Bring His Next Feature Back to Traditional Movie Theaters",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 00:36:14 GMT"
   }
 };
