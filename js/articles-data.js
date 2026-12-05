@@ -343518,5 +343518,468 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 18:42:48 +0530"
+  },
+  "1ikwwkr": {
+    "id": "1ikwwkr",
+    "type": "news",
+    "headline": "Vrushakarma Box Office Day 1: Naga Chaitanya Records His Biggest Overseas Opening but Trails Thandel in India",
+    "dek": "Vrushakarma enters Naga Chaitanya's top five lead-role domestic openers with a supernatural adventure thriller genre shift.",
+    "body": [
+      {
+        "h": "Opening Day Box Office Performance",
+        "p": [
+          "Released on December 4, 2026, Naga Chaitanya's supernatural adventure thriller Vrushakarma entered theatres with strong anticipation. The film collected ₹8.85 crore net and ₹10.30 crore gross within the domestic market on its very first day.",
+          "Combined with an estimated overseas gross of ₹6.20 crore, the worldwide opening collection for the film reached ₹16.50 crore."
+        ]
+      },
+      {
+        "h": "Comparison With Previous Releases",
+        "p": [
+          "While Vrushakarma trails the opening numbers of Naga Chaitanya's 2025 release Thandel, it registers a considerably stronger debut than his 2023 film Custody, which earned ₹4 crore net on opening day.",
+          "When excluding multi-starrers, the film ranks among the actor's top solo-lead domestic openings, coming within ₹20 lakh of Love Story despite venturing into a completely new genre."
+        ]
+      },
+      {
+        "h": "Record International Business",
+        "p": [
+          "The international market presented a career milestone for Naga Chaitanya, as Vrushakarma brought in approximately $665K overseas including premieres. This figure marks the biggest international opening of the actor's career so far.",
+          "Overseas collections accounted for nearly 38 percent of the total worldwide opening, placing significant importance on international markets for the film's financial trajectory."
+        ]
+      },
+      {
+        "h": "Break-Even Targets and Recovery",
+        "p": [
+          "The overseas performance carries substantial commercial expectations, with a total international break-even target reported at $2.15 million. This includes a specific North American target of $1.65 million.",
+          "With opening day and premiere earnings achieving roughly 31 percent of the overall international goal, the film still requires an estimated $1.485 million in gross collections to meet its benchmark."
+        ]
+      },
+      {
+        "h": "Director Karthik Varma Dandu's Track Record",
+        "p": [
+          "Director Karthik Varma Dandu experienced an upward shift in opening numbers compared to his previous theatrical venture, Virupaksha. That 2023 project starred Sai Dharam Tej and opened with an India gross of ₹8.58 crore.",
+          "While Vrushakarma opened roughly 20 percent higher in India gross than Virupaksha, the older film achieved strong long-term momentum to reach an ultimate worldwide collection of ₹89.80 crore."
+        ]
+      },
+      {
+        "h": "Standing Among 2026 Telugu Openers",
+        "p": [
+          "Vrushakarma successfully secured a spot among the top ten Telugu-language openers of 2026, landing behind titles like Peddi, The Raja Saab, Ustaad Bhagat Singh, Mana ShankaraVaraprasad Garu, The Paradise, Irumudi, Aadarsha Kutumbam House No: 47 (AK47), and Ranabaali, while staying ahead of Lenin.",
+          "The ranking is derived specifically from Telugu-language net collections rather than overall multi-language domestic figures, highlighting the competitive landscape of the year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's supernatural adventure thriller Vrushakarma opened in theatres on December 4, 2026, registering strong international numbers alongside solid domestic collections. Although it trails his previous career-best domestic opener Thandel, the film establishes a new overseas record for the actor while entering the top ten Telugu openers of the year."
+        ]
+      }
+    ],
+    "facts": [
+      "Released on December 4, 2026",
+      "India net collection on day one was ₹8.85 crore",
+      "India gross collection on day one was ₹10.30 crore",
+      "Overseas gross on day one was ₹6.20 crore",
+      "Worldwide opening total was ₹16.50 crore",
+      "Custody collected ₹4 crore net on its first day in 2023",
+      "Overseas opening including premieres was approximately $665K",
+      "Overseas break-even target is $2.15 million",
+      "North America break-even target is $1.65 million",
+      "Virupaksha opened with ₹8.58 crore India gross and reached ₹89.80 crore worldwide"
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Karthik Varma Dandu",
+        "Sai Pallavi",
+        "Sai Dharam Tej",
+        "Christa Lincy"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Thandel",
+        "Custody",
+        "Venky Mama",
+        "Bangarraju",
+        "Love Story",
+        "Majili",
+        "Virupaksha",
+        "Peddi",
+        "The Raja Saab",
+        "Ustaad Bhagat Singh",
+        "Mana ShankaraVaraprasad Garu",
+        "The Paradise",
+        "Irumudi",
+        "Aadarsha Kutumbam House No: 47 (AK47)",
+        "Ranabaali",
+        "Lenin"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office",
+      "Naga Chaitanya Vrushakarma",
+      "Vrushakarma Day 1 collection",
+      "Karthik Varma Dandu Vrushakarma"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028928.jpg",
+        "caption": "Vrushakarma Box Office Day 1: Naga Chaitanya Records His Biggest Overseas Opening but Trails Thandel in India",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 13:59:04 +0000"
+  },
+  "13dd02p": {
+    "id": "13dd02p",
+    "type": "news",
+    "headline": "Robert Earl Keen Launches New Holiday Tour and Reflects on His Iconic Song",
+    "dek": "The acclaimed songwriter is back on the road for his annual Christmas tour, bringing his irreverent Texas holiday classic to fans after a remarkably busy year.",
+    "body": [
+      {
+        "h": "The Return of the Holiday Tradition",
+        "p": [
+          "As winter approaches, Robert Earl Keen is once again preparing to hit the road for his signature Christmas tour. The annual tradition celebrates both the season and the specific chaos of family gatherings, bringing his distinct brand of storytelling directly to live audiences.",
+          "Keen notes that his career has always received a strong boost from his beloved holiday composition. The tour serves as an eagerly anticipated yearly event for loyal followers who look forward to experiencing the festive performances in person."
+        ]
+      },
+      {
+        "h": "The Origins of an Irreverent Classic",
+        "p": [
+          "First released 32 years ago, \"Merry Christmas From the Family\" established itself as an ultra-irreverent tale depicting a hillbilly holiday set somewhere in Central Texas. While his party anthem \"The Road Goes on Forever\" initially endeared him to college crowds in the 1980s, the holiday track expanded his reach to a much wider country music audience.",
+          "The song's popularity received an extra push when Montgomery Gentry released a Top 40 cover in 2001. For many years, Keen maintained a strict rule against playing the song before Labor Day, but overwhelming fan demand eventually led him to drop the ban and build entire concert experiences around it."
+        ]
+      },
+      {
+        "h": "From Scrooge to Themed Holiday Shows",
+        "p": [
+          "The evolution of Keen's Christmas shows began in 2012 when he decided to craft a dedicated holiday production. His early experiments included hiring an actor to portray Ebenezer Scrooge onstage to deliver a dramatic \"Bah, humbug!\" speech.",
+          "To elevate the concept further, Keen and his band introduced rotating yearly themes. Past productions have ranged from \"The Xmas Men\" to \"Out of This World Christmas,\" \"Lights, Camera, Christmas,\" and last year's \"The Greatest Christmas on Earth.\""
+        ]
+      },
+      {
+        "h": "The 2026 Theme and Tour Route",
+        "p": [
+          "This year's holiday run introduces the theme \"I Will Survive … Christmas.\" The tour kicks off at Cain's Ballroom in Tulsa and comprises an 11-show itinerary stopping in cities such as Denver, Kansas City, Santa Fe, and various locations in Texas.",
+          "Joining the tour as an opening act is Drayton Farley, who recorded a tribute to Keen titled \"Feel Like Getting High\" on his recent album. The format of the current shows features band members selecting their own songs to match the nightly theme alongside a selection of classic hits, concluding predictably with the signature holiday anthem."
+        ]
+      },
+      {
+        "h": "A Packed Year of Milestones",
+        "p": [
+          "The holiday tour serves as the capper to a remarkably active year for Keen, who turned 70 in January following his previous retirement attempt in 2022. Early in the year, the Turnpike Troubadours released a cover of his song \"Feelin' Good Again\" featuring Sierra Hull on mandolin.",
+          "Additional highlights of the year included opening a sold-out show for Tyler Childers at the Dos Equis Pavilion in Dallas, playing a major fundraiser for his former guitarist Rich Brotherton, and drawing thousands of attendees to his annual Fan Appreciation Weekend in Helotes, Texas."
+        ]
+      },
+      {
+        "h": "Record Anniversary Celebrations and New Releases",
+        "p": [
+          "Throughout the year, Keen also toured in support of milestone anniversaries for two past records: the 25th anniversary of his 2001 album Gravitational Forces and the 15th anniversary of 2011's The Rose Hotel. His active schedule coincided with re-signing with Lost Highway Records.",
+          "His first release under this renewed partnership arrived with 4th of July Live at Luckenbach, recorded over the summer at the historic Texas dance hall. The live recording combines his own staples with guest appearances and covers of songs by Ray Wylie Hubbard and Guy Clark."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Earl Keen is heading out on his annual Christmas tour featuring the new theme \"I Will Survive … Christmas,\" kicking off in Tulsa. This holiday run caps off a busy year that included milestone album anniversaries, high-profile festival appearances, and a new live album release."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Earl Keen released \"Merry Christmas From the Family\" 32 years ago.",
+      "Montgomery Gentry scored a Top 40 hit with their cover of the song in 2001.",
+      "Keen launched his first holiday show built around the song in 2012.",
+      "His band released the holiday album Santa Is Real in 2014.",
+      "The 2026 holiday tour is themed \"I Will Survive … Christmas.\"",
+      "The tour starts on Dec. 8 at Cain's Ballroom in Tulsa.",
+      "Drayton Farley is the opening act for the tour.",
+      "Keen turned 70 in January 2026.",
+      "He played a sold-out show opening for Tyler Childers at the Dos Equis Pavilion in Dallas in April.",
+      "His annual Fan Appreciation Weekend was held at Floore's Country Store in Helotes, Texas.",
+      "He toured behind the 25th anniversary of Gravitational Forces and the 15th anniversary of The Rose Hotel.",
+      "He re-signed with Lost Highway Records and released 4th of July Live at Luckenbach."
+    ],
+    "entities": {
+      "people": [
+        "Robert Earl Keen",
+        "Jason Kempin",
+        "Joe Ely",
+        "Ebenezer Scrooge",
+        "Drayton Farley",
+        "Sierra Hull",
+        "Tyler Childers",
+        "Rich Brotherton",
+        "Kacey Musgraves",
+        "Brandi Carlile",
+        "Ryan Bingham",
+        "Hayes Carll",
+        "Ray Wylie Hubbard",
+        "Guy Clark",
+        "Josh Crutchmer",
+        "Andy Greene",
+        "Charisma Madarang",
+        "Nancy Dillon",
+        "John Wayne",
+        "Taylor Swift",
+        "Julia Roberts",
+        "Emma Watson",
+        "MacKenzie Scott",
+        "Jonathan Anderson",
+        "Jeon Do-yeon",
+        "Lee Chang-dong"
+      ],
+      "titles": [
+        "Merry Christmas From the Family",
+        "The Road Goes on Forever",
+        "Santa Is Real",
+        "I Will Survive … Christmas",
+        "Feel Like Getting High",
+        "A Heavy Duty Heart",
+        "Feelin' Good Again",
+        "Gravitational Forces",
+        "The Rose Hotel",
+        "Sonoran Sounds",
+        "4th of July Live at Luckenbach",
+        "Redneck Mother",
+        "L.A. Freeway",
+        "Van Lear Rose",
+        "Harry Potter",
+        "Hot Springs",
+        "The Message"
+      ]
+    },
+    "keywords": [
+      "Robert Earl Keen Christmas tour",
+      "Merry Christmas From the Family",
+      "Robert Earl Keen 2026",
+      "I Will Survive Christmas tour"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2189692020-1-2.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Robert Earl Keen Launches New Holiday Tour and Reflects on His Iconic Song",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 14:30:00 +0000"
+  },
+  "y3prkg": {
+    "id": "y3prkg",
+    "type": "news",
+    "headline": "My Dear Sister Locks Theatrical Debut Date for February",
+    "dek": "Arulnithi and Mamta Mohandas star in the upcoming family drama directed by Prabhu Jeyaram, which has officially secured its release schedule.",
+    "body": [
+      {
+        "h": "Theatrical Arrival Announced",
+        "p": [
+          "The makers of the upcoming dramatic feature My Dear Sister have officially confirmed its theatrical release date, setting the film to arrive in cinemas on February 19. The announcement has generated considerable interest among fans anticipating the fresh pairing of its lead actors.",
+          "Production banners Passion Studios and Gold Mines are backing the venture, ensuring a wide distribution reach as the film prepares to hit the big screen early next year."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Premise",
+        "p": [
+          "At its core, the storyline investigates the intricate emotional dynamics shared between a sister and her younger brother. The narrative highlights both the affection and the underlying tensions that characterize their familial connection.",
+          "As differences in behavior and outlook emerge between the siblings, the plot delves into how these divergences strain their relationship, offering audiences a grounded family-centric narrative."
+        ]
+      },
+      {
+        "h": "Cast and Director",
+        "p": [
+          "The movie brings together Arulnithi and Mamta Mohandas in the primary lead roles, pairing two performers renowned for exploring diverse characters throughout their cinematic careers.",
+          "Directorial responsibilities are handled by Prabhu Jeyaram, who previously made his directorial debut with the feature Yennanga Sir Unga Sattam and has personally written the script for this project."
+        ]
+      },
+      {
+        "h": "Technical and Musical Crew",
+        "p": [
+          "Musical composition for the film is managed by Nivas K Prasanna, supported by a lyricist team consisting of Uma Devi, Mohan Rajan, Vignesh Srikanth, and Jegan Kaviraj.",
+          "Behind the camera, the technical department features cinematographer Vetrivel Mahendran, editor Venkat Raajen, art director K Arusamy, and stunt choreographer Ganesh."
+        ]
+      },
+      {
+        "h": "Arulnithi's Busy Slate",
+        "p": [
+          "This family drama forms part of a busy lineup of upcoming projects for lead actor Arulnithi. He is additionally slated to appear in Demonte Colony 3 during the Pongal festival season.",
+          "Furthermore, the actor has collaborated with filmmaker and actor Ameer for an upcoming venture titled Vettai Saami, expanding his diverse repertoire beyond thrillers."
+        ]
+      },
+      {
+        "h": "Production Backing and Promotion",
+        "p": [
+          "The project is being produced by Sudhan Sundaram under the banner of Passion Studios, working in partnership with Manish Shah's Gold Mines banner.",
+          "Additional promotional materials, promotional campaigns, and announcements regarding other supporting cast members remain forthcoming from the production team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming drama My Dear Sister, directed by Prabhu Jeyaram and starring Arulnithi alongside Mamta Mohandas, is scheduled for a theatrical release on February 19. Produced by Passion Studios and Gold Mines, the film explores complex sibling relationships while adding to Arulnithi's extensive upcoming project slate."
+        ]
+      }
+    ],
+    "facts": [
+      "My Dear Sister releases in cinemas on February 19",
+      "The film is directed by Prabhu Jeyaram",
+      "Arulnithi and Mamta Mohandas star in the lead roles",
+      "Passion Studios and Gold Mines are backing the project",
+      "Nivas K Prasanna is the music composer",
+      "Arulnithi will also star in Demonte Colony 3 and Vettai Saami"
+    ],
+    "entities": {
+      "people": [
+        "Arulnithi",
+        "Mamta Mohandas",
+        "Prabhu Jeyaram",
+        "Nivas K Prasanna",
+        "Uma Devi",
+        "Mohan Rajan",
+        "Vignesh Srikanth",
+        "Jegan Kaviraj",
+        "Vetrivel Mahendran",
+        "Venkat Raajen",
+        "K Arusamy",
+        "Ganesh",
+        "Sudhan Sundaram",
+        "Manish Shah",
+        "Ameer"
+      ],
+      "titles": [
+        "My Dear Sister",
+        "Yennanga Sir Unga Sattam",
+        "Demonte Colony 3",
+        "Vettai Saami"
+      ]
+    },
+    "keywords": [
+      "My Dear Sister film",
+      "Arulnithi Mamta Mohandas",
+      "Prabhu Jeyaram director",
+      "My Dear Sister release date"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/mamta-mohandas1796463937.jpg",
+        "caption": "My Dear Sister Locks Theatrical Debut Date for February",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-05T15:18:00+05:30"
+  },
+  "1gl6m6d": {
+    "id": "1gl6m6d",
+    "type": "news",
+    "headline": "Star Wars: Starfighter Trailer Breaks Lucasfilm Viewership Records Without Nostalgia",
+    "dek": "Lucasfilm's upcoming movie Star Wars: Starfighter has shattered first-day trailer view records despite featuring an entirely new cast and timeline.",
+    "body": [
+      {
+        "h": "Introduction to the Record-Breaking Teaser",
+        "p": [
+          "Months before its official theatrical release, Star Wars: Starfighter is already making major waves across the entertainment industry. Lucasfilm and Disney surprised fans by releasing the very first teaser trailer for the project, giving audiences a glimpse into a brand-new space adventure.",
+          "The ninety-second promotional footage introduced viewers to the franchise's newest protagonist, Kade Auberon, played by Ryan Gosling. The unexpected drop immediately captured the attention of both hardcore followers and general moviegoers alike."
+        ]
+      },
+      {
+        "h": "Surpassing Previous Franchise Milestones",
+        "p": [
+          "The surprise trailer release generated immense excitement, translating into staggering view counts across multiple online platforms during its first twenty-four hours. In total, the footage accumulated 126 million views.",
+          "This massive figure officially broke Lucasfilm's previous trailer viewership record. It successfully surpassed The Last Jedi, which previously held the top spot with 120 million views in its first day."
+        ]
+      },
+      {
+        "h": "Breaking Records Without Nostalgia",
+        "p": [
+          "What makes this viewership milestone particularly remarkable is how the movie achieved it. Under Disney's stewardship, modern Star Wars marketing has historically leaned heavily on familiar legacy characters and nostalgia.",
+          "The sequel trilogy heavily marketed the returns of iconic figures like Luke Skywalker, Leia Organa, and Han Solo. Meanwhile, Solo explored a familiar backstory, and television projects relied on established Disney+ stars."
+        ]
+      },
+      {
+        "h": "A Fresh Timeline and New Characters",
+        "p": [
+          "Star Wars: Starfighter breaks this trend by relying entirely on new characters and a setting further along in the timeline than previous films. Aside from Rogue One, which had lower reported initial numbers, most Disney-era films utilized legacy connections.",
+          "The trailer's biggest reveals were not returning icons or major legacy plot twists, but rather a surprise Dave Bautista role and a striking red lightsaber. This fresh jumping-on point successfully piqued global audience interest without leaning on the past."
+        ]
+      },
+      {
+        "h": "Implications for the Future of Lucasfilm",
+        "p": [
+          "The unprecedented trailer success carries significant weight for leadership figures Dave Filoni and Lynwen Brennan. Strong reception and future box office returns could prove that fans are finally ready for stories detached from the Skywalker lineage.",
+          "While rumors persist about potential connections, such as Kade being a Skywalker or Daisy Ridley returning as Rey, the early data suggests the franchise does not strictly need these crutches to succeed."
+        ]
+      },
+      {
+        "h": "Sustaining the Franchise Legacy",
+        "p": [
+          "The strong public response proves there is plenty of life left in the galaxy far, far away beyond familiar bloodlines. Crafting original heroes, villains, and narratives is essential for keeping George Lucas's creation thriving for decades to come.",
+          "With a talented creative team and a cast featuring Ryan Gosling, Mia Goth, Amy Adams, and Matt Smith under director Shawn Levy, the project represents a bold new direction for the space opera franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Star Wars: Starfighter broke Lucasfilm's twenty-four-hour trailer viewership record by pulling in 126 million views. The milestone is especially notable because the film accomplished this feat without relying on legacy characters or nostalgic franchise icons.",
+          "This strong initial response signals that audiences are genuinely excited for original stories set within the galaxy far, far away."
+        ]
+      }
+    ],
+    "facts": [
+      "Star Wars: Starfighter released its first teaser trailer in December 2026.",
+      "The trailer generated 126 million views across several platforms during its first 24 hours.",
+      "The previous record-holder was The Last Jedi trailer, which received 120 million views.",
+      "The movie stars Ryan Gosling as Kade Auberon.",
+      "The cast also includes Mia Goth, Amy Adams, and Matt Smith.",
+      "The film is directed by Shawn Levy.",
+      "The movie is scheduled for release on May 28, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Cooper Hood",
+        "Ryan Gosling",
+        "Dave Bautista",
+        "Daisy Ridley",
+        "Mark Hamill",
+        "Luke Skywalker",
+        "Leia Organa",
+        "Han Solo",
+        "Grogu",
+        "Palpatine",
+        "Dave Filoni",
+        "Lynwen Brennan",
+        "George Lucas",
+        "Shawn Levy",
+        "Jonathan Tropper",
+        "Mia Goth",
+        "Amy Adams",
+        "Matt Smith",
+        "Kathleen Kennedy"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "The Last Jedi",
+        "Avengers: Doomsday",
+        "The Mandalorian and Grogu",
+        "The Rise of Skywalker",
+        "The Force Awakens",
+        "Rogue One: A Star Wars Story",
+        "Solo: A Star Wars Story",
+        "Star Wars: Episode VIII - The Last Jedi",
+        "Star Wars: Episode X",
+        "Star Wars: The Clone Wars",
+        "Star Wars"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Kade Auberon",
+      "Star Wars Starfighter 2027",
+      "Lucasfilm trailer record"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ryan-gosling-s-kade-auberon-flying-in-star-wars-starfighter.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars: Starfighter Trailer Breaks Lucasfilm Viewership Records Without Nostalgia",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 14:15:19 GMT"
   }
 };
