@@ -341537,5 +341537,378 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T09:51:42Z"
+  },
+  "1y9at17": {
+    "id": "1y9at17",
+    "type": "news",
+    "headline": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
+    "dek": "Performer William Bailey, known as Jada Valenciaga, opens up about motion-capture filming for Rockstar Games without knowing it was for Grand Theft Auto 6.",
+    "body": [
+      {
+        "h": "A Historic Video Game Launch",
+        "p": [
+          "Grand Theft Auto 6 officially arrived on November 19, 2026, quickly establishing itself as one of the most eagerly awaited and massive video game releases in modern history. The blockbuster title earned a stellar 10 out of 10 rating in its review and generated an astonishing 3.79 billion dollars in sales on its opening day alone.",
+          "As millions of players dive into the expansive virtual world, numerous hidden details, characters, and design choices continue to surface. Among the sprawling cast and viral discoveries, a particular drag performer has captured the attention of the global gaming community."
+        ]
+      },
+      {
+        "h": "Secretive Filming and Motion-Capture",
+        "p": [
+          "The drag character featured in the title is portrayed by artist William Bailey, professionally recognized as Jada Valenciaga. In exclusive comments detailing the production process, Valenciaga revealed that filming actually took place back in 2023.",
+          "Rockstar Games maintained an intensely secretive environment during the production phase. Performers involved in the motion-capture sessions were kept entirely in the dark regarding which project they were supporting, only learning the truth much later."
+        ]
+      },
+      {
+        "h": "Joining the Project Without Knowing",
+        "p": [
+          "According to the performer, cast members repeatedly asked production staff to identify the game they were contributing to, but were only told they would find out upon the official release date announcement. Once the release date was made public, the actors matched the timeline and realized they were part of the upcoming franchise entry.",
+          "Even after discovering they were working on the high-profile sequel, the performers remained bound by strict non-disclosure agreements. They were forbidden from sharing any details until the product officially launched for the public."
+        ]
+      },
+      {
+        "h": "Behind the Scenes with Rockstar",
+        "p": [
+          "Describing the logistics of the production, Valenciaga shared how the studio managed transport and comfort for the cast. Production teams provided a designated location pickup in a white van, transporting actors to a secure compound fitted with comfortable individual cubbyholes.",
+          "Performers were escorted to the set whenever needed and provided with full meals throughout the day, including breakfast, lunch, and dinner. Despite the extreme secrecy surrounding the title, the actor expressed immense praise for the studio, noting that she was treated like royalty during her time on set."
+        ]
+      },
+      {
+        "h": "Flat Pay and No Royalties",
+        "p": [
+          "Addressing questions from fans regarding contracts and compensation, Valenciaga opened up about how performers were paid for their contributions. She clarified that the cast did not receive a percentage of the game's massive sales revenue through royalties.",
+          "Instead, the performers agreed to a flat-rate payment structure. While there were no ongoing sales commissions, the actor noted that the flat fee provided by the studio was a very substantial amount."
+        ]
+      },
+      {
+        "h": "Overcoming Hard Times and Finding Stardom",
+        "p": [
+          "When she first stepped onto the motion-capture stage in 2023, Valenciaga was navigating a particularly difficult period in her personal life. She initially viewed the gig as a minor side quest and even feared that her recorded scenes might have been entirely cut from the final product.",
+          "Reflecting on her journey, the performer expressed gratitude for how the role has unexpectedly transformed her life. What started as a brief professional engagement ultimately catapulted her into an unexpected level of mainstream digital stardom."
+        ]
+      },
+      {
+        "h": "Addressing Online Backlash and Representation",
+        "p": [
+          "Players have taken to social media to discuss a specific detail regarding Valenciaga's character: the fact that players cannot initiate combat or kill her in the game. While this has caused frustration for some gamers, the performer has embraced the reaction with amusement.",
+          "Beyond the online discourse, Valenciaga highlighted the deeper significance of her appearance as a Black and trans artist. She expressed immense pride in providing vital representation within a massive global franchise for her community."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Performer William Bailey, known as Jada Valenciaga, shared behind-the-scenes details about her secretive motion-capture work for Rockstar Games in 2023. Although she was initially unaware she was filming for Grand Theft Auto 6 and was compensated with a flat fee rather than royalties, her character has since sparked viral conversations and provided meaningful representation."
+        ]
+      }
+    ],
+    "facts": [
+      "GTA 6 was released on November 19, 2026",
+      "GTA 6 generated $3.79 billion in sales on its opening day",
+      "Filming for the motion-capture scenes took place in 2023",
+      "William Bailey is also known as Jada Valenciaga"
+    ],
+    "entities": {
+      "people": [
+        "William Bailey",
+        "Jada Valenciaga",
+        "Jack Michael Taylor"
+      ],
+      "titles": [
+        "Grand Theft Auto 6"
+      ]
+    },
+    "keywords": [
+      "GTA 6",
+      "Jada Valenciaga",
+      "Rockstar Games",
+      "William Bailey"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt064cb9be8a66e77b/6b11b56d1e7448fa2cc113c8/gta.png",
+        "caption": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-12-05T09:00:01.505Z"
+  },
+  "12i88d7": {
+    "id": "12i88d7",
+    "type": "news",
+    "headline": "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026",
+    "dek": "Shraddha Kapoor's biographical musical drama Eetha has pulled off a strong opening day at the box office, successfully securing major milestones despite facing a high-profile box office clash.",
+    "body": [
+      {
+        "h": "Opening Day Performance And Collections",
+        "p": [
+          "The theatrical run of Eetha officially kicked off on Friday, December 4, 2026. Bringing together the creative partnership of actress Shraddha Kapoor and director Laxman Utekar, the biographical musical drama managed to surpass expectations on its very first day.",
+          "When tracking domestic and international metrics, the feature pulled in a net collection of 6.15 crore in India across 8700 shows. This translated to a domestic gross collection of 7.15 crore, while overseas markets contributed an additional 1.35 crore gross, bringing the worldwide opening day total to a healthy 8.61 crore gross."
+        ]
+      },
+      {
+        "h": "Clashing At The Box Office",
+        "p": [
+          "Securing these numbers was no small feat, as the film entered theatres amid a direct box office rivalry. Eetha went head-to-head against superstar Salman Khan’s competing release, Maatrubhumi: May War Rest in Peace.",
+          "Despite sharing release space with a major competitor, the musical drama carved out its own audience and safely crossed the significant 5 crore mark on day one of its theatrical journey."
+        ]
+      },
+      {
+        "h": "Milestones For Shraddha Kapoor",
+        "p": [
+          "The opening day success marks a major personal career milestone for leading lady Shraddha Kapoor. Her performance and the film's initial pull have cemented her status as a bankable star in female-led cinematic ventures.",
+          "Industry tracking places Eetha as the second-best female-led opener of 2026 in Bollywood, trailing only behind the team-up of Alia Bhatt and Sharvari in Alpha."
+        ]
+      },
+      {
+        "h": "Post-COVID Records And Rankings",
+        "p": [
+          "Looking at the broader post-COVID landscape in Bollywood, the biographical drama has secured a firm entry into the top 10 female-led openers. It represents a powerful showing for biographical musical narratives in current cinema.",
+          "Specifically looking at female-centric projects post-COVID, Shraddha Kapoor captured the 5th biggest opening slot with this release. In doing so, she managed to edge past Yami Gautam’s Article 370 by a margin of 30 lakh."
+        ]
+      },
+      {
+        "h": "Behind The Creative Lens",
+        "p": [
+          "The project sees Shraddha Kapoor stepping into a unique biographical musical space directed by Laxman Utekar. The collaboration has generated substantial buzz among film enthusiasts and trade analysts alike.",
+          "The massive scale of the rollout is evident in its widespread exhibition, launching across 8700 shows on its opening Friday and capturing immediate attention from audiences and reviewers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor and Laxman Utekar's biographical musical drama Eetha released on December 4, 2026, earning 6.15 crore net domestically despite a clash with Salman Khan's Maatrubhumi. The film achieved worldwide opening day gross collections of 8.61 crore, cementing its place as the 5th biggest post-COVID female-centric opener for Shraddha Kapoor and the 2nd highest female opener of 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released in cinemas on Friday, December 4, 2026.",
+      "The film is directed by Laxman Utekar and stars Shraddha Kapoor.",
+      "Eetha faced a box office clash with Salman Khan's Maatrubhumi: May War Rest in Peace.",
+      "On opening day, Eetha earned a net collection of 6.15 crore and a gross domestic collection of 7.15 crore across 8700 shows.",
+      "Overseas gross collection on day one reached 1.35 crore, making the worldwide total 8.61 crore gross.",
+      "The film is the 2nd highest female-led opener of 2026 in Bollywood after Alpha.",
+      "Shraddha Kapoor delivered the 5th biggest female-centric Bollywood opener post-COVID, beating Yami Gautam's Article 370 by 30 lakh."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Salman Khan",
+        "Alia Bhatt",
+        "Sharvari",
+        "Yami Gautam",
+        "Trishha Gaur"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest in Peace",
+        "Alpha",
+        "Article 370"
+      ]
+    },
+    "keywords": [
+      "Eetha box office day 1",
+      "Shraddha Kapoor Eetha collection",
+      "Eetha movie release date 2026",
+      "Laxman Utekar Eetha opening day"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/eetha-box-office-day-1-01.jpg",
+        "caption": "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 09:38:09 +0000"
+  },
+  "1hh3dr0": {
+    "id": "1hh3dr0",
+    "type": "news",
+    "headline": "Interactive Animated Feature 'Replica' Unveils First Trailer",
+    "dek": "Next Interactive Studio has released the first trailer for 'Replica,' an interactive animated feature that allows theater audiences to shape the plot in real time.",
+    "body": [
+      {
+        "h": "First Look at 'Replica'",
+        "p": [
+          "Next Interactive Studio has debuted the very first trailer for its upcoming project titled 'Replica'. The newly released footage provides audiences with an initial glimpse into the distinctive visual animation style of the project as well as its innovative live audience-voting system.",
+          "The project stands out as an interactive animated feature designed specifically to give theatergoers the power to influence and shape the narrative plot as it unfolds in real time."
+        ]
+      },
+      {
+        "h": "Concept and Origins",
+        "p": [
+          "The original concept for the feature was conceived by Renee Yang. It ranks among the earliest Chinese-language interactive animated features created explicitly for collective participation by audiences gathered together inside movie theaters.",
+          "The psychological narrative of the feature delves heavily into complex themes such as free will and manufactured destiny. The story centers around a male protagonist who uncovers a startling revelation: his entire life and success were nothing more than a carefully engineered script, forcing him to erase his legacy to reclaim his soul."
+        ]
+      },
+      {
+        "h": "Real-Time Audience Voting Technology",
+        "p": [
+          "The production merges traditional narrative animation with live audience data processing. By utilizing a companion mobile application, viewers are able to vote on the protagonist's crucial choices at major turning points throughout the narrative.",
+          "The story then branches dynamically according to the combined votes cast collectively across the auditorium, actively dictating how both the plot and the ultimate ending will unfold for that specific screening."
+        ]
+      },
+      {
+        "h": "The Remote Control of Destiny",
+        "p": [
+          "Ronan Wong, the founder of Next Interactive Studio, described the companion mobile application as the audience's remote control of destiny. He noted that when data from an entire theater converges in real time to direct the plot, the traditional cinema experience transforms.",
+          "Instead of a standard one-way broadcast of information, the auditorium evolves into a giant-screen social sandbox energized entirely by the interplay between digital algorithms and collective human will."
+        ]
+      },
+      {
+        "h": "A New Kind of Social Experiment",
+        "p": [
+          "By successfully combining interactive gaming elements, social engagement, and high-end animation, the technology developed by Next Interactive Studio enables movie theaters to host unique, one-off live screenings.",
+          "Under this framework, every individual film showing functions independently as its own distinct social experiment driven entirely by the participating crowd."
+        ]
+      },
+      {
+        "h": "Festival History and Upcoming Details",
+        "p": [
+          "Before the release of this first trailer, Next Interactive Studio previously showcased its interactive film slate, which includes 'Replica', at the Bucheon International Fantastic Film Festival back in July.",
+          "Comprehensive details regarding official festival plans, final release dates, and the exact availability of the companion mobile application are scheduled to be revealed in the near future."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Next Interactive Studio has released the first trailer for the interactive animated feature 'Replica', conceived by Renee Yang. The project utilizes a companion mobile app to let theater audiences vote on plot decisions in real time, turning screenings into collective social experiments."
+        ]
+      }
+    ],
+    "facts": [
+      "Next Interactive Studio debuted the first trailer for 'Replica'.",
+      "Renee Yang conceived the original idea for 'Replica'.",
+      "Ronan Wong is the founder of Next Interactive Studio.",
+      "The film slate including 'Replica' was showcased at the Bucheon International Fantastic Film Festival in July."
+    ],
+    "entities": {
+      "people": [
+        "Naman Ramachandran",
+        "Renee Yang",
+        "Ronan Wong"
+      ],
+      "titles": [
+        "Replica",
+        "NCIS: New York",
+        "Cupertino",
+        "Infinite Loop",
+        "Train to Busan",
+        "Paradise Lost",
+        "Harry Potter",
+        "Children of Blood and Bone",
+        "La Bola Negra",
+        "The Odyssey",
+        "East of Eden",
+        "The Diplomat"
+      ]
+    },
+    "keywords": [
+      "Replica animated feature",
+      "Next Interactive Studio Replica",
+      "Replica interactive film trailer",
+      "Renee Yang Replica movie"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Replica.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Interactive Animated Feature 'Replica' Unveils First Trailer",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 10:17:42 +0000"
+  },
+  "7kw8pq": {
+    "id": "7kw8pq",
+    "type": "news",
+    "headline": "Ranveer Singh and Aditya Dhar's 'Dhurandhar' Franchise Scheduled for Theatrical Re-Release",
+    "dek": "The makers of the blockbuster spy duology have officially announced that both Dhurandhar and its sequel will return to cinemas on March 19, 2027.",
+    "body": [
+      {
+        "h": "The Grand Return to Cinemas",
+        "p": [
+          "The creative forces behind the 'Dhurandhar' franchise have officially scheduled a theatrical re-release for the duology. Fans of the high-stakes spy saga will have the opportunity to experience both films back on the big screen starting March 19, 2027.",
+          "The announcement was made public by the makers on their official Instagram account. Alongside the release date confirmation, they shared a special video compilation featuring memorable moments from the movies alongside genuine viewer reactions."
+        ]
+      },
+      {
+        "h": "A Look Back at the Box Office Phenomenon",
+        "p": [
+          "The journey of the franchise began in December 2025 with the launch of the first film, which quickly climbed the charts to become India's top-earning release of that year. Following its massive success, the sequel titled 'Dhurandhar: The Revenge' hit theatres in March.",
+          "Together, the twin features performed exceptionally well at the box office. Producer Jyoti Deshpande noted that the combined global earnings for the two films surpassed the remarkable milestone of Rs 3000 crore."
+        ]
+      },
+      {
+        "h": "Inside the World of Hamza Ali",
+        "p": [
+          "Set against the backdrop of Pakistan's Lyari town, the narrative follows an undercover Indian intelligence agent named Jaskirat Singh Rangi. Operating under the alias Hamza Ali, the protagonist infiltrates a dangerous network of local criminals and weapons dealers.",
+          "The gritty storytelling and tense atmosphere anchored the narrative, creating a gripping spy thriller that kept audiences engrossed throughout both installments of the cinematic journey."
+        ]
+      },
+      {
+        "h": "Creative Leadership Behind the Lens",
+        "p": [
+          "Aditya Dhar took charge as the director for both films in the franchise, shaping the high-octane action and espionage elements. In addition to directing, Dhar backed the projects as a producer, collaborating closely with co-producers Jyoti Deshpande and Lokesh Dhar.",
+          "Their collaborative vision ensured that the production scale remained massive, matching the narrative's ambitious scope from the initial script stages all the way to its grand theatrical run."
+        ]
+      },
+      {
+        "h": "A Cultural Movement",
+        "p": [
+          "Reflecting on the monumental success of the duology, Jyoti Deshpande described the project as a true cultural movement. She highlighted that the greatest validation for any film is when viewers continue celebrating it long after its initial theatrical run concludes.",
+          "The executive emphasized that what started as a passionately believed story evolved into an extraordinary phenomenon, forging a deep, unprecedented connection with audiences and leaving a lasting impression on the Indian cinematic landscape."
+        ]
+      },
+      {
+        "h": "An Ensembles Cast of Veterans and Fresh Faces",
+        "p": [
+          "Ranveer Singh anchored the franchise in the lead role as the undercover operative, delivering a performance that drove the core narrative. He was joined by a robust supporting ensemble featuring prominent names like Sanjay Dutt, R. Madhavan, and Arjun Rampal.",
+          "The cast also included Sara Arjun and Rakesh Bedi, bringing a powerful mix of star power and acting experience. This balanced blend of veteran performers and fresh faces gave the story greater depth and provided viewers with plenty to discuss."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of the Dhurandhar franchise have announced a theatrical re-release for the spy duology on March 19, 2027. Directed by Aditya Dhar and starring Ranveer Singh, the films previously crossed Rs 3000 crore globally and will return to cinemas following their massive initial success."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar franchise re-release date is March 19, 2027",
+      "First film released in December 2025",
+      "Sequel titled Dhurandhar: The Revenge released in March",
+      "Ranveer Singh starred as Jaskirat Singh Rangi and Hamza Ali",
+      "Combined worldwide box office collection exceeded Rs 3000 crore"
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Jyoti Deshpande",
+        "Lokesh Dhar",
+        "Sanjay Dutt",
+        "R. Madhavan",
+        "Arjun Rampal",
+        "Sara Arjun",
+        "Rakesh Bedi"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar re-release",
+      "Ranveer Singh Dhurandhar",
+      "Aditya Dhar Dhurandhar",
+      "Dhurandhar The Revenge"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136476857,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ranveer Singh and Aditya Dhar's 'Dhurandhar' Franchise Scheduled for Theatrical Re-Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T15:36:11+05:30"
   }
 };
