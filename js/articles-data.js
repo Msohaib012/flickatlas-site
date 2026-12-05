@@ -345912,5 +345912,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 17:21:29 +0000"
+  },
+  "1xqtcsg": {
+    "id": "1xqtcsg",
+    "type": "news",
+    "headline": "Ariana Grande Secures Twelfth No. 1 on Pop Airplay With 'Petal'",
+    "dek": "Ariana Grande claims her twelfth leader on Billboard's Pop Airplay chart as her track 'Petal' climbs to the top spot.",
+    "body": [
+      {
+        "h": "The Chart Achievement",
+        "p": [
+          "Ariana Grande has achieved another milestone in her career as her song 'Petal' ascends to the peak position on Billboard's Pop Airplay chart. The track advanced one position to secure the top tier for the chart dated Dec. 12. This latest success represents the superstar's twelfth time leading this specific radio format.",
+          "The track serves as the title song from her album released on July 31 via Babydoll and Republic. With this latest chart-topper, she firmly establishes her standing in the history of the mainstream top 40 radio ranking."
+        ]
+      },
+      {
+        "h": "Historical Standings",
+        "p": [
+          "By claiming her twelfth leader at the format, Grande maintains sole possession of the third-highest number of chart-toppers in the three-and-a-half-decade history of the Pop Airplay tally. Taylor Swift holds the record for the most leaders with 16, while Bruno Mars sits in second place with 13.",
+          "Other notable musical acts sharing proximity in the historical standings include Justin Bieber, Maroon 5, Katy Perry, and Rihanna, each holding 11 chart-toppers to their name."
+        ]
+      },
+      {
+        "h": "Background of the Track",
+        "p": [
+          "Written and produced collaboratively, 'Petal' features contributions from Ariana Grande alongside Max Martin and ILYA. The song stands as the second single pulled from her eighth proper LP, following the previous release 'Hate That I Made You Love Me'.",
+          "Max Martin further extended his personal records on the Pop Airplay tally with this release, bringing his career totals to 48 No. 1s as a writer and 42 as a producer. Additionally, the full-length project arrived earlier as her seventh leader on the Billboard 200 chart."
+        ]
+      },
+      {
+        "h": "Complete Leader History",
+        "p": [
+          "The newly crowned leader joins a long line of successful singles from the artist across the radio format over the past decade. The compilation of her twelve number-one tracks showcases a consistent presence on mainstream top 40 stations monitored by Mediabase with data provided by Luminate.",
+          "Starting from her earlier hits up to the current release, her chart history includes 'Problem' featuring Iggy Azalea in July 2014, 'Side to Side' featuring Nicki Minaj in December 2016, and multiple tracks from her 'Sweetener', 'Thank U, Next', and 'Positions' eras."
+        ]
+      },
+      {
+        "h": "Chart Mechanics and Updates",
+        "p": [
+          "The Pop Airplay ranking evaluates songs based on their weekly play counts across nearly 150 mainstream top 40 radio stations throughout the country. These metrics are continuously tracked and supplied to Billboard for weekly chart compilation.",
+          "All Billboard charts bearing the date Dec. 12 are scheduled to update on Tuesday, Dec. 8, providing official reflections of radio airplay and streaming consumption across various musical formats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ariana Grande's track 'Petal' has climbed to the top of the Pop Airplay chart, marking her twelfth career leader on the format. The achievement reinforces her historic placement among artists with the most number-one hits on mainstream radio."
+        ]
+      }
+    ],
+    "facts": [
+      "Ariana Grande's 'Petal' reached No. 1 on Billboard's Pop Airplay chart dated Dec. 12.",
+      "This marks Ariana Grande's 12th No. 1 on the Pop Airplay format.",
+      "Taylor Swift leads the chart history with 16 No. 1s, followed by Bruno Mars with 13.",
+      "Justin Bieber, Maroon 5, Katy Perry, and Rihanna have 11 No. 1s each.",
+      "'Petal' is the title track from Grande's Babydoll/Republic album released July 31.",
+      "Max Martin has 48 No. 1s as a writer and 42 as a producer on Pop Airplay.",
+      "All Billboard charts dated Dec. 12 update Tuesday, Dec. 8."
+    ],
+    "entities": {
+      "people": [
+        "Ariana Grande",
+        "Taylor Swift",
+        "Bruno Mars",
+        "Justin Bieber",
+        "Maroon 5",
+        "Katy Perry",
+        "Rihanna",
+        "The Weeknd",
+        "Nicki Minaj",
+        "Iggy Azalea",
+        "Max Martin",
+        "ILYA"
+      ],
+      "titles": [
+        "Petal",
+        "Hate That I Made You Love Me",
+        "We Can’t Be Friends (Wait for Your Love)",
+        "Die for You",
+        "34+35",
+        "Positions",
+        "7 Rings",
+        "Thank U, Next",
+        "God Is a Woman",
+        "No Tears Left To Cry",
+        "Side to Side",
+        "Problem",
+        "everything i said I am. / everything she said she is",
+        "Christmas Came Early"
+      ]
+    },
+    "keywords": [
+      "Ariana Grande Petal",
+      "Pop Airplay chart",
+      "Ariana Grande No 1 songs",
+      "Petal Billboard chart"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/05/ariana-grande-htimylm2-press-billboard-1800.jpg?w=1024",
+        "caption": "Ariana Grande Secures Twelfth No. 1 on Pop Airplay With 'Petal'",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 19:48:49 +0000"
+  },
+  "zh0b15": {
+    "id": "zh0b15",
+    "type": "news",
+    "headline": "HBO's Crime Drama Miniseries Task Gains Attention With Seven-Episode Run and Season 2 Production",
+    "dek": "Created by Brad Ingelsby, the acclaimed HBO crime thriller Task stars Mark Ruffalo as an FBI agent dealing with personal tragedy and features a short seven-episode format.",
+    "body": [
+      {
+        "h": "Introduction to HBO's Seven-Episode Crime Thriller",
+        "p": [
+          "While sprawling television shows can require a major time investment, concise storytelling often delivers an equally powerful impact. HBO has established a strong reputation for producing exceptional crime miniseries that condense compelling narratives into a single, highly focused weekend binge. Alongside celebrated shorter projects like The Night Of and Mare of Easttown, the network introduced another gripping crime thriller that stands shoulder-to-shoulder with those acclaimed titles.",
+          "Arriving in 2025, the series titled Task offered viewers an intense journey through just seven episodes. Rather than dragging out subplots, the production makes excellent use of every single hour, presenting a complete and focused FBI investigation balanced with deep emotional drama. With a second season currently in production, audiences have a prime opportunity to discover or revisit the show."
+        ]
+      },
+      {
+        "h": "Premise and the Collision of Two Worlds",
+        "p": [
+          "Created by Brad Ingelsby—the creative mind behind Mare of Easttown—Task centers on FBI agent Tom Brandis. Played by Mark Ruffalo, Brandis is a former Catholic priest whose personal life has been completely shattered by tragedy. In his professional capacity, he takes charge of a specialized task force tasked with investigating a dangerous string of robberies targeting drug houses operated by the Dark Hearts motorcycle gang.",
+          "The investigation eventually points toward Robbie Prendergrast, portrayed by Tom Pelphrey. Robbie is a humble sanitation worker who has been executing the heist operations purely to support his niece and two children. Watching these two central figures move toward an inevitable clash forms the core appeal of the narrative, driven by Ingelsby's refusal to offer easy answers or clean moral divisions."
+        ]
+      },
+      {
+        "h": "Complex Characters Driven by Grief and Guilt",
+        "p": [
+          "Tom and Robbie stand on entirely opposite sides of the law, yet they share striking similarities in their internal struggles. Both men wrestle heavily with overwhelming grief, personal guilt, and a profound sense of responsibility toward their families. Neither character is presented as infallible or particularly good at making the correct choices, lacking endless charisma or quirky traits that often define television protagonists.",
+          "This grounded approach makes both figures deeply compelling and relatable to viewers. The narrative provides enough insight into their respective backgrounds and current circumstances to help the audience understand their motivations, turning what could have been a standard cat-and-mouse chase into a nuanced study of flawed human behavior."
+        ]
+      },
+      {
+        "h": "Standout Performances and Concise Storytelling",
+        "p": [
+          "Mark Ruffalo delivers a remarkable performance as a man whose faith has collapsed alongside his domestic life. His portrayal is remarkably restrained, allowing Tom's immense pain to register through heavy silences and a desperate bid to regain control. Tom Pelphrey matches this intensity, making Robbie's difficult decisions understandable without transforming him into a cartoonish criminal antagonist.",
+          "Beyond the acting, the restrained seven-episode structure gives Ingelsby ample room to explore weighty themes. The narrative tackles the consequences of generational trauma, specifically examining how the choices made by adults ultimately shape the lives of their children. The first season concludes with the finale titled \"A Still Small Voice,\" offering a proper, hopeful resolution rather than a cheap cliffhanger."
+        ]
+      },
+      {
+        "h": "Season 2 Direction and an Exciting Crossover",
+        "p": [
+          "Following the success of the first outing, HBO renewed Task for a second season with a fresh structural approach. Because Season 1 tells a complete story, the follow-up adopts an anthology-like strategy. Tom Brandis returns to lead a brand-new task force, diving into a completely different case while retaining the strongest character from the original run and introducing fresh moral dilemmas.",
+          "The upcoming season boasts an impressive cast expansion. Academy Award winner Mahershala Ali joins the ensemble as DEA agent Eddie Barnes, serving as Tom's adversary in the new investigation. Additional cast members include Édgar Ramírez, Harry Melling, Adam Nagaitis, and Aminah Nieves, ensuring another layer of dramatic tension."
+        ]
+      },
+      {
+        "h": "Connecting the Universe With Mare of Easttown",
+        "p": [
+          "One of the most exciting developments for the second season is a direct crossover with Ingelsby's previous triumph. Julianne Nicholson will reprise her Emmy-winning role as Lori Ross from Mare of Easttown. This creative decision officially links the two Pennsylvania-based crime dramas into a shared television universe.",
+          "Both shows share a distinct thematic focus on how personal tragedy bleeds into everyday existence and community life. While details regarding how Lori fits into Tom's new investigation remain under wraps, her return significantly expands the emotional and narrative scope of Ingelsby's television projects."
+        ]
+      },
+      {
+        "h": "Production Updates and Current Status",
+        "p": [
+          "As of December 2026, Task Season 2 does not yet have a confirmed premiere date from HBO. Production on the new episodes officially commenced in July, and cast member Martha Plimpton confirmed during an October interview that filming was actively underway in Philadelphia.",
+          "While fans eagerly await further announcements regarding the release schedule, the existing seven-episode first season remains fully accessible for streaming, offering a complete and emotionally resonant crime thriller experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO's acclaimed seven-episode crime miniseries Task, created by Brad Ingelsby and starring Mark Ruffalo, is preparing for a second season that features an anthology approach and a major crossover with Mare of Easttown. While production on the new episodes is underway in Philadelphia with a star-studded cast including Mahershala Ali and returning star Julianne Nicholson, HBO has not yet announced a release date for Season 2."
+        ]
+      }
+    ],
+    "facts": [
+      "Task arrived on HBO in 2025 with seven episodes.",
+      "The series was created by Brad Ingelsby.",
+      "Mark Ruffalo stars as FBI agent Tom Brandis.",
+      "Tom Pelphrey stars as Robbie Prendergrast.",
+      "Mahershala Ali joins the cast of Season 2 as DEA agent Eddie Barnes.",
+      "Julianne Nicholson reprises her Emmy-winning role as Lori Ross from Mare of Easttown in Season 2.",
+      "Filming for Season 2 began in July, with production continuing in Philadelphia as of October."
+    ],
+    "entities": {
+      "people": [
+        "Soniya Hinduja",
+        "Mark Ruffalo",
+        "Brad Ingelsby",
+        "Tom Pelphrey",
+        "Jeremiah Zagar",
+        "Emilia Jones",
+        "Jamie McShane",
+        "Fabien Frankel",
+        "Sam Keeley",
+        "Thuso Mbedu",
+        "Alison Oliver",
+        "Owen Teague",
+        "Raul Castillo",
+        "Silvia Dionicio",
+        "Martha Plimpton",
+        "Colin Bates",
+        "Antino Crowley-Kamenwati",
+        "Rick Kelvin Branch",
+        "Ben Lewis Doherty",
+        "Michael Maize",
+        "Bryant Carroll",
+        "Ian Merrill Peakes",
+        "Joshua Dye",
+        "Pilot Bunch",
+        "Isaach De Bankolé",
+        "Peter Epstein",
+        "Darwin Harris",
+        "Keen Ruffalo",
+        "Mahershala Ali",
+        "Eddie Barnes",
+        "Édgar Ramírez",
+        "Harry Melling",
+        "Adam Nagaitis",
+        "Aminah Nieves",
+        "Julianne Nicholson",
+        "Lori Ross"
+      ],
+      "titles": [
+        "The Sopranos",
+        "True Detective",
+        "The Night Of",
+        "Mare of Easttown",
+        "Task",
+        "House",
+        "Tulsa King",
+        "The Rookie"
+      ]
+    },
+    "keywords": [
+      "Task HBO series",
+      "Mark Ruffalo Task",
+      "Brad Ingelsby Task season 2",
+      "Task crime thriller",
+      "Mare of Easttown crossover"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/mw-new-1920_1080-9.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "HBO's Crime Drama Miniseries Task Gains Attention With Seven-Episode Run and Season 2 Production",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 19:00:17 GMT"
+  },
+  "1orpxyp": {
+    "id": "1orpxyp",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Update: Earnings Tracked Through the First Weekend",
+    "dek": "An analysis of the box office numbers, regional collections, and audience turnout for the feature film Maatrubhumi across its initial days in theaters.",
+    "body": [
+      {
+        "h": "Introduction to the Release",
+        "p": [
+          "The theatrical run of Maatrubhumi has generated considerable industry attention following its recent debut. Trade analysts and tracking portals have closely monitored its daily ticket sales, regional distribution, and audience footfalls to understand its early performance in cinemas.",
+          "As the title continues its initial theatrical window, figures concerning its domestic net collections and gross earnings provide a preliminary look at how audiences are receiving the project."
+        ]
+      },
+      {
+        "h": "Opening Day Performance",
+        "p": [
+          "On its first day in theaters, the feature brought in a net collection of 6.6 crore rupees domestically. Viewer turnout started at a modest level during early showtimes before seeing an upward trajectory later in the evening.",
+          "Morning shows recorded an occupancy rate of 9 to 10 percent, while afternoon screenings improved slightly to 10 to 12 percent. Night shows witnessed the highest engagement of the day, securing an overall occupancy of 28 to 30 percent and bringing the day's average to 16.5 percent."
+        ]
+      },
+      {
+        "h": "Second Day Growth",
+        "p": [
+          "The momentum continued into the second day of release, with estimated figures indicating a slight increase in overall earnings. The film registered approximately 7 crore rupees in net collections domestically on its second day.",
+          "Occupancy patterns mirrored the opening day trends, starting quietly with 7 to 9 percent in the morning and rising through the afternoon at 10 to 15 percent. Night show occupancy peaked at 30 to 32 percent, resulting in a slightly higher overall daily occupancy of 17.17 percent."
+        ]
+      },
+      {
+        "h": "Domestic and Regional Totals",
+        "p": [
+          "Based on initial estimates through the first couple of days, the domestic net collection for the feature stands at 13.6 crore rupees. When factoring in taxes and additional regional metrics, the domestic gross reaches an estimated 16 crore rupees.",
+          "These regional figures highlight how ticket sales have accumulated within the domestic market, serving as the primary driver for the project's overall earnings during its initial days on the big screen."
+        ]
+      },
+      {
+        "h": "Overseas Contributions",
+        "p": [
+          "In addition to domestic numbers, the feature has also recorded initial collections from international territories. Overseas markets contributed approximately 0.11 million dollars, which translates to roughly 1 crore rupees in estimated earnings.",
+          "When combining the domestic gross and international contributions, the worldwide total stands at an estimated 17 crore rupees during this early stage of its theatrical distribution."
+        ]
+      },
+      {
+        "h": "Data Limitations and Estimates",
+        "p": [
+          "It is important to note that the currently available figures are based on industry reports, tracking estimates, and various external sources. These numbers may differ from official producer statements or verified final reports.",
+          "As tracking continues for subsequent days, further updates will provide a clearer picture of the title's staying power and overall commercial trajectory in cinemas."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Maatrubhumi has collected an estimated domestic net total of 13.6 crore rupees across its early release window, accompanied by an overseas earning of 1 crore rupees. With worldwide figures reaching an estimated 17 crore rupees, the feature continues to be tracked through its initial theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi Day 1 net collection is 6.6 cr",
+      "Maatrubhumi Day 2 net collection is 7 cr",
+      "India Net total is 13.6 cr",
+      "India Gross total is 16 cr",
+      "Overseas collection is 0.11 million USD or 1 crore",
+      "Worldwide total is 17 cr",
+      "Day 1 overall occupancy was 16.5 percent",
+      "Day 2 overall occupancy was 17.17 percent",
+      "Published time is 2026-12-06T00:24:00+05:30"
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Maatrubhumi day 2 earnings",
+      "Maatrubhumi occupancy report",
+      "Maatrubhumi worldwide collection"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRaYH18wy2ZGbvbKvJBULprUEcGmJgOb9C4-snBxExJbu5oabv2uIwO7v2KlnWwHodb6vKr7VOSJNZu2pylBmNCogez3dryke4WlsiEet-VVHms9iUnkr1eRmptVjqjecmkzXwob3Jaek94_C8TcmSHdfW06oJP6dZA57NfmdGqMI1-CxmdCIDX7JZ0p8/w1600/Maatrubhumi-day-3-box-office-collection.jpg",
+        "caption": "Maatrubhumi Box Office Update: Earnings Tracked Through the First Weekend",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-06T00:24:59.370+05:30"
+  },
+  "14c9z5i": {
+    "id": "14c9z5i",
+    "type": "news",
+    "headline": "Popular Streaming Platform Quietly Removes First Forty-Eight Episodes Of Classic 2000s Anime",
+    "dek": "Subscribers attempting to watch the long-running fantasy series find that its opening chunk of episodes has vanished from the library without warning.",
+    "body": [
+      {
+        "h": "The Sudden Disappearance",
+        "p": [
+          "Subscribers attempting to stream a beloved fantasy anime on Crunchyroll recently discovered a major gap in the platform's catalog. Specifically, the first forty-eight episodes of the series have vanished from the library entirely, leaving a noticeable hole for anyone hoping to start a fresh rewatch from the very beginning.",
+          "The missing content covers the initial block of the broadcast run, which viewers in North America rely on the platform to access legally. Initial reports of the sudden removal came to light as users noticed the content was missing across both mobile applications and the main browser portal."
+        ]
+      },
+      {
+        "h": "Background And Historical Context",
+        "p": [
+          "Long before the modern era of prestige television animation, shonen favorites competed fiercely for attention alongside other dominant hits of the era. Adapted from the manga created by Hiro Mashima and animated by A-1 Pictures and Satelight, the fantasy property won over global audiences with its distinct blend of action and earnest themes centered around the power of friendship.",
+          "The franchise originally ran from 2009 to 2019, cementing itself as a recognizable staple of 2000s anime culture. Its initial chapters introduced audiences to the iconic guild and its extensive roster of characters and adversaries, making the opening blocks foundational to the overall viewing experience."
+        ]
+      },
+      {
+        "h": "Impact On Fans And Viewers",
+        "p": [
+          "The unexpected removal has come as a significant shock to the dedicated community of viewers who regularly return to the title. Because audiences in the United States and wider North American regions depend heavily on the streaming service for legal access, the sudden disappearance of the introductory segment creates a frustrating barrier.",
+          "While later portions of the main series and the 100 Years Quest spinoff remain intact on the platform for now, losing the foundational episodes disrupts the natural entry point for newcomers and longtime fans alike."
+        ]
+      },
+      {
+        "h": "Potential Reasons Behind The Removal",
+        "p": [
+          "Major digital platforms rarely provide advance notice or public explanations when portions of their library suddenly vanish. Industry observers generally point to expiring distribution rights as the primary catalyst behind such removals, a common occurrence across various subscription services as licensing agreements lapse.",
+          "Whether the missing content will eventually return or if additional parts of the catalog might follow remains uncertain. Publications have reached out to the platform for clarification regarding the permanence of the removal and the status of the affected licenses."
+        ]
+      },
+      {
+        "h": "Franchise Legacy And Continuity",
+        "p": [
+          "Despite the current availability issues, the broader franchise continues to hold a prominent place within the animation landscape. The enduring popularity of the series stems from its nostalgic appeal and its familiar formula of adventurous quests and character-driven storytelling.",
+          "As the situation continues to develop, fans remain uncertain about how the platform will address the gaps in its catalog, leaving many to wonder about the future accessibility of these classic installments."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The streaming service Crunchyroll has removed the first forty-eight episodes of the 2000s anime Fairy Tail for users in North America. The disappearance of Season 1 Part 1 was confirmed across mobile and web platforms, leaving fans without legal streaming access to the beginning of the series while the rest of the catalog remains available."
+        ]
+      }
+    ],
+    "facts": [
+      "Crunchyroll removed the first 48 episodes of Fairy Tail",
+      "The missing episodes affect users in North America",
+      "The anime originally ran from 2009 to 2019",
+      "The series was animated by A-1 Pictures and Satelight",
+      "The source manga was created by Hiro Mashima"
+    ],
+    "entities": {
+      "people": [
+        "Hiro Mashima",
+        "Dan Mansfield",
+        "J.R. Waugh",
+        "Shinji Ishihira",
+        "Masashi Sogo",
+        "Cherami Leigh",
+        "Todd Haberkorn"
+      ],
+      "titles": [
+        "Fairy Tail",
+        "100 Years Quest",
+        "Game Of Thrones",
+        "One Piece"
+      ]
+    },
+    "keywords": [
+      "Fairy Tail Crunchyroll lost episodes",
+      "Fairy Tail missing episodes Crunchyroll",
+      "Fairy Tail Season 1 Part 1 removed",
+      "Crunchyroll Fairy Tail episodes 1-48"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/angry-crunchyroll-hime-in-front-of-a-crunchyroll-themed-background-anime-featured-image.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Popular Streaming Platform Quietly Removes First Forty-Eight Episodes Of Classic 2000s Anime",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 19:16:49 GMT"
   }
 };
