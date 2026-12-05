@@ -103,18 +103,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "BR",
-      "date": "2026-12-04",
-      "date_kind": "digital",
-      "id": 1833178,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "US",
       "date": "2026-12-04",
       "date_kind": "digital",
       "id": 1828989,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-04",
+      "date_kind": "digital",
+      "id": 1833178,
       "providers": [],
       "type": "movie"
     },
@@ -153,6 +153,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-03",
       "date_kind": "release",
+      "id": 1818957,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
       "id": 334379,
       "providers": [
         {
@@ -161,6 +173,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 1479018,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-12-03",
@@ -380,6 +408,22 @@ window.FA_OTT = {
         {
           "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
           "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-30",
+      "date_kind": "release",
+      "id": 1844859,
+      "providers": [
+        {
+          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name": "Disney Plus"
+        },
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
         }
       ],
       "type": "movie"

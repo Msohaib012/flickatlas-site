@@ -340019,5 +340019,401 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 04:00:42 +0000"
+  },
+  "rbhxon": {
+    "id": "rbhxon",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collections: Salman Khan Starrer Opens Poorly In India With Rs 6.50 Crore Net On Day One",
+    "dek": "Salman Khan's war-themed action drama Maatrubhumi faced a sluggish start at the domestic box office, netting Rs. 6.50 crore on its opening day and marking his lowest lead opening since 2009.",
+    "body": [
+      {
+        "h": "Opening Day Performance And Collections",
+        "p": [
+          "The newly released film Maatrubhumi experienced a disappointing start at the Indian box office, pulling in roughly Rs. 6.50 crore net on its opening day. Trade tracking figures indicate that the war-based drama failed to generate substantial momentum across any major territory, resulting in a subdued debut.",
+          "The tepid numbers place this release at a notable low point for its leading actor. Box office analysts note that this figure represents the lowest opening day for a film starring Salman Khan in a lead role since London Dreamz debuted back in 2009 during an entirely different box office era."
+        ]
+      },
+      {
+        "h": "Regional Trends Across The Country",
+        "p": [
+          "An analysis of regional performance reveals a largely uniform lack of enthusiasm for the project nationwide. There were no standout circuits or extraordinary metropolitan surges to salvage the overall domestic trajectory.",
+          "Despite the generally weak performance across the board, the film recorded slightly better traction in specific pockets such as Nizam, Uttar Pradesh, West Bengal, and Assam. Even in these comparatively receptive areas, however, the absolute collection numbers remained extremely low."
+        ]
+      },
+      {
+        "h": "Thematic Focus And Production Hurdles",
+        "p": [
+          "The narrative focus of the feature centers on military conflict, specifically exploring an Indo-China backdrop rather than the more frequently depicted Indo-China tension or Indo-Pak themes. Industry observers suggested that this specific thematic choice struggled to strike a chord with regular moviegoers.",
+          "Compounding the narrative challenges were the noticeable limitations in production scale. Observers pointed out that the project suffered from extremely low production values, which further dampened audience interest and curtailed theatrical enthusiasm from the outset."
+        ]
+      },
+      {
+        "h": "Last-Minute Release Uncertainty",
+        "p": [
+          "The journey of the film to the big screen was fraught with severe administrative hurdles prior to its premiere. As late as Thursday evening, heavy doubts surrounded the project, with reports surfacing that the feature had failed to secure crucial government clearance and faced the very real threat of being entirely shelved.",
+          "Thanks to intervention by the lead star, the project ultimately cleared its regulatory hurdles just in time for release. While commercial expectations for theatrical revenues were modest at best, securing a theatrical rollout was deemed vital for basic commercial survival."
+        ]
+      },
+      {
+        "h": "Recovery Strategy And Digital Rights",
+        "p": [
+          "Getting the film into theaters was primarily driven by recovery objectives rather than theatrical profit aspirations. Industry insiders explained that an unreleased status would have spelled total financial disaster, leaving producers with zero avenues for recovery outside of music rights.",
+          "Now that the release has successfully cleared regulatory barriers, the production can tap into secondary revenue streams. Chief among these is the anticipated sale of its digital streaming rights, which will help soften the financial blow."
+        ]
+      },
+      {
+        "h": "Overall Financial Outlook",
+        "p": [
+          "Despite successfully navigating the clearance process and securing a theater run, the financial reality remains grim. The project is widely projected to finish as a heavily loss-making venture for all stakeholders involved.",
+          "Nevertheless, the theatrical debut at least provides a tangible baseline to display on the recovery side of the profit and loss ledger. Stakeholders will now look toward digital monetisation to recoup whatever portion of the investment remains possible."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi recorded a poor opening day in India with Rs. 6.50 crore net, marking his lowest lead opening since 2009. The release had nearly faced cancellation due to delayed government clearances until last-minute interventions allowed it to hit theaters to salvage digital rights revenue."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi collected Rs. 6.50 crore net on its first day in India.",
+      "This is Salman Khan's lowest opening day for a lead role since London Dreamz in 2009.",
+      "The film was facing potential shelving as of Thursday evening due to missing government clearance.",
+      "The story is a war/military based film focusing on an Indo-China setting."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "London Dreamz"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi opening day",
+      "Maatrubhumi box office Rs 6.50 cr",
+      "Salman Khan latest film collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1698333329_maatrubhumi.jpg",
+        "caption": "Maatrubhumi Box Office Collections: Salman Khan Starrer Opens Poorly In India With Rs 6.50 Crore Net On Day One",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 10:27:58 +0530"
+  },
+  "7utt1o": {
+    "id": "7utt1o",
+    "type": "news",
+    "headline": "Prime Video's Six-Part Crime Thriller Completes the Stieg Larsson Trilogy David Fincher Left Unfinished",
+    "dek": "A new six-part limited series on Prime Video successfully adapts all three books of Stieg Larsson's acclaimed mystery trilogy, filling the void left by David Fincher's incomplete film project.",
+    "body": [
+      {
+        "h": "The Complete Millennium Adaptation Arrives on Prime Video",
+        "p": [
+          "Prime Video has introduced a six-part crime thriller series titled Millennium that brings the entirety of Stieg Larsson's famous mystery book trilogy to the screen. For years, fans of psychological thrillers have wondered how the remaining chapters of the story would look under high-budget direction, particularly after Hollywood's initial attempts stalled. This new streaming release offers a solution by combining the narrative sweep of all three novels into an extended limited series format.",
+          "The release stands out for viewers who felt disappointed when Hollywood abandoned plans to adapt the entire collection of books. By breaking the overarching mystery into six substantial episodes, the platform delivers nearly two hours of additional footage compared to previous cinematic attempts, giving the complex narrative room to breathe and develop its atmosphere."
+        ]
+      },
+      {
+        "h": "Background and the Unfinished David Fincher Trilogy",
+        "p": [
+          "Acclaimed director David Fincher famously helmed the 2011 American film version of The Girl with the Dragon Tattoo, starring Rooney Mara and Daniel Craig. While that psychological thriller earned strong reviews and grossed substantial revenue worldwide against its production budget, studio executives ultimately decided against moving forward with the rest of the book series.",
+          "Fincher's meticulous filmmaking style and extensive take requirements contributed to high production expenses, making the studio hesitant to fund consecutive sequels. Consequently, his ambitious vision for a complete cinematic trilogy never materialized, leaving audiences without a definitive screen continuation of the second and third novels."
+        ]
+      },
+      {
+        "h": "Breaking Down the Six-Part Structure",
+        "p": [
+          "The six-part Millennium series maintains an expansive runtime across its episodes, with each installment lasting between 88 and 89 minutes, bringing the total viewing time to nearly nine hours. The first two episodes closely follow the narrative of the first book, establishing the gritty tone and foundational mystery of the saga.",
+          "As the series progresses, episodes 3 and 4 tackle the events of the second novel, while the final two episodes focus on the conclusion of the overarching plot. This structured breakdown allows the adaptation to remain faithful to the source material while incorporating deeper character moments and subplots that theatrical versions often had to cut."
+        ]
+      },
+      {
+        "h": "The Core Mystery of Mikael and Lisbeth",
+        "p": [
+          "The plot centers on Mikael Blomkvist, an investigative journalist who takes on a cold case involving the disappearance of a wealthy businessman's niece four decades prior. As his investigation deepens, he crosses paths with Lisbeth Salander, a brilliant and guarded hacker who becomes his indispensable partner.",
+          "Working together, the duo uncovers a dangerous trail of murdered women across Sweden, revealing a vast web of conspiracy. This dark web connects every volume of Larsson's trilogy, driving the tension forward as the investigation endangers both characters."
+        ]
+      },
+      {
+        "h": "Comparing Previous Adaptations",
+        "p": [
+          "Before the Hollywood version, Sweden produced its own acclaimed film adaptations of the trilogy, featuring Noomi Rapace as Lisbeth and Michael Nyqvist as Mikael. While the first Swedish film received high praise from critics, the subsequent two installments met with more mixed critical reception.",
+          "Fincher's version aimed to elevate the material further, making the lack of sequels even more frustrating for admirers of his work. The new Prime Video presentation bridges that gap by offering an extended format that captures the complete scope of the books in a single cohesive watch."
+        ]
+      },
+      {
+        "h": "Future Adaptations on the Horizon",
+        "p": [
+          "Even as the current six-part series streams on Prime Video, the intellectual property continues to attract fresh creative interest. Another adaptation of the franchise is reportedly in production, featuring Viola Prettejohn as Lisbeth and David Oyelowo as Mikael, with a planned release window in the future.",
+          "This enduring popularity demonstrates the lasting impact of Stieg Larsson's literary creation. Whether through film or television, the grim investigative world of his stories continues to find new ways to reach audiences worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has released a six-part crime thriller titled Millennium that adapts the complete Stieg Larsson book trilogy. The series fills the gap left by David Fincher's unfinished 2011 film adaptation by exploring the full narrative across an extended runtime, uniting the investigative journey of Mikael Blomkvist and Lisbeth Salander."
+        ]
+      }
+    ],
+    "facts": [
+      "Prime Video released a 6-part crime thriller titled Millennium.",
+      "David Fincher directed The Girl with the Dragon Tattoo in 2011.",
+      "The 2011 film starred Rooney Mara, Daniel Craig, and Stellan Skarsgård.",
+      "The 2011 film earned $233 million worldwide against a $90 million budget.",
+      "The total runtime of the Prime Video series is 8 hours and 53 minutes, with individual episodes lasting between 88 and 89 minutes.",
+      "Stieg Larsson wrote the book trilogy which includes The Girl with the Dragon Tattoo, The Girl Who Played With Fire, and The Girl Who Kicked the Hornet's Nest.",
+      "The Swedish film adaptations starred Noomi Rapace and Michael Nyqvist, with the first film earning an 85% Rotten Tomatoes score, and the sequels earning 69% and 53%.",
+      "A new adaptation starring Viola Prettejohn and David Oyelowo is scheduled for a 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "David Fincher",
+        "Stieg Larsson",
+        "Rooney Mara",
+        "Daniel Craig",
+        "Stellan Skarsgård",
+        "Noomi Rapace",
+        "Michael Nyqvist",
+        "Viola Prettejohn",
+        "David Oyelowo",
+        "Greg MacArthur",
+        "Quentin Tarantino",
+        "Lee Child",
+        "Alan Ritchson",
+        "Benedict Cumberbatch"
+      ],
+      "titles": [
+        "Millennium",
+        "The Girl with the Dragon Tattoo",
+        "The Further Mis-Adventures of Cliff Booth",
+        "The Girl Who Played With Fire",
+        "The Girl Who Kicked the Hornet's Nest",
+        "Reacher",
+        "Altered Carbon",
+        "True Detective"
+      ]
+    },
+    "keywords": [
+      "Prime Video Millennium series",
+      "Millennium crime thriller",
+      "Stieg Larsson trilogy adaptation",
+      "David Fincher Dragon Tattoo"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/noomi-rapace-as-lisbeth-in-millennium.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's Six-Part Crime Thriller Completes the Stieg Larsson Trilogy David Fincher Left Unfinished",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 06:45:18 GMT"
+  },
+  "1htw97": {
+    "id": "1htw97",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office Collection Day 15: Dulquer Salmaan's Film Earns Rs 57 Lakh Amid New Releases",
+    "dek": "Dulquer Salmaan's Aakasamlo Oka Tara experiences a notable drop in collections on its fifteenth day following fresh competition in theatres.",
+    "body": [
+      {
+        "h": "Two Weeks of Steady Theatrical Run",
+        "p": [
+          "Dulquer Salmaan's recent cinematic venture Aakasamlo Oka Tara has successfully completed a fortnight on the big screen. Throughout its initial release window, the movie managed to sustain a consistent performance and drew favourable feedback from general audiences.",
+          "However, the box office momentum faced a sharp deceleration on Friday, December 4, as fresh titles entered the market and altered the competitive landscape across regional cinemas."
+        ]
+      },
+      {
+        "h": "Day 15 Collections and Financial Breakdown",
+        "p": [
+          "According to data shared by trade analyst Sacnilk, the feature brought in a net collection of Rs 57 lakh across 731 shows on its fifteenth day in theatres. This figure represents a substantial 59.3% decline compared to its previous earnings trajectory.",
+          "A closer look at the linguistic breakdown reveals that the Telugu version contributed Rs 46 lakh through 609 shows, while the Tamil version added Rs 11 lakh from 122 shows to the overall daily total."
+        ]
+      },
+      {
+        "h": "Overall Cumulative Earnings and Global Reach",
+        "p": [
+          "With the inclusion of these latest figures, the project's cumulative India net collection has climbed to Rs 45.35 crore, alongside an India gross standing at Rs 52.58 crore. International territories have further bolstered the tally with an overseas collection of Rs 19.50 crore.",
+          "Combining domestic and international figures, the worldwide gross for the feature has now reached a notable total of Rs 72.08 crore. During its earlier weeks, the film secured over Rs 25.05 crore in its opening week followed by Rs 19.73 crore in the second week."
+        ]
+      },
+      {
+        "h": "Impact of New Competitors",
+        "p": [
+          "The sudden dip in box office numbers directly coincides with the arrival of two major Telugu films in theatres on December 4. Naga Chaitanya's Vrushakarma and Nithiin's Alias Rukmini debuted simultaneously, intensifying competition for audience attention in Telugu-speaking regions.",
+          "This influx of alternative viewing options divided multiplex crowds and redirected footfall away from older running titles, creating an immediate ripple effect on daily occupancy rates."
+        ]
+      },
+      {
+        "h": "Language-Wise Theatre Occupancy",
+        "p": [
+          "The Telugu 2D version recorded an overall theatre occupancy of 16.65% on Friday. Morning screenings started softly at 7.31%, rising to 13.15% in the afternoon, dipping to 9.46% in the evening, and peaking at 23.08% during night shows.",
+          "Conversely, the Tamil 2D version demonstrated stronger audience retention with an overall occupancy of 34.42%. Morning shows opened at 25.50%, afternoon shows reached 28.38%, evening slots registered 11.25%, and night screenings closed strong at 33.50%."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Creative Background",
+        "p": [
+          "Helmed by director Pavan Sadineni, Aakasamlo Oka Tara features Dulquer Salmaan in the role of Krishna alongside Satvika Veeravalli who plays Kalpana. The narrative centers on Kalpana's aspirations of becoming an astronaut with the support of her husband Krishna.",
+          "The supporting cast features Shruti Haasan as aerospace engineer Rohini, alongside Ruhani Sharma, Swasika, Murali Sharma, Gautham Vasudev Menon, Getup Srinu, and Praveen. Musical compositions for the project were crafted by GV Prakash Kumar."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's Aakasamlo Oka Tara earned Rs 57 lakh on its fifteenth day in theatres, marking a 59.3% drop due to competition from Vrushakarma and Alias Rukmini. Despite the slowdown, the film's worldwide gross has advanced to Rs 72.08 crore following steady earnings over its first two weeks."
+        ]
+      }
+    ],
+    "facts": [
+      "Aakasamlo Oka Tara completed two weeks in theatres on December 4, 2026.",
+      "Day 15 net collection was Rs 57 lakh across 731 shows.",
+      "Telugu version earned Rs 46 lakh from 609 shows on Day 15.",
+      "Tamil version earned Rs 11 lakh from 122 shows on Day 15.",
+      "Total India net collection reached Rs 45.35 crore.",
+      "India gross stands at Rs 52.58 crore.",
+      "Overseas collection is Rs 19.50 crore.",
+      "Worldwide gross collection reached Rs 72.08 crore.",
+      "First week earnings were over Rs 25.05 crore.",
+      "Second week earnings were Rs 19.73 crore.",
+      "Vrushakarma and Alias Rukmini released on December 4.",
+      "Telugu 2D occupancy on Friday was 16.65%.",
+      "Tamil 2D occupancy on Friday was 34.42%."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Naga Chaitanya",
+        "Nithiin",
+        "Pavan Sadineni",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Ruhani Sharma",
+        "Swasika",
+        "Murali Sharma",
+        "Gautham Vasudev Menon",
+        "Getup Srinu",
+        "Praveen",
+        "GV Prakash Kumar"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "Vrushakarma",
+        "Alias Rukmini"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan film",
+      "Aakasamlo Oka Tara box office",
+      "Vrushakarma Alias Rukmini release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136471087,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office Collection Day 15: Dulquer Salmaan's Film Earns Rs 57 Lakh Amid New Releases",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T10:10:21+05:30"
+  },
+  "1xqtgva": {
+    "id": "1xqtgva",
+    "type": "news",
+    "headline": "Hulu Sci-Fi Thriller Legion Stands as a Psychological Masterpiece",
+    "dek": "Exploring the 27-episode sci-fi thriller on Hulu and Disney+, featuring Noah Hawley's surreal storytelling and Dan Stevens' complex mutant protagonist.",
+    "body": [
+      {
+        "h": "Introduction to a Streaming Masterpiece",
+        "p": [
+          "Hulu plays host to a 27-episode sci-fi thriller that has earned widespread acclaim for its mastery of psychological storytelling. Spanning three exceptional seasons, the visually stunning series captivates audiences with shifting realities, complex characters, and deep moral ambiguity.",
+          "Released initially in 2017, the production remains a high-water mark for modern streaming content, offering a binge-worthy experience that is both immersive and deeply thought-provoking for viewers."
+        ]
+      },
+      {
+        "h": "The Creative Vision of Noah Hawley",
+        "p": [
+          "At the heart of the series is the creative touch of showrunner Noah Hawley, known also for his work on Fargo and Alien: Earth. Hawley brings a profound sense of originality and a surrealistic brand of storytelling that sets the show apart from conventional superhero entries.",
+          "Rather than relying on straightforward exposition, the storytelling employs non-linear timelines, flashbacks, and subjective phenomena. This technique forces viewers to experience the same confusion and uncertainty felt by the main character."
+        ]
+      },
+      {
+        "h": "Dan Stevens as the Complex David Haller",
+        "p": [
+          "Dan Stevens delivers a career-best performance as David Haller, a mentally troubled mutant who begins his journey as a patient in a psychiatric hospital. Unaware of the true nature of his superhuman abilities, David is plagued by inexplicable visions and auditory hallucinations.",
+          "His awakening period is marked by profound psychological distress, effectively flipping traditional superhero tropes on their head. Alongside Stevens, the production features a stellar ensemble cast including Rachel Keller, Bill Irwin, and Aubrey Plaza."
+        ]
+      },
+      {
+        "h": "Unreliable Narration and Fractured Realities",
+        "p": [
+          "The narrative heavily toys with the perception of reality, positioning David as an unreliable narrator. Both the audience and the protagonist must navigate a labyrinth of memories, delusions, and extraordinary powers to decipher what is truly happening.",
+          "Hawley masterfully turns narrative confusion into a thematic device, enriching the overarching plot without depending on heavy-handed dialogue to clarify every complex twist and turn."
+        ]
+      },
+      {
+        "h": "Trauma, Ethics, and Power",
+        "p": [
+          "Beyond his psychic gifts, David grapples with deep-seated childhood trauma that intertwines with his mental illness. This multi-layered character study forces him to test his moral fiber against the competing influences of his identity and abilities.",
+          "As his true convictions unlock, the story explores ethical conundra surrounding leadership, justice, and the heavy responsibility of wielding immense power that impacts the lives of others around him."
+        ]
+      },
+      {
+        "h": "Critical Reception and Legacy",
+        "p": [
+          "The series has secured an impressive reputation among critics and audiences alike, boasting a near-perfect 91 percent Rotten Tomatoes score alongside an 85 percent audience score. These metrics reflect its enduring status as a remarkably original thriller.",
+          "Available across platforms like Hulu and Disney+, the show continues to be celebrated as one of the most innovative and psychologically rich television ventures of the modern streaming era."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hulu's 27-episode sci-fi thriller Legion is celebrated as a psychological storytelling masterpiece created by Noah Hawley. Starring Dan Stevens as the complex mutant David Haller, the series achieved critical acclaim with a 91 percent Rotten Tomatoes score."
+        ]
+      }
+    ],
+    "facts": [
+      "The sci-fi thriller consists of 27 episodes across three seasons.",
+      "The series was released in 2017.",
+      "Noah Hawley is the creator of the series.",
+      "Dan Stevens stars as the protagonist David Haller.",
+      "The ensemble cast includes Rachel Keller, Bill Irwin, and Aubrey Plaza.",
+      "The series holds a 91 percent Rotten Tomatoes score and an 85 percent audience score."
+    ],
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "Noah Hawley",
+        "Dan Stevens",
+        "Rachel Keller",
+        "Bill Irwin",
+        "Aubrey Plaza",
+        "Sydney Chandler",
+        "Wendy"
+      ],
+      "titles": [
+        "Alien: Earth",
+        "Fargo",
+        "Dexter: Resurrection",
+        "Legion"
+      ]
+    },
+    "keywords": [
+      "Legion Hulu series",
+      "Dan Stevens David Haller",
+      "Noah Hawley sci fi thriller",
+      "Legion 27 episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/rachel-keller-in-legion.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Hulu Sci-Fi Thriller Legion Stands as a Psychological Masterpiece",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 06:15:18 GMT"
   }
 };

@@ -34170,7 +34170,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 4.1586
+    "popularity": 10.4716
   },
   "340064": {
     "id": 340064,
@@ -42112,7 +42112,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.6482
+    "popularity": 2.1615
   },
   "1596658": {
     "id": 1596658,
@@ -42139,7 +42139,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 2.1121
+    "popularity": 2.6004
   },
   "1847946": {
     "id": 1847946,
@@ -42166,7 +42166,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3235
+    "popularity": 0.8019
   },
   "1480665": {
     "id": 1480665,
@@ -42207,9 +42207,9 @@ window.FA_PUBLISHED = {
     "type": "tv",
     "title": "All the Love Our Hearts Carry",
     "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-    "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "backdrop_path": "/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
+    "vote_average": 10.0,
+    "vote_count": 2,
     "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
     "industry": "pakistani",
     "original_language": "ur",
@@ -42227,7 +42227,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-04",
-    "popularity": 5.2931
+    "popularity": 49.0803
   },
   "1489396": {
     "id": 1489396,
@@ -42235,8 +42235,8 @@ window.FA_PUBLISHED = {
     "title": "Eetha",
     "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
     "backdrop_path": "/oXPQa5s46wjo5kDRt2rQ5Pjev68.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
     "industry": "bollywood",
     "original_language": "hi",
@@ -42254,7 +42254,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 2.3283
+    "popularity": 6.4924
   },
   "1395627": {
     "id": 1395627,
@@ -42262,8 +42262,8 @@ window.FA_PUBLISHED = {
     "title": "Vrushakarma",
     "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
     "backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.5,
+    "vote_count": 2,
     "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
     "industry": "bollywood",
     "original_language": "te",
@@ -42281,7 +42281,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 3.0904
+    "popularity": 6.0407
   },
   "1846354": {
     "id": 1846354,
@@ -42308,7 +42308,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0927
+    "popularity": 0.1198
   },
   "1316999": {
     "id": 1316999,
@@ -42386,7 +42386,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 2.7621
+    "popularity": 3.372
   },
   "1836748": {
     "id": 1836748,
@@ -42407,7 +42407,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1934
+    "popularity": 0.2133
   },
   "1732479": {
     "id": 1732479,
@@ -42441,10 +42441,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Train",
     "poster_path": "/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-    "backdrop_path": "/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
+    "backdrop_path": "/3M8cVJvCmOgJLxmR9uuuDbCcnmo.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "A grieving man is pulled into a deadly murder investigation aboard a speeding express train.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -42461,7 +42461,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 3.0275
+    "popularity": 6.4419
   },
   "1833178": {
     "id": 1833178,
@@ -42489,7 +42489,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.5897
+    "popularity": 0.5635
   },
   "1522435": {
     "id": 1522435,
@@ -42516,7 +42516,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.7095
+    "popularity": 1.7602
   },
   "1828989": {
     "id": 1828989,
@@ -42541,17 +42541,17 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.2611
+    "popularity": 0.6902
   },
   "1503283": {
     "id": 1503283,
     "type": "movie",
     "title": "Makkal Kaavalan",
-    "poster_path": "/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
-    "backdrop_path": "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg",
+    "poster_path": "/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+    "backdrop_path": "/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A simple man is determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a leader he never sought to be. As the battle intensifies, the price of resistance mounts, and the line between an ordinary man and a people's hero begins to disappear.",
+    "overview": "Ambedkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -42568,7 +42568,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.8015
+    "popularity": 3.2368
   },
   "1828498": {
     "id": 1828498,
@@ -42591,7 +42591,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1283
+    "popularity": 0.128
   },
   "1848397": {
     "id": 1848397,
@@ -42668,7 +42668,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 1.1563
+    "popularity": 1.7804
   },
   "1848948": {
     "id": 1848948,
@@ -42831,7 +42831,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.4238
+    "popularity": 0.5417
   },
   "1825528": {
     "id": 1825528,
@@ -42858,7 +42858,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.7084
+    "popularity": 0.9605
   },
   "1763356": {
     "id": 1763356,
@@ -42885,7 +42885,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.476
+    "popularity": 0.6316
   },
   "1824733": {
     "id": 1824733,
@@ -42904,7 +42904,8 @@ window.FA_PUBLISHED = {
     "production_countries": [
       "EE",
       "DE",
-      "SE"
+      "SE",
+      "US"
     ],
     "spoken_languages": [
       "et"
@@ -42914,7 +42915,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.1624
+    "popularity": 0.2001
   },
   "1721040": {
     "id": 1721040,
@@ -42941,7 +42942,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.6865
+    "popularity": 0.6394
   },
   "1823948": {
     "id": 1823948,
@@ -42968,7 +42969,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3996
+    "popularity": 0.2714
   },
   "1539084": {
     "id": 1539084,
@@ -42993,7 +42994,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.6512
+    "popularity": 0.5691
   },
   "1821540": {
     "id": 1821540,
@@ -43019,7 +43020,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0953
+    "popularity": 0.2635
   },
   "1736395": {
     "id": 1736395,
@@ -43044,7 +43045,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.225
+    "popularity": 0.5066
   },
   "1821512": {
     "id": 1821512,
@@ -43072,7 +43073,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.0553
+    "popularity": 0.097
   },
   "1754328": {
     "id": 1754328,
@@ -43099,7 +43100,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.6957
+    "popularity": 0.7781
   },
   "1821498": {
     "id": 1821498,
@@ -43205,7 +43206,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-04",
-    "popularity": 0.3563
+    "popularity": 0.8293
   },
   "1599181": {
     "id": 1599181,
@@ -43255,10 +43256,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0388
+    "popularity": 0.0918
   },
   "1594516": {
     "id": 1594516,
@@ -43375,7 +43376,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2849
+    "popularity": 0.5123
   },
   "1774011": {
     "id": 1774011,
@@ -43469,7 +43470,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "西游记之真假美猴王",
     "poster_path": "/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/7z32iiM5N7XsnQh8k6ywVXYBoEs.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -43482,10 +43483,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2031
+    "popularity": 0.5314
   },
   "1741419": {
     "id": 1741419,
@@ -43542,10 +43543,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.1575
+    "popularity": 0.4101
   },
   "1811599": {
     "id": 1811599,
@@ -43601,10 +43602,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.13
+    "popularity": 0.2461
   },
   "1748001": {
     "id": 1748001,
@@ -43637,7 +43638,7 @@ window.FA_PUBLISHED = {
     "id": 1829144,
     "type": "movie",
     "title": "Chasing Impossible: The Full Story of Lost Ratones",
-    "poster_path": "/7KWzc7DyTQXltz9MuSCwlOmPQs6.jpg",
+    "poster_path": "/jbpA8KvOPufK8rgW3acf7d5ZvEv.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
@@ -43651,10 +43652,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.3578
+    "popularity": 0.2169
   },
   "1708090": {
     "id": 1708090,
@@ -43705,10 +43706,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.6334
+    "popularity": 0.7606
   },
   "1846968": {
     "id": 1846968,
@@ -43789,10 +43790,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2658
+    "popularity": 0.1009
   },
   "1828828": {
     "id": 1828828,
@@ -43894,10 +43895,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.3576
+    "popularity": 0.5387
   },
   "1824693": {
     "id": 1824693,
@@ -43962,7 +43963,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0513
+    "popularity": 0.3399
   },
   "1773727": {
     "id": 1773727,
@@ -44019,10 +44020,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.1639
+    "popularity": 0.1696
   },
   "1723884": {
     "id": 1723884,
@@ -44089,7 +44090,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0285
+    "popularity": 0.0331
   },
   "1773322": {
     "id": 1773322,
@@ -44149,10 +44150,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0916
+    "popularity": 0.0902
   },
   "1433854": {
     "id": 1433854,
@@ -44203,10 +44204,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.4375
+    "popularity": 0.5368
   },
   "1573791": {
     "id": 1573791,
@@ -44243,8 +44244,8 @@ window.FA_PUBLISHED = {
     "title": "Purgatory: Birth",
     "poster_path": "/1mdRpgtdp3rhz3VkGYLODmhwGTC.jpg",
     "backdrop_path": "/cpQiDlj5e5hkwOgjLR03p16hggq.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 8.0,
+    "vote_count": 1,
     "overview": "As Carter draws closer to the unknown, he discovers that the line between hunter and prey is thinner than he ever imagined. Cornered by a horror lurking in the shadows, he turns to faith as his last hope of escaping an inevitable fate.",
     "industry": "world",
     "original_language": "pt",
@@ -44257,10 +44258,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0479
+    "popularity": 0.217
   },
   "1816698": {
     "id": 1816698,
@@ -44280,10 +44281,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-11-28",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0941
+    "popularity": 0.1355
   },
   "1851570": {
     "id": 1851570,
@@ -50136,5 +50137,557 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-11",
     "popularity": 0.0883
+  },
+  "1857055": {
+    "id": 1857055,
+    "type": "movie",
+    "title": "Las cinco calaveras",
+    "poster_path": "/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+    "backdrop_path": "/v983ulb1N7whpdheCLBPDmXkltD.jpg",
+    "vote_average": 3.0,
+    "vote_count": 1,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-05",
+    "popularity": 4.3848
+  },
+  "1859072": {
+    "id": 1859072,
+    "type": "movie",
+    "title": "Ginansya sa Kausaban",
+    "poster_path": "/ovCf4BO34LpS9FLF8gdyUSrMXXS.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A determined vendor fights daily struggles at Cebu's chaotic Carbon Public Market, from endless hours and small earnings to the possibility of eviction as government modernization threatens to destroy their lifetime source of income.",
+    "industry": "world",
+    "original_language": "tl",
+    "origin_country": [
+      "PH"
+    ],
+    "production_countries": [
+      "PH"
+    ],
+    "spoken_languages": [
+      "tl"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2655
+  },
+  "1602653": {
+    "id": 1602653,
+    "type": "movie",
+    "title": "A Grand Biltmore Christmas",
+    "poster_path": "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+    "backdrop_path": "/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-05",
+    "popularity": 1.7499
+  },
+  "1858173": {
+    "id": 1858173,
+    "type": "movie",
+    "title": "Hoje Me Sobram Palavras",
+    "poster_path": "/9DJM66GwnGGAXUZ2Z7gUxfp02Um.jpg",
+    "backdrop_path": "/A4NPmHsWgURgZe6jwIdRHPp9n8B.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2723
+  },
+  "1818957": {
+    "id": 1818957,
+    "type": "movie",
+    "title": "Gianmarco Soresi: God Forbid",
+    "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+    "backdrop_path": "/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
+    "vote_average": 5.0,
+    "vote_count": 2,
+    "overview": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-03",
+    "popularity": 2.7273
+  },
+  "1857429": {
+    "id": 1857429,
+    "type": "movie",
+    "title": "Como a Luz Batia em Você",
+    "poster_path": "/uSEMZWd5k6a8Z6SyXNjBRBLl0Rv.jpg",
+    "backdrop_path": "/8XcTlk4Ho3gc9ZI17nzCfnUsFto.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2603
+  },
+  "1706746": {
+    "id": 1706746,
+    "type": "movie",
+    "title": "Robert Richardson: The White Devil",
+    "poster_path": "/lZrCSXgyQ0hojglvleQxJFOT801.jpg",
+    "backdrop_path": "/eKukYhhGU93rNsVflMiCcv2cm59.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "What started as a student exercise and master’s degree project soon evolved into a creative partnership and personal friendship between Jana Hojdová, a former cinematography student at Prague’s FAMU, and distinguished cinematographer Robert Richardson.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CZ",
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CZ"
+    ],
+    "spoken_languages": [
+      "cs",
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-03",
+    "popularity": 1.5126
+  },
+  "1856668": {
+    "id": 1856668,
+    "type": "movie",
+    "title": "园长妈妈",
+    "poster_path": "/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2373
+  },
+  "1479018": {
+    "id": 1479018,
+    "type": "movie",
+    "title": "Art of Murder",
+    "poster_path": "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
+    "backdrop_path": "/nmuha4Sy83jR01FdeKUBgNPXnFo.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "Having done some of the most shocking art the public has ever seen, Sasha is the most sought-after artist in the world. In search of inspiration, she moves to Hong Kong where she meets her most unexpected muse yet, a serial killer.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-03",
+    "popularity": 1.4546
+  },
+  "1848138": {
+    "id": 1848138,
+    "type": "movie",
+    "title": "Strange Apparitions",
+    "poster_path": "/fTuRh1kWwL86sYbEAVfxAeepUdo.jpg",
+    "backdrop_path": "/gJEikBopBIzKuIduFdAWfaSL4Ep.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two self proclaimed ghost hunters check out the home of a couple being haunted.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2842
+  },
+  "1084814": {
+    "id": 1084814,
+    "type": "movie",
+    "title": "Flesh & Fuel",
+    "poster_path": "/xEiyyOCR0RoKgP1wIqPEcQoRPTc.jpg",
+    "backdrop_path": "/c4uK9427aoTn8XWZ6kq16FQ7su9.jpg",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "overview": "Étienne is a truck driver. Addicted to the road, he reduces his emotional life to anonymous and fleeting encounters in parking lots. When he meets Bartosz, a Polish truck driver, his solitary routine is turned upside down.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "PL"
+    ],
+    "spoken_languages": [
+      "en",
+      "fr",
+      "pl"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-02",
+    "popularity": 2.1031
+  },
+  "1846761": {
+    "id": 1846761,
+    "type": "movie",
+    "title": "Forest",
+    "poster_path": "/O0NJlOiw3ATytDQGtXftFoVdxw.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "I wandered through the forest, following the sunlight. As light filtered through gaps in the leaves and shadows shifted from moment to moment, the forest gradually revealed itself.",
+    "industry": "world",
+    "original_language": "xx",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "xx"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.145
+  },
+  "1844859": {
+    "id": 1844859,
+    "type": "movie",
+    "title": "The Wonderful World of Disney: Holiday Spectacular",
+    "poster_path": "/AtNCnJYup5WMlNiEdzlikrMUkhb.jpg",
+    "backdrop_path": "/zVs6y185GCEXoVoimLGZD3Uu6f.jpg",
+    "vote_average": 7.3,
+    "vote_count": 3,
+    "overview": "All-new musical performances from Walt Disney World Resort in Florida, Disneyland Resort in California, and Aulani, a Disney Resort & Spa in Ko Olina, Hawaii.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-11-30",
+    "popularity": 1.5778
+  },
+  "1843354": {
+    "id": 1843354,
+    "type": "movie",
+    "title": "灰耳朵也是勇士",
+    "poster_path": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2303
+  },
+  "1841136": {
+    "id": 1841136,
+    "type": "movie",
+    "title": "the eternal sunshine tour",
+    "poster_path": "/snc1ZpcrS1ZENVNiAbpbWA2HbTN.jpg",
+    "backdrop_path": "/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.8669
+  },
+  "1836689": {
+    "id": 1836689,
+    "type": "movie",
+    "title": "Prime Tight",
+    "poster_path": "/4AqC4NsW1JEleagnMj1Crb6p1mj.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As the apocalypse unfolds, a film crew desperately try to shoot their final live show in a TV studio.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2639
+  },
+  "1836615": {
+    "id": 1836615,
+    "type": "movie",
+    "title": "Radio Lisa",
+    "poster_path": "/qfePKWfu28Hjp595R6ku5fOpdYS.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Lisa wants to get away and see the ocean. With her last bit of savings, she buys an old car that she fixes up on her own, hoping to finally escape her monotonous life. But just as she’s about to leave, the radio mysteriously turns on. A voice speaks to her from inside the car and offers to make her wishes come true. Lisa then discovers that this old car hides a secret far more extraordinary than she could ever have imagined...",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2837
+  },
+  "1836580": {
+    "id": 1836580,
+    "type": "movie",
+    "title": "La cage",
+    "poster_path": "/jDMS1Jzg7zSyLy02eEBLg5v3ZSF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two activist sisters break into a powerful businessman’s penthouse to find evidence of his involvement in protected-species trafficking.Trapped in an elevator with him and a mysterious cage, they face chaos when a rare and aggressive monkey escapes.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2282
+  },
+  "1828919": {
+    "id": 1828919,
+    "type": "movie",
+    "title": "Earnest Featherheart and the Tale of The Treasure on Tortoise Island",
+    "poster_path": "/sgdnLpMiIpCbN9xH63gHdeMg2qQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A swashbuckling romp with romance, treasure and adventure.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2626
+  },
+  "1827228": {
+    "id": 1827228,
+    "type": "movie",
+    "title": "Tok",
+    "poster_path": "/2l4fRwMV3BPAaT3lWp7H7mWBnlq.jpg",
+    "backdrop_path": "/8QADKFnKu99ruwqmRl4Q4YZsQLx.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Years after pretending to be asleep when his dying grandfather called for him, a young man visits his grave for the first time since the burial.",
+    "industry": "world",
+    "original_language": "ms",
+    "origin_country": [
+      "SG"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ms",
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.0885
   }
 };
