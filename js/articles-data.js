@@ -347067,5 +347067,430 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T01:46:51+05:30"
+  },
+  "1lq451p": {
+    "id": "1lq451p",
+    "type": "news",
+    "headline": "Pushpa 2 Completes 2 Years: 5 Reasons Why Allu Arjun's Pushpa Raj Became an Iconic Cinematic Phenomenon",
+    "dek": "Marking two years since the release of the massive blockbuster, we look back at how Allu Arjun's unforgettable portrayal of Pushpa Raj reshaped modern Indian cinema, broke global box-office records, and captured popular culture.",
+    "body": [
+      {
+        "h": "Introduction to a Modern Cinematic Icon",
+        "p": [
+          "In contemporary cinema, few figures have achieved the immediate, overwhelming cultural traction that Pushpa Raj has commanded over the past few years. Portrayed brilliantly by Allu Arjun, this character transcended traditional regional barriers to become a symbol of mass entertainment and cinematic resilience.",
+          "As fans celebrate the completion of two years since the release of the franchise's second installment, the journey of Pushpa Raj remains a defining milestone for the industry, showcasing how a well-crafted protagonist can capture the imagination of millions globally."
+        ]
+      },
+      {
+        "h": "Transcending Borders and Regional Cinema",
+        "p": [
+          "The journey of the character began with the release of Pushpa: The Rise on December 17, 2021, and expanded significantly with Pushpa 2: The Rule on December 5, 2024. Over this timeline, the protagonist evolved past the confines of standard storytelling.",
+          "Audience members across various linguistic backgrounds, geographic regions, and international markets embraced the narrative, turning what started as a regional project into a massive, borderless cultural phenomenon."
+        ]
+      },
+      {
+        "h": "Unprecedented Box Office Records",
+        "p": [
+          "Financially, the franchise rewrote the record books of Indian cinema through extraordinary commercial milestones. Pushpa: The Rise pulled in an impressive collection of approximately Rs 365 crore worldwide during its run.",
+          "However, the sequel took financial success to astronomical heights. Pushpa 2: The Rule shattered previous benchmarks by hauling approximately Rs 1800 crore worldwide, illustrating a profound and unprecedented connection with moviegoers everywhere."
+        ]
+      },
+      {
+        "h": "The Ultimate Theatrical Celebration",
+        "p": [
+          "Cinemas screening the franchise transformed from simple viewing venues into vibrant celebration grounds. Audiences flooded theaters to experience grand mass introductions, highly quotable dialogue deliveries, and intense set pieces.",
+          "Particular highlights, such as the high-voltage Jathara sequence in the second film, turned ordinary movie outings into unforgettable theatrical events defined by cheering, whistling crowds."
+        ]
+      },
+      {
+        "h": "A Cultural Footprint Beyond the Screen",
+        "p": [
+          "The influence of Pushpa Raj quickly spilled over from celluloid into everyday life, altering popular culture across social media platforms, public festivities, sporting venues, and routine conversations.",
+          "Distinctive physical mannerisms like the signature chin-swipe and tilted-shoulder walk, alongside iconic lines such as 'Pushpa ante flower anukuntiva… fire-u', became instant viral touchstones. Meanwhile, chart-topping musical numbers including Srivalli, Oo Antava, Pushpa Pushpa, and Kissik dominated music charts."
+        ]
+      },
+      {
+        "h": "Allu Arjun's Legacy and Future Chapters",
+        "p": [
+          "The enduring appeal of the character rests heavily on Allu Arjun's National Award-winning performance, which was defined by an imposing screen presence, a unique dialect, and a deeply committed portrayal.",
+          "This stellar work firmly inscribed Pushpa Raj into the annals of cinematic history. With anticipation already building among fans for the upcoming release of Pushpa 3: The Rampage, the legacy of this generation-defining character continues to expand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This retrospective marks two years since the release of the blockbuster sequel, highlighting five core reasons behind the massive success of Allu Arjun's character Pushpa Raj. It details the franchise's staggering global earnings, its profound cultural footprint, and the anticipation surrounding the upcoming third installment."
+        ]
+      }
+    ],
+    "facts": [
+      "Pushpa: The Rise released on December 17, 2021",
+      "Pushpa 2: The Rule released on December 5, 2024",
+      "Pushpa: The Rise collected approximately Rs 365 crore worldwide",
+      "Pushpa 2: The Rule collected approximately Rs 1800 crore worldwide",
+      "Allu Arjun won a National Award for his portrayal"
+    ],
+    "entities": {
+      "people": [
+        "Allu Arjun"
+      ],
+      "titles": [
+        "Pushpa: The Rise",
+        "Pushpa 2: The Rule",
+        "Pushpa 3: The Rampage"
+      ]
+    },
+    "keywords": [
+      "Pushpa 2",
+      "Allu Arjun",
+      "Pushpa Raj",
+      "Pushpa The Rule",
+      "Pushpa 3 The Rampage"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/05/2763047-pushpa-2-16.jpg",
+        "caption": "Pushpa 2 Completes 2 Years: 5 Reasons Why Allu Arjun's Pushpa Raj Became an Iconic Cinematic Phenomenon",
+        "source": "DNA India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T22:51:33Z"
+  },
+  "rz1itf": {
+    "id": "rz1itf",
+    "type": "news",
+    "headline": "Why Even the Lowest-Rated Episodes of This Sci-Fi Thriller Outshine the Competition",
+    "dek": "While some chapters of this acclaimed anthology series receive mixed reviews, their exploration of technology and human nature still surpasses many other shows in the genre.",
+    "body": [
+      {
+        "h": "The Impact of Technology in Modern Storytelling",
+        "p": [
+          "Technology permeates nearly every aspect of our contemporary lives, making it difficult to recall an era free from constant communication and digital pressure. This deep integration serves as fertile ground for science fiction creators who want to examine the darker consequences of human innovation.",
+          "One notable Netflix sci-fi thriller investigates the disturbing possibilities of misused technology, ensuring that its storytelling remains provocative even when individual chapters face criticism from audiences."
+        ]
+      },
+      {
+        "h": "Origins and Structure of the Anthology",
+        "p": [
+          "The critically acclaimed series initially premiered on Channel Four in 2011 before transitioning to Netflix for its third season. Each standalone entry offers a star-studded cast, unnerving atmospheres, and sharp commentary on how powerful figures leverage digital tools against ordinary people.",
+          "Despite holding a respectable 83 percent approval rating on Rotten Tomatoes, the variance in audience response demonstrates that certain segments resonate more deeply than others, though every installment maintains a distinct level of fascination."
+        ]
+      },
+      {
+        "h": "Revisiting Divisive Chapters",
+        "p": [
+          "Even lower-rated or forgettable entries successfully tackle complex themes such as free will, isolation, and moral resilience in hostile environments. Season 6, Episode 4, titled 'Mazey Day,' holds an IMDb rating of 5.3 out of 10 and features Clara Rugaard as an actor pursued by relentless paparazzi following an accident.",
+          "Although a supernatural twist divides viewers, the narrative effectively scrutinizes the brutal mechanics of celebrity culture and the loss of personal agency under public scrutiny. Similarly, Season 2, Episode 3, 'The Waldo Moment,' earned a 6.5 rating on IMDb by satirizing political late-night television with enduring relevance."
+        ]
+      },
+      {
+        "h": "Mental Health and the Cost of Ambition",
+        "p": [
+          "The Season 5 episode 'Rachel, Jack, and Ashley Too' received an IMDb rating of 6.1 out of 10, yet it offers a potent examination of the mental health toll exacted by the entertainment industry. By avoiding overly convoluted twists, the story presents a grounded look at the dangers of blindly following external advice instead of personal instincts.",
+          "Because these chapters consistently provoke thought, they remain compelling viewing experiences that outclass many standard thriller programs which struggle with narrative consistency over multiple seasons."
+        ]
+      },
+      {
+        "h": "Genre Comparisons and Structural Strengths",
+        "p": [
+          "Sci-fi anthologies historically encounter difficulties maintaining uniform quality across all installments, as seen in later revivals of classic franchises where certain remakes fail to capture the impact of their predecessors. However, this particular series avoids protracted storylines because every episode introduces entirely new characters and premises.",
+          "This episodic format prevents narratives from dragging out or trapping characters in repetitive, frustrating cycles. Furthermore, the absence of guaranteed happy endings enhances the emotional weight, reinforcing the inescapable dread central to the tone."
+        ]
+      },
+      {
+        "h": "World-Building and Creative Execution",
+        "p": [
+          "Memorable aesthetic choices and immersive world-building help compensate for any individual segments that might fall short of expectations. The eerie isolation of the cabin in 'White Christmas' or the expansive space setting of 'U.S.S. Callister' demonstrate the production's commitment to striking visual environments.",
+          "With contributions from a wide array of acclaimed directors and writers, the series continues to set a high benchmark for speculative fiction on television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "An analysis of the sci-fi thriller series highlights how its less celebrated episodes still offer compelling narratives about technology, fame, and human nature compared to other genre offerings. Despite varying ratings across different platforms, the show's anthology format and memorable world-building ensure every installment retains unique value for viewers."
+        ]
+      }
+    ],
+    "facts": [
+      "Black Mirror premiered on Channel Four in 2011 and moved to Netflix for Season 3.",
+      "The show holds an 83% rating on Rotten Tomatoes.",
+      "Season 6, Episode 4, 'Mazey Day,' has a rating of 5.3 out of 10 on IMDb.",
+      "Season 2, Episode 3, 'The Waldo Moment,' received a 6.5 out of 10 on IMDb.",
+      "The Season 5 episode 'Rachel, Jack, and Ashley Too' has an IMDb rating of 6.1 out of 10.",
+      "The second revival of The Twilight Zone aired from 2002 to 2003."
+    ],
+    "entities": {
+      "people": [
+        "Aya Tsintziras",
+        "Clara Rugaard",
+        "Jon Hamm",
+        "Charlie Brooker",
+        "Cristin Milioti",
+        "Jimmi Simpson",
+        "Walton",
+        "Owen Harris",
+        "Toby Haynes",
+        "James Hawes",
+        "David Slade",
+        "Carl Tibbetts",
+        "Ally Pankiw",
+        "Bryn Higgins",
+        "Dan Trachtenberg",
+        "Euros Lyn",
+        "Jodie Foster",
+        "Joe Wright",
+        "John Hillcoat",
+        "Sam Miller",
+        "Tim Van Patten",
+        "Uta Briesewitz",
+        "Colm McCarthy",
+        "Jakob Verbruggen",
+        "James Watkins",
+        "John Crowley",
+        "Otto Bathurst",
+        "Anne Sewitsky",
+        "Brian Welsh",
+        "Jesse Armstrong"
+      ],
+      "titles": [
+        "Black Mirror",
+        "Goosebumps",
+        "Are You Afraid of the Dark?",
+        "Dawson's Creek",
+        "My So-Called Life",
+        "Mazey Day",
+        "Hang the DJ",
+        "White Christmas",
+        "Rachel, Jack, and Ashley Too",
+        "Orphan Black",
+        "Lost",
+        "The Twilight Zone",
+        "The Monsters Are on Maple Street",
+        "The Monsters Are Due on Maple Street",
+        "U.S.S. Callister"
+      ]
+    },
+    "keywords": [
+      "Black Mirror Netflix",
+      "Black Mirror worst episodes",
+      "Mazey Day IMDb rating",
+      "Rachel Jack and Ashley Too"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/black-mirror-tuppence-middleton-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Even the Lowest-Rated Episodes of This Sci-Fi Thriller Outshine the Competition",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 21:00:17 GMT"
+  },
+  "11jll9s": {
+    "id": "11jll9s",
+    "type": "news",
+    "headline": "Bigg Boss 20 Reaches Grand Finale Amid Intense House Arguments and Shaming Controversies",
+    "dek": "As the twentieth season of Bigg Boss approaches its grand finale, a look back at the most heated and controversial moments that shook the house, from intense character shaming to physical altercations and unexpected evictions.",
+    "body": [
+      {
+        "h": "Introduction to the Season's Heated Drama",
+        "p": [
+          "As the twentieth season of the popular reality television show Bigg Boss nears its highly anticipated grand finale, viewers and fans are reflecting on a turbulent run defined by explosive conflicts. The house has witnessed numerous disputes, testing loyalties, friendships, and the emotional resilience of the contestants inside.",
+          "From verbal clashes over personal boundaries to physical confrontations leading to sudden evictions, this season delivered high-voltage drama. Five standout controversies dominated the narrative leading up to the final episodes, capturing the attention of millions of viewers."
+        ]
+      },
+      {
+        "h": "ScoutOP and Gullu's Private Conversation Sparking Outrage",
+        "p": [
+          "One of the most heavily discussed controversies involved a late-night private discussion between ScoutOP and Gullu, also known as Kushal Tanwar, regarding fellow contestant Love Gill. Scout expressed frustration over spending four weeks on his equation with Love, alleging that she attempted to tempt him and highlighting domestic gestures like ensuring he ate on time and oiled his hair.",
+          "Gullu added a derogatory remark during the exchange, which left Love utterly shattered when it came to light. The remarks drew sharp condemnation from host Salman Khan, who reprimanded ScoutOP for the inappropriate shaming."
+        ]
+      },
+      {
+        "h": "Mahhi Vij and Love Gill's 'Homebreaker' Clash",
+        "p": [
+          "Tensions boiled over when Mahhi Vij reacted to Love Gill calling her a ping-pong ball by delivering severe verbal threats. Mahhi stated she could label Love a homebreaker and claimed she could easily make her cry, prompting an angry retaliation from Love regarding Mahhi's personal separation from Jay Bhanushali.",
+          "The argument intensified when Mahhi fiercely warned Love never to drag her husband into their personal disputes. The emotional confrontation exposed deep rifts among the housemates and set off a wave of debates outside the house."
+        ]
+      },
+      {
+        "h": "Friendship Ruptures Between Love Gill and Amrapali Dubey",
+        "p": [
+          "The volatile atmosphere also fractured existing alliances, most notably the bond between Love Gill and Amrapali Dubey. During a confrontation, Amrapali questioned Love about shifting narratives regarding ScoutOP, leading to a defensive retort from Love declaring that Scout was no longer her brother or anything to her.",
+          "Amrapali called out Love for changing her stance, while Love issued a broad warning to the rest of the housemates against mocking her or questioning her character. The fallout demonstrated how quickly alliances could disintegrate under continuous pressure."
+        ]
+      },
+      {
+        "h": "Qazi Touqeer and Manish Goel's Inappropriate Touching Dispute",
+        "p": [
+          "Another major flashpoint occurred when Qazi Touqeer cross-dressed as a woman and was picked up and carried toward the bathroom by Manish Goel. Qazi later confronted Manish, expressing deep discomfort and stating that he felt violated by the physical interaction while portraying a female persona.",
+          "Manish defended his actions by claiming the interaction was entirely meant as a joke in a fun mood and later told Mahhi Vij not to play the woman card. The incident sparked intense conversations about physical boundaries and respect within the confines of the house."
+        ]
+      },
+      {
+        "h": "Nakul Dhull's Eviction Following Physical Altercation with Gullu",
+        "p": [
+          "Physical violence ultimately led to the abrupt departure of wildcard contestant Nakul Dhull following a heated argument with Gullu. The confrontation escalated into a physical scuffle where Nakul pushed Gullu, Gullu retaliated, and Gullu's sweater was torn during the chaos.",
+          "Mahhi Vij immediately demanded Nakul's eviction, expressing a lack of trust in his presence around Gullu, to which Nakul fired back sarcastically. Bigg Boss swiftly intervened, reprimanding Nakul for violating the rules against physical aggression and announcing his immediate expulsion from the show."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "As Bigg Boss 20 approaches its grand finale, the season has been defined by a series of major controversies involving housemates like ScoutOP, Gullu, Love Gill, Mahhi Vij, Qazi Touqeer, and Nakul Dhull. These heated moments included severe verbal spats, character shaming, boundary disputes, and a physical altercation that resulted in an eviction."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 is approaching its grand finale.",
+      "ScoutOP and Gullu, also known as Kushal Tanwar, shamed Love Gill during a private late-night conversation.",
+      "Mahhi Vij called Love Gill a homebreaker during a major argument.",
+      "Mahhi Vij was previously separated from Jay Bhanushali.",
+      "Amrapali Dubey questioned Love Gill about her changing statements regarding ScoutOP.",
+      "Qazi Touqeer accused Manish Goel of inappropriate touching after Manish carried him toward the bathroom.",
+      "Nakul Dhull was evicted from the house following a physical fight with Gullu where Gullu's sweater was torn."
+    ],
+    "entities": {
+      "people": [
+        "ScoutOP",
+        "Gullu",
+        "Kushal Tanwar",
+        "Love Gill",
+        "Tanmay Singh",
+        "Salman Khan",
+        "Mahhi Vij",
+        "Jay Bhanushali",
+        "Amrapali Dubey",
+        "Qazi Touqeer",
+        "Manish Goel",
+        "Nakul Dhull"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Love Gill",
+      "ScoutOP Gullu",
+      "Qazi Touqeer Manish Goel",
+      "Nakul Dhull eviction"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/05/2763057-bigg-boss-20-8.jpg",
+        "caption": "Bigg Boss 20 Reaches Grand Finale Amid Intense House Arguments and Shaming Controversies",
+        "source": "DNA India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T22:51:33Z"
+  },
+  "1m8jaz2": {
+    "id": "1m8jaz2",
+    "type": "news",
+    "headline": "Exploring the Greatest Screen Adventures of Patrick Stewart as Jean-Luc Picard Across the Star Trek Universe",
+    "dek": "A retrospective look at the defining television and film performances of Sir Patrick Stewart, tracking Captain and Admiral Jean-Luc Picard across multiple Star Trek series and generations.",
+    "body": [
+      {
+        "h": "The Legacy of Jean-Luc Picard",
+        "p": [
+          "Sir Patrick Stewart left an indelible mark on science-fiction television as one of the most iconic ambassadors of the Star Trek franchise. While his primary tenure defined Star Trek: The Next Generation across seven seasons as Captain Jean-Luc Picard, his presence extended into several distinct corners of the space opera universe.",
+          "Evaluating his finest appearances involves looking beyond mere entertainment value. The most superlative storylines revealed vital information about his character as both an individual and a distinguished Starfleet officer."
+        ]
+      },
+      {
+        "h": "A Rare Cameo in Deep Space Nine",
+        "p": [
+          "As The Next Generation neared its conclusion, producers sought ways to keep the broader franchise moving forward, leading to the creation of Star Trek: Deep Space Nine. Direct crossovers between the two classic-era series were exceptionally rare.",
+          "The two-part series premiere titled Emissary stands as the singular occasion where Picard crossed over into another classic Star Trek television show. Despite having only a brief amount of screen time that bookended the narrative, Patrick Stewart brought a natural gravitas that established why such cameos were sparse, anchoring the emotional weight of Commander Sisko's past."
+        ]
+      },
+      {
+        "h": "The Evolution Beginning at Farpoint",
+        "p": [
+          "Pilot episodes in the franchise often require time to find their footing, and Encounter at Farpoint from The Next Generation remains an unconventional entry point. Balancing trippy science fiction with semi-grounded space politics, the premiere showcased a very different side of the iconic captain.",
+          "In this early outing, Stewart played Picard with an overly stern and humorless demeanor. Revisiting this two-parter after completing the entire series highlights how essential those initial rigid traits were for the character's eventual growth and dramatic arc."
+        ]
+      },
+      {
+        "h": "Multiverse Realities and Alternate Timelines",
+        "p": [
+          "Exploring alternate futures provided some of the most compelling narratives in the franchise. Yesterday's Enterprise placed Picard into a war-torn timeline alongside Captain Rachel Garrett of the USS Enterprise-C, demonstrating that his core cool-headedness remained ingrained even amid constant combat risks.",
+          "Similarly, the series finale titled All Good Things... placed Stewart front and center in an extreme examination of past and future eras. Unlike the alternate timeline episode, the series finale allowed Picard to retain his formed memories upon returning to the present day."
+        ]
+      },
+      {
+        "h": "Enduring Torture and Triumph in Chain of Command",
+        "p": [
+          "The psychological endurance of the captain was tested to its absolute limits during serialized arcs. Chain of Command, Part II showcased unmatched inner discipline after Picard was captured and subjected to severe mental, emotional, and physical torture by the Cardassians.",
+          "Refusing to break under extraordinarily tolling circumstances, Stewart balanced duty and sheer spite. This performance yielded the legendary, ultra-defiant declaration of defiance regarding the physical lights in the interrogation room."
+        ]
+      },
+      {
+        "h": "Returning to the Uniform in Star Trek: Picard",
+        "p": [
+          "The premiere of Star Trek: Picard marked Patrick Stewart's official return to his signature role for the first time since the 2002 feature film Star Trek: Nemesis. Initially resistant to a simple reunion, showrunner Terry Matalas surrounded the retired admiral with a fresh supporting cast alongside returning faces.",
+          "Drawing from insights gained during his work on Blunt Talk and his autobiography Making It So, Stewart adjusted his vocal delivery. Playing a character on the precipice of turning eighty, he adopted a softer, gentler tone that made the nostalgic return feel entirely organic."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This retrospective examines the defining television and film highlights of Sir Patrick Stewart's tenure as Jean-Luc Picard across the Star Trek franchise. From rare crossover cameos and early pilot arcs to multiverse explorations, intense interrogations, and his later return in Star Trek: Picard, the analysis underscores the enduring impact of his performances."
+        ]
+      }
+    ],
+    "facts": [
+      "Patrick Stewart played Captain and Admiral Jean-Luc Picard across Star Trek.",
+      "Star Trek: Deep Space Nine featured Picard in its two-part premiere titled Emissary.",
+      "Encounter at Farpoint served as the pilot for Star Trek: The Next Generation.",
+      "Yesterday's Enterprise featured Captain Rachel Garrett of the USS Enterprise-C.",
+      "All Good Things... served as the two-part series finale of Star Trek: The Next Generation.",
+      "Star Trek: Picard premiered its first season with the episode Remembrance.",
+      "Star Trek: Nemesis was released in 2002.",
+      "Patrick Stewart published his autobiography Making It So in 2023.",
+      "Chain of Command, Part II featured Picard enduring torture by the Cardassians.",
+      "Star Trek: First Contact was released in 1996 as a feature film."
+    ],
+    "entities": {
+      "people": [
+        "Patrick Stewart",
+        "Jean-Luc Picard",
+        "Terry Matalas",
+        "Rachel Garrett"
+      ],
+      "titles": [
+        "Star Trek",
+        "Star Trek: The Next Generation",
+        "Star Trek: Deep Space Nine",
+        "Star Trek: Picard",
+        "Star Trek: Nemesis",
+        "Star Trek: First Contact",
+        "Emissary",
+        "Encounter at Farpoint",
+        "Yesterday's Enterprise",
+        "All Good Things...",
+        "Remembrance",
+        "Chain of Command, Part II",
+        "The Last Generation",
+        "Blunt Talk",
+        "Making It So"
+      ]
+    },
+    "keywords": [
+      "Patrick Stewart",
+      "Jean-Luc Picard",
+      "Star Trek The Next Generation",
+      "Star Trek Picard",
+      "Star Trek First Contact"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/movieweb-featured-image-template-2026-12-04t101855-929.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Greatest Screen Adventures of Patrick Stewart as Jean-Luc Picard Across the Star Trek Universe",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 20:00:16 GMT"
   }
 };
