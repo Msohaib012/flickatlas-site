@@ -339616,5 +339616,408 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T09:16:08+05:30"
+  },
+  "18lap0v": {
+    "id": "18lap0v",
+    "type": "news",
+    "headline": "Christopher Nolan's The Odyssey Dominates 32nd Critics Choice Awards Nominations with Record 19 Nods",
+    "dek": "The 32nd Critics Choice Awards unveiled its nominations, establishing major milestones for Christopher Nolan's upcoming project while notable international contenders missed the cut.",
+    "body": [
+      {
+        "h": "The Frontrunner and Record Breaker",
+        "p": [
+          "The entertainment industry turned its attention toward the upcoming awards cycle as the 32nd Critics Choice Awards formally revealed its nominations on December 4. Christopher Nolan emerged at the forefront of the film categories, securing a historic achievement with his latest directorial endeavor.",
+          "The film captured a remarkable total of 19 nominations, effectively shattering the previous record of 18 nods established three years prior by Greta Gerwig's widely celebrated feature. This unprecedented haul immediately positions the studio release as the definitive juggernaut of the current season."
+        ]
+      },
+      {
+        "h": "Top Contenders and Category Competitors",
+        "p": [
+          "Following the frontrunner closely were several high-profile projects that dominated the voter lists. Both Denis Villeneuve's sci-fi epic and the streaming feature secured 11 nominations each, establishing themselves as formidable challengers across multiple technical and creative categories.",
+          "Additionally, another prominent feature secured nine nods, while the documentary field witnessed a groundbreaking achievement as a non-fiction feature crossed over to secure a coveted Best Picture nomination for the very first time in the event's history."
+        ]
+      },
+      {
+        "h": "Historic Individual Achievements",
+        "p": [
+          "Individual talent also made indelible marks during the nomination announcements, particularly through unprecedented dual recognition. A notable filmmaker and performer earned simultaneous nominations for directing and starring in the same project.",
+          "This rare feat places her alongside an elite group of cinematic figures who have previously managed to secure both acting and directing acknowledgment for a singular creative output throughout the history of the awards."
+        ]
+      },
+      {
+        "h": "Television Leading Contenders",
+        "p": [
+          "In the television arena, streaming platforms captured the dominant share of recognition among episodic contenders. Two distinct serialized projects tied for the lead in the TV categories, each pulling in six nominations.",
+          "Close behind them, two other critically acclaimed television offerings secured five nominations apiece, highlighting a fiercely competitive landscape for serialized drama and biographical storytelling on the small screen."
+        ]
+      },
+      {
+        "h": "Ramayana Falls Short After Initial Promise",
+        "p": [
+          "Despite building considerable early anticipation, Nitesh Tiwari's epic project ultimately missed securing a final nomination on the official ballot. The international title had previously found success by advancing through two technical shortlists.",
+          "Those initial selections recognized the production's ambitions in visual effects and stunt design, though the momentum failed to translate into final category placements when the complete list was published."
+        ]
+      },
+      {
+        "h": "Significance for the Oscars Race",
+        "p": [
+          "Industry analysts frequently view these specific accolades as vital early barometers for the Academy Awards. The voting bodies often align in highlighting standout performances and technical craftsmanship that eventually repeat on the Oscar ballot.",
+          "Whether the record-breaking frontrunner can successfully convert this early surge of recognition into Academy Award victories remains one of the most anticipated storylines of the ongoing film season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 32nd Critics Choice Awards announced its nominations on December 4, with Christopher Nolan's film breaking previous records by securing 19 nods. Meanwhile, notable projects like Ramayana missed the final list despite earlier shortlist appearances ahead of the ceremony scheduled for January 3."
+        ]
+      }
+    ],
+    "facts": [
+      "The 32nd Critics Choice Awards nominations were announced on December 4.",
+      "The 32nd Critics Choice Awards ceremony will take place on January 3.",
+      "The Odyssey received a record-breaking 19 nominations.",
+      "Barbie previously held the record with 18 nominations.",
+      "Ramayana missed final nominations after making two shortlists for visual effects and stunt design."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Greta Gerwig",
+        "Nitesh Tiwari",
+        "Denis Villeneuve",
+        "Olivia Wilde"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Barbie",
+        "Ramayana",
+        "Ramayana: Rise of a Legend"
+      ]
+    },
+    "keywords": [
+      "The Odyssey",
+      "Critics Choice Awards 2027",
+      "Ramayana",
+      "Christopher Nolan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Ramayana_1796442247215_js00_1796442247508_w2my_1fb1167e-11b2-438e-a129-592fe1c9081f_PA9X.jpg",
+        "caption": "Christopher Nolan's The Odyssey Dominates 32nd Critics Choice Awards Nominations with Record 19 Nods",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 09:25:27 +0530"
+  },
+  "1tn5jls": {
+    "id": "1tn5jls",
+    "type": "news",
+    "headline": "Inside the Star-Studded Premiere of Dune: Part Three in Hollywood",
+    "dek": "Timothée Chalamet, Zendaya, and director Denis Villeneuve celebrated the trilogy capper with an extravagant red carpet event at the TCL Chinese Theatre.",
+    "body": [
+      {
+        "h": "A Royal Procession on Hollywood Boulevard",
+        "p": [
+          "The red carpet rollout for Dune: Part Three brought a massive wave of excitement to the TCL Chinese Theatre in Hollywood. Dedicated fans dressed as Fremen from Arrakis in authentic stillsuits lined the sidewalks alongside streamers and autograph seekers. The roaring crowd erupted every time a cast member or filmmaker stepped out of a car, creating a classic Hollywood premiere atmosphere.",
+          "The historic theater provided an iconic backdrop for the sci-fi epic. Having previously hosted landmark cinematic events and housing historic handprints, the venue set the stage for the final chapter of Denis Villeneuve's acclaimed trilogy."
+        ]
+      },
+      {
+        "h": "Timothée Chalamet and Zendaya Lead the Stars",
+        "p": [
+          "Leading man Timothée Chalamet arrived with immense energy, joking about his New York Knicks fandom and mentioning a unique piece of memorabilia he owns from David Lynch's 1984 adaptation. Over the course of the three films, both Chalamet and Zendaya have grown from rising talents into major movie stars.",
+          "Zendaya made a striking entrance as the final star on the carpet, accompanied by stylist Law Roach. She spoke thoughtfully about the complex themes of the movie through her character Chani's perspective, reflecting on how far she has come since her bewildered first day of filming opposite Javier Bardem."
+        ]
+      },
+      {
+        "h": "Director Denis Villeneuve and the Trilogy's Journey",
+        "p": [
+          "Inside the theater, Chalamet paid tribute to director Denis Villeneuve on behalf of the cast. An emotional Villeneuve expressed gratitude to his team and producer Mary Parent, affectionately dubbing her \"Reverend Mother\" in a nod to the Bene Gesserit mythology.",
+          "When Villeneuve originally set out to adapt Frank Herbert's universe, success was far from guaranteed. Three films, eight Academy Awards, and over $1.1 billion in global box office receipts later, the visionary filmmaker and his crew celebrated a massive cinematic achievement."
+        ]
+      },
+      {
+        "h": "An Eclectic Guest List and Star-Studded Cast",
+        "p": [
+          "The premiere drew a diverse mix of celebrities and public figures, including Noah Cyrus, Ziwe, Bobbi Althoff, Billy Zane, Matt Beloni, and Kyle MacLachlan, who famously played Paul Atreides in the 1984 film. The event was notably sponsored in part by skincare brand CeraVe.",
+          "The third installment features the return of Javier Bardem, Florence Pugh, Rebecca Ferguson, and Jason Momoa. Meanwhile, Anya Taylor-Joy steps into a more substantial role following her brief appearance in Part Two, and Robert Pattinson joins the ensemble."
+        ]
+      },
+      {
+        "h": "A Memorable After-Party Experience",
+        "p": [
+          "Following the screening, guests headed to an after-party featuring a Dune Edit dress code that resembled a Burning Man gathering. The venue featured custom sand sculptors from Archisand and a CeraVe sandworm installation, perfectly matching the desert aesthetic.",
+          "The celebration was a particularly proud moment for the Momoa family, as Jason Momoa celebrated alongside his son Nakoa-Wolf Momoa, who appears in the film, and Lisa Bonet. Timothée Chalamet joined the party later in the evening after keeping track of a basketball game."
+        ]
+      },
+      {
+        "h": "Box Office Showdown on the Horizon",
+        "p": [
+          "As the trilogy capper prepares to hit theaters on December 18, it sets the stage for a major box office clash. The film is slated to open opposite Marvel's Avengers: Doomsday, creating a modern box office showdown reminiscent of past cinematic phenomena.",
+          "With a stellar returning cast and expanded roles for key actors, the final chapter promises to cap off a monumental journey for everyone involved in bringing Frank Herbert's universe to life."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Timothée Chalamet, Zendaya, and director Denis Villeneuve celebrated the premiere of Dune: Part Three at the TCL Chinese Theatre in Hollywood. The star-studded event marked the culmination of a massive trilogy that is set to release in theaters on December 18."
+        ]
+      }
+    ],
+    "facts": [
+      "The premiere of Dune: Part Three took place on Wednesday night.",
+      "The event was held at the TCL Chinese Theatre in Hollywood.",
+      "Denis Villeneuve directed the Dune trilogy.",
+      "The franchise has grossed more than $1.1 billion in global box office receipts and won eight Academy Awards.",
+      "The film is scheduled to hit theaters on December 18.",
+      "Nakoa-Wolf Momoa is 17 years old and appears in the movie."
+    ],
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Mary Parent",
+        "Javier Bardem",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Jason Momoa",
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Kyle MacLachlan",
+        "David Lynch",
+        "Frank Herbert",
+        "Law Roach",
+        "Noah Cyrus",
+        "Ziwe",
+        "Bobbi Althoff",
+        "Dr. Pimple Popper",
+        "Matt Beloni",
+        "Billy Zane",
+        "Solomun",
+        "Nakoa-Wolf Momoa",
+        "Lisa Bonet",
+        "Flo Rida",
+        "Gorillaz",
+        "Fedde Le Grand",
+        "New Order"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune",
+        "Blazing Saddles",
+        "Star Wars",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three premiere",
+      "Timothée Chalamet Zendaya",
+      "Denis Villeneuve Dune movie",
+      "Dune Part Three release date"
+    ],
+    "images": [
+      {
+        "url": "https://media.vanityfair.com/photos/6b11b4d62975e2ca5ae7c480/16:9/w_1280,c_limit/193012_Dune-Part-3-Premiere__DavidJonPhotography_DJP26937.jpg",
+        "caption": "Inside the Star-Studded Premiere of Dune: Part Three in Hollywood",
+        "source": "Vanity Fair"
+      }
+    ],
+    "published": "2026-12-05T05:51:48Z"
+  },
+  "1yy47b1": {
+    "id": "1yy47b1",
+    "type": "news",
+    "headline": "Avengers Doomsday Advance Booking Crosses Major Milestone in India",
+    "dek": "Robert Downey Jr starrer Avengers Doomsday is nearing the Rs 100 crore mark in advance bookings across India, securing its place among the top Hollywood openings in the country.",
+    "body": [
+      {
+        "h": "Strong Pre-Release Momentum",
+        "p": [
+          "The massive public interest surrounding Avengers Doomsday continues to show incredible strength at the Indian box office. With twelve full days remaining until its official theatrical rollout on December 17, pre-release ticket sales are rapidly climbing toward a massive financial milestone. Industry trackers indicate that the Robert Downey Jr vehicle is on the verge of hitting the Rs 100 crore threshold solely through advanced purchases.",
+          "According to tracking data provided by Sacnilk, the cumulative gross advance collection for the feature has reached an impressive Rs 97 crore. Even when filtering out blocked seats to measure actual active sales, the total stands sturdy at an estimated Rs 85 crore across all regions."
+        ]
+      },
+      {
+        "h": "Day-Wise Breakdown of Advance Sales",
+        "p": [
+          "A closer look at individual dates reveals fluctuating yet extraordinarily high demand among moviegoers. Opening day alone is approaching the Rs 40 crore milestone, currently recorded at Rs 38.21 crore in advance ticket sales.",
+          "While Friday shows a slight cooling off period with Rs 18.54 crore booked, Saturday registers the second-best performance of the lineup at Rs 21.81 crore. Sunday follows closely behind, bringing in an advance total of Rs 19.38 crore for the weekend."
+        ]
+      },
+      {
+        "h": "Elite Ranking Among Hollywood Openers",
+        "p": [
+          "Driven purely by the pre-sales numbers, the blockbuster has firmly established itself within the top five biggest Hollywood opening weekends in the Indian market. It presently holds the fourth position globally within that elite domestic ranking.",
+          "It sits immediately behind James Cameron's Avatar: The Way of Water, which secured an opening around Rs 40 to 41 crore. Furthermore, it is positioning itself to challenge historical benchmarks set by past giants like Avengers: Endgame and Spider-Man: Brand New Day."
+        ]
+      },
+      {
+        "h": "Language Preferences and Pricing Dynamics",
+        "p": [
+          "Premium format screenings are commanding higher rates, averaging roughly Rs 1,239 per ticket compared to standard formats which average Rs 571. English-language markets are dominating the pre-booking phase, responsible for approximately 82 percent of total gross collections.",
+          "The English version alone accumulated Rs 75.71 crore across 9,875 shows. Meanwhile, Hindi markets brought in an estimated Rs 12.77 crore, Tamil language showings grossed Rs 3.32 crore, and Telugu bookings remained lower at roughly Rs 62.96 lakh."
+        ]
+      },
+      {
+        "h": "Geographical Breakdown Across Indian States",
+        "p": [
+          "Geographically, Maharashtra has emerged as the most lucrative territory for the feature within the country, contributing Rs 21.22 crore or about 23 percent of the entire gross advance revenue.",
+          "Delhi follows as the second-strongest market with Rs 15.36 crore in ticket sales, while Karnataka closely trails behind with a solid contribution of Rs 14.46 crore."
+        ]
+      },
+      {
+        "h": "International Presale Records",
+        "p": [
+          "Beyond domestic milestones, the production is setting records overseas as well. At the North American box office, advance presales have officially surpassed the USD 150 million threshold.",
+          "Historically, only two other motion pictures have managed to achieve this specific feat prior to release: Avengers: Endgame and Spider-Man: Brand New Day. Notably, those titles reached this target only on the eve of their premieres, whereas Doomsday achieved it with nearly two weeks still to spare."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday is witnessing extraordinary pre-release traction in India, closing in on Rs 100 crore in advance ticket sales and breaking into the top four Hollywood openings nationwide. English-language screenings and metropolitan regions like Maharashtra are driving the bulk of these historic early sales ahead of the December 17 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date is December 17",
+      "Total advance gross stands at Rs 97 crore",
+      "Advance collection excluding blocked seats is Rs 85 crore",
+      "Day 1 advance collections stand at Rs 38.21 crore",
+      "Friday collections are at Rs 18.54 crore",
+      "Saturday collections are at Rs 21.81 crore",
+      "Sunday collections stand at Rs 19.38 crore",
+      "Premium-format tickets average Rs 1,239",
+      "Standard-format tickets average Rs 571",
+      "English-language markets account for around 82 per cent of gross advance collections",
+      "English version has earned Rs 75.71 crore from 9,875 shows",
+      "Hindi collections are estimated at Rs 12.77 crore",
+      "Tamil version has grossed Rs 3.32 crore",
+      "Telugu collections are approximately Rs 62.96 lakh",
+      "Maharashtra contributed Rs 21.22 crore",
+      "Delhi contributed Rs 15.36 crore",
+      "Karnataka recorded Rs 14.46 crore",
+      "North American presales crossed USD 150 million",
+      "Avatar: The Way of Water opened to an estimated Rs 40-41 crore",
+      "Avengers: Endgame opened to Rs 53.55 crore in 2019",
+      "Spider-Man: Brand New Day set a benchmark with Rs 60.17 crore"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "James Cameron"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avatar: The Way of Water",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr",
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136470075,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers Doomsday Advance Booking Crosses Major Milestone in India",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T09:10:56+05:30"
+  },
+  "1tphfcm": {
+    "id": "1tphfcm",
+    "type": "news",
+    "headline": "Jeff Fahey and Mena Suvari Feature in Trailer for Meta Horror Film Rough Draft",
+    "dek": "Uncork'd Entertainment drops the official trailer for the upcoming meta horror movie Rough Draft, starring Jeff Fahey and Mena Suvari, ahead of its digital release.",
+    "body": [
+      {
+        "h": "Introduction to the Trailer",
+        "p": [
+          "Uncork'd Entertainment has officially released the preview footage for the upcoming meta horror picture titled Rough Draft. The project brings together veteran performers in a chilling narrative about the dangers of artistic creation.",
+          "Fans of psychological horror can now view the promotional clip online, offering a glimpse into the terrifying premise before the feature becomes available for digital purchase and rental."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline centers on an author named Michael who faces severe writer's block while attempting to finish an overdue horror book. As he continually deletes and revises the conclusion, he discovers that his literary choices directly impact the physical world.",
+          "A group of teenagers inside the story finds themselves stalked by an unknown killer. Every single edit Michael makes on his keyboard dictates who survives and who perishes in this lethal game."
+        ]
+      },
+      {
+        "h": "Cast Members",
+        "p": [
+          "Actor Jeff Fahey takes on the leading role of the struggling writer Michael. He is joined by Mena Suvari, who stars alongside him in this tense genre piece.",
+          "The supporting cast further features performances by Lochlyn Munro and Siena Bjornerud, rounding out the ensemble for the terrifying ordeal."
+        ]
+      },
+      {
+        "h": "Filmmaking Team",
+        "p": [
+          "The production was brought to life by filmmaker Michael Caissie. He assumed dual responsibilities for the project by handling both the writing and the direction of the feature.",
+          "Caissie crafted the intricate meta narrative where the boundaries between fictional storytelling and tangible reality completely disintegrate."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "The distributor Uncork'd Entertainment scheduled the digital rollout for the film to take place on December 8th. Audiences will be able to stream and purchase the title online starting this coming Tuesday."
+        ]
+      },
+      {
+        "h": "Genre Significance",
+        "p": [
+          "The picture embraces the meta horror subgenre by playing with the concept of creators interacting with their own art. By giving a writer godlike control over fictional lives that suddenly become real, the film explores unique psychological terror."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Uncork'd Entertainment has dropped the trailer for the meta horror movie Rough Draft, starring Jeff Fahey and Mena Suvari. Written and directed by Michael Caissie, the film follows a blocked author whose revisions to his horror novel bring deadly real-world consequences for trapped teenagers ahead of its December 8th digital release."
+        ]
+      }
+    ],
+    "facts": [
+      "Jeff Fahey stars as Michael in Rough Draft",
+      "Mena Suvari stars in Rough Draft",
+      "Lochlyn Munro stars in Rough Draft",
+      "Siena Bjornerud stars in Rough Draft",
+      "Michael Caissie wrote and directed Rough Draft",
+      "Uncork'd Entertainment is releasing the film",
+      "Rough Draft arrives on digital platforms on December 8th"
+    ],
+    "entities": {
+      "people": [
+        "Jeff Fahey",
+        "Mena Suvari",
+        "Michael Caissie",
+        "Lochlyn Munro",
+        "Siena Bjornerud",
+        "Amie Cranswick"
+      ],
+      "titles": [
+        "Rough Draft"
+      ]
+    },
+    "keywords": [
+      "Rough Draft film",
+      "Jeff Fahey Rough Draft",
+      "Mena Suvari Rough Draft",
+      "Michael Caissie horror movie"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/ROUGH-DRAFT-6-1.jpg",
+        "caption": "Jeff Fahey and Mena Suvari Feature in Trailer for Meta Horror Film Rough Draft",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 04:00:42 +0000"
   }
 };
