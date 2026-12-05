@@ -1,6 +1,6 @@
 {
  "bucket": "54",
- "count": 84,
+ "count": 85,
  "titles": {
   "movie:1015154": {
    "backdrop_path": "/i0YlPmyAfjxWJczVqK0MP88XKU4.jpg",
@@ -1185,6 +1185,170 @@
    "type": "movie",
    "vote_average": 7.194,
    "vote_count": 409
+  },
+  "movie:13354": {
+   "backdrop_path": "/b3YTgRg33zNzn60Fi44Z1LpwAUO.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Fred Jones / Scooby-Doo (voice)",
+     "n": "Frank Welker"
+    },
+    {
+     "c": "Shaggy Rogers (voice)",
+     "n": "Casey Kasem"
+    },
+    {
+     "c": "Daphne Blake (voice)",
+     "n": "Grey DeLisle"
+    },
+    {
+     "c": "Velma Dinkley (voice)",
+     "n": "Mindy Cohn"
+    },
+    {
+     "c": "Minga (voice)",
+     "n": "Kim Mai Guest"
+    },
+    {
+     "c": "Alphonse LaFleur (voice)",
+     "n": "René Auberjonois"
+    },
+    {
+     "c": "Professor Jeffries (voice)",
+     "n": "Alfred Molina"
+    },
+    {
+     "c": "Pemba Shepra (voice)",
+     "n": "James Sie"
+    },
+    {
+     "c": "The High Lama (voice)",
+     "n": "James Hong"
+    },
+    {
+     "c": "Dell Chillman / Pilot (voice)",
+     "n": "Jeff Bennett"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Joe Sichta"
+   ],
+   "genres": [
+    "Family",
+    "Comedy",
+    "Animation",
+    "Adventure",
+    "Mystery"
+   ],
+   "id": 13354,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "The gang's vacation to Paris takes a wrong turn when Scooby and Shaggy miss their flight and end up on a skydiving expedition in the Himalayas. To make matters worse, upon arrival they must outrun the Abominable Snowmonster.",
+   "popularity": 2.668,
+   "poster_path": "/n1SgvnX4SJ6gZEpDSQEbcmQOslJ.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Now TV Cinema"
+    },
+    {
+     "name": "ITVX Premium"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-05",
+   "release_date": "2007-08-31",
+   "revenue": 0,
+   "runtime": 73,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "A chilling adventure!",
+   "title": "Chill Out, Scooby-Doo!",
+   "trailer": {
+    "key": "pHnhS55WEIE",
+    "name": "Digital Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.362,
+   "vote_count": 300
   },
   "movie:13554": {
    "backdrop_path": "/6v594uUI5VOBjdlxiV0d6EOjvW.jpg",

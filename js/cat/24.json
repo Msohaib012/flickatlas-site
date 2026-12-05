@@ -1,6 +1,6 @@
 {
  "bucket": "24",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:10424": {
    "backdrop_path": "/dAWlWircXrlnMjsVZSyb7vgMlIo.jpg",
@@ -1327,6 +1327,108 @@
    "type": "movie",
    "vote_average": 6.058,
    "vote_count": 311
+  },
+  "movie:13524": {
+   "backdrop_path": "/oy6iVutVLwR4nj4iykeie0vsbXe.jpg",
+   "budget": 6500000,
+   "cast": [
+    {
+     "c": "Lt. Col. Daniel Kiley",
+     "n": "Henry Fonda"
+    },
+    {
+     "c": "Col. Martin Hessler",
+     "n": "Robert Shaw"
+    },
+    {
+     "c": "Maj. Gen. Grey",
+     "n": "Robert Ryan"
+    },
+    {
+     "c": "Col. Pritchard",
+     "n": "Dana Andrews"
+    },
+    {
+     "c": "Sgt. Guffy",
+     "n": "Telly Savalas"
+    },
+    {
+     "c": "Sgt. Duquesne",
+     "n": "George Montgomery"
+    },
+    {
+     "c": "Lt. Schumacher",
+     "n": "Ty Hardin"
+    },
+    {
+     "c": "Louise",
+     "n": "Pier Angeli"
+    },
+    {
+     "c": "Elena",
+     "n": "Barbara Werle"
+    },
+    {
+     "c": "Maj. Wolenski",
+     "n": "Charles Bronson"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Ken Annakin"
+   ],
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "id": 13524,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "In the winter of 1944, the Allied Armies stand ready to invade Germany at the coming of a New Year. To prevent it, Hitler orders an all-out offensive to re-take French territory and capture the major port city of Antwerp.",
+   "popularity": 3.8928,
+   "poster_path": "/vNEw6H6St25991C0a8r6AQKTdqi.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-05",
+   "release_date": "1965-12-16",
+   "revenue": 11118000,
+   "runtime": 169,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "de"
+   ],
+   "status": "Released",
+   "tagline": "Warner Bros.' super action show of shows!",
+   "title": "Battle of the Bulge",
+   "trailer": {
+    "key": "mdjau_yi5AY",
+    "name": "Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.863,
+   "vote_count": 300
   },
   "movie:13824": {
    "backdrop_path": "/iTjl4y7ZOP79GBMAiNtqz6mpAxq.jpg",

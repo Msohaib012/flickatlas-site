@@ -1,6 +1,6 @@
 {
  "bucket": "12",
- "count": 67,
+ "count": 68,
  "titles": {
   "movie:10012": {
    "backdrop_path": "/aJ4s9UjVdmkmsnx9NHpmdUqZxlz.jpg",
@@ -5583,6 +5583,186 @@
    "type": "movie",
    "vote_average": 5.755,
    "vote_count": 398
+  },
+  "movie:547012": {
+   "backdrop_path": "/vLI1uQuvk3lUnTWER0bJ9RSRnKM.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Peg Dahl",
+     "n": "Zoey Deutch"
+    },
+    {
+     "c": "Kathy",
+     "n": "Judy Greer"
+    },
+    {
+     "c": "Graham",
+     "n": "Jermaine Fowler"
+    },
+    {
+     "c": "Wizz",
+     "n": "Jai Courtney"
+    },
+    {
+     "c": "JJ",
+     "n": "Noah Reid"
+    },
+    {
+     "c": "Frances",
+     "n": "Lusia Strus"
+    },
+    {
+     "c": "Backer",
+     "n": "Lorrie Odom"
+    },
+    {
+     "c": "Prakash",
+     "n": "Raymond Ablack"
+    },
+    {
+     "c": "Mitch",
+     "n": "Nicholas Carella"
+    },
+    {
+     "c": "Jin",
+     "n": "Paulyne Wei"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Tanya Wexler"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "id": 547012,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Set in the underworld of debt-collecting, homegrown hustler Peg Dahl will do anything to escape Buffalo, NY.",
+   "popularity": 2.2107,
+   "poster_path": "/7ecianrsS9xYzqoAtVIW8tMcbIX.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Cinemax Amazon Channel"
+    },
+    {
+     "name": "Cinemax Apple TV channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png",
+     "name": "Cinemax Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/eArBCdklkA9DKiESboGkyv3rVQ7.png",
+     "name": "Cinemax Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-05",
+   "release_date": "2020-02-14",
+   "revenue": 29118,
+   "runtime": 95,
+   "source": "catalogue",
+   "spoken_languages": [
+    "hu",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "You can't always take what you want",
+   "title": "Buffaloed",
+   "trailer": {
+    "key": "LrQZpeMcM5g",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.62,
+   "vote_count": 300
   },
   "movie:553512": {
    "backdrop_path": "/aQ7444JX7gefPhGJTlvilj3zG2S.jpg",
