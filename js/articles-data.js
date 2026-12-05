@@ -343108,5 +343108,415 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T12:51:34Z"
+  },
+  "1o0uql0": {
+    "id": "1o0uql0",
+    "type": "news",
+    "headline": "New Cyberpunk 2077 Board Game Slated for Release Before the End of 2027",
+    "dek": "CD Projekt Red confirms expansion of the Cyberpunk franchise with an upcoming tabletop board game launching ahead of 2027, alongside ongoing development for Cyberpunk 2 sequel.",
+    "body": [
+      {
+        "h": "Franchise Expansion in 2027",
+        "p": [
+          "Fans of the futuristic universe created by CD Projekt Red have a new tabletop experience to look forward to. A brand new Cyberpunk board game has been officially announced for release, with a window targeting a launch before the conclusion of 2027.",
+          "This upcoming board game adds another layer to the expansive multimedia franchise, giving enthusiasts a new way to engage with the dark, neon-drenched themes of the original digital property while waiting for future software titles."
+        ]
+      },
+      {
+        "h": "Background on CD Projekt Red",
+        "p": [
+          "CD Projekt Red originally launched the critically acclaimed Cyberpunk 2077 back in 2020. Over the years, the studio has continued to build and refine the universe through updates, expansions, and adjacent media projects.",
+          "The Polish developer is currently managing multiple major productions simultaneously, balancing their efforts across various highly anticipated internal projects and upcoming franchise continuations."
+        ]
+      },
+      {
+        "h": "Development Status of Cyberpunk 2",
+        "p": [
+          "Earlier this year, CD Projekt Red officially confirmed that a follow-up to Cyberpunk 2077, often referred to as Cyberpunk 2, is actively in the works. Studio representatives noted that hundreds of employees are currently assigned to the project.",
+          "While the development team is steadily growing, the company has emphasized that it is still far too early to predict an official release window or timeline for the ambitious video game sequel."
+        ]
+      },
+      {
+        "h": "Balancing The Witcher 4 and Cyberpunk",
+        "p": [
+          "Alongside the Cyberpunk sequel, CD Projekt Red is heavily invested in producing The Witcher 4, which currently commands a larger share of the studio's active workforce and resources.",
+          "The highly anticipated next installment in the fantasy franchise is currently expected to launch in 2028, preceding any potential arrival date for the next major Cyberpunk video game."
+        ]
+      },
+      {
+        "h": "The Broader Gaming Landscape",
+        "p": [
+          "The gaming industry has experienced a blockbuster period highlighted by major releases such as Rockstar's Grand Theft Auto VI, which shattered records by selling $4 billion in copies during its initial days.",
+          "Other notable interactive titles capturing global attention include IO Interactive's James Bond adventure 007 First Light, starring Patrick Gibson, as the medium continues to push boundaries across digital and physical formats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CD Projekt Red has confirmed that a new Cyberpunk board game will arrive before the end of 2027. Meanwhile, development continues on the Cyberpunk video game sequel alongside the studio's primary focus on The Witcher 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Cyberpunk 2077 was originally released in 2020.",
+      "The new Cyberpunk board game is expected to be released before the end of 2027.",
+      "The Witcher 4 is expected to be released in 2028.",
+      "Grand Theft Auto VI sold $4 billion worth of copies in its first few days.",
+      "007 First Light stars Patrick Gibson."
+    ],
+    "entities": {
+      "people": [
+        "Patrick Gibson"
+      ],
+      "titles": [
+        "Cyberpunk 2077",
+        "The Witcher 4",
+        "Grand Theft Auto VI",
+        "007 First Light",
+        "Cyberpunk 2077: The Board Game"
+      ]
+    },
+    "keywords": [
+      "Cyberpunk 2077 board game",
+      "CD Projekt Red Cyberpunk 2",
+      "The Witcher 4 release date",
+      "Grand Theft Auto VI"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/cyberpunk-2077.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "New Cyberpunk 2077 Board Game Slated for Release Before the End of 2027",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 12:30:12 GMT"
+  },
+  "gnnjeu": {
+    "id": "gnnjeu",
+    "type": "news",
+    "headline": "Sacred Jewel Episode 1 Premieres Today on Prime Video: Release Time, Plot and Cast",
+    "dek": "Korean drama fans can finally stream the debut episode of Sacred Jewel today on Prime Video, starring Ahn Bo-hyun and Lee Sung-min.",
+    "body": [
+      {
+        "h": "Global Anticipation For The Premiere",
+        "p": [
+          "Korean drama enthusiasts have a major release to watch as Sacred Jewel premieres today on December 5. The series, known in Korean as 신의 구슬, has built significant curiosity among audiences ahead of its official debut.",
+          "With the opening episode arriving shortly, viewers across India are actively tracking release schedules and streaming availability to catch the latest series immediately upon its drop."
+        ]
+      },
+      {
+        "h": "Historical Setting And Plot",
+        "p": [
+          "The narrative transports audiences back to the year 1258 during the Goryeo Dynasty, a time when the kingdom faces imminent defeat following three decades of conflict with Mongolia.",
+          "To save the nation, a special squad receives the critical assignment of tracking down the Avalokitesvara Bead, a sacred relic possessing divine protective powers."
+        ]
+      },
+      {
+        "h": "Character Journeys And Missions",
+        "p": [
+          "Young commander and former royal guard Baek Gyeol takes charge of the dangerous expedition, teaming up with Yabyeolcho warriors including leader Choi Gu and guide Geol Seung.",
+          "For Baek Gyeol, transitioning from an elite officer to a battlefield commander brings harsh realities, forcing him to master teamwork and leadership while safeguarding the artifact."
+        ]
+      },
+      {
+        "h": "Romance And Political Intrigue",
+        "p": [
+          "Alongside the perilous quest, the historical series weaves a romantic plotline between Baek Gyeol and Princess Wang Hui, the youngest daughter of the emperor.",
+          "Their developing relationship unfolds against a complicated backdrop of intense political friction, heavy royal duties, and the ultimate struggle for the kingdom's survival."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "Ahn Bo-hyun stars as Baek Gyeol in his first lead role within a historical drama, having trained thoroughly in swordsmanship and archery for the action sequences.",
+          "Lee Sung-min portrays veteran leader Choi Gu, while Claudia Kim stars as Princess Wang Hui, and Ha Yoon-kyung features as the guide Geolseung alongside a large supporting ensemble."
+        ]
+      },
+      {
+        "h": "Streaming Schedule And Details",
+        "p": [
+          "Indian audiences can watch the series exclusively on Prime Video, with the first episode set to stream at 7:10 PM IST on December 5.",
+          "The historical drama spans 14 episodes following a regular Saturday-Sunday release pattern, with a projected conclusion date of January 17, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The premiere of Sacred Jewel arrives today on Prime Video, bringing a historical Goryeo Dynasty narrative to international and Indian viewers. Starring Ahn Bo-hyun and Lee Sung-min, the 14-episode series unfolds a high-stakes quest to secure a sacred relic."
+        ]
+      }
+    ],
+    "facts": [
+      "Sacred Jewel premieres on December 5.",
+      "The Korean title of the show is 신의 구슬.",
+      "The story is set in 1258 during the Goryeo Dynasty.",
+      "Ahn Bo-hyun plays Baek Gyeol.",
+      "Lee Sung-min plays Choi Gu.",
+      "Claudia Kim plays Princess Wang Hui.",
+      "Ha Yoon-kyung plays Geolseung.",
+      "The series has 14 episodes.",
+      "Indian viewers can watch it on Prime Video at 7:10 PM IST.",
+      "The series is scheduled to conclude on January 17, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ahn Bo-hyun",
+        "Lee Sung-min",
+        "Claudia Kim",
+        "Ha Yoon-kyung",
+        "Yoon Kyun-sang",
+        "Jung Jin-young",
+        "Bae Jung-nam",
+        "Hyun Bong-sik",
+        "Kim Do-hyun",
+        "Son Woo-hyun",
+        "Ahn Do-gyu"
+      ],
+      "titles": [
+        "Sacred Jewel",
+        "Pretty Crazy",
+        "No Other Choice",
+        "Avengers: Age of Ultron"
+      ]
+    },
+    "keywords": [
+      "Sacred Jewel Episode 1",
+      "Sacred Jewel Prime Video",
+      "Ahn Bo-hyun Sacred Jewel",
+      "Sacred Jewel release time India"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/sacredjewelep1timed1-87671796476417.jpg",
+        "caption": "Sacred Jewel Episode 1 Premieres Today on Prime Video: Release Time, Plot and Cast",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 18:46:19 +0530"
+  },
+  "ffl5xn": {
+    "id": "ffl5xn",
+    "type": "news",
+    "headline": "Winners Unveiled for Day 1 of the 2026 Asia Artists Awards in Kaohsiung",
+    "dek": "The opening night of the 2026 Asia Artist Awards celebrated top achievements across music and OTT acting, with major stars taking home grand prizes.",
+    "body": [
+      {
+        "h": "Opening Night in Kaohsiung",
+        "p": [
+          "The first evening of the 2026 Asia Artist Awards officially commenced in Kaohsiung, bringing together celebrated figures from across the entertainment industry. Artists, actors, and performers gathered to accept recognition for their remarkable contributions over the past year.",
+          "The opening ceremony focused heavily on early category winners, setting an energetic tone for the multi-day event. Attendees and fans alike tuned in to witness who would claim the night's most competitive honors."
+        ]
+      },
+      {
+        "h": "Music Daesangs and Major Winners",
+        "p": [
+          "The prestigious Album of the Year award was presented to ATEEZ for GOLDEN HOUR : Part.5. Meanwhile, RIIZE secured the coveted Stage of the Year prize, and ITZY was named Music Icon of the Year.",
+          "Additional top music honors went to groups and soloists alike, reflecting the diverse sounds shaping the current landscape. Hearts2Hearts, Naniwa Danshi, Wonpil, and Ahn Hyoseop all earned the Best Artist distinction."
+        ]
+      },
+      {
+        "h": "Acting and OTT Recognition",
+        "p": [
+          "The ceremony also highlighted excellence in television and streaming performances. Go Youn Jung triumphed by winning Best Actress of the Year in the OTT category, while Kim Seon Ho claimed the corresponding Best Actor of the Year award for OTT.",
+          "Further collaborative and individual recognition included Best Ensemble honors for Park Ji Hoon, Yoon Kyung Ho, and Lee Hong Nae for The Legend of Kitchen Soldier. Additionally, Kim Seon Hor and Go Youn Jung were named Best Couple for their work on Can This Love Be Translated?"
+        ]
+      },
+      {
+        "h": "Rookies and Rising Stars",
+        "p": [
+          "New talent received substantial spotlight during the first day of ceremonies. LNGSHOT and OURBIRTHDAY both picked up Rookie of the Year accolades in the music divisions, while TWICE's Dahyun was recognized as a Rookie of the Year in acting categories.",
+          "ITZY's Yuna was awarded Next Wave, and the Next Generation title went to IDID. These emerging acts demonstrated the strong pipeline of talent entering the global entertainment sphere."
+        ]
+      },
+      {
+        "h": "Global Trends and Special Honors",
+        "p": [
+          "Several performers were acknowledged for their international reach and cultural impact. ATEEZ's San and Choi Yena both took home the Global Hot Trend awards, while TWICE's Dahyun and TXT's Yeonjun earned the Grand Presence of K-Pop distinction.",
+          "Super Junior-D&E was recognized twice during the evening, receiving the Limitless Artist trophy and the History of K-Pop honor. Other notable recognitions included Kim Soo Hyun as Timeless Artist and Bae Jong Ok as Grand Legend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Day 1 of the 2026 Asia Artist Awards in Kaohsiung honored numerous prominent figures across the music and OTT acting sectors. Top accolades included Daesangs for ATEEZ, RIIZE, ITZY, Go Youn Jung, and Kim Seon Ho."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2026 Asia Artist Awards Day 1 took place in Kaohsiung.",
+      "ATEEZ won Album of the Year for GOLDEN HOUR : Part.5.",
+      "RIIZE won Stage of the Year.",
+      "ITZY won Music Icon of the Year.",
+      "Go Youn Jung won Best Actress of the Year - OTT.",
+      "Kim Seon Ho won Best Actor of the Year - OTT."
+    ],
+    "entities": {
+      "people": [
+        "ATEEZ",
+        "RIIZE",
+        "ITZY",
+        "Hearts2Hearts",
+        "Naniwa Danshi",
+        "Wonpil",
+        "Ahn Hyoseop",
+        "LNGSHOT",
+        "OURBIRTHDAY",
+        "TXT",
+        "Yeonjun",
+        "MONSTA X",
+        "Joohoney",
+        "NEXZ",
+        "ALLDAY PROJECT",
+        "Xdinary Heroes",
+        "WOODZ",
+        "WJSN",
+        "Dayoung",
+        "KISS OF LIFE",
+        "KickFlip",
+        "San",
+        "Choi Yena",
+        "TWICE",
+        "Dahyun",
+        "RESCENE",
+        "Yuna",
+        "IDID",
+        "Super Junior-D E",
+        "Accusefive",
+        "Wonbin",
+        "Go Youn Jung",
+        "Choo Young Woo",
+        "Moon Sang Min",
+        "Kim Seon Ho",
+        "Park Ji Hoon",
+        "Yoon Kyung Ho",
+        "Lee Hong Nae",
+        "Park Ji Hwan",
+        "Lee Da Hee",
+        "Heo Nam Jun",
+        "Bae Jong Ok",
+        "Kim Soo Hyun"
+      ],
+      "titles": [
+        "GOLDEN HOUR : Part.5",
+        "Rude!",
+        "The Legend of Kitchen Soldier",
+        "Can This Love Be Translated?"
+      ]
+    },
+    "keywords": [
+      "2026 Asia Artist Awards",
+      "Asia Artists Awards Day 1 winners",
+      "Go Youn Jung Kim Seon Ho",
+      "ATEEZ RIIZE ITZY awards"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/aaa2026Day1Winners-FI.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1799150400&amp;KeyName=kb&amp;Signature=4rtdZ2bBBlx0g2Y3tTeVsSRfLtc=",
+        "caption": "Winners Unveiled for Day 1 of the 2026 Asia Artists Awards in Kaohsiung",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 13:42:15 +0000"
+  },
+  "1i1empt": {
+    "id": "1i1empt",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Day 2: Salman Khan Starrer Earns ₹ 4.12 Crore",
+    "dek": "Salman Khan's latest action drama Maatrubhumi witnessed modest growth on its second day at the ticket windows, facing stiff competition from Shraddha Kapoor's Eetha.",
+    "body": [
+      {
+        "h": "Modest Growth on Day Two",
+        "p": [
+          "The Salman Khan action feature Maatrubhumi has recorded slow progress following its theatrical debut, posting limited momentum during its second day in cinemas. Box office tracking indicates that the feature brought in ₹ 4.12 crore by early evening, reflecting a sluggish trajectory compared to expectations surrounding a major holiday-style vehicle.",
+          "This incremental addition builds upon a subdued opening day, bringing the accumulated box office haul to a lower bracket than typical high-profile entries from the lead star."
+        ]
+      },
+      {
+        "h": "Opening Figures and Clashes",
+        "p": [
+          "Upon arriving in theatres on Friday after enduring multiple postponement hurdles, the feature registered an opening figure of ₹ 6.75 crore. Analysts noted this debut as the second lowest opening for the actor, sitting just above his previous release Antim.",
+          "The project also landed in cinemas alongside Eetha, another major title fronted by Shraddha Kapoor, which successfully captured a significant portion of audience attention and established a stronger lead during the opening weekend."
+        ]
+      },
+      {
+        "h": "Comparison With Previous Releases",
+        "p": [
+          "When evaluated against past outings, the current numbers trail far behind Salman Khan's earlier theatrical arrivals. His previous 2025 release Sikandar had demonstrated robust momentum by pulling in ₹ 29 crore by its second day of exhibition.",
+          "Meanwhile, Antim had finished its second day with ₹ 5 crore, a marker that the current feature was projected to surpass by the conclusion of its second evening."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Maatrubhumi is helmed by director Apoorva Lakhia and backed financially under the banner of Salman Khan Films. Alongside the lead star, the ensemble features Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang in notable roles.",
+          "The narrative of the film takes inspiration from the 2020 border skirmishes between India and China, reflecting the military confrontation involving soldiers of the 16 Bihar Regiment at the Line of Actual Control."
+        ]
+      },
+      {
+        "h": "Production Delays and Adjustments",
+        "p": [
+          "The journey to the big screen involved several scheduling obstacles, primarily driven by the lead actor's television commitments. Because the star had to remain based in Mumbai to host the reality program Bigg Boss, production teams were forced to alter their original blueprints.",
+          "Plans for extensive filming in Ladakh were curtailed, leading the crew to shoot sequences inside a studio setting instead. This pivot necessitated heavier reliance on computer-generated visual effects, extending the post-production timeline and postponing the planned April premiere."
+        ]
+      },
+      {
+        "h": "Critical Reception and Tone",
+        "p": [
+          "Reviews for the film have leaned toward mixed responses, with critics pointing out an abundance of high-octane dramatic beats and dialogue tailored strictly for audience applause. Reviewers highlighted specific stylistic choices, such as a musical sequence where opposing military forces momentarily bond over a tune.",
+          "Critics remarked that these stylistic sequences leaned heavily into emotional manipulation, attempting to dictate viewer sentiment rather than allowing narrative tension to develop naturally."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's theatrical feature Maatrubhumi has recorded a slow box office run following its Friday release, earning ₹ 4.12 crore on its second day to reach a total of ₹ 10.87 crore. Facing competition from Shraddha Kapoor's Eetha and mixed critical reception, the Apoorva Lakhia-directed project trails far behind the second-day earnings of the star's earlier releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released in theatres on Friday after facing several delays.",
+      "The film collected ₹ 6.75 crore on its first day of release.",
+      "Maatrubhumi earned ₹ 4.12 crore on its second day by 7 PM according to Sacnilk.",
+      "The total box office collection of the film stands at ₹ 10.87 crore.",
+      "Sikandar collected ₹ 29 crore on its second day of release in 2025.",
+      "Antim had minted ₹ 5 crore on its second day of release.",
+      "Maatrubhumi is directed by Apoorva Lakhia.",
+      "The film is produced by Salman Khan under the Salman Khan Films banner.",
+      "Maatrubhumi stars Salman Khan, Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang.",
+      "The film is loosely based on the 2020 China-India skirmishes involving soldiers of the Indian Army's 16 Bihar Regiment."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Eetha",
+        "Antim",
+        "Sikandar"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi day 2 collection",
+      "Apoorva Lakhia film",
+      "Maatrubhumi collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Maatrabhumi_1796475468006_jv4g_1796475468159_UkpM_ee9aefbb-e08b-44ca-93e3-660ea97769d9_PwDX.jpg",
+        "caption": "Maatrubhumi Box Office Day 2: Salman Khan Starrer Earns ₹ 4.12 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 18:42:48 +0530"
   }
 };
