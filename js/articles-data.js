@@ -343981,5 +343981,533 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 14:15:19 GMT"
+  },
+  "1vjiku8": {
+    "id": "1vjiku8",
+    "type": "news",
+    "headline": "Khushi Episode 84 — Watch Online on HUM TV",
+    "dek": "Khushi episode 84 aired on 2026-12-05 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Khushi Episode 84 aired on 2026-12-05 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=HzJGgCmHZVY"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Khushi ki tabiyat kharab hone aur hospital jane ka zikr hota hai, aur yeh bhi bataya jata hai ke usne Saim ki dusri shadi ka sadma liya hai. Saim apni ammi ke paas jakar apne is faislay aur apni halat par maafi maangta hai. Ammi Saim se kehti hain ke wo Khushi ko wapas ghar le aaye. Iske baad, Ghar mein Amna aur bhabhi ke darmiyan kuch taqraar hoti hai jab bhabhi amna ko kisi kaam se mana karti hain, aur ammi aakar sab ko samjhati hain. Saim jab Amna ko lene ke liye ata hai, to wo Amna ko wapas ghar le jane ki koshish karta hai, aur bhabhi ke sath bhi ek telkh lamha pesh ata hai jahan wo naraz hokar jane ki zid karti hain. Akhir mein, Saim aur Khushi ki kuch khubsurat baatein aur unke rishtay ke hawale se aam guftagu dikhayi jati hai, jabke episode ka ikhtitam ek jazbati aur udaas mahol mein hota hai jahan Khushi aur Saim apne halat par ghaur kar rahe hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Khushi Episode 84 aired on 2026-12-05.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=HzJGgCmHZVY",
+      "YouTube views: 183,912.",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Khushi"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/HzJGgCmHZVY/hqdefault.jpg",
+        "caption": "Khushi Episode 84",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-05T15:00:27Z"
+  },
+  "1l7vbir": {
+    "id": "1l7vbir",
+    "type": "news",
+    "headline": "Mera Ghar Episode 19 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 19 aired on 2026-12-05 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 19 aired on 2026-12-05 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=T9FtB8iJ3dM"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Sameera apne hone wale rishtay aur walima ke kapron ke designs ke baray mein kisi se phone par baat karti hai. Woh wahan Maryam ki taraf se kaam mein masroof hone aur papers ki wajah se abhi milne se inkar karti hai. Maryam apne kamre mein pareshan baithi hai aur apni walida se baat karti hai, jo use araam karne ka kehti hain.\n\nBaad mein, Maryam ke walid, Junaid, ghar aate hain aur Maryam se milte hain. Junaid unhe batate hain ke unhon ne Farial ki shadi ke liye jo qarz liya tha, uske kuch paise wapas karna abhi baaki hain. Junaid ki ye baat sun kar Maryam pareshan ho jati hai aur uske dil mein apne walid ki fikar aur unki majbooriyon ka ehsas barh jata hai.\n\nDusri taraf, Sameera aur uske hone wale shohar Farial aur unke rishtay ke baray mein baat karte hain. Woh university mein bhi nazar aate hain jahan Shehryar Maryam se milne ki koshish karta hai, lekin Maryam use apne se door rehne ko kehti hai.\n\nEpisode ka sabse bara twist tab aata hai jab Junaid ke walid (Maryam ke dada) aur Junaid ke qarz ki wajah se police unhe giraftar karke thaaney le jati hai. Yeh khabar ghar walon tak pahonchti hai aur poora ghar dehshat mein doob jata hai. Maryam aur uski walida pareshan ho kar darr jati hain. Junaid thaaney mein police officer se behas karta hai ke uske walid bayqasoor hain.\n\nEpisode ke aakhri lamhat mein, Maryam aur uski walida qarz chukane ke liye apne zevar aur bangles bechne ka faisla karti hain, taqreeban sab kuch daaw par lag jata hai. Episode ishi tension bhare mahaul aur cliffhanger par khatam hota hai jahan ghar walon ki mushkilat mazeed barh jati hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 19 aired on 2026-12-05.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=T9FtB8iJ3dM",
+      "YouTube views: 1,812.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/T9FtB8iJ3dM/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 19",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-05T15:00:22Z"
+  },
+  "yhdw8z": {
+    "id": "yhdw8z",
+    "type": "news",
+    "headline": "Actor Rishikanth Issues Warning Against Social Media Impersonators Following Recent Successes",
+    "dek": "Following the success of Modha Rathri and Dorothy, actor Rishikanth has cautioned his supporters and industry contacts about fraudulent accounts making unauthorized commitments in his name.",
+    "body": [
+      {
+        "h": "Addressing Fraudulent Accounts",
+        "p": [
+          "Actor Rishikanth has taken to social media to caution the public against individuals falsely impersonating him online. The warning follows a surge in fraudulent activity where impostors have attempted to make unauthorized commitments regarding his professional availability.",
+          "The performer shared an official statement to clarify his authentic communication channels. He urged well-wishers and industry professionals to exercise caution and thoroughly verify any profile claiming to represent him before responding to requests."
+        ]
+      },
+      {
+        "h": "Gratitude For Recent Success",
+        "p": [
+          "The security clarification comes on the heels of major career milestones for the actor. Rishikanth recently celebrated the positive reception of his films Modha Rathri and Dorothy, which have significantly elevated his profile over the past few months.",
+          "Reflecting on the overwhelming response, the performer thanked audiences for their affection during promotional tours and theatre visits. He noted that the journey over the last three months has been a shared victory with his supporters."
+        ]
+      },
+      {
+        "h": "Managing Professional Enquiries",
+        "p": [
+          "With increased visibility comes a massive influx of messages, fan wishes, and business proposals. Rishikanth acknowledged that the growing volume of outreach made it necessary to streamline how people contact him.",
+          "To combat confusion, the actor has outlined specific digital touchpoints. He officially listed his authenticated social media handles alongside two distinct email pathways designated for business proposals and messages from supporters."
+        ]
+      },
+      {
+        "h": "Handling Unverified Communications",
+        "p": [
+          "The performer stressed the importance of ignoring unverified contact numbers, profiles, and alternative messaging platforms. He warned that unauthorized entities claiming official representation could easily mislead trusting individuals.",
+          "By publishing his verified channels, Rishikanth aims to protect both everyday supporters and industry peers from falling victim to scams, ensuring all legitimate engagements go through proper channels."
+        ]
+      },
+      {
+        "h": "Career Comparisons And Attention",
+        "p": [
+          "The actor's recent performances have sparked widespread industry discussions and audience praise. Some viewers have even drawn comparisons between Rishikanth and Superstar Rajinikanth, though the actor has previously downplayed such remarks during media interactions.",
+          "Despite the heightened scrutiny and attention accompanying his back-to-back releases, Rishikanth remains focused on maintaining transparency and protecting his professional reputation from identity misuse."
+        ]
+      },
+      {
+        "h": "Teasing Future Projects",
+        "p": [
+          "Beyond addressing security concerns, the actor offered a brief preview of his professional future. Rishikanth expressed excitement regarding several interesting ventures currently in development.",
+          "While he withheld specific titles and collaborator names, he confirmed that the respective production houses will share official updates regarding these upcoming works when the time is right."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Rishikanth issued a public warning on social media regarding impostors making unauthorized commitments in his name after the success of his films Modha Rathri and Dorothy. To prevent confusion from fraudulent accounts, he published his verified social media handles and official email channels for professional enquiries while teasing new projects in development."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Rishikanth issued a public warning on Friday.",
+      "The warning follows the success of his recent releases Modha Rathri and Dorothy.",
+      "The actor revealed that an individual has been using his identity to make unauthorized commitments regarding event availability.",
+      "Rishikanth has two separate email communication channels to manage professional enquiries and messages."
+    ],
+    "entities": {
+      "people": [
+        "Rishikanth",
+        "Rajinikanth",
+        "Rohit Panikker",
+        "Karthik Subbaraj",
+        "Arulnithi",
+        "Mamta Mohandas"
+      ],
+      "titles": [
+        "Modha Rathri",
+        "Dorothy",
+        "My Dear Sister"
+      ]
+    },
+    "keywords": [
+      "Rishikanth",
+      "Modha Rathri",
+      "Dorothy",
+      "Rishikanth impersonators"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/rishikanth-warns-against-impersonators-after-modha-rathri-and-dorothy-success1796463457.jpg",
+        "caption": "Actor Rishikanth Issues Warning Against Social Media Impersonators Following Recent Successes",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-05T15:18:21+05:30"
+  },
+  "1j8ub7p": {
+    "id": "1j8ub7p",
+    "type": "news",
+    "headline": "HBO's Harry Potter Series to Introduce Original Character Named Edda",
+    "dek": "A talent agency listing reveals that Andor actress Josie Walker has joined the upcoming HBO series as an entirely new character not found in J.K. Rowling's books.",
+    "body": [
+      {
+        "h": "Breaking Away From the Source Material",
+        "p": [
+          "One of the major selling points for HBO's upcoming television adaptation of Harry Potter has been its promise to deliver a much more faithful recreation of J.K. Rowling's famous novels. By utilizing a serialized format with significantly more runtime than the feature films, the production has ample opportunity to explore corners of the Wizarding World that previous adaptations glossed over. This structure has already allowed the series to bring several book characters to the screen for the very first time.",
+          "However, a recent casting discovery indicates that the creative team is willing to diverge from the published pages when necessary. While fans expected a strict page-to-screen translation, a newly surfaced piece of casting information confirms the introduction of a brand-new figure who never existed in the original literature."
+        ]
+      },
+      {
+        "h": "The Mysterious Casting of Josie Walker",
+        "p": [
+          "The revelation came to light through the client profile of actress Josie Walker on the London-based talent agency website Hamilton Hodell. According to her online resume, Walker has secured a role in the first season of the HBO project, portraying a character named Edda. The listing also associates her involvement with Succession director and executive producer Mark Mylod, who is attached to direct.",
+          "HBO has not yet made an official announcement regarding Walker's participation, and specific details about her role remain closely guarded. Because Edda does not appear in any of the seven original novels or the eight feature films, she stands out as the first entirely original character discovered in the reboot so far."
+        ]
+      },
+      {
+        "h": "Contrasting With Previously Omitted Book Characters",
+        "p": [
+          "The inclusion of an entirely new invention is particularly fascinating given how much publicity HBO has directed toward previously overlooked characters from the books. Prominent casting additions for the reboot include Peter Serafinowicz as the poltergeist Peeves, Harry Gilby as Charlie Weasley, and Richard Durden as Professor Binns, all of whom were famously omitted from the cinematic adaptations.",
+          "While those additions fulfill the promise of bringing previously missing literary material to life, Walker's character represents a starkly different creative path. Instead of rescuing a sidelined book character, the production has chosen to invent someone entirely fresh for the television medium."
+        ]
+      },
+      {
+        "h": "Speculating on Edda's Role in the Wizarding World",
+        "p": [
+          "With official details scarce, fans and observers have begun speculating about where Edda might fit into the narrative. Theories suggest she could be linked to an expanded Ministry of Magic storyline, the Nicolas Flamel subplot, or perhaps a sequence set entirely within the Muggle world.",
+          "It is worth noting that Walker was notably absent from the Hogwarts faculty promotional image released by HBO on December 1. While this omission does not entirely rule out a connection to the magical school, it deepens the mystery surrounding her function in the story."
+        ]
+      },
+      {
+        "h": "Precedent for Creative Liberties in the Franchise",
+        "p": [
+          "Creating original characters for screen adaptations within this franchise is not entirely unprecedented. The original Warner Bros. film series occasionally took creative liberties, most notably introducing Nigel Wolpert, a young Gryffindor student who first appeared in the 2005 adaptation of Harry Potter and the Goblet of Fire.",
+          "Such additions have historically helped bridge narrative gaps or populate background scenes where the books provided sparse detail. The television format offers even greater latitude to expand upon the environment without contradicting established canon."
+        ]
+      },
+      {
+        "h": "Background of the Cast and Creative Direction",
+        "p": [
+          "Josie Walker arrives with a strong theatrical and television background, having earned three Olivier Award nominations and appeared as a Force Healer in the second season of Andor. Furthermore, she possesses prior experience within the franchise having contributed to Audible's full-cast audiobook productions.",
+          "Although returning franchise figure Warwick Davis previously described the HBO project as more faithful to the source material than the original movies, room clearly remains for original contributions. Dedicating an entire season to the first novel gives creators plenty of breathing room to flesh out unexplored subplots."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A talent agency listing reveals that actress Josie Walker has joined HBO's upcoming Harry Potter series to play a character named Edda, who does not appear in the original books. While the series has largely focused on adapting previously omitted literary elements, this marks the first known entirely original character introduced to the adaptation."
+        ]
+      }
+    ],
+    "facts": [
+      "Josie Walker has joined the cast of HBO's Harry Potter series as a character named Edda.",
+      "The casting was discovered through a client profile at London-based talent agency Hamilton Hodell.",
+      "Edda does not appear in J.K. Rowling's seven novels or the eight original movies.",
+      "Mark Mylod is credited as her director and serves as a Succession director and executive producer.",
+      "Other notable casting additions for the series include Peter Serafinowicz as Peeves, Harry Gilby as Charlie Weasley, and Richard Durden as Professor Binns."
+    ],
+    "entities": {
+      "people": [
+        "Omar Faruque",
+        "J.K. Rowling",
+        "Josie Walker",
+        "Mark Mylod",
+        "Peter Serafinowicz",
+        "Harry Gilby",
+        "Richard Durden",
+        "Nicolas Flamel",
+        "Nigel Wolpert",
+        "Janet McTeer",
+        "John Lithgow",
+        "Albus Dumbledore",
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "Minerva McGonagall",
+        "Francesca Gardiner",
+        "Neil Blair",
+        "Jon Brown",
+        "David Heyman",
+        "Ruth Kenley-Letts",
+        "Laura Neal",
+        "Warwick Davis"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Andor",
+        "Succession",
+        "Harry Potter and the Goblet of Fire",
+        "Harry Potter and the Philosopher s Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO series",
+      "Josie Walker Harry Potter",
+      "Edda Harry Potter character",
+      "HBO Harry Potter cast"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/03/paapa-essiedu-severus-snape-hbo-harry-potter.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "HBO's Harry Potter Series to Introduce Original Character Named Edda",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 14:46:30 GMT"
+  },
+  "1wgk7tg": {
+    "id": "1wgk7tg",
+    "type": "news",
+    "headline": "Salman Khan Reveals His Modest Beginnings And First Paycheck Of Rs 35",
+    "dek": "Bollywood superstar Salman Khan looks back at his earliest earnings, modest financial goals, and the lingering work ethic shaped by decades in the film industry.",
+    "body": [
+      {
+        "h": "Early Aspirations and Modest Financial Goals",
+        "p": [
+          "Even though Salman Khan stands as one of the most prominent and highest-paid actors in the Indian film industry today, his original career ambitions were remarkably simple. During a recent conversation with interviewer Nayandeep Rakshit, the celebrated actor reflected on a time when his only major financial goal was to accumulate a total of ten lakh rupees through his work.",
+          "Reflecting on his journey, Salman shared that he successfully crossed that specific financial milestone many decades ago. He noted that achieving this target long ago has provided him with a lasting sense of inner security and peace of mind, knowing that even if he were to lose his current fortunes, he would still remain ahead from where he started."
+        ]
+      },
+      {
+        "h": "The First Paycheck at the Taj Mahal Hotel",
+        "p": [
+          "Long before securing leading roles in blockbuster Bollywood features, Salman earned his very first paycheck as a stage performer. He received a modest sum of thirty-five rupees for taking part in a dance routine hosted at the renowned Taj Mahal Hotel.",
+          "Recounting the experience with amusement, the actor admitted he lacked polished dancing skills during his youth. Because of his limited proficiency as a dancer, the organizers positioned him far in the back row during the performance so he would not stand out."
+        ]
+      },
+      {
+        "h": "A Lifelong Fear of Joblessness",
+        "p": [
+          "Despite spending over thirty years building a stellar career in cinema, Salman confessed that his early struggles with unemployment left a permanent psychological mark. He recalled periods in his youth when finding a steady acting job proved exceedingly difficult.",
+          "This historical scarcity of work created a deep-seated anxiety that persists to this day. The actor explained that the fear of remaining idle has stayed etched in his mind, making him feel as though he could suddenly find himself without a job at any moment."
+        ]
+      },
+      {
+        "h": "Work Ethic and Gratitude",
+        "p": [
+          "Because of the hardship he experienced while trying to break into the industry, Salman views taking time off or turning down professional offers as an act of ingratitude. Working consistently has been his fervent prayer and wish ever since he was fifteen years old.",
+          "Given how intensely he desired a career in entertainment during his youth, skipping work now feels completely unjustified to him. This profound sense of appreciation for his career longevity dictates his relentless dedication to his ongoing film projects."
+        ]
+      },
+      {
+        "h": "Box Office Reception of Maatrubhumi",
+        "p": [
+          "In parallel with his personal reflections, Salman's recent cinematic venture faced a challenging entry at the box office. Maatrubhumi: May War Rest in Peace opened to a modest commercial response across theaters in the country.",
+          "The war drama brought in six point seventy-five crore net and eight crore gross domestically on its very first day. Meanwhile, its worldwide gross collections reached eleven point seventy-five crore, which included three point seventy-five crore generated from international overseas markets."
+        ]
+      },
+      {
+        "h": "Background of the War Drama",
+        "p": [
+          "Directed by Apoorva Lakhia and backed by Salman Khan Films, Maatrubhumi: May War Rest in Peace draws inspiration from the real-life two thousand and twenty Galwan Valley clash between Chinese and Indian military troops. The feature film initially went by the title Battle of Galwan before undergoing a title change earlier in the year.",
+          "Aside from Salman Khan, the cast features Chitrangda Singh in a prominent role. This release follows his previous cinematic outing in AR Murugadoss's film Sikandar, which arrived in theaters in March twenty-twenty-five."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood icon Salman Khan recently revealed that his first career earning was thirty-five rupees for a dance performance at the Taj Mahal Hotel, and that his early ambition was to earn ten lakh rupees. He also discussed how his early struggles with unemployment continue to drive his strong work ethic today, alongside the modest box office opening of his latest war drama film, Maatrubhumi: May War Rest in Peace."
+        ]
+      }
+    ],
+    "facts": [
+      "First earning was Rs 35 for a dance performance at Taj Mahal hotel",
+      "Targeted ambition was to earn Rs 10 lakh, achieved 30 or 40 years ago",
+      "Maatrubhumi: May War Rest in Peace collected Rs 6.75 crore net and Rs 8 crore gross on opening day in India",
+      "Worldwide gross for opening day was Rs 11.75 crore including Rs 3.75 crore from overseas",
+      "Maatrubhumi is directed by Apoorva Lakhia and produced under Salman Khan Films",
+      "Film is inspired by the 2020 Galwan Valley clash",
+      "Previous film Sikandar released in March 2025"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Nayandeep Rakshit",
+        "Apoorva Lakhia",
+        "Chitrangda Singh",
+        "AR Murugadoss"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwan",
+        "Sikandar"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Salman Khan first earning",
+      "Maatrubhumi box office collection",
+      "Salman Khan interview"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136483156,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Salman Khan Reveals His Modest Beginnings And First Paycheck Of Rs 35",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T19:45:23+05:30"
+  },
+  "b30mb1": {
+    "id": "b30mb1",
+    "type": "news",
+    "headline": "Netflix Political Thriller Trinity Sets Unwanted Rotten Tomatoes Record",
+    "dek": "The new seven-part political thriller Trinity on Netflix has debuted with dismal reviews from both critics and viewers, marking a low point for its star-studded cast.",
+    "body": [
+      {
+        "h": "The Netflix Political Thriller Trinity",
+        "p": [
+          "Netflix has expanded its catalog with a seven-part political thriller titled Trinity, though the release has faced a difficult rollout. As the streaming platform prepares for upcoming projects, including a Michael Fassbender-led project about The Kennedys scheduled for March, this new original series has drawn intense scrutiny upon its arrival.",
+          "The drama centers on naval officer Katherine Decker, played by Gugu Mbatha-Raw, who forms an alliance with the charismatic Secretary of Defense Webb Preston, portrayed by Richard Madden. Their initial professional connection and lighthearted moments quickly sour when Decker suspects Preston is tied to a dangerous and complicated conspiracy."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast and Creative Team",
+        "p": [
+          "The series boasts a prominent ensemble cast. Aside from Mbatha-Raw, known for Black Mirror, Loki, and The Morning Show, and Madden, recognized for Game of Thrones, the project features Marcia Gay Harden, JD Pardo, James Remar, Anthony Edwards, Robert Wisdom, Bruce Greenwood, Kirk Acevedo, Ben Cotton, Jason Ralph, Veena Sood, Mark O’Brien, David Lewis, Tattiawna Jones, and Roger Cross.",
+          "Trinity also marks a professional reunion between Richard Madden and series creator Jed Mercurio, who previously collaborated on the acclaimed miniseries Bodyguard. Mercurio serves as a creator and writer alongside other writers including Tolu Awosika, Letícia Ayroza, Matthew Ross Fennell, Satinder Kaur, Wendy Mericle, and Olumide Odebunmi, with direction by Michael Cuesta and Maja Vrvilo."
+        ]
+      },
+      {
+        "h": "Harsh Critical and Audience Reception",
+        "p": [
+          "Upon release, Trinity was heavily dismissed by critics and viewers alike. The critics' score rests at 19 percent based on 17 reviews, with the average of rated reviews sitting at 4.30 out of 10 and only three reviews categorized as positive.",
+          "Audience response proved similarly harsh. Viewers gave the show an average score of 22 percent based on over 100 ratings, translating to 1.7 out of 5 stars. These figures establish the series as the lowest-rated show for both leading actors across their careers."
+        ]
+      },
+      {
+        "h": "Breakdown of Criticisms",
+        "p": [
+          "Reviewers targeted the plot directly, frequently describing the premise as boring and unbelievable. Critics and viewers pointed to an abundance of clichés, weak writing, far-fetched scenes, and underwhelming acting that failed to elevate the project.",
+          "Additional complaints were directed at the direction, editing, and music. The reliance on familiar tropes made it difficult for the production to mask its on-screen shortcomings, leaving the political narrative struggling to engage its audience."
+        ]
+      },
+      {
+        "h": "Comparison With Other 2026 Releases",
+        "p": [
+          "The low reception places Trinity alongside several other television projects that struggled with audience scores in 2026. This group includes Marshals season 1, Euphoria season 3, and the true-crime docudrama The Altruists.",
+          "Other titles sharing similar reception brackets include Pride and Prejudice, Wonka's The Golden Ticket, Newlyweds, Vanished, Scarpetta season 1, and 12 12 12, highlighting a competitive and heavily scrutinized television landscape for the streaming era."
+        ]
+      },
+      {
+        "h": "Rare Positive Reviews",
+        "p": [
+          "Despite the overwhelming wave of negative feedback, a tiny selection of reviews bucked the broader trend. One review acknowledged that parts of the plot stretch credibility while still describing the streaming offering as fast-paced and enjoyable.",
+          "That isolated perspective concluded with an expression of hope for a potential Trinity season 2. However, critics noted that such sentiment remains an extreme outlier for a starry endeavor that largely missed the mark."
+        ]
+      },
+      {
+        "h": "Availability and Status",
+        "p": [
+          "All episodes of Trinity are currently available to stream on Netflix. The show carries a TV-MA rating and spans genres including drama, war, politics, crime, and thriller.",
+          "With its arrival on December 1, 2026, the series wraps up a notable portion of Netflix's late-year slate, even as the platform looks forward to future high-profile releases."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's new seven-part political thriller Trinity has debuted to overwhelmingly negative reviews from both critics and audiences, setting an unwanted career-low record for stars Gugu Mbatha-Raw and Richard Madden. Despite a high-profile cast and a creative reunion with Bodyguard creator Jed Mercurio, the series faced heavy criticism for its unbelievable plot, clichés, and weak writing."
+        ]
+      }
+    ],
+    "facts": [
+      "Trinity is a seven-part political thriller released on Netflix on December 1, 2026.",
+      "The series stars Gugu Mbatha-Raw as naval officer Katherine Decker and Richard Madden as Secretary of Defense Webb Preston.",
+      "The critics' score for Trinity is 19% based on 17 reviews, and the audience score is 22%.",
+      "The average of rated reviews is 4.30 out of 10, and the audience rating averages 1.7 out of 5 stars.",
+      "The show was created by Jed Mercurio."
+    ],
+    "entities": {
+      "people": [
+        "Abdullah Al-Ghamdi",
+        "Michael Fassbender",
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "Jed Mercurio",
+        "Marcia Gay Harden",
+        "JD Pardo",
+        "James Remar",
+        "Anthony Edwards",
+        "Robert Wisdom",
+        "Bruce Greenwood",
+        "Kirk Acevedo",
+        "Ben Cotton",
+        "Jason Ralph",
+        "Veena Sood",
+        "Mark O’Brien",
+        "David Lewis",
+        "Tattiawna Jones",
+        "Roger Cross",
+        "Michael Cuesta",
+        "Maja Vrvilo",
+        "Tolu Awosika",
+        "Letícia Ayroza",
+        "Matthew Ross Fennell",
+        "Satinder Kaur",
+        "Wendy Mericle",
+        "Olumide Odebunmi"
+      ],
+      "titles": [
+        "The Kennedys",
+        "Trinity",
+        "Black Mirror",
+        "San Junipero",
+        "Loki",
+        "The Morning Show",
+        "Game of Thrones",
+        "Bodyguard",
+        "Marshals",
+        "Euphoria",
+        "The Altruists",
+        "Pride and Prejudice",
+        "Wonka's The Golden Ticket",
+        "Newlyweds",
+        "Vanished",
+        "Scarpetta",
+        "12 12 12",
+        "Silo",
+        "Polar"
+      ]
+    },
+    "keywords": [
+      "Trinity Netflix show",
+      "Richard Madden Trinity",
+      "Gugu MbathaRaw Trinity",
+      "Trinity Rotten Tomatoes score"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/richard-madden-as-webb-preston-in-a-still-from-trinity.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Political Thriller Trinity Sets Unwanted Rotten Tomatoes Record",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 14:49:48 GMT"
   }
 };
