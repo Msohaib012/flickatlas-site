@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-04T09:51:59Z",
-    "run_id": "47310284702",
-    "status": "success",
-    "checked": {
-     "candidates": 363,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Atul Agnihotri partners with Vraj Krupa Group on Rs 360 crores Pali Hill redevelopment",
-      "Harry Potter And The Philosopher's Stone Release India: What's New In HBO Reboot Series?",
-      "Ramayana Box Office: Knocks Down Kantara To Become 2nd Highest-Grossing Film In Karnataka!",
-      "Maatrubhumi Review: Salman Khan’s well intended tale of peace gets watered down with murky storytelling",
-      "EXCLUSIVE: Vidya Balan REUNITES with R Balki for upcoming Tamil film after Paa; Shoots final schedule in Hampi",
-      "Vrushakarma Twitter Review: 9 tweets to read before watching Naga Chaitanya starrer supernatural thriller",
-      "Ramayana to Chiranjeevi Hanuman: Indian Cinema's Push for Animation and AI Amid ₹100 Crore Investment",
-      "Dhurandhar 2 to Ramayana: How Less Than 1% of Indian Films Account for Nearly 28% of the 2026 Domestic Box Office",
-      "‘Maatrubhumi’ vs ‘Eetha’ box office collection Day 1 (LIVE)",
-      "Salman Khan is 'very lonely', reveals Sooraj Barjatya",
-      "Annu Kapoor, producer Amit Jani get summons from Chandigarh Police",
-      "Shraddha’s Eetha controversy: Vithabai’s family moves HC against the film",
-      "Shraddha reveals why Eetha was role she couldn't refuse",
-      "Emma Watson tears up while honouring Harry Potter director Chris Columbus at his Walk of Fame ceremony, credits him with changing her life",
-      "Dia Mirza says older generation of male actors was more interfering, calls the younger generation stars progressive",
-      "Imran Khan teases new project after citizenship row, says he has turned fans’ love into something",
-      "Pride and Prejudice review: The new Netflix adaptation makes the Jane Austen classic sound boring, delivers the worst version of Mr Darcy",
-      "Gladiators release date out: Ajith Kumar's racing documentary by AL Vijay to hit screens on Pongal 2027",
-      "Maatrubhumi movie review: Salman Khan makes love, not war, in the watered down film",
-      "Vrushakarma review: Sparsh Shrivastava and Kiara steal the show in Naga Chaitanya’s ambitious film"
-     ],
-     "updated": [],
-     "count": 334,
-     "detail": "348 stories, 1 duplicates removed, 15 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-04T10:51:07Z",
     "run_id": "47319671387",
     "status": "success",
@@ -936,31 +897,48 @@
      "detail": "263 stories, 0 duplicates removed, 2 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-04T10:53:04Z",
-    "run_id": "47319671387",
+    "run_at": "2026-12-05T08:51:55Z",
+    "run_id": "47501146409",
     "status": "success",
     "checked": {
-     "candidates": 13,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 260,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
-      "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages",
-      "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner"
+      "Panchayat 5: Are Panchayat Season 5 Full Episodes Available On Dailymotion? Official Streaming Details",
+      "Hail Mary Box Office Day 9: Earns More Than Kunchacko Boban’s Previous 2 Films Combined!",
+      "Eetha Box Office Day 2 Advance Booking: Shraddha Kapoor’s Film Grows, Already Earning 2.52 Crore Even Before The First Show On Saturday!",
+      "Ebenezer Worldwide Box Office: Here’s How Much It Needs To Beat The New DCU’s Lowest-Grossing Film, Supergirl",
+      "Jumanji Open World: Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan Get Emotional About Franchise's Final Film",
+      "Train Opening Day Box Office Collections: Vijay Sethupathi's action thriller collects Rs 2 crore on Day 1",
+      "'Scene' OTT review: Fans call Suriya starrer 'one of the best films'",
+      "Manikandan apologises after a reporter scolds fans at ‘Makkal Kaavalan’ FDFS",
+      "Salman Khan moves Supreme Court against High Court order to remove Maatrubhumi song Madirapan",
+      "Ranveer Singh gives a glimpse of Aditya Dhar guiding him through Hamza's scenes in BTS pics as he celebrates one year of Dhurandhar",
+      "Restraining order on 'Maatrubhumi' song challenged in SC",
+      "One year of Dhurandhar: Ranveer Singh, Aditya Dhar's duology gets re-release date",
+      "EXCLUSIVE: Is Giorgia Andriani DATING Rapper Rick Ross?",
+      "Shraddha Kapoor’s Eetha Picks Up Pace At The Box Office, Set For A Strong Saturday Surge",
+      "Vikings Meets God Of War In Netflix's 8-Episode Fantasy Series",
+      "HBO's 8-Part Thriller Masterpiece Is Not An Easy Binge, But It's Worth Every Minute",
+      "Naruto Officially Returns 2027 In Shippuden Battle",
+      "10 Movie Characters Who Were Doomed From Their Very First Scene",
+      "Bahut Diler Ho Tum, Bella!🤯 | Sheheryar Munawar | Sehar Hashmi | Dar e Nijaat | ARY Digital",
+      "Woh Kisi Aur Ko Pasand Karta Hai 💔 | Mera Ghar"
      ],
      "updated": [],
-     "count": 6,
-     "detail": "+3 articles, +0 box-office rows, 3 rows updated"
+     "count": 245,
+     "detail": "252 stories, 0 duplicates removed, 8 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1481,27 +1459,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-05T08:52:31Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
+      "Song Sung Blue Box Office Performance and Financial Overview",
+      "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
+      "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-04T12:52:38Z",
-    "run_id": "47337997796",
-    "status": "success",
-    "checked": {
-     "candidates": 541,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 538, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1915,26 +1898,27 @@
      "detail": "now 550, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-04T10:53:07Z",
-    "run_id": "47319671387",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-05T08:52:31Z",
+    "run_id": "47501146409",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 553,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 550, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2405,27 +2389,35 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-05T09:10:11Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1wcjqxa",
+      "1c8xa1t",
+      "3xmmm",
+      "a3jeih",
+      "1nsgpyd",
+      "12cmy0u",
+      "1b0ozf1",
+      "vzs9fl"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T10:07:18Z",
-    "run_id": "47310284702",
-    "status": "success",
-    "checked": {
-     "candidates": 813,
-     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2839,19 +2831,27 @@
      "detail": "+0 new rows, 6 updated rows, 782 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-05T09:10:08Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 819,
+     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 782 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3088,31 +3088,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-04T10:53:06Z",
-    "run_id": "47319671387",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ajith Kumar's Racing Documentary 'Gladiators' Locks Release Date for Pongal 2027",
-      "Nick Reiner Allegedly Had History of Family Threats Prior to Killing Rob and Michele Reiner",
-      "BTS Members Celebrate Jin's 34th Birthday in Bangkok With a Tiara, Cake, and Playful Messages"
-     ],
-     "updated": [],
-     "count": 3,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3640,19 +3628,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-05T09:10:10Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
+      "Song Sung Blue Box Office Performance and Financial Overview",
+      "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
+      "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3928,19 +3929,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4260,31 +4261,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-04T09:52:57Z",
-    "run_id": "47310284702",
-    "status": "success",
-    "checked": {
-     "candidates": 17,
-     "detail": "news queue items drafted this run; 334 still unprocessed; today by category: movies 8/6, tv_dramas 6/4, episodes 0/2, box_office 7/6, celebrities_events 4/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 2/3, awards 2/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
-      "Pride and Prejudice Netflix Review: A Drab and Uninspired Modern Adaptation",
-      "Emma Watson Becomes Emotional Honouring Director Chris Columbus at Walk of Fame Ceremony",
-      "Federal Constitutional Court Suspends Sindh High Court Order on Karachi DHA Tax Exemption"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4786,26 +4775,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-05T08:52:30Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 7/6, tv_dramas 4/4, episodes 0/2, box_office 10/6, celebrities_events 5/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
+      "Song Sung Blue Box Office Performance and Financial Overview",
+      "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
+      "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-04T09:54:19Z",
-    "run_id": "47310284702",
-    "status": "success",
-    "checked": {
-     "candidates": 67,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5112,24 +5106,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-05T08:53:53Z",
+    "run_id": "47501146409",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 72,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 397,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5474,24 +5470,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 375,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5836,19 +5832,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 28,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6098,19 +6099,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6345,19 +6346,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6642,19 +6643,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6895,19 +6896,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7137,19 +7138,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7402,31 +7403,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-03T09:52:42Z",
-    "run_id": "47080034037",
-    "status": "success",
-    "checked": {
-     "candidates": 641,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 625"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7934,19 +7923,31 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-05T08:52:51Z",
+    "run_id": "47501146409",
+    "status": "success",
+    "checked": {
+     "candidates": 652,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 636"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8186,19 +8187,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-04T10:07:30Z",
-    "run_id": "47310284702",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8428,8 +8429,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-05T09:10:19Z",
+    "run_id": "47501146409",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-05T07:52:57Z"
+ "updated_at": "2026-12-05T09:10:19Z"
 }

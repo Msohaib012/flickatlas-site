@@ -2961,21 +2961,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 3.1
+              "filmynewsnetwork": 8.5
             },
-            "value": 3.1
+            "value": 8.5
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 5
+              "filmynewsnetwork": 13
             },
-            "value": 5
+            "value": 13
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 10
+              "filmynewsnetwork": 199
             },
-            "value": 10
+            "value": 199
           }
         },
         "india": false
@@ -9001,21 +9001,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 11.3
+              "filmynewsnetwork": 12.3
             },
-            "value": 11.3
+            "value": 12.3
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 6
+              "filmynewsnetwork": 7
             },
-            "value": 6
+            "value": 7
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 54
+              "filmynewsnetwork": 80
             },
-            "value": 54
+            "value": 80
           }
         },
         "india": false
@@ -20114,6 +20114,30 @@
           "moviemint": 4.43,
           "sacnilk": 4.35
         }
+      },
+      "51": {
+        "date": "2026-12-05",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 1.5
+            },
+            "value": 1.5
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 4
+            },
+            "value": 4
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 3
+            },
+            "value": 3
+          }
+        },
+        "india": false
       },
       "6": {
         "ai_first": false,

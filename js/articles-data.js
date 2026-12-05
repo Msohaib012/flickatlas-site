@@ -340796,5 +340796,380 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T13:05:03+05:30"
+  },
+  "3ghktu": {
+    "id": "3ghktu",
+    "type": "news",
+    "headline": "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
+    "dek": "Actor Salman Khan has filed an appeal in the Supreme Court against the Punjab and Haryana High Court directive demanding the removal of the track Madirapan from his latest release, Maatrubhumi.",
+    "body": [
+      {
+        "h": "Supreme Court Challenge Filed",
+        "p": [
+          "Actor Salman Khan has officially approached the Supreme Court to contest a recent directive issued by the Punjab and Haryana High Court. The judicial order had previously instructed the team behind his latest cinematic project to excise a specific musical track from the production.",
+          "The legal challenge aims to overturn the restriction placed on the exhibition of the contested track, bringing the ongoing dispute into the country's highest judicial forum for further review."
+        ]
+      },
+      {
+        "h": "Details of the High Court Order",
+        "p": [
+          "The legal entanglement began when the Punjab and Haryana High Court issued an interim restraint preventing the filmmakers from showcasing the song titled Madirapan across any media platform.",
+          "Furthermore, the judicial bench specified that if isolating and removing the musical sequence proved technically unfeasible, the entire feature film must be withheld from public exhibition until the next scheduled hearing."
+        ]
+      },
+      {
+        "h": "Objections Over Soldier Depiction",
+        "p": [
+          "The core of the legal contention centers on the visual portrayal of uniformed military personnel within the musical number. The judicial observations noted that depicting soldiers drinking and dancing could mistakenly project such behavior as an accepted practice during active duty.",
+          "The bench expressed concern that this specific cinematic representation diminishes the high regard and esteem in which armed forces members are traditionally held by the public."
+        ]
+      },
+      {
+        "h": "Origin of the Public Interest Litigation",
+        "p": [
+          "The legal scrutiny was triggered by a public interest litigation filed by Pandit Rao Dharennavar, who serves as an associate professor of sociology at a government college located in Chandigarh.",
+          "The petitioner formally challenged the manner in which uniformed personnel were characterized in the sequence, prompting the division bench to take immediate legal cognizance of the matter."
+        ]
+      },
+      {
+        "h": "Legal Representation and Corporate Filing",
+        "p": [
+          "According to legal reports, the Supreme Court appeal was officially submitted by Salman Khan Ventures Private Limited. The corporate entity responsible for producing Salman Khan Films pursued the matter through the legal firm DSK Legal.",
+          "The formal filing was processed shortly after the High Court delivered its restraint order, demonstrating an urgent effort by the production stakeholders to address the theatrical screening restrictions."
+        ]
+      },
+      {
+        "h": "Film Background and Release Details",
+        "p": [
+          "Titled Maatrubhumi : May War Rest in Peace, the war drama is directed by Apoorva Lakhia and hit the big screens. Previously known by the working title Battle of Galwan, the narrative features Salman Khan portraying an Army officer alongside co-star Chitrangda Singh.",
+          "The movie arrived in theatres alongside competing releases, establishing its presence in the domestic market while simultaneously navigating these unforeseen legal hurdles regarding its content."
+        ]
+      },
+      {
+        "h": "Box Office Opening Performance",
+        "p": [
+          "On its opening day in theatres, the war drama recorded a net collection in the domestic market alongside a corresponding gross figure. The opening figures positioned the film closely alongside concurrent theatrical releases in the marketplace.",
+          "Despite securing a narrow lead over competitor titles during its initial theatrical rollout, the production now faces operational uncertainties stemming from the ongoing judicial directives regarding its musical numbers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan has approached the Supreme Court to challenge a Punjab and Haryana High Court directive that ordered the removal of the song Madirapan from the film Maatrubhumi. The initial High Court ruling stemmed from a public interest litigation objecting to the depiction of uniformed soldiers in the musical sequence. The film, which stars Salman Khan and Chitrangda Singh under the direction of Apoorva Lakhia, recently debuted in theatres alongside competing releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan moved the Supreme Court on December 6, 2026",
+      "The Punjab and Haryana High Court issued the order on December 4, 2026",
+      "Maatrubhumi released in theatres on December 4, 2026",
+      "Maatrubhumi collected ₹6.75 crore net on Day 1",
+      "Pandit Rao Dharennavar filed the PIL",
+      "Apoorva Lakhia directed Maatrubhumi"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangda Singh",
+        "Apoorva Lakhia",
+        "Pandit Rao Dharennavar",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Madirapan",
+        "Battle of Galwan",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Madirapan song order",
+      "Maatrubhumi box office Day 1",
+      "Salman Khan Supreme Court"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/salman_1796454425391_i4cJ_1796454425539_2tUW_5092bd5f-2809-4307-8ba5-2c3893a66fb2_UQZZ.jpeg",
+        "caption": "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 13:35:45 +0530"
+  },
+  "r82mff": {
+    "id": "r82mff",
+    "type": "news",
+    "headline": "Song Sung Blue Box Office Performance and Financial Overview",
+    "dek": "A detailed look at the financial journey, theatrical performance, and international reach of the 2025 musical drama film Song Sung Blue.",
+    "body": [
+      {
+        "h": "Theatrical Launch and Initial Domestic Reception",
+        "p": [
+          "Song Sung Blue entered theaters in the United States on December 25th, 2025, distributed widely by Focus Features. The musical drama began its theatrical run during the competitive holiday season, securing a notable presence across multiplexes nationwide.",
+          "During its opening weekend, the film brought in $7,073,630, which accounted for a solid 18.1 percent of its total domestic gross. Exhibited across 2,578 opening theaters, the picture achieved an average of $2,744 per theater during those initial days."
+        ]
+      },
+      {
+        "h": "Domestic Box Office Trajectory",
+        "p": [
+          "As the weeks progressed, the feature experienced standard box office attrition typical for adult-leaning dramas. By its second weekend, the picture played in a slightly expanded footprint of 2,705 max theaters, pulling in $5,869,975 before tapering down in subsequent frames.",
+          "By the completion of its domestic theatrical run, Song Sung Blue accumulated a total domestic box office of $39,185,290. Its domestic share ultimately represented 67.3 percent of its overall worldwide earnings."
+        ]
+      },
+      {
+        "h": "Global and International Ticket Sales",
+        "p": [
+          "Beyond domestic shores, the project secured a varied international rollout across multiple territories. International markets contributed $19,021,680 to the overall financial tally, showcasing moderate appeal in several overseas regions.",
+          "Notable international territories included Australia, the United Kingdom, and Germany, which bolstered the cumulative worldwide gross. Altogether, the global box office reached $58,206,970 by the end of its theatrical exhibition."
+        ]
+      },
+      {
+        "h": "Production Budget and Financial Multipliers",
+        "p": [
+          "Backed by production and financing companies Focus Features and Davis Entertainment, the film was mounted on a production budget of $30,000,000. This financial baseline provided a clear benchmark for its commercial viability.",
+          "With a worldwide gross of $58,206,970, the final global return amounted to approximately 1.9 times its initial production budget. The picture sustained an average run length of about 5.2 weeks per theater during its exhibition cycle."
+        ]
+      },
+      {
+        "h": "Plot Premise and Thematic Elements",
+        "p": [
+          "Directed and written by Craig Brewer, the movie draws inspiration from a true story previously chronicled in a documentary. The narrative follows two struggling musicians who decide to form a joyous Neil Diamond tribute band, illustrating that it is never too late for romance and personal redemption.",
+          "The feature carries a PG-13 rating issued by the MPA for thematic material, strong language, sexual content, and brief drug use. Set across multiple decades including the 1980s, 1990s, and 2000s, the story unfolds primarily against a Milwaukee, WI geographical backdrop."
+        ]
+      },
+      {
+        "h": "Home Entertainment and Format Transitions",
+        "p": [
+          "Following its theatrical window managed by Focus Features, the title transitioned to home entertainment platforms. Universal Home Entertainment facilitated the video release beginning on January 13th, 2026.",
+          "This swift transition allowed audiences who missed the theatrical run to experience the musical drama at home. The home release complemented the tail end of the film's theatrical footprint as screen counts dwindled globally."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Song Sung Blue completed its theatrical run with $39,185,290 domestically and a worldwide total of $58,206,970 against a $30,000,000 budget. Distributed by Focus Features, the musical drama opened in December 2025 before transitioning to home video in January 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Domestic Box Office: $39,185,290",
+      "International Box Office: $19,021,680",
+      "Worldwide Box Office: $58,206,970",
+      "Production Budget: $30,000,000",
+      "Domestic Release Date: December 25, 2025",
+      "Opening Weekend Gross: $7,073,630",
+      "Running Time: 131 minutes"
+    ],
+    "entities": {
+      "people": [
+        "Craig Brewer",
+        "Hugh Jackman",
+        "Kate Hudson"
+      ],
+      "titles": [
+        "Song Sung Blue"
+      ]
+    },
+    "keywords": [
+      "Song Sung Blue film",
+      "Song Sung Blue box office",
+      "Craig Brewer Song Sung Blue",
+      "Focus Features Song Sung Blue"
+    ],
+    "images": [],
+    "published": "2026-12-05T08:52:30Z"
+  },
+  "1vse033": {
+    "id": "1vse033",
+    "type": "news",
+    "headline": "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
+    "dek": "Celebrating one year of the espionage thriller's success, Jio Studios and B62 Studios have scheduled a special theatrical marathon for March 2027.",
+    "body": [
+      {
+        "h": "First Anniversary Theatrical Marathon Announced",
+        "p": [
+          "Jio Studios and B62 Studios have officially confirmed that the blockbuster espionage duology directed by Aditya Dhar will return to cinemas. The grand theatrical marathon is planned to celebrate the first anniversary of the release of Dhurandhar: The Revenge.",
+          "The makers chose to reveal this celebratory surprise through a special video announcement, wishing fans a happy Dhurandhar day and setting a definitive date for the films to grace the silver screen once again."
+        ]
+      },
+      {
+        "h": "Re-Release Schedule and Dates",
+        "p": [
+          "Both installments, Dhurandhar and Dhurandhar: The Revenge, are scheduled to hit the theatres on March 19, 2027. This date marks one year since the theatrical rollout of the second film in the espionage series.",
+          "The special video announcement shared by the production houses carried the caption celebrating the upcoming theatrical return, inviting audiences back into the cinematic fold."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team Behind the Project",
+        "p": [
+          "The duology is helmed by director Aditya Dhar, who also takes on writing and producing responsibilities alongside producers Jyoti Deshpande and Lokesh Dhar under B62 Studios and Jio Studios.",
+          "An expansive ensemble cast anchors the films, featuring lead star Ranveer Singh alongside notable actors such as Akshaye Khanna, Sanjay Dutt, R Madhavan, Arjun Rampal, Sara Arjun, and Rakesh Bedi."
+        ]
+      },
+      {
+        "h": "Plot and Setting of the Espionage Thriller",
+        "p": [
+          "Set against the intense backdrop of Lyari in Karachi, Pakistan, the narrative follows a mysterious traveller. This operative infiltrates the dangerous underbelly of the region with lethal precision.",
+          "As the story unfolds, the protagonist climbs through the criminal ranks with the ultimate goal of dismantling the notorious nexus between the ISI and the local underworld from the inside."
+        ]
+      },
+      {
+        "h": "Box Office Records and Cultural Impact",
+        "p": [
+          "During its original theatrical run, the espionage series smashed multiple box office records. It united audiences nationwide in an unprecedented celebration of large-scale cinematic spectacle.",
+          "The films left a lasting imprint on popular culture, with their striking dialogues, memorable characters, standout music, and gripping background scores seamlessly entering everyday conversations."
+        ]
+      },
+      {
+        "h": "Opportunities for Audiences",
+        "p": [
+          "The upcoming marathon provides a welcomed chance for viewers who experienced the phenomenon firsthand to relive the scale, madness, and meticulous detailing on the big screen.",
+          "For those who missed the theatrical run during its initial premiere, the re-release serves as an open invitation to partake in a historic cinematic experience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jio Studios and B62 Studios have announced a theatrical re-release marathon for the blockbuster Dhurandhar duology, directed by Aditya Dhar and starring Ranveer Singh. Both films will return to cinemas on March 19, 2027, to mark the first anniversary of Dhurandhar: The Revenge."
+        ]
+      }
+    ],
+    "facts": [
+      "Jio Studios and B62 Studios announced a theatrical marathon re-release.",
+      "The re-release date is March 19, 2027.",
+      "The films involved are Dhurandhar and Dhurandhar: The Revenge.",
+      "The director and writer of the duology is Aditya Dhar.",
+      "Producers include Jyoti Deshpande and Lokesh Dhar.",
+      "The cast features Ranveer Singh, Akshaye Khanna, Sanjay Dutt, R Madhavan, Arjun Rampal, Sara Arjun, and Rakesh Bedi.",
+      "The setting is Lyari in Karachi, Pakistan."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Jyoti Deshpande",
+        "Lokesh Dhar",
+        "Akshaye Khanna",
+        "Sanjay Dutt",
+        "R Madhavan",
+        "Arjun Rampal",
+        "Sara Arjun",
+        "Rakesh Bedi"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge",
+        "Dhurandhar The Revenge"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar re release date",
+      "Ranveer Singh Dhurandhar movie",
+      "Aditya Dhar Dhurandhar The Revenge",
+      "Jio Studios B62 Studios Dhurandhar"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/one-year-of-dhurandhar-ranveer-singh--aditya-dhars-duology-gets-re-release-date-053443621-16x9_0.jpg?VersionId=jLmoEevq6WBkIRba_dqUSr60Rk9jW7v2",
+        "caption": "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 14:05:45 +0530"
+  },
+  "t83s6u": {
+    "id": "t83s6u",
+    "type": "news",
+    "headline": "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie",
+    "dek": "As the MBC psychological thriller reaches its conclusion, Kang Ji Sun confronts another lie detector test regarding the fate of Min Joon Ho.",
+    "body": [
+      {
+        "h": "The Climax Of The Psychological Thriller",
+        "p": [
+          "Viewers are bracing themselves for the ultimate showdown as the MBC drama heads into its highly anticipated final broadcast. The series has kept audiences on the edge of their seats with its gripping narrative centered around conflicting memories and dark secrets.",
+          "At the core of the tension is a high-stakes investigation that questions the very nature of truth and deception between the main characters."
+        ]
+      },
+      {
+        "h": "Director And Creative Vision",
+        "p": [
+          "The project is brought to life under the direction of Jo Young Min, who previously worked on You and Everything Else. His deft handling of suspense builds an atmosphere where every glance and piece of evidence is heavily scrutinized.",
+          "The creative team has carefully constructed a labyrinth of psychological warfare that culminates in tonight's concluding chapter."
+        ]
+      },
+      {
+        "h": "Unraveling The Mystery Of Min Joon Ho",
+        "p": [
+          "Previous episodes left fans stunned following a sequence that appeared to show Kang Ji Sun attacking Min Joon Ho with a blade. This shocking revelation escalated theories regarding who is truly responsible for his demise.",
+          "The dynamic between Seo Hyun Jin and Yoo Yeon Seok has driven the central conflict, leaving audiences guessing about the real sequence of events."
+        ]
+      },
+      {
+        "h": "Another Test Under Pressure",
+        "p": [
+          "Newly unveiled stills ahead of the broadcast reveal that Kang Ji Sun must endure yet another polygraph examination. The monitoring equipment places the face of Min Joon Ho directly in her line of sight during the interrogation.",
+          "Producers noted that this particular sequence encapsulates the intricate and turbulent emotions tied to the character's tragic end."
+        ]
+      },
+      {
+        "h": "Behind The Scenes Praise For The Lead",
+        "p": [
+          "Production staff members highlighted the exceptional dedication shown by the lead actress throughout the shoot. Crew members on set were reportedly mesmerized by her intense immersion in the role.",
+          "Maintaining absolute focus without breaking character, her powerful portrayal is expected to resonate deeply with the audience."
+        ]
+      },
+      {
+        "h": "Broadcast Details And Schedule",
+        "p": [
+          "The final episode is scheduled to air on December 5 at 9:50 p.m. KST, answering lingering questions about the narrative.",
+          "Fans waiting for the conclusion can also explore other notable works featuring the lead actress across various streaming platforms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kang Ji Sun faces another lie detector test in the finale of The Perfect Lie, airing December 5 at 9:50 p.m. KST. The MBC psychological thriller directed by Jo Young Min stars Seo Hyun Jin and Yoo Yeon Seok."
+        ]
+      }
+    ],
+    "facts": [
+      "The final episode airs on December 5 at 9:50 p.m. KST",
+      "The drama is directed by Jo Young Min",
+      "Seo Hyun Jin plays Kang Ji Sun",
+      "Yoo Yeon Seok plays Min Joon Ho"
+    ],
+    "entities": {
+      "people": [
+        "Seo Hyun Jin",
+        "Jo Young Min",
+        "Kang Ji Sun",
+        "Min Joon Ho",
+        "Yoo Yeon Seok",
+        "E Cha"
+      ],
+      "titles": [
+        "The Perfect Lie",
+        "You and Everything Else",
+        "Why Her?",
+        "Love Me"
+      ]
+    },
+    "keywords": [
+      "The Perfect Lie finale",
+      "Seo Hyun Jin lie detector",
+      "The Perfect Lie episode",
+      "Kang Ji Sun Min Joon Ho"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/05172453/Seo-Hyun-Jin-5.jpeg",
+        "caption": "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 08:26:19 +0000"
   }
 };
