@@ -2087,6 +2087,14 @@ window.FA_DAYWISE = {
       "shows": 21,
       "occupancy": 7.5,
       "tickets": 148
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Day 51",
+      "collection": 1057,
+      "shows": 22,
+      "occupancy": 2.7,
+      "tickets": 107
     }
   ],
   "1269325": [
@@ -2621,6 +2629,14 @@ window.FA_DAYWISE = {
       "shows": 18,
       "occupancy": 3.0,
       "tickets": 128
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Day 64",
+      "collection": 1057,
+      "shows": 2,
+      "occupancy": 64.1,
+      "tickets": 84
     }
   ],
   "1497970": [
@@ -5860,6 +5876,11 @@ window.FA_DAYWISE = {
       "date": "2026-11-30",
       "day": "Day 11",
       "collection": 160592
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Day 15",
+      "collection": 25357
     }
   ],
   "1322273": [
@@ -6055,7 +6076,9 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-04",
       "day": "Day 1",
-      "collection": 402536
+      "collection": 402536,
+      "shows": 8727,
+      "occupancy": 16.0
     }
   ],
   "1078446": [
@@ -6063,6 +6086,13 @@ window.FA_DAYWISE = {
       "date": "2026-12-03",
       "day": "Day 1",
       "collection": 858954
+    }
+  ],
+  "1395627": [
+    {
+      "date": "2026-12-05",
+      "day": "Day 1",
+      "collection": 1907026
     }
   ]
 };
