@@ -340415,5 +340415,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 06:15:18 GMT"
+  },
+  "c54fkw": {
+    "id": "c54fkw",
+    "type": "news",
+    "headline": "Aditya Dhar Announces Theatrical Re-Release for Dhurandhar and Dhurandhar: The Revenge",
+    "dek": "Filmmaker Aditya Dhar has officially announced that both blockbuster instalments of his franchise will return to the big screen on March 19, 2027, marking the first anniversary of the sequel's release.",
+    "body": [
+      {
+        "h": "The Grand Theatrical Return",
+        "p": [
+          "Filmmaker Aditya Dhar has given fans of his blockbuster franchise a major reason to celebrate by announcing a theatrical re-release for both Dhurandhar and Dhurandhar: The Revenge. The twin features are officially scheduled to return to cinemas on March 19, 2027.",
+          "This special screening date coincides with the first release anniversary of the second instalment. The announcement arrived via social media exactly one year after the debut of the original film, turning a milestone day into a double celebration for audiences."
+        ]
+      },
+      {
+        "h": "A Heartfelt Social Media Announcement",
+        "p": [
+          "The confirmation followed a series of hints dropped by Dhar, who had previously revisited a supportive post by Yami Gautam from the eve of the original premiere. Taking to X on Saturday, the director shared a warm and reflective note looking back at the cinematic journey.",
+          "Dhar expressed deep gratitude to the public, emphasizing that the project had far exceeded initial expectations and transformed into a cultural movement. His message highlighted the overwhelming crowd response, endless conversations, and passionate support that kept the film alive throughout the year."
+        ]
+      },
+      {
+        "h": "From Initial Uncertainty to Phenomenal Success",
+        "p": [
+          "The path to glory was not without its hurdles, as the first movie originally hit theatres on December 5, 2025, amid considerable pre-release uncertainty. Defying all doubts, it quickly won over audiences and established itself as a massive cinematic success.",
+          "The original feature ultimately went on to amass over 1,307 crore globally. Its monumental trajectory proved that strong conviction and exceptional storytelling could overcome initial industry hesitation and capture the collective imagination of moviegoers."
+        ]
+      },
+      {
+        "h": "The Towering Box Office Legacy of the Sequel",
+        "p": [
+          "Building extensively on the foundation laid by the first venture, Dhurandhar: The Revenge pushed box office figures to even greater heights. The sequel crossed the 1,800 crore mark globally, sealing its status as an unstoppable commercial force.",
+          "Combined, the two chapters have generated a staggering cumulative worldwide collection of 3,100 crore. This historic financial milestone places the franchise among the most lucrative and widely celebrated properties in modern Indian cinema."
+        ]
+      },
+      {
+        "h": "Audience Reaction and What Lies Ahead",
+        "p": [
+          "The announcement of the upcoming re-release has sparked immense excitement across fan communities, though specific details regarding whether the two parts will be merged or screened separately remain under wraps.",
+          "For admirers of the franchise, the March 2027 screenings will provide another opportunity to experience the epic narrative on the big screen, further bolstering the historic box office tally accumulated by both titles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Aditya Dhar has announced that Dhurandhar and Dhurandhar: The Revenge will re-release in theatres on March 19, 2027, coinciding with the sequel's first anniversary. The decision follows a combined worldwide gross of 3,100 crore and heartfelt gratitude expressed by the director towards the audience."
+        ]
+      }
+    ],
+    "facts": [
+      "Aditya Dhar announced the re-release of Dhurandhar and Dhurandhar: The Revenge on March 19, 2027.",
+      "Dhurandhar was originally released on December 5, 2025.",
+      "Dhurandhar grossed over 1,307 crore worldwide.",
+      "Dhurandhar: The Revenge grossed over 1,800 crore globally.",
+      "The combined worldwide collection of the franchise is 3,100 crore."
+    ],
+    "entities": {
+      "people": [
+        "Aditya Dhar",
+        "Yami Gautam",
+        "Ranveer Singh",
+        "Sara Arjun",
+        "Sanjay Dutt",
+        "Arjun Rampal"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge",
+        "Dhurandhar 2: The Revenge",
+        "Chor Nikal Ke Bhaga 2",
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Ramayana",
+        "Mahavatar Narsimha"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar",
+      "Dhurandhar 2: The Revenge",
+      "Aditya Dhar",
+      "Ranveer Singh",
+      "Yami Gautam"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028921.jpg",
+        "caption": "Aditya Dhar Announces Theatrical Re-Release for Dhurandhar and Dhurandhar: The Revenge",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 07:15:41 +0000"
+  },
+  "1bjidk": {
+    "id": "1bjidk",
+    "type": "news",
+    "headline": "Square Enix Announces Paperback Edition of Final Fantasy VII Remake: Traces of Two Pasts",
+    "dek": "Fans of the iconic role-playing game franchise can look forward to the English-language paperback release of the popular prequel novel.",
+    "body": [
+      {
+        "h": "Introduction to the Upcoming Paperback Release",
+        "p": [
+          "Square Enix has officially confirmed the upcoming launch of an English-language paperback edition for FINAL FANTASY VII Remake: Traces of Two Pasts. The publication is scheduled to go live on March 16, 2027.",
+          "The announcement provides enthusiastic gamers and readers with another opportunity to engage with the expanded universe surrounding the legendary role-playing franchise."
+        ]
+      },
+      {
+        "h": "Origins and Franchise Background",
+        "p": [
+          "The original installment debuted in 1997 as the seventh main entry in the beloved Square Enix franchise. It followed the journey of Cloud Strife as he sought to prevent a global megacorporation from draining the planet's life essence.",
+          "Alongside memorable allies like Aerith Gainsborough, the title achieved massive commercial and critical success, cementing its enduring legacy and paving the way for a modern high-definition remake trilogy."
+        ]
+      },
+      {
+        "h": "The Remake Trilogy and Ongoing Hype",
+        "p": [
+          "The modern multi-part project began in 2020 with the release of the first installment, followed by Final Fantasy VII Rebirth in 2024. The brand-new saga is set to conclude with Final Fantasy VII Revelation in 2027.",
+          "Having met with widespread critical acclaim, the remake trilogy represents one of the most successful gaming projects in recent years, prompting Square Enix to capitalize on the sustained momentum."
+        ]
+      },
+      {
+        "h": "Content and Focus of Traces of Two Pasts",
+        "p": [
+          "Originally published as a hardcover edition in 2023, the novel explores the backstories of iconic characters Tifa Lockhart and Aerith Gainsborough prior to the main narrative events.",
+          "Authored by franchise writer Kazushige Nojima, the book provides greater narrative depth into the lives of these key figures and the broader fictional world."
+        ]
+      },
+      {
+        "h": "Character Journeys and Connections",
+        "p": [
+          "The story details Tifa's struggles with painful memories of Nibelheim, her efforts to earn a living at Seventh Heaven, and her attempts to evade the Turks while they investigate Avalanche. Meanwhile, Aerith finds her place selling flowers in Midgar while worrying about a missing loved one.",
+          "The narrative illustrates how Aerith and Tifa formed a tentative friendship based on mutual trust after meeting during their escape from Midgar, opening up to each other while traveling alongside Cloud, Barret, and Red XIII."
+        ]
+      },
+      {
+        "h": "Pre-Orders and Upcoming Sequel",
+        "p": [
+          "Fans can already secure copies of the book ahead of its March release date, with pre-orders available through Penguin Random House and major booksellers since November 17.",
+          "Additionally, readers can look forward to its sequel volume, titled Final Fantasy VII Rebirth: Dear Destiny, which continues to expand the universe of the remake series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Square Enix has scheduled an English-language paperback edition of FINAL FANTASY VII Remake: Traces of Two Pasts for release on March 16, 2027. Originally published as a hardcover in 2023, the book penned by Kazushige Nojima delves into the pre-game backstories of Tifa Lockhart and Aerith Gainsborough.",
+          "Pre-orders for the novel are currently available via Penguin Random House and major booksellers following availability launched in November, alongside anticipation for its upcoming sequel volume, Final Fantasy VII Rebirth: Dear Destiny."
+        ]
+      }
+    ],
+    "facts": [
+      "Final Fantasy VII was originally released on January 31, 1997.",
+      "FINAL FANTASY VII Remake: Traces of Two Pasts is set to go live in paperback on March 16, 2027.",
+      "The hardcover edition of the novel was originally published in 2023.",
+      "Pre-orders for the paperback edition opened on November 17 via Penguin Random House and major booksellers.",
+      "The remake trilogy began with Final Fantasy VII Remake in 2020, followed by Final Fantasy VII Rebirth in 2024, with Final Fantasy VII Revelation set to finish the saga in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Angharad Redden",
+        "Kazushige Nojima",
+        "Cloud Strife",
+        "Aerith Gainsborough",
+        "Tifa Lockhart",
+        "Barret",
+        "Red XIII"
+      ],
+      "titles": [
+        "Cyberpunk 2077",
+        "Final Fantasy VII",
+        "Final Fantasy VII Remake",
+        "Final Fantasy VII Rebirth",
+        "Final Fantasy VII Revelation",
+        "FINAL FANTASY VII Remake: Traces of Two Pasts",
+        "Final Fantasy VII Rebirth: Dear Destiny",
+        "KINGDOM HEARTS"
+      ]
+    },
+    "keywords": [
+      "FINAL FANTASY VII Remake Traces of Two Pasts paperback",
+      "Final Fantasy 7 prequel book March 2027",
+      "Final Fantasy VII Rebirth Dear Destiny sequel",
+      "Kazushige Nojima Final Fantasy novel"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/final-fantasy-7-revelation-cast-standing-before-a-field-of-lilies.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Square Enix Announces Paperback Edition of Final Fantasy VII Remake: Traces of Two Pasts",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 07:00:18 GMT"
+  },
+  "4jc570": {
+    "id": "4jc570",
+    "type": "news",
+    "headline": "Classic World War Two Action Feature Force 10 From Navarone Arrives on Netflix",
+    "dek": "A star-studded war adventure featuring Robert Shaw and Harrison Ford finds a new audience after landing on the streaming platform.",
+    "body": [
+      {
+        "h": "A Notable Arrival on Netflix",
+        "p": [
+          "A well-known World War Two action-adventure picture has officially become available for streaming on Netflix. Movie enthusiasts have highlighted the production as a standout release from its original release year.",
+          "The project brings together a prominent cast and delivers a large-scale military mission narrative that continues to attract viewers interested in classic cinema."
+        ]
+      },
+      {
+        "h": "Literary Roots and Plot Overview",
+        "p": [
+          "The story draws loosely from a novel penned by Alistair Maclean a decade prior to the film's release. The plot follows Allied commandos sent into Yugoslavia on a perilous mission.",
+          "Their primary objectives are to eliminate a dangerous double agent and destroy a vital bridge controlled by enemy forces during the war."
+        ]
+      },
+      {
+        "h": "Characters and Cast Lineup",
+        "p": [
+          "Released in cinemas in 1978, the picture serves as a follow-up to The Guns of Navarone. The narrative tracks Major Keith Mallory and Sergeant John Miller as they join an elite American demolition squad.",
+          "The squad is commanded by Lt. Col. Mike Barnsby. Together, the team must track down Nicolai, a German operative who compromised their previous mission and hid among Yugoslav resistance fighters."
+        ]
+      },
+      {
+        "h": "Cast Changes and Star-Studded Ensemble",
+        "p": [
+          "The feature stars Robert Shaw, Harrison Ford, Edward Fox, Barbara Bach, Franco Nero, and Carl Weathers. For Shaw and Fox, taking on their respective roles meant stepping into shoes previously worn by Gregory Peck and David Niven.",
+          "The earlier actors were deemed too old for the demanding physical action required in the new project. Meanwhile, the production marked Harrison Ford's very first undertaking following his massive rise to stardom in Star Wars."
+        ]
+      },
+      {
+        "h": "Robert Shaw's Final Completed Film",
+        "p": [
+          "At the age of 51, actor Robert Shaw tragically passed away from a heart attack just four months before the picture premiered in cinemas. This unfortunate event made the project his final completed feature film.",
+          "While critics gave mixed notices during its initial release, the title secured a dedicated following among fans of wartime adventures and earned praise for its miniature special effects work."
+        ]
+      },
+      {
+        "h": "Audience Reception and Fan Praise",
+        "p": [
+          "On Rotten Tomatoes, viewers have compared the picture favorably to other major hits from 1978. Audiences have praised the strong performances, charismatic leads, and entertaining banter.",
+          "Some viewers recalled seeing the movie at an Army base theatre where a particular scene inspired a standing ovation, cementing its status as an underrated gem among action fans."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 1978 World War Two action-adventure film Force 10 From Navarone is now streaming on Netflix, giving audiences a chance to revisit Robert Shaw's final completed feature. Based on Alistair Maclean's novel and featuring a prominent cast including Harrison Ford, the movie continues to receive praise from fans for its entertaining wartime narrative."
+        ]
+      }
+    ],
+    "facts": [
+      "Published Time: 2026-12-05T07:00:00Z",
+      "Release year: 1978",
+      "Robert Shaw age at death: 51",
+      "Time between Shaw's death and film release: four months"
+    ],
+    "entities": {
+      "people": [
+        "Robert Shaw",
+        "Harrison Ford",
+        "Edward Fox",
+        "Barbara Bach",
+        "Franco Nero",
+        "Carl Weathers",
+        "Alistair Maclean",
+        "Gregory Peck",
+        "David Niven"
+      ],
+      "titles": [
+        "Force 10 From Navarone",
+        "The Guns of Navarone",
+        "Star Wars",
+        "Superman",
+        "Grease"
+      ]
+    },
+    "keywords": [
+      "Force 10 From Navarone Netflix",
+      "Robert Shaw Force 10 From Navarone",
+      "Harrison Ford 1978 war film",
+      "Force 10 From Navarone streaming"
+    ],
+    "images": [],
+    "published": "Sat, 5 Dec 2026 07:00:00 +0000"
+  },
+  "660k70": {
+    "id": "660k70",
+    "type": "news",
+    "headline": "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday",
+    "dek": "Prominent Bollywood figures Kareena Kapoor Khan and Urmila Matondkar shared heartfelt social media tributes as acclaimed fashion designer Manish Malhotra celebrated his 60th birthday, marking decades of close friendship and industry impact.",
+    "body": [
+      {
+        "h": "Milestone Birthday Tributes",
+        "p": [
+          "Renowned fashion designer Manish Malhotra celebrated his 60th birthday, drawing affectionate public tributes from leading figures across the Hindi film industry. Prominent actors took to social media platforms to honor his incredible milestone and reflect on his extensive creative journey.",
+          "The celebration highlighted not only his artistic achievements but also the enduring personal bonds he has forged with numerous celebrities throughout his decades-long career in Bollywood costuming and design."
+        ]
+      },
+      {
+        "h": "Kareena Kapoor Khan Reflects on Childhood Bond",
+        "p": [
+          "Kareena Kapoor Khan posted a warm selfie alongside the birthday boy on her Instagram account accompanied by a deeply personal note. The actress revealed that she has known him since she was just nine years old.",
+          "She praised his exceptional dedication, talent, and loyalty, describing him as completely irreplaceable in the lives of those close to him while affectionately referencing his signature glamorous saree styles."
+        ]
+      },
+      {
+        "h": "Urmila Matondkar Celebrates Three Decades",
+        "p": [
+          "Urmila Matondkar also marked the special occasion by sharing a collection of memorable photographs featuring herself, the designer, and mutual friends. She commemorated a remarkable thirty years of genuine friendship.",
+          "The actress praised his unique combination of youthful energy, striking looks, and unyielding passion for his profession, wishing him continued success and happiness in the years ahead."
+        ]
+      },
+      {
+        "h": "A Pillar of Bollywood Fashion",
+        "p": [
+          "Over the decades, Manish Malhotra has cemented his status as one of the most celebrated and recognizable costume designers in Indian cinema. His work has defined the visual aesthetics of numerous major motion pictures since the 1990s.",
+          "By transforming how actors are styled on screen and introducing iconic trends, he has left an indelible mark on the fashion and film landscapes alike."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Ventures",
+        "p": [
+          "Outside of celebrations, Kareena Kapoor Khan is preparing for her upcoming projects, notably appearing alongside superstar Shah Rukh Khan in the high-profile action thriller titled King.",
+          "This project also features a special dance track that reunites her with the actor fifteen years after their previous collaboration on Ra.One."
+        ]
+      },
+      {
+        "h": "Inside the Cast of King",
+        "p": [
+          "Directed by Siddharth Anand, the upcoming film King boasts a massive ensemble cast featuring established stars as well as fresh faces. Notably, the project marks the official big-screen acting debut of Shah Rukh Khan's daughter, Suhana Khan.",
+          "Other notable names attached to the film include Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Jackie Shroff, Arshad Warsi, Raghav Juyal, and Abhay Verma."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood designer Manish Malhotra celebrated his 60th birthday with heartfelt tributes from longtime friends Kareena Kapoor Khan and Urmila Matondkar. The actresses highlighted his enduring industry legacy and decades-long personal relationships."
+        ]
+      }
+    ],
+    "facts": [
+      "Manish Malhotra turned 60 on December 05, 2026.",
+      "Kareena Kapoor Khan has known Manish Malhotra since she was nine years old.",
+      "Urmila Matondkar and Manish Malhotra share three decades of friendship.",
+      "Kareena Kapoor Khan will be seen alongside Shah Rukh Khan in the upcoming film King.",
+      "King is directed by Siddharth Anand and marks the big-screen debut of Suhana Khan."
+    ],
+    "entities": {
+      "people": [
+        "Manish Malhotra",
+        "Kareena Kapoor Khan",
+        "Urmila Matondkar",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Ra.One",
+        "Rangeela"
+      ]
+    },
+    "keywords": [
+      "Manish Malhotra 60th birthday",
+      "Kareena Kapoor Manish Malhotra",
+      "Urmila Matondkar Manish Malhotra",
+      "King movie Shah Rukh Khan"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136474195,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T13:05:03+05:30"
   }
 };
