@@ -344902,5 +344902,646 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 15:09:28 +0000"
+  },
+  "1yobmv": {
+    "id": "1yobmv",
+    "type": "news",
+    "headline": "Zehar-e-Mohabbat Episode 31 — Watch Online on HUM TV",
+    "dek": "Zehar-e-Mohabbat episode 31 aired on 2026-12-05 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Zehar-e-Mohabbat Episode 31 aired on 2026-12-05 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=hWj8FfBY0D4"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Waqar ki walida apni beti ki kismat aur mushkilat ka zikr karti hain, jabke Waqar ghar ki talaashi mein apna gun aur kuch cheezein nikalta hai. Waqar aur Aftab ki mulakat hoti hai jahan Aftab usey black-mailing aur qatal ke saboot ki baat karta hai. Aftab aur Umana ki shaadi aur unki life ke scene dikhaye gaye hain jahan Umana apni khushi ka izhar karti hai. Aik aur scene mein Aftab aur Waqar ki guftagu hoti hai jahan Waqar apni shadi aur Umana ke baare mein baat karta hai. Aftab aur Umana ki family shopping ke liye jaati hai jahan Umana aur uski dost ki guftagu mein Umana ka jealous hona dikhaya gaya hai. Aakhir mein, Aftab ko aik message milta hai jo episode ke end par ek naye twist ki taraf ishara karta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Zehar-e-Mohabbat Episode 31 aired on 2026-12-05.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=hWj8FfBY0D4",
+      "YouTube views: 17,065.",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Zehar-e-Mohabbat"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/hWj8FfBY0D4/hqdefault.jpg",
+        "caption": "Zehar-e-Mohabbat Episode 31",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-05T17:00:09Z"
+  },
+  "ntbbl8": {
+    "id": "ntbbl8",
+    "type": "news",
+    "headline": "Bano Episode 52 — Watch Online on Geo TV",
+    "dek": "Bano episode 52 aired on 2026-12-05 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 52 aired on 2026-12-05 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=aOsaa9D6vJk"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Shahriyar aur uske abba is baat par baat karte hain ke Bano ki pregnancy mein complications hain aur bachay ki jaan ko khatra hai. Abba kehte hain ke barray hospital mein ilaaj ho sakta hai lekin Shahriyar ko apni nakaamiyon ka ehsaas hota hai aur woh pareshan hota hai. Raat ko Shahriyar akela terrace par khara hokar dukh aur be-basi ka izhar karta hai ke woh apni biwi ki khushi aur bacha bachanay mein nakaam hai.\n\nBaad mein Shahriyar office aata hai jahan Zaryab aur uski partner ek professional meeting mein busy hain. Shahriyar wahan food delivery bag ke sath pohanchta hai aur sab ke samne wohi kaam kar raha hota hai, jis se Zaryab aur baqi log hairan reh jatay hain. Zaryab ki biwi usay rokne ki koshish karti hai lekin Shahriyar kehta hai ke kaam toh kaam hota hai aur woh apna khana deliver karne aaya hai.\n\nDusri taraf, ek hospital mein Dr. Zoya aur Bano ki family ke darmiyan tension barh jati hai. Bano ki halat bohat critical hai aur doctors ko faisla karna parta hai ke maa ya bachay mein se kisi ek ko bachaya jaye. Shahriyar hospital mein pohanchta hai aur jab usay pata chalta hai ke Bano ki halat khatarnak hai aur koi ek hi bach sakta hai, toh woh touqeer aur family ke sath mil kar pareshani mein parh jata hai. Episode ka ikhtitam is khaufnak mod par hota hai ke Bano ki halat bohat nazuk hai aur sab ki jaan mushkil mein hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 52 aired on 2026-12-05.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=aOsaa9D6vJk",
+      "YouTube views: 147,350.",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/aOsaa9D6vJk/hqdefault.jpg",
+        "caption": "Bano Episode 52",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-05T17:00:00Z"
+  },
+  "w4bisc": {
+    "id": "w4bisc",
+    "type": "news",
+    "headline": "Dar-E-Nijaat Episode 37 — Watch Online on ARY Digital",
+    "dek": "Dar-E-Nijaat episode 37 aired on 2026-12-05 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Dar-E-Nijaat Episode 37 aired on 2026-12-05 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=Y82gcUmuyMM"
+        ]
+      },
+      {
+        "h": "About Dar-E-Nijaat",
+        "p": [
+          "Some stories begin with love. Some are tested by loss. And some are remembered for the courage it takes to forgive."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Bela aur uske dost ke darmiyan baat hoti hai jahan woh apne past aur regret ka zikr karta hai. Bela bahut pareshan aur udaas hai kyunki uske abu ne usko chhod kar kisi aur se shadi kar li hai aur woh use aur uski maa ko akela chhod gaye hain. Bela ki maa use tasalli deti hai aur samjhati hai ke yeh sab kismat ka khel hai aur use sabar karna chahiye. Baad mein Bela ke ghar mein ek shadi ka mahol hai jahan sab khush hain aur dance waghera chal raha hai, lekin Bela akele baith kar apni purani yaadon aur apne abu ke sath guzray waqt ko yaad kar ke ro rahi hai. Uske dost ya ghar walon mein se kuch log use shadi ke dauran dekhte hain aur uski halat par baat karte hain. Episode ke end mein Bela aur uska dost fir se ek sath aate hain jahan woh Bela ko samjhata hai ke use apni maa ka khayal rakhna chahiye aur aage ki zindagi ke liye strong rehna chahiye. Bela emotional state mein baithi rehti hai jabke ghar mein shadi ki khushiyan chal rahi hoti hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Dar-E-Nijaat Episode 37 aired on 2026-12-05.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=Y82gcUmuyMM",
+      "YouTube views: 727,257.",
+      "TMDB: Dar-E-Nijaat (id 328722).",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Dar-E-Nijaat"
+      ],
+      "people": [
+        "Sheheryar Munawar Siddiqui",
+        "Dur-e-Fishan Saleem",
+        "Nameer Nawaz Khan",
+        "Faran Tahir",
+        "Romaisa Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Y82gcUmuyMM/hqdefault.jpg",
+        "caption": "Dar-E-Nijaat Episode 37",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-05T16:00:30Z"
+  },
+  "yt82m1": {
+    "id": "yt82m1",
+    "type": "news",
+    "headline": "Nashtar Episode 40 — Watch Online on Geo TV",
+    "dek": "Nashtar episode 40 aired on 2026-12-05 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Nashtar Episode 40 aired on 2026-12-05 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=Gnln40i2kZE"
+        ]
+      },
+      {
+        "h": "About Nashtar",
+        "p": [
+          "Shah Dawood, the arrogant heir to a powerful landowning family, clashes with Bareera Aijaz, a principled university student who refuses to bow to his authority. Forced into an unexpected marriage, their constant battles gradually give way to respect and love. But when Tamseel, Shah’s longtime admirer, refuses to accept Bareera, their fragile relationship is put to the ultimate test. Can Shah and Bareera overcome jealousy, family pressure, and their differences to find lasting love?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Fareeha aur Daniyal ek restaurant mein milte hain. Fareeha restaurant se Dawood ko call karti hai, aur jab Dawood phone uthata hai, to Fareeha use jhoot bolti hai ke woh apni kisi university ki dost ke sath bahar aayi hai. Dawood phone par khamoshi se uski baatein sunta hai aur phir samajh jata hai. Daniyal Fareeha ko samjhata hai ke Dawood us par kitna bharosa karta hai aur use sach bolna chahiye tha, lekin Fareeha ko apne is jhoot par pachhtawa hota hai.\n\nDusri taraf, Mansab aur Tauseef terrace par khade hain jahan Mansab apni nayi taqat aur dabe hue jazbaat ki baat karta hai. Woh Tauseef ko batata hai ke Tauseef ki biwi ko koi nuksaan na ho, kyunki ab Mansab ki zameen aur sab kuch unhi ka hai.\n\nWapas restaurant ke baahir, Daniyal aur Fareeha gaari mein bethe hain jahan Daniyal Fareeha se apne pyaar aur uske sath rehne ki baat karta hai, aur kehta hai ke woh hamesha uska intezaar karega. Yeh sunkar Fareeha confuse aur pareshan ho jati hai.\n\nAkhir mein, Fareeha wapas Dawood ke ghar aati hai. Dawood living room mein baitha hai aur gusse mein Fareeha se puchta hai ke woh is waqt kahan thi aur kiske sath thi. Fareeha sharmindagi aur sach ke bojh taley khamosh khadi rehti hai, aur episode isi tension aur Dawood ke sawalon par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Nashtar Episode 40 aired on 2026-12-05.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=Gnln40i2kZE",
+      "YouTube views: 603,579.",
+      "TMDB: Nashtar (id 332312).",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Nashtar"
+      ],
+      "people": [
+        "Danish Taimoor",
+        "Anmol Baloch",
+        "Naeema Butt"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Gnln40i2kZE/hqdefault.jpg",
+        "caption": "Nashtar Episode 40",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-05T16:00:30Z"
+  },
+  "1lurybm": {
+    "id": "1lurybm",
+    "type": "news",
+    "headline": "Aangan Episode 20 — Watch Online on HUM TV",
+    "dek": "Aangan episode 20 aired on 2026-12-05 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Aangan Episode 20 aired on 2026-12-05 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=z28A6yNgJ-Q"
+        ]
+      },
+      {
+        "h": "About Aangan",
+        "p": [
+          "Set before 1940s, a Hindustani family that was divided mercilessly before the partition of Pakistan by the unfortunate time incidents."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Chammi ki shadi Mehboob ke sath kar di jati hai, jahan Chammi khamosh aur udas baithi hoti hai jabke Mehboob khush nazar aata hai. Shadi ke baad ruksati ke waqt Chammi aur baqi gharwale bohat rotay hain, aur Chammi pehle tou aik taraf chali jati hai magar phir zabardasti usay rukhsat kar diya jata hai. Yeh dekh kar ghar aur khamosh ho jata hai. Dusri taraf jail mein Sajjad udas baitha apnay ghar walo ke khut ka intezaar karta hai, aur usay lagta hai ke ab koi Congress ya Muslim League ke naare nahi lagata balkay sab khamosh ho gaye hain. \n\nGhar mein Badi Chachi hamesha ki tarah dua karti rehti hain aur Amma Mehboob ki kamai par guzar-basar karnay ki baat karti hain. Aik din ek sipahi ghar aakar khabar deta hai ke Mehboob ko angrezon ne qatal kar diya hai aur uski laash aa rahi hai. Yeh sunkar poore ghar mein kohram mach jata hai, aur Aliya aur baqi gharwalay bohat sadma mehsoos kartay hain. Is waqt sab ki halat kharab ho jati hai aur sab log rote hue unko yaad kartay hain. Aakhir mein episode is ghamgeen mahol aur Aliya ki dukhi halat par khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Aangan Episode 20 aired on 2026-12-05.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=z28A6yNgJ-Q",
+      "YouTube views: 143,763.",
+      "TMDB: Aangan (id 90172).",
+      "Episode summary added 2026-12-05."
+    ],
+    "entities": {
+      "titles": [
+        "Aangan"
+      ],
+      "people": [
+        "Ahad Raza Mir",
+        "Sonya Husyn",
+        "Sajal Ali",
+        "Mawra Hocane",
+        "Ahsan Khan"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/z28A6yNgJ-Q/hqdefault.jpg",
+        "caption": "Aangan Episode 20",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-05T16:00:03Z"
+  },
+  "ck6nmp": {
+    "id": "ck6nmp",
+    "type": "news",
+    "headline": "Ranbir Kapoor's Ramayana Misses Final Nominations at Critics Choice Awards 2027",
+    "dek": "Despite making it to two technical shortlists earlier in the year, the Nitesh Tiwari-directed epic starring Ranbir Kapoor, Sai Pallavi, and Yash failed to secure a final nomination at the 32nd Critics Choice Awards.",
+    "body": [
+      {
+        "h": "Ramayana Fails to Secure Final Nominations",
+        "p": [
+          "The highly anticipated Indian epic Ramayana Part 1 will not compete at the upcoming 32nd Critics Choice Awards. Although the Nitesh Tiwari-directed feature successfully entered two technical shortlists earlier in the year, it was omitted from the final categories when the Critics Choice Association revealed its official list on December 4.",
+          "The production had previously been considered in the running for Best Visual Effects and Best Stunt Design. These initial shortlist positions generated substantial optimism for an international awards season breakthrough, but the final selections brought an end to that campaign."
+        ]
+      },
+      {
+        "h": "The Competition in Visual Effects and Stunts",
+        "p": [
+          "In the Best Visual Effects category, Ramayana: Rise of a Legend faced a remarkably competitive field. It was initially shortlisted alongside prominent international projects like Christopher Nolan's The Odyssey, Dune: Part Three, Project Hail Mary, Spider-Man: Brand New Day, and Godzilla Minus Zero.",
+          "Ultimately, the final six slots for visual effects were awarded to Coyote vs. Acme, Dune: Part Three, Godzilla Minus Zero, The Odyssey, Project Hail Mary, and Wildwood, leaving the Indian production without a nomination. It also missed out on securing a spot for Best Stunt Design."
+        ]
+      },
+      {
+        "h": "Production Scale and Global Collaboration",
+        "p": [
+          "The film is backed by producers Namit Malhotra of Prime Focus Studios and Yash through Monster Mind Creations. Its ambitious scale features visual effects delivered by the Oscar-winning studio DNEG.",
+          "Furthermore, the musical landscape of the project brings together renowned composers Hans Zimmer and AR Rahman. Despite missing the final award nominations, reaching the technical shortlists marked a noteworthy milestone for the international campaign of an Indian film."
+        ]
+      },
+      {
+        "h": "The Odyssey Sets a New Record with Nineteen Nominations",
+        "p": [
+          "While the Indian epic missed out on the final round, Christopher Nolan's The Odyssey dominated the announcement by securing 19 nominations. This achievement establishes a brand new record for the most nominations received by a single film at the Critics Choice Awards, surpassing Barbie and its previous record of 18.",
+          "Nolan's film picked up nods across major fields including Best Picture, Best Director, Best Adapted Screenplay, Best Cinematography, Best Visual Effects, Best Editing, Best Production Design, and Best Stunt Design, alongside five acting nominations."
+        ]
+      },
+      {
+        "h": "Milestones for International Cinema",
+        "p": [
+          "The 2027 nominations also celebrated notable achievements for global cinema. The Spanish-language film La Bola Negra collected 11 nominations, establishing a new record for a non-English-language movie at the event by moving past previous record-holders Minari and Emilia Perez.",
+          "Additionally, the South Korean film Possible Love secured a Best Picture nomination. This development marked the very first time in the history of the awards that two foreign-language category contenders competed simultaneously in the Best Picture race."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Context",
+        "p": [
+          "The 32nd Annual Critics Choice Awards are scheduled to take place on January 3, 2027, at the Barker Hangar in Santa Monica, with Janelle James hosting the event. Alongside The Odyssey, Dune: Part Three and La Bola Negra secured 11 nominations each, while Project Hail Mary earned nine.",
+          "Even though Ramayana will not participate in the final competition, its appearances on two technical shortlists have successfully brought global attention to the project ahead of its anticipated release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranbir Kapoor's Ramayana Part 1 failed to secure final nominations at the 32nd Critics Choice Awards after previously being shortlisted for Best Visual Effects and Best Stunt Design. Meanwhile, Christopher Nolan's The Odyssey broke records with 19 nominations ahead of the ceremony scheduled for January 3, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "The 32nd Critics Choice Awards final nominations were announced on December 4.",
+      "The 32nd Annual Critics Choice Awards will take place on January 3, 2027.",
+      "The ceremony will be held at the Barker Hangar in Santa Monica and hosted by Janelle James.",
+      "Ramayana Part 1 was shortlisted for Best Visual Effects and Best Stunt Design.",
+      "The Odyssey set a new record with 19 nominations.",
+      "Barbie previously held the record with 18 nominations.",
+      "La Bola Negra received 11 nominations, setting a record for a non-English-language film."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Christopher Nolan",
+        "Greta Gerwig",
+        "Janelle James",
+        "Hans Zimmer",
+        "AR Rahman"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana Part 1",
+        "Ramayana: Rise of a Legend",
+        "The Odyssey",
+        "Barbie",
+        "Dune: Part Three",
+        "Project Hail Mary",
+        "Spider-Man: Brand New Day",
+        "Godzilla Minus Zero",
+        "Coyote vs. Acme",
+        "Wildwood",
+        "La Bola Negra",
+        "Minari",
+        "Emilia Perez",
+        "Possible Love"
+      ]
+    },
+    "keywords": [
+      "Ramayana Ranbir Kapoor",
+      "Critics Choice 2027 Ramayana",
+      "Ramayana Part 1",
+      "The Odyssey Critics Choice Awards"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ramayanatrailerxreviewd1-33231796491000.jpg",
+        "caption": "Ranbir Kapoor's Ramayana Misses Final Nominations at Critics Choice Awards 2027",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 22:48:40 +0530"
+  },
+  "xx7a6x": {
+    "id": "xx7a6x",
+    "type": "news",
+    "headline": "Drake Headlines Fortnite Chapter 7 Finale With 'Out of Time' Virtual Concert",
+    "dek": "The rapper marks his return to the stage after three years by headlining Fortnite's Chapter 7 finale event, bringing virtual concerts back to the gaming world.",
+    "body": [
+      {
+        "h": "The Return of Drake to the Stage",
+        "p": [
+          "Renowned rapper Drake is making a massive return to live performances after a three-year hiatus by partnering with the popular video game Fortnite. He is set to headline the upcoming 'Out of Time' virtual event, serving as the official conclusion to Chapter 7 of the game. For weeks, players and enthusiasts speculated about the true identity of a mysterious character named Captain X, wondering who might be behind the digital persona.",
+          "The mystery was finally cleared up when the artist took to social media to confirm his heavy involvement in the project. His announcement featured a creative teaser video that paid homage to his iconic 'Hotline Bling' music video, generating immense excitement across social media platforms among his massive fanbase and the gaming community alike."
+        ]
+      },
+      {
+        "h": "Event Schedule and Timing Details",
+        "p": [
+          "The highly anticipated virtual concert is scheduled to take place on Saturday, December 5. The main event will officially kick off at 2 p.m. ET, which translates to 11 a.m. PT. Epic Games has arranged the schedule to allow eager fans early access to the virtual venue well before the performance begins.",
+          "Attendees can log into the game and enter the virtual event area starting at 1:20 p.m. ET, or 10:20 a.m. PT. Because Epic Games is promoting the musical showcase as a strictly one-time-only live event, players are strongly encouraged to arrive early to secure their spots and explore the pre-show surroundings."
+        ]
+      },
+      {
+        "h": "How to Access the Fortnite Live Event",
+        "p": [
+          "Participation in the concert is widely accessible across a multitude of modern gaming platforms. According to official announcements from Fortnite, players can join the experience seamlessly using video game consoles, desktop and laptop computers, and various mobile devices.",
+          "Once logged into the game interface, participants simply need to navigate to the Discover section and locate the dedicated 'Out of Time' playlist. This will drop them right into the digital venue where the pre-show activities and the main performance will take place."
+        ]
+      },
+      {
+        "h": "Watching via Twitch and Earning Rewards",
+        "p": [
+          "For individuals who prefer not to play the game directly, alternative viewing methods are readily available. Fans can tune into various Fortnite streams hosted on Twitch to experience the concert from alternative player perspectives and watch the virtual spectacle unfold.",
+          "Furthermore, dedicated viewers can reap additional benefits by linking their Epic Games accounts with their Twitch accounts. By watching a minimum of two hours of eligible Fortnite streams between 9 a.m. ET on Saturday, December 5, and 9 a.m. ET on Monday, December 7, users can unlock the exclusive Solid Gold Jonesy Outfit."
+        ]
+      },
+      {
+        "h": "In-Game Rewards for Attendees",
+        "p": [
+          "Players who actually log in and attend the virtual concert will be treated to exclusive free in-game items. Attendees are set to receive a special themed loading screen alongside one of five randomly selected Gold Captain outfits, thoughtfully chosen based on the cosmetics they do not currently own.",
+          "The pool of potential cosmetic rewards features unique outfits inspired by prominent artists and characters such as A$AP Rocky, Lil Uzi Vert, and Captain X. Additionally, players can secure extra rewards by simply logging into Fortnite on Saturday between 9 a.m. and 3 p.m. ET."
+        ]
+      },
+      {
+        "h": "Virtual Concert Legacy in Fortnite",
+        "p": [
+          "This upcoming performance places Drake in an elite tier of global superstars who have previously taken the virtual stage within the Fortnite universe. Over the years, Epic Games has hosted massive in-game musical spectaculars featuring iconic artists like Ariana Grande and Travis Scott.",
+          "These landmark virtual events have continually pushed the boundaries of interactive entertainment and digital concerts, blending gaming culture with mainstream music performances in ways that captivate millions of concurrent players worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Drake is headlining Fortnite's 'Out of Time' virtual concert event on Saturday, December 5, marking his first live show in three years. Fans can access the event across multiple devices starting early at 1:20 p.m. ET, with opportunities to earn exclusive in-game rewards and watch streams on Twitch.",
+          "The performance concludes Chapter 7 of the video game, following in the footsteps of previous virtual musical spectacles by major artists like Ariana Grande and Travis Scott."
+        ]
+      }
+    ],
+    "facts": [
+      "Drake is headlining Fortnite's Out of Time event on Saturday, December 5.",
+      "The event marks the end of Chapter 7 of Fortnite.",
+      "Drake confirmed his involvement in an Instagram post on Thursday, December 3.",
+      "The concert starts at 2 p.m. ET / 11 a.m. PT.",
+      "Players can enter the virtual event starting at 1:20 p.m. ET / 10:20 a.m. PT.",
+      "Twitch viewers can earn the Solid Gold Jonesy Outfit by watching two hours of eligible streams between December 5 at 9 a.m. ET and December 7 at 9 a.m. ET.",
+      "Attendees can receive a special loading screen and one of five randomly selected Gold Captain outfits.",
+      "Ariana Grande and Travis Scott have performed virtual concerts in Fortnite in the past."
+    ],
+    "entities": {
+      "people": [
+        "Drake",
+        "A$AP Rocky",
+        "Lil Uzi Vert",
+        "Ariana Grande",
+        "Travis Scott",
+        "Jack Harlow"
+      ],
+      "titles": [
+        "Fortnite",
+        "Hotline Bling"
+      ]
+    },
+    "keywords": [
+      "Drake Fortnite concert",
+      "Out of Time live event",
+      "Captain X Fortnite Chapter 7",
+      "Drake Fortnite time how to watch"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/drake-fortnite-concert.jpg",
+        "caption": "Drake Headlines Fortnite Chapter 7 Finale With 'Out of Time' Virtual Concert",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 16:53:24 +0000"
+  },
+  "12lecfh": {
+    "id": "12lecfh",
+    "type": "news",
+    "headline": "How Don Toliver's Track 'E85' Unexpectedly Transformed Into a Global Mega-Hit",
+    "dek": "Originally intended merely as a conceptual intro for the album Octane, Don Toliver's song E85 defied conventional hit formulas to become a massive chart and streaming sensation.",
+    "body": [
+      {
+        "h": "An Accidental Beginning",
+        "p": [
+          "The journey of the track began when producer Jaasu was invited to participate in a songwriting camp for Don Toliver's fifth studio album, Octane. Facing a last-minute travel obstacle due to missing identification for his flight out of Los Angeles, Jaasu had to endure a lengthy six-hour drive north to Carmel-by-the-Sea. Upon arrival, he shared several beats with Toliver, including one he crafted after discovering a sample of Malcolm Todd's 'Chest Pain (I Love)' while scrolling through TikTok.",
+          "Jaasu combined various sections of the sample, layering its distinctive vocal refrain over a drum break and experimenting with reversed percussion to create a nostalgic yet fresh feel. Though he initially recorded his own vocals over the track, he chose to strip them away before playing it for Toliver, confident that the artist would elevate the production significantly."
+        ]
+      },
+      {
+        "h": "The Production Journey",
+        "p": [
+          "Toliver was immediately captivated by the beat, declaring it to be the perfect opening statement for his record. The foundational structure of the track came together in roughly 30 minutes, but longtime collaborator 206Derek recognized that extensive development lay ahead. Describing his approach as channeling Quincy Jones, Derek spent up to 20 sessions incorporating live strings, a choir, guitars, and intricate drum arrangements.",
+          "This ambitious production resulted in an unorthodox structure featuring an extended introduction and dramatic shifts in intensity. Derek later admitted to feeling nervous that he had overproduced the song, noting that it completely broke away from traditional hit formulas and standard radio-friendly structures."
+        ]
+      },
+      {
+        "h": "Rejecting Traditional Formulas",
+        "p": [
+          "For Sickamore, Toliver's manager and A&R representative, the song was never meant to function as a conventional commercial single. The overarching vision for the project was to craft a cohesive album experience centered around cars, driving, and the freedom of the open road, under the working title 'Highway'. E85 was designed purely to set the atmospheric tone for that narrative journey rather than chase charts.",
+          "Despite initial intentions, co-producer Travis Scott recognized the track's undeniable commercial gravity early on. Scott asserted firmly that it would ultimately become the biggest song on the entire project, a prediction that would soon prove entirely accurate as the music reached wider audiences."
+        ]
+      },
+      {
+        "h": "Chart Dominance and Streaming Milestones",
+        "p": [
+          "Scott's early confidence materialized when the single climbed to No. 15 on the Billboard Hot 100 and secured the No. 3 spot on the Hot R&B/Hip-Hop Songs chart. Alongside its chart success, the track accumulated over 415 million streams on Spotify and finished the year positioned at No. 23 on Variety's Hitmakers Top Songs list for 2026.",
+          "The track's appeal quickly outgrew its original automotive theme, resonating deeply with listeners through its romantic and relational sentiments. A specific lyric—'We laugh all day, like dumber and dumber'—struck a profound chord with the public, helping propel the song into a massive digital phenomenon."
+        ]
+      },
+      {
+        "h": "Digital Amplification and Viral Reach",
+        "p": [
+          "Cole Rechnan, Vice President of Digital Marketing at Atlantic Records, identified the viral potential of the lyrics early after hearing the tracks months before release. Working alongside senior VP of marketing Carla Pagano and the broader digital team, Rechnan crafted a targeted strategy to test promising audio moments with content creators and amplify the pieces generating genuine traction.",
+          "The digital campaign successfully transformed organic embers into a roaring online fire. The song ultimately soundtracked more than 470,000 TikTok videos celebrating partnerships, close friendships, and cherished personal relationships, significantly expanding Jaasu's digital footprint and follower count."
+        ]
+      },
+      {
+        "h": "Universal Themes and Creative Validation",
+        "p": [
+          "Reflecting on the unexpected trajectory of the release, Sickamore noted the beauty of how listeners reinterpreted the music for themselves. By blending concepts of cars, love, and friendship, the creators tapped into universal human experiences that resonated globally across diverse demographics and platforms.",
+          "Ultimately, the triumph of the track provided powerful validation for the entire creative team. For Derek and Sickamore, the experience reinforced the core philosophy that prioritizing cohesive artistic world-building over manufactured chart hits remains the most rewarding path in music."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Don Toliver's track E85, originally conceived as a thematic opening intro for his album Octane rather than a traditional hit single, developed into a massive commercial and streaming success. Driven by an ambitious production style, an early endorsement from Travis Scott, and a viral lyric embraced across hundreds of thousands of TikTok videos, the song secured top positions on Billboard charts and hundreds of millions of streams. The unexpected triumph validated the team's commitment to prioritizing cohesive album concepts and creative risk over standard hit formulas."
+        ]
+      }
+    ],
+    "facts": [
+      "Don Toliver's album is titled Octane.",
+      "The song E85 peaked at No. 15 on the Billboard Hot 100.",
+      "E85 reached No. 3 on the Hot R&B/Hip-Hop Songs chart.",
+      "The track has amassed more than 415 million Spotify streams.",
+      "E85 finished at No. 23 on Variety's Hitmakers Top Songs list of 2026.",
+      "The song has soundtracked more than 470,000 TikTok videos."
+    ],
+    "entities": {
+      "people": [
+        "Don Toliver",
+        "Jaasu",
+        "Malcolm Todd",
+        "206Derek",
+        "Quincy Jones",
+        "Sickamore",
+        "Travis Scott",
+        "Cole Rechnan",
+        "Carla Pagano"
+      ],
+      "titles": [
+        "Octane",
+        "Chest Pain (I Love)",
+        "E85"
+      ]
+    },
+    "keywords": [
+      "Don Toliver E85",
+      "Octane Don Toliver album",
+      "Jaasu producer E85",
+      "Travis Scott E85 song"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/11/DON-TOLIVER-Hitmakers.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "How Don Toliver's Track 'E85' Unexpectedly Transformed Into a Global Mega-Hit",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 17:00:00 +0000"
+  },
+  "mx9m0u": {
+    "id": "mx9m0u",
+    "type": "news",
+    "headline": "Shashi Tharoor Says Cultural Survival Relies on Retelling Epics Ahead of New Docuseries",
+    "dek": "Senior politician and author Shashi Tharoor defends the diverse retellings of the Ramayana as he hosts Discovery India's upcoming four-part docuseries, 'Itihasa: Ramayana Beyond Borders'.",
+    "body": [
+      {
+        "h": "Addressing Intolerance and Multiple Interpretations",
+        "p": [
+          "Senior politician and author Shashi Tharoor has firmly criticized narrow-minded individuals who insist on a single authentic version of the Ramayana. In a recent interview, he stated that he has little patience for critics who believe their specific interpretation is the only correct one.",
+          "Tharoor argued that such intolerance does a major disservice to the country and fails to grasp the true magnitude of Indian civilization. He emphasized that Indian culture has endured for 3,000 years precisely because its foundational stories have continuously been told and retold in various ways across different regions."
+        ]
+      },
+      {
+        "h": "Stepping Into the Role of Docuseries Host",
+        "p": [
+          "The Congress leader has taken on a new role as the host of Discovery India's four-part docuseries titled 'Itihasa: Ramayana Beyond Borders'. The project explores the epic journey of the Ramayana from India to Sri Lanka and multiple nations across Southeast Asia.",
+          "When Discovery approached him with the opportunity, Tharoor accepted immediately due to his lifelong fascination with the diverse geographical spread and evolution of the epic narrative."
+        ]
+      },
+      {
+        "h": "Personal History and Literary Retellings",
+        "p": [
+          "Reflecting on his own creative background, Tharoor noted that his very first novel was a satirical retelling of the Mahabharata. He acknowledged that while there were initial concerns about facing backlash for interpreting the sacred text, the book ultimately avoided controversy and went on to win several literary awards.",
+          "Growing up in Kerala, his early introduction to the epic included the traditional observance of 'Ramayana Masam', where elder female family members dedicated an entire month to reading the text. His early reading also included C Rajagopalachari's translations of both the Ramayana and the Mahabharata."
+        ]
+      },
+      {
+        "h": "Discovering Global Resonance Across Asia",
+        "p": [
+          "Tharoor's firsthand realization of the epic's international reach began when he headed the United Nations office in Singapore as a young man. During that time, he was surprised to discover how deeply embedded the story was in different Southeast Asian cultures.",
+          "He highlighted various international examples, such as the Wayang Kulit puppet shows in Indonesia, the national airline named Garuda, and popular clove cigars bearing the name Ramayana. He also pointed out that Thai kings traditionally take the name Rama, while countries like Cambodia, Thailand, and the Philippines feature their own distinct cultural adaptations like the Ramakien, Reamker, and pop dance ballets."
+        ]
+      },
+      {
+        "h": "Cross-Cultural and Cross-Religious Appeal",
+        "p": [
+          "The docuseries also examines unique cultural intersections, including an Islamic retelling of the Rama story in Malaysia. Tharoor expressed his belief that sacred epics should be shared rather than guarded, noting that diverse communities find meaning in the narrative.",
+          "Discussing domestic adaptations, Tharoor mentioned that while he missed living in India during the original television broadcast of Ramanand Sagar's hit serial, he regularly witnessed its massive impact during holiday visits to the country."
+        ]
+      },
+      {
+        "h": "Current Projects and Release Details",
+        "p": [
+          "Asked whether he had watched the latest cinematic iteration featuring Ranbir Kapoor, Sai Pallavi, and Yash, Tharoor explained that a hectic political schedule—including voting on the delimitation-linked Constitution amendment bill—left him with no free time.",
+          "Additionally, he was busy finalizing his upcoming book on Indian liberalism. Meanwhile, 'Itihasa: Ramayana Beyond Borders' is scheduled to premiere on Discovery and Discovery+ on December 7 at 9 pm, with weekly episodes available in Hindi, English, Tamil, Telugu, Bengali, Malayalam, and Kannada."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shashi Tharoor defends diverse retellings of the Ramayana and criticizes those demanding a single authentic version of the epic. As the host of the upcoming Discovery India docuseries 'Itihasa: Ramayana Beyond Borders', premiering on December 7, Tharoor highlights the cross-cultural and international legacy of the story across Asia."
+        ]
+      }
+    ],
+    "facts": [
+      "Culture has survived for 3,000 years according to Shashi Tharoor",
+      "Docuseries title is Itihasa: Ramayana Beyond Borders",
+      "Docuseries premiere date is December 7 at 9 pm on Discovery and Discovery+",
+      "Languages available include Hindi, English, Tamil, Telugu, Bengali, Malayalam, and Kannada",
+      "Actors associated with another iteration include Ranbir Kapoor, Sai Pallavi, and Yash",
+      "Translators and authors mentioned include C Rajagopalachari and Ramanand Sagar"
+    ],
+    "entities": {
+      "people": [
+        "Shashi Tharoor",
+        "C Rajagopalachari",
+        "Ramanand Sagar",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
+      "titles": [
+        "Itihasa: Ramayana Beyond Borders",
+        "Ramayana",
+        "Mahabharata"
+      ]
+    },
+    "keywords": [
+      "Shashi Tharoor Ramayana",
+      "Itihasa Ramayana Beyond Borders",
+      "Discovery India Ramayana series",
+      "Shashi Tharoor interview Discovery"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ramayanateaserredditreviewd1-51821796492476.jpg",
+        "caption": "Shashi Tharoor Says Cultural Survival Relies on Retelling Epics Ahead of New Docuseries",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 23:12:51 +0530"
   }
 };
