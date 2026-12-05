@@ -5032,48 +5032,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-04T15:00:15Z"
   },
-  "1mm0dke": {
-    "id": "1mm0dke",
-    "type": "news",
-    "headline": "Drake Announces Fortnite Virtual Concert As Captain X",
-    "dek": "The OVO rapper confirms his first live performance in three years will take place inside Epic Games' battle royale title on Saturday.",
-    "entities": {
-      "people": [
-        "Drake",
-        "Kai Cenat",
-        "Lil Wayne",
-        "Marshmello",
-        "Travis Scott",
-        "Eminem",
-        "Madison Beer",
-        "Addison Rae",
-        "Olivia Rodrigo",
-        "LISA",
-        "Chappell Roan",
-        "CYRIL",
-        "Bad Bunny",
-        "Taylor Swift"
-      ],
-      "titles": [
-        "Fortnite",
-        "Hotline Bling"
-      ]
-    },
-    "keywords": [
-      "Drake Fortnite concert",
-      "Captain X Fortnite",
-      "Drake Out of Time live event",
-      "Drake Fortnite December 5"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2026/02/2089852875-e1770920504696.jpg?w=1024",
-        "caption": "Drake Announces Fortnite Virtual Concert As Captain X",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 06:27:55 +0000"
-  },
   "tvkhnw": {
     "id": "tvkhnw",
     "type": "news",
@@ -5211,6 +5169,53 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 03 Dec 2026 18:27:56 +0530"
+  },
+  "kl61j6": {
+    "id": "kl61j6",
+    "type": "news",
+    "headline": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
+    "dek": "Early reviews for Denis Villeneuve's sci-fi epic have arrived following its world premiere, drawing comparisons to legendary trilogies like The Lord of the Rings and The Godfather Part II.",
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Jordan Farley",
+        "Hoai-Tran Bui",
+        "Rachel Leishman",
+        "Hans Zimmer",
+        "Erik Davis",
+        "Robert Pattinson",
+        "Scott Menzel",
+        "David Ehrlich",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Anya Taylor-Joy",
+        "Florence Pugh",
+        "Fay Watson"
+      ],
+      "titles": [
+        "Dune 3",
+        "Dune: Messiah",
+        "The Lord of the Rings",
+        "Dune: Part Three",
+        "The Godfather Part II",
+        "Mortal Kombat",
+        "Star Wars: Starfighter"
+      ]
+    },
+    "keywords": [
+      "Dune 3 first reactions",
+      "Denis Villeneuve Dune Part Three",
+      "Timothée Chalamet Dune 3",
+      "Robert Pattinson Dune 3"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZEUVoNwNP9T3gikKt2xRRj-1920-80.jpg",
+        "caption": "First Reactions to Dune 3 Compare Denis Villeneuve Trilogy Closer to Sci-Fi Classics",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 09:38:48 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",
