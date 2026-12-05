@@ -308998,10 +308998,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office Day 27",
-      "Ramayana Rise of a Legend collection",
-      "Nitesh Tiwari Ramayana film",
-      "Ranbir Kapoor Yash Ramayana"
+      "Ramayana Rise of a Legend global collection",
+      "Nitesh Tiwari Ramayana Day 27",
+      "Ramayana Rise of a Legend 1866 crore",
+      "Ramayana Rise of a Legend box office"
     ],
     "images": [
       {
@@ -309086,10 +309086,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Warren Buffett",
-      "Berkshire Hathaway",
-      "Howard Buffett",
-      "The Giving Pledge"
+      "Warren Buffett billionaire investor passes away",
+      "Warren Buffett Berkshire Hathaway leader",
+      "Warren Buffett death at 96",
+      "Warren Buffett Omaha"
     ],
     "images": [
       {
@@ -309197,10 +309197,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gunmaaster G9 box office collection",
-      "Emraan Hashmi Gunmaaster G9",
-      "Gunmaaster G9 day 5 earnings",
-      "Gunmaaster G9 India net collection"
+      "Gunmaaster G9 box office day 5",
+      "Emraan Hashmi Gunmaaster G9 collection",
+      "Gunmaaster G9 worldwide gross",
+      "Emraan Hashmi action film Gunmaaster G9"
     ],
     "images": [
       {
@@ -309307,11 +309307,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Michael Caine underrated movies",
-      "Harry Brown film",
-      "Without a Clue movie",
-      "A Shock to the System Caine",
-      "Deathtrap 1982 film"
+      "Sir Michael Caine underrated gems",
+      "Michael Caine filmography",
+      "Michael Caine Harry Brown",
+      "Michael Caine Italian Job"
     ],
     "images": [
       {
@@ -309399,10 +309398,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Heartbeat tvN drama",
-      "Nam Joo-Hyuk Heartbeat",
-      "Han So-Hee Heartbeat",
-      "Yoon Jong-Ho Lee Si-Eun"
+      "Nam Joo-Hyuk Han So-Hee Heartbeat",
+      "Heartbeat tvN romance drama",
+      "Nam Joo-Hyuk Han So-Hee cast",
+      "Yoon Jong-Ho Lee Si-Eun Heartbeat"
     ],
     "images": [
       {
@@ -309499,11 +309498,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Star Wars: Starfighter",
-      "Ryan Gosling Star Wars",
-      "Shawn Levy Star Wars",
-      "Kade Auberon",
-      "Star Wars Starfighter teaser"
+      "Ryan Gosling Star Wars Starfighter teaser",
+      "Star Wars Starfighter Kade Auberon",
+      "Ryan Gosling rogue pilot Star Wars",
+      "Star Wars Starfighter Flynn Gray"
     ],
     "images": [
       {
@@ -309596,10 +309594,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Olivia Colman James Bond",
-      "Robert Pattinson James Bond",
-      "Rufus Sewell James Bond",
-      "Olivia Colman M role"
+      "Olivia Colman James Bond M",
+      "Olivia Colman Robert Pattinson James Bond",
+      "Olivia Colman play M James Bond film",
+      "Robert Pattinson James Bond"
     ],
     "images": [
       {
@@ -309698,11 +309696,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Voltron teaser trailer",
-      "Henry Cavill Voltron",
-      "Voltron live action film",
-      "Rawson Marshall Thurber Voltron",
-      "Sterling K. Brown Voltron"
+      "Voltron teaser trailer Henry Cavill",
+      "Henry Cavill Sterling K Brown Voltron",
+      "Voltron live-action adaptation release date",
+      "Voltron teaser Rawson Marshall Thurber"
     ],
     "images": [
       {
@@ -309810,10 +309807,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana box office collection",
-      "Ramayana day 27 collection",
-      "Ranbir Kapoor Yash film earnings",
-      "Ramayana 1000 crore club"
+      "Ramayana box office day 27",
+      "Nitesh Tiwari Ramayana collection",
+      "Ranbir Kapoor Ramayana crosses 1000 crore",
+      "Ramayana India net collection day 27"
     ],
     "images": [
       {
@@ -309913,10 +309910,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Michael Caine",
-      "Michael Caine death",
-      "Baz Bamigboye Michael Caine",
-      "Sir Michael Caine career"
+      "Remembering Michael Caine cinematic icon",
+      "Michael Caine career tribute",
+      "Sir Michael Caine London home",
+      "Michael Caine films"
     ],
     "images": [
       {
@@ -310016,10 +310013,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Ramayana film Kerala box office",
-      "Ramayana surpasses Jailer 2",
-      "Ramayana highest grossing non Malayalam film",
-      "Ranbir Kapoor Yash Ramayana Kerala"
+      "Ramayana Part 1 Kerala box office",
+      "Ramayana surpasses Jailer 2 in Kerala",
+      "Ramayana Part 1 highest-grossing non-Malayalam film",
+      "Ranbir Kapoor Ramayana Kerala gross"
     ],
     "images": [
       {
@@ -310117,10 +310114,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Warren Buffett",
-      "Berkshire Hathaway",
-      "Warren Buffett fortune",
-      "Howard Buffett"
+      "Warren Buffett passes away at 96",
+      "Warren Buffett fortune family foundations",
+      "Warren Buffett net worth 157.5 billion",
+      "Warren Buffett death"
     ],
     "images": [
       {
@@ -310413,10 +310410,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Scene OTT release",
-      "Suriya Scene Netflix",
-      "Naslen Nazriya Nazim movie",
-      "Jithu Madhavan Scene film"
+      "Suriya Scene Netflix release date",
+      "Jithu Madhavan Scene OTT premiere",
+      "Scene Tamil action comedy Netflix",
+      "Suriya action comedy Scene"
     ],
     "images": [
       {
@@ -310627,10 +310624,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Jailer 2 film",
-      "Hrithik Roshan Rajinikanth",
-      "Jailer 2 box office",
-      "Hrithik Roshan Roddy"
+      "Hrithik Roshan Jailer 2",
+      "Hrithik Roshan and Rajinikanth reunion",
+      "Jailer 2 Rajinikanth film",
+      "Hrithik Roshan Roddy Jailer 2"
     ],
     "images": [
       {
@@ -311797,10 +311794,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Sir Michael Caine",
-      "Michael Caine death",
-      "Michael Caine Oscar winner",
-      "Michael Caine London home"
+      "Sir Michael Caine passes away",
+      "Michael Caine dies at 93",
+      "Sir Michael Caine London home",
+      "Michael Caine Academy Award victories"
     ],
     "images": [
       {
@@ -338851,5 +338848,374 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 01:00:16 GMT"
+  },
+  "15ionwf": {
+    "id": "15ionwf",
+    "type": "news",
+    "headline": "Inside Nagarjuna's Rs 45 Crore Hyderabad Bungalow in Jubilee Hills",
+    "dek": "A detailed look at veteran Tollywood star Nagarjuna's luxurious Jubilee Hills residence, featuring elegant interiors, a lush garden, and extensive fitness facilities as he prepares for his 100th film King100.",
+    "body": [
+      {
+        "h": "Introduction to the Jubilee Hills Estate",
+        "p": [
+          "Veteran Telugu film star Nagarjuna stands among the wealthiest and most prominent figures in Tollywood. As the actor prepares for his milestone 100th film, tentatively titled King100, fans have turned their attention not only to his cinematic career but also to his magnificent personal life. Located in one of Hyderabad's most upscale and exclusive neighbourhoods, his grand Jubilee Hills bungalow serves as a primary residence for the Akkineni family.",
+          "Public property reports estimate the sprawling estate to be worth approximately Rs 45 crore. Combining traditional architectural elements with modern luxury conveniences, the residence offers a comfortable yet opulent sanctuary away from the intense public eye of the film industry."
+        ]
+      },
+      {
+        "h": "Exterior Architecture and Aesthetic Appeal",
+        "p": [
+          "The exterior of the sprawling property makes a striking visual statement. A distinctive maroon-and-white fence coupled with a sturdy stone wall outlines the perimeter, guiding visitors toward the main entrance of the compound.",
+          "The grounds feature an impressive entrance pathway complemented by a large white door and numerous decorative planters. Spread across an expansive 4,000 square feet, the exterior seamlessly blends natural foliage with sophisticated structural design."
+        ]
+      },
+      {
+        "h": "Sophisticated Living Room and Interiors",
+        "p": [
+          "Stepping past the grand entrance leads guests directly into a spacious and inviting living area designed for hosting visitors. The room features soft cream-coloured walls paired with cobalt-blue sofas arranged in a distinctive semi-hexagonal layout.",
+          "The interior decor is further enhanced by classic wooden furniture, polished marble side tables, ceramic planters, and carefully curated artwork. Notable statement pieces within the main hall include a traditional Goddess statue and magnificent grand chandeliers that illuminate the space."
+        ]
+      },
+      {
+        "h": "Grand Staircase and Layout",
+        "p": [
+          "A prominent architectural highlight of the interior is the curved staircase providing access to the upper floors. Constructed from ivory-white marble and finished with sleek steel railings, the stairway is surrounded by lush indoor plants that infuse a natural element into the design.",
+          "The functional layout of the multi-story home is clearly divided by floors. The ground level houses the primary living quarters, the main kitchen, and a dedicated fitness space, while the private bedrooms are situated securely on the upper levels."
+        ]
+      },
+      {
+        "h": "Commitment to Fitness and Wellness",
+        "p": [
+          "Maintaining physical well-being forms a core pillar of daily life for the Akkineni household. To support this, the property houses a fully equipped private gymnasium utilised regularly by Nagarjuna, his wife Amala Akkineni, and their sons Naga Chaitanya and Akhil Akkineni.",
+          "In addition to the physical training facilities, the residence includes a modest, quiet home office space. This area is outfitted with a functional bookshelf, personal photographs, and various professional memorabilia."
+        ]
+      },
+      {
+        "h": "Sustainability and Sprawling Gardens",
+        "p": [
+          "Beyond luxury and fitness, the estate incorporates multiple initiatives aimed at maintaining a sustainable lifestyle. The property utilizes solar panels and features a small organic kitchen garden to promote eco-friendly living practices.",
+          "The sprawling outdoor garden stands out as one of the most serene sections of the property, boasting a diverse variety of trees alongside flowering and non-standard plants. Comfortable garden furniture positioned underneath a large tree provides a tranquil space for family members to relax and spend quality time together."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran Telugu actor Nagarjuna owns a luxury Jubilee Hills bungalow in Hyderabad valued at approximately Rs 45 crore. The 4,000-square-foot property combines elegant interiors, fitness facilities, and sustainable living features as the star anticipates his upcoming 100th film King100."
+        ]
+      }
+    ],
+    "facts": [
+      "Nagarjuna's Jubilee Hills bungalow is estimated to be worth around Rs 45 crore.",
+      "The property is spread across 4,000 square feet.",
+      "The actor is preparing for his 100th film, tentatively titled King100.",
+      "Family members associated with the property include Nagarjuna, Amala Akkineni, Naga Chaitanya, and Akhil Akkineni."
+    ],
+    "entities": {
+      "people": [
+        "Nagarjuna",
+        "Amala Akkineni",
+        "Naga Chaitanya",
+        "Akhil Akkineni"
+      ],
+      "titles": [
+        "King100"
+      ]
+    },
+    "keywords": [
+      "Nagarjuna Jubilee Hills bungalow",
+      "King100 film Nagarjuna",
+      "Nagarjuna house Hyderabad",
+      "Akkineni family home"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136469775,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Inside Nagarjuna's Rs 45 Crore Hyderabad Bungalow in Jubilee Hills",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T09:13:29+05:30"
+  },
+  "otn6ag": {
+    "id": "otn6ag",
+    "type": "news",
+    "headline": "Top Prime Video Series to Watch This Weekend: December 4–6, 2026",
+    "dek": "Discover the best new streaming options on Prime Video for the weekend, featuring high-profile sci-fi, historical dramas, and psychological thrillers.",
+    "body": [
+      {
+        "h": "Weekend Streaming Guide",
+        "p": [
+          "Amazon's Prime Video streaming platform continues to maintain strong momentum with viewers through a diverse lineup of binge-worthy content. Following a strong year featuring acclaimed titles such as The Boys final season, Reacher season 4, Spider-Noir, and Off Campus, the service highlights multiple compelling series for audiences to enjoy.",
+          "Viewers searching for engaging weekend entertainment can explore three distinct recommendations ranging from futuristic science fiction to intense historical and psychological narratives."
+        ]
+      },
+      {
+        "h": "Blade Runner 2099",
+        "p": [
+          "Blade Runner 2099 stands out as a major draw on the platform, currently holding the #2 spot on worldwide and U.S. viewership charts right behind The Lord of the Rings: The Rings of Power. As the first-ever live-action series in the franchise, it functions as a sequel to the two critically acclaimed films.",
+          "The story unfolds 50 years after the events of Blade Runner 2049 in a dystopian Los Angeles setting. Spanning eight episodes that are available to stream immediately, the production features a notable power dynamic shift following a revolutionary war where Replicants defeat humans, and it stars Oscar winner Michelle Yeoh alongside Hunter Schafer."
+        ]
+      },
+      {
+        "h": "The Chosen Season 6 Finale",
+        "p": [
+          "Historical drama enthusiasts can tune into the season six finale of The Chosen, arriving this Sunday, December 6. The globally popular series chronicles the life of Jesus as depicted in the Bible and has achieved massive viewership numbers since its 2019 premiere on the platform.",
+          "Season six focuses heavily on the final day of Jesus' life leading up to his crucifixion, garnering a remarkable 92% audience score on Rotten Tomatoes. Fans looking ahead can also anticipate a seventh season currently in development alongside a theatrical feature film titled The Chosen: The Crucifixion scheduled for March 12, 2027."
+        ]
+      },
+      {
+        "h": "The Devil's Hour Final Season",
+        "p": [
+          "The psychological thriller masterpiece The Devil's Hour concludes its run with all five episodes of its third and final season dropping on Friday, December 4. Recognized as a hidden-gem series of the 2020s, the show previously earned a perfect 100% Rotten Tomatoes score for its 2022 debut season.",
+          "Starring Peter Capaldi and Jessica Raine, the narrative centers on a woman waking up nightly at 3:33 AM before expanding from a standard psychological mystery into an original sci-fi concept across a total of 16 complete episodes."
+        ]
+      },
+      {
+        "h": "Platform Momentum",
+        "p": [
+          "Amazon's continuous rollout of diverse episodic content ensures that audiences have access to high-budget sci-fi franchises, deeply emotional historical storytelling, and intricately woven puzzle-box mysteries all in one place.",
+          "These recent additions demonstrate the streamer's ongoing capability to attract massive global viewership numbers and critical attention across multiple different genres simultaneously."
+        ]
+      },
+      {
+        "h": "Viewer Engagement",
+        "p": [
+          "Audiences navigating their weekend watchlist choices can easily access full seasons and simultaneous finales across these three highlighted titles. The combination of established intellectual properties and critically praised genre entries offers a robust viewing experience for subscribers.",
+          "With multiple genres represented, the platform successfully caters to distinct viewer preferences ranging from action-heavy dystopias to reflective historical adaptations and mind-bending thrillers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video highlights three key streaming options for the weekend of December 4–6, 2026, including the sci-fi sequel series Blade Runner 2099, the historical drama season six finale of The Chosen, and the final season of the psychological thriller The Devil's Hour.",
+          "These titles represent a mix of returning audience favorites and major franchise continuations currently drawing significant viewership on the platform."
+        ]
+      }
+    ],
+    "facts": [
+      "Prime Video released three major shows for the weekend of December 4–6, 2026.",
+      "Blade Runner 2099 is ranked #2 on worldwide and U.S. viewership charts on Prime Video.",
+      "Blade Runner 2099 takes place 50 years after Blade Runner 2049.",
+      "Blade Runner 2099 has 8 episodes.",
+      "Blade Runner 2099 received a Rotten Tomatoes score of 66%.",
+      "The Chosen season 6 finale releases on Sunday, December 6, 2026.",
+      "The Chosen has an audience score of 92% on Rotten Tomatoes.",
+      "The Chosen: The Crucifixion is scheduled for a theatrical release on March 12, 2027.",
+      "The Devil's Hour season 3 released all five episodes on Friday, December 4, 2026.",
+      "The Devil's Hour has a total of 16 episodes across its complete series.",
+      "The Devil's Hour debut season earned a 100% Rotten Tomatoes score in 2022."
+    ],
+    "entities": {
+      "people": [
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Peter Capaldi",
+        "Jessica Raine"
+      ],
+      "titles": [
+        "Blade Runner 2099",
+        "The Lord of the Rings: The Rings of Power",
+        "Blade Runner 2049",
+        "The Chosen",
+        "The Chosen: The Crucifixion",
+        "The Devil's Hour",
+        "The Boys",
+        "Reacher",
+        "Spider-Noir",
+        "Off Campus"
+      ]
+    },
+    "keywords": [
+      "Blade Runner 2099 Prime Video",
+      "The Chosen season 6 finale",
+      "The Devil's Hour season 3",
+      "Prime Video weekend shows December 2026"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Top Prime Video Series to Watch This Weekend: December 4–6, 2026",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 03:30:18 GMT"
+  },
+  "79q1fl": {
+    "id": "79q1fl",
+    "type": "news",
+    "headline": "Gunmaaster G9 and Yeh Prem Mol Liya Box Office: Weekday Declines Hit Emraan Hashmi and Ayushmann Khurrana Starrers",
+    "dek": "Both Gunmaaster G9 and Yeh Prem Mol Liya faced sharp drops in collections on their eighth day, though their domestic totals remain close while worldwide figures tell a different story.",
+    "body": [
+      {
+        "h": "Box Office Standing After Eight Days",
+        "p": [
+          "The theatrical journeys of Gunmaaster G9 and Yeh Prem Mol Liya encountered major hurdles as both titles registered substantial declines in ticket sales on Friday, December 4. Emraan Hashmi's action venture and Ayushmann Khurrana alongside Sharvari Wagh's romantic drama have both completed their first week in cinemas and stepped into their second week facing stiff weekday drop-offs.",
+          "Despite earning different amounts on their eighth day, the cumulative domestic standing for both movies remains remarkably neck-and-neck after eight days in theatres. However, global earnings have started to create a noticeable divide between the two projects as overseas markets factor into their overall commercial performance."
+        ]
+      },
+      {
+        "h": "Gunmaaster G9 Faces Steep Weekday Fall",
+        "p": [
+          "Gunmaaster G9 brought in Rs 24 lakh in India net collections on its eighth day across 798 shows. Industry trackers like Sacnilk noted that this latest figure represents an 84 percent decline from Thursday's collections of Rs 1.50 cr, and a 93.4 percent drop compared to its opening Friday. The domestic gross for the day added Rs 28.56 lakh to push the cumulative India gross to Rs 24.74 cr.",
+          "Over its first eight days, the film has managed to register 49,477 shows across various screens in India. With international box office contributing an overseas gross of Rs 1.50 cr, the worldwide tally for the Emraan Hashmi starrer has successfully reached Rs 26.24 cr."
+        ]
+      },
+      {
+        "h": "First-Week Trajectory of Emraan Hashmi's Film",
+        "p": [
+          "The theatrical run for Gunmaaster G9 initially kicked off with Rs 3.65 cr in India net collections on its opening day. It showed modest growth over its first weekend, climbing to Rs 4.35 cr on Saturday and hitting its peak opening weekend collection of Rs 5 cr on Sunday.",
+          "Following the weekend high, the movie witnessed a predictable weekday downward curve. Collections slid to Rs 2.15 cr on Monday before a brief recovery to Rs 2.35 cr on Tuesday, followed by subsequent drops to Rs 1.75 cr on Wednesday and Rs 1.50 cr on Thursday, wrapping up its first week with an India net total of Rs 20.75 cr."
+        ]
+      },
+      {
+        "h": "Yeh Prem Mol Liya Maintains Slight Edge",
+        "p": [
+          "Ayushmann Khurrana and Sharvari Wagh's Yeh Prem Mol Liya pulled in Rs 35 lakh in India net earnings on its eighth day from 654 shows. An estimated 11,166 tickets were sold on Friday, pushing the reported cumulative ticket sales past the 10,97,387 mark. This single-day performance brought its domestic net total to Rs 21.30 cr.",
+          "In terms of gross collections, the domestic gross for the film reached Rs 25.35 cr. Combined with a robust overseas gross standing at Rs 12.50 cr, the worldwide collection for Yeh Prem Mol Liya scaled up to a grand total of Rs 37.85 cr."
+        ]
+      },
+      {
+        "h": "Analyzing the Weekday Slump",
+        "p": [
+          "Both releases experienced considerable drops as the workweek concluded, moving away from their stronger opening-period numbers. Yeh Prem Mol Liya recorded a 73.1 percent decrease from its Thursday India net collection of Rs 1.30 cr, which was still relatively stable compared to its rival.",
+          "Emraan Hashmi's project suffered a sharper blow, enduring an 84 percent drop from the previous day. While both movies managed to keep their domestic net totals close to one another after eight days, their differing paces in ticket sales highlight the volatile nature of the current box office climate."
+        ]
+      },
+      {
+        "h": "Global Gross Separates the Two Contenders",
+        "p": [
+          "The primary differentiator in the commercial race between these two releases lies in their international pulling power. While their domestic net tallies hover tightly together—with Gunmaaster G9 at Rs 20.99 cr and Yeh Prem Mol Liya at Rs 21.30 cr—the global numbers show a wider gulf.",
+          "Yeh Prem Mol Liya commands a clear lead globally with its Rs 37.85 cr worldwide gross, comfortably ahead of Gunmaaster G9's Rs 26.24 cr. The substantial overseas contribution has given the Ayushmann Khurrana starrer a distinct advantage in the overall box office comparison."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gunmaaster G9 and Yeh Prem Mol Liya both experienced significant box office drops on Friday, December 4, but managed to keep their domestic net totals closely aligned after eight days in theatres. However, stronger international collections helped Yeh Prem Mol Liya maintain a commanding lead in worldwide earnings over Emraan Hashmi's film."
+        ]
+      }
+    ],
+    "facts": [
+      "Emraan Hashmi's film earned Rs 24 lakh in India net collections on its eighth day.",
+      "Ayushmann Khurrana and Sharvari Wagh's film collected Rs 35 lakh during the same period.",
+      "Gunmaaster G9 has accumulated Rs 20.99 cr in India net collections after eight days.",
+      "Yeh Prem Mol Liya stands at Rs 21.30 cr in India net collections after eight days.",
+      "Gunmaaster G9 worldwide collection reached Rs 26.24 cr.",
+      "Yeh Prem Mol Liya reached Rs 37.85 cr worldwide.",
+      "Gunmaaster G9 earned Rs 3.65 cr on its opening day in India net collections."
+    ],
+    "entities": {
+      "people": [
+        "Emraan Hashmi",
+        "Ayushmann Khurrana",
+        "Sharvari Wagh"
+      ],
+      "titles": [
+        "Gunmaaster G9",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Gunmaaster G9 box office",
+      "Yeh Prem Mol Liya collection",
+      "Emraan Hashmi Gunmaaster G9",
+      "Ayushmann Khurrana Yeh Prem Mol Liya"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136469007,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Gunmaaster G9 and Yeh Prem Mol Liya Box Office: Weekday Declines Hit Emraan Hashmi and Ayushmann Khurrana Starrers",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T07:47:22+05:30"
+  },
+  "i6y6xb": {
+    "id": "i6y6xb",
+    "type": "news",
+    "headline": "Could Hannah Montana Return? Billy Ray Cyrus Teases Mysterious New Project",
+    "dek": "A cryptic social media post from Billy Ray Cyrus has sparked widespread speculation about a potential revival or new collaboration involving key figures from the classic Disney Channel sitcom.",
+    "body": [
+      {
+        "h": "A Cryptic Tease Ignites Fan Speculation",
+        "p": [
+          "Followers of the beloved Disney Channel classic Hannah Montana have found new reason to hope for a franchise revival. Recent hints shared online have suggested that something new might be in the works involving original key players from the hit series."
+        ]
+      },
+      {
+        "h": "The Instagram Post That Started It All",
+        "p": [
+          "Billy Ray Cyrus took to Instagram to share a photograph featuring himself alongside former co-star Jason Earles, series co-creator Barry O’Brien, and talent manager Mitchell Gossett. According to the country singer and actor, the four figures gathered at the Four Seasons hotel in Beverly Hills to talk about an upcoming project currently in development."
+        ]
+      },
+      {
+        "h": "Origins and Legacy of a Disney Phenomenon",
+        "p": [
+          "Originally premiering on March 24, 2006, Hannah Montana centered on Miley Stewart, a teenager leading a secret double life as an international pop superstar. The successful sitcom ran for four seasons, concluding on January 16, 2011, and also spawned the feature film Hannah Montana: The Movie, which debuted on April 10, 2009."
+        ]
+      },
+      {
+        "h": "Unconfirmed Details Keep Fans Guessing",
+        "p": [
+          "While the recent meeting point has driven online discussion, exact details regarding the nature of the project remain undisclosed. Cyrus did not explicitly clarify whether this upcoming collaboration will directly continue the narrative of the original show or take the form of an entirely different, unrelated production."
+        ]
+      },
+      {
+        "h": "Timing Coincides With Franchise Anniversary",
+        "p": [
+          "The timing of this announcement aligns closely with a wave of renewed interest in the property. Disney recently observed the show's 20th anniversary with the release of the Hannah Montana 20th Anniversary Special, hosted by Alex Cooper on Disney+ and Hulu."
+        ]
+      },
+      {
+        "h": "Looking Back at the Special and Streaming Availability",
+        "p": [
+          "The anniversary special featured Miley Cyrus discussing her time on the series and its impact on her professional path, alongside musical numbers, archival clips, guest spots, and set recreations. Meanwhile, audiences wishing to revisit the original run can stream all four seasons of Hannah Montana on Disney+."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Billy Ray Cyrus shared a photograph on Instagram showing a meeting with Jason Earles, Barry O’Brien, and Mitchell Gossett to discuss an undisclosed project in development. This hint follows the recent 20th-century milestone celebration of the original Disney Channel sitcom, leaving fans eager to see if a revival or new collaboration is truly underway."
+        ]
+      }
+    ],
+    "facts": [
+      "Billy Ray Cyrus shared an Instagram photo on December 4, 2026.",
+      "The meeting took place at the Four Seasons hotel in Beverly Hills.",
+      "Hannah Montana originally premiered on March 24, 2006.",
+      "The series concluded its run on January 16, 2011, after four seasons.",
+      "Hannah Montana: The Movie was released on April 10, 2009.",
+      "The Hannah Montana 20th Anniversary Special was hosted by Alex Cooper on Disney+ and Hulu."
+    ],
+    "entities": {
+      "people": [
+        "Billy Ray Cyrus",
+        "Jason Earles",
+        "Barry O’Brien",
+        "Mitchell Gossett",
+        "Miley Cyrus",
+        "Alex Cooper"
+      ],
+      "titles": [
+        "Hannah Montana",
+        "Hannah Montana: The Movie",
+        "Hannah Montana 20th Anniversary Special"
+      ]
+    },
+    "keywords": [
+      "Hannah Montana",
+      "Billy Ray Cyrus",
+      "Jason Earles",
+      "Hannah Montana revival",
+      "Barry O'Brien"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/hannah-montana-miley-cyrus-giving-the-peace-sign-in-hannah-montana.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Could Hannah Montana Return? Billy Ray Cyrus Teases Mysterious New Project",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 02:56:09 GMT"
   }
 };
