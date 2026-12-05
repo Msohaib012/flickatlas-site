@@ -341910,5 +341910,391 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:36:11+05:30"
+  },
+  "kr0128": {
+    "id": "kr0128",
+    "type": "news",
+    "headline": "Ranveer Singh's Blockbuster Action Duology 'Dhurandhar' Set For Nationwide Theatrical Re-Release In March 2027",
+    "dek": "Marking one year since the theatrical journey of its second instalment, Aditya Dhar's espionage-action franchise starring Ranveer Singh is heading back to the big screen for a special marathon screening.",
+    "body": [
+      {
+        "h": "The Grand Theatrical Marathon Announcement",
+        "p": [
+          "Cinemagoers and fans of high-octane action are in for a major treat as the makers of the popular espionage franchise have officially confirmed a return to the big screen. The cinematic event will bring back both feature films for an immersive viewing experience, allowing audiences to witness the thrilling narrative unfold continuously.",
+          "The announcement was made public to celebrate a significant milestone for the franchise. By organizing this special theatrical run, the creators intend to let viewers relive the cinematic grandeur that took the box office by storm during its initial theatrical run."
+        ]
+      },
+      {
+        "h": "Scheduled Date And Significance",
+        "p": [
+          "The theatrical marathon is officially locked to hit cinemas across the country on March 19, 2027. This specific date has been chosen deliberately to coincide with the first anniversary of the second instalment's debut in theatres.",
+          "Coming exactly one year after the continuation concluded its initial box-office journey, this special screening date adds extra weight to the celebrations. It gives patrons who missed out previously a fresh window to experience the high-energy saga on massive screens."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Creative Forces",
+        "p": [
+          "The duology is spearheaded by powerhouse performer Ranveer Singh, who takes on the primary character of Hamza Ali. Alongside him, the project boasts an ensemble cast featuring notable names such as Akshaye Khanna, Sanjay Dutt, R Madhavan, Arjun Rampal, Sara Arjun, and Rakesh Bedi.",
+          "Behind the camera, the entire creative vision is driven by writer, director, and producer Aditya Dhar. The production backing comes from Jio Studios and B62 Studios, with Jyoti Deshpande and Lokesh Dhar acting as key producers ensuring the grand scale of the franchise."
+        ]
+      },
+      {
+        "h": "Impact On Pop Culture And Footfalls",
+        "p": [
+          "Ever since the films premiered, they managed to capture the public imagination, transforming into a massive cultural phenomenon. Elements like intense dialogues, distinctive background scores, and memorable character arcs quickly embedded themselves into popular culture.",
+          "Furthermore, the theatrical run contributed heavily to reviving impressive footfalls across both single-screen properties and modern multiplexes. This wide reach cemented the project as one of the most prominent entertainment milestones of recent times."
+        ]
+      },
+      {
+        "h": "Behind-The-Scenes Celebration Video",
+        "p": [
+          "To break the news to eager followers, Jio Studios and B62 Studios put together a special celebratory video package. This promotional clip served as a heartfelt thank-you note to the masses who turned the action features into runaway commercial successes.",
+          "The video highlights key moments from the two-part journey, instantly amplifying the excitement across digital platforms. It sets the tone for what is expected to be a major crowd-pulling event on the 2027 film calendar."
+        ]
+      },
+      {
+        "h": "Shaping The 2027 Movie Calendar",
+        "p": [
+          "With this grand re-release officially dated, attention is already shifting toward how the March 2027 exhibition sector will shape up. Industry analysts and film lovers are noting the strategic placement of the marathon amidst upcoming competitive releases.",
+          "Bringing back a proven blockbuster duology ensures that cinema halls will see sustained engagement during that period. It highlights a growing trend of capitalizing on anniversary milestones to draw crowds back to traditional theatrical venues."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The blockbuster espionage duology led by Ranveer Singh and directed by Aditya Dhar is returning to theatres for a special marathon on March 19, 2027, marking one year since the second instalment's release. Backed by Jio Studios and B62 Studios, the theatrical event allows audiences to experience the high-profile action franchise on the big screen once again."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar and Dhurandhar: The Revenge will re-release in theatres on March 19, 2027.",
+      "The re-release marks one year since the release of the second instalment.",
+      "Ranveer Singh plays the lead role of Hamza Ali.",
+      "The cast includes Akshaye Khanna, Sanjay Dutt, R Madhavan, Arjun Rampal, Sara Arjun, and Rakesh Bedi.",
+      "The films are written, directed, and produced by Aditya Dhar.",
+      "The duology is presented by Jio Studios and is a B62 Studios production.",
+      "Jyoti Deshpande and Lokesh Dhar serve as producers."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Akshaye Khanna",
+        "Sanjay Dutt",
+        "R Madhavan",
+        "Arjun Rampal",
+        "Sara Arjun",
+        "Rakesh Bedi",
+        "Aditya Dhar",
+        "Jyoti Deshpande",
+        "Lokesh Dhar",
+        "Hamza Ali"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar re release",
+      "Ranveer Singh Dhurandhar",
+      "Dhurandhar The Revenge",
+      "Aditya Dhar film"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.bollywoodbubble.com/wp-content/uploads/2026/12/Dhurandhar-To-Re-Release-In-Theaters.webp",
+        "caption": "Ranveer Singh's Blockbuster Action Duology 'Dhurandhar' Set For Nationwide Theatrical Re-Release In March 2027",
+        "source": "Bollywood Bubble"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 11:38:00 +0000"
+  },
+  "uxsvqj": {
+    "id": "uxsvqj",
+    "type": "news",
+    "headline": "Exploring the Greatest Six-Episode Miniseries Across Television History",
+    "dek": "A look into why six-episode limited series strike the perfect storytelling balance, featuring acclaimed international dramas and historical mysteries.",
+    "body": [
+      {
+        "h": "The Appeal of the Six-Episode Format",
+        "p": [
+          "Television storytelling often sits on a spectrum between expansive multi-season shows and fast-paced feature films. While three or four-episode runs can be consumed in a single night and ten-part series require a substantial weekly commitment, six-episode miniseries find a unique middle ground.",
+          "This specific length provides enough room for complex narratives without dragging out the plot. Over the years, creators have used this exact format to build war epics, espionage thrillers, period adaptations, and dark crime dramas."
+        ]
+      },
+      {
+        "h": "Liebes Kind (Dear Child)",
+        "p": [
+          "Originating from Germany as a Netflix original, Dear Child is an engrossing crime-mystery that explores the dark side of international television. The narrative centers on a mysterious woman who manages to escape a horrific tenure in captivity.",
+          "As detectives investigate her escape, they uncover potential links to a missing persons case from 13 years prior. The series leans heavily into its disturbing themes, utilizing shocking revelations and twists to deliver an unsettling story of deceit and survival."
+        ]
+      },
+      {
+        "h": "Stateless and Human Connection",
+        "p": [
+          "Stateless is a hard-hitting drama that tackles the complex realities of Australia's immigration detention system. The title reflects both literal statehood and the profound identity crisis experienced by those dislocated from society.",
+          "The ABC series weaves together four distinct stories of loss and despair inside a desert detention center, following an Afghan refugee, a desperate air hostess, a young father, and a bureaucrat. Through strong performances and a humanistic approach, it challenges viewers' perceptions of institutionalized immigration."
+        ]
+      },
+      {
+        "h": "Alias Grace and Historical Mystery",
+        "p": [
+          "Based on Margaret Atwood's 1996 novel, Alias Grace combines historical fiction with a character-driven murder mystery set in 19th-century Canada. The plot follows Grace Marks, whose conviction for her employer's murder is re-examined.",
+          "A psychiatrist named Dr. Simon Jordon is brought in to interview Grace and produce a report aimed at securing her pardon. The adaptation thoughtfully examines the historical treatment and judgment of women while maintaining an air of suspense."
+        ]
+      },
+      {
+        "h": "The Diversity of Limited Series",
+        "p": [
+          "The enduring popularity of the six-episode format stems from its versatility across different genres. Whether exploring true-to-life detention struggles or dark fictional captivity, creators can maintain tight pacing from start to finish.",
+          "Audiences continue to seek out these focused narratives because they offer complete character arcs and immersive worlds that do not require multi-season investments."
+        ]
+      },
+      {
+        "h": "Cultural Impact and Critical Reception",
+        "p": [
+          "Miniseries that run for precisely six installments frequently achieve critical acclaim by maintaining narrative tension without filler episodes. Projects like Dear Child, Stateless, and Alias Grace demonstrate how distinct storytelling styles thrive under strict structural limitations.",
+          "By focusing on high-stakes premises and deep character studies, these productions leave lasting impressions on viewers long after the final credits roll."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This feature examines the unique structural advantages of six-episode miniseries through notable examples like Dear Child, Stateless, and Alias Grace. Each selected title showcases how limited television can deliver profound emotional depth and suspense within a concise format."
+        ]
+      }
+    ],
+    "facts": [
+      "Dear Child is a Netflix original series from Germany released in 2023.",
+      "Stateless is an ABC series released in 2020.",
+      "Alias Grace is based on Margaret Atwood's 1996 novel.",
+      "Alias Grace stars Sarah Gordon as Grace Marks and Edward Holcroft as Dr. Simon Jordon."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Heffernan",
+        "Margaret Atwood",
+        "Sarah Gordon",
+        "Edward Holcroft"
+      ],
+      "titles": [
+        "Liebes Kind",
+        "Dear Child",
+        "Stateless",
+        "Alias Grace"
+      ]
+    },
+    "keywords": [
+      "Liebes Kind Dear Child Netflix",
+      "Stateless immigration detention series",
+      "Alias Grace Margaret Atwood adaptation",
+      "best six episode miniseries"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/the-little-drummer-girl-florence-pugh-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Exploring the Greatest Six-Episode Miniseries Across Television History",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 11:05:12 GMT"
+  },
+  "1996x77": {
+    "id": "1996x77",
+    "type": "news",
+    "headline": "Rashmika Mandanna's Myssa Eyeing Christmas 2026 Release Date",
+    "dek": "Following a last-minute postponement from its initial November schedule, Rashmika Mandanna starrer Myssa is reportedly eyeing a grand theatrical debut during the Christmas 2026 weekend.",
+    "body": [
+      {
+        "h": "Release Date Shift",
+        "p": [
+          "The highly anticipated feature film Myssa, starring Rashmika Mandanna, is currently generating significant buzz regarding its updated theatrical schedule. Originally locked in for a November 27, 2026 release, the project faced an unexpected delay at the last minute, leaving fans waiting for official word on when it will finally arrive in cinemas.",
+          "Industry reports indicate that the creative team behind the project is now aiming for a major holiday rollout. Specifically, insiders suggest that the makers are looking at December 24 to debut the picture, setting up a potentially massive holiday season run."
+        ]
+      },
+      {
+        "h": "Box Office Clash",
+        "p": [
+          "Should the December 24 target date hold true, Myssa will step directly into a crowded festive window at the box office. The Christmas 2026 weekend is already claimed by two major high-profile Telugu features, setting the stage for a dramatic three-way showdown.",
+          "Among the competitors are King 100, which serves as a milestone project representing the hundredth film of Nagarjuna, and Dada, which features Balayya in the leading role. Adding another major title to this weekend would intensify competition across ticket counters in the region."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "The narrative of Myssa places its central focus on the rugged and traditional landscape of the Gond tribal community. The storyline follows a courageous tribal woman whose peaceful existence is upended following severe conflict directed at her family and community.",
+          "Driven by an absolute need to defend her people, she undergoes a profound transformation into a fierce, solitary warrior standing against oppressive forces. Alongside this gritty survival battle, she pursues a personal quest to uncover hidden truths and resolve a lifelong mystery."
+        ]
+      },
+      {
+        "h": "Cast and Crew",
+        "p": [
+          "Helmed by director Rawindra Pulle, the production boasts an expansive supporting cast alongside its leading lady. Actors including Samuthirakani, Easwari Rao, Rahul Ravindran, and Rao Ramesh fill out key roles within the narrative.",
+          "On the technical front, the musical composition and background score are handled by Jakes Bejoy, who has previously earned recognition for his work on projects like Thudarum and Saripodhaa Sanivaaram."
+        ]
+      },
+      {
+        "h": "Broader Career Context",
+        "p": [
+          "Rashmika Mandanna approaches this upcoming launch following a mixed run of theatrical outings. Her previous appearance alongside Vijay Deverakonda in Ranabaali did not perform well commercially, making the success of her next ventures particularly important.",
+          "Beyond Myssa, the actress maintains a busy professional calendar with several other notable commitments in development. Her upcoming slate includes Raaka, which is a biographical feature centered on M.S. Subbulakshmi, among various other projects."
+        ]
+      },
+      {
+        "h": "Awaiting Official Confirmation",
+        "p": [
+          "Despite the strong industry chatter pointing toward a late December arrival, the producers have yet to issue a formal confirmation. Moviegoers and trade analysts continue to monitor announcements from the studio for definitive details.",
+          "Until an official statement is released regarding the exact calendar slot, the status of the film's theatrical arrival remains subject to final scheduling adjustments by the distribution team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rashmika Mandanna's upcoming film Myssa is reportedly targeting a December 24 release for Christmas 2026 after missing its initial November date. This move could spark a three-way box office clash alongside Nagarjuna's King 100 and the Balayya-starrer Dada."
+        ]
+      }
+    ],
+    "facts": [
+      "Myssa was originally scheduled to release on November 27, 2026.",
+      "The film is reportedly targeting a release on December 24, 2026.",
+      "King 100 is the 100th film of Nagarjuna.",
+      "Dada stars Balayya in the lead role.",
+      "Rawindra Pulle is the director of Myssa.",
+      "Jakes Bejoy is the music composer for the film."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Nagarjuna",
+        "Balayya",
+        "Samuthirakani",
+        "Easwari Rao",
+        "Rahul Ravindran",
+        "Rao Ramesh",
+        "Jakes Bejoy",
+        "Vijay Deverakonda"
+      ],
+      "titles": [
+        "Myssa",
+        "King 100",
+        "Dada",
+        "Thudarum",
+        "Saripodhaa Sanivaaram",
+        "Ranabaali",
+        "Raaka"
+      ]
+    },
+    "keywords": [
+      "Rashmika Mandanna Myssa",
+      "Myssa release date",
+      "Myssa Christmas 2026",
+      "Rawindra Pulle Myssa film"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/401609112_myssa.webp",
+        "caption": "Rashmika Mandanna's Myssa Eyeing Christmas 2026 Release Date",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 16:24:53 +0530"
+  },
+  "fjlya8": {
+    "id": "fjlya8",
+    "type": "news",
+    "headline": "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services",
+    "dek": "As the legendary espionage franchise prepares for a brand-new era under fresh creative leadership, the most recent installment makes its return to the streaming landscape.",
+    "body": [
+      {
+        "h": "The Return of 007 to Streaming Platforms",
+        "p": [
+          "The cinematic landscape of international espionage is shifting once again as audiences receive new opportunities to revisit past highlights of the historic franchise. Marking a notable milestone for fans of the British secret agent, the most recent chapter in the long-running series has officially been added to the Peacock streaming library. This arrival brings the modern era back into digital circulation alongside the collection of previous installments, allowing viewers to trace the evolution of the character across decades of cinema.",
+          "This streaming debut arrives at a fascinating transitional period for the property. Five years have now passed since the theatrical release of the latest entry, establishing a record-breaking interval between consecutive films in the series. While past decades typically saw a swift cadence of sequels, recent years have demanded unprecedented patience from the faithful fanbase, transforming every development surrounding the future of 007 into major cultural news."
+        ]
+      },
+      {
+        "h": "A Behind-the-Scenes Changing of the Guard",
+        "p": [
+          "The primary catalyst behind the extended hiatus between films is a profound administrative and creative reorganization at the studio level. For generations, the oversight of the property remained tightly bound to its legacy custodians, Barbara Broccoli and Michael G. Wilson, who carefully shepherded the character through multiple lead actors and shifting global contexts. Their departure marks the end of an era for traditional franchise management.",
+          "With the long-serving producers having moved on, ultimate creative control has shifted decisively into the hands of Amazon MGM executives. This corporate restructuring paves an entirely fresh pathway for the property. Under this new leadership structure, major announcements have begun to shape the horizon, signaling that the upcoming cinematic chapter will operate under a fundamentally different philosophy than the twenty-five films that preceded it."
+        ]
+      },
+      {
+        "h": "New Creative Forces Take the Reins",
+        "p": [
+          "The most exciting developments for the upcoming reboot involve a major shakeup in both front-of-camera and behind-the-camera talent. Denis Villeneuve, the acclaimed filmmaker behind sweeping modern epics, has been officially announced as the director of the new project. Villeneuve joins the illustrious historical roster of international directors who have left their mark on the franchise, bringing his signature visual grandeur and narrative depth to the world of MI6.",
+          "Parallel to the directorial appointment, the casting department has found its new titular spy. Robert Pattinson was recently chosen to step into the iconic tailored suits and shoulder the legendary moniker. With the principal creative partnership now established, production on the highly anticipated reboot is officially slated to begin next year, promising a starkly unique interpretation of Ian Fleming's immortal creation."
+        ]
+      },
+      {
+        "h": "Villeneuve Balances Franchise Scale and Sci-Fi Epics",
+        "p": [
+          "Before diving headfirst into the world of international espionage, the celebrated Canadian filmmaker is putting the finishing touches on another monumental cinematic event. Villeneuve is currently preparing for the theatrical rollout of his hotly anticipated sci-fi trilogy-capper, Dune: Part Three. This massive science-fiction project stands as a testament to his ability to handle vast studio budgets while maintaining a distinct artistic vision.",
+          "The scheduling of his upcoming sci-fi release places the director at the center of industry attention later this month. Interestingly, the film is scheduled to land in theaters on the exact same day as Marvel's Avengers: Doomsday. This blockbuster clash highlights Villeneuve's standing as a filmmaker capable of commanding global box office conversations and steering massive studio properties toward massive commercial and critical heights."
+        ]
+      },
+      {
+        "h": "Breaking Traditions in the Director's Chair",
+        "p": [
+          "Looking back at the historical roster of filmmakers who have guided the secret agent through peril, an intriguing trend emerges regarding geographic diversity. Over more than half a century, the franchise has welcomed British, European, and Commonwealth directors to helm its adventures, reflecting the international scope of the globetrotting narrative. However, one specific nationality was curiously absent from the director's chair for decades.",
+          "That historical barrier remained intact until 2021, when Cary Joji Fukunaga broke new ground by stepping in to direct the most recent installment. Fukunaga's involvement marked the very first time an American filmmaker officially took command of a canonical 007 production. This milestone opened the door for a broader, more globally diverse approach to hiring talent, ultimately leading to the appointment of other international visionaries like Villeneuve for the forthcoming era."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The most recent James Bond film has officially arrived on the Peacock streaming library five years after its theatrical release, highlighting a record-breaking gap between installments. This delay stems from a major leadership shift that places Amazon MGM executives in control following the departure of longtime custodians Barbara Broccoli and Michael G. Wilson. Looking ahead, director Denis Villeneuve and newly cast star Robert Pattinson are preparing to launch a fresh era of the franchise with production slated for next year."
+        ]
+      }
+    ],
+    "facts": [
+      "The most recent James Bond movie was added to Peacock in December 2026.",
+      "The gap between the most recent Bond film and the upcoming reboot is five years, breaking the record for the longest gap between movies.",
+      "Barbara Broccoli and Michael G. Wilson are the longtime Bond franchise custodians who have moved on.",
+      "Amazon MGM executives now hold creative control over the franchise.",
+      "Denis Villeneuve was announced as the director of the new Bond reboot.",
+      "Robert Pattinson was cast as the new James Bond.",
+      "Production on the new James Bond film is expected to begin next year.",
+      "Denis Villeneuve is directing Dune: Part Three.",
+      "Dune: Part Three is scheduled to be released in theaters later this month on the same day as Avengers: Doomsday.",
+      "Cary Joji Fukunaga was the first American filmmaker to officially direct a James Bond film in 2021."
+    ],
+    "entities": {
+      "people": [
+        "Rohan Naahar",
+        "Robert Pattinson",
+        "Denis Villeneuve",
+        "Barbara Broccoli",
+        "Michael G. Wilson",
+        "Cary Joji Fukunaga"
+      ],
+      "titles": [
+        "James Bond",
+        "Dune: Part Three",
+        "Avengers: Doomsday",
+        "Dr. No",
+        "Diamonds Are Forever",
+        "Live and Let Die",
+        "A View to a Kill",
+        "The Living Daylights",
+        "Licence to Kill",
+        "No Time to Die"
+      ]
+    },
+    "keywords": [
+      "James Bond Peacock streaming",
+      "Denis Villeneuve James Bond",
+      "Robert Pattinson James Bond",
+      "James Bond reboot Amazon MGM"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/05/d7f45f67-1310-4ba5-a5a2-21e70430a365.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 11:00:12 GMT"
   }
 };
