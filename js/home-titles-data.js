@@ -50689,5 +50689,518 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-12",
     "popularity": 0.0885
+  },
+  "1337187": {
+    "id": 1337187,
+    "type": "movie",
+    "title": "The Designer",
+    "poster_path": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+    "backdrop_path": "/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+    "vote_average": 6.0,
+    "vote_count": 1,
+    "overview": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 8.8844
+  },
+  "261305": {
+    "id": 261305,
+    "type": "tv",
+    "title": "Dao of the Bizarre Immortal",
+    "poster_path": "/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
+    "backdrop_path": "/avJfwUMWaHtMb97lFGQdl0ZpoFL.jpg",
+    "vote_average": 8.0,
+    "vote_count": 2,
+    "overview": "High school student Li Huowang possesses an ability: whenever he closes his eyes, he enters a bizarre cultivation world. In that strange world, he is captured by someone who he calls “Master” and is made into a living medicine—a human cauldron that could be turned into a pill at any moment.\n\nIn the real world, however, Li Huowang is a mentally ill patient living in a psychiatric hospital, unable to attend school. The doctors tell him that the bizarre cultivation world is nothing but a hallucination.\n\nLi Huowang was incapable of making up his mind. Was he in a hospital or in a fantasy world, struggling to survive? Both sides claimed that they were real and that the other is nothing more than a hallucination.\n\nFollow Li Huowang on his adventure as he tries to make sense of what is happening to him. Explore a world full of bizarre cultivators and eldritch horrors as everyone tries to survive in it.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-05",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-05",
+    "popularity": 1.2566
+  },
+  "1648189": {
+    "id": 1648189,
+    "type": "movie",
+    "title": "Arivu",
+    "poster_path": "/uTwLkB4tzKOn9PqBwxEdbYAK4MH.jpg",
+    "backdrop_path": "/4CI4YfpDhjtt3BbujRIYHK2dbI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.6365
+  },
+  "1783784": {
+    "id": 1783784,
+    "type": "movie",
+    "title": "Pizza Boys",
+    "poster_path": "/wqnjAAttZiCsYljqPBDi4dAJrEr.jpg",
+    "backdrop_path": "/nFCCpZNul9sZCFTg5w2upMGoO9R.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A story of 5 friends who migrated to Bangalore from Tamil Nadu, all facing various family situations. Having issues at work and losing their jobs motivates them to start something of their own. But little did they know that there are people who want to destroy their dreams. Will these poor boys prevail or not? Is there justice to be served?",
+    "industry": "bollywood",
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 0.7085
+  },
+  "1861498": {
+    "id": 1861498,
+    "type": "movie",
+    "title": "Das Geheimnis der Jaguarmenschen",
+    "poster_path": "/8puKwR2meMcr32xSx20MTeH5taR.jpg",
+    "backdrop_path": "/n464aIXfNRV4NHxJIWuR04nu4Vh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de",
+      "fr"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0
+  },
+  "1824685": {
+    "id": 1824685,
+    "type": "movie",
+    "title": "Who Killed the Banker's Widow?",
+    "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+    "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+    "vote_average": 6.2,
+    "vote_count": 2,
+    "overview": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-04",
+    "popularity": 6.1043
+  },
+  "988488": {
+    "id": 988488,
+    "type": "movie",
+    "title": "Dear D",
+    "poster_path": "/70xnapHbgEu50PE5qKaufDrA9xp.jpg",
+    "backdrop_path": "/7GzF4wy3IGX5bv1XlqAS2jMvSJy.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film is shot in Windsor Castle.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.556
+  },
+  "1860133": {
+    "id": 1860133,
+    "type": "movie",
+    "title": "Groland, un dernier conseil",
+    "poster_path": "/mQ661hc1SD2zTghY6j02QDNzqcp.jpg",
+    "backdrop_path": "/o0bQNI38BwyR5jrQeQW1Q6CQxQb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.0388
+  },
+  "1768108": {
+    "id": 1768108,
+    "type": "movie",
+    "title": "The Christmas Ornament Library",
+    "poster_path": "/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
+    "backdrop_path": "/vphUNUxXiBzx2aO9PNvR4ZwGYxD.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The meticulous librarian Alice Montgomery and newspaper reporter Noah Conrad discover a forgotten room hidden beneath their town's historic library, filled with hundreds of Christmas ornaments containing handwritten memories from generations past. As they set out to reunite each treasured keepsake with its rightful family, the pair rekindles a cherished Christmas tradition, strengthen an entire community, and discover that the greatest gifts of the season are the stories – and people – we carry in our hearts.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Pure Flix",
+        "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Great American Pure Flix Amazon Channel",
+        "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-03",
+    "popularity": 2.2519
+  },
+  "1823152": {
+    "id": 1823152,
+    "type": "movie",
+    "title": "Split Mica",
+    "poster_path": "/6RVQZagJT6G5RxFbEh5KP8g94lV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Finding themselves haunted by a similar monster, three New Mexicans reckon with the complexities of calling a place home.",
+    "industry": "world",
+    "original_language": "xx",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.7201
+  },
+  "1822935": {
+    "id": 1822935,
+    "type": "movie",
+    "title": "Picture Show",
+    "poster_path": "/ePUYmi7tL8SXSay2PdlEkGgJxbU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Barnaby Walters, an aspiring screenwriter, gets into the office of film producer Mr. Brockman. Hoping to sell a script, Barnaby has three minutes to pitch his best ideas and launch his career.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.1058
+  },
+  "1821756": {
+    "id": 1821756,
+    "type": "movie",
+    "title": "Just Relax",
+    "poster_path": "/iAFnplUxKCNhYT6gDrJ5jXnLslI.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A troubled young woman undergoes a supernatural meditation for memory loss and discovers something more twisted than she ever could have imagined.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.0582
+  },
+  "1802656": {
+    "id": 1802656,
+    "type": "movie",
+    "title": "The River Remains the Same",
+    "poster_path": "/widL2xpf15J9zGAc1rKfv4xLxTk.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After years away from home, Pedro returns to the small town where he grew up to visit his gravely ill father. As he struggles to mend a relationship long defined by silence, he finds himself reunited with his first love, confronting the memories and feelings he left behind. In the process, he comes to realize that the past is not a place we can return to, but something we carry with us, shaping who we become.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.614
+  },
+  "1800641": {
+    "id": 1800641,
+    "type": "movie",
+    "title": "The Miracle of Beethoven's Ninth",
+    "poster_path": "/vvUGRMBs9cP1r4A8oCvwqa5Sehv.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Conductor Yutaka Sado joins a junior and senior high school orchestra in Fukuoka to take on Beethoven's Ninth Symphony. This documentary follows six years of preparation, pandemic setbacks and a renewed effort that brings students, alumni and local singers together.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.1956
+  },
+  "1797629": {
+    "id": 1797629,
+    "type": "movie",
+    "title": "Unmatched",
+    "poster_path": "/ywRVL0bEQ1jnoWejaYv2jvwMDZx.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Charlie finds himself caught in a time loop inside a dream, reliving an awkward encounter again and again, each time hoping for a different outcome.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.1653
+  },
+  "1796712": {
+    "id": 1796712,
+    "type": "movie",
+    "title": "Invisible Mode",
+    "poster_path": "/jQ13qptk7M9fK3FcSlcjdYjorba.jpg",
+    "backdrop_path": "/ott7b1rPM59o17AURWxvxJ8dbgI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Trapped between her reflection and her digital counterpart, a young fashion designer loses control over her own identity, whilst a disturbing presence threatens to replace her. A tale of dehumanization in the age of social media and AI.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AR"
+    ],
+    "production_countries": [
+      "AR"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.2331
+  },
+  "1773035": {
+    "id": 1773035,
+    "type": "movie",
+    "title": "Snow Globe Town",
+    "poster_path": "/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
+    "backdrop_path": "/pAauIOouJdEp8T4RD3vfTnv4NKJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Emily Church joins her sister Zoe and Zoe’s longtime boyfriend on a Christmas getaway to Pine Grove, a town famous for its romantic holiday traditions. While helping with Zoe’s proposal plans, Emily is paired with skeptical journalist Bert Baxter. As they are drawn into the town’s festive celebrations, unexpected feelings begin to challenge what they both thought they knew about love, family and Christmas.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.6752
+  },
+  "1759805": {
+    "id": 1759805,
+    "type": "movie",
+    "title": "Revolving Lanterns",
+    "poster_path": "/8Gs1ALPgqDQw9KWvODUSUBkwPfB.jpg",
+    "backdrop_path": "/aTdKWRaowS6r7RgiCVHEq1nmVgV.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A car makes its way through the pitch black on a snowy night, into a village deep in the mountains. Okugawa, nestled in the mountains of Fukushima, is the man's hometown. The village is slowly disappearing, its population dwindled down to just 500 elderly residents, yet the man begins building a new house.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP",
+      "US"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.1993
+  },
+  "1709695": {
+    "id": 1709695,
+    "type": "movie",
+    "title": "Túnel das Memórias",
+    "poster_path": "/aJaZtzUQXuCOVEoSFpVe6mx9GR1.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-05",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.0328
   }
 };

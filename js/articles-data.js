@@ -345543,5 +345543,374 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 23:12:51 +0530"
+  },
+  "19d5jrf": {
+    "id": "19d5jrf",
+    "type": "news",
+    "headline": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
+    "dek": "Telugu superstar Prabhas confessed that a massive culinary surprise from megastar Amitabh Bachchan derailed his strict diet.",
+    "body": [
+      {
+        "h": "The Feast From Big B",
+        "p": [
+          "Actor Prabhas recently found himself unable to stick to his dietary routine after receiving an astonishing culinary delivery from legendary actor Amitabh Bachchan. The enormous spread featured a total of sixty distinct food varieties, prompting the Baahubali star to indulge completely.",
+          "Rather than keeping the generous gesture private, Prabhas took to social media to share photographs of the massive meal. He expressed genuine delight over the surprise and confessed that resisting such an offering was simply impossible."
+        ]
+      },
+      {
+        "h": "A Playful Exchange",
+        "p": [
+          "The food exchange highlighted a warm personal bond between the two prominent actors. Prabhas noted on Instagram that Bachchan frequently teases him about sending him large quantities of food, suggesting this massive delivery was a playful retaliation.",
+          "Addressing the veteran actor directly in his online post, Prabhas showered him with affection. He emphasized that even while following a strict diet, turning down a legendary spread curated by Big B was completely out of the question."
+        ]
+      },
+      {
+        "h": "Collaboration in Kalki 2898 AD",
+        "p": [
+          "The off-screen camaraderie between Prabhas and Amitabh Bachchan stems from their professional collaboration in the cinematic landscape. They both starred in the ambitious 2024 sci-fi epic Kalki 2898 AD, directed by filmmaker Nag Ashwin.",
+          "The movie brought together a stellar ensemble cast alongside the two leads, including Kamal Haasan, Deepika Padukone, Shobana, and Disha Patani. Their shared time on set appears to have fostered a lasting friendship beyond the camera."
+        ]
+      },
+      {
+        "h": "Cinematic Background and Mythology",
+        "p": [
+          "Kalki 2898 AD draws heavy thematic inspiration from traditional Hindu scriptures, establishing itself as the foundational chapter of the Kalki Cinematic Universe. The narrative transports viewers to a grim dystopian future set in the year 2898 AD within the ancient city of Kashi.",
+          "The plot revolves around a dedicated group tasked with protecting an unborn child carried by a lab subject named SUM-80. This child is prophesied to be Kalki, the ultimate incarnation of the deity Vishnu."
+        ]
+      },
+      {
+        "h": "Box Office and Critical Acclaim",
+        "p": [
+          "Commercially, Kalki 2898 AD achieved massive success, raking in an estimated Rs 1,100 crore globally during its theatrical run. The feature smashed multiple milestones, cementing its status as the second highest-grossing Indian film of 2024 and ranking eleventh among all-time Indian box office hits.",
+          "In addition to financial triumphs, the project earned significant critical validation. At the 72nd National Film Awards in 2024, the movie secured two accolades, winning honors for Best Production Design and Best Popular Feature Film."
+        ]
+      },
+      {
+        "h": "Looking Ahead to the Sequel",
+        "p": [
+          "Following the immense popularity of the inaugural chapter, the creative team is actively developing the next phase of the franchise. Prabhas and Amitabh Bachchan are set to reprise their dynamic partnership in the upcoming second installment.",
+          "Production schedules for the sequel are progressing steadily, with the core team aiming to officially wrap up filming by the middle of the year 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prabhas shared on Instagram that he broke his diet after Amitabh Bachchan sent him 60 varieties of food. The two actors previously collaborated on the 2024 sci-fi film Kalki 2898 AD, and they are now preparing to return for the sequel targeted for a mid-2027 wrap."
+        ]
+      }
+    ],
+    "facts": [
+      "Amitabh Bachchan sent 60 varieties of food to Prabhas.",
+      "Kalki 2898 AD was released in 2024 and directed by Nag Ashwin.",
+      "The film grossed an estimated Rs 1,100 crore globally.",
+      "It won 2 awards at the 72nd National Film Awards 2024, including Best Production Design and Best Popular Feature Film.",
+      "Filming for the second installment is targeted for a wrap by mid-2027."
+    ],
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Amitabh Bachchan",
+        "Nag Ashwin",
+        "Kamal Haasan",
+        "Deepika Padukone",
+        "Shobana",
+        "Disha Patani"
+      ],
+      "titles": [
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Prabhas",
+      "Amitabh Bachchan",
+      "Kalki 2898 AD",
+      "Nag Ashwin"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/05/8643-etert.png",
+        "caption": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T18:51:58Z"
+  },
+  "a69jwg": {
+    "id": "a69jwg",
+    "type": "news",
+    "headline": "Netflix's Eight-Episode Western Series Brings a Fresh Take on a Classic Frontier Tale",
+    "dek": "For fans of modern neo-Western storytelling, an eight-part series on Netflix offers a compelling exploration of family, land disputes, and frontier survival.",
+    "body": [
+      {
+        "h": "A Fresh Take on a Television Classic",
+        "p": [
+          "In July 2026, Netflix introduced an eight-part Western series that serves as a modern reimagining of a classic 1974 television program. The show captures the spirit of traditional frontier storytelling while introducing contemporary narrative depths.",
+          "Audiences looking for a gripping multi-episode experience before the end of the year will find this concise season offers a complete and engaging watch compared to longer-running television sagas."
+        ]
+      },
+      {
+        "h": "Parallels to Contemporary Western Dramas",
+        "p": [
+          "The series shares thematic DNA with popular modern neo-Westerns, particularly in its examination of intense land disputes, family dynamics, and personal struggles. Just as viewers are drawn to generational conflicts over territory in other popular shows, this program highlights the hardships of settling new frontiers.",
+          "At the same time, it maintains a unique identity by balancing gripping dramatic tensions with moments of warmth, community life, and domestic harmony among the settlers."
+        ]
+      },
+      {
+        "h": "Meet the Ingalls Family",
+        "p": [
+          "At the center of the story are the members of the Ingalls family who establish a home in Independence, Kansas. The character of Charles Ingalls is portrayed by Luke Bracey, alongside Crosby Fitzgerald as his strong-willed wife Caroline.",
+          "Their daughters, Mary and Laura, are brought to life by Skywalker Hughes and Alice Halsey respectively, charting the triumphs, childhood joys, and growing pains of youth in a challenging landscape."
+        ]
+      },
+      {
+        "h": "Addressing Historical Realities",
+        "p": [
+          "A crucial element of the narrative involves the complicated reality that the settlers have built their homes on land belonging to the Osage community. Unlike older adaptations, this version leans directly into the historical tension.",
+          "Charles Ingalls approaches the Osage community with respect and awareness, yet the underlying tension remains a driving force that informs every interaction and character arc throughout the season."
+        ]
+      },
+      {
+        "h": "Dynamic Supporting Characters and Conflict",
+        "p": [
+          "The ensemble cast also features Warren Christie as John Edwards, whose personal journey deals with heavy themes of grief and alcoholism. Other notable cast members include Jocko Sims, Meegwun Fairbrother, Barrett Doss, and Mary Holland as Jemma James.",
+          "Memorable dramatic confrontations—such as Caroline stepping in to challenge social exclusion within the community—highlight the complex social hierarchies and moral choices of frontier life."
+        ]
+      },
+      {
+        "h": "Winter Storms and Seasonal Turmoil",
+        "p": [
+          "As the eight-episode arc progresses, the atmosphere grows increasingly tense and unsettling. Characters face sudden illnesses and severe weather events, including a major snowstorm that disrupts holiday preparations.",
+          "These environmental and physical hardships emphasize the fragility of the settlers' safety and deepen the emotional stakes for the entire community as they struggle to survive."
+        ]
+      },
+      {
+        "h": "Early Renewal and Future Prospects",
+        "p": [
+          "Demonstrating strong confidence in the project, Netflix renewed the series for a second season even before the initial episodes premiered. This guarantees that viewers can invest in the eight-episode run without fear of an unresolved cliffhanger.",
+          "Fans can look forward to watching the younger characters grow and seeing how the community evolves across future installments on the streaming platform."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix released an eight-episode Western series in July 2026 that reimagines a classic 1974 television show with a focus on family drama and historical land conflicts. Starring Luke Bracey, Crosby Fitzgerald, Skywalker Hughes, and Alice Halsey, the program has already secured an early renewal for a second season."
+        ]
+      }
+    ],
+    "facts": [
+      "The series was released on Netflix in July 2026.",
+      "The first season consists of eight episodes.",
+      "The original television show premiered in 1974.",
+      "The series was renewed for Season 2 before its premiere.",
+      "Luke Bracey plays Charles Ingalls.",
+      "Crosby Fitzgerald plays Caroline Ingalls.",
+      "Skywalker Hughes plays Mary.",
+      "Alice Halsey plays Laura.",
+      "Warren Christie plays John Edwards.",
+      "Mary Holland plays Jemma James.",
+      "Alyssa Wapanatâhk plays White Sun."
+    ],
+    "entities": {
+      "people": [
+        "Luke Bracey",
+        "Crosby Fitzgerald",
+        "Skywalker Hughes",
+        "Alice Halsey",
+        "Warren Christie",
+        "Mary Holland",
+        "Alyssa Wapanatâhk",
+        "Jocko Sims",
+        "Meegwun Fairbrother",
+        "Barrett Doss"
+      ],
+      "titles": [
+        "Little House on the Prairie",
+        "Yellowstone",
+        "Dutton Ranch",
+        "Marshals"
+      ]
+    },
+    "keywords": [
+      "Little House on the Prairie",
+      "Luke Bracey Little House on the Prairie",
+      "Netflix Little House on the Prairie",
+      "Alice Halsey Little House on the Prairie"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/little-house-on-the-prairie-alice-halsey.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix's Eight-Episode Western Series Brings a Fresh Take on a Classic Frontier Tale",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 17:00:17 GMT"
+  },
+  "1r9lh6a": {
+    "id": "1r9lh6a",
+    "type": "news",
+    "headline": "Salman Khan Production Banner Takes Legal Fight to Supreme Court Over Madirapan Song Verdict",
+    "dek": "Salman Khan Ventures Private Limited has officially approached the Supreme Court to challenge the Punjab and Haryana High Court order concerning the controversial song from the war drama Maatrubhumi.",
+    "body": [
+      {
+        "h": "Supreme Court Appeal Filed",
+        "p": [
+          "The production banner representing superstar Salman Khan has taken formal legal action by moving the Supreme Court of India. This appeal challenges the previous ruling delivered by the Punjab and Haryana High Court regarding a specific musical track featured in their cinematic release.",
+          "Makers of the project submitted their petition to the apex court on December 5, seeking immediate intervention and relief. The core objective of this Supreme Court filing is to secure a formal stay against the sweeping directives previously issued by the lower High Court."
+        ]
+      },
+      {
+        "h": "Controversial Track Under Scrutiny",
+        "p": [
+          "At the center of this intense legal battle is the musical number titled Madirapan Karenge Saare. The track belongs to the war drama project Maatrubhumi, which is backed by Salman Khan Ventures Private Limited.",
+          "The objection raised against the song centers on its visual elements, specifically the portrayal of military personnel consuming alcohol while dressed in their official service uniforms. Critics and legal challengers argue that such depictions disrespect the armed forces."
+        ]
+      },
+      {
+        "h": "High Court Ban and Screening Ultimatum",
+        "p": [
+          "Prior to the Supreme Court appeal, the Punjab and Haryana High Court had enacted a strict prohibition against the exhibition of the Madirapan song. The judiciary ordered that the track must be removed across all available platforms and broadcast mediums.",
+          "Furthermore, the High Court stipulated that if the contentious song could not be successfully excised from the motion picture, the entire feature film would face a screening block across cinemas until the next scheduled hearing date of December 11."
+        ]
+      },
+      {
+        "h": "Public Interest Litigation and Petitioner Stance",
+        "p": [
+          "The initial legal hurdle was triggered when petitioner Pandit Rao Dharenavar filed a Public Interest Litigation against the filmmakers. The petitioner contended that showing soldiers drinking in uniform directly undermines the core dignity and discipline expected of the armed forces.",
+          "Expressing firm resolve following the High Court proceedings, Pandit Rao Dharanveer remarked that the star would now have to heed judicial authority. The petitioner also stated an intention to personally visit theatres to monitor compliance and pursue contempt action if the song is played."
+        ]
+      },
+      {
+        "h": "Film Release Timeline",
+        "p": [
+          "The controversy surrounding the musical sequence unfolded almost concurrently with the theatrical debut of the production. The war drama project Maatrubhumi arrived in cinemas on December 4, 2026.",
+          "With the film currently running in theaters, the emergency appeal filed by the banner represents a race against time to prevent disruptions to the exhibition of the feature before the upcoming judicial dates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan Ventures Private Limited filed an appeal in the Supreme Court on December 5 to challenge a High Court verdict ordering the removal of the Madirapan song from the war drama Maatrubhumi. The legal dispute stems from a Public Interest Litigation filed over the depiction of soldiers drinking in uniform, leading to strict exhibition restrictions while the matter awaits further hearings."
+        ]
+      }
+    ],
+    "facts": [
+      "The appeal was filed in the Supreme Court on December 5, 2026.",
+      "The film Maatrubhumi was released in cinemas on December 4, 2026.",
+      "The Punjab and Haryana High Court scheduled the next hearing on December 11.",
+      "Pandit Rao Dharenavar filed the Public Interest Litigation against the song.",
+      "The production banner involved is Salman Khan Ventures Private Limited."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Pandit Rao Dharenavar"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Madirapan Karenge Saare"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Madirapan song ban",
+      "Salman Khan Supreme Court appeal",
+      "Pandit Rao Dharenavar PIL"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/05/8674-ry5.png",
+        "caption": "Salman Khan Production Banner Takes Legal Fight to Supreme Court Over Madirapan Song Verdict",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T18:51:58Z"
+  },
+  "rka269": {
+    "id": "rka269",
+    "type": "news",
+    "headline": "Song Jieun Makes Her Comeback As MC Following Husband Park We's Public Controversy",
+    "dek": "Former Secret member Song Jieun steps back into the spotlight as an MC for CBS Renew, breaking her hiatus following the backlash faced by her husband Park We.",
+    "body": [
+      {
+        "h": "The Return to CBS Renew",
+        "p": [
+          "Song Jieun made her much-anticipated return to the screen on December 1st, taking back her hosting duties on the YouTube channel CBS Renew after an extended absence. The former Secret member radiated positivity with a calm demeanor and bright smile as she guided the broadcast alongside guest Dr. Kim Sung Jin.",
+          "Her reappearance immediately put an end to growing speculation about her permanent departure from the program. Fans had been left wondering about her status following her sudden absence from content since October 19th."
+        ]
+      },
+      {
+        "h": "Addressing Departure Rumors",
+        "p": [
+          "Persistent rumors had swirled across social media regarding Song Jieun potentially leaving her hosting position due to the prolonged break from the channel. However, the production team firmly dispelled those worries by confirming that she had never been dropped from the show.",
+          "The hiatus coincided with a tumultuous period for the presenter, leading many viewers to speculate that she was taking time away to navigate the heavy public scrutiny surrounding her household."
+        ]
+      },
+      {
+        "h": "The Park We KTX Incident",
+        "p": [
+          "The controversy that triggered the intense public spotlight stemmed from an incident involving her husband, YouTuber Park We. While exiting a KTX train, he tripped over the foot of a social service worker and fell from his wheelchair.",
+          "Instead of keeping the mishap private, Park We uploaded CCTV footage of the entire event onto his official YouTube channel. This decision quickly drew severe public backlash and negative commentary."
+        ]
+      },
+      {
+        "h": "Public Backlash and Accusations",
+        "p": [
+          "Viewers and netizens heavily criticized the YouTuber for exposing the social service worker's face to thousands of internet users. Many argued that publishing the footage was a deliberate attempt to publicly shame the railway official.",
+          "The mounting criticism created significant online pressure, pushing the couple into the center of a major controversy and forcing Song Jieun into an unexpected period of public reflection."
+        ]
+      },
+      {
+        "h": "Closing Reflections on Faith",
+        "p": [
+          "As the December 1st episode drew to a close, Song Jieun shared personal thoughts regarding her spiritual journey and the challenges she recently faced. She reflected on the concept of entrusting her life to a higher power.",
+          "She explained that she previously struggled to understand whether letting go meant simply giving up. Ultimately, she expressed a renewed mindset of taking personal responsibility for her hard work while leaving the final outcomes in divine hands."
+        ]
+      },
+      {
+        "h": "Warm Welcomes From Supporters",
+        "p": [
+          "Netizens and devoted fans flooded comment sections with supportive messages upon witnessing her return to television. Many expressed relief and excitement at seeing her back on screen looking healthy and radiant.",
+          "Comments such as welcoming her back with open arms and expressing that they had deeply missed her highlighted the strong loyalty of her fanbase despite the surrounding controversies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Song Jieun returned as an MC on the YouTube channel CBS Renew on December 1st after an absence that began on October 19th. Her comeback follows a controversy involving her husband Park We, who faced heavy criticism for posting KTX station CCTV footage that showed a social service worker's face."
+        ]
+      }
+    ],
+    "facts": [
+      "Song Jieun is originally a member of the girl group Secret.",
+      "Song Jieun returned as an MC on December 1st on the YouTube channel CBS Renew.",
+      "Dr. Kim Sung Jin appeared as a guest on the December 1st episode.",
+      "Song Jieun had been absent from the channel since a video released on October 19th.",
+      "Park We is a YouTuber and the husband of Song Jieun.",
+      "Park We tripped over the foot of a social service worker while disembarking a KTX train."
+    ],
+    "entities": {
+      "people": [
+        "Song Jieun",
+        "Park We",
+        "Kim Sung Jin"
+      ],
+      "titles": [
+        "CBS Renew"
+      ]
+    },
+    "keywords": [
+      "Song Jieun CBS Renew",
+      "Park We KTX controversy",
+      "Song Jieun return MC",
+      "Park We YouTube video"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/Park-We-Song-Jieun-FI-6.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1799172000&amp;KeyName=kb&amp;Signature=vLu11RwnQ-dquswsjyKWEq_51HQ=",
+        "caption": "Song Jieun Makes Her Comeback As MC Following Husband Park We's Public Controversy",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 17:21:29 +0000"
   }
 };

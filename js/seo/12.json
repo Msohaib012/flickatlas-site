@@ -1,6 +1,6 @@
 {
  "bucket": "12",
- "count": 82,
+ "count": 83,
  "titles": {
   "movie:10012": {
    "d": "Cursed (2005): Horror film. Story: A werewolf loose in Los Angeles changes the lives of… See cast, budget $35M, and TMDB rating 5.3/10.",
@@ -1441,6 +1441,59 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>A Vida é Assim (2026)</h1>\n<p class=\"ssr-lead\">A tiny ant crawls diagonally across the still-blank page. But that night, he didn’t write a single word. Why should he? The thrill and mystery of life had already passed through those pages...</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 November 2026</li><li>Runtime: 104 minutes</li><li>Director: Isabella Raposo, Thiago Brito</li><li>Certification: 10</li><li>Original language: PT</li></ul>\n<h2>Top cast</h2>\n<ul><li>Manoel Salvador de Souza as Himself</li></ul>\n</article>",
    "t": "A Vida é Assim (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1796712": {
+   "d": "Invisible Mode (2026): Mystery/Drama film. Story: Trapped between her reflection and her digital… See cast and release date 12 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/ott7b1rPM59o17AURWxvxJ8dbgI.jpg",
+   "industry": "world",
+   "k": "Invisible Mode, Invisible Mode movie, Invisible Mode cast, Invisible Mode story, Invisible Mode box office collection, Invisible Mode budget, Invisible Mode review, Invisible Mode rating, Invisible Mode release date, Invisible Mode Mystery, Invisible Mode Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Natalia Lisotto"
+     },
+     {
+      "@type": "Person",
+      "name": "Agustina Mileva Nikcevich"
+     },
+     {
+      "@type": "Person",
+      "name": "Nasti Castiñeiras"
+     }
+    ],
+    "description": "Invisible Mode (2026): Mystery/Drama film. Story: Trapped between her reflection and her digital… See cast and release date 12 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Lucas Pogrzebny"
+     },
+     {
+      "@type": "Person",
+      "name": "Hernán Russo"
+     }
+    ],
+    "duration": "PT15M",
+    "genre": [
+     "Mystery",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/ott7b1rPM59o17AURWxvxJ8dbgI.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1796712",
+    "name": "Invisible Mode",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-12"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1796712"
+   },
+   "modified": "",
+   "published": "2026-12-05",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Invisible Mode (2026)</h1>\n<p class=\"ssr-lead\">Trapped between her reflection and her digital counterpart, a young fashion designer loses control over her own identity, whilst a disturbing presence threatens to replace her. A tale of dehumanization in the age of social media and AI.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Runtime: 15 minutes</li><li>Director: Lucas Pogrzebny, Hernán Russo</li><li>Genres: Mystery, Drama, Horror</li><li>Tagline: Do You Want To Be Invisible?</li><li>Original language: English</li><li>Spoken languages: Spanish</li><li>Production countries: AR</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Natalia Lisotto as Ariadna</li><li>Agustina Mileva Nikcevich as Mia</li><li>Nasti Castiñeiras as Lucia (voice)</li></ul>\n</article>",
+   "t": "Invisible Mode (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1799512": {
