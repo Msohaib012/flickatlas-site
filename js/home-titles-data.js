@@ -2357,7 +2357,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-06",
     "popularity": 24.8329
   },
@@ -2611,7 +2618,38 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Apple TV Channel",
+        "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Amazon Channel",
+        "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "AP International South Cinema Amazon Channel",
+        "logo_path": "/qe5IxHppN6JWNGf8xqSo2dgAbR4.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-23"
   },
   "1770836": {
@@ -7402,6 +7440,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Angel Studios",
         "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
         "region": "US",
@@ -10256,7 +10300,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-31",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-08-26",
     "popularity": 178.2517
   },
@@ -17411,7 +17462,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-05",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-12",
     "popularity": 0.186
   },
@@ -36805,7 +36863,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-22",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "OUTtv Apple TV channel",
+        "logo_path": "/6TPYB5MB5fFK5lgzi4VHnwxgPp5.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-29",
     "popularity": 0.8195
   },
@@ -37420,7 +37485,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-22",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-29",
     "popularity": 1.1148
   },
@@ -43686,7 +43758,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-28",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Apple TV",
+        "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-03",
     "popularity": 1.268
   },
@@ -48583,7 +48662,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "status": "Ended",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-03",
     "popularity": 10.6448
   },
@@ -48663,7 +48749,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-03",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-03",
     "popularity": 2.1602
   },
@@ -49081,7 +49174,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-04",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-04",
     "popularity": 10.2708
   },
@@ -49517,7 +49617,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-04",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-03",
     "popularity": 0.52
   },

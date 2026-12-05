@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-05T01:56:56Z",
+  "generated": "2026-12-05T03:00:51Z",
   "realtime": {
-    "active_users": 9
+    "active_users": 4
   },
   "today": {
-    "users": 54,
-    "pageviews": 60,
-    "sessions": 54,
-    "avg_session_seconds": 9.9
+    "users": 61,
+    "pageviews": 67,
+    "sessions": 61,
+    "avg_session_seconds": 9.3
   },
   "last7": {
-    "users": 1304,
-    "pageviews": 1505,
-    "sessions": 1334,
+    "users": 1311,
+    "pageviews": 1512,
+    "sessions": 1341,
     "avg_session_seconds": 13.2
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 431,
+      "views": 432,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 326,
+      "views": 327,
       "avg_time_seconds": 4.2
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1280,
-      "users": 1250
+      "sessions": 1287,
+      "users": 1257
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 54,
-      "users": 54
+      "sessions": 55,
+      "users": 55
     },
     {
       "source": "google",
@@ -113,7 +113,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 335
+      "users": 336
     },
     {
       "country": "Brazil",
@@ -129,11 +129,11 @@
     },
     {
       "country": "Indonesia",
-      "users": 71
+      "users": 73
     },
     {
       "country": "United Kingdom",
-      "users": 63
+      "users": 64
     },
     {
       "country": "Vietnam",
@@ -145,17 +145,17 @@
     },
     {
       "country": "China",
-      "users": 56
+      "users": 57
     },
     {
       "country": "Japan",
-      "users": 47
+      "users": 48
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 1228
+      "users": 1235
     },
     {
       "device": "mobile",

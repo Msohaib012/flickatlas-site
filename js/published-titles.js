@@ -3878,7 +3878,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-06",
     "date_kind": "release",
     "runtime": 149,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "popularity": 24.8329
   },
   "1081010": {
@@ -4278,7 +4285,38 @@ window.FA_PUBLISHED = {
     "release_date": "2026-10-23",
     "date_kind": "release",
     "runtime": 132,
-    "providers": []
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Apple TV Channel",
+        "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Lionsgate Play Amazon Channel",
+        "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "AP International South Cinema Amazon Channel",
+        "logo_path": "/qe5IxHppN6JWNGf8xqSo2dgAbR4.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1770836": {
     "id": 1770836,
@@ -11909,6 +11947,12 @@ window.FA_PUBLISHED = {
     "runtime": 97,
     "providers": [
       {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Angel Studios",
         "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
         "region": "US",
@@ -16147,7 +16191,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-08-26",
     "date_kind": "release",
     "runtime": 119,
-    "providers": []
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1368337": {
     "id": 1368337,
@@ -27271,7 +27322,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-12",
     "date_kind": "release",
     "runtime": 98,
-    "providers": []
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1800853": {
     "id": 1800853,
@@ -59057,7 +59115,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-29",
     "date_kind": "release",
     "runtime": 44,
-    "providers": [],
+    "providers": [
+      {
+        "name": "OUTtv Apple TV channel",
+        "logo_path": "/6TPYB5MB5fFK5lgzi4VHnwxgPp5.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1820396": {
@@ -59977,7 +60042,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-29",
     "date_kind": "release",
     "runtime": 129,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1615697": {
@@ -70463,7 +70535,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-03",
     "date_kind": "release",
     "runtime": 35,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Apple TV",
+        "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1828898": {
@@ -78794,7 +78873,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Dolly Alderton"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1795186": {
@@ -78932,7 +79018,14 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1794645": {
@@ -79603,7 +79696,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-04",
     "date_kind": "release",
     "runtime": 94,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1318314": {
@@ -80300,7 +80400,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-03",
     "date_kind": "release",
     "runtime": 78,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1828131": {

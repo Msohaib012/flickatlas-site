@@ -28,7 +28,6 @@ window.FA_OTT = {
   ],
   "now": [
     {
-      "country": "AU",
       "date": "2026-12-04",
       "date_kind": "digital",
       "id": 1379537,
@@ -140,7 +139,42 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 288672,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 334379,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 1801852,
+      "providers": [
+        {
+          "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name": "Apple TV"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-03",
       "date_kind": "digital",
       "id": 1616675,
@@ -158,6 +192,18 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1831722,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 1780359,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -225,11 +271,15 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
-      "country": "CA",
       "date": "2026-12-02",
       "date_kind": "digital",
       "id": 1820637,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/6TPYB5MB5fFK5lgzi4VHnwxgPp5.png",
+          "name": "OUTtv Apple TV channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -2352,6 +2402,18 @@ window.FA_OTT = {
     },
     {
       "date": "2026-11-12",
+      "date_kind": "release",
+      "id": 1801282,
+      "providers": [
+        {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-12",
       "date_kind": "digital",
       "id": 1234139,
       "providers": [
@@ -2800,6 +2862,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-11-06",
+      "date_kind": "release",
+      "id": 1402181,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-11-06",
@@ -3754,11 +3828,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-10-27",
       "date_kind": "digital",
       "id": 1384216,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -3933,6 +4011,34 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-23",
+      "date_kind": "release",
+      "id": 1740967,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png",
+          "name": "Lionsgate Play Apple TV Channel"
+        },
+        {
+          "logo_path": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png",
+          "name": "Lionsgate Play Amazon Channel"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        },
+        {
+          "logo_path": "/qe5IxHppN6JWNGf8xqSo2dgAbR4.png",
+          "name": "AP International South Cinema Amazon Channel"
         }
       ],
       "type": "movie"
@@ -4223,6 +4329,10 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1377237,
       "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        },
         {
           "logo_path": "/pusUxS9dP5VK7HkN8SLf2wnP9gm.png",
           "name": "Angel Studios"
