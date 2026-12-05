@@ -341171,5 +341171,371 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 08:26:19 +0000"
+  },
+  "1ysztas": {
+    "id": "1ysztas",
+    "type": "news",
+    "headline": "Ustad Amjad Ali Khan Reflects on His Musical Journey and Early Responsibilities",
+    "dek": "The legendary sarod maestro discussed his early introduction to music at age six, supporting his family by age twelve, and the enduring struggles of classical musicianship.",
+    "body": [
+      {
+        "h": "Introduction to the Conversation",
+        "p": [
+          "Renowned sarod maestro Ustad Amjad Ali Khan recently sat down for an exclusive discussion on the talk show Baatein Dil Se, hosted by Times Group Editor-in-Chief Navika Kumar. During the interview, the legendary musician delved deeply into the defining milestones of his life, detailing a remarkable career that spanned decades and brought Indian classical music to international audiences.",
+          "The conversation offered audiences a rare, intimate look at the personal triumphs and tribulations behind the maestro's illustrious public persona, highlighting the immense dedication required to master a traditional instrument."
+        ]
+      },
+      {
+        "h": "Beginning Music at Six",
+        "p": [
+          "Reflecting on his earliest years, the artist shared that he did not consciously choose to pursue music as a young child. Instead, he attributed his entry into the discipline to divine providence and the blessings of his guru, noting that children born into traditional musical households are frequently introduced to the stage early in life.",
+          "This early exposure served a practical purpose in his development, helping him conquer stage fright and build comfort performing in front of live audiences. He recalled that stepping onto the stage at such a tender age planted a deep seed of personal accountability regarding his future training."
+        ]
+      },
+      {
+        "h": "Awakening a Sense of Duty",
+        "p": [
+          "The experience of performing publicly as a young boy immediately instilled a profound drive to succeed within him. He noted that from that juncture onward, he understood the necessity of rigorous practice and unyielding hard work to honor his lineage and art.",
+          "This early realization transformed his perspective, shifting his musical pursuits from a natural childhood environment into a focused, lifelong vocational commitment."
+        ]
+      },
+      {
+        "h": "Becoming the Family Breadwinner at Twelve",
+        "p": [
+          "Growing up as the youngest child in his household, the maestro witnessed firsthand the dedication of his father and the warm encouragement of his mother. He warmly remembered how his mother expressed joy by preparing special meals for the family whenever happiness filled their home.",
+          "However, those comforting domestic scenes existed alongside heavy financial burdens. At the age of twelve, the young musician was thrust into the role of primary breadwinner for his household, taking on the responsibility of supporting his family through his performances."
+        ]
+      },
+      {
+        "h": "Earnings and Family Support",
+        "p": [
+          "Navigating the transition to financial provider during his early adolescence tested his resilience. Whatever income he managed to secure from concerts and various professional engagements, he would faithfully hand over to his mother upon returning home.",
+          "This display of filial devotion underscored the immense pressure he carried during his formative years while simultaneously cementing his dedication to his craft."
+        ]
+      },
+      {
+        "h": "The Eternal Struggle of Classical Music",
+        "p": [
+          "Looking back at his extensive association with the genre, the maestro emphasized that classical music demands continuous perseverance. He expressed profound gratitude to listeners across India who supported him throughout his journey, particularly acknowledging those who embraced him because of his father's legacy.",
+          "Summing up the realities of his profession, he observed that classical music is a discipline defined by past, present, and future struggles, reinforcing that true artistic mastery requires constant sacrifice."
+        ]
+      },
+      {
+        "h": "Legacy and Contributions",
+        "p": [
+          "Beyond his personal hardships, the musician remains internationally celebrated for popularizing the sarod and enriching the landscape of Indian classical music with a unique style. His acclaimed contributions include significant works such as Raga Bageshri, Raga Durga, Moksha, and Samaagam.",
+          "His enduring body of original ragas and global performances continue to inspire new generations of musicians and listeners alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ustad Amjad Ali Khan appeared on Baatein Dil Se with Navika Kumar to discuss his lifelong musical journey, beginning his performances at age six and becoming his family's breadwinner at twelve. The legendary sarod maestro reflected on the continuous struggles of classical music and expressed gratitude for the widespread support he received throughout his career."
+        ]
+      }
+    ],
+    "facts": [
+      "Ustad Amjad Ali Khan was interviewed on Baatein Dil Se by Navika Kumar.",
+      "He started his musical journey at the age of six.",
+      "He became his family's breadwinner at the age of twelve.",
+      "He is renowned for popularizing the sarod globally.",
+      "His acclaimed works include Raga Bageshri, Raga Durga, Moksha, and Samaagam."
+    ],
+    "entities": {
+      "people": [
+        "Ustad Amjad Ali Khan",
+        "Navika Kumar"
+      ],
+      "titles": [
+        "Baatein Dil Se",
+        "Raga Bageshri",
+        "Raga Durga",
+        "Moksha",
+        "Samaagam"
+      ]
+    },
+    "keywords": [
+      "Ustad Amjad Ali Khan",
+      "Baatein Dil Se",
+      "Navika Kumar",
+      "Amjad Ali Khan sarod"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156613835,thumbsize-150063,width-1280,height-720,resizemode-75/156613835.jpg",
+        "caption": "Ustad Amjad Ali Khan Reflects on His Musical Journey and Early Responsibilities",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T09:51:42Z"
+  },
+  "bdpdxq": {
+    "id": "bdpdxq",
+    "type": "news",
+    "headline": "Reviewing the Most Surreal Political Moments of 2026",
+    "dek": "A look back at the chaotic policy shifts, military operations, and controversies marking Donald Trump's full year back in office.",
+    "body": [
+      {
+        "h": "An Era of Unprecedented Disruption",
+        "p": [
+          "The first full year of Donald Trump's return to the presidency brought an overwhelming wave of policy disruptions, controversies, and political maneuvers. Navigating harsh immigration crackdowns alongside aggressive military actions abroad, the administration frequently utilized digital platforms to share unfiltered messages.",
+          "Against the backdrop of a struggling national economy, the country also braced for crucial midterm elections. These legislative votes ultimately culminated in a significant political reckoning for the ruling administration and its supporters."
+        ]
+      },
+      {
+        "h": "Special Forces Detain Nicolás Maduro in Caracas",
+        "p": [
+          "In the early hours of January 3, a team of United States special operations forces launched an overnight raid into the capital of Venezuela. The operation successfully breached security and detained the nation's leader.",
+          "Former officials stated the captured leader and his spouse were transported to face various weapons and drug charges in American courts. While viewed as a major military achievement by the administration, critics condemned the action as a violation of international sovereignty."
+        ]
+      },
+      {
+        "h": "The Territorial Ambitions Regarding Greenland",
+        "p": [
+          "Reviving a concept discussed during his prior term, the president pursued strategic control over the massive northern landmass. Despite suggestions of a hostile acquisition, initial diplomatic visits faced strong local resistance.",
+          "Eventually, an agreement was reached allowing the construction of supplementary defense facilities while preserving regional autonomy. The episode highlighted the administration's unconventional approach to international diplomacy and territorial negotiations."
+        ]
+      },
+      {
+        "h": "Enforcement Surges and Controversial Shootings",
+        "p": [
+          "A heavy deployment of masked federal enforcement officers to Minnesota triggered severe public backlash following fatal encounters. Expedited training protocols and expanded deportation mandates preceded violent incidents involving local citizens.",
+          "The resulting fatalities generated intense scrutiny from both state and federal observers, though the specific officers involved faced no immediate professional repercussions for the operations."
+        ]
+      },
+      {
+        "h": "Operation Epic Fury and the Conflict With Iran",
+        "p": [
+          "Late February marked the commencement of intensive military strikes directed at the Islamic Republic of Iran. The opening barrage resulted in the death of the nation's supreme leader, while subsequent engagements caused significant civilian casualties and the loss of American service members.",
+          "The protracted military campaign severely impacted domestic economic stability and eroded political support for the administration. Consequently, the foreign conflict contributed directly to substantial losses during the congressional midterm elections."
+        ]
+      },
+      {
+        "h": "FEMA Leadership and Unusual Claims",
+        "p": [
+          "Efforts to downsize and restructure the federal disaster response agency led to the appointment of polarizing political figures. Among them was a prominent official who previously promoted election conspiracy theories.",
+          "Public scrutiny intensified after reports emerged detailing bizarre personal anecdotes shared on podcasts, including claims of teleportation. The official was subsequently removed from the position mid-year."
+        ]
+      },
+      {
+        "h": "Public Clashes With the Vatican",
+        "p": [
+          "Relations between the administration and the head of the Catholic Church remained consistently tense throughout the year. The pontiff frequently utilized digital media to critique aggressive foreign policies and domestic immigration enforcement.",
+          "In response, the president publicly criticized the religious leader's diplomatic stances and perceived weakness on security matters, reflecting broader cultural divides within conservative political circles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The year 2026 was defined by a series of extraordinary political events, ranging from military raids in foreign nations to domestic enforcement controversies and international feuds. These developments severely tested political alliances and culminated in a major shift in congressional power during the midterm elections."
+        ]
+      }
+    ],
+    "facts": [
+      "Donald Trump is serving his second term in office.",
+      "Special forces raided Caracas on January 3.",
+      "Nicolás Maduro was captured by U.S. forces.",
+      "Operation Epic Fury began on February 28.",
+      "Midterm elections resulted in a repudiation of the administration."
+    ],
+    "entities": {
+      "people": [
+        "Donald Trump",
+        "Nicolás Maduro",
+        "Pam Bondi",
+        "JD Vance",
+        "Ronald Lauder",
+        "Jonathan Ross",
+        "Alex Pretti",
+        "Pete Hegseth",
+        "Gregg Phillips",
+        "Pope Leo XIV",
+        "Jensen Huang"
+      ],
+      "titles": [
+        "Truth Social",
+        "2000 Mules"
+      ]
+    },
+    "keywords": [
+      "Donald Trump 2026 political moments",
+      "Nicolás Maduro capture Caracas",
+      "Operation Epic Fury Iran war",
+      "ICE enforcement Minnesota shootings"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/11/political-moments-illo-lead.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Reviewing the Most Surreal Political Moments of 2026",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-05T09:51:42Z"
+  },
+  "15vrp5k": {
+    "id": "15vrp5k",
+    "type": "news",
+    "headline": "Bihar Board 2027 Exam Dates Released for Class 10 and Class 12",
+    "dek": "The Bihar School Examination Board has published the official calendar for the upcoming annual, compartmental, and special examinations for secondary and intermediate students.",
+    "body": [
+      {
+        "h": "Official Examination Calendar Announcement",
+        "p": [
+          "The Bihar School Examination Board has officially released the complete examination calendar for Classes 10 and 12. Students preparing for their annual, compartmental, and special tests can now check the detailed subject-wise schedules. This notification provides clarity for thousands of students across the region who have been waiting to plan their final preparation phases.",
+          "The announcement encompasses the full academic cycle for the upcoming year, detailing exact timelines for theory papers, practical evaluations, and later supplementary tests. Educators and students alike utilize this schedule to organize their academic calendars and ensure all syllabus requirements are met prior to the commencement of the testing period."
+        ]
+      },
+      {
+        "h": "Class 10 Matriculation Exam Timeline",
+        "p": [
+          "According to the newly published examination calendar, the Class 10 matriculation board examinations are set to begin on February 17 and will continue through February 26, 2027. Internal assessments and practical examinations for these secondary students are scheduled to take place beforehand from January 20 to 22, 2027.",
+          "The matriculation exams will be conducted across two distinct daily shifts. The first shift is scheduled to run from 9:30 to 12:45, while the second shift will operate from 2:00 PM to 5:15 PM, accommodating various language, science, social science, and vocational subject papers."
+        ]
+      },
+      {
+        "h": "Class 12 Intermediate Exam Schedule",
+        "p": [
+          "Intermediate students in Class 12 will take their board examinations earlier in the month, with tests scheduled from February 1 to 12, 2027. Additionally, practical examinations for intermediate students are slated to be conducted from January 11 to 21, 2027.",
+          "Similar to the Class 10 setup, the Class 12 exams will follow a dual-shift format, utilizing the 9:30 to 12:45 first shift and the 2:00 PM to 5:15 PM second shift to manage the wide array of science, arts, commerce, and vocational subjects."
+        ]
+      },
+      {
+        "h": "Compartmental and Special Examinations",
+        "p": [
+          "In addition to the main annual board examinations, the Bihar School Examination Board has outlined plans for compartmental and special examinations. These tests are scheduled to be conducted during the months of April and May 2027.",
+          "This provision ensures that students who require supplementary evaluations or special accommodations have a designated pathway to complete their academic requirements within the same examination cycle without unnecessary delays to their higher education pursuits."
+        ]
+      },
+      {
+        "h": "Matriculation Subject-Wise Breakdown",
+        "p": [
+          "The Class 10 timetable features specific dates for core subjects, starting on February 17 with language papers like Hindi, Bangla, Urdu, and Maithili in both shifts. Subsequent dates cover Sanskrit, Arabic, Persian, Bhojpuri, and Hindi on February 18, Social Science on February 19, and Science on February 23.",
+          "The schedule proceeds with General English on February 24, optional subjects on February 25, and concludes with vocational optional subjects during the first shift on February 26, leaving the second shift unassigned for that final day."
+        ]
+      },
+      {
+        "h": "Intermediate Subject-Wise Breakdown",
+        "p": [
+          "The Class 12 examination sequence kicks off on February 1 with science papers like Biology and arts papers like Philosophy in the first shift, followed by arts and economics commerce papers in the second. Subsequent days feature Mathematics, Physics, Geography, Business Studies, Hindi, English, Chemistry, and History.",
+          "The later dates in February accommodate specialized subjects such as Psychology, Entrepreneurship, Music, Home Science, Sociology, Accountancy, Computer Science, Multimedia and Web Technology, Yoga and Physical Education, and various vocational trade papers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Bihar School Examination Board has announced the 2027 examination schedule for Classes 10 and 12, detailing dates for practicals, theory papers, and compartmental tests. Students can now review the comprehensive shift timings and subject-wise dates leading up to the February examinations."
+        ]
+      }
+    ],
+    "facts": [
+      "The Bihar School Examination Board released the schedule for Class 10 and 12 annual, compartmental and special examinations.",
+      "Class 10 board exams will commence on February 17 and continue till February 26, 2027.",
+      "Class 12 examinations are scheduled to take place from February 1 to 12, 2027.",
+      "Practical examinations for Intermediate students will be held from January 11 to 21.",
+      "Internal assessment and practical examinations for Class 10 will take place from January 20 to 22, 2027.",
+      "Compartmental and special examinations for both classes will be conducted in April and May 2027.",
+      "The first shift will run from 9:30 to 12:45, and the second shift will run from 2:00 PM to 5:15 PM."
+    ],
+    "entities": {
+      "people": [
+        "Deepali Samaniya"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Bihar Board 2027 Exam Dates",
+      "Class 10 board exams",
+      "Class 12 examinations",
+      "Bihar School Examination Board"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156611820,thumbsize-49600,width-1280,height-720,resizemode-75/156611820.jpg",
+        "caption": "Bihar Board 2027 Exam Dates Released for Class 10 and Class 12",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T09:51:42Z"
+  },
+  "gtxvpm": {
+    "id": "gtxvpm",
+    "type": "news",
+    "headline": "Saturday Night Live's 'Sister' Sketch Becomes Unexpected Exhibit at Senate Hearing",
+    "dek": "Sen. Kirsten Gillibrand brought a viral Saturday Night Live comedy sketch into a congressional hearing to highlight the severe financial and personal burdens borne by female family caregivers.",
+    "body": [
+      {
+        "h": "The Viral Sketch Reaches Capitol Hill",
+        "p": [
+          "A popular piece of television comedy recently found an unusual new venue during a legislative session in Washington. A widely viewed Saturday Night Live segment focusing on elder care responsibilities was brought up during official proceedings, introducing mainstream satire into a serious discussion about government policy.",
+          "The sketch, titled \"Sister,\" has accumulated over ten million digital views and has resonated widely for its sharp critique of traditional family dynamics."
+        ]
+      },
+      {
+        "h": "Highlighting Caregiver Realities",
+        "p": [
+          "Sen. Kirsten Gillibrand of New York referenced the comedy video during a meeting of the Senate Committee on Aging. She pointed out that the media piece accurately reflected long-standing societal expectations regarding women in caregiving roles.",
+          "According to the senator, female family members frequently shoulder the primary responsibility of looking after elderly relatives, which often exposes them to significant financial disadvantages."
+        ]
+      },
+      {
+        "h": "Economic Toll on Women",
+        "p": [
+          "The discussion quickly turned toward the tangible economic hardships faced by individuals who step away from professional careers to manage family health crises. Gillibrand emphasized that these caregivers suffer disproportionately from lost wages.",
+          "Many find themselves forced to quit their jobs entirely or drastically reduce their working hours, creating long-term financial insecurity that policymakers are increasingly pressured to address."
+        ]
+      },
+      {
+        "h": "An Impromptu Screening for Colleagues",
+        "p": [
+          "The proceedings took an unexpected turn when Sen. Rick Scott of Florida admitted that he had not yet seen the viral video. Surprised by his admission, Gillibrand attempted to summarize the premise verbally.",
+          "Determined to convey the humor and message properly, she abandoned her verbal explanation and instructed a staff member to locate the video online. She then held up her mobile device vertically so that her colleague could watch the performance directly from the committee dais."
+        ]
+      },
+      {
+        "h": "A Lighthearted Exchange Among Lawmakers",
+        "p": [
+          "The impromptu three-minute viewing added a touch of levity to the formal congressional record. After viewing the segment, Scott mentioned that he was also a father to daughters.",
+          "Gillibrand playfully remarked on his fortune, suggesting that having multiple daughters meant they would eventually compete to take care of him in his later years."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sen. Kirsten Gillibrand utilized a viral Saturday Night Live sketch during a Senate Committee on Aging hearing to underscore the heavy economic burdens placed on female family caregivers. After discovering that Sen. Rick Scott had not seen the video, she had a staffer pull it up on YouTube and played it directly from her phone during the session."
+        ]
+      }
+    ],
+    "facts": [
+      "Sen. Kirsten Gillibrand brought up the SNL 'Sister' sketch during a Senate Committee on Aging hearing.",
+      "The 'Sister' sketch has over 10 million views.",
+      "Sen. Rick Scott stated he had not seen the sketch.",
+      "Sen. Kirsten Gillibrand is a Democrat from New York.",
+      "Sen. Rick Scott is 74 years old and from Florida."
+    ],
+    "entities": {
+      "people": [
+        "Kirsten Gillibrand",
+        "Rick Scott",
+        "Graeme Sloan",
+        "Daniel Kreps"
+      ],
+      "titles": [
+        "Saturday Night Live"
+      ]
+    },
+    "keywords": [
+      "Sister sketch SNL",
+      "Kirsten Gillibrand Senate hearing",
+      "Saturday Night Live Sister sketch",
+      "Sen Rick Scott Kirsten Gillibrand SNL"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2273284217.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Saturday Night Live's 'Sister' Sketch Becomes Unexpected Exhibit at Senate Hearing",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-05T09:51:42Z"
   }
 };
