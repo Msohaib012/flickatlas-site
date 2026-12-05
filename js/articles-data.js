@@ -342296,5 +342296,445 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 11:00:12 GMT"
+  },
+  "ktr1zp": {
+    "id": "ktr1zp",
+    "type": "news",
+    "headline": "The Odyssey Dominates 2027 Critics Choice Nominations With Record-Breaking Haul",
+    "dek": "Christopher Nolan's upcoming feature shattered previous records with nineteen nominations, while Netflix projects dominated the television categories ahead of the January ceremony.",
+    "body": [
+      {
+        "h": "Record-Breaking Recognition For Nolan",
+        "p": [
+          "The anticipation surrounding the upcoming awards circuit intensified as the full slate of contenders for the 32nd annual Critics Choice Awards became public. Weeks ahead of the main gala scheduled for early January 2027, the organization published its comprehensive list of nominees across cinematic and television fields. Christopher Nolan emerged at the very forefront of the discussion, securing a staggering nineteen total nods for his massive project. This impressive tally officially surpassed the previous benchmark set three years prior by Barbie, which had accumulated eighteen mentions.",
+          "The sheer breadth of recognition for Nolan's latest cinematic endeavor extended across multiple technical and creative categories. Industry analysts noted that the project resonated heavily with voting members, pulling in nominations for major categories including directing, writing, and various performance and craft fields. The milestone further cements the filmmaker's status as a dominant force in modern cinema, setting an exceptionally high bar for any future contenders attempting to eclipse the newly established record."
+        ]
+      },
+      {
+        "h": "Frontrunners In The Film Categories",
+        "p": [
+          "While Nolan's blockbuster captured the highest single count of nominations, several other high-profile titles established themselves as formidable competitors. Both Dune: Part Three and La Bola Negra secured eleven nominations each, positioning themselves closely behind the leading title. Meanwhile, Project Hail Mary pulled in a respectable nine nods from the voting body, ensuring a fiercely contested race across the top feature film categories.",
+          "The competition for Best Picture encompasses a diverse group of distributed titles, ranging from major studio releases to independent darlings. Notable contenders vying for the top film prize include Dune: Part Three, Elsinore, I Play Rocky, The Invite, La Bola Negra, The Odyssey, Possible Love, Project Hail Mary, Wild Horse Nine, and You Can See Everything. These films represent a broad spectrum of genres and storytelling styles recognized by the academy."
+        ]
+      },
+      {
+        "h": "Acting And Directing Contenders",
+        "p": [
+          "The acting categories spotlighted an array of celebrated performers alongside rising stars delivering standout work. Nominees for Best Actor feature Matt Damon for The Odyssey, Ryan Gosling for Project Hail Mary, Anthony Ippolito for I Play Rocky, John Malkovich for Wild Horse Nine, Andrew Scott for Elsinore, and John Turturro for The Only Living Pickpocket in New York. On the female side, the Best Actress lineup includes Emily Blunt for Disclosure Day, Sandra Hüller for Rose, Jeon Do-yeon for Possible Love, Julianne Moore for The Debut, Inde Navarrette for Obsession, and Olivia Wilde for The Invite.",
+          "Directing recognition brought together established auteurs and dynamic filmmaking duos. The nominees for Best Director highlight Javier Calvo and Javier Ambrossi for La Bola Negra, Nathan Fielder and Lance Oppenheim for You Can See Everything, Martin McDonagh for Wild Horse Nine, Christopher Nolan for The Odyssey, Denis Villeneuve for Dune: Part Three, and Olivia Wilde for The Invite. Each director brings a distinct visual language that clearly captured the voters' attention."
+        ]
+      },
+      {
+        "h": "Television Leaders And Series Races",
+        "p": [
+          "In the television arena, streaming platforms made a massive statement with their prestige offerings. Netflix's East of Eden and The Diplomat tied for the lead in the television space, each capturing six nominations. Close behind them, streaming and cable favorites like The Pitt and Love Story: John F. Kennedy Jr. Carolyn Bessette secured five nominations apiece, showcasing the strength of serialized storytelling over the past year.",
+          "The television categories also highlighted intense competition in major dramatic and comedic races. Series such as Cupertino, Dark Winds, Furious, The Gilded Age, Lanterns, and Paradise battled for recognition in the primary drama fields. Meanwhile, comedy fans saw heavily praised shows like Adults, The Comeback, The Fall and Rise of Reggie Dinkins, Ghosts, Hacks, Margo’s Got Money Troubles, Shrinking, and Widow’s Bay vie for top honors."
+        ]
+      },
+      {
+        "h": "Crafts, Scores, And Special Mentions",
+        "p": [
+          "Beyond the primary races, the nominations celebrated excellence in specialized cinematic arts, including cinematography, editing, costume design, and visual effects. Outstanding score nominations featured eclectic musical works, ranging from projects like Behemoth! and Godzilla Minus Zero to La Bola Negra and The Odyssey. Additionally, the original song category spotlighted high-profile tracks, including entries tied to major studio releases and independent features alike.",
+          "Technical categories showcased the collaborative effort required to bring these complex worlds to life. From meticulous production design choices to advanced sound mixing and stunt coordination, the nominees demonstrated exceptional craftsmanship. Films like Dune: Part Three and The Odyssey consistently appeared throughout these technical shortlists, proving their widespread excellence across every department of production."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 32nd annual Critics Choice Awards revealed its upcoming nominations for January 2027, featuring Christopher Nolan's feature leading with a record nineteen nods. Television categories saw streaming projects like East of Eden and The Diplomat share the top spot with six nominations each. The upcoming ceremony will ultimately determine which of these widely recognized titles and performers take home the final trophies."
+        ]
+      }
+    ],
+    "facts": [
+      "Nominations for the 32nd Critics Choice Awards were revealed in the first week of December 2026.",
+      "The awards ceremony will take place in January 2027.",
+      "Christopher Nolan's The Odyssey led with 19 nominations.",
+      "The Odyssey broke Barbie's record of 18 nominations set three years prior.",
+      "Dune: Part Three and La Bola Negra received 11 nominations each.",
+      "Project Hail Mary received 9 nominations.",
+      "East of Eden and The Diplomat led television categories with six nominations each.",
+      "The Pitt and Love Story: John F. Kennedy Jr. Carolyn Bessette received five nominations each."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Martin McDonagh",
+        "Denis Villeneuve",
+        "Olivia Wilde",
+        "Matt Damon",
+        "Ryan Gosling",
+        "Anthony Ippolito",
+        "John Malkovich",
+        "Andrew Scott",
+        "John Turturro",
+        "Emily Blunt",
+        "Sandra Hüller",
+        "Jeon Do-yeon",
+        "Julianne Moore",
+        "Inde Navarrette"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Barbie",
+        "East of Eden",
+        "Dune: Part Three",
+        "La Bola Negra",
+        "Project Hail Mary",
+        "The Diplomat",
+        "The Pitt",
+        "Love Story: John F. Kennedy Jr. Carolyn Bessette",
+        "Elsinore",
+        "I Play Rocky",
+        "The Invite",
+        "Possible Love",
+        "Wild Horse Nine",
+        "You Can See Everything",
+        "Disclosure Day",
+        "Rose",
+        "The Debut",
+        "Obsession",
+        "The Only Living Pickpocket in New York"
+      ]
+    },
+    "keywords": [
+      "The Odyssey film nominations",
+      "Critics Choice Awards 2027",
+      "East of Eden television",
+      "Christopher Nolan The Odyssey"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156615880,thumbsize-295308,width-1280,height-720,resizemode-75/156615880.jpg",
+        "caption": "The Odyssey Dominates 2027 Critics Choice Nominations With Record-Breaking Haul",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T12:30:53Z"
+  },
+  "rs5vgp": {
+    "id": "rs5vgp",
+    "type": "news",
+    "headline": "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
+    "dek": "A wave of high-profile Korean romance dramas featuring top-tier stars like Jun Ji Hyun, Lee Min Ho, and Song Joong Ki is slated for release in 2027.",
+    "body": [
+      {
+        "h": "The 2027 Romance Wave",
+        "p": [
+          "Major Korean entertainment stars are set to headline a massive wave of upcoming romance dramas slated for the year 2027. According to reports from Ten Asia on December 5, 2026, prominent actors including Jun Ji Hyun, Lee Min Ho, and Song Joong Ki are returning to the small screen.",
+          "Rather than sticking to traditional formulas, this upcoming lineup sees the romance genre expanding broadly into diverse territories. Shows are incorporating complex fantasy elements, gritty noir aesthetics, and distinct period settings."
+        ]
+      },
+      {
+        "h": "Newly Announced Leading Duos",
+        "p": [
+          "Three additional romance series recently unveiled their primary acting pairings, generating considerable excitement among fans. Hwang In Yeop and Nam Ji Hyun have teamed up for an office romance project titled \"Hearty Confession: 183Hz.\"",
+          "Additionally, Nam Joo Hyuk and Han So Hee are set to meet in a fantasy noir romance named \"Heartbeat.\" Meanwhile, Woo Do Hwan and Chae Soo Bin will star together in a black romance titled \"Love Bait,\" which draws its inspiration from a web novel."
+        ]
+      },
+      {
+        "h": "A Packed Lineup of Confirmed Titles",
+        "p": [
+          "The broader 2027 slate features a multitude of other confirmed romance projects involving major industry names. Jun Ji Hyun is also attached to \"Human X Gumiho\" alongside Ji Chang Wook, while Lee Min Ho pairs with Park Gyu Young in \"Virtual Love.\"",
+          "Song Joong Ki will star in \"Love Cloud\" with Park Ji Hyun. Other notable pairings include Shin Min Ah and Lee Jin Wook in \"Sumokgeum,\" a story about first loves reuniting after a span of 12 years."
+        ]
+      },
+      {
+        "h": "Diverse Plots and Settings",
+        "p": [
+          "The upcoming broadcast schedule boasts a wide variety of unique premises and narrative backgrounds. Jung Hae In and Shin Se Kyung are slated for \"Love Virus,\" which follows a couple of nine years navigating impending marriage.",
+          "Lee Jun Ho and Hong Hwa Yeon join forces in \"Korea's Foreign Monster Embassy,\" while Choi Woo Shik and Moon Ga Young star in \"Whale Star,\" a period drama set during the Japanese occupation."
+        ]
+      },
+      {
+        "h": "Espionage and Mystery Romances",
+        "p": [
+          "The 2027 television landscape will also introduce thrilling genre mashups to audiences. Hyeri and Na In Woo are adding espionage elements to their series \"Treat Her with Caution.\"",
+          "Furthermore, Kim Hee Ae and Noh Sang Hyun will lead \"Gold Digger,\" a mystery-driven project centered around a middle-aged woman and a younger man."
+        ]
+      },
+      {
+        "h": "Evolution of the Romance Genre",
+        "p": [
+          "Ten Asia highlighted a notable shift in how the industry approaches romance productions. While the genre was once primarily utilized as a launchpad for newcomers, it has evolved into a space where established veteran stars actively expand their dedicated fandoms.",
+          "Moreover, many of the most anticipated upcoming titles—including \"Hearty Confession: 183Hz,\" \"Love Bait,\" and \"Whale Star\"—are adaptations of established web novels and webtoons that already possess built-in readerships."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A major wave of romance K-dramas featuring top stars like Jun Ji Hyun, Lee Min Ho, and Song Joong Ki is lined up for 2027, as reported by Ten Asia on December 5, 2026. The upcoming projects span fantasy, noir, and period settings, adapting multiple web novels while showcasing established actors rather than newcomers."
+        ]
+      }
+    ],
+    "facts": [
+      "Ten Asia reported on December 5, 2026, that top stars are returning with romance dramas in 2027.",
+      "Hwang In Yeop and Nam Ji Hyun star in 'Hearty Confession: 183Hz'.",
+      "Nam Joo Hyuk and Han So Hee star in 'Heartbeat'.",
+      "Woo Do Hwan and Chae Soo Bin star in 'Love Bait'.",
+      "Jun Ji Hyun and Ji Chang Wook star in 'Human X Gumiho'.",
+      "Lee Min Ho and Park Gyu Young star in 'Virtual Love'.",
+      "Song Joong Ki and Park Ji Hyun star in 'Love Cloud'.",
+      "Shin Min Ah and Lee Jin Wook star in 'Sumokgeum', about first loves reuniting after 12 years.",
+      "Jung Hae In and Shin Se Kyung star in 'Love Virus', about a couple of nine years facing marriage.",
+      "Lee Jun Ho and Hong Hwa Yeon star in 'Korea's Foreign Monster Embassy'.",
+      "Choi Woo Shik and Moon Ga Young star in 'Whale Star', set during the Japanese occupation.",
+      "Hyeri and Na In Woo star in 'Treat Her with Caution'.",
+      "Kim Hee Ae and Noh Sang Hyun star in 'Gold Digger'."
+    ],
+    "entities": {
+      "people": [
+        "Jun Ji Hyun",
+        "Lee Min Ho",
+        "Song Joong Ki",
+        "Hwang In Yeop",
+        "Nam Ji Hyun",
+        "Nam Joo Hyuk",
+        "Han So Hee",
+        "Woo Do Hwan",
+        "Chae Soo Bin",
+        "Ji Chang Wook",
+        "Park Gyu Young",
+        "Park Ji Hyun",
+        "Shin Min Ah",
+        "Lee Jin Wook",
+        "Jung Hae In",
+        "Shin Se Kyung",
+        "Lee Jun Ho",
+        "Hong Hwa Yeon",
+        "Choi Woo Shik",
+        "Moon Ga Young",
+        "Hyeri",
+        "Na In Woo",
+        "Kim Hee Ae",
+        "Noh Sang Hyun"
+      ],
+      "titles": [
+        "Hearty Confession: 183Hz",
+        "Heartbeat",
+        "Love Bait",
+        "Human X Gumiho",
+        "Virtual Love",
+        "Love Cloud",
+        "Sumokgeum",
+        "Love Virus",
+        "Korea's Foreign Monster Embassy",
+        "Whale Star",
+        "Treat Her with Caution",
+        "Gold Digger"
+      ]
+    },
+    "keywords": [
+      "Jun Ji Hyun romance dramas 2027",
+      "Lee Min Ho Virtual Love",
+      "Song Joong Ki Love Cloud",
+      "Hearty Confession 183Hz cast"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/DyyeLq_2d.jpg",
+        "caption": "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 11:25:19 +0000"
+  },
+  "o7l5hv": {
+    "id": "o7l5hv",
+    "type": "news",
+    "headline": "Karan Johar and Malaika Arora-Associated Restaurants Face Temporary Shutdown by Maharashtra FDA",
+    "dek": "The Maharashtra Food and Drug Administration has temporarily suspended the licences of prominent celebrity-linked eateries, including Karan Johar's NEUMA and Malaika Arora's Scarlett House, following statewide inspections that uncovered severe hygiene violations.",
+    "body": [
+      {
+        "h": "Maharashtra FDA State Inspections",
+        "p": [
+          "The Maharashtra Food and Drug Administration has carried out a comprehensive statewide inspection drive targeting food establishments to ensure compliance with public health regulations. During these rigorous checks, authorities suspended the licences of a total of 65 food establishments across the region. This sweeping crackdown encompassed various operations, affecting 28 hotels and restaurants, 13 MSRTC canteens, and 24 e-commerce and dark-store facilities.",
+          "As part of the statewide operation, inspectors seized approximately 8,437 kg of suspected food stock valued at Rs 11.51 lakh. Furthermore, the enforcement actions resulted in 11 registered FIRs, 12 arrests, and the sealing of at least one establishment as authorities intensified their oversight of commercial food safety standards."
+        ]
+      },
+      {
+        "h": "Action Against Scarlett House",
+        "p": [
+          "Among the high-profile venues affected by the regulatory crackdown is the Scarlett House cafe located in Bandra West, which is co-owned by actress and personality Malaika Arora. According to findings highlighted by The Indian Express, the inspection revealed gross unhygienic conditions on the premises.",
+          "Specific issues uncovered at the Scarlett House location included repeatedly reused frying oil and an unlicensed raw material storage room. State regulators emphasized that their intervention was executed strictly in the interest of public health and consumer safety."
+        ]
+      },
+      {
+        "h": "Sanitation Lapses at NEUMA",
+        "p": [
+          "In Colaba, the modern European restaurant NEUMA also faced immediate license suspension by the food safety authorities. FDA inspectors reported alarming hygiene breaches at the establishment, including rat and cockroach infestations.",
+          "Additionally, inspectors discovered larvae and worms thriving in clogged drains situated near food handling areas. The findings also noted that chemicals were stored dangerously close to food preparation equipment alongside critical cleaning and sanitation lapses."
+        ]
+      },
+      {
+        "h": "Background and Ownership Details",
+        "p": [
+          "NEUMA originally opened its doors in 2022, occupying a heritage colonial-era bungalow situated on Mandlik Road in Colaba. The establishment is co-owned and co-founded by filmmaker Karan Johar, Bunty Sajdeh who serves as the CEO of Dharma Cornerstone Agency, and True Palate Cafe Pvt. Ltd. under the leadership of restaurateur Ankit Tayal.",
+          "Meanwhile, Scarlett House features multiple chains throughout Mumbai and is co-owned by Malaika Arora alongside restaurateur Dhaval Udeshi, Arhaan Khan, and Malaya Nagpal."
+        ]
+      },
+      {
+        "h": "Broader Regulatory Actions Led by Tukaram Munde",
+        "p": [
+          "The recent restaurant closures align with a broader string of regulatory actions initiated under the leadership of Tukaram Munde. Earlier in the year, the FDA issued show-cause and legal notices to several prominent Bollywood figures, including Shah Rukh Khan, Ajay Devgn, and Tiger Shroff.",
+          "Those notices alleged that advertisements featuring the actors served as surrogate promotions for prohibited pan masala and tobacco products. While Ajay Devgn independently moved the High Court to challenge the department's proceedings, Munde confirmed that adjudication is proceeding according to the law."
+        ]
+      },
+      {
+        "h": "Legal and Adjudication Proceedings",
+        "p": [
+          "Addressing the ongoing legal challenges regarding celebrity endorsements, Tukaram Munde noted that authorities had already commenced adjudication proceedings despite a celebrity moving the High Court. Munde previously stated that Shah Rukh Khan, Ajay Devgn, and Tiger Shroff had responded to the notices by requesting additional time to submit their formal responses.",
+          "As regulatory bodies continue to scrutinize both commercial food hygiene and celebrity endorsement practices, these ongoing matters remain unresolved and under active administrative review."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Maharashtra Food and Drug Administration temporarily shut down Malaika Arora-owned Scarlett House and Karan Johar co-founded NEUMA due to severe hygiene violations including rodent infestations and reused cooking oil. This action formed part of a broader statewide inspection drive that suspended 65 food establishment licences and seized suspected food stock."
+        ]
+      }
+    ],
+    "facts": [
+      "The Maharashtra Food and Drug Administration temporarily shut down Scarlett House and NEUMA.",
+      "Scarlett House is located in Bandra and is co-owned by Malaika Arora.",
+      "NEUMA is co-founded by Karan Johar.",
+      "The FDA suspended the licences of 65 food establishments during its statewide inspection drive.",
+      "The suspended licences include 28 hotels and restaurants, 13 MSRTC canteens, and 24 e-commerce and dark-store facilities.",
+      "Authorities seized approximately 8,437 kg of suspected food stock worth Rs 11.51 lakh.",
+      "11 FIRs were registered, 12 people arrested, and one establishment sealed.",
+      "NEUMA opened in 2022 in a colonial-era bungalow on Mandlik Road, Colaba.",
+      "NEUMA is co-owned by Karan Johar, Bunty Sajdeh, and True Palate Cafe Pvt. Ltd. led by Ankit Tayal.",
+      "Scarlett House is co-owned by Malaika Arora, Dhaval Udeshi, Arhaan Khan, and Malaya Nagpal.",
+      "Tukaram Munde-led FDA issued notices to Shah Rukh Khan, Ajay Devgn, and Tiger Shroff over surrogate promotions."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Malaika Arora",
+        "Bunty Sajdeh",
+        "Ankit Tayal",
+        "Dhaval Udeshi",
+        "Arhaan Khan",
+        "Malaya Nagpal",
+        "Tukaram Munde",
+        "Shah Rukh Khan",
+        "Ajay Devgn",
+        "Tiger Shroff"
+      ],
+      "titles": [
+        "NEUMA",
+        "Scarlett House"
+      ]
+    },
+    "keywords": [
+      "Karan Johar NEUMA",
+      "Malaika Arora Scarlett House",
+      "Maharashtra FDA hygiene violations",
+      "NEUMA Scarlett House shutdown",
+      "Tukaram Munde FDA notices"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156615595,thumbsize-536946,width-1280,height-720,resizemode-75/156615595.jpg",
+        "caption": "Karan Johar and Malaika Arora-Associated Restaurants Face Temporary Shutdown by Maharashtra FDA",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T12:30:53Z"
+  },
+  "1av3ndh": {
+    "id": "1av3ndh",
+    "type": "news",
+    "headline": "Art Basel Hosts Its Second-Annual Awards Ceremony in Miami Beach",
+    "dek": "The art world gathered in Miami Beach for Art Basel's second-annual awards, honoring prominent artists, architects, and organizations with special presentations and high-profile attendees.",
+    "body": [
+      {
+        "h": "The Annual Ceremony in Miami Beach",
+        "p": [
+          "Art Basel recently hosted its second-annual awards ceremony in sunny Miami Beach, bringing together international creative minds as the popular fair approached its conclusion on Sunday. The festive gathering served as a major highlight for the arts community, drawing heavy hitters from various creative industries to celebrate exceptional contributions to contemporary culture.",
+          "Staged on a Thursday, the event offered a vibrant atmosphere where creators, collectors, and curators mingled and captured moments in the dedicated photo booth. The vibrant gathering underscored the ongoing cultural significance of the Miami Beach fair as a premier meeting ground for global talent."
+        ]
+      },
+      {
+        "h": "Gold Award Recipients",
+        "p": [
+          "The prestigious Gold Awards recognized several outstanding visionaries and organizations shaping modern artistic landscapes. Noted artists Julie Mehretu and Precious Okoyomon received accolades for their influential creative output, alongside innovative architect Sumayya Vally.",
+          "In addition to individual creators, influential groups were also celebrated during the evening. Both the Brick and Independent Curators International were honored with Gold Awards for their remarkable support and advancement of the arts."
+        ]
+      },
+      {
+        "h": "The Icon Award Recognition",
+        "p": [
+          "A particularly momentous highlight of the ceremony was the presentation of the Icon Award to veteran artist Howardena Pindell. At eighty-three years old, Pindell accepted the distinction to widespread admiration from her peers in the audience.",
+          "Her decades-long dedication and trailblazing influence on the artistic community formed a core narrative of the evening, reminding attendees of the enduring power of visionary artistic careers spanning multiple generations."
+        ]
+      },
+      {
+        "h": "Partnership with BOSS",
+        "p": [
+          "The high-profile awards ceremony was produced in direct partnership with BOSS, lending a distinct fashion-forward energy to the proceedings. The collaboration highlighted the strong intersection between high-end fashion and contemporary artistic expression.",
+          "Held at the New World Center in Miami Beach, the venue provided a sleek and modern backdrop for the gala, accommodating the diverse crowd of honorees, industry professionals, and cultural leaders."
+        ]
+      },
+      {
+        "h": "Star-Studded Attendance",
+        "p": [
+          "Musician and collector Swizz Beatz served as the host of the evening for the second consecutive year, guiding the audience through the presentations with engaging enthusiasm. The guest list boasted an impressive roster of creative heavyweights spanning cinema, photography, and curation.",
+          "Notable attendees featured honorees Apichatpong Weerasethakul, Farah Al Qasimi, and Diego Marcon. Prominent curators such as Hans Ulrich Obrist, Donna De Salvo, Azu Nwagbogu, and Storm Ascher were also spotted in the crowd, alongside notable gallerists like Marianne Boesky, Anthony Spinello, Nicola Vassell, and Steven Henry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Art Basel held its second-annual awards ceremony in partnership with BOSS at the New World Center in Miami Beach. The event honored figures like Howardena Pindell, Julie Mehretu, and Precious Okoyomon, with musician Swizz Beatz returning to host the celebration."
+        ]
+      }
+    ],
+    "facts": [
+      "Art Basel presented its second-annual awards ceremony on Thursday in Miami Beach.",
+      "The fair closes on Sunday.",
+      "Gold Awardees include Julie Mehretu, Precious Okoyomon, Sumayya Vally, the Brick, and Independent Curators International.",
+      "Howardena Pindell is 83 years old and received the Icon Award.",
+      "The event was staged in partnership with BOSS at the New World Center in Miami Beach.",
+      "Swizz Beatz hosted for the second year."
+    ],
+    "entities": {
+      "people": [
+        "Julie Mehretu",
+        "Precious Okoyomon",
+        "Sumayya Vally",
+        "Howardena Pindell",
+        "Apichatpong Weerasethakul",
+        "Farah Al Qasimi",
+        "Diego Marcon",
+        "Hans Ulrich Obrist",
+        "Donna De Salvo",
+        "Azu Nwagbogu",
+        "Storm Ascher",
+        "Marianne Boesky",
+        "Anthony Spinello",
+        "Nicola Vassell",
+        "Steven Henry",
+        "Swizz Beatz"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Art Basel awards Miami Beach",
+      "Howardena Pindell Icon Award",
+      "Julie Mehretu Gold Award",
+      "Swizz Beatz Art Basel host"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/b6c/2a6/91a11f7707f0421076e4c27f2d319617ea-basel-lede.1x.rsocial.w1200.png",
+        "caption": "Art Basel Hosts Its Second-Annual Awards Ceremony in Miami Beach",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-05T12:00:02.571Z"
   }
 };

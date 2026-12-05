@@ -1,32 +1,32 @@
 {
   "connected": true,
-  "generated": "2026-12-05T11:52:43Z",
+  "generated": "2026-12-05T12:44:14Z",
   "realtime": {
-    "active_users": 7
+    "active_users": 6
   },
   "today": {
-    "users": 183,
-    "pageviews": 202,
-    "sessions": 184,
-    "avg_session_seconds": 8.9
+    "users": 194,
+    "pageviews": 213,
+    "sessions": 195,
+    "avg_session_seconds": 8.6
   },
   "last7": {
-    "users": 1431,
-    "pageviews": 1647,
-    "sessions": 1463,
-    "avg_session_seconds": 12.7
+    "users": 1442,
+    "pageviews": 1658,
+    "sessions": 1474,
+    "avg_session_seconds": 12.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 466,
+      "views": 470,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 354,
+      "views": 359,
       "avg_time_seconds": 4.2
     },
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1407,
-      "users": 1374
+      "sessions": 1418,
+      "users": 1385
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 41,
-      "users": 41
+      "sessions": 42,
+      "users": 42
     },
     {
       "source": "google",
@@ -113,7 +113,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 360
+      "users": 365
     },
     {
       "country": "Brazil",
@@ -121,15 +121,15 @@
     },
     {
       "country": "Singapore",
-      "users": 171
+      "users": 173
     },
     {
       "country": "Hong Kong",
-      "users": 99
+      "users": 101
     },
     {
       "country": "Indonesia",
-      "users": 77
+      "users": 78
     },
     {
       "country": "Germany",
@@ -155,11 +155,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1352
+      "users": 1362
     },
     {
       "device": "mobile",
-      "users": 78
+      "users": 79
     },
     {
       "device": "tablet",
