@@ -338090,5 +338090,391 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T06:02:16+05:30"
+  },
+  "1i3kbww": {
+    "id": "1i3kbww",
+    "type": "news",
+    "headline": "Salman Khan's 'Maatrubhumi' Faces Legal Battle Over 'Madirapan' Song Ban",
+    "dek": "The makers of Salman Khan's latest film 'Maatrubhumi' are preparing to approach the Supreme Court after the Punjab and Haryana High Court placed a restriction on the film's track 'Madirapan', citing an objectionable portrayal of armed forces personnel.",
+    "body": [
+      {
+        "h": "The Controversy Surrounding 'Madirapan'",
+        "p": [
+          "A major legal dispute has emerged around superstar Salman Khan's film 'Maatrubhumi' specifically focusing on its musical track titled 'Madirapan'. The controversy centers on the depiction of security personnel within the song, which has drawn severe criticism and a formal judicial intervention.",
+          "The Punjab and Haryana High Court intervened in the matter by ordering a temporary restraint on broadcasting or exhibiting the song across any public platform or medium, holding the production house accountable for compliance."
+        ]
+      },
+      {
+        "h": "High Court Directive and Legal Implications",
+        "p": [
+          "During the court proceedings, the bench comprising Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor expressed strong disapproval regarding how army soldiers were showcased in the video. The court pointed out scenes where personnel are shown consuming alcohol and balancing glasses on their heads.",
+          "The bench emphasized the potential negative influence such cinematic portrayals might have on citizens and young aspirants wishing to join the military. Consequently, the court ordered that if technical constraints prevent removing solely the disputed song, the entire feature film must be withheld from display until the next hearing scheduled for December 11."
+        ]
+      },
+      {
+        "h": "Makers and Legal Team's Response",
+        "p": [
+          "In defense of the production house Salman Khan Films (SKF), lawyers Akshay Bhan, Parag Khandhar, and Chandrima Mitra presented their arguments before the bench. They noted that the feature film had already been released prior to the commencement of court proceedings and had secured certification from the Censor Board.",
+          "Furthermore, the legal representatives informed the court that members of the defense forces had reviewed the project prior to its official certification. While the team proposed adding a disclaimer regarding the disputed sequence, the bench declined the suggestion, leading the filmmakers to plan an appeal before the Supreme Court."
+        ]
+      },
+      {
+        "h": "Origin of the Public Interest Litigation",
+        "p": [
+          "The legal challenge originated from a Public Interest Litigation filed by Panditrao Dharenavar, an associate professor of sociology at a government college in Chandigarh. The petition highlighted concerns over the track 'Madirapan करेंगे सारे' and its alignment with the film's backdrop involving the Galwan clash.",
+          "The petitioner argued that showcasing disciplined armed forces personnel in a celebratory drinking context undermines their sacrifice and dignity, potentially hurting public sentiments given the deep respect citizens hold for military personnel."
+        ]
+      },
+      {
+        "h": "Censor Board and Ministry Guidelines Scrutinized",
+        "p": [
+          "The petition also raised questions concerning the clearance granted by the Central Board of Film Certification. The complainant referenced Ministry of Information and Broadcasting guidelines issued on September 16, which restrict content that promotes or normalizes alcohol consumption.",
+          "With CBFC having cleared the movie shortly after the guidelines were issued, the petitioner questioned how the song's sequences received approval despite apparent contradictions with existing regulatory policies."
+        ]
+      },
+      {
+        "h": "Next Steps and Upcoming Proceedings",
+        "p": [
+          "With the high court's interim restriction currently in effect, all attention is directed toward the upcoming hearing date. The legal representatives for Salman Khan Films have stated their intention to contest the ruling vigorously at the apex court if needed.",
+          "The upcoming session will determine whether the restrictions on the song or the film remain in place while the broader debate on creative depiction versus military dignity continues."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Punjab and Haryana High Court has ordered a temporary ban on the song 'Madirapan' from Salman Khan's film 'Maatrubhumi' following a PIL filed over the portrayal of army personnel. Salman Khan Films' legal team plans to challenge this decision in the Supreme Court ahead of the next hearing on December 11."
+        ]
+      }
+    ],
+    "facts": [
+      "The Punjab and Haryana High Court ordered a ban on the song Madirapan from the film Maatrubhumi on December 4, 2026.",
+      "The next hearing for the case is scheduled for December 11.",
+      "The PIL against the song was filed by Panditrao Dharenavar, an associate professor of sociology at a Chandigarh college.",
+      "The film was certified by the Censor Board on September 18, 2026, following Ministry guidelines issued on September 16, 2026.",
+      "Salman Khan Films was represented by lawyers Akshay Bhan, Parag Khandhar, and Chandrima Mitra."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Akshay Bhan",
+        "Parag Khandhar",
+        "Chandrima Mitra",
+        "Panditrao Dharenavar"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Madirapan song ban",
+      "Maatrubhumi Madirapan High Court"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12bf70b9783-controversy-escalates-upon-salman-khan-song-madirapan-042607544-16x9.jpg",
+        "caption": "Salman Khan's 'Maatrubhumi' Faces Legal Battle Over 'Madirapan' Song Ban",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T01:51:43Z"
+  },
+  "c5wq5v": {
+    "id": "c5wq5v",
+    "type": "news",
+    "headline": "President Donald Trump Issues Pardons for Billie Holiday and Anuel AA",
+    "dek": "The late jazz icon Billie Holiday and Puerto Rican rapper Anuel AA are among more than 60 individuals granted executive clemency by President Donald Trump.",
+    "body": [
+      {
+        "h": "The Presidential Clemency Announcement",
+        "p": [
+          "President Donald Trump has included both legendary jazz vocalist Billie Holiday and contemporary Puerto Rican rapper Anuel AA in a recent extensive round of clemency decisions. The list encompasses more than 60 pardons issued by the administration and was formally disclosed by the Department of Justice on a Friday.",
+          "This executive action clears specific historical convictions from the records of both musical artists, though the nature and timeline of their respective legal battles differ vastly across the decades."
+        ]
+      },
+      {
+        "h": "Billie Holiday's Posthumous Pardon",
+        "p": [
+          "The late Billie Holiday received a posthumous pardon clearing her of a historical drug possession charge. Decades earlier, in 1947, the singer served a year in prison following an arrest inside a New York City hotel room.",
+          "Historians and music scholars have long understood that Holiday was targeted by federal investigations during the Jim Crow era, particularly because of her powerful and provocative protest song, 'Strange Fruit'."
+        ]
+      },
+      {
+        "h": "White House Commentary on Holiday",
+        "p": [
+          "A White House official spoke with the media regarding the decision to clear Holiday's record, acknowledging her status as one of the greatest jazz artists and vocalists of all time. The official noted her lifelong struggles with addiction alongside her monumental artistic contributions.",
+          "Tragically, Holiday passed away in 1959 at the age of 44 due to heart failure and cirrhosis. Despite her untimely death, her profound impact on jazz and pop singing continues to resonate today."
+        ]
+      },
+      {
+        "h": "Anuel AA's Gun Possession Record Cleared",
+        "p": [
+          "Puerto Rican rapper Anuel AA had his criminal record cleared of a 2016 gun possession charge. That conviction previously resulted in a 30-month prison sentence before his release in 2018.",
+          "The White House did not provide a statement specifically addressing the pardon granted to the urban music artist. Notably, Anuel endorsed Trump's 2024 presidential campaign."
+        ]
+      },
+      {
+        "h": "Recent Musical Success for Anuel AA",
+        "p": [
+          "Alongside the news of his presidential pardon, Anuel AA has continued making waves in the music industry. His latest studio album, 'Real Hasta La Muerte II', recently secured a debut at No. 8 on Billboard's Hot Latin Albums chart.",
+          "Representatives for Anuel and the estate of Billie Holiday did not immediately issue public comments regarding the clemency announcements."
+        ]
+      },
+      {
+        "h": "Trump's History of Musical Pardons",
+        "p": [
+          "President Trump has a documented history of granting clemency to figures within the music industry. Prior to leaving office for the first time in 2021, his pardon list featured artists like Lil Wayne and Kodak Black.",
+          "Furthermore, YoungBoy Never Broke Again received a pardon shortly after Trump returned to the White House in 2025. Other musicians, however, have not met with the same success when seeking similar executive relief."
+        ]
+      },
+      {
+        "h": "Other Artists Seeking Clemency",
+        "p": [
+          "While Holiday and Anuel secured their pardons, other prominent figures have faced roadblocks or failed attempts. Sean 'Diddy' Combs and Boosie Badazz both sought clemency without success.",
+          "Boosie Badazz notably pursued legal action after paying $600,000 in a failed effort involving MAGA lobbyists who allegedly promised to deliver a presidential pardon."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "President Donald Trump issued more than 60 pardons disclosed by the Department of Justice, granting clemency to both legendary jazz singer Billie Holiday and Puerto Rican rapper Anuel AA. Holiday received a posthumous pardon for a 1947 drug possession charge, while Anuel's record was cleared of a 2016 gun possession offense following his previous endorsement of the president in 2024."
+        ]
+      }
+    ],
+    "facts": [
+      "President Donald Trump issued more than 60 pardons disclosed by the Department of Justice on Friday, Dec. 4.",
+      "Billie Holiday served a year in prison in 1947 for a drug possession charge.",
+      "Billie Holiday passed away in 1959 at the age of 44 due to cirrhosis and heart failure.",
+      "Anuel AA was sentenced to 30 months in jail for a 2016 gun possession charge and was released in 2018.",
+      "Anuel AA's album Real Hasta La Muerte II debuted at No. 8 on Billboard's Hot Latin Albums chart.",
+      "Boosie Badazz paid $600,000 in a failed effort to secure a Trump pardon and filed legal action against lobbyists."
+    ],
+    "entities": {
+      "people": [
+        "Billie Holiday",
+        "Anuel AA",
+        "Donald Trump",
+        "Boosie Badazz",
+        "Lil Wayne",
+        "Kodak Black",
+        "YoungBoy Never Broke Again",
+        "Sean Diddy Combs"
+      ],
+      "titles": [
+        "Strange Fruit",
+        "Real Hasta La Muerte II"
+      ]
+    },
+    "keywords": [
+      "Billie Holiday pardon",
+      "Anuel AA pardon",
+      "President Donald Trump pardons",
+      "Billie Holiday drug charge",
+      "Anuel AA Real Hasta La Muerte II"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Billie-Holiday-anuel-aa-split-1800_4ec427.jpg?w=1024",
+        "caption": "President Donald Trump Issues Pardons for Billie Holiday and Anuel AA",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 00:20:40 +0000"
+  },
+  "y8cto4": {
+    "id": "y8cto4",
+    "type": "news",
+    "headline": "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
+    "dek": "British police have confirmed that the comedian-turned-podcaster is seeking to challenge his recent court verdict and ten-and-a-half-year prison sentence.",
+    "body": [
+      {
+        "h": "The Appeal Notice Filed",
+        "p": [
+          "British police confirmed late Thursday that Russell Brand has formally lodged notice of an appeal against his recent conviction and prison sentence.",
+          "The application will now be reviewed by a judge who must determine whether to grant a full hearing for the case."
+        ]
+      },
+      {
+        "h": "Conviction and Charges",
+        "p": [
+          "The comedian-turned-podcaster was found guilty by a jury in London in November on multiple charges, including raping a fan in 2009 and sexually assaulting three other women between 2004 and 2009.",
+          "During the trial, he was acquitted of two additional rape counts and one count of attempted indecent assault, having consistently denied all charges brought against him."
+        ]
+      },
+      {
+        "h": "Rise to Fame and Career Background",
+        "p": [
+          "Brand rose to prominence in the early 2000s, gaining recognition for edgy stand-up routines, provocative television and radio behavior, and hosting his own BBC radio show.",
+          "His career eventually expanded into Hollywood films, including appearances in Forgetting Sarah Marshall and Get Him to the Greek, alongside a brief marriage to pop star Katy Perry."
+        ]
+      },
+      {
+        "h": "Sentencing Remarks",
+        "p": [
+          "At Southwark Crown Court, Judge Joel Bennathan addressed Brand during sentencing remarks, noting his initial cleverness, charm, and rise to fame approximately 20 years ago.",
+          "The judge explicitly described him as having become a sexual predator during that period despite his public popularity."
+        ]
+      },
+      {
+        "h": "Shift to Online Media and Florida",
+        "p": [
+          "In recent years, Brand stepped away from mainstream media platforms, relocated to Florida, and developed a large online following.",
+          "His internet content frequently mixes wellness discussions, conspiracy theories, and explorations of his religious devotion."
+        ]
+      },
+      {
+        "h": "Investigation Catalyst",
+        "p": [
+          "The legal fallout and subsequent charges followed a 2003 joint investigation by The Times and Channel 4.",
+          "That reporting aired accounts from multiple women who stated they had been sexually abused and degraded by Brand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Russell Brand has officially filed an appeal against his conviction and ten-and-a-half-year prison sentence for historical sex offenses following a London jury trial. British police confirmed the legal action, which will now require a judge to decide on granting a full hearing."
+        ]
+      }
+    ],
+    "facts": [
+      "Russell Brand filed an appeal on December 5, 2026",
+      "Brand was sentenced to 10 ½ years in prison",
+      "A jury in London found him guilty in November",
+      "The crimes involved a fan raped in 2009 and three other women assaulted between 2004 and 2009",
+      "Brand is 51 years old",
+      "Judge Joel Bennathan presided at Southwark Crown Court",
+      "The 2023 investigation was conducted by The Times and Channel 4"
+    ],
+    "entities": {
+      "people": [
+        "Russell Brand",
+        "Joel Bennathan",
+        "Katy Perry"
+      ],
+      "titles": [
+        "Forgetting Sarah Marshall",
+        "Get Him to the Greek"
+      ]
+    },
+    "keywords": [
+      "Russell Brand appeal",
+      "Russell Brand prison sentence",
+      "Russell Brand conviction",
+      "Russell Brand court case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136466998,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T03:37:06+05:30"
+  },
+  "1se6qwt": {
+    "id": "1se6qwt",
+    "type": "news",
+    "headline": "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere",
+    "dek": "An exclusive new image from the upcoming action sequel shows Jason Statham returning to his roots, while details emerge regarding new cast members and plot elements.",
+    "body": [
+      {
+        "h": "First Look Revealed for the Action Sequel",
+        "p": [
+          "Fans eagerly awaiting the continuation of Jason Statham's adrenaline-fueled franchise have finally received a fresh glimpse at what is to come. Collider has exclusively shared the very first image of the upcoming action sequel as part of its Winter Preview, giving audiences a reason to get excited ahead of the film's theatrical debut.",
+          "The newly released promotional photo features Statham's character meticulously inspecting a hive located inside an illuminated glass chamber. Although the preview photo keeps major plot secrets tightly under wraps, it confirms that the protagonist remains closely connected to his literal and figurative roots."
+        ]
+      },
+      {
+        "h": "Release Date and Streaming Success of the Original",
+        "p": [
+          "The upcoming motion picture is scheduled to hit cinemas on January 15, marking an arrival almost exactly three years after the initial installment debuted on the big screen in January 2024. Despite initial quietness surrounding the sequel's production, anticipation has steadily mounted among action movie enthusiasts.",
+          "The first film proved to be a major commercial triumph, pulling in upwards of $162 million globally against a production budget of $40 million. Furthermore, nearly three years after its premiere, the original 105-minute thriller has achieved the milestone of becoming the top movie on streaming globally."
+        ]
+      },
+      {
+        "h": "Shifting Director Chairs and Returning Talent",
+        "p": [
+          "While David Ayer helmed the original chapter, the upcoming sequel welcomes a brand-new director to the franchise. Timo Tjahjanto takes over the directing responsibilities for the second installment, bringing his own distinct action-thriller sensibilities to the project.",
+          "Despite the change behind the camera, a significant portion of the core cast from the first movie is returning. Statham will once again share the screen with established stars such as Jeremy Irons, Emmy Raver-Lampman, Bobby Naderi, and Jemma Redgrave."
+        ]
+      },
+      {
+        "h": "Writers and Notable Cast Absences",
+        "p": [
+          "On the writing front, Kurt Wimmer returns to pen the screenplay alongside co-writer Zak Penn, ensuring continuity in the franchise's gritty tone and world-building. Wimmer also serves as a producer alongside Statham and Chris Long.",
+          "Not everyone from the first feature is making a comeback, however. Josh Hutcherson will not reprise his role as tech executive Derek Danforth, given that his character met a definitive end after being shot by Statham's protagonist in the first story."
+        ]
+      },
+      {
+        "h": "New Faces Joining the Franchise",
+        "p": [
+          "The upcoming feature is also expanding its ensemble by introducing several high-profile additions to the cast. Among the newcomers are Guardians of the Galaxy star Pom Klementieff and Grown-ish actress Yara Shahidi.",
+          "Professional wrestling star Adam Copeland is likewise joining the roster of talent. These new performers will share screen space with the returning veterans as the narrative unfolds on a much larger scale."
+        ]
+      },
+      {
+        "h": "Plot Details and High-Stakes Premise",
+        "p": [
+          "The storyline follows retired operative Adam Clay as he transitions from a seeker of personal vengeance to a wanted man embroiled in a perilous new vendetta. This time, the stakes are elevated significantly as he is tasked with defending the President of the United States.",
+          "The core conflict arises when other operatives in the beekeeper network go rogue, turning the nation's highest office and the President into their primary target. Clay must navigate these dangerous waters while battling his former allies."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The highly anticipated action sequel is scheduled for release on January 15, 2027, following the massive global success and streaming dominance of the 2024 original. Directed by Timo Tjahjanto and featuring a mix of returning stars and new additions like Pom Klementieff, the film will follow Adam Clay as he protects the President from rogue operatives."
+        ]
+      }
+    ],
+    "facts": [
+      "The Beekeeper premiered in January 2024.",
+      "The Beekeeper grossed more than $162 million worldwide.",
+      "The Beekeeper had a production budget of $40 million.",
+      "The Beekeeper 2 is set to hit theaters on January 15, 2027.",
+      "Timo Tjahjanto is directing The Beekeeper 2, taking over from David Ayer.",
+      "Kurt Wimmer and Zak Penn wrote the sequel's screenplay."
+    ],
+    "entities": {
+      "people": [
+        "Jason Statham",
+        "Timo Tjahjanto",
+        "David Ayer",
+        "Jeremy Irons",
+        "Emmy Raver-Lampman",
+        "Bobby Naderi",
+        "Jemma Redgrave",
+        "Kurt Wimmer",
+        "Zak Penn",
+        "Josh Hutcherson",
+        "Pom Klementieff",
+        "Yara Shahidi",
+        "Adam Copeland",
+        "Chris Long"
+      ],
+      "titles": [
+        "The Beekeeper",
+        "The Beekeeper 2",
+        "Guardians of the Galaxy",
+        "Grown-ish"
+      ]
+    },
+    "keywords": [
+      "The Beekeeper 2",
+      "Jason Statham",
+      "Timo Tjahjanto",
+      "The Beekeeper film"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/z-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 00:45:00 GMT"
   }
 };
