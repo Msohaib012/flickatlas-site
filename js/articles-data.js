@@ -346327,5 +346327,379 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 19:16:49 GMT"
+  },
+  "1c1ir9m": {
+    "id": "1c1ir9m",
+    "type": "news",
+    "headline": "Mayan Box Office Day 2: Jayasurya Starrer Nets Rs 5.95 Crore Following Steady Weekend Run",
+    "dek": "Jayasurya's supernatural mystery thriller Mayan – Beyond The Shadows maintains a strong box office hold, recording the actor's second-biggest opening after Aadu 3.",
+    "body": [
+      {
+        "h": "Box Office Performance and Collections",
+        "p": [
+          "Jayasurya's latest theatrical release, Mayan – Beyond The Shadows, has sustained a solid financial trajectory at the box office. The supernatural mystery thriller brought in Rs 2.95 crore net domestically on its second day in theatres.",
+          "This latest single-day collection brings the film's cumulative India net total to Rs 5.95 crore, while the gross domestic earnings stand at Rs 6.95 crore following its initial run."
+        ]
+      },
+      {
+        "h": "Theatrical Reach and Audience Metrics",
+        "p": [
+          "Across the country, the feature was screened in 1,011 separate shows on its second day. This deployment yielded an average of roughly Rs 29,179 per individual show.",
+          "Despite a minor 1.7 percent decline compared to its opening day net figure of Rs 3 crore, the project has retained healthy audience numbers supported by positive word of mouth."
+        ]
+      },
+      {
+        "h": "Career Milestones and Openers",
+        "p": [
+          "The theatrical rollout has secured a prominent spot in its lead star's filmography, emerging as the second-biggest opening of Jayasurya's career to date.",
+          "It trails only Aadu 3, which holds the top position for the actor with a first-day domestic net collection of Rs 5.95 crore. Earlier in the year, the actor experienced varying box office fortunes with both Aadu 3 and Titans."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Premise",
+        "p": [
+          "Directed by Jithin K Jose, the narrative follows a law enforcement official tasked with uncovering the truth behind a mysterious missing-husband case. What begins as a standard police inquiry quickly evolves into an investigation of dark forces.",
+          "The storyline ventures into supernatural territory, exploring concepts like soul transmigration, ancient black magic, and assumed identities, alongside the regional occult ritual known as Karuthachan Oottu from Kerala."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "The motion picture features Jayasurya in the central role, marking a notable onscreen reunion with actress Nyla Usha after a gap of 13 years. The supporting cast includes Aishwarya Raj, Vijay Babu, and Jibin Gopinath.",
+          "Behind the camera, the film is backed by producer Rajeev Govindan under Magic Moon Productions. The screenplay is co-written by director Jithin K Jose and Rafi, with cinematography managed by Faisal Ali and a musical score composed by Mujeeb Majeed."
+        ]
+      },
+      {
+        "h": "Background and Context",
+        "p": [
+          "Making its way to cinemas on December 3, the project initially entered the market with limited pre-release promotional buzz. However, favorable viewer reception has helped it overcome quiet early expectations.",
+          "The feature also marks Jithin K Jose's sophomore directorial effort following his earlier work on Mammootty's Kalamkaval. International box office totals and worldwide gross figures have not yet been disclosed."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jayasurya's mystery thriller Mayan – Beyond The Shadows collected Rs 2.95 crore net on its second day, pushing its total domestic net to Rs 5.95 crore and gross to Rs 6.95 crore. Directed by Jithin K Jose, the release marks the actor's second-biggest opening after Aadu 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Jayasurya's Mayan – Beyond The Shadows collected Rs 2.95 crore net on Day 2.",
+      "India net total reached Rs 5.95 crore.",
+      "India gross collection stands at Rs 6.95 crore.",
+      "The film was released in theatres on December 3, 2026.",
+      "Day 2 collections were recorded across 1,011 shows.",
+      "Opening-day net collection was Rs 3 crore.",
+      "Aadu 3 collected Rs 5.95 crore net on its first day.",
+      "The film is directed by Jithin K Jose and produced by Rajeev Govindan."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "Nyla Usha",
+        "Jithin K Jose",
+        "Aishwarya Raj",
+        "Vijay Babu",
+        "Jibin Gopinath",
+        "Rajeev Govindan",
+        "Rafi",
+        "Faisal Ali",
+        "Mujeeb Majeed",
+        "Mammootty"
+      ],
+      "titles": [
+        "Mayan – Beyond The Shadows",
+        "Aadu 3",
+        "Titans",
+        "Kalamkaval"
+      ]
+    },
+    "keywords": [
+      "Mayan Beyond The Shadows",
+      "Jayasurya Mayan box office",
+      "Mayan Day 2 collection",
+      "Jithin K Jose film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156615240,thumbsize-252891,width-1280,height-720,resizemode-75/156615240.jpg",
+        "caption": "Mayan Box Office Day 2: Jayasurya Starrer Nets Rs 5.95 Crore Following Steady Weekend Run",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T20:49:54Z"
+  },
+  "1aued7k": {
+    "id": "1aued7k",
+    "type": "news",
+    "headline": "Mother of Kiena Dawes campaigns for new law following tragic domestic abuse suicide",
+    "dek": "Angela Dawes is advocating for Kiena's Law to establish a standalone criminal offence for domestic abuse-related suicide after her daughter's devastating death.",
+    "body": [
+      {
+        "h": "The Campaign for Kiena's Law",
+        "p": [
+          "Angela Dawes has stepped forward with an emotional appeal to shield other households from enduring similar heartbreak following the tragic loss of her daughter, Kiena. The grieving mother is actively campaigning for the establishment of a new standalone offence known as domestic abuse-related suicide.",
+          "The push for legislative change comes nearly twelve months after Kiena's abusive partner was imprisoned. Angela expressed deep gratitude for the widespread public backing, noting that an online petition calling for the reform has already amassed tens of thousands of signatures from people across the nation."
+        ]
+      },
+      {
+        "h": "Background of the Abuse and Tragedy",
+        "p": [
+          "Kiena Dawes tragically lost her life at the age of 23 after enduring two and a half years of severe domestic violence. Her partner, Ryan Wellings, subjected her to a relentless campaign of fear and intimidation before she took her own life on a railway line in Lancashire.",
+          "In a heartbreaking final note left behind, Kiena described her partner as a monster and stated that he was responsible for her death. The case brought horrifying details of manipulation and cruelty to light, highlighting the extreme psychological toll inflicted by sustained coercive control."
+        ]
+      },
+      {
+        "h": "Court Proceedings and Sentencing",
+        "p": [
+          "During the legal proceedings at Preston crown court, prosecutors characterized Ryan Wellings as an aggressive and entitled bully. Judge Robert Altham noted during the sentencing that the offender had systematically exploited, abused, and assaulted the young woman.",
+          "Although a jury cleared Wellings of manslaughter charges, he was successfully convicted of assault and coercive and controlling behaviour. Consequently, he received a total prison sentence of six and a half years, with the judge warning that he posed a clear danger to any future partners."
+        ]
+      },
+      {
+        "h": "The Scope of Domestic Abuse Suicides",
+        "p": [
+          "Advocacy groups and legal experts have pointed out a significant gap in the legal framework regarding suicides driven by psychological torment. Statistics from the Domestic Homicide Project indicate numerous suspected domestic abuse-related suicides in England and Wales over a single year period.",
+          "Despite these alarming figures, only a minuscule percentage of these suspected cases have ever resulted in prosecution. Leaders in advocacy note that more individuals lose their lives to suicide resulting from domestic abuse than conventional domestic homicides, yet the current legal system fails to adequately address this reality."
+        ]
+      },
+      {
+        "h": "Support from Officials and Campaigners",
+        "p": [
+          "Prominent figures, including politicians, police commissioners, and legal experts, have thrown their weight behind the push for reform. Supporters argue that establishing a specific criminal charge is essential to ensure perpetrators face true accountability for driving victims to take their own lives.",
+          "Campaigners emphasize that public attitudes must shift away from blaming victims for not leaving toxic environments and instead focus entirely on the culpability of the abusers. Proponents of the movement continue to urge the public to sign the petition to keep this critical issue at the forefront of political debate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Angela Dawes is campaigning for a new standalone legal offence called Kiena's Law following the tragic suicide of her 23-year-old daughter after years of abuse by Ryan Wellings. The petition has gained significant public backing as officials and advocates push to hold abusers accountable when coercive control drives victims to take their own lives."
+        ]
+      }
+    ],
+    "facts": [
+      "Angela Dawes is campaigning for Kiena's Law following her daughter's death in 2022.",
+      "Kiena Dawes was 23 years old when she died.",
+      "Ryan Wellings is 30 years old.",
+      "Wellings subjected Kiena to two and a half years of domestic violence.",
+      "The online petition for Kiena's Law has received 46,000 signatures.",
+      "Ryan Wellings was sentenced to a total of 6 and a half years in prison.",
+      "Judge Robert Altham presided over the case at Preston crown court in January.",
+      "Kiena died on a railway line in Lancashire in July 2022.",
+      "The Domestic Homicide Project recorded 150 suspected domestic abuse-related suicides in England and Wales in the last year."
+    ],
+    "entities": {
+      "people": [
+        "Angela Dawes",
+        "Kiena Dawes",
+        "Ryan Wellings",
+        "Robert Altham",
+        "Frank Mullane",
+        "Clive Grunshaw",
+        "Jess Phillips",
+        "Robert Buckland"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Kiena Dawes",
+      "Angela Dawes",
+      "Ryan Wellings",
+      "Kiena's Law"
+    ],
+    "images": [],
+    "published": "2026-12-05T20:49:54Z"
+  },
+  "2tavbe": {
+    "id": "2tavbe",
+    "type": "news",
+    "headline": "Spider-Man: Beyond the Spider-Verse Trailer Teased: Release Date, Cast, Plot Details And IMAX Milestone Revealed",
+    "dek": "Filmmakers Chris Miller and Phil Lord offer a first look at Spider-Man: Beyond the Spider-Verse, showcasing Miles Morales facing his Earth-42 variant and a high-stakes multiversal clash.",
+    "body": [
+      {
+        "h": "Introduction To The Highly Anticipated Finale",
+        "p": [
+          "Three years after the theatrical debut of Sony Animation's Spider-Man: Across the Spider-Verse, eager audiences are approaching the conclusion of the acclaimed animated trilogy. Spider-Man: Beyond the Spider-Verse stands as the final chapter in the journey of heroic teenager Miles Morales, who finds himself trapped inside an alternate dimension.",
+          "Co-writers and producers Chris Miller and Phil Lord recently offered fresh insights into the narrative direction of the upcoming movie. Their updates outline how the creative team intends to resolve the complex web of multiversal consequences left open by the previous installment."
+        ]
+      },
+      {
+        "h": "First Look And Special CCXP Presentation",
+        "p": [
+          "Directors Bob Persichetti and Justin K. Thompson appeared alongside voice actor Shameik Moore at Brazil's CCXP event to present the Sony animated sequel. Creators Chris Miller and Phil Lord connected via a live video stream to unveil exclusive early glimpses of the trailer to attendees before its public release.",
+          "Alongside the footage, Miller revealed new character posters highlighting Miles Morales and his villainous Earth-42 counterpart, the Prowler. These early previews establish the intense conflict that will define the upcoming cinematic release."
+        ]
+      },
+      {
+        "h": "Plot Dynamics And The Multiversal Threat",
+        "p": [
+          "In this chapter, Miles finds himself stranded in a lawless New York City where a local version of Spider-Man does not exist. Here, he comes face-to-face with the Prowler, forcing the two variations of the character to interact and discover their distinct differences.",
+          "Simultaneously, Miguel O'Hara, also known as Spider-Man 2099, remains fiercely on Miles's trail. Miguel warns that interfering with the fabric of time, space, and multiple dimensions to rescue loved ones will trigger catastrophic consequences for the entire universe."
+        ]
+      },
+      {
+        "h": "Family Ties And Difficult Choices",
+        "p": [
+          "The narrative places heavy emphasis on the emotional bond between Miles and his father, Jefferson Davis. Miguel O'Hara argues that if Miles alters events to save his father, their entire world could face total destruction.",
+          "A pivotal scene in the teaser features Uncle Aaron offering crucial wisdom to the young hero. He reminds Miles that he must actively make a difficult choice, or the circumstances will force a decision upon him."
+        ]
+      },
+      {
+        "h": "Voice Cast And Crew Highlights",
+        "p": [
+          "Shameik Moore returns to lead the voice cast as Miles Morales, supported by a star-studded ensemble. The returning talent features Hailee Steinfeld as Gwen Stacy, Brian Tyree Henry as Jefferson Davis, Lauren Vélez as Rio Morales, and Oscar Isaac as Miguel O'Hara.",
+          "Additional returning voice actors include Jake Johnson, Jason Schwartzman, Nicolas Cage, Karan Soni, John Mulaney, Daniel Kaluuya, Kimiko Glenn, and Liev Schreiber, rounding out the expansive multiversal roster."
+        ]
+      },
+      {
+        "h": "Historic IMAX Milestone And Release Plans",
+        "p": [
+          "Spider-Man: Beyond the Spider-Verse has achieved a groundbreaking milestone by becoming the first ever animated feature film specifically created for IMAX. The special trailer will be showcased during upcoming IMAX screenings ahead of the Spider-Man: Brand New Day re-release.",
+          "Fans can expect the first official trailer to debut online for general audiences on December 7, 2026. The full animated feature film is officially scheduled to hit theaters on June 18, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmakers Chris Miller and Phil Lord teased the first look at Spider-Man: Beyond the Spider-Verse during CCXP, featuring Miles Morales confronting his Earth-42 variant and Miguel O'Hara. The final chapter of the animated trilogy, set to release on June 18, 2027, will also make history as the first animated film created for IMAX."
+        ]
+      }
+    ],
+    "facts": [
+      "Sony Animation released Spider-Man: Across the Spider-Verse in 2023.",
+      "The first trailer for Spider-Man: Beyond the Spider-Verse is expected online on December 7, 2026.",
+      "Spider-Man: Beyond the Spider-Verse releases on June 18, 2027.",
+      "Beyond the Spider-Verse is the first ever animated film made for IMAX."
+    ],
+    "entities": {
+      "people": [
+        "Chris Miller",
+        "Phil Lord",
+        "Miles Morales",
+        "Bob Persichetti",
+        "Justin K. Thompson",
+        "Shameik Moore",
+        "Jharrel Jerome",
+        "Miguel O'Hara",
+        "Oscar Isaac",
+        "Jefferson Davis",
+        "Brian Tyree Henry",
+        "Peter B. Parker",
+        "Jake Johnson",
+        "Uncle Aaron",
+        "Mahershala Ali",
+        "Hailee Steinfeld",
+        "Gwen Stacy",
+        "Lauren Vélez",
+        "Rio Morales",
+        "Jason Schwartzman",
+        "Nicolas Cage",
+        "Karan Soni",
+        "John Mulaney",
+        "Daniel Kaluuya",
+        "Kimiko Glenn",
+        "Liev Schreiber"
+      ],
+      "titles": [
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Beyond The Spider-Verse",
+      "Miles Morales Prowler trailer",
+      "Chris Miller Phil Lord Spider-Man",
+      "Spider-Man Beyond The Spider-Verse release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156618753,thumbsize-1935653,width-1280,height-720,resizemode-75/156618753.jpg",
+        "caption": "Spider-Man: Beyond the Spider-Verse Trailer Teased: Release Date, Cast, Plot Details And IMAX Milestone Revealed",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T20:49:54Z"
+  },
+  "gtoetq": {
+    "id": "gtoetq",
+    "type": "news",
+    "headline": "Divya Dutta Opens Up About Living Alone at 49, Building Two Crore-Worth Homes, and Her Views on Marriage",
+    "dek": "Actress Divya Dutta recently gave filmmaker Farah Khan a tour of her lavish new Juhu residence, discussing her independent lifestyle, career struggles after Veer Zaara, and why she has chosen not to marry.",
+    "body": [
+      {
+        "h": "Farah Khan Visits Divya Dutta's Home",
+        "p": [
+          "Filmmaker Farah Khan recently offered fans a glimpse into the personal space of Bollywood actress Divya Dutta through her popular YouTube vlog. During the visit, Farah explored the actress's newly purchased residence in the upscale Juhu area of Mumbai.",
+          "The vlog captured a warm and candid interaction between the two industry figures. Farah highlighted Divya's remarkable journey, noting how the actress managed to purchase two crore-worth properties entirely through her own hard work and immense talent."
+        ]
+      },
+      {
+        "h": "A Journey from Nehru Nagar to Juhu",
+        "p": [
+          "The tour began with a nostalgic trip down memory lane as Farah and Dilip visited their former building in Nehru Nagar. Farah recalled living on the third floor while Divya resided on the ground floor during their earlier days in the city.",
+          "Reflecting on the transition to the new Juhu home, Dilip expressed astonishment at the upgrade. Farah emphasized that dedication and talent can lead anyone to achieve such success, though Divya admitted that leaving her old building was emotionally difficult due to the many memories attached to it."
+        ]
+      },
+      {
+        "h": "Inside the Vintage-Themed Residence",
+        "p": [
+          "Divya Dutta's new home features distinct aesthetic choices, including a cozy, vintage-styled library room. Farah praised the peaceful ambiance, comparing its vibe to serene locations in Chandigarh or Himachal Pradesh.",
+          "While cooking potato curry together in the kitchen, the conversation shifted toward the actress's personal life and her outlook on relationships and future companionship."
+        ]
+      },
+      {
+        "h": "Perspective on Marriage and Relationships",
+        "p": [
+          "Addressing questions about her marital status, the 49-year-old actress stated clearly that she does not wish to get married. While she noted that having a partner might not be an issue, her past experiences shaped her current perspective.",
+          "Divya shared that she previously desired marriage and had boyfriends, but those relationships did not align with her expectations. She described most of her past experiences as involving 'red flags' and a lack of proper compatibility."
+        ]
+      },
+      {
+        "h": "Overcoming Career Hurdles",
+        "p": [
+          "The conversation also touched upon the challenges Divya faced in her professional journey. She revealed that following her work in Veer Zaara, she remained at home for an entire year because the film industry repeatedly offered her stereotypical roles playing the heroine's friend.",
+          "Despite those early typecasting struggles, the actress persevered and built a respected career entirely on her own terms, transforming her professional standing over the years."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood actress Divya Dutta recently gave filmmaker Farah Khan a YouTube vlog tour of her new Juhu home, showcasing her success and independent lifestyle at age 49. During the visit, she discussed her journey from her old Nehru Nagar building, her views on avoiding marriage after past incompatible relationships, and her earlier career hurdles following Veer Zaara."
+        ]
+      }
+    ],
+    "facts": [
+      "Divya Dutta is 49 years old.",
+      "Farah Khan visited Divya Dutta's house for a YouTube vlog.",
+      "Divya Dutta bought a new home in the Juhu area of Mumbai.",
+      "Divya Dutta has bought two homes in Mumbai through her own earnings.",
+      "Divya Dutta sat at home for a year after Veer Zaara due to being offered friend roles."
+    ],
+    "entities": {
+      "people": [
+        "Divya Dutta",
+        "Farah Khan",
+        "Dilip"
+      ],
+      "titles": [
+        "Veer Zaara"
+      ]
+    },
+    "keywords": [
+      "Divya Dutta house",
+      "Farah Khan vlog",
+      "Divya Dutta marriage",
+      "Divya Dutta Juhu home",
+      "Divya Dutta Veer Zaara"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13d856c2cc4-divya-dutta-052437879-16x9.jpg",
+        "caption": "Divya Dutta Opens Up About Living Alone at 49, Building Two Crore-Worth Homes, and Her Views on Marriage",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T20:49:54Z"
   }
 };
