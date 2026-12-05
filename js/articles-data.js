@@ -342736,5 +342736,377 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T12:00:02.571Z"
+  },
+  "1kf25o6": {
+    "id": "1kf25o6",
+    "type": "news",
+    "headline": "Salman Khan Appeals to Supreme Court Over Punjab and Haryana High Court Song Removal Order",
+    "dek": "Bollywood star Salman Khan and his production banner have taken their legal battle to the Supreme Court following a high court mandate to delete a controversial track from the newly released war drama.",
+    "body": [
+      {
+        "h": "Salman Khan Challenges High Court Directive",
+        "p": [
+          "In a fresh legal development surrounding the war drama Maatrubhumi : May War Rest In Peace, Bollywood superstar Salman Khan has officially approached the Supreme Court. The appeal challenges a recent order issued by the Punjab and Haryana High Court which instructed the filmmakers to excise a specific track from the movie.",
+          "The petition was filed on Saturday through Salman Khan Ventures Private Limited. This legal maneuver comes directly on the heels of the judicial directive that threatened the theatrical screening of the feature film just hours after its scheduled premiere."
+        ]
+      },
+      {
+        "h": "The Contested Madirapan Track",
+        "p": [
+          "At the center of the ongoing dispute is the musical number titled Madirapan, which features prominently in the film. The Punjab and Haryana High Court took strict exception to the contents of the track, demanding its immediate removal from the final exhibition prints.",
+          "The judicial bench made it explicitly clear that the movie could not be displayed or screened publicly unless the disputed sequence was completely eliminated. The directive placed the absolute responsibility on the designated respondent to ensure that the song is kept entirely off any exhibition platform."
+        ]
+      },
+      {
+        "h": "Judicial Objections and Courtroom Observations",
+        "p": [
+          "The controversy erupted after the high court division bench questioned the cinematic representation of uniformed military personnel dancing and consuming alcohol in the sequence. The judges viewed the footage directly in court while reviewing a Public Interest Litigation.",
+          "During the proceedings, the bench raised serious concerns about the broader societal message conveyed by the sequence. The judges remarked on the juxtaposition of soldiers sacrificing their lives at national borders against depictions involving liquor glasses and celebratory drinking."
+        ]
+      },
+      {
+        "h": "Public Interest Litigation Details",
+        "p": [
+          "The legal challenge against the musical number originated from a Public Interest Litigation filed by social activist Pandit Rao Dharennavar. Dharennavar serves as an associate professor of Sociology at Government College located in Sector 46, Chandigarh.",
+          "Following the filing of the PIL, the high court heard extensive arguments from involved parties before issuing its stern directives regarding the theatrical cut of the movie. The court emphasized its constitutional duty to evaluate the implications of content broadcast to the general public."
+        ]
+      },
+      {
+        "h": "About the Feature Film Maatrubhumi",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi centers its narrative primarily around the lives and experiences of the Indian Army. Rather than concentrating solely on traditional combat sequences, the plot shifts its lens toward the personal struggles faced by soldiers' families.",
+          "The theatrical release of the project took place on December 4, bringing immediate attention to its unique storytelling approach before the legal complications surrounding its musical score abruptly halted smooth exhibition."
+        ]
+      },
+      {
+        "h": "Immediate Exhibition Restrictions",
+        "p": [
+          "The strict mandates issued by the high court created severe hurdles for the theatrical run of the production. The court ordered that if technical constraints made it impossible to isolate and edit out the disputed song, the entire movie must be withheld from exhibition.",
+          "This sweeping injunction compelled the production house to seek urgent recourse through the highest judicial authority in the country in an effort to secure relief ahead of subsequent hearings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan and his production company have moved the Supreme Court to challenge a Punjab and Haryana High Court order demanding the removal of the Madirapan song from the film Maatrubhumi. The legal dispute stems from a public interest litigation questioning the depiction of uniformed soldiers in the track, prompting strict exhibition restrictions by the judiciary."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan approached the Supreme Court on December 5, 2026",
+      "The appeal was filed by Salman Khan Ventures Private Limited",
+      "The contested song is titled Madirapan from the film Maatrubhumi : May War Rest In Peace",
+      "The film was directed by Apoorva Lakhia",
+      "The film was released on December 4",
+      "The Punjab and Haryana High Court bench consisted of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor",
+      "The Public Interest Litigation was filed by Pandit Rao Dharennavar, a social activist and associate professor at Government College, Sector 46, Chandigarh"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Pandit Rao Dharennavar",
+        "Apoorva Lakhia",
+        "Tanmayi Savadi"
+      ],
+      "titles": [
+        "Maatrubhumi : May War Rest In Peace",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Supreme Court",
+      "Maatrubhumi Madirapan song",
+      "Punjab and Haryana High Court Maatrubhumi",
+      "Salman Khan Ventures Private Limited"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156616935,thumbsize-28618,width-1280,height-720,resizemode-75/156616935.jpg",
+        "caption": "Salman Khan Appeals to Supreme Court Over Punjab and Haryana High Court Song Removal Order",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T12:51:34Z"
+  },
+  "p2ocol": {
+    "id": "p2ocol",
+    "type": "news",
+    "headline": "Gift Episode 1 Premieres Today on Netflix: Release Time, Cast, Plot and Streaming Details",
+    "dek": "Kim Woo-bin returns to the small screen in the new sports fantasy K-drama Gift, which officially drops its first episode today.",
+    "body": [
+      {
+        "h": "The Return of Kim Woo-bin",
+        "p": [
+          "Korean drama enthusiasts have a major reason to celebrate as beloved actor Kim Woo-bin makes his highly anticipated return to television. The star leads the brand-new series titled Gift, known in Korean as 기프트, generating significant buzz across international fan communities.",
+          "With the premiere arriving today, followers of the actor and genre aficionados alike have been frantically checking schedules to ensure they do not miss a single minute of the opening broadcast."
+        ]
+      },
+      {
+        "h": "A Unique Webtoon Adaptation",
+        "p": [
+          "The television series draws its inspiration from a widely popular webtoon sharing the same title. It introduces audiences to a fascinating premise blending sports drama with supernatural elements.",
+          "At the centre of the narrative is Jung Min-yong, a professional baseball coach who acquires a bizarre and extraordinary ability following an unfortunate accident. This twist reshapes his entire existence and sets him on a completely fresh path."
+        ]
+      },
+      {
+        "h": "Unlocking Hidden Potential on the Diamond",
+        "p": [
+          "Min-yong's newly discovered power allows him to perceive the hidden talents and innate abilities of various baseball players. Armed with this insight, he takes charge of Deokcheon High School's amateur squad, a struggling team currently sitting at the bottom of the rankings.",
+          "One of his earliest strategic choices involves selecting Cha Tae-hun as a first-team pitcher after spotting his latent capability. However, winning over the sceptical squad proves to be a formidable hurdle."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Lineup",
+        "p": [
+          "Headlining the project is Kim Woo-bin in the role of the protagonist Jung Min-yong. Alongside him, Seo Eun-soo steps into the shoes of character Yun Seo-jin.",
+          "The extensive main and supporting cast also features talent such as Seo Hyun-woo portraying An Gi-man, Lim Su-bin as Heo Seung-il, Han Si-hyun as Cha Tae-hun, and many others contributing to the sports journey."
+        ]
+      },
+      {
+        "h": "Indian Release Time and OTT Platform",
+        "p": [
+          "For viewers residing in India wanting to tune in, the first episode arrives today on the popular streaming platform Netflix. Fans can catch the premiere starting at 5:40 PM IST.",
+          "Meanwhile, in its home country of South Korea, the broadcast takes place on tvN, marking the official beginning of the show's television run."
+        ]
+      },
+      {
+        "h": "Episode Count and Schedule",
+        "p": [
+          "The brand-new K-drama is slated for a total run of 12 episodes. It follows a regular Saturday and Sunday broadcast pattern.",
+          "Providing no unforeseen delays or alterations occur to the programming, the television series is expected to air its final episode on January 10, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kim Woo-bin stars in the new sports fantasy K-drama Gift, which premieres its first episode today on Netflix at 5:40 PM IST in India. Adapted from a webtoon, the 12-episode series follows a coach with supernatural abilities working with a struggling high school baseball team."
+        ]
+      }
+    ],
+    "facts": [
+      "December 5",
+      "5:40 PM IST",
+      "12 episodes",
+      "January 10, 2027",
+      "Kim Woo-bin",
+      "Seo Eun-soo",
+      "Seo Hyun-woo",
+      "Cha Been"
+    ],
+    "entities": {
+      "people": [
+        "Kim Woo-bin",
+        "Seo Eun-soo",
+        "Seo Hyun-woo",
+        "Cha Been",
+        "Jung Min-yong",
+        "Yun Seo-jin",
+        "An Gi-man",
+        "Heo Seung-il",
+        "Cha Tae-hun"
+      ],
+      "titles": [
+        "Gift"
+      ]
+    },
+    "keywords": [
+      "Gift kdrama Netflix",
+      "Kim Woo-bin Gift episode 1",
+      "Gift Korean drama release time",
+      "Gift episode 1 India"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/gamekdramaep1timeindiad-66071796471080.jpg",
+        "caption": "Gift Episode 1 Premieres Today on Netflix: Release Time, Cast, Plot and Streaming Details",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 17:17:06 +0530"
+  },
+  "1et4sml": {
+    "id": "1et4sml",
+    "type": "news",
+    "headline": "The Magnificent Raiders of Dimension War One Heads to Theaters",
+    "dek": "Discover the latest updates surrounding the theatrical arrival of the upcoming sci-fi and fantasy feature The Magnificent Raiders of Dimension War One.",
+    "body": [
+      {
+        "h": "Theatrical Debut Details",
+        "p": [
+          "Audiences in the United States will soon have the opportunity to experience The Magnificent Raiders of Dimension War One on the big screen. Theater tickets for the feature are scheduled to become available tomorrow.",
+          "While cinemagoers can anticipate catching the picture in venues shortly, the timeline for its eventual arrival on digital platforms remains unconfirmed at this moment."
+        ]
+      },
+      {
+        "h": "Plot and Setting",
+        "p": [
+          "Set in the 43rd century, the narrative follows a band of disparate rogues tasked with gathering critical intelligence on an unprecedented extra-dimensional threat facing the galaxy.",
+          "Alongside gathering information, this group must orchestrate a robust defense strategy while simultaneously fighting off the initial onslaught of terrifying creatures."
+        ]
+      },
+      {
+        "h": "Genre and Production Background",
+        "p": [
+          "The motion picture blends elements of fantasy and science fiction, creating an expansive futuristic universe filled with interstellar conflict.",
+          "Production on the feature spans three different countries, bringing together resources and talent from Canada, the United Kingdom, and the United States."
+        ]
+      },
+      {
+        "h": "Directorial Vision",
+        "p": [
+          "Tom Greene serves as the director behind the project, steering the intricate world-building of the 43rd-century setting.",
+          "In addition to his directorial duties, Tom Greene is also credited as a member of the cast appearing in the film."
+        ]
+      },
+      {
+        "h": "Cast and Ensemble",
+        "p": [
+          "The movie features a diverse ensemble cast consisting of multiple well-known performers from across the industry.",
+          "Among the actors listed in the production are Tom Sizemore, Harry Stark, Robert LaSardo, Celine Alva, Daniel Baldwin, Tony Devon, Bai Ling, Terry Funk, Ciro Dapagio, Shane Wood, and Emilio Difabio."
+        ]
+      },
+      {
+        "h": "Streaming Availability Status",
+        "p": [
+          "As of now, the official release date for the title on streaming services has not been publicly announced.",
+          "Platforms continue to monitor the distribution status across numerous services to provide updates regarding digital availability once finalized."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Magnificent Raiders of Dimension War One prepares for its theatrical ticket release tomorrow in the United States with streaming dates still unannounced. Directed by Tom Greene and starring a diverse cast including Tom Sizemore and Daniel Baldwin, the sci-fi fantasy film follows a group of rogues defending the galaxy in the 43rd century."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date for streaming has not been announced yet in the United States",
+      "Theatre tickets will be available tomorrow",
+      "Set in the 43rd century",
+      "Production countries are Canada, United Kingdom, United States",
+      "Director is Tom Greene",
+      "Genres are Fantasy, Science-Fiction",
+      "Cast members include Tom Sizemore, Harry Stark, Robert LaSardo, Celine Alva, Daniel Baldwin, Tony Devon, Bai Ling, Terry Funk, Ciro Dapagio, Shane Wood, Tom Greene, and Emilio Difabio"
+    ],
+    "entities": {
+      "people": [
+        "Tom Greene",
+        "Tom Sizemore",
+        "Harry Stark",
+        "Robert LaSardo",
+        "Celine Alva",
+        "Daniel Baldwin",
+        "Tony Devon",
+        "Bai Ling",
+        "Terry Funk",
+        "Ciro Dapagio",
+        "Shane Wood",
+        "Emilio Difabio"
+      ],
+      "titles": [
+        "The Magnificent Raiders of Dimension War One"
+      ]
+    },
+    "keywords": [
+      "The Magnificent Raiders of Dimension War One",
+      "Tom Greene",
+      "Tom Sizemore",
+      "Daniel Baldwin"
+    ],
+    "images": [
+      {
+        "url": "https://images.justwatch.com/poster/321262172/s718/the-magnificent-raiders-of-dimension-war-one.jpg",
+        "caption": "The Magnificent Raiders of Dimension War One Heads to Theaters",
+        "source": "JustWatch"
+      }
+    ],
+    "published": "2026-12-05T12:51:34Z"
+  },
+  "15pl6mv": {
+    "id": "15pl6mv",
+    "type": "news",
+    "headline": "Diljit Dosanjh Faces Child Protection Advisory Ahead of Lucknow Concert Over Songs and Stage Gear",
+    "dek": "Authorities in Lucknow issue a preventive advisory to event organizers regarding Punjabi singer Diljit Dosanjh's performance, flagging alcohol-themed tracks, his bullet belt, and stage interactions with children.",
+    "body": [
+      {
+        "h": "Child Protection Scrutiny in Lucknow",
+        "p": [
+          "Punjabi singer Diljit Dosanjh has drawn the attention of child protection authorities ahead of his live performance in Lucknow. The event, scheduled for December 5 at the 19th National Jamboree Ground, has prompted the District Child Protection Unit to step in with specific regulatory measures. Organisers have been instructed to maintain a child-friendly atmosphere throughout the show.",
+          "The scrutiny highlights growing concerns over the influence of live public performances on young minds. With minors expected to attend the event, regulatory bodies are taking proactive steps to monitor the content and visual presentations delivered on stage."
+        ]
+      },
+      {
+        "h": "Origins of the Official Advisory",
+        "p": [
+          "The preventive guidelines issued to event organiser BookMyShow did not emerge in a vacuum. They follow a formal complaint lodged by Dr Panditrao Dharenavar, an assistant professor based in Chandigarh. His grievance brought specific elements of the upcoming concert to the attention of the authorities.",
+          "Prompted by this intervention, the District Child Protection Unit evaluated the potential impact of the performance. Consequently, they formulated an advisory aimed at steering the event away from content that could be deemed inappropriate for underage audience members."
+        ]
+      },
+      {
+        "h": "Restrictions on Intoxicant-Themed Songs",
+        "p": [
+          "A central focus of the advisory involves the musical repertoire planned for the Lucknow show. Dosanjh has been explicitly asked to refrain from performing tracks that glorify or promote alcohol, opium, tobacco, and other intoxicating substances.",
+          "Authorities maintain that public renditions of such songs can leave a lasting impression on young listeners. By trimming these numbers from the setlist, the organizers are expected to align the musical experience with standards suitable for minors."
+        ]
+      },
+      {
+        "h": "Objections to the Bullet Belt",
+        "p": [
+          "Beyond the musical selections, the official guidelines specifically target a distinctive visual accessory worn by the artist. The silver-coloured bullet belt, featuring imitation metallic cartridges arranged in a cross pattern across his chest, has been officially flagged.",
+          "The child protection authority expressed concern that displaying items resembling weaponry in an attractive manner could influence children negatively. The directive seeks to eliminate stage elements that glamorize objects associated with violence."
+        ]
+      },
+      {
+        "h": "Stage Interaction Restrictions",
+        "p": [
+          "Another key directive focuses on audience participation and direct contact between the performer and minors. The guidelines state clearly that no child should be invited onto the stage during the course of the live performance.",
+          "This restriction is designed to regulate on-stage interactions and maintain a safe distance between young audience members and the high-energy production environment. Organisers must ensure that audience engagement complies fully with the newly issued child-friendly parameters."
+        ]
+      },
+      {
+        "h": "Legal Framework and Well-Being",
+        "p": [
+          "The official instructions are rooted in the Juvenile Justice (Care and Protection of Children) Act, 2015. Specifically, the advisory references Section 3 of the legislation, which underscores the core principle of the best interests of the child.",
+          "This legal provision mandates that the physical, emotional, moral, and psychological well-being of young people must be prioritized. The local administration's intervention reflects a broader regulatory stance on safeguarding minors from potentially adverse influences at public venues."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ahead of his December 5 performance in Lucknow, Punjabi singer Diljit Dosanjh has received a child protection advisory from the District Child Protection Unit following a complaint by Chandigarh-based assistant professor Dr Panditrao Dharenavar. The guidelines urge event organiser BookMyShow to avoid alcohol-themed songs, remove the singer's silver-coloured bullet belt, and keep children off the stage in accordance with the Juvenile Justice Act, 2015."
+        ]
+      }
+    ],
+    "facts": [
+      "Diljit Dosanjh's Lucknow concert is scheduled for December 5, 2026.",
+      "The performance takes place at the 19th National Jamboree Ground.",
+      "The District Child Protection Unit issued a preventive advisory to event organiser BookMyShow.",
+      "The complaint was filed by Chandigarh-based assistant professor Dr Panditrao Dharenavar.",
+      "The advisory cites Section 3 of the Juvenile Justice (Care and Protection of Children) Act, 2015."
+    ],
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Dr Panditrao Dharenavar",
+        "Arpita Sarkar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Diljit Dosanjh Lucknow concert",
+      "Diljit Dosanjh bullet belt",
+      "District Child Protection Unit Lucknow",
+      "Dr Panditrao Dharenavar"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156618250,thumbsize-143757,width-1280,height-720,resizemode-75/156618250.jpg",
+        "caption": "Diljit Dosanjh Faces Child Protection Advisory Ahead of Lucknow Concert Over Songs and Stage Gear",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T12:51:34Z"
   }
 };
