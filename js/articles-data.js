@@ -346701,5 +346701,371 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-05T20:49:54Z"
+  },
+  "7jkwsh": {
+    "id": "7jkwsh",
+    "type": "news",
+    "headline": "Eetha Box Office Collections Reach ₹15.25 Crore Across Initial Days",
+    "dek": "An analysis of the early theatrical earnings, occupancy trends, and regional figures for the film Eetha during its opening days.",
+    "body": [
+      {
+        "h": "Opening Weekend Earnings",
+        "p": [
+          "The theatrical run of the movie has drawn early attention from trade analysts monitoring its opening weekend performance. Initial figures indicate that the film secured a collection of ₹6 crore net on its first day in domestic markets.",
+          "As the weekend progressed into the second day, earnings climbed further to reach ₹9.25 crore based on early estimates. These combined totals bring the cumulative India net collection to ₹15.25 crore during the opening phase."
+        ]
+      },
+      {
+        "h": "Gross and Regional Breakdown",
+        "p": [
+          "In addition to net domestic figures, the gross collections within India have been estimated at approximately ₹18 crore. Regional performance indicators show steady traction within the domestic circuit.",
+          "At this stage, official overseas figures and worldwide totals remain unavailable as reporting continues to be updated by tracking sources."
+        ]
+      },
+      {
+        "h": "Audience Attendance and Occupancy Trends",
+        "p": [
+          "Audience turnout showed progressive growth across show timings during the first two days of release. On the opening day, theater occupancy began at 9 to 10 percent in morning shows, improved to 13 to 15 percent during afternoon screenings, and reached 25 percent for night shows, culminating in an overall average of 16.17 percent.",
+          "The second day demonstrated stronger viewer engagement across all time slots. Morning occupancy rose to 10 to 12 percent, afternoon shows jumped to 23 to 25 percent, and night screenings peaked at 31 to 33 percent, resulting in an overall daily occupancy rate of 22.33 percent."
+        ]
+      },
+      {
+        "h": "Data Tracking and Estimates",
+        "p": [
+          "Box office tracking for the release relies heavily on early estimates, industry reports, and trade observations rather than official producer statements. Consequently, figures remain subject to adjustments as finalized audits are published.",
+          "Industry observers note that while these preliminary numbers outline a clear trajectory for the opening days, verdicts and final tallies will require further verification."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The theatrical performance of Eetha shows a cumulative India net collection of ₹15.25 crore and an India gross of ₹18 crore across its initial days. Theater occupancy steadily improved from an overall 16.17 percent on day one to 22.33 percent on day two based on early estimates."
+        ]
+      }
+    ],
+    "facts": [
+      "Day 1 India net collection was ₹6 crore",
+      "Day 2 India net collection was ₹9.25 crore",
+      "Total India net collection is ₹15.25 crore",
+      "Total India gross collection is ₹18 crore",
+      "Day 1 overall occupancy was 16.17%",
+      "Day 2 overall occupancy was 22.33%"
+    ],
+    "entities": {
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office",
+      "Eetha collection",
+      "Eetha day 2 collection",
+      "Eetha occupancy"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD6YJRnurHJLKJOTWz2u9b2Czpoxj31txKT-n27OIrEgFD1K8IL8-2k0Q76upvuG5D0SS4USI5TCCak_2ZyPI5VnbkBt1nIIrd4qiylW9OmJsM2wSvlXn8-1ko_ser8ItKJEmQOWDLb1uElVLsmgQdbyk2RPn58D8KjcTCvUw1MCD9FVctzeRYETv9ALk/w1600/Eetha-day-3-box-office-collection.jpg",
+        "caption": "Eetha Box Office Collections Reach ₹15.25 Crore Across Initial Days",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-06T00:41:57.625+05:30"
+  },
+  "j8zlud": {
+    "id": "j8zlud",
+    "type": "news",
+    "headline": "How Apple TV's Five-Episode Spielberg Reboot Missed Its Mark",
+    "dek": "Exploring why the high-profile modern continuation of Steven Spielberg's legendary science fiction anthology struggled to live up to its immense potential.",
+    "body": [
+      {
+        "h": "The Legacy of Steven Spielberg's Anthologies",
+        "p": [
+          "Steven Spielberg holds a monumental status in global cinema, yet his extensive portfolio frequently sparks fervent debates among fans and critics alike. While certain past projects initially faced mixed receptions before achieving critical reappraisal, others continue to divide audiences regarding their underlying artistic intent. However, discussions surrounding television output often highlight concepts that ultimately failed to match their ambitious origins.",
+          "Among these debated television endeavors, the Apple TV streaming revival of a classic anthology format stands out as a prime example of missed opportunity. Originally conceived by Spielberg decades prior, the concept was designed to showcase extraordinary encounters, ranging from futuristic time manipulation to sudden extraordinary abilities."
+        ]
+      },
+      {
+        "h": "Production Turmoil and Creative Changes",
+        "p": [
+          "Development for the television revival initially commenced as early as 2015 under the guidance of initial showrunner Bryan Fuller. Following creative differences, Fuller exited the production, leaving Edward Kitsis and Adam Horowitz to steer the series forward.",
+          "Kitsis and Horowitz seemed uniquely equipped to handle the task given their prior experience updating iconic properties for contemporary audiences. Their creative vision aimed to cultivate an uplifting tone rather than leaning into dark cynicism, consciously avoiding the bleak atmosphere found in other modern speculative fiction shows."
+        ]
+      },
+      {
+        "h": "The Pitfalls of a Brief Episode Order",
+        "p": [
+          "Despite honorable creative intentions, the revival ultimately stumbled due to structural limitations. Most notably, the entire season was compressed into a sparse five-episode run, a stark contrast to the sprawling twenty-plus episode structures of the original television run.",
+          "This abbreviated episode count severely restricted the narrative scope, preventing the series from fully exploring its premise. When streaming services drastically reduce episode orders, creators often struggle to establish adequate depth or pacing within the shortened format."
+        ]
+      },
+      {
+        "h": "Narrative Redundancy and Runtime Issues",
+        "p": [
+          "The limited selection of stories suffered further complications stemming from extended hour-long runtimes. This formatting caused individual segments to feel overly bloated and occasionally repetitive for viewers watching consecutively.",
+          "As a primary example of this redundancy, both the opening story and the concluding segment focused heavily on time travel themes. In contrast, the original television iteration excelled by offering vast narrative variety across its diverse scenarios."
+        ]
+      },
+      {
+        "h": "Streaming Platform Context and Timing",
+        "p": [
+          "The release of the science fiction revival arrived during a period when global audiences were confined to their homes due to the COVID-19 pandemic. Viewers everywhere were actively seeking engaging entertainment options to pass the time during unprecedented lockdowns.",
+          "Because of this unique cultural moment, expectations for premium streaming content were exceptionally high. Unfortunately, the final product failed to capitalize on the captive audience's appetite for groundbreaking speculative storytelling."
+        ]
+      },
+      {
+        "h": "Lessons from Past Anthologies",
+        "p": [
+          "Examining the short-lived revival offers valuable perspective on how streaming platforms handle classic intellectual properties. Translating an episodic format that once thrived on quantity into a condensed prestige format requires careful balancing of pacing and theme.",
+          "Without sufficient episodic breathing room, high-concept premises risk collapsing under their own ambitions, leaving audiences wishing for the expansive variety that defined earlier television classics."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple TV released a five-episode revival of Steven Spielberg's classic anthology series that ultimately squandered its potential due to a brief run and creative shifts. Despite leadership from experienced showrunners aiming for an uplifting tone, the limited episode order and redundant storytelling prevented the project from matching the variety of the original."
+        ]
+      }
+    ],
+    "facts": [
+      "The article was published on December 5, 2026.",
+      "Plans for the reboot began as early as 2015.",
+      "The revival series consisted of five episodes.",
+      "Bryan Fuller was initially attached as showrunner before departing over creative differences.",
+      "Edward Kitsis and Adam Horowitz took over as showrunners."
+    ],
+    "entities": {
+      "people": [
+        "Collier Jennings",
+        "Steven Spielberg",
+        "Bryan Fuller",
+        "Edward Kitsis",
+        "Adam Horowitz"
+      ],
+      "titles": [
+        "Amazing Stories",
+        "Hook",
+        "Ready Player One",
+        "Disclosure Day",
+        "The Twilight Zone",
+        "Tron: Legacy",
+        "Once Upon a Time",
+        "Black Mirror"
+      ]
+    },
+    "keywords": [
+      "Amazing Stories Apple TV",
+      "Steven Spielberg reboot",
+      "Amazing Stories showrunners",
+      "Edward Kitsis Adam Horowitz"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/amazing-stories-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Apple TV's Five-Episode Spielberg Reboot Missed Its Mark",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 21:24:12 GMT"
+  },
+  "17z65yh": {
+    "id": "17z65yh",
+    "type": "news",
+    "headline": "Prime Video's The Mighty Nein Delivers Stellar Character Creation in Season 1",
+    "dek": "An in-depth look at how Prime Video's eight-episode fantasy series built a standout ensemble cast based on Critical Role's Dungeons & Dragons campaign.",
+    "body": [
+      {
+        "h": "Introduction to a Fantasy Masterpiece",
+        "p": [
+          "Prime Video has captured the attention of fantasy enthusiasts with its eight-episode adaptation based on Critical Role's Dungeons & Dragons campaign. While heavyweight universes like Game of Thrones, Avatar: The Last Airbender, and Harry Potter have long defined the genre, the arrival of this animated series introduces a uniquely compelling group of misfits.",
+          "The narrative brings together disparate personalities who must learn to navigate their respective trust issues and build genuine connections. Alongside striking animation, an engaging plot, and a well-crafted magic system, the series shines brightest through its richly detailed roster of heroes, villains, and supporting figures."
+        ]
+      },
+      {
+        "h": "Jester and Nott's Dynamic Presence",
+        "p": [
+          "Among the standout members of the ensemble is Jester, a fan-favorite character defined by an upbeat energy and a deeply emotional core. Despite functioning as a fun-loving wildcard, she possesses the empathy needed to motivate her peers, including Nott, even while wrestling with her own personal vulnerabilities.",
+          "Nott balances her loud and humorous demeanor with a tragic background that adds significant narrative depth. Operating as a skilled thief with a genuinely good heart, her unexpected and heartwarming friendship with Caleb forms a cornerstone of the group's early dynamics."
+        ]
+      },
+      {
+        "h": "Caleb's Trauma and Growth",
+        "p": [
+          "Caleb receives some of the most intensive character development in the initial episodes due to his direct history with Trent Ikithon, the sinister primary antagonist of the first season. His journey involves confronting deep-seated trauma and learning to place trust in allies like Beau.",
+          "This capacity for personal recovery, paired with immense magical power, elevates Caleb into a memorable and highly relatable protagonist whose ongoing struggles anchor much of the overarching dramatic tension."
+        ]
+      },
+      {
+        "h": "Rounding Out the Original Roster",
+        "p": [
+          "The foundational lineup is completed by Beau, Molly, and Fjord, each contributing distinct motivations and abilities to the ensemble. Fjord wields a unique and formidable source of power, while his evolving relationship with Jester provides additional emotional resonance for viewers.",
+          "Beau steps away from the ineffective methods of the Cobalt Soul to take matters into her own hands, displaying admirable bravery. Meanwhile, Molly functions as a free spirit harboring a hidden dark side and a complicated past that hint at major developments ahead."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Expanding Horizons",
+        "p": [
+          "Beyond the primary crew, the series benefits from memorable performances by characters such as Yasha and Essek, alongside impactful appearances from supporting figures like the Gentleman and Empress Kryn. Every participant makes strong use of their screen time.",
+          "The intricate web of contrasting personalities has propelled the show to significant acclaim, establishing a strong foundation for future installments and leaving audiences eager to see how these relationships evolve."
+        ]
+      },
+      {
+        "h": "Anticipation for the 2027 Return",
+        "p": [
+          "With a release date scheduled for March 24, 2027, the upcoming outing promises to expand significantly upon the groundwork laid in the first season. Characters such as Yasha and Essek are slated for expanded roles, while Molly's mysterious powers will face further exploration following teases in the season finale.",
+          "The shifting narrative focus toward a pirate adventure is expected to challenge Fjord with fresh internal and external struggles, opening the door for new antagonists to test the ensemble's resilience and unity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video's eight-episode adaptation of Critical Role's Dungeons & Dragons campaign has won praise for its exceptional character creation and ensemble cast. As the series prepares for its return on March 24, 2027, fans anticipate further development for heroes like Jester, Caleb, and Fjord."
+        ]
+      }
+    ],
+    "facts": [
+      "The Mighty Nein has eight episodes in its first season.",
+      "The series streams on Prime Video.",
+      "The show is based on Critical Role's Dungeons & Dragons campaign.",
+      "Season 2 of The Mighty Nein is scheduled to be released on March 24, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Kyle McLeod",
+        "Trent Ikithon",
+        "Jester",
+        "Nott",
+        "Caleb",
+        "Beau",
+        "Molly",
+        "Fjord",
+        "Yasha",
+        "Essek",
+        "Empress Kryn"
+      ],
+      "titles": [
+        "The Mighty Nein",
+        "Game of Thrones",
+        "Avatar: The Last Airbender",
+        "Harry Potter",
+        "The Legend of Vox Machina",
+        "The Walking Dead",
+        "Rick & Morty"
+      ]
+    },
+    "keywords": [
+      "The Mighty Nein",
+      "Critical Role",
+      "Prime Video",
+      "Dungeons Dragons"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sophia-lillis-as-doric-using-her-slingshot-in-dungeons-dragons-honor-among-thieves.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's The Mighty Nein Delivers Stellar Character Creation in Season 1",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 21:15:18 GMT"
+  },
+  "1mq7weu": {
+    "id": "1mq7weu",
+    "type": "news",
+    "headline": "Dharmendra and Meena Kumari: Looking Back at a Complex Bollywood Chapter",
+    "dek": "Exploring the historical bond between veteran actor Dharmendra and the late tragedy queen Meena Kumari, including accounts of his concern, industry rumors, and Nargis's perspective.",
+    "body": [
+      {
+        "h": "An Initial Admiration Across Generational Divides",
+        "p": [
+          "The association between Dharmendra and Meena Kumari remains one of the most talked-about elements of classic Bollywood history. When the two figures first crossed paths, Dharmendra was a newcomer trying to find his footing in the Hindi film industry, whereas Meena Kumari was already an established icon and celebrated performer. Recognized widely as the tragedy queen of Indian cinema, she had already delivered acclaimed performances in prominent titles.",
+          "Historical accounts, such as Vinod Mehta's biography on the actress, indicate that Dharmendra felt deeply intimidated by the prospect of working alongside such a senior star. Before their professional introduction, he frequently inquired about her from unit members and received advice to touch her feet out of respect. Despite his initial nervousness, Meena Kumari recognized his raw potential and reportedly believed he was destined for major stardom."
+        ]
+      },
+      {
+        "h": "Collaborations on the Silver Screen",
+        "p": [
+          "The duo first shared screen space in the 1965 project 'Purnima'. Following this initial release, they appeared together in multiple cinematic ventures throughout the decade. Their collaborative filmography included titles such as 'Main Bhi Ladki Hoon', 'Kaajal', 'Phool Aur Patthar', 'Majhli Didi', 'Chandan Ka Palna', and 'Baharon Ki Manzil'.",
+          "Although commercial success varied across these projects, their personal association grew steadily closer behind the scenes. As they spent more time working together, their off-screen friendship deepened against the backdrop of changing personal circumstances in both of their lives."
+        ]
+      },
+      {
+        "h": "Navigating Personal Turmoil and Alcohol Dependence",
+        "p": [
+          "During the period of their growing closeness, Meena Kumari was enduring severe personal distress. Her marriage to filmmaker Kamal Amrohi had deteriorated significantly, leading her to live separately from him. The resulting loneliness and emotional hardship contributed to an increasing reliance on alcohol.",
+          "Dharmendra frequently visited the troubled actress and expressed deep concern over her drinking habits, actively attempting to persuade her to quit. While malicious rumors suggested he might have encouraged her habits, the actor firmly refuted such claims. According to observers, the actress tended to restrict her alcohol consumption whenever he was present, though her dependence often returned in his absence."
+        ]
+      },
+      {
+        "h": "Addressing Link-Up Rumors and Public Stance",
+        "p": [
+          "The close equation between the two stars naturally drew intense speculation within the film fraternity. At the time, Meena Kumari remained legally married to Kamal Amrohi, while Dharmendra was married to Prakash Kaur. Dharmendra largely chose to keep silent regarding the constant gossip.",
+          "Years later, when directly questioned on television programs like 'Aap Ki Adalat' about whether he had been romantically involved with her, Dharmendra characterized his feelings strictly through the lens of an admirer. He stated that his emotions were those of a dedicated fan who simply loved watching her on screen."
+        ]
+      },
+      {
+        "h": "Nargis's Insight Into the Romance",
+        "p": [
+          "While Dharmendra maintained that his perspective was purely that of an admirer, contrasting viewpoints existed among their peers. Following Meena Kumari's passing, actress Nargis penned an emotional open letter offering a very different window into the relationship.",
+          "Nargis asserted in her tribute that if Meena Kumari had ever fallen passionately and completely in love with someone, that person was Dharmendra. Furthermore, Nargis described that specific chapter as one of the happiest and most beautiful eras of the late actress's life, noting that Dharmendra had brought genuine companionship during her darkest hours."
+        ]
+      },
+      {
+        "h": "Milestones and the End of an Era",
+        "p": [
+          "Professionally, their partnership yielded monumental career breakthroughs, most notably with the release of 'Phool Aur Patthar' in 1966. The film achieved massive box-office success and fundamentally solidified Dharmendra's status as a leading mainstream hero in Hindi cinema.",
+          "However, their professional association concluded after 1968. Around that timeframe, Meena Kumari reconciled with Kamal Amrohi and resumed production on 'Pakeezah', a project for which Dharmendra was initially considered for the male lead role before ultimately not participating."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This retrospective looks at the complex historical relationship between classic Bollywood actors Dharmendra and Meena Kumari, highlighting his early admiration, her personal struggles with a troubled marriage, and her dependence on alcohol. It also revisits Dharmendra's television denials of a romance alongside Nargis's opposing written tribute suggesting the actress was deeply in love with him."
+        ]
+      }
+    ],
+    "facts": [
+      "Dharmendra and Meena Kumari first worked together in the 1965 film Purnima.",
+      "Meena Kumari was married to filmmaker Kamal Amrohi.",
+      "Dharmendra was married to Prakash Kaur.",
+      "Phool Aur Patthar was released in 1966 and became a major box-office success.",
+      "Vinod Mehta wrote Meena Kumari – The Classic Biography."
+    ],
+    "entities": {
+      "people": [
+        "Dharmendra",
+        "Meena Kumari",
+        "Vinod Mehta",
+        "Kamal Amrohi",
+        "Prakash Kaur",
+        "Rajat Sharma",
+        "Nargis"
+      ],
+      "titles": [
+        "Baiju Bawra",
+        "Parineeta",
+        "Sahib Bibi Aur Ghulam",
+        "Purnima",
+        "Main Bhi Ladki Hoon",
+        "Kaajal",
+        "Phool Aur Patthar",
+        "Majhli Didi",
+        "Chandan Ka Palna",
+        "Baharon Ki Manzil",
+        "Pakeezah"
+      ]
+    },
+    "keywords": [
+      "Dharmendra Meena Kumari",
+      "Meena Kumari alcohol marriage",
+      "Phool Aur Patthar Dharmendra",
+      "Aap Ki Adalat Dharmendra Meena Kumari"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136489196,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Dharmendra and Meena Kumari: Looking Back at a Complex Bollywood Chapter",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T01:46:51+05:30"
   }
 };
