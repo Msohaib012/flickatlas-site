@@ -339217,5 +339217,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 02:56:09 GMT"
+  },
+  "1qq25f9": {
+    "id": "1qq25f9",
+    "type": "news",
+    "headline": "Punjab and Haryana High Court Orders Removal of Madirapan Song From Salman Khan's Maatrubhumi",
+    "dek": "The high court has directed Salman Khan Films to delete the controversial track featuring uniformed soldiers consuming alcohol, ruling that the portrayal could diminish respect for armed forces personnel.",
+    "body": [
+      {
+        "h": "Court Mandates Removal of Song",
+        "p": [
+          "The Punjab and Haryana High Court has issued an interim directive to Salman Khan Films ordering the removal of the track titled Madirapan from their latest feature film. The sequence in question features soldiers wearing active-duty uniforms while consuming alcohol and dancing against a backdrop of remote border mountains.",
+          "According to the judicial bench, the picturisation of this specific number could erode the high esteem and public respect commanded by military personnel, specifically referencing soldiers who lost their lives in the Galwan clash. The production banner has been instructed to ensure the track is withheld across all exhibition platforms immediately."
+        ]
+      },
+      {
+        "h": "Judicial Bench Observations",
+        "p": [
+          "A division bench comprising Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor pointed out that the lyrics include phrases like madirapan karenge saare. The judges highlighted that depicting soldiers on active duty with bottles of liquor creates an inaccurate and damaging impression that drinking on duty is an accepted standard practice within the military.",
+          "The court further emphasized that statutory guidelines governing film certification must strictly uphold artistic accountability and social sensitivity. The bench raised concerns about the potential negative psychological impact on young viewers and impressionable minds who might aspire to join the defense forces in the future."
+        ]
+      },
+      {
+        "h": "Public Interest Litigation and Petitioner",
+        "p": [
+          "The legal intervention originated from a public interest litigation filed by Pandit Rao Dharennavar, a social activist and associate professor of sociology at Government College in Sector 46, Chandigarh. Representing himself in court, the petitioner argued that the sequence openly glorifies alcohol consumption by framing active service members in such a light.",
+          "During the court proceedings, the bench questioned whether this particular cinematic choice genuinely reflected the noble spirit of the armed forces or served the broader national interest. The judges urged filmmakers to weigh the gravity of military sacrifices before greenlighting sequences that blend service uniforms with recreational drinking."
+        ]
+      },
+      {
+        "h": "Defense From Filmmakers",
+        "p": [
+          "Appearing as senior counsel for Salman Khan Films, advocate Akshay Bhan defended the creative choice by arguing that the sequence had been entirely taken out of context. He maintained that the movie is a work of fiction and that the particular scene was shot as part of a family celebration narrative.",
+          "Bhan also submitted that the pre-certification examining committee included two nominated defense experts, contending that the judiciary should avoid substituting the expert panel's opinion. Furthermore, he noted that mandatory censor board disclaimers accompany the song and requested additional time to evaluate potential editorial changes."
+        ]
+      },
+      {
+        "h": "Background of the Film",
+        "p": [
+          "The movie in question, officially titled Maatrubhumi: May War Rest in Peace, is headlined by superstar Salman Khan and features Chitrangda Singh. Industry reports indicate that the cinematic project draws inspiration from the intense 2020 border confrontation between India and China in the Galwan valley.",
+          "The feature hit theaters on Friday just ahead of the high court's swift interim ruling. As the legal battle unfolds, the matter has been officially scheduled to return to the docket for the next hearing."
+        ]
+      },
+      {
+        "h": "Court's Clarification on Personnel Rights",
+        "p": [
+          "Addressing the defense arguments, the bench clarified that the core issue is not about denying defense personnel the right to unwind or access subsidised canteen provisions. Instead, the legal objection centers exclusively on the specific public presentation of soldiers while wearing active service attire.",
+          "The court insisted that the filmmakers should have accounted for the immense dedication and ultimate sacrifices made by military personnel before visualizing them in uniform holding liquor glasses. The bench maintained its firm stance on granting interim directions for the song's deletion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Punjab and Haryana High Court has ordered Salman Khan Films to remove the Madirapan song from Maatrubhumi over concerns that depicting uniformed soldiers drinking damages the respect owed to the armed forces. The interim order stems from a public interest litigation questioning the film's sensitivity, with the next court hearing set for December 11."
+        ]
+      }
+    ],
+    "facts": [
+      "The Punjab and Haryana High Court ordered Salman Khan Films to remove the Madirapan song.",
+      "The interim order was passed following a public interest litigation filed by Pandit Rao Dharennavar.",
+      "The division bench consisted of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor.",
+      "The film Maatrubhumi: May War Rest in Peace released in cinemas on Friday.",
+      "The next hearing for the case is scheduled for December 11."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Ashwani Kumar Mishra",
+        "Rohit Kapoor",
+        "Pandit Rao Dharennavar",
+        "Akshay Bhan",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi",
+      "Madirapan song removal",
+      "Punjab and Haryana High Court",
+      "Pandit Rao Dharennavar"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156612737,thumbsize-725088,width-1280,height-720,resizemode-75/156612737.jpg",
+        "caption": "Punjab and Haryana High Court Orders Removal of Madirapan Song From Salman Khan's Maatrubhumi",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T04:52:32Z"
+  },
+  "1r8ooyr": {
+    "id": "1r8ooyr",
+    "type": "news",
+    "headline": "How Disney Plus Series Ms. Marvel Brought Intimacy Back to the Marvel Cinematic Universe",
+    "dek": "By shifting away from cosmic destruction and focusing on teenage life and cultural heritage, the six-episode miniseries revitalized character-driven storytelling within the franchise.",
+    "body": [
+      {
+        "h": "Scaling Down the Marvel Formula",
+        "p": [
+          "The Marvel Cinematic Universe often relies on massive narrative trajectories where protagonists transform into legendary heroes and confront apocalyptic threats. While crossover events like Avengers: Endgame and Avengers: Doomsday elevate the stakes to encompass entire dimensions and realities, these gargantuan conflicts can sometimes feel detached from human scale.",
+          "In contrast, the Disney+ television miniseries format offers a refreshing shift in perspective. By focusing on smaller, character-driven narratives, the franchise can explore personal growth, everyday struggles, and intimate emotional stakes without sacrificing the creative scope of comic book adaptations."
+        ]
+      },
+      {
+        "h": "Introducing Kamala Khan",
+        "p": [
+          "At the center of this intimate storytelling approach is the six-episode sci-fi fantasy series Ms. Marvel, which charts the origin story of teenager Kamala Khan. Portrayed by Iman Vellani, Kamala is an enthusiastic fan of the Avengers who idolizes Captain Marvel above all others.",
+          "Her ordinary routine is completely transformed when a mysterious bangle, sent by her grandmother Sana, grants her the extraordinary ability to manifest cosmic energy constructs. While attempting to master these new capabilities, she must simultaneously navigate the universal complications of high school life."
+        ]
+      },
+      {
+        "h": "High School Realities and Supernatural Metaphors",
+        "p": [
+          "Unlike previous live-action adaptations where teenage dilemmas occasionally took a backseat to grand heroics, this series uses its fantastical elements to mirror real adolescent anxieties. Kamala deals with a school crush on Kamran, a senior played by Rish Shah, and navigates complex social dynamics involving her popular classmate Zoe Zimmer.",
+          "The narrative tension escalates when Kamran's mother, Najma, is exposed as the leader of the ClanDestine. These interdimensional beings view Kamala's ancestral bangle as the key to returning to their home dimension, turning everyday teenage conflicts into literal otherworldly struggles."
+        ]
+      },
+      {
+        "h": "Honoring Cultural Heritage and History",
+        "p": [
+          "A defining characteristic of the project is its deep commitment to exploring Kamala's Pakistani-American background. This cultural exploration takes center stage in specific episodes such as Seeing Red and Time and Again, which delve directly into the protagonist's familial roots.",
+          "While Seeing Red features Kamala traveling to Karachi to visit her grandmother, Time and Again transports viewers back to 1942 during the Partition of India. This moving historical backdrop honors the genuine hardships of the period while allowing the young hero to directly witness her family's past."
+        ]
+      },
+      {
+        "h": "Behind the Creative Vision",
+        "p": [
+          "The authenticity of the production largely stems from the dedication of its showrunner, Bisha K. Ali. During her pitch to network executives, Ali emphasized how deeply the character resonated with her own identity as a South Asian, Pakistani, and Muslim woman.",
+          "By fighting to keep the narrative specific to those cultural experiences while maintaining universal appeal, the creative team successfully crafted a television journey that connects profoundly with audiences who rarely saw themselves represented in such prominent genre roles."
+        ]
+      },
+      {
+        "h": "Expanding Beyond the Miniseries",
+        "p": [
+          "The impact of the character extends well beyond her initial streaming debut, as Kamala Khan has continued to integrate into the broader narrative landscape of Marvel Studios projects. Following the conclusion of her solo series, she assumed a prominent role alongside her idol in the feature film The Marvels.",
+          "By maintaining her grounded perspective and strong community ties even as she crosses paths with cosmic heroes, the character has cemented her place as a vital and refreshing addition to contemporary comic book adaptations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The six-episode Disney+ series Ms. Marvel succeeded by replacing apocalyptic universe-ending stakes with a personal, character-driven narrative centered on teenager Kamala Khan. Through powerful explorations of high school life, family history during the 1942 Partition of India, and South Asian culture, the show established a new standard for intimate storytelling within the franchise."
+        ]
+      }
+    ],
+    "facts": [
+      "Ms. Marvel is a 6-episode sci-fi fantasy series on Disney+.",
+      "Kamala Khan is portrayed by Iman Vellani.",
+      "Bisha K. Ali served as the showrunner for Ms. Marvel.",
+      "Episodes seeing red and time and again explore Kamala's Pakistani-American heritage and the 1942 Partition of India.",
+      "Kamala Khan later appeared in the film The Marvels alongside Brie Larson and Teyonah Parris."
+    ],
+    "entities": {
+      "people": [
+        "Collier Jennings",
+        "Iman Vellani",
+        "Brie Larson",
+        "Sana",
+        "Kamran",
+        "Rish Shah",
+        "Najma",
+        "Nimra Bucha",
+        "Zoe Zimmer",
+        "Laurel Marsden",
+        "Tom Holland",
+        "Peter Parker",
+        "Bisha K. Ali",
+        "Monica Rambeau",
+        "Teyonah Parris",
+        "Adam Kubert"
+      ],
+      "titles": [
+        "X-Men",
+        "Ultraman",
+        "Avengers",
+        "Avengers: Endgame",
+        "Avengers: Doomsday",
+        "Ms. Marvel",
+        "Seeing Red",
+        "Time and Again",
+        "Spider-Man",
+        "Spider-Man: Brand New Day",
+        "The Fantastic Four: First Steps",
+        "WandaVision",
+        "The Marvels",
+        "Giant-Size X-Men #1",
+        "Marvel Zombies"
+      ]
+    },
+    "keywords": [
+      "Ms Marvel Disney plus series",
+      "Kamala Khan Iman Vellani",
+      "Bisha K Ali Ms Marvel",
+      "The Marvels Kamala Khan"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ms-marvel-yasmeen-fletcher.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How Disney Plus Series Ms. Marvel Brought Intimacy Back to the Marvel Cinematic Universe",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 04:42:12 GMT"
+  },
+  "k74nk9": {
+    "id": "k74nk9",
+    "type": "news",
+    "headline": "Salman Khan's Maatrubhumi Release Inspires Unique Fan Festivities Across The Country",
+    "dek": "Devoted admirers of Salman Khan celebrated the theatrical release of his new Hindi-language war drama Maatrubhumi with extraordinary enthusiasm, featuring garland ceremonies, poster kisses, and energetic street dances.",
+    "body": [
+      {
+        "h": "Unprecedented Fan Celebration",
+        "p": [
+          "The theatrical arrival of Salman Khan's latest cinematic project has triggered an incredible wave of jubilation among his vast supporter base. Rather than simply watching the movie, admirers transformed the opening day into an exuberant street festival characterised by devotion, jubilation, and high spirits.",
+          "Social media platforms quickly flooded with viral footage showcasing the extraordinary lengths to which loyal followers went to demonstrate their affection for the beloved superstar, affectionately known as Bhaijaan."
+        ]
+      },
+      {
+        "h": "Unique Rituals And Garlanding",
+        "p": [
+          "Among the most talked-about moments from the opening day celebrations was a traditional varmala ceremony performed by fans directly in front of a giant promotional cutout. Followers lovingly adorned the actor's poster with long marigold garlands.",
+          "Beyond the floral tributes, enthusiastic admirers expressed their deep admiration by showering the large displays with kisses and capturing every moment of the madness on their mobile devices."
+        ]
+      },
+      {
+        "h": "Dancing And Elevated Festivities",
+        "p": [
+          "The atmosphere outside screening venues remained charged with energy as groups of supporters gathered on elevated platforms to dance energetically. Surrounding crowds cheered wildly, raising their hands and documenting the vibrant spectacles.",
+          "The massive cutouts, which prominently featured the superstar dressed in a military-style outfit, served as the ultimate gathering point for these large-scale public displays of fandom."
+        ]
+      },
+      {
+        "h": "Plot And Character Background",
+        "p": [
+          "Titled Maatrubhumi: May War Rest in Peace, the Hindi-language war drama draws direct thematic inspiration from the historical June 2020 Galwan Valley clash between Indian and Chinese forces. The project was initially known as Battle of Galwan before receiving its official title update in March 2026.",
+          "In the narrative, Salman Khan portrays Colonel Sandeep, an army officer forced to cut short his family leave to rejoin the front lines as border tensions escalate dangerously."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast And Crew",
+        "p": [
+          "Alongside Salman Khan, the film features Chitrangda Singh in the role of Sakshi, the wife of Colonel Sandeep. The production blends intense combat sequences with emotional family storytelling and a strong overarching message advocating for peace.",
+          "The wider supporting ensemble includes actors Anoop Bikram Shahi, Zeyn Shaw, Ankur Bhatia, and features the final screen appearance of the late Prashant Tamang."
+        ]
+      },
+      {
+        "h": "Production And Censorship Details",
+        "p": [
+          "Directed by Apoorva Lakhia and backed by Salman Khan Films, the feature secured a UA 16+ censorship certificate from the CBFC. It boasts a total theatrical runtime of 154 minutes.",
+          "The project officially arrived in cinemas on December 4, 2026, competing directly at the box office alongside Shraddha Kapoor's release, Eetha."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi sparked exuberant fan celebrations featuring marigold garlands, poster kisses, and energetic street dances following its December 4, 2026 theatrical release. Directed by Apoorva Lakhia, the film stars Salman alongside Chitrangda Singh and depicts a fictionalised account inspired by the Galwan Valley clash."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released in theatres on December 4, 2026.",
+      "The film was initially titled Battle of Galwan before being renamed in March 2026.",
+      "Salman Khan plays Colonel Sandeep and Chitrangda Singh plays Sakshi.",
+      "The movie has a runtime of 154 minutes and a UA 16+ certificate from the CBFC.",
+      "It is directed by Apoorva Lakhia and produced by Salman Khan Films."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangda Singh",
+        "Apoorva Lakhia",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Ankur Bhatia",
+        "Prashant Tamang",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwan",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi film",
+      "Salman Khan Maatrubhumi release",
+      "Maatrubhumi fans celebration",
+      "Salman Khan Chitrangda Singh movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156612000,thumbsize-284798,width-1280,height-720,resizemode-75/156612000.jpg",
+        "caption": "Salman Khan's Maatrubhumi Release Inspires Unique Fan Festivities Across The Country",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T04:52:32Z"
+  },
+  "ixxw8u": {
+    "id": "ixxw8u",
+    "type": "news",
+    "headline": "Actor-Producer Nani Shares Thoughts on Nithiin Starrer Alias Rukmini",
+    "dek": "Nani believes the newly released Telugu movie Alias Rukmini will grow on audiences over time as he addresses polarized viewer feedback during a recent press gathering.",
+    "body": [
+      {
+        "h": "Press Meet Following Theatrical Launch",
+        "p": [
+          "Prominent actor and producer Nani recently addressed the press following the big-screen debut of Alias Rukmini. The feature stars Nithiin alongside Aafiya Sayed and has been presented under Nani's production banner. During the interaction, Nani expressed immense pride in the creative team and their collaborative efforts to bring the project to fruition.",
+          "The theatrical release has sparked a variety of discussions across public forums. While addressing the media, Nani took time to acknowledge the distinct responses coming from different sections of the movie-going community, encouraging everyone to experience the cinematic work directly in cinema halls."
+        ]
+      },
+      {
+        "h": "Confidence in Long-Term Appreciation",
+        "p": [
+          "Elaborating on his thoughts regarding the picture's reception, Nani revealed his personal conviction that the project possesses lasting value. He stated his belief that the feature will age gracefully, meaning its appreciation among viewers will steadily climb as time passes.",
+          "The producer noted that many patrons have reached out through emotional messages to express gratitude after watching the feature. He mentioned that whether this growing admiration materializes throughout the ongoing theatrical run or later on digital streaming platforms, the core worth of the story will ultimately shine through."
+        ]
+      },
+      {
+        "h": "Focus on Immersive Storytelling",
+        "p": [
+          "Nani emphasized that Alias Rukmini should be absorbed as an undivided narrative journey rather than being measured against typical commercial formulas. He pointed out that the true measure of the movie lies in the lasting emotions and thoughts it leaves behind with individuals after they return to their homes.",
+          "According to the producer, the project is designed to make watchers reflect deeply on everyday surroundings while experiencing a spectrum of feelings ranging from joy to sorrow. Such narrative depth remains a core objective for his production house."
+        ]
+      },
+      {
+        "h": "Director Murali and Production Vision",
+        "p": [
+          "Expressing gratitude toward the creative minds behind the project, Nani thanked director Murali for bringing the compelling script to his attention. He highlighted that producing unconventional stories aligns with the foundational promises he made when establishing his production studio.",
+          "The collaboration with director Murali allowed the team to explore meaningful themes. Nani noted that bringing such narratives to the silver screen represents the core mission of his cinematic endeavors."
+        ]
+      },
+      {
+        "h": "Praise for Aafiya Sayed and the Cast",
+        "p": [
+          "Special appreciation was extended to the supporting cast members, with a particular emphasis on leading actress Aafiya Sayed. Nani shared that viewers have been actively commending her contribution, describing her screen presence as a major highlight of the venture.",
+          "The performances across the ensemble have resonated strongly with segments of the audience who appreciate character-driven storytelling, further validating the casting choices made during the early stages of production."
+        ]
+      },
+      {
+        "h": "Respecting Diverse Viewer Feedback",
+        "p": [
+          "Addressing the polarized reactions head-on, Nani asserted that every spectator holds the right to their individual perspective. He noted specific criticisms regarding the flashback segments, which some found too intense and lengthy, whereas others regarded those exact portions as the emotional core of the narrative.",
+          "Summarizing his stance on the public debate, Nani remarked that those who connected deeply with the feature are just as valid in their opinion as those who found shortcomings, emphasizing mutual respect for all viewpoints."
+        ]
+      },
+      {
+        "h": "A New Addition to a Growing Portfolio",
+        "p": [
+          "Placing Alias Rukmini within the context of his production history, Nani recalled earlier ventures such as the Hit series, Meet Cute, and Court. He referred to the new release as the latest feather in his cap as a producer.",
+          "He concluded by making a direct appeal to fans of parallel and contemplative cinema to gather their friends and family members, visit local theatres, and support the project to ensure the producer successfully recovers the financial investment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor and producer Nani held a press meet to discuss the theatrical release of Alias Rukmini, starring Nithiin and Aafiya Sayed. He expressed confidence that the film will age beautifully while acknowledging mixed audience reactions and urging fans to watch it in theatres.",
+          "He praised director Murali and the cast, framing the project as part of his production house's commitment to meaningful storytelling."
+        ]
+      }
+    ],
+    "facts": [
+      "Alias Rukmini stars Nithiin and Aafiya Sayed",
+      "Nani presented Alias Rukmini",
+      "Director Murali brought the story to Nani",
+      "Nani's previous production ventures include the Hit series, Meet Cute, and Court"
+    ],
+    "entities": {
+      "people": [
+        "Nani",
+        "Nithiin",
+        "Aafiya Sayed",
+        "Murali"
+      ],
+      "titles": [
+        "Alias Rukmini",
+        "Hit",
+        "Meet Cute",
+        "Court"
+      ]
+    },
+    "keywords": [
+      "Alias Rukmini film",
+      "Nani Alias Rukmini",
+      "Nithiin Alias Rukmini",
+      "Aafiya Sayed"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136470206,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Actor-Producer Nani Shares Thoughts on Nithiin Starrer Alias Rukmini",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T09:16:08+05:30"
   }
 };

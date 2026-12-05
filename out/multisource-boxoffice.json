@@ -2956,6 +2956,30 @@
           "bollybourse": 0.01
         }
       },
+      "52": {
+        "date": "2026-12-05",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 3.1
+            },
+            "value": 3.1
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 5
+            },
+            "value": 5
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 10
+            },
+            "value": 10
+          }
+        },
+        "india": false
+      },
       "6": {
         "ai_first": false,
         "collection_currency": "USD",
@@ -8948,21 +8972,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 10.6
+              "filmynewsnetwork": 11.3
             },
-            "value": 10.6
+            "value": 11.3
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 4
+              "filmynewsnetwork": 6
             },
-            "value": 4
+            "value": 6
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 30
+              "filmynewsnetwork": 54
             },
-            "value": 30
+            "value": 54
           }
         },
         "india": false
@@ -14984,6 +15008,35 @@
               "overseas-backfill": 6393
             },
             "value": 6393
+          }
+        },
+        "india": false
+      },
+      "8": {
+        "date": "2026-12-04",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 12.0
+            },
+            "value": 12.0
+          },
+          "overseas": {
+            "crore": 1.5,
+            "currency": "USD",
+            "date": "2026-12-04",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 1.5
+            },
+            "value": 158479
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 798
+            },
+            "value": 798
           }
         },
         "india": false
