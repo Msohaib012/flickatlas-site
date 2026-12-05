@@ -344509,5 +344509,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 14:49:48 GMT"
+  },
+  "1yspu2r": {
+    "id": "1yspu2r",
+    "type": "news",
+    "headline": "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
+    "dek": "Lead actor Shraddha Kapoor has taken to social media to thank fans for supporting her work in her new musical biographical drama, which arrived in cinemas on December 4, 2026.",
+    "body": [
+      {
+        "h": "Opening Weekend Reception and Gratitude",
+        "p": [
+          "Shraddha Kapoor recently turned to her official Instagram Story to convey her heartfelt appreciation to viewers who embraced her performance in her latest cinematic outing, 'Eetha'. Following the theatrical arrival of the film on Friday, December 4, 2026, the actor shared a video message expressing how deeply moved and touched she felt by the widespread affection coming from ticket buyers.",
+          "In her address to fans, the performer mentioned that every new script feels like stepping onto a set for the very first time, making the warm reception particularly meaningful. She noted that she has been following video clips shared by admirers online and finds great joy in seeing their reactions, using the caption 'Audience Devo Bhava' to underline her gratitude."
+        ]
+      },
+      {
+        "h": "Critical Responses and Audience Verdict",
+        "p": [
+          "The theatrical rollout of 'Eetha' brought in a mixed-to-positive response spectrum. While professional reviewers expressed diverse opinions regarding the central performance and narrative execution, everyday moviegoers demonstrated a stronger inclination toward supporting the project on the big screen.",
+          "The star's emotional video directly acknowledged this grassroots backing, highlighting her connection with cinema-goers. Her words resonated strongly across social media platforms as fans continued to discuss her portrayal of a historical icon."
+        ]
+      },
+      {
+        "h": "Box Office Performance and Opening Day Figures",
+        "p": [
+          "At the box office, the biographical drama secured a moderate start during its initial Friday run. Trade reports from Sacnilk indicated that the feature accumulated Rs 6.15 crore net domestically on its opening day.",
+          "Industry observers anticipate that the numbers will experience an upward trajectory over the weekend as word-of-mouth spreads among regional audiences and families heading out to theaters."
+        ]
+      },
+      {
+        "h": "Clash with Competing Releases",
+        "p": [
+          "The opening day trajectory of the biographical feature faced direct competition at the box office due to its simultaneous release alongside another major title, 'Maatrubhumi'.",
+          "The Salman Khan-starrer also recorded a relatively subdued start, bringing in Rs 6.75 crore on its opening day. Despite a marginally higher collection, the Apoorva Lakhia directorial encountered predominantly negative evaluations from professional film critics alongside varied feedback from audiences."
+        ]
+      },
+      {
+        "h": "Plot Inspiration and Historical Background",
+        "p": [
+          "Directed by Laxman Utekar, 'Eetha' functions as a musical biographical drama rooted deeply in cultural history. The narrative draws inspiration from the real-life journey of Vithabai Bhau Mang Narayangaonkar.",
+          "Vithabai remains widely celebrated as an iconic performer closely tied to the traditional Tamasha and Lavani performing arts of Maharashtra, representing a rich legacy of regional folk culture."
+        ]
+      },
+      {
+        "h": "Cast and Character Portrayals",
+        "p": [
+          "At the center of the production, Shraddha Kapoor steps into the shoes of the legendary artist, portraying Vithabai on screen through dramatic musical sequences and narrative beats.",
+          "The ensemble cast supporting the main lead features several notable names from the industry, including Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi in crucial supporting roles."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Shraddha Kapoor thanked fans via Instagram for supporting her performance in her new film 'Eetha', which released on December 4, 2026. The Laxman Utekar directorial earned Rs 6.15 crore on its opening day while facing a box office clash with 'Maatrubhumi'."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha hit theatres on Friday, December 4, 2026",
+      "Shraddha Kapoor shared an Instagram Story thanking viewers",
+      "Eetha earned Rs 6.15 crore net in India on its opening day according to Sacnilk",
+      "Maatrubhumi collected Rs 6.75 crore on its opening day",
+      "Maatrubhumi is directed by Apoorva Lakhia and stars Salman Khan",
+      "Eetha is directed by Laxman Utekar",
+      "Eetha is inspired by the life of Vithabai Bhau Mang Narayangaonkar",
+      "Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi feature in Eetha"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Shraddha Kapoor Eetha",
+      "Eetha box office collection",
+      "Eetha movie release date",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136484650,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T21:07:07+05:30"
+  },
+  "nhqv9s": {
+    "id": "nhqv9s",
+    "type": "news",
+    "headline": "Tim Cunningham, Recognizable Background Barfly on 'Cheers', Passes Away at 80",
+    "dek": "The actor known for his recurring presence in the iconic television sitcom passed away in South Carolina.",
+    "body": [
+      {
+        "h": "Passing of a Familiar Face",
+        "p": [
+          "Tim Cunningham, an actor widely recognized for his recurring background appearances in the classic sitcom Cheers, has died at the age of 80. His passing occurred on July 3 in South Carolina, though the news only recently emerged publicly.",
+          "The wider public learned of his death after it was featured in the In Memoriam section of the fall/winter 2026 issue of SAG-AFTRA Magazine. No specific cause of death has been disclosed to the public."
+        ]
+      },
+      {
+        "h": "Tributes From Colleagues",
+        "p": [
+          "Following the news of his death, tributes highlighted his vibrant personality outside of his acting pursuits. Los Angeles Times sports columnist Eric Sondheimer shared memories of him as a humorous and dedicated individual.",
+          "Colleagues and acquaintances remembered him fondly for his reading habits, coaching abilities, and his capacity to bring laughter to those around him."
+        ]
+      },
+      {
+        "h": "Early Life and Career Beginnings",
+        "p": [
+          "Born on January 21, 1946, in Freeport, Illinois, Cunningham spent part of his education at Marquette University in Milwaukee during the 1960s. He eventually left his studies to pursue a career in acting, relocating to Boston.",
+          "Before securing his famous role in a neighborhood bar, he made early television appearances, including a couple of episodes on General Hospital in 1980."
+        ]
+      },
+      {
+        "h": "The Iconic Run on 'Cheers'",
+        "p": [
+          "In 1982, Cunningham joined the cast of Cheers as a background barfly, becoming a staple fixture at the watering hole. Over the course of 40 episodes spanning the show's run, including the 1993 series finale, he portrayed characters referred to as Chuck, Greg, and Tim.",
+          "He frequently appeared alongside other background regulars like Steve Giannelli and Tom Babson. One of his more prominent storylines occurred in the 1985 episode 'The Heart is a Lonely Snipehunter,' which featured Kelsey Grammer's Frasier Crane."
+        ]
+      },
+      {
+        "h": "Television Appearances Beyond the Sitcom",
+        "p": [
+          "Following the conclusion of Cheers, Cunningham made sporadic appearances across various television programs. His later credits included single-episode roles on Alfred Hitchcock Presents, Remington Steele, Beverly Hills, 90210, and Party of Five.",
+          "Though his on-screen acting work slowed down, his presence on television remained a nostalgic touchstone for viewers who remembered him from the legendary bar."
+        ]
+      },
+      {
+        "h": "Coaching and Personal Life",
+        "p": [
+          "Away from the screen, Cunningham dedicated significant time to coaching youth and high school sports. He served as a Little League coach in Northridge, California, and later coached baseball at Sherman Oaks Notre Dame and Studio City Harvard-Westlake high schools in Los Angeles.",
+          "He is survived by his wife Pat, his son Matt, his daughter Elizabeth, and two grandchildren."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Tim Cunningham, widely known for his recurring background role as a barfly on the sitcom Cheers, passed away at age 80 in South Carolina. His death was revealed through the SAG-AFTRA Magazine In Memoriam section, following a career that included television guest spots, high school baseball coaching, and decades of memorable background work."
+        ]
+      }
+    ],
+    "facts": [
+      "Tim Cunningham died July 3 in South Carolina at age 80.",
+      "His death was published in the SAG-AFTRA Magazine's fall/winter 2026 issue.",
+      "He was born January 21, 1946, in Freeport, Illinois.",
+      "He attended Milwaukee's Marquette University in the 1960s.",
+      "He appeared in General Hospital in 1980.",
+      "He joined Cheers in 1982 and appeared in 40 episodes.",
+      "He appeared in the Cheers series finale in 1993.",
+      "He appeared in the Cheers episode 'The Heart is a Lonely Snipehunter' on January 10, 1985.",
+      "He coached Little League in Northridge, California, and baseball at Sherman Oaks Notre Dame and Studio City Harvard-Westlake high schools."
+    ],
+    "entities": {
+      "people": [
+        "Tim Cunningham",
+        "Eric Sondheimer",
+        "Steve Giannelli",
+        "John Ratzenberger",
+        "George Wendt",
+        "Tom Babson",
+        "Cliff",
+        "Kelsey Grammer",
+        "Frasier Crane",
+        "Pat",
+        "Matt",
+        "Elizabeth"
+      ],
+      "titles": [
+        "Cheers",
+        "General Hospital",
+        "The Heart is a Lonely Snipehunter",
+        "Alfred Hitchcock Presents",
+        "Remington Steele",
+        "Beverly Hills, 90210",
+        "Party of Five"
+      ]
+    },
+    "keywords": [
+      "Tim Cunningham",
+      "Cheers barfly",
+      "Tim Cunningham Cheers",
+      "Tim Cunningham death"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/TSDCHEE_EC075.jpg?w=1024",
+        "caption": "Tim Cunningham, Recognizable Background Barfly on 'Cheers', Passes Away at 80",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 15:35:38 +0000"
+  },
+  "7cxmsj": {
+    "id": "7cxmsj",
+    "type": "news",
+    "headline": "Sara Arjun Reflects on Dhurandhar Journey One Year Later",
+    "dek": "Actress Sara Arjun shares an emotional look back at the completion of Dhurandhar, posting behind-the-scenes memories alongside Ranveer Singh and Aditya Dhar.",
+    "body": [
+      {
+        "h": "Marking One Year of Dhurandhar",
+        "p": [
+          "The Hindi movie Dhurandhar has officially reached its one-year milestone since first launching in cinemas. Directed by Aditya Dhar, the feature film achieved notable box office success and broke multiple records during its theatrical run.",
+          "As the title celebrates its anniversary, key cast members and creative forces are looking back at the journey that brought the action drama to life on the big screen."
+        ]
+      },
+      {
+        "h": "Sara Arjun's Emotional Farewell",
+        "p": [
+          "Actress Sara Arjun took to social media to share her memories from the final day of filming. She described feeling overwhelmed during the car ride away from the set, unable to determine whether her tears stemmed from joy over the remarkable project or sorrow that the experience had concluded.",
+          "Reflecting on the emotional weight of the schedule, she noted that even a full year later, finding the exact words to capture that departure remains difficult."
+        ]
+      },
+      {
+        "h": "Praise for the Cast and Crew",
+        "p": [
+          "The young star highlighted the privilege of working alongside a dedicated group of talented professionals. She emphasized the profound level of commitment shown by everyone involved, noting that the entire unit lived and breathed the project with absolute conviction.",
+          "Being part of such a collective dream left an indelible mark on her perspective, forming professional bonds she will always treasure."
+        ]
+      },
+      {
+        "h": "Gratitude Toward the Audience",
+        "p": [
+          "In addition to thanking her colleagues, Sara expressed deep appreciation for the viewers who embraced the feature. She remarked on how passionately moviegoers received the narrative, proving that the production successfully ignited genuine enthusiasm among audiences.",
+          "Knowing that the story found a permanent home in countless hearts continues to inspire and humble her one year after the premiere."
+        ]
+      },
+      {
+        "h": "Behind-the-Scenes Memories Shared",
+        "p": [
+          "Accompanying her reflections, the actress uploaded a series of behind-the-scenes photographs and video clips from production. One standout video captured her cutting a birthday cake on set while co-star Ranveer Singh and other crew members cheered enthusiastically.",
+          "Other shared images featured candid moments alongside director Aditya Dhar during active filming schedules."
+        ]
+      },
+      {
+        "h": "Theatrical Re-Release Announcement",
+        "p": [
+          "In related news, both Dhurandhar and its upcoming continuation, Dhurandhar: The Revenge, are scheduled to return to theaters on March 19, 2027. The upcoming re-release gives audiences another chance to experience the narrative on the big screen.",
+          "The franchise centers around an Indian spy who infiltrates criminal syndicates in Lyari to dismantle a major terror network threatening India from Pakistan."
+        ]
+      },
+      {
+        "h": "Plot and Character Background",
+        "p": [
+          "The narrative follows an undercover operative working his way through the ranks of the Pakistani underworld to neutralize hostile threats. As he executes his mission, he maneuvers through high-stakes dangerous environments.",
+          "The sequel explores the meticulous training that transformed the protagonist into Hamza Ali Mazari, following his ascent to control power structures in Lyari while neutralizing cross-border dangers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Sara Arjun celebrated the one-year anniversary of the film Dhurandhar by sharing emotional memories and behind-the-scenes media featuring Ranveer Singh and Aditya Dhar. Meanwhile, the original movie and its sequel, Dhurandhar: The Revenge, are preparing to return to theatres on March 19, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar completed a year since its release.",
+      "Aditya Dhar directed Dhurandhar.",
+      "Ranveer Singh and Sara Arjun star in key roles.",
+      "Dhurandhar and Dhurandhar: The Revenge return to theatres on March 19, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Sara Arjun",
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Hamza Ali Mazari"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Sara Arjun Dhurandhar",
+      "Ranveer Singh Dhurandhar",
+      "Aditya Dhar Dhurandhar",
+      "Dhurandhar The Revenge release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136485319,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Sara Arjun Reflects on Dhurandhar Journey One Year Later",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-05T21:54:17+05:30"
+  },
+  "ze9q5j": {
+    "id": "ze9q5j",
+    "type": "news",
+    "headline": "Okay! Madam 2 Faces Heavy Backlash and Criticism Following Netflix Release",
+    "dek": "After struggling significantly during its theatrical run, the action comedy sequel is drawing harsh reviews from viewers on streaming.",
+    "body": [
+      {
+        "h": "The Netflix Release and Immediate Backlash",
+        "p": [
+          "The action comedy sequel Okay! Madam 2 has encountered a wave of harsh criticism immediately following its debut on the streaming platform Netflix. Although the film previously struggled during its theatrical exhibition, the wider audience access on streaming has reignited public displeasure regarding its creative execution.",
+          "Online communities and review spaces have quickly filled with negative commentary from disappointed viewers. Many people who tuned in on streaming expressed frustration with the overall quality of the production, pointing out that the narrative and comedic elements failed to deliver any genuine entertainment."
+        ]
+      },
+      {
+        "h": "Comparison with the Original Film",
+        "p": [
+          "This new installment serves as a follow-up to the 2020 release Okay! Madam, which enjoyed a relatively successful theatrical run by attracting 1.22 million viewers. That initial movie established a baseline for the family-oriented action comedy formula.",
+          "In stark contrast, the sequel performed poorly at the box office, bringing in a total of only 350,000 viewers. This steep drop in ticket sales marked a major commercial failure long before the project made its transition to streaming platforms."
+        ]
+      },
+      {
+        "h": "Plot and Returning Characters",
+        "p": [
+          "The storyline centers around the family of a former legendary agent named Mi Young. During a luxury cruise excursion on the open ocean, the family unexpectedly finds themselves trapped in a dangerous kidnapping incident.",
+          "Several main cast members reprised their roles for the sequel, including Uhm Jung Hwa as Mi Young, alongside Park Sung Woong, Lee Sang Yoon, and Bae Jung Nam. Their return maintained a sense of continuity from the first movie in the franchise."
+        ]
+      },
+      {
+        "h": "New Additions and Choi Sooyoung's Villain Role",
+        "p": [
+          "Alongside the returning actors, the production introduced fresh faces to the ensemble cast. New additions featured Park Jin Joo, Ryeoun, and Girls Generation member Choi Sooyoung.",
+          "For Choi Sooyoung, this project marked a distinct career milestone as she took on her very first villainous character. Her storyline required her to engage in direct conflict with the protagonist played by Uhm Jung Hwa."
+        ]
+      },
+      {
+        "h": "Creative Shortcomings and Divided Reviews",
+        "p": [
+          "Critics and general viewers have heavily faulted the film for sloppy directing choices and unconvincing acting performances. Many commentators noted that the humor felt forced and missed its comedic mark entirely.",
+          "Despite the predominantly negative consensus, a small segment of viewers offered mild praise. Some positive comments categorized the project as a light family movie and a quick form of entertainment, though these favorable opinions were largely overshadowed by harsher critiques."
+        ]
+      },
+      {
+        "h": "Criticism Directed at Idol-Actress Choi Sooyoung",
+        "p": [
+          "A significant portion of the online backlash specifically targeted Choi Sooyoung due to her transition from music into film acting. Disappointed netizens questioned her script selection and argued that her performance fell short of expectations.",
+          "Social media and forum discussions featured pointed remarks questioning her move into the cinematic sphere, reflecting the severe public scrutiny that often accompanies idol-turned-actors when a project fails to resonate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Okay! Madam 2 has faced severe criticism and negative reactions upon its release on Netflix following a major box office failure that drew only 350,000 viewers compared to its predecessor's 1.22 million. Viewers and critics targeted the sloppy directing, unconvincing performances, and specifically directed harsh comments toward Girls Generation member Choi Sooyoung for her first villain role."
+        ]
+      }
+    ],
+    "facts": [
+      "Okay! Madam was released in August 2020",
+      "Okay! Madam attracted 1.22 million viewers",
+      "Okay! Madam 2 drew 350,000 viewers in total",
+      "Uhm Jung Hwa plays Mi Young",
+      "Choi Sooyoung is a member of Girls Generation",
+      "Park Sung Woong, Lee Sang Yoon, and Bae Jung Nam returned from the first film",
+      "Park Jin Joo and Ryeoun are new cast members"
+    ],
+    "entities": {
+      "people": [
+        "Uhm Jung Hwa",
+        "Park Sung Woong",
+        "Lee Sang Yoon",
+        "Bae Jung Nam",
+        "Park Jin Joo",
+        "Ryeoun",
+        "Choi Sooyoung"
+      ],
+      "titles": [
+        "Okay! Madam",
+        "Okay! Madam 2"
+      ]
+    },
+    "keywords": [
+      "Okay! Madam 2",
+      "Choi Sooyoung Okay! Madam 2",
+      "Uhm Jung Hwa movie",
+      "Okay! Madam sequel Netflix"
+    ],
+    "images": [
+      {
+        "url": "https://image.koreaboo.com/2026/12/SNSD-Sooyoung-FI.jpg?imop=Resize%2Cwidth%3D1200%3BConvert%2Cformat%3Djpeg&amp;Expires=1799161200&amp;KeyName=kb&amp;Signature=WQqtRSiFJMK1aMFIvAVoXWhwXP8=",
+        "caption": "Okay! Madam 2 Faces Heavy Backlash and Criticism Following Netflix Release",
+        "source": "Koreaboo"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 15:09:28 +0000"
   }
 };

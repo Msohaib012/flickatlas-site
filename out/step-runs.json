@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-04T17:51:47Z",
-    "run_id": "47391318787",
-    "status": "success",
-    "checked": {
-     "candidates": 546,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ratanpur Ka Raaz OTT Release: When And Where To Watch WAMINDIA's AI Horror Series",
-      "Maatrubhumi Critics REVIEW: Half-Baked, Salman Khan's Below Average Performance. Film Is Washout On Day 1",
-      "Ramayana box office collection day 30: Ranbir Kapoor, Yash film shows signs of slowing as Maatrubhumi, Eetha hit screens",
-      "Bombay High Court directs Ministry on film certificate over Vithabai Narayangaonkar case",
-      "Karen Gillan Kicked Off Jumanji’s Press Tour In Shorts (Of Course), But Her Killer Shoes Caught My Eye",
-      "Skydance Canceled All The Star Trek Shows, But Brent Spiner Heard ‘Whispers’ One Might Come Back",
-      "Amanda Seyfried Opened Up About Talking To Elizabeth Holmes For The First Time",
-      "I Didn’t Have Taylor Swift And MGK Doing The Soulja Boy Dance On My 2026 Bingo Card",
-      "Wheel Of Fortune’s ‘Meatloaf Donuts’ Moment Went So Viral Jimmy Kimmel Took A Break From Trump To Talk About It",
-      "New Rocky Movie Officially Removed From 100+ Theaters",
-      "DC’s ‘Clayface’ Officially Removed From More Than 3,000 Theaters Before Digital Release",
-      "The Most Perfect Movie of Every Genre in the 2000s",
-      "Ryan Reynolds’ New Disney+ Series Reveals a Wild Survival Race in New Clip",
-      "Robert Eggers’ Next Gothic Horror Officially Unveils a Terrifying New Look at Willem Dafoe",
-      "John Wick Director’s Heist Movie Officially Removed From Nearly 3,000 Theaters Ahead of Digital Debut",
-      "NCIS Is Officially No. 1 on Streaming",
-      "Julia Fox & Maya Hawke’s Very NSFW Sex Comedy Movie Streams on Peacock Today",
-      "‘Worth the Wait’: Avengers: Doomsday’s First 16 Minutes Has Fans Losing Their Minds",
-      "Nicole Kidman and Sandra Bullock’s Witchy Comeback Gets Major HBO Max Update",
-      "Backrooms 2 Update Reveals Massive Payday Kane Parsons Will Make for Horror Sequel"
-     ],
-     "updated": [],
-     "count": 506,
-     "detail": "529 stories, 1 duplicates removed, 17 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-04T18:51:13Z",
     "run_id": "47401988736",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "283 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-04T18:52:38Z",
-    "run_id": "47401988736",
+    "run_at": "2026-12-05T16:51:38Z",
+    "run_id": "47544341722",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 352,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Horror Series From Dominates Streaming Charts With Massive Viewership on Netflix",
-      "Chandigarh Police Summon Annu Kapoor and Amit Jani Over Kheer Lok Film Complaint",
-      "Violent Night 2 Brings Holiday Action With Strong Preview Figures",
-      "Eetha Movie Review: Shraddha Kapoor Delivers a Career-Defining Performance in Laxman Utekar's Period Drama"
+      "Dhurandhar: Sara recalls emotional shoot; films return March 19",
+      "Jada Pinkett Smith reveals she and Will Smith separated in 2016",
+      "R Balki denies heritage violation allegations against R Madhavan, Vidya's film shoot in Hampi",
+      "Opening-Day BO: Eetha actor Shraddha thanks viewers",
+      "Mimi Chakraborty stuns as a Bengali bride as she gets married to Siddhartha Dutta, finally reveals his face in dreamy pics",
+      "Dune Part 3 cast Zendaya, Florence Pugh, Robert Pattinson are all game in a rap on the film; internet amused at how Timothee Chalamet counts in",
+      "Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha",
+      "Malayalam star Mammootty confirms Padayaatra release after Kerala film festival nod",
+      "It's Red Carpet Season, And Sabrina Carpenter Is Out Here Doing Her Thing In The Cutest Dior Fit",
+      "Brad Pitt Apparently Has One Big ‘Hope’ After Settling His Winery Case With Angelina Jolie",
+      "Disney's Potential Return To 2D Is Getting Buzz After Hexed, But I Think There's Another Hurdle",
+      "Taylor Swift Finally Talked About Directing A Movie Again, And Now I’m Confused",
+      "Disney’s ‘Hexed’ Creators Officially Debunk a Wild Fan Theory",
+      "Netflix’s 6-Episode Courtroom Thriller Is a Masterclass in Psychological Suspense",
+      "Emma D’Arcy Officially Breaks Silence on Joining Zendaya’s New A24 Sci-Fi Movie",
+      "Elijah Wood Officially Reveals First Plot Details for New Lord of the Rings Movie",
+      "Prime Video’s Review-Bombed Lord of the Rings Series Officially Loses Viewers",
+      "25 Years Ago, Tom Hanks Issued a Brutal Warning Before ‘Band of Brothers’ Began Filming",
+      "The Beauty & All TV Shows Canceled in November 2026",
+      "Batman: Christopher Walken & Doug Jones’ DC Movie Returns to Theaters Today"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 320,
+     "detail": "328 stories, 3 duplicates removed, 24 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1482,27 +1459,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-05T16:52:33Z",
+    "run_id": "47544341722",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
+      "Tim Cunningham, Recognizable Background Barfly on 'Cheers', Passes Away at 80",
+      "Sara Arjun Reflects on Dhurandhar Journey One Year Later",
+      "Okay! Madam 2 Faces Heavy Backlash and Criticism Following Netflix Release"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-04T20:52:53Z",
-    "run_id": "47422651438",
-    "status": "success",
-    "checked": {
-     "candidates": 543,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 540, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1916,35 +1898,27 @@
      "detail": "now 550, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-05T16:52:33Z",
+    "run_id": "47544341722",
+    "status": "success",
+    "checked": {
+     "candidates": 553,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 550, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-04T18:57:03Z",
-    "run_id": "47401988736",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1ufxrey",
-      "48qcp5",
-      "1b0ozf1",
-      "vzs9fl",
-      "1f3ezs",
-      "1lnwpni",
-      "i9nnu0",
-      "16oj99x"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2419,27 +2393,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T18:02:43Z",
-    "run_id": "47391318787",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-05T16:54:48Z",
+    "run_id": "47544341722",
     "status": "success",
     "checked": {
-     "candidates": 813,
-     "detail": "715 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 778 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2853,19 +2826,27 @@
      "detail": "+0 new rows, 6 updated rows, 783 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-05T16:54:45Z",
+    "run_id": "47544341722",
+    "status": "success",
+    "checked": {
+     "candidates": 820,
+     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 7,
+     "detail": "+0 new rows, 7 updated rows, 782 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3102,32 +3083,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-04T18:57:02Z",
-    "run_id": "47401988736",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Horror Series From Dominates Streaming Charts With Massive Viewership on Netflix",
-      "Chandigarh Police Summon Annu Kapoor and Amit Jani Over Kheer Lok Film Complaint",
-      "Violent Night 2 Brings Holiday Action With Strong Preview Figures",
-      "Eetha Movie Review: Shraddha Kapoor Delivers a Career-Defining Performance in Laxman Utekar's Period Drama"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3650,38 +3618,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-04T17:55:25Z",
-    "run_id": "47391318787",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-05T16:54:47Z",
+    "run_id": "47544341722",
     "status": "success",
     "checked": {
-     "candidates": 18,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 12 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Tere Mere Darmiyan Ep 4",
-      "Bano Ep 51",
-      "Aangan Ep 19",
-      "Nashtar Ep 39",
-      "Dar-E-Nijaat Ep 36"
+      "Tim Cunningham, Recognizable Background Barfly on 'Cheers', Passes Away at 80",
+      "Okay! Madam 2 Faces Heavy Backlash and Criticism Following Netflix Release",
+      "Sara Arjun Reflects on Dhurandhar Journey One Year Later",
+      "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'"
      ],
-     "updated": [
-      "Dar-E-Nijaat Ep 36",
-      "Nashtar Ep 39",
-      "Bano Ep 51",
-      "Aangan Ep 19",
-      "Tere Mere Darmiyan Ep 4"
-     ],
-     "count": 10
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3938,19 +3900,19 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4270,31 +4232,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-04T17:56:32Z",
-    "run_id": "47391318787",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 506 still unprocessed; today by category: movies 15/6, tv_dramas 11/4, episodes 0/2, box_office 13/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 6/4, trailers 3/3, awards 3/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Bombay High Court Directs Ministry Regarding Film Certificate for Vithabai Narayangaonkar Biopic",
-      "Nicco Annan Reflects on the Journey of Playing Uncle Clifford as P-Valley Reaches Its Final Season",
-      "Salman Khan's Maatrubhumi Declared A Day 1 Washout Following Harsh Reviews",
-      "Avengers: Doomsday First 16 Minutes Leave Fans Stunned"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4797,19 +4747,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-05T16:52:32Z",
+    "run_id": "47544341722",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 320 still unprocessed; today by category: movies 13/6, tv_dramas 10/4, episodes 0/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 6/4, trailers 3/3, awards 4/2, music_ost 0/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
+      "Tim Cunningham, Recognizable Background Barfly on 'Cheers', Passes Away at 80",
+      "Sara Arjun Reflects on Dhurandhar Journey One Year Later",
+      "Okay! Madam 2 Faces Heavy Backlash and Criticism Following Netflix Release"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5123,24 +5085,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 657,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5485,24 +5442,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 23,
+     "count": 393,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5847,19 +5804,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6109,19 +6071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6356,19 +6318,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6653,19 +6615,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6906,19 +6868,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7148,19 +7110,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7409,6 +7371,16 @@
     "category": "Trending News",
     "run_at": "2026-12-05T16:01:51Z",
     "run_id": "47538519434",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7951,16 +7923,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-04T18:57:14Z",
     "run_id": "47401988736",
     "status": "success",
@@ -8197,19 +8159,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-04T18:02:57Z",
-    "run_id": "47391318787",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8439,8 +8401,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-05T16:54:57Z",
+    "run_id": "47544341722",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-05T16:01:51Z"
+ "updated_at": "2026-12-05T16:54:57Z"
 }
