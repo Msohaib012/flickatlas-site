@@ -354848,5 +354848,382 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 15:31:19 GMT"
+  },
+  "tvj2c6": {
+    "id": "tvj2c6",
+    "type": "news",
+    "headline": "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
+    "dek": "A source close to the project has exclusively clarified to Filmfare that Rajkumar Hirani's much-awaited sequel to 3 Idiots is very much on.",
+    "body": [
+      {
+        "h": "Rumours of Cancellation Addressed",
+        "p": [
+          "Recent media speculation suggested that the anticipated follow-up to the 2009 comedy-drama had been shelved. Reports claimed the filmmaker had shifted his attention to a possible collaboration with Akshay Kumar, leaving fans worried about the status of the sequel.",
+          "However, an insider close to the production has firmly denied these claims, labeling the cancellation stories entirely untrue and unfounded. The source expressed disappointment that speculative narratives continue to circulate without factual verification."
+        ]
+      },
+      {
+        "h": "Project Status Confirmed Active",
+        "p": [
+          "Addressing the ongoing gossip, the project representative reiterated that the film has not been put on the back burner. The sequel remains active, and the rumors floating around lack any factual backing.",
+          "Fans eagerly awaiting the return of Rancho, Farhan, and Raju can breathe a sigh of relief as development continues behind the scenes according to the team's ongoing plans."
+        ]
+      },
+      {
+        "h": "Legacy of the 2009 Original",
+        "p": [
+          "The massive excitement surrounding a potential continuation stems from the enduring popularity of the 2009 blockbuster. The original film achieved immense commercial and critical success upon release.",
+          "Directed by Rajkumar Hirani and co-written by Abhijat Joshi, the classic feature famously starred Aamir Khan, R Madhavan, and Sharman Joshi. The principal cast also featured Kareena Kapoor Khan and Boman Irani in pivotal roles."
+        ]
+      },
+      {
+        "h": "Aamir Khan Sparked Sequel Hopes",
+        "p": [
+          "Talks of revisiting the universe of the original movie gained significant momentum after Aamir Khan publicly spoke about the prospect of a follow-up. His comments ignited tremendous anticipation among the audience.",
+          "Following those remarks, followers of the franchise began tracking every update regarding a potential reunion of the beloved characters on the silver screen."
+        ]
+      },
+      {
+        "h": "Director Updates on the Timeline",
+        "p": [
+          "In June 2026, the filmmaker shared insights during an interview with India Today, explaining that the narrative would explore the lives of Rancho, Farhan, and Raju nearly two decades after the events of the first story. He also noted that no fourth idiot would join the original trio.",
+          "Later in September 2026, the director provided another update confirming that the writing process was still in progress. He emphasized that the production would only advance once the script reached a satisfactory stage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A source close to the production has dismissed recent rumours claiming that Rajkumar Hirani's sequel to 3 Idiots has been shelved. The project remains active while the writing process continues following earlier confirmations by the director and Aamir Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 6, 2026",
+      "3 Idiots released in 2009",
+      "Sequel will follow the lives of Rancho, Farhan and Raju nearly 20 years later",
+      "Rajkumar Hirani confirmed in June 2026 that the story was still being developed",
+      "Rajkumar Hirani reiterated in September 2026 that the writing process was underway"
+    ],
+    "entities": {
+      "people": [
+        "Srijita Sen",
+        "Rajkumar Hirani",
+        "Akshay Kumar",
+        "Aamir Khan",
+        "R Madhavan",
+        "Sharman Joshi",
+        "Kareena Kapoor Khan",
+        "Boman Irani",
+        "Abhijat Joshi"
+      ],
+      "titles": [
+        "3 Idiots",
+        "3 Idiots 2",
+        "Lagan Laagi Re",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "3 Idiots sequel",
+      "Rajkumar Hirani",
+      "3 Idiots 2 shelved",
+      "Aamir Khan 3 Idiots"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-3-idiots-2-is-not-shelved-source-dismisses-reports-as-baseless1796558883.jpg",
+        "caption": "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-06T17:40:07+05:30"
+  },
+  "987up3": {
+    "id": "987up3",
+    "type": "news",
+    "headline": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+    "dek": "The long-running network crime drama continues to pull massive numbers on streaming platforms, easily competing with newer episodic releases more than twenty years after its premiere.",
+    "body": [
+      {
+        "h": "Enduring Popularity in a Crowded Streaming Market",
+        "p": [
+          "The television landscape has evolved dramatically over the last two decades, but certain classic network formats have retained their immense pull. While digital platforms pour immense resources into exclusive original programming, long-running broadcast procedurals continue to prove that classic formulas still resonate.",
+          "Paramount's flagship military crime drama serves as a prime example of this phenomenon. Even as fresh high-profile streaming series compete for audience attention, the veteran procedural consistently draws massive viewership numbers across multiple digital platforms."
+        ]
+      },
+      {
+        "h": "Breaking Down Nielsen's Viewing Figures",
+        "p": [
+          "Recent streaming data highlights the sheer scale of the series' audience. According to Nielsen's metrics, the long-running program accumulated at least 1.094 billion minutes of viewing across a three-week span in November.",
+          "Breaking down the specific weeks, the show pulled in 520 million minutes during the week of November 2–8. After missing the charts the following week, it returned strongly with another 574 million minutes during the week of November 16–22, proving its baseline viewership remains exceptionally robust."
+        ]
+      },
+      {
+        "h": "Positioning Among Major Acquired Titles",
+        "p": [
+          "For the measured week featuring 514 available episodes, the procedural secured the tenth spot overall on Nielsen's general streaming chart and finished seventh among acquired titles. Viewers can access the expansive library across Netflix, Paramount+, and Pluto TV.",
+          "The classic series handily outperformed several newer platform exclusives during the same window. For instance, it outpaced Netflix's Black Doves, which recorded 322 million minutes, and Peacock's The Good Daughter, which brought in 396 million minutes."
+        ]
+      },
+      {
+        "h": "A History of Consistent Chart Dominance",
+        "p": [
+          "Such high-level performance is hardly a novel occurrence for the military franchise. Last December, the show managed to pull off an impressive 898 million minutes of viewing within a single week.",
+          "Furthermore, the series holds the record for the highest number of appearances on Nielsen's overall streaming Top 10 list. Although Grey's Anatomy recently edged past it for the most appearances specifically on the acquired streaming chart, both programs remain remarkably stable giants."
+        ]
+      },
+      {
+        "h": "Long-Term Industry Analysis and Milestones",
+        "p": [
+          "Comprehensive industry analysis conducted earlier in the year demonstrated the true depth of the show's syndication power. The military procedural managed to land on Nielsen's acquired streaming charts in 48 out of 59 measured weeks.",
+          "During those charted weeks, the program averaged roughly 730 million minutes of viewing time, showcasing a level of audience retention that few modern streaming releases can ever hope to replicate."
+        ]
+      },
+      {
+        "h": "Two Decades of Cultural and Franchise Growth",
+        "p": [
+          "The ongoing triumph of the brand is particularly notable when reflecting on how much television has transformed since its initial broadcast debut in 2003. Now in its 24th season, the military procedural has spanned multiple spin-offs and numerous cast turnovers.",
+          "Despite undergoing extensive creative shifts over more than twenty-three years on the air, the flagship property continues producing fresh episodes while keeping its massive library active on digital services."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paramount's long-running military crime drama NCIS recently accumulated over one billion viewing minutes across a three-week period in November according to Nielsen data. The 24-season procedural continues to outperform newer streaming releases on platforms like Netflix and Paramount+, maintaining a historic legacy of high viewership."
+        ]
+      }
+    ],
+    "facts": [
+      "NCIS is in its 24th season",
+      "NCIS premiered in 2003",
+      "NCIS accumulated at least 1.094 billion minutes of viewing across a three-week stretch in November",
+      "NCIS recorded 520 million minutes during the week of November 2–8",
+      "NCIS recorded 574 million minutes during the week of November 16–22",
+      "Nielsen accounted for 514 episodes of NCIS",
+      "Black Doves recorded 322 million minutes",
+      "The Good Daughter recorded 396 million minutes",
+      "NCIS amassed 898 million minutes of viewing in a single week last December",
+      "NCIS appeared on Nielsen's acquired streaming charts in 48 of 59 measured weeks",
+      "NCIS averaged approximately 730 million minutes per charted week"
+    ],
+    "entities": {
+      "people": [
+        "Emily Wickersham",
+        "Wilmer Valderamma",
+        "Mark Harmon",
+        "Sean Murray"
+      ],
+      "titles": [
+        "NCIS",
+        "Grey's Anatomy",
+        "Black Doves",
+        "The Good Daughter",
+        "NCIS: Origins"
+      ]
+    },
+    "keywords": [
+      "NCIS",
+      "NCIS streaming ratings",
+      "Nielsen streaming chart NCIS",
+      "NCIS November viewing minutes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/ncis-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 16:15:13 GMT"
+  },
+  "12slgoy": {
+    "id": "12slgoy",
+    "type": "news",
+    "headline": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
+    "dek": "Filmmaker Karan Johar took charge of weekend hosting duties on Bigg Boss Season 20 to announce the latest eliminations while Salman Khan stayed busy with film promotions.",
+    "body": [
+      {
+        "h": "Karan Johar Takes Over Weekend Hosting",
+        "p": [
+          "Filmmaker Karan Johar recently stepped in as a guest host for Salman Khan on the popular reality television game show Bigg Boss. Johar took charge of the stage for the weekend episodes on December 5 and 6, 2026, managing the heavy task of announcing the latest participant departures from the house.",
+          "The temporary replacement occurred while the show's regular host, Salman Khan, was occupied with promotional duties, premieres, and screenings for his recently released movie Maatrubhumi across multiple locations."
+        ]
+      },
+      {
+        "h": "Double Eviction Narrows Down Contestants",
+        "p": [
+          "Bigg Boss Season 20 is rapidly approaching its conclusion, entering the fourteenth week which marks the semi-final stage of its standard three-month run. Just days prior, the house accommodated nine participants before a double eviction reduced the remaining count to seven members.",
+          "The housemates who successfully survived the eliminations include Gullu, also known as Kushal Tanwar, Kanika Mann, Aamrapali Dubey, Yung DSA, Arishfa Khan, ScoutOP, and Qazi Touqeer."
+        ]
+      },
+      {
+        "h": "Mahhi Vinod Vij and Uditi Singh Depart",
+        "p": [
+          "The weekend double eviction saw Mahhi Vinod Vij and Uditi Singh exit the reality game show. Karan Johar handled the formal announcement for Mahhi's departure, addressing the housemates with his signature style before asking her to bid farewell after thirteen weeks inside the house.",
+          "Following her exit, Mahhi Vinod Vij utilized her official Instagram handle to share a video capturing the emotional moment of her departure and her goodbye hugs with fellow contestants."
+        ]
+      },
+      {
+        "h": "Contestant Reflects on Her Journey",
+        "p": [
+          "Reflecting on her time inside the Bigg Boss house, Mahhi expressed gratitude to her supporters and companions. She noted that while her specific run on the program had concluded, she was taking away lasting love, meaningful relationships, and cherished memories.",
+          "Prior to her appearance on the reality show, Mahhi Vinod Vij established a notable television career with prominent acting credits in various shows such as Laagi Tujhse Lagan, C.I.D., Aparichithan, and Dushmani."
+        ]
+      },
+      {
+        "h": "Show Nears Its Grand Finale",
+        "p": [
+          "With the semi-final week now underway, the competition inside the Bigg Boss house has intensified significantly among the remaining seven participants. The three-month season is in its final stages, leaving fans eager to see which remaining housemate will claim the ultimate victory.",
+          "The sudden guest appearance by Karan Johar added a unique flavor to the elimination episodes, marking a memorable twist in the concluding weeks of the reality television program."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karan Johar stepped in as a guest host on Bigg Boss Season 20 for the December 5 and 6, 2026 weekend episodes while Salman Khan promoted his film Maatrubhumi. Johar announced the double eviction of Mahhi Vinod Vij and Uditi Singh, leaving seven contestants remaining in the house as the show approaches its semi-final week."
+        ]
+      }
+    ],
+    "facts": [
+      "Karan Johar appeared as a guest host for Bigg Boss Season 20 on December 5 and 6, 2026.",
+      "Salman Khan was busy promoting his film Maatrubhumi during the weekend episodes.",
+      "Mahhi Vinod Vij and Uditi Singh were eliminated in a double eviction.",
+      "The show is in its fourteenth week, which is the semi-final week of its three-month run.",
+      "Seven contestants remain in the house out of the previous nine.",
+      "Mahhi Vinod Vij starred in shows like Laagi Tujhse Lagan, C.I.D., Aparichithan, and Dushmani."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Salman Khan",
+        "Mahhi Vinod Vij",
+        "Uditi Singh",
+        "Kushal Tanwar",
+        "Kanika Mann",
+        "Aamrapali Dubey",
+        "Yung DSA",
+        "Arishfa Khan",
+        "ScoutOP",
+        "Qazi Touqeer"
+      ],
+      "titles": [
+        "Bigg Boss",
+        "Maatrubhumi",
+        "Laagi Tujhse Lagan",
+        "C.I.D.",
+        "Aparichithan",
+        "Dushmani",
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Season 20",
+      "Karan Johar Bigg Boss",
+      "Mahhi Vinod Vij eviction",
+      "Maatrubhumi Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/karan1796558192.jpg",
+        "caption": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-06T17:28:18+05:30"
+  },
+  "jdtf3w": {
+    "id": "jdtf3w",
+    "type": "news",
+    "headline": "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony",
+    "dek": "Former Saturday Night Live cast members Kate McKinnon and Bowen Yang reunited on the comedy sketch show to lampoon high-profile political figures and corporate executives.",
+    "body": [
+      {
+        "h": "The Return of SNL Alums",
+        "p": [
+          "Saturday Night Live welcomed back popular former cast members Kate McKinnon and Bowen Yang for a memorable cold open sketch. The two comedians took center stage to recreate viral political and corporate moments that recently captured national attention.",
+          "Their appearance marked a celebrated return for performers known for memorable impressions, drawing strong reactions from studio audiences and viewers tuning in to the long-running late-night variety program."
+        ]
+      },
+      {
+        "h": "Targeting the Senate Testimony",
+        "p": [
+          "The sketch specifically focused on a high-stakes congressional hearing, targeting the recent appearance of a major tech executive before lawmakers. Bowen Yang stepped back into the role of Nvidia CEO Jensen Huang, reviving a character he had previously played on the show.",
+          "During the spoof, the character offered deadpan remarks regarding corporate management and leadership, channeling the heavily publicized congressional inquiries that took place on Capitol Hill earlier in the week."
+        ]
+      },
+      {
+        "h": "Elizabeth Warren and Jensen Huang Parodied",
+        "p": [
+          "Kate McKinnon delivered a standout impression of Senator Elizabeth Warren, bringing her signature high-energy comedic style to the political roasting. The sketch highlighted the intense questioning Warren directed at the tech executive during the Senate Banking Committee hearing.",
+          "Under oath, the real-life executive had faced sharp grilling concerning artificial intelligence chips and whether restricted technology had been smuggled to China. The comedy sketch amplified these dramatic exchanges into absurd comedic territory."
+        ]
+      },
+      {
+        "h": "Pop Culture References and Cameos",
+        "p": [
+          "True to Saturday Night Live tradition, the writers packed the cold open with a barrage of contemporary pop culture references. Characters made punchy remarks invoking video games, streaming television shows, and viral internet moments to keep the audience laughing.",
+          "The segment also featured a surprise cameo appearance by James Talarico, adding an extra layer of real-world political crossover to the late-night comedy routine."
+        ]
+      },
+      {
+        "h": "Behind the Congressional Hearing",
+        "p": [
+          "The sketch drew its primary inspiration from a genuine Senate Banking Committee hearing where lawmakers pressed tech leadership over chip security. The questioning zeroed in on how advanced processing units managed to slip past trade restrictions.",
+          "While the congressional inquiry dealt with serious matters of international trade and corporate oversight, the late-night program chose to lean heavily into the theatrical nature of political cross-examinations."
+        ]
+      },
+      {
+        "h": "Legacy of SNL Political Satire",
+        "p": [
+          "Saturday Night Live has a decades-long tradition of turning congressional testimonies and political confrontations into weekly comedy gold. Bringing back trusted former cast members like McKinnon and Yang ensures the show maintains its edge when tackling major news stories.",
+          "By pairing sharp impressions with current headlines, the program continues to influence public discourse around major corporate leaders and elected officials."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Former Saturday Night Live cast members Kate McKinnon and Bowen Yang returned to the sketch comedy show to parody a recent Senate Banking Committee hearing. The cold open featured Yang as Nvidia CEO Jensen Huang and McKinnon as Senator Elizabeth Warren, mocking intense questioning over artificial intelligence chips and trade security."
+        ]
+      }
+    ],
+    "facts": [
+      "Kate McKinnon and Bowen Yang returned to Saturday Night Live as alums.",
+      "Bowen Yang portrayed Jensen Huang.",
+      "Kate McKinnon portrayed Elizabeth Warren.",
+      "The sketch spoofed a Senate Banking Committee hearing that took place on a Thursday.",
+      "James Talarico made a cameo appearance on Saturday Night Live."
+    ],
+    "entities": {
+      "people": [
+        "Kate McKinnon",
+        "Bowen Yang",
+        "Jensen Huang",
+        "Elizabeth Warren",
+        "James Talarico",
+        "Donald Trump",
+        "Mia Goth",
+        "Shia LaBeouf",
+        "Thomas Markle"
+      ],
+      "titles": [
+        "Saturday Night Live",
+        "GTA VI",
+        "Hunting Wives"
+      ]
+    },
+    "keywords": [
+      "Jensen Huang SNL",
+      "Kate McKinnon Bowen Yang Saturday Night Live",
+      "Elizabeth Warren Senate testimony",
+      "Jensen Huang Chinese spy scandal"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/05/16by9/2026/12/06/051b334875a44f34aebb6a7b6edd6ec5_xl.png",
+        "caption": "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-06T07:56:45-08:00"
   }
 };

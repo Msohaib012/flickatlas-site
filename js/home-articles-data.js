@@ -42,6 +42,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 19:30:32 +0200"
   },
+  "987up3": {
+    "id": "987up3",
+    "type": "news",
+    "headline": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+    "dek": "The long-running network crime drama continues to pull massive numbers on streaming platforms, easily competing with newer episodic releases more than twenty years after its premiere.",
+    "entities": {
+      "people": [
+        "Emily Wickersham",
+        "Wilmer Valderamma",
+        "Mark Harmon",
+        "Sean Murray"
+      ],
+      "titles": [
+        "NCIS",
+        "Grey's Anatomy",
+        "Black Doves",
+        "The Good Daughter",
+        "NCIS: Origins"
+      ]
+    },
+    "keywords": [
+      "NCIS",
+      "NCIS streaming ratings",
+      "Nielsen streaming chart NCIS",
+      "NCIS November viewing minutes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/ncis-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 16:15:13 GMT"
+  },
   "1uuc0gz": {
     "id": "1uuc0gz",
     "type": "news",
@@ -79,6 +114,44 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 17:59:49 +0200"
+  },
+  "jdtf3w": {
+    "id": "jdtf3w",
+    "type": "news",
+    "headline": "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony",
+    "dek": "Former Saturday Night Live cast members Kate McKinnon and Bowen Yang reunited on the comedy sketch show to lampoon high-profile political figures and corporate executives.",
+    "entities": {
+      "people": [
+        "Kate McKinnon",
+        "Bowen Yang",
+        "Jensen Huang",
+        "Elizabeth Warren",
+        "James Talarico",
+        "Donald Trump",
+        "Mia Goth",
+        "Shia LaBeouf",
+        "Thomas Markle"
+      ],
+      "titles": [
+        "Saturday Night Live",
+        "GTA VI",
+        "Hunting Wives"
+      ]
+    },
+    "keywords": [
+      "Jensen Huang SNL",
+      "Kate McKinnon Bowen Yang Saturday Night Live",
+      "Elizabeth Warren Senate testimony",
+      "Jensen Huang Chinese spy scandal"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/05/16by9/2026/12/06/051b334875a44f34aebb6a7b6edd6ec5_xl.png",
+        "caption": "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2026-12-06T07:56:45-08:00"
   },
   "1py3rus": {
     "id": "1py3rus",
@@ -572,6 +645,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 12:27:10 +0000"
   },
+  "tvj2c6": {
+    "id": "tvj2c6",
+    "type": "news",
+    "headline": "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
+    "dek": "A source close to the project has exclusively clarified to Filmfare that Rajkumar Hirani's much-awaited sequel to 3 Idiots is very much on.",
+    "entities": {
+      "people": [
+        "Srijita Sen",
+        "Rajkumar Hirani",
+        "Akshay Kumar",
+        "Aamir Khan",
+        "R Madhavan",
+        "Sharman Joshi",
+        "Kareena Kapoor Khan",
+        "Boman Irani",
+        "Abhijat Joshi"
+      ],
+      "titles": [
+        "3 Idiots",
+        "3 Idiots 2",
+        "Lagan Laagi Re",
+        "Bigg Boss"
+      ]
+    },
+    "keywords": [
+      "3 Idiots sequel",
+      "Rajkumar Hirani",
+      "3 Idiots 2 shelved",
+      "Aamir Khan 3 Idiots"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-3-idiots-2-is-not-shelved-source-dismisses-reports-as-baseless1796558883.jpg",
+        "caption": "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-06T17:40:07+05:30"
+  },
   "1dmkmvy": {
     "id": "1dmkmvy",
     "type": "news",
@@ -695,6 +807,50 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 11:59:00 GMT"
+  },
+  "12slgoy": {
+    "id": "12slgoy",
+    "type": "news",
+    "headline": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
+    "dek": "Filmmaker Karan Johar took charge of weekend hosting duties on Bigg Boss Season 20 to announce the latest eliminations while Salman Khan stayed busy with film promotions.",
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Salman Khan",
+        "Mahhi Vinod Vij",
+        "Uditi Singh",
+        "Kushal Tanwar",
+        "Kanika Mann",
+        "Aamrapali Dubey",
+        "Yung DSA",
+        "Arishfa Khan",
+        "ScoutOP",
+        "Qazi Touqeer"
+      ],
+      "titles": [
+        "Bigg Boss",
+        "Maatrubhumi",
+        "Laagi Tujhse Lagan",
+        "C.I.D.",
+        "Aparichithan",
+        "Dushmani",
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Season 20",
+      "Karan Johar Bigg Boss",
+      "Mahhi Vinod Vij eviction",
+      "Maatrubhumi Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/karan1796558192.jpg",
+        "caption": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-06T17:28:18+05:30"
   },
   "62tnf6": {
     "id": "62tnf6",
@@ -4798,146 +4954,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 18:46:19 +0530"
-  },
-  "1i1empt": {
-    "id": "1i1empt",
-    "type": "news",
-    "headline": "Maatrubhumi Box Office Day 2: Salman Khan Starrer Earns ₹ 4.12 Crore",
-    "dek": "Salman Khan's latest action drama Maatrubhumi witnessed modest growth on its second day at the ticket windows, facing stiff competition from Shraddha Kapoor's Eetha.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Shraddha Kapoor",
-        "Apoorva Lakhia",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Prashant Tamang",
-        "Santanu Das"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Eetha",
-        "Antim",
-        "Sikandar"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi box office",
-      "Salman Khan Maatrubhumi",
-      "Maatrubhumi day 2 collection",
-      "Apoorva Lakhia film",
-      "Maatrubhumi collection"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Maatrabhumi_1796475468006_jv4g_1796475468159_UkpM_ee9aefbb-e08b-44ca-93e3-660ea97769d9_PwDX.jpg",
-        "caption": "Maatrubhumi Box Office Day 2: Salman Khan Starrer Earns ₹ 4.12 Crore",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 18:42:48 +0530"
-  },
-  "15pl6mv": {
-    "id": "15pl6mv",
-    "type": "news",
-    "headline": "Diljit Dosanjh Faces Child Protection Advisory Ahead of Lucknow Concert Over Songs and Stage Gear",
-    "dek": "Authorities in Lucknow issue a preventive advisory to event organizers regarding Punjabi singer Diljit Dosanjh's performance, flagging alcohol-themed tracks, his bullet belt, and stage interactions with children.",
-    "entities": {
-      "people": [
-        "Diljit Dosanjh",
-        "Dr Panditrao Dharenavar",
-        "Arpita Sarkar"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Diljit Dosanjh Lucknow concert",
-      "Diljit Dosanjh bullet belt",
-      "District Child Protection Unit Lucknow",
-      "Dr Panditrao Dharenavar"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156618250,thumbsize-143757,width-1280,height-720,resizemode-75/156618250.jpg",
-        "caption": "Diljit Dosanjh Faces Child Protection Advisory Ahead of Lucknow Concert Over Songs and Stage Gear",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T12:51:34Z"
-  },
-  "1et4sml": {
-    "id": "1et4sml",
-    "type": "news",
-    "headline": "The Magnificent Raiders of Dimension War One Heads to Theaters",
-    "dek": "Discover the latest updates surrounding the theatrical arrival of the upcoming sci-fi and fantasy feature The Magnificent Raiders of Dimension War One.",
-    "entities": {
-      "people": [
-        "Tom Greene",
-        "Tom Sizemore",
-        "Harry Stark",
-        "Robert LaSardo",
-        "Celine Alva",
-        "Daniel Baldwin",
-        "Tony Devon",
-        "Bai Ling",
-        "Terry Funk",
-        "Ciro Dapagio",
-        "Shane Wood",
-        "Emilio Difabio"
-      ],
-      "titles": [
-        "The Magnificent Raiders of Dimension War One"
-      ]
-    },
-    "keywords": [
-      "The Magnificent Raiders of Dimension War One",
-      "Tom Greene",
-      "Tom Sizemore",
-      "Daniel Baldwin"
-    ],
-    "images": [
-      {
-        "url": "https://images.justwatch.com/poster/321262172/s718/the-magnificent-raiders-of-dimension-war-one.jpg",
-        "caption": "The Magnificent Raiders of Dimension War One Heads to Theaters",
-        "source": "JustWatch"
-      }
-    ],
-    "published": "2026-12-05T12:51:34Z"
-  },
-  "1kf25o6": {
-    "id": "1kf25o6",
-    "type": "news",
-    "headline": "Salman Khan Appeals to Supreme Court Over Punjab and Haryana High Court Song Removal Order",
-    "dek": "Bollywood star Salman Khan and his production banner have taken their legal battle to the Supreme Court following a high court mandate to delete a controversial track from the newly released war drama.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Ashwani Kumar Mishra",
-        "Rohit Kapoor",
-        "Pandit Rao Dharennavar",
-        "Apoorva Lakhia",
-        "Tanmayi Savadi"
-      ],
-      "titles": [
-        "Maatrubhumi : May War Rest In Peace",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Supreme Court",
-      "Maatrubhumi Madirapan song",
-      "Punjab and Haryana High Court Maatrubhumi",
-      "Salman Khan Ventures Private Limited"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156616935,thumbsize-28618,width-1280,height-720,resizemode-75/156616935.jpg",
-        "caption": "Salman Khan Appeals to Supreme Court Over Punjab and Haryana High Court Song Removal Order",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T12:51:34Z"
   },
   "kr0128": {
     "id": "kr0128",
