@@ -84023,5 +84023,741 @@ window.FA_PUBLISHED = {
     "runtime": 84,
     "providers": [],
     "providers_wtw": []
+  },
+  "1842621": {
+    "id": 1842621,
+    "type": "movie",
+    "title": "Band of Brothers",
+    "poster_path": "/3hKovxLN5zeaBXITHtV0wBbWpxP.jpg",
+    "backdrop_path": "/pQPliohBrkXEpDbnBI5s9slf7ny.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.8322,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ml"
+    ],
+    "certification": "",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1847797": {
+    "id": 1847797,
+    "type": "movie",
+    "title": "Breaking Spencer Matthews",
+    "poster_path": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
+    "backdrop_path": "/7iPrMH9AuWQx6BW0XZXTIZebKDv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Spencer takes on the ultimate endurance challenge: seven Ironman-distance triathlons across all seven continents in 21 days. But this isn’t just a test of physical endurance. As his body breaks down, Spencer confronts his past, the loss of his brother, his relationship with alcohol and the persona he has spent years hiding behind. How far will he push himself?",
+    "industry": "world",
+    "popularity": 2.0054,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-04",
+    "date_kind": "release",
+    "runtime": 91,
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1861463": {
+    "id": 1861463,
+    "type": "movie",
+    "title": "Isack Hadjar, Le Facteur X",
+    "poster_path": "/AmoyPBICZWgKLf2u6hxRYI18qSM.jpg",
+    "backdrop_path": "/6cIklR9vQLzrsXJpmCTFXSuZgBF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3299,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-13",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1695521": {
+    "id": 1695521,
+    "type": "movie",
+    "title": "Enquanto Havia um Teatro",
+    "poster_path": "/rbG9aE34MdwuxcPtTmJX02yfttb.jpg",
+    "backdrop_path": "/ms4kz6NjodsKJiKWUZEeQze5VcU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.1431,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 5000,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "14",
+    "release_date": "2026-12-13",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1682716": {
+    "id": 1682716,
+    "type": "movie",
+    "title": "One Dad Please",
+    "poster_path": "/6T30NsHG3mIlMg108kHvnaZJtSG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.9922,
+    "original_language": "zh",
+    "origin_country": [
+      "TW"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "TW"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2026-12-13",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1530554": {
+    "id": 1530554,
+    "type": "movie",
+    "title": "Door to Nowhere",
+    "poster_path": "/p3k7TpiPgCIt4xqrd76PoV8BeXh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An expedition through the clash and symbiosis between civilization and its surroundings.",
+    "industry": "world",
+    "popularity": 0.0854,
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-13",
+    "date_kind": "release",
+    "runtime": 7,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1862035": {
+    "id": 1862035,
+    "type": "movie",
+    "title": "Battle Lines: The 1926 Army-Navy Game",
+    "poster_path": "/kKQUEuBPq2Za0BfoAQqVGLlmuSV.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Both teams were undefeated for the game. With a national title at stake, it ended in a 21-21 tie. Of the players on the field that day, 28 went on to become generals and admirals. Adding to the meaning of the showdown is that it was the first-ever sporting event at Chicago's Soldier Field, which was dedicated as a memorial to those who died in World War I.  By diving into archival footage, historical archives and personal accounts, the film presents a fresh view on the historic game and enduring legacy of the Army-Navy series. Many of the players in the 1926 game went on to serve in World War II. Many did not return home from the battlefields of Europe and the Pacific Theater.  But on that day 100 years ago at Soldier Field, they were college football players in pursuit of a championship, honoring those who came before them and embarking on a future of service to their nation that, for many, would require the ultimate sacrifice.",
+    "industry": "world",
+    "popularity": 0.0194,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "TV Movie"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-12",
+    "date_kind": "release",
+    "runtime": 42,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1811573": {
+    "id": 1811573,
+    "type": "movie",
+    "title": "Monochrome Stills",
+    "poster_path": "/bzCwjy35iiPVk7twvITJQ0J9FdI.jpg",
+    "backdrop_path": "/hnTxw0HXTJnCbreOz8a7TK2vG9Q.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the moments when trains pull into stations and fireworks fade into darkness, people use the camera shutter to measure the wrinkled edges of the world. All passing time falls asleep into a black hole, becoming a still, monochromatic mural. This film is composed entirely of still photographs. Through re-photographing a series of photos taken by chance, it traces the reappearance of light across their material surfaces, revisiting the memories held within the images.",
+    "industry": "world",
+    "popularity": 0.0059,
+    "original_language": "zh",
+    "origin_country": [
+      "TW"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "TW"
+    ],
+    "spoken_languages": [
+      "xx"
+    ],
+    "certification": "",
+    "release_date": "2026-12-12",
+    "date_kind": "festival",
+    "runtime": 15,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "157061": {
+    "id": 157061,
+    "type": "tv",
+    "title": "The Devil's Hour",
+    "poster_path": "/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+    "backdrop_path": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+    "vote_average": 7.2,
+    "vote_count": 353,
+    "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+    "industry": "world",
+    "popularity": 45.7905,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "H5CCF39hIVw",
+      "name": "Official Trailer A",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Drama"
+    ],
+    "tagline": "Time to face your fears.",
+    "status": "Ended",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2022-10-28",
+    "networks": [
+      "Prime Video"
+    ],
+    "number_of_seasons": 3,
+    "number_of_episodes": 16,
+    "channel": "Prime Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 6,
+        "air_date": "2022-10-28",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 5,
+        "air_date": "2024-10-18",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 5,
+        "air_date": "2026-12-04",
+        "name": "Season 3"
+      }
+    ],
+    "created_by": [
+      "Tom Moran"
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "72748": {
+    "id": 72748,
+    "type": "tv",
+    "title": "Strike",
+    "poster_path": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+    "backdrop_path": "/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+    "vote_average": 7.2,
+    "vote_count": 287,
+    "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+    "industry": "world",
+    "popularity": 24.2139,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": {
+      "key": "tM8TECB9GAk",
+      "name": "Official US Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2017-08-27",
+    "networks": [
+      "BBC One"
+    ],
+    "number_of_seasons": 7,
+    "number_of_episodes": 24,
+    "channel": "BBC One",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 3,
+        "air_date": "2017-08-27",
+        "name": "The Cuckoo's Calling"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 2,
+        "air_date": "2017-09-10",
+        "name": "The Silkworm"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 2,
+        "air_date": "2018-02-25",
+        "name": "Career of Evil"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 4,
+        "air_date": "2020-08-30",
+        "name": "Lethal White"
+      },
+      {
+        "season_number": 5,
+        "episode_count": 4,
+        "air_date": "2022-12-11",
+        "name": "Troubled Blood"
+      },
+      {
+        "season_number": 6,
+        "episode_count": 4,
+        "air_date": "2024-12-16",
+        "name": "The Ink Black Heart"
+      },
+      {
+        "season_number": 7,
+        "episode_count": 5,
+        "air_date": "2026-12-06",
+        "name": "The Running Grave"
+      }
+    ],
+    "created_by": [
+      "J.K. Rowling",
+      "Ben Richards",
+      "Tom Edge"
+    ],
+    "providers": [
+      {
+        "name": "Shahid VIP",
+        "logo_path": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Shahid VIP",
+        "logo_path": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1858048": {
+    "id": 1858048,
+    "type": "movie",
+    "title": "Saga of Love",
+    "poster_path": "/btGAUvnvPzDJOSY8t6B63lZUO3q.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Story begins In 1608, When Britishers arrived first time in India, a land of prosperity and riches, aptly called the \"Birds of Gold.\" There is a king whose kingdom's was on the edge of declination , Bic's the king was busy in his DEBAUCHEE",
+    "industry": "bollywood",
+    "popularity": 0.2019,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 161376,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-11-18",
+    "date_kind": "release",
+    "runtime": 125,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "340836": {
+    "id": 340836,
+    "type": "tv",
+    "title": "Dil Ki Bewafaiyaan",
+    "poster_path": "/iKYoXmDsdoN0dWccS6dkR1kR9wd.jpg",
+    "backdrop_path": "/7rFnJHEraRPwXjYoKUurobdjhM5.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Married to his best friend Janaki, Manav longs for the grand love story they never lived. Now in his forties, can he give their bond a romantic makeover?",
+    "industry": "bollywood",
+    "popularity": 1.3422,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-11-24",
+    "networks": [
+      "StarPlus"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "StarPlus",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 13,
+        "air_date": "2026-11-24",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Ekta Kapoor"
+    ],
+    "providers": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Hulu",
+        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1856656": {
+    "id": 1856656,
+    "type": "movie",
+    "title": "When Our Lip Colors Match",
+    "poster_path": "/rE6ZtJsjxcgQCDKFi2VWMnTxDZ9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "At 5 AM, two teleperformance workers, a woman returning home and a man moonlighting as a taxi rider, cross paths on a scooter, each resenting the roles society has assigned them in the same patriarchal world.",
+    "industry": "bollywood",
+    "popularity": 0.0988,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 1000,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-11-10",
+    "date_kind": "festival",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1852355": {
+    "id": 1852355,
+    "type": "movie",
+    "title": "Notice",
+    "poster_path": "/yEZr0GBWvt7hyQRNTRJ6MTETRB8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An ordinary family vs. a corrupt system: A battle fought with power, but won by truth.\" \"This story is an emotional drama that captures the struggle and pain of an ordinary man, showcasing a courageous journey that is truly motivational.",
+    "industry": "bollywood",
+    "popularity": 0.5455,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-06",
+    "source": "tmdb",
+    "budget": 757633,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-11-06",
+    "date_kind": "release",
+    "runtime": 103,
+    "providers": [],
+    "providers_wtw": []
   }
 };

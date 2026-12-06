@@ -108,6 +108,18 @@ window.FA_OTT = {
     {
       "date": "2026-12-04",
       "date_kind": "release",
+      "id": 1847797,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-04",
+      "date_kind": "release",
       "id": 1771556,
       "providers": [
         {
@@ -1332,6 +1344,18 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2026-11-24",
+      "date_kind": "release",
+      "id": 340836,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-11-24",
@@ -6956,6 +6980,22 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2022-10-28",
+      "date_kind": "release",
+      "id": 157061,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2022-09-29",
       "date_kind": "release",
       "id": 131488,
@@ -7155,6 +7195,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2017-08-27",
+      "date_kind": "release",
+      "id": 72748,
+      "providers": [
+        {
+          "logo_path": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png",
+          "name": "Shahid VIP"
         }
       ],
       "type": "tv"

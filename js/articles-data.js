@@ -355788,5 +355788,434 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 16:43:59 +0000"
+  },
+  "9quumr": {
+    "id": "9quumr",
+    "type": "news",
+    "headline": "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026",
+    "dek": "Bollywood actor Ranveer Singh made headlines at the Yas Marina Circuit during the 2026 Formula 1 Abu Dhabi Grand Prix weekend, where he met Rashmika Mandanna and chatted with Colombian singer J Balvin.",
+    "body": [
+      {
+        "h": "Star-Studded Presence at the Yas Marina Circuit",
+        "p": [
+          "Bollywood star Ranveer Singh traveled to Abu Dhabi to attend the highly anticipated 2026 Formula 1 Abu Dhabi Grand Prix weekend hosted at the Yas Marina Circuit. Serving actively as the official brand ambassador for Experience Abu Dhabi, the actor has frequently been spotted participating in high-profile regional tourism initiatives. His presence at the racing event drew considerable attention from fans and media alike as footage from the venue surfaced online through official social channels.",
+          "Visit Abu Dhabi's official Instagram handle published multiple video clips documenting the actor's interactions across the weekend. The content highlighted his energetic participation and enthusiastic mingling with fellow international artists and prominent Indian film stars who were also present to enjoy the racing spectacle."
+        ]
+      },
+      {
+        "h": "A Heartwarming Reunion With Rashmika Mandanna",
+        "p": [
+          "Among the notable moments captured on camera was a warm, friendly reunion between Ranveer Singh and actress Rashmika Mandanna. As the two stars bumped into each other at the bustling venue, Ranveer greeted her with an affectionate embrace, clearly delighted by the unexpected encounter.",
+          "For the occasion, Ranveer opted for a vibrant yellow jacket that stood out amidst the crowd, while Rashmika chose a sophisticated all-black ensemble that made a distinct fashion statement. The lighthearted exchange between the two prominent actors quickly gained traction among admirers across social media platforms."
+        ]
+      },
+      {
+        "h": "Bonding With International Music Star J Balvin",
+        "p": [
+          "Beyond his interactions with colleagues from the Indian film industry, Ranveer also spent time connecting with global musical talent at the Grand Prix. Another featured video clip captured the Bollywood actor engaged in a casual conversation with renowned Colombian singer J Balvin.",
+          "The two personalities were seen exchanging pleasantries and sharing a brief, cordial chat against the backdrop of the Formula 1 event. Such cross-cultural meetings highlight Ranveer's outgoing personality and his expanding presence across international entertainment circles."
+        ]
+      },
+      {
+        "h": "Current Professional Commitments for Rashmika Mandanna",
+        "p": [
+          "Rashmika Mandanna has been keeping exceptionally busy with her own diverse slate of film projects. The actress was previously seen sharing the screen in 'Ranabaali' alongside her husband, Vijay Deverakonda, drawing significant attention from regional cinema enthusiasts.",
+          "Looking ahead, she is gearing up to headline the upcoming movie 'Mysaa'. Although the project was initially slated for a theatrical rollout in November, its release schedule experienced a brief setback when makers opted to postpone it shortly before its planned premiere."
+        ]
+      },
+      {
+        "h": "Ranveer Singh's Tourism Campaigns and Upcoming Films",
+        "p": [
+          "Ranveer's association with the region extends past his current ambassador duties at the racing event. Last year, he and his wife, Deepika Padukone, starred together in a special Abu Dhabi tourism campaign advertisement that featured the couple engaging in a roleplay-themed dinner date to celebrate their wedding anniversary.",
+          "On the cinematic front, the actor is deeply immersed in shooting his next major feature film titled 'Pralay'. His professional schedule remains packed following a phenomenal period of career milestones."
+        ]
+      },
+      {
+        "h": "Reflecting on the Massive Success of 'Dhurandhar'",
+        "p": [
+          "The actor recently marked the one-year anniversary of his blockbuster feature 'Dhurandhar', which achieved unprecedented box office success upon its initial run. Directed by filmmaker Aditya Dhar, the action-heavy franchise consists of two main instalments titled 'Dhurandhar' and 'Dhurandhar The Revenge'.",
+          "Released three months apart, the first chapter arrived in December 2025, while its sequel reached cinema halls in March 2026. The expansive ensemble cast featured notable names such as Sara Arjun, Rakesh Bedi, Sanjay Dutt, Akshaye Khanna, and Arjun Rampal."
+        ]
+      },
+      {
+        "h": "Historic Milestones and Theatrical Re-Release Plans",
+        "p": [
+          "Together, the two installments of the franchise amassed over Rs 3,000 crore in worldwide ticket sales, cementing its status as the first film series to accomplish this historic global milestone. Furthermore, 'Dhurandhar The Revenge' earned widespread critical praise and shattered domestic records by becoming the first Bollywood feature to cross Rs 1,000 crore at the domestic box office.",
+          "To commemorate the original film's first anniversary, director Aditya Dhar and the production team have officially announced a special theatrical re-release for both movies. Fans will have the opportunity to experience 'Dhurandhar' and 'Dhurandhar The Revenge' back on the big screen starting March 19, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranveer Singh attended the 2026 Formula 1 Abu Dhabi Grand Prix weekend as an Experience Abu Dhabi brand ambassador, where he hugged Rashmika Mandanna and chatted with J Balvin. Meanwhile, Rashmika awaits the release of 'Mysaa', and Ranveer is currently filming 'Pralay' following the massive global success and upcoming March 2027 theatrical re-release of his 'Dhurandhar' franchise."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranveer Singh attended the 2026 Formula 1 Abu Dhabi Grand Prix weekend at the Yas Marina Circuit as a brand ambassador for Experience Abu Dhabi.",
+      "Rashmika Mandanna was last seen in 'Ranabaali' with Vijay Deverakonda and will next star in 'Mysaa'.",
+      "Ranveer Singh and Deepika Padukone starred in an Abu Dhabi tourism campaign advertisement last year.",
+      "Ranveer Singh is currently shooting for his upcoming film 'Pralay'.",
+      "The 'Dhurandhar' franchise directed by Aditya Dhar consists of 'Dhurandhar' (released December 2025) and 'Dhurandhar The Revenge' (released March 2026).",
+      "The two 'Dhurandhar' films grossed over Rs 3,000 crore worldwide.",
+      "'Dhurandhar The Revenge' crossed Rs 1,000 crore at the domestic box office.",
+      "Both 'Dhurandhar' and 'Dhurandhar The Revenge' are scheduled for a theatrical re-release on March 19, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Rashmika Mandanna",
+        "J Balvin",
+        "Vijay Deverakonda",
+        "Deepika Padukone",
+        "Aditya Dhar",
+        "Sara Arjun",
+        "Rakesh Bedi",
+        "Sanjay Dutt",
+        "Akshaye Khanna",
+        "Arjun Rampal"
+      ],
+      "titles": [
+        "Ranabaali",
+        "Mysaa",
+        "Pralay",
+        "Dhurandhar",
+        "Dhurandhar The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ranveer Singh Abu Dhabi F1",
+      "Rashmika Mandanna Mysaa",
+      "Dhurandhar re-release date",
+      "Ranveer Singh Dhurandhar franchise"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136506954,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T23:22:09+05:30"
+  },
+  "93nv1q": {
+    "id": "93nv1q",
+    "type": "news",
+    "headline": "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
+    "dek": "Director Shawn Levy reveals that a much-discussed moment in the Star Wars: Starfighter teaser trailer was improvised on set by Ryan Gosling.",
+    "body": [
+      {
+        "h": "The Unscripted Trailer Moment",
+        "p": [
+          "The teaser trailer for Star Wars: Starfighter has introduced fans to pilot Kade Auberon and offered a glimpse of the galaxy following the events of The Rise of Skywalker. Among the footage, an unseen figure wielding a red lightsaber is also shown.",
+          "However, a specific gesture by Ryan Gosling grabbing his pants quickly sparked widespread social media discussions. Director Shawn Levy confirmed that this surprising action was entirely absent from the final script."
+        ]
+      },
+      {
+        "h": "Director Shawn Levy Confirms Improv",
+        "p": [
+          "In an interview with Variety, Shawn Levy explained that the moment happened naturally while shooting the scene. Gosling was deeply inhabiting the character of Kade Auberon at the time.",
+          "Levy decided to keep the take because it felt authentic to the character. Both the filmmaker and the star believe in making spontaneous discoveries on set even after the script has been locked."
+        ]
+      },
+      {
+        "h": "Breaking Away From Traditional Rules",
+        "p": [
+          "Levy acknowledged that the improvised gesture departs from conventional Star Wars movie rules. Yet, he emphasized that the primary goal for Starfighter is a character-first narrative.",
+          "While mythology and legacy matter, the defining DNA of the film remains rooted in individual characters. This focus allows for organic moments that might otherwise have been excluded."
+        ]
+      },
+      {
+        "h": "Early Collaboration and Trust",
+        "p": [
+          "The creative trust between Levy and Gosling was established before the actor officially signed on. Alongside writer Jonathan Tropper, Levy met with Gosling for meals to informally discuss the story.",
+          "These initial brainstorming sessions yielded ideas that eventually made it into the script. That preparation is why Gosling agreed to join the project so quickly."
+        ]
+      },
+      {
+        "h": "Record-Breaking Viewership",
+        "p": [
+          "The marketing campaign has benefited immensely from both the script and Gosling's improvised moment. Star Wars: Starfighter broke an all-time Lucasfilm record by garnering 126 million views in just 24 hours.",
+          "This figure surpassed the previous record-holder, The Last Jedi, which had accumulated 120 million views in the same timeframe."
+        ]
+      },
+      {
+        "h": "A Different Kind of Star Wars",
+        "p": [
+          "Beyond view counts, Levy noted that the film differs from past franchise entries by exploring a new timeline and fresh characters. It relies less heavily on familiar iconography than its predecessors.",
+          "Connections to the past remain through elements like lightsabers and an Imperial crest. However, prioritizing new concepts has successfully helped the movie stand out."
+        ]
+      },
+      {
+        "h": "Cast and Future Projects",
+        "p": [
+          "The film features an extensive cast surrounding Gosling, including Flynn Gray, Matt Smith, Mia Goth, Amy Adams, Dave Bautista, Aaron Pierre, Daniel Ings, Jamael Westman, and Simon Bird. Gray, Smith, Goth, Adams, and Bautista all appear in the teaser.",
+          "Following Starfighter, Levy, Gosling, and Tropper are confirmed to reunite for Marvel's Ghost Rider movie, slated for release on July 28, 2028."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Shawn Levy confirmed that Ryan Gosling's viral pants-grabbing gesture in the Star Wars: Starfighter teaser trailer was completely unscripted and improvised on set. The character-driven film also broke Lucasfilm records with 126 million views in its first 24 hours ahead of its May 28 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Ryan Gosling plays pilot Kade Auberon in Star Wars: Starfighter.",
+      "The teaser trailer received 126 million views in 24 hours.",
+      "The Last Jedi previously held the Lucasfilm record with 120 million views.",
+      "Star Wars: Starfighter releases in theaters on May 28.",
+      "Shawn Levy directed the movie and co-created the script with Jonathan Tropper.",
+      "The cast includes Flynn Gray, Matt Smith, Mia Goth, Amy Adams, Dave Bautista, Aaron Pierre, Daniel Ings, Jamael Westman, and Simon Bird.",
+      "The trio will reunite for a Marvel Ghost Rider movie slated for July 28, 2028.",
+      "Shawn Levy directed Deadpool and Wolverine, which grossed $1.338 billion worldwide."
+    ],
+    "entities": {
+      "people": [
+        "Ryan Gosling",
+        "Shawn Levy",
+        "Jonathan Tropper",
+        "Flynn Gray",
+        "Matt Smith",
+        "Mia Goth",
+        "Amy Adams",
+        "Dave Bautista",
+        "Aaron Pierre",
+        "Daniel Ings",
+        "Jamael Westman",
+        "Simon Bird",
+        "Kathleen Kennedy"
+      ],
+      "titles": [
+        "Star Wars: Starfighter",
+        "Star Wars",
+        "The Rise of Skywalker",
+        "The Last Jedi",
+        "Ghost Rider",
+        "Deadpool and Wolverine"
+      ]
+    },
+    "keywords": [
+      "Star Wars Starfighter trailer",
+      "Ryan Gosling Kade Auberon",
+      "Shawn Levy Star Wars",
+      "Star Wars Starfighter viral moment"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/star-wars-starfighter-ryan-gosling-kade-auberon-thumbnail.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 18:47:04 GMT"
+  },
+  "13eay86": {
+    "id": "13eay86",
+    "type": "news",
+    "headline": "Vrushakarma Crosses $750K in North America on Day 3",
+    "dek": "Naga Chaitanya's supernatural mystery thriller Vrushakarma has surpassed the $750,000 mark in North America during its opening weekend.",
+    "body": [
+      {
+        "h": "North American Box Office Milestone",
+        "p": [
+          "The theatrical run of Vrushakarma in overseas territories has achieved a notable milestone as its North American gross surpasses the $750,000 mark. The production team confirmed this achievement through social media updates as the film progresses through its opening weekend.",
+          "North America has quickly established itself as one of the primary international markets for the Telugu release. Trade trackers and fans are closely monitoring the numbers as the collection figures continue to climb."
+        ]
+      },
+      {
+        "h": "Release Timeline and Schedule",
+        "p": [
+          "Vrushakarma had its worldwide theatrical release on December 4, 2026, welcoming audiences across domestic and international screens. Sunday, December 6, marks the third day of its theatrical run.",
+          "With the weekend currently underway, the upcoming weekday collections will determine how well the film sustains its initial momentum in overseas territories following this strong start."
+        ]
+      },
+      {
+        "h": "Cast and Character Details",
+        "p": [
+          "The supernatural mystery thriller features Naga Chaitanya in the lead role, anchoring the narrative as an archaeologist caught in a high-stakes conflict. The ensemble cast also includes Meenakshi Chaudhary, Jayaram, and Sparsh Shrivastava.",
+          "The project holds special significance as it marks the Telugu film debut of Sparsh Shrivastava. Additional supporting performances are delivered by Baby Kiara Khanna and Satya."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline follows an archaeologist who gets entangled in a perilous struggle involving destiny and malevolent forces. An impending apocalypse forms the shadowy backdrop against which the narrative unfolds.",
+          "Blending supernatural elements with mystery, the central character must confront extraordinary dangers that threaten the survival of the world."
+        ]
+      },
+      {
+        "h": "Direction and Creative Team",
+        "p": [
+          "Karthik Varma Dandu directed Vrushakarma and developed the story in collaboration with Sukumar. The technical crew features B. Ajaneesh Loknath as the composer for the film's music.",
+          "Ragul D. Herian managed the cinematography, Navin Nooli served as the editor, and Sri Nagendra Tangala took charge as the production designer."
+        ]
+      },
+      {
+        "h": "Production and Backing",
+        "p": [
+          "The feature was jointly produced by B. V. S. N. Prasad and Sukumar. Production duties were carried out under the banners of Sri Venkateswara Cine Chitra and Sukumar Writings.",
+          "The collaborative effort behind the production brought together notable creators from the industry to mount the supernatural thriller on a grand scale."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's supernatural mystery thriller Vrushakarma has crossed $750,000 in North American box office grosses by its third day of release on December 6, 2026. Directed by Karthik Varma Dandu and produced jointly by B. V. S. N. Prasad and Sukumar, the film continues its worldwide theatrical run following its December 4 premiere."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma crossed the $750,000 mark in North America.",
+      "The film was released worldwide on December 4, 2026.",
+      "Sunday, December 6, 2026, marks the third day of release.",
+      "Naga Chaitanya stars in the lead role.",
+      "Karthik Varma Dandu directed the film and developed the story with Sukumar.",
+      "B. V. S. N. Prasad and Sukumar jointly produced the film under Sri Venkateswara Cine Chitra and Sukumar Writings."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Karthik Varma Dandu",
+        "Sukumar",
+        "Meenakshi Chaudhary",
+        "Jayaram",
+        "Sparsh Shrivastava",
+        "Baby Kiara Khanna",
+        "Satya",
+        "B. V. S. N. Prasad",
+        "B. Ajaneesh Loknath",
+        "Ragul D. Herian",
+        "Navin Nooli",
+        "Sri Nagendra Tangala"
+      ],
+      "titles": [
+        "Vrushakarma"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma film",
+      "Naga Chaitanya Vrushakarma",
+      "Vrushakarma box office collection",
+      "Vrushakarma North America gross"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/vrushakarma-35741796581588.jpg",
+        "caption": "Vrushakarma Crosses $750K in North America on Day 3",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 00:17:53 +0530"
+  },
+  "1usqtyh": {
+    "id": "1usqtyh",
+    "type": "news",
+    "headline": "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
+    "dek": "Arjun Das and Sanchana Natarajan's Tamil psychological crime thriller John Doe is reportedly heading to Netflix following its theatrical run.",
+    "body": [
+      {
+        "h": "Theatrical Origins and Premiere Date",
+        "p": [
+          "The Tamil psychological crime thriller John Doe made its initial appearance on the big screen on November 13, 2026. Directed by Madhumita, the film quickly drew attention for its unique blend of crime investigation and psychological tension.",
+          "Audiences who missed the theatrical run have been eagerly tracking updates on when and where the feature would become available for home viewing."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Focus",
+        "p": [
+          "The story unfolds against the backdrop of the Kerala-Tamil Nadu border, where a police officer takes on a challenging case with minimal evidence. Relying primarily on instinct, the investigator pieces together clues while facing mounting uncertainty.",
+          "As the case progresses, the narrative shifts inward, forcing the protagonist to confront unresolved elements from his own past. The core mystery challenges his self-confidence and explores the intense mental strain placed on investigators."
+        ]
+      },
+      {
+        "h": "Cast and Character Lineup",
+        "p": [
+          "Arjun Das anchors the project in the lead role, delivering a performance that drives the psychological tone of the mystery. He is joined by Sanchana Natarajan as part of the primary cast.",
+          "The supporting ensemble features several notable names including Srishti, Anupama Kumar, Archana Chandhoke, Badava Gopi, Zaara Vineet Chandhoke, and Niirav S."
+        ]
+      },
+      {
+        "h": "Direction and Production Team",
+        "p": [
+          "Madhumita spearheaded the project as writer and director, while also crafting the story and screenplay alongside Nicholas Chevaillier. Production duties were managed by Prasad Devineni and Shobu Yarlagadda.",
+          "Kishore Kedari and Madhumita contributed as co-producers, and Sowmya Sharma served as the creative producer to oversee the realization of the film's vision."
+        ]
+      },
+      {
+        "h": "Technical and Creative Crew",
+        "p": [
+          "The film's atmospheric soundscapes and score were crafted by music composer Mujeeb Majeed, with additional musical contributions by The Artist 404. Preetha Jayaraman ISC managed cinematography, and Vijay Venkataramanan handled editing tasks.",
+          "Production design was spearheaded by Ashwini Kale, while costume design was managed by Priya Karan and Priya Harie. Stunt choreography was executed by Dinesh Subbarayan and Action Sandhosh."
+        ]
+      },
+      {
+        "h": "Expected OTT Streaming Details",
+        "p": [
+          "Reports indicate that John Doe is anticipated to begin streaming on Netflix starting December 11, 2026. Industry sources suggest the digital version will launch across five languages including Tamil, Telugu, Kannada, Malayalam, and Hindi.",
+          "Despite widespread reports regarding the streaming date and language options, Netflix and the film's production team have yet to issue an official confirmation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Tamil psychological crime thriller John Doe, starring Arjun Das and Sanchana Natarajan, is reportedly scheduled for a Netflix streaming premiere on December 11, 2026, in five languages. While official confirmation from the makers and the platform is still pending, the film continues to generate interest following its November theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "John Doe theatrical debut date: November 13, 2026",
+      "Reported Netflix streaming date: December 11, 2026",
+      "Director: Madhumita",
+      "Lead actors: Arjun Das and Sanchana Natarajan"
+    ],
+    "entities": {
+      "people": [
+        "Arjun Das",
+        "Sanchana Natarajan",
+        "Madhumita",
+        "Srishti",
+        "Anupama Kumar",
+        "Archana Chandhoke",
+        "Badava Gopi",
+        "Zaara Vineet Chandhoke",
+        "Niirav S",
+        "Nicholas Chevaillier",
+        "Prasad Devineni",
+        "Shobu Yarlagadda",
+        "Kishore Kedari",
+        "Sowmya Sharma",
+        "Mujeeb Majeed",
+        "Preetha Jayaraman ISC",
+        "Vijay Venkataramanan",
+        "Ashwini Kale",
+        "Priya Karan",
+        "Priya Harie",
+        "Dinesh Subbarayan",
+        "Action Sandhosh",
+        "Athul Krishna S",
+        "Sinoy Joseph",
+        "Prasath Somasekar",
+        "Mesala Ramarao"
+      ],
+      "titles": [
+        "John Doe"
+      ]
+    },
+    "keywords": [
+      "John Doe film",
+      "Arjun Doe OTT release",
+      "John Doe Netflix",
+      "Sanchana Natarajan John Doe",
+      "Madhumita film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/johndoe-75721796581018.jpg",
+        "caption": "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 23:47:40 +0530"
   }
 };

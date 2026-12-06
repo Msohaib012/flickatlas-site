@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T20:49:12Z",
-    "run_id": "47567555430",
-    "status": "success",
-    "checked": {
-     "candidates": 198,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Former Top Gear Stig Paul Rees questioned safety before Freddie Flintoff crash",
-      "Kashmera on patching up with Sunita Ahuja after 14 years",
-      "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
-      "For Karen Gillan’s Latest Jumanji Look, She Ditched The Shorts For Sheer Pants",
-      "For The Record, I Still Hate That Luke Skywalker Rumor About Ryan Gosling's Star Wars Movie",
-      "Forget ‘Silo,’ This 7-Part Sci-Fi Series Is Now Surging on Streaming",
-      "What Makes Walker Scobell Such a Good Percy Jackson",
-      "Netflix’s 10-Part Action Miniseries Is So Good, You’ll Binge It In One Weekend",
-      "Christian Bale’s Stellar Psychological Thriller Is Officially Streaming for Free",
-      "Marvel’s New Wolverine Officially Arrives In 3 Days",
-      "Invincible Got Nothing On The Best Animated Superhero Show Of All Time",
-      "Rockstar Gaming Universe: How GTA, Red Dead, & Manhunt Are Connected",
-      "Resident Evil Veronica Gets Official Update Fans Have Been Waiting For",
-      "Sean Bean’s Returning Amazon Fantasy Series Gets Major Filming Update From Star",
-      "Pokémon TCG Officially Reveals 3 New Releases For February 2027",
-      "Casting Mike Flanagan’s Dark Tower Show: All 6 Main Roles",
-      "Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar’s Original Song Category",
-      "As Oscar Shortlist Voting Looms, the Academy Music Branch Digs Into Original Scores That Use a Wide Range of Sounds and Techniques",
-      "Cypriot Writer-Director Myrsini Aristidou On Her “Very Personal” Debut Feature ‘Hold Onto Me’ – Contenders International",
-      "Moshe Rosenthal Unveils Reverse Coming-Out Story At Heart Of LBGT Family Drama In Israeli Oscar Entry ‘Tell Me Everything’ – Contenders International"
-     ],
-     "updated": [],
-     "count": 188,
-     "detail": "198 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T21:51:57Z",
     "run_id": "47573447569",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "264 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T20:49:55Z",
-    "run_id": "47567555430",
+    "run_at": "2026-12-06T18:51:54Z",
+    "run_id": "47687712056",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 378,
+     "detail": "RSS/Atom items across 137 sources; 17 source(s) errored"
     },
     "changed": {
      "added": [
-      "Mayan Box Office Day 2: Jayasurya Starrer Nets Rs 5.95 Crore Following Steady Weekend Run",
-      "Mother of Kiena Dawes campaigns for new law following tragic domestic abuse suicide",
-      "Spider-Man: Beyond the Spider-Verse Trailer Teased: Release Date, Cast, Plot Details And IMAX Milestone Revealed",
-      "Divya Dutta Opens Up About Living Alone at 49, Building Two Crore-Worth Homes, and Her Views on Marriage"
+      "Vrushakarma North America Box Office Collection Day 3 Update: Naga Chaitanya's Film Crosses $750K Gross",
+      "John Doe OTT Release Date Update: When And Where To Watch Arjun Das And Sanchana Natarajan's Film Online",
+      "Mayan Box Office Collection Day 4 Prediction: Jayasurya's Film Eyes ₹35 Crore Worldwide Opening Weekend",
+      "Behemoth Box Office: Pedro Pascal’s Film Has A Massive Mountain To Climb To Break Even After A Weak Opening",
+      "Harry Potter: 3 Things HBO Is Changing In The New Harry Potter Series From The Movie",
+      "Ranveer hugs Rashmika, bonds with J Balvin at Abu Dhabi F1 Grand Prix 2026",
+      "Amitabh Bachchan stopped Rajinikanth, Chiranjeevi from joining politics",
+      "Ramayana box office collection day 32: Even after a month of release, Ranbir Kapoor film earns as much as Salman Khan’s Maatrubhumi",
+      "Ranveer Singh gives Rashmika Mandanna a hug, bonds with singer J Balvin at F1 Abu Dhabi Grand Prix",
+      "article apologise or resign javed akhtar takes a swipe at gautam gambhir for insulting gavaskar 3164021",
+      "article ibrahim ali khan reveals he wears hearing aids in koffee with karan season 9 promo 3164034",
+      "article kareena kapoor brings out her fur coat as she begins packing for winter holidays 3164045",
+      "article ahead of sons wedding rahul and priyanka gandhi to visit kheer bhawani shrine in kashmir 3164074",
+      "article india rejects pakistans baseless allegations over balochistan attack tells islamabad to address internal failures 3164075",
+      "article mistreating women mps pm modi slams congress over calling dmk traitor for backing delimitation bill 3164070",
+      "article rahul gandhi betrayed india bloc bihar rjd chief says lop incapable of leading alliance 3164071",
+      "article verdict of ladakhs gen z rahul gandhi hails congress victory in hill council municipal polls 3164073",
+      "How To Watch Strike: The Running Grave Online And Stream Season 7 Of JK Rowling Crime Drama For Free",
+      "The Hunger Games’ Strong Box Office Run Continues, But I Have One Big Question",
+      "We’d Love To See Florence Pugh As A 007 Villain, And Bond 26’s Director Just Weighed In"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 311,
+     "detail": "331 stories, 1 duplicates removed, 47 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:52:41Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026",
+      "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
+      "Vrushakarma Crosses $750K in North America on Day 3",
+      "John Doe OTT Release Date And Streaming Details: Everything You Need To Know"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T20:49:55Z",
-    "run_id": "47567555430",
-    "status": "success",
-    "checked": {
-     "candidates": 555,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 552, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 559, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T20:52:17Z",
-    "run_id": "47567555430",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T18:52:41Z",
+    "run_id": "47687712056",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 566,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 563, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2442,27 +2425,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:52:15Z",
-    "run_id": "47567555430",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T18:53:32Z",
+    "run_id": "47687712056",
     "status": "success",
     "checked": {
-     "candidates": 820,
-     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 783 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2876,19 +2858,27 @@
      "detail": "+0 new rows, 6 updated rows, 786 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:53:28Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": {
+     "candidates": 826,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,32 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:52:16Z",
-    "run_id": "47567555430",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Mayan Box Office Day 2: Jayasurya Starrer Nets Rs 5.95 Crore Following Steady Weekend Run",
-      "Mother of Kiena Dawes campaigns for new law following tragic domestic abuse suicide",
-      "Spider-Man: Beyond the Spider-Verse Trailer Teased: Release Date, Cast, Plot Details And IMAX Milestone Revealed",
-      "Divya Dutta Opens Up About Living Alone at 49, Building Two Crore-Worth Homes, and Her Views on Marriage"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3673,19 +3650,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:53:31Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
+      "Vrushakarma Crosses $750K in North America on Day 3",
+      "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
+      "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3950,19 +3940,19 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4238,31 +4228,59 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:49:54Z",
-    "run_id": "47567555430",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T18:52:19Z",
+    "run_id": "47687712056",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 188 still unprocessed; today by category: movies 13/6, tv_dramas 11/4, episodes 0/2, box_office 15/6, celebrities_events 20/5, upcoming_releases 8/4, ott_streaming 8/4, trailers 3/3, awards 5/2, music_ost 2/2, viral 3/2"
+     "candidates": 520,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 40,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 46,
+      "pk_movies": 14
+     },
+     "picked": 16,
+     "skipped": 2,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Mayan Box Office Day 2: Jayasurya Starrer Nets Rs 5.95 Crore Following Steady Weekend Run",
-      "Mother of Kiena Dawes campaigns for new law following tragic domestic abuse suicide",
-      "Spider-Man: Beyond the Spider-Verse Trailer Teased: Release Date, Cast, Plot Details And IMAX Milestone Revealed",
-      "Divya Dutta Opens Up About Living Alone at 49, Building Two Crore-Worth Homes, and Her Views on Marriage"
+      "Band of Brothers (1842621)",
+      "Breaking Spencer Matthews (1847797)",
+      "Isack Hadjar, Le Facteur X (1861463)",
+      "Enquanto Havia um Teatro (1695521)",
+      "One Dad Please (1682716)",
+      "Door to Nowhere (1530554)",
+      "Battle Lines: The 1926 Army-Navy Game (1862035)",
+      "Monochrome Stills (1811573)",
+      "The Devil's Hour (157061)",
+      "Strike (72748)",
+      "Saga of Love (1858048)",
+      "Dil Ki Bewafaiyaan (340836)",
+      "When Our Lip Colors Match (1856656)",
+      "Notice (1852355)"
      ],
      "updated": [],
-     "count": 4
+     "count": 14
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4763,19 +4781,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:52:40Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 311 still unprocessed; today by category: movies 12/6, tv_dramas 14/4, episodes 0/2, box_office 14/6, celebrities_events 15/5, upcoming_releases 9/4, ott_streaming 9/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026",
+      "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
+      "Vrushakarma Crosses $750K in North America on Day 3",
+      "John Doe OTT Release Date And Streaming Details: Everything You Need To Know"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5082,24 +5112,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 374,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5439,24 +5464,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 429,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5796,19 +5821,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6053,19 +6083,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 82,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6300,19 +6335,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6595,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6848,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7090,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7351,6 +7386,16 @@
     "category": "Trending News",
     "run_at": "2026-12-06T18:08:28Z",
     "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7895,16 +7940,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-05T22:13:20Z",
     "run_id": "47573447569",
     "status": "skipped",
@@ -8136,19 +8171,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 53,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:52:26Z",
-    "run_id": "47567555430",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8378,8 +8418,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:53:43Z",
+    "run_id": "47687712056",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-06T18:08:28Z"
+ "updated_at": "2026-12-06T18:53:43Z"
 }

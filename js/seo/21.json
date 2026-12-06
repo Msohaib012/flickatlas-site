@@ -1,6 +1,6 @@
 {
  "bucket": "21",
- "count": 107,
+ "count": 109,
  "titles": {
   "movie:1010821": {
    "d": "Groot Takes a Bath (2022): Animation/Family film. Story: Everybody needs some alone time to relax and wash up… See cast and TMDB rating 7.1/10.",
@@ -2201,6 +2201,62 @@
    "t": "Camembert (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1695521": {
+   "d": "Enquanto Havia um Teatro (2026): Documentary film. See cast, budget $5.0k, and release date 13 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/ms4kz6NjodsKJiKWUZEeQze5VcU.jpg",
+   "industry": "world",
+   "k": "Enquanto Havia um Teatro, Enquanto Havia um Teatro movie, Enquanto Havia um Teatro cast, Enquanto Havia um Teatro story, Enquanto Havia um Teatro box office collection, Enquanto Havia um Teatro budget, Enquanto Havia um Teatro review, Enquanto Havia um Teatro rating, Enquanto Havia um Teatro release date, Enquanto Havia um Teatro Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Sandra Modesto"
+     },
+     {
+      "@type": "Person",
+      "name": "Marcos Felipe"
+     },
+     {
+      "@type": "Person",
+      "name": "Lucas Bêda"
+     },
+     {
+      "@type": "Person",
+      "name": "Verônica Gentilin"
+     },
+     {
+      "@type": "Person",
+      "name": "Pedro das Oliveiras"
+     }
+    ],
+    "description": "Enquanto Havia um Teatro (2026): Documentary film. See cast, budget $5.0k, and release date 13 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Vitor Ballaben"
+     }
+    ],
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/ms4kz6NjodsKJiKWUZEeQze5VcU.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1695521",
+    "name": "Enquanto Havia um Teatro",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-13"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1695521"
+   },
+   "modified": "",
+   "published": "2026-12-06",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Enquanto Havia um Teatro (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 13 December 2026</li><li>Director: Vitor Ballaben</li><li>Genres: Documentary</li><li>Certification: 14</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Budget: $5.0k</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Sandra Modesto as Self</li><li>Marcos Felipe as Self</li><li>Lucas Bêda as Self</li><li>Verônica Gentilin as Self</li><li>Pedro das Oliveiras as Self</li><li>Leo Akio as Self</li><li>Virginia Iglesias as Self</li><li>Isabelle Iglesias as Self</li><li>Paloma Dantas as Self</li><li>Cris Rocha as Self</li></ul>\n</article>",
+   "t": "Enquanto Havia um Teatro (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1699721": {
    "d": "Psycho (2026): Thriller film. Story: A psychological thriller exploring the fragile… See cast, budget $800.0k, review 9.5/10, and release date 27 May 2026.",
    "img": "https://image.tmdb.org/t/p/w500/mJuiQlIOf4RFw6L4zLdyfWBkggP.jpg",
@@ -2985,6 +3041,59 @@
    "published": "2026-11-19",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Herdeiros da Cota (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 November 2026</li><li>Director: Vitória Ferreira da Silva</li><li>Genres: Drama, Documentary</li><li>Certification: L</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li></ul>\n<h2>Top cast</h2>\n<ul><li>Genivaldo Barbosa Souza as Genivaldo</li><li>Nelson dos Santos as Nelson</li><li>Aline Aparecida S. Souza Gonçalves as Aline</li><li>Cleide Souza Evangelista as Cleide</li><li>José Pedro Araújo Silva as Pedrinho</li><li>Dulcinéa Ribeiro dos Santos as Dulcinéa</li><li>Alisson Camillo de Souza as Alisson</li><li>Francisco Leite da Silva as Bigode</li></ul>\n</article>",
    "t": "Herdeiros da Cota (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1842621": {
+   "d": "Band of Brothers (2026): Drama/Thriller film. See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/pQPliohBrkXEpDbnBI5s9slf7ny.jpg",
+   "industry": "bollywood",
+   "k": "Band of Brothers, Band of Brothers movie, Band of Brothers cast, Band of Brothers story, Band of Brothers box office collection, Band of Brothers budget, Band of Brothers review, Band of Brothers rating, Band of Brothers release date, Band of Brothers Drama, Band of Brothers Thriller, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Roshan Basheer"
+     },
+     {
+      "@type": "Person",
+      "name": "Baiju V.K."
+     },
+     {
+      "@type": "Person",
+      "name": "Rahul Rajagopal"
+     },
+     {
+      "@type": "Person",
+      "name": "Sajeev Khan"
+     }
+    ],
+    "description": "Band of Brothers (2026): Drama/Thriller film. See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Bijoy Punnoli Iruppatil"
+     }
+    ],
+    "genre": [
+     "Drama",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/pQPliohBrkXEpDbnBI5s9slf7ny.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1842621",
+    "name": "Band of Brothers",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1842621"
+   },
+   "modified": "",
+   "published": "2026-12-06",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Band of Brothers (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Bijoy Punnoli Iruppatil</li><li>Genres: Drama, Thriller</li><li>Original language: Malayalam</li><li>Spoken languages: Malayalam</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Roshan Basheer</li><li>Baiju V.K.</li><li>Rahul Rajagopal</li><li>Sajeev Khan</li></ul>\n</article>",
+   "t": "Band of Brothers (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:20421": {
