@@ -352779,5 +352779,385 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 10:24:47 +0000"
+  },
+  "qzy0ep": {
+    "id": "qzy0ep",
+    "type": "news",
+    "headline": "Road House 2 Release Date Confirmed by Amazon MGM as Jake Gyllenhaal Returns",
+    "dek": "Amazon MGM has officially set a premiere date for the upcoming action sequel starring Jake Gyllenhaal, which is scheduled to land on Prime Video.",
+    "body": [
+      {
+        "h": "Release Date and Streaming Home",
+        "p": [
+          "Amazon MGM has officially confirmed when audiences can expect the high-octane sequel Road House 2 to debut on its streaming platform. The upcoming film is scheduled to arrive exclusively on Prime Video next year, with the official launch date locked in for Wednesday 31 March 2027.",
+          "This upcoming project serves as a direct follow-up to the 2024 film, which itself functioned as a remake of the 1989 classic that originally starred Patrick Swayze. Fans of the previous streaming hit will soon be able to dive back into the action-packed world crafted by the studio."
+        ]
+      },
+      {
+        "h": "Cast and Character Details",
+        "p": [
+          "Jake Gyllenhaal will officially reprise his starring role as the former UFC fighter named Dalton. The narrative will once again anchor itself around his intense physical presence and combat skills.",
+          "In addition to Gyllenhaal's return, the sequel expands its ensemble with several notable new cast members. The fresh faces joining the production include Dave Bautista, Leila George, Peter Sarsgaard, and Rob Delaney."
+        ]
+      },
+      {
+        "h": "Plot and Global Scale",
+        "p": [
+          "An official plot synopsis indicates that the narrative kicks off when a desperate plea from a former lover, played by Leila George, sends Dalton across the globe. He is tasked with tracking down his former mentor and her father, portrayed by Dave Bautista.",
+          "This mission ultimately pulls Dalton straight into a lethal underground tournament where survival is the only governing rule. Promotional descriptions and remarks from the lead actor tease that the storyline is bigger, more brutal, and significantly more personal than its predecessor."
+        ]
+      },
+      {
+        "h": "Behind the Camera Changes",
+        "p": [
+          "The creative team behind the lens has undergone notable adjustments since the previous installment. Ilya Naishuller, known for his work on Nobody, has taken over the director's chair, replacing Doug Liman.",
+          "Interestingly, the prolific filmmaker Guy Ritchie was initially attached to direct the sequel. However, Ritchie exited the project just a couple of months before principal photography was scheduled to begin, leading to Naishuller's appointment."
+        ]
+      },
+      {
+        "h": "First Look at CCXP Brazil",
+        "p": [
+          "The official release date announcement was first revealed to fans at the CCXP convention held in Brazil. Attendees at the event were treated to exclusive first-look footage showcasing the opening eight minutes of the movie.",
+          "Speaking directly to the convention crowd, Jake Gyllenhaal described the upcoming feature as bigger and bolder, featuring more fights, less clothing, and a touch of romance. He also highlighted its international scope."
+        ]
+      },
+      {
+        "h": "Expanding Beyond the Florida Keys",
+        "p": [
+          "While the 2024 remake kept much of its action contained within the Florida Keys, the sequel is set to take characters across international boundaries. Gyllenhaal noted during his convention appearance that the story leaves Glass Key entirely.",
+          "According to the star, the narrative travels first to Alaska before moving outside of the United States altogether to visit the Mediterranean, setting up a truly global adventure."
+        ]
+      },
+      {
+        "h": "Context and Predecessor Reception",
+        "p": [
+          "The 2024 predecessor arrived amid some controversy regarding its distribution model, as original director Doug Liman publicly criticized Amazon for bypassing a traditional theatrical release. Despite those distribution debates and a mixed critical reception resulting in a 59 percent score on Rotten Tomatoes from 207 reviews, the film found a substantial audience on streaming.",
+          "With a confirmed premiere date now in place, Amazon MGM is moving forward with high expectations for this full-throttle adrenaline rush, bringing the franchise back to Prime Video screens."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM has confirmed that Road House 2 will premiere on Prime Video on Wednesday 31 March 2027. Jake Gyllenhaal returns as Dalton alongside new cast members including Dave Bautista, Leila George, Peter Sarsgaard, and Rob Delaney under the direction of Ilya Naishuller.",
+          "The sequel takes the action globally from Alaska to the Mediterranean, with the release date details and first-look footage having been revealed at the CCXP convention in Brazil."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon MGM announced the release date of Road House 2 as Wednesday 31 March 2027.",
+      "The film will premiere on Prime Video.",
+      "Jake Gyllenhaal reprises his role as former UFC fighter Dalton.",
+      "New cast members include Dave Bautista, Leila George, Peter Sarsgaard, and Rob Delaney.",
+      "Ilya Naishuller is the director of Road House 2, taking over from Doug Liman.",
+      "Guy Ritchie was initially attached to direct the sequel before exiting.",
+      "The release date and first eight minutes of footage were revealed at the CCXP convention in Brazil.",
+      "The 2024 predecessor holds a Rotten Tomatoes score of 59 percent from 207 reviews."
+    ],
+    "entities": {
+      "people": [
+        "Jake Gyllenhaal",
+        "Patrick Swayze",
+        "Dave Bautista",
+        "Leila George",
+        "Peter Sarsgaard",
+        "Rob Delaney",
+        "Ilya Naishuller",
+        "Doug Liman",
+        "Guy Ritchie"
+      ],
+      "titles": [
+        "Road House 2",
+        "Road House",
+        "Nobody"
+      ]
+    },
+    "keywords": [
+      "Road House 2 release date",
+      "Jake Gyllenhaal Road House 2",
+      "Prime Video Road House sequel",
+      "Dave Bautista Road House 2"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2024/01/Roadhouse-1cdd8f2.jpg?resize=1200%2C630",
+        "caption": "Road House 2 Release Date Confirmed by Amazon MGM as Jake Gyllenhaal Returns",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 11:59:00 GMT"
+  },
+  "iea09x": {
+    "id": "iea09x",
+    "type": "news",
+    "headline": "Prakash Raj Faces Egg-Throwing Incident in Telangana Following Public Seminar",
+    "dek": "Actor Prakash Raj's car was allegedly targeted with eggs in Kothagudem, Telangana, after he attended an All India Lawyers Union seminar, prompting police intervention and subsequent arrests.",
+    "body": [
+      {
+        "h": "Unexpected Confrontation in Kothagudem",
+        "p": [
+          "Renowned actor Prakash Raj found himself at the center of an unexpected commotion in Telangana's Kothagudem district. While traveling after a public event, his moving automobile was allegedly targeted with raw eggs by a group of demonstrators. Although the projectiles missed the vehicle entirely, the situation escalated quickly enough to warrant immediate security measures from local law enforcement officials present at the scene.",
+          "The actor, recognized for his extensive work in cinema including his role in Singham, was safely escorted away from the volatile location. Police acted swiftly to ensure he suffered no injuries and could depart without further hindrance, preventing a minor disruption from turning into a major physical confrontation."
+        ]
+      },
+      {
+        "h": "Protest Details and Slogans Raised",
+        "p": [
+          "According to reports from news agency ANI, the hostile gathering attempted to physically block the path of the actor's vehicle as it navigated the roads of Kothagudem, situated roughly 270 kilometers away from Hyderabad. Protesters hurled eggs while chanting loud 'Go Back' slogans.",
+          "Eyewitness accounts and initial reports indicate that the demonstration was organized as a direct expression of disapproval regarding the actor's recent public commentary. Despite the aggressive posturing and vocal opposition, the security detail managed the crowd effectively, keeping the actor out of harm's way."
+        ]
+      },
+      {
+        "h": "Police Intervention and Custody",
+        "p": [
+          "Local authorities in Kothagudem confirmed that multiple individuals involved in the obstruction and egg-throwing incident were taken into custody shortly after the event unfolded. Police officials stated that a formal case would be registered against the detained protesters.",
+          "An official investigation has been initiated to identify every participant in the demonstration and determine their exact roles. Further legal consequences are anticipated as the inquiry progresses and authorities review the evidence collected from the scene."
+        ]
+      },
+      {
+        "h": "Seminar Context and Background",
+        "p": [
+          "The unsettling episode occurred immediately after Prakash Raj finished addressing an audience at a seminar organized by the All India Lawyers Union. Public appearances by the actor frequently draw significant attention, and this particular gathering served as the immediate backdrop for the day's tensions.",
+          "While the seminar itself focused on legal discussions, the demonstrators outside were reportedly reacting to wider political and social opinions the actor had voiced publicly just days prior to his arrival in Kothagudem."
+        ]
+      },
+      {
+        "h": "Controversial Remarks on Delimitation",
+        "p": [
+          "The hostility faced by the actor is widely believed to stem from contentious remarks he made on November 30 regarding the proposed parliamentary delimitation exercise. During that prior public engagement, Prakash Raj openly criticized the plan to expand the Lok Sabha's seating capacity from 543 to 850 members.",
+          "His commentary raised serious questions about the timing of the legislative proposal and its potential to disrupt India's federal framework. He specifically argued that southern states could be structurally disadvantaged despite successfully managing population control initiatives, remarks that sparked considerable public debate."
+        ]
+      },
+      {
+        "h": "Public Reaction and Safety Measures",
+        "p": [
+          "The incident in Kothagudem highlights the growing friction between public figures voicing strong political opinions and various regional groups reacting to those stances. Security protocols were immediately tightened around the visiting actor to neutralize any ongoing threats.",
+          "Law enforcement continues to monitor the situation closely to maintain public order and prevent retaliatory actions from either supporters or critics of the actor in the region."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Prakash Raj's car was targeted with eggs by protesters chanting slogans in Kothagudem, Telangana, while he was leaving an All India Lawyers Union seminar. The actor escaped uninjured and was safely escorted away by police, who subsequently detained several individuals and launched an investigation following his recent controversial remarks on the Lok Sabha delimitation exercise."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor Prakash Raj's car was targeted with eggs in Kothagudem, Telangana.",
+      "The incident happened on Saturday, December 6, 2026.",
+      "Kothagudem is about 270 km from Hyderabad.",
+      "The actor was returning from an All India Lawyers Union seminar.",
+      "Prakash Raj previously made remarks on the proposed delimitation exercise on November 30.",
+      "The delimitation move involves enhancing Lok Sabha power from 543 to 850 seats."
+    ],
+    "entities": {
+      "people": [
+        "Prakash Raj"
+      ],
+      "titles": [
+        "Singham"
+      ]
+    },
+    "keywords": [
+      "Prakash Raj",
+      "Kothagudem",
+      "All India Lawyers Union",
+      "Prakash Raj car egg attack",
+      "Telangana seminar"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136497670,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Prakash Raj Faces Egg-Throwing Incident in Telangana Following Public Seminar",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T16:15:26+05:30"
+  },
+  "62tnf6": {
+    "id": "62tnf6",
+    "type": "news",
+    "headline": "Jensen Ackles and Aya Cash Return for The Boys Prequel Series Vought Rising",
+    "dek": "Prime Video drops the first trailer and posters for the 1950s-set prequel series Vought Rising, starring returning franchise actors Jensen Ackles and Aya Cash.",
+    "body": [
+      {
+        "h": "Return to The Boys Universe",
+        "p": [
+          "Prime Video is preparing to expand its hit superhero franchise by taking audiences back to the roots of its most infamous corporation. The streaming platform announced the upcoming arrival of a brand new prequel series titled Vought Rising, designed to explore the hidden beginnings of the mega-corporation.",
+          "Fans tuning into Brazil's CCXP convention received an exclusive early look at the project when returning cast members took the stage. The event served as the official launchpad for the first promotional trailer and a set of promotional posters for the series."
+        ]
+      },
+      {
+        "h": "Setting and Plot Details",
+        "p": [
+          "The narrative shifts the timeline back to the 1950s, detailing the early history and hidden motives behind Vought. Structured as a twisted murder mystery, the plot centers heavily on the initial exploits of Soldier Boy alongside the calculating maneuvers of Stormfront, who operates under the name Clara Vought during this era.",
+          "Opposing these powerful figures is a group of resourceful and heavily outgunned ordinary humans. This underground resistance finds itself tangled in a gritty, violent, and action-oriented narrative filled with the infamous substance Compound V."
+        ]
+      },
+      {
+        "h": "Starring Cast and Characters",
+        "p": [
+          "Jensen Ackles and Aya Cash reprise their respective roles as Soldier Boy and Stormfront, leading the ensemble cast of the upcoming prequel. Their characters' complex dynamic forms the narrative core of the project.",
+          "The broader supporting lineup features Mason Dye portraying Bombsight, Will Hochman as Torpedo, and KiKi Layne stepping into the role of Alice. Additional cast members include Jorden Myrie as Kenneth, Nicolo Pasetti as Fredrick Vought, Elizabeth Posey as Private Angel, Brian J. Smith as Joe, and Ricky Staffieri as Gordy."
+        ]
+      },
+      {
+        "h": "Release Schedule and Availability",
+        "p": [
+          "Viewers eager to dive into the origins of the superhero monopoly will not have to wait much longer. Prime Video has locked in the official global premiere date for the streaming series.",
+          "The complete rollout will begin on March 3rd, 2027, making the prequel accessible exclusively through the platform for subscribers worldwide."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video revealed the first trailer and posters for the 1950s prequel series Vought Rising at Brazil's CCXP convention. Starring Jensen Ackles and Aya Cash, the murder mystery explores the origins of Vought and is scheduled to premiere on March 3rd, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Vought Rising is a prequel series to The Boys",
+      "The series is set in the 1950s",
+      "Jensen Ackles stars as Soldier Boy",
+      "Aya Cash stars as Clara Vought, also known as Stormfront",
+      "The cast includes Mason Dye, Will Hochman, KiKi Layne, Jorden Myrie, Nicolo Pasetti, Elizabeth Posey, Brian J. Smith, and Ricky Staffieri",
+      "The premiere date is March 3rd, 2027",
+      "The trailer and posters were unveiled at Brazil's CCXP convention"
+    ],
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri"
+      ],
+      "titles": [
+        "The Boys",
+        "Vought Rising"
+      ]
+    },
+    "keywords": [
+      "Vought Rising trailer",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash The Boys prequel",
+      "Vought Rising release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/vought-rising-1.jpg",
+        "caption": "Jensen Ackles and Aya Cash Return for The Boys Prequel Series Vought Rising",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 11:42:52 +0000"
+  },
+  "r94dq9": {
+    "id": "r94dq9",
+    "type": "news",
+    "headline": "Maatrubhumi Worldwide Box Office Collection Day 2: Salman Khan's Film Struggles To Cross ₹25 Crore, Leads Shraddha Kapoor's Movie By A Narrow Margin",
+    "dek": "Salman Khan's war drama Maatrubhumi has had a sluggish opening weekend at the box office, barely crossing the ₹23 crore mark globally by its second day and maintaining a razor-thin lead over Shraddha Kapoor's Eetha.",
+    "body": [
+      {
+        "h": "Opening Weekend Struggles",
+        "p": [
+          "The theatrical run of Maatrubhumi : May War Rest in Peace has experienced a notably sluggish start, failing to demonstrate the robust momentum typically associated with major holiday or event releases. Following its arrival in cinemas on December 4, the war drama met with mixed responses from both professional reviewers and general audiences. Despite entering its first Saturday, the production failed to record any notable upward trajectory in ticket sales.",
+          "Industry trackers noted that the numbers coming out of theatres have proven to be quite modest, especially considering the massive star power attached to the project. The feature has found itself locked in a competitive box office race, managing to stay slightly ahead of rival releases globally while lagging behind domestically."
+        ]
+      },
+      {
+        "h": "Domestic and Overseas Earnings Breakdown",
+        "p": [
+          "According to tracking data from Sacnilk, the feature brought in ₹6.75 crore net across domestic cinema halls on its opening day. The subsequent day brought a very marginal improvement, adding ₹7 crore to the domestic ledger and raising the total domestic net earnings to ₹13.75 crore.",
+          "On the international front, the production generated ₹3 crore on its second day alone, accumulating an overseas gross of ₹6.75 crore up to that point. Combining the domestic net and international receipts placed the overall worldwide gross earnings at ₹23.10 crore by the end of its second day in theatres."
+        ]
+      },
+      {
+        "h": "Comparison With Past Releases",
+        "p": [
+          "The current figures represent a notable underperformance when evaluated against earlier cinematic outings headlined by the same leading actor. Past projects such as Sikandar and Kisi Ka Bhai Kisi Jaan, despite receiving criticism for their own underwhelming commercial performances, still managed significantly higher early yields.",
+          "By their respective second days, Sikandar had accumulated ₹95.71 crore worldwide, while Kisi Ka Bhai Kisi Jaan had reached ₹67.71 crore globally. In sharp contrast, the latest release has struggled to clear even the ₹25 crore threshold globally within the same timeframe."
+        ]
+      },
+      {
+        "h": "Clash With Rival Features",
+        "p": [
+          "Despite its slow commercial takeoff, the film continues to maintain a narrow advantage over competing titles in the marketplace. Specifically, it holds a slight edge over Shraddha Kapoor's competing feature, Eetha, which has registered a worldwide gross collection of ₹22.30 crore.",
+          "The margin separating the two competing productions remains remarkably tight, highlighting a fiercely contested box office window where neither project has managed to pull away decisively with runaway ticket sales."
+        ]
+      },
+      {
+        "h": "Premise and Cast Details",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi draws its narrative inspiration from the 2020 military confrontation in the Galwan Valley involving Indian and Chinese armed forces. The storyline serves as a dramatic exploration of modern border tensions and military sacrifice.",
+          "The ensemble cast features Salman Khan in the primary protagonist role alongside Chitrangada Singh, Anoop Bikram Shahi, and Zeyn Shaw. The project also marks the final screen appearance of Prashant Tamang following his passing in January 2026."
+        ]
+      },
+      {
+        "h": "Music Controversy and Release Adjustments",
+        "p": [
+          "Ahead of its theatrical run, the production drew scrutiny over the inclusion of specific musical numbers such as Teri Sexy Beauty and Madirapan. Addressing these concerns during a promotional trailer launch, the lead actor defended the creative choices, asserting that the context within the narrative would become clear once audiences viewed the movie, noting that the tracks appear during sequences where soldiers and officers honor their spouses.",
+          "The makers also adjusted the theatrical calendar multiple times before locking in the December date. Initial discussions considered slots on November 20 and November 27, but the release was postponed after visual effects issues were spotted during a screening. Additionally, the lead actor mentioned extending an apology to fellow star Shraddha Kapoor upon realizing their projects would launch concurrently."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi opened to mixed reviews on December 4, grossing ₹23.10 crore worldwide by its second day. Despite trailing domestically, the film holds a narrow global lead over Shraddha Kapoor's Eetha."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi released in theatres on December 4.",
+      "Day 1 domestic collection was ₹6.75 crore.",
+      "Day 2 domestic collection was ₹7 crore.",
+      "Total domestic net collection reached ₹13.75 crore.",
+      "Day 2 overseas collection was ₹3 crore.",
+      "Total overseas gross collection reached ₹6.75 crore.",
+      "Worldwide gross collection reached ₹23.10 crore by day 2.",
+      "Sikandar collected ₹95.71 crore worldwide by its second day.",
+      "Kisi Ka Bhai Kisi Jaan collected ₹67.71 crore worldwide by its second day.",
+      "Eetha collected ₹22.30 crore worldwide.",
+      "Prashant Tamang died in January 2026."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Apoorva Lakhia",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Maatrubhumi : May War Rest in Peace",
+        "Eetha",
+        "Sikandar",
+        "Kisi Ka Bhai Kisi Jaan",
+        "Teri Sexy Beauty",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi film",
+      "Maatrubhumi day 2 collection",
+      "Maatrubhumi versus Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Salman_Maatrubumi__1796554145055_msWx_1796554145158_ueIo_c3dffc09-c54c-47f4-b520-001c788d017d_gCuA.png",
+        "caption": "Maatrubhumi Worldwide Box Office Collection Day 2: Salman Khan's Film Struggles To Cross ₹25 Crore, Leads Shraddha Kapoo",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 16:29:46 +0530"
   }
 };

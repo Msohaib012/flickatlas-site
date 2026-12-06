@@ -463,10 +463,10 @@
    "collection_inr_cr": 0.02,
    "date": "2026-12-06",
    "day": 53,
-   "occupancy_pct": 26.3,
-   "shows": 14,
+   "occupancy_pct": 21.9,
+   "shows": 21,
    "source": "filmynewsnetwork",
-   "tickets": 860
+   "tickets": 999
   }
  ],
  "1269325": [
@@ -1050,10 +1050,10 @@
    "collection_inr_cr": 0.0,
    "date": "2026-12-06",
    "day": 66,
-   "occupancy_pct": 3.6,
-   "shows": 1,
+   "occupancy_pct": 7.6,
+   "shows": 2,
    "source": "filmynewsnetwork",
-   "tickets": 3
+   "tickets": 10
   }
  ],
  "1375156": [
@@ -1969,6 +1969,15 @@
    "shows": 5,
    "source": "filmynewsnetwork",
    "tickets": 3
+  },
+  {
+   "collection_inr_cr": 0.0,
+   "date": "2026-12-06",
+   "day": 52,
+   "occupancy_pct": 0.8,
+   "shows": 5,
+   "source": "filmynewsnetwork",
+   "tickets": 2
   }
  ],
  "1785611": [
