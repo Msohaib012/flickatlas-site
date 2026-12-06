@@ -349970,5 +349970,408 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-06T04:52:18Z"
+  },
+  "1cfbuvv": {
+    "id": "1cfbuvv",
+    "type": "news",
+    "headline": "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
+    "dek": "Ranbir Kapoor's epic mythological feature Ramayana continues its strong theatrical run into its fifth week, closing in on major box office records.",
+    "body": [
+      {
+        "h": "Continued Momentum in Week Five",
+        "p": [
+          "The mythological epic Ramayana Part 1 has defied expectations by maintaining substantial earnings even during its fifth week at domestic theaters. Despite facing fresh competition from new Friday releases such as Eetha and Maatrubhumi, the feature experienced a significant surge in ticket sales on its thirty-first day.",
+          "Industry trackers noted a robust weekend boost driven by an almost ninety-seven percent jump on the fifth Saturday compared to the previous day. Playing across 3449 shows throughout India, the production demonstrated that audiences are still turning out in large numbers over a month after its initial theatrical debut."
+        ]
+      },
+      {
+        "h": "Day 31 Box Office Numbers",
+        "p": [
+          "On the fifth Saturday, corresponding to December 5, 2026, the feature brought in 6.3 crore at the domestic box office. This figure marked a sharp doubling of revenues from the fifth Friday, which had yielded 3.2 crore.",
+          "With these latest additions, the cumulative domestic net collection for the film reached an impressive 1091.17 crore after thirty-one days in release, cementing its status as one of the most commercially successful ventures in recent cinema history."
+        ]
+      },
+      {
+        "h": "Week-Wise Collection Journey",
+        "p": [
+          "The journey to this massive total has been marked by stellar weekly holds across the country. The picture began its commercial run with a historic 580.98 crore during an extended eight-day Week 1.",
+          "Following that staggering opening, the feature collected 318 crore in Week 2, 122.88 crore in Week 3, and 59.81 crore in Week 4, before transitioning into its fifth week with steady daily figures."
+        ]
+      },
+      {
+        "h": "Chasing the All-Time Record",
+        "p": [
+          "At present, the highest-grossing Bollywood film of all time is Dhurandhar 2, which finished its lifetime run with a monumental 1186.32 crore at the box office. Ranbir Kapoor's starrer sits just behind that peak at 1091.17 crore.",
+          "This leaves the mythological epic exactly 95.15 crore short of overtaking Dhurandhar 2 and seizing the ultimate crown as the highest-grossing Bollywood feature ever released."
+        ]
+      },
+      {
+        "h": "The Millennial HGOTY Rivalry",
+        "p": [
+          "Beyond the all-time ranking, the film is central to a fierce battle for the Highest Grosser Of The Year title among millennial Bollywood actors. Ranbir Kapoor and Ranveer Singh are currently locked in a tie with two HGOTY titles each.",
+          "Ranbir previously secured the designation with Sanju in 2018 at 341.22 crore and Brahmastra Part 1 in 2022 at 268 crore. Meanwhile, Ranveer claimed the crown through Dhurandhar at 894.49 crore and its sequel Dhurandhar 2 at 1186.32 crore."
+        ]
+      },
+      {
+        "h": "The Hattrick Potential",
+        "p": [
+          "If Ramayana successfully overcomes the remaining 95.15 crore gap against Dhurandhar 2, its leading man will achieve a historic hat-trick of HGOTY records.",
+          "Securing this milestone would establish an unprecedented throne among millennial actors, granting the star a third yearly top-grosser victory."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana Part 1 recorded a strong Saturday jump on its thirty-first day in theaters, bringing its total domestic net collection to 1091.17 crore. The feature remains 95.15 crore away from surpassing Dhurandhar 2 to become the highest-grossing Bollywood film of all time while fueling a competitive race for millennial actor supremacy."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana Part 1 earned 6.3 crore on Day 31, which was December 5, 2026.",
+      "The cumulative domestic net collection after 31 days is 1091.17 crore.",
+      "Dhurandhar 2 holds the highest-grossing Bollywood film record with 1186.32 crore.",
+      "Week 1 collection was 580.98 crore over 8 days.",
+      "Week 2 collection was 318 crore.",
+      "Week 3 collection was 122.88 crore.",
+      "Week 4 collection was 59.81 crore.",
+      "Day 30 collection was 3.2 crore.",
+      "Sanju earned 341.22 crore in 2018.",
+      "Brahmastra Part 1 earned 268 crore in 2022.",
+      "Dhurandhar earned 894.49 crore."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Ranveer Singh"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana Part 1",
+        "Dhurandhar 2",
+        "Dhurandhar",
+        "Sanju",
+        "Brahmastra Part 1",
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ranbir Kapoor Ramayana",
+      "Ramayana Day 31 collection",
+      "Ramayana vs Dhurandhar 2"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-box-office-day-31-ranbir-kapoor-is-still-95-15-crore-away-from-hattrick-hgoty-record-ultimate-throne-amongst-millennial-actors.jpg",
+        "caption": "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 05:42:10 +0000"
+  },
+  "u7232a": {
+    "id": "u7232a",
+    "type": "news",
+    "headline": "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
+    "dek": "Fans of the Crave hit series receive thrilling news as author Rachel Reid announces that production for subsequent seasons has officially concluded.",
+    "body": [
+      {
+        "h": "Author Reveals Production Milestone",
+        "p": [
+          "Followers of the hit streaming show received a major update regarding its future when the original book author shared news about the upcoming episodes. During a recent public appearance, the creator behind the source material confirmed that production for the upcoming installments has completely wrapped up.",
+          "The announcement brought forth a mix of strong emotions for the writer, who described the conclusion of the shoot as both sweet and melancholic. This milestone marks a significant step forward for the popular program as it prepares for its eventual return to screens."
+        ]
+      },
+      {
+        "h": "Back-to-Back Shoot Strategy",
+        "p": [
+          "The production schedule for the hit hockey romance series was structured uniquely to handle multiple batches of content simultaneously. Industry reports previously indicated that the creative team planned to shoot the sophomore and junior installments consecutively.",
+          "In addition to the main runs, the ambitious production slate also incorporated a standalone holiday special. This comprehensive approach allowed the cast and crew to streamline filming across an intensive block of work in Canada."
+        ]
+      },
+      {
+        "h": "Source Material and Direction",
+        "p": [
+          "The trajectory of the upcoming episodes draws heavily from established literary works within the broader franchise. Specifically, the narrative for the second run utilizes the author's acclaimed novel titled The Long Game.",
+          "Behind the scenes, Jacob Tierney steers the adaptation as the creative force for the Crave Original series. Production officially kicked off in August, setting the stage for the expansive multi-season rollout."
+        ]
+      },
+      {
+        "h": "Cast Wrap Updates",
+        "p": [
+          "Cast members have also been sharing milestones regarding their individual involvement in the massive production. Recently, actor Sophie Nélisse confirmed that she had officially finished her work on the series.",
+          "The performer portrays movie star Rose Landry in the drama, adding depth to the sprawling ensemble. Her confirmation of wrapping arrived just ahead of the broader production completion announcement."
+        ]
+      },
+      {
+        "h": "Expanding Ensemble for Upcoming Runs",
+        "p": [
+          "The television adaptation boasts a heavily expanded roster of performers joining the established leads for the next phases. A large wave of casting announcements brought several prominent names into the fold.",
+          "The growing lineup features Justice Smith, Charlie Gillespie, Daniel Diemer, Shaheen Jafargholi, Emily Hampshire, and Edvin Ryding. Additional cast members include Robert Naylor, Sabrina Jalees, Priyanka, Brendan Morgan, David Tomlinson, Gerry Dee, Michelle Mylett, Lauren Chan, and Nick Stahl."
+        ]
+      },
+      {
+        "h": "Release Timeline and Expectations",
+        "p": [
+          "With production now finalized, anticipation continues to build among the fan community as they await the next chapter of the story. Followers have taken to social media to celebrate the completion of the shoot.",
+          "The upcoming episodes are currently slated to make their official premiere in the spring of 2027. This gives the post-production team ample time to polish the extensive footage captured during the back-to-back blocks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Author Rachel Reid announced during a festival appearance that filming for subsequent seasons of the Crave series Heated Rivalry has finished. The show filmed multiple runs and a special back to back, featuring a large ensemble cast led by Jacob Tierney with a premiere expected in spring 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Rachel Reid announced that seasons 2 and 3 of Heated Rivalry finished filming.",
+      "The announcement was made at the Love After Reading Festival in Paris on December 5, 2026.",
+      "Season 2 is based on Rachel Reid's book The Long Game.",
+      "Production on Season 2 began in Canada in August.",
+      "Sophie Nélisse plays movie star Rose Landry.",
+      "Season 2 is set to premiere in spring 2027.",
+      "Jacob Tierney is the director of the Crave Original series."
+    ],
+    "entities": {
+      "people": [
+        "Rachel Reid",
+        "Sophie Nélisse",
+        "Jacob Tierney",
+        "Justice Smith",
+        "Charlie Gillespie",
+        "Daniel Diemer",
+        "Shaheen Jafargholi",
+        "Emily Hampshire",
+        "Edvin Ryding",
+        "Robert Naylor",
+        "Sabrina Jalees",
+        "Priyanka",
+        "Brendan Morgan",
+        "David Tomlinson",
+        "Gerry Dee",
+        "Michelle Mylett",
+        "Lauren Chan",
+        "Nick Stahl",
+        "Connor Storrie",
+        "Hudson Williams"
+      ],
+      "titles": [
+        "Heated Rivalry",
+        "Game Changer",
+        "The Long Game"
+      ]
+    },
+    "keywords": [
+      "Heated Rivalry Season 2",
+      "Rachel Reid Heated Rivalry",
+      "Heated Rivalry finished filming",
+      "Sophie Nélisse Heated Rivalry",
+      "Jacob Tierney Crave series"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2025/12/Heated_Rivalry_1-2.jpg?w=1024",
+        "caption": "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 05:25:16 +0000"
+  },
+  "4zfp1c": {
+    "id": "4zfp1c",
+    "type": "news",
+    "headline": "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
+    "dek": "The grand return of the Asia Artist Awards to Taiwan has triggered unprecedented transit milestones and surging accommodation costs.",
+    "body": [
+      {
+        "h": "Transit Milestone Reached",
+        "p": [
+          "The arrival of the Asia Artist Awards in Taiwan prompted an extraordinary surge in public transportation utilization across Kaohsiung. Local transit authorities reported an immense passenger volume on the metropolitan subway network during the opening day of the festivities.",
+          "This massive influx of commuters propelled the daily transit tally to extraordinary heights, eclipsing previous benchmarks established by massive international music acts visiting the region just weeks prior."
+        ]
+      },
+      {
+        "h": "Consecutive Hosting Honors",
+        "p": [
+          "This year marks a historic milestone for the prestigious entertainment celebration, returning to the Kaohsiung National Stadium for a second consecutive year. Such back-to-back hosting duties in the same international destination represent a first for the organization.",
+          "Furthermore, the celebration expanded its traditional format into a multi-day spectacle, accommodating tens of thousands of enthusiastic supporters and dozens of performing artists hailing from Korea, Japan, and Taiwan."
+        ]
+      },
+      {
+        "h": "Surging Accommodation Costs",
+        "p": [
+          "The massive influx of international and domestic attendees placed immense pressure on the local hospitality infrastructure throughout central Kaohsiung. Accommodations experienced near-total occupancy rates for the duration of the weekend festivities.",
+          "As a result of this unprecedented demand, standard double rooms saw their baseline tariffs double in price, shifting from normal weekend rates to significantly higher figures across participating properties."
+        ]
+      },
+      {
+        "h": "Economic Boost for Local Vendors",
+        "p": [
+          "Beyond standard lodging and transit, surrounding commercial districts and food hubs enjoyed remarkable financial gains. Popular local night markets witnessed substantial percentage jumps in commercial turnover as concertgoers flocked to the stalls after the main program.",
+          "Municipal authorities facilitated these consumer interactions by distributing special promotional vouchers to event ticket holders, encouraging spending across hundreds of registered neighborhood shops and food vendors."
+        ]
+      },
+      {
+        "h": "Citywide Tourism Impact",
+        "p": [
+          "The regional administration has increasingly leaned into large-scale entertainment events as a primary driver for regional commerce and visitor engagement. Recent historical metrics highlight millions of travelers flocking to the area over preceding years.",
+          "These large cultural gatherings continue to generate substantial economic output for the municipality, cementing its reputation as a premier destination for major international ceremonies."
+        ]
+      },
+      {
+        "h": "Operational Adjustments",
+        "p": [
+          "To manage the overwhelming crowds descending upon the venues and transit arteries, local operators deployed additional personnel across the subway grid. Train frequencies were significantly accelerated during peak post-show hours to ensure smooth crowd dispersal.",
+          "These proactive measures helped maintain order amidst the massive gathering of fans celebrating their favorite stars from across the region."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Asia Artist Awards 2026 set a new subway ridership record in Kaohsiung, Taiwan, on December 5, surpassing the previous record held by a BTS concert. The two-day event also caused hotel prices in central Kaohsiung to double as thousands of fans and dozens of acts converged for the sold-out ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "The Asia Artist Awards 2026 took place in Kaohsiung, Taiwan.",
+      "The Kaohsiung metro carried 400,044 passengers on December 5, 2026.",
+      "The previous record was 391,384 passengers recorded on the day of a BTS concert.",
+      "The event featured about 50 acts from Korea, Japan, and Taiwan.",
+      "All 100,000 tickets sold out for the two-day event held on December 5 and 6, 2026."
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Asia Artist Awards 2026",
+        "BTS"
+      ]
+    },
+    "keywords": [
+      "Asia Artist Awards 2026",
+      "Kaohsiung subway record",
+      "AAA 2026 Kaohsiung hotel prices",
+      "BTS concert Kaohsiung metro"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/3vvlQd_2d.jpg",
+        "caption": "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 05:24:16 +0000"
+  },
+  "fawrud": {
+    "id": "fawrud",
+    "type": "news",
+    "headline": "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer",
+    "dek": "A subtle social media post from film editor Ruben has ignited intense anticipation among moviegoers, hinting that the promotional video for the much-awaited action thriller is right around the corner.",
+    "body": [
+      {
+        "h": "The Cryptic Social Media Post",
+        "p": [
+          "Anticipation for the upcoming gangster action thriller reached a fever pitch after film editor Ruben shared a brief and intriguing message on X. Without explicitly naming any project, the post featured the phrase 'THE WAIT IS gonna be worth it' accompanied by the hashtag #TrailerTime, immediately catching the attention of film enthusiasts across social media.",
+          "Industry observers and fan communities quickly connected the post to Shah Rukh Khan's upcoming holiday release. Given Ruben's past association with cutting promos for major blockbusters, followers took the hint as a strong signal that the official promotional cut is nearly ready for public viewing."
+        ]
+      },
+      {
+        "h": "Expected Launch Timeline And Runtime",
+        "p": [
+          "According to industry reports, the promotional video is scheduled to drop on December 14, providing a crucial ten-day promotional window before the feature lands in cinemas worldwide. Media outlets have also suggested that the final cut is undergoing meticulous editing and may run for an extensive duration of three to three and a half minutes.",
+          "This strategic window allows the studio to maximize audience reach during the critical year-end frame. With expectations running high, a well-received promotional launch could significantly amplify pre-release buzz and advance booking momentum."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ensemble Cast",
+        "p": [
+          "The upcoming cinematic venture boasts an expansive star cast featuring seasoned performers and fresh faces alike. Alongside the leading superstar, the movie marks the major big-screen acting debut of Suhana Khan, generating considerable curiosity among fans of the franchise.",
+          "The impressive lineup also includes prominent names such as Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi, and Raghav Juyal. Additionally, Kareena Kapoor is slated to appear in a special musical track."
+        ]
+      },
+      {
+        "h": "Creative Collaboration And Direction",
+        "p": [
+          "The project brings together superstar Shah Rukh Khan and filmmaker Siddharth Anand, recreating a successful creative partnership. Their previous collaboration on the action spectacle Pathaan set high benchmarks at the global box office.",
+          "The film is jointly backed by major production banners Red Chillies Entertainment and Marflix Pictures. Industry insiders expect the director's signature action style to blend seamlessly with high-stakes dramatic storytelling."
+        ]
+      },
+      {
+        "h": "Reuniting A Proven Director-Actor Duo",
+        "p": [
+          "The upcoming release serves as another milestone in the actor-director association that previously delivered massive global hits. Their earlier work together achieved extraordinary commercial success, crossing the coveted thousand-crore mark worldwide.",
+          "With the actor's subsequent releases also performing strongly at the box office, expectations are naturally elevated for this year-end cinematic outing. The collaboration aims to recapture the theatrical magic that defined their previous ventures."
+        ]
+      },
+      {
+        "h": "Box Office Legacy And Past Performances",
+        "p": [
+          "The leading man's recent theatrical slate reflects a strong commercial recovery and massive box office pull. Earlier cinematic outings in the same calendar year secured historic opening numbers and massive lifetime collections globally.",
+          "Even films with mixed critical receptions or modest lifetime earnings have demonstrated the enduring star power of the lead actor. Stakeholders are closely watching whether the upcoming feature can replicate or exceed these historical benchmarks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Editor Ruben posted a cryptic message on X featuring the hashtag #TrailerTime, which industry trackers interpreted as a hint for the upcoming King trailer. Reports indicate the promotional video may arrive on December 14 ahead of the film's worldwide theatrical release on December 24."
+        ]
+      }
+    ],
+    "facts": [
+      "Editor Ruben posted on X with the phrase THE WAIT IS gonna be worth it and #TrailerTime",
+      "King releases in theatres on December 24",
+      "The film is directed by Siddharth Anand",
+      "The film is produced by Red Chillies Entertainment and Marflix Pictures",
+      "The film marks the big screen debut of Suhana Khan",
+      "Editor Ruben previously edited the Jawan trailer",
+      "Reports indicate the trailer is set to arrive on December 14",
+      "The trailer runtime could run between three and three and a half minutes",
+      "Cast members include Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi, Raghav Juyal, and Kareena Kapoor in a special song",
+      "Pathaan released on 25 Jan 2023 with an opening day of 57.00 Cr and worldwide gross of 1,055.00 Cr",
+      "Jawan released on 7 Sep 2023 with an opening day of 75.00 Cr and worldwide gross of 1,160.00 Cr",
+      "Dunki released on 21 Dec 2023 with an opening day of 29.20 Cr and worldwide gross of 454.00 Cr",
+      "Zero released on 21 Dec 2018 with an opening day of 20.14 Cr and worldwide gross of 178.00 Cr",
+      "Jab Harry Met Sejal released on 4 Aug 2017 with an opening day of 15.25 Cr and worldwide gross of 111.04 Cr"
+    ],
+    "entities": {
+      "people": [
+        "Editor Ruben",
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Kareena Kapoor"
+      ],
+      "titles": [
+        "King",
+        "Jawan",
+        "Pathaan",
+        "Dunki",
+        "Zero",
+        "Jab Harry Met Sejal"
+      ]
+    },
+    "keywords": [
+      "King film trailer",
+      "Shah Rukh Khan King",
+      "Editor Ruben King trailer",
+      "Siddharth Anand King release"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028935.jpg",
+        "caption": "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 04:57:35 +0000"
   }
 };

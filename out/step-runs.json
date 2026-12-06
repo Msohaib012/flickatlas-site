@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T07:51:53Z",
-    "run_id": "47496057346",
-    "status": "success",
-    "checked": {
-     "candidates": 265,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Eetha Day 2 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "Maatrubhumi Day 2 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "One Year of Dhurandhar: Jio Studios and B62 Studios announce theatrical marathon re-release of Dhurandhar and Dhurandhar The Revenge on March 19, 2027",
-      "Maharashtra FDA suspends licences of Karan Johar-linked Neuma and Malaika Arora's Scarlett House Cafe after rats, cockroaches and reused oil found: Report",
-      "Eetha WW Box Office Day 1: Shraddha's Film Sees DISASTROUS Start In Overseas Amid Clash With Maatrubhumi",
-      "Train Box Office Day 1: Vijay Sethupathi’s Film Earns Nearly 27% More Than Baththa On Opening Day",
-      "Alias Rukmini Box Office Day 1: Nithiin Scores His 3rd Biggest Post-COVID Opening Despite Clash With Vrushakarma!",
-      "Violent Night 2 North America Box Office: Sequel Opens With $950K In Previews, Trails The First Film By 13.6%",
-      "Aditya Dhar's Dhurandhar and Dhurandhar 2: The Revenge to Re-Release on March 19, 2027",
-      "Alan Ritchson looks back at his audition",
-      "Brad Pitt and Ines De Ramon attended the Paris premiere for ‘The Misadventures of Cliff Booth'",
-      "Kareena, Urmila wish Manish Malhotra on 60th birthday",
-      "Prabhas breaks diet after Amitabh Bachchan sends 60 varieties of food",
-      "Ken Karunaas gets emotional about 'Rajan Vagaiyaraa', thanks Vetri Maaran",
-      "Leonardo DiCaprio attended an ‘unofficial’ after-party after skipping out on a charity event",
-      "Sunny Kaushal talks about spending time with nephew Vihaan Kaushal, calls him a 'ray of sunlight' in family's life",
-      "Nawazuddin Siddiqui says Panchayat has opened a big window for actors who 'look like crores of Indians'",
-      "Maatrubhumi worldwide box office collection day 1: Salman Khan's film records his second-lowest opening after Antim, earns a quarter of Sikandar",
-      "Avengers: Doomsday: One ticket priced at Rs 10k, includes 5 Marvel goodies",
-      "Paramount's 4-Part Dystopian Series Is A Masterclass In Fantasy Worldbuilding"
-     ],
-     "updated": [],
-     "count": 261,
-     "detail": "263 stories, 0 duplicates removed, 2 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T08:51:55Z",
     "run_id": "47501146409",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "186 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T07:52:40Z",
-    "run_id": "47496057346",
+    "run_at": "2026-12-06T05:51:52Z",
+    "run_id": "47614987640",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 250,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Aditya Dhar Announces Theatrical Re-Release for Dhurandhar and Dhurandhar: The Revenge",
-      "Square Enix Announces Paperback Edition of Final Fantasy VII Remake: Traces of Two Pasts",
-      "Classic World War Two Action Feature Force 10 From Navarone Arrives on Netflix",
-      "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday"
+      "Ramayana Box Office Day 31: Ranbir Kapoor Is Still 95.15 Crore Away From Hattrick HGOTY Record – Ultimate Throne Amongst Millennial Actors!",
+      "Eetha vs Maatrubhumi Box Office: Shraddha Kapoor Starrer Beats Salman Khan's War Drama With Massive Jump on Day 2",
+      "Editor Ruben Posts #TrailerTime Tease On X Ahead Of Shah Rukh Khan's King Release",
+      "Shraddha Kapoor Thanks Audience For Eetha Response, Says 'Audience Is God'",
+      "Mammootty And Adoor Gopalakrishnan's 'Padayaatra' To Release In Theatres On January 8, 2027",
+      "Who was Rajashree? 'Karuthamma' actress passes away at 49",
+      "Denis Villeneuve says he’s thinking about casting Florence Pugh in the next James Bond film",
+      "Shraddha calls Eetha it her career’s finest work",
+      "Mimi Chakraborty shares new pictures from Bengali wedding with Siddhartha Dutta Chakraborty",
+      "Aniesh Reddy and Anaswara Rajan starrer ‘Itllu Arjuna’ OTT details",
+      "'Eetha' Writer Kshitij Patwardhan praises Shraddha Kapoor's dedication",
+      "Sequel Development: Hirani reportedly shifts to Akshay Kumar film",
+      "Priyanka poses with her hunky 'Bluefly' co-stars - PIC",
+      "Karan Johar says 'Woke voices would be against' Kareena's Poo today",
+      "Will 'Ramayana' be Nitesh Tiwari's second Rs 2,000 cr blockbuster?",
+      "Javed Akhtar asks Gautam Gambhir to ‘apologise or resign’ over remarks on Sunil Gavaskar, compares insult to national flag disrespect",
+      "Kashmera Shah recalls ‘big fight’ with Sunita Ahuja, credits Laughter Chefs makers for helping them reconcile",
+      "Shraddha Kapoor calls Eetha her career's best film, reveals the scene that made her emotional",
+      "Apologise or resign: Javed Akhtar blasts Gautam Gambhir for insulting Gavaskar",
+      "The Violent, Hilarious Coen Brothers Movie That Changed Their Careers Forever"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 235,
+     "detail": "246 stories, 2 duplicates removed, 4 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T05:52:28Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
+      "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
+      "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
+      "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T07:52:41Z",
-    "run_id": "47496057346",
-    "status": "success",
-    "checked": {
-     "candidates": 553,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 550, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 558, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T07:52:49Z",
-    "run_id": "47496057346",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T05:52:29Z",
+    "run_id": "47614987640",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 561,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 558, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2445,27 +2428,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T06:06:50Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "mx9m0u",
+      "1o0uql0",
+      "1wcjqxa",
+      "1c8xa1t",
+      "1kf8qdp",
+      "i9nnu0",
+      "8hbj4f",
+      "16oj99x"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T07:52:46Z",
-    "run_id": "47496057346",
-    "status": "success",
-    "checked": {
-     "candidates": 818,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 782 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2879,19 +2870,27 @@
      "detail": "+0 new rows, 6 updated rows, 785 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T06:06:46Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 825,
+     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 785 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3128,32 +3127,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T07:52:48Z",
-    "run_id": "47496057346",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Aditya Dhar Announces Theatrical Re-Release for Dhurandhar and Dhurandhar: The Revenge",
-      "Square Enix Announces Paperback Edition of Final Fantasy VII Remake: Traces of Two Pasts",
-      "Classic World War Two Action Feature Force 10 From Navarone Arrives on Netflix",
-      "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3684,19 +3670,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T06:06:49Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
+      "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
+      "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
+      "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3972,19 +3971,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4259,31 +4258,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T07:52:39Z",
-    "run_id": "47496057346",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 261 still unprocessed; today by category: movies 6/6, tv_dramas 3/4, episodes 0/2, box_office 8/6, celebrities_events 5/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Aditya Dhar Announces Theatrical Re-Release for Dhurandhar and Dhurandhar: The Revenge",
-      "Square Enix Announces Paperback Edition of Final Fantasy VII Remake: Traces of Two Pasts",
-      "Classic World War Two Action Feature Force 10 From Navarone Arrives on Netflix",
-      "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4784,19 +4771,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T05:52:27Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 235 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
+      "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
+      "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
+      "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5103,24 +5102,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T05:53:40Z",
+    "run_id": "47614987640",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 72,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 381,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5460,24 +5461,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 23,
+     "count": 403,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5817,19 +5818,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6074,19 +6080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6312,6 +6318,16 @@
     "category": "Stats / Health",
     "run_at": "2026-12-06T04:59:43Z",
     "run_id": "47610161285",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6322,16 +6338,6 @@
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-12-05T09:10:19Z",
     "run_id": "47501146409",
     "status": "skipped",
@@ -6558,19 +6564,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6811,19 +6817,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7053,19 +7059,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7318,31 +7324,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-04T07:53:02Z",
-    "run_id": "47292465294",
-    "status": "success",
-    "checked": {
-     "candidates": 645,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 630"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7852,19 +7846,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-06T05:52:46Z",
+    "run_id": "47614987640",
+    "status": "success",
+    "checked": {
+     "candidates": 655,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 640"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8099,19 +8105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T07:52:57Z",
-    "run_id": "47496057346",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8341,8 +8347,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T06:06:57Z",
+    "run_id": "47614987640",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-06T04:59:43Z"
+ "updated_at": "2026-12-06T06:06:57Z"
 }
