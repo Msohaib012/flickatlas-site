@@ -317624,8 +317624,8 @@ window.FA_ARTICLES = {
     "keywords": [
       "Val Kilmer AI performance",
       "As Deep as the Grave film",
-      "Coerte Voorhees John Voorhees",
-      "Val Kilmer AI movie release"
+      "Val Kilmer As Deep as the Grave",
+      "Coerte and John Voorhees Val Kilmer"
     ],
     "images": [
       {
@@ -317972,9 +317972,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Shah Rukh Khan Udaipur",
-      "Suhana Khan Agastya Nanda",
-      "Shah Rukh Khan King movie",
-      "Bollywood celebrities Udaipur airport"
+      "Agastya Nanda Suhana Khan",
+      "Shah Rukh Khan family Udaipur",
+      "Suhana Khan airport"
     ],
     "images": [
       {
@@ -318072,10 +318072,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Star Wars Starfighter trailer",
-      "Ryan Gosling Starfighter",
-      "Shawn Levy Star Wars",
       "Star Wars Starfighter views",
-      "Kade Auberon actor"
+      "Ryan Gosling Star Wars Starfighter",
+      "Shawn Levy Star Wars Starfighter"
     ],
     "images": [
       {
@@ -318164,10 +318163,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday",
-      "Owen Wilson",
-      "Mobius Loki",
-      "Avengers Doomsday release date"
+      "Owen Wilson Avengers Doomsday",
+      "Owen Wilson Mobius",
+      "Owen Wilson Loki",
+      "Avengers Doomsday cast"
     ],
     "images": [
       {
@@ -318279,9 +318278,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Ramayana Rise of a Legend box office",
-      "Ramayana day 28 collection",
-      "Ranbir Kapoor Yash Ramayana movie",
-      "Ramayana Rise of a Legend earnings"
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Rise of a Legend day 28",
+      "Ramayana Rise of a Legend collections"
     ],
     "images": [
       {
@@ -318410,11 +318409,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "The Hunger Games Sunrise on the Reaping",
       "Sunrise on the Reaping box office",
-      "Joseph Zada Haymitch Abernathy",
-      "Francis Lawrence Hunger Games",
-      "Lionsgate Michael and Hunger Games"
+      "Hunger Games prequel Sunrise on the Reaping",
+      "Sunrise on the Reaping Dune",
+      "The Hunger Games Sunrise on the Reaping"
     ],
     "images": [
       {
@@ -318650,9 +318648,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Andrew Scott Elsinore",
-      "Elsinore box office boost",
+      "Elsinore box office",
       "Andrew Scott Ian Charleson",
-      "Elsinore Simon Stone"
+      "Elsinore film"
     ],
     "images": [
       {
@@ -318758,10 +318756,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Chi McBride Hawaii Five-0",
       "Chi McBride passes away",
-      "Boston Public Chi McBride",
-      "Chi McBride death unexpected"
+      "Chi McBride Hawaii Five-0",
+      "Chi McBride Boston Public",
+      "Chi McBride death age 65"
     ],
     "images": [
       {
@@ -318871,10 +318869,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Reacher season 5",
-      "Lee Child Make Me",
-      "Alan Ritchson Reacher",
-      "Prime Video Reacher season 4"
+      "Reacher Season 5 Prime Video",
+      "Reacher season 5 turning point",
+      "Reacher Lee Child",
+      "Alan Ritchson Reacher Season 5"
     ],
     "images": [
       {
@@ -319112,9 +319110,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Johnny Depp Ebenezer",
-      "Ebenezer box office",
-      "Ebenezer movie Ti West",
-      "Johnny Depp holiday movie 2026"
+      "Ebenezer box office milestone",
+      "Johnny Depp Christmas Carol movie",
+      "Ebenezer box office update"
     ],
     "images": [
       {
@@ -319305,10 +319303,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "A Hearty Confession: 183Hz",
-      "Hwang In Youp",
-      "Nam Ji Hyun",
-      "A Hearty Confession drama"
+      "A Hearty Confession 183Hz",
+      "Hwang In Youp Nam Ji Hyun",
+      "Hwang In Youp drama",
+      "Nam Ji Hyun romance drama"
     ],
     "images": [
       {
@@ -319385,9 +319383,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Shraddha Kapoor Eetha",
-      "Shraddha Kapoor Pandharpur temple",
-      "Eetha release date",
-      "Shraddha Kapoor peach saree"
+      "Shraddha Kapoor temple visit",
+      "Shraddha Kapoor Shree Vitthal Rukmini Temple",
+      "Shraddha Kapoor Pandharpur"
     ],
     "images": [
       {
@@ -319473,10 +319471,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "On Your Ground",
+      "On Your Ground K-Drama",
       "Han Hyo-Joo On Your Ground",
       "Gong Myung On Your Ground",
-      "MBC On Your Ground drama"
+      "MBC On Your Ground teaser"
     ],
     "images": [],
     "published": "Thu, 03 Dec 2026 02:18:32 +0000"
@@ -319570,11 +319568,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Panchayat Season 5",
-      "Jitendra Kumar Panchayat",
-      "Raghubir Yadav Panchayat",
-      "Abhishek and Rinki romance",
-      "Panchayat season 5 Twitter review"
+      "Panchayat Season 5 Twitter review",
+      "Panchayat Season 5 Phulera",
+      "Abhishek Tripathi Rinki Panchayat",
+      "Panchayat Season 5 OTT"
     ],
     "images": [
       {
@@ -319674,10 +319671,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Shabana Azmi fractured foot",
       "Shabana Azmi hospitalised",
-      "Aparna Sen book launch",
-      "Shabana Azmi Awarapan 2"
+      "Shabana Azmi foot fracture",
+      "Shabana Azmi health update",
+      "Aparna Sen book launch"
     ],
     "images": [
       {
@@ -349146,5 +349143,408 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 01:59:24 +0000"
+  },
+  "1mg79ur": {
+    "id": "1mg79ur",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 2: Shraddha Kapoor Film Crosses Rs 22 Crore Worldwide",
+    "dek": "Laxman Utekar's period dance drama Eetha outperforms Salman Khan's Maatrubhumi on its second day at the domestic box office.",
+    "body": [
+      {
+        "h": "Eetha Gains Momentum on Day Two",
+        "p": [
+          "The period dance drama Eetha has picked up substantial pace at the domestic box office on its second day of release. Directed by Laxman Utekar, the film features Shraddha Kapoor portraying the Tamasha legend Vithabai Bhau Mang Narayangaonkar. Backed by Dinesh Vijan under the Maddock Films banner, the movie has registered strong growth across Indian cinemas.",
+          "Ticket sales surged notably following the opening day, driven by positive audience traction. The biographical drama successfully captured the attention of theatergoers looking for distinct regional performance art themes on the big screen."
+        ]
+      },
+      {
+        "h": "Surpassing Salman Khan's Maatrubhumi Domestically",
+        "p": [
+          "Despite facing fierce competition from Apoorva Lakhia's military drama Maatrubhumi: May War Rest in Peace, which stars Salman Khan as a soldier, Eetha managed to hold its ground firmly. On its first Saturday, Eetha brought in Rs 9.50 crore from 8,788 shows across India, marking an impressive 55% jump from its opening day earnings of Rs 6.15 crore.",
+          "In contrast, the Salman Khan-starrer fell short by Rs 2.75 crore, gathering only Rs 6.75 crore on Saturday. This matched the military film's opening day collection on Friday, allowing the Shraddha Kapoor vehicle to take a lead in the domestic market despite having fewer screens than its competitor."
+        ]
+      },
+      {
+        "h": "Screen Counts and Worldwide Gross Figures",
+        "p": [
+          "Throughout the opening weekend, Maatrubhumi maintained an advantage in terms of sheer footprint, playing on over 9,000 screens on both days compared to Eetha's 8,727 screens on Friday and 8,788 on Saturday. However, mixed to negative reviews for the Salman Khan release appeared to blunt its momentum in domestic territories.",
+          "After two full days in theaters, Eetha recorded a gross domestic box office total of Rs 18.50 crore and a net domestic collection of Rs 15.65 crore. Including Rs 2 crore collected overseas on Saturday, the international total reached Rs 3.35 crore, pushing the worldwide cumulative figure to Rs 21.85 crore."
+        ]
+      },
+      {
+        "h": "International Standings and Overseas Appeal",
+        "p": [
+          "While Eetha dominated domestic collections, Maatrubhumi retained an advantage overseas. Driven by Salman Khan's extensive global appeal, the military drama collected more than double Eetha's international figures within the same timeframe, bringing in Rs 7.75 crore abroad.",
+          "This strong overseas performance placed Maatrubhumi's total worldwide box office earnings slightly higher at Rs 23.75 crore after two days, setting up a close race for the remainder of the opening weekend as both films head into Sunday."
+        ]
+      },
+      {
+        "h": "Comparison With Stree 2 Records",
+        "p": [
+          "When viewed against Shraddha Kapoor's previous outing, Eetha stands at a vastly different scale. Also produced by Maddock Films and directed by Amar Kaushik, the 2004 horror-comedy sequel Stree 2 had amassed a staggering Rs 51.80 crore on its opening day alone in domestic markets.",
+          "In fact, Stree 2 generated more revenue from its paid preview screenings a day prior to wide release than Eetha managed on its entire opening day. Observers note that unlike Eetha, Stree 2 benefited from being part of an established cinematic universe and a direct sequel to a massive hit."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's period dance drama Eetha earned nearly Rs 22 crore worldwide within its first two days. The Laxman Utekar directorial outperformed Salman Khan's military drama Maatrubhumi domestically on Saturday, though the latter maintained a higher global collection due to stronger overseas numbers."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha earned Rs 22 crore worldwide within two days.",
+      "On Saturday, Eetha earned Rs 9.50 crore from 8,788 shows across India.",
+      "Maatrubhumi earned Rs 6.75 crore on Saturday.",
+      "Eetha's opening day collection was Rs 6.15 crore from 8,727 screens.",
+      "Eetha's gross domestic box office collection stands at Rs 18.50 crore after two days.",
+      "Eetha's net domestic box office collection is Rs 15.65 crore.",
+      "Eetha collected Rs 2 crore overseas on Saturday, bringing international earnings to Rs 3.35 crore.",
+      "Maatrubhumi's overseas collection within the same period is Rs 7.75 crore.",
+      "Maatrubhumi's total worldwide box office figure is Rs 23.75 crore.",
+      "Stree 2 amassed Rs 51.80 crore on its opening day at the domestic box office."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Dinesh Vijan",
+        "Apoorva Lakhia",
+        "Amar Kaushik",
+        "Rajkummar Rao"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest in Peace",
+        "Stree 2",
+        "Stree"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Maatrubhumi Salman Khan",
+      "Eetha day 2 collection"
+    ],
+    "images": [
+      {
+        "url": "https://indianexpress.com/wp-content/themes/indianexpress/images/IE-OGimage.jpg",
+        "caption": "Eetha Box Office Collection Day 2: Shraddha Kapoor Film Crosses Rs 22 Crore Worldwide",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 03:33:02 +0000"
+  },
+  "1io7pi0": {
+    "id": "1io7pi0",
+    "type": "news",
+    "headline": "Drake Breaks Global Digital Concert Record With Massive Fortnite Event",
+    "dek": "Over 19 million players tuned into the rapper's Out of Time virtual concert on Saturday, setting a new high for digital performances.",
+    "body": [
+      {
+        "h": "Record-Breaking Attendance",
+        "p": [
+          "More than 19 million players tuned into the virtual performance hosted on Saturday. This massive turnout established a fresh global benchmark for digital concert viewership.",
+          "In addition to setting the worldwide standard, the massive gathering broke internal records to become the single largest live event hosted within the gaming platform."
+        ]
+      },
+      {
+        "h": "Advanced Virtual Production",
+        "p": [
+          "The immersive experience relied heavily on Epic's MetaHuman tools. These systems captured the rapper's actual facial expressions and movements for a custom digital avatar.",
+          "Furthermore, the musical artist recorded brand-new vocal tracks exclusively for the gaming event, ensuring a completely original audio-visual presentation for the audience."
+        ]
+      },
+      {
+        "h": "Hit Songs and Setlist",
+        "p": [
+          "During the exclusive one-time-only show, the performer delivered renditions of several major tracks. The setlist featured popular songs including One Dance, Hotline Bling, and God's Plan.",
+          "Additional numbers performed during the virtual broadcast included Shabang, Burning Bridges, and Janice STFU, keeping the millions of participating players entertained."
+        ]
+      },
+      {
+        "h": "Personal Connection and Background",
+        "p": [
+          "Development on the ambitious virtual project spanned a couple of months. The artist noted that his son Adonis plays the game frequently, making the collaboration particularly meaningful.",
+          "Sharing this unique moment with his family, the development team at Epic, and supporters worldwide served as a major highlight for the Grammy-winning musician."
+        ]
+      },
+      {
+        "h": "Introduction of Fortnite Infinite",
+        "p": [
+          "The concluding moments of the Out of Time broadcast gave fans a first-look preview of a new mode called Fortnite Infinite. This fresh gameplay launched later that same Saturday.",
+          "Victory in a Battle Royale match allows participants to become an Infinite player, dropping straight into another active match keeping their winning loadout intact."
+        ]
+      },
+      {
+        "h": "First-Person Integration and Cosmetics",
+        "p": [
+          "For the very first time, players can jump into Battle Royale Zero Build entirely from a first-person perspective. The update brought new immersive options to the game.",
+          "Additionally, fans gained access to three distinct outfits inspired by the rapper's iconic looks, named Drizzy, Drake, and The Boy, alongside related cosmetics and emotes in the shop."
+        ]
+      },
+      {
+        "h": "Precedent in Gaming Concerts",
+        "p": [
+          "The Grammy winner now joins an exclusive roster of prominent musical acts who have previously staged virtual performances inside the popular gaming environment.",
+          "Past artists who have taken part in similar digital concerts within the universe include Ariana Grande, Marshmello, and Travis Scott."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "More than 19 million Fortnite players tuned into Drake's Out of Time virtual concert on Saturday, setting a new global record for digital concerts and the game's largest live event. The collaboration utilized MetaHuman technology and featured custom vocals, iconic hit songs, and the launch of Fortnite Infinite."
+        ]
+      }
+    ],
+    "facts": [
+      "19 million Fortnite players joined the concert",
+      "The event took place on Saturday",
+      "The concert was titled Out of Time",
+      "Featured songs include One Dance, Hotline Bling, God's Plan, Shabang, Burning Bridges, and Janice STFU",
+      "Other artists who did Fortnite concerts include Ariana Grande, Marshmello, and Travis Scott"
+    ],
+    "entities": {
+      "people": [
+        "Drake",
+        "Adonis",
+        "Ariana Grande",
+        "Marshmello",
+        "Travis Scott"
+      ],
+      "titles": [
+        "Fortnite",
+        "Out of Time",
+        "One Dance",
+        "God's Plan",
+        "Hotline Bling",
+        "Burning Bridges",
+        "Janice STFU",
+        "Fortnite Infinite",
+        "Battle Royale",
+        "Zero Build"
+      ]
+    },
+    "keywords": [
+      "Drake Fortnite concert",
+      "Out of Time concert",
+      "Fortnite Infinite",
+      "Drake digital concert record"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Out-of-Time-End-Event-Drake-2.png?w=1440&#038;h=810&#038;crop=1",
+        "caption": "Drake Breaks Global Digital Concert Record With Massive Fortnite Event",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 02:48:40 +0000"
+  },
+  "1gdgust": {
+    "id": "1gdgust",
+    "type": "news",
+    "headline": "Shah Rukh Khan and Kareena Kapoor's Daddy Cool plays at Barcelona football match",
+    "dek": "The upbeat track Daddy Cool from King reaches an international audience as it plays during half-time at Spotify Camp Nou in Barcelona.",
+    "body": [
+      {
+        "h": "International Stadium Play",
+        "p": [
+          "The upbeat soundtrack Daddy Cool from the upcoming movie King has crossed borders and found an unexpected audience on the international stage. During the half-time break of a football match between Barcelona and Celta Vigo at Spotify Camp Nou in Barcelona, Spain, the track filled the stadium speakers. Spectators captured the moment on video, showing players walking toward the dressing rooms while the song played across the venue.",
+          "The viral clip quickly circulated across social media platforms, capturing the attention of cinema fans worldwide. Viewers expressed surprise and delight at hearing a prominent Bollywood track booming inside a European football stadium, highlighting the expanding global footprint of Indian cinema music."
+        ]
+      },
+      {
+        "h": "About the Track",
+        "p": [
+          "Daddy Cool (King Version) is a revamped interpretation of the legendary 1976 disco hit originally composed by Frank Farian and George Reyam for the group Boney M. The modern rendition features musical composition by Sachin-Jigar alongside vibrant vocals performed by Arijit Singh and Shilpa Rao.",
+          "This release serves as the second official track from the movie King following the release of Tu Mil Jaaye. The high-energy number has been choreographed by Vaibhavi Merchant, bringing a distinct dance style to the project's promotional rollout."
+        ]
+      },
+      {
+        "h": "A 15-Year Reunion",
+        "p": [
+          "The track has generated significant enthusiasm among fans not only because of its catchy rhythm but also because it marks a major on-screen reunion. Shah Rukh Khan and Kareena Kapoor share screen space in the song video, coming together for a cinematic project 15 years after their previous collaboration in Ra.One.",
+          "Kareena Kapoor gave fans an inside look at the production by sharing behind-the-scenes photographs on Instagram. The carousel featured candid moments of the two lead actors laughing together as well as glimpses of the elaborate sets and wardrobe choices."
+        ]
+      },
+      {
+        "h": "Background on King",
+        "p": [
+          "King is an upcoming action thriller directed by filmmaker Siddharth Anand. The movie holds special significance as it features Shah Rukh Khan acting alongside his daughter Suhana Khan for the very first time on the silver screen.",
+          "The extensive ensemble cast for the project includes Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jackie Shroff, Arshad Warsi, and Jaideep Ahlawat. Financing and backing for the production come through Red Chillies Entertainment and Marflix Pictures."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Significance",
+        "p": [
+          "Social media users flooded digital platforms with comments reacting to the stadium video. Supporters noted that hearing the track in Spain demonstrated the expanding international reach and popularity of Shah Rukh Khan.",
+          "The unexpected stadium play added momentum to the promotional campaign for King, creating organic buzz among sports enthusiasts and music lovers alike ahead of the film's theatrical debut."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "The theatrical release of King is scheduled globally for December 24, 2026. Audiences around the world will be able to experience the action thriller on the big screen during the winter holiday season.",
+          "With musical releases like Daddy Cool generating international engagement well ahead of its premiere, the film continues to build anticipation across multiple demographic groups and geographic regions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The song Daddy Cool from the upcoming film King was recently played during the half-time break of a football match between Barcelona and Celta Vigo at Spotify Camp Nou. The track features vocals by Arijit Singh and Shilpa Rao, reuniting Shah Rukh Khan and Kareena Kapoor on screen ahead of the movie's theatrical release on December 24, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Daddy Cool is a new version of Boney M's 1976 hit",
+      "The song features vocals by Arijit Singh and Shilpa Rao",
+      "King will release on December 24, 2026",
+      "Shah Rukh Khan and Kareena Kapoor were last seen together in Ra.One in 2011",
+      "King is directed by Siddharth Anand"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Kareena Kapoor",
+        "Arijit Singh",
+        "Shilpa Rao",
+        "Frank Farian",
+        "George Reyam",
+        "Vaibhavi Merchant",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "King",
+        "Daddy Cool",
+        "Tu Mil Jaaye",
+        "Ra.One"
+      ]
+    },
+    "keywords": [
+      "Daddy Cool King version",
+      "Shah Rukh Khan Kareena Kapoor",
+      "King movie release date",
+      "Daddy Cool Barcelona match"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Shah_Rukh_Khan_1796525350567_yHrg_1796525350674_gdmk_a9ff5000-5d4a-4f8c-aab5-14e278172216_bZkS.png",
+        "caption": "Shah Rukh Khan and Kareena Kapoor's Daddy Cool plays at Barcelona football match",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 08:22:33 +0530"
+  },
+  "1qd7f2g": {
+    "id": "1qd7f2g",
+    "type": "news",
+    "headline": "Miley Cyrus Honors Late Godmother Dolly Parton at CNN Heroes Tribute",
+    "dek": "Accepting the CNN Heroes Legacy Award, Miley Cyrus grew emotional while sharing touching details about her final conversation with Dolly Parton.",
+    "body": [
+      {
+        "h": "Accepting the Legacy Award",
+        "p": [
+          "During the 20th Annual CNN Heroes: An All-Star Tribute special, singer Miley Cyrus took the stage to accept a major honor on behalf of her late godmother. The thirty-four-year-old entertainer grew visibly tearful as she stepped up to receive the CNN Heroes Legacy Award dedicated to the legendary music icon.",
+          "The star-studded event served as a poignant platform for remembering the beloved performer, with Cyrus delivering a heartfelt speech that highlighted the deep bond they shared both personally and professionally."
+        ]
+      },
+      {
+        "h": "A Shared Bond of Music and Laughter",
+        "p": [
+          "Reflecting on their relationship during her acceptance speech, Cyrus touched upon the various passions she and her godmother shared throughout the years. From making music together and bringing laughter to others to simply getting dressed up, their connection was filled with joy.",
+          "Beyond the glamorous side of their relationship, Cyrus emphasized that one of the greatest gifts the country legend gave her was an enduring lesson on the vital importance of giving back to the community."
+        ]
+      },
+      {
+        "h": "Rooted in Tennessee",
+        "p": [
+          "Cyrus pointed out that her late godmother maintained a deep sense of awareness regarding her immense success, recognizing that wealth and fame brought a distinct responsibility to enact meaningful change. This dedication was especially focused on Tennessee, the region the iconic singer always considered her true home.",
+          "No matter how large her global audience grew over the decades, the legendary performer never lost touch with her humble beginnings or where she originally came from."
+        ]
+      },
+      {
+        "h": "Redefining True Success",
+        "p": [
+          "Sharing the wisdom passed down to her, Cyrus noted that philanthropy should never be viewed as a mere byproduct of achieving fame. Instead, her godmother taught her that charitable efforts are precisely what give true success its underlying meaning.",
+          "Cyrus shared that this foundational principle is a value she has intentionally integrated into her own daily life and ongoing philanthropic endeavors."
+        ]
+      },
+      {
+        "h": "The Final Phone Call",
+        "p": [
+          "One of the most emotional moments of the evening occurred when Cyrus recounted her very last telephone conversation with the late icon. During this final chat, Cyrus updated her godmother on the specific charitable work currently being driven by her own foundation.",
+          "Out of everything happening in her busy life, that particular update was what her godmother expressed the most pride in, a memory Cyrus noted she will cherish forever."
+        ]
+      },
+      {
+        "h": "Carrying on the Legacy",
+        "p": [
+          "Concluding her moving address, Cyrus urged everyone watching to keep the legendary spirit alive through acts of generosity within their respective communities. She emphasized that honoring her life and legacy in this manner is one of the most significant tributes possible.",
+          "Reiterating her deep admiration, Cyrus affirmed that her godmother is and will forever remain her ultimate hero."
+        ]
+      },
+      {
+        "h": "Grammy Nominations and Broadcasts",
+        "p": [
+          "The emotional tribute preceded upcoming television broadcasts, including CNN airing a special FlashDoc titled Dolly Parton: The Songs That Shaped Us. Fans were also recently reminded of the duo's musical bond through a 2027 Grammy nomination.",
+          "Cyrus and her late godmother received a nomination for Best Country Duo or Group Performance for the track 'Light of a Clear Blue Morning,' shared alongside fellow collaborators Lainey Wilson, Queen Latifah, and Reba McEntire."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Miley Cyrus grew emotional while accepting the CNN Heroes Legacy Award on behalf of her late godmother, Dolly Parton, during the 20th Annual CNN Heroes: An All-Star Tribute. During her speech, Cyrus recalled their final phone call and shared how proud her godmother was of her foundation work."
+        ]
+      }
+    ],
+    "facts": [
+      "Miley Cyrus is 34 years old.",
+      "The 20th Annual CNN Heroes: An All-Star Tribute special took place on Saturday, December 5, 2026.",
+      "Miley Cyrus accepted the CNN Heroes Legacy Award on behalf of Dolly Parton.",
+      "CNN scheduled the FlashDoc Dolly Parton: The Songs That Shaped Us to air on Sunday, December 6, at 8 pm ET/PT.",
+      "Dolly Parton and Miley Cyrus received a Best Country Duo/Group Performance nomination for the 2027 Grammys for 'Light of a Clear Blue Morning'.",
+      "Other collaborators on the Grammy-nominated track include Lainey Wilson, Queen Latifah, and Reba McEntire."
+    ],
+    "entities": {
+      "people": [
+        "Miley Cyrus",
+        "Dolly Parton",
+        "Lainey Wilson",
+        "Queen Latifah",
+        "Reba McEntire"
+      ],
+      "titles": [
+        "CNN Heroes: An All-Star Tribute",
+        "Dolly Parton: The Songs That Shaped Us",
+        "Light of a Clear Blue Morning"
+      ]
+    },
+    "keywords": [
+      "Miley Cyrus",
+      "Dolly Parton",
+      "CNN Heroes Legacy Award",
+      "Light of a Clear Blue Morning",
+      "Dolly Parton The Songs That Shaped Us"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/miley-tears.jpg",
+        "caption": "Miley Cyrus Honors Late Godmother Dolly Parton at CNN Heroes Tribute",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 03:32:08 +0000"
   }
 };
