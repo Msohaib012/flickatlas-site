@@ -353590,5 +353590,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T12:51:46Z"
+  },
+  "1uuc0gz": {
+    "id": "1uuc0gz",
+    "type": "news",
+    "headline": "Sanjay Leela Bhansali’s Love & War Teaser Reportedly Set for December 9 Release",
+    "dek": "Makers of the upcoming massive cinematic project Love & War are gearing up to roll out a promotional teaser digitally, offering fans a first look at the grand world created by filmmaker Sanjay Leela Bhansali.",
+    "body": [
+      {
+        "h": "Anticipation Builds For Upcoming Promotional Material",
+        "p": [
+          "As the entertainment industry prepares for major year-end film arrivals, attention is also shifting toward prominent projects slated for early 2027 theatrical deployments. Promotional strategies are ramping up across multiple high-profile productions, building considerable excitement among moviegoers who track upcoming schedules closely.",
+          "Recent industry updates have highlighted forthcoming promotional rollouts for various titles, and newer developments indicate that another major cinematic undertaking is prepared to offer audiences an early promotional glimpse very soon."
+        ]
+      },
+      {
+        "h": "Expected Arrival Date And Digital Launch Plans",
+        "p": [
+          "According to exclusive insider information, creators behind the ambitious directorial venture Love & War are tentatively scheduled to unveil the official digital teaser on December 9. Earlier discussions within production circles considered launching a musical track ahead of any video footage, but plans shifted to prioritize a direct visual introduction.",
+          "The forthcoming teaser aims to showcase the elaborate atmosphere and central conflicts driving the narrative. While character aesthetics were previously hinted at through promotional posters, this upcoming preview is designed to immerse viewers deeper into the filmmaker's distinct artistic vision."
+        ]
+      },
+      {
+        "h": "Evolution Of The Promotional Strategy",
+        "p": [
+          "Initial release discussions originally tied the promotional rollout of this ambitious drama to another major project starring the same leading actor, which shares high-profile status in upcoming release calendars. However, those initial alignment plans ultimately did not move forward due to various production factors.",
+          "Instead, the creative team decided on an independent digital unveiling window, ensuring that the project receives dedicated attention as it begins its formal campaign leading up to its scheduled theatrical run in January 2027."
+        ]
+      },
+      {
+        "h": "A Star-Studded Cast And Creative Leadership",
+        "p": [
+          "The upcoming feature is entirely written, directed, and produced by acclaimed filmmaker Sanjay Leela Bhansali, known for mounting large-scale visual and musical spectacles. The project brings together a powerhouse lead ensemble featuring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+          "Industry reports indicate that the storyline centers around a dramatic love triangle set against the backdrop of wartime conflict. Furthermore, unconfirmed plot details suggest that both leading actors portray military aviators within the unfolding drama."
+        ]
+      },
+      {
+        "h": "Notable Collaborations And Professional Reunions",
+        "p": [
+          "This expansive project marks a significant cinematic reunion between the director and leading man Ranbir Kapoor, nearly twenty years after their previous collaboration on the 2007 release Saawariya. Similarly, it pairs the filmmaker back up with Alia Bhatt following their successful work together on the acclaimed 2022 feature Gangubai Kathiawadi.",
+          "Additionally, the film establishes a fresh creative partnership by bringing Vicky Kaushal into the director's cinematic universe for the very first time, creating a unique combination of talent that has heightened overall industry curiosity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The digital teaser for Sanjay Leela Bhansali’s upcoming directorial venture Love & War is reportedly slated for release on December 9. The ambitious drama, starring Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, is scheduled to arrive in cinemas on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Love & War is scheduled to release in cinemas on January 21, 2027.",
+      "The teaser of Love & War is likely to be unveiled on December 9.",
+      "The film is written, directed, and produced by Sanjay Leela Bhansali.",
+      "The cast features Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Sanjay Leela Bhansali previously worked with Ranbir Kapoor on Saawariya in 2007.",
+      "Sanjay Leela Bhansali previously worked with Alia Bhatt on Gangubai Kathiawadi in 2022."
+    ],
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Nitesh Tiwari",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Love & War",
+        "Love War",
+        "Golmaal 5",
+        "Ramayana",
+        "Saawariya",
+        "Gangubai Kathiawadi"
+      ]
+    },
+    "keywords": [
+      "Love War teaser",
+      "Sanjay Leela Bhansali Love War",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Love War release date"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/SCOOP-Teaser-of-Sanjay-Leela-Bhansalis-Ranbir-Kapoor-Alia-Bhatt-Vicky-Kaushal-starrer-Love-War-teaser-likely-to-be-unveiled-on-December-9.jpeg",
+        "caption": "Sanjay Leela Bhansali’s Love & War Teaser Reportedly Set for December 9 Release",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 17:59:49 +0200"
+  },
+  "1l8kse8": {
+    "id": "1l8kse8",
+    "type": "news",
+    "headline": "Oscar Predictions 2027: Precursors Shake Up the Race as 'Possible Love' and 'I Play Rocky' Surge",
+    "dek": "Christopher Nolan's epic leads the pack while major contenders shift positions following a hectic week of precursor wins and nominations.",
+    "body": [
+      {
+        "h": "Precursor Season Shakes Up the Academy Race",
+        "p": [
+          "The 2027 Academy Awards race experienced significant shifts following a busy week of precursor announcements, regional critic awards, and guild acknowledgments. Six major awards groups weighed in over a handful of days, delivering a flurry of nominations and prizes that disrupted existing front-runner assumptions. While some heavy-hitting titles cemented their dominance, others suffered surprising stumbles as voting bodies failed to reach a definitive consensus.",
+          "Major critical groups including the Gotham Awards, the New York Film Critics Circle, and the National Board of Review each selected a different top winner for their respective best film categories. This early fragmentation set the stage for widespread movement across multiple competitive categories, leaving prognosticators scrambling to adjust their combined odds and expert forecasts ahead of upcoming golden globe announcements."
+        ]
+      },
+      {
+        "h": "The Front-Runners Hold Firm at the Top",
+        "p": [
+          "Christopher Nolan's grand cinematic epic maintained a commanding presence across the board, setting a new Critics Choice record with a staggering nineteen nominations. It continues to sit comfortably atop the combined odds for Best Picture while earning top-tier positioning in directing, cinematography, and design categories. Matt Damon and Anne Hathaway also anchor strong placements for the film in acting categories.",
+          "Other major titles like La Bola Negra and Wild Horse Nine also retained robust showings in the upper echelons of the race. Wild Horse Nine secured crucial early wins including recognition from the National Board of Review and the Gotham Awards, keeping John Malkovich securely in the lead for Best Actor and solidifying its standing in original screenplay and supporting acting races."
+        ]
+      },
+      {
+        "h": "Surges for International and Biopic Contenders",
+        "p": [
+          "Among the biggest success stories of the week was Lee Chang-dong's South Korean drama Possible Love, which enjoyed a massive upward trajectory. The film picked up key prizes from the New York Film Critics Circle and the Gotham Awards, while Jeon Do-yeon sparked a major movement in the Best Actress race. The drama also secured a vital Critics Choice Best Picture nomination, propelling its overall odds upward across multiple fields.",
+          "At the same time, I Play Rocky experienced a notable groundswell of support, breaking into the National Board of Review and AFI top ten lists before landing a Critics Choice Best Picture nod. Anthony Ippolito gained significant ground in the actor standings following a breakthrough recognition for portraying Sylvester Stallone, reflecting strong voter enthusiasm for biographical and crowd-pleasing narratives."
+        ]
+      },
+      {
+        "h": "Stumbles and Slips for Major Contenders",
+        "p": [
+          "Conversely, Jesse Eisenberg's comedy encountered a rough patch after missing the top category across multiple key precursor lineups including the National Board of Review, AFI, and Critics Choice. Despite landing nominations for Julianne Moore and Paul Giamatti, its overall placement dropped notably in combined metrics, forcing experts to recalibrate its long-term viability.",
+          "Curry Barker's horror hit Obsession experienced a minor dip as well, though it managed a secure spot within the AFI top ten list. Other contenders such as Martin McDonagh and Denis Villeneuve witnessed slight downward adjustments in directorial odds despite securing respective recognition from critics' groups."
+        ]
+      },
+      {
+        "h": "Tight Races in Acting and International Categories",
+        "p": [
+          "The acting categories remain fiercely competitive, highlighted by Penélope Cruz juggling dual placement possibilities. While critics have rallied strongly behind her dinner-party comedy work in The Invite, her performance in La Bola Negra slipped in the standings. Meanwhile, the international feature race tightened considerably as Possible Love matched strides with La Bola Negra at the top of expert charts.",
+          "Documentary and animated features also saw intense competition. Nonfiction contender Once Upon a Time in Harlem swept major critic prizes to sit closely behind Naza, while You Can See Everything experienced mixed results following a blanking at the IDA Documentary Awards despite earlier successes elsewhere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A flurry of recent precursor announcements and critic awards has significantly altered the landscape of the 2027 Oscar race. While established front-runners like Christopher Nolan's epic maintain strong leads, international dramas and biographical features have surged upward as other major comedies slip.",
+          "Voter fragmentation across multiple awarding bodies leaves several acting and top categories wide open heading into the next wave of major nominations."
+        ]
+      }
+    ],
+    "facts": [
+      "Christopher Nolan's epic set a Critics Choice record with 19 nominations.",
+      "Possible Love won Best Actress for Jeon Do-yeon and Best Screenplay from the NYFCC.",
+      "The Debut fell to eighth in combined odds and earned five Critics Choice nominations.",
+      "Obsession made AFI's top 10 list.",
+      "Anthony Ippolito won an NBR breakthrough award for playing Sylvester Stallone."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Julianne Moore",
+        "John Malkovich",
+        "Anne Hathaway",
+        "Paul Giamatti",
+        "Jesse Eisenberg",
+        "Curry Barker",
+        "Lee Chang-dong",
+        "Jeon Do-yeon",
+        "Anthony Ippolito",
+        "Sylvester Stallone",
+        "Martin McDonagh",
+        "Denis Villeneuve",
+        "Penélope Cruz",
+        "Matt Damon"
+      ],
+      "titles": [
+        "The Odyssey",
+        "The Debut",
+        "Wild Horse Nine",
+        "La Bola Negra",
+        "Project Hail Mary",
+        "Wildwood",
+        "Naza",
+        "You Can See Everything",
+        "Obsession",
+        "The Invite",
+        "Possible Love",
+        "I Play Rocky",
+        "Dune: Part Three",
+        "All of a Sudden",
+        "Artificial",
+        "Elsinore",
+        "Fjord"
+      ]
+    },
+    "keywords": [
+      "Possible Love",
+      "I Play Rocky",
+      "The Debut",
+      "The Odyssey",
+      "Oscar predictions 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/Oscar-odds-12.5.jpg?w=650",
+        "caption": "Oscar Predictions 2027: Precursors Shake Up the Race as 'Possible Love' and 'I Play Rocky' Surge",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:00:00 +0000"
+  },
+  "cekn4h": {
+    "id": "cekn4h",
+    "type": "news",
+    "headline": "Tracker Season 4 Fall Finale Airs at a Revised Time Tonight Ahead of Winter Break",
+    "dek": "CBS series Tracker delivers its Season 4 fall finale with a delayed schedule tonight, while the network confirms the exact date for its 2027 winter return.",
+    "body": [
+      {
+        "h": "Fall Finale Airs Tonight",
+        "p": [
+          "The popular CBS television drama Tracker is heading into its holiday break, but not before delivering one final brand-new episode. The show stars Justin Hartley as the skilled reward seeker Colter Shaw.",
+          "Fans will want to note that tonight's broadcast on Sunday, December 6, comes with a slight scheduling adjustment that requires tuning in a bit later than usual."
+        ]
+      },
+      {
+        "h": "Schedule Shift Explained",
+        "p": [
+          "The ninth episode of the fourth season, titled \"The Retreat,\" is slated to broadcast at 9:30 p.m. ET on CBS for viewers on the East Coast.",
+          "This start time is pushed back by half an hour compared to the previous week's installment. The adjustment is necessary to accommodate the network's afternoon NFL coverage."
+        ]
+      },
+      {
+        "h": "West Coast Timings",
+        "p": [
+          "For television viewers watching on the West Coast, the episode will be broadcast at its usual 9 p.m. PT slot.",
+          "Audience members should double-check their local listings to ensure they do not miss the start of the holiday break narrative."
+        ]
+      },
+      {
+        "h": "Plot Details for The Retreat",
+        "p": [
+          "In tonight's narrative, Colter joins forces once again with Roger McLaren, played by Diego Klattenhoff, to track down a group of employees who vanish during a company retreat in the Sierra Nevada Mountains.",
+          "Meanwhile, Reenie, portrayed by Fiona Rene, reconnects with her estranged sister Charlotte, played by Catherine Haena Kim, while simultaneously navigating unresolved complications involving Adam, played by Michael Malarkey."
+        ]
+      },
+      {
+        "h": "Winter Hiatus and Return Date",
+        "p": [
+          "Viewers will be pleased to learn that the upcoming winter hiatus is notably shorter than breaks in past seasons. According to the network schedule, the drama will return with brand-new episodes on Sunday, January 17, 2027.",
+          "The upcoming winter return will air at the standard 9 p.m. ET/PT time slot, translating to a waiting period of six weeks."
+        ]
+      },
+      {
+        "h": "Upcoming Network Lineup Changes",
+        "p": [
+          "When the series resumes its broadcast in January, it will bring additional modifications to the CBS Sunday night schedule.",
+          "Specifically, Cupertino is set to shift into the 10 p.m. time slot directly following the broadcast of Tracker."
+        ]
+      },
+      {
+        "h": "Streaming and On-Demand Options",
+        "p": [
+          "Fans who prefer digital viewing can stream tonight's episode live using the Paramount+ Premium tier.",
+          "Alternatively, the episode will become available for on-demand viewing starting Monday, December 7, for subscribers using Paramount+ Essential."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CBS series Tracker airs its Season 4 fall finale tonight at a delayed time of 9:30 p.m. ET due to NFL coverage, featuring a rescue mission in the Sierra Nevada Mountains. The show will take a six-week holiday hiatus before returning with new episodes on January 17, 2027.",
+          "Viewers can catch tonight's episode live on Paramount+ Premium or watch it on demand the following day through Paramount+ Essential."
+        ]
+      }
+    ],
+    "facts": [
+      "Tracker Season 4 fall finale airs on Sunday, December 6, 2026.",
+      "The episode is titled The Retreat and is the ninth episode of the fourth season.",
+      "The East Coast broadcast time is 9:30 p.m. ET on CBS.",
+      "The West Coast broadcast time is 9 p.m. PT.",
+      "Tracker returns with new episodes on Sunday, January 17, 2027 at 9 p.m. ET/PT.",
+      "Justin Hartley stars as Colter Shaw.",
+      "Diego Klattenhoff plays Roger McLaren.",
+      "Fiona Rene plays Reenie.",
+      "Catherine Haena Kim plays Charlotte.",
+      "Michael Malarkey plays Adam."
+    ],
+    "entities": {
+      "people": [
+        "Justin Hartley",
+        "Colter Shaw",
+        "Roger McLaren",
+        "Diego Klattenhoff",
+        "Reenie",
+        "Fiona Rene",
+        "Charlotte",
+        "Catherine Haena Kim",
+        "Adam",
+        "Michael Malarkey"
+      ],
+      "titles": [
+        "Tracker",
+        "The Retreat"
+      ]
+    },
+    "keywords": [
+      "Tracker Season 4",
+      "Justin Hartley Tracker",
+      "Tracker fall finale time",
+      "Tracker return date 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/tracker-season-4-fall-finale-2026-2-1600x900.jpg",
+        "caption": "Tracker Season 4 Fall Finale Airs at a Revised Time Tonight Ahead of Winter Break",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:38:26 +0000"
+  },
+  "15hltr6": {
+    "id": "15hltr6",
+    "type": "news",
+    "headline": "Denis Villeneuve Expresses Disappointment Over Box Office Clash Between Dune: Part Three and Avengers: Doomsday",
+    "dek": "Director Denis Villeneuve speaks candidly about the scheduling overlap between his upcoming sci-fi epic and Disney's major superhero tentpole, noting that moving dates was not an option.",
+    "body": [
+      {
+        "h": "The Unexpected Release Date Overlap",
+        "p": [
+          "Renowned filmmaker Denis Villeneuve has recently shared his frank perspective on the high-profile scheduling conflict facing his upcoming feature and a major competitor. The director acknowledged feeling very unhappy when his project ended up sharing its opening frame with another massive blockbuster.",
+          "The situation arose due to calendar adjustments that brought the two major titles directly into competition on the exact same weekend. Industry observers immediately recognized the rarity of two monumental franchises locking horns on identical dates."
+        ]
+      },
+      {
+        "h": "Locking Dates First and Inability to Shift",
+        "p": [
+          "According to background details surrounding the scheduling, Villeneuve's production had secured its calendar slot well in advance. Furthermore, the creative team had already locked in critical technical commitments, including IMAX formatting, which made any alteration entirely impossible.",
+          "When a delayed schedule brought the rival superhero feature into the exact same timeframe, the director found himself facing an unavoidable standoff against what he metaphorically referred to as a massive prehistoric predator."
+        ]
+      },
+      {
+        "h": "Star-Studded Casts Leading Both Features",
+        "p": [
+          "The competing cinematic events boast an impressive array of prominent actors. Villeneuve's film features a stellar ensemble including Timothée Chalamet, Jason Momoa, Robert Pattinson, and Josh Brolin, bringing immense star power to the screen.",
+          "On the opposing side, the massive Marvel tentpole stars notable names such as Robert Downey Jr., Chris Evans, Chris Hemsworth, and Pedro Pascal, ensuring intense attention from global fandoms across multiple territories."
+        ]
+      },
+      {
+        "h": "Initial Frustration Gives Way to Optimism",
+        "p": [
+          "Initial remarks made during a publication interview revealed substantial discontent regarding the scheduling decision by the studio. The filmmaker pointed out that pairing the biggest franchise in history directly against his work placed an unfair hurdle in the path of theatrical rollout.",
+          "However, as time progressed closer to promotional events, his perspective evolved. During a recent red carpet appearance in Los Angeles, he adopted a much more encouraging and celebratory tone regarding the shared weekend."
+        ]
+      },
+      {
+        "h": "Embracing the Theatrical Celebration",
+        "p": [
+          "Rather than focusing solely on commercial rivalry, the director began encouraging audiences to view the crowded weekend as a grand festival of cinema. He voiced hope that moviegoers would patronize both features and that each would achieve tremendous financial milestones.",
+          "Regional release strategies also highlight the broad reach planned for the titles. Villeneuve's project is scheduled to arrive for local audiences in dual language options, while the opposing superhero feature targets a wider linguistic demographic across several regional languages."
+        ]
+      },
+      {
+        "h": "Historical Box Office Context and Star Track Records",
+        "p": [
+          "Looking at past performances provides context for how major stars perform upon arrival. Previous entries associated with key cast members have demonstrated massive financial viability in past theatrical runs, establishing high benchmarks for Hollywood tentpoles.",
+          "Industry analysts note that ultimate success during busy holiday windows heavily depends on positive word of mouth, audience reception, and how well individual titles sustain momentum through subsequent weeks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Denis Villeneuve expressed deep disappointment after Disney scheduled Avengers: Doomsday on the exact same release weekend as his locked-in Dune: Part Three. Despite initial frustrations regarding the immovable IMAX commitments and direct competition against a massive franchise, Villeneuve later adopted a positive outlook, hoping both films achieve great theatrical success."
+        ]
+      }
+    ],
+    "facts": [
+      "Denis Villeneuve directed Dune: Part Three.",
+      "The interview with TIME was published on November 27, 2026.",
+      "Dune: Part Three stars Timothée Chalamet, Jason Momoa, Robert Pattinson, and Josh Brolin.",
+      "Avengers: Doomsday stars Robert Downey Jr., Chris Evans, Chris Hemsworth, and Pedro Pascal.",
+      "Dune: Part Three releases on December 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Denis Villeneuve",
+        "Timothée Chalamet",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Josh Brolin",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Denis Villeneuve Dune Part Three",
+      "Avengers Doomsday release date",
+      "Denis Villeneuve Avengers Doomsday clash",
+      "Timothée Chalamet Dune Part Three"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028939.jpg",
+        "caption": "Denis Villeneuve Expresses Disappointment Over Box Office Clash Between Dune: Part Three and Avengers: Doomsday",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:28:39 +0000"
   }
 };
