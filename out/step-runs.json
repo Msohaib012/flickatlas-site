@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T03:51:39Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": {
-     "candidates": 275,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "New Bride Priya Saroj Shares First Pics With Rinku Singh & They Are Sheer Love",
-      "Maatrubhumi: Salman Khan Reacts To Women’s Reservation Bill Amid Disappointing Response To His War Drama",
-      "Mohanlal sings Shammi Kapoor’s 'Aajkal Tere Mere Pyaar Ke Charche'",
-      "WhatsApp texts lead to breakups - Mammootty",
-      "Inside Nagarjuna’s Rs. 45 crore Jubilee Hills bungalow",
-      "In 1947, Harold Russell became the only star in history, to date, to win 2 Oscars for one role",
-      "'Gunmaaster G9' day 8 vs 'Yeh Prem Mol Liya': Emraan's film earns Rs 26.24 cr worldwide",
-      "Sunidhi Chauhan backs Diljit Dosanjh amid restrictions on songs about alcohol, says rules should apply equally to Indian and international artists",
-      "We Officially Ranked Every James Bond Movie",
-      "Netflix's Best Fantasy Adaptation Team Is Officially Taking On Brandon Sanderson's Sci-Fi Saga",
-      "J.K. Rowling Officially Returns to HBO Max Nearly 3 Weeks Early",
-      "Netflix’s 8-Episode Sci-Fi Masterpiece Is Taking a Big Risk With Its Winning Formula",
-      "6 Years Later, Robert Pattinson's Mindbending Thriller Is Still His Best Bond Audition",
-      "8 Long-Running Sci-Fi Series With No Bad Seasons, Ranked",
-      "3 Best New Prime Video Series To Binge-Watch This Weekend (December 4–6, 2026)",
-      "The Big Reveal In Pedro Pascal And Tony Gilroy’s Behemoth!, Explained",
-      "Disney+’s Percy Jackson Officially Embraces Rick Riordan’s Most Overlooked Book Formula",
-      "Hannah Montana Could Make A Comeback After Original Star's Cryptic Post",
-      "Scott Pelley Says He’s ‘Never Had More Fun’ on Post-‘60 Minutes’ Projects",
-      "Trump to Rename California National Forest After John Wayne"
-     ],
-     "updated": [],
-     "count": 263,
-     "detail": "264 stories, 0 duplicates removed, 11 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T04:51:52Z",
     "run_id": "47480749411",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "204 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T03:52:28Z",
-    "run_id": "47475440260",
+    "run_at": "2026-12-06T02:38:59Z",
+    "run_id": "47599189403",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 223,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Inside Nagarjuna's Rs 45 Crore Hyderabad Bungalow in Jubilee Hills",
-      "Top Prime Video Series to Watch This Weekend: December 4–6, 2026",
-      "Gunmaaster G9 and Yeh Prem Mol Liya Box Office: Weekday Declines Hit Emraan Hashmi and Ayushmann Khurrana Starrers",
-      "Could Hannah Montana Return? Billy Ray Cyrus Teases Mysterious New Project"
+      "Vrushakarma Box Office Collection Day 2: Naga Chaitanya's Film Crosses ₹30 Crore Worldwide",
+      "Eetha Box Office Collection Day 2: Shraddha’s Film Shows 54% Growth; But Fails To Earn 10Cr On Saturday",
+      "Maatrubhumi vs Eetha Box Office Day 2: Shraddha's Film Beats Salman Starrer; Mints 40% More Than War Drama",
+      "'Melcow Pondicherry' OTT release: When and where to watch",
+      "KJo rules out 'K3G' sequel; roots for Hrithik-Bebo reunion",
+      "Rashmika Mandanna’s ‘Mysaa’ eyes Christmas 2026 release",
+      "Emraan's film reaches Rs 27.03 cr worldwide; Ayushmann's movie crosses Rs 39 cr",
+      "'Ramayana' day 31: Ranbir Kapoor, Sai Pallavi and Yash's film collects Rs 6.30 cr",
+      "Kate Hudson says that the ‘How To Lose a Guy in 10 Days’ sequel is in the works",
+      "'Mayan' BO day 3 vs 'Hail Mary' day 10",
+      "SRK's 'King' song 'Daddy Cool' plays at Barcelona match - WATCH",
+      "'Aakasamlo Oka Tara' BO day 16",
+      "Paris Hilton wishes Britney Spears: Happy birthday with a special message from her children",
+      "'Eetha' day 2: Shraddha Kapoor's biographical drama records 54.5% growth",
+      "'Maatrubhumi' box office collection day 2: Salman Khan's war drama earns over Rs 13 cr",
+      "Eetha writer Kshitij Patwardhan says Shraddha Kapoor gave lot of respect to the script, showed ‘insane dedication and immersion’ into the character",
+      "Salman Khan reveals values instilled by parents Salim Khan and Salma, says family and house help eat the same food together",
+      "6 Modern Westerns That Are 10/10 Masterpieces, Ranked",
+      "7 Prime Video Fantasy Shows With No Bad Seasons, Ranked",
+      "Jason Statham’s $1.5 Billion Action Blockbuster Officially Returns to Streaming"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 211,
+     "detail": "217 stories, 0 duplicates removed, 6 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:39:27Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Nears Rs 1,900 Crore Milestone",
+      "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
+      "Karan Johar Rules Out Kabhi Khushi Kabhie Gham Sequel And Champions Hrithik-Kareena Reunion",
+      "Fans Slam NBC Over Alleged Censorship of Holiday Classic Frosty the Snowman"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T04:52:35Z",
-    "run_id": "47480749411",
-    "status": "success",
-    "checked": {
-     "candidates": 550,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 547, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,26 +1901,27 @@
      "detail": "now 553, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T03:52:39Z",
-    "run_id": "47475440260",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T02:48:54Z",
+    "run_id": "47599189403",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 561,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 558, coming 3"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2432,27 +2415,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T03:52:29Z",
-    "run_id": "47475440260",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T02:48:58Z",
+    "run_id": "47599189403",
     "status": "success",
     "checked": {
-     "candidates": 815,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 781 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2866,19 +2848,27 @@
      "detail": "+0 new rows, 8 updated rows, 783 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:48:55Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": {
+     "candidates": 823,
+     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 785 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3115,32 +3105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:52:38Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Top Prime Video Series to Watch This Weekend: December 4–6, 2026",
-      "Could Hannah Montana Return? Billy Ray Cyrus Teases Mysterious New Project",
-      "Inside Nagarjuna's Rs 45 Crore Hyderabad Bungalow in Jubilee Hills",
-      "Gunmaaster G9 and Yeh Prem Mol Liya Box Office: Weekday Declines Hit Emraan Hashmi and Ayushmann Khurrana Starrers"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3671,19 +3648,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:48:56Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
+      "Fans Slam NBC Over Alleged Censorship of Holiday Classic Frosty the Snowman",
+      "Karan Johar Rules Out Kabhi Khushi Kabhie Gham Sequel And Champions Hrithik-Kareena Reunion",
+      "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Nears Rs 1,900 Crore Milestone"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3959,19 +3949,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4292,31 +4282,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:52:27Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 263 still unprocessed; today by category: movies 2/6, tv_dramas 1/4, episodes 0/2, box_office 5/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Inside Nagarjuna's Rs 45 Crore Hyderabad Bungalow in Jubilee Hills",
-      "Top Prime Video Series to Watch This Weekend: December 4–6, 2026",
-      "Gunmaaster G9 and Yeh Prem Mol Liya Box Office: Weekday Declines Hit Emraan Hashmi and Ayushmann Khurrana Starrers",
-      "Could Hannah Montana Return? Billy Ray Cyrus Teases Mysterious New Project"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4817,19 +4795,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:39:26Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 211 still unprocessed; today by category: movies 2/6, tv_dramas 2/4, episodes 0/2, box_office 3/6, celebrities_events 1/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 0/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Nears Rs 1,900 Crore Milestone",
+      "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
+      "Karan Johar Rules Out Kabhi Khushi Kabhie Gham Sequel And Champions Hrithik-Kareena Reunion",
+      "Fans Slam NBC Over Alleged Censorship of Holiday Classic Frosty the Snowman"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5143,24 +5133,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 429,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5500,24 +5485,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 381,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5862,19 +5847,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6124,19 +6114,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6371,19 +6361,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6668,22 +6658,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-05T05:07:40Z",
     "run_id": "47480749411",
     "status": "skipped",
@@ -6910,22 +6900,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T02:48:54Z",
+    "run_id": "47599189403",
+    "status": "success",
+    "checked": {
+     "candidates": 1394,
+     "processed": 1394,
+     "succeeded": 1394,
+     "failed": 0,
+     "already_have_providers": 382,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1394
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-05T05:07:40Z",
     "run_id": "47480749411",
     "status": "success",
@@ -7152,45 +7153,22 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
-    "run_at": "2026-12-05T03:52:37Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Ramayana Box Office Day 27: Nitesh Tiwari's Film Crosses Rs 1044 Crore in India",
-      "Two-Time Oscar-Winning Actor Sir Michael Caine Passes Away at 93",
-      "Suriya-Starrer Action Comedy Scene Confirms Netflix OTT Premiere Date",
-      "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decad",
-      "Ryan Gosling Ventures Into A Galaxy Far, Far Away In The First Teaser For Star W",
-      "Nam Joo-Hyuk and Han So-Hee to Lead tvN Romance Drama Heartbeat",
-      "Ramayana Surpasses Jailer 2 To Become The Highest-Grossing Non-Malayalam Film In",
-      "Warren Buffett Passes Away at 96, Leaving Behind Massive Fortune for Family Foun",
-      "Olivia Colman Shares Her Ambitions to Play M in Robert Pattinson's James Bond Fi",
-      "Remembering Michael Caine: A Cinematic Icon Who Defined Generations of Film",
-      "Ramayana: Rise of a Legend Hits Rs 1,866 Crore Globally on Day 27",
-      "Voltron Teaser Trailer Reveals Henry Cavill and Sterling K. Brown in Live-Action",
-      "Remembering Sir Michael Caine Through Five Underrated Gems Across His Illustriou",
-      "Warren Buffett, Billionaire Investor and Philanthropist, Passes Away at 96",
-      "Gunmaaster G9 Box Office Day 5: Emraan Hashmi Starrer Collects Rs 17.50 Crore Ne"
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
     "run_at": "2026-12-05T05:07:40Z",
     "run_id": "47480749411",
     "status": "skipped",
@@ -7413,6 +7391,16 @@
     "category": "Trending News",
     "run_at": "2026-12-06T02:01:53Z",
     "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7957,16 +7945,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-05T05:07:40Z",
     "run_id": "47480749411",
     "status": "skipped",
@@ -8203,19 +8181,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T03:52:48Z",
-    "run_id": "47475440260",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8445,8 +8423,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:49:06Z",
+    "run_id": "47599189403",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-06T02:01:53Z"
+ "updated_at": "2026-12-06T02:49:06Z"
 }

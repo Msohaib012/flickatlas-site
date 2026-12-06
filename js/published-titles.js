@@ -11849,7 +11849,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-09-23",
     "date_kind": "release",
     "runtime": 132,
-    "providers": []
+    "providers": [
+      {
+        "name": "Peacock Premium",
+        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Peacock Premium Plus",
+        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1465063": {
     "id": 1465063,
@@ -31490,7 +31503,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-06",
     "date_kind": "release",
     "runtime": 144,
-    "providers": []
+    "providers": [
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "1794569": {
     "id": 1794569,
@@ -32358,7 +32378,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-06",
     "date_kind": "release",
     "runtime": 98,
-    "providers": []
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1806424": {
     "id": 1806424,
@@ -40068,7 +40101,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-10-16",
     "date_kind": "release",
     "runtime": 166,
-    "providers": []
+    "providers": [
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ]
   },
   "291507": {
     "id": 291507,
@@ -55349,6 +55395,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "IN",
         "type": "flatrate"
+      },
+      {
+        "name": "Netflix Kids",
+        "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+        "region": "IN",
+        "type": "flatrate"
       }
     ],
     "providers_wtw": []
@@ -56581,8 +56633,14 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
-        "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "name": "UP Faith & Family Apple TV channel",
+        "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "UP Faith & Family Amazon Channel",
+        "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -57261,6 +57319,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "runtime": 0,
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -68085,7 +68149,20 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Momina Duraid"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1489396": {
@@ -68432,7 +68509,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-27",
     "date_kind": "release",
     "runtime": 108,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1213227": {
@@ -78194,7 +78278,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-03",
     "date_kind": "release",
     "runtime": 91,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Shudder",
+        "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1855333": {
@@ -79607,7 +79704,14 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Imtiaz Ali"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1859335": {

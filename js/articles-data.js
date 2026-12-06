@@ -348377,5 +348377,386 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 00:47:35 GMT"
+  },
+  "7sc1wu": {
+    "id": "7sc1wu",
+    "type": "news",
+    "headline": "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Nears Rs 1,900 Crore Milestone",
+    "dek": "The Nitesh Tiwari directorial sees a surge in its domestic collections on Saturday, pushing its cumulative India net earnings past Rs 1,063 crore during its fifth week in theaters.",
+    "body": [
+      {
+        "h": "Strong Domestic Recovery on Day 31",
+        "p": [
+          "The theatrical run of 'Ramayana: Rise of a Legend' experienced a notable upswing in its domestic collections over the weekend. On Day 31, which fell on a Saturday, the feature earned Rs 6.30 crore in net collections across the country.",
+          "This figure demonstrated a substantial jump compared to the previous day when the movie brought in Rs 3.20 crore. Industry tracking noted this translated to a 96.9 percent increase in daily earnings, breathing fresh momentum into its fifth week on the big screen."
+        ]
+      },
+      {
+        "h": "Language-Wise Contribution and Hindi Dominance",
+        "p": [
+          "Hindi-language screenings continued to form the backbone of the epic's commercial success, contributing the lion's share of the domestic numbers. Out of the cumulative India net collection reaching Rs 1,063.75 crore, the Hindi version alone accounted for Rs 798.85 crore, representing 75.1 percent of the total.",
+          "Regional markets also added steady value to the overall tally. The Kannada version secured Rs 85.60 crore, while Malayalam language screenings contributed Rs 61.75 crore. Meanwhile, the Telugu and Tamil iterations brought in Rs 59.23 crore and Rs 58.32 crore respectively."
+        ]
+      },
+      {
+        "h": "Screenings and Regional Occupancy Rates",
+        "p": [
+          "Across the country, the feature was screened in 3,449 shows on Saturday. The Hindi version maintained the highest presence with 2,516 screenings, generating Rs 4 crore on the day. Other languages also saw dedicated show allocations, with Malayalam adding Rs 80 lakh, Tamil contributing Rs 75 lakh, Kannada bringing in Rs 65 lakh, and Telugu adding Rs 10 lakh.",
+          "Audience occupancy varied by language and format during the weekend shows. Tamil screenings recorded the highest overall occupancy at 47 percent, closely followed by Kannada at 44.3 percent and Malayalam at 43.7 percent. Telugu shows registered 40.2 percent occupancy, while Hindi screenings recorded 29.1 percent."
+        ]
+      },
+      {
+        "h": "Global Gross and International Markets",
+        "p": [
+          "On the international front, the venture maintained a steady overseas presence. On Saturday alone, international markets contributed Rs 3.50 crore, elevating the cumulative overseas gross to Rs 628 crore according to Sacnilk data.",
+          "Combined with domestic figures, the total worldwide gross collection for the film reached Rs 1,898.15 crore. With domestic gross figures touching Rs 1,270.15 crore, the worldwide total stood just shy of the massive Rs 1,900 crore milestone."
+        ]
+      },
+      {
+        "h": "Week-by-Week Box Office Trajectory",
+        "p": [
+          "The journey to these figures began with a massive opening week, during which the movie accumulated Rs 564.60 crore in India net earnings over its first eight days alongside a domestic gross of Rs 675.05 crore.",
+          "Subsequent weeks saw expected drops in momentum as the theatrical run matured. The second week added Rs 299.15 crore net, marking a 47 percent decline from the opening week. The third week brought in Rs 128.35 crore net down 57.1 percent, and the fourth week contributed Rs 62.15 crore net. The fifth week, covering Days 30 and 31, added a combined Rs 9.50 crore net."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Production Background",
+        "p": [
+          "Directed by Nitesh Tiwari and produced by Namit Malhotra, the feature boasts a massive ensemble cast. The principal lineup features prominent stars including Ranbir Kapoor, Sai Pallavi, and Yash, alongside Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh, and Vivek Oberoi.",
+          "Industry analysts note that all figures remain approximate and compiled from public and industry sources. These totals are subject to adjustments as official studio data is finalized and international reports are fully consolidated."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranbir Kapoor, Sai Pallavi, and Yash's 'Ramayana: Rise of a Legend' collected Rs 6.30 crore on its thirty-first day, pushing its total India net collection past Rs 1,063 crore. Directed by Nitesh Tiwari and produced by Namit Malhotra, the movie's worldwide gross has now touched Rs 1,898.15 crore as it continues its fifth week in cinemas."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranbir Kapoor, Sai Pallavi and Yash star in the film",
+      "Day 31 India net collection is Rs 6.30 cr",
+      "Day 30 India net collection was Rs 3.20 cr",
+      "Cumulative India net collection has reached Rs 1,063.75 cr",
+      "Hindi version contributed Rs 798.85 cr",
+      "Kannada version earned Rs 85.60 cr",
+      "Malayalam version earned Rs 61.75 cr",
+      "Telugu version contributed Rs 59.23 cr",
+      "Tamil version contributed Rs 58.32 cr",
+      "Worldwide gross collection stands at Rs 1,898.15 cr",
+      "Overseas gross reached Rs 628 cr",
+      "First eight days net earnings were Rs 564.60 cr",
+      "Second week net earnings were Rs 299.15 cr",
+      "Third week net earnings were Rs 128.35 cr",
+      "Fourth week net earnings were Rs 62.15 cr",
+      "Fifth week total covering Days 30 and 31 reached Rs 9.50 cr net",
+      "Directed by Nitesh Tiwari",
+      "Produced by Namit Malhotra"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh",
+        "Vivek Oberoi"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend box office",
+      "Ranbir Kapoor Ramayana collection",
+      "Ramayana day 31 box office",
+      "Ramayana worldwide gross 1898 cr"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136491784,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Ne",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T07:03:45+05:30"
+  },
+  "12z8gmp": {
+    "id": "12z8gmp",
+    "type": "news",
+    "headline": "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
+    "dek": "Members Lara Raj and Megan Skiendiel took the stage in Los Angeles to accept the Group of the Year honor at Variety's Hitmakers event, reflecting on a massive twelvemonth of milestones.",
+    "body": [
+      {
+        "h": "Accepting the Honor in Los Angeles",
+        "p": [
+          "On a Saturday afternoon in Los Angeles, pop group Katseye was officially awarded Variety's Hitmakers Group of the Year. Members Lara Raj and Megan Skiendiel stepped up to the podium to receive the trophy following an introduction by pop singer Jade.",
+          "The duo expressed deep gratitude to everyone who has backed their career thus far. They highlighted how special it feels to see their hard work resonate with audiences across the globe after a very busy stretch of touring and releasing fresh music."
+        ]
+      },
+      {
+        "h": "A Whirlwind Year of Global Milestones",
+        "p": [
+          "Reflecting on the preceding months, Megan Skiendiel described the period as an unforgettable whirlwind in the best possible way. The collective spent the timeframe releasing new music, watching tracks take on lives of their own through internet trends, and performing for packed houses worldwide.",
+          "Lara Raj emphasized that what makes being part of Katseye truly unique extends far beyond the charts or milestones. She pointed out that every member hails from a distinct country, culture, and background, united entirely by a shared passion for music."
+        ]
+      },
+      {
+        "h": "Turning Differences Into Strength",
+        "p": [
+          "The members noted that they have spent the duration learning from one another and growing closer as a unit. By embracing their individual backgrounds, they have successfully turned their differences into a core element that makes the collective much stronger.",
+          "Expressing their ultimate wish for listeners, Raj shared that they hope people see a little bit of themselves in the group. They want fans to feel that there is a welcoming place for everyone within the fandom and within Katseye itself."
+        ]
+      },
+      {
+        "h": "Acknowledgments and Team Support",
+        "p": [
+          "Neither the award nor the group's meteoric rise would have been possible without substantial backing from industry partners. Raj made sure to extend heartfelt thanks to their dedicated team as well as the entire Hybe and Geffen family.",
+          "The collaborative structure behind the scenes has continually helped guide the members through a demanding schedule. This robust support system played a vital role in helping them navigate the challenges and triumphs of a breakthrough career phase."
+        ]
+      },
+      {
+        "h": "Grammy Nods and Major Festival Success",
+        "p": [
+          "The group's recognition at Variety's Hitmakers follows a succession of massive career achievements throughout the year. Back in February, Katseye earned two Grammy Award nominations, including a nod for best new artist, accomplishing the feat before even dropping a full-length album.",
+          "Following the Grammy excitement, the collective drew some of the largest festival crowds during both weekends of Coachella. These live performances cemented their status as one of the most exciting rising acts in contemporary pop music."
+        ]
+      },
+      {
+        "h": "Dominating the Charts With 'Wild'",
+        "p": [
+          "In August, the group dropped their third EP, titled 'Wild', which immediately captured significant commercial attention. The project debuted at No. 1 on the Billboard 200 album chart.",
+          "This impressive chart placement also made 'Wild' the fourth chart-topping project released by an all-woman group during the current decade. The achievement underscored their growing dominance and commercial viability in the global music industry."
+        ]
+      },
+      {
+        "h": "Lineup Shifts and Resilience on Tour",
+        "p": [
+          "Despite their massive triumphs, the group faced several operational hurdles and lineup shifts throughout the year. Manon Bannerman announced a temporary hiatus in February just weeks after the Grammys, and Sophia Laforteza stepped back briefly prior to the release of 'Wild'.",
+          "Additionally, while embarking on their global 'Wildworld' arena tour, Megan Skiendiel suffered a concussion that forced a few concert cancellations. Despite these bumps, Raj noted that the year ultimately proved their hard work is paying off and that they are on the correct path."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Katseye members Lara Raj and Megan Skiendiel accepted the Group of the Year honor at Variety's Hitmakers event in Los Angeles on Saturday afternoon. The recognition caps off a monumental year featuring Grammy nominations, Coachella performances, and a Billboard-topping EP titled 'Wild'."
+        ]
+      }
+    ],
+    "facts": [
+      "Katseye won Variety's Hitmakers Group of the Year Award on December 5, 2026.",
+      "Lara Raj and Megan Skiendiel accepted the award in Los Angeles after an introduction by Jade.",
+      "Katseye received two Grammy Award nominations in February, including best new artist.",
+      "The group released their third EP, 'Wild', in August, which debuted at No. 1 on the Billboard 200.",
+      "Other artists honored at Variety Hitmakers 2026 include Olivia Rodrigo, Raye, Cardi B, Hilary Duff, Sienna Spiro, Ron Perry, and Amy Allen."
+    ],
+    "entities": {
+      "people": [
+        "Lara Raj",
+        "Megan Skiendiel",
+        "Jade",
+        "Daniela Avanzini",
+        "Yoonchae Jeung",
+        "Sophia Laforteza",
+        "Manon Bannerman",
+        "Olivia Rodrigo",
+        "Raye",
+        "Cardi B",
+        "Hilary Duff",
+        "Sienna Spiro",
+        "Ron Perry",
+        "Amy Allen"
+      ],
+      "titles": [
+        "Wild",
+        "Wildworld"
+      ]
+    },
+    "keywords": [
+      "Katseye Variety Hitmakers",
+      "Katseye Group of the Year",
+      "Lara Raj Megan Skiendiel",
+      "Katseye Wild EP Billboard"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/GF1_2614.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 01:36:32 +0000"
+  },
+  "ogruxu": {
+    "id": "ogruxu",
+    "type": "news",
+    "headline": "Karan Johar Rules Out Kabhi Khushi Kabhie Gham Sequel And Champions Hrithik-Kareena Reunion",
+    "dek": "Filmmaker Karan Johar explains why his 2001 blockbuster will never receive a part two, expresses a desire to see Hrithik Roshan and Kareena Kapoor Khan reunite on the big screen, and discusses the film's upcoming theatrical re-release.",
+    "body": [
+      {
+        "h": "Reflecting on a Blockbuster Legacy",
+        "p": [
+          "Renowned filmmaker Karan Johar has established a career defined by sweeping romance and multi-generational family dramas. In a recent interaction, he reflected on the changing theatrical landscape and pointed out a noticeable gap in contemporary cinema. He emphasized that the large-scale family entertainers that once dominated the box office are largely missing from today's screens.",
+          "Discussing his 2001 directorial blockbuster, Johar highlighted its timeless popularity. As the feature gears up for a special return to cinema halls to mark its milestone 25th anniversary, the filmmaker took time to appreciate its enduring cultural footprint and why it continues to resonate with audiences across generations."
+        ]
+      },
+      {
+        "h": "The Void in Theatrical Family Dramas",
+        "p": [
+          "Johar shared his perspective on the current state of moviegoing with Variety India, noting a significant vacuum in the industry. He stated that there is a massive theatrical family film void waiting to be filled because such projects are rarely produced anymore in the modern commercial environment.",
+          "Furthermore, the filmmaker addressed the practical hurdles of assembling an ensemble cast of that magnitude today. He observed that financial constraints and shifting industry models mean that production budgets rarely accommodate star-studded casts on that historic scale anymore."
+        ]
+      },
+      {
+        "h": "Why a Sequel Is Entirely Off the Table",
+        "p": [
+          "Despite his fondness for the family-entertainer genre, Johar firmly dismissed any speculation about continuing the narrative. When asked about a prospective follow-up, he stated unequivocally that he would never make a second installment.",
+          "Elaborating on his creative stance, the director explained that certain cinematic milestones and historical glories should be preserved in their original form. He expressed that adding a number two to his iconic film would compromise its integrity, believing that momentous artistic achievements deserve protection rather than extension."
+        ]
+      },
+      {
+        "h": "Praising the On-Screen Chemistry of Hrithik and Kareena",
+        "p": [
+          "Conversation also turned toward actors Hrithik Roshan and Kareena Kapoor Khan, who recently shared space for an advertisement. Johar remarked on the passage of time, noting it had been a quarter of a century since the two stars last appeared together in the 2001 family drama.",
+          "Describing the experience of seeing them together again, the filmmaker praised their enduring screen presence. He voiced his hope that filmmakers will soon cast the duo in a feature project that properly utilizes their magnificent star power and chemistry."
+        ]
+      },
+      {
+        "h": "Returning to the Big Screen",
+        "p": [
+          "As part of its silver jubilee celebrations, the landmark 2001 feature is headed back to theaters. Fans of the classic will get an opportunity to experience the drama on the big screen once more.",
+          "According to the filmmaker, the upcoming cinematic re-release will screen in its original cut. Viewers heading to theaters can expect the complete, unedited runtime lasting 3 hours and 32 minutes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Karan Johar has confirmed that he will never develop a sequel to his 2001 film Kabhi Khushi Kabhie Gham, asserting that certain cinematic legacies must remain untouched. He also advocated for a full-length feature reunion between Hrithik Roshan and Kareena Kapoor Khan while discussing the film's upcoming theatrical re-release for its 25th anniversary."
+        ]
+      }
+    ],
+    "facts": [
+      "Kabhi Khushi Kabhie Gham was released in 2001.",
+      "The film's runtime is 3 hours and 32 minutes.",
+      "The film is returning to cinemas for its 25th anniversary.",
+      "Karan Johar stated he will never make a sequel to the film."
+    ],
+    "entities": {
+      "people": [
+        "Karan Johar",
+        "Hrithik Roshan",
+        "Kareena Kapoor Khan"
+      ],
+      "titles": [
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "Kabhi Khushi Kabhie Gham sequel",
+      "Karan Johar",
+      "Hrithik Roshan Kareena Kapoor Khan reunion",
+      "Kabhi Khushi Kabhie Gham re-release"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136492023,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Karan Johar Rules Out Kabhi Khushi Kabhie Gham Sequel And Champions Hrithik-Kareena Reunion",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T07:56:42+05:30"
+  },
+  "1136x35": {
+    "id": "1136x35",
+    "type": "news",
+    "headline": "Fans Slam NBC Over Alleged Censorship of Holiday Classic Frosty the Snowman",
+    "dek": "Viewers express outrage on social media after noticing a specific line mentioning Christopher Columbus was seemingly muted during the network broadcast of the 1969 animated special.",
+    "body": [
+      {
+        "h": "The Online Outrage",
+        "p": [
+          "Viewers and fans of the beloved holiday cartoon Frosty the Snowman recently directed their frustration toward NBC, accusing the network of modifying the animated special. The digital backlash began following the network broadcast of the 1969 programme on Thursday evening.",
+          "Shortly after the broadcast concluded, conservative commentator Benny Johnson and other social media users shared comparison clips on X. These videos contrasted what was labeled as the original unedited version with the recent television broadcast."
+        ]
+      },
+      {
+        "h": "Specific Allegations of Muted Audio",
+        "p": [
+          "According to posts circulating online, the network allegedly removed a specific line spoken by a young character during a brainstorming scene. In the sequence, children gather around the famous snowman to pitch potential names for him.",
+          "While multiple children offer suggestions, one little girl proposes naming him after the historical explorer Christopher Columbus. In the clips shared from the recent broadcast, that specific name appears to have been muted out."
+        ]
+      },
+      {
+        "h": "Commentary From Public Figures",
+        "p": [
+          "Several media personalities weighed in on the social media controversy, expressing dissatisfaction with the quiet audio adjustment. Benny Johnson claimed that the network altered the dialogue and suggested a broader pattern of cultural erasure.",
+          "Additionally, OANN host David Pollack reposted the clips and pointed out that similar cuts had been noticed by viewers previously. Pollack criticized the unannounced alteration of a harmless vintage cartoon line."
+        ]
+      },
+      {
+        "h": "Historical Context and Prior Edits",
+        "p": [
+          "While the recent airing reignited the debate, reports indicate that this broadcast modification is not entirely new. Fox News highlighted a previous YouTube upload from 2025 that chronicled various historical broadcast changes made to the film over time.",
+          "Commentary from that archival material speculated that the dialogue was muted due to ongoing modern controversies surrounding the historical figure. Critics of the explorer have frequently emphasized his treatment of indigenous populations during his life."
+        ]
+      },
+      {
+        "h": "Broader Discussions on the Explorer",
+        "p": [
+          "The public debate surrounding the explorer's legacy has steadily grown in recent years. Christopher Columbus Day, which was established as a federal holiday in 1937, faces increasing scrutiny regarding his historical impact.",
+          "Because indigenous peoples already inhabited the land prior to European arrival, many states and cities have opted to rename the federal holiday to Indigenous Peoples' Day."
+        ]
+      },
+      {
+        "h": "Network Silence and Public Reaction",
+        "p": [
+          "As the comparison videos continued to spread across social media platforms within conservative circles, media outlets sought clarification. A representative for NBC did not immediately respond to requests for comment regarding the broadcast adjustments.",
+          "The lack of an official explanation from the network has only fueled further speculation and discussion among fans who noticed the missing dialogue during the holiday airing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fans of Frosty the Snowman expressed anger at NBC after noticing that a line mentioning Christopher Columbus was muted during a recent broadcast of the 1969 cartoon. Public figures and viewers shared comparison clips on social media, sparking discussions about historical controversies and prior broadcast changes.",
+          "The network has not provided an official explanation for the alleged audio edit."
+        ]
+      }
+    ],
+    "facts": [
+      "Frosty the Snowman is a 1969 animated special.",
+      "The broadcast in question aired on Thursday evening.",
+      "Benny Johnson and David Pollack shared clips on X.",
+      "Christopher Columbus Day became a federal holiday in 1937."
+    ],
+    "entities": {
+      "people": [
+        "Benny Johnson",
+        "David Pollack",
+        "Christopher Columbus"
+      ],
+      "titles": [
+        "Frosty the Snowman"
+      ]
+    },
+    "keywords": [
+      "Frosty the Snowman NBC",
+      "Frosty the Snowman censored",
+      "Christopher Columbus Frosty the Snowman",
+      "Benny Johnson NBC Frosty"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/comp-4.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Fans Slam NBC Over Alleged Censorship of Holiday Classic Frosty the Snowman",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Sat, 05 Dec 2026 21:33:04 -0500"
   }
 };

@@ -7381,7 +7381,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-10-30",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Peacock Premium",
+        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Peacock Premium Plus",
+        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-09-23",
     "popularity": 93.898
   },
@@ -20017,7 +20030,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-07",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-06",
     "popularity": 2.011
   },
@@ -20569,7 +20589,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-07",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-06",
     "popularity": 2.6495
   },
@@ -25398,7 +25431,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-11",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Sony Liv",
+        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-10-16",
     "popularity": 1.4061
   },
@@ -34522,6 +34568,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
         "region": "IN",
         "type": "flatrate"
+      },
+      {
+        "name": "Netflix Kids",
+        "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+        "region": "IN",
+        "type": "flatrate"
       }
     ],
     "release_date": "2026-11-20",
@@ -35252,8 +35304,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
-        "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "name": "UP Faith & Family Apple TV channel",
+        "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "UP Faith & Family Amazon Channel",
+        "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -35687,6 +35745,12 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
@@ -42225,7 +42289,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-27",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-04",
     "popularity": 49.0803
   },
@@ -42432,7 +42509,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-27",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-27",
     "popularity": 2.5163
   },
@@ -48254,7 +48338,20 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-03",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Shudder",
+        "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-03",
     "popularity": 5.094
   },
@@ -49118,7 +49215,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-04",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-04",
     "popularity": 2.617
   },

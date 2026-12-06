@@ -77,6 +77,18 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 281722,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "country": "IN",
       "date": "2026-12-04",
       "date_kind": "digital",
@@ -173,6 +185,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-12-03",
+      "date_kind": "release",
+      "id": 1629109,
+      "providers": [
+        {
+          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name": "Philo"
+        },
+        {
+          "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+          "name": "Shudder"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-12-03",
@@ -920,6 +948,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-27",
       "date_kind": "release",
+      "id": 1732479,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-27",
+      "date_kind": "release",
       "id": 1824693,
       "providers": [
         {
@@ -1509,6 +1549,10 @@ window.FA_OTT = {
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
           "name": "Netflix"
+        },
+        {
+          "logo_path": "/rjPaInWHH1nPgtRFF17BbHN2gu.png",
+          "name": "Netflix Kids"
         }
       ],
       "type": "movie"
@@ -1643,6 +1687,10 @@ window.FA_OTT = {
       "id": 1684294,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
         },
@@ -1695,8 +1743,12 @@ window.FA_OTT = {
       "id": 1698629,
       "providers": [
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-          "name": "Philo"
+          "logo_path": "/j7y1nRXVZIqco9GgZv5cv7CpFSG.png",
+          "name": "UP Faith & Family Apple TV channel"
+        },
+        {
+          "logo_path": "/okzVQmpdFwtSRTvkIUr8vSSWNCj.png",
+          "name": "UP Faith & Family Amazon Channel"
         }
       ],
       "type": "movie"
@@ -3066,11 +3118,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-06",
       "date_kind": "digital",
       "id": 1578488,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -3097,6 +3157,18 @@ window.FA_OTT = {
         {
           "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
           "name": "Hallmark TV Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-06",
+      "date_kind": "release",
+      "id": 1803837,
+      "providers": [
+        {
+          "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+          "name": "Sonyliv Amazon Channel"
         }
       ],
       "type": "movie"
@@ -3335,11 +3407,19 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-03",
       "date_kind": "digital",
       "id": 1503762,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name": "Peacock Premium"
+        },
+        {
+          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name": "Peacock Premium Plus"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -4348,6 +4428,22 @@ window.FA_OTT = {
         {
           "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
           "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-16",
+      "date_kind": "release",
+      "id": 1608666,
+      "providers": [
+        {
+          "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+          "name": "Sony Liv"
+        },
+        {
+          "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+          "name": "Sonyliv Amazon Channel"
         }
       ],
       "type": "movie"
