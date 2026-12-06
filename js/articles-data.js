@@ -348758,5 +348758,393 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 21:33:04 -0500"
+  },
+  "1u8r7q6": {
+    "id": "1u8r7q6",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 2: Shraddha Kapoor Starrer Records 54.5 Percent Jump",
+    "dek": "Shraddha Kapoor's dance biopic Eetha witnessed a significant growth of 54.5 percent on its second day at the box office.",
+    "body": [
+      {
+        "h": "Introduction to Eetha",
+        "p": [
+          "Shraddha Kapoor and her supporters have plenty to celebrate as her latest cinematic venture, Eetha, continues to capture widespread attention since its initial announcement.",
+          "The feature functions as a dance biopic directed by Laxman Utekar, drawing profound inspiration from the remarkable life of the legendary Lavani and Tamasha artist Vithabai Bhau Mang Narayangaonkar."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "Aside from the leading performance, the project boasts an impressive ensemble cast featuring Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi in pivotal parts.",
+          "The direction is handled by Laxman Utekar, who previously helmed Chhaava, bringing another dramatic tale to the silver screen."
+        ]
+      },
+      {
+        "h": "Critical Reception and Reviews",
+        "p": [
+          "Upon opening, the film managed to secure a decent response from general audiences and professional critics alike, with many praising the lead actor's dedication.",
+          "Prominent film critic Taran Adarsh awarded the project 3.5 stars, highlighting the impactful nature of the dramatic sequences in the latter half and praising the nearly three-hour runtime's ability to keep viewers invested."
+        ]
+      },
+      {
+        "h": "Day Two Box Office Growth",
+        "p": [
+          "Despite starting with a modest box office haul, the feature experienced a notable upward trajectory during its second day in theaters.",
+          "Data compiled by Sacnilk reveals a jump of 54.5 percent, bringing in Rs 9.5 crore on its first Saturday across 8,788 shows."
+        ]
+      },
+      {
+        "h": "Total Domestic and Overseas Numbers",
+        "p": [
+          "Following the second-day earnings, the cumulative nett collection reached Rs 15.65 crore, while gross collections escalated to Rs 18.5 crore.",
+          "Additionally, international markets contributed Rs 2 crore on the second day, pushing the overall overseas total to Rs 3.35 crore and the global sum to Rs 21.85 crore."
+        ]
+      },
+      {
+        "h": "Box Office Clash with Maatrubhumi",
+        "p": [
+          "The theatrical run coincides directly with a box office clash against Salman Khan's Maatrubhumi.",
+          "Addressing this competition, director Laxman Utekar expressed confidence in healthy rivalry, noting that adequate theater availability allows both titles to thrive."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's dance biopic Eetha, directed by Laxman Utekar, witnessed a 54.5 percent growth on its second day to earn Rs 9.5 crore on Saturday. The film reached a total worldwide collection of Rs 21.85 crore after two days while facing a box office clash with Salman Khan's Maatrubhumi."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha earned Rs 9.5cr on day 2",
+      "Eetha total nett collection after two days is Rs 15.65cr",
+      "Eetha total gross collection after two days is Rs 18.5cr",
+      "Eetha overseas collection on day 2 was Rs 2cr",
+      "Eetha total worldwide collection after 2 days is Rs 21.85cr",
+      "Eetha day 2 saw 8,788 shows",
+      "Taran Adarsh gave Eetha 3.5 stars"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Taran Adarsh",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Eetha",
+        "Chhaava",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Eetha day 2 collection",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethaday2feature-92451796520366.jpg",
+        "caption": "Eetha Box Office Collection Day 2: Shraddha Kapoor Starrer Records 54.5 Percent Jump",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 08:02:46 +0530"
+  },
+  "1dtcec3": {
+    "id": "1dtcec3",
+    "type": "news",
+    "headline": "Man Charged After Rushing Chris Hemsworth at Avengers Doomsday Event in Australia",
+    "dek": "An influencer faces legal consequences following an incident involving Chris Hemsworth at a promotional gathering in Australia.",
+    "body": [
+      {
+        "h": "The Incident In Australia",
+        "p": [
+          "A recent public appearance for the upcoming film Avengers Doomsday in Australia turned alarming when an individual managed to rush actor Chris Hemsworth. Law enforcement and media reports soon confirmed that formal charges were brought against the perpetrator following the security breach.",
+          "The suspect involved in the red carpet disruption was identified as a 27-year-old influencer named Johnson Wen. Following the breach at the high-profile gathering, authorities processed the charges, which included an offense for being a public nuisance."
+        ]
+      },
+      {
+        "h": "Prior Security Breaches",
+        "p": [
+          "This recent encounter in Australia is not an isolated incident for Johnson Wen, who has a history of targeting major entertainment events and high-profile celebrities. His past actions include ambushing pop star Ariana Grande during a promotional event for Wicked For Good in Singapore.",
+          "During the Singapore incident involving Ariana Grande, actress Cynthia Erivo stepped in to assist and pull the individual away. Consequently, Wen served a nine-day jail sentence before being deported and placed on a no-entry list to prevent future returns to Singapore."
+        ]
+      },
+      {
+        "h": "Concerts and Sporting Invasions",
+        "p": [
+          "The influencer's pattern of disruptions extends across various concerts and major international sporting events. On June 20, he rushed the stage during a live concert performance by Katy Perry, resulting in legal charges for entering enclosed lands and obstructing workers, alongside a six-month ban from Sydney Olympic Park.",
+          "Earlier security violations also include an unauthorized stage invasion during a concert stop by The Weeknd in October 2024. Prior to that music-related incident, he crossed athletic boundaries by jumping onto the tracks during the men's 100 meters final at the 2024 Summer Olympics."
+        ]
+      },
+      {
+        "h": "Legal Proceedings and Court Dates",
+        "p": [
+          "Following his latest arrest for rushing Chris Hemsworth at the Avengers Doomsday gathering, the accused individual faces immediate legal scrutiny. Official reports indicate that he is scheduled to appear in court next month to address the public nuisance charge.",
+          "Authorities continue to review the security lapses that permitted the repeat offender to access restricted areas around major Hollywood stars and international performers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 27-year-old influencer named Johnson Wen was charged with being a public nuisance after rushing Chris Hemsworth at an Avengers Doomsday event in Australia. Wen has a history of similar disruptions at events featuring Ariana Grande, Katy Perry, and The Weeknd, as well as the 2024 Summer Olympics, and is due in court next month."
+        ]
+      }
+    ],
+    "facts": [
+      "The incident occurred at an Avengers Doomsday event in Australia.",
+      "The man who rushed Chris Hemsworth is 27-year-old influencer Johnson Wen.",
+      "Johnson Wen was charged with being a public nuisance.",
+      "He previously ambushed Ariana Grande during a Wicked: For Good event in Singapore.",
+      "Cynthia Erivo helped pull Johnson Wen off of Ariana Grande.",
+      "Johnson Wen served nine days in jail in Singapore and was deported with a no-entry list ban.",
+      "He rushed a Katy Perry concert stage on June 20, earning a six-month ban from Sydney Olympic Park.",
+      "He invaded the stage at The Weeknd's tour stop in October 2024.",
+      "He jumped tracks in the 2024 Summer Olympics men's 100 meters final in August 2024.",
+      "He is due in court next month."
+    ],
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Johnson Wen",
+        "Ariana Grande",
+        "Cynthia Erivo",
+        "Katy Perry",
+        "The Weeknd"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Wicked: For Good"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Avengers Doomsday",
+      "Johnson Wen charged",
+      "Chris Hemsworth Australia event",
+      "Johnson Wen influencer"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/chris-hemsworth-serial-crasher.jpg",
+        "caption": "Man Charged After Rushing Chris Hemsworth at Avengers Doomsday Event in Australia",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 02:10:56 +0000"
+  },
+  "1wg3tkn": {
+    "id": "1wg3tkn",
+    "type": "news",
+    "headline": "Rashmika Mandanna’s ‘Mysaa’ Targets Christmas 2026 Release Window",
+    "dek": "The makers of the action spectacle Mysaa are reportedly eyeing a December 24 premiere, setting up a potential box office clash with major Telugu titles.",
+    "body": [
+      {
+        "h": "Shift in Release Strategy",
+        "p": [
+          "The theatrical rollout for the highly anticipated feature Mysaa has undergone a schedule adjustment. Initially locked in for an arrival on November 27, the production team decided to postpone the launch to ensure the large-scale action project achieves its intended cinematic vision.",
+          "With the previous schedule vacated, industry insiders indicate that the production house is now focusing on a festive window later in the year. The revised plan points toward a grand debut during the Christmas season."
+        ]
+      },
+      {
+        "h": "Targeting the Festive Weekend",
+        "p": [
+          "Recent updates suggest that director Rawindra Pulle's directorial venture is aiming for a December 24 release date. Securing a slot during this high-profile holiday period could maximize audience turnout at the box office.",
+          "However, the studio has not yet issued an official confirmation regarding this targeted timeline. Enthusiasts of the lead star must await an explicit announcement from the team to verify the final theatrical calendar."
+        ]
+      },
+      {
+        "h": "Potential Holiday Clash",
+        "p": [
+          "Should the Christmas schedule be locked in officially, the feature will encounter substantial competition in the regional market. Two other prominent Telugu productions are already lined up for the same festive timeframe.",
+          "The anticipated lineup includes Nagarjuna's milestone project King 100, which marks his one-hundredth cinematic appearance, alongside Balakrishna's upcoming venture Dada."
+        ]
+      },
+      {
+        "h": "Character and Setting Details",
+        "p": [
+          "The narrative of Mysaa is rooted in tribal territories, showcasing a distinct backdrop for the storyline. The lead actress undertakes a demanding persona within this rugged environment.",
+          "Depicted as a Gond woman, the protagonist transitions into an unyielding warrior. Her journey involves defending her community from hostile forces while pursuing answers to a lifelong personal mystery."
+        ]
+      },
+      {
+        "h": "Cast and Musical Previews",
+        "p": [
+          "Alongside the central performance, the project features a notable supporting ensemble. Actors Eshwari Rao, Guru Somasundaram, and Rao Ramesh portray key characters within the narrative framework, though specific plot details remain closely guarded.",
+          "To build momentum prior to the premiere, the production team has unveiled two musical tracks. These comprise O Mysaa Re and Osey Ramulamma, with the latter serving as a recreation of a popular composition from the 1989-1997 era featuring Vijayashanti."
+        ]
+      },
+      {
+        "h": "Recent Career Context",
+        "p": [
+          "This project follows the lead actress's previous appearance in the period action drama Ranabaali. That release featured her alongside her husband, actor Vijay Deverakonda.",
+          "Despite substantial anticipation leading up to its theatrical distribution, that earlier venture encountered a lukewarm reception from viewers and reviewers alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mysaa is currently eyeing a Christmas 2026 release date following a shift from its initial November schedule. The film features Rashmika Mandanna as a Gond woman and could face a box office clash with Nagarjuna's King 100 and Balakrishna's Dada."
+        ]
+      }
+    ],
+    "facts": [
+      "Mysaa was initially set for release on November 27.",
+      "The makers are considering a Christmas release on December 24, 2026.",
+      "Rawindra Pulle is the director of Mysaa.",
+      "Nagarjuna's King 100 marks his 100th film.",
+      "Balakrishna's film is titled Dada.",
+      "Mysaa stars Rashmika Mandanna as a Gond woman.",
+      "Other cast members include Eshwari Rao, Guru Somasundaram, and Rao Ramesh.",
+      "Two songs released so far are 'O Mysaa Re' and 'Osey Ramulamma'.",
+      "Rashmika Mandanna was last seen in Ranabaali alongside Vijay Deverakonda."
+    ],
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Nagarjuna",
+        "Balakrishna",
+        "Rawindra Pulle",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Vijayashanti",
+        "Vijay Deverakonda"
+      ],
+      "titles": [
+        "Mysaa",
+        "King 100",
+        "Dada",
+        "O Mysaa Re",
+        "Osey Ramulamma",
+        "Ranabaali"
+      ]
+    },
+    "keywords": [
+      "Mysaa film release date",
+      "Rashmika Mandanna Mysaa",
+      "King 100 Nagarjuna",
+      "Balakrishna Dada movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136491964,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rashmika Mandanna’s ‘Mysaa’ Targets Christmas 2026 Release Window",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T07:50:46+05:30"
+  },
+  "ytofl6": {
+    "id": "ytofl6",
+    "type": "news",
+    "headline": "Christopher Eccleston and Tom Cullen Lead New BBC Crime Drama Furnace Town",
+    "dek": "Production is underway in south Wales for a gritty six-part series set in 1971, featuring a star-studded cast and top creative talent from Kin and Gangs of London.",
+    "body": [
+      {
+        "h": "Production Underway in South Wales",
+        "p": [
+          "Cameras are currently rolling across south Wales and around Port Talbot for an ambitious new BBC crime drama provisionally titled Furnace Town. The six-part television series transports viewers back to the year 1971, unfolding against the heavy industrial backdrop of Port Talbot and its towering steelworks. Production teams have established bases in the local area to capture the authentic aesthetic required for this period underworld thriller.",
+          "The narrative kicks off when a grim discovery of human remains surfaces in the town. This shocking find threatens to dismantle a long-standing criminal network while simultaneously exacerbating tensions within a deeply fractured local family standing on the brink of an impending major heist."
+        ]
+      },
+      {
+        "h": "Star-Studded Leading Cast",
+        "p": [
+          "Tom Cullen, known for his roles in The Gold and House of the Dragon, takes on the prominent role of Bryn James. Bryn is a feared local enforcer whose life becomes increasingly complicated when human remains are uncovered. This discovery widens the existing chasm between him and his estranged daughter, Sally.",
+          "Portraying Sally James is Leisa Gwenllian, recognized from Under Salt Marsh. Alongside them, Christopher Eccleston joins the ensemble as Tommy Vaughan, a rival crime boss who adds substantial pressure to the volatile regional power dynamics."
+        ]
+      },
+      {
+        "h": "Creative Forces Behind the Camera",
+        "p": [
+          "The fictional world of Furnace Town is the creation of Peter McKenna, the mastermind behind the hit series Kin. McKenna has crafted a tale deeply rooted in community dynamics, family fallout, and long-concealed secrets.",
+          "Directing duties are handled by Gareth Evans, acclaimed for his work on The Raid and Gangs of London. Evans brings his signature high-stakes pacing and gritty visual style to the Welsh countryside and industrial landscapes."
+        ]
+      },
+      {
+        "h": "Law Enforcement and Rival Factions",
+        "p": [
+          "Bringing external pressure to the entrenched Welsh underworld is Laurie Davidson, starring as DI Vance Whitton. Davidson, previously seen in The Girlfriend, plays a determined detective who has traveled from England with the sole objective of dismantling the local criminal operations.",
+          "The expansive supporting cast features several notable television veterans. Richard Harrington of Hinterland appears as Eifion Lloyd, Mark Lewis Jones from The Crown takes on the role of DI Dai Prescott, and Susan Lynch of Happy Valley rounds out key parts as Queenie Mongan."
+        ]
+      },
+      {
+        "h": "BBC Leadership Perspective",
+        "p": [
+          "BBC drama director Lindsay Salt has expressed strong enthusiasm for the project. According to Salt, Peter McKenna has successfully engineered a compelling narrative that examines the intricate bonds of family and community alongside the secrets capable of defining an entire lifetime.",
+          "The upcoming series represents another major investment by the public broadcaster into regional storytelling, specifically highlighting the rich cultural and dramatic textures of south Wales during a bygone era."
+        ]
+      },
+      {
+        "h": "Broadcast and Format Details",
+        "p": [
+          "Furnace Town is structured as a tightly wound television event consisting of six hour-long episodes. Viewers will have multiple viewing avenues when the series eventually broadcasts.",
+          "The network has confirmed that the drama will be made available to audiences across BBC One, BBC One Wales, and the digital streaming platform BBC iPlayer."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Production has commenced on Furnace Town, a new six-part BBC crime drama set in 1971 south Wales. Created by Peter McKenna and directed by Gareth Evans, the series stars Tom Cullen and Christopher Eccleston as rival underworld figures."
+        ]
+      }
+    ],
+    "facts": [
+      "Furnace Town is a six-part BBC crime drama set in 1971 south Wales.",
+      "The series is created by Peter McKenna and directed by Gareth Evans.",
+      "Filming is taking place in Port Talbot and across south Wales.",
+      "Tom Cullen stars as Bryn James and Christopher Eccleston stars as Tommy Vaughan.",
+      "Leisa Gwenllian plays Sally James, and Laurie Davidson plays DI Vance Whitton.",
+      "The cast also includes Richard Harrington, Mark Lewis Jones, and Susan Lynch.",
+      "The drama will air on BBC One, BBC One Wales, and BBC iPlayer."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Eccleston",
+        "Tom Cullen",
+        "Peter McKenna",
+        "Gareth Evans",
+        "Leisa Gwenllian",
+        "Laurie Davidson",
+        "Richard Harrington",
+        "Mark Lewis Jones",
+        "Susan Lynch",
+        "Lindsay Salt"
+      ],
+      "titles": [
+        "Furnace Town",
+        "Kin",
+        "The Raid",
+        "Gangs of London",
+        "The Gold",
+        "House of the Dragon",
+        "Under Salt Marsh",
+        "The Girlfriend",
+        "Hinterland",
+        "The Crown",
+        "Happy Valley"
+      ]
+    },
+    "keywords": [
+      "Furnace Town BBC drama",
+      "Christopher Eccleston Tom Cullen",
+      "Furnace Town cast 1971",
+      "Peter McKenna Gareth Evans"
+    ],
+    "images": [
+      {
+        "url": "https://tellymix.co.uk/wp-content/uploads/2026/12/portt.jpg",
+        "caption": "Christopher Eccleston and Tom Cullen Lead New BBC Crime Drama Furnace Town",
+        "source": "TellyMix"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 01:59:24 +0000"
   }
 };

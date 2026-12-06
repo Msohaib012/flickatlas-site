@@ -30,6 +30,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 05 Dec 2026 21:33:04 -0500"
   },
+  "1u8r7q6": {
+    "id": "1u8r7q6",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 2: Shraddha Kapoor Starrer Records 54.5 Percent Jump",
+    "dek": "Shraddha Kapoor's dance biopic Eetha witnessed a significant growth of 54.5 percent on its second day at the box office.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Taran Adarsh",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Eetha",
+        "Chhaava",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Eetha day 2 collection",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/eethaday2feature-92451796520366.jpg",
+        "caption": "Eetha Box Office Collection Day 2: Shraddha Kapoor Starrer Records 54.5 Percent Jump",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 08:02:46 +0530"
+  },
   "ogruxu": {
     "id": "ogruxu",
     "type": "news",
@@ -59,6 +98,128 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T07:56:42+05:30"
+  },
+  "1wg3tkn": {
+    "id": "1wg3tkn",
+    "type": "news",
+    "headline": "Rashmika Mandanna’s ‘Mysaa’ Targets Christmas 2026 Release Window",
+    "dek": "The makers of the action spectacle Mysaa are reportedly eyeing a December 24 premiere, setting up a potential box office clash with major Telugu titles.",
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Nagarjuna",
+        "Balakrishna",
+        "Rawindra Pulle",
+        "Eshwari Rao",
+        "Guru Somasundaram",
+        "Rao Ramesh",
+        "Vijayashanti",
+        "Vijay Deverakonda"
+      ],
+      "titles": [
+        "Mysaa",
+        "King 100",
+        "Dada",
+        "O Mysaa Re",
+        "Osey Ramulamma",
+        "Ranabaali"
+      ]
+    },
+    "keywords": [
+      "Mysaa film release date",
+      "Rashmika Mandanna Mysaa",
+      "King 100 Nagarjuna",
+      "Balakrishna Dada movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136491964,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Rashmika Mandanna’s ‘Mysaa’ Targets Christmas 2026 Release Window",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T07:50:46+05:30"
+  },
+  "1dtcec3": {
+    "id": "1dtcec3",
+    "type": "news",
+    "headline": "Man Charged After Rushing Chris Hemsworth at Avengers Doomsday Event in Australia",
+    "dek": "An influencer faces legal consequences following an incident involving Chris Hemsworth at a promotional gathering in Australia.",
+    "entities": {
+      "people": [
+        "Chris Hemsworth",
+        "Johnson Wen",
+        "Ariana Grande",
+        "Cynthia Erivo",
+        "Katy Perry",
+        "The Weeknd"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Wicked: For Good"
+      ]
+    },
+    "keywords": [
+      "Chris Hemsworth Avengers Doomsday",
+      "Johnson Wen charged",
+      "Chris Hemsworth Australia event",
+      "Johnson Wen influencer"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/chris-hemsworth-serial-crasher.jpg",
+        "caption": "Man Charged After Rushing Chris Hemsworth at Avengers Doomsday Event in Australia",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 02:10:56 +0000"
+  },
+  "ytofl6": {
+    "id": "ytofl6",
+    "type": "news",
+    "headline": "Christopher Eccleston and Tom Cullen Lead New BBC Crime Drama Furnace Town",
+    "dek": "Production is underway in south Wales for a gritty six-part series set in 1971, featuring a star-studded cast and top creative talent from Kin and Gangs of London.",
+    "entities": {
+      "people": [
+        "Christopher Eccleston",
+        "Tom Cullen",
+        "Peter McKenna",
+        "Gareth Evans",
+        "Leisa Gwenllian",
+        "Laurie Davidson",
+        "Richard Harrington",
+        "Mark Lewis Jones",
+        "Susan Lynch",
+        "Lindsay Salt"
+      ],
+      "titles": [
+        "Furnace Town",
+        "Kin",
+        "The Raid",
+        "Gangs of London",
+        "The Gold",
+        "House of the Dragon",
+        "Under Salt Marsh",
+        "The Girlfriend",
+        "Hinterland",
+        "The Crown",
+        "Happy Valley"
+      ]
+    },
+    "keywords": [
+      "Furnace Town BBC drama",
+      "Christopher Eccleston Tom Cullen",
+      "Furnace Town cast 1971",
+      "Peter McKenna Gareth Evans"
+    ],
+    "images": [
+      {
+        "url": "https://tellymix.co.uk/wp-content/uploads/2026/12/portt.jpg",
+        "caption": "Christopher Eccleston and Tom Cullen Lead New BBC Crime Drama Furnace Town",
+        "source": "TellyMix"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 01:59:24 +0000"
   },
   "1dt9es6": {
     "id": "1dt9es6",
@@ -4691,168 +4852,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-04T22:53:18Z"
-  },
-  "5l0oyo": {
-    "id": "5l0oyo",
-    "type": "news",
-    "headline": "Sony Unveils First Teaser And Poster For Spider-Man: Beyond the Spider-Verse",
-    "dek": "A brand new 22-second promotional clip and poster for the upcoming animated trilogy conclusion reveal an unexpected connection to the live-action side of the franchise.",
-    "entities": {
-      "people": [
-        "Richard Nebens",
-        "Shamiek Moore",
-        "Jason Schwartzman",
-        "Tom Holland",
-        "Andrew Garfield",
-        "Sadie Sink"
-      ],
-      "titles": [
-        "Spider-Man: Beyond the Spider-Verse",
-        "Ray Gunn",
-        "Insidious: Out of the Further",
-        "Spider-Man: Brand New Day",
-        "Bourne"
-      ]
-    },
-    "keywords": [
-      "Spider-Man: Beyond the Spider-Verse",
-      "Spider-Man: Brand New Day",
-      "Shamiek Moore Miles Morales",
-      "Jason Schwartzman The Spot"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/04/miles-and-jefferson-in-spider-man-beyond-the-spider-verse.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Sony Unveils First Teaser And Poster For Spider-Man: Beyond the Spider-Verse",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 22:29:42 GMT"
-  },
-  "y8cto4": {
-    "id": "y8cto4",
-    "type": "news",
-    "headline": "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
-    "dek": "British police have confirmed that the comedian-turned-podcaster is seeking to challenge his recent court verdict and ten-and-a-half-year prison sentence.",
-    "entities": {
-      "people": [
-        "Russell Brand",
-        "Joel Bennathan",
-        "Katy Perry"
-      ],
-      "titles": [
-        "Forgetting Sarah Marshall",
-        "Get Him to the Greek"
-      ]
-    },
-    "keywords": [
-      "Russell Brand appeal",
-      "Russell Brand prison sentence",
-      "Russell Brand conviction",
-      "Russell Brand court case"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136466998,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T03:37:06+05:30"
-  },
-  "oo4i0i": {
-    "id": "oo4i0i",
-    "type": "news",
-    "headline": "Marshals Showrunner Shares Optimistic Season 3 Update as Current Episodes Wrap Filming",
-    "dek": "Spencer Hudnut expresses confidence in discussions with CBS, 101 Studios, and Paramount for a potential third season of the Yellowstone spinoff.",
-    "entities": {
-      "people": [
-        "Grant Hermanns",
-        "Spencer Hudnut",
-        "Luke Grimes",
-        "Kayce Dutton",
-        "Logan Marshall-Green",
-        "Cal",
-        "Arielle Kebbell",
-        "Belle",
-        "Jefferson White",
-        "Jimmy",
-        "Cher Thompson",
-        "Christopher Chulack",
-        "Greg Yaitanes",
-        "Gonzalo Amat",
-        "John Erick Dowdle",
-        "Guy Ferland",
-        "Ruben Garcia",
-        "Darren Grant",
-        "Maggie Schroeder",
-        "Lyle Mitchell Corbine Jr.",
-        "Jim Adler",
-        "Dana Greenblatt",
-        "Tom Mularz",
-        "Michael Friedman",
-        "Taylor Sheridan",
-        "Ron Burkle",
-        "David Hutkin",
-        "David Glasser",
-        "John Linson",
-        "Art Linson",
-        "Bob Yari",
-        "Sandra Nebel",
-        "Ash Santos",
-        "Andrea Cruz"
-      ],
-      "titles": [
-        "Marshals",
-        "Yellowstone",
-        "1923"
-      ]
-    },
-    "keywords": [
-      "Marshals season 3",
-      "Spencer Hudnut Marshals",
-      "Luke Grimes Kayce Dutton",
-      "Marshals CBS series"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arielle-kebbell-s-belle-looking-toward-luke-grimes-kayce-looking-off-into-the-distance-in-marshals-season-2.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Marshals Showrunner Shares Optimistic Season 3 Update as Current Episodes Wrap Filming",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 22:06:18 GMT"
-  },
-  "nj5c9e": {
-    "id": "nj5c9e",
-    "type": "news",
-    "headline": "Dhurandhar Marks Its One-Year Anniversary After Historic Box Office Run",
-    "dek": "Celebrating twelve months since its theatrical arrival, Aditya Dhar's action drama starring Ranveer Singh looks back at the monumental records and milestones it established in Indian cinema.",
-    "entities": {
-      "people": [
-        "Ranveer Singh",
-        "Aditya Dhar"
-      ],
-      "titles": [
-        "Dhurandhar",
-        "Dhurandhar: The Revenge",
-        "Animal"
-      ]
-    },
-    "keywords": [
-      "Dhurandhar",
-      "Ranveer Singh",
-      "Aditya Dhar",
-      "Dhurandhar box office collection"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/04/2763018-dhurandhar-5.jpg",
-        "caption": "Dhurandhar Marks Its One-Year Anniversary After Historic Box Office Run",
-        "source": "DNA India — Entertainment"
-      }
-    ],
-    "published": "2026-12-04T21:52:02Z"
   },
   "1c8xa1t": {
     "id": "1c8xa1t",
