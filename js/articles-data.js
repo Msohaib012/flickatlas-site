@@ -349546,5 +349546,429 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 03:32:08 +0000"
+  },
+  "17ixf8z": {
+    "id": "17ixf8z",
+    "type": "news",
+    "headline": "Mammootty and Adoor Gopalakrishnan Reunite for Padayaatra, Announce January 2027 Release",
+    "dek": "Malayalam icon Mammootty and veteran filmmaker Adoor Gopalakrishnan are joining forces once again after nearly three decades for the socio-political drama Padayaatra, which has confirmed its theatrical release following an IFFK competition screening.",
+    "body": [
+      {
+        "h": "Announcing the 2027 Release Date",
+        "p": [
+          "Malayalam cinema star Mammootty has officially revealed the theatrical release schedule for his highly anticipated upcoming project, Padayaatra. The film is slated to hit theatres on January 8, 2027, arriving just a week after Mannam Jayanthi.",
+          "The actor took to social media platform X to share the announcement alongside a brand-new poster. The promotional image features the lead actor dressed in simple attire while seated at a desk and looking intently into the distance."
+        ]
+      },
+      {
+        "h": "A Historic Collaborative Reunion",
+        "p": [
+          "This project marks a monumental reunion between Mammootty and celebrated veteran director Adoor Gopalakrishnan after a gap of almost thirty years. The acclaimed actor-director duo previously worked together on several notable, award-winning masterpieces.",
+          "Their past collaborations include Anantaram in 1987, Mathilukal in 1990, and Vidheyan in 1994. Notably, the actor won his second National Film Award for his stellar performance in their 1994 film Vidheyan."
+        ]
+      },
+      {
+        "h": "World Premiere at the 31st IFFK",
+        "p": [
+          "Before its commercial theatrical rollout, the movie is set to make its world premiere at the prestigious 31st International Film Festival of Kerala in December 2026. The festival runs in Thiruvananthapuram from December 11 to December 18.",
+          "Furthermore, Padayaatra has been selected to compete in the festival's international competition section. It faces off against 13 other international feature films from countries such as China, Brazil, Mexico, and Iran."
+        ]
+      },
+      {
+        "h": "Director Adoor Gopalakrishnan's Return",
+        "p": [
+          "The project marks Adoor Gopalakrishnan's much-anticipated return to feature filmmaking after a hiatus of ten years. His previous directorial venture was the 2016 drama Pinneyum, which starred Dileep and Kavya Madhavan.",
+          "As a Dadasaheb Phalke Awardee, Gopalakrishnan brings immense prestige and a distinct artistic vision back to the silver screen with this new socio-political narrative."
+        ]
+      },
+      {
+        "h": "Plot and Character Details",
+        "p": [
+          "Also known by its English title, A Journey on Foot, the movie features a screenplay co-written by the director and KV Mohan Kumar. The narrative centres on a medical practitioner named Dr Devdas, portrayed by Mammootty, who finds himself entangled in a sedition case.",
+          "Principal photography for the feature wrapped up in March 2026, followed by the release of its first promotional trailer in September."
+        ]
+      },
+      {
+        "h": "Cast and Production Crew",
+        "p": [
+          "Alongside Mammootty, the socio-political drama features a stellar supporting cast including Indrans, Grace Antony, Alencier Ley Lopez, Sreeshma Chandran, Madhupal, and Nandu.",
+          "The film is jointly backed by Mammootty Kampany and Dulquer Salmaan's production house, Wayfarer Films. The technical crew includes cinematographer Shehnad Jalal, music composer Mujeeb Majeed, editor Praveen Prabhakar, and production designer Shajie Naduvil."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mammootty and Adoor Gopalakrishnan are collaborating for the fourth time on the Malayalam drama Padayaatra, which has locked a theatrical release date for January 8, 2027. Prior to its commercial release, the film will compete in the international section at the 31st International Film Festival of Kerala in December 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Mammootty and Adoor Gopalakrishnan are collaborating on Padayaatra.",
+      "Padayaatra will release in theatres on January 8, 2027.",
+      "Mannam Jayanthi falls on Saturday, January 2, 2027.",
+      "The film is competing in the international competition section of the 31st International Film Festival of Kerala.",
+      "The festival is held in Thiruvananthapuram from December 11 to 18, 2026.",
+      "Their earlier collaborations include Anantaram (1987), Mathilukal (1990), and Vidheyan (1994).",
+      "Adoor Gopalakrishnan's last feature film was Pinneyum (2016).",
+      "Filming for Padayaatra finished in March 2026, and its trailer was released in September 2026."
+    ],
+    "entities": {
+      "people": [
+        "Mammootty",
+        "Adoor Gopalakrishnan",
+        "Indrans",
+        "Grace Antony",
+        "Dileep",
+        "Kavya Madhavan",
+        "Rahul Sadasivan",
+        "Dulquer Salmaan",
+        "KV Mohan Kumar",
+        "Shehnad Jalal",
+        "Mujeeb Majeed",
+        "Praveen Prabhakar",
+        "Shajie Naduvil",
+        "Ronex Xavier",
+        "George Sebastian",
+        "SB Satheesan",
+        "Kishan Mohan",
+        "Meera Sahib",
+        "Alencier Ley Lopez",
+        "Sreeshma Chandran",
+        "Madhupal",
+        "Nandu"
+      ],
+      "titles": [
+        "Padayaatra",
+        "Anantaram",
+        "Mathilukal",
+        "Vidheyan",
+        "Bramayugam",
+        "Pinneyum"
+      ]
+    },
+    "keywords": [
+      "Padayaatra",
+      "Mammootty Adoor Gopalakrishnan",
+      "Padayaatra release date",
+      "Padayaatra IFFK"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619772,thumbsize-103771,width-1280,height-720,resizemode-75/156619772.jpg",
+        "caption": "Mammootty and Adoor Gopalakrishnan Reunite for Padayaatra, Announce January 2027 Release",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T04:52:18Z"
+  },
+  "1wh007i": {
+    "id": "1wh007i",
+    "type": "news",
+    "headline": "The Man With the Bag Movie Review: Arnold Schwarzenegger and Alan Ritchson's Prime Video Christmas Comedy Falls Flat",
+    "dek": "Arnold Schwarzenegger trades his action-hero persona for Santa Claus in Adam Shankman's Prime Video Christmas comedy, which also stars Alan Ritchson, but the holiday heist caper struggles with weak jokes and an overstuffed plot.",
+    "body": [
+      {
+        "h": "Introduction and Release Details",
+        "p": [
+          "The Man With the Bag arrived on Prime Video on December 2, 2026, offering viewers a festive action-comedy directed by Adam Shankman. The holiday release pairs Hollywood icon Arnold Schwarzenegger with Alan Ritchson in a caper that attempts to blend seasonal magic with heist mechanics.",
+          "Despite its star-studded ensemble and a holiday setting in New York City, the film has received mixed-to-negative reviews, earning a critic rating of 3.0. Reviewers note that the movie ultimately struggles to deliver consistent laughs and seasonal warmth."
+        ]
+      },
+      {
+        "h": "Plot Premise and Main Characters",
+        "p": [
+          "The story kicks off when a disgruntled elf named Swizzle, played by Awkwafina, steals Santa's magical bag of presents. With his powers rapidly fading and Christmas under immediate threat, Santa turns to an unexpected ally for help.",
+          "He recruits Vance, a recently released thief who desperately needs money to reconnect with his young daughter, Emma, whom he has not seen in four years. The pair cross paths at the skating rink in Rockefeller Center, setting the stage for an unconventional rescue mission."
+        ]
+      },
+      {
+        "h": "Schwarzenegger as Santa Claus",
+        "p": [
+          "One of the primary highlights of the production is Arnold Schwarzenegger taking on the role of Santa Claus. The veteran actor appears to thoroughly enjoy poking fun at his famous action-star persona, sporting a white beard and embracing a larger-than-life cheerful presence.",
+          "Schwarzenegger throws himself into quirky comedic moments, such as discovering the simple joys of salt in everyday foods like hot dogs, pretzels, and pastrami sandwiches. Critics have pointed out that he makes for a much more appealing Santa than his previous turn as a frazzled dad in Jingle All the Way."
+        ]
+      },
+      {
+        "h": "Supporting Cast Performances",
+        "p": [
+          "Alongside the two leads, the feature boasts an expansive supporting cast including Awkwafina, Jane Krakowski, Ken Jeong, Liza Koshy, and Kyle Mooney. Awkwafina emerges as a standout performer in her role as the rogue elf Swizzle, though her over-the-top shtick does not always land.",
+          "Alan Ritchson portrays the ex-con Vance, but his character's paternal longings often sound hollow. Reviewers observed that Ritchson struggles to take comedic punches from Schwarzenegger or fully convince audiences of his criminal capabilities."
+        ]
+      },
+      {
+        "h": "Heist Sequences and Visual Elements",
+        "p": [
+          "The narrative frequently veers into slapstick heist territory as Vance enlists two accomplices, played by Koshy and Mooney, to sneak into Swizzle's hotel room. These break-in sequences are described as noisy and lacking in genuine humor, including a physical altercation between Vance and Swizzle that falls flat.",
+          "While the film was primarily shot in New York City with recognizable landmarks like Rockefeller Center and Radio City Music Hall in the background, the visual execution feels digitally flat. Critics noted that the poor visual effects and listless energy turn the movie into a corporate exercise rather than an engaging classic."
+        ]
+      },
+      {
+        "h": "Scattered Comedy and Bright Spots",
+        "p": [
+          "Amidst the narrative shortcomings, the project features a few isolated moments of amusement. One notable joke places Santa inside Mariah Carey's flat, while another sequence features Schwarzenegger and Ritchson singing \"Santa Claus Is Coming to Town\" alongside a chorus of costumed Santas.",
+          "The script, penned by sitcom veteran Allan Rice, strings together various comic set-pieces without a cohesive central story. Ultimately, these small pleasures are overshadowed by jokes that feel like temporary placeholders for stronger material."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Adam Shankman's Christmas comedy The Man With the Bag premiered on Prime Video on December 2, 2026, featuring Arnold Schwarzenegger as Santa Claus and Alan Ritchson as a released thief. Despite its festive New York City backdrop and star-studded cast, critics found the Amazon release lacking in genuine laughs and holiday spirit."
+        ]
+      }
+    ],
+    "facts": [
+      "The Man With the Bag was released on Prime Video on December 2, 2026.",
+      "The film was directed by Adam Shankman.",
+      "Arnold Schwarzenegger stars as Santa Claus in the movie.",
+      "Alan Ritchson plays a recently released thief named Vance.",
+      "Awkwafina plays a disgruntled elf named Swizzle.",
+      "Berkeley James plays Vance's young daughter, Emma.",
+      "The movie features a supporting cast including Jane Krakowski, Ken Jeong, Liza Koshy, and Kyle Mooney.",
+      "The script was written by sitcom veteran Allan Rice."
+    ],
+    "entities": {
+      "people": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Adam Shankman",
+        "Awkwafina",
+        "Jane Krakowski",
+        "Ken Jeong",
+        "Liza Koshy",
+        "Kyle Mooney",
+        "Berkeley James",
+        "Mariah Carey",
+        "Allan Rice",
+        "Mimansa Shekhar"
+      ],
+      "titles": [
+        "The Man With the Bag",
+        "Jingle All the Way",
+        "Elf"
+      ]
+    },
+    "keywords": [
+      "The Man With the Bag film",
+      "Arnold Schwarzenegger Santa Claus movie",
+      "Alan Ritchson Prime Video comedy",
+      "Adam Shankman Christmas movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619678,thumbsize-672631,width-1280,height-720,resizemode-75/156619678.jpg",
+        "caption": "The Man With the Bag Movie Review: Arnold Schwarzenegger and Alan Ritchson's Prime Video Christmas Comedy Falls Flat",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T04:52:18Z"
+  },
+  "1pqpcb": {
+    "id": "1pqpcb",
+    "type": "news",
+    "headline": "Celine Dion Fans Slam 'Shambles' Presale for BST Hyde Park Shows",
+    "dek": "Supporters eager to secure tickets for Celine Dion's upcoming London concerts faced website crashes and payment failures during the initial American Express presale.",
+    "body": [
+      {
+        "h": "Presale Chaos Frustrates Eager Fans",
+        "p": [
+          "Celine Dion enthusiasts attempting to purchase early access tickets for her upcoming festival appearances expressed immense frustration over technical difficulties on Friday. The much-anticipated announcement revealed that the legendary performer would headline two summer dates in the British capital, marking her first return to the city in eight years.",
+          "However, the American Express cardholder exclusive window quickly devolved into a frustrating experience for many. Countless users took to social media platforms to voice their grievances, labeling the ticketing mechanics an absolute joke and a total shambles as they encountered endless digital barriers."
+        ]
+      },
+      {
+        "h": "Technical Glitches and Payment Errors",
+        "p": [
+          "Frustrated buyers highlighted multiple systemic failures while navigating the platform, including sudden website crashes and queues that yielded no results. A recurring issue involved payment processing, with numerous customers reporting that their valid cards were repeatedly declined at the final checkout screen despite having items secured in their virtual baskets.",
+          "Other prospective attendees expressed confusion over inventory availability, wondering if tickets had vanished entirely even when the interface failed to display a sold-out status. Complaints poured in from individuals who successfully navigated long digital queues only to find themselves unable to complete transactions or select any remaining seating types."
+        ]
+      },
+      {
+        "h": "Landmark Return to Hyde Park",
+        "p": [
+          "The newly confirmed concerts are scheduled to take place on Thursday, August 8 and Friday, August 9, 2027, bringing the iconic vocalist back to the Great Oak Stage. Festival organizers noted that they were deeply honored to host the star for these special summer evenings in London.",
+          "These upcoming performances hold immense significance as they represent her first live shows in the United Kingdom since her massive 2019 festival appearance. That previous milestone event drew a staggering crowd of 65,000 enthusiastic admirers to the same famous London park."
+        ]
+      },
+      {
+        "h": "Teasing the Big Announcement",
+        "p": [
+          "Excitement had been building in the days leading up to the official confirmation, fueled by cryptic promotional stunts across the city. Eager followers spotted striking pink billboards appearing at various central railway stations featuring distinct lyrical hints and familiar catchphrases associated with the singer.",
+          "The mysterious signage featured the line 'The whispers in the morning' from her chart-topping ballad along with the phrase 'Shall we go for it?'. Fueling the speculation further, the performer herself shared nostalgic snapshots from her previous festival outing on her personal social media channels with a note promising special news."
+        ]
+      },
+      {
+        "h": "Recent Live Comeback Context",
+        "p": [
+          "The ticket rush arrives on the heels of the music icon's triumphant return to the stage following a prolonged hiatus due to health challenges. She recently completed a successful 26-concert residency at the Plénitude Arena in Nanterre, marking her first full series of performances in over six years.",
+          "Her dedication to reconnecting with audiences has generated tremendous global excitement. Despite the recent ticketing hurdles, many supporters remain thrilled simply at the prospect of witnessing their idol perform live in the capital once again."
+        ]
+      },
+      {
+        "h": "Past Ticketing Controversies",
+        "p": [
+          "This is not the first instance where the singer's dedicated followers have encountered frustrating obstacles while trying to secure admission to her performances. Earlier this year, a similar wave of complaints emerged when a 10-night residency in Paris was announced.",
+          "At that time, prospective attendees criticized a convoluted queue-for-a-queue system required just to register for a presale code. Buyers faced lengthy digital waits, translation barriers, and regional postcode acceptance issues that left many feeling alienated before general sales even began."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Celine Dion fans expressed severe frustration over technical glitches and payment failures during the American Express presale for her upcoming BST Hyde Park concerts. The shows mark her first UK performances in eight years, following her recent return to the stage after a health-related absence. Despite the digital chaos and social media backlash, general ticket sales are scheduled for December 11."
+        ]
+      }
+    ],
+    "facts": [
+      "Celine Dion is 58 years old.",
+      "The singer will headline two shows at BST Hyde Park on Thursday 8 and Friday 9 July 2027.",
+      "General sale tickets go on sale on December 11 at 10am.",
+      "Her last UK performance was at BST Hyde Park in 2019 in front of 65,000 people.",
+      "She returned to the stage for her first full concert in over six years on September 12.",
+      "Her Paris residency took place at the Plénitude Arena in Nanterre with 26 concerts."
+    ],
+    "entities": {
+      "people": [
+        "Celine Dion",
+        "Niomi Harris",
+        "Alison Boshoff",
+        "Robert Jobson",
+        "Jana Hocking",
+        "Marlyne Barrett",
+        "Timothy Busfield",
+        "Elizabeth Holmes",
+        "Billy Evans",
+        "Troy Aikman",
+        "Joe Buck",
+        "Jesse Eisenberg",
+        "Luigi Mangione",
+        "Amanda Seyfried",
+        "Nathan Fielder",
+        "Karoline Leavitt",
+        "Trump",
+        "Pope Francis",
+        "Diana",
+        "Harry",
+        "Meghan",
+        "Charles"
+      ],
+      "titles": [
+        "My Heart Will Go On",
+        "The Power of Love",
+        "Chicago Med"
+      ]
+    },
+    "keywords": [
+      "Celine Dion BST Hyde Park",
+      "Celine Dion tickets presale shambles",
+      "Celine Dion London concerts 2027",
+      "Celine Dion American Express presale"
+    ],
+    "images": [],
+    "published": "2026-12-06T04:52:18Z"
+  },
+  "11at1nx": {
+    "id": "11at1nx",
+    "type": "news",
+    "headline": "Pedro Pascal opens up about tragic past, childhood exile from Chile, and suicidal thoughts after mother's suicide",
+    "dek": "The Hollywood star reflected on his tumultuous journey to fame, detailing his family's escape from Pinochet's regime, his father's medical scandal, and his own battles with grief.",
+    "body": [
+      {
+        "h": "Rise to Stardom Amid Personal Turmoil",
+        "p": [
+          "Pedro Pascal has firmly established himself as one of the most sought-after actors in Hollywood. With major roles in hit television series like The Last of Us and The Mandalorian, alongside prominent box office appearances in Gladiator II, Materialists, and The Fantastic Four, his career trajectory has been nothing short of meteoric. In addition to these blockbusters, he has recently generated significant buzz for the Oscars surrounding his performance as a cellist in Tony Gilroy's Behemoth!.",
+          "Yet, behind the glamour and red-carpet premieres lies a deeply complex and often tragic personal history. At 51 years old, the actor has navigated profound hardships long before achieving global fame, shaping an intensely private individual who rarely discusses the darker corners of his family's past."
+        ]
+      },
+      {
+        "h": "Fleeing Chile and General Pinochet's Regime",
+        "p": [
+          "The actor's life was marked by upheaval before he could even form memories. When he was just four months old, his parents were forced to flee Chile to escape capture under the military dictatorship established by General Augusto Pinochet in 1973. His mother, Veronica, worked as a psychologist, while his father, Jose Balmaceda, practiced as a fertility doctor.",
+          "Because Veronica had distant family ties to socialist Chilean President Salvador Allende—who was overthrown by Pinochet—the couple was immediately labeled enemies of the state. Six months after going into hiding, they successfully scaled the walls of the Venezuelan embassy to claim asylum, eventually escaping to Denmark before relocating to the United States."
+        ]
+      },
+      {
+        "h": "Relocation to America and a Father's Scandal",
+        "p": [
+          "After finding temporary safety in Denmark, the family eventually settled in the United States, living in Texas and later California. However, stability remained fleeting. In 1995, Pedro's father became embroiled in a massive fertility scandal that stunned the medical community and made international headlines.",
+          "According to reports from the Orange County Register, Balmaceda, along with two other doctors, was accused of switching frozen embryos of women without their knowledge at a fertility clinic they operated. The resulting investigation alleged that eggs were taken without permission and given to other patients, leading to at least 15 live births and an audit revealing nearly $1 million in unreported clinic income."
+        ]
+      },
+      {
+        "h": "Flight from Justice and Eventual Guilty Plea",
+        "p": [
+          "Facing imminent prosecution for mail fraud and income tax evasion, Pedro's father and mother fled the United States and returned to Chile, while one of his co-conspirators was later arrested in Mexico. ABC News subsequently categorized the ordeal as one of the largest fertility scandals in modern history.",
+          "Despite the gravity of the charges, Balmaceda successfully rebuilt his medical career in Chile, operating as a prominent fertility doctor for years. Decades later, in 2022, he finally pleaded guilty to tax fraud and surrendered to law enforcement, closing a long chapter of legal controversy."
+        ]
+      },
+      {
+        "h": "Close Ties and Public Silence on the Scandal",
+        "p": [
+          "Despite the sensational nature of his father's legal battles, Pedro has maintained a remarkably close relationship with him. He has never publicly addressed the fertility scandal, choosing instead to focus entirely on the immense bravery his parents demonstrated in escaping Pinochet's oppressive regime.",
+          "During a Saturday Night Live monologue, the actor reflected on that courageous journey, noting that he would not be living and working in the United States without their sacrifices. He has also proudly featured his family publicly, bringing both his father and his sister, transgender actress Lux Pascal, to high-profile events like the London premiere of Gladiator II."
+        ]
+      },
+      {
+        "h": "The Devastating Loss of His Mother",
+        "p": [
+          "Beyond his family's geopolitical exile and legal troubles, Pedro suffered an unbearable personal loss in 1999 when his mother, Veronica, tragically took her own life. She passed away when the actor was in his mid-20s, leaving a permanent and unfillable void in his life.",
+          "The star has frequently spoken about her profound influence, describing her in past interviews as the love of his life and insisting that none of his professional successes would be real without her guidance. In tribute to her memory, he permanently adopted her maiden name as his professional stage name."
+        ]
+      },
+      {
+        "h": "Battling Grief and Suicidal Thoughts",
+        "p": [
+          "In a candid interview with The New York Times, Pedro opened up about the lingering trauma of his mother's death and his own struggles with mental health in the aftermath. He revealed that the overwhelming grief pushed him to grapple with suicidal ideation, admitting that he understood the profound pain required to reach such a desperate threshold.",
+          "Reflecting on his own dark moments, the actor shared that he understands those feelings intimately, emphasizing the crucial importance of asking for help. He noted that while people often look for clinical labels to diagnose such tragic losses, the underlying reality is simply an immense, enduring heartbreak."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Hollywood star Pedro Pascal has opened up about his turbulent personal life, detailing his family's dangerous escape from Chile during Pinochet's military dictatorship and his father's involvement in a major fertility fraud scandal. The actor also reflected on the profound grief of losing his mother to suicide in 1999 and shared his own past struggles with suicidal ideation."
+        ]
+      }
+    ],
+    "facts": [
+      "Pedro Pascal is 51 years old.",
+      "He stars in television series like The Last of Us and The Mandalorian, and films including Gladiator II, Materialists, and The Fantastic Four.",
+      "He has generated Oscars buzz for his role in Tony Gilroy's Behemoth!",
+      "His parents fled Chile in 1973 to escape General Augusto Pinochet's regime.",
+      "His mother Veronica was a psychologist, and his father Jose Balmaceda was a fertility doctor.",
+      "His mother had distant family ties to socialist Chilean President Salvador Allende.",
+      "In 1995, his father was swept up in a fertility scandal involving switched embryos and tax evasion.",
+      "ABC News dubbed the debacle one of the biggest fertility scandals in history.",
+      "His father pleaded guilty to tax fraud in 2022.",
+      "Pedro's mother Veronica tragically took her own life in 1999.",
+      "Pedro adopted his mother's maiden name as his stage name as a tribute to her.",
+      "His sister is transgender actress Lux Pascal."
+    ],
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Veronica",
+        "Jose Balmaceda",
+        "Augusto Pinochet",
+        "Salvador Allende",
+        "Tony Gilroy",
+        "Lux Pascal",
+        "Ricardo Asch",
+        "Sergio Stone"
+      ],
+      "titles": [
+        "Behemoth!",
+        "The Last of Us",
+        "The Mandalorian",
+        "Gladiator II",
+        "Materialists",
+        "The Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Pedro Pascal",
+      "Pedro Pascal mother suicide",
+      "Pedro Pascal father fertility scandal",
+      "Pedro Pascal Chile exile Pinochet"
+    ],
+    "images": [],
+    "published": "2026-12-06T04:52:18Z"
   }
 };

@@ -2989,6 +2989,30 @@
           "filmynewsnetwork": 0.01
         }
       },
+      "53": {
+        "date": "2026-12-06",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 6.6
+            },
+            "value": 6.6
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 5
+            },
+            "value": 5
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 21
+            },
+            "value": 21
+          }
+        },
+        "india": false
+      },
       "6": {
         "ai_first": false,
         "collection_currency": "USD",
@@ -5884,6 +5908,30 @@
               "filmynewsnetwork": 2
             },
             "value": 2
+          }
+        },
+        "india": false
+      },
+      "66": {
+        "date": "2026-12-06",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "filmynewsnetwork": 3.6
+            },
+            "value": 3.6
+          },
+          "shows": {
+            "sources": {
+              "filmynewsnetwork": 1
+            },
+            "value": 1
+          },
+          "tickets": {
+            "sources": {
+              "filmynewsnetwork": 3
+            },
+            "value": 3
           }
         },
         "india": false
@@ -9058,21 +9106,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 18.3
+              "filmynewsnetwork": 14.4
             },
-            "value": 18.3
+            "value": 14.4
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 3
+              "filmynewsnetwork": 6
             },
-            "value": 3
+            "value": 6
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 11
+              "filmynewsnetwork": 63
             },
-            "value": 11
+            "value": 63
           }
         },
         "india": false
