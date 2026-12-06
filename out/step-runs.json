@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T11:51:48Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 262,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "EXCLUSIVE: Jyoti Deshpande reveals AMBITIOUS 2027 slate; Jio Studios to produce R Balki’s R Madhavan-Vidya Balan starrer Maami Rocks, Saif Ali Khan-Vidya starrer Long Years Ago and more",
-      "Gift K-Drama Episode 1 Release Time Today: When Will First Episode Premiere Online In India? What To Expect?",
-      "Eetha Budget, Box Office Target EXCLUSIVE: Here’s How Much Shraddha’s Eetha Should Earn To Become Clean HIT",
-      "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Just A Few Steps Away From Beating Obsession",
-      "PIC: Prabhas feasts on 60 varieties of dishes from Amitabh Bachchan, says 'I am on a diet but...'",
-      "Rashmika Mandanna's Myssa targets Christmas 2026 release date? Here's what we know",
-      "Vrushakarma Opening Day Box Office: Naga Chaitanya's film takes good start, collects Rs 10 crore on Day 1 in India",
-      "Day 2 Box Office: Maatrubhumi earns ₹8.70 crore net",
-      "Here's why Meena replaced by Sneha in Sundar C's 'Mookuthi Amman 2'",
-      "Salman Khan says he dreamt of earning just  ₹10 lakh before entering Bollywood, recalls his first income of  ₹35 for as a background dancer",
-      "Exclusive| R Balki on R Madhavan-Vidya Balan starrer controversy: Why would we want to violate rules",
-      "Padmini Kolhapure: There’s too much pressure to deliver at the box office",
-      "Vishnu Manchu meets PM Modi and hails his conviction for women's empowerment, says he pitched two proposals which were approved",
-      "Veteran actor Mohan Babu, son Vishnu meet PM, praise women's representation push",
-      "Never expected Circuit to become so big: Arshad Warsi on Munna Bhai MBBS re-release",
-      "Dhurandhar Returns! Ranveer Singh’s Blockbuster Duology To Re-Release In Theatres On March 19, 2027",
-      "It’s Officially the End of an Era for ‘Peacemaker’ After James Gunn Leaves DC",
-      "8 Greatest 6-Episode Miniseries of All Time, Ranked",
-      "The James Bond Movie That Changed 007 Forever Is Officially Back on Streaming",
-      "7 Most Exciting British TV Christmas Specials Of 2026"
-     ],
-     "updated": [],
-     "count": 248,
-     "detail": "251 stories, 0 duplicates removed, 11 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T12:30:18Z",
     "run_id": "47519893986",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "200 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T11:52:32Z",
-    "run_id": "47516512887",
+    "run_at": "2026-12-06T09:51:55Z",
+    "run_id": "47635244392",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 245,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ranveer Singh's Blockbuster Action Duology 'Dhurandhar' Set For Nationwide Theatrical Re-Release In March 2027",
-      "Exploring the Greatest Six-Episode Miniseries Across Television History",
-      "Rashmika Mandanna's Myssa Eyeing Christmas 2026 Release Date",
-      "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services"
+      "Ramayana Box Office Collection Day 32: Ranbir's Film Beats Maatrubhumi On Sunday. Worldwide Earning Touches...",
+      "Bengaluru Influencer Sonu Shetty Arrested: 14-Day Judicial Custody In Bank Vandalism Case; ASI Reinstated",
+      "Mayan Box Office Collection Day 3: Jayasurya's Film Nears ₹12 Crore Domestic Total",
+      "Avengers: Doomsday China Box Office: Beats Avatar: Fire And Ash & Godzilla x Kong In 2 Days, Eyes Historic $300M Opening",
+      "Pride and Prejudice: 5 Worst To Best Jane Austen’s Adaptations, Ranked",
+      "Who Killed the Banker’s Widow? Ending Explained: Does The Documentary Reveal The Killer?",
+      "Eetha Box Office Day 2: Registers 58% Growth In 24 Hours, Earns 100% Of Shraddha Kapoor’s Reported Paycheck!",
+      "The Hunger Games: Sunrise On The Reaping North America Box Office: Crosses $250 Million, Heads For A Third Straight Weekend At #1",
+      "The Gallerist Ending Explained: What Happens To Polina, Stella, & Dalton’s Body?",
+      "Maatrubhumi Box Office Day 3 Advance Booking & Prediction: Salman Khan’s Film Witnesses Minimal Growth – Sunday Seems To Stay Sluggish!",
+      "OM Box Office Day 16: Is Mammootty Still On Track For His 1st 100 Crore India Net?",
+      "Avengers Doomsday Box Office: Marvel blockbuster advance sales soar to Rs. 85 crore in India selling 15 lakh tickets",
+      "Ramayana Box Office Collection: Ranbir Kapoor and Yash starrer collects Rs 6 crore on 5th Saturday, nets Rs 1021 crore in 31 days",
+      "'Eetha' box office collection day 3 (LIVE)",
+      "'Maatrubhumi' box office collection day 3 (LIVE)",
+      "Yash and Radhika Pandit share family cruise getaway pictures with children",
+      "Dhanush's 'D56' gets cinematographer change",
+      "Diljit Dosanjh supports Sunidhi Chauhan on 'concert rules'",
+      "‘Mysaa’ producer rules out Christmas 2026 release reports",
+      "Manikandan hits back at caste question during 'Makkal Kaavalan' event"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 232,
+     "detail": "235 stories, 1 duplicates removed, 10 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T09:52:36Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
+      "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
+      "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
+      "Steam Drops Four Free Games To End Your Weekend"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T11:52:32Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 553,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 550, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 559, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T09:52:36Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 562,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 559, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T11:52:35Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "kr0128",
-      "7kw8pq",
-      "1wcjqxa",
-      "1c8xa1t",
-      "3p34xs",
-      "3xmmm",
-      "a3jeih",
-      "1nsgpyd"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2445,27 +2419,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T10:05:59Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "mx9m0u",
+      "1wcjqxa",
+      "pv5rh7",
+      "1kf8qdp",
+      "8wjeyn",
+      "i9nnu0"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:52:32Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 819,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 782 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2879,19 +2859,27 @@
      "detail": "+1 new rows, 6 updated rows, 785 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:05:56Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 825,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3128,32 +3116,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:52:34Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ranveer Singh's Blockbuster Action Duology 'Dhurandhar' Set For Nationwide Theatrical Re-Release In March 2027",
-      "Exploring the Greatest Six-Episode Miniseries Across Television History",
-      "Rashmika Mandanna's Myssa Eyeing Christmas 2026 Release Date",
-      "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3684,19 +3659,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:05:58Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
+      "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
+      "Steam Drops Four Free Games To End Your Weekend",
+      "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3972,19 +3960,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4305,31 +4293,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:52:31Z",
-    "run_id": "47516512887",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 248 still unprocessed; today by category: movies 10/6, tv_dramas 6/4, episodes 0/2, box_office 11/6, celebrities_events 7/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 2/3, awards 2/2, music_ost 0/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Ranveer Singh's Blockbuster Action Duology 'Dhurandhar' Set For Nationwide Theatrical Re-Release In March 2027",
-      "Exploring the Greatest Six-Episode Miniseries Across Television History",
-      "Rashmika Mandanna's Myssa Eyeing Christmas 2026 Release Date",
-      "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4830,19 +4806,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T09:52:35Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 232 still unprocessed; today by category: movies 7/6, tv_dramas 6/4, episodes 0/2, box_office 9/6, celebrities_events 8/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
+      "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
+      "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
+      "Steam Drops Four Free Games To End Your Weekend"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5149,24 +5137,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T09:53:54Z",
+    "run_id": "47635244392",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 73,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 386,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5506,24 +5496,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 363,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5863,19 +5853,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6125,19 +6120,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6372,19 +6367,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6667,19 +6662,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6920,19 +6915,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7162,19 +7157,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7427,31 +7422,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-04T11:15:28Z",
-    "run_id": "47322969707",
-    "status": "success",
-    "checked": {
-     "candidates": 645,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 631"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7961,19 +7944,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-06T09:52:56Z",
+    "run_id": "47635244392",
+    "status": "success",
+    "checked": {
+     "candidates": 656,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 641"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8213,19 +8208,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T11:52:45Z",
-    "run_id": "47516512887",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8455,8 +8450,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:06:07Z",
+    "run_id": "47635244392",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-06T08:54:50Z"
+ "updated_at": "2026-12-06T10:06:07Z"
 }

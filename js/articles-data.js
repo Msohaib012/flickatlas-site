@@ -351597,5 +351597,368 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 07:31:19 GMT"
+  },
+  "1uu2c3d": {
+    "id": "1uu2c3d",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
+    "dek": "Shraddha Kapoor's recently released film Eetha has taken a strong lead over Salman Khan's Maatrubhumi at the domestic box office following a remarkable jump in ticket sales on its second day.",
+    "body": [
+      {
+        "h": "The Theatrical Clash Unfolds",
+        "p": [
+          "The theatrical marketplace has witnessed a compelling box office battle between two major Bollywood releases arriving in cinemas on December 4, 2026. Shraddha Kapoor headlines the Laxman Utekar directorial Eetha, while superstar Salman Khan leads the opposing release, Maatrubhumi. Both titles entered theatres with significant anticipation, drawing considerable audience interest and establishing an immediate rivalry at the ticket counters across the country.",
+          "As the opening weekend progressed, the initial audience trends highlighted starkly contrasting trajectories for both cinematic ventures. While Salman Khan's project initially captured a stronger opening position on day one, the momentum quickly shifted as word of mouth and weekend footfalls began to favor the Shraddha Kapoor starrer in the domestic territory."
+        ]
+      },
+      {
+        "h": "Eetha's Impressive Opening and Saturday Surge",
+        "p": [
+          "According to tracking data provided by Sacnilk, Eetha commenced its box office journey by bringing in Rs 6.15 crore net within the Indian market on its opening day. The film experienced a substantial positive shift on Saturday, registering a massive 54.5 percent surge in earnings to collect Rs 9.50 crore net.",
+          "This sharp escalation brought the cumulative two-day net earnings in India to Rs 15.65 crore. Meanwhile, the domestic gross figures reached Rs 18.50 crore, bolstered by enthusiastic audience turnouts as the weekend went into full swing."
+        ]
+      },
+      {
+        "h": "Global Reach and Overseas Figures",
+        "p": [
+          "Beyond domestic borders, Eetha has continued to pull in respectable numbers from international territories. The worldwide gross collection for the Laxman Utekar directorial climbed to a total of Rs 21.85 crore during the early phase of its theatrical run.",
+          "Overseas markets alone contributed Rs 3.35 crore to this global tally, indicating that the romantic or dramatic feature is resonating with international diaspora audiences alongside its domestic supporters."
+        ]
+      },
+      {
+        "h": "Third Day Progress and Total Collections",
+        "p": [
+          "As the weekend moved toward Sunday, tracking updates showed continued activity at the box offices. By Sunday afternoon, Eetha managed to secure an additional Rs 2.89 crore in domestic net collections, pushing its total net collection in India up to Rs 18.79 crore.",
+          "The day-wise breakdown compiled by trackers records Friday at Rs 6.15 crore, Saturday at Rs 9.75 crore, and Sunday's afternoon update at Rs 2.89 crore, solidifying a robust opening weekend foundation before the arrival of the crucial weekday test."
+        ]
+      },
+      {
+        "h": "Maatrubhumi's Steady Yet Flat Performance",
+        "p": [
+          "In contrast to its competitor's surging momentum, Salman Khan's Maatrubhumi experienced a relatively static run over its first two days in domestic cinemas. Sacnilk reports indicate that the film opened with Rs 6.75 crore net on Friday and recorded the exact same figures on Saturday, failing to show growth on its second day.",
+          "Consequently, Maatrubhumi's two-day India net collection accumulated to Rs 13.50 crore. This left it trailing behind Eetha by a margin of Rs 2.15 crore in the domestic marketplace."
+        ]
+      },
+      {
+        "h": "Worldwide Standing and Overseas Advantage",
+        "p": [
+          "Despite falling behind in domestic net collections, Salman Khan's vehicle maintains a strong position globally. Maatrubhumi has successfully accumulated Rs 23.75 crore in worldwide gross earnings.",
+          "A significant portion of this international success stems from overseas markets, where the film pulled in Rs 7.75 crore, keeping it ahead of Eetha's global tally of Rs 21.85 crore."
+        ]
+      },
+      {
+        "h": "The Road Ahead and Weekday Tests",
+        "p": [
+          "The sharp contrast between Eetha's 54.5 percent jump and Maatrubhumi's flat Saturday earnings has reshaped the landscape of this box office clash. Industry watchers note that Sunday numbers and the impending Monday test will prove critical for both productions.",
+          "While Shraddha Kapoor's film aims to maintain its positive weekend momentum, Salman Khan's project will require a significant surge in audience footfalls to reclaim its lost domestic advantage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's film Eetha has overtaken Salman Khan's Maatrubhumi in domestic collections following an impressive 54.5 percent jump on its second day. While Eetha leads in India with a total net collection of Rs 18.79 crore, Maatrubhumi continues to hold an advantage in worldwide earnings."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released in theatres on December 4, 2026.",
+      "Eetha collected Rs 6.15 crore net in India on its opening day.",
+      "Eetha earned Rs 9.50 crore on Saturday after a 54.5 percent jump.",
+      "Eetha's two-day India net collection stands at Rs 15.65 crore.",
+      "Eetha's India gross collection reached Rs 18.50 crore.",
+      "Eetha's worldwide gross collection stands at Rs 21.85 crore, including Rs 3.35 crore from overseas markets.",
+      "Eetha's total net collection in India reached Rs 18.79 crore including Sunday afternoon figures.",
+      "Maatrubhumi collected Rs 6.75 crore net on Friday and repeated the same figure on Saturday.",
+      "Maatrubhumi's two-day India net collection stands at Rs 13.50 crore.",
+      "Maatrubhumi earned Rs 23.75 crore worldwide, including Rs 7.75 crore from overseas markets."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136496244,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T13:56:29+05:30"
+  },
+  "1rbd554": {
+    "id": "1rbd554",
+    "type": "news",
+    "headline": "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
+    "dek": "A brand-new mod called Darker Nights reworks the lighting in Hogwarts Legacy, turning the open-world RPG into a tense and eerie adventure.",
+    "body": [
+      {
+        "h": "Introduction to the Wizarding World",
+        "p": [
+          "The magical universe of Harry Potter often appears idyllic on the surface, inviting fans to imagine attending a school of witchcraft and wizardry. Students spend their days brewing potions, casting spells, and exploring locations like Hogsmeade for a glass of Butterbeer.",
+          "Despite this charming facade, the underlying lore contains significant darkness, danger, and destruction. While the original game kept things relatively bright, a brand-new user creation aims to reveal the much more ominous side of this universe."
+        ]
+      },
+      {
+        "h": "The Darker Nights Mod",
+        "p": [
+          "Created by DEFAU7LT, the Darker Night mod alters the visual tone of the hit single-player role-playing game. Released in November, the modification introduces realistic lighting to the game's nighttime sequences and dimly lit areas.",
+          "The default lighting in the game is typically bright and washed out, utilizing ambient fill light to help players see everywhere. This new community addition strips away that artificial brightness to create true black shadows while preserving the focused glow of streetlamps, torches, and spell lighting."
+        ]
+      },
+      {
+        "h": "Atmospheric Changes and Gameplay",
+        "p": [
+          "With the modification installed, navigating the vast castle corridors and outdoor grounds at night requires genuine reliance on artificial light sources like the Lumos spell, the moon, and wall torches. The interior castle spaces transition into deeply shadowed, torch-lit environments free from the original ambient blue haze.",
+          "Although the base title is an action role-playing game rather than a traditional survival horror release, these adjustments inject a heavy dose of tension and unease into nighttime exploration without needing standard genre tropes."
+        ]
+      },
+      {
+        "h": "Player Reception and Community Engagement",
+        "p": [
+          "Since appearing online in recent weeks, the Darker Night modification has already accumulated over 120 downloads. This demonstrates that three years after the initial launch of the title, fans remain eager to discover fresh ways to experience the virtual world.",
+          "The enduring interest highlights the dedicated nature of the community surrounding the single-player adventure, continuing to build custom experiences while waiting for future franchise developments."
+        ]
+      },
+      {
+        "h": "Future of the Franchise",
+        "p": [
+          "Excitement for the franchise extends beyond community projects, with a sequel currently in active development by Avalanche Software despite earlier industry rumors regarding potential cancellations following corporate acquisitions. At present, no specific release window has been announced for the upcoming second installment.",
+          "In the meantime, audiences have other expansions to look forward to, including a brand-new television adaptation featuring a fresh cast taking on classic roles, with the series scheduled to begin airing on December 25."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly released mod named Darker Nights modifies the lighting in Hogwarts Legacy to create a much more unsettling and shadowy atmosphere. While fans continue exploring custom ways to play the game three years after its release, they also await further news on the confirmed sequel and the upcoming television adaptation launching on December 25."
+        ]
+      }
+    ],
+    "facts": [
+      "The Darker Night mod was released in November.",
+      "The Darker Night mod has gained over 120 downloads.",
+      "Hogwarts Legacy was released on February 10, 2023.",
+      "Hogwarts Legacy 2 is in active development by Avalanche Software.",
+      "The new Harry Potter television show is scheduled to begin airing on 25 December."
+    ],
+    "entities": {
+      "people": [
+        "DEFAU7LT",
+        "Angharad Redden"
+      ],
+      "titles": [
+        "Hogwarts Legacy",
+        "Cyberpunk 2077",
+        "Harry Potter",
+        "Hogwarts Legacy 2"
+      ]
+    },
+    "keywords": [
+      "Hogwarts Legacy Darker Nights",
+      "Darker Night mod Hogwarts Legacy",
+      "DEFAU7LT Hogwarts Legacy mod",
+      "Hogwarts Legacy 2 development"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/hogwarts-legacy-press-kit-image-wizard-with-flame-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 09:00:18 GMT"
+  },
+  "1hfiupi": {
+    "id": "1hfiupi",
+    "type": "news",
+    "headline": "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
+    "dek": "The Marvel Cinematic Universe release has already surpassed major Hollywood competitors in China pre-sales within just two days, targeting a historic opening weekend.",
+    "body": [
+      {
+        "h": "Introduction to the Pre-Sales Surge",
+        "p": [
+          "Anticipation for Avengers: Doomsday has reached extraordinary heights internationally, and early indicators from the Chinese market point toward a historic box office run. Pre-sales for the film have commenced, capturing widespread attention as fans rush to secure bookings ahead of the global premiere.",
+          "Within a remarkably short window, the Marvel Cinematic Universe feature has outperformed several prominent Hollywood titles in advanced ticketing figures, establishing itself as a dominant force in the region."
+        ]
+      },
+      {
+        "h": "Surpassing Major Hollywood Titles",
+        "p": [
+          "In a span of only two days, Avengers: Doomsday managed to eclipse the total pre-sales figures achieved by Godzilla x Kong: The New Empire and Avatar: Fire and Ash in China.",
+          "The film is also closing the gap on Spider-Man: Brand New Day and currently stands as the fifth-biggest Hollywood pre-sales performance recorded in the post-COVID era."
+        ]
+      },
+      {
+        "h": "Initial Revenue Milestones",
+        "p": [
+          "Box office analysts reported that the pre-sales campaign kicked off on a Friday, swiftly crossing the $10 million milestone within its initial single-day window.",
+          "By the conclusion of its second day of pre-sales, the feature accumulated a total revenue of $15.3 million. Additionally, the availability of 176,000 screenings makes it the widest post-COVID release for a comic-book film in the territory."
+        ]
+      },
+      {
+        "h": "Breakdown of Advanced Bookings",
+        "p": [
+          "The initial two-day revenue accumulation is part of a detailed ticketing rollout. The sequence includes Tuesday previews bringing in $52k, a Wednesday opening day of $9.7 million, Thursday day two at $1.5 million, Friday day three at $1.3 million, Saturday day four at $2 million, and Sunday day five at $745k, culminating in the $15.3 million total."
+        ]
+      },
+      {
+        "h": "Benchmarking Against Precedent Records",
+        "p": [
+          "With ten days remaining until the official launch, the movie has already outpaced Godzilla vs Kong at $12.7 million and Avatar: Fire and Ash at $12.9 million in pre-sales.",
+          "Analysts project it will soon surpass Spider-Man: Brand New Day at $18.1 million, alongside potential targets like Avatar: The Way of Water, Fast 9, and Zootopia 2, while eyeing a potential $300 million-plus opening weekend."
+        ]
+      },
+      {
+        "h": "Narrative Premise and Universe Crossover",
+        "p": [
+          "The storyline centers on multiple superhero factions from three distinct universes uniting during the collapse of the multiverse to fight Doctor Doom.",
+          "The roster brings together the Avengers, Wakandans, and New Avengers from Earth-616, the Fantastic Four from Earth-828, and the X-Men from Earth-10005, ahead of the worldwide release on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has surpassed Godzilla x Kong and Avatar: Fire and Ash in China pre-sales, reaching $15.3 million within two days. The Robert Downey Jr-led MCU film is now eyeing a historic $300 million opening weekend ahead of its December 18 global release."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday pre-sales in China reached $15.3 million in two days.",
+      "The film surpassed Godzilla x Kong: The New Empire at $12.7 million and Avatar: Fire and Ash at $12.9 million in pre-sales.",
+      "Spider-Man: Brand New Day holds an $18.1 million pre-sales total in China.",
+      "The film features 176k screenings available for bookings in China.",
+      "Avengers: Doomsday is scheduled for worldwide release on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Doctor Doom"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Godzilla x Kong: The New Empire",
+        "Avatar: Fire and Ash",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Avatar: The Way of Water",
+        "Fast 9",
+        "Zootopia 2",
+        "Godzilla vs Kong"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday China box office",
+      "Avengers Doomsday pre sales",
+      "Robert Downey Jr Avengers Doomsday",
+      "Avengers Doomsday release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/avengers-doomsday-china-box-office-crosses-15m-in-2-days-01.jpg",
+        "caption": "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 09:44:07 +0000"
+  },
+  "zep175": {
+    "id": "zep175",
+    "type": "news",
+    "headline": "Steam Drops Four Free Games To End Your Weekend",
+    "dek": "Discover four completely free games released on Steam, featuring titles like Operator, ShootyCraft, Our Life: Now Forever, and The Last Deadline.",
+    "body": [
+      {
+        "h": "Platform Overload and Free Offerings",
+        "p": [
+          "The digital storefront Steam has recently experienced a massive wave of new title releases, making it challenging for users to sort through the vast catalog. This influx has been driven largely by artificial intelligence tools and a growing number of developers entering the market, which has also caused delays in the platform's overall review procedures.",
+          "Despite the overwhelming volume of content available to users, four standout titles have been highlighted to give players something engaging to try as the weekend concludes. Each of these games can be played entirely without cost, providing accessible entertainment options for those wanting to expand their libraries."
+        ]
+      },
+      {
+        "h": "Elevator Management in Operator",
+        "p": [
+          "Developed by Capybara Studio as their debut project, Operator offers a unique elevator management experience for a single sitting. Players must decide which floors to visit and which to bypass in order to successfully move building occupants to their target destinations.",
+          "The title features strategic puzzle mechanics combined with over thirty unlockable upgrades that change during each run. Dynamic events further enhance the replay value of this short and sweet release."
+        ]
+      },
+      {
+        "h": "Space Battles and Building in ShootyCraft",
+        "p": [
+          "ShootyCraft, created by Main Tank Software, combines isometric space combat with resource management and base building elements. Users gather materials to construct and protect their bases before engaging hostile spacecraft in battle.",
+          "The game supports both solo play with computer-controlled bots and online matches with friends. It delivers a substantial experience reminiscent of space simulations and block-building games while remaining completely free to download."
+        ]
+      },
+      {
+        "h": "Narrative Journey in Our Life: Now Forever",
+        "p": [
+          "For those seeking a narrative-driven experience, Our Life: Now Forever provides a visual novel centered around a customizable protagonist. The story spans across four distinct autumn seasons separated by four-year intervals, guiding players from childhood to adulthood.",
+          "As the second entry in the choice-heavy series, this title allows users to form connections and relationships with two neighbors. It offers a cozy atmosphere for players looking for an immersive virtual life journey."
+        ]
+      },
+      {
+        "h": "Escaping a Bar in The Last Deadline",
+        "p": [
+          "The Last Deadline is a shorter experience where the protagonist is locked inside a bar on the eve of a major deadline. To break free, characters must navigate through four drinking games while avoiding blacking out.",
+          "The title features pixel art visuals, humorous conversations, multiple minigames, and five distinct conclusions. It serves as a lighthearted option for passing time on a winter afternoon."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Valve's digital platform Steam has released four free games, consisting of Operator, ShootyCraft, Our Life: Now Forever, and The Last Deadline. These titles provide players with diverse genres ranging from elevator management and space battles to visual novels and puzzle-based escape scenarios without any financial cost."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on December 6, 2026",
+      "Written by Tom Wilson",
+      "Operator was developed by Capybara Studio",
+      "ShootyCraft was developed by Main Tank Software",
+      "Our Life: Now Forever is the second installment in the Our Life series",
+      "Steam was originally released on September 12, 2003"
+    ],
+    "entities": {
+      "people": [
+        "Tom Wilson"
+      ],
+      "titles": [
+        "Operator",
+        "ShootyCraft",
+        "Our Life: Now Forever",
+        "Our Life",
+        "The Last Deadline",
+        "Steam",
+        "Minecraft",
+        "Cyberpunk 2077",
+        "Palworld"
+      ]
+    },
+    "keywords": [
+      "Steam free games",
+      "Operator Capybara Studio",
+      "ShootyCraft Main Tank Software",
+      "Our Life Now Forever",
+      "The Last Deadline"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-logo-yellow-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Steam Drops Four Free Games To End Your Weekend",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 08:00:18 GMT"
   }
 };
