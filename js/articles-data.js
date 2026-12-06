@@ -355225,5 +355225,568 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T07:56:45-08:00"
+  },
+  "1ovcvza": {
+    "id": "1ovcvza",
+    "type": "news",
+    "headline": "Bano Episode 53 — Watch Online on Geo TV",
+    "dek": "Bano episode 53 aired on 2026-12-06 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 53 aired on 2026-12-06 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=HCS_uJINhiI"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Murtaza apne walid ke sath graveyard jata hai aur unse gusse se poochta hai ke unhone use kyu nahi bataya ke uski maa mar gayi hai, aur woh ro kar apni maa ki qabar se lipat jata hai. Dusri taraf, hospital mein Bano hosh mein aati hai aur usko lagta hai ke uska bachha zinda hai kyunki usne uske rone ki awaz suni thi, lekin ghar wale aur doctor use samjhane ki koshish karte hain ke uska bachha paida hote hi mar gaya tha. Bano yeh sach manne se inkar kar deti hai aur kehti hai ke woh apni maa ki dhadkan mehsoos kar sakti hai. Jab Shahriyar use bachha nahi deta, to Bano paagal ho jati hai aur sabse kehti hai ke uske bachhe ko uske paas laya jaye. Episode ke aakhir mein, Bano apni zidd par qaim rehti hai aur sabhi ghamzada hain ke is sach ko Bano kaise qabool karegi."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 53 aired on 2026-12-06.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=HCS_uJINhiI",
+      "YouTube views: 169,951.",
+      "Episode summary added 2026-12-06."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/HCS_uJINhiI/hqdefault.jpg",
+        "caption": "Bano Episode 53",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-06T17:00:21Z"
+  },
+  "3i6iah": {
+    "id": "3i6iah",
+    "type": "news",
+    "headline": "Zehar-e-Mohabbat Episode 32 — Watch Online on HUM TV",
+    "dek": "Zehar-e-Mohabbat episode 32 aired on 2026-12-06 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Zehar-e-Mohabbat Episode 32 aired on 2026-12-06 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=m0_o5Un2Ams"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Umaima ki dadi Arham se baat karti hain aur kehti hain ke Anzela ka past jaanne ke bawajood kya woh usse rista jodna chahta hai. Arham kehta hai ke woh Anzela ko uske past ke sath qubool kar chuka hai aur uski khushiyon ke liye apni jaan bhi luta sakta hai, jis par dadi uss par aetmaad ka izhar karti hain. Dusri taraf, shop par Afreen Anzela ko Dua ki engagement ki khabar deti hai jisme sab invited hain, lekin Anzela kaan par bahut kaam hone ki wajah se jaane se mana kar deti hai. Office mein Arham Anzela se poochta hai ke Aftehab ke baare mein uski kya rai hai kyunki woh uska bachpan ka dost hai, par Anzela kehti hai ke woh usse shadi nahi karna chahti. Baad mein Aftab aur Arham ki bahas hoti hai jisme Aftab Arham ko dharmi aur qatil keh kar taane deta hai. Waqar ki maa Arham ke paas aati hai aur usse kehti hai ke Waqar be-gunah hai aur uss adalat mein Waqar ka qatil saabit karne ke liye saboot chahiye. Arham dadi se baat karke Waqar ke liye ek behtareen wakil hire karne ki baat karta hai aur apni maa se wada karta hai ke woh Waqar ko jail se riha karwa dega. Episodes ke aakhir mein Anzela ko pata chalta hai ke Waqar ne apna wakil badal liya hai aur naya wakil Shehraz Durani hai jo is shehar ka sabse bada wakil hai, aur yeh sunkar Anzela pareshan ho kar Arham se sawal karti hai ke usne aisa kyun kiya."
+        ]
+      }
+    ],
+    "facts": [
+      "Zehar-e-Mohabbat Episode 32 aired on 2026-12-06.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=m0_o5Un2Ams",
+      "YouTube views: 17,462.",
+      "Episode summary added 2026-12-06."
+    ],
+    "entities": {
+      "titles": [
+        "Zehar-e-Mohabbat"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/m0_o5Un2Ams/hqdefault.jpg",
+        "caption": "Zehar-e-Mohabbat Episode 32",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-06T17:00:10Z"
+  },
+  "1k6yfa4": {
+    "id": "1k6yfa4",
+    "type": "news",
+    "headline": "Nashtar Episode 41 — Watch Online on Geo TV",
+    "dek": "Nashtar episode 41 aired on 2026-12-06 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Nashtar Episode 41 aired on 2026-12-06 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=BXbySorq91U"
+        ]
+      },
+      {
+        "h": "About Nashtar",
+        "p": [
+          "Shah Dawood, the arrogant heir to a powerful landowning family, clashes with Bareera Aijaz, a principled university student who refuses to bow to his authority. Forced into an unexpected marriage, their constant battles gradually give way to respect and love. But when Tamseel, Shah’s longtime admirer, refuses to accept Bareera, their fragile relationship is put to the ultimate test. Can Shah and Bareera overcome jealousy, family pressure, and their differences to find lasting love?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Bareera ghar chhod kar jane ka faisla karti hai aur phone par apne kisi saathi se baat karti hai. Woh apne ghar se nikal kar ek park mein chali jati hai jabke uske gusse mein aye hue dost ya guard uske peeche aate hain. Bareera wahan ek gazebo mein baithti hai aur phone par us admi ko batati hai ke woh ab uske sath mazeed dosti nahi rakh sakti aur usse door rehna chahti hai. Usi waqt kuch gunday Bareera ko gher lete hain aur uske sar par bandook tan dete hain. Doosri taraf, Shah Daud ko ek admi phone par batata hai ke Bareera ab unke qabza mein hai aur usse dhamki deta hai ke agar usne koi chalakiyan ki toh anjaam bohot bura hoga. Shah Daud gusse mein phone par hi rehta hai jabke gunda Bareera se phone par batata hai. Episode ka اختتام Shah Daud ke gusse aur tanao bhare chehre par hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Nashtar Episode 41 aired on 2026-12-06.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=BXbySorq91U",
+      "YouTube views: 713,821.",
+      "TMDB: Nashtar (id 332312).",
+      "Episode summary added 2026-12-06."
+    ],
+    "entities": {
+      "titles": [
+        "Nashtar"
+      ],
+      "people": [
+        "Danish Taimoor",
+        "Anmol Baloch",
+        "Naeema Butt"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/BXbySorq91U/hqdefault.jpg",
+        "caption": "Nashtar Episode 41",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-06T16:00:49Z"
+  },
+  "19gchcm": {
+    "id": "19gchcm",
+    "type": "news",
+    "headline": "Mohabbat Mukhtasir Episode 11 — Watch Online on HUM TV",
+    "dek": "Mohabbat Mukhtasir episode 11 aired on 2026-12-06 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mohabbat Mukhtasir Episode 11 aired on 2026-12-06 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=6GiBy8aOzUQ"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Mehha ki ammi ko ek acha rishta milta hai, lekin Mehha ka dil shadi karne ko nahi hota kyunke woh apni parhai aur career par focus karna chahti hai. Phir woh apne office mein stress ki wajah se pareshan rehti hai aur Moaaz wahan aakar usay coffee offer karta hai. Doosri taraf, Mehha ki ghar par ek rishte wale aate hain, aur Mona wahan aakar aik picture dikhati hai jismein Mehha kisi aur ke sath scooty par nazar aati hai. Yeh dekh kar rishte wale gussa hokar chale jaate hain. Mehha ki ammi bohot ghussay mein aati hain aur Mehha se pochtin hain ke woh us larke ko jaanti hai ya nahi, aur Mehha ro kar sach bata deti hai. Ghar ke baqi log bhi naraaz hote hain, aur aakhir mein episode aik tension bhare cliffhanger par khatam hota hai jahan ghar walon ka gussa aur Mehha ka rona dikhaya jata hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohabbat Mukhtasir Episode 11 aired on 2026-12-06.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=6GiBy8aOzUQ",
+      "YouTube views: 123,550.",
+      "Episode summary added 2026-12-06."
+    ],
+    "entities": {
+      "titles": [
+        "Mohabbat Mukhtasir"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/6GiBy8aOzUQ/hqdefault.jpg",
+        "caption": "Mohabbat Mukhtasir Episode 11",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-06T16:00:30Z"
+  },
+  "k25i4h": {
+    "id": "k25i4h",
+    "type": "news",
+    "headline": "Shri Ram Janmabhoomi Movie Announced: Anupam Kher Starrer Poster Out With Release Date",
+    "dek": "Veteran actor Anupam Kher stars in the upcoming film Shri Ram Janmabhoomi, which chronicles the historic struggle and legal battles behind the Ayodhya Ram temple. The film is set to hit theaters on January 22, 2027.",
+    "body": [
+      {
+        "h": "Official Poster and Release Date Unveiled",
+        "p": [
+          "Veteran Bollywood actor Anupam Kher has officially revealed the first poster for his upcoming cinematic project titled Shri Ram Janmabhoomi. Alongside the promotional artwork, the makers have confirmed that the movie will theatrical release on January 22, 2027.",
+          "This specific date holds profound significance as it marks the third anniversary of the Ram Lalla Pran Pratishtha ceremony at the Ayodhya Ram temple. The makers shared the first look across social media platforms, generating immense curiosity among moviegoers."
+        ]
+      },
+      {
+        "h": "Timing and Symbolic Significance",
+        "p": [
+          "The announcement of the film coincided with a historically resonant date, exactly thirty-four years after the demolition of the Babri Masjid on December 6, 1992. That day remains etched in Indian history as a watershed moment that deeply impacted national politics and social fabric.",
+          "The prolonged legal battle and societal conflict to establish a temple dedicated to Lord Rama at the contested site spanned approximately twenty-seven years, culminating in a monumental journey that forms the narrative bedrock of this new film."
+        ]
+      },
+      {
+        "h": "Visuals and Tagline of the Project",
+        "p": [
+          "Distributed in collaboration with Zee Studios, the newly released poster offers a glimpse into the dramatic scope of the historical narrative. The key visual features a single brick inscribed with the name Shri Ram, set against a backdrop depicting the Ram Janmabhoomi movement alongside kar sevaks holding saffron flags.",
+          "The official tagline emphasizes a message of religious pride, proclaiming, 'Kaho garv se, hum Hindu hain, Hindustan hamara hai.' The promotional materials highlight centuries of trials, sacrifices, and a marathon legal dispute fought by the Hindu community."
+        ]
+      },
+      {
+        "h": "Character Portrayals and Cast Details",
+        "p": [
+          "Reports indicate that Anupam Kher will essay the role of Ashok Singhal, the former international working president of the Vishva Hindu Parishad and one of the most prominent figures in the Ram Janmabhoomi movement. Through his character, the film aims to explore pivotal milestones of the agitation.",
+          "Helmed by director Kamakhya Narayan Singh, the star-studded ensemble cast also features actors Ritvik Bhowmik, Sharad Kelkar, and Amruta Khanvilkar in significant supporting roles."
+        ]
+      },
+      {
+        "h": "Anupam Kher's Busy Workfront",
+        "p": [
+          "Anupam Kher continues to maintain a packed schedule with multiple diverse projects lined up for release. He was recently seen in the film 'Ye Prem Mol Liya' alongside Ayushmann Khurrana and Sharvari, and he also lent his voice to the character of Jatayu in Nitesh Tiwari's cinematic adaptation of 'Ramayan'.",
+          "Looking ahead to early 2027, the actor will appear in 'Khosla Ka Ghosla 2', scheduled to hit screens in March. Additionally, he plays the role of Mahatma Gandhi in Prabhas's upcoming film 'Fauji'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Anupam Kher's new film Shri Ram Janmabhoomi has released its first poster and is scheduled to open in cinemas on January 22, 2027. The movie explores the decades-long movement and legal battle surrounding the Ayodhya Ram temple.",
+          "Directed by Kamakhya Narayan Singh, the project features Kher as Ashok Singhal alongside an ensemble cast including Ritvik Bhowmik, Sharad Kelkar, and Amruta Khanvilkar."
+        ]
+      }
+    ],
+    "facts": [
+      "Shri Ram Janmabhoomi is scheduled for release on January 22, 2027.",
+      "Babri Masjid was demolished on December 6, 1992.",
+      "Anupam Kher will play the role of Ashok Singhal in the film.",
+      "Kamakhya Narayan Singh is the director of Shri Ram Janmabhoomi."
+    ],
+    "entities": {
+      "people": [
+        "Anupam Kher",
+        "Ashok Singhal",
+        "Kamakhya Narayan Singh",
+        "Ritvik Bhowmik",
+        "Sharad Kelkar",
+        "Amruta Khanvilkar",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Nitesh Tiwari",
+        "Prabhas",
+        "Mahatma Gandhi"
+      ],
+      "titles": [
+        "Shri Ram Janmabhoomi",
+        "Ye Prem Mol Liya",
+        "Ramayan",
+        "Khosla Ka Ghosla 2",
+        "Fauji"
+      ]
+    },
+    "keywords": [
+      "Shri Ram Janmabhoomi film",
+      "Anupam Kher Shri Ram Janmabhoomi",
+      "Shri Ram Janmabhoomi release date",
+      "Ashok Singhal film Anupam Kher"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b15664a234cc-anupam-kher-announces-shri-ram-janmabhoomi-movie-06423319-16x9.jpg",
+        "caption": "Shri Ram Janmabhoomi Movie Announced: Anupam Kher Starrer Poster Out With Release Date",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T17:52:51Z"
+  },
+  "ksaztq": {
+    "id": "ksaztq",
+    "type": "news",
+    "headline": "First Look At Road House 2 Reveals Shirtless And Bruised Jake Gyllenhaal",
+    "dek": "Amazon Prime Video has unveiled the first official poster for the upcoming action sequel Road House 2, featuring a jacked and bruised Jake Gyllenhaal.",
+    "body": [
+      {
+        "h": "Initial Skepticism Transformed By Success",
+        "p": [
+          "When the initial announcement of the Road House remake surfaced several years ago, it was met with considerable skepticism from audiences and critics alike. However, those doubts quickly dissipated once lead actor Jake Gyllenhaal appeared on screen in exceptional physical condition, delivering a fresh and modern interpretation of the iconic 1980s classic. The 2024 film went on to achieve massive viewership numbers on Prime Video, setting the stage for a rapid development cycle for the upcoming sequel.",
+          "Building on the momentum of the first installment, anticipation has steadily mounted for the continuation of the franchise. Fans and streaming subscribers have eagerly awaited any official media, and the production team has finally delivered with a promotional reveal that leans heavily into the elements that made the reboot a viral talking point."
+        ]
+      },
+      {
+        "h": "Official Poster Debut At CCXP In Brazil",
+        "p": [
+          "Amazon Prime Video chose the energetic atmosphere of the CCXP event in Brazil to premiere the first official marketing material for the sequel. The studio released the debut one-sheet poster on Instagram over the weekend, immediately drawing attention across entertainment platforms. Centered on the promotional image is the star himself, appearing just as physically imposing as he did in the previous feature.",
+          "The artwork prominently features the leading man shirtless and heavily covered in bruises. This striking visual choice strongly indicates that his character, Dalton, will be subjected to even more intense, brutal, and bone-crunching physical altercations this time around."
+        ]
+      },
+      {
+        "h": "Commitment To Extreme Physical Transformation",
+        "p": [
+          "It comes as no great shock that the promotional campaign highlights the actor's physique, given the immense online discussion surrounding his rigorous transformation for the original film. Maintaining such a high level of physical conditioning requires staggering dedication, especially considering his demanding professional schedule. The poster serves as clear proof that the star has maintained his intense workout regimen between production cycles.",
+          "Reviewing his ongoing career trajectory, finding time to hit the gym while balancing international travel and set schedules is a remarkable feat. Industry observers and fitness enthusiasts alike have noted the impressive nature of his continued physical dedication for the role."
+        ]
+      },
+      {
+        "h": "A Packed Acting Schedule",
+        "p": [
+          "The lead actor has managed to squeeze this intense preparation in between numerous other high-profile entertainment obligations. His upcoming professional slate features multiple projects on the horizon, including a feature shot in Australia titled Honeymoon with Harry. In addition, the celebrated actor is attached to star in director M. Night Shyamalan's upcoming project titled Remain.",
+          "Juggling these varied cinematic commitments alongside a rigorous fitness routine demonstrates a high degree of professional discipline. Fans of the star can expect to see his versatile talents on display across several different genres in the coming years."
+        ]
+      },
+      {
+        "h": "New Director And All-Star Cast",
+        "p": [
+          "While the first film was helmed by Doug Liman, the sequel brings in a fresh creative vision with Nobody director Ilya Naishuller taking over the director's chair. Given Naishuller's background in crafting high-octane, action-centric motion pictures, the upcoming project appears to be in capable hands for its stylistic execution.",
+          "Furthermore, the production boasts an impressive supporting cast that adds further prestige to the ensemble. Viewers can look forward to seeing Dave Baptista, Rob Delaney, and Peter Sarsgaard join the cinematic universe when the picture arrives."
+        ]
+      },
+      {
+        "h": "Streaming Release Details",
+        "p": [
+          "For eager fans wanting to mark their calendars, the action-packed sequel is scheduled to become available for streaming on Prime Video. Subscribers will be able to access the film starting on March 31st.",
+          "In the meantime, audiences looking to revisit the origins of this iteration can stream the first installment on the same platform. Additional cinematic options and release schedules remain available for viewers seeking action entertainment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon Prime Video revealed the first official poster for Road House 2 at CCXP in Brazil, showcasing a shirtless and bruised Jake Gyllenhaal. Directed by Ilya Naishuller with a cast featuring Dave Baptista, Rob Delaney, and Peter Sarsgaard, the sequel is set to premiere on March 31st."
+        ]
+      }
+    ],
+    "facts": [
+      "Road House 2 will premiere on Prime Video on March 31st.",
+      "The first official poster was unveiled at CCXP in Brazil.",
+      "Ilya Naishuller is directing Road House 2, taking over from Doug Liman.",
+      "The cast includes Dave Baptista, Rob Delaney, and Peter Sarsgaard alongside Jake Gyllenhaal.",
+      "Jake Gyllenhaal's other upcoming projects include Honeymoon with Harry and Remain."
+    ],
+    "entities": {
+      "people": [
+        "Jake Gyllenhaal",
+        "M. Night Shyamalan",
+        "Dave Baptista",
+        "Rob Delaney",
+        "Peter Sarsgaard",
+        "Ilya Naishuller",
+        "Doug Liman"
+      ],
+      "titles": [
+        "Road House",
+        "Road House 2",
+        "Honeymoon with Harry",
+        "Remain",
+        "Nobody"
+      ]
+    },
+    "keywords": [
+      "Road House 2",
+      "Jake Gyllenhaal Road House 2",
+      "Road House 2 poster",
+      "Ilya Naishuller Road House 2"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/B8RoFz7beCTRiS7rWureWn-2000-80.jpg",
+        "caption": "First Look At Road House 2 Reveals Shirtless And Bruised Jake Gyllenhaal",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:53:04 +0000"
+  },
+  "sy6mla": {
+    "id": "sy6mla",
+    "type": "news",
+    "headline": "Shah Rukh Khan's King Song 'Daddy Cool' Echoes at Barcelona Football Match",
+    "dek": "A newly released track from Shah Rukh Khan's upcoming film King recently made waves internationally when it was played at a major football stadium in Spain, highlighting the actor's growing global reach.",
+    "body": [
+      {
+        "h": "Global Stardom Reaches Spain",
+        "p": [
+          "Bollywood tracks have increasingly found an audience outside domestic borders, and the latest instance involves the upcoming movie King. The peppy track Daddy Cool from the film recently echoed across a packed sports arena in Spain, proving that the actor's popularity extends far beyond the Indian subcontinent. Football fans present at the venue during a major league fixture witnessed the unusual crossover when the Bollywood tune suddenly filled the airwaves.",
+          "The track's appearance on an international platform underscores how effectively contemporary Hindi cinema can transcend cultural boundaries. As sports and entertainment increasingly intersect on global stages, hearing a Bollywood number during a European sporting event has generated considerable excitement among enthusiasts worldwide."
+        ]
+      },
+      {
+        "h": "Half-Time Surprises at Spotify Camp Nou",
+        "p": [
+          "The specific event where the track was broadcasted took place during a match between Barcelona and Celta Vigo at the Spotify Camp Nou stadium in Barcelona. As players from both squads headed toward their dressing rooms during the half-time interval, stadium authorities treated the audience to the high-energy Bollywood single.",
+          "Footage capturing the stadium moment quickly made its way onto social media, where it circulated rapidly among supporters. The clip showcases the scale at which the upcoming movie's music is currently resonating, capturing the attention of local spectators and international football attendees alike."
+        ]
+      },
+      {
+        "h": "Musical Composition and Background",
+        "p": [
+          "Daddy Cool serves as the second official track released from the movie King. The composition itself is a modern reimagining of the classic 1976 disco track originally created by the legendary band Boney M, with songwriting credits tracing back to Frank Farian and George Reyam.",
+          "For this contemporary version, the musical duo Sachin-Jigar handled the production, while playback singers Arijit Singh and Shilpa Rao lent their distinctive vocals. This upbeat dance number contrasts sharply with the project's previously launched romantic single Tu Mil Jaaye, featuring Deepika Padukone, offering audiences a completely different sonic experience."
+        ]
+      },
+      {
+        "h": "Reuniting a Iconic On-Screen Pairing",
+        "p": [
+          "Beyond its musical appeal, the track holds special significance due to the reunion of Shah Rukh Khan and Kareena Kapoor. The two acclaimed actors share screen space in this project after a gap of fifteen years, having previously appeared together in the 2011 feature Ra.One, as well as earlier classics like Asoka and Kabhi Khushi Kabhie Gham.",
+          "Ahead of the track's release, promotional behind-the-scenes photographs shared online featured the duo smiling and interacting on set. The choreography for the number was helmed by Vaibhavi Merchant, highlighting the visual and stylistic elements that went into pairing the two stars together once again."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Direction",
+        "p": [
+          "The overarching project, titled King, is directed by Siddharth Anand and is slated for theatrical arrival on December 24. The venture boasts an extensive ensemble cast alongside the primary leads, featuring Suhana Khan, Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jackie Shroff, Jaideep Ahlawat, Raghav Juyal, Saurabh Shukla, Arshad Warsi, and Abhay Verma.",
+          "With a lineup featuring numerous prominent names from the industry, anticipation surrounding the film has remained remarkably high. Advance bookings for the title have reportedly kicked off even before the arrival of the official theatrical trailer."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Social Media Buzz",
+        "p": [
+          "The viral clip from the Spanish football stadium sparked an immediate wave of positive reactions across digital platforms. Devotees of the actor flooded timelines with shares and comments, celebrating the international recognition of the film's soundtrack.",
+          "Such organic moments of global appreciation often serve as a testament to the enduring cross-border influence of Indian cinema stars, turning a routine stadium intermission into a memorable cultural talking point."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A track from the upcoming film King played during the half-time break of a football match between Barcelona and Celta Vigo at Spotify Camp Nou in Spain. The song, a modern version of a Boney M disco classic, features vocals by Arijit Singh and Shilpa Rao and brings Shah Rukh Khan and Kareena Kapoor together on screen after fifteen years."
+        ]
+      }
+    ],
+    "facts": [
+      "The song Daddy Cool was played at the Barcelona versus Celta Vigo football match at Spotify Camp Nou stadium in Barcelona, Spain.",
+      "The track is from the upcoming film King, directed by Siddharth Anand.",
+      "King is scheduled for release on December 24.",
+      "Daddy Cool is a new version of a 1976 disco song by Boney M, written by Frank Farian and George Reyam.",
+      "The new version is composed by Sachin-Jigar and sung by Arijit Singh and Shilpa Rao.",
+      "Shah Rukh Khan and Kareena Kapoor are reuniting on screen after 15 years, having previously starred in Ra.One in 2011."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Kareena Kapoor",
+        "Siddharth Anand",
+        "Arijit Singh",
+        "Shilpa Rao",
+        "Deepika Padukone",
+        "Frank Farian",
+        "George Reyam",
+        "Vaibhavi Merchant",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Saurabh Shukla",
+        "Arshad Warsi",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Ra.One",
+        "Asoka",
+        "Kabhi Khushi Kabhie Gham"
+      ]
+    },
+    "keywords": [
+      "King movie Daddy Cool song",
+      "Shah Rukh Khan Kareena Kapoor King",
+      "Barcelona football match Bollywood song",
+      "King film release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b15491586510-shah-rukh-khans-song-played-during-barcelona-football-match-063756484-16x9.jpg",
+        "caption": "Shah Rukh Khan's King Song 'Daddy Cool' Echoes at Barcelona Football Match",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T17:52:51Z"
+  },
+  "na38gh": {
+    "id": "na38gh",
+    "type": "news",
+    "headline": "The Chosen Season 6 Wraps Up Streaming Run Ahead of Holiday Special and Theatrical Finale",
+    "dek": "As the sixth season of the popular historical drama concludes its streaming schedule on Prime Video, creator Dallas Jenkins shares details about upcoming holiday programming, cinematic releases, and the final seventh season.",
+    "body": [
+      {
+        "h": "Season 6 Streaming Conclusion",
+        "p": [
+          "The popular historical drama has reached the end of its streaming run for its sixth installment. The final streaming episode for this season featuring Jonathan Roumie as Jesus becomes available on Prime Video on Sunday, December 6.",
+          "Followers of the program will not see a new installment arrive on the streaming platform the following Sunday. Instead, the narrative transitions into distinct holiday and theatrical offerings before the seventh season begins."
+        ]
+      },
+      {
+        "h": "Upcoming Holiday Special Details",
+        "p": [
+          "A special holiday broadcast titled The Chosen: The Three Kings is scheduled to air on Monday, December 14 at 8 p.m. ET on Fox. The ninety-minute presentation will also become accessible for streaming the next day on Hulu and the official application.",
+          "The special features a cast including Taye Diggs, Piter Marek, and Rahul Rai portraying the Three Wise Men. Sara Anne and Raj Bond appear alongside them as young Mary and Joseph."
+        ]
+      },
+      {
+        "h": "Connection to Season 6 and Season 7",
+        "p": [
+          "Series creator Dallas Jenkins explained that the holiday special functions as an integrated piece of the overarching story rather than a standalone side story. He noted that the broadcast connects directly with the events of the sixth season and leads into the seventh.",
+          "Viewers will recognize storylines from the sixth installment playing out within the holiday episode. These narrative threads will also tie directly into the upcoming cinematic release slated for early 2027."
+        ]
+      },
+      {
+        "h": "Theatrical Finale for Season 6",
+        "p": [
+          "The sixth season officially concludes with a standalone cinematic release rather than a traditional broadcast finale. Titled The Chosen Crucifixion, the film arrives in movie theaters across the United States on March 12, 2027.",
+          "An official trailer for the feature film debuted earlier in the week. A specific streaming release date for this theatrical conclusion has not yet been determined."
+        ]
+      },
+      {
+        "h": "Plans for Season 7",
+        "p": [
+          "The historical drama has been confirmed for a seventh and final season. This concluding installment will likewise incorporate a theatrical release strategy for audiences.",
+          "A film portraying the resurrection of Jesus is scheduled to premiere in theaters on March 31, 2028. The remaining episodes for the final season will subsequently debut on Prime Video."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The historical drama The Chosen is finishing its sixth season streaming run on Prime Video with upcoming holiday television programming and theatrical films bridging the gap to Season 7. Creator Dallas Jenkins confirmed that the December 14 holiday special on Fox connects directly to the final season plans and the March 2027 theatrical movie finale."
+        ]
+      }
+    ],
+    "facts": [
+      "The Chosen Season 6 final streaming episode arrives on Prime Video on Sunday, December 6.",
+      "Jonathan Roumie stars as Jesus in The Chosen.",
+      "The Chosen: The Three Kings airs on Monday, December 14 at 8 p.m. ET on Fox.",
+      "The holiday special is a 90-minute presentation available on Hulu and The Chosen app the following day.",
+      "Taye Diggs, Piter Marek, and Rahul Rai star as the Three Wise Men.",
+      "Sara Anne and Raj Bond star as young Mary and Joseph.",
+      "The Chosen Crucifixion arrives in US theaters on March 12, 2027.",
+      "Season 7 features a movie about the resurrection of Jesus scheduled for theaters on March 31, 2028."
+    ],
+    "entities": {
+      "people": [
+        "Jonathan Roumie",
+        "Taye Diggs",
+        "Piter Marek",
+        "Rahul Rai",
+        "Sara Anne",
+        "Raj Bond",
+        "Dallas Jenkins"
+      ],
+      "titles": [
+        "The Chosen",
+        "The Chosen: The Three Kings",
+        "The Chosen Crucifixion"
+      ]
+    },
+    "keywords": [
+      "The Chosen",
+      "Jonathan Roumie",
+      "The Chosen Season 6",
+      "Dallas Jenkins",
+      "The Chosen The Three Kings"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/chosen-season-6.jpg",
+        "caption": "The Chosen Season 6 Wraps Up Streaming Run Ahead of Holiday Special and Theatrical Finale",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 16:43:59 +0000"
   }
 };

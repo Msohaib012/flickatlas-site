@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T19:51:38Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 322,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Maatrubhumi Day 3 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "Bigg Boss 20 Episode 91 Highlights: Karan Johar Calls Gullu's Grandfather 'Real Rockstar' In Weekend Ka Vaar",
-      "Former Top Gear Stig Paul Rees questioned safety before Freddie Flintoff crash",
-      "Kashmera on patching up with Sunita Ahuja after 14 years",
-      "I’ve Been Waiting For Tracker To Address Russell’s Secret About Colter. The EP Has A Big Update",
-      "For Karen Gillan’s Latest Jumanji Look, She Ditched The Shorts For Sheer Pants",
-      "For The Record, I Still Hate That Luke Skywalker Rumor About Ryan Gosling's Star Wars Movie",
-      "Forget ‘Silo,’ This 7-Part Sci-Fi Series Is Now Surging on Streaming",
-      "What Makes Walker Scobell Such a Good Percy Jackson",
-      "Netflix’s 10-Part Action Miniseries Is So Good, You’ll Binge It In One Weekend",
-      "Christian Bale’s Stellar Psychological Thriller Is Officially Streaming for Free",
-      "HBO's Greatest Crime Thriller Has Only 7 Episodes and Is Already Aging Like Fine Wine",
-      "Marvel’s New Wolverine Officially Arrives In 3 Days",
-      "Invincible Got Nothing On The Best Animated Superhero Show Of All Time",
-      "Rockstar Gaming Universe: How GTA, Red Dead, & Manhunt Are Connected",
-      "Resident Evil Veronica Gets Official Update Fans Have Been Waiting For",
-      "Crunchyroll Just Deleted The First 48 Episodes Of A Legendary 2000s Anime",
-      "Sean Bean’s Returning Amazon Fantasy Series Gets Major Filming Update From Star",
-      "Pokémon TCG Officially Reveals 3 New Releases For February 2027",
-      "Casting Mike Flanagan’s Dark Tower Show: All 6 Main Roles"
-     ],
-     "updated": [],
-     "count": 198,
-     "detail": "207 stories, 0 duplicates removed, 115 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T20:49:12Z",
     "run_id": "47567555430",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "272 stories, 0 duplicates removed, 12 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T19:52:13Z",
-    "run_id": "47561896175",
+    "run_at": "2026-12-06T17:51:07Z",
+    "run_id": "47681549531",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 264,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ariana Grande Secures Twelfth No. 1 on Pop Airplay With 'Petal'",
-      "HBO's Crime Drama Miniseries Task Gains Attention With Seven-Episode Run and Season 2 Production",
-      "Maatrubhumi Box Office Update: Earnings Tracked Through the First Weekend",
-      "Popular Streaming Platform Quietly Removes First Forty-Eight Episodes Of Classic 2000s Anime"
+      "What to watch on OTT this week: Imtiaz Ali’s O Saathi Re, Panchayat 5 and new Pride and Prejudice series",
+      "Bruce Willis’ communication abilities reportedly deteriorate as family rallies around actor ahead of Christmas",
+      "Dr Nene answers if he, Madhuri Dixit ‘insulated sons from Bollywood’: ‘We’re from humble means’",
+      "Amitabh Bachchan urged Rajinikanth, Chiranjeevi, Pawan Kalyan against politics: ‘They didn’t listen’",
+      "I Finally Watched The Live-Action Moana, And My Biggest Issue Wasn't The Rock's Wig",
+      "Our First Look At Road House 2 Is All Jake Gyllenhaal Shirtless And Covered In Bruises",
+      "Netflix Officially Drops Your Next Gritty True-Crime Obsession This Week",
+      "The 10 Best Movie Car Chases of All Time, Ranked",
+      "Billie Eilish’s New Movie, Jason Statham Actioner & More Prime Video Releases This Week",
+      "Pablo Schreiber & Anson Mount’s Batman Movie & More HBO Max Releases This Week",
+      "Mel Gibson's R-Rated 165-Minute War Epic Hits New Free Streaming Home",
+      "Anne Hathaway’s 99-Minute Sci-Fi Smash Hit Refuses To Fall on Streaming With Over Half a Billion Views",
+      "10 Worst Sitcom Retcons Of All Time",
+      "Jack Black Celebrated By Co-Star Amid 20th Anniversary Rerelease Of Iconic 2000s Movie",
+      "GTA 6: How To Get The Secret Garages & Free Cars In Chapter 3",
+      "Marvel Holds Official Funeral For Founding X-Men Hero, And It’s Heartbreaking",
+      "8 Best Sci-Fi Detective Movies Of All Time, Ranked",
+      "Every Apple Movie Of 2026, Ranked",
+      "Carrie Season 2 Return Gets Major Update From Stephen King Star",
+      "Bourne Director's New Comeback Movie Sets Rotten Tomatoes Audience Record"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 249,
+     "detail": "264 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T17:52:51Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shri Ram Janmabhoomi Movie Announced: Anupam Kher Starrer Poster Out With Release Date",
+      "First Look At Road House 2 Reveals Shirtless And Bruised Jake Gyllenhaal",
+      "Shah Rukh Khan's King Song 'Daddy Cool' Echoes at Barcelona Football Match",
+      "The Chosen Season 6 Wraps Up Streaming Run Ahead of Holiday Special and Theatrical Finale"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T19:52:13Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 555,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 552, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 559, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T17:52:51Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 562,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 559, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T20:30:46Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "xx7a6x",
-      "1y9at17",
-      "1mm0dke",
-      "lqcu32",
-      "pn4gqh",
-      "1h05f38",
-      "i9nnu0",
-      "1cskhgw"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2444,27 +2418,33 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T18:08:19Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1c1ir9m",
+      "1y9at17",
+      "s0kkao",
+      "ubniai",
+      "lqcu32",
+      "1h05f38"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T19:56:48Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 820,
-     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 783 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2878,26 +2858,27 @@
      "detail": "+0 new rows, 7 updated rows, 785 unchanged"
     },
     "reason": null
-   }
-  ],
-  "gemini_reviews": [
+   },
    {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T20:30:43Z",
-    "run_id": "47561896175",
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:08:16Z",
+    "run_id": "47681549531",
     "status": "success",
     "checked": {
-     "candidates": 1592,
-     "detail": "released movies without a review; Tavily searches: 1830"
+     "candidates": 826,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "gemini_reviews": [
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3127,32 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:30:45Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ariana Grande Secures Twelfth No. 1 on Pop Airplay With 'Petal'",
-      "HBO's Crime Drama Miniseries Task Gains Attention With Seven-Episode Run and Season 2 Production",
-      "Popular Streaming Platform Quietly Removes First Forty-Eight Episodes Of Classic 2000s Anime",
-      "Maatrubhumi Box Office Update: Earnings Tracked Through the First Weekend"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3678,26 +3646,36 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:08:18Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shri Ram Janmabhoomi Movie Announced: Anupam Kher Starrer Poster Out With Release Date",
+      "First Look At Road House 2 Reveals Shirtless And Bruised Jake Gyllenhaal",
+      "Shah Rukh Khan's King Song 'Daddy Cool' Echoes at Barcelona Football Match",
+      "The Chosen Season 6 Wraps Up Streaming Run Ahead of Holiday Special and Theatrical Finale",
+      "Bano Episode 53 — Watch Online on Geo TV",
+      "Zehar-e-Mohabbat Episode 32 — Watch Online on HUM TV",
+      "Nashtar Episode 41 — Watch Online on Geo TV",
+      "Mohabbat Mukhtasir Episode 11 — Watch Online on HUM TV"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T19:51:41Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 5 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3945,19 +3923,36 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T17:52:28Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
+    },
+    "changed": {
+     "added": [
+      "Bano Ep 53",
+      "Zehar-e-Mohabbat Ep 32",
+      "Nashtar Ep 41",
+      "Mohabbat Mukhtasir Ep 11"
+     ],
+     "updated": [
+      "Nashtar Ep 41",
+      "Bano Ep 53",
+      "Mohabbat Mukhtasir Ep 11",
+      "Zehar-e-Mohabbat Ep 32"
+     ],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4233,31 +4228,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T19:52:12Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 198 still unprocessed; today by category: movies 13/6, tv_dramas 11/4, episodes 0/2, box_office 14/6, celebrities_events 18/5, upcoming_releases 7/4, ott_streaming 8/4, trailers 3/3, awards 5/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Ariana Grande Secures Twelfth No. 1 on Pop Airplay With 'Petal'",
-      "HBO's Crime Drama Miniseries Task Gains Attention With Seven-Episode Run and Season 2 Production",
-      "Maatrubhumi Box Office Update: Earnings Tracked Through the First Weekend",
-      "Popular Streaming Platform Quietly Removes First Forty-Eight Episodes Of Classic 2000s Anime"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4758,26 +4741,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T17:52:50Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 249 still unprocessed; today by category: movies 12/6, tv_dramas 14/4, episodes 0/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 9/4, ott_streaming 8/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "Shri Ram Janmabhoomi Movie Announced: Anupam Kher Starrer Poster Out With Release Date",
+      "First Look At Road House 2 Reveals Shirtless And Bruised Jake Gyllenhaal",
+      "Shah Rukh Khan's King Song 'Daddy Cool' Echoes at Barcelona Football Match",
+      "The Chosen Season 6 Wraps Up Streaming Run Ahead of Holiday Special and Theatrical Finale"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T19:53:26Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5077,24 +5065,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T17:54:04Z",
+    "run_id": "47681549531",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 73,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 415,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5434,24 +5424,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 51,
+     "count": 563,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5791,19 +5781,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 40,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6048,19 +6043,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6295,19 +6290,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6590,19 +6585,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6843,19 +6838,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7085,19 +7080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7350,31 +7345,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-04T18:52:59Z",
-    "run_id": "47401988736",
-    "status": "success",
-    "checked": {
-     "candidates": 646,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 631"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7884,19 +7867,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-06T17:53:09Z",
+    "run_id": "47681549531",
+    "status": "success",
+    "checked": {
+     "candidates": 656,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 642"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8131,19 +8126,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T20:30:55Z",
-    "run_id": "47561896175",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8373,8 +8368,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T18:08:28Z",
+    "run_id": "47681549531",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-06T16:54:57Z"
+ "updated_at": "2026-12-06T18:08:28Z"
 }
