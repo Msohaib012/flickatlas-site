@@ -347492,5 +347492,486 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 20:00:16 GMT"
+  },
+  "ow2khu": {
+    "id": "ow2khu",
+    "type": "news",
+    "headline": "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
+    "dek": "The upcoming Marvel superhero film Avengers Doomsday has surpassed the Rs 110 crore milestone in pre-sales across India ahead of its cinematic release, setting new box office benchmarks.",
+    "body": [
+      {
+        "h": "Phenomenal Pre-Release Numbers",
+        "p": [
+          "With just eleven days remaining until its official theatrical release, the highly anticipated Marvel Cinematic Universe entry has recorded staggering pre-sales figures across Indian cinemas. Advance booking reports indicate that the superhero feature has comfortably cleared the Rs 110 crore threshold, driven by immense audience demand and newly opened showtimes.",
+          "Trade tracking figures reveal that ticket sales have surpassed initial expectations. The widespread availability of tickets in regular formats, following earlier releases in premium screens, has significantly accelerated the overall pre-release momentum."
+        ]
+      },
+      {
+        "h": "Ticket Sales and Show Counts",
+        "p": [
+          "According to data from Sacnilk, the film has grossed Rs 108.32 crore, which translates to Rs 94.44 crore when excluding block seats. This total was accumulated through an impressive 19.43 lakh ticket sales across 25,664 individual shows throughout the country for its four-day opening weekend.",
+          "The opening day alone accounts for a substantial portion of these figures. Advance bookings specifically for Day 1 are estimated at Rs 47.03 crore, bringing the film remarkably close to the Rs 50 crore milestone solely through pre-release ticket purchases."
+        ]
+      },
+      {
+        "h": "Chasing Historic Opening Records",
+        "p": [
+          "The current opening-day pre-sales are inching closer to previous milestones established by major Hollywood releases in the region. The benchmark was long held by Avengers Endgame with Rs 53.55 crore in 2019, a record subsequently surpassed earlier in the year by Spider-Man Brand New Day with an estimated opening day collection of Rs 60.17 crore.",
+          "Industry analysts are closely monitoring whether this installment can become the very first Hollywood title to register a Rs 100 crore gross opening day in India. Trade analyst Sumit Kadel noted that given the aggressive ticket pricing, the film could potentially surpass the Rs 125 crore net mark on Day 1 alone."
+        ]
+      },
+      {
+        "h": "Breakdown Across Days and Languages",
+        "p": [
+          "Looking closely at the weekend trajectory, Day 2 collections through advance sales are nearing the Rs 20 crore mark, while Day 3 has already crossed Rs 21.95 crore. Furthermore, the concluding phase of the opening weekend advance bookings is projected at an estimated Rs 19.62 crore.",
+          "Language-wise demand shows English-language markets leading the charge with an estimated 79 percent of total collections, amounting to Rs 85.07 crore. Meanwhile, Hindi and Tamil versions stand at estimated figures of Rs 17.91 crore and Rs 4 crore respectively, with Telugu bookings crossing the Rs 1 crore mark."
+        ]
+      },
+      {
+        "h": "Chasing the Overall Pre-Sales Record",
+        "p": [
+          "While the movie has firmly established itself as the biggest Hollywood pre-sales grosser in India, it now has its sights set on an even larger milestone. It is actively chasing the overall advance booking record currently held by Ranveer Singh and director Aditya Dhar's film Dhurandhar The Revenge, which accumulated Rs 160 crore for its extended first weekend.",
+          "The high stakes highlight the extraordinary pull of the franchise in the Indian market, setting a competitive tone for upcoming box office milestones."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The film is directed by the filmmaking duo Anthony Russo and Joe Russo. It features a massive ensemble cast that has generated significant excitement among comic book film enthusiasts worldwide.",
+          "Robert Downey Jr leads the prominent cast in the role of Doctor Doom. The star-studded lineup also includes Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Channing Tatum, Simu Liu, Tom Hiddleston, James Marsden, Sebastian Stan, Ian McKellen, and Patrick Stewart, among others."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers Doomsday has crossed Rs 110 crore in advance bookings in India ahead of its release, driven by strong ticket sales across thousands of shows and multiple languages. The Marvel film is currently chasing both historical Hollywood opening day benchmarks and the overall pre-sales record set by Dhurandhar The Revenge."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers Doomsday has crossed the Rs 110 crore mark in advance bookings in India before release.",
+      "The film has grossed Rs 108.32 crore or Rs 94.44 crore excluding block seats.",
+      "Pre-sales include 19.43 lakh tickets across 25,664 shows for the four-day opening weekend.",
+      "Day 1 advance bookings are estimated at Rs 47.03 crore.",
+      "Avengers Endgame opened with Rs 53.55 crore in 2019.",
+      "Spider-Man Brand New Day earned an estimated Rs 60.17 crore on its opening day.",
+      "English-language markets account for Rs 85.07 crore or 79% of the total.",
+      "Hindi and Tamil versions stand at Rs 17.91 crore and Rs 4 crore respectively, with Telugu crossing Rs 1 crore.",
+      "Dhurandhar The Revenge grossed Rs 160 crore in advance bookings for its extended first weekend.",
+      "The film is directed by Anthony Russo and Joe Russo and stars Robert Downey Jr as Doctor Doom alongside Chris Evans and others."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Ranveer Singh",
+        "Aditya Dhar",
+        "Tom Holland",
+        "Sumit Kadel",
+        "Anthony Russo",
+        "Joe Russo",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Channing Tatum",
+        "Simu Liu",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Sebastian Stan",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dhurandhar",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday India box office",
+      "Robert Downey Jr Doctor Doom",
+      "Avengers Doomsday collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136491581,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T05:59:11+05:30"
+  },
+  "v0m1km": {
+    "id": "v0m1km",
+    "type": "news",
+    "headline": "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
+    "dek": "The highly anticipated prequel series from Prime Video has revealed its official debut timeline, alongside a brand new trailer and complete main cast lineup.",
+    "body": [
+      {
+        "h": "Introduction to Vought Rising",
+        "p": [
+          "Prime Video has officially pulled back the curtain on its upcoming television project, providing substantial updates regarding the expansion of a major superhero universe. The streaming platform revealed major announcements concerning the highly anticipated prequel series titled Vought Rising, which has spent more than two years in development.",
+          "Fans of the broader superhero franchise have eagerly awaited new details about this specific chapter. The latest announcements from the streaming service include a confirmed premiere date, a fresh promotional trailer, and the complete roster of actors slated to appear in the project."
+        ]
+      },
+      {
+        "h": "Exploring the 1950s Setting and Plot",
+        "p": [
+          "The narrative of the prequel series transports viewers back to the 1950s, focusing on the early foundational history of the infamous Vought corporation. This nefarious entity, known for managing superpowered individuals in the original parent show, takes center stage as the story traces its corporate roots.",
+          "At its core, the production functions as a twisted murder mystery. The plot centers on the early exploits of Soldier Boy alongside the calculated maneuvers of Stormfront, who operates under the name Clara Vought during this period in history."
+        ]
+      },
+      {
+        "h": "Action, Mystery, and Human Resistance",
+        "p": [
+          "Beyond the corporate intrigue and superhuman dynamics, the storyline introduces a high-stakes pursuit. A group of scrappy, severely outgunned ordinary humans attempts to track down the central figures of the narrative.",
+          "These individuals find themselves trapped directly in the middle of a gruesome and salacious saga. The ensuing action-packed journey is heavily steeped in violence and features elements tied directly to Compound V."
+        ]
+      },
+      {
+        "h": "Trailer Reveal at CCXP Brazil",
+        "p": [
+          "The promotional rollout kicked off in South America during a major fan convention. Prime Video debuted the official trailer for the prequel series on Saturday, December 5, 2026, at CCXP Brazil held in São Paulo.",
+          "Alongside the video preview, representatives for the streaming platform confirmed when audiences will finally get to watch the episodes. The announcement establishes a clear timeline for the upcoming streaming release."
+        ]
+      },
+      {
+        "h": "Official Premiere Date",
+        "p": [
+          "Viewers will not have to wait much longer to dive into the 1950s-era corporate mystery. Prime Video has scheduled the streaming debut of the new series for March 3, 2027.",
+          "This confirmed launch date marks the culmination of over two years of behind-the-scenes work on the project, bringing the expansion of the popular franchise one step closer to reality."
+        ]
+      },
+      {
+        "h": "Cast Lineup and Returning Stars",
+        "p": [
+          "The upcoming expansion features a substantial ensemble cast designed to bring the historical setting to life. A total of three performers from the parent show are set to reprise their established roles for the prequel narrative.",
+          "In addition to the returning talent, an extensive supporting ensemble of 11 additional actors has been assembled to round out the characters populating this gritty and blood-soaked universe."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has revealed a March 3, 2027 premiere date and a new trailer for the upcoming prequel series Vought Rising, following a presentation at CCXP Brazil on December 5, 2026. The 1950s-set murder mystery explores the origins of the Vought corporation, featuring Soldier Boy and a pre-name-change Clara Vought alongside a cast that includes three returning actors from The Boys and 11 new additions."
+        ]
+      }
+    ],
+    "facts": [
+      "Vought Rising is a prequel series to The Boys.",
+      "The series has been in development for over two years.",
+      "The plot is set in the 1950s and focuses on the origins of the Vought company, Soldier Boy, and Stormfront (Clara Vought).",
+      "The trailer was unveiled at CCXP Brazil in São Paulo on Saturday, December 5, 2026.",
+      "The series premieres on Prime Video on March 3, 2027.",
+      "The cast features three returning actors from The Boys and 11 additional actors."
+    ],
+    "entities": {
+      "people": [
+        "Soldier Boy",
+        "Stormfront",
+        "Clara Vought"
+      ],
+      "titles": [
+        "The Boys",
+        "Vought Rising"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "The Boys prequel series",
+      "Prime Video Vought Rising",
+      "Vought Rising release date",
+      "Soldier Boy Stormfront Vought Rising"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/vought-rising-update.jpg",
+        "caption": "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 00:04:16 +0000"
+  },
+  "st1c62": {
+    "id": "st1c62",
+    "type": "news",
+    "headline": "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
+    "dek": "As the Marvel Cinematic Universe approaches Avengers: Doomsday, a comprehensive look back at the franchise covers everything from the original Avengers and Thanos to the Multiverse Saga.",
+    "body": [
+      {
+        "h": "Introduction to the Multiverse Era",
+        "p": [
+          "The Marvel Cinematic Universe is preparing for one of its massive cinematic milestones with the arrival of Avengers: Doomsday. In the wake of Avengers: Endgame, the overarching franchise shifted its focus into the Multiverse Saga, bringing alternate timelines, fresh superheroes, and formidable antagonists into the spotlight.",
+          "From Loki's pivotal journey and the initial emergence of Kang to the official introduction of the Fantastic Four and the highly anticipated return of Robert Downey Jr as Doctor Doom, multiple intricate storylines are finally coming together. With legacy Avengers, the X-Men, and various other characters expected to share the screen, reviewing the key milestones is essential."
+        ]
+      },
+      {
+        "h": "Early Mutant Roots and the X-Men Legacy",
+        "p": [
+          "Before examining the newer multiverse developments, the original X-Men films directed by Bryan Singer provide foundational context. Released in 2000 and followed by X2: X-Men United in 2003, these features introduced a world of mutants led by Professor Charles Xavier and Magneto, featuring performances from Hugh Jackman, Patrick Stewart, Ian McKellen, and Halle Berry.",
+          "These early entries carry immense relevance ahead of Avengers: Doomsday, as several actors from the classic X-Men franchise are slated to return to the Marvel screen, bridging the gap between historical superhero cinema and the modern cinematic universe."
+        ]
+      },
+      {
+        "h": "The Infinity Saga Foundation",
+        "p": [
+          "Chris Evans officially began his journey as Steve Rogers in Captain America: The First Avenger, a World War II-era story that introduced the Tesseract and the Space Stone, which later served as vital components of the overarching Infinity Saga. This era cemented its team dynamics in 2012 with The Avengers, directed by Joss Whedon, uniting iconic heroes to thwart Loki.",
+          "The stakes escalated drastically in Avengers: Infinity War, where Josh Brolin's Thanos successfully collected all six Infinity Stones. His devastating finger snap wiped out half of all life in the universe, delivering a massive turning point that set up the ultimate confrontation in Avengers: Endgame."
+        ]
+      },
+      {
+        "h": "The Turning Point of Endgame and Loki",
+        "p": [
+          "Avengers: Endgame altered the landscape of the franchise permanently as the surviving heroes used time travel to reverse the Snap. Victory demanded heavy sacrifices, including Tony Stark's life, Natasha Romanoff's death, and Steve Rogers passing his shield to Sam Wilson, while also opening the door to alternate timelines.",
+          "Concurrently, the Disney+ series Loki followed Tom Hiddleston through the Time Variance Authority and the unraveling of the Sacred Timeline. After Sylvie killed He Who Remains, the multiverse branched into countless realities, leaving Loki to take responsibility as the protector of the multiverse."
+        ]
+      },
+      {
+        "h": "The Expansion of the Multiverse in Theaters",
+        "p": [
+          "The theatrical multiverse exploration accelerated with Spider-Man: No Way Home, where a miscast spell by Doctor Strange brought together three generations of Spider-Man actors: Tom Holland, Tobey Maguire, and Andrew Garfield, alongside returning legacy villains. Shortly after, Doctor Strange in the Multiverse of Madness introduced America Chavez and the dangerous concept of universal incursions.",
+          "Meanwhile, films like Shang-Chi and the Legend of the Ten Rings explored mysterious cosmic signals linked to ancient rings, and Black Panther: Wakanda Forever honored the legacy of Chadwick Boseman while introducing Tenor Huerta Mejía's Namor and the underwater realm of Talokan."
+        ]
+      },
+      {
+        "h": "Recent Chapters and New Teams",
+        "p": [
+          "Ant-Man and the Wasp: Quantumania introduced Jonathan Majors as Kang the Conqueror alongside multiple variant threats within the Quantum Realm. Shortly after, Deadpool & Wolverine combined Ryan Reynolds and Hugh Jackman with elements from Fox-era Marvel films and the TVA.",
+          "On the political and tactical side, Captain America: Brave New World showcased Anthony Mackie embracing his role alongside Harrison Ford's President Thaddeus Ross and the Red Hulk. Additionally, Thunderbolts united a complex group of antiheroes who eventually adopted the identity of the New Avengers right before the next major crossover."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "As Avengers: Doomsday approaches, the Marvel Cinematic Universe has evolved drastically from the foundational days of the original Avengers and Thanos' catastrophic snap. Through complex multiverse exploration, time travel, and the integration of legacy X-Men and Fantastic Four characters, the franchise has laid an intricate groundwork for its next massive crossover battle."
+        ]
+      }
+    ],
+    "facts": [
+      "X-Men was released in the year 2000.",
+      "X2: X-Men United was released in the year 2003.",
+      "Captain America: The First Avenger was released in 2011.",
+      "The Avengers was released in 2012.",
+      "Avengers: Infinity War was released in 2018.",
+      "Avengers: Endgame was released in 2019.",
+      "Loki aired between 2021 and 2023.",
+      "Spider-Man: No Way Home was released in 2021.",
+      "Doctor Strange in the Multiverse of Madness was released in 2022.",
+      "Shang-Chi and the Legend of the Ten Rings was released in 2021.",
+      "Black Panther: Wakanda Forever was released in 2022.",
+      "Ant-Man and the Wasp: Quantumania was released in 2023.",
+      "Deadpool & Wolverine was released in 2024.",
+      "Captain America: Brave New World was released in 2025.",
+      "Thunderbolts was released in 2025."
+    ],
+    "entities": {
+      "people": [
+        "Arpita Sarkar",
+        "Bryan Singer",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "Hugh Jackman",
+        "Halle Berry",
+        "Famke Janssen",
+        "James Marsden",
+        "Rebecca Romijn",
+        "Alan Cumming",
+        "Chris Evans",
+        "Steve Rogers",
+        "Hayley Atwell",
+        "Peggy Carter",
+        "Sebastian Stan",
+        "Bucky Barnes",
+        "Robert Downey Jr",
+        "Chris Hemsworth",
+        "Mark Ruffalo",
+        "Scarlett Johansson",
+        "Jeremy Renner",
+        "Tom Hiddleston",
+        "Joss Whedon",
+        "Josh Brolin",
+        "Thanos",
+        "Benedict Cumberbatch",
+        "Chadwick Boseman",
+        "Tom Holland",
+        "Tony Stark",
+        "Natasha Romanoff",
+        "Sam Wilson",
+        "Owen Wilson",
+        "Sophia Di Martino",
+        "Jonathan Majors",
+        "Sylvie",
+        "Tobey Maguire",
+        "Andrew Garfield",
+        "Zendaya",
+        "Jacob Batalon",
+        "Willem Dafoe",
+        "Alfred Molina",
+        "Jamie Foxx",
+        "Stephen Strange",
+        "Elizabeth Olsen",
+        "Wanda Maximoff",
+        "Xochitl Gomez",
+        "America Chavez",
+        "Simu Liu",
+        "Wenwu",
+        "Tony Leung",
+        "Awkwafina",
+        "Wong",
+        "Bruce Banner",
+        "Captain Marvel",
+        "Letitia Wright",
+        "Shuri",
+        "Namor",
+        "Tenor Huerta Mejía",
+        "Angela Bassett",
+        "Lupita Nyong'o",
+        "Danai Gurira",
+        "Winston Duke",
+        "Paul Rudd",
+        "Evangeline Lilly",
+        "Scott Lang",
+        "Hope van Dyne",
+        "Kathryn Newton",
+        "Cassie Lang",
+        "Ryan Reynolds",
+        "Wade Wilson",
+        "Anthony Mackie",
+        "Thaddeus Ross",
+        "Harrison Ford",
+        "Danny Ramirez",
+        "Joaquin Torres",
+        "Florence Pugh",
+        "Yelena Belova",
+        "David Harbour",
+        "Wyatt Russell",
+        "Hannah John-Kamen",
+        "Olga Kurylenko",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Reed Ri"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "X-Men",
+        "X2: X-Men United",
+        "Captain America The First Avenger",
+        "The Avengers",
+        "Avengers: Infinity War",
+        "Loki",
+        "Spider-Man: No Way Home",
+        "Doctor Strange In The Multiverse Of Madness",
+        "Shang-Chi And The Legend Of The Ten Rings",
+        "Black Panther: Wakanda Forever",
+        "Ant-Man And The Wasp: Quantumania",
+        "Deadpool Wolverine",
+        "Captain America: Brave New World",
+        "Thunderbolts",
+        "The Fantastic Four: First Steps"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "MCU recap",
+      "Multiverse Saga",
+      "Avengers Endgame",
+      "Marvel Cinematic Universe"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156618873,thumbsize-370053,width-1280,height-720,resizemode-75/156618873.jpg",
+        "caption": "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T00:52:40Z"
+  },
+  "16hb7lw": {
+    "id": "16hb7lw",
+    "type": "news",
+    "headline": "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
+    "dek": "Korean actor Kim Soo-Hyun returned to the public eye at the 2026 Asia Artist Awards in Taiwan, picking up his first accolade following a prolonged professional break while facing renewed scrutiny over past controversies.",
+    "body": [
+      {
+        "h": "Return to the Spotlight",
+        "p": [
+          "Actor Kim Soo-Hyun made a notable public comeback at the 2026 Asia Artist Awards, hosted in Kaohsiung, Taiwan, on December 5. This appearance marked a major milestone in his return to the public sphere following an extended work hiatus.",
+          "Having largely avoided the limelight amidst widespread public discussion regarding his personal life, the actor attended the prominent ceremony and quickly became the focal point of discussions across social media networks."
+        ]
+      },
+      {
+        "h": "The Timeless Artist Award",
+        "p": [
+          "During the event, Kim Soo-Hyun was awarded the AAA Timeless Artist Award, an honor according to StarNews presented to performers whose work leaves a lasting impression on audiences over time.",
+          "Upon accepting the trophy, the actor shared his happiness, called the recognition meaningful, and made a pledge to return the honor through dedicated performances in his future acting projects."
+        ]
+      },
+      {
+        "h": "Online Backlash and TheQoo Debate",
+        "p": [
+          "Despite the formal recognition, the announcement sparked sharp division online, with numerous individuals taking to the Korean online community TheQoo to express their disapproval.",
+          "Critics questioned the legitimacy of the honor, with some alleging that the accolade had been created specifically for the occasion, leading to intense debates regarding the credibility of the ceremony."
+        ]
+      },
+      {
+        "h": "Revisiting Past Controversies",
+        "p": [
+          "The online opposition heavily centered around the controversy involving Kim Soo-Hyun and late actress Kim Sae-Ron, which initially broke out in March 2025 following allegations about a past relationship.",
+          "Commenters voiced frustration over the industry welcoming him back so quickly, pointing out how the past scandals continued to cast a shadow over his career trajectory despite his recent appearance."
+        ]
+      },
+      {
+        "h": "Police Findings on Allegations",
+        "p": [
+          "The scrutiny stems from allegations that first surfaced in March 2025 regarding a relationship when the late actress was a minor. However, South Korean police investigation results later proved these underage-dating claims to be false.",
+          "Authorities discovered that critical pieces of evidence, including manipulated audio recordings and altered KakaoTalk screenshots, had been completely fabricated."
+        ]
+      },
+      {
+        "h": "Career Impact and Public Scrutiny",
+        "p": [
+          "Even though the police cleared him of the fabricated allegations, the controversy had already taken a heavy toll on his professional life, resulting in dropped brand endorsements and suspended projects.",
+          "The recent reactions at the awards show demonstrate that public skepticism and scrutiny persist as the actor attempts to rebuild his standing in the entertainment industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kim Soo-Hyun attended the 2026 Asia Artist Awards in Taiwan on December 5, marking his first public appearance and award win following a prolonged career hiatus. While he accepted the Timeless Artist Award, his recognition triggered heavy online backlash on TheQoo due to lingering public memories of the March 2025 controversy involving late actress Kim Sae-Ron, despite police findings that the underage-dating allegations were fabricated."
+        ]
+      }
+    ],
+    "facts": [
+      "Kim Soo-Hyun received the AAA Timeless Artist Award at the 2026 Asia Artist Awards.",
+      "The 2026 Asia Artist Awards ceremony took place on December 5 in Kaohsiung, Taiwan.",
+      "The controversy involving Kim Soo-Hyun and late actress Kim Sae-Ron first emerged in March 2025.",
+      "South Korean police concluded that underage-dating allegations were false after finding fabricated evidence including edited KakaoTalk screenshots and an AI-manipulated audio recording."
+    ],
+    "entities": {
+      "people": [
+        "Kim Soo-Hyun",
+        "Kim Sae-Ron"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Kim Soo-Hyun Asia Artist Awards",
+      "Kim Soo-Hyun Timeless Artist Award",
+      "Kim Soo-Hyun Kim Sae-Ron controversy",
+      "Asia Artist Awards 2026"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619422,thumbsize-147877,width-1280,height-720,resizemode-75/156619422.jpg",
+        "caption": "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T00:52:40Z"
   }
 };

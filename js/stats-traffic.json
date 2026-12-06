@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-12-05T23:56:20Z",
+  "generated": "2026-12-06T00:55:58Z",
   "realtime": {
-    "active_users": 9
+    "active_users": 8
   },
   "today": {
-    "users": 41,
-    "pageviews": 39,
-    "sessions": 41,
-    "avg_session_seconds": 2.8
+    "users": 53,
+    "pageviews": 51,
+    "sessions": 53,
+    "avg_session_seconds": 3.1
   },
   "last7": {
-    "users": 1562,
-    "pageviews": 1771,
-    "sessions": 1592,
-    "avg_session_seconds": 11.6
+    "users": 1574,
+    "pageviews": 1783,
+    "sessions": 1604,
+    "avg_session_seconds": 11.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 529,
+      "views": 534,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 406,
-      "avg_time_seconds": 4.1
+      "views": 411,
+      "avg_time_seconds": 4.2
     },
     {
       "path": "/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1526,
-      "users": 1496
+      "sessions": 1538,
+      "users": 1508
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 61,
-      "users": 61
+      "sessions": 63,
+      "users": 63
     },
     {
       "source": "google",
@@ -113,15 +113,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 390
+      "users": 392
     },
     {
       "country": "Brazil",
-      "users": 195
+      "users": 198
     },
     {
       "country": "Singapore",
-      "users": 190
+      "users": 191
     },
     {
       "country": "Hong Kong",
@@ -129,11 +129,11 @@
     },
     {
       "country": "Indonesia",
-      "users": 88
+      "users": 90
     },
     {
       "country": "Germany",
-      "users": 80
+      "users": 81
     },
     {
       "country": "United Kingdom",
@@ -141,7 +141,7 @@
     },
     {
       "country": "Vietnam",
-      "users": 75
+      "users": 77
     },
     {
       "country": "China",
@@ -155,7 +155,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1489
+      "users": 1501
     },
     {
       "device": "mobile",

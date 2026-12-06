@@ -28,6 +28,18 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-06",
+      "date_kind": "release",
+      "id": 1682440,
+      "providers": [
+        {
+          "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "name": "Pure Flix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-04",
       "date_kind": "digital",
       "id": 1379537,

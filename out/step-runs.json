@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T01:51:05Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": {
-     "candidates": 317,
-     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Man tries to grab Hemsworth at 'Doomsday' event - WATCH",
-      "Russell Brand challenges conviction and 10 year sentence",
-      "Gwyneth Paltrow Got Real About Why She Decided To Take Such A Long Acting Break",
-      "Full House’s Jodie Sweetin On Being Bullied While Making The Show (And The ‘Lesson’ She Learned)",
-      "Is Quentin Tarantino Rethinking His 10-Film Plan? His Latest Take Has Me Optimistic",
-      "3 Elite Prime Video Series to Binge This Weekend (Dec 5-6)",
-      "David Harbour’s New R-Rated Action Sequel Is Officially on the Naughty List",
-      "The 10 Greatest TV Characters of 2026, Ranked",
-      "‘Andor’ Creator Admits He Almost Drove the Star Wars Series “Over the Cliff”",
-      "Chris Evans Is Officially the King of Prime Video Ahead of ‘Avengers: Doomsday’",
-      "10 Netflix Thriller Shows That Are Perfect Weekend Binges",
-      "6 Must-Read Books for Fans of Christopher Nolan",
-      "Netflix’s ‘American Primeval’ Director Reveals How His Hit Western Led to a Massive New World War II Epic",
-      "'The X-Files' Forgotten Spin-Off Is Officially Getting a Revival",
-      "Win Tickets to Our Early Screening of Robert Eggers' 'Werwulf' in NYC",
-      "VisionQuest Gets a New 3-Hour-Long Release From Marvel Ahead of Avengers: Doomsday",
-      "Paris Hilton Unveils New Business Venture as Her Next Big Career Move: ‘Born to Do This’",
-      "Sydney Sweeney Shows Off Her Ice Queen Underwear in New NSFW Lingerie Video",
-      "Jason Statham's 'John Wick Meets Taken' Action Thriller Sequel Unleashes New Look Ahead of 2027 Debut",
-      "Denzel Washington's New Amazon Thriller Officially Assembles a Killer Cast Ahead of 2027 Debut"
-     ],
-     "updated": [],
-     "count": 295,
-     "detail": "317 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T02:37:26Z",
     "run_id": "47468520925",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "229 stories, 1 duplicates removed, 21 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T01:51:44Z",
-    "run_id": "47463900599",
+    "run_at": "2026-12-06T00:52:11Z",
+    "run_id": "47589908064",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 310,
+     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Salman Khan's 'Maatrubhumi' Faces Legal Battle Over 'Madirapan' Song Ban",
-      "President Donald Trump Issues Pardons for Billie Holiday and Anuel AA",
-      "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
-      "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere"
+      "Maatrubhumi Box Office Day 2: Salman's Film Shows No Hike Post Disastrous Start; Fails To Touch 15Cr In 2 Days",
+      "'O.M Operation Mole' BO day 16 vs 'Train' day 2",
+      "In 1955, Walt Disney introduced a miniature gas-powered driving attraction at Disneyland",
+      "Danny Trejo says he tried to quit Ben Shapiro’s pro-ICE film ‘Pawn Shop’",
+      "'Avengers: Doomsday' crosses Rs 110 cr; chases ‘Dhurandhar’ record",
+      "Inside Robert Pattinson’s luxurious homes: From a sprawling Los Angeles mansion with a hidden passageway to a $5.3 million Hollywood Hills property",
+      "'Vrushakarma' vs 'Alias Rukmini' BO day 2",
+      "mirzapur saloni bhabhi aka neha sargam in shraddha kapoor randeep hooda eetha tmovj 2715059 2026 12 05",
+      "laapataa ladies fame sparsh shrivastava vrushakarma villain role choking scene tmovj dskc 2715081 2026 12 05",
+      "prakash raj car attacked eggs bjp workers bhadradri kothagudem tmovj rpti 2715067 2026 12 05",
+      "salman khan teases paparazzi at maatrubhumi special screening back shot nahi lena video tmovg dskc 2714720 2026 12 05",
+      "sharad kapoor partner reveals addiction relapse during childbirth bollywood actor struggle tmovj dskc 2714357 2026 12 05",
+      "avengers doomsday costliest 10000 rupees ticket includes marvel goodies record advance booking tmovj dskc 2715048 2026 12 05",
+      "mimi chakraborty traditional wedding photos husband siddharth dutta bridal look bengali actress former lok sabha member tmovj 2715069 2026 12 05",
+      "panchayat dsp priyank tiwari flirts with rinki sanvika fans worried for sachiv ji tmovj 2715075 2026 12 05",
+      "bigg boss 20 mahi vij jay bhanushali emotional reunion family week show winner tmovb dskc 2715041 2026 12 05",
+      "rupali ganguly serial anupamaa gen z slang episode viral makers trolled tmovj dskc 2715013 2026 12 05",
+      "congress clarifies rahul gandhis stance on india alliance membership ytvd 2715223 2026 12 06",
+      "eetha box office shraddha kapoor video audience god clash maatrubhumi salman khan article 156618680",
+      "eetha day 2 box office collection shraddha kapoors film witnesses jump crosses rs 15 crore article 156619808"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 204,
+     "detail": "209 stories, 12 duplicates removed, 101 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T00:52:40Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
+      "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
+      "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
+      "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T02:46:48Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 550,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 547, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,31 +1901,27 @@
      "detail": "now 552, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T00:52:40Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 556,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 553, coming 3"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T01:56:47Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "c5wq5v",
-      "5l0oyo",
-      "1xs4g5z",
-      "18cr3kz"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2422,27 +2400,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T00:55:51Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "v0m1km",
+      "17z65yh",
+      "xx7a6x",
+      "w4bisc",
+      "1y9at17",
+      "npkd3n",
+      "z3r0ga",
+      "kl61j6"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T01:56:45Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": {
-     "candidates": 815,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 781 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2856,19 +2842,27 @@
      "detail": "+0 new rows, 6 updated rows, 783 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T00:55:49Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 821,
+     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 783 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3105,32 +3099,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T01:56:46Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan's 'Maatrubhumi' Faces Legal Battle Over 'Madirapan' Song Ban",
-      "President Donald Trump Issues Pardons for Billie Holiday and Anuel AA",
-      "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere",
-      "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,19 +3642,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T00:55:50Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
+      "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
+      "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
+      "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3949,19 +3943,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4282,31 +4276,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T01:51:43Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 295 still unprocessed; today by category: movies 1/6, tv_dramas 0/4, episodes 0/2, box_office 4/6, celebrities_events 2/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan's 'Maatrubhumi' Faces Legal Battle Over 'Madirapan' Song Ban",
-      "President Donald Trump Issues Pardons for Billie Holiday and Anuel AA",
-      "Russell Brand Files Notice of Appeal Against Conviction and Prison Sentence",
-      "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4807,19 +4789,31 @@
      "count": 0
     },
     "reason": "cap"
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T00:52:39Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 204 still unprocessed; today by category: movies 1/6, tv_dramas 1/4, episodes 0/2, box_office 1/6, celebrities_events 1/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
+      "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
+      "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
+      "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5133,24 +5127,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 386,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5490,24 +5479,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 481,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5852,19 +5841,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6109,19 +6103,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 76,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6356,19 +6355,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6653,19 +6652,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6906,19 +6905,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7148,19 +7147,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7409,6 +7408,16 @@
     "category": "Trending News",
     "run_at": "2026-12-05T23:56:21Z",
     "run_id": "47584555879",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7950,16 +7959,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-05T03:00:51Z",
     "run_id": "47468520925",
     "status": "skipped",
@@ -8196,19 +8195,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T01:56:56Z",
-    "run_id": "47463900599",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8438,8 +8437,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T00:56:01Z",
+    "run_id": "47589908064",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-05T23:56:21Z"
+ "updated_at": "2026-12-06T00:56:01Z"
 }
