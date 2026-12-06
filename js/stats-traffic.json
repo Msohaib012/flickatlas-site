@@ -1,101 +1,101 @@
 {
   "connected": true,
-  "generated": "2026-12-06T18:53:41Z",
+  "generated": "2026-12-06T20:37:54Z",
   "realtime": {
-    "active_users": 12
+    "active_users": 9
   },
   "today": {
-    "users": 351,
-    "pageviews": 388,
-    "sessions": 351,
-    "avg_session_seconds": 10.3
+    "users": 0,
+    "pageviews": 0,
+    "sessions": 0,
+    "avg_session_seconds": 0
   },
   "last7": {
-    "users": 1871,
-    "pageviews": 2120,
-    "sessions": 1903,
-    "avg_session_seconds": 11.5
+    "users": 1797,
+    "pageviews": 2026,
+    "sessions": 1828,
+    "avg_session_seconds": 11.3
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 663,
-      "avg_time_seconds": 3.3
+      "views": 640,
+      "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 517,
+      "views": 500,
       "avg_time_seconds": 4.2
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 53,
-      "avg_time_seconds": 84.2
+      "views": 51,
+      "avg_time_seconds": 90.9
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 26,
-      "avg_time_seconds": 33.9
+      "views": 24,
+      "avg_time_seconds": 37.5
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 80.3
+      "views": 22,
+      "avg_time_seconds": 77.1
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 24,
-      "avg_time_seconds": 22.8
+      "views": 22,
+      "avg_time_seconds": 25.5
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 23,
-      "avg_time_seconds": 30.7
-    },
-    {
-      "path": "/movie",
-      "title": "Sadhak Bamakhyapa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
       "views": 21,
-      "avg_time_seconds": 116.7
+      "avg_time_seconds": 33.0
     },
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 18,
-      "avg_time_seconds": 26.3
+      "views": 16,
+      "avg_time_seconds": 29.6
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 12.5
+      "views": 15,
+      "avg_time_seconds": 13.6
+    },
+    {
+      "path": "/dramas/",
+      "title": "Pakistani Dramas & TV Serials | FlickAtlas",
+      "views": 14,
+      "avg_time_seconds": 24.4
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1833,
-      "users": 1802
+      "sessions": 1773,
+      "users": 1743
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 70,
-      "users": 70
+      "sessions": 69,
+      "users": 69
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 23,
-      "users": 23
+      "sessions": 9,
+      "users": 9
     },
     {
       "source": "m.facebook.com",
@@ -113,19 +113,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 452
+      "users": 432
     },
     {
       "country": "Singapore",
-      "users": 242
+      "users": 238
     },
     {
       "country": "Brazil",
-      "users": 231
+      "users": 223
     },
     {
       "country": "Hong Kong",
-      "users": 153
+      "users": 152
     },
     {
       "country": "Indonesia",
@@ -133,33 +133,33 @@
     },
     {
       "country": "Germany",
-      "users": 99
+      "users": 95
     },
     {
       "country": "United Kingdom",
-      "users": 89
+      "users": 85
     },
     {
       "country": "Vietnam",
-      "users": 87
+      "users": 80
     },
     {
       "country": "China",
-      "users": 75
+      "users": 76
     },
     {
-      "country": "Japan",
-      "users": 64
+      "country": "Malaysia",
+      "users": 61
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 1795
+      "users": 1736
     },
     {
       "device": "mobile",
-      "users": 75
+      "users": 60
     },
     {
       "device": "tablet",

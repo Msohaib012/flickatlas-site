@@ -356217,5 +356217,370 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 23:47:40 +0530"
+  },
+  "1u8tbc0": {
+    "id": "1u8tbc0",
+    "type": "news",
+    "headline": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
+    "dek": "Jayasurya's supernatural thriller Mayan: Chapter 1 - Beyond The Shadows is nearing the 35 crore worldwide milestone by the end of its opening weekend, driven by steady box office numbers.",
+    "body": [
+      {
+        "h": "Opening Weekend Trajectory",
+        "p": [
+          "The Malayalam supernatural thriller Mayan: Chapter 1 - Beyond The Shadows is tracking toward a strong opening weekend at the worldwide box office. Industry tracker AB George shared the latest figures, highlighting the steady momentum of the theatrical run.",
+          "With Day 4 and Sunday collections currently being calculated, the feature is expected to approach the 35 crore worldwide milestone by the conclusion of its opening weekend."
+        ]
+      },
+      {
+        "h": "Initial Three Day Performance",
+        "p": [
+          "The theatrical run commenced on December 3, maintaining consistent numbers across the first three days of release. The worldwide gross quickly neared the 26 crore mark during this period.",
+          "According to updates shared on December 6, the opening day brought in approximately 8.02 crore globally. The second day followed closely with 7.92 crore, while the third day experienced an upward tick, reaching 10 crore."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "Jayasurya leads the cast as Sub-Inspector Jeyson Valavath, portraying a struggling police officer navigating a perplexing investigation. The narrative centers on a mysterious case involving a clandestine group of reverse worshippers.",
+          "The ensemble cast features Nyla Usha, Aiswarya Raj, Gibin Gopinath, Aarsha Chandini Baiju, Niranjana Anoop, and Vijay Babu in prominent roles."
+        ]
+      },
+      {
+        "h": "Production and Crew Background",
+        "p": [
+          "Jithin K. Jose directed the feature and co-wrote the script alongside Raffi and co-writer Sreekhil Sreenivasan. Rajeev Govindan handled production responsibilities for the project.",
+          "The technical crew includes cinematographer Faisal Ali, editor Praveen Prabhakar, and music composer Mujeeb Majeed. Century Films managed distribution within Kerala, while Home Screen Entertainments oversaw overseas markets."
+        ]
+      },
+      {
+        "h": "Actor Career Milestones",
+        "p": [
+          "Industry tracking indicates that the current release is heading toward Jayasurya's second-biggest worldwide opening weekend. It positions itself behind Aadu 3, which reportedly grossed 82.54 crore worldwide during its opening weekend.",
+          "Should current projections hold true, the film will secure the second spot among the actor's filmography regarding worldwide opening weekend gross collections."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jayasurya's supernatural thriller Mayan: Chapter 1 - Beyond The Shadows is tracking toward a 35 crore worldwide opening weekend gross after accumulating 25.94 crore in its first three days. Directed by Jithin K. Jose and released on December 3, the film stands as the actor's second-best worldwide opening weekend behind Aadu 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan: Chapter 1 - Beyond The Shadows released in theatres on December 3, 2026.",
+      "The film's worldwide gross reached 25.94 crore in its first three days.",
+      "Day 1 worldwide collection was 8.02 crore.",
+      "Day 2 worldwide collection was 7.92 crore.",
+      "Day 3 worldwide collection was 10 crore.",
+      "Aadu 3 reportedly grossed 82.54 crore worldwide during its opening weekend."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "AB George",
+        "Jithin K. Jose",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Raffi",
+        "Sreekhil Sreenivasan",
+        "Rajeev Govindan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed"
+      ],
+      "titles": [
+        "Mayan: Chapter 1 - Beyond The Shadows",
+        "Aadu 3"
+      ]
+    },
+    "keywords": [
+      "Mayan Chapter 1 Beyond The Shadows",
+      "Jayasurya Mayan movie collection",
+      "Mayan box office collection",
+      "Jithin K Jose film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-20581796580235.jpg",
+        "caption": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 23:35:52 +0530"
+  },
+  "1demd4k": {
+    "id": "1demd4k",
+    "type": "news",
+    "headline": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
+    "dek": "Created by Vince Gilligan, the acclaimed sci-fi drama series Pluribus on Apple TV challenges traditional genre tropes with a uniquely peaceful yet unsettling hive-mind apocalypse.",
+    "body": [
+      {
+        "h": "Introduction to a Unique Sci-Fi Landscape",
+        "p": [
+          "The science fiction genre frequently leans into dystopian settings, painting bleak futures that caution viewers about societal downfalls. Popular streaming platforms feature numerous titles that explore these despondent futures, ranging from Prime Video's Fallout to Apple TV's own Silo. Despite the enduring popularity of these dystopian epics, finding a television series that manages to stand out while honoring the conventions of the genre can prove difficult.",
+          "Apple TV's nine-episode sci-fi series Pluribus accomplishes this balance by offering a fresh take on established concepts. Rather than recycling familiar post-apocalyptic tropes, the show introduces a narrative framework that feels entirely distinct from its contemporaries. Viewers looking for innovative storytelling will find that this project breaks away from predictable genre formulas."
+        ]
+      },
+      {
+        "h": "Vince Gilligan Returns to Sci-Fi Roots",
+        "p": [
+          "Pluribus marks a major return to the science fiction genre for creator Vince Gilligan, widely celebrated for his work on the Breaking Bad franchise. It has been over two decades since Gilligan last penned an episode for The X-Files, yet his first collaboration with Apple TV demonstrates that his knack for speculative fiction remains razor-sharp.",
+          "This new series highlights Gilligan's trademark creativity and his comfort with cutting-edge narratives. By steering the ship on Pluribus, he proves his versatility as a storyteller, seamlessly transitioning from crime dramas to mind-bending science fiction."
+        ]
+      },
+      {
+        "h": "The Premise: A Creepily Peaceful Hive Mind",
+        "p": [
+          "The narrative catalyst of Pluribus involves nearly the entire population of Earth being absorbed into a single, massive hive mind. Amidst this global transformation, Carol Sturka—portrayed by Rhea Seehorn—emerges as humanity's unexpected last hope to restore the world to its former state.",
+          "While the setup might sound like a conventional end-of-the-world scenario, the execution subverts expectations entirely. Instead of fighting off raiders or scavenging for scarce resources, Carol confronts a reality where world peace has been achieved through an eerie, ultra-homogenized societal shift."
+        ]
+      },
+      {
+        "h": "Blurring the Lines Between Utopia and Dystopia",
+        "p": [
+          "What truly sets Pluribus apart is its refusal to paint its premise in stark black-and-white terms. The series masterfully blurs the boundary between an apocalypse and a utopia, forcing both the protagonist and the audience to question whether humanity was actually better off prior to the global homogenization.",
+          "Carol is not burdened by physical survival in a ruined wasteland; rather, she wrestles with the philosophical implications of a society that has eliminated conflict through extreme conformity. This creates a deeply nuanced moral debate rarely seen in standard dystopian dramas."
+        ]
+      },
+      {
+        "h": "Accessibility for Non-Sci-Fi Fans",
+        "p": [
+          "Science fiction series can often feel impenetrable to outsiders due to complex jargon, heavy worldbuilding, and intricate lore regarding concepts like time travel or space exploration. Pluribus bypasses this hurdle by keeping its internal rules accessible and straightforward.",
+          "Although the show relies on classic sci-fi elements, it avoids bogging down the runtime with intimidating exposition. Instead, the narrative focuses intently on immediate character conflicts and unfolding events, making the series welcoming to viewers who do not typically gravitate toward speculative fiction."
+        ]
+      },
+      {
+        "h": "Navigating a Depressive Setting with Subtlety",
+        "p": [
+          "Television is frequently utilized as a vehicle for escapism, which can make genuinely bleak dystopian settings a tough sell for audiences seeking relief from real-world stress. However, Pluribus handles its premise with enough restraint to mask the heavier, negative undertones of its oddly peaceful apocalypse.",
+          "By focusing on Carol's journey and the nuanced upsides of her peculiar situation, the series keeps viewers engaged without overwhelming them. Furthermore, fans have confirmation that Pluribus Season 2 is officially in the works, ensuring the story will continue."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Apple TV's sci-fi drama series Pluribus, created by Vince Gilligan and starring Rhea Seehorn as Carol Sturka, offers a fresh spin on dystopian storytelling by exploring a peaceful hive-mind apocalypse. The nine-episode series balances complex philosophical questions with an accessible approach to genre tropes, earning critical acclaim and a confirmed second season."
+        ]
+      }
+    ],
+    "facts": [
+      "Pluribus is a 9-episode sci-fi series streaming on Apple TV.",
+      "The series was created by Vince Gilligan.",
+      "Rhea Seehorn stars in the show as Carol Sturka.",
+      "Pluribus released on November 6, 2025.",
+      "Pluribus Season 2 is officially happening."
+    ],
+    "entities": {
+      "people": [
+        "Daniel Bibby",
+        "Vince Gilligan",
+        "Carol Sturka",
+        "Rhea Seehorn",
+        "Zosia",
+        "Karolina Wydra",
+        "Adam Bernstein",
+        "Zetna Fuentes",
+        "Melissa Bernstein"
+      ],
+      "titles": [
+        "Pluribus",
+        "Breaking Bad",
+        "The X-Files",
+        "Fallout",
+        "Silo",
+        "Severance"
+      ]
+    },
+    "keywords": [
+      "Pluribus Apple TV series",
+      "Vince Gilligan Pluribus",
+      "Rhea Seehorn Carol Sturka",
+      "Pluribus sci fi show"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/movieweb-featured-image-template-2026-12-04t161231-437.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 17:00:16 GMT"
+  },
+  "16xzdsw": {
+    "id": "16xzdsw",
+    "type": "news",
+    "headline": "Pedro Pascal and Olivia Wilde's Behemoth Faces Steep Climb to Profitability After Weak Opening",
+    "dek": "The R-rated comedy-drama starring Pedro Pascal and Olivia Wilde opened below expectations at the domestic box office, bringing in $1.1 million on its opening day.",
+    "body": [
+      {
+        "h": "The Opening Day Reality",
+        "p": [
+          "Behemoth, the new comedy-drama featuring Pedro Pascal and Olivia Wilde, has encountered a challenging start in North American theaters. Released this Friday, the R-rated musical failed to crack the top five domestic rankings, landing instead at the number seven spot.",
+          "The feature collected a modest $1.1 million on its opening day, a figure that includes $350k generated from Thursday preview screenings. Despite securing a wider screen count, its initial earnings fell significantly short when compared to Wild Horse Nine, which managed a $2.5 million opening-day gross."
+        ]
+      },
+      {
+        "h": "Weak Weekend Projections",
+        "p": [
+          "Industry tracking indicates that the weekend outlook for the R-rated musical remains subdued. Domestic projections suggest the feature will pull in less than $4 million across its entire opening weekend.",
+          "This sluggish trajectory highlights the difficulties facing theatrical releases that fail to capture immediate audience attention upon debut, regardless of the star power attached to the project."
+        ]
+      },
+      {
+        "h": "Budget and the Path to Breaking Even",
+        "p": [
+          "Despite having a relatively modest production cost of $36 million, the film still faces a difficult journey to turn a profit. Under standard industry guidelines, specifically the 2.5x rule, the feature needs to accumulate roughly $90 million in global box office earnings to break even.",
+          "Given the underwhelming start at the domestic window, reaching that financial threshold will require sustained audience interest over the coming weeks."
+        ]
+      },
+      {
+        "h": "Star Power and Critical Reception",
+        "p": [
+          "The production benefits from the prominent names of its leads, Pedro Pascal and Olivia Wilde. However, initial box office returns demonstrate that star billing alone is not a guarantee of commercial success, echoing similar box office hurdles seen with Star Wars: The Mandalorian and Grogu.",
+          "Interestingly, the financial struggle contrasts sharply with the reception from viewers and reviewers, as the musical drama has secured positive reviews from both critics and general audiences alike."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Directed toward audiences looking for character-driven stories, the narrative centers on Alex Serian, a talented cellist. After spending two decades traveling away from home, he returns to Los Angeles.",
+          "Upon his return, he discovers that his musical pursuits guide him through an unexpected and transformative life journey."
+        ]
+      },
+      {
+        "h": "Hopes for Holiday Relief",
+        "p": [
+          "With traditional weekend numbers tracking low, industry watchers are looking toward the upcoming holiday season to potentially revive ticket sales. The festive window may offer the necessary boost for the Pascal starrer to reverse its current financial momentum.",
+          "Whether holiday foot traffic can provide the miracle needed to bridge the gap toward the $90 million target remains to be seen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pedro Pascal and Olivia Wilde's new R-rated musical drama Behemoth opened at number seven domestically with $1.1 million on its first day. Despite positive reviews and a $36 million budget, the film faces an uphill battle to reach its $90 million break-even goal."
+        ]
+      }
+    ],
+    "facts": [
+      "Behemoth was released on December 4, 2026.",
+      "The film stars Pedro Pascal and Olivia Wilde.",
+      "Opening day collection in North America was $1.1 million.",
+      "Thursday previews contributed $350k to the opening day total.",
+      "Wild Horse Nine earned a $2.5 million opening-day gross.",
+      "The production budget is $36 million.",
+      "The break-even target is estimated at $90 million based on the 2.5x rule."
+    ],
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Olivia Wilde",
+        "Alex Serian"
+      ],
+      "titles": [
+        "Behemoth",
+        "Wild Horse Nine",
+        "Star Wars: The Mandalorian and Grogu"
+      ]
+    },
+    "keywords": [
+      "Behemoth box office",
+      "Pedro Pascal Behemoth",
+      "Olivia Wilde Behemoth",
+      "Behemoth film budget"
+    ],
+    "images": [],
+    "published": "Sun, 06 Dec 2026 18:21:58 +0000"
+  },
+  "7eq9ci": {
+    "id": "7eq9ci",
+    "type": "news",
+    "headline": "HBO's Harry Potter Series To Feature Major Departures From Books And Movies",
+    "dek": "The upcoming HBO adaptation of Harry Potter is introducing creative changes, including new character storylines, altered creature designs, and expanded mentor relationships.",
+    "body": [
+      {
+        "h": "Introduction To New Creative Liberties",
+        "p": [
+          "The upcoming television adaptation of Harry Potter by HBO is set to introduce several creative liberties that deviate from both the original novels and the well-known feature films. While initial excitement focused primarily on the inclusion of book material omitted by the movies, the production team is also crafting original narrative elements suited for long-form television storytelling.",
+          "These adjustments range from expanded character screen time to entirely redesigned magical creatures. Viewers can expect a fresh interpretation that honors the source material while carving out a distinct identity on the small screen."
+        ]
+      },
+      {
+        "h": "Professor McGonagall's Expanded Personal Life",
+        "p": [
+          "Unlike the cinematic versions of the character, the upcoming series will delve into Professor McGonagall's personal life outside the confines of Hogwarts school. These specific sequences were absent from both the original books by J. K. Rowling and the previous film adaptations.",
+          "A viral leaked photograph from the set revealed Janet McTeer's character visiting the home of Hermione Granger to personally deliver her Hogwarts acceptance letter. This addition provides a unique opportunity to showcase McGonagall in a broader capacity beyond her duties as a school mentor."
+        ]
+      },
+      {
+        "h": "New Dynamics Between Harry Potter And Dumbledore",
+        "p": [
+          "In the first season of the HBO project, Albus Dumbledore will share additional screen time and entirely new interactions with the young protagonist. John Lithgow, who portrays the headmaster, has already filmed sequences that mark a significant departure from established canon.",
+          "Notably, book readers and movie enthusiasts will recall that Dumbledore never appeared during any Diagon Alley sequences in the original text. These brand new scenes involving Dominic McLaughlin as Harry Potter aim to establish a distinctive bond between the hero and his mentor."
+        ]
+      },
+      {
+        "h": "Redesigning The Iconic Mountain Troll",
+        "p": [
+          "Alongside narrative and character developments, the production team is modifying the physical appearance of iconic magical creatures. The Mountain Troll slated for the first season is receiving two distinct physical alterations.",
+          "The creature will be completely eyeless, differing from traditional depictions. Furthermore, while the original J. K. Rowling novels described the beast as standing twelve feet tall, the television iteration will measure a more compact nine feet in height."
+        ]
+      },
+      {
+        "h": "Leveraging Long-Form Storytelling",
+        "p": [
+          "The decision to include original subplots and alter established details highlights the unique advantages of a television series format compared to a two-hour feature film. Expanded episodes allow creators to explore characters and environments with greater depth.",
+          "By stepping away from strict adherence to the source material in select areas, the showrunners hope to surprise longtime fans and offer fresh narrative avenues while maintaining the core spirit of the wizarding world."
+        ]
+      },
+      {
+        "h": "Cast And Production Updates",
+        "p": [
+          "The high-profile HBO adaptation boasts a notable cast leading its ambitious first season. Dominic McLaughlin steps into the iconic role of Harry Potter, joined by John Lithgow as Albus Dumbledore and Janet McTeer as Professor McGonagall.",
+          "Production on the series has officially commenced, generating considerable online discussion as set photographs and casting details continue to emerge across entertainment platforms."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO's upcoming Harry Potter series is set to introduce several creative changes, including Professor McGonagall visiting Hermione Granger's house and new Diagon Alley scenes between Harry and Dumbledore. Additionally, the show will feature a redesigned nine-foot-tall, eyeless Mountain Troll, with performances from Dominic McLaughlin, John Lithgow, and Janet McTeer."
+        ]
+      }
+    ],
+    "facts": [
+      "Janet McTeer plays Professor McGonagall in the HBO series.",
+      "John Lithgow plays Albus Dumbledore in the first season.",
+      "Dominic McLaughlin plays Harry Potter.",
+      "The television version of the Mountain Troll stands 9 feet tall instead of 12 feet and has no eyes.",
+      "A leaked photograph showed McGonagall visiting Hermione Granger's house to deliver her Hogwarts letter."
+    ],
+    "entities": {
+      "people": [
+        "Janet McTeer",
+        "John Lithgow",
+        "Dominic McLaughlin",
+        "J. K. Rowling"
+      ],
+      "titles": [
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO series",
+      "Janet McTeer Professor McGonagall",
+      "John Lithgow Albus Dumbledore",
+      "Dominic McLaughlin Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/harry-potter-x-things-hbo-is-changing-in-the-new-harry-potter-series-from-the-movie-01.jpg",
+        "caption": "HBO's Harry Potter Series To Feature Major Departures From Books And Movies",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 17:32:58 +0000"
   }
 };

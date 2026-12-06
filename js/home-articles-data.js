@@ -85,6 +85,32 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 18:47:04 GMT"
   },
+  "16xzdsw": {
+    "id": "16xzdsw",
+    "type": "news",
+    "headline": "Pedro Pascal and Olivia Wilde's Behemoth Faces Steep Climb to Profitability After Weak Opening",
+    "dek": "The R-rated comedy-drama starring Pedro Pascal and Olivia Wilde opened below expectations at the domestic box office, bringing in $1.1 million on its opening day.",
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Olivia Wilde",
+        "Alex Serian"
+      ],
+      "titles": [
+        "Behemoth",
+        "Wild Horse Nine",
+        "Star Wars: The Mandalorian and Grogu"
+      ]
+    },
+    "keywords": [
+      "Behemoth box office",
+      "Pedro Pascal Behemoth",
+      "Olivia Wilde Behemoth",
+      "Behemoth film budget"
+    ],
+    "images": [],
+    "published": "Sun, 06 Dec 2026 18:21:58 +0000"
+  },
   "1usqtyh": {
     "id": "1usqtyh",
     "type": "news",
@@ -138,6 +164,49 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 23:47:40 +0530"
+  },
+  "1u8tbc0": {
+    "id": "1u8tbc0",
+    "type": "news",
+    "headline": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
+    "dek": "Jayasurya's supernatural thriller Mayan: Chapter 1 - Beyond The Shadows is nearing the 35 crore worldwide milestone by the end of its opening weekend, driven by steady box office numbers.",
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "AB George",
+        "Jithin K. Jose",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Raffi",
+        "Sreekhil Sreenivasan",
+        "Rajeev Govindan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed"
+      ],
+      "titles": [
+        "Mayan: Chapter 1 - Beyond The Shadows",
+        "Aadu 3"
+      ]
+    },
+    "keywords": [
+      "Mayan Chapter 1 Beyond The Shadows",
+      "Jayasurya Mayan movie collection",
+      "Mayan box office collection",
+      "Jithin K Jose film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-20581796580235.jpg",
+        "caption": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 23:35:52 +0530"
   },
   "k25i4h": {
     "id": "k25i4h",
@@ -272,6 +341,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T23:22:09+05:30"
   },
+  "7eq9ci": {
+    "id": "7eq9ci",
+    "type": "news",
+    "headline": "HBO's Harry Potter Series To Feature Major Departures From Books And Movies",
+    "dek": "The upcoming HBO adaptation of Harry Potter is introducing creative changes, including new character storylines, altered creature designs, and expanded mentor relationships.",
+    "entities": {
+      "people": [
+        "Janet McTeer",
+        "John Lithgow",
+        "Dominic McLaughlin",
+        "J. K. Rowling"
+      ],
+      "titles": [
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Harry Potter HBO series",
+      "Janet McTeer Professor McGonagall",
+      "John Lithgow Albus Dumbledore",
+      "Dominic McLaughlin Harry Potter"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/harry-potter-x-things-hbo-is-changing-in-the-new-harry-potter-series-from-the-movie-01.jpg",
+        "caption": "HBO's Harry Potter Series To Feature Major Departures From Books And Movies",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 17:32:58 +0000"
+  },
   "11bvtjx": {
     "id": "11bvtjx",
     "type": "news",
@@ -333,6 +433,47 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T17:00:21Z"
+  },
+  "1demd4k": {
+    "id": "1demd4k",
+    "type": "news",
+    "headline": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
+    "dek": "Created by Vince Gilligan, the acclaimed sci-fi drama series Pluribus on Apple TV challenges traditional genre tropes with a uniquely peaceful yet unsettling hive-mind apocalypse.",
+    "entities": {
+      "people": [
+        "Daniel Bibby",
+        "Vince Gilligan",
+        "Carol Sturka",
+        "Rhea Seehorn",
+        "Zosia",
+        "Karolina Wydra",
+        "Adam Bernstein",
+        "Zetna Fuentes",
+        "Melissa Bernstein"
+      ],
+      "titles": [
+        "Pluribus",
+        "Breaking Bad",
+        "The X-Files",
+        "Fallout",
+        "Silo",
+        "Severance"
+      ]
+    },
+    "keywords": [
+      "Pluribus Apple TV series",
+      "Vince Gilligan Pluribus",
+      "Rhea Seehorn Carol Sturka",
+      "Pluribus sci fi show"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/movieweb-featured-image-template-2026-12-04t161231-437.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 17:00:16 GMT"
   },
   "3i6iah": {
     "id": "3i6iah",
@@ -4774,44 +4915,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-05T16:00:03Z"
   },
-  "1yspu2r": {
-    "id": "1yspu2r",
-    "type": "news",
-    "headline": "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
-    "dek": "Lead actor Shraddha Kapoor has taken to social media to thank fans for supporting her work in her new musical biographical drama, which arrived in cinemas on December 4, 2026.",
-    "entities": {
-      "people": [
-        "Shraddha Kapoor",
-        "Vithabai Bhau Mang Narayangaonkar",
-        "Apoorva Lakhia",
-        "Salman Khan",
-        "Laxman Utekar",
-        "Randeep Hooda",
-        "Mohammed Zeeshan Ayyub",
-        "Siddharth Jadhav",
-        "Ishtiyak Khan",
-        "Anant Joshi"
-      ],
-      "titles": [
-        "Eetha",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Shraddha Kapoor Eetha",
-      "Eetha box office collection",
-      "Eetha movie release date",
-      "Laxman Utekar Eetha film"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136484650,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Shraddha Kapoor Expresses Gratitude to Viewers for Their Response to Her Latest Release 'Eetha'",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T21:07:07+05:30"
-  },
   "1vjiku8": {
     "id": "1vjiku8",
     "type": "news",
@@ -4857,36 +4960,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
-  },
-  "1y9at17": {
-    "id": "1y9at17",
-    "type": "news",
-    "headline": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
-    "dek": "Performer William Bailey, known as Jada Valenciaga, opens up about motion-capture filming for Rockstar Games without knowing it was for Grand Theft Auto 6.",
-    "entities": {
-      "people": [
-        "William Bailey",
-        "Jada Valenciaga",
-        "Jack Michael Taylor"
-      ],
-      "titles": [
-        "Grand Theft Auto 6"
-      ]
-    },
-    "keywords": [
-      "GTA 6",
-      "Jada Valenciaga",
-      "Rockstar Games",
-      "William Bailey"
-    ],
-    "images": [
-      {
-        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt064cb9be8a66e77b/6b11b56d1e7448fa2cc113c8/gta.png",
-        "caption": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
-        "source": "UNILAD"
-      }
-    ],
-    "published": "2026-12-05T09:00:01.505Z"
   },
   "1petfeb": {
     "id": "1petfeb",
@@ -5056,39 +5129,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-04T15:00:15Z"
   },
-  "s0kkao": {
-    "id": "s0kkao",
-    "type": "news",
-    "headline": "Mayan – Beyond The Shadows Box Office Day 1: Jayasurya’s Film Opens 4.7x Higher Than His Previous Film Titans",
-    "dek": "Jayasurya returns to the big screen with Mayan – Beyond The Shadows, securing a strong opening day despite an initial slow start.",
-    "entities": {
-      "people": [
-        "Jayasurya",
-        "Jithin K. Jose",
-        "Aiswarya Raj",
-        "Nyla Usha"
-      ],
-      "titles": [
-        "Mayan – Beyond The Shadows",
-        "Aadu 3",
-        "Titans"
-      ]
-    },
-    "keywords": [
-      "Mayan Beyond The Shadows box office",
-      "Jayasurya Mayan film Day 1 collection",
-      "Mayan Beyond The Shadows Malayalam movie",
-      "Jithin K Jose Mayan"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/mayan-beyond-the-shadows-box-office-day-1-jayasuryas-film-opens-4-7x-higher-than-his-previous-film-titans.jpg",
-        "caption": "Mayan – Beyond The Shadows Box Office Day 1: Jayasurya’s Film Opens 4.7x Higher Than His Previous Film Titans",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 10:42:57 +0000"
-  },
   "ubniai": {
     "id": "ubniai",
     "type": "news",
@@ -5256,6 +5296,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 03 Dec 2026 18:27:56 +0530"
   },
+  "1b0ozf1": {
+    "id": "1b0ozf1",
+    "type": "news",
+    "headline": "Panchayat Season 5 Review: Jitendra Kumar and Neena Gupta Return in Amazon Prime Video Comedy Drama",
+    "dek": "The acclaimed village-set series Panchayat is back for an eighth-episode fifth season on Amazon Prime Video, bringing new political twists and emotional developments to Phulera.",
+    "entities": {
+      "people": [
+        "Jitendra Kumar",
+        "Neena Gupta",
+        "Deepak Kumar Mishra",
+        "Durgesh Kumar",
+        "Sunita Rajwar",
+        "Raghubir Yadav",
+        "Manju Devi",
+        "Sanvikaa",
+        "Faisal Malik",
+        "Chandan Kumar",
+        "DSP Rakesh"
+      ],
+      "titles": [
+        "Panchayat",
+        "Panchayat Season 5"
+      ]
+    },
+    "keywords": [
+      "Panchayat Season 5",
+      "Jitendra Kumar Panchayat 5",
+      "Panchayat Season 5 review",
+      "Phulera village Panchayat"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156601893,thumbsize-2900173,width-1280,height-720,resizemode-75/156601893.jpg",
+        "caption": "Panchayat Season 5 Review: Jitendra Kumar and Neena Gupta Return in Amazon Prime Video Comedy Drama",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-03T09:52:18Z"
+  },
   "lqcu32": {
     "id": "lqcu32",
     "type": "news",
@@ -5353,6 +5432,98 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-02T15:00:09Z"
+  },
+  "13oe3f8": {
+    "id": "13oe3f8",
+    "type": "news",
+    "headline": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
+    "dek": "Recent updates from the film industry cover significant box office milestones for Ramayana, Yeh Prem Mol Liya, and Gunmaaster G9, alongside behind-the-scenes insights from Jailer 2 and the passing of veteran actor Michael Caine.",
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Hrithik Roshan",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "Michael Caine"
+      ],
+      "titles": [
+        "Ramayana",
+        "Yeh Prem Mol Liya",
+        "Gunmaaster G9",
+        "Jailer 2",
+        "Alfie",
+        "Educating Rita",
+        "The Cider House Rules",
+        "The Dark Knight",
+        "Hannah and Her Sisters",
+        "The Great Escaper"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office collection",
+      "Yeh Prem Mol Liya Day 5",
+      "Gunmaaster G9 collection",
+      "Hrithik Roshan Jailer 2 BTS",
+      "Michael Caine passes away"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/hrithikroshanjailer2-61441796184604.jpg",
+        "caption": "Entertainment Updates: Ramayana Reaches New Box Office Milestone as Hrithik Roshan Shares Jailer 2 Insights",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 09:47:34 +0530"
+  },
+  "1hwzge7": {
+    "id": "1hwzge7",
+    "type": "news",
+    "headline": "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decades",
+    "dek": "Hrithik Roshan recently shared behind-the-scenes moments from the action sequel Jailer 2, marking a special onscreen reunion with Rajinikanth forty years after their first collaboration.",
+    "entities": {
+      "people": [
+        "Hrithik Roshan",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "Mithun Chakraborty",
+        "Mohanlal",
+        "Shiva Rajkumar",
+        "Jackie Shroff",
+        "Vijay Sethupathi",
+        "Vidya Balan",
+        "Ashwath Marimuthu",
+        "Ram Pothineni",
+        "Simran",
+        "Nayanthara",
+        "Raashii Khanna",
+        "Sreeleela",
+        "Yogi Babu",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Jailer 2",
+        "Bhagwaan Dada",
+        "Jailer",
+        "Krrish 4",
+        "Dharman",
+        "KH x RK"
+      ]
+    },
+    "keywords": [
+      "Hrithik Roshan Jailer 2",
+      "Hrithik Roshan and Rajinikanth reunion",
+      "Jailer 2 Rajinikanth film",
+      "Hrithik Roshan Roddy Jailer 2"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/hrithik_1796181274424_Iqg6_1796181274575_U7jw_8ba17b10-39b7-4e5e-b161-29a00e4ead81_X6e5.jpg",
+        "caption": "Hrithik Roshan Reflects on Working with Rajinikanth in Jailer 2 After Four Decades",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 02 Dec 2026 08:50:51 +0530"
   },
   "4hlqyc": {
     "id": "4hlqyc",
@@ -5465,40 +5636,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-01T15:00:04Z"
-  },
-  "1h05f38": {
-    "id": "1h05f38",
-    "type": "news",
-    "headline": "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
-    "dek": "Pop star Carly Rae Jepsen shares her thoughts on her 2015 track experiencing a massive resurgence via the gaming phenomenon.",
-    "entities": {
-      "people": [
-        "Carly Rae Jepsen",
-        "Overmono",
-        "Pegassi"
-      ],
-      "titles": [
-        "Run Away With Me",
-        "Emotion",
-        "Grand Theft Auto VI",
-        "Duck Hunt",
-        "Mario Kart"
-      ]
-    },
-    "keywords": [
-      "Carly Rae Jepsen",
-      "Grand Theft Auto VI",
-      "Run Away With Me",
-      "Emotion album"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/carly-rae-jepsen-gta-vi.jpg",
-        "caption": "Carly Rae Jepsen Expresses Excitement as 'Run Away With Me' Surges Through Grand Theft Auto VI",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 01 Dec 2026 06:58:06 +0000"
   },
   "vcxyy": {
     "id": "vcxyy",
