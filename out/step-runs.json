@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T23:51:36Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 250,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Harry Potter: What Happens To Luna Lovegood After Leaving Hogwarts?",
-      "'Vought Rising' unveils new trailer; sets March 2027 release date - WATCH",
-      "'Dune 3' Berlin Premiere: Zendaya, Anya, Florence stun on black carpet",
-      "‘Chicago Med’ star Marlyne Barrett dies at 48",
-      "What Has Scott Pelley Been Up To Since Getting Fired From CBS News? He Just Dropped An Update",
-      "I Think It’d Be So Fetch If A Mean Girls Sequel Could Still Happen, And Lacey Chabert Weighed In",
-      "Harry Potter’s John Lithgow Had One Rule For Himself After His Dumbledore Casting (And I Get It)",
-      "Forget A Dunesday Double Feature, There's A Big Reason Why I'll Be Making Separate Trips",
-      "Anya Taylor-Joy’s Billion-Dollar Sci-Fi Hit Officially Arrives on Netflix",
-      "7 Greatest Christmas Episodes of '80s Sitcoms, Ranked",
-      "The 8 Best Classic Miniseries From Before the Streaming Era",
-      "Jamie Campbell Bower’s Forgotten 10-Episode Fantasy Fills the Void Left by ‘Stranger Things’",
-      "7 Michael Caine Movies That Are Masterpieces",
-      "Jensen Ackles’ New ‘The Boys’ Spin-Off Series Officially Debuts New Trailer",
-      "Forget James Bond, Daniel Craig’s Steven Spielberg Thriller Is Officially on Streaming",
-      "The Hunger Games Movies, Ranked by Intensity",
-      "HBO’s ‘Harry Potter’ Is Officially Showing a New Side to Its Most Overlooked Character",
-      "Jake Gyllenhaal's 'Road House 2' Gets a Release Date",
-      "New Near-Perfect ‘Hunger Games’ Prequel Officially Loses 400+ Theaters After Just 2 Weeks",
-      "9 Funniest ‘Peanuts’ Comics Set at School"
-     ],
-     "updated": [],
-     "count": 223,
-     "detail": "229 stories, 1 duplicates removed, 21 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T00:52:11Z",
     "run_id": "47589908064",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "252 stories, 0 duplicates removed, 37 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T00:52:40Z",
-    "run_id": "47589908064",
+    "run_at": "2026-12-06T21:51:07Z",
+    "run_id": "47706363033",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 249,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
-      "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
-      "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
-      "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash"
+      "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
+      "This Video Of Harrison Ford Being Asked If He’s In Avengers: Doomsday Has Me Cracking Up",
+      "The Abbott Elementary Fan In Me Loved The 100th Episode, But The Disney Adult In Me Had A Complaint",
+      "Hollywood Needs To Stop Trying To Make Santa Claus An Action Hero",
+      "13 Years Later, Showtime’s Greatest Crime Thriller Is Getting a Second Chance in ‘GTA 6’",
+      "‘The Pitt’ Meets ‘The Office’ in NBC’s Medical Series Officially Topping the Streaming Charts",
+      "Mark Ruffalo’s 8-Part Miniseries Delivers a Masterclass in Every Episode",
+      "10 Best Sonic Transformations in the Games, Ranked",
+      "Disney’s Failed Fantasy Franchise-Starter Officially Finds a New Home on Prime Video",
+      "7 Perfect HBO Miniseries Where Every Episode Is a Masterpiece",
+      "10 Greatest Fantasy TV Shows of 2026, Ranked",
+      "Christopher Nolan’s Historical Masterpiece Officially Becomes a 40-Day Streaming Sensation",
+      "What Steve Martin and Martin Short Do Between Takes on ‘Only Murders in the Building’",
+      "Tom Hiddleston Officially Joins Reboot of One of the Most Beloved Fantasy Stories of All Time",
+      "2027 Golden Globe Award Nominations Are Announced Tomorrow, Here’s How to Watch Live",
+      "38 Years Later, Bruce Willis' Iconic Action Thriller Gets the LEGO Treatment It Deserves",
+      "Netflix's 'Reacher' Replacement Deserves to Be Called a Modern Action Classic",
+      "Johnny Depp's $4.5 Billion Franchise Gets a 5,027-Piece LEGO Black Pearl That Dwarfs the Official Set",
+      "Tom Hardy’s 2-Part Guy Ritchie Thriller Officially Makes a Streaming Comeback With Over 300 Million Views",
+      "Audiences Officially Deliver Their Verdict on Scarlett Johansson's New 119-Minute Netflix Sci-Fi Movie"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 239,
+     "detail": "249 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T21:51:31Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
+      "Mark Ruffalo Leads an Emotional Journey in the 8-Part Miniseries Hal Harper",
+      "Kareena Kapoor Embraces Winter Chill With Fur Coat and Holiday Packing",
+      "Olivia Cooke and Penelope Wilton Star in Chilling Trailer for Irish Horror Movie Visitation"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T23:51:38Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 555,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 552, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 563, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T21:51:32Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 566,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 563, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T23:56:11Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "17z65yh",
-      "xx7a6x",
-      "w4bisc",
-      "gnnjeu",
-      "1y9at17",
-      "npkd3n",
-      "z3r0ga",
-      "kl61j6"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2441,27 +2415,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T22:04:33Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "na38gh",
+      "r94dq9",
+      "1227nx",
+      "1b0ozf1",
+      "lqcu32",
+      "13oe3f8",
+      "1hwzge7"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T23:56:08Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 820,
-     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 783 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2875,19 +2856,27 @@
      "detail": "+0 new rows, 6 updated rows, 786 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T22:04:29Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 826,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3124,32 +3113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T00:55:50Z",
-    "run_id": "47589908064",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
-      "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
-      "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
-      "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3679,19 +3655,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T22:04:32Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Mark Ruffalo Leads an Emotional Journey in the 8-Part Miniseries Hal Harper",
+      "Kareena Kapoor Embraces Winter Chill With Fur Coat and Holiday Packing",
+      "Olivia Cooke and Penelope Wilton Star in Chilling Trailer for Irish Horror Movie Visitation",
+      "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3963,19 +3952,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4291,26 +4280,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T23:51:37Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4816,26 +4798,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T21:51:31Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 239 still unprocessed; today by category: movies 13/6, tv_dramas 17/4, episodes 0/2, box_office 17/6, celebrities_events 17/5, upcoming_releases 10/4, ott_streaming 10/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 5/2"
+    },
+    "changed": {
+     "added": [
+      "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
+      "Mark Ruffalo Leads an Emotional Journey in the 8-Part Miniseries Hal Harper",
+      "Kareena Kapoor Embraces Winter Chill With Fur Coat and Holiday Packing",
+      "Olivia Cooke and Penelope Wilton Star in Chilling Trailer for Irish Horror Movie Visitation"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T23:52:50Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5135,19 +5122,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T21:52:54Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 74,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5492,24 +5486,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 24,
+     "count": 437,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5849,19 +5843,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6111,19 +6110,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6358,19 +6357,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6653,19 +6652,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6906,19 +6905,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7148,19 +7147,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7413,31 +7412,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-04T22:53:45Z",
-    "run_id": "47441717758",
-    "status": "success",
-    "checked": {
-     "candidates": 646,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 629"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7947,19 +7934,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-06T21:51:55Z",
+    "run_id": "47706363033",
+    "status": "success",
+    "checked": {
+     "candidates": 658,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 644"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8199,19 +8198,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T23:56:21Z",
-    "run_id": "47584555879",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8441,8 +8440,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T22:04:40Z",
+    "run_id": "47706363033",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-06T21:00:15Z"
+ "updated_at": "2026-12-06T22:04:40Z"
 }

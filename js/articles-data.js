@@ -357010,5 +357010,442 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 20:31:18 GMT"
+  },
+  "1wi0r1u": {
+    "id": "1wi0r1u",
+    "type": "news",
+    "headline": "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
+    "dek": "Discover a curated 20-day countdown of heartwarming holiday films and series designed to ignite your festive spirit leading up to Christmas Day.",
+    "body": [
+      {
+        "h": "Introduction to the Holiday Season",
+        "p": [
+          "As the month of November unfolds on your calendar, an enchanted feeling of nostalgia and excitement emerges for the holiday season. The festive period brings an unexplainable joy that many look forward to sharing with friends and family members.",
+          "Holiday films play a vital role in capturing the essence of this festival, spreading messages of comfort, love, and wholesome cheer as people prepare for the best day of the year."
+        ]
+      },
+      {
+        "h": "Kicking Off With Royal Swaps and Santa Origins",
+        "p": [
+          "The 20-day journey begins with Princess Switch (2018) on Netflix, featuring a Chicago chef who travels to Belgravia for a royal baking contest and swaps places with an identical princess. Following this lighthearted romance, Klaus explores a reimagined history of Santa Claus, answering age-old questions about his mission to do good for children.",
+          "The countdown continues with The Christmas Chronicles, where Santa's sleigh breaks down on the busiest night of the year, leading two siblings in Chicago to help him finish his route."
+        ]
+      },
+      {
+        "h": "Magical Journeys and Faithful Helpers",
+        "p": [
+          "The Polar Express invites viewers on a memorable train ride to the North Pole using golden tickets, bringing lucky children straight to the man of the hour. Afterward, Elf highlights the journey of an adopted human living among elves who travels to New York City to find his biological parents while learning about love.",
+          "Timeless family classics also take center stage, such as Home Alone, which follows the cunning young Kevin McCallister as he defends his large family home from a pair of notorious thieves."
+        ]
+      },
+      {
+        "h": "Cozy Romances and Desperate Parent Searches",
+        "p": [
+          "Slowing down the pace, The Holiday pairs Amanda Woods and Iris Simpkins as they exchange homes across the globe for a week of unexpected romance. Later, Love Actually intertwines multiple British stories of heartbreak, friendship, and family over the five weeks leading up to Christmas.",
+          "For anxious parents going to extremes, Jingle All The Way tracks Howard Langston as he scours Minneapolis on Christmas Eve to track down the most in-demand toy for his child."
+        ]
+      },
+      {
+        "h": "Campus Loneliness and Altered Perspectives",
+        "p": [
+          "The Holdovers introduces a strict academic classic where two students and their strict teacher are forced to spend the campus Christmas break together, forging an unlikely bond through their shared insecurities. Last Christmas follows up with a heavy dose of emotions and grief that ultimately alters a young woman's outlook on life.",
+          "Other royal tales like A Christmas Prince follow an undercover journalist entering the fictional kingdom of Aldovia to investigate a rumored playboy prince."
+        ]
+      },
+      {
+        "h": "Grinches, Misers, and Angels",
+        "p": [
+          "Exploring the darker side of holiday resistance, How The Grinch Stole Christmas features Jim Carrey as a green recluse determined to ruin everyone's holiday cheer until young Cindy intervenes. Scrooge tackles the transformation of a notoriously cold and greedy miser visited by a ghostly warning.",
+          "It’s A Wonderful Life brings a tearful tale of financial loss and suicide averted by a guardian angel who reveals the deep love surrounding a grieving man."
+        ]
+      },
+      {
+        "h": "Festive Short Series Adventures",
+        "p": [
+          "Dash Lily offers a short streaming series following two individuals with opposing views on the holiday season who communicate entirely through a red diary left in a library. Man Vs Baby stars Rowan Atkinson as Trevor Bingley, who takes on an odd house-sitting job only to find himself dealing with the hilarious antics of a baby.",
+          "Together, these twenty selections provide a daily dose of entertainment to keep viewers thoroughly engaged throughout the holiday lead-up."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "This article outlines a twenty-day holiday viewing marathon featuring a diverse collection of heartwarming movies and short series to celebrate the Christmas season. The curated list spans from royal romance swaps and magical train rides to classic holiday comedies and character-driven redemptive tales."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 6, 2026",
+      "Written by Siddharth Thampi",
+      "The marathon spans 20 movies and shows leading up to Christmas Day",
+      "Princess Switch was released in 2018 on Netflix",
+      "Dash Lily has a total runtime of just over 3 hours"
+    ],
+    "entities": {
+      "people": [
+        "Siddharth Thampi",
+        "Macaulay Culkin",
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Arnold Schwarzenegger",
+        "Jim Carrey",
+        "Austin Abrams",
+        "Midori Francis",
+        "Rowan Atkinson"
+      ],
+      "titles": [
+        "Princess Switch",
+        "Klaus",
+        "The Christmas Chronicles",
+        "The Polar Express",
+        "Elf",
+        "Home Alone",
+        "The Holiday",
+        "Love Actually",
+        "Jingle All The Way",
+        "The Holdovers",
+        "Last Christmas",
+        "A Christmas Prince",
+        "How The Grinch Stole Christmas",
+        "Scrooge",
+        "It's A Wonderful Life",
+        "Dash Lily",
+        "Man Vs Baby"
+      ]
+    },
+    "keywords": [
+      "Princess Switch 2018",
+      "The Christmas Chronicles",
+      "Home Alone Kevin McCallister",
+      "Jingle All The Way Arnold Schwarzenegger",
+      "Dash Lily short series"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/20-day-christmas-marathon-unwrap-the-magic-of-holiday-season-with-these-warm1796544690.jpg",
+        "caption": "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-06T13:42:31+05:30"
+  },
+  "101tehc": {
+    "id": "101tehc",
+    "type": "news",
+    "headline": "Mark Ruffalo Leads an Emotional Journey in the 8-Part Miniseries Hal Harper",
+    "dek": "Exploring the family dynamics, creative vision, and standout performances behind the critically acclaimed comedy-drama series available on Mubi.",
+    "body": [
+      {
+        "h": "Introduction to Hal Harper",
+        "p": [
+          "Mark Ruffalo has built an extraordinary career ranging from blockbuster Marvel adventures to beloved independent cinema hits. Yet, despite his widespread acclaim, some of his finest work exists in more intimate projects that occasionally fly under the radar. Among these hidden gems is an eight-part miniseries titled Hal Harper, which officially debuted on January 26, 2025, and is currently available for streaming on Mubi.",
+          "The project serves as a deeply moving family portrait, driven by an independent film aesthetic that separates it from standard television offerings. Written, directed, and starring Cooper Raiff, the series relies heavily on raw performances, delicate humor, and profound vulnerability to explore complex familial bonds."
+        ]
+      },
+      {
+        "h": "The Premise and Sibling Dynamic",
+        "p": [
+          "The narrative centers around an inseparable sibling duo, Hal and Harper, played by Cooper Raiff and Lili Reinhart respectively. According to their father in the show, the two were forced to mature much faster than normal due to a childhood trauma that deeply scarred their father and left the siblings entirely reliant on one another. As adults, their closeness crosses into a territory that feels almost too dependent.",
+          "Hal frequently abandons his college roommates during his senior year to sleep on his sister's couch, highlighting how intertwined their lives remain. Despite this deep reliance, Harper maintains a separate sense of independence as she navigates her future, weighing her options between a long-term relationship with her girlfriend Jesse and her coworker Audrey."
+        ]
+      },
+      {
+        "h": "Paternal Struggles and Flashbacks",
+        "p": [
+          "Meanwhile, their father, portrayed by Mark Ruffalo, faces his own massive life transitions. He is preparing to sell the siblings' childhood home and start a brand-new family with his girlfriend Kate, played by Betty Gilpin. However, he finds it remarkably difficult to completely sever ties with his past and embrace this new chapter.",
+          "To provide context for the heavy emotional burdens carried by the characters, the series incorporates periodic flashbacks. These sequences feature younger versions of the protagonists, with Cooper Raiff playing a seven-year-old Hal and Lili Reinhart portraying a nine-year-old Harper, giving viewers a glimpse into the root of their lifelong bond."
+        ]
+      },
+      {
+        "h": "Cooper Raiff's Directorial Style",
+        "p": [
+          "Director Cooper Raiff brings his distinct creative voice to the miniseries, echoing the character-driven and emotionally candid sensibilities seen in his previous works like Cha Cha Real Smooth and Shithouse. His signature tone blends genuine humor with sharp candor, allowing the ensemble cast to reveal deep vulnerabilities.",
+          "Critics have particularly noted the exceptional chemistry between the principal actors. Reviewers highlighted how the rapport between Raiff and Reinhart convincingly conveys a lifetime of shared history, making their co-dependent sibling relationship feel entirely authentic on screen."
+        ]
+      },
+      {
+        "h": "Performances and Critical Reception",
+        "p": [
+          "The acting ensemble delivers standout turns that elevate the miniseries into a must-watch experience. Mark Ruffalo anchors the family dynamics with a grounded, poignant portrayal of a father torn between old grief and future happiness, while Betty Gilpin adds depth to the supporting cast.",
+          "Cooper Raiff's performance as Hal has also drawn specific praise for its comedic timing and emotional range. Critics pointed out his ability to pivot seamlessly from lighthearted humor to intense frustration, fear, and vulnerability within a single moment."
+        ]
+      },
+      {
+        "h": "Streaming and Availability",
+        "p": [
+          "For fans of character studies and intimate family dramas, Hal Harper offers a refreshing alternative to mainstream television. Its eight-episode structure allows for a thorough exploration of grief, growing up, and the difficulty of letting go.",
+          "Following its initial release in early 2025, the miniseries found a home on Mubi, where subscribers can currently stream all episodes and experience the critically praised performances firsthand."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mark Ruffalo stars alongside Cooper Raiff and Lili Reinhart in the eight-part comedy-drama miniseries Hal Harper, which premiered on January 26, 2025. Written and directed by Raiff, the show streams on Mubi and explores a close-knit sibling bond, childhood trauma, and a father trying to move forward."
+        ]
+      }
+    ],
+    "facts": [
+      "Hal Harper is an 8-part miniseries released on January 26, 2025.",
+      "The series is available to stream on Mubi.",
+      "Cooper Raiff wrote, directed, and starred in Hal Harper.",
+      "Lili Reinhart plays the character Harper.",
+      "Mark plays the father of Hal and Harper.",
+      "Betty Gilpin plays the father's girlfriend Kate.",
+      "Alyah Chanelle Scott plays Harper's girlfriend Jesse.",
+      "Addison Timlin plays Harper's coworker Audrey."
+    ],
+    "entities": {
+      "people": [
+        "Mark Ruffalo",
+        "Cooper Raiff",
+        "Lili Reinhart",
+        "Betty Gilpin",
+        "Alyah Chanelle Scott",
+        "Addison Timlin",
+        "Ross Bonaime"
+      ],
+      "titles": [
+        "Hal Harper",
+        "Cha Cha Real Smooth",
+        "Shithouse",
+        "Stranger Things",
+        "Emily in Paris",
+        "Wednesday",
+        "Squid Game"
+      ]
+    },
+    "keywords": [
+      "Hal Harper miniseries",
+      "Mark Ruffalo Hal Harper",
+      "Cooper Raiff Hal Harper",
+      "Lili Reinhart Hal Harper"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/mark-ruffalo.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Mark Ruffalo Leads an Emotional Journey in the 8-Part Miniseries Hal Harper",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 20:24:12 GMT"
+  },
+  "1i6ris4": {
+    "id": "1i6ris4",
+    "type": "news",
+    "headline": "Kareena Kapoor Embraces Winter Chill With Fur Coat and Holiday Packing",
+    "dek": "Actress Kareena Kapoor has started prepping for her winter vacation, treating her social media followers to a series of cozy selfies in a long fur coat.",
+    "body": [
+      {
+        "h": "Starting Winter Holiday Preparations",
+        "p": [
+          "Kareena Kapoor has officially kicked off her preparations for an upcoming winter vacation. The actress shared a glimpse of her seasonal wardrobe with her fans and followers online.",
+          "Embracing the drop in temperature, she announced that her holiday packing had officially commenced as she gets ready to welcome the chilly weather."
+        ]
+      },
+      {
+        "h": "Instagram Updates and Candid Selfies",
+        "p": [
+          "Taking to Instagram, the Bollywood star uploaded a series of candid selfies wearing a long fur coat to showcase her winter style.",
+          "In one of the shared photographs, she posed for a mirror selfie, while another featured her striking a signature pout for the camera."
+        ]
+      },
+      {
+        "h": "Social Media Caption and Wardrobe Peek",
+        "p": [
+          "Giving a peek into her holiday preparations, the actress accompanied her photo post with a playful caption for her followers.",
+          "She wrote on her account that someone mentioned winter and consequently her fur apparel was finally out of the closet."
+        ]
+      },
+      {
+        "h": "Recent Interactions With Saif Ali Khan",
+        "p": [
+          "The actress frequently shares highlights from her personal and professional life on social media platforms. Recently, she reacted to a video shared by her husband, actor Saif Ali Khan.",
+          "Saif had posted footage showing off his toned physique and six-pack abs while wearing a towel, noting in his caption that he was ready for whatever project he was filming."
+        ]
+      },
+      {
+        "h": "Playful Online Commentary",
+        "p": [
+          "Responding to her husband's fitness video, Kareena left a lighthearted and playful comment on the post.",
+          "She jokingly compared his look and asked who Bradley Cooper was, before affirming her preference for Saif accompanied by a series of expressive emojis."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Reunion",
+        "p": [
+          "On the work front, Kareena Kapoor is gearing up to share screen space with Shah Rukh Khan in an upcoming movie titled 'King'.",
+          "The two actors are set to feature together in a dance number titled 'Daddy Cool', marking their first onscreen reunion in fifteen years since their 2011 film 'Ra. One'."
+        ]
+      },
+      {
+        "h": "Musical Background of the Dance Track",
+        "p": [
+          "The upcoming track featuring the actors draws its name from a well-known disco number originally recorded by the musical group Boney M.",
+          "The original song was released on the group's debut album 'Take the Heat off Me' and was produced and co-written by Frank Farian, turning into a massive hit back in 1976."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kareena Kapoor shared Instagram selfies in a fur coat while starting her holiday packing for a winter vacation. Additionally, she recently reacted to her husband Saif Ali Khan's fitness video and prepares to reunite onscreen with Shah Rukh Khan for a dance number in the upcoming film 'King'."
+        ]
+      }
+    ],
+    "facts": [
+      "Published date: Dec 06, 2026",
+      "Actress: Kareena Kapoor",
+      "Husband: Saif Ali Khan",
+      "Upcoming film: King",
+      "Previous film together: Ra. One in 2011",
+      "Song title: Daddy Cool",
+      "Original song group: Boney M.",
+      "Original song album: Take the Heat off Me",
+      "Original song producer and co-writer: Frank Farian",
+      "Original song hit year: 1976"
+    ],
+    "entities": {
+      "people": [
+        "Kareena Kapoor",
+        "Saif Ali Khan",
+        "Shah Rukh Khan",
+        "Bradley Cooper",
+        "Frank Farian",
+        "Boney M."
+      ],
+      "titles": [
+        "Jab We Met",
+        "King",
+        "Ra. One",
+        "Daddy Cool",
+        "Take the Heat off Me"
+      ]
+    },
+    "keywords": [
+      "Kareena Kapoor winter holidays",
+      "Kareena Kapoor fur coat Instagram",
+      "Saif Ali Khan fitness video",
+      "Kareena Kapoor Shah Rukh Khan King"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/06/8733-wewt.png",
+        "caption": "Kareena Kapoor Embraces Winter Chill With Fur Coat and Holiday Packing",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T21:51:31Z"
+  },
+  "75ea38": {
+    "id": "75ea38",
+    "type": "news",
+    "headline": "Olivia Cooke and Penelope Wilton Star in Chilling Trailer for Irish Horror Movie Visitation",
+    "dek": "House of the Dragon star Olivia Cooke and Downton Abbey favourite Penelope Wilton lead the cast of the upcoming psychological horror film Visitation, which has just unveiled a terrifying new preview ahead of its US theatrical debut in January 2027.",
+    "body": [
+      {
+        "h": "First Look at the New Trailer",
+        "p": [
+          "Audiences are getting their first major glimpse into the dark world of the upcoming horror feature Visitation, thanks to a newly released promotional trailer. The chilling preview sets an ominous tone for the film, introducing viewers to a tense atmosphere driven by unsettling religious devotion and psychological dread.",
+          "The newly debuted footage highlights the haunting narrative arc set to unfold on the big screen, giving fans plenty to parse through regarding the tone and aesthetic of the production. Anticipation has steadily built as horror enthusiasts dissect the eerie imagery shown in the preview."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The story centres on a teenage girl named Maria, who is forced to relocate to a secluded Catholic convent. This upheaval occurs after her mother falls terminally ill, leaving the young protagonist to navigate an unfamiliar and austere environment.",
+          "Life inside the convent quickly descends into a nightmare when Sister Bernadette becomes entirely convinced that Maria has been chosen by divine forces. Bernadette's initial protective instincts soon spiral out of control, warping into a dark and dangerous obsession that threatens them both."
+        ]
+      },
+      {
+        "h": "Behind the Camera",
+        "p": [
+          "Visitation is written by Helen Gaughran, marking a major milestone as her feature film debut screenplay. Her script establishes the psychological groundwork for the harrowing events that transpire within the convent walls.",
+          "In the director's chair is Nicolas Pesce, known for helming The Eyes of My Mother as well as the 2020 remake of The Grudge. His stylistic background in atmospheric horror heavily influences the chilling execution of this new project."
+        ]
+      },
+      {
+        "h": "Production and Filming Background",
+        "p": [
+          "Production duties for the film are handled by an experienced team including Keeper Pictures, Blinder Films producer Katie Holly, and Rumble Films producers David Lancaster and Stephanie Wilcox. Additionally, Jillian Share, Courtney Cunniff, and Chanel Vidal oversee the project on behalf of Entertainment One.",
+          "Principal photography took place across January and February of 2023. Shooting locations were situated in Dublin and County Meath within the Republic of Ireland, with Keeper Pictures officially announcing that filming had wrapped in March 2023."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "The movie features an impressive ensemble cast led by House of the Dragon star Olivia Cooke, who takes on the pivotal role of the obsessive Sister Bernadette. She is joined by Game of Thrones actor Alfie Allen and Downton Abbey beloved star Penelope Wilton.",
+          "Rounding out the main roster are Greta actor Stephen Rea and The Queen's Gambit star Isla Johnston. The diverse backgrounds of these performers bring considerable prestige to the independent horror feature."
+        ]
+      },
+      {
+        "h": "Horror Roots and Legacy",
+        "p": [
+          "The project marks another significant entry into the horror genre for Olivia Cooke, whose past genre credits include roles in the 2014 films Ouija and The Quiet Ones, alongside her five-season run playing Emma Decody in Bates Motel.",
+          "Meanwhile, Penelope Wilton brings her own horror-adjacent legacy to the production, having previously won over audiences for her performance as Barbara—the titular character's mother—in the acclaimed horror-comedy Shaun of the Dead."
+        ]
+      },
+      {
+        "h": "Release Details and Schedule",
+        "p": [
+          "Lionsgate has scheduled the theatrical release of Visitation in the United States for January 29, 2027. Fans outside of the US will have to wait, as a specific premiere date for the United Kingdom has not yet been announced.",
+          "As the theatrical window approaches, additional promotional materials and updates are expected to shed more light on the distribution plans for international markets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A chilling new trailer has been released for the upcoming horror film Visitation, starring Olivia Cooke and Penelope Wilton. Directed by Nicolas Pesce and written by Helen Gaughran, the movie is scheduled to open in United States theatres on January 29, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Visitation is an upcoming horror film written by Helen Gaughran and directed by Nicolas Pesce.",
+      "The film stars Olivia Cooke as Sister Bernadette and features Alfie Allen, Penelope Wilton, Stephen Rea, and Isla Johnston.",
+      "Filming took place in Dublin and County Meath in January and February 2023, wrapping in March 2023.",
+      "Lionsgate is set to release the movie in theatres in the United States on January 29, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Cooke",
+        "Helen Gaughran",
+        "Nicolas Pesce",
+        "Katie Holly",
+        "David Lancaster",
+        "Stephanie Wilcox",
+        "Jillian Share",
+        "Courtney Cunniff",
+        "Chanel Vidal",
+        "Alfie Allen",
+        "Penelope Wilton",
+        "Stephen Rea",
+        "Isla Johnston"
+      ],
+      "titles": [
+        "Visitation",
+        "House of the Dragon",
+        "The Eyes of My Mother",
+        "The Grudge",
+        "Game of Thrones",
+        "Downton Abbey",
+        "Greta",
+        "The Queen's Gambit",
+        "Ouija",
+        "The Quiet Ones",
+        "Bates Motel",
+        "Shaun of the Dead"
+      ]
+    },
+    "keywords": [
+      "Visitation movie",
+      "Olivia Cooke Visitation",
+      "Nicolas Pesce film",
+      "Penelope Wilton horror movie"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/ef611206-7732-413f-99a6-54a074ecd340.jpg?crop=0.906xw:1.00xh;0.0700xw,0&amp;resize=1200:*",
+        "caption": "Olivia Cooke and Penelope Wilton Star in Chilling Trailer for Irish Horror Movie Visitation",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 20:02:00 +0000"
   }
 };
