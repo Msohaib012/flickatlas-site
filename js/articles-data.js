@@ -353991,5 +353991,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 13:28:39 +0000"
+  },
+  "japtxy": {
+    "id": "japtxy",
+    "type": "news",
+    "headline": "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
+    "dek": "Director Siddharth Anand offers a brief two-word reply to fans waiting for a glimpse of the upcoming actioner starring Shah Rukh Khan.",
+    "body": [
+      {
+        "h": "The Anticipation Surrounding King",
+        "p": [
+          "The excitement for the upcoming film King has reached an all-time high as its theatrical release date approaches. Marking Bollywood superstar Shah Rukh Khan's grand return to the big screen, the project has generated immense buzz among his dedicated fanbase, who are commonly referred to as SRKians.",
+          "While the anticipation continues to build across social media platforms, the audience has received a few treats so far. The film's musical numbers, Tu Mil Jaaye and Daddy Cool, have both been released and have received a good response from listeners, yet everyone remains focused on when the official promotional footage will drop."
+        ]
+      },
+      {
+        "h": "Siddharth Anand Addresses Impatient Fans",
+        "p": [
+          "Amid the growing impatience, director Siddharth Anand recently reacted to an inquiry from a follower on X. A fan reached out to ask if the promotional video was stuck or if there was any way to get it sorted out, adding that while they would be fine watching the movie directly, other supporters were growing restless.",
+          "The director responded with a simple and calm two-word message, writing, Sabr. Shukr. This brief reply quickly caught the attention of the film community, serving as a gentle reminder for the audience to remain patient as the post-production and marketing teams finalize the campaign."
+        ]
+      },
+      {
+        "h": "What to Expect From the Trailer",
+        "p": [
+          "According to reports, the official trailer is slated to release on December 14, 2026, which falls ten days prior to the movie's theatrical premiere. The team behind the action thriller has been working diligently to craft a preview that does justice to the scale of the project.",
+          "A recent report from Variety India indicated that the final cut could run anywhere between three and three-and-a-half minutes long. Sources close to the production noted that the primary challenge has been figuring out how to showcase the impressive visuals, action sequences, and multiple characters without giving away crucial plot points."
+        ]
+      },
+      {
+        "h": "Global Advance Booking Records",
+        "p": [
+          "Before its arrival in cinemas, the feature has already begun making waves internationally. Reports indicate that the production has crossed the $100,000 mark in overseas advance bookings.",
+          "Furthermore, its initial response in early sales has proven to be faster and stronger than that of other high-profile cinematic projects like Ramayana and Dhurandhar 2, showcasing the immense global pull of its leading man."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Inspirations",
+        "p": [
+          "The film features a massive star cast alongside Shah Rukh Khan. The ensemble includes Anil Kapoor, Jackie Shroff, Jaideep Ahlawat, Rani Mukerji, Deepika Padukone, Saurabh Shukla, Arshad Warsi, Raghav Juyal, Abhay Verma, and Akshaye Oberoi.",
+          "In terms of its creative roots, the project is reportedly inspired by French filmmaker Luc Besson's 1994 action thriller Leon: The Professional, blending intense dramatic beats with high-octane sequences."
+        ]
+      },
+      {
+        "h": "Theatrical Release Schedule",
+        "p": [
+          "The countdown to the big screen debut is firmly underway, with the theatrical release scheduled for December 24, 2026. Fans do not have to wait much longer to see how the director and the massive cast bring this vision to life.",
+          "With the promotional campaign gearing up for its mid-December launch, all eyes remain fixed on the production team to deliver the long-awaited footage."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Siddharth Anand responded to social media inquiries from anxious supporters awaiting the promotional preview for the upcoming movie King. The project, starring Shah Rukh Khan and a large ensemble cast, is scheduled for a theatrical release on December 24, 2026, with overseas advance ticket sales already surpassing $100,000."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan",
+      "Siddharth Anand",
+      "December 24, 2026",
+      "December 14, 2026",
+      "Tu Mil Jaaye",
+      "Daddy Cool",
+      "$100,000",
+      "Luc Besson",
+      "Leon: The Professional"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Saurabh Shukla",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Akshaye Oberoi",
+        "Luc Besson"
+      ],
+      "titles": [
+        "King",
+        "Tu Mil Jaaye",
+        "Daddy Cool",
+        "Ramayana",
+        "Dhurandhar 2",
+        "Leon: The Professional"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623577,thumbsize-512545,width-1280,height-720,resizemode-75/156623577.jpg",
+        "caption": "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
+  },
+  "1xy2zkl": {
+    "id": "1xy2zkl",
+    "type": "news",
+    "headline": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+    "dek": "Fans can expect a fresh look at the upcoming horror title during the upcoming awards showcase.",
+    "body": [
+      {
+        "h": "The Game Awards Tease",
+        "p": [
+          "The official social media handles for The Game Awards have dropped a heavy-handed teaser confirming an upcoming appearance for the Resident Evil: Code Veronica remake. Often referred to simply as Resident Evil Veronica in this iteration, the project is scheduled for a spotlight during the upcoming show.",
+          "The tease arrived via a targeted social media post inviting followers to Rockfort Island on December 10. This location holds deep nostalgia and terror for series veterans as the isolated prison facility where protagonist Claire Redfield must battle hordes of T-virus-infected monsters."
+        ]
+      },
+      {
+        "h": "Visual Clues and Imagery",
+        "p": [
+          "Alongside the text invitation, the promotional message included a red-tinted image featuring the title's primary poster character and official logo. This imagery left little doubt among the gaming community regarding which franchise installment was about to take center stage.",
+          "The initial announcement for this survival horror project first took place over the summer during Geoff Keighley's Gamescom Opening Night Live showcase. That debut trailer provided a brief glimpse of Claire Redfield navigating the nightmare."
+        ]
+      },
+      {
+        "h": "Characters and Missing Faces",
+        "p": [
+          "While Claire Redfield was prominently featured in the initial summer reveal trailer, her brother and original co-protagonist Chris Redfield was notably absent. Fans are currently speculating whether he will make a surprise appearance during the upcoming December event.",
+          "The original Dreamcast classic heavily revolved around the siblings and their separate struggles on Rockfort Island and in the Antarctic base. Audiences are eager to see how Capcom handles the character dynamics in the modern reimagining."
+        ]
+      },
+      {
+        "h": "Platform Availability and Window",
+        "p": [
+          "Capcom has slated the horror title for a worldwide release sometime in the year 2027. When it launches, players will be able to experience the terror across multiple modern platforms including PC, PlayStation 5, and Xbox Series X|S.",
+          "As part of the publisher's modern overhaul strategy, the project is expected to follow the footsteps of previous successful remakes. This means players can anticipate high-end graphical fidelity and disturbing atmospheric details."
+        ]
+      },
+      {
+        "h": "Gameplay Expectations and Style",
+        "p": [
+          "Following the template set by Capcom's recent survival horror remakes, this new version is widely expected to drop fixed camera angles. Instead, it will likely adopt an updated third-person perspective aligned with recent entries.",
+          "The shift in camera perspective aims to modernize the horror mechanics while retaining the claustrophobic dread of navigating infested environments. Gory details and immersive audio design will further elevate the survival experience."
+        ]
+      },
+      {
+        "h": "Broader Event Expectations",
+        "p": [
+          "The upcoming showcase is shaping up to be a major event for high-profile game reveals beyond just Capcom's horror franchise. Industry watchers also anticipate appearances from other massive titles, including CD Projekt Red's planned Witcher sequel.",
+          "The annual awards gala continues to serve as a primary stage for developers to drop major trailers, release dates, and promotional surprises for upcoming software."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The official channels for The Game Awards have strongly teased an upcoming appearance for the Resident Evil: Code Veronica remake, set for December 10. Scheduled for a 2027 release on PC, PS5, and Xbox Series X|S, the horror title was originally unveiled during Gamescom."
+        ]
+      }
+    ],
+    "facts": [
+      "The Resident Evil: Code Veronica remake is scheduled for release in 2027.",
+      "The Game Awards tease was posted for December 10.",
+      "The game is coming to PC, PS5, and Xbox Series X|S.",
+      "The remake was first revealed during Gamescom Opening Night Live."
+    ],
+    "entities": {
+      "people": [
+        "Claire Redfield",
+        "Chris Redfield",
+        "Geoff Keighley"
+      ],
+      "titles": [
+        "Resident Evil: Code Veronica",
+        "Resident Evil Veronica",
+        "The Witcher 4"
+      ]
+    },
+    "keywords": [
+      "Resident Evil Code Veronica remake",
+      "The Game Awards Resident Evil",
+      "Resident Evil Veronica 2027",
+      "Claire Redfield Rockfort Island"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+        "caption": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 12:27:10 +0000"
+  },
+  "1lww0ki": {
+    "id": "1lww0ki",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+    "dek": "Amazon Prime Video has announced the official release date and unveiled the first trailer for Vought Rising, a 1950s-set prequel series starring Jensen Ackles and Aya Cash.",
+    "body": [
+      {
+        "h": "First Trailer Debuts at CCXP Brazil",
+        "p": [
+          "Fans of the popular superhero satire franchise received an exciting update when the first trailer for the upcoming spinoff series Vought Rising was revealed. Actors Jensen Ackles and Aya Cash personally presented the footage to a crowd of over 3,500 enthusiastic attendees at CCXP Brazil.",
+          "The special presentation took place on the convention's Thunder Stage, where the main cast members shared early glimpses of the prequel. The screening generated significant buzz among the audience, setting the stage for the show's arrival on streaming platforms."
+        ]
+      },
+      {
+        "h": "Setting the Scene in the 1950s",
+        "p": [
+          "Unlike the original series, Vought Rising transports viewers back to the 1950s to explore the early days of the Vought corporation. The narrative focuses on how the company first began engineering superpowered individuals long before characters like Homelander and Starlight existed.",
+          "The plot operates as a twisted murder mystery involving a group of ordinary humans who stumble upon the corporate origins of Vought and the development of Compound V. The mystery highlights the precarious position of these unequipped investigators as they uncover dark corporate secrets."
+        ]
+      },
+      {
+        "h": "Returning Characters and Cast Dynamics",
+        "p": [
+          "Jensen Ackles reprises his role as Soldier Boy, while Aya Cash returns as Clara Vought, who is also known as Stormfront. The trailer depicts Clara Vought convincing Soldier Boy to become an early test subject for their corporate experiments.",
+          "Both lead actors are also serving as executive producers on the project. Ackles noted that his character carries emotional baggage comparable to that of his fictional son, Homelander, while Cash assured fans that the prequel preserves the gritty DNA of the original franchise."
+        ]
+      },
+      {
+        "h": "Official Premiere Date Announced",
+        "p": [
+          "During the convention panel, the creators confirmed that Vought Rising will premiere globally on March 3, 2027. Prime Video India also shared the footage on social media to mark the official countdown to the superhero dawn.",
+          "The series will be available to stream exclusively on Amazon Prime Video. It marks the latest expansion of the wider franchise following the conclusion of the flagship series after five seasons."
+        ]
+      },
+      {
+        "h": "Expanding The Boys Universe",
+        "p": [
+          "Vought Rising stands as the fourth television project set within this fictional universe. It follows the original flagship series, the animated miniseries The Boys Presents: Diabolical, and the young adult spinoff Gen V.",
+          "The creative team behind the production is led by showrunner and executive producer Paul Grellong. The series aims to delve deeper into the systemic creation of heroes, with characters explicitly noting in the footage that these figures were manufactured in a lab rather than chosen by divine forces."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Creative Roles",
+        "p": [
+          "Alongside Ackles and Cash, the ensemble cast features Mason Dye as Bombsight and Will Hochman as Torpedo. Additional cast members include KiKi Layne as Alice, Jorden Myrie as Kenneth, and Nicolo Pasetti as Fredrick Vought.",
+          "Rounding out the supporting roster are Elizabeth Posey as Private Angel, Brian J. Smith as Joe, and Ricky Staffieri as Gordy. The diverse group of characters contributes to the suspenseful human element at the center of the murder mystery plot."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon Prime Video revealed the first trailer and official release date for the prequel series Vought Rising at CCXP Brazil. Starring Jensen Ackles and Aya Cash, the 1950s-set murder mystery explores the origins of the Vought corporation and the creation of its first superheroes ahead of its March 3, 2027 premiere."
+        ]
+      }
+    ],
+    "facts": [
+      "Vought Rising is set in the 1950s.",
+      "The series premiere date is March 3, 2027.",
+      "Jensen Ackles plays Soldier Boy.",
+      "Aya Cash plays Clara Vought, also known as Stormfront.",
+      "Paul Grellong is the showrunner and executive producer.",
+      "The trailer was unveiled at CCXP Brazil in front of over 3,500 fans."
+    ],
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Paul Grellong",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Homelander",
+        "Starlight"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "The Boys Presents: Diabolical",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash Stormfront",
+      "The Boys prequel series"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623070,thumbsize-1189414,width-1280,height-720,resizemode-75/156623070.jpg",
+        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
+  },
+  "716slr": {
+    "id": "716slr",
+    "type": "news",
+    "headline": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+    "dek": "After facing a difficult theatrical run marred by an accidental online leak, Jason Statham's 95-minute action film Mutiny has officially climbed to the No. 1 spot on Starz.",
+    "body": [
+      {
+        "h": "Streaming Redemption for an Action Star",
+        "p": [
+          "Action icon Jason Statham continues to demonstrate immense staying power with audiences, proving that home viewing platforms can breathe new life into films that stumbled during their initial theatrical windows. Despite enduring a mixed commercial performance across his 2026 slate, the genre favorite has bounced back tremendously on television screens.",
+          "His latest adrenaline-pumping project has quickly surged past heavy competition to secure the coveted No. 1 ranking on a major U.S. subscription platform, illustrating that fans are eager to catch his high-octane performances from home."
+        ]
+      },
+      {
+        "h": "Plot and Premise of Mutiny",
+        "p": [
+          "In the film, Statham steps into the boots of Cole Reed, a former military operative who has transitioned into the private security sector. When a cargo ship magnate he is assigned to protect suffers a brutal assassination, Reed sets out on a relentless path of vengeance.",
+          "He stows away aboard a massive vessel to track down the killers, eventually uncovering a much deeper conspiracy. Along the way, he joins forces with a ship employee named Angie Ellis, played by Annabelle Wallis, to expose the culprits behind the violent attack."
+        ]
+      },
+      {
+        "h": "Drawing Comparisons to Iconic Franchises",
+        "p": [
+          "Critics and fans have noted that the 95-minute runtime borrows structural elements from two legendary action staples. By swapping out the traditional skyscraper setting of Die Hard for a claustrophobic cargo ship, the movie delivers a relentless atmosphere.",
+          "At the same time, the narrative mirrors the relentless pursuit of justice found in Keanu Reeves' John Wick films, blending a classic revenge mission with non-stop martial arts and gunplay."
+        ]
+      },
+      {
+        "h": "Theatrical Struggles and Pre-Release Leaks",
+        "p": [
+          "The path to home viewing success was far from straightforward, as the production faced severe setbacks prior to its big-screen debut. Days before hitting cinemas in August 2026, the feature was accidentally leaked on Prime Video, severely damaging its commercial momentum.",
+          "Although the leak was contained, the damage had already taken its toll by the time the film premiered in theaters. Ultimately, it grossed only thirty million dollars against a production budget of forty million dollars."
+        ]
+      },
+      {
+        "h": "Conquering the Starz Platform",
+        "p": [
+          "Following its premiere on Starz, the thriller wasted little time ascending the rankings to claim the top spot in the United States. It easily outperformed a crowded field of competitors on the service.",
+          "The platform's top ten list included titles such as In the Grey, Michael, Furious 7, and Ted, yet Statham's latest vehicle managed to outpace them all within just a few days of availability."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Statham's Busy Schedule",
+        "p": [
+          "Commercial hurdles have done nothing to slow down the fifty-nine-year-old actor, who maintains a remarkably packed production schedule. He is set to reprise his role as Adam Clay in the upcoming sequel The Beekeeper 2, slated for release in January 2027.",
+          "Further down the road, fans can look forward to the action-comedy Jason Statham Stole My Bike in August 2027, followed by a reunion with director Guy Ritchie on Viva La Madness and early development on a Netflix project titled Dogfight."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jason Statham's action thriller Mutiny has claimed the No. 1 spot on Starz following a difficult theatrical run hindered by an accidental online leak. Despite grossing thirty million dollars against a forty million dollar budget in theaters, the ninety-five-minute film has found massive redemption on streaming."
+        ]
+      }
+    ],
+    "facts": [
+      "Jason Statham is 59 years old.",
+      "Mutiny has a runtime of 95 minutes.",
+      "Mutiny was released in theaters in August 2026.",
+      "Mutiny grossed $30 million against a production budget of $40 million.",
+      "The Beekeeper 2 releases on January 15, 2027.",
+      "Jason Statham Stole My Bike releases on August 6, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Jason Statham",
+        "Annabelle Wallis",
+        "Keanu Reeves",
+        "David Leitch",
+        "Guy Ritchie",
+        "Jean-François Richet",
+        "J.P. Davis",
+        "Lindsay Michel",
+        "Marc Butan"
+      ],
+      "titles": [
+        "Mutiny",
+        "The Beekeeper",
+        "A Working Man",
+        "John Wick",
+        "Die Hard",
+        "Michael",
+        "Furious 7",
+        "In the Grey",
+        "Unexpected Christmas",
+        "Splash City",
+        "A Richer Christmas",
+        "Oscar Shaw",
+        "Ted",
+        "Alarum",
+        "The Beekeeper 2",
+        "Jason Statham Stole My Bike",
+        "Viva La Madness"
+      ]
+    },
+    "keywords": [
+      "Mutiny film",
+      "Jason Statham Mutiny",
+      "Mutiny Starz streaming",
+      "The Beekeeper 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/mutiny_8fxeco-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:00:17 GMT"
   }
 };

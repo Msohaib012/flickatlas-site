@@ -38,6 +38,94 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 17:59:49 +0200"
   },
+  "1lww0ki": {
+    "id": "1lww0ki",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+    "dek": "Amazon Prime Video has announced the official release date and unveiled the first trailer for Vought Rising, a 1950s-set prequel series starring Jensen Ackles and Aya Cash.",
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Paul Grellong",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Homelander",
+        "Starlight"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "The Boys Presents: Diabolical",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash Stormfront",
+      "The Boys prequel series"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623070,thumbsize-1189414,width-1280,height-720,resizemode-75/156623070.jpg",
+        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
+  },
+  "japtxy": {
+    "id": "japtxy",
+    "type": "news",
+    "headline": "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
+    "dek": "Director Siddharth Anand offers a brief two-word reply to fans waiting for a glimpse of the upcoming actioner starring Shah Rukh Khan.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Jaideep Ahlawat",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Saurabh Shukla",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Akshaye Oberoi",
+        "Luc Besson"
+      ],
+      "titles": [
+        "King",
+        "Tu Mil Jaaye",
+        "Daddy Cool",
+        "Ramayana",
+        "Dhurandhar 2",
+        "Leon: The Professional"
+      ]
+    },
+    "keywords": [
+      "King trailer",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623577,thumbsize-512545,width-1280,height-720,resizemode-75/156623577.jpg",
+        "caption": "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
+  },
   "cekn4h": {
     "id": "cekn4h",
     "type": "news",
@@ -112,6 +200,58 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 13:28:39 +0000"
+  },
+  "716slr": {
+    "id": "716slr",
+    "type": "news",
+    "headline": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+    "dek": "After facing a difficult theatrical run marred by an accidental online leak, Jason Statham's 95-minute action film Mutiny has officially climbed to the No. 1 spot on Starz.",
+    "entities": {
+      "people": [
+        "Jason Statham",
+        "Annabelle Wallis",
+        "Keanu Reeves",
+        "David Leitch",
+        "Guy Ritchie",
+        "Jean-François Richet",
+        "J.P. Davis",
+        "Lindsay Michel",
+        "Marc Butan"
+      ],
+      "titles": [
+        "Mutiny",
+        "The Beekeeper",
+        "A Working Man",
+        "John Wick",
+        "Die Hard",
+        "Michael",
+        "Furious 7",
+        "In the Grey",
+        "Unexpected Christmas",
+        "Splash City",
+        "A Richer Christmas",
+        "Oscar Shaw",
+        "Ted",
+        "Alarum",
+        "The Beekeeper 2",
+        "Jason Statham Stole My Bike",
+        "Viva La Madness"
+      ]
+    },
+    "keywords": [
+      "Mutiny film",
+      "Jason Statham Mutiny",
+      "Mutiny Starz streaming",
+      "The Beekeeper 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/mutiny_8fxeco-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:00:17 GMT"
   },
   "1l8kse8": {
     "id": "1l8kse8",
@@ -211,6 +351,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T12:51:46Z"
+  },
+  "1xy2zkl": {
+    "id": "1xy2zkl",
+    "type": "news",
+    "headline": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+    "dek": "Fans can expect a fresh look at the upcoming horror title during the upcoming awards showcase.",
+    "entities": {
+      "people": [
+        "Claire Redfield",
+        "Chris Redfield",
+        "Geoff Keighley"
+      ],
+      "titles": [
+        "Resident Evil: Code Veronica",
+        "Resident Evil Veronica",
+        "The Witcher 4"
+      ]
+    },
+    "keywords": [
+      "Resident Evil Code Veronica remake",
+      "The Game Awards Resident Evil",
+      "Resident Evil Veronica 2027",
+      "Claire Redfield Rockfort Island"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+        "caption": "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 12:27:10 +0000"
   },
   "1dmkmvy": {
     "id": "1dmkmvy",
@@ -4831,144 +5003,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 05 Dec 2026 11:38:00 +0000"
-  },
-  "rs5vgp": {
-    "id": "rs5vgp",
-    "type": "news",
-    "headline": "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
-    "dek": "A wave of high-profile Korean romance dramas featuring top-tier stars like Jun Ji Hyun, Lee Min Ho, and Song Joong Ki is slated for release in 2027.",
-    "entities": {
-      "people": [
-        "Jun Ji Hyun",
-        "Lee Min Ho",
-        "Song Joong Ki",
-        "Hwang In Yeop",
-        "Nam Ji Hyun",
-        "Nam Joo Hyuk",
-        "Han So Hee",
-        "Woo Do Hwan",
-        "Chae Soo Bin",
-        "Ji Chang Wook",
-        "Park Gyu Young",
-        "Park Ji Hyun",
-        "Shin Min Ah",
-        "Lee Jin Wook",
-        "Jung Hae In",
-        "Shin Se Kyung",
-        "Lee Jun Ho",
-        "Hong Hwa Yeon",
-        "Choi Woo Shik",
-        "Moon Ga Young",
-        "Hyeri",
-        "Na In Woo",
-        "Kim Hee Ae",
-        "Noh Sang Hyun"
-      ],
-      "titles": [
-        "Hearty Confession: 183Hz",
-        "Heartbeat",
-        "Love Bait",
-        "Human X Gumiho",
-        "Virtual Love",
-        "Love Cloud",
-        "Sumokgeum",
-        "Love Virus",
-        "Korea's Foreign Monster Embassy",
-        "Whale Star",
-        "Treat Her with Caution",
-        "Gold Digger"
-      ]
-    },
-    "keywords": [
-      "Jun Ji Hyun romance dramas 2027",
-      "Lee Min Ho Virtual Love",
-      "Song Joong Ki Love Cloud",
-      "Hearty Confession 183Hz cast"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/DyyeLq_2d.jpg",
-        "caption": "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 11:25:19 +0000"
-  },
-  "uxsvqj": {
-    "id": "uxsvqj",
-    "type": "news",
-    "headline": "Exploring the Greatest Six-Episode Miniseries Across Television History",
-    "dek": "A look into why six-episode limited series strike the perfect storytelling balance, featuring acclaimed international dramas and historical mysteries.",
-    "entities": {
-      "people": [
-        "Ryan Heffernan",
-        "Margaret Atwood",
-        "Sarah Gordon",
-        "Edward Holcroft"
-      ],
-      "titles": [
-        "Liebes Kind",
-        "Dear Child",
-        "Stateless",
-        "Alias Grace"
-      ]
-    },
-    "keywords": [
-      "Liebes Kind Dear Child Netflix",
-      "Stateless immigration detention series",
-      "Alias Grace Margaret Atwood adaptation",
-      "best six episode miniseries"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/the-little-drummer-girl-florence-pugh-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Exploring the Greatest Six-Episode Miniseries Across Television History",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 11:05:12 GMT"
-  },
-  "fjlya8": {
-    "id": "fjlya8",
-    "type": "news",
-    "headline": "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services",
-    "dek": "As the legendary espionage franchise prepares for a brand-new era under fresh creative leadership, the most recent installment makes its return to the streaming landscape.",
-    "entities": {
-      "people": [
-        "Rohan Naahar",
-        "Robert Pattinson",
-        "Denis Villeneuve",
-        "Barbara Broccoli",
-        "Michael G. Wilson",
-        "Cary Joji Fukunaga"
-      ],
-      "titles": [
-        "James Bond",
-        "Dune: Part Three",
-        "Avengers: Doomsday",
-        "Dr. No",
-        "Diamonds Are Forever",
-        "Live and Let Die",
-        "A View to a Kill",
-        "The Living Daylights",
-        "Licence to Kill",
-        "No Time to Die"
-      ]
-    },
-    "keywords": [
-      "James Bond Peacock streaming",
-      "Denis Villeneuve James Bond",
-      "Robert Pattinson James Bond",
-      "James Bond reboot Amazon MGM"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/05/d7f45f67-1310-4ba5-a5a2-21e70430a365.jpg?w=1200&amp;h=675&amp;fit=crop",
-        "caption": "The James Bond Film That Transformed 007 Forever Lands Back on Streaming Services",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 11:00:12 GMT"
   },
   "1tn5jls": {
     "id": "1tn5jls",
