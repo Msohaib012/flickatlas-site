@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T10:51:50Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 306,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bollywood Hungama India Entertainment Awards 2026: Operation Safed Sagar and Maa Behen win Best Series and Best Film, Ramayana wins its first award",
-      "MTV Roadies 21 Episode 16 Dailymotion: Who Won Immunity Task? Abhishek Malhan Upset With Bani",
-      "Gunmaaster G9 Box Office Collection Day 8: Surpasses Haq To Become Emraan Hashmi’s 2nd Highest-Grossing Film Post-COVID",
-      "Avengers: Secret Wars – Who Will Lead Marvel’s Biggest Crossover After The Events Of Doomsday?",
-      "Maatrubhumi Box Office Day 2 Advance Booking & Prediction: Salman Khan Starrer Stays Flat, Set For A Single-Digit Saturday",
-      "Mookuthi Amman 2 Movie Review Ft. Nayanthara: A 2,000-Year-Old Plot Meets 2000s-Style TV Serial Drama!",
-      "I Play Rocky North America Box Office: Biographical Drama Beats Wicker In Domestic Earnings",
-      "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026!",
-      "Godzilla Minus Zero Box Office: R-Rated Japanese Sequel Is Closing In On You Can See Everything’s Worldwide Haul",
-      "Ramayana Box Office: Completes 30 Days In Theaters – Here’s The Language-Wise Collection Breakdown In India!",
-      "Eetha Box Office Update: Shraddha Kapoor’s Film Eyes A Strong Saturday Jump After Positive Word Of Mouth",
-      "Dhurandhar returns to theatres: Both films re-release March 19",
-      "Mysskin reveals what Lokesh Kanagaraj told him after hearing his story",
-      "Donald Trump granted Billie Holiday a posthumous pardon recently",
-      "Atharvaa opens up about his wedding plans: 'It will happen naturally'",
-      "Karan Johar rules out Kabhi Khushi Kabhie Gham sequel possibility, says film’s legacy should remain untouched",
-      "Kajol reveals she sometimes can't see Shah Rukh Khan's expressions because of her blurry vision on Kon Honar Crorepati",
-      "As Eetha gives Maatrubhumi stiff competition, Shraddha Kapoor thanks fans for overwhelming response, calls audience 'god'",
-      "Internet hilariously reacts as Rupali Ganguly drops GenZ words in Anupamaa, angrily lectures about rizz and aura-farming",
-      "From Avengers to Sacred Jewel: Claudia Kim returns to Korean roots"
-     ],
-     "updated": [],
-     "count": 283,
-     "detail": "292 stories, 0 duplicates removed, 14 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T11:51:48Z",
     "run_id": "47516512887",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "202 stories, 0 duplicates removed, 1 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T10:52:38Z",
-    "run_id": "47511413160",
+    "run_at": "2026-12-06T08:51:12Z",
+    "run_id": "47629952996",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 200,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
-      "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026",
-      "Interactive Animated Feature 'Replica' Unveils First Trailer",
-      "Ranveer Singh and Aditya Dhar's 'Dhurandhar' Franchise Scheduled for Theatrical Re-Release"
+      "Mayan – Beyond The Shadows Box Office Day 3: Jayasurya Surpasses I, Nobody & Mollywood Times In Just 3 Days!",
+      "Spider-Man: Brand New Day Re-Release North America Box Office: Tom Holland’s Film Matches No Way Home & Nearly Catches Avengers: Endgame",
+      "Bhedh – Sach Ki Keemat Ending Explained: Who Killed Mukul & What Shocking Truth Does Inspector Anurag Discover About His Family?",
+      "Vrushakarma Box Office Collections: Naga Chaitanya starrer holds well on Day 2, collecting Rs 19.50 crore",
+      "Maatrubhumi Box Office Collections: Salman Khan starrer remains flat, brings total tally to Rs 13 crore",
+      "Eetha Box Office Collections: Shraddha Kapoor starrer sees growth, collects Rs. 15 crore in 2 days",
+      "'Mayan Chapter 2' officially announced after first film's success",
+      "Shekhar Kapur opens up about youth and their quarter-life crisis",
+      "Justice Bateman says Taylor Swift’s recent comment on women in leadership is 'baffling'",
+      "Actor John Leguizamo's epic journey filming 'The Odyssey'",
+      "Javed Akhtar says Gautam Gambhir ‘insulting’ Sunil Gavaskar ‘unacceptable’: ‘Apologise or resign’",
+      "No Bollywood, Madhuri Dixit-Dr Nene’s son Arin is building AI at Apple, Ryan has a Y Combinator-backed startup",
+      "Mimi Chakraborty reveals identity of husband, marine engineer Siddhartha; shares wedding pics",
+      "All 103 Episodes Of Prime Video's Sci-Fi Crime Masterpiece Are Perfect From Start To Finish",
+      "All 39 Episodes Of HBO's Best Show Since Game Of Thrones Deliver An Acting Masterclass",
+      "Ghar Ki Bahu Bani Sabki Umeed! ❤️ | Hina Chaudhary | Lagan Lagi",
+      "Aunty Kaha To Bura Maan Jaungi 😱 | Lagan Lagi",
+      "#MeraGhar Upcoming Episode 20 | #ZubabRana | #ShahrozSabzwari | #shorts",
+      "Ek Shart Hai😨 | Hina Chaudhary | Saad Qureshi | Lagan Lagi",
+      "Kuch Kehna Hai To Bol Do, Dil Mein Mat Rakho ❤️ | Lagan Lagi Ep 32"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 193,
+     "detail": "200 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T08:52:23Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+      "'Scandi-Style' Crime Drama Hailed 'Dark and Brooding' by Fans Streaming Now",
+      "Classic Michael Caine War Film The Eagle Has Landed Streams Free on ITVX",
+      "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T10:52:38Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 553,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 550, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 559, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T08:52:23Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": {
+     "candidates": 562,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 559, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T11:00:45Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "7kw8pq",
-      "1vse033",
-      "1wcjqxa",
-      "1c8xa1t",
-      "3p34xs",
-      "3xmmm",
-      "a3jeih",
-      "1nsgpyd"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2454,27 +2428,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:00:43Z",
-    "run_id": "47511413160",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T08:54:44Z",
+    "run_id": "47629952996",
     "status": "success",
     "checked": {
-     "candidates": 819,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 782 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2888,19 +2861,27 @@
      "detail": "+0 new rows, 6 updated rows, 785 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T08:54:42Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": {
+     "candidates": 825,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 7,
+     "detail": "+1 new rows, 6 updated rows, 785 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3137,32 +3118,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:00:45Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026",
-      "Interactive Animated Feature 'Replica' Unveils First Trailer",
-      "Ranveer Singh and Aditya Dhar's 'Dhurandhar' Franchise Scheduled for Theatrical Re-Release",
-      "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3693,19 +3661,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T08:54:43Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+      "'Scandi-Style' Crime Drama Hailed 'Dark and Brooding' by Fans Streaming Now",
+      "Classic Michael Caine War Film The Eagle Has Landed Streams Free on ITVX",
+      "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3981,19 +3962,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4314,31 +4295,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T10:52:38Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 283 still unprocessed; today by category: movies 8/6, tv_dramas 5/4, episodes 0/2, box_office 11/6, celebrities_events 7/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 2/3, awards 2/2, music_ost 0/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
-      "Eetha Box Office Day 1: Shraddha Kapoor Delivers 5th Biggest Female Opener Post-COVID In Bollywood, 2nd Highest For 2026",
-      "Interactive Animated Feature 'Replica' Unveils First Trailer",
-      "Ranveer Singh and Aditya Dhar's 'Dhurandhar' Franchise Scheduled for Theatrical Re-Release"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4839,26 +4808,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T08:52:22Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 193 still unprocessed; today by category: movies 7/6, tv_dramas 6/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 3/4, ott_streaming 3/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+      "'Scandi-Style' Crime Drama Hailed 'Dark and Brooding' by Fans Streaming Now",
+      "Classic Michael Caine War Film The Eagle Has Landed Streams Free on ITVX",
+      "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T10:53:55Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5165,24 +5139,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 373,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5522,24 +5491,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 23,
+     "count": 389,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5879,19 +5848,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 24,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6141,19 +6115,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6388,19 +6362,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6683,19 +6657,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6936,19 +6910,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7178,19 +7152,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7439,6 +7413,16 @@
     "category": "Trending News",
     "run_at": "2026-12-06T08:02:03Z",
     "run_id": "47624829941",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7983,16 +7967,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-05T11:52:45Z",
     "run_id": "47516512887",
     "status": "skipped",
@@ -8229,19 +8203,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T11:00:51Z",
-    "run_id": "47511413160",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8471,8 +8445,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T08:54:50Z",
+    "run_id": "47629952996",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-06T08:02:03Z"
+ "updated_at": "2026-12-06T08:54:50Z"
 }

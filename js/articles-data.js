@@ -351208,5 +351208,394 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T07:52:14Z"
+  },
+  "n70ykl": {
+    "id": "n70ykl",
+    "type": "news",
+    "headline": "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+    "dek": "Tom Holland's blockbuster film returns to theaters with fresh footage, securing an impressive opening-day collection during its North American re-release.",
+    "body": [
+      {
+        "h": "Re-Release Opening Day Performance",
+        "p": [
+          "The theatrical re-release of Spider-Man: Brand New Day has generated substantial ticket sales upon returning to cinema screens. Equipped with newly added footage connected to Avengers: Doomsday, the Marvel blockbuster managed to capture the attention of audiences once again.",
+          "According to Box Office Mojo reports, the feature secured the fourth position in the North American box office rankings. It successfully outperformed Hexed, a newer release currently running in its second frame."
+        ]
+      },
+      {
+        "h": "Box Office Collections and Metrics",
+        "p": [
+          "On its re-release opening day in North America, the movie collected a solid $1.8 million. This figure is particularly notable considering the film was distributed across a more limited count of 2,239 theaters throughout the region.",
+          "With this latest update, the cumulative domestic gross for the feature has reached $960.9 million, bringing it within striking distance of the coveted $1 billion milestone at the domestic box office."
+        ]
+      },
+      {
+        "h": "Comparisons with Past Re-Releases",
+        "p": [
+          "The opening day tally for Spider-Man: Brand New Day matches the re-release performance of Spider-Man: No Way Home, which also pulled in identical figures during its 2022 return despite playing across a wider count of 3,935 theaters.",
+          "Furthermore, the current numbers nearly match the re-release opening-day gross achieved by Avengers: Endgame back in 2019, when that film brought in $1.9 million with additional footage."
+        ]
+      },
+      {
+        "h": "Overall Box Office Standings",
+        "p": [
+          "Before this current theatrical return, the original box office run of the movie proved to be exceptionally lucrative. It currently stands as the biggest release of the year and the post-COVID era.",
+          "Domestically, the title holds the record as the all-time highest-grossing movie at the domestic box office, while also standing as the biggest solo superhero movie of all time both domestically and globally. On a worldwide scale, it ranks as the third-highest-grossing film of all time."
+        ]
+      },
+      {
+        "h": "Plot and Character Background",
+        "p": [
+          "The story centers around a forgotten Peter Parker, portrayed by Tom Holland, alongside Zendaya. The narrative follows the protagonist as he tries to navigate life independently as a full-time superhero.",
+          "As mounting pressures build up in his life, a dangerous transformation is triggered, ultimately bringing a powerful new enemy directly into his path during his solo endeavors."
+        ]
+      },
+      {
+        "h": "Global Totals and Re-Release Date",
+        "p": [
+          "The feature officially returned to theaters on December 4. Its current financial breakdown highlights a domestic total of $960.9 million, international earnings of $1.56 billion, and a grand worldwide total reaching $2.52 billion.",
+          "The addition of fresh content tied to future Marvel projects has successfully drawn both returning fans and new viewers back to the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spider-Man: Brand New Day returned to North American theaters with new footage on December 4, pulling in $1.8 million on its opening day. This performance matches previous re-release milestones and pushes the film closer to the $1 billion domestic cume."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: Brand New Day re-released in theaters on December 4, 2026",
+      "The film collected $1.8 million on its re-release opening day in North America",
+      "The movie was released in 2,239 theaters in North America",
+      "The domestic cume reached $960.9 million",
+      "International earnings stand at $1.56 billion",
+      "Worldwide total box office collection is $2.52 billion",
+      "Spider-Man: No Way Home made the same re-release opening amount in 2022 across 3,935 theaters",
+      "Avengers: Endgame grossed $1.9 million on its re-release opening day in 2019"
+    ],
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Zendaya",
+        "Destin Daniel Cretton"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Spider-Man: No Way Home",
+        "Avengers: Endgame",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day",
+      "Tom Holland",
+      "Spider-Man Brand New Day box office",
+      "Spider-Man Brand New Day re-release"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 06:59:54 +0000"
+  },
+  "1464r8f": {
+    "id": "1464r8f",
+    "type": "news",
+    "headline": "'Scandi-Style' Crime Drama Hailed 'Dark and Brooding' by Fans Streaming Now",
+    "dek": "A critically lauded BBC crime thriller set against atmospheric Welsh landscapes is winning new praise from viewers streaming the series.",
+    "body": [
+      {
+        "h": "Introduction to the Atmospheric Thriller",
+        "p": [
+          "A compelling British crime series set in Wales has captured the attention of streaming audiences, drawing comparisons to classic Scandinavian noir. Spanning three series originally broadcast from 2018 to 2022, the atmospheric production has earned a reputation among viewers as a genuine hidden gem of television.",
+          "The narrative unfolds against sweeping and panoramic backdrops of the Welsh countryside, establishing a moody and immersive visual tone that matches the gravity of its overarching storylines. Fans looking for high-quality investigative television have increasingly turned to the title as word-of-mouth recommendations continue to spread."
+        ]
+      },
+      {
+        "h": "Creative Minds Behind the Production",
+        "p": [
+          "The minds responsible for crafting this critically acclaimed drama are Mark Andrew and Ed Talfan. Previously recognized for their work on the renowned series Hinterland, the creative duo brought their distinct knack for atmospheric storytelling and regional texture to this project.",
+          "Their collaborative vision emphasizes deep psychological exploration over standard procedural formulas, allowing the production to stand out within the crowded landscape of contemporary television offerings."
+        ]
+      },
+      {
+        "h": "Characters and Investigative Leads",
+        "p": [
+          "At the narrative center of the programme are lead investigators DCI Cadi John, portrayed by Sian Reese-Williams, and DS Owen Vaughan, played by Siôn Alun Davies. Together, they navigate complex and unsettling cases within tight-knit local communities.",
+          "The performances delivered by the main cast have been widely commended for grounding the darker elements of the script in authentic human emotion, giving viewers relatable figures to follow through harrowing investigations."
+        ]
+      },
+      {
+        "h": "A Unique Approach to Crime Fiction",
+        "p": [
+          "Rather than adhering strictly to standard mystery tropes where the perpetrator's identity is concealed until the climax, the programme frequently reveals the culprits early in the proceedings. This narrative choice shifts the focus toward the complex psychological drivers and grim circumstances inspiring the offences.",
+          "Reviewers have noted that this approach provides exceptional depth, exploring how traditional mindsets clash with modern social values and how repressed human needs can manifest in destructive ways."
+        ]
+      },
+      {
+        "h": "Audience Reception and Critical Praise",
+        "p": [
+          "Viewers on platforms like IMDb have shared glowing assessments, describing the show as dark, brilliant, and thoughtful. One reviewer remarked that the production ranks among the greatest pieces of British television output, praising its handling of challenging subject matter.",
+          "Another fan highlighted the stellar casting and moody aesthetic, stressing that the series deserves far wider recognition and credit for the sensitive and tactful manner in which it approaches difficult themes."
+        ]
+      },
+      {
+        "h": "Language, Subtitles, and Accessibility",
+        "p": [
+          "Some viewers have commented on the prominent use of the Welsh language throughout the episodes, noting that the inclusion of well-crafted subtitles makes the viewing experience accessible and entirely worth the effort.",
+          "Supporters of the programme emphasize that the linguistic authenticity adds a vital layer of realism to the regional setting, enhancing the overall immersion for audiences tuning in from across Britain and beyond."
+        ]
+      },
+      {
+        "h": "Current Streaming Availability",
+        "p": [
+          "For enthusiasts eager to dive into the moody investigations, the complete run of the series is currently accessible for streaming on digital platforms including SkyGo and NowTV.",
+          "With multiple seasons available to binge, new audiences have ample opportunity to discover why this Welsh-set thriller continues to generate enthusiastic discussions online."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A critically acclaimed BBC crime drama created by Mark Andrew and Ed Talfan has captured audience attention across its three series broadcast from 2018 to 2022. Starring Sian Reese-Williams and Siôn Alun Davies, the atmospheric Welsh-set thriller is currently available to stream on SkyGo and NowTV."
+        ]
+      }
+    ],
+    "facts": [
+      "The series originally aired across three seasons from 2018 to 2022.",
+      "It was created by Mark Andrew and Ed Talfan.",
+      "The lead characters are DCI Cadi John and DS Owen Vaughan.",
+      "The roles of DCI Cadi John and DS Owen Vaughan are played by Sian Reese-Williams and Siôn Alun Davies respectively.",
+      "The drama is currently available to stream on SkyGo and NowTV."
+    ],
+    "entities": {
+      "people": [
+        "Emilia Randall",
+        "Mark Andrew",
+        "Ed Talfan",
+        "Sian Reese-Williams",
+        "Siôn Alun Davies"
+      ],
+      "titles": [
+        "Good Morning Britain",
+        "This Morning",
+        "Loose Women",
+        "EastEnders",
+        "Emmerdale",
+        "Coronation Street",
+        "Love Island",
+        "I'm A Celebrity",
+        "Strictly Come Dancing",
+        "Kate Middleton",
+        "Prince William",
+        "King Charles",
+        "Queen Camilla",
+        "Prince Harry",
+        "Meghan Markle",
+        "Prince George",
+        "Princess Charlotte",
+        "Prince Louis",
+        "Hinterland",
+        "Hidden"
+      ]
+    },
+    "keywords": [
+      "Hidden BBC crime drama",
+      "Mark Andrew Ed Talfan",
+      "Sian Reese-Williams Siôn Alun Davies",
+      "DCI Cadi John"
+    ],
+    "images": [],
+    "published": "Sun, 6 Dec 2026 07:00:00 +0000"
+  },
+  "1dxfvpz": {
+    "id": "1dxfvpz",
+    "type": "news",
+    "headline": "Classic Michael Caine War Film The Eagle Has Landed Streams Free on ITVX",
+    "dek": "Audience members and reviewers are praising the 1976 wartime drama as an underrated masterpiece, drawing attention to its stellar cast and thrilling plot available to stream at no charge.",
+    "body": [
+      {
+        "h": "A Free Streaming Option for Fans of Military Drama",
+        "p": [
+          "A well-known historical military feature has recently become available for audiences to view completely free of charge on the digital platform ITVX. Film enthusiasts searching for an engaging afternoon viewing option have quickly turned their attention toward this gripping cinematic entry.",
+          "Described by viewers as a rattling good adventure, the feature delivers a substantial dose of nostalgia alongside high-stakes tension, making it an ideal choice for both longtime fans of the genre and newcomers discovering it for the first time."
+        ]
+      },
+      {
+        "h": "An All-Star Cast Led by Cinema Icons",
+        "p": [
+          "The production benefits immensely from a powerhouse ensemble featuring legendary figures of the silver screen. The late, celebrated actor Michael Caine takes on a primary role alongside Hollywood heavyweights Donald Sutherland and Robert Duvall.",
+          "Rounding out this remarkable roster of talent are notable performers including Donald Pleasence, Jenny Agutter, Anthony Quayle, Jean Marsh, Treat Williams, and Larry Hagman, all of whom contribute to the picture's enduring appeal."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Source Material",
+        "p": [
+          "The film is brought to life under the direction of filmmaker John Sturges, working from a screenplay adapted by writer Tom Mankiewicz. The narrative itself serves as a cinematic translation of Jack Higgins' popular 1975 novel bearing the exact same name.",
+          "Through careful pacing and detailed execution, the creative team managed to translate the suspenseful beats of the original written text into a memorable cinematic experience that continues to resonate decades after its initial release."
+        ]
+      },
+      {
+        "h": "A Fictionalised Plot Rooted in World War II",
+        "p": [
+          "Set against the turbulent backdrop of the Second World War, the plot follows a daring and entirely fictionalised German military scheme. The primary objective of the mission is to infiltrate British territory and abduct Prime Minister Winston Churchill.",
+          "While initial preparations and tactical movements proceed according to plan, unexpected developments and unforeseen dramatic circumstances soon threaten to unravel the entire operation, plunging the characters into severe jeopardy."
+        ]
+      },
+      {
+        "h": "Critical Acclaim and Viewer Praise",
+        "p": [
+          "Audiences and critics alike have heaped considerable adulation on the picture, frequently describing it as an underrated gem within the war film category. Reviewers have highlighted its methodical pacing and narrative structure.",
+          "One critic noted that the story unfolds with meticulous patience, transitioning smoothly from compelling exposition into high-octane sequences filled with surprising twists and strategic reversals."
+        ]
+      },
+      {
+        "h": "Atmosphere, Setting, and Legacy",
+        "p": [
+          "Beyond its military strategy and suspense, admirers of the epic have pointed out its remarkable ability to recreate the authentic look and feel of 1940s wartime Britain. The inclusion of picturesque local settings adds an extra layer of visual charm.",
+          "Decades after reaching cinemas, the movie continues to secure its position in the roll-call of populist war features, maintaining a reputation as a masterclass in tension and cinematic craftsmanship."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 1976 wartime drama The Eagle Has Landed is currently available for viewers to stream free of charge on ITVX. Directed by John Sturges and starring Michael Caine, Donald Sutherland, and Robert Duvall, the film has earned renewed praise from audiences who consider it a masterclass in war cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "The film The Eagle Has Landed was released in 1976.",
+      "The movie is based on Jack Higgins' 1975 novel of the same title.",
+      "It is directed by John Sturges with a screenplay by Tom Mankiewicz.",
+      "The cast includes Michael Caine, Donald Sutherland, Robert Duvall, Donald Pleasence, Jenny Agutter, Anthony Quayle, Jean Marsh, Treat Williams, and Larry Hagman.",
+      "The film is currently streaming free on ITVX."
+    ],
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Donald Sutherland",
+        "Robert Duvall",
+        "John Sturges",
+        "Tom Mankiewicz",
+        "Jack Higgins",
+        "Donald Pleasence",
+        "Jenny Agutter",
+        "Anthony Quayle",
+        "Jean Marsh",
+        "Treat Williams",
+        "Larry Hagman",
+        "Winston Churchill"
+      ],
+      "titles": [
+        "The Eagle Has Landed"
+      ]
+    },
+    "keywords": [
+      "The Eagle Has Landed film",
+      "Michael Caine war movie",
+      "The Eagle Has Landed ITVX",
+      "Jack Higgins novel adaptation"
+    ],
+    "images": [],
+    "published": "Sun, 6 Dec 2026 07:00:00 +0000"
+  },
+  "zh0ql4": {
+    "id": "zh0ql4",
+    "type": "news",
+    "headline": "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes",
+    "dek": "Exploring the enduring legacy of a groundbreaking cyber thriller that predicted modern AI and mass surveillance long before its time.",
+    "body": [
+      {
+        "h": "The Enduring Appeal of a Sci-Fi Masterpiece",
+        "p": [
+          "Viewers looking for an engaging television experience on streaming can dive into a critically acclaimed cyber thriller that originally debuted on network television over a decade ago. Spanning five exceptional seasons, the production delivered a total of 103 episodes that maintain remarkable consistency from beginning to end.",
+          "With an impressive near-perfect 92% critical score on Rotten Tomatoes, the narrative has firmly established itself as a pinnacle of 21st-century television. Its combination of sharp writing and immersive pacing makes the entire run an effortless and addictive watch for modern audiences."
+        ]
+      },
+      {
+        "h": "Origins and Creative Minds",
+        "p": [
+          "Brought to life by creator Jonathan Nolan, the series blended multiple genres to create a signature emblem of prestige 2010s television. The creative vision was further shaped by showrunner Greg Plageman, ensuring the complex narrative maintained its momentum throughout its broadcast run.",
+          "The project benefited immensely from an elite main cast featuring Jim Caviezel, Michael Emerson, and Taraji P. Henderson. Their performances anchored a premise that was widely considered years ahead of its technological and thematic era."
+        ]
+      },
+      {
+        "h": "Introduction to John Reese and Harold Finch",
+        "p": [
+          "The story wastes no time diving into the action, introducing its protagonist, John Reese, in the opening minute. Played by Caviezel, John is first met as a down-and-out homeless man dealing with severe personal loss before displaying elite tactical training during a late-night subway altercation.",
+          "This incident puts him in the path of Harold Finch, portrayed by Emerson, a mysterious figure who operates a secret crime-fighting initiative. Finch offers the former CIA operative a chance at redemption by intervening in violent crimes before they happen on the streets of New York City."
+        ]
+      },
+      {
+        "h": "From Procedural Beginnings to Serialized Thrills",
+        "p": [
+          "In its early stages, the project relied on a case-of-the-week procedural framework that allowed viewers to easily follow individual missions aimed at stopping potential acts of terror. John operates as a covert field agent while adjusting to his new purpose.",
+          "As the narrative progresses past the initial run, the scope broadens significantly into a serialized format. Later installments tackle global conspiracies and complex struggles surrounding artificial intelligence, with seasons two through five each achieving a flawless 100% score on Rotten Tomatoes."
+        ]
+      },
+      {
+        "h": "Foreshadowing Real-World Surveillance",
+        "p": [
+          "One of the most notable elements of the show is its fictional creation known as The Machine, a secret government surveillance system utilizing public cameras and communications. This premise preceded major real-world disclosures regarding NSA surveillance documents by a couple of years.",
+          "The narrative balanced its noble crime-prevention goals with thoughtful examinations of legal and ethical boundaries. It raised questions about powerful technological systems falling into the wrong hands or being utilized for dangerous alternative motives."
+        ]
+      },
+      {
+        "h": "Relevance in Today's Tech Landscape",
+        "p": [
+          "As the storyline advanced through subsequent seasons, it introduced competing artificial intelligence networks that feel increasingly relevant to modern technological developments. Viewers are invited to reflect on how science fiction concepts have gradually transformed into plausible everyday realities.",
+          "Beyond its visionary premise, the production remains celebrated for its character arcs and high-stakes tension. It stands out as a rewarding option for both newcomers and returning fans discovering the catalog on Prime Video."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The acclaimed 103-episode series created by Jonathan Nolan continues to be highlighted as an exceptional sci-fi crime drama available for streaming. Featuring notable performances by Jim Caviezel and Michael Emerson, the show retains its high critical acclaim for exploring mass surveillance and artificial intelligence."
+        ]
+      }
+    ],
+    "facts": [
+      "The show features 103 episodes.",
+      "It originally premiered on CBS in 2011.",
+      "The series ran for five seasons.",
+      "It holds a 92% Rotten Tomatoes score overall, with seasons 2 through 5 earning 100% scores.",
+      "The project was created by Jonathan Nolan with Greg Plageman serving as showrunner.",
+      "The main cast includes Jim Caviezel, Michael Emerson, and Taraji P. Henderson."
+    ],
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "J.J. Abrams",
+        "Jonathan Nolan",
+        "Jim Caviezel",
+        "Michael Emerson",
+        "Taraji P. Henderson",
+        "Edward Snowden",
+        "Greg Plageman"
+      ],
+      "titles": [
+        "Person of Interest",
+        "Westworld",
+        "Heroes"
+      ]
+    },
+    "keywords": [
+      "Person of Interest Prime Video",
+      "Jonathan Nolan Person of Interest",
+      "Jim Caviezel John Reese",
+      "Michael Emerson Harold Finch"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jim-caviezel-as-john-reese-in-person-of-interest.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 07:31:19 GMT"
   }
 };

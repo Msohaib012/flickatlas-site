@@ -44,6 +44,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T07:52:14Z"
   },
+  "zh0ql4": {
+    "id": "zh0ql4",
+    "type": "news",
+    "headline": "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes",
+    "dek": "Exploring the enduring legacy of a groundbreaking cyber thriller that predicted modern AI and mass surveillance long before its time.",
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "J.J. Abrams",
+        "Jonathan Nolan",
+        "Jim Caviezel",
+        "Michael Emerson",
+        "Taraji P. Henderson",
+        "Edward Snowden",
+        "Greg Plageman"
+      ],
+      "titles": [
+        "Person of Interest",
+        "Westworld",
+        "Heroes"
+      ]
+    },
+    "keywords": [
+      "Person of Interest Prime Video",
+      "Jonathan Nolan Person of Interest",
+      "Jim Caviezel John Reese",
+      "Michael Emerson Harold Finch"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jim-caviezel-as-john-reese-in-person-of-interest.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's Sci-Fi Crime Masterpiece Continues to Captivate Audiences Across Its 103 Episodes",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 07:31:19 GMT"
+  },
   "1lk84yj": {
     "id": "1lk84yj",
     "type": "news",
@@ -187,6 +224,119 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 07:00:18 GMT"
+  },
+  "1464r8f": {
+    "id": "1464r8f",
+    "type": "news",
+    "headline": "'Scandi-Style' Crime Drama Hailed 'Dark and Brooding' by Fans Streaming Now",
+    "dek": "A critically lauded BBC crime thriller set against atmospheric Welsh landscapes is winning new praise from viewers streaming the series.",
+    "entities": {
+      "people": [
+        "Emilia Randall",
+        "Mark Andrew",
+        "Ed Talfan",
+        "Sian Reese-Williams",
+        "Siôn Alun Davies"
+      ],
+      "titles": [
+        "Good Morning Britain",
+        "This Morning",
+        "Loose Women",
+        "EastEnders",
+        "Emmerdale",
+        "Coronation Street",
+        "Love Island",
+        "I'm A Celebrity",
+        "Strictly Come Dancing",
+        "Kate Middleton",
+        "Prince William",
+        "King Charles",
+        "Queen Camilla",
+        "Prince Harry",
+        "Meghan Markle",
+        "Prince George",
+        "Princess Charlotte",
+        "Prince Louis",
+        "Hinterland",
+        "Hidden"
+      ]
+    },
+    "keywords": [
+      "Hidden BBC crime drama",
+      "Mark Andrew Ed Talfan",
+      "Sian Reese-Williams Siôn Alun Davies",
+      "DCI Cadi John"
+    ],
+    "images": [],
+    "published": "Sun, 6 Dec 2026 07:00:00 +0000"
+  },
+  "1dxfvpz": {
+    "id": "1dxfvpz",
+    "type": "news",
+    "headline": "Classic Michael Caine War Film The Eagle Has Landed Streams Free on ITVX",
+    "dek": "Audience members and reviewers are praising the 1976 wartime drama as an underrated masterpiece, drawing attention to its stellar cast and thrilling plot available to stream at no charge.",
+    "entities": {
+      "people": [
+        "Michael Caine",
+        "Donald Sutherland",
+        "Robert Duvall",
+        "John Sturges",
+        "Tom Mankiewicz",
+        "Jack Higgins",
+        "Donald Pleasence",
+        "Jenny Agutter",
+        "Anthony Quayle",
+        "Jean Marsh",
+        "Treat Williams",
+        "Larry Hagman",
+        "Winston Churchill"
+      ],
+      "titles": [
+        "The Eagle Has Landed"
+      ]
+    },
+    "keywords": [
+      "The Eagle Has Landed film",
+      "Michael Caine war movie",
+      "The Eagle Has Landed ITVX",
+      "Jack Higgins novel adaptation"
+    ],
+    "images": [],
+    "published": "Sun, 6 Dec 2026 07:00:00 +0000"
+  },
+  "n70ykl": {
+    "id": "n70ykl",
+    "type": "news",
+    "headline": "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+    "dek": "Tom Holland's blockbuster film returns to theaters with fresh footage, securing an impressive opening-day collection during its North American re-release.",
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Zendaya",
+        "Destin Daniel Cretton"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Spider-Man: No Way Home",
+        "Avengers: Endgame",
+        "Hexed"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day",
+      "Tom Holland",
+      "Spider-Man Brand New Day box office",
+      "Spider-Man Brand New Day re-release"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2017/08/Never-miss-an-update-new-02.png",
+        "caption": "Spider-Man: Brand New Day Re-Release Pulls In Strong Numbers At North American Box Office",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 06:59:54 +0000"
   },
   "1qmcjsj": {
     "id": "1qmcjsj",
@@ -4732,176 +4882,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T04:52:32Z"
-  },
-  "k74nk9": {
-    "id": "k74nk9",
-    "type": "news",
-    "headline": "Salman Khan's Maatrubhumi Release Inspires Unique Fan Festivities Across The Country",
-    "dek": "Devoted admirers of Salman Khan celebrated the theatrical release of his new Hindi-language war drama Maatrubhumi with extraordinary enthusiasm, featuring garland ceremonies, poster kisses, and energetic street dances.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Chitrangda Singh",
-        "Apoorva Lakhia",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Ankur Bhatia",
-        "Prashant Tamang",
-        "Shraddha Kapoor"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi: May War Rest in Peace",
-        "Battle of Galwan",
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi film",
-      "Salman Khan Maatrubhumi release",
-      "Maatrubhumi fans celebration",
-      "Salman Khan Chitrangda Singh movie"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156612000,thumbsize-284798,width-1280,height-720,resizemode-75/156612000.jpg",
-        "caption": "Salman Khan's Maatrubhumi Release Inspires Unique Fan Festivities Across The Country",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T04:52:32Z"
-  },
-  "1r8ooyr": {
-    "id": "1r8ooyr",
-    "type": "news",
-    "headline": "How Disney Plus Series Ms. Marvel Brought Intimacy Back to the Marvel Cinematic Universe",
-    "dek": "By shifting away from cosmic destruction and focusing on teenage life and cultural heritage, the six-episode miniseries revitalized character-driven storytelling within the franchise.",
-    "entities": {
-      "people": [
-        "Collier Jennings",
-        "Iman Vellani",
-        "Brie Larson",
-        "Sana",
-        "Kamran",
-        "Rish Shah",
-        "Najma",
-        "Nimra Bucha",
-        "Zoe Zimmer",
-        "Laurel Marsden",
-        "Tom Holland",
-        "Peter Parker",
-        "Bisha K. Ali",
-        "Monica Rambeau",
-        "Teyonah Parris",
-        "Adam Kubert"
-      ],
-      "titles": [
-        "X-Men",
-        "Ultraman",
-        "Avengers",
-        "Avengers: Endgame",
-        "Avengers: Doomsday",
-        "Ms. Marvel",
-        "Seeing Red",
-        "Time and Again",
-        "Spider-Man",
-        "Spider-Man: Brand New Day",
-        "The Fantastic Four: First Steps",
-        "WandaVision",
-        "The Marvels",
-        "Giant-Size X-Men #1",
-        "Marvel Zombies"
-      ]
-    },
-    "keywords": [
-      "Ms Marvel Disney plus series",
-      "Kamala Khan Iman Vellani",
-      "Bisha K Ali Ms Marvel",
-      "The Marvels Kamala Khan"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ms-marvel-yasmeen-fletcher.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "How Disney Plus Series Ms. Marvel Brought Intimacy Back to the Marvel Cinematic Universe",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 04:42:12 GMT"
-  },
-  "1htw97": {
-    "id": "1htw97",
-    "type": "news",
-    "headline": "Aakasamlo Oka Tara Box Office Collection Day 15: Dulquer Salmaan's Film Earns Rs 57 Lakh Amid New Releases",
-    "dek": "Dulquer Salmaan's Aakasamlo Oka Tara experiences a notable drop in collections on its fifteenth day following fresh competition in theatres.",
-    "entities": {
-      "people": [
-        "Dulquer Salmaan",
-        "Naga Chaitanya",
-        "Nithiin",
-        "Pavan Sadineni",
-        "Satvika Veeravalli",
-        "Shruti Haasan",
-        "Ruhani Sharma",
-        "Swasika",
-        "Murali Sharma",
-        "Gautham Vasudev Menon",
-        "Getup Srinu",
-        "Praveen",
-        "GV Prakash Kumar"
-      ],
-      "titles": [
-        "Aakasamlo Oka Tara",
-        "Vrushakarma",
-        "Alias Rukmini"
-      ]
-    },
-    "keywords": [
-      "Aakasamlo Oka Tara",
-      "Dulquer Salmaan film",
-      "Aakasamlo Oka Tara box office",
-      "Vrushakarma Alias Rukmini release"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136471087,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Aakasamlo Oka Tara Box Office Collection Day 15: Dulquer Salmaan's Film Earns Rs 57 Lakh Amid New Releases",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T10:10:21+05:30"
-  },
-  "1tphfcm": {
-    "id": "1tphfcm",
-    "type": "news",
-    "headline": "Jeff Fahey and Mena Suvari Feature in Trailer for Meta Horror Film Rough Draft",
-    "dek": "Uncork'd Entertainment drops the official trailer for the upcoming meta horror movie Rough Draft, starring Jeff Fahey and Mena Suvari, ahead of its digital release.",
-    "entities": {
-      "people": [
-        "Jeff Fahey",
-        "Mena Suvari",
-        "Michael Caissie",
-        "Lochlyn Munro",
-        "Siena Bjornerud",
-        "Amie Cranswick"
-      ],
-      "titles": [
-        "Rough Draft"
-      ]
-    },
-    "keywords": [
-      "Rough Draft film",
-      "Jeff Fahey Rough Draft",
-      "Mena Suvari Rough Draft",
-      "Michael Caissie horror movie"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/ROUGH-DRAFT-6-1.jpg",
-        "caption": "Jeff Fahey and Mena Suvari Feature in Trailer for Meta Horror Film Rough Draft",
-        "source": "Flickering Myth"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 04:00:42 +0000"
   },
   "1wcjqxa": {
     "id": "1wcjqxa",
