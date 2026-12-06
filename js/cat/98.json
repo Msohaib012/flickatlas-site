@@ -1,6 +1,6 @@
 {
  "bucket": "98",
- "count": 76,
+ "count": 77,
  "titles": {
   "movie:1061798": {
    "backdrop_path": "/gZDF8oChSplhdwTCjFR1SHwKw8s.jpg",
@@ -6833,6 +6833,161 @@
    "type": "movie",
    "vote_average": 6.87,
    "vote_count": 411
+  },
+  "movie:54898": {
+   "backdrop_path": "/jfDTQuovn57QIBvoGDom6FNQrkl.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Delphine",
+     "n": "Marie Rivière"
+    },
+    {
+     "c": "Françoise",
+     "n": "Rosette"
+    },
+    {
+     "c": "Béatrice",
+     "n": "Béatrice Romand"
+    },
+    {
+     "c": "Lena",
+     "n": "Carita Holmström"
+    },
+    {
+     "c": "Jacques",
+     "n": "Vincent Gauthier"
+    },
+    {
+     "c": "Edouard",
+     "n": "Eric Hamm"
+    },
+    {
+     "c": "Joel",
+     "n": "Joël Comarlot"
+    },
+    {
+     "c": "Delphine's friend",
+     "n": "Amira Chemakhi"
+    },
+    {
+     "c": "Pierrot",
+     "n": "Marc Vivas"
+    },
+    {
+     "c": "Manuella",
+     "n": "María Luisa García"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "15+",
+   "date_kind": "release",
+   "director": [
+    "Éric Rohmer"
+   ],
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "id": 54898,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "A lonely Parisian woman comes to terms with her isolation and anxieties during a long summer vacation.",
+   "popularity": 1.7018,
+   "poster_path": "/As5xYKGU9PfPgDVEcOohYO1b9Md.jpg",
+   "production_countries": [
+    "FR"
+   ],
+   "providers": [
+    {
+     "name": "Criterion Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-06",
+   "release_date": "1986-08-29",
+   "revenue": 0,
+   "runtime": 99,
+   "source": "catalogue",
+   "spoken_languages": [
+    "de",
+    "fr",
+    "en",
+    "es"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "The Green Ray",
+   "trailer": {
+    "key": "D7mPj2AkFfI",
+    "name": "The Green Ray / Le Rayon vert (1986) - Trailer (engli [...]",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.55,
+   "vote_count": 300
   },
   "movie:598": {
    "backdrop_path": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",

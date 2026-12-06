@@ -1,6 +1,6 @@
 {
  "bucket": "56",
- "count": 75,
+ "count": 76,
  "titles": {
   "movie:1010756": {
    "backdrop_path": "/AkzGC9vQbKMHGebetpjBF4bU4VS.jpg",
@@ -669,6 +669,110 @@
    "type": "movie",
    "vote_average": 5.663,
    "vote_count": 451
+  },
+  "movie:1140056": {
+   "backdrop_path": "/zgsxJpxiVaGpUFXKr6zujPWQvou.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Daniel Sauveur",
+     "n": "Raphaël Quenard"
+    },
+    {
+     "c": "Scania",
+     "n": "Igor Gotesman"
+    },
+    {
+     "c": "Virginie",
+     "n": "Agathe Rousselle"
+    },
+    {
+     "c": "Patrick Breuil",
+     "n": "Antoine Gouy"
+    },
+    {
+     "c": "Beatrice Breuil",
+     "n": "Nina Meurisse"
+    },
+    {
+     "c": "Brice Nougarolis",
+     "n": "Grégoire Colin"
+    },
+    {
+     "c": "Ange",
+     "n": "Youssef Hajdi"
+    },
+    {
+     "c": "Jose Kowalski",
+     "n": "Stéphan Wojtowicz"
+    },
+    {
+     "c": "Schumi",
+     "n": "Slimane Dazi"
+    },
+    {
+     "c": "Deborah",
+     "n": "Madeleine Baudot"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Jérémie Rozan"
+   ],
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "id": 1140056,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "Determined to even the scales and profit from his thankless job, a factory worker schemes to traffic luxury perfumes from under his employer's nose.",
+   "popularity": 1.4366,
+   "poster_path": "/yBnY6elyOlEk6bKfxEoaHFaqwai.jpg",
+   "production_countries": [
+    "FR"
+   ],
+   "providers": [
+    {
+     "name": "Netflix"
+    },
+    {
+     "name": "Netflix Standard with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "name": "Netflix",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-06",
+   "release_date": "2023-07-06",
+   "revenue": 0,
+   "runtime": 95,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Gold Brick",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 6.13,
+   "vote_count": 300
   },
   "movie:11456": {
    "backdrop_path": "/uKwQGbxSQ3VWfVRJWeZ7sNQlBJ5.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "55",
- "count": 92,
+ "count": 93,
  "titles": {
   "movie:1002155": {
    "backdrop_path": "/jLvNVWqyfvaMaYrOwtuVmNaGGXQ.jpg",
@@ -6875,6 +6875,161 @@
    "type": "movie",
    "vote_average": 6.1,
    "vote_count": 357
+  },
+  "movie:5055": {
+   "backdrop_path": "/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Maciek Chełmicki",
+     "n": "Zbigniew Cybulski"
+    },
+    {
+     "c": "Krystyna Rozbicka",
+     "n": "Ewa Krzyżewska"
+    },
+    {
+     "c": "Szczuka",
+     "n": "Wacław Zastrzeżynski"
+    },
+    {
+     "c": "Andrzej Kossecki",
+     "n": "Adam Pawlikowski"
+    },
+    {
+     "c": "Drewnowski",
+     "n": "Bogumił Kobiela"
+    },
+    {
+     "c": "Porter",
+     "n": "Jan Ciecierski"
+    },
+    {
+     "c": "Pieniążek",
+     "n": "Stanisław Milski"
+    },
+    {
+     "c": "Kotowicz",
+     "n": "Artur Młodnicki"
+    },
+    {
+     "c": "Staniewiczowa",
+     "n": "Halina Kwiatkowska"
+    },
+    {
+     "c": "Waga",
+     "n": "Ignacy Machowski"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "16",
+   "date_kind": "release",
+   "director": [
+    "Andrzej Wajda"
+   ],
+   "genres": [
+    "Drama",
+    "War",
+    "Romance"
+   ],
+   "id": 5055,
+   "industry": "world",
+   "origin_country": [
+    "PL"
+   ],
+   "original_language": "pl",
+   "overview": "A young academy soldier, Maciek Chelmicki, is ordered to shoot the secretary of the KW PPR. A coincidence causes him to kill someone else. Meeting face to face with his victim, he gets a shock. He faces the necessity of repeating the assassination.  He meets Krystyna, a girl working as a barmaid in the restaurant of the \"Monopol\" hotel. His affection for her makes him even more aware of the senselessness of killing at the end of the war. Loyalty to the oath he took, and thus the obligation to obey the order, tips the scales.",
+   "popularity": 1.7279,
+   "poster_path": "/nE8aqRvVnRQEqskiarnFhdJdk8g.jpg",
+   "production_countries": [
+    "PL"
+   ],
+   "providers": [
+    {
+     "name": "HBO Max Amazon Channel"
+    },
+    {
+     "name": "Criterion Channel"
+    },
+    {
+     "name": "HBO Max"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+     "name": "HBO Max Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+     "name": "Criterion Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+     "name": "HBO Max",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-06",
+   "release_date": "1958-10-03",
+   "revenue": 0,
+   "runtime": 103,
+   "source": "catalogue",
+   "spoken_languages": [
+    "pl"
+   ],
+   "status": "Released",
+   "tagline": "Touched with the fire and rebellion of a new generation of Polish film makers",
+   "title": "Ashes and Diamonds",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.408,
+   "vote_count": 300
   },
   "movie:5255": {
    "backdrop_path": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "38",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:10138": {
    "backdrop_path": "/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
@@ -5357,6 +5357,119 @@
    "type": "movie",
    "vote_average": 7.57,
    "vote_count": 8771
+  },
+  "movie:472338": {
+   "backdrop_path": "/zklU4lWkUag3wZDYpHpgkVHTdmt.jpg",
+   "budget": 400000,
+   "cast": [
+    {
+     "c": "Victor Crowley",
+     "n": "Kane Hodder"
+    },
+    {
+     "c": "Andrew",
+     "n": "Parry Shen"
+    },
+    {
+     "c": "Rose",
+     "n": "Laura Ortiz"
+    },
+    {
+     "c": "Dillon",
+     "n": "Dave Sheridan"
+    },
+    {
+     "c": "Chloe",
+     "n": "Katie Booth"
+    },
+    {
+     "c": "Sabrina",
+     "n": "Krystal Joy Brown"
+    },
+    {
+     "c": "Kathleen",
+     "n": "Felissa Rose"
+    },
+    {
+     "c": "Austin",
+     "n": "Brian Quinn"
+    },
+    {
+     "c": "Casey",
+     "n": "Tiffany Shepis"
+    },
+    {
+     "c": "Alex",
+     "n": "Chase Williamson"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Adam Green"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "id": 472338,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Ten years ago, over forty people were brutally torn to pieces in Louisiana’s Honey Island Swamp. Over the past decade, lone survivor Andrew’s claims that local legend Victor Crowley was responsible for the horrific massacre have been met with great controversy. But when a twist of fate puts him back at the scene of the tragedy, Crowley is mistakenly resurrected and Andrew must face the bloodthirsty ghost from his past.",
+   "popularity": 2.2053,
+   "poster_path": "/lcZtqUStEvS9y0bFZrO80oIUhJk.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Bloodstream"
+    },
+    {
+     "name": "Screambox Amazon Channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+     "name": "Bloodstream",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-06",
+   "release_date": "2017-09-12",
+   "revenue": 0,
+   "runtime": 83,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Return to his swamp.",
+   "title": "Victor Crowley",
+   "trailer": {
+    "key": "HAY1YKne0RQ",
+    "name": "Official Movie Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.638,
+   "vote_count": 300
   },
   "movie:484638": {
    "backdrop_path": "/u4PhTSMSvlE7dE45I7ktXlje2Ea.jpg",
