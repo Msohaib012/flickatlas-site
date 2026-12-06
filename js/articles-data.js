@@ -353159,5 +353159,436 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 16:29:46 +0530"
+  },
+  "1do5ewi": {
+    "id": "1do5ewi",
+    "type": "news",
+    "headline": "Celebrities Shine On The Red Carpet For Day 2 Of The 2026 Asia Artist Awards",
+    "dek": "Popular actors and musical acts stepped out in style for the second day of the Asia Artist Awards at Kaohsiung National Stadium.",
+    "body": [
+      {
+        "h": "The Second Day Kicks Off",
+        "p": [
+          "The second and final day of the 2026 Asia Artist Awards brought out a massive turnout of celebrated performers and television stars. Held at the Kaohsiung National Stadium, the high-profile ceremony drew immense attention from fans worldwide as its star-studded guest list gathered for the grand occasion.",
+          "Prior to the main event inside the venue, the participating artists and actors posed for photographers along the red carpet. The glamorous arrivals generated considerable online excitement as fashion choices and group appearances instantly circulated across global entertainment platforms."
+        ]
+      },
+      {
+        "h": "Star-Studded Attendee Lineup",
+        "p": [
+          "A wide variety of notable names from both the music and acting industries made their presence known on the red carpet. Among the prominent actors in attendance were Kim You Jung, Kim Jae Won, Kim Hye Yoon, Moon Sang Min, Park Ji Hoon, and Byeon Woo Seok.",
+          "Other recognized figures walking the path included Lee Da Hee, Lee Sang Yi, Lee Jong Won, Jang Da A, Heo Sung Tae, Hyeri, Yoon Kyung Ho, and Um Mun Suk. International participants such as Japanese actor Michieda Shunsuke also joined the lineup, adding further global appeal to the celebration."
+        ]
+      },
+      {
+        "h": "Music Acts And Groups",
+        "p": [
+          "Music groups formed a major portion of the celebrity roster for the second day of the festivities. Several members of the boy band ATEEZ, including Mingi, Seonghwa, and Wooyoung, arrived to represent their group.",
+          "Additional musical acts making an appearance included QWER, NEXZ, Dayoung, LNGSHOT, RESCENE, MEOVV, ALPHA DRIVE ONE, NMIXX, ITZY's Yuna and Chaeryeong, TXT, TWS, TUIDE, tripleS, CORTIS, CLOSE YOUR EYES, KiiiKiii, and TWICE member Tzuyu."
+        ]
+      },
+      {
+        "h": "Special Hosts And MCs",
+        "p": [
+          "Guiding the evening's proceedings as masters of ceremonies were a familiar trio of popular personalities. IVE member Jang Won Young, actor Ji Chang Wook, and ZEROBASEONE took on the hosting duties for the second day of the event.",
+          "Their involvement as MCs added an extra layer of anticipation for the ceremony, as the hosts helped transition between the various award presentations and musical performances lined up for the night."
+        ]
+      },
+      {
+        "h": "Venue And Schedule Details",
+        "p": [
+          "The multi-day celebration was structured across two distinct dates to accommodate its extensive roster of attendees. The 2026 Asia Artist Awards took place on December 5 and December 6.",
+          "Kaohsiung National Stadium served as the official host venue for the proceedings, providing a large-scale arena capable of managing the massive crowds and media presence required for such an international entertainment gathering."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Numerous actors and musical artists gathered on the red carpet for the second day of the 2026 Asia Artist Awards at Kaohsiung National Stadium. The event featured notable figures such as Jang Won Young, Ji Chang Wook, and various other celebrities ahead of the main December 6 ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2026 Asia Artist Awards took place on December 5 and 6, 2026.",
+      "The event was held at Kaohsiung National Stadium.",
+      "Jang Won Young, Ji Chang Wook, and ZEROBASEONE served as the MCs.",
+      "Attendees included Kim You Jung, Kim Jae Won, Kim Hye Yoon, Moon Sang Min, Park Ji Hoon, and Byeon Woo Seok."
+    ],
+    "entities": {
+      "people": [
+        "Kim You Jung",
+        "Kim Jae Won",
+        "Kim Hye Yoon",
+        "Moon Sang Min",
+        "Park Ji Hoon",
+        "Byeon Woo Seok",
+        "Lee Da Hee",
+        "Lee Sang Yi",
+        "Lee Jong Won",
+        "Jang Da A",
+        "Heo Sung Tae",
+        "Hyeri",
+        "Yoon Kyung Ho",
+        "Um Mun Suk",
+        "Michieda Shunsuke",
+        "Mingi",
+        "Seonghwa",
+        "Wooyoung",
+        "Yuna",
+        "Chaeryeong",
+        "Tzuyu",
+        "Jang Won Young",
+        "Ji Chang Wook"
+      ],
+      "titles": [
+        "Asia Artist Awards"
+      ]
+    },
+    "keywords": [
+      "2026 Asia Artist Awards",
+      "Jang Won Young Asia Artist Awards",
+      "Ji Chang Wook Asia Artist Awards",
+      "Kaohsiung National Stadium event"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/06195516/aaa-2026-1.png",
+        "caption": "Celebrities Shine On The Red Carpet For Day 2 Of The 2026 Asia Artist Awards",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:49:36 +0000"
+  },
+  "1cwb7cw": {
+    "id": "1cwb7cw",
+    "type": "news",
+    "headline": "Samantha Ruth Prabhu Offers a Tender Glimpse Into Motherhood With Newborn Son Dev",
+    "dek": "The acclaimed actress shared an adorable update about her 17-day-old son Dev, capturing hearts across social media with her candid reflections on motherhood.",
+    "body": [
+      {
+        "h": "Embracing a New Chapter",
+        "p": [
+          "Samantha Ruth Prabhu has once again delighted her followers by offering a warm and intimate look into her life as a new mother. The celebrated actress took to social media to share a special photograph featuring her newborn son, allowing fans to share in the quiet joy of her daily routine. Her heartfelt words accompanying the post quickly resonated with admirers who have closely followed her personal journey.",
+          "The newly shared picture captures a tender domestic moment with her baby boy, Dev. Dressed in a charming white animal-print onesie, the infant rests comfortably while the actress leans forward to affectionately kiss his back, keeping his face partially shielded from the camera lens to maintain his privacy during these early weeks."
+        ]
+      },
+      {
+        "h": "A Playful Caption and Musical Touch",
+        "p": [
+          "Accompanying the sweet photographic update, Samantha added a humorous and deeply affectionate caption that immediately grabbed attention. She remarked that after only seventeen days, the little one already had her in a chokehold, punctuating the statement with three white heart emojis to express her overflowing fondness.",
+          "To enhance the mood of the Instagram Story, the actress selected the track 'Little Miracles' by Seb Wery. The melodic background choice added a serene atmosphere to the post, perfectly complementing the theme of newborn wonder and the rapid way her child has become the absolute center of her world."
+        ]
+      },
+      {
+        "h": "Welcoming Baby Dev",
+        "p": [
+          "Samantha Ruth Prabhu and filmmaker Raj Nidimoru welcomed their baby boy, Dev Nidimoru, on November 19, 2026. The couple officially announced the joyous arrival the very next day, sharing a touching photograph that displayed their newborn's tiny fingers alongside a statement expressing that their hearts had never been happier.",
+          "The birth of their son arrived shortly before another major milestone for the couple. On December 1, Samantha marked her first wedding anniversary with Raj by posting an unseen monochrome photograph of her husband holding their baby, accompanied by a note of profound gratitude for the year they have shared together."
+        ]
+      },
+      {
+        "h": "Wedding Background and Nuptial Memories",
+        "p": [
+          "The couple's relationship history includes an intimate wedding ceremony held on December 1, 2025. The nuptials took place at the Linga Bhairavi Temple, situated within the Isha Yoga Centre in Coimbatore, surrounded by close loved ones and a serene spiritual environment.",
+          "Their transition from partners to parents has been heavily celebrated by fans, who have tracked the couple's journey from their quiet wedding vows to the recent arrival of baby Dev, witnessing a deeply personal transformation unfold across their public profiles."
+        ]
+      },
+      {
+        "h": "Postpartum Recovery and Reflections",
+        "p": [
+          "Beyond sharing joyful family updates, Samantha has recently opened up about her postpartum recovery process. The actress took the opportunity to remind women that every individual recovery journey is entirely unique, advocating for patience and self-care during the demanding postnatal phase.",
+          "Ahead of her delivery, the actress had thoughtfully announced a scheduled break from professional commitments to focus fully on her health and her upcoming role as a mother. This deliberate pause allowed her to transition smoothly into family life without immediate work pressures."
+        ]
+      },
+      {
+        "h": "Professional Milestones and Future Projects",
+        "p": [
+          "Prior to taking her well-deserved maternity leave, Samantha's most recent silver screen appearance was in the Telugu action film 'Maa Inti Bangaaram', which premiered in June 2026 and showcased her dynamic acting range in an intense role.",
+          "Looking ahead, the actress is expected to return to professional sets once her personal break concludes. Her upcoming professional roster includes rejoining the cast of the fantasy action series titled 'Rakt Brahmand: The Bloody Kingdom', a project spearheaded by Raj and DK."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress Samantha Ruth Prabhu shared a sweet social media update featuring her 17-day-old son Dev, whom she shares with filmmaker Raj Nidimoru. While balancing her postpartum recovery and enjoying time with her newborn, the actress continues to keep fans updated before her eventual return to upcoming projects like 'Rakt Brahmand: The Bloody Kingdom'."
+        ]
+      }
+    ],
+    "facts": [
+      "Samantha Ruth Prabhu and Raj Nidimoru welcomed son Dev Nidimoru on November 19, 2026.",
+      "The couple got married on December 1, 2025, at the Linga Bhairavi Temple at the Isha Yoga Centre in Coimbatore.",
+      "Samantha's last appearance was in the Telugu action film 'Maa Inti Bangaaram' in June 2026.",
+      "The social media post about 17-day-old Dev was shared on Sunday, December 6, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Samantha Ruth Prabhu",
+        "Raj Nidimoru",
+        "Dev Nidimoru",
+        "Seb Wery"
+      ],
+      "titles": [
+        "Maa Inti Bangaaram",
+        "Rakt Brahmand: The Bloody Kingdom",
+        "Little Miracles"
+      ]
+    },
+    "keywords": [
+      "Samantha Ruth Prabhu son Dev",
+      "Raj Nidimoru Dev Nidimoru",
+      "Maa Inti Bangaaram",
+      "Rakt Brahmand The Bloody Kingdom"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136498842,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Samantha Ruth Prabhu Offers a Tender Glimpse Into Motherhood With Newborn Son Dev",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T16:58:17+05:30"
+  },
+  "1dmkmvy": {
+    "id": "1dmkmvy",
+    "type": "news",
+    "headline": "Why NBC's Six-Season Fantasy Series Grimm Remains a Rewatchable Gem",
+    "dek": "An exploration of how the dark fairy-tale procedural Grimm maintained its quality across six seasons, avoiding the pitfalls of other major fantasy shows.",
+    "body": [
+      {
+        "h": "Introduction to a Consistent Fantasy World",
+        "p": [
+          "Television history is filled with ambitious fantasy projects that stumble as they progress, but NBC's supernatural police procedural Grimm managed a rare feat. Spanning six seasons, the series built a rich, engaging universe filled with clever humans, fascinating creatures, and a remarkably low number of lackluster installments. While no long-running television show achieves absolute perfection in every single chapter, this particular series maintained a high standard of storytelling from its exciting pilot right through to its emotional and satisfying finale.",
+          "Unlike other sprawling genre entries that suffer from notoriously low-rated episodes on public databases, Grimm largely avoided critical freefalls. Where prominent titles like Game of Thrones faced severe backlash for divisive endings, most episodes of this NBC drama scored impressive marks from viewers. Even the episodes considered less stellar by fans still managed to offer compelling character work and unsettling visual elements that kept audiences hooked."
+        ]
+      },
+      {
+        "h": "Premise and Core Mythology",
+        "p": [
+          "Premiering in October 2011, the show centered on detectives Nick Burkhardt and Hank Griffin, portrayed by David Giuntoli and Russell Hornsby. The narrative's primary twist established Nick as a Grimm, a lineage of hunters capable of seeing supernatural entities known as Wesen hiding in plain sight. This attention-grabbing premise could easily have lost momentum after a few seasons, but the blend of case-of-the-week crime solving with dark fairy-tale mythology ensured it remained an engaging binge-watch.",
+          "The series drew much of its strength from clever reinterpretations of classic fairy tales. The pilot episode offered a dark, memorable spin on Little Red Riding Hood as Nick investigated the abduction of a young girl wearing a red sweater. Subsequent outings similarly adapted traditional stories, such as incorporating a bear family dynamic based on Goldilocks and the Three Bears into the procedural format."
+        ]
+      },
+      {
+        "h": "Navigating Flaws in Lesser Episodes",
+        "p": [
+          "Even a remarkably consistent series encounters bumps along the way, and Grimm was no exception. Season 1, Episode 16, \"The Thing With Feathers,\" scored a 7.9 IMDb rating, making it a weaker outing despite its intriguing premise. The storyline followed Nick and his then-girlfriend Juliette, played by Bitsie Tulloch, taking a weekend getaway to a hotel where they encountered Seltenvogel Wesen possessing gold egg-like neck growths. Meanwhile, subplots involving Hank stalking Adalind, played by Claire Coffee, failed to move the overarching narrative forward meaningfully.",
+          "Another lower-rated chapter was Season 5, Episode 13, \"Silence of the Slams,\" holding a 7.3 IMDb score. Centered around a character named Benito, played by Danny Mora, who wielded powerful magical masks, the episode felt less memorable to fans. However, even during these slower stretches, watching the central detective duo investigate strange crimes and interact with the hidden Wesen community retained a baseline level of entertainment."
+        ]
+      },
+      {
+        "h": "Key Characters and Relationships",
+        "p": [
+          "Character dynamics played a monumental role in keeping the show grounded. Juliette remained an important focal point during the early seasons, especially regarding the tension caused by Nick hiding his Grimm identity from her as he attempted to maintain vulnerability in their romance. Though her character arc took controversial turns later on, her initial presence was vital to the emotional stakes.",
+          "Other supporting figures delivered memorable moments, such as in Season 5, Episode 3, \"Lost Boys,\" where children abducted Rosalee Calvert, played by Bree Turner, under the delusion that she was their mother. Rosalee's best moments typically stemmed from her sweet romance with Monroe, a Blutbad Wesen and close friend of Nick portrayed by Silas Weir Mitchell. These relationships ensured that the fantasy elements never overshadowed the human core of the narrative."
+        ]
+      },
+      {
+        "h": "Comparison With Other Genre Titles",
+        "p": [
+          "When stacked against contemporary fantasy television, Grimm stands out for how cleanly it concluded its run. Many popular series either lose their narrative way as seasons accumulate, such as later stretches of Netflix's The Witcher, or suffer cancellation before their tales reach a natural conclusion, like The Wheel of Time. By wrapping up its overarching mythology and character arcs across six definitive seasons, the show avoided the frustrating loose ends common to the genre.",
+          "The ability to blend procedural crime investigation with serialized supernatural mythology allowed viewers to enjoy standalone episodes or commit to a full marathon. Because the writers respected the internal logic of their world, the show maintained its identity without collapsing under the weight of convoluted lore changes or abrupt cancellations."
+        ]
+      },
+      {
+        "h": "Legacy and Conclusion",
+        "p": [
+          "Ultimately, the series carved out a distinct legacy in 21st-century fantasy television by treating its monster-of-the-week format and long-form character growth with equal care. Nick's journey to reconcile his family heritage with his personal moral code provided a clear thematic spine that endured for over a hundred episodes. For fans of dark fantasy and supernatural detective stories, it remains a thoroughly complete television experience.",
+          "The lasting appeal of the NBC drama lies in its refusal to overcomplicate its core formula while still providing genuine stakes for its ensemble. By delivering a proper ending where other shows stumbled or faded, the production proved that a genre television show could maintain quality from its opening episode to its final goodbye."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "NBC's fantasy series Grimm successfully ran for six seasons from October 2011 onward, starring David Giuntoli and Russell Hornsby as detectives navigating a world of supernatural Wesen. Despite occasional lower-rated episodes, the show maintained high critical and viewer approval through strong character relationships, fairy-tale adaptations, and a definitive conclusion that many other fantasy series fail to achieve."
+        ]
+      }
+    ],
+    "facts": [
+      "Grimm premiered in October 2011 on NBC.",
+      "The series ran for six seasons.",
+      "David Giuntoli stars as detective Nick Burkhardt.",
+      "Russell Hornsby stars as detective Hank Griffin.",
+      "Bitsie Tulloch plays Juliette.",
+      "Claire Coffee plays Adalind.",
+      "Danny Mora plays Benito in Season 5, Episode 13.",
+      "Bree Turner plays Rosalee Calvert.",
+      "Silas Weir Mitchell plays Monroe.",
+      "Season 1, Episode 16 is titled 'The Thing With Feathers' and has a 7.9 IMDb rating.",
+      "Season 5, Episode 13 is titled 'Silence of the Slams' and has a 7.3 IMDb rating.",
+      "Season 5, Episode 3 is titled 'Lost Boys'."
+    ],
+    "entities": {
+      "people": [
+        "Aya Tsintziras",
+        "David Giuntoli",
+        "Russell Hornsby",
+        "Bitsie Tulloch",
+        "Claire Coffee",
+        "Danny Mora",
+        "Bree Turner",
+        "Silas Weir Mitchell",
+        "Norberto Barba",
+        "Terrence O'Hara",
+        "Aaron Lipstadt",
+        "Eric Laneuville",
+        "Peter Werner",
+        "David Solomon",
+        "John Behring",
+        "Steven DePaul",
+        "Darnell Martin",
+        "Karen Gaviola",
+        "Omar Madha",
+        "Rob Bailey",
+        "Clark Mathis",
+        "David Straiton",
+        "Holly Dale",
+        "Tawnia McKiernan",
+        "Carlos Ávila",
+        "David Greenwalt",
+        "Hanelle M. Culpepper",
+        "John Gray",
+        "Lee Rose",
+        "Michael W. Watkins",
+        "Paul A. Kaufman",
+        "Allan Kroeker",
+        "Dan E. Fesman",
+        "Brenna Kouf",
+        "Richard Hatem",
+        "Jeff Miller",
+        "Naren Shankar",
+        "Sarah Goldfinger",
+        "Kyle McVey",
+        "Akela Cooper",
+        "Thania St. John",
+        "Catherine Butterfield",
+        "Jose Molina",
+        "Martin Weiss",
+        "Mary Page Keller",
+        "William Bigelow",
+        "Marc Gaffen",
+        "Todd Milliner",
+        "David Simkins",
+        "Nevin Densham",
+        "Jim Kouf",
+        "Stephen Carpenter"
+      ],
+      "titles": [
+        "Grimm",
+        "Goosebumps",
+        "Are You Afraid of the Dark?",
+        "Dawson's Creek",
+        "My So-Called Life",
+        "Game of Thrones",
+        "The Witcher",
+        "The Wheel of Time"
+      ]
+    },
+    "keywords": [
+      "Grimm NBC fantasy series",
+      "David Giuntoli Grimm show",
+      "Grimm IMDb episode ratings",
+      "Nick Burkhardt Wesen creatures"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/grimm.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why NBC's Six-Season Fantasy Series Grimm Remains a Rewatchable Gem",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 12:00:17 GMT"
+  },
+  "1u3bs1t": {
+    "id": "1u3bs1t",
+    "type": "news",
+    "headline": "Director R Balki Clarifies Stand After Rumors Surface About Rule Violations During Hampi Shoot",
+    "dek": "Filmmaker R Balki has firmly refuted claims that his upcoming Tamil directorial venture, tentatively titled Maami Rocks, broke preservation guidelines while filming at the historic UNESCO World Heritage site of Hampi.",
+    "body": [
+      {
+        "h": "The Controversy at Hampi",
+        "p": [
+          "Filmmaker R Balki has found his upcoming Tamil directorial debut caught in an unexpected controversy. Reports emerged alleging that the production team of his new movie had flouted preservation guidelines while filming portions of the project at the renowned UNESCO World Heritage site located in Hampi, Karnataka. These initial accusations suggested that the crew's presence in the Vijayanagara district might have compromised local heritage regulations."
+        ]
+      },
+      {
+        "h": "Director Refutes Allegations",
+        "p": [
+          "Addressing the rumors directly, R Balki has strongly denied any wrongdoing on the part of his crew. In a recent interview, the director emphasized that the production holds full authorization from the Archaeological Survey of India. He expressed confusion over where the allegations originated, noting that local authorities had not reported a single violation to the film unit."
+        ]
+      },
+      {
+        "h": "Official Permissions and Heritage Care",
+        "p": [
+          "The filmmaker underscored that the entire schedule at the historical landmark was executed with the cooperation and backing of the archaeological society. Balki stressed that protecting and respecting the ancient land remains a top priority for everyone involved in the production, questioning why anyone would purposely breach regulations when given such strong administrative support."
+        ]
+      },
+      {
+        "h": "Nature of the Alleged Breaches",
+        "p": [
+          "According to earlier reports, the production team was accused of various infractions, including climbing onto monument rooftops, digging pits near ancient structures, putting up screens in restricted areas, and making permanent modifications. However, the director maintained that these claims lack truth and that operations strictly adhered to permitted guidelines."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Reunions",
+        "p": [
+          "The forthcoming Tamil feature boasts a prominent cast featuring Vidya Balan and R Madhavan. This project marks a significant reunion, bringing Balan back together with Balki seventeen years after Paa, and reuniting her with Madhavan nearly two decades after they last shared the screen in Mani Ratnam's Guru alongside Abhishek Bachchan and Aishwarya Rai."
+        ]
+      },
+      {
+        "h": "Production Background and Music",
+        "p": [
+          "Before moving the final schedule to Hampi, the film underwent extensive shooting in Chennai. Backed by Jio Studios, the upcoming project features a soundtrack consisting of eight original compositions by veteran composer Ilaiyaraaja, with the theatrical release planned for 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director R Balki has denied claims that his upcoming 2027 Tamil film starring Vidya Balan and R Madhavan violated preservation rules during its shoot at Hampi. The filmmaker asserted that the production operates under full Archaeological Survey of India permissions with the complete support of local authorities."
+        ]
+      }
+    ],
+    "facts": [
+      "R Balki directed the 2027 Tamil film tentatively titled Maami Rocks.",
+      "The film stars Vidya Balan and R Madhavan.",
+      "The shoot took place at the UNESCO World Heritage site Hampi in Karnataka.",
+      "R Balki previously directed Vidya Balan in Paa in 2009.",
+      "Vidya Balan and R Madhavan previously starred together in Guru in 2007.",
+      "Ilaiyaraaja composed eight original tracks for the film.",
+      "The film is produced by Jio Studios and slated for a 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "R Balki",
+        "R Madhavan",
+        "Vidya Balan",
+        "Mani Ratnam",
+        "Abhishek Bachchan",
+        "Aishwarya Rai",
+        "Ilaiyaraaja",
+        "Sonal Pandya"
+      ],
+      "titles": [
+        "Maami Rocks",
+        "Paa",
+        "Guru",
+        "Ghoomer",
+        "Jailer 2",
+        "Nerkonda Paarvai"
+      ]
+    },
+    "keywords": [
+      "R Balki Hampi shoot",
+      "Maami Rocks film",
+      "Vidya Balan R Madhavan Tamil movie",
+      "R Balki Maami Rocks"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619045,thumbsize-1458562,width-1280,height-720,resizemode-75/156619045.jpg",
+        "caption": "Director R Balki Clarifies Stand After Rumors Surface About Rule Violations During Hampi Shoot",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T12:51:46Z"
   }
 };
