@@ -351960,5 +351960,417 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 08:00:18 GMT"
+  },
+  "ee2iwp": {
+    "id": "ee2iwp",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
+    "dek": "Prime Video has released the official trailer for Vought Rising, confirming a March 2027 premiere date for the 1950s-set murder mystery prequel to The Boys.",
+    "body": [
+      {
+        "h": "Trailer Release and Premiere Date",
+        "p": [
+          "Prime Video has officially unveiled the trailer for Vought Rising, generating considerable excitement among fans of the superhero universe. The premiere date was announced at CCXP Brazil, confirming that the new series will debut on March 3, 2027.",
+          "The streaming platform shared the two-minute promotional video online alongside an announcement declaring the arrival of a new era for superheroes. The upcoming show is set to stream exclusively on Prime Video."
+        ]
+      },
+      {
+        "h": "Setting the Stage in the 1950s",
+        "p": [
+          "Vought Rising serves as a prequel to the critically acclaimed series The Boys, transporting viewers back to the 1950s. The narrative functions as a murder mystery that delves into the early history of Vought International.",
+          "The plot explores the corporate origins and the foundational events that shaped the organization long before the timeline of the flagship show. It examines the secretive laboratories and early developments tied to the creation of superheroes."
+        ]
+      },
+      {
+        "h": "Cast and Central Characters",
+        "p": [
+          "Jensen Ackles and Aya Cash take centre stage in the prequel, reprising and expanding upon their roles from the broader franchise. Jensen Ackles portrays Soldier Boy, navigating his burgeoning powers and initial taste of fame.",
+          "Aya Cash stars as Stormfront, known during this era as Clara Vought, whose early schemes drive much of the plot. The narrative weaves their paths together through a complex web involving violence and Compound V."
+        ]
+      },
+      {
+        "h": "Expanding Supporting Cast",
+        "p": [
+          "Beyond the two leads, the series features an extensive ensemble cast filling out the 1950s landscape. Actors such as Mason Dye as Bombsight and Will Hochman as Torpedo join the roster.",
+          "The supporting lineup also includes KiKi Layne as Alice, Jorden Myrie as Kenneth, Nicolo Pasetti as Fredrick Vought, Elizabeth Posey as Private Angel, Brian J. Smith as Joe, and Ricky Staffieri as Gordy."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Production",
+        "p": [
+          "The creative team behind Vought Rising includes Paul Grellong, who serves as the showrunner and an executive producer. Additionally, lead actors Jensen Ackles and Aya Cash take on producing roles for the project.",
+          "The series is a collaborative effort backed by Sony Pictures Television and Amazon MGM Studios, in association with Kripke Enterprises, Point Grey Pictures, Original Film, and Grellong Production Supply."
+        ]
+      },
+      {
+        "h": "Franchise Context and Legacy",
+        "p": [
+          "Vought Rising builds upon the foundation laid by The Boys, an American superhero action-drama created by Eric Kripke based on comic books by Garth Ennis and Darick Robertson. The original series concluded with its fifth and final season.",
+          "While the flagship series concluded its run, the universe continues to expand through spin-offs that explore the darker, satirical elements of a world where superheroes abuse their celebrity status."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video released the official trailer for Vought Rising at CCXP Brazil, announcing a March 3, 2027 premiere date for the 1950s-set prequel to The Boys. The murder mystery series stars Jensen Ackles as Soldier Boy and Aya Cash as Stormfront, exploring the early corporate origins of Vought International and the substance Compound V."
+        ]
+      }
+    ],
+    "facts": [
+      "Prime Video released the Vought Rising trailer on December 6, 2026.",
+      "The series is scheduled to premiere on March 3, 2027.",
+      "The show is set in the 1950s.",
+      "Jensen Ackles stars as Soldier Boy and Aya Cash stars as Stormfront.",
+      "Paul Grellong is the showrunner and executive producer."
+    ],
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Eric Kripke",
+        "Garth Ennis",
+        "Darick Robertson",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Paul Grellong",
+        "Seth Rogen",
+        "Evan Goldberg",
+        "James Weaver",
+        "Neal H. Moritz",
+        "Pavun Shetty",
+        "Ori Marmur",
+        "Ken F. Levin",
+        "Jason Netter",
+        "Phil Sgriccia",
+        "Jim Barnes",
+        "Gabriel Garcia",
+        "Mark Winemaker",
+        "Michaela Starr",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys"
+      ]
+    },
+    "keywords": [
+      "Vought Rising trailer",
+      "Jensen Ackles Soldier Boy",
+      "Aya Cash Stormfront",
+      "The Boys prequel series"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/TE_S_1796539532849_mEY4_1796539538335_rebv_497ce22c-05f9-4d1c-be10-682278dd6356_4Hit.jpg",
+        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:32:55 +0530"
+  },
+  "1227nx": {
+    "id": "1227nx",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
+    "dek": "Salman Khan's Galwan Valley war drama Maatrubhumi struggles at the domestic box office, falling behind Shraddha Kapoor's Eetha and failing to surpass the opening day numbers of his past ten films.",
+    "body": [
+      {
+        "h": "Slow Start at the Indian Box Office",
+        "p": [
+          "The theatrical run of the Galwan Valley war drama Maatrubhumi: May War Rest in Peace has encountered a difficult reality check since opening in cinemas. Directed by Apoorva Lakhia and featuring a star-studded cast including Salman Khan, Chitrangada Singh, and Prashant Tamang, the movie debuted with an India net collection of 6.75 crore on its opening Friday.",
+          "Instead of picking up momentum heading into the weekend, the feature witnessed virtually negligible growth on its second day. Consequently, the production has struggled to clear even the 15 crore milestone across its first two days of theatrical exhibition in India."
+        ]
+      },
+      {
+        "h": "Second Day Collections and Occupancy",
+        "p": [
+          "On Saturday, December 5, 2026, marking the second day of its run, Maatrubhumi managed to bring in 7 crore net collection domestically. This represented a marginal 3.7 percent bump in earnings across 9,339 shows nationwide, accompanied by an overall audience occupancy rate of 18.65 percent.",
+          "While night screenings experienced a minor pickup in walk-ins, morning and afternoon slots remained sluggish, keeping the overall Saturday trajectory relatively flat. This brought the cumulative two-day India net total to 13.75 crore, which translates to a gross collection of 16.35 crore."
+        ]
+      },
+      {
+        "h": "The Clash With Eetha",
+        "p": [
+          "The ongoing weekend features a direct box office battle against Shraddha Kapoor's musical drama Eetha. While Salman Khan's project stagnated, its competitor surged forward on Day 2 with a collection of 9.75 crore, lifting its total India net to 15.90 crore.",
+          "As a result of this performance disparity, Eetha sits 2.15 crore ahead of Maatrubhumi. Industry tracking indicates that Salman Khan's vehicle is positioned to lose the broader weekend box office contest to Shraddha Kapoor's film."
+        ]
+      },
+      {
+        "h": "Comparison With Past Releases",
+        "p": [
+          "The 13.75 crore two-day haul of Maatrubhumi is placed into sharp contrast when evaluated against the historical performance of Salman Khan's previous theatrical outings. The project has fallen short of the standalone opening day figures of every single one of his last ten theatrical releases spanning from 2015 to 2026.",
+          "Even the lowest opening among those ten solo projects, Kisi Ka Bhai Kisi Ki Jaan, pulled in 15.81 crore on its very first day. That single-day figure alone outpaces the combined Friday and Saturday totals of Maatrubhumi by 2.06 crore."
+        ]
+      },
+      {
+        "h": "Historical Openings Record",
+        "p": [
+          "A review of the star's career highlights strong historical single-day openings over the past decade. Recent titles such as Sikandar in 2025 opened to 30.06 crore, while Tiger 3 in 2023 reached 44.5 crore on its first day.",
+          "Further back, major holiday and event releases established high benchmarks: Dabangg 3 collected 24.5 crore in 2019, Bharat achieved 42.3 crore in the same year, Race 3 brought in 29.17 crore in 2018, and Sultan set a strong standard with 36.54 crore in 2016."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's Maatrubhumi earned 7 crore on its second day for a two-day India net total of 13.75 crore, falling behind Shraddha Kapoor's Eetha in the weekend box office race. The film's earnings have also failed to match the opening day figures of the lead actor's last ten theatrical releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi opened with 6.75 crore India net on Friday.",
+      "Day 2 collection for Maatrubhumi was 7 crore net on Saturday, December 5, 2026.",
+      "Maatrubhumi two-day India net total is 13.75 crore, with 16.35 crore India gross.",
+      "Eetha earned 9.75 crore on Day 2, reaching 15.90 crore India net.",
+      "Sikandar (2025) opened to 30.06 crore.",
+      "Tiger 3 (2023) opened to 44.5 crore.",
+      "Kisi Ka Bhai Kisi Ki Jaan (2023) opened to 15.81 crore.",
+      "Dabangg 3 (2019) opened to 24.5 crore.",
+      "Bharat (2019) opened to 42.3 crore.",
+      "Race 3 (2018) opened to 29.17 crore.",
+      "Tiger Zinda Hai (2017) opened to 34.1 crore.",
+      "Tubelight (2017) opened to 21.15 crore.",
+      "Sultan (2016) opened to 36.54 crore.",
+      "Prem Ratan Dhan Payo (2015) opened to 40.35 crore."
+    ],
+    "entities": {
+      "people": [
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Prashant Tamang",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Sikandar",
+        "Tiger 3",
+        "Kisi Ka Bhai Kisi Ki Jaan",
+        "Dabangg 3",
+        "Bharat",
+        "Race 3",
+        "Tiger Zinda Hai",
+        "Tubelight",
+        "Sultan",
+        "Prem Ratan Dhan Payo"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi",
+      "Shraddha Kapoor Eetha",
+      "Maatrubhumi Day 2 collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/maatrubhumi-vs-eetha-box-office.jpg",
+        "caption": "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:14:07 +0000"
+  },
+  "9hs96b": {
+    "id": "9hs96b",
+    "type": "news",
+    "headline": "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
+    "dek": "The actress turned heads in Germany for the press tour stop, revealing her sentimental ink while wearing a striking sand-coloured leather creation.",
+    "body": [
+      {
+        "h": "Berlin Premiere Statement",
+        "p": [
+          "Zendaya captured the spotlight during the promotional tour stop in Germany on 5 December, stepping onto the red carpet in a striking sand-coloured leather gown crafted by Mugler. The dramatic outfit featured a spiky mullet hairstyle that added an extra layer of edge to her appearance.",
+          "The ensemble offered a distinct contrast between modest coverage and avant-garde daring. While one side presented a long sleeve, floor-length skirt, and high neckline, turning around revealed an asymmetrical design complete with a hip-high split and a sculptural side cutout."
+        ]
+      },
+      {
+        "h": "Revealing the Sentimental Ink",
+        "p": [
+          "The daring architectural cuts of the Mugler dress served a dual purpose by putting the star's personal ink on full display. Positioned underneath her armpit and along her side, a tiny lowercase 't' tattoo became visible to onlookers and photographers alike.",
+          "This subtle design marks a permanent tribute to her husband, Tom Holland. The shared body art represents a deeply personal connection between the high-profile couple, which she first debuted publicly at a major awards ceremony in January 2025."
+        ]
+      },
+      {
+        "h": "Origins of the Matching Tattoos",
+        "p": [
+          "The story behind the couple's ink dates back to November 2024, when Zendaya and Tom Holland visited the Boston Tattoo Company together. During that visit, they both committed to getting matching tattoos of each other's initials.",
+          "While the actress chose to place the lowercase 't' on her side, her husband opted for a lowercase 'z' inked directly on top of his ribcage. Tattoo artist Lily Jarnryd later shared that meeting the pair was a wonderful and fun experience."
+        ]
+      },
+      {
+        "h": "Public Debuts and Red Carpet History",
+        "p": [
+          "Following the studio visit in late 2024, the actress first showcased her side tattoo while wearing a sleeveless Louis Vuitton gown at the Golden Globes. The public caught another clear glimpse of the ink during the season three Los Angeles premiere of Euphoria in April 2026.",
+          "On that occasion, she wore a backless halter-neck gown that exposed her sides, continuing a pattern of selecting wardrobe pieces that subtly highlight the meaningful body art without drawing forced attention to it."
+        ]
+      },
+      {
+        "h": "A Busy Year for Private Spouses",
+        "p": [
+          "Zendaya and Tom Holland remain recognized as one of Hollywood's most private married couples, despite maintaining extremely demanding professional schedules. Their recent months have included quietly tying the knot and embarking on two separate worldwide press tours for their respective films, The Odyssey and Spider-Man: Brand New Day.",
+          "Balancing international stardom with a shared personal life requires strict boundaries. In a recent interview, the actress detailed a central rule they maintain while working, stating they never spend longer than three weeks apart from one another."
+        ]
+      },
+      {
+        "h": "Co-Star Support on the Press Tour",
+        "p": [
+          "The Berlin stop for the science fiction franchise continuation brought out a heavy-hitting ensemble cast. Zendaya was joined on the carpet by fellow co-stars Jason Momoa, Florence Pugh, Timothée Chalamet, and Anya Taylor-Joy.",
+          "The collective appearance in Germany marked another major milestone for the ongoing global promotion of the highly anticipated film, generating immense excitement among fans gathered outside the venue."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zendaya attended the Berlin premiere on 5 December wearing a Mugler leather gown that exposed her matching tattoo with Tom Holland. The couple originally got the initials inked in November 2024 before the actress debuted her side tattoo at subsequent high-profile red carpet events."
+        ]
+      }
+    ],
+    "facts": [
+      "Zendaya attended the Dune: Part Three premiere on 5 December 2026.",
+      "The premiere took place in Berlin, Germany.",
+      "Zendaya wore a sand-coloured leather gown by Mugler.",
+      "The actress has a tiny lowercase 't' tattoo on her side.",
+      "Tom Holland has a lowercase 'z' tattoo on top of his ribcage.",
+      "The couple got their matching tattoos in November 2024 at the Boston Tattoo Company.",
+      "Their tattoo artist was Lily Jarnryd.",
+      "Zendaya first debuted her ink at the Golden Globes in January 2025.",
+      "The tattoo was also displayed at the Euphoria season three Los Angeles premiere in April 2026."
+    ],
+    "entities": {
+      "people": [
+        "Zendaya",
+        "Tom Holland",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Timothée Chalamet",
+        "Anya Taylor-Joy",
+        "Lily Jarnryd"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Euphoria",
+        "The Odyssey",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Zendaya Tom Holland tattoo",
+      "Zendaya Dune Part Three premiere Berlin",
+      "Zendaya Mugler leather gown",
+      "Boston Tattoo Company Lily Jarnryd"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/0924b78b8356-gettyimages-2308462927.jpg",
+        "caption": "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:40:30 GMT"
+  },
+  "1i8sn35": {
+    "id": "1i8sn35",
+    "type": "news",
+    "headline": "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings",
+    "dek": "Director Kartik Dandu has revealed that artificial intelligence was utilized for select portions of 'Vrushakarma', with leading man Naga Chaitanya explaining how the clever production choice slashed visual effects expenses by millions.",
+    "body": [
+      {
+        "h": "Embracing Artificial Intelligence in Modern Cinema",
+        "p": [
+          "The intersection of filmmaking and emerging technology has reached a new milestone as the team behind the upcoming supernatural thriller 'Vrushakarma' confirms the integration of artificial intelligence into their production pipeline. Director Kartik Dandu openly acknowledged that select sequences within the movie were crafted using AI tools.",
+          "Rather than shying away from digital innovations, the creative team opted to lean into the future of cinema. This decision reflects a growing industry trend where computational tools assist filmmakers in realizing complex visual ideas that might otherwise remain constrained by traditional methods."
+        ]
+      },
+      {
+        "h": "Focusing on the Critical Interval Sequence",
+        "p": [
+          "While the computational generation was kept to specific portions of the runtime, its most prominent application occurred during a pivotal part of the narrative. Kartik Dandu highlighted that the interval sequence heavily featured AI-generated shots, serving as a primary testing ground for the technology.",
+          "By experimenting with these advanced digital capabilities during such a crucial juncture of the story, the director and his crew sought to evaluate how well artificial intelligence could handle high-stakes dramatic timing and intricate visual framing."
+        ]
+      },
+      {
+        "h": "Substantial Financial Relief for the Production",
+        "p": [
+          "Beyond artistic exploration, the choice to incorporate artificial intelligence brought immense practical relief to the production budget. Naga Chaitanya revealed that utilizing these advanced digital methods ultimately saved the project an estimated Rs 2 to 3 crore in visual effects costs.",
+          "In an era where mounting budgets can strain even major productions, shaving off millions of rupees through alternative digital solutions provides a clear financial advantage for producers navigating complex visual requirements."
+        ]
+      },
+      {
+        "h": "Saving Valuable Production Time",
+        "p": [
+          "Financial savings were only part of the equation, as time management proved equally crucial during the shoot. The traditional CGI pipeline often demands months of rendering and manual adjustments, which can stall a film's momentum and post-production schedule.",
+          "By delegating specific shots to AI generation, the crew managed to streamline their workflow significantly. This efficiency allowed the team to allocate their tight resources and attention toward refining the remaining sequences of the film."
+        ]
+      },
+      {
+        "h": "A Calculated Choice Rather Than a Gimmick",
+        "p": [
+          "Addressing any potential skepticism surrounding the use of emerging software, Naga Chaitanya emphasized that the decision was entirely calculated and practical. The actor noted that the team did not adopt the technology merely for the sake of novelty.",
+          "Instead, every deployment of the tool was evaluated based on the immediate resources and scheduling demands facing the cast and crew, ensuring that the technology served a genuine purpose in bringing the story to life."
+        ]
+      },
+      {
+        "h": "Integrating Into Everyday Workflows",
+        "p": [
+          "Director Kartik Dandu further defended the integration by pointing out how ubiquitous these digital tools have already become in daily routines. Drawing parallels to everyday communication, he noted how computational assistance is routinely utilized for tasks like grammar checks on mobile devices.",
+          "From this perspective, modern visual effects companies are already operating within a hybrid ecosystem where traditional computer graphics and machine intelligence work hand in hand to achieve desired cinematic results."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew Overview",
+        "p": [
+          "The supernatural thriller 'Vrushakarma' brings together an ensemble cast led by Naga Chaitanya alongside Meenakshi Chaudhary. The project also marks the Telugu film debut of Sparsh Shrivastava, widely recognized for his acclaimed work in 'Laapataa Ladies'.",
+          "Rounding out the principal cast are seasoned performer Jayaram and young child actor Kiara Khanna, establishing a diverse lineup for the much-discussed cinematic venture under the direction of Kartik Dandu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Kartik Dandu confirmed the use of AI-generated shots during the interval sequence of 'Vrushakarma', starring Naga Chaitanya and Sparsh Shrivastava. Naga Chaitanya noted that this approach saved the production Rs 2 to 3 crore in VFX expenses while optimizing available time and resources."
+        ]
+      }
+    ],
+    "facts": [
+      "Kartik Dandu directed Vrushakarma.",
+      "Naga Chaitanya stars in Vrushakarma.",
+      "Sparsh Shrivastava makes his Telugu debut in Vrushakarma.",
+      "The AI-generated shots saved Rs 2-3 crore in VFX costs.",
+      "AI was specifically used in the interval sequence.",
+      "Meenakshi Chaudhary, Jayaram, and Kiara Khanna are also in the cast."
+    ],
+    "entities": {
+      "people": [
+        "Kartik Dandu",
+        "Naga Chaitanya",
+        "Sparsh Shrivastava",
+        "Meenakshi Chaudhary",
+        "Jayaram",
+        "Kiara Khanna"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Laapataa Ladies"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma film",
+      "Kartik Dandu Vrushakarma",
+      "Naga Chaitanya Vrushakarma",
+      "Vrushakarma AI shots"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136497753,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T15:51:38+05:30"
   }
 };

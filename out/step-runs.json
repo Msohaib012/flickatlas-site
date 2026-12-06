@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T12:30:18Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 397,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "dhurandhar and dhurandhar the revenge to return to theatres as a double bill 87562.html",
-      "my dear sister arulnithi and mamta mohandas film gets a release date 87561.html",
-      "rishikanth warns against impersonators after modha rathri and dorothy success 87560.html",
-      "heres why ranveer singhs dhurandhar became a roaring success 87528.html",
-      "akshara singh eetha bollywood debut with shraddha kapoor gets emotional says shukriya box office collection tmovb 2714887 2026 12 05",
-      "madhuri dixit 21 year old son enters silicon valley ai startup actress emotional proud mother tmovb 2715001 2026 12 05",
-      "salman khan maatrubhumi co star heera sohal chandigarh model actress honey singh photo tmovb 2714091 2026 12 05",
-      "dhurandhar completes one year how it changed bollywood indian cinema ranveer singh career akshaye khanna stardom aditya dhar tmovj dskc 2714988 2026 12 05",
-      "divya dutta no lost faith in marriage kids living lavish life alone bought two home worth crore inside photos tmovb dskc 2714789 2026 12 05",
-      "sooraj barjatya says salman khan is lonely emotional previous relationship aishwarya rai katrina kaif tmovj dskc 2714209 2026 12 05",
-      "shikhar dhawan 41st birthday celebration gets romantic with irish wife liplock kissing photos viral tmovf 2714883 2026 12 05",
-      "adnaan shaikh asked if he will marry three more times wife changed religion converted to islam tmovh 2714225 2026 12 05",
-      "divyanka tripathi twins miscarriage troubled to conceive welcomed 2 baby soys husband vivek dahiya emotional tmovf 2714762 2026 12 05",
-      "kashmera shah on 13 failed ivfs struggled for motherhood twin boys krushna abhishek open for child adoption tmovh 2714486 2026 12 05",
-      "sara khan interfaith second marriage krish pathak ramayan sunil lehri son hindu muslim wedding trolling tmovf 2714959 2026 12 05",
-      "mahi vij jay bhanushali 3 kids parents 14 year marriage ends to get married second time tmovf dskc 2714831 2026 12 05",
-      "congress leaders offer support to rohit pawar to join anti bjp coalition in maharashtra ytvd 2714735 2026 12 05",
-      "back shot nahi lena salman khan teases paparazzi at maatrubhumi special screening article 156615220",
-      "diljit dosanjhs lucknow concert under child protection scanner alcohol songs bullet belt flagged article 156618226",
-      "eetha ending explained what happens to shraddha kapoor in vithabai narayangaonkar biopic article 156617360"
-     ],
-     "updated": [],
-     "count": 265,
-     "detail": "273 stories, 7 duplicates removed, 124 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T12:51:06Z",
     "run_id": "47521784094",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "235 stories, 1 duplicates removed, 10 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T12:30:53Z",
-    "run_id": "47519893986",
+    "run_at": "2026-12-06T10:51:53Z",
+    "run_id": "47640587919",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 187,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Odyssey Dominates 2027 Critics Choice Nominations With Record-Breaking Haul",
-      "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
-      "Karan Johar and Malaika Arora-Associated Restaurants Face Temporary Shutdown by Maharashtra FDA",
-      "Art Basel Hosts Its Second-Annual Awards Ceremony in Miami Beach"
+      "Scene Box Office: Suriya Starrer Completes A Month In Theaters – Here’s Its Budget, Collection & Verdict",
+      "Maatrubhumi Box Office Day 2: Salman Khan Loses 2-Day Battle To Shraddha Kapoor’s Eetha – Fails To Cross Even The Opening Days Of Bhai’s Last 10 Films!",
+      "Pride And Prejudice Ending Explained: Do Elizabeth & Darcy Get Married & What Happens To The Bennet Sisters?",
+      "‘Vrushakarma’ director Kartik Dandu confirms AI use in Naga Chaitanya starrer",
+      "When Anirudh’s father revealed how the 'Jailer 2' composer trained himself",
+      "Tanushree Dutta warns of legal action over sabotage claims",
+      "Vought Rising trailer: Jensen Ackles's Soldier Boy, Aya Cash's Stormfront take centre stage in The Boys prequel; series to release in March 2027",
+      "Sooraj Barjatya says he hasn't asked Salman Khan to play a cameo in his films because he is ‘too precious’ to him",
+      "Comedian Haarsh Limbachiyaa thanks fans for praising his lyrics in Malang title song",
+      "‘John Wick’ Meets ‘RRR’ in the Action-Packed Crime Thriller Officially Taking Over Streaming",
+      "Mel Gibson’s Survival Thriller Officially Becomes a Streaming Juggernaut",
+      "Alan Ritchson’s ‘Reacher’ Officially Dethroned as Prime Video’s Biggest Series of 2026",
+      "The Legend Of Zelda: Hero Of Time Is The Perfect 40th Anniversary Release",
+      "Xbox Game Pass Adds Another Day-One Game For Free On December 9",
+      "Tum Bare Afsar ho Mera Bag Uthaoge 🥹 | Rutba | ARY Digital Drama",
+      "Tum yahan se chali jao 🥺 #darenijaat #shorts",
+      "Jab Pyar Sacha Ho To Darna Kaisa? | Mera Ghar",
+      "Ab inkar nahi karungi #meraghar #shorts",
+      "Rutba | BEST SCENE | Mehwish Hayat | Talha Chahour | Hiba Bukhari | ARY Digital Drama",
+      "Shaadi Ki Baat Pakki Ho Gayi | Mera Ghar"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 178,
+     "detail": "179 stories, 0 duplicates removed, 8 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:52:51Z",
+    "run_id": "47640587919",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
+      "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
+      "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
+      "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T12:30:53Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 553,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 550, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,35 +1901,27 @@
      "detail": "now 559, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T10:52:51Z",
+    "run_id": "47640587919",
+    "status": "success",
+    "checked": {
+     "candidates": 562,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 559, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T12:44:05Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "kr0128",
-      "7kw8pq",
-      "1y9at17",
-      "otn6ag",
-      "3p34xs",
-      "3xmmm",
-      "a3jeih",
-      "1nsgpyd"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2443,27 +2417,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T12:44:02Z",
-    "run_id": "47519893986",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T10:52:53Z",
+    "run_id": "47640587919",
     "status": "success",
     "checked": {
-     "candidates": 820,
-     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 7,
-     "detail": "+1 new rows, 6 updated rows, 782 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2877,19 +2850,27 @@
      "detail": "+0 new rows, 6 updated rows, 786 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:52:51Z",
+    "run_id": "47640587919",
+    "status": "success",
+    "checked": {
+     "candidates": 825,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 6,
+     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3126,32 +3107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T12:44:04Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Odyssey Dominates 2027 Critics Choice Nominations With Record-Breaking Haul",
-      "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
-      "Karan Johar and Malaika Arora-Associated Restaurants Face Temporary Shutdown by Maharashtra FDA",
-      "Art Basel Hosts Its Second-Annual Awards Ceremony in Miami Beach"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3682,19 +3650,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:52:53Z",
+    "run_id": "47640587919",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
+      "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
+      "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
+      "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3970,19 +3951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4303,31 +4284,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T12:30:52Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 265 still unprocessed; today by category: movies 10/6, tv_dramas 7/4, episodes 0/2, box_office 11/6, celebrities_events 9/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 2/3, awards 3/2, music_ost 0/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "The Odyssey Dominates 2027 Critics Choice Nominations With Record-Breaking Haul",
-      "Jun Ji Hyun, Lee Min Ho, and Song Joong Ki to Lead Massive 2027 K-Drama Romance Wave",
-      "Karan Johar and Malaika Arora-Associated Restaurants Face Temporary Shutdown by Maharashtra FDA",
-      "Art Basel Hosts Its Second-Annual Awards Ceremony in Miami Beach"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4828,26 +4797,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:52:50Z",
+    "run_id": "47640587919",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 178 still unprocessed; today by category: movies 8/6, tv_dramas 6/4, episodes 0/2, box_office 10/6, celebrities_events 9/5, upcoming_releases 3/4, ott_streaming 5/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
+      "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
+      "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
+      "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T12:32:14Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5154,24 +5128,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 440,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5511,24 +5480,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 412,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5868,24 +5837,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 74,
+     "count": 22,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6130,19 +6099,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6377,19 +6346,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6672,19 +6641,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6925,19 +6894,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7167,19 +7136,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7428,6 +7397,16 @@
     "category": "Trending News",
     "run_at": "2026-12-06T10:06:07Z",
     "run_id": "47635244392",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7972,16 +7951,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-05T12:51:48Z",
     "run_id": "47521784094",
     "status": "skipped",
@@ -8218,19 +8187,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T12:44:16Z",
-    "run_id": "47519893986",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8460,8 +8429,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T10:53:01Z",
+    "run_id": "47640587919",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-06T10:06:07Z"
+ "updated_at": "2026-12-06T10:53:01Z"
 }
