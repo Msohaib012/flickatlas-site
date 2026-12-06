@@ -356582,5 +356582,433 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 17:32:58 +0000"
+  },
+  "flehs6": {
+    "id": "flehs6",
+    "type": "news",
+    "headline": "Eetha Day 4 Box Office Collection: Early Trends And Earnings Update",
+    "dek": "An in-depth look at the box office performance, occupancy rates, and earnings trajectory of Eetha through its opening weekend.",
+    "body": [
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The theatrical run of Eetha has drawn considerable attention from trade analysts tracking its daily financial trajectory across domestic cinemas. As the film progresses through its initial slate of screenings, tracking agencies have closely monitored the progression of ticket sales from its opening day onward.",
+          "Early estimates indicate that the feature has steadily built momentum during its first operational weekend, moving past its initial Friday markers into higher figures by the close of the weekend."
+        ]
+      },
+      {
+        "h": "Day-Wise Earnings Breakdown",
+        "p": [
+          "On its first day in theaters, the movie pulled in 6 crore rupees net domestically. This foundational earnings set the stage for subsequent growth as word of mouth spread among audiences.",
+          "The financial momentum improved significantly on the second day, generating 9.25 crore rupees net. By the third day, estimates placed the daily collection even higher at 12.25 crore rupees net, marking a strong upward curve for the weekend."
+        ]
+      },
+      {
+        "h": "Total Collection Estimates",
+        "p": [
+          "Combining the figures from the initial days of its release, the cumulative domestic net collection stands at an estimated 27.5 crore rupees.",
+          "In terms of overall domestic movement, the gross collection figures reach approximately 32.45 crore rupees, reflecting standard tax and distribution adjustments applied to the net totals."
+        ]
+      },
+      {
+        "h": "Occupancy Rate Analysis",
+        "p": [
+          "Audience turnout showed distinct patterns across different showtimes throughout the opening weekend. On the first day, theater attendance registered at 9 to 10 percent in morning shows, rising to 13 to 15 percent in the afternoon, and reaching 25 percent at night, averaging an overall 16.17 percent.",
+          "The second day saw improved engagement with morning occupancy at 10 to 12 percent, afternoon slots climbing to 23 to 25 percent, and night screenings hitting 31 to 33 percent, resulting in an overall 22.33 percent attendance rate."
+        ]
+      },
+      {
+        "h": "Peak Weekend Turnout",
+        "p": [
+          "By the third day, theater occupancy experienced a marked increase across all major time slots. Morning shows recorded 15 to 20 percent attendance, while afternoon screenings jumped to 35 to 40 percent.",
+          "Night shows on the third day maintained steady viewer interest with 30 to 35 percent occupancy, culminating in an overall average of 29.17 percent for the day."
+        ]
+      },
+      {
+        "h": "Fourth Day Status And Projections",
+        "p": [
+          "As the theatrical run enters its fourth day, specific tracking numbers and occupancy percentages remain to be updated pending final industry reports. Initial collection figures for this fourth day are currently awaiting official tabulation.",
+          "Trade trackers continue to observe theater counts and audience flow to determine how the title will perform during the transition from weekend audiences to weekday footfall."
+        ]
+      },
+      {
+        "h": "Broader Market Reach",
+        "p": [
+          "While domestic figures provide a clear picture of the film's standing within local circuits, international and overseas numbers remain unlisted in current tracking reports.",
+          "Similarly, worldwide cumulative data and the final commercial verdict for the release are scheduled to be updated as the theatrical run progresses further."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Eetha has accumulated an estimated domestic net collection of 27.5 crore rupees and a gross collection of 32.45 crore rupees across its opening days up to December 07, 2026. Theater occupancy showed consistent growth from day one through day three, while day four figures and final verdicts remain to be updated."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha collected 6 crore rupees net on Day 1.",
+      "Eetha collected 9.25 crore rupees net on Day 2.",
+      "Eetha collected 12.25 crore rupees net on Day 3.",
+      "Total domestic net collection stands at 27.5 crore rupees.",
+      "Total domestic gross collection stands at 32.45 crore rupees.",
+      "The report was published on December 07, 2026 by Ankur Baruah."
+    ],
+    "entities": {
+      "people": [
+        "Ankur Baruah"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Eetha Day 4 collection",
+      "Eetha earnings",
+      "Eetha occupancy report"
+    ],
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipYDjX9t0Af1oA0oU05HfSrrpkdI9l4ma166henLS7yAjSW3xTAn5VPACsV77tFMuf-5Kj2K2oMpZKCL4q2PpToT2xaBqk22f2qo1wqvgZPamO4B_I05xF5MAbREiEYxnrIj8DXOvFgtPxJiQhm_c2qCbP8NvnBFJEYcpCL5NsT4E6lKoUgq-stxWngP0/w1600/Eetha-day-4-box-office-collection.jpg",
+        "caption": "Eetha Day 4 Box Office Collection: Early Trends And Earnings Update",
+        "source": "AddaToday"
+      }
+    ],
+    "published": "2026-12-07T02:11:50.909+05:30"
+  },
+  "4228ih": {
+    "id": "4228ih",
+    "type": "news",
+    "headline": "Netflix Unveils First Looks at Antarctic Romance Film Shiver",
+    "dek": "Starring Olivia De Jonge and Xavier Samuel, the groundbreaking Australian feature marks the first narrative film shot on location on the frozen continent.",
+    "body": [
+      {
+        "h": "First Looks and Release Window",
+        "p": [
+          "Netflix has officially revealed initial imagery from Shiver, an upcoming romantic drama set against the stark backdrop of Antarctica. The streaming platform plans to launch the feature globally next year, adding to its growing catalogue of Australian productions.",
+          "Amanda Duthie, content director for Australia and New Zealand at Netflix, praised the extraordinary lengths the production team went to in capturing the unique environment. She emphasized the pride the company feels in bringing such an ambitious project to its subscribers."
+        ]
+      },
+      {
+        "h": "Pioneering Antarctic Production",
+        "p": [
+          "What sets Shiver apart from traditional romantic features is its unprecedented location. The production traveled directly to the frozen continent for on-location filming, achieving a major milestone in cinematic history.",
+          "According to available production notes, no Australian narrative feature had ever been shot on location in Antarctica prior to this project. The cast and crew braved extreme conditions to secure the authentic visual style seen in the initial previews."
+        ]
+      },
+      {
+        "h": "Plot and Characters",
+        "p": [
+          "The narrative follows Fin, a disillusioned young journalist portrayed by Olivia De Jonge. Seeking a change of pace, she signs on for an expedition deep into the remote Antarctic wilderness.",
+          "During the journey, she encounters Max, a dedicated marine scientist played by Xavier Samuel. As the two navigate the harsh and breathtaking landscape, they develop an intense romance that permanently alters their life trajectories."
+        ]
+      },
+      {
+        "h": "Creative Team and Adaptation",
+        "p": [
+          "The film is based on a novel of the same name written by Nikki Gemmell, who also collaborated on the screenplay alongside director Robert Connolly. Gemmell and Connolly shared a professional and personal history spanning more than thirty years prior to tackling this adaptation.",
+          "Director Robert Connolly described the endeavor as one of the ultimate adventures of his professional life. He noted that the project successfully merged his lifelong fascination with the region, his passion for cinema, and his enduring friendship with the author."
+        ]
+      },
+      {
+        "h": "Stellar Ensemble Cast",
+        "p": [
+          "Alongside the two lead actors, the film features a robust supporting lineup of well-known performers. The ensemble includes Daniel Webber, Jacek Koman, and Doris Younane.",
+          "Rounding out the extensive cast are Ioane Sa’ula, Tam Foglia Castañón, Chika Ikogwe, Rachel House, and Matt Nable, each bringing their own television and film credentials to the project."
+        ]
+      },
+      {
+        "h": "Production Backing and Streamer Lineup",
+        "p": [
+          "The feature was brought to life by Arenamedia in association with VicScreen. It highlights the continued investment by global streamers in regional storytelling and local talent.",
+          "Shiver joins a diverse lineup of Australian titles on Netflix that features My Brilliant Career, Allen, The Survivors, Apple Cider Vinegar, Territory, Boy Swallows Universe, and Heartbreak High."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix has released first look images for the upcoming Antarctic romance film Shiver, starring Olivia De Jonge and Xavier Samuel. Directed by Robert Connolly and adapted from Nikki Gemmell's novel, the production made history as the first Australian narrative feature filmed on location in Antarctica."
+        ]
+      }
+    ],
+    "facts": [
+      "Netflix unveiled first looks at Shiver on December 6, 2026",
+      "Shiver is set to launch on Netflix in 2027",
+      "The film stars Olivia De Jonge and Xavier Samuel",
+      "Robert Connolly directed the film and co-wrote the screenplay with Nikki Gemmell",
+      "It is the first Australian narrative feature shot on location in Antarctica"
+    ],
+    "entities": {
+      "people": [
+        "Olivia De Jonge",
+        "Xavier Samuel",
+        "Robert Connolly",
+        "Nikki Gemmell",
+        "Amanda Duthie",
+        "Daniel Webber",
+        "Jacek Koman",
+        "Doris Younane",
+        "Ioane Sa’ula",
+        "Tam Foglia Castañón",
+        "Chika Ikogwe",
+        "Rachel House",
+        "Matt Nable"
+      ],
+      "titles": [
+        "Shiver",
+        "Elvis",
+        "Blonde",
+        "The Dry",
+        "Force of Nature",
+        "The Narrow Road to the Deep North",
+        "Adore",
+        "Love Friendship",
+        "War Machine",
+        "Billy the Kid",
+        "Conclave",
+        "Has Fallen",
+        "The Killings at Parrish Station",
+        "Last King of the Cross",
+        "Heartbreak High",
+        "The F Ward",
+        "Mix Tape",
+        "Hunt for the Wilderpeople",
+        "Apple Cider Vinegar",
+        "Mr Inbetween",
+        "My Brilliant Career",
+        "Allen",
+        "The Survivors",
+        "Territory",
+        "Boy Swallows Universe"
+      ]
+    },
+    "keywords": [
+      "Shiver film Netflix",
+      "Antarctica romance Shiver",
+      "Olivia De Jonge Xavier Samuel",
+      "Robert Connolly Shiver movie"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Shiver1.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Netflix Unveils First Looks at Antarctic Romance Film Shiver",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 19:00:00 +0000"
+  },
+  "1hbynk1": {
+    "id": "1hbynk1",
+    "type": "news",
+    "headline": "Ibrahim Ali Khan Opens Up About Hearing Aid Use During Koffee With Karan Debut",
+    "dek": "Making his very first appearance on Karan Johar's chat show alongside sister Sara Ali Khan, Ibrahim Ali Khan revealed he was born with a hearing deficiency.",
+    "body": [
+      {
+        "h": "A Candid Debut on the Koffee Couch",
+        "p": [
+          "Actor Ibrahim Ali Khan stepped onto the famous chat show stage for the very first time, joining forces with his sister Sara Ali Khan for an upcoming installment of the popular celebrity programme. The newly released promotional clip offered audiences a glimpse into an unexpectedly vulnerable moment shared by the young actor during the recording.",
+          "Rather than sticking solely to lighthearted banter, the appearance featured a significant personal disclosure regarding a lifelong health matter. The interaction quickly drew substantial attention across entertainment platforms following the release of the preview."
+        ]
+      },
+      {
+        "h": "Revealing the Hearing Aid on Camera",
+        "p": [
+          "During the conversation led by host Karan Johar, the topic turned toward Ibrahim's health background. The filmmaker brought up the detail that the young Pataudi family member was born with a hearing deficiency, prompting a direct demonstration for the viewing audience.",
+          "In response to the mention, Ibrahim reached up and removed the listening device from his ear, physically showing the camera the hearing aid he continues to wear. The gesture provided fans with a clear look at a medical reality he has managed throughout his life."
+        ]
+      },
+      {
+        "h": "Host and Platform Details",
+        "p": [
+          "The milestone episode is hosted by renowned filmmaker Karan Johar, who shared the promotional teaser on his official Instagram account. Alongside the clip, the director highlighted the sibling dynamic and announced the official streaming schedule for the upcoming release.",
+          "The program is distributed digitally on JioHotstar. The specific installment featuring the Pataudi siblings is slated to premiere on Wednesday, December 9, 2026, at 7 pm."
+        ]
+      },
+      {
+        "h": "Sibling Dynamics and Humorous Exchanges",
+        "p": [
+          "While a portion of the preview touched on serious personal health topics, the episode also maintained the traditional playful tone associated with the chat show format. The sibling pair engaged in witty exchanges during the well-known rapid-fire segment of the program.",
+          "When questioned by the host about romantic relationships, Sara offered a clever remark describing romance as a tricky subject on the famous seating arrangement. The conversation highlighted the easy camaraderie between the brother and sister duo throughout the recording."
+        ]
+      },
+      {
+        "h": "Dating Advice and Family Humor",
+        "p": [
+          "The lighthearted banter continued when the host asked Sara to share romantic guidance for anyone who might date her brother in the future. Her response leaned into family humor, delivering a witty remark about his personality traits.",
+          "Comparing his demeanor to older family tendencies, she quipped that he takes after his father. The comment added another layer of humor to an appearance already marked by significant personal revelations."
+        ]
+      },
+      {
+        "h": "A Veteran Guest Paired With a First-Timer",
+        "p": [
+          "The upcoming release brings together two very different levels of experience with the talk show format. While this marks Ibrahim's maiden voyage on the celebrity couch, his sister is already well-acquainted with the environment.",
+          "Sara has made multiple appearances on the program over the years, bringing her prior familiarity to help anchor the joint interview. Her established history with the host provided a comfortable backdrop for her brother's introductory television appearance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ibrahim Ali Khan made his debut on Koffee With Karan Season 9 alongside sister Sara Ali Khan, revealing in a promotional clip that he was born with a hearing deficiency and showing his hearing aid to viewers. The episode, hosted by Karan Johar, is scheduled to stream on JioHotstar on Wednesday, December 9, 2026, at 7 pm."
+        ]
+      }
+    ],
+    "facts": [
+      "Ibrahim Ali Khan made his debut on Koffee With Karan Season 9 alongside sister Sara Ali Khan.",
+      "Ibrahim revealed he was born with a hearing deficiency and showed his hearing aid on camera.",
+      "The episode is scheduled to premiere on Wednesday, December 9, 2026, at 7 pm on JioHotstar.",
+      "Sara Ali Khan previously starred in Atrangi Re."
+    ],
+    "entities": {
+      "people": [
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Karan Johar"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Atrangi Re"
+      ]
+    },
+    "keywords": [
+      "Ibrahim Ali Khan",
+      "Koffee With Karan Season 9",
+      "Sara Ali Khan",
+      "Karan Johar"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/06/8722-3645.png",
+        "caption": "Ibrahim Ali Khan Opens Up About Hearing Aid Use During Koffee With Karan Debut",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T20:52:31Z"
+  },
+  "diro88": {
+    "id": "diro88",
+    "type": "news",
+    "headline": "Ranking the Most Rewatchable Episodes of The Office",
+    "dek": "While the series features heartbreaking farewells and notoriously cringeworthy moments, certain installments of the hit comedy remain endlessly entertaining on repeat viewings.",
+    "body": [
+      {
+        "h": "Introduction to Endless Viewing",
+        "p": [
+          "The popular mockumentary series remains a staple for continuous loops of viewing among fans, though not every beloved installment lends itself to casual rewatching. While monumental outings like Michael Scott's departure and the series finale deliver emotional weight, their heartbreaking nature requires viewers to be in a specific frame of mind. Similarly, iconic entries featuring peak awkwardness can sometimes prove too painful to sit through repeatedly.",
+          "To find the ultimate repeat-viewing material, enthusiasts often gravitate toward instalments that lean heavily into pure comedy without an excess of sadness or severe second-hand embarrassment. Spanning across multiple seasons, a curated selection of stories successfully maintains its comedic momentum through endless marathons."
+        ]
+      },
+      {
+        "h": "Early Breakthroughs and Awards",
+        "p": [
+          "Following a debut run that occasionally mirrored its British predecessor too closely, the American adaptation began establishing its unique identity by the second season. The sophomore run opened with an installment where the regional manager hosts an annual restaurant awards show for the staff, successfully presenting the boss in a warmer, more sympathetic light.",
+          "Another standout early entry showcases physical and behavioral comedy when the manager burns his foot on a grilling device and proceeds to make the recovery process everyone else's burden. The resulting dynamic highlights brilliant performances built around impatient behavior and worsening concussion symptoms."
+        ]
+      },
+      {
+        "h": "Romance and Workplace Capers",
+        "p": [
+          "A monumental season four finale serves as both a celebration of workplace camaraderie and a charming romance introduction as the manager encounters his eventual love interest while bidding farewell to a frequent workplace adversary. This hour successfully blends awkward hijinks with genuine affection.",
+          "Later in the fourth run, a full-scale caper unfolds when employees don disguises to sabotage a rival branch's office equipment, offering pure comic anarchy that contrasts sharply with the show's heavier dramatic moments."
+        ]
+      },
+      {
+        "h": "Homemade Blockbusters and Marketing Blunders",
+        "p": [
+          "Season seven treats audiences to the long-awaited home-movie premiere featuring an action-hero alter ego. Interspersing finished clips with commentary from the staff, the story relies on non-stop gags and amateur filmmaking rather than heavy plot progression.",
+          "Meanwhile, a fifth-season marketing scheme inspired by a famous chocolate factory film leads to spectacular humiliation when top clients exploit discount coupons. The resulting scramble to shift blame turns an exploration of human accountability into timeless comedy."
+        ]
+      },
+      {
+        "h": "Financial Struggles and Safety Demonstrations",
+        "p": [
+          "A substantial two-part story addresses financial pressures at home alongside a disastrous overnight stay at a rural bed and breakfast. The resulting chaos features memorable moments including bankruptcy declarations and late-night outhouse visits.",
+          "Another notable entry briefly flirts with intense discomfort before transforming into an absurdist exercise in mental health awareness. The ensuing workplace stress demonstration yields some of the most iconic sequences in the show's history."
+        ]
+      },
+      {
+        "h": "Milestone Weddings and Chaotic Cold Opens",
+        "p": [
+          "After years of romantic buildup, a major two-part wedding storyline at a scenic waterfall destination successfully meets massive expectations. Balancing hilarious physical comedy with deeply moving romantic choices, the event delivers a pitch-perfect milestone for the central couple.",
+          "Another strong contender for the series crown kicks off with an unforgettable, near-fatal fire drill cold open before launching into a double-feature format that explores emergency aftermaths and a comedic roast of the regional manager."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A recent critical retrospective explores the most rewatchable episodes across the nine seasons of the hit workplace mockumentary The Office. By steering clear of overly tragic or painful installments, the analysis highlights standout comedic moments ranging from early restaurant award shows to elaborate homemade action movie premieres."
+        ]
+      }
+    ],
+    "facts": [
+      "The Office ran for nine seasons from 2005 to 2013 on NBC.",
+      "Steve Carell starred as Michael Scott.",
+      "Rainn Wilson starred as Dwight Schrute.",
+      "Greg Daniels served as the showrunner."
+    ],
+    "entities": {
+      "people": [
+        "Ben Sherlock",
+        "Steve Carell",
+        "David Brent",
+        "Michael Scott",
+        "Toby Flenderson",
+        "Holly Flax",
+        "Andy",
+        "Jim",
+        "Michael Scarn",
+        "Rainn Wilson",
+        "Dwight",
+        "Pam",
+        "George Foreman",
+        "Willy Wonka",
+        "David Wallace",
+        "Oscar",
+        "Jan",
+        "Mose",
+        "Darryl",
+        "Karen",
+        "John Krasinski",
+        "Jenna Fischer",
+        "Roy",
+        "Kevin",
+        "Chris Brown",
+        "Greg Daniels"
+      ],
+      "titles": [
+        "The Office",
+        "Dinner Party",
+        "Scott’s Tots",
+        "Goodbye, Michael",
+        "The Dundies",
+        "Goodbye, Toby",
+        "Threat Level Midnight",
+        "Be Kind Rewind",
+        "The Injury",
+        "Willy Wonka the Chocolate Factory",
+        "Golden Ticket",
+        "Money",
+        "Safety Training",
+        "Survivor Man",
+        "Stairmageddon",
+        "Branch Wars",
+        "Niagara",
+        "Casino Night",
+        "Stress Relief"
+      ]
+    },
+    "keywords": [
+      "The Office most rewatchable episodes",
+      "Steve Carell The Office",
+      "Rainn Wilson Dwight Schrute",
+      "Greg Daniels The Office"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-office_sqi22z.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ranking the Most Rewatchable Episodes of The Office",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 20:31:18 GMT"
   }
 };
