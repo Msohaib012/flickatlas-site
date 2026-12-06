@@ -35,6 +35,10 @@ window.FA_OTT = {
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
+        },
+        {
+          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "name": "Great American Pure Flix Amazon Channel"
         }
       ],
       "type": "movie"
@@ -365,6 +369,18 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-12-02",
+      "date_kind": "release",
+      "id": 1843420,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "movie"
     },
     {
       "date": "2026-12-02",

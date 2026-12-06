@@ -1,6 +1,6 @@
 {
  "bucket": "20",
- "count": 90,
+ "count": 91,
  "titles": {
   "movie:10020": {
    "d": "Beauty and the Beast (1991): Romance/Family film. Story: Follow the adventures of Belle, a bright young woman… See cast, budget $25M, and TMDB rating 7.7/10.",
@@ -2586,6 +2586,63 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Starlight (2026)</h1>\n<p class=\"ssr-lead\">In a vast darkness, a girl tries to find her way using the only light she can find, one coveted by others.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 25 November 2026</li><li>Runtime: 3 minutes</li><li>Director: Anne Lorandi Pagno</li><li>Genres: Animation, Drama, Fantasy</li><li>Original language: XX</li><li>Spoken languages: XX</li></ul>\n</article>",
    "t": "Starlight (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1843420": {
+   "d": "Christmas with Snoop (2026): TV Movie film. Story: Snoop Dogg hosts a festive hotel suite party with… See cast and TMDB rating 3.0/10.",
+   "img": "https://image.tmdb.org/t/p/w500/7oxR87gdWC4L6tPJ7d0zBYuqkIU.jpg",
+   "industry": "world",
+   "k": "Christmas with Snoop, Christmas with Snoop movie, Christmas with Snoop cast, Christmas with Snoop story, Christmas with Snoop box office collection, Christmas with Snoop budget, Christmas with Snoop review, Christmas with Snoop rating, Christmas with Snoop release date, Christmas with Snoop TV Movie, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Snoop Dogg"
+     },
+     {
+      "@type": "Person",
+      "name": "Wayne Brady"
+     },
+     {
+      "@type": "Person",
+      "name": "Kristin Chenoweth"
+     },
+     {
+      "@type": "Person",
+      "name": "Jamie Foxx"
+     },
+     {
+      "@type": "Person",
+      "name": "Gwen Stefani"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 3.0,
+     "worstRating": 0
+    },
+    "description": "Christmas with Snoop (2026): TV Movie film. Story: Snoop Dogg hosts a festive hotel suite party with… See cast and TMDB rating 3.0/10.",
+    "duration": "PT120M",
+    "genre": [
+     "TV Movie"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/7oxR87gdWC4L6tPJ7d0zBYuqkIU.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1843420",
+    "name": "Christmas with Snoop",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-02"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1843420"
+   },
+   "modified": "",
+   "published": "2026-12-06",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Christmas with Snoop (2026)</h1>\n<p class=\"ssr-lead\">Snoop Dogg hosts a festive hotel suite party with celebrity guests and performances.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 2 December 2026</li><li>Runtime: 120 minutes</li><li>Genres: TV Movie</li><li>Certification: NR</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>TMDB rating: 3.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Snoop Dogg as Host</li><li>Wayne Brady as Performer</li><li>Kristin Chenoweth as Performer</li><li>Jamie Foxx as Performer</li><li>Gwen Stefani as Performer</li><li>Martha Stewart as Performer</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: JioHotstar</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on JioHotstar (IN)</li></ul>\n</article>",
+   "t": "Christmas with Snoop (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:19120": {

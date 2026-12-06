@@ -350373,5 +350373,419 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 04:57:35 +0000"
+  },
+  "3x69wg": {
+    "id": "3x69wg",
+    "type": "news",
+    "headline": "Sparsh Shrivastava Choked Himself to Shape His Voice for Vrushakarma",
+    "dek": "Sparsh Shrivastava opened up about his Telugu cinema debut in Vrushakarma, revealing the intense physical preparation and vocal strain he endured to play the antagonist Roshan.",
+    "body": [
+      {
+        "h": "Introduction to the Telugu Debut",
+        "p": [
+          "Actor Sparsh Shrivastava made his entry into Telugu cinema with the mythological supernatural thriller Vrushakarma. In the project, he steps into the shoes of the primary antagonist, a character named Roshan.",
+          "The role is far from conventional, portraying a creature-like, inhuman entity that remains trapped inside a human body. Bringing such an unusual entity to life demanded extreme measures from the actor."
+        ]
+      },
+      {
+        "h": "Extreme Vocal Strain on Set",
+        "p": [
+          "In a recent interview, Sparsh discussed the rigorous methods he used to craft a voice that sounds distinct from any human being. Because his character possesses few dialogues, the performance relies heavily on unique sounds, screeches, and physical expressions.",
+          "To achieve these raw effects, the actor physically strained his throat and even choked himself during takes. The intensity became so severe on set that he nearly fainted from lack of oxygen before managing to regain control and halt the take."
+        ]
+      },
+      {
+        "h": "Brutal Mobility Training",
+        "p": [
+          "Beyond the vocal work, the actor underwent thirty days of strict mobility training to completely alter his natural body language. Since his character does not move like an ordinary person, mastering these sequences proved to be exceptionally difficult.",
+          "Sparsh described his mobility trainer as somewhat brutal because of the intense physical pushing required. Repeating these demanding physical sequences take after take left his body in deep pain during the initial days of preparation."
+        ]
+      },
+      {
+        "h": "Behind the Raw Audio",
+        "p": [
+          "The actor spent two full days entirely focused on shouting, shrieking, and producing various unnatural noises for the production. Although sound designers enhanced the audio in post-production to amplify the creepy atmosphere, all the original raw sounds originated directly from him.",
+          "He noted that the sounds came straight from his head and body, requiring sustained physical effort that pushed his limits day after day."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "Vrushakarma centers on a treasure hunter and his companions who take on the massive responsibility of protecting humanity from an ancient and newly emerged threat. The film blends mythological elements with supernatural thrills.",
+          "Directed by Karthik Dandu, the movie features Naga Chaitanya in the lead role alongside Meenakshi Chaudhary and Sparsh Shrivastava as the formidable antagonist."
+        ]
+      },
+      {
+        "h": "Production and Release Details",
+        "p": [
+          "The project is backed by notable producers BVSN Prasad and Sukumar under the banners of Sri Venkateswara Cine Chitra and Sukumar Writings.",
+          "The mythological thriller officially landed in theaters on December 4, drawing attention for its dark themes, supernatural elements, and dedicated performances."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sparsh Shrivastava revealed that he nearly fainted and choked himself to create the inhuman voice for his antagonist role in Naga Chaitanya's Vrushakarma. The Telugu mythological thriller, directed by Karthik Dandu, released on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Sparsh Shrivastava plays the antagonist Roshan in Vrushakarma.",
+      "Vrushakarma released on December 4, 2026.",
+      "The film was directed by Karthik Dandu.",
+      "Naga Chaitanya stars in the lead role of Vrushakarma.",
+      "Meenakshi Chaudhary stars alongside Naga Chaitanya and Sparsh Shrivastava.",
+      "The film is produced by BVSN Prasad and Sukumar.",
+      "The movie is backed by Sri Venkateswara Cine Chitra and Sukumar Writings."
+    ],
+    "entities": {
+      "people": [
+        "Sparsh Shrivastava",
+        "Naga Chaitanya",
+        "Karthik Dandu",
+        "Meenakshi Chaudhary",
+        "BVSN Prasad",
+        "Sukumar",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Vrushakarma"
+      ]
+    },
+    "keywords": [
+      "Sparsh Shrivastava Vrushakarma",
+      "Naga Chaitanya Vrushakarma film",
+      "Roshan Vrushakarma antagonist",
+      "Vrushakarma Telugu movie release"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Sparsh_1796537093857_pfSP_1796537094074_3s6v_5bd6a902-e877-41e4-9f77-2ffa57e63955_nrWT.jpeg",
+        "caption": "Sparsh Shrivastava Choked Himself to Shape His Voice for Vrushakarma",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 12:00:26 +0530"
+  },
+  "1qmcjsj": {
+    "id": "1qmcjsj",
+    "type": "news",
+    "headline": "Jake Gyllenhaal Reveals First Poster and Release Date for 'Road House 2' at CCXP",
+    "dek": "The Hollywood star surprised fans in Brazil by unveiling the official teaser poster and launch schedule for the high-octane Prime Video sequel.",
+    "body": [
+      {
+        "h": "The Big Reveal in Brazil",
+        "p": [
+          "Fans gathered at the CCXP event in São Paulo received a massive surprise when franchise star Jake Gyllenhaal took the stage. The actor appeared in person to pull back the curtain on the highly anticipated follow-up, revealing both the official teaser poster and the confirmed launch schedule to an enthusiastic crowd."
+        ]
+      },
+      {
+        "h": "Global Stakes and Plot Details",
+        "p": [
+          "The upcoming narrative pulls the protagonist far beyond the familiar shores of the Florida Keys. Driven by a desperate plea from an ex-lover, the former UFC fighter travels internationally to locate her father, who also happens to be his old mentor.",
+          "This rescue mission plunges the main character into a lethal, underground fighting tournament where survival is the only objective. Producers promise that this second installment will be significantly larger in scale, more brutal, and far more personal than the predecessor."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast Additions",
+        "p": [
+          "Alongside the returning lead actor, the expanded roster features Leila George taking on the role of the former lover. Meanwhile, Dave Bautista steps in to play her father and the former mentor at the center of the cross-globe search.",
+          "The massive ensemble cast also includes Aldis Hodge, Peter Sarsgaard, Rob Delaney, Andrew Bachelor, Iko Uwais, Rico Verhoeven, Hidetoshi Nishijima, Michael Chandler, Dustin Poirier, Tyron Woodley, Michael Venom Page, Stephen Thompson, and Jay Hieron."
+        ]
+      },
+      {
+        "h": "Behind the Camera Changes",
+        "p": [
+          "Creative leadership for the project shifted prior to production. Ilya Naishuller stepped into the director's chair to helm the film after Guy Ritchie departed the production.",
+          "The screenplay for the feature was penned by writer Will Beall. Amazon MGM Studios continues to back the franchise, ensuring the sequel maintains high production values."
+        ]
+      },
+      {
+        "h": "Streaming Platform and Launch Date",
+        "p": [
+          "Viewers will not have to wait too much longer to watch the action unfold at home. The feature is scheduled to make its official debut on March 31, 2027.",
+          "True to the distribution strategy of the previous installment, the movie will be released directly for streaming worldwide on Prime Video."
+        ]
+      },
+      {
+        "h": "Franchise Background and Context",
+        "p": [
+          "The project follows the success of the 2024 remake, which originally introduced the updated iteration of the legendary character Dalton. Audiences embraced the action-heavy revival, prompting studio executives to greenlight a continuation just two months after the initial film premiered.",
+          "That rapid turnaround highlights the strong viewership numbers the streaming service achieved with the first entry, cementing the IP as a major priority for the studio."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jake Gyllenhaal appeared at CCXP in São Paulo to debut the first teaser poster and release date for Road House 2, coming to Prime Video on March 31, 2027. The sequel features a massive cast including Leila George and Dave Bautista, directed by Ilya Naishuller."
+        ]
+      }
+    ],
+    "facts": [
+      "Jake Gyllenhaal is 45 years old.",
+      "Road House 2 is scheduled to be released on March 31, 2027.",
+      "The film will stream on Prime Video.",
+      "The first remake was released in 2024.",
+      "A sequel was announced two months after the first film's release.",
+      "Jake Gyllenhaal revealed the poster and release date at CCXP in São Paulo, Brazil on Saturday, December 5, 2026.",
+      "Ilya Naishuller is the director after Guy Ritchie dropped out.",
+      "Will Beall wrote the script."
+    ],
+    "entities": {
+      "people": [
+        "Jake Gyllenhaal",
+        "Leila George",
+        "Dave Bautista",
+        "Aldis Hodge",
+        "Peter Sarsgaard",
+        "Rob Delaney",
+        "Andrew Bachelor",
+        "Iko Uwais",
+        "Rico Verhoeven",
+        "Hidetoshi Nishijima",
+        "Michael Chandler",
+        "Dustin Poirier",
+        "Tyron Woodley",
+        "Michael “Venom” Page",
+        "Stephen Thompson",
+        "Jay Hieron",
+        "Ilya Naishuller",
+        "Guy Ritchie",
+        "Will Beall",
+        "AJ Pitts"
+      ],
+      "titles": [
+        "Road House 2",
+        "Road House",
+        "Remain",
+        "Dune: Part Three",
+        "Chicago Med",
+        "Chicago Fire",
+        "Ascent"
+      ]
+    },
+    "keywords": [
+      "Jake Gyllenhaal",
+      "Road House 2",
+      "Prime Video",
+      "CCXP São Paulo"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/road-house-2.jpg",
+        "caption": "Jake Gyllenhaal Reveals First Poster and Release Date for 'Road House 2' at CCXP",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 06:48:20 +0000"
+  },
+  "bt50br": {
+    "id": "bt50br",
+    "type": "news",
+    "headline": "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
+    "dek": "Discover the acclaimed limited series on Prime Video starring Erin Doherty that blends psychological suspense, social media obsession, and dangerous identity deception.",
+    "body": [
+      {
+        "h": "The Appeal Of A One-Night Binge",
+        "p": [
+          "Prime Video features a gripping six-part psychological thriller released in 2022 that has established itself as an ideal limited series for a single-sitting weekend viewing session. Spanning a total runtime of five hours and thirty-four minutes, the production maintains an intense and acutely focused narrative without relying on sprawling subplots.",
+          "The tightly wound plot explores heavy themes of obsession, deception, and hidden secrets. Because the story is contained strictly within six episodes, it sustains its high level of suspense and unpredictability all the way until the credits roll on the series finale."
+        ]
+      },
+      {
+        "h": "Premise And Plot Mechanics",
+        "p": [
+          "The narrative follows Becky Green, a complex and lonely woman dealing with a social media obsession who gets pulled into her acquaintance Chloe's seemingly perfect life following her sudden death by apparent suicide. Desperate to escape her mundane reality, Becky takes drastic measures by assuming a false identity as Sasha Miles.",
+          "Through this manufactured persona, Becky infiltrates Chloe's wealthy and influential inner circle to investigate the mysterious circumstances surrounding her death. As Sasha, she connects closely with Chloe's best friend Livia Fulton and the grieving widower Elliot Fairbourne, gaining access to an elite lifestyle while uncovering hidden secrets."
+        ]
+      },
+      {
+        "h": "Cast And Character Dynamics",
+        "p": [
+          "Erin Doherty anchors the series in the lead role, delivering a standout performance as Becky Green and her alter ego Sasha Miles. The talented ensemble cast also features Billy Howle as Elliot Fairbourne, Jack Farthing, and Poppy Gilbert as the titular Chloe, alongside Pippa Bennett-Warner as Livia Fulton.",
+          "Doherty's portrayal of a morally compromised yet sympathetic protagonist serves as the driving engine of the entire show. Her internal conflict between caring for her mother, who has dementia, and maintaining her extravagant elite disguise creates an unreliable narrator who keeps viewers constantly guessing."
+        ]
+      },
+      {
+        "h": "Thematics Of Greed And Identity",
+        "p": [
+          "The series draws thematic comparisons to other psychological thrillers exploring identity invention, greed, and the powerful human desire to belong in high society. Becky constructs Sasha Miles as a sophisticated, well-connected socialite with ties to the art world and a background in Tokyo.",
+          "As the deception deepens, Becky begins to lose herself completely within the excitement of her new persona, spending money irresponsibly. This intense psychological exploration highlights the dangers of social media obsession and the lengths to which someone will go to escape their own life."
+        ]
+      },
+      {
+        "h": "Critical Reception And Accolades",
+        "p": [
+          "Upon its initial debut, the psychological thriller achieved widespread acclaim from critics, earning a near-perfect 94 percent score on Rotten Tomatoes. Reviewers praised its noteworthy protagonist construction, gripping core mystery, and thoughtful exploration of human connection.",
+          "Major publications commended the project's depth. TIME Magazine highlighted its refreshing approach compared to other scammer profiles, while The Independent described the production as intriguing, repulsive, and thrilling in equal measure."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video's six-part psychological thriller Chloe remains a premier limited series for a weekend binge, featuring stellar performances by Erin Doherty and Billy Howle. Released in 2022 and holding a 94 percent Rotten Tomatoes score, the drama offers a compelling character study on identity deception and social media obsession."
+        ]
+      }
+    ],
+    "facts": [
+      "Released in 2022",
+      "Consists of 6 episodes",
+      "Total runtime of 5 hours and 34 minutes",
+      "Rotten Tomatoes score of 94 percent",
+      "Starring Erin Doherty, Billy Howle, Jack Farthing, Poppy Gilbert, and Pippa Bennett-Warner"
+    ],
+    "entities": {
+      "people": [
+        "Erin Doherty",
+        "Billy Howle",
+        "Jack Farthing",
+        "Poppy Gilbert",
+        "Pippa Bennett-Warner",
+        "Greg MacArthur"
+      ],
+      "titles": [
+        "Chloe",
+        "Adolescence",
+        "Ripley",
+        "Inventing Anna",
+        "Dirty John"
+      ]
+    },
+    "keywords": [
+      "Chloe Prime Video series",
+      "Erin Doherty Chloe thriller",
+      "Chloe 2022 psychological drama",
+      "Billy Howle Chloe show"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/erin-doherty-as-becky-green-in-chloe.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 06:16:18 GMT"
+  },
+  "bzl49r": {
+    "id": "bzl49r",
+    "type": "news",
+    "headline": "Shah Rukh Khan and Kareena Kapoor Khan song Daddy Cool from King echoes at Barcelona football match",
+    "dek": "The revamped track Daddy Cool from the upcoming action thriller King reached an international audience when it was played over the speakers at Spotify Camp Nou during a Barcelona match.",
+    "body": [
+      {
+        "h": "Global Stadium Play",
+        "p": [
+          "In an unexpected international moment, the track Daddy Cool from the forthcoming action thriller King echoed across Spain during a high-profile football match. Spectators at Spotify Camp Nou heard the upbeat song playing during the half-time break as players from FC Barcelona and Celta Vigo headed toward the dressing rooms.",
+          "The unexpected broadcast caught the attention of fans inside the stadium and online. Video footage of the moment quickly began circulating across social media platforms, capturing the energy of the Bollywood track resounding through the iconic Spanish sports venue."
+        ]
+      },
+      {
+        "h": "Music and Production Details",
+        "p": [
+          "The featured track is a newly revamped iteration of Boney M's classic 1976 disco hit, originally written by Frank Farian and George Reyam. This contemporary version has been composed by the music director duo Sachin-Jigar, featuring playback vocals delivered by Arijit Singh and Shilpa Rao.",
+          "Daddy Cool serves as the second song released from the promotional campaign of the film. It follows the earlier release of a romantic track titled Tu Mil Jaaye, which featured Shah Rukh Khan alongside Deepika Padukone, showcasing a completely different mood and musical style."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Costumes",
+        "p": [
+          "Ahead of the song's widespread public reception, Kareena Kapoor Khan offered fans an exclusive look at the production by sharing behind-the-scenes photographs on Instagram. One of the highlighted images captured a candid moment of her and Shah Rukh Khan laughing together while holding hands.",
+          "Additional pictures from the set displayed Kareena performing in distinct outfits, including a black fringed vest paired with brown leather trousers and a cowboy hat, alongside a flowing red backless gown featuring a high slit. Shah Rukh appeared in the visuals sporting salt-and-pepper hair and a black embellished shirt."
+        ]
+      },
+      {
+        "h": "A Historic On-Screen Reunion",
+        "p": [
+          "The collaboration on Daddy Cool marks a significant cinematic reunion for Shah Rukh Khan and Kareena Kapoor Khan, bringing them back together on screen after a gap of fifteen years. Their previous professional pairings include memorable roles in Asoka and Kabhi Khushi Kabhie Gham in 2001, as well as Ra.One in 2011.",
+          "The choreography for the energetic dance number was crafted by Vaibhavi Merchant. The visual presentation aims to highlight the chemistry of the two veteran actors within the framework of a grand scale set designed specifically for the sequence."
+        ]
+      },
+      {
+        "h": "Cast and Crew of King",
+        "p": [
+          "The film King is directed by Siddharth Anand and is positioned as an action thriller. Notably, the project features Shah Rukh Khan acting alongside his daughter Suhana Khan, marking the first time the two will share the big screen together.",
+          "The extensive supporting cast features performers such as Abhishek Bachchan, Anil Kapoor, Jackie Shroff, Arshad Warsi, Jaideep Ahlawat, and Raghav Juyal. In addition, Kareena Kapoor Khan, Rani Mukerji, and Deepika Padukone are slated to make special appearances in the movie."
+        ]
+      },
+      {
+        "h": "Release Information and Production Banner",
+        "p": [
+          "The upcoming feature is backed by major production houses, with Gauri Khan producing under Red Chillies Entertainment alongside Siddharth and Mamta Anand through Marflix Pictures. Audiences can anticipate the theatrical debut of the movie worldwide on December 24.",
+          "This project also represents Shah Rukh Khan's return to cinema screens following his previous release, Dunki, which hit theatres in 2023. The promotional rollout continues to build anticipation with various musical offerings ahead of the winter premiere."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The song Daddy Cool from the upcoming movie King was played during the half-time break at a Barcelona football match in Spain. The track features vocals by Arijit Singh and Shilpa Rao, and marks an on-screen reunion for actors Shah Rukh Khan and Kareena Kapoor Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan and Kareena Kapoor Khan's song Daddy Cool from King was played during half-time at a Barcelona football match in Spain.",
+      "The upcoming action thriller will release in theatres on December 24.",
+      "The match took place at Barcelona's Spotify Camp Nou between Barcelona and Celta Vigo.",
+      "Daddy Cool is the second song released from King.",
+      "Daddy Cool is a revamped version of Boney M's 1976 disco hit Daddy Cool, written by Frank Farian and George Reyam.",
+      "The new version has been composed by Sachin-Jigar, with vocals by Arijit and Shilpa.",
+      "The track follows Tu Mil Jaaye, a romantic song featuring Shah Rukh and Deepika Padukone.",
+      "Daddy Cool marks Shah Rukh and Kareena's on-screen reunion after 15 years.",
+      "They have previously worked together in Asoka in 2001, Kabhi Khushi Kabhie Gham in 2001 and Ra.One in 2011.",
+      "The song has been choreographed by Vaibhavi Merchant.",
+      "King is directed by Siddharth Anand.",
+      "King stars Shah Rukh alongside his daughter Suhana Khan.",
+      "The cast includes Abhishek Bachchan, Anil Kapoor, Jackie Shroff, Arshad Warsi, Jaideep Ahlawat and Raghav Juyal.",
+      "Kareena, Rani Mukerji and Deepika will make special appearances.",
+      "The film is produced by Gauri Khan's Red Chillies Entertainment and Siddharth and Mamta Anand's Marflix Pictures.",
+      "The film marks Shah Rukh's return to the big screen after Dunki, which was released in 2023."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Kareena Kapoor Khan",
+        "Arijit Singh",
+        "Shilpa Rao",
+        "Boney M",
+        "Frank Farian",
+        "George Reyam",
+        "Sachin-Jigar",
+        "Deepika Padukone",
+        "Vaibhavi Merchant",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Rani Mukerji",
+        "Gauri Khan",
+        "Mamta Anand"
+      ],
+      "titles": [
+        "King",
+        "Daddy Cool",
+        "Tu Mil Jaaye",
+        "Asoka",
+        "Kabhi Khushi Kabhie Gham",
+        "Ra.One",
+        "Dunki"
+      ]
+    },
+    "keywords": [
+      "King movie Daddy Cool song",
+      "Shah Rukh Khan Kareena Kapoor",
+      "Daddy Cool Barcelona football match",
+      "King action thriller release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/daddy-cool-06250187-16x9_0.jpg?VersionId=03a2YhmUP4oF64hA56VNmSh_ecfxzXwm",
+        "caption": "Shah Rukh Khan and Kareena Kapoor Khan song Daddy Cool from King echoes at Barcelona football match",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 11:57:01 +0530"
   }
 };

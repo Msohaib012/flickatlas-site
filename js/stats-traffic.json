@@ -1,45 +1,57 @@
 {
   "connected": true,
-  "generated": "2026-12-06T06:06:56Z",
+  "generated": "2026-12-06T06:53:54Z",
   "realtime": {
-    "active_users": 5
+    "active_users": 7
   },
   "today": {
-    "users": 138,
-    "pageviews": 146,
-    "sessions": 138,
-    "avg_session_seconds": 12.7
+    "users": 157,
+    "pageviews": 178,
+    "sessions": 157,
+    "avg_session_seconds": 13.8
   },
   "last7": {
-    "users": 1659,
-    "pageviews": 1878,
-    "sessions": 1689,
-    "avg_session_seconds": 11.9
+    "users": 1677,
+    "pageviews": 1910,
+    "sessions": 1708,
+    "avg_session_seconds": 12.0
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 565,
+      "views": 570,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 437,
+      "views": 445,
       "avg_time_seconds": 4.2
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 47,
-      "avg_time_seconds": 81.1
+      "views": 49,
+      "avg_time_seconds": 81.9
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
+      "views": 24,
+      "avg_time_seconds": 33.4
+    },
+    {
+      "path": "/movies/",
+      "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 22,
-      "avg_time_seconds": 33.7
+      "avg_time_seconds": 84.8
+    },
+    {
+      "path": "/tv/",
+      "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
+      "views": 22,
+      "avg_time_seconds": 23.2
     },
     {
       "path": "/movie",
@@ -48,48 +60,36 @@
       "avg_time_seconds": 116.7
     },
     {
-      "path": "/movies/",
-      "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 20,
-      "avg_time_seconds": 79.4
-    },
-    {
-      "path": "/tv/",
-      "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 20,
-      "avg_time_seconds": 24.7
-    },
-    {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 19,
+      "views": 21,
       "avg_time_seconds": 25.5
     },
     {
       "path": "/most-awaited/",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 16,
-      "avg_time_seconds": 29.5
+      "views": 17,
+      "avg_time_seconds": 27.7
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 15,
-      "avg_time_seconds": 13.9
+      "views": 16,
+      "avg_time_seconds": 13.0
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1621,
-      "users": 1592
+      "sessions": 1640,
+      "users": 1610
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 58,
-      "users": 58
+      "sessions": 60,
+      "users": 60
     },
     {
       "source": "google",
@@ -113,7 +113,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 412
+      "users": 416
     },
     {
       "country": "Brazil",
@@ -121,41 +121,41 @@
     },
     {
       "country": "Singapore",
-      "users": 206
+      "users": 209
     },
     {
       "country": "Hong Kong",
-      "users": 120
+      "users": 125
     },
     {
       "country": "Indonesia",
-      "users": 94
+      "users": 97
     },
     {
       "country": "Germany",
-      "users": 87
+      "users": 89
     },
     {
       "country": "United Kingdom",
-      "users": 85
+      "users": 86
     },
     {
       "country": "Vietnam",
-      "users": 80
+      "users": 81
     },
     {
       "country": "China",
-      "users": 71
+      "users": 72
     },
     {
-      "country": "Japan",
-      "users": 55
+      "country": "Malaysia",
+      "users": 56
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 1584
+      "users": 1602
     },
     {
       "device": "mobile",
