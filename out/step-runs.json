@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T02:37:26Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 291,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Maatrubhumi vs Eetha Box Office Day 1: Salman or Shraddha; Who Won Opening Day Race Despite Terrible Start",
-      "Eetha Box Office Collection Day 1: Shraddha’s Film Records Poor Start; Becomes Her Lowest Opener In 9 Years",
-      "'Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?",
-      "'Mayan - Beyond The Shadows' BO : Has the film crossed Rs 5 cr?",
-      "Critics Choice Awards: The Odyssey earns record 19 nods; Ramayana misses final list",
-      "'Alias Rukmini' vs 'The Paradise' BO day 1",
-      "Nick Cannon shares a health update after a lupus hospitalisation",
-      "'Train' BO day 1: Has Mysskin's film earned more than 'Psycho'?",
-      "Divya Dutta says she fought to get negative role in Kareena Kapoor's Heroine; filmmakers hesitated to cast her as antagonist due to ‘sweet face'",
-      "Train producer issues  ₹1 crore challenge to audience to guess Mysskin, Vijay Sethupathi film story before interval",
-      "One Truly Unhinged Look Mckenna Grace Wanted To Do For Sunrise On The Reaping’s Press Tour I Wish We Could Have Seen",
-      "Natalie Portman Talks About Insane Impalement Scene In The Gallerist And What She'd Do In Real Life",
-      "Taylor Sheridan’s First Movie in 6 Years Officially Sets 2027 Release Date",
-      "'Bad Monkey' Is Officially Returning to Its Original Formula for Season 3",
-      "James Bond Star’s Detective Series on Prime Video Is a Masterclass in Crime Mysteries",
-      "6 Thrillers Released Since 2000 That Are 10/10 Masterpieces",
-      "5 Whodunnit Books That Are Perfect From Cover to Cover",
-      "Forget 'One Piece' Live-Action as Netflix Finds the Perfect Replacement",
-      "The Witcher Successfully Recast Geralt Twice Before The Final Season",
-      "3 Best New Netflix Series To Binge-Watch This Weekend (December 4–6, 2026)"
-     ],
-     "updated": [],
-     "count": 279,
-     "detail": "282 stories, 0 duplicates removed, 9 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-05T03:51:39Z",
     "run_id": "47475440260",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "209 stories, 12 duplicates removed, 101 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-05T02:38:18Z",
-    "run_id": "47468520925",
+    "run_at": "2026-12-06T01:51:09Z",
+    "run_id": "47595141490",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 204,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Critics Choice Awards 2027 Nominations: 'The Odyssey' Smashes Records With 19 Nods",
-      "Taylor Sheridan Sets First Feature Film in Six Years for 2027 Release",
-      "Train Producer Makes A ₹1 Crore Challenge To Viewers",
-      "Netflix Prepares New Animated Reboot As An Alternative Entry Point To The Franchise"
+      "Maatrubhumi Box Office Day 2: Salman's Film Shows No Hike Post Disastrous Start; Fails To Touch 15Cr In 2 Days",
+      "'O.M Operation Mole' BO day 16 vs 'Train' day 2",
+      "In 1955, Walt Disney introduced a miniature gas-powered driving attraction at Disneyland",
+      "Danny Trejo says he tried to quit Ben Shapiro’s pro-ICE film ‘Pawn Shop’",
+      "Inside Robert Pattinson’s luxurious homes: From a sprawling Los Angeles mansion with a hidden passageway to a $5.3 million Hollywood Hills property",
+      "'Vrushakarma' vs 'Alias Rukmini' BO day 2",
+      "mirzapur saloni bhabhi aka neha sargam in shraddha kapoor randeep hooda eetha tmovj 2715059 2026 12 05",
+      "laapataa ladies fame sparsh shrivastava vrushakarma villain role choking scene tmovj dskc 2715081 2026 12 05",
+      "prakash raj car attacked eggs bjp workers bhadradri kothagudem tmovj rpti 2715067 2026 12 05",
+      "salman khan teases paparazzi at maatrubhumi special screening back shot nahi lena video tmovg dskc 2714720 2026 12 05",
+      "sharad kapoor partner reveals addiction relapse during childbirth bollywood actor struggle tmovj dskc 2714357 2026 12 05",
+      "mimi chakraborty traditional wedding photos husband siddharth dutta bridal look bengali actress former lok sabha member tmovj 2715069 2026 12 05",
+      "panchayat dsp priyank tiwari flirts with rinki sanvika fans worried for sachiv ji tmovj 2715075 2026 12 05",
+      "bigg boss 20 mahi vij jay bhanushali emotional reunion family week show winner tmovb dskc 2715041 2026 12 05",
+      "rupali ganguly serial anupamaa gen z slang episode viral makers trolled tmovj dskc 2715013 2026 12 05",
+      "congress clarifies rahul gandhis stance on india alliance membership ytvd 2715223 2026 12 06",
+      "eetha day 2 box office collection shraddha kapoors film witnesses jump crosses rs 15 crore article 156619808",
+      "karan johar reaction kabhi khushi kabhie gham 2 k3g sequel 25 years anniversary article 156619107",
+      "loved shraddha kapoor eetha 7 must watch biographical films to watch next photo gallery 156620054",
+      "sara arjun dhurandhar first anniversary emotional post photos shoot memories aditya dhar ranveer singh article 156618847"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 186,
+     "detail": "204 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-06T01:51:30Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Eetha Day 2 Box Office Collection: Shraddha Kapoor's Film Sees Growth and Crosses Rs 15 Crore",
+      "Samuel L. Jackson and Sylvester Stallone Star in New Paramount+ Series 'Frisco King'",
+      "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
+      "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-05T03:52:28Z",
-    "run_id": "47475440260",
-    "status": "success",
-    "checked": {
-     "candidates": 550,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 547, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,29 +1901,27 @@
      "detail": "now 553, coming 3"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-06T01:51:30Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 556,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 553, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-05T03:00:37Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1xs4g5z",
-      "18cr3kz"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2426,27 +2406,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-06T02:01:44Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "v0m1km",
+      "17z65yh",
+      "w4bisc",
+      "1o0uql0",
+      "1y9at17",
+      "npkd3n",
+      "1wcjqxa",
+      "1c8xa1t"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-05T03:00:34Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 815,
-     "detail": "717 collected staging rows from readers; 266 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 5,
-     "detail": "+0 new rows, 5 updated rows, 781 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2860,19 +2848,27 @@
      "detail": "+0 new rows, 6 updated rows, 783 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:01:41Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 823,
+     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 783 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3109,32 +3105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:00:36Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Taylor Sheridan Sets First Feature Film in Six Years for 2027 Release",
-      "Train Producer Makes A ₹1 Crore Challenge To Viewers",
-      "Netflix Prepares New Animated Reboot As An Alternative Entry Point To The Franchise",
-      "Critics Choice Awards 2027 Nominations: 'The Odyssey' Smashes Records With 19 Nods"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3665,19 +3648,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:01:43Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Eetha Day 2 Box Office Collection: Shraddha Kapoor's Film Sees Growth and Crosses Rs 15 Crore",
+      "Samuel L. Jackson and Sylvester Stallone Star in New Paramount+ Series 'Frisco King'",
+      "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
+      "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3953,19 +3949,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4286,31 +4282,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-05T02:38:17Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 279 still unprocessed; today by category: movies 2/6, tv_dramas 0/4, episodes 0/2, box_office 4/6, celebrities_events 2/5, upcoming_releases 2/4, ott_streaming 1/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Critics Choice Awards 2027 Nominations: 'The Odyssey' Smashes Records With 19 Nods",
-      "Taylor Sheridan Sets First Feature Film in Six Years for 2027 Release",
-      "Train Producer Makes A ₹1 Crore Challenge To Viewers",
-      "Netflix Prepares New Animated Reboot As An Alternative Entry Point To The Franchise"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4811,26 +4795,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-06T01:51:29Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 186 still unprocessed; today by category: movies 1/6, tv_dramas 2/4, episodes 0/2, box_office 2/6, celebrities_events 1/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Eetha Day 2 Box Office Collection: Shraddha Kapoor's Film Sees Growth and Crosses Rs 15 Crore",
+      "Samuel L. Jackson and Sylvester Stallone Star in New Paramount+ Series 'Frisco King'",
+      "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
+      "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-05T02:48:51Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5137,24 +5126,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-06T01:52:46Z",
+    "run_id": "47595141490",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 72,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 375,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5494,24 +5485,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 404,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5856,19 +5847,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 26,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6118,19 +6114,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6365,19 +6361,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6662,30 +6658,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-05T02:46:48Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": {
-     "candidates": 1371,
-     "processed": 1371,
-     "succeeded": 1371,
-     "failed": 0,
-     "already_have_providers": 366,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1371
-    },
-    "reason": null
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6911,6 +6896,16 @@
     "category": "OTT",
     "run_at": "2026-12-06T00:56:01Z",
     "run_id": "47589908064",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6921,16 +6916,6 @@
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-05T03:52:48Z",
     "run_id": "47475440260",
     "status": "skipped",
@@ -7157,19 +7142,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7422,30 +7407,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-04T03:53:32Z",
-    "run_id": "47262156957",
-    "status": "success",
-    "checked": {
-     "candidates": 644,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 587"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)"
-     ],
-     "updated": [],
-     "count": 10
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7953,19 +7927,33 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-06T01:51:52Z",
+    "run_id": "47595141490",
+    "status": "success",
+    "checked": {
+     "candidates": 657,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 18; attempt cooldown deferred: 639"
+    },
+    "changed": {
+     "added": [
+      "Vrushakarma (1395627)",
+      "Jailer 2 (1234139)",
+      "Eetha (1489396)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 16
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8205,19 +8193,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-05T03:00:51Z",
-    "run_id": "47468520925",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8447,8 +8435,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-06T02:01:53Z",
+    "run_id": "47595141490",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-06T00:56:01Z"
+ "updated_at": "2026-12-06T02:01:53Z"
 }

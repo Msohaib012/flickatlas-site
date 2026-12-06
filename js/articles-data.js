@@ -347973,5 +347973,409 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T00:52:40Z"
+  },
+  "1dt9es6": {
+    "id": "1dt9es6",
+    "type": "news",
+    "headline": "Eetha Day 2 Box Office Collection: Shraddha Kapoor's Film Sees Growth and Crosses Rs 15 Crore",
+    "dek": "Shraddha Kapoor's musical biographical drama Eetha registers a strong surge in collections on its second day at the box office, surpassing the Rs 15 crore milestone.",
+    "body": [
+      {
+        "h": "Strong Turnaround on Day 2",
+        "p": [
+          "Shraddha Kapoor has returned to the big screen after a two-year hiatus with her latest release, Eetha. Following a modest opening, the musical biographical drama has quickly picked up momentum as the weekend progresses, showing promising signs of growth.",
+          "The film witnessed a notable increase in earnings on its second day in theatres. This sudden upward trend has injected fresh energy into its theatrical run, capturing the attention of industry trackers and audiences alike."
+        ]
+      },
+      {
+        "h": "Box Office Numbers and Milestones",
+        "p": [
+          "According to Sacnilk data, the biographical feature brought in Rs 6.51 crore net across India on its opening day, December 4. On Saturday, December 5, the film experienced a significant surge, pulling in Rs 9.50 crore net on its second day.",
+          "With these figures combined, the total India net collection of the movie has climbed to Rs 15.65 crore. Meanwhile, the overall India gross collection has reached the Rs 18.50 crore mark as the weekend moves forward."
+        ]
+      },
+      {
+        "h": "Occupancy Rates and Screening Details",
+        "p": [
+          "Audience interest visibly translated into better theatre occupancy on the second day. Eetha recorded an overall occupancy of 20.69 percent on Saturday, showing a clear improvement from the 15.04 percent occupancy noted on its opening day.",
+          "The film was screened across 6,838 shows on Saturday, compared to 8,727 shows on Friday. Notably, evening show occupancies climbed to 30 percent, pointing toward a growing wave of viewers checking out the release."
+        ]
+      },
+      {
+        "h": "Clash with Salman Khan's Maatrubhumi",
+        "p": [
+          "The theatrical release has sparked an engaging box office rivalry between Shraddha Kapoor and Salman Khan. While Khan's war drama Maatrubhumi initially secured the lead on opening day, Kapoor's film managed better occupancy numbers on Day 2.",
+          "Both titles are currently driving conversations across the entertainment sector as they compete for weekend audiences. The shifting trends indicate that Eetha is offering robust competition as the box office race unfolds."
+        ]
+      },
+      {
+        "h": "Plot and Character Background",
+        "p": [
+          "Directed by Laxman Utekar, Eetha draws loose inspiration from the real-life journey of Vithabai Bhau Mang Narayangaonkar, a legendary Maharashtrian Tamasha and Lavani performer. The narrative traces her rural upbringing in Maharashtra and her fight against caste discrimination.",
+          "The storyline follows her transformation into a celebrated artist while navigating exploitation, family conflicts, and personal heartbreak. A central emotional conflict arises when her son Ajay rejects her due to the social stigma of her profession, prompting her to pursue philanthropy and earn national recognition."
+        ]
+      },
+      {
+        "h": "Cast and Future Streaming Plans",
+        "p": [
+          "Alongside Shraddha Kapoor in the central role, the biographical drama features a strong supporting cast. Actors including Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Akshay Kharodia, and Anant Joshi play pivotal parts in the narrative.",
+          "Fans who prefer watching content from home can look forward to its digital release. Following its complete theatrical run, Eetha is scheduled to premiere on Netflix for streaming audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's musical biographical drama Eetha experienced a major surge on its second day, pushing its total India net collection past the Rs 15 crore mark. Directed by Laxman Utekar, the film is locked in a box office clash with Salman Khan's Maatrubhumi while exploring themes of caste discrimination and the life of a Lavani performer."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released in theatres on December 4, 2026.",
+      "The film is directed by Laxman Utekar.",
+      "Eetha collected Rs 6.51 crore net in India on its opening day.",
+      "Day 2 collection on December 5, 2026, was Rs 9.50 crore net.",
+      "Total India net collection reached Rs 15.65 crore.",
+      "Total India gross collection stands at Rs 18.50 crore.",
+      "Day 2 overall occupancy was 20.69 percent.",
+      "Opening day occupancy was 15.04 percent.",
+      "The film had 6,838 shows on Saturday and 8,727 shows on Friday.",
+      "Eetha will stream on Netflix after its theatrical run."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Laxman Utekar",
+        "Ajay",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Akshay Kharodia",
+        "Anant Joshi",
+        "Vithabai Bhau Mang Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha",
+      "Eetha Day 2 collection",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619898,thumbsize-243476,width-1280,height-720,resizemode-75/156619898.jpg",
+        "caption": "Eetha Day 2 Box Office Collection: Shraddha Kapoor's Film Sees Growth and Crosses Rs 15 Crore",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T01:51:29Z"
+  },
+  "keayzs": {
+    "id": "keayzs",
+    "type": "news",
+    "headline": "Samuel L. Jackson and Sylvester Stallone Star in New Paramount+ Series 'Frisco King'",
+    "dek": "Samuel L. Jackson appeared at CCXP in São Paulo to preview a clip from his upcoming Taylor Sheridan series, Frisco King, which also features Sylvester Stallone.",
+    "body": [
+      {
+        "h": "CCXP Preview in São Paulo",
+        "p": [
+          "Samuel L. Jackson traveled to São Paulo, Brazil, for the CCXP event to give audiences a special preview of an upcoming television project. During his appearance, he showcased a clip from the new streaming series titled Frisco King, generating excitement among fans in attendance.",
+          "The preview offered a direct look at the dynamic between the show's lead actors, highlighting the tone and style of the upcoming drama before its scheduled platform debut."
+        ]
+      },
+      {
+        "h": "First Look and On-Screen Partnership",
+        "p": [
+          "In the newly revealed video footage, Samuel L. Jackson appears alongside Sylvester Stallone. The scene depicts Stallone assisting Jackson's character in selecting new clothes and an automobile to help him blend into his surroundings.",
+          "This partnership forms part of the narrative introduction for the series, establishing how the main character integrates into a fresh environment with assistance from key local figures."
+        ]
+      },
+      {
+        "h": "Release Details and Platform",
+        "p": [
+          "The series is written by renowned creator Taylor Sheridan and is set to arrive on the Paramount+ streaming platform. Viewers will be able to watch the premiere when it drops.",
+          "The platform debut will feature a double-episode release on December 18, giving audiences a solid initial block of storytelling to kick off the new show."
+        ]
+      },
+      {
+        "h": "Plot and Main Character Journey",
+        "p": [
+          "The narrative follows Russell Lee Washington Jr., a seasoned gangster originating from New Orleans. Portrayed by Samuel L. Jackson, the character travels to Frisco, Texas, where he uncovers a hidden underground world of hustlers operating beneath a polished suburban exterior.",
+          "Utilizing an ambitious protégé, a trusted driver, and a growing network of unique partners, Lee works to scale small-time operations into major enterprises. As his influence expands, the risks multiply, requiring him to stay constantly ahead of his adversaries."
+        ]
+      },
+      {
+        "h": "Supporting Cast and Characters",
+        "p": [
+          "The ensemble cast features Asa Germann in the role of Teddy, described as a sharp and entrepreneurial college dropout who steps up as Lee's protégé. Kai Caster appears as Keith, a polite, Texas-bred valet working at the local Sandman Hotel who is brought into Lee's network.",
+          "Additionally, Lilah Pate portrays London and Savanna Gann plays Avery. Both are local cheerleaders recruited by Lee who leverage their charm to achieve their objectives."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Executive Production",
+        "p": [
+          "Frisco King boasts a heavy lineup of executive producers, including Taylor Sheridan, Sylvester Stallone, and Samuel L. Jackson. They are joined by David C. Glasser, Ron Burkle, David Hutkin, Bob Yari, Christina Alexandra Voros, Michael Friedman, LaTanya Richardson Jackson, and Keith Cox.",
+          "On the directorial side, Christina Alexandra Voros and Michael Friedman each directed four episodes of the series, with Voros taking charge of the pilot episode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Samuel L. Jackson previewed a clip from the new Paramount+ series Frisco King alongside Sylvester Stallone at CCXP in São Paulo. Written by Taylor Sheridan and premiering on December 18 with two episodes, the show follows a New Orleans gangster building a criminal enterprise in Texas."
+        ]
+      }
+    ],
+    "facts": [
+      "Samuel L. Jackson appeared at CCXP in São Paulo, Brazil",
+      "Frisco King is written by Taylor Sheridan",
+      "The series premieres with two episodes on December 18 on Paramount+",
+      "Russell Lee Washington Jr. is played by Samuel L. Jackson",
+      "Asa Germann plays Teddy",
+      "Kai Caster plays Keith",
+      "Lilah Pate plays London",
+      "Savanna Gann plays Avery",
+      "Christina Alexandra Voros directed the pilot and four episodes total",
+      "Michael Friedman directed four episodes"
+    ],
+    "entities": {
+      "people": [
+        "Samuel L. Jackson",
+        "Sylvester Stallone",
+        "Taylor Sheridan",
+        "Russell Lee Washington Jr.",
+        "Asa Germann",
+        "Teddy",
+        "Kai Caster",
+        "Keith",
+        "Lilah Pate",
+        "London",
+        "Savanna Gann",
+        "Avery",
+        "David C. Glasser",
+        "Ron Burkle",
+        "David Hutkin",
+        "Bob Yari",
+        "Christina Alexandra Voros",
+        "Michael Friedman",
+        "LaTanya Richardson Jackson",
+        "Keith Cox"
+      ],
+      "titles": [
+        "Frisco King"
+      ]
+    },
+    "keywords": [
+      "Frisco King",
+      "Samuel L Jackson Frisco King",
+      "Sylvester Stallone Frisco King",
+      "Taylor Sheridan Paramount Plus"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg?w=1024",
+        "caption": "Samuel L. Jackson and Sylvester Stallone Star in New Paramount+ Series 'Frisco King'",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 00:00:00 +0000"
+  },
+  "1lcgy11": {
+    "id": "1lcgy11",
+    "type": "news",
+    "headline": "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
+    "dek": "Netflix's action school drama Teach You A Lesson breaks ground as the sole Korean series nominated at the Critics Choice Awards 2026.",
+    "body": [
+      {
+        "h": "Historic Nomination At The Critics Choice Awards",
+        "p": [
+          "Netflix's acclaimed series Teach You A Lesson has achieved a significant milestone by securing a nomination at the Critics Choice Awards 2026. This prestigious nod marks it as the only South Korean drama to feature on the nomination list this year.",
+          "The recognition highlights the expanding international footprint of Korean storytelling on global streaming platforms. It firmly places the series among the top international television productions of the year."
+        ]
+      },
+      {
+        "h": "Competing In The Best Foreign Language Series Category",
+        "p": [
+          "The nomination places Teach You A Lesson directly into the Best Foreign Language Series category. In this competitive field, the show stands alongside several notable global titles.",
+          "Other nominees vying for the award include Prime Video's The House of the Spirits and Netflix's Lupin, My Sad Dead, and One Hundred Years of Solitude. Additionally, Zorro, streaming on MHz Choice, rounds out the international contenders."
+        ]
+      },
+      {
+        "h": "Premise And Background Of The Series",
+        "p": [
+          "Locally known in Korean as Chamgyoyuk, Teach You A Lesson is a 10-episode action school drama that premiered on Netflix on June 5, 2026. The narrative draws inspiration from the popular Naver webtoon Get Schooled.",
+          "The plot revolves around a government-backed initiative named the Educational Rights Protection Bureau. Education Minister Choi Gang-seok establishes this task force after classroom discipline collapses and his own teacher daughter dies due to student actions."
+        ]
+      },
+      {
+        "h": "The Mission Of The Educational Rights Protection Bureau",
+        "p": [
+          "The newly formed bureau dispatches inspectors into troubled schools to combat severe bullying, academic misconduct, harassment, and parental interference. Instead of depending on standard disciplinary actions, the team utilizes aggressive and unconventional tactics.",
+          "Their primary goal is to restore order within the educational environment and safeguard the professional rights of teachers facing turbulent classrooms."
+        ]
+      },
+      {
+        "h": "Key Cast Members And Characters",
+        "p": [
+          "The series features Kim Mu-yeol in the role of Na Hwa-jin, a former special forces officer who heads up the inspection team. Lee Sung-min essays the character of Choi Gang-seok, the education minister who brings the bureau to life.",
+          "Jin Ki-joo stars as the sharp-tongued inspector Im Han-rim. Meanwhile, Pyo Ji-hoon, widely known as P.O, portrays team member Bong Geun-dae, who frequently goes undercover during perilous field assignments."
+        ]
+      },
+      {
+        "h": "Controversies And Public Reception",
+        "p": [
+          "Despite drawing a large viewership with its intense action sequences and performances, Teach You A Lesson sparked substantial debate. Critics, including the Korean Teachers and Education Workers Union, raised objections regarding the show's depiction of physical discipline and vigilante justice.",
+          "Conversely, many viewers appreciated the drama for addressing deep-seated systemic failures within the academic system. The discourse surrounding the show added layers to its ongoing cultural footprint."
+        ]
+      },
+      {
+        "h": "Uncertainty Surrounding Season 2",
+        "p": [
+          "Fans have expressed immense enthusiasm for a potential second season, though Netflix has yet to issue an official confirmation. Early discussions surfaced in July 2026, but the platform clarified that no definitive choices have been made.",
+          "With ample source material remaining in the original webtoon Get Schooled and strong global audience numbers, continuation remains a possibility. Director Hong Jong-chan has also indicated a willingness to return should the project move forward, though a late 2027 or 2028 release is the earliest speculative window."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Netflix's Teach You A Lesson became the sole K-drama nominated at the Critics Choice Awards 2026 in the Best Foreign Language Series category. The action school drama, which premiered on June 5, 2026, stars Kim Mu-yeol and Lee Sung-min while drawing both viewership and debate over its disciplinary themes."
+        ]
+      }
+    ],
+    "facts": [
+      "Teach You A Lesson is the only K-drama nominated at the Critics Choice Awards 2026.",
+      "The series competes in the Best Foreign Language Series category.",
+      "Teach You A Lesson premiered on Netflix on June 5, 2026.",
+      "The show has 10 episodes and is based on the Naver webtoon Get Schooled.",
+      "Kim Mu-yeol plays Na Hwa-jin and Lee Sung-min plays Choi Gang-seok."
+    ],
+    "entities": {
+      "people": [
+        "Arpita Sarkar",
+        "Choi Gang-seok",
+        "Kim Mu-yeol",
+        "Lee Sung-min",
+        "Jin Ki-joo",
+        "Pyo Ji-hoon",
+        "Hong Jong-chan"
+      ],
+      "titles": [
+        "Teach You A Lesson",
+        "Chamgyoyuk",
+        "Get Schooled",
+        "The House of the Spirits",
+        "Lupin",
+        "My Sad Dead",
+        "One Hundred Years of Solitude",
+        "Zorro"
+      ]
+    },
+    "keywords": [
+      "Teach You A Lesson",
+      "Teach You A Lesson Critics Choice Awards",
+      "Teach You A Lesson Netflix",
+      "Teach You A Lesson cast"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156619254,thumbsize-231000,width-1280,height-720,resizemode-75/156619254.jpg",
+        "caption": "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T01:51:29Z"
+  },
+  "ra1ytn": {
+    "id": "ra1ytn",
+    "type": "news",
+    "headline": "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman",
+    "dek": "The star of Taylor Sheridan's upcoming crime series Frisco King shares his enthusiasm for crossing over with Landman and Lioness.",
+    "body": [
+      {
+        "h": "Joining the Taylor Sheridan Universe",
+        "p": [
+          "Actor Samuel L. Jackson recently discussed his upcoming role in the television landscape shaped by creator Taylor Sheridan. Stepping into the expanding universe of crime dramas, Jackson expressed deep admiration for the talent involved across these productions. He noted that becoming part of this creative ecosystem represents a significant personal honor.",
+          "As anticipation builds for his upcoming television project, Jackson reflected on watching various shows within this expansive network. His remarks highlight the collaborative environment fostered by the creative team behind these popular streaming titles."
+        ]
+      },
+      {
+        "h": "Exploring Frisco King",
+        "p": [
+          "In the upcoming series Frisco King, Jackson stars as Russell Lee Washington Jr., a New Orleans mob assassin. The narrative kicks off when his character refuses to carry out a hit on Dwight 'The General' Manfredi, portrayed by Sylvester Stallone. This pivotal refusal sets the protagonist on a path toward Frisco, Texas.",
+          "The project serves as an expansion of the Tulsa King universe. Originally, the production planned to set the story in New Orleans before creator Taylor Sheridan decided to shift the primary location to Texas."
+        ]
+      },
+      {
+        "h": "A Personalised Project",
+        "p": [
+          "The development of the crime drama carried special significance for its leading man. Jackson shared that the series was crafted specifically with him in mind. Furthermore, Taylor Sheridan personally handled the writing duties for all eight episodes comprising the first season.",
+          "The Academy Award nominee praised the creator's hands-on involvement throughout the process. Such direct participation from the writer ensured a cohesive vision for the entire freshman run of the show."
+        ]
+      },
+      {
+        "h": "Dreaming of Landman and Lioness Crossovers",
+        "p": [
+          "During a panel appearance at CCXP, the veteran actor entertained the idea of interacting with characters from other parts of the franchise. Specifically, Jackson expressed a desire to appear in Landman and share screen time with legendary actor Tommy Lee Jones.",
+          "Additionally, the star mentioned an interest in crossing paths with the operatives featured in the spy thriller series Lioness. While no official crossover plans have been confirmed or are currently in active development, the actor remains enthusiastic about the prospect."
+        ]
+      },
+      {
+        "h": "Release Details and Streaming Home",
+        "p": [
+          "Audiences won't have to wait much longer to see the new crime drama unfold on screen. The premiere is officially scheduled to land on the streaming platform exclusively.",
+          "Fans can mark their calendars for December 18, 2026, when the first season officially debuts on Paramount+. The rollout marks another major addition to the platform's growing slate of gritty crime and drama offerings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Samuel L. Jackson expressed interest in crossing over his upcoming Paramount+ series Frisco King with Taylor Sheridan's other shows like Landman and Lioness. The actor stars as a mob assassin in the new crime drama written entirely by Sheridan, which premieres on December 18, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Samuel L. Jackson stars as Russell Lee Washington Jr. in Frisco King.",
+      "Frisco King premieres on Paramount+ on December 18, 2026.",
+      "Taylor Sheridan wrote all eight episodes of Frisco King season one.",
+      "The character refuses to murder Dwight The General Manfredi, played by Sylvester Stallone."
+    ],
+    "entities": {
+      "people": [
+        "Samuel L. Jackson",
+        "Taylor Sheridan",
+        "Sylvester Stallone",
+        "Tommy Lee Jones",
+        "Michael Friedman",
+        "Christina Alexandra Voros",
+        "Asa Germann",
+        "Teddy Kai Caster",
+        "Keith Lilah Pate London"
+      ],
+      "titles": [
+        "Frisco King",
+        "Tulsa King",
+        "Landman",
+        "Lioness",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "Frisco King",
+      "Samuel L. Jackson",
+      "Taylor Sheridan",
+      "Landman",
+      "Frisco King release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/samuel-l-jackson-as-russell-lee-washington-jr-in-frisco-king-episode-1-season-1-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 00:47:35 GMT"
   }
 };

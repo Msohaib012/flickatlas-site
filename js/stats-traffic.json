@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2026-12-06T00:55:58Z",
+  "generated": "2026-12-06T02:01:52Z",
   "realtime": {
-    "active_users": 8
+    "active_users": 10
   },
   "today": {
-    "users": 53,
-    "pageviews": 51,
-    "sessions": 53,
-    "avg_session_seconds": 3.1
+    "users": 71,
+    "pageviews": 69,
+    "sessions": 71,
+    "avg_session_seconds": 3.4
   },
   "last7": {
-    "users": 1574,
-    "pageviews": 1783,
-    "sessions": 1604,
-    "avg_session_seconds": 11.5
+    "users": 1592,
+    "pageviews": 1801,
+    "sessions": 1622,
+    "avg_session_seconds": 11.4
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 534,
+      "views": 544,
       "avg_time_seconds": 3.2
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 411,
-      "avg_time_seconds": 4.2
+      "views": 417,
+      "avg_time_seconds": 4.1
     },
     {
       "path": "/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1538,
-      "users": 1508
+      "sessions": 1556,
+      "users": 1526
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 63,
-      "users": 63
+      "sessions": 65,
+      "users": 65
     },
     {
       "source": "google",
@@ -113,19 +113,19 @@
   "countries": [
     {
       "country": "United States",
-      "users": 392
+      "users": 396
     },
     {
       "country": "Brazil",
-      "users": 198
+      "users": 199
     },
     {
       "country": "Singapore",
-      "users": 191
+      "users": 194
     },
     {
       "country": "Hong Kong",
-      "users": 113
+      "users": 115
     },
     {
       "country": "Indonesia",
@@ -133,19 +133,19 @@
     },
     {
       "country": "Germany",
-      "users": 81
+      "users": 83
     },
     {
       "country": "United Kingdom",
-      "users": 80
+      "users": 82
     },
     {
       "country": "Vietnam",
-      "users": 77
+      "users": 79
     },
     {
       "country": "China",
-      "users": 67
+      "users": 68
     },
     {
       "country": "Japan",
@@ -155,7 +155,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1501
+      "users": 1519
     },
     {
       "device": "mobile",
