@@ -350787,5 +350787,426 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 11:57:01 +0530"
+  },
+  "1lk84yj": {
+    "id": "1lk84yj",
+    "type": "news",
+    "headline": "AR Rahman Faces Copyright Complaint Over 'Jai Jai Ram' From 'Ramayana: Rise of a Legend'",
+    "dek": "Music label Saregama has moved the Delhi High Court alleging that the track 'Jai Jai Ram' from the upcoming mythological drama uses unauthorized musical portions from a past Tamil song.",
+    "body": [
+      {
+        "h": "Copyright Dispute Lands AR Rahman in Legal Trouble",
+        "p": [
+          "Oscar-winning composer AR Rahman has found himself at the center of a fresh copyright controversy concerning a prominent track from the upcoming big-budget feature 'Ramayana: Rise of a Legend'. The dispute involves allegations that a key song from the highly anticipated mythological drama borrows musical elements without official permission.",
+          "The legal action has drawn significant public and media attention, casting a shadow over the musical rollout of the film. It places two distinct works from different periods of the celebrated composer's career under intense scrutiny."
+        ]
+      },
+      {
+        "h": "Saregama Approaches the Delhi High Court",
+        "p": [
+          "Music label Saregama has officially taken the matter to the Delhi High Court. According to reports, the company claims that the track 'Jai Jai Ram' incorporates a specific musical segment from an older Tamil song belonging to the label's catalog.",
+          "The grievance highlights potential unauthorized use of copyrighted material, prompting the judicial system to intervene and examine whether proper clearance was neglected during the composition process of the high-profile project."
+        ]
+      },
+      {
+        "h": "Connecting 'Ramayana' and the 2000 Tamil Film 'Rhythm'",
+        "p": [
+          "The core of the legal complaint points to a perceived similarity between 'Jai Jai Ram' and the popular track 'Thaniye Thannandhaniye'. That older song originally featured in the 2000 Tamil film 'Rhythm', which was directed by Vasanth and starred Arjun, Meena, and Jyothika with music composed by AR Rahman himself.",
+          "Conversely, 'Ramayana: Rise of a Legend' is directed by Nitesh Tiwari and boasts a star-studded cast including Ranbir Kapoor, Yash, and Sai Pallavi. The musical score for this grand mythological project is a collaborative effort between AR Rahman and Hollywood composer Hans Zimmer."
+        ]
+      },
+      {
+        "h": "Makers and Composer Summoned by the Court",
+        "p": [
+          "Following the filing of the case, the Delhi High Court has issued formal notices to AR Rahman, the music production company associated with the film, and the makers of 'Ramayana'. All involved parties have been instructed to submit their official responses.",
+          "The legal proceedings are scheduled to progress further, with the matter anticipated to come up for a hearing. This step marks the official beginning of the judicial examination into the copyright infringement claims."
+        ]
+      },
+      {
+        "h": "Composer's Initial Stance on the Allegations",
+        "p": [
+          "Before escalating the issue to a full-scale court battle, representatives from Saregama reportedly reached out to AR Rahman to discuss the apparent musical overlaps. However, the composer reportedly rejected the accusations put forward by the label.",
+          "Rahman maintained that any perceived similarities between the two musical segments were entirely coincidental rather than intentional plagiarism. This disagreement ultimately paved the way for the ongoing legal confrontation."
+        ]
+      },
+      {
+        "h": "Credits Behind the Disputed Track",
+        "p": [
+          "The song at the epicenter of this controversy, 'Jai Jai Ram', features prominent artistic contributions alongside Rahman's composition. The vocals for the track are delivered by playback singers Arijit Singh and Shreya Ghoshal.",
+          "Additionally, the lyrical content for the song was penned by Dr Kumar Vishwas. Despite the massive hype surrounding the scale and star power of the film, this unexpected copyright hurdle has introduced a complicated new narrative ahead of its release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Music label Saregama has filed a copyright complaint in the Delhi High Court against composer AR Rahman and the makers of 'Ramayana: Rise of a Legend'. The legal action alleges that the film's track 'Jai Jai Ram' uses a musical portion from the song 'Thaniye Thannandhaniye' from the 2000 movie 'Rhythm' without permission. The court has issued notices to the involved parties for a hearing, while Rahman has previously dismissed the similarities as a coincidence."
+        ]
+      }
+    ],
+    "facts": [
+      "AR Rahman composed music for Ramayana: Rise of a Legend and Rhythm.",
+      "Saregama filed a copyright case in the Delhi High Court.",
+      "The disputed track is Jai Jai Ram from Ramayana: Rise of a Legend.",
+      "The older song in question is Thaniye Thannandhaniye from the 2000 Tamil film Rhythm.",
+      "Ramayana: Rise of a Legend is directed by Nitesh Tiwari and stars Ranbir Kapoor, Yash, and Sai Pallavi.",
+      "Rhythm was directed by Vasanth and starred Arjun, Meena, and Jyothika.",
+      "Jai Jai Ram features vocals by Arijit Singh and Shreya Ghoshal, with lyrics by Dr Kumar Vishwas.",
+      "Hans Zimmer is co-composer on Ramayana: Rise of a Legend.",
+      "The hearing for the case is expected on December 8."
+    ],
+    "entities": {
+      "people": [
+        "AR Rahman",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Hans Zimmer",
+        "Arijit Singh",
+        "Shreya Ghoshal",
+        "Dr Kumar Vishwas",
+        "Vasanth",
+        "Arjun",
+        "Meena",
+        "Jyothika",
+        "Nitesh Tiwari"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "Jai Jai Ram",
+        "Thaniye Thannandhaniye",
+        "Rhythm"
+      ]
+    },
+    "keywords": [
+      "AR Rahman copyright complaint",
+      "Ramayana Rise of a Legend music",
+      "Jai Jai Ram song dispute",
+      "Saregama Delhi High Court case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136495079,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "AR Rahman Faces Copyright Complaint Over 'Jai Jai Ram' From 'Ramayana: Rise of a Legend'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T12:56:09+05:30"
+  },
+  "1yod3tv": {
+    "id": "1yod3tv",
+    "type": "news",
+    "headline": "Vaibhav Starrer 'Manikanda' Directed by Vishnu Sasi Shankar Gets Official Release Date",
+    "dek": "The devotional entertainer starring Vaibhav and directed by Malikappuram fame Vishnu Sasi Shankar is set to hit theatres on January 1, 2027, coinciding with the launch of its third single.",
+    "body": [
+      {
+        "h": "Release Date Announcement",
+        "p": [
+          "Actor Vaibhav is scheduled to welcome the new year with a spiritual cinematic release. The producers have officially confirmed that his upcoming devotional film, 'Manikanda,' will premiere in theatres on January 1, 2027.",
+          "The announcement of the release date arrived alongside the unveiling of the movie's third single, giving audiences another preview of the project's deeply devotional musical and thematic core."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Background",
+        "p": [
+          "The project is directed by Vishnu Sasi Shankar, who previously directed the Malayalam film 'Malikappuram.' The overarching story and foundational concept for 'Manikanda' were created by Nanthakumar Thamichelvan.",
+          "The screenplay was crafted by Adithya Tangirala and JK Saravana, while Prithivi Adithya contributed the dialogue and additional screenplay elements for the venture."
+        ]
+      },
+      {
+        "h": "Musical Contributions",
+        "p": [
+          "The newly released track titled 'Vaa Ayyappa' serves as a special musical release tailored for devotees of Lord Ayyappa during the active Mandala season.",
+          "Premgi Amaren composed the music for the song, with vocals provided by Veeramanai Raju, Premgi, and Venkat Prabhu to elevate the film's devotional atmosphere."
+        ]
+      },
+      {
+        "h": "Cast and Special Appearances",
+        "p": [
+          "Alongside lead actor Vaibhav, the movie features supporting performances from Aadukalam Naren, Aravind Aakash, and Meenakshi Govindarajan.",
+          "Additionally, the film includes special guest appearances by Ravi Mohan, Mirchi Shiva, Venkat Prabhu, Krishna, Mahath, Premgi Amaren, and Gangai Amaran, with Venkat Prabhu also functioning as the creative producer."
+        ]
+      },
+      {
+        "h": "Plot Connections and Themes",
+        "p": [
+          "Although the producers have chosen to keep the full storyline tightly under wraps, promotional materials indicate that the narrative centers around a pilgrimage to the revered Sabarimala temple.",
+          "These thematic elements have naturally prompted various comparisons to director Vishnu Sasi Shankar's earlier devotional drama, 'Malikappuram,' which starred Unni Mukundan."
+        ]
+      },
+      {
+        "h": "Production and Pan-India Scope",
+        "p": [
+          "The movie is financed by producers JK Saravana and M Rajaram under the Tantra Films banner. The technical crew features editor Praveen KL, cinematographer Yuvan Selva, production designer Surya Rajeevan, and art director Janakiraman.",
+          "Action choreography for the film was managed by Stunt Silva and Sakthi Saravanan. Alongside its original Tamil language version, the production is slated for a broad release across Telugu, Malayalam, Kannada, and Hindi markets."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Vishnu Sasi Shankar's devotional entertainer 'Manikanda,' starring Vaibhav, is officially scheduled to release in theatres on January 1, 2027. The announcement accompanied the release of the third single 'Vaa Ayyappa' and highlights a pan-India release strategy across multiple languages."
+        ]
+      }
+    ],
+    "facts": [
+      "Manikanda releases in theatres on January 1, 2027.",
+      "The film stars Vaibhav in the lead role.",
+      "Vishnu Sasi Shankar is the director of the film.",
+      "The film's third single is titled 'Vaa Ayyappa'.",
+      "Nanthakumar Thamichelvan provided the story and concept."
+    ],
+    "entities": {
+      "people": [
+        "Vaibhav",
+        "Vishnu Sasi Shankar",
+        "Nanthakumar Thamichelvan",
+        "Adithya Tangirala",
+        "JK Saravana",
+        "Prithivi Adithya",
+        "Premgi Amaren",
+        "Veeramanai Raju",
+        "Venkat Prabhu",
+        "Aadukalam Naren",
+        "Aravind Aakash",
+        "Meenakshi Govindarajan",
+        "Ravi Mohan",
+        "Mirchi Shiva",
+        "Krishna",
+        "Mahath",
+        "Gangai Amaran",
+        "Unni Mukundan",
+        "M Rajaram",
+        "Praveen KL",
+        "Yuvan Selva",
+        "Surya Rajeevan",
+        "Janakiraman",
+        "Stunt Silva",
+        "Sakthi Saravanan"
+      ],
+      "titles": [
+        "Manikanda",
+        "Malikappuram",
+        "Vaa Ayyappa"
+      ]
+    },
+    "keywords": [
+      "Manikanda film",
+      "Vaibhav Manikanda release date",
+      "Vishnu Sasi Shankar Manikanda",
+      "Manikanda movie cast"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136494883,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vaibhav Starrer 'Manikanda' Directed by Vishnu Sasi Shankar Gets Official Release Date",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T12:43:18+05:30"
+  },
+  "lvetbt": {
+    "id": "lvetbt",
+    "type": "news",
+    "headline": "Ghost In The Shell Official Tabletop RPG Announces May 2027 Release Date",
+    "dek": "Mantic Games is developing an official tabletop roleplaying game based on the legendary cyberpunk franchise, featuring bespoke mechanics and a deep dive into the lore of Section 9.",
+    "body": [
+      {
+        "h": "A New Cyberpunk Tabletop Adventure",
+        "p": [
+          "Fans of science fiction and cyberpunk worlds have a major new tabletop project to anticipate. Studio Mantic Games has officially slated The Ghost in the Shell: Tabletop Roleplaying Game for a May 2027 release. Details regarding the upcoming project have surfaced directly from its Backerkit page, generating considerable excitement among enthusiasts of the classic property.",
+          "The new adaptation promises to bring the franchise's signature blend of cybernetics, espionage, and existential mystery straight to gaming tables. Players will take on the roles of trainee agents operating within Section 9, allowing them to experience the intricacies of the universe firsthand through collaborative storytelling and tactical engagement."
+        ]
+      },
+      {
+        "h": "Experienced Creative Leadership",
+        "p": [
+          "The development of this ambitious project is spearheaded by well-respected industry veterans. Legendary game designer Alessio Cavatore and award-winning TTRPG writer Zak Barouh are lending their expertise to create a sophisticated, bespoke system tailored specifically for this universe.",
+          "Mantic Games has emphasized that this release will not merely be a reskin of existing cyberpunk roleplaying frameworks. Every mechanic has been deliberately constructed to reinforce the core themes that made the original property an enduring pillar of the genre."
+        ]
+      },
+      {
+        "h": "Character Creation and Archetypes",
+        "p": [
+          "Participants will have the freedom to build unique Section 9 agents by selecting from a diverse array of archetypes. Options range from lethal soldiers and skilled investigators to expert hackers and gritty gangsters, ensuring varied team compositions for any campaign.",
+          "A central gameplay mechanic revolves around navigating the duality of the Shell representing the physical body and the Ghost representing the soul or mind. Players will possess the freedom to strategically invest points into either path as they progress."
+        ]
+      },
+      {
+        "h": "Chronological Exploration of Source Lore",
+        "p": [
+          "The tabletop experience is designed to follow a chronological approach, guiding players through storylines derived directly from the source material. This includes exploring the formative timeline surrounding the birth of Section 9.",
+          "As participants immerse themselves in the world, they will encounter iconic figures from the franchise. Alongside the legendary Motoko Kusanagi, players will interact with classic characters like Batou while tackling tactical combat and system hacking."
+        ]
+      },
+      {
+        "h": "Proven Track Record in Tabletop Adaptation",
+        "p": [
+          "Mantic Games brings a wealth of experience to this endeavor, having previously handled adaptations for other prominent properties including Cowboy Bebop, Trigun, and Historia. Their past success includes the Ghost in the Shell: Arise Kickstarter campaign, which successfully raised $493,761 USD.",
+          "Building on this momentum, the studio continues to demonstrate its capability in translating complex anime and manga universes into engaging tabletop formats without losing the distinct identity of the source material."
+        ]
+      },
+      {
+        "h": "A Timeless Cyberpunk Legacy",
+        "p": [
+          "Originally created in 1989, the property had an explosive effect on the cyberpunk genre, helping to bring it to the forefront alongside works like Blade Runner. Its influence culminated in the celebrated 1995 anime film adaptation.",
+          "Decades after its debut, the setting remains remarkably ahead of its time. The franchise's exploration of technology ethics continues to resonate deeply, proving the timeless nature of its futuristic vision."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Mantic Games has announced that The Ghost in the Shell: Tabletop Roleplaying Game will officially release in May 2027, with design work handled by Alessio Cavatore and Zak Barouh. The upcoming game features bespoke mechanics centered on the duality of the Shell and Ghost, allowing players to act as Section 9 agents based on the original manga."
+        ]
+      }
+    ],
+    "facts": [
+      "The Ghost in the Shell: Tabletop Roleplaying Game is scheduled for release in May 2027.",
+      "Studio Mantic Games is handling the development of the RPG.",
+      "The game is designed by Alessio Cavatore and Zak Barouh.",
+      "Ghost in the Shell was originally created in 1989.",
+      "The 1995 anime movie is based on the classic property.",
+      "Ghost in the Shell: Arise was successfully Kickstarted at $493,761 USD.",
+      "Mantic Games has also worked on properties like Cowboy Bebop, Trigun, and Historia."
+    ],
+    "entities": {
+      "people": [
+        "Chris Carter",
+        "Alessio Cavatore",
+        "Zak Barouh",
+        "Shirow Masamune",
+        "Motoko Kusanagi",
+        "Batou",
+        "Maaya Sakamoto",
+        "Hiroki Yasumoto",
+        "Tô Enjo",
+        "Mokochan",
+        "Lucien Dodge",
+        "Touma Kimura"
+      ],
+      "titles": [
+        "Ghost In The Shell",
+        "Ghost in the Shell: Tabletop Roleplaying Game",
+        "Blade Runner",
+        "Ghost in the Shell: Arise",
+        "Cowboy Bebop",
+        "Trigun",
+        "Historia",
+        "The Last Of Us",
+        "Pacific Rim: Breachfall"
+      ]
+    },
+    "keywords": [
+      "Ghost in the Shell Tabletop Roleplaying Game",
+      "Mantic Games Ghost in the Shell RPG",
+      "Ghost in the Shell May 2027 release",
+      "Alessio Cavatore Zak Barouh RPG"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/ghost-in-26.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ghost In The Shell Official Tabletop RPG Announces May 2027 Release Date",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 07:00:18 GMT"
+  },
+  "1l7b4dr": {
+    "id": "1l7b4dr",
+    "type": "news",
+    "headline": "Kiara Advani Showcases Baby Bump in Pink Gown at Udaipur Airport Alongside Sidharth Malhotra",
+    "dek": "Mom-to-be Kiara Advani and Sidharth Malhotra were spotted at the Udaipur airport following Amritpal Singh Bindra’s birthday party.",
+    "body": [
+      {
+        "h": "Airport Sighting in Udaipur",
+        "p": [
+          "Bollywood couple Kiara Advani and Sidharth Malhotra caught the attention of onlookers when they arrived at the Udaipur airport. The pair had just finished attending a star-studded birthday celebration hosted by Amritpal Singh Bindra.",
+          "A widely circulated video captured the actress walking beside her husband. Her latest public outing offered fans a clear look at her maternity fashion as she made her way through the terminal."
+        ]
+      },
+      {
+        "h": "Maternity Fashion Choices",
+        "p": [
+          "For the airport journey back to Mumbai, the expectant mother chose a vibrant fuchsia pink kaftan-style gown complete with an elegant scarf accent. She accessorized her outfit with a luxury Hermès handbag and striking Anna-Karin Karlsson claw sunglasses.",
+          "To keep her travel ensemble comfortable, she opted for flat shoes and wore minimal makeup consisting of mascara and pink lipstick. Her hair was styled in loose, flowing waves, and her growing baby bump was clearly visible in the footage."
+        ]
+      },
+      {
+        "h": "Star-Studded Birthday Event",
+        "p": [
+          "The travel appearance followed a high-profile gathering in Udaipur for producer Amritpal Singh Bindra's birthday party. The exclusive celebration drew numerous prominent figures from the film industry.",
+          "Among the attendees spotted at the festivities were top-tier Bollywood stars such as Shah Rukh Khan, Alia Bhatt, Ranbir Kapoor, Suhana Khan, Janhvi Kapoor, Ananya Panday, Shanaya Kapoor, and Karisma Kapoor."
+        ]
+      },
+      {
+        "h": "Journey to Parenthood",
+        "p": [
+          "The famous couple welcomed their first child, a daughter named Saraayah Malhotra, in July 2025. They have consistently chosen to keep their daughter out of the media spotlight and share very few images of her publicly.",
+          "Earlier in the autumn, specifically on October 7, 2026, the actors officially announced they were expanding their family once again and expecting their second child."
+        ]
+      },
+      {
+        "h": "Announcing the Second Pregnancy",
+        "p": [
+          "The couple shared the happy news of their second pregnancy through a sweet social media post featuring baby shoes alongside their daughter Saraayah's small hand.",
+          "Accompanying the announcement, they expressed their gratitude with a heartfelt message stating they were blessed once again with the greatest gift and that their hearts were full of love."
+        ]
+      },
+      {
+        "h": "Navigating Motherhood and Career",
+        "p": [
+          "During a television appearance on Koffee With Karan alongside her husband, the actress discussed the challenges of balancing a demanding professional career with the realities of raising a child.",
+          "She shared that she even reached out to fellow star Alia Bhatt for advice on returning to work after childbirth, candidly discussing the common emotional hurdle of working mother guilt."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kiara Advani and Sidharth Malhotra were seen at the Udaipur airport after attending Amritpal Singh Bindra’s birthday party, where the actress displayed her baby bump in a pink gown. The couple, who are expecting their second child following the birth of their daughter Saraayah Malhotra in July 2025, were returning to Mumbai alongside numerous other Bollywood celebrities."
+        ]
+      }
+    ],
+    "facts": [
+      "Kiara Advani and Sidharth Malhotra attended Amritpal Singh Bindra’s birthday party in Udaipur.",
+      "Kiara Advani wore a fuchsia pink kaftan-style gown with a scarf detail at the Udaipur airport.",
+      "The couple welcomed their first child, daughter Saraayah Malhotra, in July 2025.",
+      "The actors announced they were expecting their second child on October 7, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Kiara Advani",
+        "Sidharth Malhotra",
+        "Amritpal Singh Bindra",
+        "Alia Bhatt",
+        "Ranbir Kapoor",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Janhvi Kapoor",
+        "Shanaya Kapoor",
+        "Ananya Panday",
+        "Karisma Kapoor",
+        "Saraayah Malhotra",
+        "Mahhi Vij",
+        "Jay Bhanushali",
+        "Amitabh Bachchan",
+        "Prabhas"
+      ],
+      "titles": [
+        "Koffee With Karan",
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Kiara Advani pregnancy",
+      "Sidharth Malhotra",
+      "Amritpal Singh Bindra birthday party",
+      "Saraayah Malhotra"
+    ],
+    "images": [
+      {
+        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/05183919/Miss-Malini-Wordpress-Images-2026-12-05T183846.037.jpg",
+        "caption": "Kiara Advani Showcases Baby Bump in Pink Gown at Udaipur Airport Alongside Sidharth Malhotra",
+        "source": "MissMalini"
+      }
+    ],
+    "published": "2026-12-06T07:52:14Z"
   }
 };

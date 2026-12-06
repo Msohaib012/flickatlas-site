@@ -2,29 +2,28 @@
  "today_pkt": "2026-12-06",
  "sources": 137,
  "status": {
-  "ok": 55,
+  "ok": 53,
   "not_due": 51,
-  "error": 6,
-  "unchanged": 25
+  "unchanged": 30,
+  "error": 3
  },
- "queue_total": 190,
- "stories_total": 192,
+ "queue_total": 200,
+ "stories_total": 202,
  "duplicates_removed": 0,
  "categories": {
-  "Box Office": 4,
-  "Awards": 1,
-  "Trailers": 1,
-  "Music / OST": 4,
-  "Episodes": 7,
-  "Upcoming releases": 1,
+  "Box Office": 6,
+  "Awards": 0,
+  "Trailers": 0,
+  "Music / OST": 3,
+  "Episodes": 11,
+  "Upcoming releases": 2,
   "OTT / Streaming": 3,
-  "TV & Dramas": 3,
-  "Celebrity news & events": 5,
-  "Movies": 161,
-  "Entertainment viral": 0
+  "TV & Dramas": 2,
+  "Celebrity news & events": 6,
+  "Movies": 166,
+  "Entertainment viral": 1
  },
  "dropped": {
-  "sports-section": 3,
   "fallback-blocked-non-entertainment": 1
  },
  "per_source": [
@@ -45,7 +44,7 @@
   {
    "source": "FilmiBeat",
    "status": "ok",
-   "new": 0,
+   "new": 1,
    "total": 30,
    "note": ""
   },
@@ -59,7 +58,7 @@
   {
    "source": "Koimoi",
    "status": "ok",
-   "new": 5,
+   "new": 4,
    "total": 20,
    "note": ""
   },
@@ -72,10 +71,10 @@
   },
   {
    "source": "Pinkvilla",
-   "status": "error",
-   "new": 0,
-   "total": 0,
-   "note": "HTTP 404 (bot-block ho sakta hai)"
+   "status": "ok",
+   "new": 3,
+   "total": 30,
+   "note": ""
   },
   {
    "source": "Sacnilk",
@@ -108,7 +107,7 @@
   {
    "source": "Times of India — Entertainment",
    "status": "ok",
-   "new": 7,
+   "new": 5,
    "total": 20,
    "note": ""
   },
@@ -122,21 +121,21 @@
   {
    "source": "Hindustan Times — Entertainment",
    "status": "ok",
-   "new": 3,
+   "new": 2,
    "total": 30,
    "note": ""
   },
   {
    "source": "Indian Express — Entertainment",
    "status": "ok",
-   "new": 2,
+   "new": 3,
    "total": 30,
    "note": ""
   },
   {
    "source": "India Today — Movies",
    "status": "ok",
-   "new": 2,
+   "new": 0,
    "total": 20,
    "note": ""
   },
@@ -212,10 +211,10 @@
   },
   {
    "source": "NDTV Movies",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "12h cadence: check not due"
+   "note": "HTTP 403 (bot-block ho sakta hai)"
   },
   {
    "source": "Times Now — Entertainment",
@@ -290,7 +289,7 @@
   {
    "source": "Screen Rant",
    "status": "ok",
-   "new": 5,
+   "new": 3,
    "total": 10,
    "note": ""
   },
@@ -303,10 +302,10 @@
   },
   {
    "source": "Variety",
-   "status": "ok",
-   "new": 1,
-   "total": 10,
-   "note": ""
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Deadline",
@@ -317,10 +316,10 @@
   },
   {
    "source": "The Hollywood Reporter",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 10,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Rotten Tomatoes",
@@ -493,7 +492,7 @@
   {
    "source": "ARY Digital HD (YouTube)",
    "status": "ok",
-   "new": 3,
+   "new": 5,
    "total": 15,
    "note": ""
   },
@@ -513,10 +512,10 @@
   },
   {
    "source": "Dawn — Images/ICON",
-   "status": "error",
-   "new": 0,
-   "total": 0,
-   "note": "HTTP 403 (bot-block ho sakta hai)"
+   "status": "ok",
+   "new": 6,
+   "total": 29,
+   "note": ""
   },
   {
    "source": "DramaFlight",
@@ -542,14 +541,14 @@
   {
    "source": "Green TV Entertainment (YouTube)",
    "status": "ok",
-   "new": 8,
+   "new": 11,
    "total": 15,
    "note": ""
   },
   {
    "source": "HAR PAL GEO (YouTube)",
    "status": "ok",
-   "new": 6,
+   "new": 9,
    "total": 15,
    "note": ""
   },
@@ -632,10 +631,10 @@
   },
   {
    "source": "AsianWiki",
-   "status": "error",
+   "status": "unchanged",
    "new": 0,
    "total": 0,
-   "note": "HTTP 403 (bot-block ho sakta hai)"
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Dramabeans",
@@ -730,10 +729,10 @@
   },
   {
    "source": "Flickering Myth",
-   "status": "ok",
-   "new": 1,
-   "total": 30,
-   "note": ""
+   "status": "unchanged",
+   "new": 0,
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Geektown",
@@ -751,10 +750,10 @@
   },
   {
    "source": "Radio Times",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 30,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "TellyMix",
@@ -843,7 +842,7 @@
   {
    "source": "Page Six",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 10,
    "note": ""
   },
@@ -878,23 +877,23 @@
   {
    "source": "HELLO! Magazine",
    "status": "ok",
-   "new": 0,
+   "new": 3,
    "total": 30,
    "note": ""
   },
   {
    "source": "OK! Magazine UK",
    "status": "ok",
-   "new": 1,
+   "new": 2,
    "total": 25,
    "note": ""
   },
   {
    "source": "Oddity Central",
-   "status": "error",
+   "status": "not_due",
    "new": 0,
    "total": 0,
-   "note": "ParseError: syntax error: line 1, column 0"
+   "note": "6h cadence: check not due"
   },
   {
    "source": "Interesting Engineering",
@@ -919,15 +918,15 @@
   },
   {
    "source": "ScienceAlert",
-   "status": "ok",
+   "status": "unchanged",
    "new": 0,
-   "total": 10,
-   "note": ""
+   "total": 0,
+   "note": "304, feed badli nahi"
   },
   {
    "source": "Bored Panda",
    "status": "ok",
-   "new": 1,
+   "new": 0,
    "total": 10,
    "note": ""
   },
@@ -975,10 +974,10 @@
   },
   {
    "source": "Billboard",
-   "status": "unchanged",
-   "new": 0,
-   "total": 0,
-   "note": "304, feed badli nahi"
+   "status": "ok",
+   "new": 1,
+   "total": 10,
+   "note": ""
   },
   {
    "source": "TechCrunch",
