@@ -354396,5 +354396,457 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 13:00:17 GMT"
+  },
+  "7q4t5z": {
+    "id": "7q4t5z",
+    "type": "news",
+    "headline": "Mera Ghar Episode 20 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 20 aired on 2026-12-06 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 20 aired on 2026-12-06 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=_-ZR8bAbnfc"
+        ]
+      },
+      {
+        "h": "About Mera Ghar",
+        "p": [
+          "Mera Ghar is a family drama centered on Sherry, the youngest member of a household, who is raised by his elder sister Farkhanda after their mother's death. Having devoted her life to him."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, police station mein Shehryar aur uske walid ke sath aik conference hoti hai jahan eham shakhs ki taraf se police ko sakht hidayat di jati hai ke aenda Shehryar ya uski family ki taraf ankh uthakar bhi na dekha jaye, warna unki naukri chali jayegi. Iske baad, Shehryar aur uski family wahan se chalte hain aur ghar wapas aate hain.\n\nGhar par, Maryam aur Faryal pareshan hoti hain jab unko pata chalta hai ke police Faryal ke walid aur Ahmed ko pakad kar le gayi thi. Lekin jaldi hi Ahmed aur Faryal ke walid ghar wapas aa jate hain, jisse sabko sukoon milta hai. Walid apne dukh ka izhar karte hain ke unko pehli baar thana jana pada aur woh bhi apne samdhi ke sath, lekin Shehryar aur baqi log unko samjhate hain ke sab theek hai aur ab woh sab aik hi family hain.\n\nDoosri taraf, Faryal aur Shehryar ki baat-cheet hoti hai jahan Faryal pareshani mein Shehryar par gussa karti hai aur kehti hai ke agar uski tabiyat theek nahi thi toh woh use kyon nahi bata raha tha. Yeh episode ek jazbati aur family ke jazbaat ko dikhate hue aage badhta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 20 aired on 2026-12-06.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=_-ZR8bAbnfc",
+      "YouTube views: 2,274.",
+      "TMDB: Mera Ghar (id 340808).",
+      "Episode summary added 2026-12-06."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/_-ZR8bAbnfc/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 20",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-06T15:00:27Z"
+  },
+  "11bvtjx": {
+    "id": "11bvtjx",
+    "type": "news",
+    "headline": "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
+    "dek": "Following their massive success on Pathaan, Shah Rukh Khan and filmmaker Siddharth Anand are joining forces for King, which promises an extensive star-studded cast and a heavily guarded guest appearance.",
+    "body": [
+      {
+        "h": "Reuniting After Pathaan",
+        "p": [
+          "The creative partnership between superstar Shah Rukh Khan and director Siddharth Anand is gearing up for another major cinematic venture. Following the historic box office triumph of Pathaan, the dynamic duo is collaborating once again on an upcoming project titled King.",
+          "Fans have started counting down the days as excitement builds around the production. Anticipation is running exceptionally high across the industry as audiences look forward to witnessing what this team creates next."
+        ]
+      },
+      {
+        "h": "A Massive Ensemble Cast",
+        "p": [
+          "Industry insiders note that the production boasts what may be the largest ensemble cast in the entire history of Indian cinema. The sprawling roster brings together numerous prominent names from the entertainment world.",
+          "The impressive lineup features Deepika Padukone, Kareena Kapoor, Suhana Khan, Rani Mukerji, and Abhishek Bachchan. Additional prominent cast members include Jaideep Ahlawat, Arshad Warsi, Abhay Verma, Saurabh Shukla, Raghav Juyal, Anil Kapoor, and Jackie Shroff."
+        ]
+      },
+      {
+        "h": "Secret Cameo Planned",
+        "p": [
+          "Beyond the already star-studded roster, reliable insiders indicate that an additional major cameo appearance has been locked in for the project. The exact details surrounding this special guest role remain tightly under wraps.",
+          "Production teams have shot this sequence under rigorous security measures. Only the key stakeholders and essential crew members maintain awareness of who will be appearing in this surprise sequence."
+        ]
+      },
+      {
+        "h": "Trailer Anticipation Builds",
+        "p": [
+          "Eager followers have been pressing the creative team for a first look at promotional footage. Director Siddharth Anand recently addressed supporters on social media, urging them to exercise patience while work on the promotional cut continues.",
+          "The director assured followers that the promotional trailer will eventually arrive to take the digital world by storm. Post-production and promotional assets are actively being assembled behind the scenes."
+        ]
+      },
+      {
+        "h": "Global Distribution Strategy",
+        "p": [
+          "The theatrical rollout is officially scheduled to hit the big screen on December 24, 2026. This festive Christmas window aims to capture maximum box office traction worldwide.",
+          "For distribution duties, Pen Marudhar has taken charge of the domestic theatrical release across India. Meanwhile, international distribution rights have been successfully secured by Phars International."
+        ]
+      },
+      {
+        "h": "Massive Fan Response Expected",
+        "p": [
+          "Early indicators point toward a monumental opening weekend across international and domestic territories. Anticipation has already sparked a wave of enthusiasm among supporter networks throughout the country.",
+          "Reports highlight that over one hundred thousand fans have already coordinated to organize first-day gatherings and celebrations for opening shows nationwide, signaling a massive wave of fandom."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan and director Siddharth Anand are reuniting for the Christmas 2026 release King, which features a massive ensemble cast and a heavily guarded secret cameo. With global distribution rights secured and massive opening day excitement brewing among fans, the film is gearing up for a major theatrical launch."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan and Siddharth Anand previously collaborated on Pathaan.",
+      "King is scheduled for release on December 24, 2026.",
+      "Over 1 lakh fans are reported to come together for first day shows across India.",
+      "Pen Marudhar is handling India distribution for King.",
+      "Phars International has acquired the international rights for King."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Kareena Kapoor",
+        "Suhana Khan",
+        "Rani Mukerji",
+        "Abhishek Bachchan",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Abhay Verma",
+        "Saurabh Shukla",
+        "Raghav Juyal",
+        "Anil Kapoor",
+        "Jackie Shroff"
+      ],
+      "titles": [
+        "Pathaan",
+        "King"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Shah Rukh Khan King",
+      "Siddharth Anand King",
+      "King release date"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/SCOOP-Shah-Rukh-Khan-and-Siddharth-Anand-gear-up-for-another-BIG-CAMEO-in-King-Box-Office-carnage-loading.jpg",
+        "caption": "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 19:30:32 +0200"
+  },
+  "nwuu0u": {
+    "id": "nwuu0u",
+    "type": "news",
+    "headline": "EastEnders Extends New Year's Day Flashforward Across Five Massive Episodes",
+    "dek": "BBC soap EastEnders has announced that its highly anticipated New Year's Day flashforward conclusion will span five consecutive episodes this January.",
+    "body": [
+      {
+        "h": "The Long-Awaited Flashforward Conclusion",
+        "p": [
+          "Viewers of the long-running BBC soap have been waiting nearly 12 months for the culmination of a massive storyline first teased with a dramatic flashforward sequence. The original glimpse into the future pointed toward a disastrous wedding day involving Max Branning and a mysterious bride, who has since been confirmed as Linda Carter.",
+          "As the calendar approaches January, the narrative threads woven over the past year are finally converging. The upcoming broadcast events promise to answer lingering questions and resolve the mysteries that have kept audiences guessing for months."
+        ]
+      },
+      {
+        "h": "High Stakes During the Christmas Lead-Up",
+        "p": [
+          "The drama begins to peak well before the calendar turns, with Max finding himself heavily entangled in mounting turmoil. His past actions finally catch up with him as the holiday season progresses, setting a tense tone for the neighborhood.",
+          "The peril escalates significantly when Max's children, Lauren and Oscar, are thrust into grave danger. An unknown gunman takes the siblings hostage, raising the stakes to a boiling point just before the New Year arrives."
+        ]
+      },
+      {
+        "h": "A Unique Five-Episode Format",
+        "p": [
+          "While traditional storylines move swiftly through time, EastEnders is taking a distinct approach for this special event. The narrative surrounding the New Year will not be confined to a single broadcast, stretching instead across five major installments.",
+          "The sequence kicks off on Friday, January 1, before continuing through the following week. Episodes airing from Monday, January 4 to Thursday, January 7 will all be locked into the exact same fateful day, unpacking every single detail of the unfolding chaos."
+        ]
+      },
+      {
+        "h": "Producer Insights on the Scale",
+        "p": [
+          "Executive producer Ben Wadey has offered insight into the immense production effort required to pull off the ambitious week of television. According to the showrunner, the previously teased elements represent only a fraction of the total narrative.",
+          "Wadey noted that the extensive schedule required significantly more production time than a typical week of television. The extended format was deemed necessary to properly capture the monumental shifts taking place on screen."
+        ]
+      },
+      {
+        "h": "Uncovering Answers and Twists",
+        "p": [
+          "The multi-episode event is designed to deliver a steady stream of resolutions. Each installment in the five-part sequence has been crafted to shed light on long-standing mysteries while introducing fresh narrative curves.",
+          "Show creators have emphasized that the prolonged focus on a single day allows for deeper character exploration. Fans can expect unexpected revelations that alter the course of lives in Albert Square permanently."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Streaming",
+        "p": [
+          "For regular television viewers, the soap continues its standard broadcast schedule on BBC One from Monday through Thursday. Episodes air during the regular evening time slot.",
+          "In addition to traditional television broadcasts, audiences can access content early through digital platforms. Episodes drop on BBC iPlayer ahead of their scheduled television debut, offering flexible viewing options for dedicated followers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "EastEnders has confirmed that its upcoming New Year's Day flashforward storyline will span five special episodes across early January. Executive producer Ben Wadey explained that spreading a single eventful day over multiple broadcasts allows the show to deliver long-awaited answers, unexpected twists, and high-stakes drama following a tense Christmas period involving Max Branning and an unknown gunman."
+        ]
+      }
+    ],
+    "facts": [
+      "Max Branning's wedding day features Linda Carter as the mysterious bride.",
+      "Max's children Lauren and Oscar are held hostage by an unknown gunman during the Christmas period.",
+      "The New Year's Day drama begins on Friday 1 January.",
+      "The special storyline continues from Monday 4 January to Thursday 7 January, all set on the same day.",
+      "Executive producer Ben Wadey is leading the creative direction for the storyline.",
+      "EastEnders airs on Mondays to Thursdays at 7.30pm on BBC One and streams early on BBC iPlayer at 6am."
+    ],
+    "entities": {
+      "people": [
+        "Max Branning",
+        "Linda Carter",
+        "Lauren",
+        "Oscar",
+        "Ben Wadey"
+      ],
+      "titles": [
+        "EastEnders"
+      ]
+    },
+    "keywords": [
+      "EastEnders New Years Day",
+      "EastEnders flashforward episodes",
+      "Max Branning EastEnders",
+      "Ben Wadey EastEnders"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/max-branning-eastenders-69370b1d05288.jpg?crop=0.848xw:0.637xh;0.152xw,0&amp;resize=1200:*",
+        "caption": "EastEnders Extends New Year's Day Flashforward Across Five Massive Episodes",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:00:00 +0000"
+  },
+  "1py3rus": {
+    "id": "1py3rus",
+    "type": "news",
+    "headline": "Mohamed Absar Goes Viral After 17 Years As Enge Brahmanan's Ashok",
+    "dek": "Actor Mohamed Absar reflects on his unexpected online resurgence 17 years after the Tamil serial Enge Brahmanan aired, discussing his viral character, family, and actress wife Indraja.",
+    "body": [
+      {
+        "h": "The Unexpected Online Resurgence",
+        "p": [
+          "Social media feeds have recently been flooded with viral clips, memes, and references featuring the character Ashok from the 2009 Tamil television serial Enge Brahmanan. Even the Tamil Nadu government has referenced the character online, turning his philosophical lines into a major talking point.",
+          "The unexpected trend has brought actor Mohamed Absar back into the public spotlight nearly two decades after the show originally aired on Jaya TV. Based on the work of writer and politician Cho Ramaswamy, the series has found a completely new Gen Z audience on Instagram Reels and YouTube Shorts."
+        ]
+      },
+      {
+        "h": "The Character Of Ashok And Viewer Reactions",
+        "p": [
+          "Mohamed Absar portrayed Ashok, a character known for offering philosophical dialogues to everyday situations. These unique perspectives—particularly his views on birthdays—have sparked widespread reactions in comment sections.",
+          "Viewers frequently ask about the origins of the show, compare Absar's expressions and lines to Kamal Haasan, and apply his philosophical dialogue to their own daily lives."
+        ]
+      },
+      {
+        "h": "Casting And Career Background",
+        "p": [
+          "In an interview with Vikatan, Mohamed Absar expressed surprise at the sudden wave of attention, noting that it felt entirely different from his earlier time in the media spotlight. He credited director Venkat for discovering him and recommending him for the role to Cho Ramaswamy, who approved his casting.",
+          "Apart from his breakthrough work in Enge Brahmanan, Absar has built a television career with appearances in several other shows, including Pandavar Illam, Priyamana Thozhi, and Uravugal."
+        ]
+      },
+      {
+        "h": "Fulfilling Family Aspirations",
+        "p": [
+          "Beyond his television career, Absar has shared personal insights about what motivated him to enter the entertainment industry. He revealed that his father had unfulfilled aspirations of working in film and television, and pursuing acting was a way to honour that dream.",
+          "Today, his family remains a central part of his life, with the actor noting that his daughter spends a significant amount of time with him."
+        ]
+      },
+      {
+        "h": "Marriage To Actress Indraja",
+        "p": [
+          "Mohamed Absar is married to actress Indraja, who has worked across Tamil, Telugu, and Malayalam cinema. In his interview with Vikatan, Absar described her as a self-made woman and his biggest support system, though he expressed regret that his career commitments in Chennai impacted some of her professional opportunities.",
+          "Indraja spoke about their relationship in a 2020 interview with Vanitha, detailing the challenges of their interfaith marriage. Coming from a traditional Telugu Brahmin family, the couple waited six years for parental approval before eventually registering their marriage after their families did not accept the relationship."
+        ]
+      },
+      {
+        "h": "Indraja's Acting Legacy",
+        "p": [
+          "Indraja began her acting career in the Telugu blockbuster Yamaleela in 1993. She later adopted her screen name from her character in the 1994 film Jantar Mantar.",
+          "Her extensive filmography includes roles in Ustaad, FIR, Chronic Bachelor, and the Tamil film Engal Anna."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Mohamed Absar has experienced a viral resurgence online 17 years after playing the philosophical character Ashok in the 2009 Tamil television serial Enge Brahmanan. The renewed attention has highlighted his career in television, his personal life, and his marriage to actress Indraja."
+        ]
+      }
+    ],
+    "facts": [
+      "Mohamed Absar played Ashok in the 2009 Tamil television serial Enge Brahmanan.",
+      "Enge Brahmanan originally aired on Jaya TV and was based on the work of Cho Ramaswamy.",
+      "Indraja began her acting career with the Telugu blockbuster Yamaleela in 1993.",
+      "Indraja and Mohamed Absar waited six years for their parents to accept their interfaith relationship before registering their marriage."
+    ],
+    "entities": {
+      "people": [
+        "Mohamed Absar",
+        "Indraja",
+        "Cho Ramaswamy",
+        "Venkat",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Enge Brahmanan",
+        "Pandavar Illam",
+        "Priyamana Thozhi",
+        "Uravugal",
+        "Yamaleela",
+        "Jantar Mantar",
+        "Ustaad",
+        "FIR",
+        "Chronic Bachelor",
+        "Engal Anna"
+      ]
+    },
+    "keywords": [
+      "Mohamed Absar",
+      "Enge Brahmanan",
+      "Ashok character",
+      "Indraja actress"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156621670,thumbsize-404529,width-1280,height-720,resizemode-75/156621670.jpg",
+        "caption": "Mohamed Absar Goes Viral After 17 Years As Enge Brahmanan's Ashok",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T15:52:34Z"
+  },
+  "1riu0tg": {
+    "id": "1riu0tg",
+    "type": "news",
+    "headline": "Why HBO's 56-Episode Crime Drama Remains a Masterpiece from Start to Finish",
+    "dek": "Exploring the brilliance of Boardwalk Empire, its stellar cast, high production pedigree, and why this Prohibition-era epic deserves to be mentioned alongside television's greatest series.",
+    "body": [
+      {
+        "h": "HBO's Consistent Standard of Original Quality",
+        "p": [
+          "HBO has maintained its reputation for decades as a premier destination for top-tier original television programming. For viewers limiting their subscriptions to just a single platform, the network often stands out as the most rewarding choice due to its massive library of acclaimed series.",
+          "From obscure miniseries to massive pop culture phenomenons, the platform consistently delivers exceptional storytelling. Projects taking root on the network seem to inspire everyone involved to elevate their work, ensuring that even under-the-radar titles achieve legendary status."
+        ]
+      },
+      {
+        "h": "The Historical World of Boardwalk Empire",
+        "p": [
+          "Boardwalk Empire stands out as a nearly flawless crime drama that flew slightly under the radar compared to heavyweight contemporaries like The Sopranos, The Wire, and True Detective. Spanning five seasons and 56 episodes, the narrative draws loose inspiration from the life of historical Prohibition-era crime kingpin Enoch Nucky Thompson.",
+          "Set primarily in Atlantic City, New Jersey, throughout the 1920s and 1930s, the series chronicles real historical figures as bootlegging operations and illicit enterprises expand into massive fortunes."
+        ]
+      },
+      {
+        "h": "An All-Star Cast Portraying Historical Icons",
+        "p": [
+          "Steve Buscemi leads the production in the central role of Nucky Thompson. He is joined by a talented ensemble cast featuring Kelly Macdonald, Michael Shannon, Shea Whigham, Stephen Graham, and Gretchen Mol.",
+          "The actors breathe life into a mix of well-known historical figures such as Al Capone alongside crucial secondary players of the era like Harry M. Daugherty, creating a fascinating and thrilling crime narrative."
+        ]
+      },
+      {
+        "h": "Impresive Creative Pedigree and Production Design",
+        "p": [
+          "Showrunner Terence Winter previously served as a writer for The Sopranos, bringing an exceptional pedigree to the project. Furthermore, the producing crew features Martin Scorsese, lending the series a cinematic quality that shines through instantly.",
+          "The meticulous attention given to production design, costuming, and cinematography transforms the show into a visual spectacle. It offers an exciting exploration of a pivotal twentieth-century era that rarely receives adequate screen attention."
+        ]
+      },
+      {
+        "h": "Precision Detail and Modern Parallels",
+        "p": [
+          "Every character within the expansive narrative is richly detailed, maintaining viewer engagement regardless of which storyline a specific plot focuses on. Winter and his creative team reconstructed the 1920s and 1930s with painstaking precision.",
+          "Audience members are routinely introduced to vintage lingo, culture, and concepts that have since faded from daily life. The series smartly peels back these layers to reveal how those historical ideas continue to manifest in modern society under different guises."
+        ]
+      },
+      {
+        "h": "Overshadowed by Timing and Competitors",
+        "p": [
+          "Despite its high quality, the series was never entirely forgotten. It attracted strong viewership during its broadcast run from 2010 to 2014, while also collecting 11 Emmy nominations and eight Golden Globe nominations.",
+          "However, timing worked against its long-term legacy in public discussions. Debuting just as monumental crime shows like The Sopranos and The Wire had concluded, viewers unfairly compared it to television standards that were nearly impossible to match."
+        ]
+      },
+      {
+        "h": "The Game of Thrones Factor",
+        "p": [
+          "Adding to its uphill battle for enduring acclaim, the network premiered the fantasy epic Game of Thrones in 2011. That massive hit quickly swallowed up the entirety of popular television discourse for an entire decade.",
+          "Consequently, discussions surrounding the network's crowning achievements frequently bypass this Prohibition-era masterwork, despite its complete consistency across all 56 episodes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Boardwalk Empire stands out as a five-season, 56-episode HBO crime drama that chronicles Prohibition-era bootlegging in Atlantic City through the life of Nucky Thompson. Despite earning strong viewership, 11 Emmy nominations, and eight Golden Globe nominations between 2010 and 2014, the series was often overshadowed by other network giants like Game of Thrones.",
+          "Boasting an impressive creative pedigree including showrunner Terence Winter and producer Martin Scorsese, the show remains a meticulously crafted masterpiece that deserves recognition alongside television's finest."
+        ]
+      }
+    ],
+    "facts": [
+      "Boardwalk Empire ran for 5 seasons and 56 episodes.",
+      "The series originally aired from 2010 to 2014.",
+      "The show received 11 Emmy nominations and 8 Golden Globe nominations.",
+      "Game of Thrones premiered on HBO in 2011."
+    ],
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Enoch Nucky Thompson",
+        "Steve Buscemi",
+        "Kelly Macdonald",
+        "Michael Shannon",
+        "Shea Whigham",
+        "Stephen Graham",
+        "Gretchen Mol",
+        "Al Capone",
+        "Harry M. Daugherty",
+        "Terence Winter",
+        "Martin Scorsese",
+        "Timothy Van Patten",
+        "Allen Coulter",
+        "Nelson Johnson"
+      ],
+      "titles": [
+        "Boardwalk Empire",
+        "The Sopranos",
+        "The Wire",
+        "True Detective",
+        "Game of Thrones",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "Boardwalk Empire HBO",
+      "Steve Buscemi Nucky Thompson",
+      "Terence Winter Boardwalk Empire",
+      "Boardwalk Empire crime drama"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/boardwalk-empire_3c12046c-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why HBO's 56-Episode Crime Drama Remains a Masterpiece from Start to Finish",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:31:19 GMT"
   }
 };
