@@ -37,6 +37,40 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 10:40:30 GMT"
   },
+  "ednhuu": {
+    "id": "ednhuu",
+    "type": "news",
+    "headline": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
+    "dek": "Actor Eum Moon Suk delivered an unexpected romantic moment during his acceptance speech at the Asia Artist Awards in Kaohsiung, Taiwan, officially asking model Kim Ha Yan to marry him.",
+    "entities": {
+      "people": [
+        "Eum Moon Suk",
+        "Kim Ha Yan",
+        "Um Tae Hwa"
+      ],
+      "titles": [
+        "Hope",
+        "Intimate Enemies",
+        "The Fiery Priest",
+        "Taxi Driver 3",
+        "A Good House to Live In"
+      ]
+    },
+    "keywords": [
+      "Eum Moon Suk",
+      "Kim Ha Yan",
+      "Asia Artist Awards 2026",
+      "The Fiery Priest"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/zvvQBP_2d.jpg",
+        "caption": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:24:47 +0000"
+  },
   "1i8sn35": {
     "id": "1i8sn35",
     "type": "news",
@@ -70,6 +104,34 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:51:38+05:30"
+  },
+  "j7b739": {
+    "id": "j7b739",
+    "type": "news",
+    "headline": "Scene Completes One Month In Theaters: Suriya Starrer Earns Massive Profits At The Box Office",
+    "dek": "Suriya's Tamil crime-comedy-thriller Scene finishes thirty days in cinemas, securing a Super Duper Hit verdict with substantial worldwide returns.",
+    "entities": {
+      "people": [
+        "Suriya",
+        "Jithu Madhavan",
+        "Jyotika",
+        "Nazriya Nazim",
+        "Naslen",
+        "Karuppu"
+      ],
+      "titles": [
+        "Scene",
+        "Karuppu"
+      ]
+    },
+    "keywords": [
+      "Scene film box office",
+      "Suriya Scene collection",
+      "Scene budget and verdict",
+      "Jithu Madhavan Scene movie"
+    ],
+    "images": [],
+    "published": "Sun, 06 Dec 2026 10:15:22 +0000"
   },
   "1227nx": {
     "id": "1227nx",
@@ -169,6 +231,98 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 15:32:55 +0530"
+  },
+  "cdasit": {
+    "id": "cdasit",
+    "type": "news",
+    "headline": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
+    "dek": "Filmmaker Sooraj Barjatya reveals that he considers Salman Khan too precious to bring him in for minor or cameo roles just for the sake of it.",
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn ShawIt",
+        "Shraddha Kapoor",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Swanand Kirkire"
+      ],
+      "titles": [
+        "Maine Pyar Kiya",
+        "Hum Aapke Hain Koun",
+        "Hum Saath-Saath Hain",
+        "Prem Ratan Dhan Payo",
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Sooraj Barjatya Salman Khan",
+      "Sooraj Barjatya cameo",
+      "Yeh Prem Mol Liya box office",
+      "Maatrubhumi Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Sooraj_1796550235451_MJ5D_1796550235658_kZSL_dd3c04b2-5935-4b19-9ffd-b703752ccf77_SNmy.jpg",
+        "caption": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:30:23 +0530"
+  },
+  "1ejgoog": {
+    "id": "1ejgoog",
+    "type": "news",
+    "headline": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
+    "dek": "Amazon Prime Video's streaming charts see a major shakeup as the romantic drama Off Campus surpasses Alan Ritchson's Reacher to claim the top spot globally.",
+    "entities": {
+      "people": [
+        "Alan Ritchson",
+        "Matt Damon",
+        "Ben Affleck",
+        "Chris Hemsworth",
+        "Ella Bright",
+        "Belmont Cameli",
+        "Elle Kennedy",
+        "Louisa Levy",
+        "Mika Abdalla",
+        "Stephen Kalyn"
+      ],
+      "titles": [
+        "Reacher",
+        "The Rip",
+        "Project Hail Mary",
+        "Crime 101",
+        "The Lord of the Rings: The Rings of Power",
+        "Off Campus",
+        "The Boys",
+        "Fallout",
+        "Yo soy Betty, la fea"
+      ]
+    },
+    "keywords": [
+      "Off Campus Prime Video",
+      "Alan Ritchson Reacher",
+      "Off Campus season 2",
+      "Prime Video streaming success"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/reacher-season-4-alan-ritchson-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:00:12 GMT"
   },
   "1hfiupi": {
     "id": "1hfiupi",
@@ -4710,270 +4864,63 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-05T08:52:30Z"
   },
-  "1vse033": {
-    "id": "1vse033",
+  "1tn5jls": {
+    "id": "1tn5jls",
     "type": "news",
-    "headline": "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
-    "dek": "Celebrating one year of the espionage thriller's success, Jio Studios and B62 Studios have scheduled a special theatrical marathon for March 2027.",
+    "headline": "Inside the Star-Studded Premiere of Dune: Part Three in Hollywood",
+    "dek": "Timothée Chalamet, Zendaya, and director Denis Villeneuve celebrated the trilogy capper with an extravagant red carpet event at the TCL Chinese Theatre.",
     "entities": {
       "people": [
-        "Ranveer Singh",
-        "Aditya Dhar",
-        "Jyoti Deshpande",
-        "Lokesh Dhar",
-        "Akshaye Khanna",
-        "Sanjay Dutt",
-        "R Madhavan",
-        "Arjun Rampal",
-        "Sara Arjun",
-        "Rakesh Bedi"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Denis Villeneuve",
+        "Mary Parent",
+        "Javier Bardem",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Jason Momoa",
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Kyle MacLachlan",
+        "David Lynch",
+        "Frank Herbert",
+        "Law Roach",
+        "Noah Cyrus",
+        "Ziwe",
+        "Bobbi Althoff",
+        "Dr. Pimple Popper",
+        "Matt Beloni",
+        "Billy Zane",
+        "Solomun",
+        "Nakoa-Wolf Momoa",
+        "Lisa Bonet",
+        "Flo Rida",
+        "Gorillaz",
+        "Fedde Le Grand",
+        "New Order"
       ],
       "titles": [
-        "Dhurandhar",
-        "Dhurandhar: The Revenge",
-        "Dhurandhar The Revenge"
-      ]
-    },
-    "keywords": [
-      "Dhurandhar re release date",
-      "Ranveer Singh Dhurandhar movie",
-      "Aditya Dhar Dhurandhar The Revenge",
-      "Jio Studios B62 Studios Dhurandhar"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/one-year-of-dhurandhar-ranveer-singh--aditya-dhars-duology-gets-re-release-date-053443621-16x9_0.jpg?VersionId=jLmoEevq6WBkIRba_dqUSr60Rk9jW7v2",
-        "caption": "Aditya Dhar and Ranveer Singh's Blockbuster Duology Dhurandhar Announces Theatrical Re-Release for First Anniversary",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 14:05:45 +0530"
-  },
-  "t83s6u": {
-    "id": "t83s6u",
-    "type": "news",
-    "headline": "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie",
-    "dek": "As the MBC psychological thriller reaches its conclusion, Kang Ji Sun confronts another lie detector test regarding the fate of Min Joon Ho.",
-    "entities": {
-      "people": [
-        "Seo Hyun Jin",
-        "Jo Young Min",
-        "Kang Ji Sun",
-        "Min Joon Ho",
-        "Yoo Yeon Seok",
-        "E Cha"
-      ],
-      "titles": [
-        "The Perfect Lie",
-        "You and Everything Else",
-        "Why Her?",
-        "Love Me"
-      ]
-    },
-    "keywords": [
-      "The Perfect Lie finale",
-      "Seo Hyun Jin lie detector",
-      "The Perfect Lie episode",
-      "Kang Ji Sun Min Joon Ho"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/05172453/Seo-Hyun-Jin-5.jpeg",
-        "caption": "Seo Hyun Jin Faces The Polygraph Once Again In The Dramatic Finale Of The Perfect Lie",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 08:26:19 +0000"
-  },
-  "3ghktu": {
-    "id": "3ghktu",
-    "type": "news",
-    "headline": "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
-    "dek": "Actor Salman Khan has filed an appeal in the Supreme Court against the Punjab and Haryana High Court directive demanding the removal of the track Madirapan from his latest release, Maatrubhumi.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Chitrangda Singh",
-        "Apoorva Lakhia",
-        "Pandit Rao Dharennavar",
-        "Ashwani Kumar Mishra",
-        "Rohit Kapoor",
-        "Vibha Maru"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Madirapan",
-        "Battle of Galwan",
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Madirapan song order",
-      "Maatrubhumi box office Day 1",
-      "Salman Khan Supreme Court"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/salman_1796454425391_i4cJ_1796454425539_2tUW_5092bd5f-2809-4307-8ba5-2c3893a66fb2_UQZZ.jpeg",
-        "caption": "Salman Khan Appeals to Supreme Court Over High Court Order Concerning Maatrubhumi Song",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 13:35:45 +0530"
-  },
-  "660k70": {
-    "id": "660k70",
-    "type": "news",
-    "headline": "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday",
-    "dek": "Prominent Bollywood figures Kareena Kapoor Khan and Urmila Matondkar shared heartfelt social media tributes as acclaimed fashion designer Manish Malhotra celebrated his 60th birthday, marking decades of close friendship and industry impact.",
-    "entities": {
-      "people": [
-        "Manish Malhotra",
-        "Kareena Kapoor Khan",
-        "Urmila Matondkar",
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Abhishek Bachchan",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Raghav Juyal",
-        "Abhay Verma"
-      ],
-      "titles": [
-        "King",
-        "Ra.One",
-        "Rangeela"
-      ]
-    },
-    "keywords": [
-      "Manish Malhotra 60th birthday",
-      "Kareena Kapoor Manish Malhotra",
-      "Urmila Matondkar Manish Malhotra",
-      "King movie Shah Rukh Khan"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136474195,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Kareena Kapoor and Urmila Matondkar Honor Manish Malhotra on His 60th Birthday",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T13:05:03+05:30"
-  },
-  "1wcjqxa": {
-    "id": "1wcjqxa",
-    "type": "news",
-    "headline": "The Hunger Games: Sunrise on the Reaping Leads Box Office While Violent Night 2 Debuts",
-    "dek": "Lionsgate's blockbuster franchise continues its strong theatrical hold as Universal's holiday action sequel brings in mid-tier preview numbers.",
-    "entities": {
-      "people": [
-        "Anthony D'Alessandro",
-        "Kane Parsons",
-        "Zoë Kravitz",
-        "Alec Baldwin",
-        "Ramy Youssef",
-        "Ben Stiller",
-        "David Harbour",
-        "Tommy Wirkola",
-        "Francis Lawrence",
-        "Joseph Zada",
-        "Mckenna Grace",
-        "Rosario Dawson",
-        "Tony Gilroy",
-        "Pedro Pascal",
-        "Michael Abels",
-        "Emily Bear",
-        "Lukas Frank",
-        "Michael Giacchino",
-        "James Newton Howard",
-        "Henry Jackman",
-        "Nami Melumad",
-        "Brandon Roberts",
-        "Alan Silvestri",
-        "Rolond Joffe",
-        "John Travolta",
-        "John F. Kennedy",
-        "Cliff Booth",
-        "Jeffrey Dean Morgan",
-        "Denzel Washington",
-        "Christopher McQuarrie",
-        "Katie Holmes",
-        "Joshua Jackson",
-        "Paris Jackson",
-        "Chi McBride",
-        "Chris Hemsworth",
-        "Bernadette Peters",
-        "Sean Duffy",
-        "Shannon Thornton",
-        "Kofi Siriboe",
-        "DeVon Franklin",
-        "Tyler Perry",
-        "Meghann Fahy",
-        "David E. Kelley",
-        "Stanley Tucci"
-      ],
-      "titles": [
-        "Violent Night 2",
-        "Hunger Games",
-        "Backrooms 2",
-        "The Void Wife",
-        "Martha Muhammad",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Catching Fire",
-        "Mockingjay Part 1",
-        "Mockingjay 2",
-        "Avengers: Doomsday",
-        "Dune 3",
-        "Focker-in-Law",
-        "Little Fockers",
-        "Hexed",
-        "Wish",
-        "Spider-Man: Brand New Day",
-        "Behemoth!",
         "Dune: Part Three",
-        "Black Panther: Wakanda Forever",
-        "Mockingjay Part 2",
-        "Spider-Man: [Brand New] Brand New Day",
-        "Wild Horse Nine",
-        "Duplicity",
-        "November 1963",
-        "Ebenezer",
-        "I Play Rocky",
-        "The Further Mis-Adventures of Cliff Booth",
-        "Odyssey",
-        "East Of Eden",
-        "Diplomat",
-        "Dorothea",
-        "NCIS: New York",
-        "Feeding The Soul",
-        "Smokeshow",
-        "MobLand",
-        "Nuisance Bear",
-        "The Friend's House Is Here",
-        "Jumanji: Open World",
-        "Ramayana: Rise Of A Legend"
+        "Dune",
+        "Blazing Saddles",
+        "Star Wars",
+        "Avengers: Doomsday"
       ]
     },
     "keywords": [
-      "The Hunger Games Sunrise on the Reaping box office",
-      "Violent Night 2 previews",
-      "Behemoth! Pedro Pascal",
-      "Spider-Man Brand New Day re-issue"
+      "Dune Part Three premiere",
+      "Timothée Chalamet Zendaya",
+      "Denis Villeneuve Dune movie",
+      "Dune Part Three release date"
     ],
     "images": [
       {
-        "url": "https://deadline.com/wp-content/uploads/2026/12/The-Hunger-Games-Sunrise-on-the-Reaping-and-Violent-Night-2.jpg?w=1024",
-        "caption": "The Hunger Games: Sunrise on the Reaping Leads Box Office While Violent Night 2 Debuts",
-        "source": "Deadline"
+        "url": "https://media.vanityfair.com/photos/6b11b4d62975e2ca5ae7c480/16:9/w_1280,c_limit/193012_Dune-Part-3-Premiere__DavidJonPhotography_DJP26937.jpg",
+        "caption": "Inside the Star-Studded Premiere of Dune: Part Three in Hollywood",
+        "source": "Vanity Fair"
       }
     ],
-    "published": "Sat, 05 Dec 2026 00:35:00 +0000"
+    "published": "2026-12-05T05:51:48Z"
   },
   "1petfeb": {
     "id": "1petfeb",
@@ -5143,37 +5090,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-04T15:00:15Z"
   },
-  "pv5rh7": {
-    "id": "pv5rh7",
-    "type": "news",
-    "headline": "The Hunger Games: Sunrise On The Reaping Surpasses Resident Evil's Biggest Global Haul",
-    "dek": "The latest installment in The Hunger Games franchise is closing in on the $500 million global milestone after outperforming the highest-grossing Resident Evil film worldwide in less than 20 days.",
-    "entities": {
-      "people": [
-        "Zach Cregger"
-      ],
-      "titles": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Ballad of Songbirds & Snakes",
-        "Resident Evil",
-        "The Hunger Games"
-      ]
-    },
-    "keywords": [
-      "The Hunger Games Sunrise on the Reaping box office",
-      "Sunrise on the Reaping worldwide collection",
-      "Zach Cregger Resident Evil box office",
-      "The Hunger Games Sunrise on the Reaping movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/the-hunger-games-sunrise-on-the-reaping-worldwide-box-office-surpasses-the-biggest-resident-evil-movie-ever-in-less-than-20-days.jpg",
-        "caption": "The Hunger Games: Sunrise On The Reaping Surpasses Resident Evil's Biggest Global Haul",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 08:41:14 +0000"
-  },
   "1kf8qdp": {
     "id": "1kf8qdp",
     "type": "news",
@@ -5244,6 +5160,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 00:03:18 GMT"
+  },
+  "1u2h19l": {
+    "id": "1u2h19l",
+    "type": "news",
+    "headline": "Kylie Jenner Joins Timothee Chalamet for Dune: Part Three After-Party",
+    "dek": "Kylie Jenner opted out of the red carpet for the Dune: Part Three premiere but supported boyfriend Timothee Chalamet at the post-screening celebration.",
+    "entities": {
+      "people": [
+        "Kylie Jenner",
+        "Timothee Chalamet",
+        "Denis Villeneuve",
+        "Zendaya",
+        "Paul Atreides",
+        "Chani"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune"
+      ]
+    },
+    "keywords": [
+      "Dune: Part Three",
+      "Kylie Jenner",
+      "Timothee Chalamet",
+      "Denis Villeneuve"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kylie-jenner-at-dune-3-premiere.jpg",
+        "caption": "Kylie Jenner Joins Timothee Chalamet for Dune: Part Three After-Party",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 21:52:36 +0000"
   },
   "tvkhnw": {
     "id": "tvkhnw",
@@ -5608,35 +5558,28 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-01T15:00:04Z"
   },
-  "i9nnu0": {
-    "id": "i9nnu0",
+  "1y7vq3": {
+    "id": "1y7vq3",
     "type": "news",
-    "headline": "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-    "dek": "The Pakistan Telecommunication Authority has asked Netflix to immediately halt streaming of Indian films, web series, and television dramas in response to India's decision to restrict the Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+    "headline": "NCIS: New York Episode 1.08 'Statuario' Press Release and Promotional Photos Released",
+    "dek": "CBS shares details for the upcoming eighth episode of NCIS: New York titled 'Statuario,' featuring a high-stakes investigation and personal developments for the team.",
     "entities": {
       "people": [
-        "Ahsan Iqbal",
-        "Sherry Rehman",
-        "Narendra Modi"
+        "Addy",
+        "Wyatt"
       ],
       "titles": [
-        "Jo Bachay Hain Sang Samait Lo"
+        "NCIS: New York"
       ]
     },
     "keywords": [
-      "Jo Bachay Hain Sang Samait Lo",
-      "Pakistan Telecommunication Authority Netflix",
-      "Netflix India Pakistani series ban",
-      "Ahsan Iqbal Sherry Rehman Netflix"
+      "NCIS New York Statuario",
+      "NCIS New York episode 8",
+      "NCIS New York press release",
+      "Addy and Wyatt NCIS New York"
     ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d8e3e2f036-pta-demands-ban-on-indian-content-305452909-16x9.jpg",
-        "caption": "Pakistan Telecommunication Authority Demands Netflix Ban Indian Content Following Block on Jo Bachay Hain Sang Samait Lo",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-01T06:53:12Z"
+    "images": [],
+    "published": "2026-11-30T18:00:00.162+00:00"
   },
   "vcxyy": {
     "id": "vcxyy",
@@ -5749,6 +5692,37 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T15:00:12Z"
+  },
+  "n7nby5": {
+    "id": "n7nby5",
+    "type": "news",
+    "headline": "Report Suggests 371 Lok Sabha Members Set to Support Modi Administration's Delimitation Bill",
+    "dek": "An emerging assessment indicates that a substantial majority of 371 Lok Sabha parliamentarians will likely endorse the forthcoming legislative measure.",
+    "entities": {
+      "people": [
+        "Subhrajit Roy",
+        "Rahul Gandhi",
+        "Narendra Modi",
+        "Amit Shah"
+      ],
+      "titles": [
+        "Delimitation Bill"
+      ]
+    },
+    "keywords": [
+      "Delimitation Bill",
+      "Rahul Gandhi",
+      "PM Modi",
+      "Lok Sabha MPs Modi government"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/11/29/8064-1280-x-720-17.jpg",
+        "caption": "Report Suggests 371 Lok Sabha Members Set to Support Modi Administration's Delimitation Bill",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-11-29T19:52:33Z"
   },
   "1vlq595": {
     "id": "1vlq595",

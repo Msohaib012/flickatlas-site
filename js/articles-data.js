@@ -352372,5 +352372,412 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:51:38+05:30"
+  },
+  "j7b739": {
+    "id": "j7b739",
+    "type": "news",
+    "headline": "Scene Completes One Month In Theaters: Suriya Starrer Earns Massive Profits At The Box Office",
+    "dek": "Suriya's Tamil crime-comedy-thriller Scene finishes thirty days in cinemas, securing a Super Duper Hit verdict with substantial worldwide returns.",
+    "body": [
+      {
+        "h": "Theatrical Journey And OTT Release",
+        "p": [
+          "The Tamil crime-comedy-thriller Scene has successfully finished a complete month running inside movie theaters. As the third release for its lead star in the year 2026, the project has now entered the final phase of its theatrical run.",
+          "Adding to its distribution timeline, the title officially became available on an OTT streaming platform. Because audiences now have digital access to watch it at home, the remaining theatrical business is expected to slow down further."
+        ]
+      },
+      {
+        "h": "Month-Long Indian Box Office Performance",
+        "p": [
+          "Reaching the end of its first month, the film accumulated a total net collection of 154.87 crore inside the domestic market. This overall domestic figure translates into a gross amount of 182.74 crore across India.",
+          "During its fifth Saturday alone, the production collected 8 lakh net from a reduced count of 47 shows. Having lost over 250 shows during that fifth week, the daily screening count dropped below 50 shows."
+        ]
+      },
+      {
+        "h": "Detailed Week-Wise Earnings Breakdown",
+        "p": [
+          "Looking closely at how the domestic revenue accumulated over time, the opening week brought in the largest share with 111.3 crore. The momentum slowed during the second week, bringing an additional 35.25 crore.",
+          "Subsequent weeks saw further drops, with the third week securing 5.71 crore and the fourth week adding 2.49 crore. As the run extended into individual days, day 29 contributed 4 lakh, while day 30 brought in 8 lakh."
+        ]
+      },
+      {
+        "h": "Budget, ROI, And Official Verdict",
+        "p": [
+          "Backed by prominent figures including Suriya and Jyotika, the movie was constructed on a modest production budget of 30 crore. Having surpassed its initial costs by a wide margin, the project turned into a lucrative commercial success.",
+          "The final return on investment reached 124.87 crore, representing an impressive 416.23% return rate. Based on these financial metrics, the title earned a Super Duper Hit classification."
+        ]
+      },
+      {
+        "h": "Global Collections And Overseas Revenue",
+        "p": [
+          "Beyond domestic borders, the feature pulled in an additional 91.2 crore from international territories. When combining the domestic gross and overseas figures, the worldwide total lands at an impressive 273.94 crore.",
+          "Industry tracking indicates that the global run is projected to conclude with a final worldwide gross hovering between 275 and 277 crore."
+        ]
+      },
+      {
+        "h": "Standing Among Kollywood Releases",
+        "p": [
+          "The stellar performance places the production securely among the top five Kollywood grossers of the year 2026 within the domestic market. Furthermore, it stands as the second-highest grossing film for its lead actor for the year.",
+          "The star-studded cast features performances by Nazriya Nazim and Naslen alongside the main protagonist, directed under the guidance of Jithu Madhavan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Suriya's Tamil crime-comedy-thriller Scene has completed thirty days in theaters alongside a simultaneous digital streaming release. The production achieved a Super Duper Hit verdict with domestic net earnings of 154.87 crore and a worldwide gross of 273.94 crore against a modest budget."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene is Suriya's 3rd release of 2026.",
+      "The film was directed by Jithu Madhavan.",
+      "It began streaming on OTT on December 4, 2026.",
+      "The 30-day domestic net collection is 154.87 crore.",
+      "The Indian gross collection stands at 182.74 crore.",
+      "Week 1 collection was 111.3 crore.",
+      "Week 2 collection was 35.25 crore.",
+      "Week 3 collection was 5.71 crore.",
+      "Week 4 collection was 2.49 crore.",
+      "Day 29 collection was 4 lakh.",
+      "Day 30 collection was 8 lakh.",
+      "The budget of the film is 30 crore.",
+      "The return on investment is 124.87 crore or 416.23%.",
+      "Overseas gross is 91.2 crore.",
+      "Worldwide gross is 273.94 crore.",
+      "Expected final worldwide gross is 275-277 crore."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Jithu Madhavan",
+        "Jyotika",
+        "Nazriya Nazim",
+        "Naslen",
+        "Karuppu"
+      ],
+      "titles": [
+        "Scene",
+        "Karuppu"
+      ]
+    },
+    "keywords": [
+      "Scene film box office",
+      "Suriya Scene collection",
+      "Scene budget and verdict",
+      "Jithu Madhavan Scene movie"
+    ],
+    "images": [],
+    "published": "Sun, 06 Dec 2026 10:15:22 +0000"
+  },
+  "1ejgoog": {
+    "id": "1ejgoog",
+    "type": "news",
+    "headline": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
+    "dek": "Amazon Prime Video's streaming charts see a major shakeup as the romantic drama Off Campus surpasses Alan Ritchson's Reacher to claim the top spot globally.",
+    "body": [
+      {
+        "h": "The Streaming Landscape of 2026",
+        "p": [
+          "As the year 2026 winds down into history, streaming platforms continue to compete fiercely for audience attention with high-profile releases. Netflix started the early months with hits like The Rip, starring Matt Damon and Ben Affleck, but Amazon Prime Video soon answered with heavy-hitting cinematic projects. Among Prime Video's prominent movie offerings were Project Hail Mary and the Chris Hemsworth-led Crime 101.",
+          "Beyond feature films, television and streaming series drove massive engagement across global platforms. Amazon's catalog expanded significantly with eagerly anticipated franchise returns and new adaptations. Viewers tuned in record numbers as the streaming giant rolled out major titles throughout the year, establishing a dominant position in the digital entertainment market."
+        ]
+      },
+      {
+        "h": "The Rise of The Rings of Power and Reacher",
+        "p": [
+          "Earlier in the year, Prime Video premiered the third season of its big-budget fantasy epic, The Lord of the Rings: The Rings of Power. Despite ongoing debate surrounding the show's divisive reputation, Season 3 earned strong critical acclaim and impressive ratings, securing an early renewal for a fourth season.",
+          "Meanwhile, the muscular action series Reacher, starring Alan Ritchson as the intimidating Jack Reacher, had long established itself as the defining face of Prime Video. Ritchson's character commanded massive audiences and dominated global viewing charts, setting a high standard that few other original properties could realistically hope to challenge."
+        ]
+      },
+      {
+        "h": "A Surprising Shift in Global Standings",
+        "p": [
+          "According to recent metrics provided by FlixPatrol, the reigning champion has officially been unseated. Reacher was dethroned from its position as Prime Video's biggest streaming series of the year, losing the crown to a completely different genre contender.",
+          "The coming-of-age romantic drama series Off Campus surged past the competition to capture the number one position in the Amazon Prime Top 10 global standings. Utilizing FlixPatrol point evaluations, the romantic drama outpaced established action and fantasy heavyweights to claim the ultimate streaming crown for the year."
+        ]
+      },
+      {
+        "h": "Breaking Down the Global Rankings",
+        "p": [
+          "The final FlixPatrol points revealed a tightly contested race among Prime Video's top-performing original series. Off Campus emerged at the very top with an impressive grand total of 66,394 points.",
+          "Alan Ritchson's Reacher followed behind in second place with 38,694 points, closely trailed by The Boys in third with 38,369 points. Rounding out the top five positions were Fallout and the Spanish-language series Yo soy Betty, la fea, which secured 37,959 and 36,911 points respectively."
+        ]
+      },
+      {
+        "h": "Origins and Immediate Viewership Success",
+        "p": [
+          "Based on the popular book series written by Elle Kennedy and adapted for the screen by Louisa Levy, Off Campus proved to be an instant phenomenon upon its debut. The series premiered on Prime Video in May 2026 and quickly established itself as a massive viewership juggernaut.",
+          "During its initial release window, the show accumulated an astounding 36 million global viewers in its first 12 days. That milestone placed the romantic drama in elite company alongside powerhouse titles like The Lord of the Rings: The Rings of Power and Fallout on Prime Video's most-watched series launch lists."
+        ]
+      },
+      {
+        "h": "Critical Reception and Future Renewal",
+        "p": [
+          "The massive audience response was mirrored by strong approval from both professional reviewers and general audiences. On Rotten Tomatoes, Off Campus secured stellar scores of 92% from critics and 88% from everyday viewers.",
+          "Given its exceptional performance, Amazon quickly greenlit the series for a second season. However, the upcoming sophomore outing will feature a notable creative shift with new central characters stepping into the spotlight."
+        ]
+      },
+      {
+        "h": "Season 2 Changes and Upcoming Schedule",
+        "p": [
+          "While the first season centered heavily on Ella Bright as Hannah Wells and Belmont Cameli as Garrett Graham, Season 2 will bring new faces to the forefront. Characters Allie Hayes, played by Mika Abdalla, and Dean Di Laurentis, played by Stephen Kalyn, will take over as the show's primary leads.",
+          "In this upcoming transition, Bright and Cameli will shift into supportive roles to accommodate the new narrative focus. Fans eager to continue the story will not have to wait too much longer, as Season 2 of Off Campus is scheduled to premiere on Prime Video on April 28, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The coming-of-age romantic drama series Off Campus has surpassed Alan Ritchson's Reacher to become Prime Video's biggest series of 2026 based on FlixPatrol global points. Adapted from Elle Kennedy's books by Louisa Levy, the show achieved massive viewership and critical acclaim, leading to an early renewal for a second season premiering in April 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Alan Ritchson stars as Jack Reacher in Reacher.",
+      "Off Campus collected 66,394 FlixPatrol points to top the Amazon Prime Top 10 global standings.",
+      "Reacher came in second with 38,694 points.",
+      "The Boys placed third with 38,369 points.",
+      "Fallout and Yo soy Betty, la fea rounded out the Top 5 with 37,959 and 36,911 points respectively.",
+      "Off Campus earned 36 million global viewers in its first 12 days of release.",
+      "Off Campus holds scores of 92% from critics and 88% from viewers on Rotten Tomatoes.",
+      "Season 2 of Off Campus premieres on Prime Video on April 28, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Alan Ritchson",
+        "Matt Damon",
+        "Ben Affleck",
+        "Chris Hemsworth",
+        "Ella Bright",
+        "Belmont Cameli",
+        "Elle Kennedy",
+        "Louisa Levy",
+        "Mika Abdalla",
+        "Stephen Kalyn"
+      ],
+      "titles": [
+        "Reacher",
+        "The Rip",
+        "Project Hail Mary",
+        "Crime 101",
+        "The Lord of the Rings: The Rings of Power",
+        "Off Campus",
+        "The Boys",
+        "Fallout",
+        "Yo soy Betty, la fea"
+      ]
+    },
+    "keywords": [
+      "Off Campus Prime Video",
+      "Alan Ritchson Reacher",
+      "Off Campus season 2",
+      "Prime Video streaming success"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/reacher-season-4-alan-ritchson-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:00:12 GMT"
+  },
+  "cdasit": {
+    "id": "cdasit",
+    "type": "news",
+    "headline": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
+    "dek": "Filmmaker Sooraj Barjatya reveals that he considers Salman Khan too precious to bring him in for minor or cameo roles just for the sake of it.",
+    "body": [
+      {
+        "h": "The Special Bond Between Director and Actor",
+        "p": [
+          "Filmmaker Sooraj Barjatya recently opened up about his long-standing association with superstar Salman Khan. In an interview, the director was asked why the actor has never made a cameo appearance or special guest appearance in any of his films outside their major collaborations. Sooraj explained that he holds the actor in such high regard that he refuses to cast him simply for promotional value.",
+          "The director noted that Salman is far too valuable to him to be utilized in a throwaway or brief capacity. Their creative partnership spans several decades and is rooted in deep personal respect rather than mere professional convenience."
+        ]
+      },
+      {
+        "h": "Decades of Collaboration",
+        "p": [
+          "The journey between the filmmaker and the actor began back in 1989 with the iconic romantic drama Maine Pyar Kiya. At the time of their first collaboration, Sooraj was only 21 years old. Over the years, they went on to deliver several memorable Bollywood classics together, including Hum Aapke Hain Koun, Hum Saath-Saath Hain, and Prem Ratan Dhan Payo.",
+          "Reflecting on their shared history, the director shared that they have stood by each other through the various highs and lows of their respective careers in the film industry."
+        ]
+      },
+      {
+        "h": "A Relationship Beyond Cinema",
+        "p": [
+          "According to the filmmaker, the connection he shares with Salman has evolved far past standard professional dynamics. He described their bond as being almost like family, forged during their formative years in the industry.",
+          "This enduring personal equation explains why the director is protective of how Salman is presented on screen, ensuring that if they work together, it is for a substantial and meaningful role rather than a quick guest spot."
+        ]
+      },
+      {
+        "h": "Salman Khan's Recent Release",
+        "p": [
+          "Away from his past collaborations, Salman recently appeared in the lead role of Maatrubhumi: May War Rest in Peace, directed by Apoorva Lakhia. The movie draws inspiration from the 2020 Galwan Valley clash involving Indian and Chinese troops.",
+          "Hitting theatre screens on December 4, the action drama also features Chitrangada Singh, Anoop Bikram Shahi, and Zeyn ShawIt in key supporting parts."
+        ]
+      },
+      {
+        "h": "Box Office Context",
+        "p": [
+          "Salman's latest release faced a direct box office clash with Shraddha Kapoor's film Eetha. According to data from Sacnilk, Maatrubhumi managed to collect ₹ 13.75 crore net across India during its first two days in cinemas.",
+          "Meanwhile, competing title Eetha pulled ahead slightly during the same initial window, registering ₹ 15.65 crore within its first two days of theatrical exhibition."
+        ]
+      },
+      {
+        "h": "Sooraj Barjatya's Latest Directorial",
+        "p": [
+          "On the other hand, Sooraj Barjatya returned to the big screen with his latest family entertainer titled Yeh Prem Mol Liya. The movie is backed jointly by Rajshri Productions and Mahaveer Jain Films.",
+          "The project features Ayushmann Khurrana and Sharvari in the principal roles, alongside a seasoned supporting cast comprising Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, and Swanand Kirkire."
+        ]
+      },
+      {
+        "h": "Recent Film Performance",
+        "p": [
+          "Sooraj's directorial venture Yeh Prem Mol Liya made its way to theatres on November 27. The family drama has steadily pulled in audiences during its theatrical run.",
+          "As per Sacnilk figures, the film has accumulated a total of ₹ 22 crore net within India over its first nine days at the box office."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker Sooraj Barjatya explained that he has never requested Salman Khan to make a cameo in his films because he considers the actor too precious to use merely for the sake of it. Recalling their decades-long bond that began when they were 21 with Maine Pyar Kiya, the director emphasized that their relationship feels like family. Meanwhile, both filmmakers have recent cinematic projects out in theatres, with Salman starring in Maatrubhumi and Sooraj directing Yeh Prem Mol Liya."
+        ]
+      }
+    ],
+    "facts": [
+      "Sooraj Barjatya started working with Salman Khan when he was 21 years old.",
+      "Their first collaboration was Maine Pyar Kiya in 1989.",
+      "Salman Khan's film Maatrubhumi released on December 4.",
+      "Maatrubhumi collected ₹ 13.75 crore net in India in its first two days.",
+      "Shraddha Kapoor's film Eetha collected ₹ 15.65 crore within two days.",
+      "Sooraj Barjatya's film Yeh Prem Mol Liya released on November 27.",
+      "Yeh Prem Mol Liya collected ₹ 22 crore net in India in nine days."
+    ],
+    "entities": {
+      "people": [
+        "Sooraj Barjatya",
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn ShawIt",
+        "Shraddha Kapoor",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Anupam Kher",
+        "Supriya Pathak",
+        "Seema Pahwa",
+        "Saumya Tandon",
+        "Swanand Kirkire"
+      ],
+      "titles": [
+        "Maine Pyar Kiya",
+        "Hum Aapke Hain Koun",
+        "Hum Saath-Saath Hain",
+        "Prem Ratan Dhan Payo",
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Sooraj Barjatya Salman Khan",
+      "Sooraj Barjatya cameo",
+      "Yeh Prem Mol Liya box office",
+      "Maatrubhumi Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Sooraj_1796550235451_MJ5D_1796550235658_kZSL_dd3c04b2-5935-4b19-9ffd-b703752ccf77_SNmy.jpg",
+        "caption": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 15:30:23 +0530"
+  },
+  "ednhuu": {
+    "id": "ednhuu",
+    "type": "news",
+    "headline": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
+    "dek": "Actor Eum Moon Suk delivered an unexpected romantic moment during his acceptance speech at the Asia Artist Awards in Kaohsiung, Taiwan, officially asking model Kim Ha Yan to marry him.",
+    "body": [
+      {
+        "h": "A Shocking Stage Proposal",
+        "p": [
+          "During the recent Asia Artist Awards ceremony held in Kaohsiung, Taiwan, actor Eum Moon Suk turned his acceptance speech into a memorable romantic gesture. While accepting the AAA Impact Artist trophy, the performer took the opportunity to share a deeply personal message with the entire stadium.",
+          "After thanking the production crew behind the film Hope, he admitted to the audience that he had not yet asked the person he loves to marry him. Turning his attention directly to his partner, he publicly asked her to be his wife, prompting an immediate wave of enthusiastic cheers from the crowd."
+        ]
+      },
+      {
+        "h": "Star News Confirms the Bride-to-Be",
+        "p": [
+          "Following the surprising live event, Star News exclusively revealed that the woman addressed during the speech is model Kim Ha Yan. The publication provided further details regarding her background, noting her birth in July 1989 and her height of 170 cm, which translates to 5 feet and 7 inches.",
+          "In addition to her modeling career, Kim pursued higher education in theater and film at Inha University. She also expanded her artistic portfolio by making an appearance in the 2015 feature film Intimate Enemies."
+        ]
+      },
+      {
+        "h": "Upcoming Wedding Plans",
+        "p": [
+          "The newly engaged couple is already preparing for their formal ceremony, which is scheduled to take place in January 2027. The wedding ceremony will be hosted at a dedicated wedding hall located within the Gangnam district of Seoul.",
+          "This public declaration follows an earlier announcement made by the actor in October. At that time, he shared his excitement about spending the remainder of his life with someone who consistently cares for, deeply loves, and truly cherishes him."
+        ]
+      },
+      {
+        "h": "Career Journey of Eum Moon Suk",
+        "p": [
+          "Eum Moon Suk originally entered the entertainment industry as a singer back in 2005 before eventually transitioning into acting in 2017. His major breakthrough arrived in 2019 when he portrayed the memorable character Jang Ryong in the television series The Fiery Priest.",
+          "Since that breakout role, the versatile actor has maintained a busy schedule across both television and film. His subsequent credits feature appearances in Taxi Driver 3 and the movie Hope, showcasing his continuous growth as a performer."
+        ]
+      },
+      {
+        "h": "Future Projects on the Horizon",
+        "p": [
+          "Beyond his recent romantic milestone and past television successes, Eum continues to secure prominent roles in upcoming cinematic ventures. He is slated to appear next in an upcoming film titled A Good House to Live In.",
+          "That upcoming project will be helmed by director Um Tae Hwa, adding another notable collaboration to the actor's expanding filmography as he balances his thriving career with his upcoming wedding."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Eum Moon Suk publicly proposed to model Kim Ha Yan on stage at the Asia Artist Awards 2026 in Taiwan on December 6. The couple is set to marry in Gangnam, Seoul, in January 2027 following the actor's earlier marriage announcement in October."
+        ]
+      }
+    ],
+    "facts": [
+      "Eum Moon Suk proposed to model Kim Ha Yan on December 6, 2026.",
+      "The proposal took place at the Asia Artist Awards 2026 in Kaohsiung, Taiwan.",
+      "Eum Moon Suk accepted the AAA Impact Artist award.",
+      "Kim Ha Yan was born in July 1989 and is 170 cm tall.",
+      "Kim Ha Yan studied theater and film at Inha University and appeared in Intimate Enemies in 2015.",
+      "The wedding is planned for January 2027 in Gangnam, Seoul.",
+      "Eum Moon Suk debuted as a singer in 2005 and shifted to acting in 2017, breaking out in The Fiery Priest in 2019."
+    ],
+    "entities": {
+      "people": [
+        "Eum Moon Suk",
+        "Kim Ha Yan",
+        "Um Tae Hwa"
+      ],
+      "titles": [
+        "Hope",
+        "Intimate Enemies",
+        "The Fiery Priest",
+        "Taxi Driver 3",
+        "A Good House to Live In"
+      ]
+    },
+    "keywords": [
+      "Eum Moon Suk",
+      "Kim Ha Yan",
+      "Asia Artist Awards 2026",
+      "The Fiery Priest"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/zvvQBP_2d.jpg",
+        "caption": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 10:24:47 +0000"
   }
 };
