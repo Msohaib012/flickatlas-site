@@ -366345,5 +366345,442 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 20:34:30 GMT"
+  },
+  "1k65tsn": {
+    "id": "1k65tsn",
+    "type": "news",
+    "headline": "Golden Globes Cinematic and Box Office Achievement Category Faces Scrutiny Over Opaque Eligibility Rules",
+    "dek": "The Golden Globes' box office award continues to baffle critics as films like 'You Can See Everything' and 'Godzilla Minus Zero' land nominations despite missing traditional earnings thresholds.",
+    "body": [
+      {
+        "h": "The Ambiguity of Award Eligibility",
+        "p": [
+          "As the awards season unfolds, the eligibility requirements for the Golden Globes' Cinematic and Box Office Achievement category are facing renewed scrutiny. Now in its fourth year, the specialized category has often baffled industry watchers due to criteria that appear increasingly flexible and open to interpretation.",
+          "The announcement of this year's nominees brought forward two major theatrical success stories: the A24 documentary 'You Can See Everything' and the Toho-owned Japanese-language kaiju sequel 'Godzilla Minus Zero'. Both features captured significant audience attention upon release."
+        ]
+      },
+      {
+        "h": "Missing Traditional Box Office Benchmarks",
+        "p": [
+          "According to the official guidelines set by the Golden Globes, productions aiming for the box office achievement category are typically required to pull in a minimum gross total of $150 million globally during the qualifying year, with at least $100 million originating from the domestic U.S. box office.",
+          "However, neither of the celebrated nominees met those specific financial thresholds. 'You Can See Everything' secured $97 million domestically and $119 million worldwide, while 'Godzilla Minus Zero' sits at $58 million domestic and $119 million globally."
+        ]
+      },
+      {
+        "h": "Reliance on Projected Digital Viewership",
+        "p": [
+          "To accommodate films falling short of theatrical revenue goals, the Globes rules permit consideration based on commensurate digital streaming viewership supplied by recognized industry sources. Furthermore, features can qualify even before release using projected performance metrics.",
+          "The Golden Globes Eligibility Committee ultimately approved both films for the race. Representatives for the organization declined to disclose which specific data sources are utilized or how much digital viewership is deemed equivalent to the standard box office metrics."
+        ]
+      },
+      {
+        "h": "Streaming Hurdles and Digital Success",
+        "p": [
+          "While 'Godzilla Minus Zero' achieved strong numbers theatrically, it entered a complicated phase regarding its digital release timeline. Because rules stipulate a digital release must occur within the qualifying year, uncertainty surrounded its home-viewing availability given that its predecessor took six months to arrive at home.",
+          "In contrast, 'You Can See Everything' entered the premium video-on-demand market on November 24, climbing high on platform charts. It achieved the No. 2 spot on Amazon Prime Video's top-selling digital purchases and claimed No. 1 on Apple TV, helping bridge its gap to the standard threshold."
+        ]
+      },
+      {
+        "h": "Comparing Scale With Billion-Dollar Blockbusters",
+        "p": [
+          "The inclusion of these distinct titles highlights a stark contrast with other nominees in the same field, such as 'Spider-Man: Brand New Day', 'Toy Story 5', 'Michael', and 'The Odyssey'. Those four major studio releases easily crossed the $1 billion global milestone backed by massive intellectual property and extensive promotional budgets.",
+          "Despite lacking the marketing muscle of traditional studio blockbusters, the honored films demonstrated remarkable cultural impact. For instance, 'You Can See Everything' stands as the second-highest-grossing non-music and non-nature documentary ever made."
+        ]
+      },
+      {
+        "h": "A Unique Avenue for Documentaries",
+        "p": [
+          "Because documentaries are strictly relegated to this specific category at the Golden Globes, a nomination serves as the sole pathway to invite directors like Nathan Fielder and Lance Oppenheim to the ceremony.",
+          "This idiosyncratic structure has previously led to unusual scenarios, including past nods for streaming phenomena like 'KPop Demon Hunters' and unreleased features like 'Avatar: Fire and Ash', reinforcing perceptions of the category as a popularity contest."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Golden Globes' Cinematic and Box Office Achievement category has sparked debate regarding its opaque eligibility standards after nominating 'You Can See Everything' and 'Godzilla Minus Zero'. Although both films failed to reach the standard $150 million global box office requirement, the Eligibility Committee approved them using undisclosed digital viewership metrics."
+        ]
+      }
+    ],
+    "facts": [
+      "The Golden Globes Cinematic and Box Office Achievement category is in its fourth year.",
+      "Films qualifying for the category normally need at least $150 million worldwide and $100 million U.S. domestic gross.",
+      "You Can See Everything earned $97 million domestic and $119 million worldwide.",
+      "Godzilla Minus Zero earned $58 million domestic and $119 million worldwide.",
+      "You Can See Everything was released on PVOD on November 24."
+    ],
+    "entities": {
+      "people": [
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "J. Kim Murphy"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Godzilla Minus Zero",
+        "Godzilla Minus One",
+        "Spider-Man: Brand New Day",
+        "Toy Story 5",
+        "Michael",
+        "The Odyssey",
+        "KPop Demon Hunters",
+        "Avatar: Fire and Ash",
+        "Mission: Impossible – The Final Reckoning"
+      ]
+    },
+    "keywords": [
+      "Golden Globes box office category",
+      "You Can See Everything film",
+      "Godzilla Minus Zero movie",
+      "Golden Globes eligibility rules"
+    ],
+    "images": [
+      {
+        "url": "https://www.indiewire.com/wp-content/uploads/2026/12/YCSEGodzillaSplitGlobes.jpg?w=650",
+        "caption": "Golden Globes Cinematic and Box Office Achievement Category Faces Scrutiny Over Opaque Eligibility Rules",
+        "source": "IndieWire"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:03:54 +0000"
+  },
+  "18k96ap": {
+    "id": "18k96ap",
+    "type": "news",
+    "headline": "Karnataka High Court Grants Interim Bail to Pavithra Gowda",
+    "dek": "Actress Pavithra Gowda receives a five-day temporary release from the Karnataka High Court to attend her brother's wedding ceremonies.",
+    "body": [
+      {
+        "h": "Interim Relief Granted by High Court",
+        "p": [
+          "The legal proceedings surrounding a high-profile criminal case took a new turn when the High Court of Karnataka issued a temporary reprieve for one of the main individuals involved. Actress Pavithra Gowda was awarded a five-day interim bail period, allowing her to step out of custody temporarily for family obligations.",
+          "Justice Vishwajith Shetty presided over the bench that handled the matter and authorized the brief release. The court specified that the temporary freedom is valid starting from December 10 and concludes on December 15, after which the actress is strictly mandated to return to authorities."
+        ]
+      },
+      {
+        "h": "Family Wedding Circumstances",
+        "p": [
+          "The primary justification presented for the temporary release from custody was to enable the actress to participate in her brother's upcoming wedding ceremonies. Family events associated with the marriage are officially scheduled to take place on December 12 and December 13.",
+          "The wedding celebrations are set to unfold along Kanakapura Road. Despite the permission granted to attend these festivities, the judiciary set a firm deadline requiring her surrender back into custody on December 15 without fail."
+        ]
+      },
+      {
+        "h": "Background of the Criminal Case",
+        "p": [
+          "The legal troubles stem from a major criminal investigation where Pavithra Gowda is designated as accused number one in connection with the death of Renukaswamy. The victim was a 33-year-old fan originally hailing from Chitradurga.",
+          "Authorities previously discovered the body of the young man in the Kamakshipalya area of Bengaluru on June 9, 2024. Investigators subsequently initiated arrests based on allegations that the victim had transmitted inappropriate messages to the actress."
+        ]
+      },
+      {
+        "h": "Arrests and Prior Legal Actions",
+        "p": [
+          "Following the discovery of the crime, law enforcement officials apprehended several suspects, leading to the arrest of Pavithra Gowda alongside co-accused individuals on June 11, 2024. Prominent Kannada actor Darshan Thoogudeepa is listed as accused number two in the same matter.",
+          "Earlier in the legal timeline, the High Court had granted regular bail to the actress on December 13, 2024, facilitating her release from Parappana Agrahara Central Prison. Meanwhile, the overarching judicial trial regarding the murder allegations remains completely pending."
+        ]
+      },
+      {
+        "h": "Co-Accused and Recent Petitions",
+        "p": [
+          "Legal maneuvers in the wider case have continued outside of the primary custody hearings as various defendants contest procedural decisions. Earlier in September, actor Darshan challenged a lower court ruling involving another individual linked to the charges.",
+          "The primary accused filed a petition in the High Court to object to a City Civil and Sessions Court order in Bengaluru. That lower court decision had granted official permission for co-accused Pradosh to transition into an approver in the ongoing legal proceedings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Karnataka High Court granted actress Pavithra Gowda a five-day interim bail from December 10 to December 15 so she can attend her brother's wedding along Kanakapura Road. She is accused number one in the Renukaswamy murder case alongside actor Darshan Thoogudeepa and must surrender back to authorities on December 15."
+        ]
+      }
+    ],
+    "facts": [
+      "Pavithra Gowda is accused number one in the Renukaswamy murder case.",
+      "The Karnataka High Court granted a five-day interim bail from December 10 to December 15.",
+      "Justice Vishwajith Shetty presided over the bench.",
+      "Wedding events are scheduled for December 12 and 13 along Kanakapura Road.",
+      "Renukaswamy was a 33-year-old fan from Chitradurga whose body was found in Kamakshipalya, Bengaluru on June 9, 2024.",
+      "Pavithra Gowda was arrested on June 11, 2024.",
+      "Actor Darshan Thoogudeepa is accused number two in the case.",
+      "Pavithra Gowda was previously granted regular bail on December 13, 2024, and released from Parappana Agrahara Central Prison."
+    ],
+    "entities": {
+      "people": [
+        "Pavithra Gowda",
+        "Renukaswamy",
+        "Vishwajith Shetty",
+        "Darshan Thoogudeepa",
+        "Pradosh"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Pavithra Gowda bail",
+      "Renukaswamy murder case",
+      "Karnataka High Court",
+      "Darshan Thoogudeepa"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/07/9187-karnatka-high-court.png",
+        "caption": "Karnataka High Court Grants Interim Bail to Pavithra Gowda",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T22:51:49Z"
+  },
+  "fsiv4g": {
+    "id": "fsiv4g",
+    "type": "news",
+    "headline": "Olivia Wilde Reflects on Historic Golden Globe Double Nomination for The Invite",
+    "dek": "The filmmaker and star discusses matching a 43-year-old awards milestone, shooting her next project in the U.K., and the grassroots journey of her acclaimed relationship comedy.",
+    "body": [
+      {
+        "h": "A Historic Double Recognition",
+        "p": [
+          "Olivia Wilde achieved a rare awards milestone by securing Golden Globe nominations for both best director and best actress in the exact same year. This feat had not been accomplished in forty-three years, with the only previous instance belonging to Barbra Streisand for her work on Yentl.",
+          "The momentous announcement arrived while Wilde was hard at work on location in the United Kingdom, putting the finishing touches on a crucial sequence for her upcoming holiday comedy. Finding out about the historic achievement amidst a busy production schedule left the filmmaker deeply moved and overwhelmed."
+        ]
+      },
+      {
+        "h": "Caught Off Guard on Set",
+        "p": [
+          "At the time the nominations were revealed, Wilde was completely immersed in directing a massive scene involving dozens of extras and a sprawling soundstage covered in artificial snow. Because she was entirely focused on the complex technical demands of the shoot, she had completely lost track of the timeline and forgotten that the announcements were imminent.",
+          "Two of her key producers approached her with their mobile devices, initially leading her to believe there was a minor production mishap or an extra setup required. When they shared the news, the entire crew paused, and the director celebrated the surreal milestone with her team."
+        ]
+      },
+      {
+        "h": "Following the Path of Trailblazers",
+        "p": [
+          "Reflecting on the directing category, Wilde expressed immense humility at seeing her name listed alongside visionary filmmakers whom she deeply admires. She acknowledged the unique barriers still facing women in the directing field, noting that such a milestone is never something one takes for granted.",
+          "Comparing her journey to that of Barbra Streisand, the creator emphasized how monumental it is to follow in the footsteps of someone who carved out space in an overwhelmingly male-dominated industry decades prior. Without those early pioneers, she noted, modern achievements in actor-direction would be vastly different."
+        ]
+      },
+      {
+        "h": "Stepping Into an Acting Role",
+        "p": [
+          "The recognition marks Wilde's very first acting nomination at the Golden Globes despite more than two decades of working extensively on screen. She admitted that she never would have assigned herself the role in her own film had her collaborators not encouraged her to step in.",
+          "Her co-star Seth Rogen served as a primary ally in pushing her to take on the challenge, highlighting how performers often underestimate the spaces they are permitted to occupy. She credits the profound collaborative bond formed with her fellow cast members as the foundation of her on-screen performance."
+        ]
+      },
+      {
+        "h": "The Independent Struggle and Success of The Invite",
+        "p": [
+          "The recent accolades come on the heels of a massive awards run for the relationship comedy, which previously claimed the top feature prize at the Gotham Awards and earned recognition from the Indie Spirits and Critics Choice Awards. The film centers on a tense dinner party that spirals out of control.",
+          "Getting the project made was an uphill battle that required relentless effort from the entire team, particularly because the project initially lacked a traditional studio distributor. Premiering at Sundance proved to be a turning point, allowing the small-scale indie to find its audience and eventually travel internationally."
+        ]
+      },
+      {
+        "h": "Ensemble Recognition and Creative Camaraderie",
+        "p": [
+          "Adding to the triumph, all four principal stars of the production secured Globe nominations, including Seth Rogen and Wilde in the lead categories alongside Penélope Cruz and Edward Norton in supporting roles. Wilde emphasized that every actor deeply influenced the final shape of their respective characters through shared workshops and creative input.",
+          "She also praised the invaluable contributions of the behind-the-scenes crew, including the cinematographers, production designers, and costume developers who helped elevate the project despite limited resources. The ensemble recognition stands as proof of what can be accomplished when a dedicated group unites around a singular artistic vision."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Olivia Wilde secured a rare Golden Globe double nomination for best director and best actress for The Invite, matching a historical record last achieved 43 years ago. The filmmaker received the surprising news while shooting her next project in the U.K., capping off an extraordinary awards season run for her independently produced comedy."
+        ]
+      }
+    ],
+    "facts": [
+      "Olivia Wilde received Golden Globe nominations for best director and best actress in the same year.",
+      "The last person to accomplish this feat was Barbra Streisand for Yentl 43 years prior.",
+      "Wilde learned of the nominations while filming a scene for her upcoming Christmas comedy Naughty in the U.K.",
+      "Naughty stars Jennifer Aniston and Peter Dinklage.",
+      "The Invite earned seven Golden Globe nominations, including best picture (comedy/musical), directing, and screenplay.",
+      "All four main stars of The Invite—Wilde, Seth Rogen, Penélope Cruz, and Edward Norton—received acting nominations.",
+      "The Invite previously won best feature at the Gotham Awards and received Indie Spirit and Critics Choice award nominations."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Wilde",
+        "Barbra Streisand",
+        "Jennifer Aniston",
+        "Peter Dinklage",
+        "Josey McNamara",
+        "Jimmy Warden",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton",
+        "Mike Nichols",
+        "Rashida Jones",
+        "Will McCormack",
+        "Adam Newport-Berra",
+        "Jade Healy",
+        "Arianne Phillips",
+        "Julianne Moore",
+        "Olivia Colman",
+        "Zendaya"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Yentl",
+        "Naughty",
+        "Club Kid",
+        "Digger",
+        "Booksmart",
+        "The Invite",
+        "The Debut",
+        "Wicker",
+        "The Drama"
+      ]
+    },
+    "keywords": [
+      "Olivia Wilde Golden Globes",
+      "The Invite movie nominations",
+      "Barbra Streisand Yentl record",
+      "Olivia Wilde Naughty film"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2303047917-e1796678886766.jpg?w=1440&#038;h=810&#038;crop=1",
+        "caption": "Olivia Wilde Reflects on Historic Golden Globe Double Nomination for The Invite",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 21:49:20 +0000"
+  },
+  "1dbtms": {
+    "id": "1dbtms",
+    "type": "news",
+    "headline": "Latest OTT Releases This Week (December 7 to December 13, 2026): What to Watch on Netflix, ZEE5 and More",
+    "dek": "A comprehensive guide to all the web series, docuseries, and films arriving on digital streaming platforms and in theatres from December 7 to December 13, 2026.",
+    "body": [
+      {
+        "h": "Introduction to the Weekly Streaming Slate",
+        "p": [
+          "The second week of December 2026 brings an extensive array of digital entertainment choices across various streaming services. Spanning from December 7 through December 13, 2026, the lineup caters to multiple viewing preferences with gripping thrillers, romantic dramas, docuseries, and medical mysteries.",
+          "Audiences seeking fresh content can explore projects dropping on major networks including Netflix, Prime Video, JioHotstar, SonyLIV, Discovery+, and theatrical screens."
+        ]
+      },
+      {
+        "h": "Itihasa: Ramayana Beyond Borders",
+        "p": [
+          "Discovery+ premieres a four-part docuseries titled Itihasa: Ramayana Beyond Borders on December 7, 2026.",
+          "Hosted by Shashi Tharoor, the project examines the deep cultural influence of the Ramayana throughout various regions of Asia."
+        ]
+      },
+      {
+        "h": "Only Murders in the Building",
+        "p": [
+          "The popular investigative comedy-mystery returns as Steve Martin, Martin Short, and Selena Gomez relocate their investigation to London.",
+          "Fans can catch this latest chapter when it begins streaming on JioHotstar starting December 8, 2026."
+        ]
+      },
+      {
+        "h": "Maxton Hall Season 3",
+        "p": [
+          "Prime Video drops the third season of the German romantic drama Maxton Hall on December 9, 2026.",
+          "The season concludes the narrative arc as characters Ruby and James encounter fresh obstacles, featuring returning cast members Harriet Herbig-Matten and Damian Hardung alongside Sonja Weißer, Eidin Jalali, Ben Felipe, and Fedja van Huêt."
+        ]
+      },
+      {
+        "h": "Dr Hassan",
+        "p": [
+          "JioHotstar debuts the medical drama series Dr Hassan on December 11, 2026, starring Nawazuddin Siddiqui as the eccentric diagnostician Dr. Imraan Hassan alongside Dia Mirza.",
+          "The show serves as an official Indian adaptation of the American series House MD, following a sharp-tongued specialist and his team as they tackle complex medical cases."
+        ]
+      },
+      {
+        "h": "Aaram and Tantara",
+        "p": [
+          "SonyLIV launches the Malayalam crime thriller Aaram on December 11, 2026, directed by Rajesh Parameswaran and written by Vishnu Ramachandran, starring Saiju Kurup as honest police officer Anto Eapen.",
+          "Additionally, Netflix debuts the 22-episode South Korean period drama Tantara on December 11, 2026, written by Noh Hee-kyung, directed by Lee Yoon-jung, and starring Song Hye-kyo and Gong Yoo."
+        ]
+      },
+      {
+        "h": "Ganesh: Dust to Stardust",
+        "p": [
+          "Scheduled for a theatrical release on December 11, 2026, Ganesh: Dust to Stardust is a biographical drama detailing choreographer Ganesh Acharya's journey to Bollywood prominence.",
+          "The biographical film stars Shivanshu Soni, Alok Shaw, Sukanya Kalan, Sakshi Pawaskar, and Soundarya Acharya."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Between December 7 and December 13, 2026, multiple streaming services and theatres are rolling out a diverse selection of titles, ranging from Shashi Tharoor's docuseries and Nawazuddin Siddiqui's medical drama to international imports and theatrical biographies.",
+          "Platforms like Netflix, JioHotstar, Prime Video, SonyLIV, and Discovery+ anchor this week's varied entertainment options."
+        ]
+      }
+    ],
+    "facts": [
+      "December 7, 2026",
+      "December 13, 2026",
+      "Shashi Tharoor",
+      "Steve Martin",
+      "Martin Short",
+      "Selena Gomez",
+      "Harriet Herbig-Matten",
+      "Damian Hardung",
+      "Nawazuddin Siddiqui",
+      "Dia Mirza",
+      "Saiju Kurup",
+      "Rajesh Parameswaran",
+      "Vishnu Ramachandran",
+      "Noh Hee-kyung",
+      "Lee Yoon-jung",
+      "Song Hye-kyo",
+      "Gong Yoo",
+      "Ganesh Acharya",
+      "Shivanshu Soni",
+      "Alok Shaw",
+      "Sukanya Kalan",
+      "Sakshi Pawaskar",
+      "Soundarya Acharya"
+    ],
+    "entities": {
+      "people": [
+        "Shashi Tharoor",
+        "Steve Martin",
+        "Martin Short",
+        "Selena Gomez",
+        "Harriet Herbig-Matten",
+        "Damian Hardung",
+        "Sonja Weißer",
+        "Eidin Jalali",
+        "Ben Felipe",
+        "Fedja van Huêt",
+        "Runa Greiner",
+        "Nawazuddin Siddiqui",
+        "Dia Mirza",
+        "Saiju Kurup",
+        "Anto Eapen",
+        "Rajesh Parameswaran",
+        "Vishnu Ramachandran",
+        "Noh Hee-kyung",
+        "Lee Yoon-jung",
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Ganesh Acharya",
+        "Shivanshu Soni",
+        "Alok Shaw",
+        "Sukanya Kalan",
+        "Sakshi Pawaskar",
+        "Soundarya Acharya"
+      ],
+      "titles": [
+        "Itihasa: Ramayana Beyond Borders",
+        "Only Murders in the Building",
+        "Maxton Hall",
+        "Dr Hassan",
+        "House MD",
+        "Aaram",
+        "Tantara",
+        "Ganesh: Dust to Stardust"
+      ]
+    },
+    "keywords": [
+      "Itihasa Ramayana Beyond Borders",
+      "Maxton Hall Season 3",
+      "Dr Hassan Nawazuddin Siddiqui",
+      "Aaram Malayalam crime thriller",
+      "Tantara South Korean period drama"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/06/8760-ott-releases.jpg",
+        "caption": "Latest OTT Releases This Week (December 7 to December 13, 2026): What to Watch on Netflix, ZEE5 and More",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T22:51:49Z"
   }
 };

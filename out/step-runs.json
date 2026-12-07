@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T22:51:40Z",
-    "run_id": "47712532763",
-    "status": "success",
-    "checked": {
-     "candidates": 258,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Jumanji: Open World: Dwayne Johnson, Kevin Hart & Jack Black Take Us Behind The Scenes, From Unexpected Body Swaps To An Emotional Farewell!",
-      "I Know There Were Star Wars Hot Takes After The Starfighter Footage Dropped, But What Does The Director Think?",
-      "Win The Mall Is A Silly Concept, But I Think It's One Of Netflix's Most Well-Rounded Reality Shows",
-      "Lorne Michaels Put Amanda Seyfried In Mean Girls. Why It Still Took Her So Long To Do SNL",
-      "Quentin Tarantino Officially Takes Over Free Streaming With 2 Acclaimed Westerns",
-      "Christopher Nolan and Steven Spielberg’s Favorite War Classic Is Officially Streaming",
-      "TV Guide’s Greatest Detective Series of All Time Is a 6-Part Masterclass in Mysteries",
-      "Ryan Coogler’s ‘X-Files’ Reboot Just Left the Door Open for Mulder and Scully",
-      "Britain’s Longest-Running Sci-Fi Series Officially Becomes an Apple TV Hit",
-      "Steven Spielberg’s War Masterpiece Officially Finds a New Streaming Home 15 Years Later",
-      "Prime Video’s Acclaimed Sci-Fi Thriller Officially Begins Its Final Chapter",
-      "Chris Hemsworth Officially Addresses Doctor Doom Theory With Less Than 2 Weeks Until 'Avengers: Doomsday'",
-      "Netflix's 'One Piece' Live-Action Hit Officially Gets Verdict From Original Creator Ahead of New Season",
-      "Near-Perfect 6-Part Spy Thriller Officially Becomes a 700-Day Streaming Smash Hit",
-      "8 Near-Perfect '80s Sci-Fi Movies That Deserve To Be Considered Classics",
-      "Justin Hartley's Hit CBS Crime Thriller Addresses Cast Future After Multiple Major Departures",
-      "Warner Bros.' $90 Million Flop Officially Exits 1,300+ Theaters In Just 1 Week",
-      "31 Years Later, Fox's Gritty Space Opera Still Deserves Its Cult Classic Status",
-      "10 Best Horror Novels for Squeamish Readers",
-      "Disney Launches New Lion King Era With Spinoff Starring Animated Icon"
-     ],
-     "updated": [],
-     "count": 231,
-     "detail": "240 stories, 0 duplicates removed, 18 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T23:51:12Z",
     "run_id": "47718592292",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "407 stories, 1 duplicates removed, 57 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:51:14Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 387,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Amid Scott Pelley’s Bari Weiss Criticisms, He Shared A Different Take On His 60 Minutes Co-Workers",
+      "Druski’s New Netflix Show Is About Megachurch Pastors. One Of Them Is Not Happy In Real Life",
+      "Florence Pugh Is Already Having To Movie Hop As She Debuts Epic Doomsday Look Right After Dune",
+      "MGK Is Reportedly ‘Obsessed’ With Dakota Johnson, But His Pals Say It’s Giving Megan Fox",
+      "10 Horror Books That Are Bangers From Start to Finish",
+      "3 Elite Netflix Series to Binge This Week (Dec 7-11)",
+      "The No. 1 Movie of 2026 Is Still Topping Box Office Charts 6 Months After Release",
+      "Denzel Washington’s Forgotten Boxing Masterpiece Officially Finds a New Streaming Home",
+      "‘The Gilded Age’ Meets ‘Bridgerton’ in Netflix’s Newest 8-Part Period Drama",
+      "Mark Wahlberg’s New Crime Movie Officially Removed From Nearly 3,000 Theaters in 1 Month",
+      "The 10 Best Games of 2026, Ranked",
+      "‘Chicago P.D.’ Star Jesse Lee Soffer Officially Returns to TV in New Crime Thriller",
+      "New Brad Pitt Movie Suffers 58% Box Office Drop in Second Week Despite IMAX Push",
+      "Doctor Doom Turns Latveria Against the Avengers With a Bold Message Ahead of Doomsday",
+      "Halle Berry’s Ex Alleges Troubling Thanksgiving Incident Amid Custody Battle",
+      "GTA 6 Chapter 2 Easter Egg Has Fans Speculating About GTA 7’s Setting",
+      "Guillermo del Toro Gives Completely Honest Reaction to Golden Globes’ Best Animation Nominations",
+      "Samuel L. Jackson Perfectly Homages His Iconic Spike Lee Character for a Major Announcement",
+      "Amanda Seyfried’s Netflix Hit Steps Gets a Sequel, First Look & Title Revealed",
+      "GTA 6’s Alien Easter Egg Takes a Horrifying Turn Nobody Expected"
+     ],
+     "updated": [],
+     "count": 367,
+     "detail": "387 stories, 0 duplicates removed, 0 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-06T23:51:13Z",
-    "run_id": "47718592292",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:51:50Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Golden Globes Cinematic and Box Office Achievement Category Faces Scrutiny Over Opaque Eligibility Rules",
+      "Karnataka High Court Grants Interim Bail to Pavithra Gowda",
+      "Olivia Wilde Reflects on Historic Golden Globe Double Nomination for The Invite",
+      "Latest OTT Releases This Week (December 7 to December 13, 2026): What to Watch on Netflix, ZEE5 and More"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T22:51:41Z",
-    "run_id": "47712532763",
-    "status": "success",
-    "checked": {
-     "candidates": 566,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 563, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,34 +1901,27 @@
      "detail": "now 573, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T22:51:50Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 576,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 573, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-07T00:00:05Z",
-    "run_id": "47718592292",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "flehs6",
-      "na38gh",
-      "r94dq9",
-      "1227nx",
-      "1b0ozf1",
-      "13oe3f8",
-      "1hwzge7"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2420,27 +2400,31 @@
      "count": 3
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T22:51:53Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "18k96ap",
+      "8p5r4k",
+      "c54fkw",
+      "1ihh8wi"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T22:51:41Z",
-    "run_id": "47712532763",
-    "status": "success",
-    "checked": {
-     "candidates": 826,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2854,19 +2838,27 @@
      "detail": "+0 new rows, 8 updated rows, 789 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T22:51:51Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 834,
+     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3103,27 +3095,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-07T00:00:04Z",
-    "run_id": "47718592292",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3652,19 +3636,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:51:52Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Golden Globes Cinematic and Box Office Achievement Category Faces Scrutiny Over Opaque Eligibility Rules",
+      "Karnataka High Court Grants Interim Bail to Pavithra Gowda",
+      "Olivia Wilde Reflects on Historic Golden Globe Double Nomination for The Invite",
+      "Latest OTT Releases This Week (December 7 to December 13, 2026): What to Watch on Netflix, ZEE5 and More"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3934,19 +3931,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4258,26 +4255,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T22:51:40Z",
-    "run_id": "47712532763",
-    "status": "success",
-    "checked": {
-     "candidates": 0,
-     "detail": "daily cap 96/96 reached; batch skipped"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "cap"
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4778,19 +4768,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:51:49Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 367 still unprocessed; today by category: movies 6/6, tv_dramas 13/4, episodes 0/2, box_office 16/6, celebrities_events 21/5, upcoming_releases 11/4, ott_streaming 7/4, trailers 5/3, awards 7/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Golden Globes Cinematic and Box Office Achievement Category Faces Scrutiny Over Opaque Eligibility Rules",
+      "Karnataka High Court Grants Interim Bail to Pavithra Gowda",
+      "Olivia Wilde Reflects on Historic Golden Globe Double Nomination for The Invite",
+      "Latest OTT Releases This Week (December 7 to December 13, 2026): What to Watch on Netflix, ZEE5 and More"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5104,19 +5106,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5456,24 +5458,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 437,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5808,19 +5810,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 19,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6070,19 +6077,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6317,19 +6324,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6615,19 +6622,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6868,19 +6875,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7110,19 +7117,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7371,6 +7378,16 @@
     "category": "Trending News",
     "run_at": "2026-12-07T22:02:32Z",
     "run_id": "47927408306",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7914,16 +7931,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-07T00:00:12Z",
     "run_id": "47718592292",
     "status": "skipped",
@@ -8160,19 +8167,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T22:52:00Z",
-    "run_id": "47712532763",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8402,8 +8409,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T22:52:02Z",
+    "run_id": "47938300471",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-07T22:02:32Z"
+ "updated_at": "2026-12-07T22:52:02Z"
 }
