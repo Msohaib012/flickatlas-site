@@ -3049,21 +3049,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 3.7
+              "filmynewsnetwork": 3.2
             },
-            "value": 3.7
+            "value": 3.2
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 16
+              "filmynewsnetwork": 19
             },
-            "value": 16
+            "value": 19
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 123
+              "filmynewsnetwork": 125
             },
-            "value": 123
+            "value": 125
           }
         },
         "india": false

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T16:52:02Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": {
-     "candidates": 284,
-     "detail": "RSS/Atom items across 137 sources; 2 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "After Mahhi Vij, Uditi Singh evicted from Bigg Boss 20",
-      "What to watch on OTT this week: Imtiaz Ali’s O Saathi Re, Panchayat 5 and new Pride and Prejudice series",
-      "Bruce Willis’ communication abilities reportedly deteriorate as family rallies around actor ahead of Christmas",
-      "Dr Nene answers if he, Madhuri Dixit ‘insulated sons from Bollywood’: ‘We’re from humble means’",
-      "Amitabh Bachchan urged Rajinikanth, Chiranjeevi, Pawan Kalyan against politics: ‘They didn’t listen’",
-      "I Finally Watched The Live-Action Moana, And My Biggest Issue Wasn't The Rock's Wig",
-      "Our First Look At Road House 2 Is All Jake Gyllenhaal Shirtless And Covered In Bruises",
-      "Netflix Officially Drops Your Next Gritty True-Crime Obsession This Week",
-      "The 10 Best Movie Car Chases of All Time, Ranked",
-      "Billie Eilish’s New Movie, Jason Statham Actioner & More Prime Video Releases This Week",
-      "Pablo Schreiber & Anson Mount’s Batman Movie & More HBO Max Releases This Week",
-      "Mel Gibson's R-Rated 165-Minute War Epic Hits New Free Streaming Home",
-      "Paramount's 24-Part Military Thriller Hit Scores Over 1 Billion Views on Streaming in 3 Weeks",
-      "Anne Hathaway’s 99-Minute Sci-Fi Smash Hit Refuses To Fall on Streaming With Over Half a Billion Views",
-      "10 Worst Sitcom Retcons Of All Time",
-      "Jack Black Celebrated By Co-Star Amid 20th Anniversary Rerelease Of Iconic 2000s Movie",
-      "GTA 6: How To Get The Secret Garages & Free Cars In Chapter 3",
-      "Marvel Holds Official Funeral For Founding X-Men Hero, And It’s Heartbreaking",
-      "8 Best Sci-Fi Detective Movies Of All Time, Ranked",
-      "Every Apple Movie Of 2026, Ranked"
-     ],
-     "updated": [],
-     "count": 264,
-     "detail": "272 stories, 0 duplicates removed, 12 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T17:51:07Z",
     "run_id": "47681549531",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "262 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T18:52:41Z",
-    "run_id": "47687712056",
+    "run_at": "2026-12-07T16:52:07Z",
+    "run_id": "47871400036",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 647,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026",
-      "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
-      "Vrushakarma Crosses $750K in North America on Day 3",
-      "John Doe OTT Release Date And Streaming Details: Everything You Need To Know"
+      "Imran Khan's 'Leave India' Notice Case: Actor Apologises Before Bombay High Court, Next Hearing On January 4",
+      "Ramayana Karnataka Box Office Collection Day 33 Prediction: Ranbir Kapoor And Yash's Film Nears ₹200 Crore",
+      "6 South OTT Releases To Watch This Week: Arjun Das starrer John Doe to Mouli’s DNK and Aaram",
+      "Vettuvam Teaser: Arya, Sobhita Dhulipala and Dinesh embark on ultimate battle for a throne in post-apocalyptic world",
+      "Shah Rukh Khan Reportedly Agrees To Attach Golmaal 5 Trailer With King Across India",
+      "from nayanthara to samantha ruth prabhu 5 south actresses who have embraced action packed roles 87602.html",
+      "editors take on the sets of chandni bar the making of an unforgettable performance 87601.html",
+      "jaan hai tu meri teaser vedang raina and naomika saran bring a dark twist to romance 87600.html",
+      "angaali teaser shruti haasan is here to spook you out in this indian folklore horror 87599.html",
+      "8 years of kedarnath sara ali khan remembers sushant singh rajput 87597.html",
+      "we need to talk suniel shetty reacts with a joke to son ahan shettys intense look in sanki 87595.html",
+      "aspect filmfare ott awards 2026 when alia bhatt thanked shah rukh khan for darlings 87598.html",
+      "spider man beyond the spider verse trailer out miles will stop at nothing to save his dad 87596.html",
+      "lufthansa insider guide 30 beyond the runway 86789.html",
+      "katseyes lara raj apologises for calling bharatanatyam a classical form of bollywood dance 87594.html",
+      "eka vrika first glimpse ram pothineni riteish deshmukh and jackie shroff star in action thriller 87593.html",
+      "shah rukh khan in talks with ss rajamouli and sukumar for two massive films 87592.html",
+      "exclusive i had auditioned for the lovers role opposite shraddha kapoor akshay kharodia on eetha 87591.html",
+      "avengers doomsday advance booking outpaces ramayana and dhurandhar 2_ 87584.html",
+      "creativity becomes a casualty apoorva lakhia on the controversies surrounding maatrubhumi 87590.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 464,
+     "detail": "491 stories, 4 duplicates removed, 156 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T16:53:53Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+      "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+      "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+      "Six Major South Indian Films Gear Up For Digital Premieres This Week"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T16:52:23Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": {
-     "candidates": 562,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 559, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,33 +1886,27 @@
      "detail": "now 571, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T16:53:53Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 574,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 571, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T18:08:19Z",
-    "run_id": "47681549531",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1c1ir9m",
-      "1y9at17",
-      "s0kkao",
-      "ubniai",
-      "lqcu32",
-      "1h05f38"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2386,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T16:56:11Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "bfq9tn",
+      "7quvky",
+      "8esahw",
+      "16q2ewr",
+      "1qqicr",
+      "16xzdsw",
+      "b0t4qq",
+      "fqzxb9"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T16:54:45Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": {
-     "candidates": 826,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 7,
-     "detail": "+0 new rows, 7 updated rows, 785 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2828,27 @@
      "detail": "+0 new rows, 8 updated rows, 789 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T16:56:08Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 834,
+     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,32 +3085,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T18:53:31Z",
-    "run_id": "47687712056",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
-      "Vrushakarma Crosses $750K in North America on Day 3",
-      "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
-      "Ranveer Singh Hugs Rashmika Mandanna and Connects with J Balvin at the Abu Dhabi F1 Grand Prix 2026"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3629,19 +3608,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T16:56:10Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+      "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+      "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+      "Six Major South Indian Films Gear Up For Digital Premieres This Week"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3913,19 +3905,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4240,31 +4232,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T16:52:22Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 264 still unprocessed; today by category: movies 11/6, tv_dramas 13/4, episodes 0/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 8/4, ott_streaming 8/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
-      "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
-      "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
-      "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4760,19 +4740,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T16:53:52Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 464 still unprocessed; today by category: movies 6/6, tv_dramas 10/4, episodes 0/2, box_office 10/6, celebrities_events 16/5, upcoming_releases 10/4, ott_streaming 5/4, trailers 4/3, awards 4/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+      "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+      "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+      "Six Major South Indian Films Gear Up For Digital Premieres This Week"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5086,24 +5078,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 377,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5438,24 +5425,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 379,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5790,19 +5777,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6052,19 +6044,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6299,19 +6291,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6597,19 +6589,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6842,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +7084,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7353,6 +7345,16 @@
     "category": "Trending News",
     "run_at": "2026-12-07T15:58:32Z",
     "run_id": "47858992193",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7897,16 +7899,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-06T18:08:28Z",
     "run_id": "47681549531",
     "status": "skipped",
@@ -8143,19 +8135,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T16:54:57Z",
-    "run_id": "47675476992",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8385,8 +8377,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T16:56:20Z",
+    "run_id": "47871400036",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-07T15:58:32Z"
+ "updated_at": "2026-12-07T16:56:20Z"
 }

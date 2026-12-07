@@ -363846,5 +363846,384 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 14:02:01 +0000"
+  },
+  "j95xiy": {
+    "id": "j95xiy",
+    "type": "news",
+    "headline": "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+    "dek": "The British actor has secured a major awards nod for his starring role in the hit streaming series, competing alongside other television heavyweights.",
+    "body": [
+      {
+        "h": "A Major Awards Breakthrough",
+        "p": [
+          "Tom Hardy has added a notable achievement to his extensive acting résumé by securing a nomination at the 84th Golden Globe Awards. The British performer, known for his versatility across blockbusters and intense character studies, was recognized in the category of Best Performance by a Male Actor in a Television Series – Drama.",
+          "This latest nod highlights his ongoing ability to command attention on the screen. Despite a celebrated career that previously earned him an Academy Award nomination for The Revenant, major awards season recognition has sometimes eluded him compared to his peers."
+        ]
+      },
+      {
+        "h": "Stepping Into the Crime Genre",
+        "p": [
+          "In MobLand, Hardy returns to the organized crime genre where he has previously delivered memorable work in projects like Peaky Blinders and Legend. His casting anchors the Paramount+ streaming series with a gritty, grounded presence.",
+          "Created by Ronan Bennett and featuring Guy Ritchie as an executive producer and director, the show benefits from a high-profile creative team. Hardy portrays Harry Da Souza, a resourceful fixer dedicated to safeguarding the interests of the influential Harrigan crime family."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "The crime drama boasts an impressive lineup of Hollywood heavyweights alongside its lead actor. The series features acclaimed performances by screen veterans Pierce Brosnan and Helen Mirren.",
+          "Despite the stellar ensemble and commercial success, Hardy's nomination stands as the sole recognition for MobLand at this year's Golden Globes. Neither Brosnan nor Mirren secured supporting category nods, and the show missed out on a Best Television Series – Drama nomination."
+        ]
+      },
+      {
+        "h": "Stiff Competition in the Category",
+        "p": [
+          "Securing the trophy will require Hardy to overcome a particularly competitive field of nominees. The actor faces off against Sterling K. Brown for Paradise and Colin Farrell for Sugar.",
+          "Rounding out the talented group of contenders are Rufus Sewell in The Diplomat, Noah Wyle in The Pitt, and Gary Oldman in Slow Horses. The winner will be revealed during the official ceremony."
+        ]
+      },
+      {
+        "h": "Streaming Success and Records",
+        "p": [
+          "The Golden Globe nomination adds further momentum to a series that has already proven to be a commercial powerhouse for Paramount+. Following its initial premiere in March 2025, the show shattered platform viewing records.",
+          "Global metrics indicate the crime drama drew upward of 26 million viewers in the weeks immediately following its debut. This robust audience engagement quickly prompted the network to greenlight a second season."
+        ]
+      },
+      {
+        "h": "Upcoming Ceremony Details",
+        "p": [
+          "The 84th Golden Globe Awards are scheduled to take place on January 10, 2027. Fans can watch the broadcast live on CBS and the Paramount+ streaming platform.",
+          "Comedian Nikki Glaser is set to return to the stage to host the high-profile awards ceremony for the third consecutive year, overseeing the presentation of accolades across film and television."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tom Hardy has earned a Golden Globe nomination for his leading role in the Paramount+ crime drama MobLand, created by Ronan Bennett with Guy Ritchie serving as an executive producer and director. The series previously broke streaming records by attracting over 26 million global viewers following its March 2025 premiere, leading to a second-season renewal. Hardy will compete against actors including Gary Oldman and Colin Farrell at the 84th Golden Globe Awards ceremony on January 10, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Tom Hardy received a Golden Globe nomination for Best Performance by a Male Actor in a Television Series – Drama for MobLand.",
+      "The 84th Golden Globe Awards will take place on January 10, 2027.",
+      "MobLand premiered in March 2025 and attracted more than 26 million global viewers.",
+      "Nikki Glaser is returning to host the Golden Globe Awards for the third consecutive year."
+    ],
+    "entities": {
+      "people": [
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Helen Mirren",
+        "Sterling K. Brown",
+        "Colin Farrell",
+        "Rufus Sewell",
+        "Noah Wyle",
+        "Gary Oldman",
+        "Ronan Bennett",
+        "Guy Ritchie",
+        "Nikki Glaser",
+        "Harry Da Souza"
+      ],
+      "titles": [
+        "MobLand",
+        "The Revenant",
+        "Peaky Blinders",
+        "Legend",
+        "Paradise",
+        "Sugar",
+        "The Diplomat",
+        "The Pitt",
+        "Slow Horses"
+      ]
+    },
+    "keywords": [
+      "Tom Hardy MobLand",
+      "MobLand Golden Globes",
+      "MobLand streaming records",
+      "Tom Hardy Best Actor nomination"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/09/tom-hardy-in-mobland.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:43:14 GMT"
+  },
+  "bfq9tn": {
+    "id": "bfq9tn",
+    "type": "news",
+    "headline": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+    "dek": "The Bombay High Court has extended interim protection for actor Imran Khan, allowing him to stay in India while legal proceedings regarding his FRRO notice continue.",
+    "body": [
+      {
+        "h": "Interim Protection Extended",
+        "p": [
+          "Actor Imran Khan has been granted temporary relief to continue residing in the country after the Bombay High Court extended its interim protection against an official departure directive.",
+          "The latest judicial directive was issued on a Monday following submissions from the actor's legal representation regarding an official apology and a formal affidavit."
+        ]
+      },
+      {
+        "h": "Background Of The Controversy",
+        "p": [
+          "The legal entanglement originated from an incident on October 10 when the actor was detained by local law enforcement near August Kranti Maidan in Mumbai.",
+          "The detention took place during a public demonstration addressing the Election Commission's Special Intensive Revision of electoral rolls and demanding leadership resignations."
+        ]
+      },
+      {
+        "h": "FRRO Directive And Legal Challenge",
+        "p": [
+          "Following the October detention, the Foreigners Regional Registration Office issued a formal order on October 14 instructing the actor to depart the country by October 28.",
+          "Because the individual holds United States citizenship alongside an Overseas Citizen of India card, his legal team challenged the validity of the directive before the state high court."
+        ]
+      },
+      {
+        "h": "Central Government Arguments",
+        "p": [
+          "During the recent court session, government advocates defended the legitimacy of the departure directive, maintaining that the action taken by authorities was lawful and unbiased.",
+          "The opposing submissions contested the actor's assertion of passive attendance, citing evidence pointing toward active participation and public support for the demonstration."
+        ]
+      },
+      {
+        "h": "Judicial Directives And Submissions",
+        "p": [
+          "The bench granted a two-week window for the defense team to reply to the government's counter-affidavits and official submissions.",
+          "Additionally, the state government of Maharashtra was instructed to furnish an update regarding the status of any ongoing investigation stemming from the related FIR."
+        ]
+      },
+      {
+        "h": "Upcoming Proceedings",
+        "p": [
+          "Judicial proceedings will resume after the holiday break, with the next official hearing scheduled to take place on January 4, 2027.",
+          "Until that time, the departure order remains on hold, permitting the performer to remain in the country while the legal evaluation proceeds."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Bombay High Court extended interim protection for actor Imran Khan regarding a Leave India notice issued by the FRRO after he submitted an apology and affidavit. The legal challenge stems from his October detention during a Mumbai protest, with the next court hearing scheduled for January 4, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Imran Khan was issued a Leave India notice by the FRRO on October 14, 2026.",
+      "The actor was detained on October 10, 2026, near August Kranti Maidan.",
+      "The Bombay High Court extended interim protection on Monday, December 7, 2026.",
+      "The next hearing is scheduled for January 4, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Venkatesh Dhond",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Leave India notice",
+      "Bombay High Court Imran Khan",
+      "FRRO notice Imran Khan",
+      "Imran Khan January 4 hearing"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/imrankhanleaveindiacased-96231796660875.jpg",
+        "caption": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 21:59:40 +0530"
+  },
+  "pra66e": {
+    "id": "pra66e",
+    "type": "news",
+    "headline": "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+    "dek": "A newly added mid-credit sequence in Spider-Man: Brand New Day sets up Tramell Tillman's Bill Metzger as a chilling human extremist to counter Adam Driver's Mister Sinister in the upcoming X-Men film.",
+    "body": [
+      {
+        "h": "Building Toward the Mutant Era",
+        "p": [
+          "The Marvel Cinematic Universe has spent several years steadily introducing mutant elements and characters following the reunion of rights with Disney. From early touches involving Scarlet Witch and Quicksilver to appearances by Deadpool, Wolverine, and Ms Marvel, the franchise has gradually paved the way for a proper X-Men introduction. Recently, Spider-Man: Brand New Day emphasized how Peter Parker sits between empowered humanity and mutant status.",
+          "While anticipation has centered heavily on the upcoming X-Men movie reboot, new cinematic additions are expanding the villainous landscape. The upcoming film already boasts a notable cast, most prominently featuring Adam Driver as Mister Sinister, but a surprising theatrical re-release sequence indicates he will share space with a formidable ideological counterpart."
+        ]
+      },
+      {
+        "h": "A Successor to Fox's Best Antagonist",
+        "p": [
+          "Past X-Men films under Fox featured mixed villains alongside memorable highlights like Kevin Bacon's Sebastian Shaw and Peter Dinklage's Bolivar Trask. While Magneto ultimately gravitated into an antihero role through sympathetic arcs, Brian Cox's William Stryker remained uniquely terrifying due to his relentlessly human hatred driven by personal tragedy and institutional power.",
+          "A newly revealed mid-credit scene in Spider-Man: Brand New Day positions Tramell Tillman's Bill Metzger as a worthy modern equivalent to Stryker. Having escaped following investigations into unethical experiments on Jean and Sara Grey by the Department of Damage Control, Metzger departs with Peter Parker's powerful superpower-suppressing inhibitor chip in hand."
+        ]
+      },
+      {
+        "h": "From Bureaucrat to Militant Threat",
+        "p": [
+          "Initially functioning as a crooked official seeking to weaponize mutant abilities through replication, Metzger's arc has evolved into a dedicated anti-mutant crusade. Armed with political influence, vast government resources, and a chillingly calm demeanor even after defeat, he mirrors the cold institutional malice seen in previous franchise antagonists.",
+          "Unlike General Thaddeus Ross, whose anti-superhero sentiment grew out of Avengers-related calamities, Metzger is poised to capitalize on rising public paranoia. Leaked Damage Control files and radio broadcasts exposing genetic experiments provide him with an ideal platform to manipulate public distrust and rally opposition against mutants."
+        ]
+      },
+      {
+        "h": "Intersecting Paths With Mister Sinister",
+        "p": [
+          "The presence of both Mister Sinister and Bill Metzger creates a compelling narrative dynamic for the mutant franchise. While Sinister brings theatrical mad-scientist energy and a genetic focus on harvesting the Grey sisters' abilities, Metzger provides a grounded, cold human extremism that offers a stark thematic contrast.",
+          "Surviving his encounter with Jean Grey leaves Metzger a fugitive with nothing left to lose, driving him further into militant zealotry. This shared obsession with superhuman DNA could pave the way for an uneasy alliance or a volatile conflict playing out against the background of the X-Men's arrival."
+        ]
+      },
+      {
+        "h": "Balancing the Cinematic Threat Landscape",
+        "p": [
+          "Introducing multiple villains prevents the X-Men franchise from falling into repetitive, one-and-done antagonist patterns typical of traditional comic book adaptations. Given that Adam Driver may only make a single appearance as Mister Sinister, having a recurring human threat like Metzger allows for longer-term storytelling possibilities.",
+          "The inclusion of Tramell Tillman's character ensures the overarching Mutant Saga begins with a multifaceted web of opposition. Surrounded by both genetic experimentation and political zealotry, the arriving mutants will find themselves immediately tested on multiple fronts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly added mid-credit scene in Spider-Man: Brand New Day establishes Tramell Tillman's Bill Metzger as an ideological successor to William Stryker. Escaping with Peter Parker's inhibitor chip after Department of Damage Control files are leaked, Metzger is positioned to serve as a human extremist counterweight to Adam Driver's Mister Sinister in the upcoming X-Men movie."
+        ]
+      }
+    ],
+    "facts": [
+      "Simon Gallagher published the article on December 7, 2026.",
+      "Spider-Man: Brand New Day features Tom Holland as Peter Parker and Sadie Sink as Jean Grey.",
+      "Tramell Tillman portrays Bill Metzger.",
+      "Adam Driver is cast as Mister Sinister in the upcoming X-Men movie.",
+      "Brian Cox previously portrayed William Stryker in X2.",
+      "Spider-Man: Brand New Day released on July 31, 2026, with a runtime of 145 minutes and a PG-13 rating."
+    ],
+    "entities": {
+      "people": [
+        "Simon Gallagher",
+        "Adam Driver",
+        "Brian Cox",
+        "Oscar Isaac",
+        "Kevin Bacon",
+        "Peter Dinklage",
+        "Tramell Tillman",
+        "Liza Colón-Zayas",
+        "Tom Holland",
+        "Sadie Sink"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "X-Men",
+        "X2",
+        "First Class",
+        "Days of Future Past"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day Bill Metzger",
+      "X-Men movie Mister Sinister Adam Driver",
+      "Tramell Tillman Bill Metzger",
+      "Spider-Man Brand New Day mid credit scene"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/william-stryker-in-x-men-2.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:30:21 GMT"
+  },
+  "v94osf": {
+    "id": "v94osf",
+    "type": "news",
+    "headline": "Six Major South Indian Films Gear Up For Digital Premieres This Week",
+    "dek": "Audiences have a diverse lineup of regional cinema heading to various digital platforms, ranging from psychological thrillers and action dramas to mystery horror and romantic capers.",
+    "body": [
+      {
+        "h": "Digital Premiere Lineup",
+        "p": [
+          "Digital platforms are preparing to launch a fresh wave of regional entertainment with six distinct South Indian feature films slated for streaming. Viewers searching for home viewing options can access a variety of genres across platforms like Netflix, Manorama MAX, and JioHotstar.",
+          "The scheduled rollout features notable actors and filmmakers from the Tamil, Malayalam, and Telugu film industries, offering a broad spectrum of storytelling styles for audiences to explore throughout the week."
+        ]
+      },
+      {
+        "h": "Tamil Thriller Led by Arjun Das",
+        "p": [
+          "Headlining the Tamil slate is the psychological thriller John Doe, scheduled for a tentative release on Netflix. Directed by Madhumita, the movie features Arjun Das in the lead role alongside Sanchana Natarajan, Srishti Singh, Archana Chandhoke, and Anupama Kumar.",
+          "The plot centers on a rookie officer named Chandru stationed along the Kerala and Tamil Nadu border. His routine duties take a dark turn when an unidentified child's body is discovered in a submerged car, pulling him into a web of hidden truths and personal confrontation."
+        ]
+      },
+      {
+        "h": "Malayalam Action and Mystery Offerings",
+        "p": [
+          "Malayalam cinema contributes two notable titles to the digital week, starting with Law Order on Manorama MAX. Directed by Ranjith, the action drama features Prakash Varma alongside Limson K Sunny, Joy Mathew, Suresh Krishna, Abhirami, Shankar Ramakrishnan, and VK Prakash.",
+          "A major highlight of this project is a special cameo appearance by Mammootty, who reprises his character Karikkamuri Shanmughan from the 2004 film Black to assist a group of rookie graduates confronting an underground network."
+        ]
+      },
+      {
+        "h": "Horror and Suspense on Netflix",
+        "p": [
+          "Also releasing on Netflix with a tentative date is the Malayalam mystery horror thriller Bouma. Directed by Rejin S. Babu, the movie stars Dileesh Pothan, Vineeth, Sagar Surya, Revathi Sarma, Madhupal, Lenaa, and Merin Philip.",
+          "The narrative follows a struggling singer named Sunset as she returns to an isolated estate tied to her forgotten past, where a series of missing women cases exposes buried family secrets."
+        ]
+      },
+      {
+        "h": "Telugu Romantic Action and Comedies",
+        "p": [
+          "Telugu language titles round out the weekly schedule, led by the romantic action thriller Itllu Arjuna on JioHotstar. Directed by Mahesh Uppala, the film stars Aniesh and Anaswara Rajan, alongside Vennela Kishore, Mukesh Rishi, and Brahmaji.",
+          "The story follows a mute young man who protects his neighbor while becoming entangled in a high-stakes chase over a missing pen drive containing data for a major financial transaction."
+        ]
+      },
+      {
+        "h": "Heist Comedies and Additional Titles",
+        "p": [
+          "Another Telugu release heading to Netflix is DNK, directed by Sreenu Kambala. The comedy features Mouli Tanuj Prasanth, Sushmitha Shetty, Raghu Babu, Ali, Sai Kumar Babloo, and Rajitha.",
+          "The plot revolves around a carefree young man from Visakhapatnam who organizes a risky jewelry store heist to escape severe debt, leading to chaotic situations involving his relatives."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Six South Indian films across Tamil, Malayalam, and Telugu languages are scheduled for digital streaming premieres this week on various OTT platforms. The curated selection features projects spanning psychological thrillers, action dramas, horror mysteries, and comedies starring prominent regional talent."
+        ]
+      }
+    ],
+    "facts": [
+      "Six South Indian films are releasing on OTT this week",
+      "John Doe stars Arjun Das and is directed by Madhumita",
+      "Law Order features a cameo by Mammootty",
+      "Bouma is a Malayalam mystery horror thriller directed by Rejin S. Babu",
+      "Itllu Arjuna stars Aniesh and Anaswara Rajan",
+      "DNK is directed by Sreenu Kambala"
+    ],
+    "entities": {
+      "people": [
+        "Arjun Das",
+        "Madhumita",
+        "Mammootty",
+        "Ranjith",
+        "Rejin S. Babu",
+        "Anishesh",
+        "Anaswara Rajan",
+        "Sreenu Kambala",
+        "Mouli Tanuj Prasanth"
+      ],
+      "titles": [
+        "John Doe",
+        "Law Order",
+        "Black",
+        "Bouma",
+        "Itllu Arjuna",
+        "DNK"
+      ]
+    },
+    "keywords": [
+      "John Doe OTT release",
+      "Law Order Malayalam movie",
+      "Bouma Netflix release",
+      "Itllu Arjuna Telugu film",
+      "DNK movie cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/391155441_south-ott_dec-10-11-webp.webp",
+        "caption": "Six Major South Indian Films Gear Up For Digital Premieres This Week",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:48:58 +0530"
   }
 };

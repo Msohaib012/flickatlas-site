@@ -32,6 +32,122 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 19:53:29 +0200"
   },
+  "j95xiy": {
+    "id": "j95xiy",
+    "type": "news",
+    "headline": "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+    "dek": "The British actor has secured a major awards nod for his starring role in the hit streaming series, competing alongside other television heavyweights.",
+    "entities": {
+      "people": [
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Helen Mirren",
+        "Sterling K. Brown",
+        "Colin Farrell",
+        "Rufus Sewell",
+        "Noah Wyle",
+        "Gary Oldman",
+        "Ronan Bennett",
+        "Guy Ritchie",
+        "Nikki Glaser",
+        "Harry Da Souza"
+      ],
+      "titles": [
+        "MobLand",
+        "The Revenant",
+        "Peaky Blinders",
+        "Legend",
+        "Paradise",
+        "Sugar",
+        "The Diplomat",
+        "The Pitt",
+        "Slow Horses"
+      ]
+    },
+    "keywords": [
+      "Tom Hardy MobLand",
+      "MobLand Golden Globes",
+      "MobLand streaming records",
+      "Tom Hardy Best Actor nomination"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/09/tom-hardy-in-mobland.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tom Hardy Lands Golden Globe Nomination for Paramount+ Crime Drama MobLand",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:43:14 GMT"
+  },
+  "pra66e": {
+    "id": "pra66e",
+    "type": "news",
+    "headline": "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+    "dek": "A newly added mid-credit sequence in Spider-Man: Brand New Day sets up Tramell Tillman's Bill Metzger as a chilling human extremist to counter Adam Driver's Mister Sinister in the upcoming X-Men film.",
+    "entities": {
+      "people": [
+        "Simon Gallagher",
+        "Adam Driver",
+        "Brian Cox",
+        "Oscar Isaac",
+        "Kevin Bacon",
+        "Peter Dinklage",
+        "Tramell Tillman",
+        "Liza Colón-Zayas",
+        "Tom Holland",
+        "Sadie Sink"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "X-Men",
+        "X2",
+        "First Class",
+        "Days of Future Past"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day Bill Metzger",
+      "X-Men movie Mister Sinister Adam Driver",
+      "Tramell Tillman Bill Metzger",
+      "Spider-Man Brand New Day mid credit scene"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/william-stryker-in-x-men-2.png?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Marvel Cinematic Universe Introduces Perfect William Stryker Successor Ahead Of X-Men Reboot",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:30:21 GMT"
+  },
+  "bfq9tn": {
+    "id": "bfq9tn",
+    "type": "news",
+    "headline": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+    "dek": "The Bombay High Court has extended interim protection for actor Imran Khan, allowing him to stay in India while legal proceedings regarding his FRRO notice continue.",
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Venkatesh Dhond",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Leave India notice",
+      "Bombay High Court Imran Khan",
+      "FRRO notice Imran Khan",
+      "Imran Khan January 4 hearing"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/imrankhanleaveindiacased-96231796660875.jpg",
+        "caption": "Imran Khan Receives Temporary Relief From Bombay High Court In Leave India Notice Case",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 21:59:40 +0530"
+  },
   "1g3uqlu": {
     "id": "1g3uqlu",
     "type": "news",
@@ -65,6 +181,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T15:52:35Z"
+  },
+  "v94osf": {
+    "id": "v94osf",
+    "type": "news",
+    "headline": "Six Major South Indian Films Gear Up For Digital Premieres This Week",
+    "dek": "Audiences have a diverse lineup of regional cinema heading to various digital platforms, ranging from psychological thrillers and action dramas to mystery horror and romantic capers.",
+    "entities": {
+      "people": [
+        "Arjun Das",
+        "Madhumita",
+        "Mammootty",
+        "Ranjith",
+        "Rejin S. Babu",
+        "Anishesh",
+        "Anaswara Rajan",
+        "Sreenu Kambala",
+        "Mouli Tanuj Prasanth"
+      ],
+      "titles": [
+        "John Doe",
+        "Law Order",
+        "Black",
+        "Bouma",
+        "Itllu Arjuna",
+        "DNK"
+      ]
+    },
+    "keywords": [
+      "John Doe OTT release",
+      "Law Order Malayalam movie",
+      "Bouma Netflix release",
+      "Itllu Arjuna Telugu film",
+      "DNK movie cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/391155441_south-ott_dec-10-11-webp.webp",
+        "caption": "Six Major South Indian Films Gear Up For Digital Premieres This Week",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:48:58 +0530"
   },
   "p4jqfm": {
     "id": "p4jqfm",
@@ -4710,180 +4868,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T15:51:38+05:30"
   },
-  "j7b739": {
-    "id": "j7b739",
-    "type": "news",
-    "headline": "Scene Completes One Month In Theaters: Suriya Starrer Earns Massive Profits At The Box Office",
-    "dek": "Suriya's Tamil crime-comedy-thriller Scene finishes thirty days in cinemas, securing a Super Duper Hit verdict with substantial worldwide returns.",
-    "entities": {
-      "people": [
-        "Suriya",
-        "Jithu Madhavan",
-        "Jyotika",
-        "Nazriya Nazim",
-        "Naslen",
-        "Karuppu"
-      ],
-      "titles": [
-        "Scene",
-        "Karuppu"
-      ]
-    },
-    "keywords": [
-      "Scene film box office",
-      "Suriya Scene collection",
-      "Scene budget and verdict",
-      "Jithu Madhavan Scene movie"
-    ],
-    "images": [],
-    "published": "Sun, 06 Dec 2026 10:15:22 +0000"
-  },
-  "1227nx": {
-    "id": "1227nx",
-    "type": "news",
-    "headline": "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
-    "dek": "Salman Khan's Galwan Valley war drama Maatrubhumi struggles at the domestic box office, falling behind Shraddha Kapoor's Eetha and failing to surpass the opening day numbers of his past ten films.",
-    "entities": {
-      "people": [
-        "Apoorva Lakhia",
-        "Salman Khan",
-        "Chitrangada Singh",
-        "Prashant Tamang",
-        "Shraddha Kapoor"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest in Peace",
-        "Eetha",
-        "Sikandar",
-        "Tiger 3",
-        "Kisi Ka Bhai Kisi Ki Jaan",
-        "Dabangg 3",
-        "Bharat",
-        "Race 3",
-        "Tiger Zinda Hai",
-        "Tubelight",
-        "Sultan",
-        "Prem Ratan Dhan Payo"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi box office",
-      "Salman Khan Maatrubhumi",
-      "Shraddha Kapoor Eetha",
-      "Maatrubhumi Day 2 collection"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/11/maatrubhumi-vs-eetha-box-office.jpg",
-        "caption": "Maatrubhumi Box Office Day 2: Salman Khan Lags Behind Shraddha Kapoor's Eetha In Weekend Clash",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 10:14:07 +0000"
-  },
-  "ee2iwp": {
-    "id": "ee2iwp",
-    "type": "news",
-    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
-    "dek": "Prime Video has released the official trailer for Vought Rising, confirming a March 2027 premiere date for the 1950s-set murder mystery prequel to The Boys.",
-    "entities": {
-      "people": [
-        "Jensen Ackles",
-        "Aya Cash",
-        "Eric Kripke",
-        "Garth Ennis",
-        "Darick Robertson",
-        "Mason Dye",
-        "Will Hochman",
-        "KiKi Layne",
-        "Jorden Myrie",
-        "Nicolo Pasetti",
-        "Elizabeth Posey",
-        "Brian J. Smith",
-        "Ricky Staffieri",
-        "Paul Grellong",
-        "Seth Rogen",
-        "Evan Goldberg",
-        "James Weaver",
-        "Neal H. Moritz",
-        "Pavun Shetty",
-        "Ori Marmur",
-        "Ken F. Levin",
-        "Jason Netter",
-        "Phil Sgriccia",
-        "Jim Barnes",
-        "Gabriel Garcia",
-        "Mark Winemaker",
-        "Michaela Starr",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Vought Rising",
-        "The Boys"
-      ]
-    },
-    "keywords": [
-      "Vought Rising trailer",
-      "Jensen Ackles Soldier Boy",
-      "Aya Cash Stormfront",
-      "The Boys prequel series"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/TE_S_1796539532849_mEY4_1796539538335_rebv_497ce22c-05f9-4d1c-be10-682278dd6356_4Hit.jpg",
-        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Lead The Boys Prequel Series",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 15:32:55 +0530"
-  },
-  "cdasit": {
-    "id": "cdasit",
-    "type": "news",
-    "headline": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
-    "dek": "Filmmaker Sooraj Barjatya reveals that he considers Salman Khan too precious to bring him in for minor or cameo roles just for the sake of it.",
-    "entities": {
-      "people": [
-        "Sooraj Barjatya",
-        "Salman Khan",
-        "Apoorva Lakhia",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn ShawIt",
-        "Shraddha Kapoor",
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Anupam Kher",
-        "Supriya Pathak",
-        "Seema Pahwa",
-        "Saumya Tandon",
-        "Swanand Kirkire"
-      ],
-      "titles": [
-        "Maine Pyar Kiya",
-        "Hum Aapke Hain Koun",
-        "Hum Saath-Saath Hain",
-        "Prem Ratan Dhan Payo",
-        "Maatrubhumi: May War Rest in Peace",
-        "Eetha",
-        "Yeh Prem Mol Liya"
-      ]
-    },
-    "keywords": [
-      "Sooraj Barjatya Salman Khan",
-      "Sooraj Barjatya cameo",
-      "Yeh Prem Mol Liya box office",
-      "Maatrubhumi Salman Khan"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Sooraj_1796550235451_MJ5D_1796550235658_kZSL_dd3c04b2-5935-4b19-9ffd-b703752ccf77_SNmy.jpg",
-        "caption": "Sooraj Barjatya Explains Why He Never Cast Salman Khan in Cameos",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 15:30:23 +0530"
-  },
   "1yobmv": {
     "id": "1yobmv",
     "type": "news",
@@ -5301,48 +5285,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:16:53 GMT"
-  },
-  "1gobzij": {
-    "id": "1gobzij",
-    "type": "news",
-    "headline": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
-    "dek": "Actor Imran Khan has announced that he will be sharing news about his next project next week, marking his first social media update about his professional plans since his recent legal and immigration dispute in Mumbai.",
-    "entities": {
-      "people": [
-        "Imran Khan",
-        "Vir Das",
-        "Lekha Washington",
-        "Zayn Marie Khan",
-        "Gyanesh Kumar",
-        "Kirit Somaiya",
-        "Genelia D'Souza",
-        "Nikkhil Advani",
-        "Danish Aslam",
-        "Bhumi Pednekar",
-        "Gurfateh Pirzada",
-        "Vibha Maru"
-      ],
-      "titles": [
-        "Happy Patel: Khatarnak Jasoos",
-        "Jaane Tu... Ya Jaane Na",
-        "Katti Batti",
-        "Adhure Hum Adhure Tum"
-      ]
-    },
-    "keywords": [
-      "Imran Khan new project",
-      "Imran Khan citizenship row",
-      "Imran Khan Mumbai protest",
-      "Happy Patel Khatarnak Jasoos"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Imran_1796374477468_KaVz_1796374477675_Gq0J_0827c199-ed22-42f9-8371-8803f8552ba8_jTWO.jpg",
-        "caption": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 14:32:38 +0530"
   },
   "tvkhnw": {
     "id": "tvkhnw",
