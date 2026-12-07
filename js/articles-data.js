@@ -361021,5 +361021,432 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 07:32:57 +0000"
+  },
+  "15y2dwy": {
+    "id": "15y2dwy",
+    "type": "news",
+    "headline": "Avengers Doomsday Advance Booking Crosses Rs 124 Cr in India",
+    "dek": "Marvel's upcoming tentpole Avengers: Doomsday has shattered pre-sales records in India, outpacing prominent Bollywood blockbusters like Ramayana Part 1 and Dhurandhar 2 ahead of its release.",
+    "body": [
+      {
+        "h": "Massive Pre-Sales Surge",
+        "p": [
+          "Marvel Studios' highly anticipated film Avengers: Doomsday has generated immense pre-release momentum in India, crossing major milestones with ten days still remaining before its official theatrical debut.",
+          "According to data provided by industry tracker Sacnilk, the superhero epic has already accumulated massive figures through advance ticket sales across the country, highlighting extraordinary fan enthusiasm."
+        ]
+      },
+      {
+        "h": "Opening Weekend Numbers",
+        "p": [
+          "As of Monday afternoon, the gross advance booking collection for the four-day opening weekend of Avengers: Doomsday reached Rs 124.39 crore, which includes blocked seats. Excluding blocked seats, the collection stands at an impressive Rs 108.31 crore.",
+          "Ticket sales have surged significantly, with nearly 20 lakh advance tickets already purchased by eager moviegoers across the nation."
+        ]
+      },
+      {
+        "h": "Language Demand and Day-Wise Breakdown",
+        "p": [
+          "The massive demand is not restricted solely to the English version of the movie, as regional Hindi and Tamil prints are also witnessing remarkable traction in ticket counters nationwide.",
+          "For the opening day on December 17 alone, the film has sold 10.21 lakh tickets across 10,836 shows, raking in Rs 47.31 crore gross. Subsequent days continue to perform strongly, with Day 2 bringing in Rs 23.60 crore, Day 3 earning Rs 19.30 crore, and Day 4 collecting Rs 18.48 crore gross."
+        ]
+      },
+      {
+        "h": "Outpacing Bollywood Competitors",
+        "p": [
+          "Avengers: Doomsday has successfully surpassed the opening-day advance booking collections of major Bollywood features in India, including Ramayana Part 1 and Dhurandhar 2.",
+          "For comparison, Ramayana Part 1 previously registered Rs 42.96 crore gross excluding blocked seats for its opening day, while Dhurandhar 2 secured Rs 40.30 crore gross in domestic pre-sales."
+        ]
+      },
+      {
+        "h": "Comparison with Other Major Releases",
+        "p": [
+          "The film is also inching close to the overall advance booking milestone of Ramayana Part 1, which stands at Rs 130.1 crore in India. Additionally, Ramayana recorded an overseas pre-sale collection of around Rs 51 crore.",
+          "Other notable titles like Dhurandhar 2 pulled in roughly Rs 80 crore in overseas pre-sales, whereas Yash's Toxic collected Rs 58.27 crore gross in India and about Rs 85 crore worldwide during advance bookings."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Directed by Anthony and Joe Russo, Avengers: Doomsday boasts a massive ensemble star cast featuring Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, and Florence Pugh.",
+          "The ensemble further includes Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena, and Tenoch Huerta Mejia."
+        ]
+      },
+      {
+        "h": "Release Information",
+        "p": [
+          "Fans will be able to experience the grand scale of the narrative when Avengers: Doomsday officially hits cinema screens across India on December 17, 2026.",
+          "With promotional materials and exclusive footage continuing to fuel anticipation, the title is well-positioned to set new theatrical benchmarks upon arrival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has surpassed Bollywood blockbusters like Ramayana Part 1 and Dhurandhar 2 in India by collecting over Rs 124 crore for its four-day opening weekend advance bookings. Directed by Anthony and Joe Russo, the film is scheduled for release on December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday collection crossed Rs 124 crore gross including blocked seats for its four-day opening weekend.",
+      "The film's opening day advance booking collection reached Rs 47.31 crore gross across 10,836 shows.",
+      "Nearly 20 lakh advance tickets have been sold in India.",
+      "Ramayana Part 1 collected Rs 42.96 crore gross excluding blocked seats for its opening day.",
+      "Dhurandhar 2 collected Rs 40.30 crore gross from opening-day pre-sales.",
+      "Yash's Toxic collected Rs 58.27 crore gross in India from opening-day pre-sales.",
+      "Avengers: Doomsday is directed by Anthony and Joe Russo.",
+      "The film will release in India on December 17, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Wyatt Russell",
+        "Channing Tatum",
+        "Simu Liu",
+        "Ian McKellen",
+        "Hayley Atwell",
+        "Tom Hiddleston",
+        "James Marsden",
+        "Patrick Stewart",
+        "Joseph Quinn",
+        "Sebastian Stan",
+        "David Harbour",
+        "Letitia Wright",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Kathryn Newton",
+        "Danny Ramirez",
+        "Winston Duke",
+        "Alan Cumming",
+        "Hannah John-Kamen",
+        "Rebecca Romijn",
+        "Mabel Cadena",
+        "Tenoch Huerta Mejia",
+        "Yash"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Ramayana Part 1",
+        "Dhurandhar 2",
+        "Toxic"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday advance booking",
+      "Ramayana Part 1",
+      "Dhurandhar 2"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Avengers-Doomsday-Advance-Booking.jpg",
+        "caption": "Avengers Doomsday Advance Booking Crosses Rs 124 Cr in India",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 08:21:46 +0000"
+  },
+  "nyw4qo": {
+    "id": "nyw4qo",
+    "type": "news",
+    "headline": "Rajveer Dey triumphs on Bigg Boss Bangla 3 and proposes to Nandini Dutta",
+    "dek": "Siliguri contestant Rajveer Dey claimed the winner's trophy of Bigg Boss Bangla season 3, hosted by Sourav Ganguly, and surprised audiences by proposing to fellow housemate Nandini Dutta during the finale.",
+    "body": [
+      {
+        "h": "The Grand Finale Victory",
+        "p": [
+          "The third season of Bigg Boss Bangla concluded with a major win for Rajveer Dey, who hailed from Siliguri. Entering the competition as a wild-card contestant, Rajveer successfully navigated the intense reality television environment to capture the ultimate title. The grand finale event brought excitement to viewers as the final results were announced on stage.",
+          "As the winner of the season, Rajveer was awarded a cash prize of ₹25 lakh alongside a brand-new car. Meanwhile, fellow competitor Durnibar Saha finished the popular reality series as the first runner-up."
+        ]
+      },
+      {
+        "h": "Host and Contestants",
+        "p": [
+          "The season was presented by notable host Sourav Ganguly, who guided the participants and the audience through the dramatic weeks of the show. The journey featured various personalities, but the dynamic between Rajveer and Nandini Dutta became a primary focal point for viewers tuning into the regional television program.",
+          "Over the course of the season, the housemates experienced several emotional phases, including periods of close bonding as well as disagreements and arguments. Nandini was previously evicted from the house before returning for the culmination of the season."
+        ]
+      },
+      {
+        "h": "A Romantic Proposal on Stage",
+        "p": [
+          "During the climax of the finale episode, Rajveer used the platform to express his feelings to Nandini. Eschewing conventional romantic clichés, he stated that he wanted to avoid offering fake promises about love while expressing his hope that they could grow old together.",
+          "He posed a striking question to her, asking if she would agree to be his 'last seven minutes'. When Sourav Ganguly asked for clarification regarding the phrase, Rajveer explained the belief that a person's happiest memories flash before their eyes during the final moments of life, and he wanted Nandini to be part of that experience."
+        ]
+      },
+      {
+        "h": "Nandini's Response and Reaction",
+        "p": [
+          "Nandini reacted to the emotional gesture with visible shyness and blushing. She expressed her trust in Rajveer and noted her immense pride in watching his journey unfold successfully inside the house.",
+          "Following the announcement of his victory, Nandini rushed toward Rajveer on the stage to embrace him warmly in celebration of his milestone achievement on the reality program."
+        ]
+      },
+      {
+        "h": "Social Media Celebration",
+        "p": [
+          "The connection between the two contestants extended beyond the television screen into the digital realm. After the finale aired, Nandini took to her official Instagram account to share a series of photographs featuring the two of them together.",
+          "In the caption of her social media post, she offered heartfelt congratulations, writing that he had always been a winner in her eyes and now possessed the physical trophy to match. She also expressed her deep affection and pride for his success."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Rajveer Dey won Bigg Boss Bangla season 3, hosted by Sourav Ganguly, taking home ₹25 lakh and a car while Durnibar Saha became the first runner-up. During the grand finale, Rajveer proposed to his co-contestant Nandini Dutta, who later celebrated his victory with a dedicated social media post."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajveer Dey won Bigg Boss Bangla season 3 on December 7, 2026.",
+      "The show was hosted by Sourav Ganguly.",
+      "The winner took home ₹25 lakh and a car.",
+      "Durnibar Saha finished as the first runner-up.",
+      "Rajveer proposed to Nandini Dutta during the grand finale."
+    ],
+    "entities": {
+      "people": [
+        "Rajveer Dey",
+        "Nandini Dutta",
+        "Sourav Ganguly",
+        "Durnibar Saha",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Bigg Boss Bangla 3",
+        "Aparajito",
+        "Ponyo",
+        "The Double Life of Veronique",
+        "The Corrections",
+        "The God of Small Things",
+        "A Room of One's Own"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss Bangla 3",
+      "Rajveer Dey",
+      "Nandini Dutta",
+      "Sourav Ganguly"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/rajveer_1796632023187_XIu0_1796632023364_FzoI_5a321d61-c49b-4055-8fee-81550586b56c_8Tah.png",
+        "caption": "Rajveer Dey triumphs on Bigg Boss Bangla 3 and proposes to Nandini Dutta",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:28:43 +0530"
+  },
+  "8p5r4k": {
+    "id": "8p5r4k",
+    "type": "news",
+    "headline": "Investigative Documentary NAZA Streams Free After Making Waves in U.S. Cinemas",
+    "dek": "Producers and directors discuss the unprecedented American distribution of their explosive political documentary, ongoing safety concerns in Israel, and the fight for global visibility.",
+    "body": [
+      {
+        "h": "A Landmark Release on Digital Platforms",
+        "p": [
+          "The investigative documentary NAZA has officially arrived on The Guardian website for free streaming, offering audiences worldwide a chance to view its contents without a paywall. Directed by Yuval Abraham and Rachel Szor, the project centers on secret discussions held on Tel Aviv rooftops during the night. These conversations expose the systems and operations behind the calculated mass killings of Palestinian civilians in Gaza, as detailed by the very individuals who designed and operated them. The title itself originates from an Israeli military acronym denoting collateral damage.",
+          "Prior to its digital release, the film spent a few weeks playing in select American theaters. According to figures shared by The Guardian, these theatrical screenings generated well over 100,000 admissions. This strong turnout positions the project on a trajectory to become one of the most widely watched documentary releases of 2026, with particularly notable commercial performance in countries like Italy."
+        ]
+      },
+      {
+        "h": "Shifting Tides in American Distribution",
+        "p": [
+          "The involvement of prominent U.S. distributor Neon has been heralded by producer James Wilson as a major milestone for political cinema in Hollywood. Speaking at a Guardian-organized roundtable, Wilson noted that Neon boarding the project represents an ongoing accumulation of a less censorious atmosphere within the American distribution landscape. He contrasted this openness with the struggles faced by previous provocative works, including the directors' earlier feature No Other Land and The Voice of Hind Rajab.",
+          "Neon officially joined forces with The Guardian, JW Films, and MK2 in September to expand its footprint and reach larger audiences. Wilson emphasized that having a distributor of Neon's scale take on a film with deep rigor regarding Israeli policies toward Palestinians is a monumental shift. He expressed hope that this move serves as a foundational change for similar politically charged films seeking U.S. distribution in the future."
+        ]
+      },
+      {
+        "h": "The Importance of the American Audience",
+        "p": [
+          "Director Yuval Abraham stressed that engaging with American viewers holds immense weight because the U.S. government directly influences Israeli military policy. According to interviews conducted with soldiers and officers during the filmmaking process, discussions frequently touched upon American-supplied bombs and munitions, as well as how foreign weaponry shaped military striking strategies.",
+          "Because of these intertwined military systems, Abraham believes the documentary provides crucial information that American citizens and leaders need to examine. The filmmakers hope that transitioning to a free online platform will facilitate widespread engagement across the United States, breaking past traditional geographical barriers to political accountability."
+        ]
+      },
+      {
+        "h": "Navigating Political Backlash in Israel",
+        "p": [
+          "While the film gains traction abroad, its reception inside Israel remains intensely polarized. The digital release marks the first opportunity for domestic audiences to view the project at home, though local screenings faced heavy hurdles. Abraham pointed out that many local cinemas feared physical retaliation or having their properties burned down if they attempted to screen the movie amid a febrile political climate.",
+          "Co-director Rachel Szor connected the fierce local backlash to the ongoing restrictions that bar international journalists from entering Gaza. Szor explained that the primary motivation behind releasing the film online was to circumvent the obstacles erected by the military and government, ensuring that suppressed information finally reaches everyday people and Palestinians on the ground."
+        ]
+      },
+      {
+        "h": "Government Weaponization and Public Perception",
+        "p": [
+          "Paul Lewis, executive producer for The Guardian, pointed out that a significant portion of the Israeli government's aggressive response was tied to an ongoing election campaign. Prime Minister Benjamin Netanyahu allegedly sought to weaponize the controversy to benefit his political party, even creating an alternative version and characterization of the documentary.",
+          "Despite severe political framing within Israel, viewers who managed to watch the actual footage were often surprised. Lewis noted that multiple people remarked on the very measured and calm tone in which the testimonies are presented, contrasting sharply with how detractors described the feature prior to its release."
+        ]
+      },
+      {
+        "h": "Personal Tolls and Uncertain Futures",
+        "p": [
+          "The fierce controversy has placed immense personal pressure on the creative team. Yuval Abraham and Rachel Szor remain abroad in London after facing severe threats, including having their citizenship targeted by Netanyahu. Szor expressed caution regarding whether a potential change in government—such as opposition leader Gadi Eisenkot potentially forming a new administration—would genuinely alter policies regarding Gaza and the West Bank.",
+          "Despite the ongoing threats and the uncertainty surrounding when they can safely return home, both filmmakers remain committed to their craft. Abraham confirmed that their investigative reporting and rigorous fact-checking processes will continue unabated, ensuring their voices are not silenced by political hostility."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The investigative documentary NAZA has expanded its reach through a free digital release on The Guardian website following a successful theatrical run in the United States and abroad. Producers and directors celebrated U.S. distributor Neon's involvement as a sign of a less censorious Hollywood landscape for political films. Meanwhile, the filmmakers continue to face severe political backlash and remain abroad in London while their work sparks intense domestic debate in Israel."
+        ]
+      }
+    ],
+    "facts": [
+      "NAZA is an investigative Israeli documentary directed by Yuval Abraham and Rachel Szor.",
+      "The film was backed by The Guardian, JW Films, and MK2, with Neon handling U.S. distribution.",
+      "The documentary generated well over 100,000 admissions in U.S. theaters before dropping online for free.",
+      "Yuval Abraham and Rachel Szor are currently staying in London after facing threats including revoked citizenship in Israel."
+    ],
+    "entities": {
+      "people": [
+        "Max Goldbart",
+        "Yuval Abraham",
+        "Rachel Szor",
+        "James Wilson",
+        "Laura Poitras",
+        "Edwards Snowden",
+        "Paul Lewis",
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Clio Barnard"
+      ],
+      "titles": [
+        "NAZA",
+        "No Other Land",
+        "The Voice of Hind Rajab",
+        "Tell Me Everything",
+        "You Can See Everything",
+        "Citizenfour",
+        "Possible Love",
+        "Galileo",
+        "Seinfeld",
+        "Dune: Part Three",
+        "Ascent",
+        "I See Buildings Fall Like Lightning",
+        "Shame And Money"
+      ]
+    },
+    "keywords": [
+      "NAZA film",
+      "Yuval Abraham",
+      "Rachel Szor",
+      "Neon distributor",
+      "The Guardian documentary"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/09/NAZA-Still-Low-res-C-The-Guardian.jpg?w=1024",
+        "caption": "Investigative Documentary NAZA Streams Free After Making Waves in U.S. Cinemas",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 09:00:00 +0000"
+  },
+  "5mbswq": {
+    "id": "5mbswq",
+    "type": "news",
+    "headline": "Javed Akhtar States He Would No Longer Write Films Featuring Miracles Due to Atheist Beliefs",
+    "dek": "Veteran screenwriter Javed Akhtar discusses his past partnership with Salim Khan, his refusal to write scenes where prayers create miracles, and memories of their early salaries.",
+    "body": [
+      {
+        "h": "A Shift in Writing Perspective",
+        "p": [
+          "Renowned lyricist and screenwriter Javed Akhtar recently shared his current creative stance regarding cinematic miracles. Known openly for his atheist beliefs, Akhtar stated that he would no longer pen stories where characters pray and witness divine interventions or instantaneous improvements in their situations.",
+          "During a recent podcast conversation with Komal Nahta, Akhtar explained that while older cinema frequently employed such tropes, the landscape has changed. He noted that modern films can easily be crafted without relying on miraculous occurrences driven by prayer."
+        ]
+      },
+      {
+        "h": "The Influence of Salim Khan",
+        "p": [
+          "Reflecting on his legendary collaborative partnership with Salim Khan, Akhtar acknowledged that their past works often touched upon religious themes, faith, and miracles. He clarified that those elements were present largely because of Salim Khan's influence.",
+          "Salim Khan was described as a firm believer in God, whereas Akhtar held differing views. Despite their contrasting stances on faith, Akhtar noted that these philosophical differences never caused friction between the two legendary co-writers during their decades-long creative journey."
+        ]
+      },
+      {
+        "h": "Navigating Beliefs and Creative Choices",
+        "p": [
+          "Akhtar elaborated on why their differing worldviews never disrupted their partnership, explaining that his own atheism was not as rigid during their active writing years in the 1970s. He also expressed uncertainty about how audiences would react to content explicitly opposing religion.",
+          "However, drawing a clear line for his present-day preferences, the veteran writer emphasized that he cannot tolerate anything in a script that portrays people praying and seeing their fortunes improve immediately as a result."
+        ]
+      },
+      {
+        "h": "Early Days and Salary Negotiations at Sippy Films",
+        "p": [
+          "Looking back at the formative years of the Salim-Javed partnership, Akhtar recalled applying to the writers department at Sippy Films. Before their initial meeting, he discussed potential salary expectations with Salim Khan.",
+          "Akhtar was initially shocked when Salim suggested asking for one thousand rupees per month for each of them, fearing they would lose the opportunity. True to his word, Salim approached the negotiation with courage, leading to their eventual hiring."
+        ]
+      },
+      {
+        "h": "Securing the First Contract",
+        "p": [
+          "After narrating a few scenes to Narendra Bedi and Ramesh Sippy, the duo faced initial salary discussions. Narendra Bedi offered them seven hundred and fifty rupees a month for a six-month trial period, with the promise of an increase to one thousand rupees if they became permanent.",
+          "Having previously earned no more than one hundred and fifty rupees a month, Akhtar viewed the starting salary of seven hundred and fifty rupees as a massive financial victory akin to winning a lottery."
+        ]
+      },
+      {
+        "h": "Earnings for Iconic Classics",
+        "p": [
+          "During their seven to eight-year association with Sippy Films, the writing duo worked on notable projects. They received separate payments for dialogue writing on the 1972 film Seeta Aur Geeta.",
+          "For the classic 1975 film Sholay, Akhtar and Khan were paid a total of seventy-five thousand rupees for the script, which was divided between them. Meanwhile, they charged one lakh rupees for outside film projects."
+        ]
+      },
+      {
+        "h": "The End of an Era",
+        "p": [
+          "The legendary twelve-year screenwriting partnership between Akhtar and Khan officially concluded in 1982. In a prior interview, Akhtar explained that their creative chemistry faded over time as both writers achieved individual success.",
+          "As their respective careers flourished, they naturally built separate social circles and spent less time in each other's company, bringing a quiet end to one of Bollywood's most celebrated writing duos."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran screenwriter Javed Akhtar recently stated that his atheist beliefs would prevent him from writing films featuring prayers that bring about miracles today. He noted that such themes in their past work were influenced by his former partner Salim Khan, with whom he shared contrasting religious views without conflict.",
+          "Additionally, Akhtar reminisced about their early struggles, initial salary negotiations at Sippy Films, and the remuneration they received for iconic 1970s classics like Sholay and Seeta Aur Geeta before their partnership ended in 1982."
+        ]
+      }
+    ],
+    "facts": [
+      "Javed Akhtar stated he will no longer write films showing miracles.",
+      "Salim Khan is a firm believer in God while Javed Akhtar is an atheist.",
+      "Javed Akhtar discussed his views on a podcast with Komal Nahta.",
+      "The Salim-Javed writing partnership lasted for twelve years and ended in 1982.",
+      "The duo applied to work in the writers department at Sippy Films in the 1970s.",
+      "Narendra Bedi and Ramesh Sippy initially offered them a salary of Rs 750 a month.",
+      "For Seeta Aur Geeta (1972), they were paid separately for writing dialogues.",
+      "For the script of Sholay (1975), they were paid Rs 75,000.",
+      "For outside films during their partnership, they charged Rs 1 lakh."
+    ],
+    "entities": {
+      "people": [
+        "Javed Akhtar",
+        "Salim Khan",
+        "Komal Nahta",
+        "Narendra Bedi",
+        "Ramesh Sippy"
+      ],
+      "titles": [
+        "Sholay",
+        "Seeta Aur Geeta"
+      ]
+    },
+    "keywords": [
+      "Javed Akhtar",
+      "Salim Khan",
+      "Sholay script",
+      "Javed Akhtar atheist"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/salim-javed.jpg",
+        "caption": "Javed Akhtar States He Would No Longer Write Films Featuring Miracles Due to Atheist Beliefs",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 07:58:22 +0000"
   }
 };
