@@ -135,8 +135,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-06T18:53:43Z",
-   "last_attempt": "2026-12-06T18:53:43Z",
+   "last_success": "2026-12-07T07:00:01Z",
+   "last_attempt": "2026-12-07T07:00:01Z",
    "status": "success"
   },
   "trending_worldwide": {
@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-07T00:51:59Z",
-   "last_attempt": "2026-12-07T00:51:59Z",
+   "last_success": "2026-12-07T06:52:26Z",
+   "last_attempt": "2026-12-07T06:52:26Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -237,8 +237,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-07T00:55:38Z",
-   "last_attempt": "2026-12-07T00:55:38Z",
+   "last_success": "2026-12-07T06:54:37Z",
+   "last_attempt": "2026-12-07T06:54:37Z",
    "status": "success"
   },
   "filmibeat_boxoffice": {
@@ -286,7 +286,7 @@
    ],
    "interval_hours": 24,
    "last_success": "2026-11-10T08:58:18Z",
-   "last_attempt": "2026-12-06T06:03:40Z",
+   "last_attempt": "2026-12-07T06:59:37Z",
    "status": "failed"
   },
   "tavily_boxoffice": {
@@ -511,8 +511,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-06T18:53:43Z",
-   "last_attempt": "2026-12-06T18:53:43Z",
+   "last_success": "2026-12-07T07:00:01Z",
+   "last_attempt": "2026-12-07T07:00:01Z",
    "status": "success"
   },
   "stats_pipeline": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-07T01:00:54Z",
-   "last_attempt": "2026-12-07T01:00:54Z",
+   "last_success": "2026-12-07T07:00:01Z",
+   "last_attempt": "2026-12-07T07:00:01Z",
    "status": "success"
   },
   "stats_health": {
@@ -541,8 +541,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-06T06:53:57Z",
-   "last_attempt": "2026-12-06T06:53:57Z",
+   "last_success": "2026-12-07T07:00:01Z",
+   "last_attempt": "2026-12-07T07:00:01Z",
    "status": "success"
   },
   "metadata_refresh": {
@@ -553,8 +553,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-06T06:53:57Z",
-   "last_attempt": "2026-12-06T06:53:57Z",
+   "last_success": "2026-12-07T07:00:01Z",
+   "last_attempt": "2026-12-07T07:00:01Z",
    "status": "success"
   },
   "providers_backfill": {
@@ -580,7 +580,7 @@
    ],
    "interval_hours": 12,
    "last_success": "2026-12-04T06:52:06Z",
-   "last_attempt": "2026-12-06T18:52:19Z",
+   "last_attempt": "2026-12-07T06:52:38Z",
    "status": "failed"
   },
   "keywords_refresh": {

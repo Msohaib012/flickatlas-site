@@ -34,6 +34,195 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 09:50:31 +0200"
   },
+  "1vojhtm": {
+    "id": "1vojhtm",
+    "type": "news",
+    "headline": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
+    "dek": "Celebrated fashion designer Manish Malhotra brought together generations of Bollywood stars for a massive group photo on his milestone birthday in Mumbai, with filmmaker Karan Johar capturing the moment.",
+    "entities": {
+      "people": [
+        "Manish Malhotra",
+        "Karan Johar",
+        "Kajol",
+        "Urmila Matondkar",
+        "Alia Bhatt",
+        "Kareena Kapoor Khan",
+        "Kiara Advani",
+        "Janhvi Kapoor",
+        "Sara Ali Khan",
+        "Karisma Kapoor",
+        "Raveena Tandon",
+        "Sonali Bendre",
+        "Shilpa Shetty",
+        "Kriti Sanon",
+        "Alizeh",
+        "Rasha Thadani",
+        "Shanaya Kapoor",
+        "Khushi Kapoor",
+        "Sridevi",
+        "Ekta Kapoor",
+        "Juhi Chawla",
+        "Sidharth Malhotra"
+      ],
+      "titles": [
+        "Swarg",
+        "Rangeela"
+      ]
+    },
+    "keywords": [
+      "Manish Malhotra birthday",
+      "Manish Malhotra 60th birthday",
+      "Alia Bhatt Kareena Kapoor Manish Malhotra photo",
+      "Manish Malhotra Bollywood actresses photo"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156624225,thumbsize-1474877,width-1280,height-720,resizemode-75/156624225.jpg",
+        "caption": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T06:53:47Z"
+  },
+  "15be77a": {
+    "id": "15be77a",
+    "type": "news",
+    "headline": "Amazon Prime Video Faces a Bizarre Dilemma with Its Upcoming Remake of The Prisoner",
+    "dek": "As Amazon Prime Video prepares to produce a modern reimagining of the classic 1960s sci-fi series The Prisoner, creators face a major hurdle regarding how to adapt the show's iconic yet notoriously silly security guard: a giant white balloon known as the Rover.",
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Patrick McGoohan",
+        "Annette Carell",
+        "Don Chaffey",
+        "Pat Jackson",
+        "Peter Graham Scott",
+        "George Markstein",
+        "Anthony Skene",
+        "Terence Feely",
+        "Vincent Tilsley",
+        "Ian Rakoff"
+      ],
+      "titles": [
+        "The Expanse",
+        "Tales from the Loop",
+        "Upload",
+        "Carrie",
+        "The Prisoner",
+        "The Simpsons"
+      ]
+    },
+    "keywords": [
+      "The Prisoner",
+      "Amazon Prime Video The Prisoner",
+      "The Prisoner remake",
+      "The Prisoner white ball Rover"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-prisoner_yvjzsc-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Amazon Prime Video Faces a Bizarre Dilemma with Its Upcoming Remake of The Prisoner",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 06:45:18 GMT"
+  },
+  "lqh72a": {
+    "id": "lqh72a",
+    "type": "news",
+    "headline": "Ajith Kumar's racing documentary Gladiators locked for Pongal 2027 theatrical arrival",
+    "dek": "Though a new fiction feature film may not arrive for the festive season, Ajith Kumar's racing documentary Gladiators – In Pursuit of Challenges is officially set for a theatrical release during Pongal 2027.",
+    "entities": {
+      "people": [
+        "Ajith Kumar",
+        "AL Vijay",
+        "Suresh Chandra",
+        "GV Prakash Kumar",
+        "Shalini",
+        "Anoushka",
+        "Aadvik",
+        "Magizh Thirumeni",
+        "Adhik Ravichandran",
+        "Unni Mukundan",
+        "Sreeleela",
+        "Parthiban",
+        "Redin Kingsley",
+        "Sunil",
+        "Prabhu"
+      ],
+      "titles": [
+        "Gladiators",
+        "Gladiators – In Pursuit of Challenges",
+        "Good Bad Ugly",
+        "Vidaamuyarchi",
+        "Dare Devil"
+      ]
+    },
+    "keywords": [
+      "Gladiators racing documentary",
+      "Ajith Kumar Gladiators",
+      "Ajith Kumar racing documentary",
+      "Gladiators Pongal 2027"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ajith-kumar-racing-doumentary-071151585-16x9_0.jpg?VersionId=8iZlGnxUxIeblFBE1LRa4OVBX45fA5mV",
+        "caption": "Ajith Kumar's racing documentary Gladiators locked for Pongal 2027 theatrical arrival",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 11:49:10 +0530"
+  },
+  "hjpaov": {
+    "id": "hjpaov",
+    "type": "news",
+    "headline": "Malayalam Actor Gokul Suresh Set to Marry Anjana in Pala on January 20, 2027",
+    "dek": "Malayalam actor Gokul Suresh, son of Suresh Gopi, is preparing for his upcoming wedding to Anjana in Pala, with high-profile guests including Union Home Minister Amit Shah expected to attend the ceremony.",
+    "entities": {
+      "people": [
+        "Gokul Suresh",
+        "Suresh Gopi",
+        "Anjana",
+        "Amit Shah",
+        "Vipin Das",
+        "Arthana Binu",
+        "Vijay Babu",
+        "Mammootty",
+        "Bhagya Suresh",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Mudhugauv",
+        "Masterpiece",
+        "Ira",
+        "Irupathiyonnaam Noottaandu",
+        "Soothrakkaran",
+        "Ilayaraja",
+        "Ulta",
+        "Paappan",
+        "Sayanna Varthakal",
+        "King of Kotha",
+        "Gaganachari",
+        "Dominic and the Ladies' Purse",
+        "Sumathi Valavu",
+        "Ambalamukkile Visheshangal"
+      ]
+    },
+    "keywords": [
+      "Gokul Suresh Wedding",
+      "Suresh Gopi Son Wedding",
+      "Gokul Suresh Anjana Marriage",
+      "Amit Shah Gokul Suresh Wedding"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/gokulsuresh-58351796623704.jpg",
+        "caption": "Malayalam Actor Gokul Suresh Set to Marry Anjana in Pala on January 20, 2027",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 11:40:06 +0530"
+  },
   "nj91xt": {
     "id": "nj91xt",
     "type": "news",
@@ -4732,155 +4921,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T01:51:29Z"
-  },
-  "1lcgy11": {
-    "id": "1lcgy11",
-    "type": "news",
-    "headline": "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
-    "dek": "Netflix's action school drama Teach You A Lesson breaks ground as the sole Korean series nominated at the Critics Choice Awards 2026.",
-    "entities": {
-      "people": [
-        "Arpita Sarkar",
-        "Choi Gang-seok",
-        "Kim Mu-yeol",
-        "Lee Sung-min",
-        "Jin Ki-joo",
-        "Pyo Ji-hoon",
-        "Hong Jong-chan"
-      ],
-      "titles": [
-        "Teach You A Lesson",
-        "Chamgyoyuk",
-        "Get Schooled",
-        "The House of the Spirits",
-        "Lupin",
-        "My Sad Dead",
-        "One Hundred Years of Solitude",
-        "Zorro"
-      ]
-    },
-    "keywords": [
-      "Teach You A Lesson",
-      "Teach You A Lesson Critics Choice Awards",
-      "Teach You A Lesson Netflix",
-      "Teach You A Lesson cast"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156619254,thumbsize-231000,width-1280,height-720,resizemode-75/156619254.jpg",
-        "caption": "Teach You A Lesson Secures Major Recognition At The Critics Choice Awards 2026",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T01:51:29Z"
-  },
-  "12z8gmp": {
-    "id": "12z8gmp",
-    "type": "news",
-    "headline": "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
-    "dek": "Members Lara Raj and Megan Skiendiel took the stage in Los Angeles to accept the Group of the Year honor at Variety's Hitmakers event, reflecting on a massive twelvemonth of milestones.",
-    "entities": {
-      "people": [
-        "Lara Raj",
-        "Megan Skiendiel",
-        "Jade",
-        "Daniela Avanzini",
-        "Yoonchae Jeung",
-        "Sophia Laforteza",
-        "Manon Bannerman",
-        "Olivia Rodrigo",
-        "Raye",
-        "Cardi B",
-        "Hilary Duff",
-        "Sienna Spiro",
-        "Ron Perry",
-        "Amy Allen"
-      ],
-      "titles": [
-        "Wild",
-        "Wildworld"
-      ]
-    },
-    "keywords": [
-      "Katseye Variety Hitmakers",
-      "Katseye Group of the Year",
-      "Lara Raj Megan Skiendiel",
-      "Katseye Wild EP Billboard"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/12/GF1_2614.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Katseye Accepts Variety's Hitmakers Group of the Year Award With Message of Inclusion",
-        "source": "Variety"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 01:36:32 +0000"
-  },
-  "7sc1wu": {
-    "id": "7sc1wu",
-    "type": "news",
-    "headline": "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Nears Rs 1,900 Crore Milestone",
-    "dek": "The Nitesh Tiwari directorial sees a surge in its domestic collections on Saturday, pushing its cumulative India net earnings past Rs 1,063 crore during its fifth week in theaters.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Sai Pallavi",
-        "Yash",
-        "Nitesh Tiwari",
-        "Namit Malhotra",
-        "Sunny Deol",
-        "Ravi Dubey",
-        "Lara Dutta",
-        "Arun Govil",
-        "Kajal Aggarwal",
-        "Rakul Preet Singh",
-        "Vivek Oberoi"
-      ],
-      "titles": [
-        "Ramayana: Rise of a Legend"
-      ]
-    },
-    "keywords": [
-      "Ramayana Rise of a Legend box office",
-      "Ranbir Kapoor Ramayana collection",
-      "Ramayana day 31 box office",
-      "Ramayana worldwide gross 1898 cr"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136491784,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "'Ramayana: Rise of a Legend' Box Office Day 31: Ranbir Kapoor and Yash Starrer Collects Rs 6.30 Cr as Worldwide Gross Ne",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T07:03:45+05:30"
-  },
-  "16hb7lw": {
-    "id": "16hb7lw",
-    "type": "news",
-    "headline": "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
-    "dek": "Korean actor Kim Soo-Hyun returned to the public eye at the 2026 Asia Artist Awards in Taiwan, picking up his first accolade following a prolonged professional break while facing renewed scrutiny over past controversies.",
-    "entities": {
-      "people": [
-        "Kim Soo-Hyun",
-        "Kim Sae-Ron"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Kim Soo-Hyun Asia Artist Awards",
-      "Kim Soo-Hyun Timeless Artist Award",
-      "Kim Soo-Hyun Kim Sae-Ron controversy",
-      "Asia Artist Awards 2026"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156619422,thumbsize-147877,width-1280,height-720,resizemode-75/156619422.jpg",
-        "caption": "Kim Soo-Hyun Wins Timeless Artist Award at Asia Artist Awards 2026 Amid Online Backlash",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T00:52:40Z"
   },
   "1yobmv": {
     "id": "1yobmv",

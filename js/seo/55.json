@@ -1,6 +1,6 @@
 {
  "bucket": "55",
- "count": 115,
+ "count": 116,
  "titles": {
   "movie:1002155": {
    "d": "Monsieur Aznavour (2024): History/Music film. Story: From his poor childhood to his rise to fame, from his… See cast, budget $28M, and TMDB rating 7.2/10.",
@@ -2745,7 +2745,7 @@
     "aggregateRating": {
      "@type": "AggregateRating",
      "bestRating": 10,
-     "ratingCount": 1,
+     "ratingCount": 2,
      "ratingValue": 3.0,
      "worstRating": 0
     },
@@ -2772,8 +2772,61 @@
    "modified": "",
    "published": "2026-12-05",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Las cinco calaveras (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Director: Antonio Martín Regueira</li><li>Genres: Mystery, Drama</li><li>Original language: Spanish</li><li>TMDB rating: 3.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Daniel Ortiz as Alberto</li><li>Ariadna Figuero as Marina</li><li>Fátima Padial as Aurora</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Las cinco calaveras (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Director: Antonio Martín Regueira</li><li>Genres: Mystery, Drama</li><li>Original language: Spanish</li><li>TMDB rating: 3.0/10 (2 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Daniel Ortiz as Alberto</li><li>Ariadna Figuero as Marina</li><li>Fátima Padial as Aurora</li></ul>\n</article>",
    "t": "Las cinco calaveras (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1862855": {
+   "d": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and release date 12 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/nT6ov6zNg1E1oZOWbHIebXEHkRy.jpg",
+   "industry": "world",
+   "k": "Dead Weight, Dead Weight movie, Dead Weight cast, Dead Weight story, Dead Weight box office collection, Dead Weight budget, Dead Weight review, Dead Weight rating, Dead Weight release date, Dead Weight Mystery, Dead Weight Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Luke Reidy"
+     },
+     {
+      "@type": "Person",
+      "name": "Remy Serbinenko"
+     },
+     {
+      "@type": "Person",
+      "name": "Saoirse Daly"
+     },
+     {
+      "@type": "Person",
+      "name": "Benna Galman"
+     }
+    ],
+    "description": "Dead Weight (2026): Mystery/Thriller film. Story: A man wakes up with an empty beer bottle in his hand… See cast, budget $24, and release date 12 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Benna Galman"
+     }
+    ],
+    "duration": "PT5M",
+    "genre": [
+     "Mystery",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/nT6ov6zNg1E1oZOWbHIebXEHkRy.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1862855",
+    "name": "Dead Weight",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-12"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1862855"
+   },
+   "modified": "",
+   "published": "2026-12-07",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Dead Weight (2026)</h1>\n<p class=\"ssr-lead\">A man wakes up with an empty beer bottle in his hand, and a dead body in his bed. Now, he must bury the body before his roommate returns.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 December 2026</li><li>Runtime: 5 minutes</li><li>Director: Benna Galman</li><li>Genres: Mystery, Thriller, Comedy</li><li>Tagline: bury me in the leaves</li><li>Certification: PG-13</li><li>Original language: English</li><li>Spoken languages: XX</li><li>Budget: $24</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Luke Reidy as Protagonist</li><li>Remy Serbinenko as Roommate</li><li>Saoirse Daly as RA</li><li>Benna Galman as Elevatorian</li></ul>\n</article>",
+   "t": "Dead Weight (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:19955": {

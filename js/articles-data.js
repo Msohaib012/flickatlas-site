@@ -359911,5 +359911,422 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-07T05:52:21Z"
+  },
+  "1vojhtm": {
+    "id": "1vojhtm",
+    "type": "news",
+    "headline": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
+    "dek": "Celebrated fashion designer Manish Malhotra brought together generations of Bollywood stars for a massive group photo on his milestone birthday in Mumbai, with filmmaker Karan Johar capturing the moment.",
+    "body": [
+      {
+        "h": "A Milestone Celebration in Mumbai",
+        "p": [
+          "Renowned fashion and costume designer Manish Malhotra celebrated his milestone 60th birthday in grand style in Mumbai on December 5, 2026. Bringing together multiple generations of Bollywood stars under one roof, the designer marked the occasion with a massive gathering of his famous muses.",
+          "The standout moment of the celebration was an epic group photograph that featured an impressive assembly of leading actresses spanning over three decades of Indian cinema."
+        ]
+      },
+      {
+        "h": "Generations of Bollywood Muses Unite",
+        "p": [
+          "The star-studded photo captured the 1990s era of cinema, showcasing prominent actresses such as Karisma Kapoor, Urmila Matondkar, Raveena Tandon, Kajol, Sonali Bendre, and Shilpa Shetty. Their presence highlighted Malhotra's long-standing connections within the industry from the start of his career.",
+          "Following the 1990s icons were stars from the subsequent generation, including Kareena Kapoor Khan, Alia Bhatt, Kriti Sanon, and Kiara Advani. The younger generation was represented by rising talents like Alizeh, Rasha Thadani, Shanaya Kapoor, Sara Ali Khan, Khushi Kapoor, and Janhvi Kapoor."
+        ]
+      },
+      {
+        "h": "Family Ties and Special Connections",
+        "p": [
+          "The gathering featured notable family connections within Bollywood, including sisters Karisma and Kareena Kapoor, as well as the mother-daughter duo Raveena Tandon and Rasha Thadani. Additionally, Malhotra has longstanding ties with younger stars like Janhvi and Khushi Kapoor, having frequently styled their late mother, legendary actress Sridevi.",
+          "The designer expressed deep emotion regarding the gathering, noting that working with these actresses over more than three decades—and now collaborating with their daughters and the newer generation—felt like a deeply humbling experience."
+        ]
+      },
+      {
+        "h": "Behind the Lens and Social Media",
+        "p": [
+          "The epic group photograph was captured by filmmaker and close friend Karan Johar. Manish Malhotra shared the image on Instagram, reflecting on turning 60 and joking that the milestone felt like the new 40.",
+          "The post quickly drew widespread attention and affectionate comments from the film fraternity. Kajol remarked on his unique ability to bring everyone together, while Shilpa Shetty praised him as the hero behind the heroines, and Kriti Sanon called the photo epic."
+        ]
+      },
+      {
+        "h": "Manish Malhotra's Illustrious Career",
+        "p": [
+          "Before establishing himself as a premier Bollywood costume designer, Malhotra worked as a model and began his styling career by designing for Juhi Chawla in the 1990 film Swarg. He earned critical acclaim and won the Filmfare Award for Best Costume Design in 1996 for Rangeela.",
+          "Over the decades, he expanded his brand by opening his first couture store in Mumbai in 1999, launching his eponymous label in 2005, and expanding with stores in Delhi and Hyderabad. He has also dressed high-profile brides like Kiara Advani and made his Met Gala debut in 2024."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fashion designer Manish Malhotra celebrated his 60th birthday in Mumbai on December 5, 2026, with an event featuring an epic group photo captured by Karan Johar. The gathering brought together multiple generations of Bollywood actresses whom Malhotra has styled over a career spanning more than three decades."
+        ]
+      }
+    ],
+    "facts": [
+      "Manish Malhotra celebrated his 60th birthday on December 5, 2026.",
+      "The birthday celebration took place in Mumbai.",
+      "The group photo was taken by filmmaker Karan Johar.",
+      "Manish Malhotra won the Filmfare Award for Best Costume Design in 1996 for the film Rangeela.",
+      "He opened his first couture store in Mumbai in 1999 and launched his eponymous label in 2005.",
+      "He made his Met Gala debut in 2024."
+    ],
+    "entities": {
+      "people": [
+        "Manish Malhotra",
+        "Karan Johar",
+        "Kajol",
+        "Urmila Matondkar",
+        "Alia Bhatt",
+        "Kareena Kapoor Khan",
+        "Kiara Advani",
+        "Janhvi Kapoor",
+        "Sara Ali Khan",
+        "Karisma Kapoor",
+        "Raveena Tandon",
+        "Sonali Bendre",
+        "Shilpa Shetty",
+        "Kriti Sanon",
+        "Alizeh",
+        "Rasha Thadani",
+        "Shanaya Kapoor",
+        "Khushi Kapoor",
+        "Sridevi",
+        "Ekta Kapoor",
+        "Juhi Chawla",
+        "Sidharth Malhotra"
+      ],
+      "titles": [
+        "Swarg",
+        "Rangeela"
+      ]
+    },
+    "keywords": [
+      "Manish Malhotra birthday",
+      "Manish Malhotra 60th birthday",
+      "Alia Bhatt Kareena Kapoor Manish Malhotra photo",
+      "Manish Malhotra Bollywood actresses photo"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156624225,thumbsize-1474877,width-1280,height-720,resizemode-75/156624225.jpg",
+        "caption": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T06:53:47Z"
+  },
+  "lqh72a": {
+    "id": "lqh72a",
+    "type": "news",
+    "headline": "Ajith Kumar's racing documentary Gladiators locked for Pongal 2027 theatrical arrival",
+    "dek": "Though a new fiction feature film may not arrive for the festive season, Ajith Kumar's racing documentary Gladiators – In Pursuit of Challenges is officially set for a theatrical release during Pongal 2027.",
+    "body": [
+      {
+        "h": "The Pongal 2027 Theatrical Window",
+        "p": [
+          "While traditional feature films starring the celebrated actor will be absent from cinema halls during the festive window, fans will still experience a major cinematic outing. The racing documentary titled Gladiators has officially secured a Pongal 2027 theatrical release.",
+          "The announcement was made public on Friday by the actor's manager Suresh Chandra alongside the official team of Ajith Kumar Racing. Although the wide theatrical rollout is locked in for the festival, the specific calendar day for the premiere remains unannounced."
+        ]
+      },
+      {
+        "h": "Focus on Professional Motor Racing",
+        "p": [
+          "Titled fully as Gladiators – In Pursuit of Challenges, the non-fiction project captures the star's return to professional car racing. Having previously stepped away from motorsports to concentrate entirely on his flourishing acting career, he made his competitive comeback to the racetrack in 2024.",
+          "The feature-length documentary explores the immense physical and mental challenges involved in competing at a high professional level. It highlights his lifelong passion for motorsports and provides an intimate look into his rigorous preparation and competitive drive."
+        ]
+      },
+      {
+        "h": "Creative Team and Promotional Timeline",
+        "p": [
+          "The production is spearheaded by director AL Vijay, who guides the narrative exploring the actor's life beyond the silver screen. Musical compositions for the venture are handled by prominent composer GV Prakash Kumar, adding an emotional score to the high-speed footage.",
+          "The project first entered public awareness in May 2026 via an official motion poster. Subsequent promotional rollouts followed in August with additional posters, while September brought a trailer launch accompanied by special fan screenings."
+        ]
+      },
+      {
+        "h": "Family Perspective and Trailer Insights",
+        "p": [
+          "The promotional trailer offered viewers a rare perspective into the family life of the star, featuring appearances by his wife Shalini alongside their children, Anoushka and Aadvik. The footage documented moments both on and off the high-octane racetrack.",
+          "In the trailer, Shalini offered personal commentary on her husband's dedication, noting that while she experiences nervousness watching him race, she remains fully supportive of his unwavering commitment to his dreams."
+        ]
+      },
+      {
+        "h": "Recent Filmography and Future Projects",
+        "p": [
+          "The upcoming documentary arrives as audiences await a new fiction feature, following his cinematic appearances in 2025 across Magizh Thirumeni's Vidaamuyarchi and Adhik Ravichandran's Good Bad Ugly. The actor has publicly balanced his active racing schedule by planning film shoots specifically around the off-season.",
+          "Looking ahead to future cinematic work, the actor announced a new venture titled Dare Devil with director Adhik Ravichandran. The production marks Shalini's debut as a film producer under the banner Bravehearts Production LLP, following a traditional pooja ceremony held in Chennai in November 2026."
+        ]
+      },
+      {
+        "h": "Cast Details for Dare Devil",
+        "p": [
+          "The upcoming fiction film Dare Devil features an ensemble cast joining the leading star. Confirmed cast members for the project include Unni Mukundan, Sreeleela, Parthiban, Redin Kingsley, Sunil, and Prabhu.",
+          "Additional announcements regarding the theatrical premiere date for Dare Devil are expected at a later stage, leaving the racing documentary to serve as the primary big-screen experience for fans during the upcoming festival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ajith Kumar's racing documentary titled Gladiators – In Pursuit of Challenges will release in theatres for Pongal 2027. Directed by AL Vijay, the project chronicles the actor's return to professional motor racing."
+        ]
+      }
+    ],
+    "facts": [
+      "Ajith Kumar's racing documentary is titled Gladiators – In Pursuit of Challenges",
+      "The documentary is directed by AL Vijay",
+      "Gladiators is scheduled for a theatrical release for Pongal 2027",
+      "The release announcement was made by manager Suresh Chandra and Ajith Kumar Racing on Friday",
+      "The project was officially announced with a motion poster in May 2026",
+      "The trailer was unveiled in September 2026 with special fan screenings",
+      "GV Prakash Kumar is composing the music for the documentary",
+      "The documentary features the actor's wife Shalini and their children Anoushka and Aadvik",
+      "Ajith's previous 2025 releases include Vidaamuyarchi and Good Bad Ugly",
+      "Dare Devil was launched with a pooja ceremony in Chennai in November 2026 under Bravehearts Production LLP",
+      "The cast of Dare Devil includes Unni Mukundan, Sreeleela, Parthiban, Redin Kingsley, Sunil, and Prabhu"
+    ],
+    "entities": {
+      "people": [
+        "Ajith Kumar",
+        "AL Vijay",
+        "Suresh Chandra",
+        "GV Prakash Kumar",
+        "Shalini",
+        "Anoushka",
+        "Aadvik",
+        "Magizh Thirumeni",
+        "Adhik Ravichandran",
+        "Unni Mukundan",
+        "Sreeleela",
+        "Parthiban",
+        "Redin Kingsley",
+        "Sunil",
+        "Prabhu"
+      ],
+      "titles": [
+        "Gladiators",
+        "Gladiators – In Pursuit of Challenges",
+        "Good Bad Ugly",
+        "Vidaamuyarchi",
+        "Dare Devil"
+      ]
+    },
+    "keywords": [
+      "Gladiators racing documentary",
+      "Ajith Kumar Gladiators",
+      "Ajith Kumar racing documentary",
+      "Gladiators Pongal 2027"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ajith-kumar-racing-doumentary-071151585-16x9_0.jpg?VersionId=8iZlGnxUxIeblFBE1LRa4OVBX45fA5mV",
+        "caption": "Ajith Kumar's racing documentary Gladiators locked for Pongal 2027 theatrical arrival",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 11:49:10 +0530"
+  },
+  "15be77a": {
+    "id": "15be77a",
+    "type": "news",
+    "headline": "Amazon Prime Video Faces a Bizarre Dilemma with Its Upcoming Remake of The Prisoner",
+    "dek": "As Amazon Prime Video prepares to produce a modern reimagining of the classic 1960s sci-fi series The Prisoner, creators face a major hurdle regarding how to adapt the show's iconic yet notoriously silly security guard: a giant white balloon known as the Rover.",
+    "body": [
+      {
+        "h": "Prime Video Takes on a Sci-Fi Classic",
+        "p": [
+          "Amazon Prime Video is expanding its portfolio of science fiction and reboot projects by taking on a new production of the 1960s British television classic, The Prisoner. The original series, despite airing for only a single season, built a massive cult following and left a permanent mark on popular culture through its surreal aesthetic and dystopian narrative.",
+          "The streaming platform has previously found success navigating complex sci-fi and adapting classic properties, such as its work on series like The Expanse, Tales from the Loop, Upload, and a reboot of Carrie that is moving forward into a second season. Now, the network is setting its sights on tackling the enigmatic world of the Village."
+        ]
+      },
+      {
+        "h": "The Premise of the Original Series",
+        "p": [
+          "The foundational narrative of the 1960s show follows an unnamed British agent who abruptly resigns from his post. Immediately following his resignation, he is drugged and transported to a mysterious, idyllic coastal community known simply as the Village, where all captives are stripped of their names and assigned identifying numbers.",
+          "Designated as Number 6 and portrayed by Patrick McGoohan, the protagonist quickly discovers that escape is virtually impossible. The Village is populated by both fellow captives and disguised guards who maintain strict order. While the settlement appears peaceful on the surface, any act of defiance or escape attempt is swiftly met with severe force."
+        ]
+      },
+      {
+        "h": "The Enigma and Optics of the Rover",
+        "p": [
+          "Among the primary security measures utilized by the guards in the original show is the Rover, a massive white balloon resembling a standard weather balloon. This bizarre object bounces through the settlement to monitor captives, and it possesses the capability to incapacitate, capture, or even eliminate anyone attempting to break the rules.",
+          "While the mysterious functioning and underlying meaning of the Rover remain memorable aspects of the original series, the prop itself presents a distinct visual challenge. It is, fundamentally, a large bouncy sphere that rolls along the ground and presses against individuals to simulate capture, making its modern adaptation a delicate creative tightrope."
+        ]
+      },
+      {
+        "h": "Pop Culture Parodies and Comedic Precedent",
+        "p": [
+          "Due to its inherently unusual nature, the Rover has frequently been the subject of satire and parody over the decades, most notably in animated comedies. The animated series The Simpsons targeted the iconic prop on two separate occasions across different seasons.",
+          "In a season 9 episode titled \"The Joy of Sect\", a character fleeing a cult is pursued by a similar bouncing white sphere. A more direct parody arrived in a season 12 episode named \"The Computer Wore Menace Shoes\", where a character escaping the Village easily pops the pursuing balloon with a spork, prompting an in-universe question about why anyone trusted a balloon to maintain security."
+        ]
+      },
+      {
+        "h": "The Controversy of Omitting the White Ball",
+        "p": [
+          "As production looms, the creative team behind the Prime Video remake must decide whether to retain the Rover or replace it with a more conventionally threatening security element. Omitting the iconic white sphere entirely could spark considerable controversy among longtime fans of the franchise.",
+          "Alongside the opening credits sequence and the distinctive penny-farthing bicycle logo, the white balloon stands as one of the most recognizable symbols of the entire property. Finding a way to honor this surreal legacy without coming across as unintentionally humorous in a modern drama will be a defining test for the streaming platform."
+        ]
+      },
+      {
+        "h": "Navigating Modern Tone Expectations",
+        "p": [
+          "Balancing the bizarre elements of mid-century speculative fiction with contemporary audience expectations is a notoriously difficult task. Prime Video likely aims for a serious, grounded tone, which clashes inherently with the literal image of a bouncing weather balloon subduing escaped agents.",
+          "Whether the production chooses to lean into the strangeness or adopt a completely fresh approach, the handling of the Rover will dictate much of the early reception to the series. If necessary, the team could always borrow a page from classic satire and simply lean into the absurdity of having a balloon guard."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon Prime Video is developing a new adaptation of the 1960s cult classic television series The Prisoner. The upcoming production faces a unique creative challenge in deciding how to adapt the Rover, an iconic white balloon used to guard captives in the original show, which has a history of being parodied in popular culture."
+        ]
+      }
+    ],
+    "facts": [
+      "Amazon Prime Video is developing a remake of the 1960s British TV series The Prisoner.",
+      "The original series ran for one season and starred Patrick McGoohan as an unnamed British agent known as Number 6.",
+      "The Rover is a large white balloon used by guards in the original show to capture or incapacitate escaping prisoners.",
+      "The Simpsons parodied The Prisoner in season 9, episode 13, \"The Joy of Sect\", and season 12, episode 6, \"The Computer Wore Menace Shoes\"."
+    ],
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Patrick McGoohan",
+        "Annette Carell",
+        "Don Chaffey",
+        "Pat Jackson",
+        "Peter Graham Scott",
+        "George Markstein",
+        "Anthony Skene",
+        "Terence Feely",
+        "Vincent Tilsley",
+        "Ian Rakoff"
+      ],
+      "titles": [
+        "The Expanse",
+        "Tales from the Loop",
+        "Upload",
+        "Carrie",
+        "The Prisoner",
+        "The Simpsons"
+      ]
+    },
+    "keywords": [
+      "The Prisoner",
+      "Amazon Prime Video The Prisoner",
+      "The Prisoner remake",
+      "The Prisoner white ball Rover"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-prisoner_yvjzsc-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Amazon Prime Video Faces a Bizarre Dilemma with Its Upcoming Remake of The Prisoner",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 06:45:18 GMT"
+  },
+  "hjpaov": {
+    "id": "hjpaov",
+    "type": "news",
+    "headline": "Malayalam Actor Gokul Suresh Set to Marry Anjana in Pala on January 20, 2027",
+    "dek": "Malayalam actor Gokul Suresh, son of Suresh Gopi, is preparing for his upcoming wedding to Anjana in Pala, with high-profile guests including Union Home Minister Amit Shah expected to attend the ceremony.",
+    "body": [
+      {
+        "h": "The Upcoming Wedding Announcement",
+        "p": [
+          "Malayalam actor Gokul Suresh is preparing to marry Anjana, a native of Kozhikode who was reported to be his former classmate. The wedding ceremony has been scheduled to take place in Pala on January 20, 2027.",
+          "News of the upcoming nuptials has generated significant interest within both entertainment circles and political spheres, given the actor's prominent family background and the anticipated high-profile guest list."
+        ]
+      },
+      {
+        "h": "Preparations and High-Profile Visitors",
+        "p": [
+          "Preparations for the wedding are actively underway in Pala, highlighted by a recent visit from Suresh Gopi and his family to the well-known Kurishupally church in the town to offer prayers ahead of the festivities. The family was also expected to participate in a traditional procession for the church's annual Jubilee festival celebrations.",
+          "Local authorities have begun renovation work on the town helipad following directions from the Air Force to accommodate the expected arrival of VIP guests. Security measures are also being strengthened throughout the area to ensure the large gathering proceeds smoothly."
+        ]
+      },
+      {
+        "h": "Notable Expected Guests",
+        "p": [
+          "Union Home Minister Amit Shah is among the prominent figures expected to attend the wedding ceremony in Pala. His anticipated presence has drawn substantial attention to the upcoming event.",
+          "Despite the extensive security and logistical preparations already visible in the town, the final attendee list and full details regarding the ceremony remain unannounced officially."
+        ]
+      },
+      {
+        "h": "Gokul Suresh's Acting Background",
+        "p": [
+          "Gokul Suresh entered the Malayalam film industry with his acting debut in the 2016 film Mudhugauv, directed by Vipin Das, where he portrayed a college student named Bharath alongside co-stars Arthana Binu and Vijay Babu.",
+          "Following his debut, he took on roles in several other regional productions, building a diverse filmography over the subsequent years."
+        ]
+      },
+      {
+        "h": "Filmography and Career Milestones",
+        "p": [
+          "Over the years, Gokul has appeared in numerous Malayalam features, including Mammootty's Masterpiece in 2017, Ira in 2018, and a series of films in 2019 such as Irupathiyonnaam Noottaandu, Soothrakkaran, Ilayaraja, and Ulta.",
+          "His more recent credits include Paappan and Sayanna Varthakal in 2022, King of Kotha in 2023, Gaganachari in 2024, alongside upcoming projects like Dominic and the Ladies' Purse, Sumathi Valavu, and Ambalamukkile Visheshangal."
+        ]
+      },
+      {
+        "h": "Family Legacy and Previous Celebrations",
+        "p": [
+          "The upcoming wedding follows another major family celebration involving the marriage of Gokul's younger sister, Bhagya Suresh. She tied the knot at the Guruvayur Temple in January 2024.",
+          "That ceremony saw attendance from Prime Minister Narendra Modi, as well as various notable personalities hailing from both the film industry and political sectors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Malayalam actor Gokul Suresh is scheduled to marry Anjana in Pala on January 20, 2027, with security arrangements underway for expected VIP guests including Amit Shah. The celebration follows a history of notable family events and adds to the actor's ongoing career milestones in the regional film industry."
+        ]
+      }
+    ],
+    "facts": [
+      "Gokul Suresh is a Malayalam actor and the son of Suresh Gopi.",
+      "Anjana is a Kozhikode native and reported former classmate of Gokul Suresh.",
+      "The wedding is scheduled for January 20, 2027, in Pala.",
+      "Union Home Minister Amit Shah is expected to attend the wedding.",
+      "Suresh Gopi and family visited the Kurishupally church in Pala on December 7, 2026.",
+      "Gokul Suresh made his acting debut in the 2016 film Mudhugauv."
+    ],
+    "entities": {
+      "people": [
+        "Gokul Suresh",
+        "Suresh Gopi",
+        "Anjana",
+        "Amit Shah",
+        "Vipin Das",
+        "Arthana Binu",
+        "Vijay Babu",
+        "Mammootty",
+        "Bhagya Suresh",
+        "Narendra Modi"
+      ],
+      "titles": [
+        "Mudhugauv",
+        "Masterpiece",
+        "Ira",
+        "Irupathiyonnaam Noottaandu",
+        "Soothrakkaran",
+        "Ilayaraja",
+        "Ulta",
+        "Paappan",
+        "Sayanna Varthakal",
+        "King of Kotha",
+        "Gaganachari",
+        "Dominic and the Ladies' Purse",
+        "Sumathi Valavu",
+        "Ambalamukkile Visheshangal"
+      ]
+    },
+    "keywords": [
+      "Gokul Suresh Wedding",
+      "Suresh Gopi Son Wedding",
+      "Gokul Suresh Anjana Marriage",
+      "Amit Shah Gokul Suresh Wedding"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/gokulsuresh-58351796623704.jpg",
+        "caption": "Malayalam Actor Gokul Suresh Set to Marry Anjana in Pala on January 20, 2027",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 11:40:06 +0530"
   }
 };

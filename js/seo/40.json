@@ -1,6 +1,6 @@
 {
  "bucket": "40",
- "count": 99,
+ "count": 100,
  "titles": {
   "movie:1040": {
    "d": "The Leopard (1963): Drama film. Story: As Garibaldi's troops begin the unification of Italy… See cast, TMDB rating 7.7/10, and release date 27 March 1963.",
@@ -1551,11 +1551,45 @@
    "t": "Before It's Too Late (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1761740": {
+   "d": "O Sathi Re . . . ! (2026): Drama film. Story: A deeply emotional social drama and allegory centered… See cast and release date 20 October 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/rG0ByzBwTFSFvo60ZbQbXYQZ5ax.jpg",
+   "industry": "bollywood",
+   "k": "O Sathi Re . . . !, O Sathi Re . . . ! movie, O Sathi Re . . . ! cast, O Sathi Re . . . ! story, O Sathi Re . . . ! box office collection, O Sathi Re . . . ! budget, O Sathi Re . . . ! review, O Sathi Re . . . ! rating, O Sathi Re . . . ! release date, O Sathi Re . . . ! Drama, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Anukamal"
+     }
+    ],
+    "description": "O Sathi Re . . . ! (2026): Drama film. Story: A deeply emotional social drama and allegory centered… See cast and release date 20 October 2026.",
+    "duration": "PT74M",
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/rG0ByzBwTFSFvo60ZbQbXYQZ5ax.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1761740",
+    "name": "O Sathi Re . . . !",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-10-20"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1761740"
+   },
+   "modified": "",
+   "published": "2026-12-07",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>O Sathi Re . . . ! (2026)</h1>\n<p class=\"ssr-lead\">A deeply emotional social drama and allegory centered around the ultimate tragedy of selflessness. The story revolves around the pure and innocent friendship between a horse and a goat. When the horse falls critically ill, the goat selflessly nurses him back to health, saving his life. However, in a cruel and heartbreaking twist of irony, the homeowner decides to celebrate the horse’s miraculous recovery by throwing a grand feast—and he does so by slaughtering the very same goat to make mutton biryani. Even as his wife weeps bitterly and begs him to spare the animal&#x27;s life, he refuses to listen.Through this devastating bond, the film mirrors a painful, universal truth that has repeated itself throughout human history: those who bring welfare, healing, and goodness to society are ultimately sacrificed and made the scapegoats by their own.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 20 October 2026</li><li>Runtime: 74 minutes</li><li>Genres: Drama</li><li>Tagline: &quot;The ultimate price of saving a life... is becoming the sacrifice.&quot;</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li></ul>\n<h2>Top cast</h2>\n<ul><li>Anukamal as Zelam</li></ul>\n</article>",
+   "t": "O Sathi Re . . . ! (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1771940": {
-   "d": "Yes, Santa (2026): Romance/Family film. Story: When stressed-out single mom Dorothy falls under a… See cast and release date 7 December 2026.",
+   "d": "Yes, Christmas (2026): Romance/Family film. Story: When a magical curse forces a stressed-out single… See cast and TMDB rating 5.0/10.",
    "img": "https://image.tmdb.org/t/p/w780/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
    "industry": "world",
-   "k": "Yes, Santa, Yes, Santa movie, Yes, Santa cast, Yes, Santa story, Yes, Santa box office collection, Yes, Santa budget, Yes, Santa review, Yes, Santa rating, Yes, Santa release date, Yes, Santa Romance, Yes, Santa Family, international movies, FlickAtlas",
+   "k": "Yes, Christmas, Yes, Christmas movie, Yes, Christmas cast, Yes, Christmas story, Yes, Christmas box office collection, Yes, Christmas budget, Yes, Christmas review, Yes, Christmas rating, Yes, Christmas release date, Yes, Christmas Romance, Yes, Christmas Family, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -1581,7 +1615,14 @@
       "name": "Chance Jones"
      }
     ],
-    "description": "Yes, Santa (2026): Romance/Family film. Story: When stressed-out single mom Dorothy falls under a… See cast and release date 7 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 5.0,
+     "worstRating": 0
+    },
+    "description": "Yes, Christmas (2026): Romance/Family film. Story: When a magical curse forces a stressed-out single… See cast and TMDB rating 5.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -1599,17 +1640,17 @@
     ],
     "image": "https://image.tmdb.org/t/p/w780/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1771940",
-    "name": "Yes, Santa",
+    "name": "Yes, Christmas",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2026-12-07"
+     "startDate": "2026-12-02"
     },
     "url": "https://flickatlas.co.uk/movie?id=1771940"
    },
    "modified": "",
    "published": "2026-11-30",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Yes, Santa (2026)</h1>\n<p class=\"ssr-lead\">When stressed-out single mom Dorothy falls under a magical holiday curse that forces her to say “yes” to every Christmas request, she’s thrown into a whirlwind of festive chaos. But with the help of her cheerful (and handsome) neighbor Walter, she just might rediscover the joy of the season.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 7 December 2026</li><li>Runtime: 90 minutes</li><li>Director: Liam McLoughlin, Nick Lacelle</li><li>Genres: Romance, Family, TV Movie</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Camille Stopps as Dorothy</li><li>David Pinard as Walter</li><li>Isabella Astbury as Emma</li><li>Cash Bickell as Tristan</li><li>Chance Jones as Jack</li><li>Josephine Walters as Lola</li><li>Karen Cliche as Jenn</li><li>Jennie Esnard as Pamela Merryweather</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Passionflix Amazon Channel</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Passionflix Amazon Channel (US)</li></ul>\n</article>",
-   "t": "Yes, Santa (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Yes, Christmas (2026)</h1>\n<p class=\"ssr-lead\">When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 2 December 2026</li><li>Runtime: 90 minutes</li><li>Director: Liam McLoughlin, Nick Lacelle</li><li>Genres: Romance, Family, TV Movie</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Canada</li><li>TMDB rating: 5.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Camille Stopps as Dorothy</li><li>David Pinard as Walter</li><li>Isabella Astbury as Emma</li><li>Cash Bickell as Tristan</li><li>Chance Jones as Jack</li><li>Josephine Walters as Lola</li><li>Karen Cliche as Jenn</li><li>Jennie Esnard as Pamela Merryweather</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: Amazon Prime Video, Amazon Prime Video with Ads, Passionflix Amazon Channel</li></ul>\n<h2>Where to watch</h2>\n<ul><li>Streaming on Amazon Prime Video (US)</li><li>Streaming on Amazon Prime Video with Ads (US)</li><li>Streaming on Passionflix Amazon Channel (US)</li></ul>\n</article>",
+   "t": "Yes, Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1773340": {

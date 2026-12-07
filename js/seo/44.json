@@ -1,6 +1,6 @@
 {
  "bucket": "44",
- "count": 94,
+ "count": 95,
  "titles": {
   "movie:10144": {
    "d": "The Little Mermaid (1989): Animation/Family film. Story: This colorful adventure tells the story of an… See cast, budget $40M, and TMDB rating 7.4/10.",
@@ -2037,6 +2037,61 @@
    "t": "Thevar (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1827344": {
+   "d": "Pyaade (2026): Thriller film. Story: In a game where everyone believes they are in… See cast and release date 11 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/eRGkTmudNYnW29X5t98J2X4eBF3.jpg",
+   "industry": "bollywood",
+   "k": "Pyaade, Pyaade movie, Pyaade cast, Pyaade story, Pyaade box office collection, Pyaade budget, Pyaade review, Pyaade rating, Pyaade release date, Pyaade Thriller, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Jimmy Shergill"
+     },
+     {
+      "@type": "Person",
+      "name": "Adhyayan Suman"
+     },
+     {
+      "@type": "Person",
+      "name": "Pranutan Bahl"
+     },
+     {
+      "@type": "Person",
+      "name": "Gyanendra Tripathi"
+     },
+     {
+      "@type": "Person",
+      "name": "Gulshan Pandey"
+     }
+    ],
+    "description": "Pyaade (2026): Thriller film. Story: In a game where everyone believes they are in… See cast and release date 11 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Shekhar S. Jha"
+     }
+    ],
+    "genre": [
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/eRGkTmudNYnW29X5t98J2X4eBF3.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1827344",
+    "name": "Pyaade",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-11"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1827344"
+   },
+   "modified": "",
+   "published": "2026-12-07",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Pyaade (2026)</h1>\n<p class=\"ssr-lead\">In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 December 2026</li><li>Director: Shekhar S. Jha</li><li>Genres: Thriller</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jimmy Shergill</li><li>Adhyayan Suman</li><li>Pranutan Bahl</li><li>Gyanendra Tripathi</li><li>Gulshan Pandey</li><li>Sanjeev Tyagi</li><li>Govind Pandey</li></ul>\n</article>",
+   "t": "Pyaade (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1829144": {
    "d": "Chasing Impossible: The Full Story of Los Ratones (2026): Documentary film. Story: They proved the doubters wrong. And they did it their… See cast.",
    "img": "https://image.tmdb.org/t/p/w500/jbpA8KvOPufK8rgW3acf7d5ZvEv.jpg",
@@ -2068,6 +2123,7 @@
      }
     ],
     "description": "Chasing Impossible: The Full Story of Los Ratones (2026): Documentary film. Story: They proved the doubters wrong. And they did it their… See cast.",
+    "duration": "PT74M",
     "genre": [
      "Documentary"
     ],
@@ -2082,7 +2138,7 @@
    },
    "modified": "",
    "published": "2026-11-28",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Chasing Impossible: The Full Story of Los Ratones (2026)</h1>\n<p class=\"ssr-lead\">They proved the doubters wrong. And they did it their way. Chasing Impossible: The Full Story of Los Ratones follows the rise of one of League of Legends’ most unconventional teams: Caedrel, TheBauss, Velja, Nemesis, Crownie and Rekkles. From streams, memes and friendship to the biggest stages in European League of Legends. Go behind the scenes with Los Ratones for the full story behind the impossible run. Now is all yours. Enjoy it.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Genres: Documentary</li><li>Tagline: They proved the doubters wrong. And they did it their way.</li><li>Certification: 12A</li><li>Original language: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Simon Hofverberg as Self</li><li>Carl Martin Erik Larsson as Self</li><li>Juš Marušič as Self</li><li>Tim Lipovšek as Self</li><li>Veljko Čamdžić as Self</li><li>Caedrel as Self</li><li>Jakob &quot;YamatoCannon&quot; Mebdi as Self</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Chasing Impossible: The Full Story of Los Ratones (2026)</h1>\n<p class=\"ssr-lead\">They proved the doubters wrong. And they did it their way. Chasing Impossible: The Full Story of Los Ratones follows the rise of one of League of Legends’ most unconventional teams: Caedrel, TheBauss, Velja, Nemesis, Crownie and Rekkles. From streams, memes and friendship to the biggest stages in European League of Legends. Go behind the scenes with Los Ratones for the full story behind the impossible run. Now is all yours. Enjoy it.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Runtime: 74 minutes</li><li>Genres: Documentary</li><li>Tagline: They proved the doubters wrong. And they did it their way.</li><li>Certification: 12A</li><li>Original language: English</li><li>Spoken languages: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Simon Hofverberg as Self</li><li>Carl Martin Erik Larsson as Self</li><li>Juš Marušič as Self</li><li>Tim Lipovšek as Self</li><li>Veljko Čamdžić as Self</li><li>Caedrel as Self</li><li>Jakob &quot;YamatoCannon&quot; Mebdi as Self</li></ul>\n</article>",
    "t": "Chasing Impossible: The Full Story of Los Ratones (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

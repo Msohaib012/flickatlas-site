@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-07T00:51:59Z",
-   "last_run": "2026-12-07T00:51:59Z",
+   "last_attempt_at": "2026-12-07T06:52:26Z",
+   "last_run": "2026-12-07T06:52:26Z",
    "last_status": "success",
-   "last_success": "2026-12-07T00:51:59Z",
+   "last_success": "2026-12-07T06:52:26Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -25,19 +25,19 @@
    "detail": "validated 247 rows; 1 staging files changed"
   },
   "moviemint_boxoffice": {
-   "last_attempt_at": "2026-12-06T06:03:40Z",
-   "last_run": "2026-12-06T06:03:40Z",
+   "last_attempt_at": "2026-12-07T06:59:37Z",
+   "last_run": "2026-12-07T06:59:37Z",
    "last_status": "failed",
    "last_success": "2026-11-10T08:58:18Z",
-   "consecutive_failures": 25,
+   "consecutive_failures": 26,
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2026-12-06T18:52:19Z",
-   "last_run": "2026-12-06T18:52:19Z",
+   "last_attempt_at": "2026-12-07T06:52:38Z",
+   "last_run": "2026-12-07T06:52:38Z",
    "last_status": "failed",
    "last_success": "2026-12-04T06:52:06Z",
-   "consecutive_failures": 8,
+   "consecutive_failures": 9,
    "detail": "invalid release_dates response for 1843360"
   },
   "wp_boxoffice": {
@@ -49,12 +49,12 @@
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollybourse_boxoffice": {
-   "last_attempt_at": "2026-12-07T00:55:38Z",
-   "last_run": "2026-12-07T00:55:38Z",
+   "last_attempt_at": "2026-12-07T06:54:37Z",
+   "last_run": "2026-12-07T06:54:37Z",
    "last_status": "success",
-   "last_success": "2026-12-07T00:55:38Z",
+   "last_success": "2026-12-07T06:54:37Z",
    "consecutive_failures": 0,
-   "detail": "validated 52 rows; 0 staging files changed"
+   "detail": "validated 53 rows; 1 staging files changed"
   },
   "filmibeat_boxoffice": {
    "last_attempt_at": "2026-12-07T05:58:46Z",
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-07T05:58:46Z"
+ "updated_at": "2026-12-07T06:59:37Z"
 }

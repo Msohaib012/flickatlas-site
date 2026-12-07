@@ -43363,7 +43363,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.0918
+    "popularity": 0.3043
   },
   "1594516": {
     "id": 1594516,
@@ -43480,7 +43480,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.5123
+    "popularity": 0.4211
   },
   "1774011": {
     "id": 1774011,
@@ -43590,7 +43590,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 1.1379
+    "popularity": 0.904
   },
   "1741419": {
     "id": 1741419,
@@ -43650,7 +43650,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2984
+    "popularity": 0.2276
   },
   "1811599": {
     "id": 1811599,
@@ -43709,7 +43709,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2668
+    "popularity": 0.1901
   },
   "1748001": {
     "id": 1748001,
@@ -43753,13 +43753,15 @@ window.FA_PUBLISHED = {
       "US"
     ],
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "published_at": "2026-11-28",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.5056
+    "popularity": 0.3604
   },
   "1708090": {
     "id": 1708090,
@@ -43813,7 +43815,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.591
+    "popularity": 0.6794
   },
   "1846968": {
     "id": 1846968,
@@ -43897,7 +43899,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.1519
+    "popularity": 0.18
   },
   "1828828": {
     "id": 1828828,
@@ -44002,7 +44004,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.5387
+    "popularity": 0.4867
   },
   "1824693": {
     "id": 1824693,
@@ -44127,7 +44129,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2115
+    "popularity": 0.1517
   },
   "1723884": {
     "id": 1723884,
@@ -44194,7 +44196,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.1206
+    "popularity": 0.0888
   },
   "1773322": {
     "id": 1773322,
@@ -44257,7 +44259,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2411
+    "popularity": 0.2008
   },
   "1433854": {
     "id": 1433854,
@@ -44311,7 +44313,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.6112
+    "popularity": 0.586
   },
   "1573791": {
     "id": 1573791,
@@ -44471,8 +44473,8 @@ window.FA_PUBLISHED = {
     "title": "Borderline",
     "poster_path": "/niDkf2rIGLkCaI8cxeBJkYGpKDg.jpg",
     "backdrop_path": "/qCKvxv9pa4s4PYFqCcSalQ2O11f.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
     "original_language": "fr",
@@ -44490,7 +44492,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.5506
+    "popularity": 0.9618
   },
   "1814271": {
     "id": 1814271,
@@ -44543,7 +44545,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.2216
+    "popularity": 0.369
   },
   "1839699": {
     "id": 1839699,
@@ -44566,12 +44568,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.2721
+    "popularity": 0.3149
   },
   "1829158": {
     "id": 1829158,
     "type": "movie",
-    "title": "Eén Grote Familie: De Kerstfilm",
+    "title": "Eén Grote Familie Kerst",
     "poster_path": "/2HKDDSWwnbZohhygq77ptK6WEQ6.jpg",
     "backdrop_path": "/rlgTlxE2HsV6xm0J7ILXrM8iF5k.jpg",
     "vote_average": 0.0,
@@ -44591,7 +44593,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.4105
+    "popularity": 1.3322
   },
   "1827657": {
     "id": 1827657,
@@ -44614,7 +44616,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.2774
+    "popularity": 0.3662
   },
   "1819915": {
     "id": 1819915,
@@ -44637,7 +44639,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.3212
+    "popularity": 0.3793
   },
   "1816846": {
     "id": 1816846,
@@ -44660,7 +44662,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.513
+    "popularity": 0.5705
   },
   "1791594": {
     "id": 1791594,
@@ -44686,7 +44688,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.3839
+    "popularity": 0.5769
   },
   "1783652": {
     "id": 1783652,
@@ -44713,7 +44715,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.0692
+    "popularity": 0.3261
   },
   "1773280": {
     "id": 1773280,
@@ -44730,13 +44732,15 @@ window.FA_PUBLISHED = {
       "US"
     ],
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "published_at": "2026-11-29",
     "date_kind": "release",
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 1.2926
+    "popularity": 1.9494
   },
   "1721472": {
     "id": 1721472,
@@ -44759,7 +44763,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.7386
+    "popularity": 0.8684
   },
   "1682440": {
     "id": 1682440,
@@ -44799,7 +44803,7 @@ window.FA_PUBLISHED = {
       }
     ],
     "release_date": "2026-12-06",
-    "popularity": 1.3475
+    "popularity": 1.8814
   },
   "1602350": {
     "id": 1602350,
@@ -44826,14 +44830,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.1638
+    "popularity": 0.276
   },
   "797716": {
     "id": 797716,
     "type": "movie",
     "title": "The Magnificent Raiders of Dimension War One",
     "poster_path": "/grvdsNcfpWzpPO3qREUEDX12c3.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/fH5TrKK7FAhn0frggCO8mjCwmQM.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "A collection of rogues must gather information on a mysterious extra-dimensional threat to the galaxy in the 43rd century, and prepare a defense while fending off the first wave of attacks from horrific beings.",
@@ -44857,7 +44861,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 1.3983
+    "popularity": 1.627
   },
   "1281331": {
     "id": 1281331,
@@ -45333,10 +45337,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.0543
+    "popularity": 0.1742
   },
   "337031": {
     "id": 337031,
@@ -45361,8 +45365,8 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-30",
     "status": "Returning Series",
     "providers": [],
-    "first_air_date": "2026-12-07",
-    "popularity": 0.8597
+    "first_air_date": "2026-12-21",
+    "popularity": 0.6969
   },
   "1795167": {
     "id": 1795167,
@@ -45384,10 +45388,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.065
+    "popularity": 0.0564
   },
   "1788143": {
     "id": 1788143,
@@ -45409,20 +45413,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.3842
+    "popularity": 0.3366
   },
   "1771940": {
     "id": 1771940,
     "type": "movie",
-    "title": "Yes, Santa",
-    "poster_path": "/6hZmE1Fc0hpXXmE4slFMxiRFz2Z.jpg",
+    "title": "Yes, Christmas",
+    "poster_path": "/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
     "backdrop_path": "/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "When stressed-out single mom Dorothy falls under a magical holiday curse that forces her to say “yes” to every Christmas request, she’s thrown into a whirlwind of festive chaos. But with the help of her cheerful (and handsome) neighbor Walter, she just might rediscover the joy of the season.",
+    "vote_average": 5.0,
+    "vote_count": 1,
+    "overview": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -45436,8 +45440,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "US",
+        "type": "flatrate"
+      },
       {
         "name": "Passionflix Amazon Channel",
         "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
@@ -45445,8 +45461,8 @@ window.FA_PUBLISHED = {
         "type": "flatrate"
       }
     ],
-    "release_date": "2026-12-07",
-    "popularity": 0.3632
+    "release_date": "2026-12-02",
+    "popularity": 2.4084
   },
   "1769124": {
     "id": 1769124,
@@ -45471,7 +45487,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.115
+    "popularity": 0.0668
   },
   "1709152": {
     "id": 1709152,
@@ -45498,7 +45514,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.0648
+    "popularity": 0.07
   },
   "1695466": {
     "id": 1695466,
@@ -45522,10 +45538,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.0323
+    "popularity": 0.0783
   },
   "1690936": {
     "id": 1690936,
@@ -45549,8 +45565,8 @@ window.FA_PUBLISHED = {
     "date_kind": "festival",
     "status": "In Production",
     "providers": [],
-    "release_date": "2026-12-07",
-    "popularity": 0.2416
+    "release_date": "2027-12-07",
+    "popularity": 0.6202
   },
   "1566555": {
     "id": 1566555,
@@ -45581,7 +45597,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.2596
+    "popularity": 0.1319
   },
   "81723": {
     "id": 81723,
@@ -45728,10 +45744,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0
+    "popularity": 0.3257
   },
   "1773316": {
     "id": 1773316,
@@ -45822,7 +45838,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-07",
-    "popularity": 0.0505
+    "popularity": 0.4619
   },
   "1654925": {
     "id": 1654925,
@@ -45876,7 +45892,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.2274
+    "popularity": 0.3744
   },
   "1773042": {
     "id": 1773042,
@@ -45962,7 +45978,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.3622
+    "popularity": 0.4037
   },
   "1773318": {
     "id": 1773318,
@@ -46026,9 +46042,9 @@ window.FA_PUBLISHED = {
   "1571970": {
     "id": 1571970,
     "type": "movie",
-    "title": "Egret is a Black Monster",
+    "title": "The Egret Is a Black Monster",
     "poster_path": "/7OWMoQvBzTEPU6yvCt3Oal9gbWW.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/pV0ZIsjhSK9zSXgfE2opnkYPiTd.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -46045,10 +46061,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-30",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-06",
-    "popularity": 0.3713
+    "popularity": 0.5305
   },
   "1255833": {
     "id": 1255833,
@@ -50282,7 +50298,7 @@ window.FA_PUBLISHED = {
     "poster_path": "/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
     "backdrop_path": "/v983ulb1N7whpdheCLBPDmXkltD.jpg",
     "vote_average": 3.0,
-    "vote_count": 1,
+    "vote_count": 2,
     "overview": "",
     "industry": "world",
     "original_language": "es",
@@ -50296,7 +50312,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 6.2052
+    "popularity": 8.1819
   },
   "1859072": {
     "id": 1859072,
@@ -50331,8 +50347,8 @@ window.FA_PUBLISHED = {
     "title": "A Grand Biltmore Christmas",
     "poster_path": "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
     "backdrop_path": "/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 5.0,
+    "vote_count": 1,
     "overview": "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.",
     "industry": "world",
     "original_language": "en",
@@ -50350,7 +50366,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 2.6034
+    "popularity": 7.6451
   },
   "1858173": {
     "id": 1858173,
@@ -50878,7 +50894,7 @@ window.FA_PUBLISHED = {
     "status": "Returning Series",
     "providers": [],
     "first_air_date": "2026-12-05",
-    "popularity": 1.2566
+    "popularity": 6.2644
   },
   "1648189": {
     "id": 1648189,
@@ -51365,7 +51381,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-05",
-    "popularity": 0.2329
+    "popularity": 0.2539
   },
   "258862": {
     "id": 258862,
@@ -52283,5 +52299,546 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-11-06",
     "popularity": 0.5455
+  },
+  "1827344": {
+    "id": 1827344,
+    "type": "movie",
+    "title": "Pyaade",
+    "poster_path": "/7Bcs4ISjGLoWBycDGviKUWh3whU.jpg",
+    "backdrop_path": "/eRGkTmudNYnW29X5t98J2X4eBF3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.6371
+  },
+  "1850043": {
+    "id": 1850043,
+    "type": "movie",
+    "title": "The Needler",
+    "poster_path": "/nLi49wDlV6lgw7nSwrX77MWcyJJ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A private detective investigates a series of robberies and discovers more than he bargained for.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.1884
+  },
+  "1773286": {
+    "id": 1773286,
+    "type": "movie",
+    "title": "The Snowflake Effect",
+    "poster_path": "/dzE3TMIHNux9NMpyRcU6BxjAkaZ.jpg",
+    "backdrop_path": "/1AnwdMdfcq5RHWKaisWPSlliQdr.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "After a magical Christmas ornament brings her a string of misfortunes, a corporate attorney teams up with a gift shop clerk to track it down across Chicago before Christmas Day.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Philo",
+        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-12-04",
+    "popularity": 4.8854
+  },
+  "1848826": {
+    "id": 1848826,
+    "type": "movie",
+    "title": "L'inspecteur Jean-Bernard et la mauvaise fréquence",
+    "poster_path": "/45TpNn4ZN6XwPEiiel2fzehGmpW.jpg",
+    "backdrop_path": "/8SSx3Kwjkb6q2mdlF2V7qbfXXzp.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.1152
+  },
+  "1744003": {
+    "id": 1744003,
+    "type": "movie",
+    "title": "The Secret Lives of Baba Segi's Wives",
+    "poster_path": "/6khwtQpSPI6MfDrqekz8vMwsYlZ.jpg",
+    "backdrop_path": "/300GlvA8Evvkmy9IqUvt2X9Chch.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A rich patriarch's delicate family falls apart when his youngest of four wives cannot have a child.",
+    "industry": "world",
+    "original_language": "yo",
+    "origin_country": [
+      "NG"
+    ],
+    "production_countries": [
+      "NG"
+    ],
+    "spoken_languages": [
+      "yo",
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 2.3378
+  },
+  "1841504": {
+    "id": 1841504,
+    "type": "movie",
+    "title": "Wrinkled Paper",
+    "poster_path": "/1Ybs63cVY4WwOWY9OfonTkuhosG.jpg",
+    "backdrop_path": "/5LhqKlXJ2C41fvKnH2gsITcQuBk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Maren is trying to let a deep feeling go. How free and bounded she could possibly be. All the feelings trace back to her.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.259
+  },
+  "1824267": {
+    "id": 1824267,
+    "type": "movie",
+    "title": "WWE Raw: John Cena Classic",
+    "poster_path": "/7nrFNPsMTVu1WqBUvdAuC6hGVgp.jpg",
+    "backdrop_path": "/tqZI5pIpCVocXByFaoEQuE7Xsza.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "History is made with the inaugural John Cena Classic on a special edition of Monday Night Raw.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 1.2299
+  },
+  "1803575": {
+    "id": 1803575,
+    "type": "movie",
+    "title": "Le Grand Soir",
+    "poster_path": "/zySOiHqE1wr0bxgMdZChuOCpHhN.jpg",
+    "backdrop_path": "/fuDZDLkF0nb2JRnNoii446AhfIF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.1795
+  },
+  "1802170": {
+    "id": 1802170,
+    "type": "movie",
+    "title": "Forever My Guest",
+    "poster_path": "/pVPRWeiMpYlYumBHlMmEpAWGQTe.jpg",
+    "backdrop_path": "/nHPE7lo9zNimMLBedV24oiil9Cg.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A detached teenager is trapped in a cycle of media addiction and yet yearns to break free into the inexperienced reality outside. He realizes that he has become a mere guest in his own life, living in a neon-lit suburban house with his mother, where his world is controlled by a glitching broadcast.",
+    "industry": "world",
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "production_countries": [
+      "DE"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.2423
+  },
+  "1784067": {
+    "id": 1784067,
+    "type": "movie",
+    "title": "Debra",
+    "poster_path": "/tVmoSjwowIg50JinGYW0RuWCXdq.jpg",
+    "backdrop_path": "/3IolMmpB23MMSHYePa7CjzPPCSl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The perfect relationships of Neighborville are tested when unforeseen tragedy strikes at Debra's birthday party.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.2009
+  },
+  "1748813": {
+    "id": 1748813,
+    "type": "movie",
+    "title": "Entrarão na Minha Casa, Roubarão Tudo",
+    "poster_path": "/8Sd1aMiUGpIodzanmAJIN0ZM4wl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.0664
+  },
+  "1746749": {
+    "id": 1746749,
+    "type": "movie",
+    "title": "Play Date",
+    "poster_path": "/t7Swpd073ekVJgLx5Nve4pvCRuC.jpg",
+    "backdrop_path": "/iLn7nZHqBuo6R0oygHBMDqAXYg8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A couple shows up for a dinner party, and slowly realize it's not that kind of party.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.1974
+  },
+  "1733142": {
+    "id": 1733142,
+    "type": "movie",
+    "title": "ARSIP 07: Rekaman Yang Tidak Pernah Dipublikasikan",
+    "poster_path": "/ssyuByzVuSnXrGEuALaHqlLq2tg.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Four content creator friends—Raka, Naya, Kevin, and Bima—who love exploring horror, decide to visit a mysterious building known as the Three-Story Building, a building without doors, windows, or rooms that stands in the middle of a rice paddy. With their cameras as witnesses, they intend to prove that the haunted stories circulating are just myths.  However, from the moment they enter the building, various illogical events begin to haunt them. Mysterious voices, a dark figure visible only through the camera, and illusions of space and time trap them in an inexplicable terror. When the exit seemingly disappears and the footage begins to show a different reality, they realize that something has been watching them from the beginning.  ARSI 07: Unpublished Footage is a mockumentary and found footage horror film that creates suspense through seemingly real footage, with an ending that leaves the question: did they really escape, or have they become part of the archives forever lost?",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "US",
+      "ID"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.2034
+  },
+  "1863028": {
+    "id": 1863028,
+    "type": "movie",
+    "title": "L'Apogée",
+    "poster_path": "/1VtRcmYUTCHPJ1uyh9exFpLTjN0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-13",
+    "popularity": 0
+  },
+  "1862855": {
+    "id": 1862855,
+    "type": "movie",
+    "title": "Dead Weight",
+    "poster_path": "/nT6ov6zNg1E1oZOWbHIebXEHkRy.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A man wakes up with an empty beer bottle in his hand, and a dead body in his bed. Now, he must bury the body before his roommate returns.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "xx"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-12",
+    "popularity": 0.3105
+  },
+  "1761740": {
+    "id": 1761740,
+    "type": "movie",
+    "title": "O Sathi Re . . . !",
+    "poster_path": "/rG0ByzBwTFSFvo60ZbQbXYQZ5ax.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A deeply emotional social drama and allegory centered around the ultimate tragedy of selflessness. The story revolves around the pure and innocent friendship between a horse and a goat. When the horse falls critically ill, the goat selflessly nurses him back to health, saving his life. However, in a cruel and heartbreaking twist of irony, the homeowner decides to celebrate the horse’s miraculous recovery by throwing a grand feast—and he does so by slaughtering the very same goat to make mutton biryani. Even as his wife weeps bitterly and begs him to spare the animal's life, he refuses to listen.Through this devastating bond, the film mirrors a painful, universal truth that has repeated itself throughout human history: those who bring welfare, healing, and goodness to society are ultimately sacrificed and made the scapegoats by their own.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-20",
+    "popularity": 0.2289
+  },
+  "335868": {
+    "id": 335868,
+    "type": "tv",
+    "title": "Sa Re Ga Ma Pa 2026",
+    "poster_path": "/hWkHrBA4teU7h2Qxwo9URrfDyyM.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A grand stage where extraordinary voices compete to become India's next singing icon.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Zee5",
+        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-09-19",
+    "popularity": 2.6518
+  },
+  "317326": {
+    "id": 317326,
+    "type": "tv",
+    "title": "Fool in Love",
+    "poster_path": "/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg",
+    "backdrop_path": "/og09XyCKi1XKPgcD9OfSrObIbxW.jpg",
+    "vote_average": 9.667,
+    "vote_count": 6,
+    "overview": "A powerful heir uses business to pursue an aristocrat, only to become hopelessly entangled in a romantic trap of his own making.",
+    "industry": "world",
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "production_countries": [
+      "CN",
+      "TH"
+    ],
+    "spoken_languages": [
+      "th"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "iQIYI",
+        "logo_path": "/qcq4iKj21lUGZEYBZbI8jjegqZM.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-08",
+    "popularity": 73.6426
+  },
+  "303630": {
+    "id": 303630,
+    "type": "tv",
+    "title": "Cupertino",
+    "poster_path": "/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+    "backdrop_path": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+    "vote_average": 5.9,
+    "vote_count": 37,
+    "overview": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-08",
+    "popularity": 21.3272
   }
 };

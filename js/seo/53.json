@@ -1234,7 +1234,7 @@
    "year": "2026"
   },
   "movie:1602653": {
-   "d": "A Grand Biltmore Christmas (2026): Romance/Fantasy film. Story: In 1895, Elizabeth meets Michael, a teen trespasser… See cast and release date 5 December 2026.",
+   "d": "A Grand Biltmore Christmas (2026): Romance/Fantasy film. Story: In 1895, Elizabeth meets Michael, a teen trespasser… See cast and TMDB rating 5.0/10.",
    "img": "https://image.tmdb.org/t/p/w780/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
    "industry": "world",
    "k": "A Grand Biltmore Christmas, A Grand Biltmore Christmas movie, A Grand Biltmore Christmas cast, A Grand Biltmore Christmas story, A Grand Biltmore Christmas box office collection, A Grand Biltmore Christmas budget, A Grand Biltmore Christmas review, A Grand Biltmore Christmas rating, A Grand Biltmore Christmas release date, A Grand Biltmore Christmas Romance, A Grand Biltmore Christmas Fantasy, international movies, FlickAtlas",
@@ -1263,7 +1263,14 @@
       "name": "Rachel Boston"
      }
     ],
-    "description": "A Grand Biltmore Christmas (2026): Romance/Fantasy film. Story: In 1895, Elizabeth meets Michael, a teen trespasser… See cast and release date 5 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 5.0,
+     "worstRating": 0
+    },
+    "description": "A Grand Biltmore Christmas (2026): Romance/Fantasy film. Story: In 1895, Elizabeth meets Michael, a teen trespasser… See cast and TMDB rating 5.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -1285,7 +1292,7 @@
    },
    "modified": "",
    "published": "2026-12-05",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>A Grand Biltmore Christmas (2026)</h1>\n<p class=\"ssr-lead\">In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Director: Dustin Rikert</li><li>Genres: Romance, Fantasy, TV Movie</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li></ul>\n<h2>Top cast</h2>\n<ul><li>Holland Roden</li><li>Niall Matter</li><li>Jonathan Frakes as Winston</li><li>Andie MacDowell</li><li>Rachel Boston</li><li>Wes Brown</li><li>Jim Meskimen</li><li>Georgina Reilly</li><li>David O&#x27;Donnell</li><li>James Trevena as James Clarke</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A Grand Biltmore Christmas (2026)</h1>\n<p class=\"ssr-lead\">In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore House who vanishes. When he returns 20 years later, a magic hourglass pulls her to the present. She must return home before being found and before love alters her destiny.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 December 2026</li><li>Director: Dustin Rikert</li><li>Genres: Romance, Fantasy, TV Movie</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>TMDB rating: 5.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Holland Roden</li><li>Niall Matter</li><li>Jonathan Frakes as Winston</li><li>Andie MacDowell</li><li>Rachel Boston</li><li>Wes Brown</li><li>Jim Meskimen</li><li>Georgina Reilly</li><li>David O&#x27;Donnell</li><li>James Trevena as James Clarke</li></ul>\n</article>",
    "t": "A Grand Biltmore Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
