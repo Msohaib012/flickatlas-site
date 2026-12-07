@@ -365146,5 +365146,416 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 17:40:28 +0000"
+  },
+  "13e61p0": {
+    "id": "13e61p0",
+    "type": "news",
+    "headline": "Avengers: Doomsday Shatters Indian Advance Booking Records Ahead Of December Release",
+    "dek": "Marvel's upcoming blockbuster surges past major 2006 tentpoles in pre-sale numbers with a projected historic opening day.",
+    "body": [
+      {
+        "h": "Phenomenal Pre-Sale Momentum",
+        "p": [
+          "Ten days prior to its nationwide theatrical arrival on December 17, Marvel's Avengers: Doomsday has completely redefined pre-sale figures across the country. Advance ticket sales for the superhero spectacle have impressively surged past the Rs 124 crore mark.",
+          "Trade analysts and industry trackers anticipate that this massive wave of early ticket purchases will translate into a historic opening day collection exceeding Rs 110 crore net in India alone."
+        ]
+      },
+      {
+        "h": "Surpassing Domestic Heavyweights",
+        "p": [
+          "The pre-release frenzy has comfortably outpaced the biggest Indian cinematic tentpoles of the year. According to Sacnilk trade data, Nitesh Tiwari's mythological epic Ramayana: Part 1 had previously secured Rs 42.96 crore gross in opening-day Indian pre-sales.",
+          "Similarly, Ranveer Singh's Dhurandhar 2 registered Rs 40.30 crore gross, while Yash's Toxic recorded Rs 58.27 crore gross in advance bookings. Avengers: Doomsday has decisively blown past every single one of these major benchmarks."
+        ]
+      },
+      {
+        "h": "The Return Of Robert Downey Jr",
+        "p": [
+          "A significant driver behind the unprecedented excitement is the shocking return of Robert Downey Jr to the Marvel Cinematic Universe. This time, the acclaimed actor assumes the mantle of the iconic villain Victor Von Doom.",
+          "His return serves as the anchor for a massive wave of audience interest, pushing ticket demand to extraordinary heights across major urban centers well ahead of the global rollout."
+        ]
+      },
+      {
+        "h": "A Star-Studded Ensemble Cast",
+        "p": [
+          "Directed by Joe and Anthony Russo, the film features a massive ensemble cast that unites fan-favorite characters under one roof. The roster includes Chris Evans, Chris Hemsworth, Pedro Pascal, Florence Pugh, and Tom Hiddleston.",
+          "Rounding out the starry lineup are Anthony Mackie, Sebastian Stan, Vanessa Kirby, Ian McKellen, and Patrick Stewart, generating immense cross-fandom appeal and driving multiplex demand."
+        ]
+      },
+      {
+        "h": "Multiplexes Respond To Massive Demand",
+        "p": [
+          "In response to the overwhelming rush for seats, multiplex chains located in major metro hubs such as Mumbai, Delhi, Bengaluru, and Hyderabad have started scheduling early morning and midnight screenings.",
+          "The movie is scheduled to release in English, Hindi, Tamil, and Telugu, and will be made available to audiences across immersive formats including IMAX, 4DX, and 3D."
+        ]
+      },
+      {
+        "h": "Chasing All-Time Milestones",
+        "p": [
+          "The superhero event has also crossed 1.2 million interests on BookMyShow, steadily closing in on the all-time pre-release records previously set by Avengers: Endgame.",
+          "With Ramayana: Part 1 having opened to Rs 65 crore net and Dhurandhar 2 debuting at Rs 101 crore net earlier in the year, Doomsday is positioned to shatter previous ticket window ceilings."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel's Avengers: Doomsday has crossed Rs 124 crore in advance bookings ahead of its December 17 release, outperforming Indian tentpoles like Ramayana: Part 1 and Dhurandhar 2. Propelled by Robert Downey Jr's return as Doctor Doom and a massive star cast, the film is eyeing a historic Rs 110 crore net opening day in India."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on December 17, 2026",
+      "Advance ticket sales crossed Rs 124 crore",
+      "Projected opening day is north of Rs 110 crore net in India",
+      "Ramayana: Part 1 clocked Rs 42.96 crore gross in opening-day Indian pre-sales",
+      "Dhurandhar 2 registered Rs 40.30 crore gross in pre-sales",
+      "Toxic recorded Rs 58.27 crore gross in pre-sales",
+      "The film has crossed 1.2 million interests on BookMyShow",
+      "Ramayana: Part 1 opened to Rs 65 crore net",
+      "Dhurandhar 2 debuted at Rs 101 crore net"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Joe Russo",
+        "Anthony Russo",
+        "Nitesh Tiwari",
+        "Ranveer Singh",
+        "Yash",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Florence Pugh",
+        "Tom Hiddleston",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Vanessa Kirby",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Ramayana: Part 1",
+        "Dhurandhar 2",
+        "Toxic",
+        "Avengers: Endgame"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday India box office",
+      "Robert Downey Jr Doctor Doom",
+      "Ramayana Part 1 pre sales"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/avengers-doomsday-advance-booking-outpaces-ramayana-and-dhurandhar-21796640726.jpg",
+        "caption": "Avengers: Doomsday Shatters Indian Advance Booking Records Ahead Of December Release",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-07T16:54:03+05:30"
+  },
+  "1h6qcwi": {
+    "id": "1h6qcwi",
+    "type": "news",
+    "headline": "Pedro Pascal Reflects on Golden Globe Nomination for Behemoth! at Avengers: Doomsday Event",
+    "dek": "Actor Pedro Pascal discusses his second Golden Globe nomination for his role in Tony Gilroy's Behemoth! while making an appearance at a fan event for Avengers: Doomsday in London.",
+    "body": [
+      {
+        "h": "A Surprising Morning Discovery",
+        "p": [
+          "Pedro Pascal learned of his latest career milestone during an unexpected part of his day. While taking a coffee break from press obligations for a major upcoming superhero film, the actor received word that he had officially earned a Golden Globe nomination.",
+          "Reflecting on the timing, Pascal admitted he was completely unaware that the nominations were being announced that morning. In fact, he shared that he had experienced a rather strange fever dream earlier in the day, imagining himself trapped at a viewing event where he missed out on a nomination entirely."
+        ]
+      },
+      {
+        "h": "Honored for Behemoth!",
+        "p": [
+          "The nomination recognizes Pascal's standout work in Tony Gilroy's film Behemoth!, where he portrays a cellist. The project holds a deeply personal place for the actor, who described the shoot as the absolute best filming experience of his professional career thus far.",
+          "He praised the close collaboration with writer Tony Gilroy, characterizing their time working together in Los Angeles as a romantic and deeply fulfilling partnership. Pascal expressed genuine gratitude for the recognition and hopes the film continues to reach wider audiences."
+        ]
+      },
+      {
+        "h": "Building on Past Nominations",
+        "p": [
+          "This latest nod marks the second Golden Globe nomination of Pascal's career. His previous recognition came in the television categories, where he was nominated for Best Performance by a Male Actor in a Television Series for his celebrated work in the first season of The Last of Us.",
+          "Transitioning from television acclaim to film recognition highlights the actor's expanding range across different mediums. His performance in Behemoth! has clearly resonated with critics and voters alike during this awards season."
+        ]
+      },
+      {
+        "h": "Stepping Into Avengers: Doomsday",
+        "p": [
+          "Pascal's remarks came while he was walking the red carpet in London for a fan event celebrating Avengers: Doomsday. In the upcoming Marvel blockbuster, the actor is set to reprise his role as Reed Richards, also known as Mr. Fantastic, following his involvement in Fantastic Four: First Steps.",
+          "Although plot details remain heavily under wraps, Pascal offered a glimpse into what fans can expect from his character's dynamic with Robert Downey Jr.'s Victor Von Doom. He emphasized the intellectual weight of having two exceptionally brilliant minds interact within the narrative."
+        ]
+      },
+      {
+        "h": "Teasing Comic-Book Dynamics",
+        "p": [
+          "The relationship between Reed Richards and Victor Von Doom carries significant weight within the source comic books. Pascal noted that the production team is thoroughly enjoying building upon that rich comic context.",
+          "He added that Doom's immense power serves as a driving force that shapes the choices made by virtually every character in the sprawling film. The exploration of these powerful intellects promises to add compelling tension to the story."
+        ]
+      },
+      {
+        "h": "X-Men Appearances and Marvel Directors",
+        "p": [
+          "When questioned about whether his character shares any screen time with the X-Men in the movie, Pascal kept his cards close to his chest. Instead of giving a direct answer, he playfully suggested that curious fans closely examine the available trailers to find their own answers.",
+          "To round out his thoughts on the massive enterprise, Pascal gave a shoutout to the directors leading the project, Joe and Anthony Russo. He also acknowledged his fellow co-stars, including Robert Downey Jr., Chris Evans, Chris Hemsworth, and Anthony Mackie."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Pedro Pascal received his second career Golden Globe nomination for his role as a cellist in Tony Gilroy's Behemoth!. He shared his excitement over the honor while attending a fan event in London for his upcoming Marvel film, Avengers: Doomsday."
+        ]
+      }
+    ],
+    "facts": [
+      "Pedro Pascal is a two-time Golden Globe nominee.",
+      "He was nominated for Best Performance by a Male Actor in a Motion Picture Drama for Behemoth!.",
+      "Tony Gilroy directed Behemoth!.",
+      "Behemoth! was filmed in Los Angeles.",
+      "Pedro Pascal portrays Reed Richards, also known as Mr. Fantastic, in Avengers: Doomsday.",
+      "Robert Downey Jr. portrays Victor Von Doom in Avengers: Doomsday.",
+      "Joe and Anthony Russo are the directors of Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Pedro Pascal",
+        "Tony Gilroy",
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie"
+      ],
+      "titles": [
+        "Behemoth!",
+        "Avengers: Doomsday",
+        "Fantastic Four: First Steps",
+        "The Last of Us"
+      ]
+    },
+    "keywords": [
+      "Pedro Pascal Behemoth",
+      "Pedro Pascal Golden Globes",
+      "Avengers Doomsday Pedro Pascal",
+      "Behemoth film Tony Gilroy"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2308714483-e1796670067696.jpg?w=1024",
+        "caption": "Pedro Pascal Reflects on Golden Globe Nomination for Behemoth! at Avengers: Doomsday Event",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 19:46:15 +0000"
+  },
+  "ecoe7y": {
+    "id": "ecoe7y",
+    "type": "news",
+    "headline": "Salman Khan Starrer Maatrubhumi Experiences Box Office Growth On Its Third Day",
+    "dek": "Salman Khan's war drama Maatrubhumi records a modest collection increase on its third day in theatres, trailing behind rival release Eetha.",
+    "body": [
+      {
+        "h": "Third Day Box Office Progress",
+        "p": [
+          "The war drama Maatrubhumi, starring Salman Khan, registered a notable upward tick in its earnings as it progressed through its opening weekend. On its third day, the film achieved a growth rate of 10.7% in its collections compared to the previous day.",
+          "This percentage increase brought the Indian net collection for that specific day to Rs. 7.75 crores, while the gross collection reached Rs. 9.2 crores."
+        ]
+      },
+      {
+        "h": "Weekend Trajectory and Growth",
+        "p": [
+          "Reviewing the broader weekend figures, the film began its theatrical run with an opening day collection of Rs. 6.75 crores. On the second day, which was Saturday, December 5, 2026, the feature earned Rs. 7 crore in Indian net collection alongside a gross figure of Rs. 9.2 crores, marking a 3.7% jump from the start.",
+          "Accumulating these daily figures, the overall Indian net collection currently stands at Rs. 21.5 crores, with the Indian gross total reaching Rs. 25.55 crores. Additionally, the worldwide gross earnings for the production have advanced to a total of Rs. 34.15 crores."
+        ]
+      },
+      {
+        "h": "Historical Openings and Comparisons",
+        "p": [
+          "While a first-day earnings figure of Rs. 6.75 crores might represent a respectable milestone for various productions, it falls below the typical expectations associated with Salman Khan's box office history over the past twenty years.",
+          "Specifically, this release marks the second-lowest opening for the actor's films in recent years. It also represents only the second time since the 2010 movie Veer that one of his projects has opened with single-digit figures."
+        ]
+      },
+      {
+        "h": "Rivalry With Eetha",
+        "p": [
+          "A major point of discussion in the industry is the ongoing box office contest between Maatrubhumi and the feature Eetha, which stars Shraddha Kapoor. Although Salman Khan's project secured the advantage on the very first day, Eetha has since dominated the collections.",
+          "During the weekend, Eetha outperformed the war drama by registering Indian gross collections of Rs. 11.7 crores on its second day and rising further to Rs. 15.6 crores on its third day."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Challenges",
+        "p": [
+          "Maatrubhumi faces the challenge of shifting its box office momentum during the upcoming weekdays. The urgency is amplified by the fact that several major international titles, including Avengers: Doomsday and Dune Part Three, are scheduled for release in the following week."
+        ]
+      },
+      {
+        "h": "Legal and Administrative Hurdles",
+        "p": [
+          "Beyond theatrical ticket sales, the film has encountered other controversies. Recently, the Supreme Court declined to entertain a legal plea filed by Salman Khan against the official ban imposed on one of the songs featured in Maatrubhumi."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi witnessed modest collection increases on its second and third days, reaching a total Indian net collection of Rs. 21.5 crores. Despite the weekend growth, the film continues to trail behind Shraddha Kapoor's Eetha in their ongoing box office competition while facing upcoming major releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan stars in the war drama Maatrubhumi.",
+      "Day 1 collection of Maatrubhumi was Rs. 6.75 crores.",
+      "Day 2 was Saturday, December 5, 2026.",
+      "Day 2 net collection was Rs. 7 crore and gross was Rs. 9.2 crore.",
+      "Day 3 saw a 10.7% jump with Rs. 7.75 crores net and Rs. 9.2 crores gross.",
+      "Total Indian net collection stands at Rs. 21.5 crores.",
+      "Total Indian gross collection is Rs. 25.55 crores.",
+      "Worldwide gross collection stands at Rs. 34.15 crores.",
+      "Maatrubhumi has the second-lowest opening among Salman Khan's recent films and is the second movie after Veer (2010) to open in single digits.",
+      "Shraddha Kapoor stars in Eetha.",
+      "Eetha grossed Rs. 11.7 crores on Day 2 and Rs. 15.6 crores on Day 3 in India.",
+      "Upcoming releases include Avengers: Doomsday and Dune Part Three.",
+      "The Supreme Court refused to entertain Salman Khan's plea against the ban on a Maatrubhumi song."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Siddharth Thampi"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Veer",
+        "Eetha",
+        "Avengers: Doomsday",
+        "Dune Part Three"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi Day 3 collection",
+      "Shraddha Kapoor Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/maatrubhumi-day-3-salman-khan-s-war-drama-witnesses-a-jump-at-the-box-office1796639482.jpg",
+        "caption": "Salman Khan Starrer Maatrubhumi Experiences Box Office Growth On Its Third Day",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-07T16:02:15+05:30"
+  },
+  "15jvqj3": {
+    "id": "15jvqj3",
+    "type": "news",
+    "headline": "Death Has No Master: Asia Argento Thriller Movie With Oscar Buzz Gets Teaser Trailer",
+    "dek": "ComingSoon can exclusively reveal the teaser trailer for the psychological thriller Death Has No Master, starring Asia Argento and directed by Jorge Thielen Armand.",
+    "body": [
+      {
+        "h": "Exclusive Trailer Premiere",
+        "p": [
+          "A brand new teaser trailer has been officially unveiled for the psychological thriller Death Has No Master. The exclusive footage introduces viewers to the atmospheric and haunting tone of the upcoming project.",
+          "The preview builds anticipation ahead of its planned 2027 theatrical distribution by Dark Sky Films."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The narrative centers on a character named Caro, portrayed by Asia Argento, who travels back to Venezuela following her father's death. Her initial goal is simply to liquidate the family's crumbling cacao plantation and leave her history behind.",
+          "Upon arrival, she learns that former estate workers and their families have taken up residence in the ancestral mansion and refuse to vacate. Caro becomes intensely ruthless as she attempts to force them out and reclaim what she views as her legitimate inheritance."
+        ]
+      },
+      {
+        "h": "Themes and Atmosphere",
+        "p": [
+          "As the conflict intensifies, the estate's dark past comes to light, revealing generations of exploitation and violence tied to the land. Jorge Thielen Armand frames this descent against tropical wilderness and decaying colonial grandeur.",
+          "The story explores heavy themes including colonialism, inherited trauma, and the quest for power, blurring the distinction between victims and aggressors."
+        ]
+      },
+      {
+        "h": "Teaser Visuals and Teases",
+        "p": [
+          "The teaser begins with a vehicle navigating a winding road through dense woodland before cutting to Argento standing in the trees wearing a blood-stained shirt. Other glimpses include a woman receiving a drink and Caro screaming in distress.",
+          "As the background music grows louder, Caro arrives at the entrance of a house, followed by brief flashes of escalating violence and a man screaming in agony near the conclusion."
+        ]
+      },
+      {
+        "h": "Festival Run and Awards",
+        "p": [
+          "The film held its world premiere at the Cannes Film Festival in France on May 20, 2026. It subsequently traveled to numerous international gatherings such as the Locarno Film Festival, Fantastic Fest, Taipei Golden Horse Film Festival, Mostra São Paulo, and the Torino Film Festival.",
+          "During this extensive festival circuit, the production earned honors for Best Film, Best Cinematography, and Best Director."
+        ]
+      },
+      {
+        "h": "Academy Award Submission",
+        "p": [
+          "Gaining substantial Oscar buzz, the project has been selected as Venezuela's official submission for Best International Feature Film at the 99th Academy Awards.",
+          "The movie features a runtime of 104 minutes and includes dialogue spoken in both Spanish and Italian."
+        ]
+      },
+      {
+        "h": "Cast and Crew",
+        "p": [
+          "Alongside Asia Argento, the ensemble cast features Dogreika Tovar, Jorge Thielen Hedderich, Jericó Montilla, Rafael Gil, Abilio Torres, José Dolores López, José Aponte, and Roberto Conde.",
+          "Jorge Thielen Armand handled directing, writing, and producing duties, working alongside producers Arantza Maldonado, Stefano Centini, and Andrés Figueredo, as well as co-producers Alexandra Hoesdorff, Désirée Nosbusch, and Rodrigo Michelangeli."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dark Sky Films has released an exclusive teaser trailer for the psychological thriller Death Has No Master, starring Asia Argento and directed by Jorge Thielen Armand. The film has gathered notable Oscar buzz and serves as Venezuela's official submission for Best International Feature Film at the 99th Academy Awards following its international festival run."
+        ]
+      }
+    ],
+    "facts": [
+      "Death Has No Master stars Asia Argento.",
+      "The movie is directed by Jorge Thielen Armand.",
+      "The film has a runtime of 104 minutes.",
+      "The project features dialogue in Spanish and Italian.",
+      "It had its world premiere at the Cannes Film Festival on May 20, 2026.",
+      "The film is Venezuela's official submission for Best International Feature Film at the 99th Academy Awards."
+    ],
+    "entities": {
+      "people": [
+        "Asia Argento",
+        "Jorge Thielen Armand",
+        "Dogreika Tovar",
+        "Jorge Thielen Hedderich",
+        "Jericó Montilla",
+        "Rafael Gil",
+        "Abilio Torres",
+        "José Dolores López",
+        "José Aponte",
+        "Roberto Conde",
+        "Arantza Maldonado",
+        "Stefano Centini",
+        "Andrés Figueredo",
+        "Alexandra Hoesdorff",
+        "Désirée Nosbusch",
+        "Rodrigo Michelangeli",
+        "Christie D'Silva"
+      ],
+      "titles": [
+        "Death Has No Master"
+      ]
+    },
+    "keywords": [
+      "Death Has No Master film",
+      "Asia Argento Death Has No Master",
+      "Jorge Thielen Armand movie",
+      "Death Has No Master trailer"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-07T212118.230.png?resize=1200,630",
+        "caption": "Death Has No Master: Asia Argento Thriller Movie With Oscar Buzz Gets Teaser Trailer",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 19:00:00 +0000"
   }
 };
