@@ -327872,10 +327872,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "YouTube Oscars deal",
-      "Academy of Motion Picture Arts and Sciences",
-      "Oscars broadcasting rights 2029",
-      "Disney Oscars contract"
+      "YouTube Oscars broadcast rights",
+      "Oscars YouTube 2029",
+      "YouTube Oscars five year deal",
+      "Oscars Academy of Motion Picture Arts and Sciences"
     ],
     "images": [
       {
@@ -327958,10 +327958,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Marvel Iron Man game",
-      "EA Iron Man video game trailer",
-      "Motive Studio Iron Man 2027",
-      "Tony Stark game release date"
+      "Iron Man video game Electronic Arts",
+      "Iron Man video game trailer",
+      "Marvel Iron Man video game 2027",
+      "Motive Studio Iron Man game"
     ],
     "images": [
       {
@@ -328193,11 +328193,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "O Saathi Re",
-      "Scene movie",
-      "Pitch To Get Rich Season 2",
-      "Dalimb ZEE5",
-      "Sacred Jewel Amazon Prime Video"
+      "OTT releases December 4 2026",
+      "O Saathi Re Netflix",
+      "Scene Netflix",
+      "December 4 2026 movies and shows"
     ],
     "images": [
       {
@@ -328412,10 +328411,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Gunmaaster G9 box office",
-      "Yeh Prem Mol Liya collection",
-      "Emraan Hashmi Gunmaaster G9",
-      "Ayushmann Khurrana Sharvari film"
+      "Gunmaaster G9 box office first week",
+      "Yeh Prem Mol Liya box office first week",
+      "Emraan Hashmi Gunmaaster G9 collections",
+      "Ayushmann Khurrana Sharvari Yeh Prem Mol Liya"
     ],
     "images": [
       {
@@ -328515,11 +328514,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Rian Johnson",
-      "Knives Out",
-      "Wake Up Dead Man",
-      "Glass Onion",
-      "Netflix"
+      "Rian Johnson theatrical releases",
+      "Rian Johnson movie theaters",
+      "Rian Johnson Netflix sequels",
+      "Rian Johnson new feature film"
     ],
     "images": [
       {
@@ -328623,11 +328621,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Maatrubhumi film",
-      "Apoorva Lakhia Maatrubhumi",
-      "Salman Khan Bigg Boss 19",
-      "Maatrubhumi release date",
-      "Battle of Galwan movie"
+      "Salman Khan Bigg Boss 19 Maatrubhumi",
+      "Apoorva Lakhia Maatrubhumi Salman Khan",
+      "Salman Khan Bigg Boss 19 shooting schedule",
+      "Maatrubhumi May War Rest in Peace"
     ],
     "images": [
       {
@@ -328732,10 +328729,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Johnny Depp Ebenezer",
-      "Ebenezer box office",
-      "Ti West Ebenezer movie",
-      "Johnny Depp comeback film"
+      "Johnny Depp Ebenezer box office",
+      "Johnny Depp Ebenezer movie",
+      "Johnny Depp fantasy film Ebenezer",
+      "Ebenezer global box office milestone"
     ],
     "images": [
       {
@@ -328820,10 +328817,10 @@ window.FA_ARTICLES = {
       "titles": []
     },
     "keywords": [
-      "Meghan Markle family photo",
-      "Prince Harry children",
-      "Prince Archie Princess Lilibet",
-      "Meghan Markle Magic Radio"
+      "Meghan Markle family fireplace photograph",
+      "Meghan Markle Prince Harry photo",
+      "Prince Archie Princess Lilibet picture",
+      "Meghan Markle promotional video"
     ],
     "images": [
       {
@@ -328917,10 +328914,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "God of War television series",
+      "God of War adaptation Faye",
       "Deborah Ann Woll God of War",
-      "Prime Video God of War",
-      "Faye God of War adaptation"
+      "Deborah Ann Woll Faye Prime Video",
+      "God of War live action series"
     ],
     "images": [
       {
@@ -329117,10 +329114,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Avengers Doomsday Fortnite trailer",
-      "N00bmaster69 identity Endgame",
-      "Chris Hemsworth Simu Liu Fortnite",
-      "Avengers Doomsday release date"
+      "Avengers Doomsday N00bmaster69 Fortnite",
+      "Avengers Endgame N00bmaster69 identity",
+      "Chris Hemsworth Fortnite trailer",
+      "Simu Liu Fortnite trailer"
     ],
     "images": [
       {
@@ -329216,10 +329213,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Eetha OTT release platform",
-      "Shraddha Kapoor Eetha film",
-      "Eetha Netflix streaming",
-      "Vithabai Bhau Mang Narayangaonkar movie"
+      "Eetha OTT release",
+      "Shraddha Kapoor Eetha Netflix",
+      "Eetha Vithabai Bhau Mang Narayangaonkar",
+      "Shraddha Kapoor biographical musical drama Eetha"
     ],
     "images": [
       {
@@ -329318,11 +329315,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Panchayat Season 5",
-      "Jitendra Kumar Panchayat",
-      "Neena Gupta Panchayat",
-      "Panchayat Amazon Prime Video",
-      "Phulera village Panchayat"
+      "Panchayat Season 5 Amazon Prime Video",
+      "Panchayat Season 5 Jitendra Kumar",
+      "Panchayat Season 5 Neena Gupta",
+      "Panchayat Season 5 social media praise"
     ],
     "images": [
       {
@@ -329516,10 +329512,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Rajan Vagaiyaraa teaser",
+      "Rajan Vagaiyaraa Vetri Maaran teaser",
+      "Rajan Vagaiyaraa YouTube trolling",
       "Vetri Maaran Rajan Vagaiyaraa",
-      "Ken Karunas Rajan Vagaiyaraa",
-      "Vetri Maaran new film"
+      "Ken Karunas Rajan Vagaiyaraa"
     ],
     "images": [
       {
@@ -329623,9 +329619,9 @@ window.FA_ARTICLES = {
     },
     "keywords": [
       "Law And Order OTT release",
-      "Mammootty Law And Order",
-      "Prakash Varma movie",
-      "Ranjith director Malayalam"
+      "Mammootty Law And Order Malayalam",
+      "Prakash Varma Law And Order movie",
+      "Law And Order ManoramaMAX"
     ],
     "images": [
       {
@@ -329719,11 +329715,10 @@ window.FA_ARTICLES = {
       ]
     },
     "keywords": [
-      "Park Ji Hoon",
-      "The Legend of Kitchen Soldier",
-      "Asian Academy Creative Awards",
-      "Studio Dragon",
-      "The King's Warden"
+      "The Legend of Kitchen Soldier Asian Academy Creative Awards",
+      "Park Ji Hoon The Legend of Kitchen Soldier",
+      "The Legend of Kitchen Soldier Best Comedy",
+      "Park Ji Hoon TVING series"
     ],
     "images": [
       {
@@ -358723,5 +358718,370 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 01:58:51 +0000"
+  },
+  "1g3k76r": {
+    "id": "1g3k76r",
+    "type": "news",
+    "headline": "Sanjay Leela Bhansali's Love And War Teaser Reportedly Set for December 9 Release",
+    "dek": "Fans of Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal will reportedly get their first video glimpse of Sanjay Leela Bhansali's upcoming period drama Love And War on December 9, 2026.",
+    "body": [
+      {
+        "h": "Teaser Release Date Reported",
+        "p": [
+          "Sanjay Leela Bhansali is reportedly set to unveil the official teaser for his highly anticipated film Love And War on December 9, 2026. The upcoming romantic drama stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in leading roles.",
+          "According to reports from Bollywood Hungama, the makers are planning a digital launch for the teaser. This initial video preview follows earlier character posters that introduced audiences to the distinct looks of the main cast."
+        ]
+      },
+      {
+        "h": "What to Expect From the Teaser",
+        "p": [
+          "The upcoming teaser is expected to immerse viewers in the unique world and central conflict of Love And War. Sources indicate that the preview will blend the grand cinematic style and music that filmmaker Sanjay Leela Bhansali is known for.",
+          "While previous promotional posters gave glimpses of the characters, the digital teaser aims to provide a deeper look into the atmosphere of the period drama and its musical elements."
+        ]
+      },
+      {
+        "h": "Initial Plans and Delays",
+        "p": [
+          "Excitement among Bollywood fans has been high since the project was announced. The Love And War teaser was initially slated to be attached to theatrical prints of Ramayana: Part One, another film starring Ranbir Kapoor.",
+          "However, that initial promotional plan was reportedly delayed for unknown reasons, leading to the newly scheduled digital release date this week."
+        ]
+      },
+      {
+        "h": "Plot and Character Details",
+        "p": [
+          "Love And War revolves around a complex love triangle involving a woman caught between two army officers. The narrative explores deep themes of love, duty, and sacrifice set against the turbulent backdrop of war.",
+          "Ranbir Kapoor plays an army officer in the film, with his first look showing him in a retro avatar driving a convertible while sporting a bloodied arm and a bullet wound. Vicky Kaushal also stars as an army officer, appearing in his first poster with a cigarette."
+        ]
+      },
+      {
+        "h": "Alia Bhatt's Role and Star Cast",
+        "p": [
+          "Alia Bhatt features prominently in the love triangle as a cabaret dancer. Her first look poster showcased her in a glamorous outfit complete with a thigh-high slit and a striking headdress.",
+          "This period drama marks a major cinematic event by bringing three of Bollywood's biggest contemporary stars together under the direction of Sanjay Leela Bhansali."
+        ]
+      },
+      {
+        "h": "Inspirations and Release Schedule",
+        "p": [
+          "Director Sanjay Leela Bhansali is reportedly crafting a visual world unlike anything seen in his previous cinematic works. The movie is said to draw inspiration from Raj Kapoor's classic 1964 film Sangam.",
+          "Love And War is scheduled to hit theatres on January 21, 2027, serving as a major blockbuster kickstart to the Bollywood release calendar for that year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that Sanjay Leela Bhansali will release the teaser for Love And War on December 9, 2026. The period drama stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal, and is scheduled to open in theatres on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sanjay Leela Bhansali is directing Love And War.",
+      "The teaser is reportedly set to release on December 9, 2026.",
+      "The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "Love And War is scheduled for a theatrical release on January 21, 2027.",
+      "The film is said to be inspired by Raj Kapoor's 1964 classic Sangam."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali",
+        "Raj Kapoor"
+      ],
+      "titles": [
+        "Love And War",
+        "Ramayana: Part One",
+        "Sangam"
+      ]
+    },
+    "keywords": [
+      "Love And War",
+      "Ranbir Kapoor Love And War",
+      "Sanjay Leela Bhansali Love And War",
+      "Love And War teaser date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623781,thumbsize-612861,width-1280,height-720,resizemode-75/156623781.jpg",
+        "caption": "Sanjay Leela Bhansali's Love And War Teaser Reportedly Set for December 9 Release",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T03:52:31Z"
+  },
+  "16q2ewr": {
+    "id": "16q2ewr",
+    "type": "news",
+    "headline": "Los Angeles Film Critics Association Names 'Possible Love' Best Film of 2026",
+    "dek": "Lee Chang-dong's film claims the top honor from LAFCA, while other major precursors spread the wealth across a competitive award season.",
+    "body": [
+      {
+        "h": "A Surprise Triumph for Lee Chang-dong",
+        "p": [
+          "The award season race saw a significant new development as West Coast critics delivered their verdicts. In a delightful surprise for cinephiles, the Los Angeles Film critics Association chose Lee Chang-dong's acclaimed feature as their primary champion for the year.",
+          "The top honor adds substantial momentum to the film's campaign. It establishes the project as a formidable contender among critics groups as the race heads toward its final stages."
+        ]
+      },
+      {
+        "h": "Competitive Precursor Landscape",
+        "p": [
+          "The choice by LAFCA continues a trend of divergent opinions among major critical bodies. Earlier in the cycle, NYFCC selected a different favorite for its top prize, while the National Board of Review surprised observers with its own distinct selection.",
+          "This split among major critics circles mirrors historical patterns from previous years. Such diverse choices emphasize just how unpredictable and wide open the current race remains for top industry accolades."
+        ]
+      },
+      {
+        "h": "Recognizing Directing and Writing Excellence",
+        "p": [
+          "Beyond the main category, the organization honored additional talents for their artistic achievements. Ryusuke Hamaguchi secured the Best Director prize, with the director behind the top film finishing close behind as the runner-up in that category.",
+          "Furthermore, the creative team behind the winning feature was recognized for their storytelling craft. The writing partnership secured the Best Screenplay accolade for their intricate narrative work."
+        ]
+      },
+      {
+        "h": "Runners-Up and Category Highlights",
+        "p": [
+          "The competition for the top film prize proved fierce, with another acclaimed title finishing strongly as the runner-up. This close contest highlights the depth of quality cinema celebrated by regional critics during this cycle.",
+          "As precursor awards continue to unfold, these early wins and runner-up placements help shape the narrative for upcoming industry ceremonies and guild recognitions."
+        ]
+      },
+      {
+        "h": "Historical Context of Critic Splits",
+        "p": [
+          "Observers noted that split decisions among major critical groups are becoming a fascinating recurring theme. Similar divisions occurred in earlier years when prominent associations chose entirely different champions for their highest honors.",
+          "These independent verdicts from regional critics ensure that no single project has locked down a monopoly on praise, keeping the broader competition exciting for audiences and industry analysts alike."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Los Angeles Film Critics Association named Possible Love the Best Film of 2026, while Ryusuke Hamaguchi won Best Director for All of a Sudden. This decision highlights a split among major critical groups during a highly competitive award season."
+        ]
+      }
+    ],
+    "facts": [
+      "Possible Love won Best Film from the Los Angeles Film Critics Association",
+      "The event took place in December 2026",
+      "Lee Chang-dong directed Possible Love",
+      "Ryusuke Hamaguchi won Best Director for All of a Sudden",
+      "Lee Chang-dong and Oh Jung-mi won Best Screenplay for Possible Love"
+    ],
+    "entities": {
+      "people": [
+        "Lee Chang-dong",
+        "Ryusuke Hamaguchi",
+        "Oh Jung-mi"
+      ],
+      "titles": [
+        "Possible Love",
+        "All of a Sudden",
+        "You Can See Everything",
+        "Project Hail Mary",
+        "Anora",
+        "The Brutalist",
+        "Wicked"
+      ]
+    },
+    "keywords": [
+      "Possible Love film",
+      "Los Angeles Film Critics Association",
+      "Lee Chang-dong Possible Love",
+      "All of a Sudden Ryusuke Hamaguchi"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/06223824/PossibleLove1.jpg",
+        "caption": "Los Angeles Film Critics Association Names 'Possible Love' Best Film of 2026",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 03:49:06 +0000"
+  },
+  "1t41w8s": {
+    "id": "1t41w8s",
+    "type": "news",
+    "headline": "Ranveer Singh and Rashmika Mandanna Meet at Abu Dhabi Grand Prix",
+    "dek": "Indian actors Ranveer Singh and Rashmika Mandanna crossed paths at the Yas Marina Circuit, sparking fan demands for their on-screen collaboration.",
+    "body": [
+      {
+        "h": "Star-Studded Presence at the Yas Marina Circuit",
+        "p": [
+          "The Abu Dhabi Grand Prix drew massive attention from fans and media alike as numerous international stars gathered at the Yas Marina Circuit on Yas Island. Among the attendees representing India were prominent Bollywood actors Ranveer Singh and Rashmika Mandanna. The high-profile event took place between December 4 and December 6.",
+          "The season-ending Formula 1 race provided a vibrant backdrop for celebrities from around the globe to mingle and enjoy the competition. Alongside the Indian actors, international personalities such as Kim Kardashian, Irina Shayk, and Alessandra Ambrosio were spotted enjoying the proceedings before the start of the new year."
+        ]
+      },
+      {
+        "h": "A Viral Meeting and Fan Reactions",
+        "p": [
+          "Footage from the sporting weekend quickly circulated across social media platforms, capturing moments of various stars interacting. One particular video showed Ranveer Singh and Rashmika Mandanna sharing a warm hug and engaging in a brief conversation upon meeting at the venue.",
+          "The candid interaction immediately caught the attention of internet users. Soon after the clip went viral, a segment of social media users began voicing their desire to see the two performers paired together in a feature film."
+        ]
+      },
+      {
+        "h": "Fashion Choices at the F1 Finale",
+        "p": [
+          "Both actors drew notice for their distinct style choices while attending the motorsport finale. Rashmika Mandanna opted for a sleek, fitted black leather-look jacket complete with a front zip closure and a subtle high neckline, paired with matching slim-fit black trousers.",
+          "To round off her look, she chose minimal accessories, carrying a structured black handbag with gold detailing, complemented by dark sunglasses and soft waves. Meanwhile, Ranveer Singh kept his outfit casual, stepping out in relaxed jeans, a white T-shirt, and a jacket."
+        ]
+      },
+      {
+        "h": "Interactions with Global Artists",
+        "p": [
+          "Ranveer Singh was also seen mingling with other prominent figures during the course of the weekend. In addition to meeting his fellow Indian actor, he interacted with Colombian music star J Balvin at the Grand Prix finale.",
+          "The actor spent time speaking with various other celebrities who had turned up to witness the season-ending race, adding to the dynamic social atmosphere of the high-profile sporting weekend."
+        ]
+      },
+      {
+        "h": "Rashmika Mandanna Upcoming Projects",
+        "p": [
+          "On the professional front, Rashmika Mandanna is currently preparing for the release of her upcoming action-thriller titled Mysaa. The project was originally scheduled to hit theatres on November 27 before the makers decided on a postponement.",
+          "An official statement from the team explained that the delay was enacted to ensure the vision is brought to audiences without any compromise. The makers have confirmed that a new release date will be announced very soon."
+        ]
+      },
+      {
+        "h": "Ranveer Singh Upcoming Projects",
+        "p": [
+          "Ranveer Singh is currently busy filming Pralay, a high-concept thriller directed by Jai Mehta that also stars Kalyani Priyadrashan. Reports describe the project as a man's journey of survival, instinct, and courage, with Ranveer also making his debut as a co-producer with Maa Kasam Films.",
+          "Earlier in the year, the actor appeared in Dhurandhar: The Revenge as Hamza Ali Mazari and Jaskirat Singh Rangi. That franchise is scheduled to return to theatres on March 19, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranveer Singh and Rashmika Mandanna attended the Abu Dhabi Grand Prix at the Yas Marina Circuit, where a video of their hug went viral and prompted fans to request a movie starring both actors. Both stars showcased distinct outfits and interacted with other global personalities before returning to their respective film schedules."
+        ]
+      }
+    ],
+    "facts": [
+      "The Abu Dhabi Grand Prix was held at the Yas Marina Circuit on Yas Island between December 4 and 6.",
+      "Max Verstappen came first in the race, followed by Oscar Piastri and Kimi Antonelli.",
+      "Kim Kardashian, Irina Shayk, and Alessandra Ambrosio also attended the event.",
+      "Rashmika Mandanna was supposed to release her action-thriller Mysaa on November 27 before it was postponed.",
+      "Ranveer Singh is currently shooting for Jai Mehta's thriller Pralay with Kalyani Priyadarshan.",
+      "Ranveer Singh made his debut as a co-producer with Maa Kasam Films on Pralay.",
+      "Ranveer Singh appeared in Dhurandhar: The Revenge as Hamza Ali Mazari/Jaskirat Singh Rangi earlier this year, with the franchise returning on March 19, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Rashmika Mandanna",
+        "Max Verstappen",
+        "Oscar Piastri",
+        "Kimi Antonelli",
+        "Kim Kardashian",
+        "Irina Shayk",
+        "Alessandra Ambrosio",
+        "J Balvin",
+        "Jai Mehta",
+        "Kalyani Priyadarshan",
+        "Hamza Ali Mazari",
+        "Jaskirat Singh Rangi",
+        "Tanmayi Savadi"
+      ],
+      "titles": [
+        "Mysaa",
+        "Pralay",
+        "Maa Kasam Films",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ranveer Singh Rashmika Mandanna",
+      "Abu Dhabi Grand Prix 2026",
+      "Rashmika Mandanna Mysaa",
+      "Ranveer Singh Pralay"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156624944,thumbsize-361901,width-1280,height-720,resizemode-75/156624944.jpg",
+        "caption": "Ranveer Singh and Rashmika Mandanna Meet at Abu Dhabi Grand Prix",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T03:52:31Z"
+  },
+  "g376e0": {
+    "id": "g376e0",
+    "type": "news",
+    "headline": "Minhyun and Kim Hye-Yoon Confirmed as Leads for New tvN Series Yi-Seob's Romance",
+    "dek": "The upcoming South Korean television series will feature Minhyun and Kim Hye-Yoon navigating a workplace romance.",
+    "body": [
+      {
+        "h": "Casting Announcement for Yi-Seob's Romance",
+        "p": [
+          "Viewers can look forward to a fresh pairing on screen as Minhyun and Kim Hye-Yoon have officially accepted roles in the forthcoming television project titled Yi-Seob's Romance. The program is slated to broadcast on the tvN network next year, bringing together two recognizable names from the South Korean entertainment industry for a workplace narrative.",
+          "The story centres on a corporate office dynamic, focusing specifically on the developing relationship between the primary characters. Fans of the lead actors have expressed anticipation for the collaboration, which marks a notable addition to upcoming broadcast schedules."
+        ]
+      },
+      {
+        "h": "Character Profiles and Plot Premise",
+        "p": [
+          "Minhyun takes on the character of Tae Yi-Seob, an executive director at TK Group who also holds the status of being the chairman's grandson. While possessing an admirable appearance and polished manners, the character is simultaneously portrayed as demanding, sensitive, and persistent, having spent years locked in a fierce rivalry with his cousin, Tae Jun-Seob.",
+          "Kim Hye-Yoon steps into the role of Kang Min-Keong, an individual who entered the same corporate conglomerate simultaneously with the male lead and is ultimately appointed as his secretary. Although the executive initially displays a harsh demeanor toward her without concealing his authentic personality, an unforeseen occurrence triggers a shift in his feelings, leading to romantic attraction."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Casting Changes",
+        "p": [
+          "The production experienced earlier adjustments regarding its main cast lineup. Initially, actor Lee Jong-Suk was selected for the male protagonist position, but scheduling conflicts prevented him from moving forward with the project.",
+          "Following the departure, the production secured Minhyun to take over the leading responsibility. The series continues its preparation under the tvN network umbrella with the revised starring combination."
+        ]
+      },
+      {
+        "h": "Minhyun's Management and Agency Transition",
+        "p": [
+          "In professional developments surrounding the cast, Minhyun's association with PLEDIS Entertainment, a subsidiary label under HYBE, is approaching a scheduled conclusion. His current contract is set to expire on December 14, 2026.",
+          "Upon the termination of his existing agreement, the performer is slated to transition to Ace Factory. This management agency is also home to other notable figures in the industry, including actor Lee Jong-Suk."
+        ]
+      },
+      {
+        "h": "Broadcast Expectations and Network Details",
+        "p": [
+          "The drama is scheduled to find its home on tvN, a prominent South Korean broadcasting channel known for hosting numerous popular series. Production teams are aiming for a release sometime in the upcoming year.",
+          "As anticipation builds for the premiere, details regarding supporting cast members and exact broadcast dates remain part of the forthcoming announcements from the network."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Minhyun and Kim Hye-Yoon have been cast as the leads in the upcoming tvN drama Yi-Seob's Romance, replacing earlier casting plans that involved Lee Jong-Suk due to scheduling conflicts. The series will air next year in South Korea, featuring an office romance between a demanding executive director and his secretary."
+        ]
+      }
+    ],
+    "facts": [
+      "Minhyun and Kim Hye-Yoon are cast in tvN drama series Yi-Seob's Romance.",
+      "Tae Yi-Seob is a grandson of a chaebol family and works as an executive director at TK Group.",
+      "Minhyun's contract with PLEDIS Entertainment ends on December 14, 2026.",
+      "Minhyun will join Ace Factory after his current contract ends.",
+      "Lee Jong-Suk was originally cast to play the lead male role but dropped out due to scheduling conflicts.",
+      "Yi-Seob's Romance will air sometime next year in South Korea.",
+      "Kang Min-Keong joined TK Group at the same time as Tae Yi-Seob and is assigned to work as his secretary."
+    ],
+    "entities": {
+      "people": [
+        "Minhyun",
+        "Kim Hye-Yoon",
+        "Tae Yi-Seob",
+        "Kang Min-Keong",
+        "Lee Jong-Suk",
+        "Tae Jun-Seob"
+      ],
+      "titles": [
+        "Yi-Seob's Romance"
+      ]
+    },
+    "keywords": [
+      "Yi-Seob's Romance",
+      "Minhyun",
+      "Kim Hye-Yoon",
+      "tvN drama"
+    ],
+    "images": [
+      {
+        "url": "https://blog.asianwiki.com/wp-content/uploads/2026/12/Yi-Seobs-Romance-SM1.jpg",
+        "caption": "Minhyun and Kim Hye-Yoon Confirmed as Leads for New tvN Series Yi-Seob's Romance",
+        "source": "AsianWiki"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 02:55:30 +0000"
   }
 };
