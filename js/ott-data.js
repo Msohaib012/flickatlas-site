@@ -5058,6 +5058,18 @@ window.FA_OTT = {
     {
       "date": "2026-09-19",
       "date_kind": "release",
+      "id": 335787,
+      "providers": [
+        {
+          "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+          "name": "Sonyliv Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2026-09-19",
+      "date_kind": "release",
       "id": 335868,
       "providers": [
         {
@@ -5916,6 +5928,18 @@ window.FA_OTT = {
         }
       ],
       "type": "movie"
+    },
+    {
+      "date": "2026-03-01",
+      "date_kind": "release",
+      "id": 290856,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
     },
     {
       "date": "2026-02-27",

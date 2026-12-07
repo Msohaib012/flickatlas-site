@@ -52840,5 +52840,307 @@ window.FA_PUBLISHED = {
     ],
     "first_air_date": "2026-10-08",
     "popularity": 21.3272
+  },
+  "1863311": {
+    "id": 1863311,
+    "type": "movie",
+    "title": "Ped Chalta Hai",
+    "poster_path": "/jirxO8decuYt8HaG3DtOmCsQFrF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ambitious forest officer Ranvijay Singh dismisses the local legend of walking trees in Junagarh Forest until he uncovers a dark history of greed and brutality. When the forest awakens to seek retribution, he must confront the past in a haunting clash between human sin and natures vengeance.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 0.0194
+  },
+  "1861756": {
+    "id": 1861756,
+    "type": "movie",
+    "title": "I Saw It Too",
+    "poster_path": "/rUq3QJiu7yF0kLkHJaFhVAtbMRW.jpg",
+    "backdrop_path": null,
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "A detour from an astronomy trek led to Divya seeing something in the sky. Something that no one wants to believe.  A cosmic horror from the lens of college students.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi",
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-30",
+    "popularity": 0.3171
+  },
+  "1389765": {
+    "id": 1389765,
+    "type": "movie",
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "poster_path": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+    "backdrop_path": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 7.3797
+  },
+  "1794619": {
+    "id": 1794619,
+    "type": "movie",
+    "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+    "poster_path": "/6BAqdf1uruwlLPm1uu2xkR608V4.jpg",
+    "backdrop_path": "/6xWSTp1OuxcxLzSEgROg12KkhWG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A record-breaking Christmas snowstorm means one thing to the Belcher kids — a record-breaking Christmas snow fort.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-07",
+    "popularity": 2.232
+  },
+  "1758055": {
+    "id": 1758055,
+    "type": "movie",
+    "title": "Kaohsiung Breakout",
+    "poster_path": "/tOrRqoeBzLp4Iy7ZDgeONb39hnl.jpg",
+    "backdrop_path": "/y46VNAZ8MmtWVfrFNAPeLSMHbjq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Adapted from the infamous Kaohsiung Prison riot in Taiwan, this story follows six inmates who plot a daring jailbreak to protest the injustices of the judicial system.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "TW"
+    ],
+    "production_countries": [
+      "TW"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-04",
+    "popularity": 1.9056
+  },
+  "1476614": {
+    "id": 1476614,
+    "type": "movie",
+    "title": "All of a Sudden",
+    "poster_path": "/lJfuJhVi1V0roJvIcg4LuHoLvXj.jpg",
+    "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+    "vote_average": 7.742,
+    "vote_count": 95,
+    "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP",
+      "FR",
+      "BE",
+      "DE"
+    ],
+    "spoken_languages": [
+      "fr",
+      "ja",
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-06-19",
+    "popularity": 9.2074
+  },
+  "290856": {
+    "id": 290856,
+    "type": "tv",
+    "title": "Marshals",
+    "poster_path": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+    "backdrop_path": "/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+    "vote_average": 7.975,
+    "vote_count": 453,
+    "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-03-01",
+    "popularity": 58.4101
+  },
+  "335787": {
+    "id": 335787,
+    "type": "tv",
+    "title": "Family Full House with Rohit Sharma",
+    "poster_path": "/r2QZyiHYfhylzT5OWatXCu3kigI.jpg",
+    "backdrop_path": "/dUpoXzSJxMtTbMqrYdDxFM3DrUp.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "Family Full House with Rohit Sharma features Indian cricketer Rohit Sharma making his television hosting debut on Sony TV. The family-focused game show brings competing families together for fun, survey-based trivia infused with Rohit's signature laid-back wit and humor.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en",
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Sonyliv Amazon Channel",
+        "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-09-19",
+    "popularity": 4.3735
+  },
+  "335782": {
+    "id": 335782,
+    "type": "tv",
+    "title": "India Ke Top 1%",
+    "poster_path": "/hsqunqD1vYDv1TRPNkIkV68Frc4.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "1-2 ka 4, ya 4-2 ka 1? Hosted by Anil Kapoor, this top-tier quiz show is all about logic and reasoning, where 100 contestants vie to enter the elite 1% club!",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "status": "In Production",
+    "providers": [],
+    "first_air_date": "2026-09-19",
+    "popularity": 1.3964
+  },
+  "1715215": {
+    "id": 1715215,
+    "type": "movie",
+    "title": "Almari",
+    "poster_path": "/8XH2zkj4KcNFmVTi33s6wpyDyBP.jpg",
+    "backdrop_path": "/bErKtAa4UPCSGdmwzacvhGJGHKa.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a family discovers the enchanting powers of their old mysterious cupboard, their lives spiral into a web of desires, drawing both - foes and vices to their doorstep.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-07",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-07",
+    "popularity": 0.9806
+  },
+  "334504": {
+    "id": 334504,
+    "type": "tv",
+    "title": "The Lonely Snow Widow and the Cursed Ring",
+    "poster_path": "/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
+    "backdrop_path": "/fo8rXXfSluWR6vHTslFiT10uSp3.jpg",
+    "vote_average": 7.8,
+    "vote_count": 6,
+    "overview": "Satoru Takahashi, a young man who inherits his late father's apartment complex in a modern world where humans and yokai (supernatural creatures) coexist.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-07",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-10-05",
+    "popularity": 64.2048
   }
 };

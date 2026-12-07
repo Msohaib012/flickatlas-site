@@ -364779,5 +364779,372 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 17:31:07 +0000"
+  },
+  "1kppyxu": {
+    "id": "1kppyxu",
+    "type": "news",
+    "headline": "Eetha Box Office Day 4: Shraddha Kapoor Starrer Holds Steady on Monday, Crosses ₹34 Crore",
+    "dek": "Laxman Utekar's musical drama Eetha maintains a strong momentum at the box office on its first Monday, leading past rival release Maatrubhumi.",
+    "body": [
+      {
+        "h": "Box Office Performance and Day 4 Earnings",
+        "p": [
+          "Laxman Utekar's musical drama Eetha has recorded a steady performance at the domestic box office on its first Monday. According to the trade website Sacnilk, the film brought in ₹6 crore net in India on Monday, pushing its total domestic collections to ₹34.90 crore over four days.",
+          "Although the film experienced a minor drop compared to its weekend figures, maintaining a Monday collection that matches its opening day earnings is viewed as a very positive sign for its theatrical run."
+        ]
+      },
+      {
+        "h": "Opening Weekend Trajectory",
+        "p": [
+          "Eetha initially registered a slow opening when it hit screens on December 4, bringing in ₹6.15 crore on its first day. However, the musical drama steadily picked up momentum over the weekend.",
+          "Collections showed noticeable improvement on Saturday with ₹9.75 crore, followed by a strong Sunday where the film earned ₹13 crore before heading into the weekday test."
+        ]
+      },
+      {
+        "h": "Clash with Maatrubhumi",
+        "p": [
+          "The film arrived in cinemas as part of a box office clash against Apoorva Lakhia's Salman Khan-starrer Maatrubhumi. Despite mixed reviews for Eetha and lukewarm responses for its competitor, Eetha has successfully maintained a lead.",
+          "In comparison, rival film Maatrubhumi collected ₹2.40 crore net in India on Monday, bringing its total to ₹23.90 crore and keeping Eetha ahead in the box office race."
+        ]
+      },
+      {
+        "h": "Comparison with Past Projects",
+        "p": [
+          "While Eetha continues to outperform Maatrubhumi, its box office trajectory has been slower than previous projects by director Laxman Utekar and lead actor Shraddha Kapoor.",
+          "Laxman Utekar's 2025 release Chhaava, starring Vicky Kaushal, became a massive hit with ₹140.50 crore in four days, while Shraddha's horror-comedy Stree 2 brought in ₹191.45 crore during a comparable period."
+        ]
+      },
+      {
+        "h": "Premise and Character Inspiration",
+        "p": [
+          "Directed by Laxman Utekar, Eetha follows the story of a tamasha and lavani artiste. The narrative draws inspiration from the life of legendary performer Vithabai Bhau Mang Narayangaonkar.",
+          "Shraddha Kapoor steps into the role of tamasha and lavani artiste Vithabai Bhau Gaonkar. The film also features performances by Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi."
+        ]
+      },
+      {
+        "h": "Cast Reactions and Production",
+        "p": [
+          "The film is co-produced by Laxman Utekar, Dinesh Vijan, and Karishma Sharma under the banners of Maddock Films and Kathputli Creations. Shraddha Kapoor has expressed immense pride in the project.",
+          "During an Ask Me Anything session with fans, Shraddha called Eetha the best film of her career, noting that actors rarely get a once-in-a-lifetime opportunity like this. She also shared a video thanking the audience for their love."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Laxman Utekar's musical drama Eetha, starring Shraddha Kapoor, crossed ₹34 crore at the box office after holding steady on its first Monday. The film continues to lead over its box office competitor Maatrubhumi while receiving high praise from its lead actor."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released on December 4, 2026",
+      "Eetha collected ₹6 crore net on Monday",
+      "Eetha total domestic net reached ₹34.90 crore in four days",
+      "Eetha opening day collection was ₹6.15 crore",
+      "Eetha Saturday collection was ₹9.75 crore",
+      "Eetha Sunday collection was ₹13 crore",
+      "Maatrubhumi collected ₹2.40 crore net on Monday",
+      "Maatrubhumi total collection reached ₹23.90 crore",
+      "Chhaava collected ₹140.50 crore in four days in 2025",
+      "Stree 2 brought in ₹191.45 crore"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Vicky Kaushal",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Vithabai Bhau Gaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Dinesh Vijan",
+        "Karishma Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Chhaava",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Laxman Utekar Eetha movie",
+      "Eetha day 4 box office",
+      "Maatrubhumi vs Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Eetha_day_4_1796650080546_8RJm_1796650084835_bm7V_e1dca44d-7668-46a2-9eb1-f7092da7e17e_OqwL.jpg",
+        "caption": "Eetha Box Office Day 4: Shraddha Kapoor Starrer Holds Steady on Monday, Crosses ₹34 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:23:36 +0530"
+  },
+  "u7y6eo": {
+    "id": "u7y6eo",
+    "type": "news",
+    "headline": "Miley Cyrus Delivers Emotional Tribute to Late Godmother Dolly Parton at CNN Heroes Event",
+    "dek": "During a television special, the pop star accepted an award on behalf of the legendary country singer, reflecting on their deep bond, philanthropy, and final conversation.",
+    "body": [
+      {
+        "h": "An Emotional Tribute on Television",
+        "p": [
+          "During a recent television broadcast, the entertainment world witnessed a deeply touching moment as a prominent pop artist took the stage to honor her late godmother. The emotional appearance was part of a special program dedicated to recognizing impactful individuals and humanitarian efforts.",
+          "The musician stepped forward to accept a legacy honor on behalf of the legendary country icon, struggling to hold back tears as she addressed the audience and shared memories of their extraordinary relationship."
+        ]
+      },
+      {
+        "h": "Lessons in Philanthropy and Giving Back",
+        "p": [
+          "Reflecting on the core values instilled in her throughout her upbringing and career, the speaker emphasized how deeply the veteran performer cared about creating genuine societal change. She noted that despite achieving global fame, the icon maintained a strong connection to her roots and her home state.",
+          "This dedication to philanthropy became a foundational pillar for the younger star, who integrated those same charitable principles into her own life and daily endeavors, particularly regarding her work supporting youth in need."
+        ]
+      },
+      {
+        "h": "A Cherished Final Conversation",
+        "p": [
+          "During her speech, the artist recounted the last telephone exchange she shared with her beloved mentor before the music legend's passing. She revealed that they discussed various topics, but what brought the elder singer the most joy was hearing about the nonprofit initiatives managed by her goddaughter.",
+          "The organization focuses heavily on assisting unhoused youth and advocating for LGBTQ+ youth, causes that heavily resonated with the country star and served as a proud closing chapter in their ongoing mentorship."
+        ]
+      },
+      {
+        "h": "Remembering a Music Legend's Passing",
+        "p": [
+          "The entertainment community suffered a profound loss earlier in the year when the celebrated singer-songwriter passed away following an undisclosed battle with illness. She was subsequently laid to rest in Nashville just days later, prompting an outpouring of grief from fans and colleagues alike.",
+          "In the wake of the tragedy, the grieving goddaughter shared digital tributes detailing that their final communications touched on subjects like music and metamorphosis, while choosing to keep her most sacred memories private."
+        ]
+      },
+      {
+        "h": "Decades-Long Family Bond",
+        "p": [
+          "The connection between the two artists dates back decades, originating when the younger star's father toured alongside the country icon in the early nineteen-nineties. Recognizing a special kinship, the father asked the legendary performer to take on the role of godmother.",
+          "Although they skipped a formal, large-scale ceremony, the relationship remained remarkably close over the years, with the country star often referring to her goddaughter as if she were her own child."
+        ]
+      },
+      {
+        "h": "Carrying Forward a Legacy",
+        "p": [
+          "As the memorial segment concluded, the speaker reaffirmed her commitment to living a life that would make her mentor proud, vowing to keep her memory alive through acts of kindness and community support. She noted that recognizing the beauty in the world is one of the best ways to process the grief of losing such a monumental figure.",
+          "The tribute stood as a powerful testament to an intergenerational friendship that transcended the music industry, leaving behind a lasting blueprint for empathy, artistic integrity, and charitable devotion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Miley Cyrus honored her late godmother Dolly Parton by accepting the CNN Heroes Legacy Award on her behalf during an all-star tribute special. Cyrus became emotional while recounting their final conversation about her foundation and emphasized Parton's lifelong dedication to giving back and remembering her roots."
+        ]
+      }
+    ],
+    "facts": [
+      "Miley Cyrus is 34 years old.",
+      "Dolly Parton died in August at the age of 80.",
+      "Dolly Parton passed away on Aug. 25 following a secret battle with cancer.",
+      "Dolly Parton was laid to rest in Nashville three days after her death.",
+      "Billy Ray Cyrus asked Parton to be Miley's godmother when they were touring together in 1992."
+    ],
+    "entities": {
+      "people": [
+        "Miley Cyrus",
+        "Dolly Parton",
+        "Billy Ray Cyrus"
+      ],
+      "titles": [
+        "CNN Heroes: An All-Star Tribute",
+        "Jolene",
+        "Hannah Montana",
+        "Dolly Parton's Mountain Magic Christmas",
+        "9 to 5",
+        "Flowers"
+      ]
+    },
+    "keywords": [
+      "Miley Cyrus",
+      "Dolly Parton",
+      "CNN Heroes An All Star Tribute",
+      "Miley Cyrus godmother Dolly Parton"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/miley-cyrus-tearful-dolly-parton-tribute.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Miley Cyrus Delivers Emotional Tribute to Late Godmother Dolly Parton at CNN Heroes Event",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 12:41:44 -0500"
+  },
+  "5n2mo0": {
+    "id": "5n2mo0",
+    "type": "news",
+    "headline": "Documentary Filmmaker Vishal Singh Dies in Custody at Lucknow Jail While Awaiting Trial",
+    "dek": "Thirty-five-year-old activist and filmmaker Vishal Singh passed away in a Uttar Pradesh prison while facing trial under the Unlawful Activities Prevention Act, as legal teams prepared medical bail pleas.",
+    "body": [
+      {
+        "h": "Custody Death of Undertrial Filmmaker",
+        "p": [
+          "Documentary filmmaker and activist Vishal Singh passed away in custody at Lucknow jail on Monday, December 7, 2026. At the time of his passing, the 35-year-old was an undertrial prisoner who had not been convicted of any charges. Hailing from Mathura in Uttar Pradesh, he had been lodged in the facility since June 2025.",
+          "His ongoing detention stemmed from an active investigation handled by the National Investigation Agency. Because the legal proceedings against him were still ongoing when he died, the accusations leveled by the federal agency had never resulted in a formal verdict or conviction in a court of law."
+        ]
+      },
+      {
+        "h": "Nature of the NIA Case and Allegations",
+        "p": [
+          "The National Investigation Agency had booked Vishal Singh under the stringent Unlawful Activities Prevention Act. According to the federal agency's filings, his detention was linked to an alleged conspiracy aimed at reviving the Northern Region Bureau of the banned CPI (Maoist) organization.",
+          "Investigators specifically alleged that the documentary filmmaker had helped deliver a drone to leaders of the banned outfit based in Bihar. Additional allegations claimed that he provided technical training to various cadres and attended meetings alongside members belonging to the organization's central committee."
+        ]
+      },
+      {
+        "h": "Severe Kidney Ailment and Medical Background",
+        "p": [
+          "During his prolonged incarceration, Vishal Singh suffered from severe kidney failure that necessitated regular dialysis treatments. Reports indicate that his overall health condition steadily worsened while he remained behind bars awaiting trial.",
+          "Legal representatives had previously sought relief through the judicial system. A Sessions Court had rejected a formal bail application, which included medical grounds, in the month of November preceding his death."
+        ]
+      },
+      {
+        "h": "Condemnation from Civil Rights Organizations",
+        "p": [
+          "The death of the filmmaker drew sharp and immediate criticism from various civil liberties collectives. A joint front of democratic rights organizations known as the Campaign Against State Repression strongly condemned the incident.",
+          "The rights group labeled the death as institutional murder, directly attributing it to custodial medical neglect and judicial indifference. They alleged that prison authorities denied him timely and adequate treatment despite his worsening symptoms."
+        ]
+      },
+      {
+        "h": "Professional Background as a Documentarian",
+        "p": [
+          "Before his arrest and detention, Vishal Singh was recognized within documentary filmmaking circles for his creative output. He was noted for focusing his camera on the lives and daily struggles of marginalized communities, migrant workers, and working-class people.",
+          "His sudden demise in judicial custody brought together serious concerns from various spheres, including the film industry, civil liberties advocates, and the legal community regarding the handling of sick prisoners."
+        ]
+      },
+      {
+        "h": "Institutional Response and Scrutiny",
+        "p": [
+          "At the time of initial reporting, Lucknow jail authorities had not issued any public statements regarding the circumstances surrounding the death. Questions regarding prison medical protocols and pre-trial detention conditions remained unaddressed by officials.",
+          "Legal experts note that official medical records, prison logs, and post-mortem findings generally form the backbone of establishing the factual sequence of events in any formal inquiry into custodial deaths."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Documentary filmmaker and activist Vishal Singh died at the age of 35 while held as an undertrial in Lucknow jail on December 7, 2026. Facing unproven NIA charges under the UAPA, his deteriorating health due to kidney failure sparked strong allegations of medical neglect from rights groups."
+        ]
+      }
+    ],
+    "facts": [
+      "Vishal Singh died on Monday, December 7, 2026",
+      "He was 35 years old",
+      "He was from Mathura in Uttar Pradesh",
+      "He had been lodged in Lucknow jail since June 2025",
+      "He was an undertrial booked under the Unlawful Activities Prevention Act",
+      "He suffered from kidney failure and required regular dialysis",
+      "A Sessions Court rejected his bail plea in November"
+    ],
+    "entities": {
+      "people": [
+        "Vishal Singh"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Vishal Singh",
+      "Vishal Singh death",
+      "NIA accused filmmaker Vishal Singh",
+      "Vishal Singh Lucknow jail"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/vishalsinghdeathd1-50531796664733.jpg",
+        "caption": "Documentary Filmmaker Vishal Singh Dies in Custody at Lucknow Jail While Awaiting Trial",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:04:31 +0530"
+  },
+  "lmhw07": {
+    "id": "lmhw07",
+    "type": "news",
+    "headline": "Should You Take the Steroids in GTA 6 Making Gainz?",
+    "dek": "A choice during the training montage in Grand Theft Auto 6 lets players decide whether Lucia should take Nate's steroids, but how much does it actually matter?",
+    "body": [
+      {
+        "h": "The Making Gainz Dilemma",
+        "p": [
+          "During a specific point in Grand Theft Auto 6, players must make a quick decision regarding Nate's offer of steroids. This takes place during the Making Gainz training montage, an integral sequence where Lucia works to get into peak physical shape in order to infiltrate Kordell's criminal organization ahead of their upcoming major heist.",
+          "This split-second choice is presented abruptly during the montage, forcing players to decide on the spot whether they will accept or decline the performance-enhancing substances. While it feels like a heavy decision for character development, it ultimately serves as a minor fork in the road with very specific mechanical outcomes."
+        ]
+      },
+      {
+        "h": "Accepting the Steroids",
+        "p": [
+          "If the player chooses to accept the steroids, a short animation plays showing Lucia injecting the syringe directly into her thigh. Following this action, the subsequent quick-time events throughout the remainder of the training montage become slightly more forgiving.",
+          "Players will notice that these interactive button-mashing prompts require marginally less intense tapping to succeed. Additionally, a purely visual side effect of accepting the drugs is that Lucia's in-game muscle textures appear a tiny bit more veiny and defined as the montage progresses."
+        ]
+      },
+      {
+        "h": "Declining the Steroids",
+        "p": [
+          "Choosing to turn down the steroids results in Lucia walking away from the offer entirely. Without the chemical assistance, the remaining quick-time events in the training montage retain their original difficulty level, requiring significantly more button mashing and effort from the player to complete successfully.",
+          "Despite the extra effort required on the controller, the overall narrative outcome of the training montage remains completely identical. Refusing the offer does not negatively impact Lucia's undercover mission, nor does it affect her ongoing romantic storyline with Jason."
+        ]
+      },
+      {
+        "h": "Long-Term Consequences and Rewards",
+        "p": [
+          "A major consideration for players is whether this choice impacts the final physical stats of the characters. Fortunately, accepting the steroids grants no permanent benefits, and declining them carries no lasting penalties for the rest of the campaign.",
+          "At the conclusion of the training sequence, Lucia reaches Strength Level 5. This unlocks the Max Enhanced status for her muscles and awards her the Bodybuilder body shape, provided she already entered the mission with the Shredded body type at Strength Level 4 with maximum muscles and low body fat. Notably, Jason's maximum strength level appears capped at Level 4 and does not benefit from this progression."
+        ]
+      },
+      {
+        "h": "The Shaving Decision and Other Choices",
+        "p": [
+          "The steroid dilemma is not the only minor decision players encounter during this specific narrative phase. Shortly after the fitness sequence, another timed prompt arises involving Nate asking Lucia to shave his back with a razor.",
+          "Players can either agree to help with the grooming task or decline in disgust. Agreeing triggers a brief shaving quick-time event, while declining swaps it out for a scene of Lucia doing curls and running on the beach with Nate, further demonstrating how low the stakes are for these optional interactions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Players facing the choice of taking Nate's steroids during the Making Gainz mission in Grand Theft Auto 6 will find that accepting them merely eases quick-time events and adds minor visual details without long-term consequences. Both acceptance and rejection lead to the same ultimate outcome for Lucia's undercover mission and her stats."
+        ]
+      }
+    ],
+    "facts": [
+      "The decision happens during the Making Gainz training montage in Grand Theft Auto 6.",
+      "Lucia is trying to infiltrate Kordell's gang.",
+      "Accepting the steroids makes quick-time events slightly easier and gives Lucia veiny muscles.",
+      "Declining the steroids leaves the quick-time events unchanged and requires more button mashing.",
+      "At the end of the montage, Lucia can reach Strength Level 5 and unlock the Bodybuilder Body Shape.",
+      "Jason does not get access to Strength Level 5 and stays capped at Level 4.",
+      "Another minor choice in the montage involves deciding whether to shave Nate's back."
+    ],
+    "entities": {
+      "people": [
+        "Nate",
+        "Lucia",
+        "Kordell",
+        "Jason"
+      ],
+      "titles": [
+        "Grand Theft Auto 6"
+      ]
+    },
+    "keywords": [
+      "GTA 6 Making Gainz",
+      "GTA 6 steroids choice",
+      "Grand Theft Auto 6 Lucia strength",
+      "GTA 6 Nate training montage"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/aSKmU7AtV3LVeTsFKXYf7Q-1920-80.jpg",
+        "caption": "Should You Take the Steroids in GTA 6 Making Gainz?",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:40:28 +0000"
   }
 };

@@ -32,6 +32,98 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 19:53:29 +0200"
   },
+  "u7y6eo": {
+    "id": "u7y6eo",
+    "type": "news",
+    "headline": "Miley Cyrus Delivers Emotional Tribute to Late Godmother Dolly Parton at CNN Heroes Event",
+    "dek": "During a television special, the pop star accepted an award on behalf of the legendary country singer, reflecting on their deep bond, philanthropy, and final conversation.",
+    "entities": {
+      "people": [
+        "Miley Cyrus",
+        "Dolly Parton",
+        "Billy Ray Cyrus"
+      ],
+      "titles": [
+        "CNN Heroes: An All-Star Tribute",
+        "Jolene",
+        "Hannah Montana",
+        "Dolly Parton's Mountain Magic Christmas",
+        "9 to 5",
+        "Flowers"
+      ]
+    },
+    "keywords": [
+      "Miley Cyrus",
+      "Dolly Parton",
+      "CNN Heroes An All Star Tribute",
+      "Miley Cyrus godmother Dolly Parton"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/miley-cyrus-tearful-dolly-parton-tribute.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Miley Cyrus Delivers Emotional Tribute to Late Godmother Dolly Parton at CNN Heroes Event",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 12:41:44 -0500"
+  },
+  "lmhw07": {
+    "id": "lmhw07",
+    "type": "news",
+    "headline": "Should You Take the Steroids in GTA 6 Making Gainz?",
+    "dek": "A choice during the training montage in Grand Theft Auto 6 lets players decide whether Lucia should take Nate's steroids, but how much does it actually matter?",
+    "entities": {
+      "people": [
+        "Nate",
+        "Lucia",
+        "Kordell",
+        "Jason"
+      ],
+      "titles": [
+        "Grand Theft Auto 6"
+      ]
+    },
+    "keywords": [
+      "GTA 6 Making Gainz",
+      "GTA 6 steroids choice",
+      "Grand Theft Auto 6 Lucia strength",
+      "GTA 6 Nate training montage"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/aSKmU7AtV3LVeTsFKXYf7Q-1920-80.jpg",
+        "caption": "Should You Take the Steroids in GTA 6 Making Gainz?",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:40:28 +0000"
+  },
+  "5n2mo0": {
+    "id": "5n2mo0",
+    "type": "news",
+    "headline": "Documentary Filmmaker Vishal Singh Dies in Custody at Lucknow Jail While Awaiting Trial",
+    "dek": "Thirty-five-year-old activist and filmmaker Vishal Singh passed away in a Uttar Pradesh prison while facing trial under the Unlawful Activities Prevention Act, as legal teams prepared medical bail pleas.",
+    "entities": {
+      "people": [
+        "Vishal Singh"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Vishal Singh",
+      "Vishal Singh death",
+      "NIA accused filmmaker Vishal Singh",
+      "Vishal Singh Lucknow jail"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/vishalsinghdeathd1-50531796664733.jpg",
+        "caption": "Documentary Filmmaker Vishal Singh Dies in Custody at Lucknow Jail While Awaiting Trial",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:04:31 +0530"
+  },
   "ivf7n5": {
     "id": "ivf7n5",
     "type": "news",
@@ -233,6 +325,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T17:00:04Z"
+  },
+  "1kppyxu": {
+    "id": "1kppyxu",
+    "type": "news",
+    "headline": "Eetha Box Office Day 4: Shraddha Kapoor Starrer Holds Steady on Monday, Crosses ₹34 Crore",
+    "dek": "Laxman Utekar's musical drama Eetha maintains a strong momentum at the box office on its first Monday, leading past rival release Maatrubhumi.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Vicky Kaushal",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Vithabai Bhau Gaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Dinesh Vijan",
+        "Karishma Sharma"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Chhaava",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Laxman Utekar Eetha movie",
+      "Eetha day 4 box office",
+      "Maatrubhumi vs Eetha"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Eetha_day_4_1796650080546_8RJm_1796650084835_bm7V_e1dca44d-7668-46a2-9eb1-f7092da7e17e_OqwL.jpg",
+        "caption": "Eetha Box Office Day 4: Shraddha Kapoor Starrer Holds Steady on Monday, Crosses ₹34 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:23:36 +0530"
   },
   "j95xiy": {
     "id": "j95xiy",
@@ -4631,212 +4768,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T17:40:07+05:30"
-  },
-  "1dmkmvy": {
-    "id": "1dmkmvy",
-    "type": "news",
-    "headline": "Why NBC's Six-Season Fantasy Series Grimm Remains a Rewatchable Gem",
-    "dek": "An exploration of how the dark fairy-tale procedural Grimm maintained its quality across six seasons, avoiding the pitfalls of other major fantasy shows.",
-    "entities": {
-      "people": [
-        "Aya Tsintziras",
-        "David Giuntoli",
-        "Russell Hornsby",
-        "Bitsie Tulloch",
-        "Claire Coffee",
-        "Danny Mora",
-        "Bree Turner",
-        "Silas Weir Mitchell",
-        "Norberto Barba",
-        "Terrence O'Hara",
-        "Aaron Lipstadt",
-        "Eric Laneuville",
-        "Peter Werner",
-        "David Solomon",
-        "John Behring",
-        "Steven DePaul",
-        "Darnell Martin",
-        "Karen Gaviola",
-        "Omar Madha",
-        "Rob Bailey",
-        "Clark Mathis",
-        "David Straiton",
-        "Holly Dale",
-        "Tawnia McKiernan",
-        "Carlos Ávila",
-        "David Greenwalt",
-        "Hanelle M. Culpepper",
-        "John Gray",
-        "Lee Rose",
-        "Michael W. Watkins",
-        "Paul A. Kaufman",
-        "Allan Kroeker",
-        "Dan E. Fesman",
-        "Brenna Kouf",
-        "Richard Hatem",
-        "Jeff Miller",
-        "Naren Shankar",
-        "Sarah Goldfinger",
-        "Kyle McVey",
-        "Akela Cooper",
-        "Thania St. John",
-        "Catherine Butterfield",
-        "Jose Molina",
-        "Martin Weiss",
-        "Mary Page Keller",
-        "William Bigelow",
-        "Marc Gaffen",
-        "Todd Milliner",
-        "David Simkins",
-        "Nevin Densham",
-        "Jim Kouf",
-        "Stephen Carpenter"
-      ],
-      "titles": [
-        "Grimm",
-        "Goosebumps",
-        "Are You Afraid of the Dark?",
-        "Dawson's Creek",
-        "My So-Called Life",
-        "Game of Thrones",
-        "The Witcher",
-        "The Wheel of Time"
-      ]
-    },
-    "keywords": [
-      "Grimm NBC fantasy series",
-      "David Giuntoli Grimm show",
-      "Grimm IMDb episode ratings",
-      "Nick Burkhardt Wesen creatures"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/grimm.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why NBC's Six-Season Fantasy Series Grimm Remains a Rewatchable Gem",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 12:00:17 GMT"
-  },
-  "qzy0ep": {
-    "id": "qzy0ep",
-    "type": "news",
-    "headline": "Road House 2 Release Date Confirmed by Amazon MGM as Jake Gyllenhaal Returns",
-    "dek": "Amazon MGM has officially set a premiere date for the upcoming action sequel starring Jake Gyllenhaal, which is scheduled to land on Prime Video.",
-    "entities": {
-      "people": [
-        "Jake Gyllenhaal",
-        "Patrick Swayze",
-        "Dave Bautista",
-        "Leila George",
-        "Peter Sarsgaard",
-        "Rob Delaney",
-        "Ilya Naishuller",
-        "Doug Liman",
-        "Guy Ritchie"
-      ],
-      "titles": [
-        "Road House 2",
-        "Road House",
-        "Nobody"
-      ]
-    },
-    "keywords": [
-      "Road House 2 release date",
-      "Jake Gyllenhaal Road House 2",
-      "Prime Video Road House sequel",
-      "Dave Bautista Road House 2"
-    ],
-    "images": [
-      {
-        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2024/01/Roadhouse-1cdd8f2.jpg?resize=1200%2C630",
-        "caption": "Road House 2 Release Date Confirmed by Amazon MGM as Jake Gyllenhaal Returns",
-        "source": "Radio Times"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 11:59:00 GMT"
-  },
-  "12slgoy": {
-    "id": "12slgoy",
-    "type": "news",
-    "headline": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
-    "dek": "Filmmaker Karan Johar took charge of weekend hosting duties on Bigg Boss Season 20 to announce the latest eliminations while Salman Khan stayed busy with film promotions.",
-    "entities": {
-      "people": [
-        "Karan Johar",
-        "Salman Khan",
-        "Mahhi Vinod Vij",
-        "Uditi Singh",
-        "Kushal Tanwar",
-        "Kanika Mann",
-        "Aamrapali Dubey",
-        "Yung DSA",
-        "Arishfa Khan",
-        "ScoutOP",
-        "Qazi Touqeer"
-      ],
-      "titles": [
-        "Bigg Boss",
-        "Maatrubhumi",
-        "Laagi Tujhse Lagan",
-        "C.I.D.",
-        "Aparichithan",
-        "Dushmani",
-        "Kabhi Khushi Kabhie Gham"
-      ]
-    },
-    "keywords": [
-      "Bigg Boss Season 20",
-      "Karan Johar Bigg Boss",
-      "Mahhi Vinod Vij eviction",
-      "Maatrubhumi Salman Khan"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/karan1796558192.jpg",
-        "caption": "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-06T17:28:18+05:30"
-  },
-  "62tnf6": {
-    "id": "62tnf6",
-    "type": "news",
-    "headline": "Jensen Ackles and Aya Cash Return for The Boys Prequel Series Vought Rising",
-    "dek": "Prime Video drops the first trailer and posters for the 1950s-set prequel series Vought Rising, starring returning franchise actors Jensen Ackles and Aya Cash.",
-    "entities": {
-      "people": [
-        "Jensen Ackles",
-        "Aya Cash",
-        "Mason Dye",
-        "Will Hochman",
-        "KiKi Layne",
-        "Jorden Myrie",
-        "Nicolo Pasetti",
-        "Elizabeth Posey",
-        "Brian J. Smith",
-        "Ricky Staffieri"
-      ],
-      "titles": [
-        "The Boys",
-        "Vought Rising"
-      ]
-    },
-    "keywords": [
-      "Vought Rising trailer",
-      "Jensen Ackles Vought Rising",
-      "Aya Cash The Boys prequel",
-      "Vought Rising release date"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/vought-rising-1.jpg",
-        "caption": "Jensen Ackles and Aya Cash Return for The Boys Prequel Series Vought Rising",
-        "source": "Flickering Myth"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 11:42:52 +0000"
   },
   "1yobmv": {
     "id": "1yobmv",
