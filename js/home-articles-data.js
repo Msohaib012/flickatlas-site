@@ -5456,38 +5456,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-03T09:52:18Z"
   },
-  "lqcu32": {
-    "id": "lqcu32",
-    "type": "news",
-    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
-    "entities": {
-      "people": [
-        "Kim Kardashian",
-        "Princess Diana",
-        "King Charles",
-        "Queen Camilla",
-        "Christina Stambolian"
-      ],
-      "titles": [
-        "The Good Buy"
-      ]
-    },
-    "keywords": [
-      "Kim Kardashian Princess Diana revenge dress",
-      "Princess Diana revenge dress auction",
-      "Kim Kardashian Sotheby auction",
-      "Christina Stambolian dress"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
-        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
-  },
   "1x9i1yc": {
     "id": "1x9i1yc",
     "type": "news",
