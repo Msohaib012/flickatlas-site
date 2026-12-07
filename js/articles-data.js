@@ -357447,5 +357447,451 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 20:02:00 +0000"
+  },
+  "8e5avk": {
+    "id": "8e5avk",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 3: Salman Khan Starrer Crosses Rs 20 Crore in India",
+    "dek": "Salman Khan's war drama Maatrubhumi: May War Rest in Peace has crossed the Rs 20 crore net mark in India on its third day in theatres, maintaining steady momentum despite trailing Shraddha Kapoor's Eetha at the box office.",
+    "body": [
+      {
+        "h": "Box Office Momentum Continues on Day Three",
+        "p": [
+          "Salman Khan's latest cinematic outing, the war drama Maatrubhumi: May War Rest in Peace, has continued to draw audiences to theatres across domestic and international territories. Following its opening weekend release, the film successfully crossed an important financial milestone on its third day by pushing past the Rs 20 crore net mark in the Indian market alone.",
+          "The project has managed to secure steady footfalls despite competing against major theatrical releases during the same festive window. Industry trackers note that while the film maintains a strong and consistent screen count, it continues to experience a fierce head-to-head box office battle with rival titles."
+        ]
+      },
+      {
+        "h": "Breakdown of Domestic and Overseas Earnings",
+        "p": [
+          "According to data from Sacnilk, Maatrubhumi added Rs 7.75 crore to its domestic net collections on its third day of release, playing across a total of 9,094 shows nationwide. This latest single-day addition brings the film's cumulative net collection in India to Rs 21.50 crore, while pushing its total domestic gross to Rs 25.55 crore.",
+          "International territories have also contributed significantly to the overall earnings of the Salman Khan starrer. Overseas markets generated an additional Rs 2.50 crore on the third day, bringing the film's total overseas gross to Rs 9.25 crore and elevating its worldwide gross to a notable Rs 34.80 crore."
+        ]
+      },
+      {
+        "h": "Head-to-Head Clash with Shraddha Kapoor's Eetha",
+        "p": [
+          "The theatrical marketplace features a prominent clash between Maatrubhumi and Shraddha Kapoor's competing movie Eetha. Throughout the opening weekend, Eetha has maintained the stronger position in terms of overall box office numbers and total earnings within the domestic circuit.",
+          "On its third day in cinemas, Eetha brought in a higher domestic net figure of Rs 13 crore from 8,653 shows across India. This pushed its cumulative Indian net collection to Rs 28.90 crore and its total domestic gross to Rs 34.55 crore."
+        ]
+      },
+      {
+        "h": "Global Standings and Overseas Performance",
+        "p": [
+          "When examining worldwide metrics, Eetha continues to hold the lead globally due to its heavier domestic turnout. Eetha added Rs 2 crore from overseas markets on Day 3, bringing its total international gross to Rs 5.35 crore and its worldwide gross to a leading Rs 39.90 crore.",
+          "Despite trailing in overall worldwide collections, Maatrubhumi managed to outperform its rival specifically in overseas territories on the third day. The Salman Khan vehicle's Rs 2.50 crore international intake surpassed the overseas daily earnings recorded by Eetha."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Foundation of Maatrubhumi",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi: May War Rest in Peace moves away from typical bombastic battle sequences to focus heavily on the human consequences of armed conflict. The storyline draws loose inspiration from the real-life 2020 Galwan Valley clash along the Line of Actual Control.",
+          "Salman Khan essays the role of Colonel Sandeep, an army officer carrying the emotional weight of past battles who firmly believes that armed hostilities should remain an absolute last resort. The narrative also delves into his personal life, highlighting his relationships with his wife, played by Chitrangda Singh, and their twin sons."
+        ]
+      },
+      {
+        "h": "Themes of Duty, Sacrifice, and Peace",
+        "p": [
+          "The core messaging of the drama centres around the heavy personal toll exacted on soldiers and their families. By examining the domestic reality behind military service, the film sheds light on the quiet sacrifices made far away from the frontline.",
+          "Through Colonel Sandeep's perspective, the production delivers an underlying plea for peace and restraint. This character-driven approach sets the war drama apart from traditional action spectacles by prioritizing emotional resonance and anti-war sentiment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi: May War Rest in Peace crossed the Rs 20 crore net mark in India on its third day, accumulating a worldwide gross of Rs 34.80 crore. Although it trails Shraddha Kapoor's Eetha globally, the Apoorva Lakhia-directed film outperformed its competitor in overseas collections on Day 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi added Rs 7.75 crore to its India net tally on Day 3 from 9,094 shows.",
+      "The film's cumulative India net collection reached Rs 21.50 crore.",
+      "Domestic gross for Maatrubhumi stands at Rs 25.55 crore.",
+      "Overseas markets brought in Rs 2.50 crore on the third day, lifting its total overseas gross to Rs 9.25 crore.",
+      "Combined worldwide gross for Maatrubhumi stands at Rs 34.80 crore.",
+      "Eetha brought in Rs 13 crore net in India on Day 3 from 8,653 shows.",
+      "Eetha's overall India net collection reached Rs 28.90 crore.",
+      "Eetha's India gross is Rs 34.55 crore.",
+      "Eetha's overseas gross reached Rs 5.35 crore and its worldwide gross reached Rs 39.90 crore."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangda Singh"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi day 3 collection",
+      "Maatrubhumi vs Eetha box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136511673,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Maatrubhumi Box Office Collection Day 3: Salman Khan Starrer Crosses Rs 20 Crore in India",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T06:09:07+05:30"
+  },
+  "1qqicr": {
+    "id": "1qqicr",
+    "type": "news",
+    "headline": "Possible Love Dominates the 2026 Los Angeles Film Critics Association Awards",
+    "dek": "Lee Chang-dong's Possible Love takes top honors including Best Picture and Best Actress at the 52nd LAFCA awards, while other contenders like All of a Sudden and You Can See Everything also score major wins.",
+    "body": [
+      {
+        "h": "Possible Love Leads the Winners Circle",
+        "p": [
+          "Lee Chang-dong's feature Possible Love emerged as the dominant force at the 52nd annual Los Angeles Film Critics Association awards. The acclaimed drama secured the organization's highest prize for Best Picture, alongside recognizing Lee Chang-dong and Oh Jung-mi for Best Screenplay.",
+          "In addition to these major accolades, the film triumphed in the acting categories. Jeon Do-yeon delivered a standout performance that earned her the prize for Best Lead Performance, cementing the project's sweeping success across the board."
+        ]
+      },
+      {
+        "h": "Directing and Acting Honors Highlight Diverse Talents",
+        "p": [
+          "The LAFCA organization utilizes non-gendered acting categories where two victors are routinely honored. Alongside Jeon Do-yeon, Andrew Scott claimed a lead performance award for his work in Elsinore.",
+          "For the directorial race, Ryusuke Hamaguchi captured Best Director for All of a Sudden, while Lee Chang-dong finished as the runner-up. In the supporting performance categories, Tao Okamoto won for All of a Sudden and Sophie Okonedo secured a win for Mouse."
+        ]
+      },
+      {
+        "h": "Historical Momentum for Sophie Okonedo",
+        "p": [
+          "Sophie Okonedo's recent victory adds a remarkable statistical milestone to her awards season journey. Having secured a win from New York critics the prior week, she enters rare territory among supporting actresses.",
+          "Historical data shows that every performer who previously achieved this specific dual-win combination went on to secure an Oscar nomination, with a vast majority ultimately winning the Academy Award. These accolades significantly elevate her visibility amid a competitive season."
+        ]
+      },
+      {
+        "h": "Runners-Up and Documentary Success",
+        "p": [
+          "Another strong contender during the voting was You Can See Everything, which finished as the runner-up for Best Picture. The project also picked up recognition for Best Supporting Actress through Amanda Seyfried and Best Editing for Adam Locke-Norton.",
+          "Despite missing out on the top film prize, You Can See Everything was officially designated as the Best Documentary/Non-fiction Film by the association."
+        ]
+      },
+      {
+        "h": "Expanding Categories and International Cinema",
+        "p": [
+          "The organization introduced a brand new category this year recognizing achievements in costume design. Shirley Kurata took home the inaugural award for her creative work on Boots Riley's I Love Boosters.",
+          "Meanwhile, La Gradiva was selected as the Best Film Not in the English Language. Due to a specific organizational rule, non-English contenders cannot simultaneously capture both that distinction and Best Picture."
+        ]
+      },
+      {
+        "h": "Special Citations and Community Support",
+        "p": [
+          "Special Legacy of Cinema awards were distributed to honor notable preservation and critical contributions. Film critic Mark Kermode, along with Spencer Collantes and Christian Parkes of Clockwork, were recognized for restoring Ken Russell's The Devils.",
+          "Archivist and historian George Feltenstein received a citation for decades of essential movie restorations. Additionally, the association announced the funding of student scholarships for aspiring critics supported by Rotten Tomatoes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lee Chang-dong's Possible Love dominated the 52nd Los Angeles Film Critics Association awards by winning Best Picture, Best Actress for Jeon Do-yeon, and Best Screenplay. The ceremony also highlighted achievements from other acclaimed projects like All of a Sudden, You Can See Everything, and various restoration and scholarship initiatives."
+        ]
+      }
+    ],
+    "facts": [
+      "Possible Love won Best Picture at the 2026 LAFCA awards.",
+      "Jeon Do-yeon won Best Actress for Possible Love.",
+      "Sophie Okonedo is the 16th supporting actress to win both LAFCA and New York critics awards for the same film in the same year.",
+      "LAFCA awards two $3,000 scholarships to students at Los Angeles-area community colleges.",
+      "The 52nd LAFCA awards dinner is scheduled for January 9, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Jeon Do-yeon",
+        "Lee Chang-dong",
+        "Ryusuke Hamaguchi",
+        "Amanda Seyfried",
+        "Andrew Scott",
+        "Virginie Efira",
+        "Julianne Moore",
+        "Tao Okamoto",
+        "Sophie Okonedo",
+        "Samantha Morton",
+        "Oh Jung-mi",
+        "Łukasz Żal",
+        "Gris Jordana",
+        "Danny Vermette",
+        "Dennis Gassner",
+        "Richard Johnson",
+        "Shirley Kurata",
+        "Boots Riley",
+        "Deborah Cook",
+        "Anne de Mare",
+        "Lynn True",
+        "Adam Locke-Norton",
+        "Michael Abels",
+        "Emily Bear",
+        "Lukas Frank",
+        "Michael Giacchino",
+        "James Newton Howard",
+        "Henry Jackman",
+        "Nami Melumad",
+        "Brandon Roberts",
+        "Alan Silvestri",
+        "Damon Albarn",
+        "Beth de Araújo",
+        "Mark Kermode",
+        "Spencer Collantes",
+        "Christian Parkes",
+        "Ken Russell",
+        "George Feltenstein",
+        "Alexandre Koberidze",
+        "Erik Anderson"
+      ],
+      "titles": [
+        "Possible Love",
+        "All of a Sudden",
+        "Drive My Car",
+        "One Battle After Another",
+        "You Can See Everything",
+        "Elsinore",
+        "The Debut",
+        "Mouse",
+        "The Odyssey",
+        "I Love Boosters",
+        "Everything Everywhere All At Once",
+        "La Gradiva",
+        "The Devils",
+        "Letty Lynton",
+        "Fatherland",
+        "La Bola Negra",
+        "Backrooms",
+        "Digger",
+        "Wildwood",
+        "Once Upon a Time in Harlem",
+        "Behemoth!",
+        "Artificial",
+        "Iron Boy",
+        "Josephine",
+        "Dry Leaf",
+        "I See Buildings Fall Like Lightning",
+        "Real Women Have Curves",
+        "Swoon",
+        "Better Tomorrow",
+        "Y tu mama tambien"
+      ]
+    },
+    "keywords": [
+      "Possible Love film",
+      "Jeon Do-yeon Possible Love",
+      "LAFCA awards winners",
+      "Sophie Okonedo Mouse"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/possible-Love_Still_R27_AAA05264_RT1.jpg?fit=2920%2C2000&#038;ssl=1",
+        "caption": "Possible Love Dominates the 2026 Los Angeles Film Critics Association Awards",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 00:07:04 +0000"
+  },
+  "nle4y1": {
+    "id": "nle4y1",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office Collection Day 17: Dulquer Salmaan Starrer Crosses Major Milestones",
+    "dek": "Dulquer Salmaan, Satvika Veeravalli, and Shruthi Haasan's multi-lingual feature 'Aakasamlo Oka Tara' witnesses a strong jump on its third Sunday, crossing the Rs 75 crore worldwide gross mark and recovering its production budget.",
+    "body": [
+      {
+        "h": "Sunday Growth Boosts Theatrical Run",
+        "p": [
+          "The theatrical journey of 'Aakasamlo Oka Tara' received a welcome surge as it completed its third weekend on the big screen. Following a quieter Saturday at the ticket counters, the multi-starer witnessed a pronounced upswing in audience turnout across domestic territories on Sunday.",
+          "This notable weekend momentum kept the feature firmly anchored in cinemas, pushing its cumulative metrics closer to the highly anticipated Rs 100 crore worldwide milestone as it moves deeper into its theatrical schedule."
+        ]
+      },
+      {
+        "h": "Day 17 Box Office Figures",
+        "p": [
+          "On its seventeenth day in theatres, corresponding to Sunday, December 6, the movie generated Rs 1.12 crore in net collections within the domestic market. This figure represented a solid 21.7 percent growth compared to the previous day's earnings of Rs 92 lakh.",
+          "The theatrical run on Sunday was sustained across 669 separate screenings nationwide, maintaining an average yield of approximately Rs 16,741 for each individual show."
+        ]
+      },
+      {
+        "h": "Global Gross and Budget Recovery",
+        "p": [
+          "Industry tracking indicates that the Dulquer Salmaan vehicle has successfully cleared its initial financial hurdle. Built on a reported production budget of Rs 60 crore, which incorporates promotional expenditures, the film has now eclipsed this investment through its worldwide earnings.",
+          "The cumulative worldwide gross has touched the Rs 75 crore mark. This total comprises a domestic net collection of Rs 47.60 crore, an India gross of Rs 55.25 crore, and an additional contribution of Rs 19.75 crore stemming from overseas international territories."
+        ]
+      },
+      {
+        "h": "Domestic Market Contribution and Language Breakdown",
+        "p": [
+          "The domestic arena forms the bedrock of the film's commercial footprint, accounting for roughly 72.8 percent of its overall worldwide gross, while international markets contribute the remaining 27.2 percent. The feature's multi-language strategy has played a central role in sustaining its business across different regions.",
+          "The Telugu version remains the primary revenue driver, bringing in Rs 33.12 crore net and making up 69.6 percent of the total domestic earnings. The Malayalam language version secured the second position with Rs 9.03 crore, representing 19 percent, while the Tamil release added Rs 5.45 crore, accounting for 11.4 percent of the domestic net."
+        ]
+      },
+      {
+        "h": "Weekly Progression and Screening Milestones",
+        "p": [
+          "Looking back at its box office trajectory, the feature opened its first week with a strong Rs 25.05 crore in domestic net collections. Although the second week experienced a 21.2 percent decline, bringing in an additional Rs 19.73 crore, the movie maintained steady momentum.",
+          "During the first three days of its third week, the film accumulated a further Rs 2.82 crore net. Across its entire theatrical tenure up to this point, the production has logged a total of 33,937 screenings."
+        ]
+      },
+      {
+        "h": "Theatre Occupancy Rates",
+        "p": [
+          "Audience engagement remained healthy during Sunday screenings, particularly for the Telugu language version, which recorded an overall theatre occupancy rate of 38.77 percent.",
+          "An analysis of the daily show timings shows that afternoon screenings attracted the highest crowd density with 45.38 percent occupancy. Night shows followed at 31.15 percent, evening screenings at 27.15 percent, and morning slots recorded 21.69 percent."
+        ]
+      },
+      {
+        "h": "Cast and Future Projections",
+        "p": [
+          "Directed toward a multi-cultural audience, 'Aakasamlo Oka Tara' features Dulquer Salmaan anchoring the narrative alongside Satvika Veeravalli, Shruthi Haasan, and Ruhani Sharma in prominent roles.",
+          "With its domestic gross crossing the Rs 55 crore threshold and worldwide collections safely past the Rs 60 crore budget benchmark, the title enters its upcoming weeks with positive momentum and sights set on the next major financial milestone."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's 'Aakasamlo Oka Tara' saw a 21.7 percent domestic growth on its seventeenth day, collecting Rs 1.12 crore net on Sunday, December 6.",
+          "The film's worldwide gross has reached Rs 75 crore, successfully recovering its reported Rs 60 crore production budget while maintaining strong regional contributions across Telugu, Malayalam, and Tamil versions."
+        ]
+      }
+    ],
+    "facts": [
+      "Dulquer Salmaan's 'Aakasamlo Oka Tara' collected Rs 1.12 cr net in India on Day 17 (Sunday, December 6).",
+      "Sunday's collection marked a 21.7% increase over the previous day's collection of Rs 92 lakh.",
+      "The film was screened across 669 shows on Sunday.",
+      "Worldwide collection reached Rs 75 cr.",
+      "Domestic net collection stands at Rs 47.60 cr.",
+      "India gross stands at Rs 55.25 cr.",
+      "Overseas markets contributed Rs 19.75 cr.",
+      "Production budget including promotional expenses was Rs 60 cr.",
+      "First week India net collections were Rs 25.05 cr.",
+      "Second week collections contributed Rs 19.73 cr, a 21.2% decline.",
+      "First three days of the third week added Rs 2.82 cr net.",
+      "Total shows recorded across the run is 33,937.",
+      "Telugu version generated Rs 33.12 cr net (69.6% of India net).",
+      "Malayalam version contributed Rs 9.03 cr (19% of earnings).",
+      "Tamil version contributed Rs 5.45 cr (11.4% of earnings).",
+      "Telugu release overall theatre occupancy on Sunday was 38.77%.",
+      "Afternoon screenings registered the highest occupancy at 45.38%."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruthi Haasan",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara box office",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara day 17 collection",
+      "Aakasamlo Oka Tara budget recovery"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136511656,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office Collection Day 17: Dulquer Salmaan Starrer Crosses Major Milestones",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T06:04:58+05:30"
+  },
+  "1vu7ugj": {
+    "id": "1vu7ugj",
+    "type": "news",
+    "headline": "Vrushakarma Dominates Alias Rukmini at the Box Office on Day 3",
+    "dek": "Naga Chaitanya's Vrushakarma surges ahead with a massive worldwide gross, leaving Nithiin's Alias Rukmini trailing behind after three days in theaters.",
+    "body": [
+      {
+        "h": "Box Office Clash Overview",
+        "p": [
+          "The theatrical showdown between two major Telugu releases has captured significant attention across the film industry. Naga Chaitanya's ambitious fantasy adventure Vrushakarma and Nithiin's starrer Alias Rukmini completed their crucial first weekend at the box office. Both films experienced shifts in their daily collections, but the disparity in their overall earnings became starkly evident by the end of Sunday.",
+          "Industry trackers have been closely monitoring the metrics for both projects. While both titles managed to register improvements in their third-day numbers, the sheer scale of audience turnout favored one release over the other by a wide margin."
+        ]
+      },
+      {
+        "h": "Vrushakarma Strong Sunday Surge",
+        "p": [
+          "Directed by Karthik Varma Dandu, Vrushakarma continued to pull massive crowds into theaters on Sunday. The fantasy feature, which blends action, mythology, and archaeological treasure hunting, recorded Rs 9.65 cr in net collections across India on its third day. The vast majority of this came from its Telugu screenings, while the Tamil version added a modest contribution.",
+          "Ticket sales for the movie remained exceptionally high. The project sold an estimated 6,72,379 tickets on Sunday alone, pushing its cumulative ticket sales past the 1.9 million mark. This represented a solid 9 percent increase in domestic net collections compared to the previous day."
+        ]
+      },
+      {
+        "h": "Global Domination and Overseas Numbers",
+        "p": [
+          "International markets played a substantial role in bolstering the worldwide gross of Naga Chaitanya's film. Overseas ticket sales brought in an additional Rs 2 cr on Sunday, elevating the cumulative overseas gross to a strong total. Combined with domestic earnings, the film's worldwide gross touched a notable milestone within its opening three days.",
+          "Domestically, the movie accumulated a strong three-day net total alongside impressive gross figures in India. Regional contribution data highlighted that Andhra Pradesh and Telangana remained the core revenue generators, though Karnataka and other regions also added healthy figures to the overall ledger."
+        ]
+      },
+      {
+        "h": "Alias Rukmini Reports Modest Growth",
+        "p": [
+          "On the other side of the box office battle, Alias Rukmini witnessed a more modest upward tick on Sunday. Presented by Nani and featuring Nithiin alongside Aafiya Sayed, the movie collected a domestic net figure of Rs 2.50 cr from its scheduled shows on the third day. This brought its cumulative domestic net earnings to a steady position.",
+          "The project sold an adequate number of tickets on Sunday, building on its earlier performance from Friday and Saturday. Despite witnessing a temporary dip on the second day, Sunday's collections brought a slight sense of relief to the team as the opening weekend drew to a close."
+        ]
+      },
+      {
+        "h": "Occupancy Rates and Regional Footprint",
+        "p": [
+          "Audience occupancy across both releases highlighted distinct viewing patterns throughout the day. Vrushakarma maintained strong occupancy metrics across its various screenings, peaking heavily during evening shows. Its regional stronghold remained firm in Andhra Pradesh and Telangana, with minor contributions from Tamil Nadu, Kerala, and other domestic circles.",
+          "Meanwhile, Alias Rukmini recorded lower overall occupancy percentages for its Sunday screenings. Its regional earnings mirrored a similar pattern, with Andhra Pradesh and Telangana driving the bulk of the collections, supplemented by modest contributions from Karnataka and other territories."
+        ]
+      },
+      {
+        "h": "Theatrical Lead at the Weekend Close",
+        "p": [
+          "At the conclusion of their first weekend, Vrushakarma firmly established a dominant lead over its box office rival. Naga Chaitanya's adventure feature successfully earned more than three times the worldwide gross of Nithiin's project, marking an exceptionally lucrative start for the fantasy epic.",
+          "Trade analysts note that while both films will continue to face scrutiny as official studio updates roll in, the opening weekend has clearly positioned Vrushakarma as the frontrunner of this holiday box office duel."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's Vrushakarma dominated the box office on its third day, earning Rs 42 cr worldwide and seeing a 9 percent increase in domestic net collections. Meanwhile, Nithiin's Alias Rukmini trailed behind with a worldwide gross of Rs 12.22 cr after registering a modest improvement on Sunday."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma earned Rs 42 cr worldwide in its first three days.",
+      "Alias Rukmini earned Rs 12.22 cr worldwide in its first three days.",
+      "Vrushakarma collected Rs 9.65 cr net in India on Sunday.",
+      "Alias Rukmini earned Rs 2.50 cr net in India on Sunday.",
+      "Vrushakarma sold an estimated 6,72,379 tickets on Sunday.",
+      "Alias Rukmini sold an estimated 2,13,542 tickets on Sunday."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Nithiin",
+        "Karthik Varma Dandu",
+        "Aafiya Sayed",
+        "Nani"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Alias Rukmini"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office",
+      "Alias Rukmini collection",
+      "Naga Chaitanya Vrushakarma",
+      "Nithiin Alias Rukmini"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136511552,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vrushakarma Dominates Alias Rukmini at the Box Office on Day 3",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T05:36:25+05:30"
   }
 };

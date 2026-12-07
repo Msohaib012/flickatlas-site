@@ -28,6 +28,18 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "date": "2026-12-07",
+      "date_kind": "release",
+      "id": 1771940,
+      "providers": [
+        {
+          "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
+          "name": "Passionflix Amazon Channel"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-06",
       "date_kind": "release",
       "id": 1682440,
