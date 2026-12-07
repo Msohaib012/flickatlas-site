@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-06T15:52:35Z",
-    "run_id": "47669363552",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
-      "EastEnders Extends New Year's Day Flashforward Across Five Massive Episodes",
-      "Mohamed Absar Goes Viral After 17 Years As Enge Brahmanan's Ashok",
-      "Why HBO's 56-Episode Crime Drama Remains a Masterpiece from Start to Finish"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-06T16:52:23Z",
     "run_id": "47675476992",
     "status": "success",
@@ -1475,6 +1452,24 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:25:11Z",
+    "run_id": "47837039887",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1912,23 +1907,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T14:51:36Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2415,6 +2393,23 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T14:25:12Z",
+    "run_id": "47837039887",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3104,30 +3099,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-06T15:58:52Z",
-    "run_id": "47669363552",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
-      "EastEnders Extends New Year's Day Flashforward Across Five Massive Episodes",
-      "Mohamed Absar Goes Viral After 17 Years As Enge Brahmanan's Ashok",
-      "Why HBO's 56-Episode Crime Drama Remains a Masterpiece from Start to Finish",
-      "Mera Ghar Episode 20 — Watch Online on ARY Digital"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-06T16:54:47Z",
     "run_id": "47675476992",
     "status": "success",
@@ -3643,6 +3614,24 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:25:12Z",
+    "run_id": "47837039887",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": "no-new-data"
    }
   ],
   "episode_guides": [
@@ -8407,5 +8396,5 @@
    }
   ]
  },
- "updated_at": "2026-12-07T14:08:35Z"
+ "updated_at": "2026-12-07T14:25:12Z"
 }
