@@ -365923,5 +365923,427 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 14:50:49 -0500"
+  },
+  "1jthgny": {
+    "id": "1jthgny",
+    "type": "news",
+    "headline": "‘Marshals’ Season 2, Episode 9 Recap: Kayce and Shelby Reach a Turning Point in Mid-Season Finale",
+    "dek": "A high-stakes train pursuit, a long-awaited romantic pairing, and deep personal reckonings highlight the shocking mid-season finale of Marshals.",
+    "body": [
+      {
+        "h": "High-Speed Railroad Pursuits in Montana",
+        "p": [
+          "The latest chapter of the hit series delivers adrenaline-fueled action right from the start when a high-value target makes a desperate bid for freedom by jumping onto a moving freight train. Team Jockup faces the logistical nightmare head-on, proving once again that tackling a suspect across rail cars is simply another day at the office for seasoned law enforcement. The ongoing chaos stems from the impending federal trial of cartel strongman Omar Altuve, relocated to Helena after leaving New York City.",
+          "Both Altuve and his flipped general, Victor Machado, remain under heavy federal guard. However, a dangerous sicario dispatched by the Cortez Cartel continues eliminating officials tied to the prosecution. This deadly threat forces Kayce Dutton to leap directly from a running horse onto a speeding boxcar, demonstrating that fleeing targets cannot escape a determined Dutton."
+        ]
+      },
+      {
+        "h": "Romance Blossoms at the Bullet ‘n Barrel",
+        "p": [
+          "Away from the relentless danger of the field, Kayce finds unexpected comfort in the company of Shelby Gaines. Her easygoing charm and resilience provide a welcome distraction from the heavy darkness lingering in his past. Conversations about pushing forward through hardship leave a lasting impression on the stoic rancher.",
+          "After a group night out at the local spot alongside Andrea Cruz and Patrick, Kayce lingers outside Shelby's door. Acknowledging the lonely nights on the ranch, the interaction culminates in a long-awaited kiss that solidifies their growing romantic connection."
+        ]
+      },
+      {
+        "h": "Leadership Shifts Within Team Jockup",
+        "p": [
+          "Internal dynamics within the federal team undergo a notable evolution as Pete Calvin steps back to share leadership responsibilities. Recognizing the toll of his ongoing cancer treatments and the psychological weight of recent close calls, Pete officially grants Andrea Cruz co-leadership status during the operation to recapture Machado.",
+          "Privately expressing concerns that his physical pain compromises his professional instincts, Pete struggles with collateral damage and the feeling that others must constantly clean up his professional and personal missteps."
+        ]
+      },
+      {
+        "h": "Mending Fences and Confronting Family Past",
+        "p": [
+          "Pete's vulnerability extends into his personal life, leading to a breakthrough in his fractured relationship with his daughter Maddie. Confronted at a local bar about his past patterns as a father and his tendency to conceal his health struggles, Pete finally listens to her grievances. The emotional exchange concludes with a tearful embrace between father and daughter.",
+          "Meanwhile, Belle faces a different kind of family reckoning as she visits her incarcerated mother. Seeking financial assistance to cover gambling debts in pursuit of a divorce and custody of Braxton, Belle encounters severe resistance as her mother demands public support at an upcoming parole hearing in exchange."
+        ]
+      },
+      {
+        "h": "Dark Secrets and Troubling Revelations",
+        "p": [
+          "Parallel investigations threaten to upend the peace for other members of the team. Eddie Wilson delivers disturbing information to Andrea regarding her ongoing private mission to solve her father's murder.",
+          "According to the Homeland Security Investigations representative, the rookie NYPD cop associated with Andrea's father operated alongside a corrupt detective, casting a dark cloud over the integrity of those closest to her past."
+        ]
+      },
+      {
+        "h": "Musical Backdrop and Franchise Connections",
+        "p": [
+          "The episode also weaves in familiar auditory elements from the broader television universe. Cassidy Daniels performs her song \"What Have I Got to Lose\" during the Bullet ‘n Barrel scenes, tying into her previous musical appearances across related Dutton storylines.",
+          "As the mid-season finale concludes, viewers are left contemplating how these interconnected rural dramas and criminal investigations will continue to ripple outward across future episodes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The mid-season finale of Marshals Season 2 delivers high-stakes action involving a train pursuit, cartel threats, and the relocation of a major federal trial to Helena. Alongside gripping professional challenges, characters navigate deeply personal reconciliations, romantic developments, and troubling revelations about past family mysteries. The episode successfully blends intense operational drama with emotional character growth as it sets the stage for future developments."
+        ]
+      }
+    ],
+    "facts": [
+      "Omar Altuve is a Narco state strongman whose federal trial moved from New York City to Helena.",
+      "Victor Machado is Altuve's former general who flipped as a witness.",
+      "David DeSantos plays Omar Altuve.",
+      "Brenda Strong returns to Marshals as Belle's mother.",
+      "Cassidy Daniels performs the song What Have I Got to Lose.",
+      "Marshals Season 2 is streaming on Paramount+."
+    ],
+    "entities": {
+      "people": [
+        "Kayce Dutton",
+        "Shelby Gaines",
+        "Omar Altuve",
+        "Victor Machado",
+        "David DeSantos",
+        "Pete Calvin",
+        "Andrea Cruz",
+        "Maddie",
+        "Belle",
+        "Brenda Strong",
+        "Eddie Wilson",
+        "Cassidy Daniels",
+        "Beth Dutton",
+        "Rip Wheeler",
+        "Everett McKinney"
+      ],
+      "titles": [
+        "Marshals",
+        "Yellowstone",
+        "The Pitt",
+        "Dutton Ranch"
+      ]
+    },
+    "keywords": [
+      "Marshals Season 2 Episode 9",
+      "Kayce Dutton Shelby Gaines",
+      "Omar Altuve trial",
+      "Marshals mid-season finale"
+    ],
+    "images": [
+      {
+        "url": "https://decider.com/wp-content/uploads/2026/12/Kayce_Shelby_Marshals.jpg?quality=75&amp;strip=all&amp;w=680&amp;h=356&amp;crop=1",
+        "caption": "‘Marshals’ Season 2, Episode 9 Recap: Kayce and Shelby Reach a Turning Point in Mid-Season Finale",
+        "source": "Decider"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 15:30:00 -0500"
+  },
+  "1v0gsbr": {
+    "id": "1v0gsbr",
+    "type": "news",
+    "headline": "Navigating the Boruto Filler Landscape and the Future of the Ninja Franchise",
+    "dek": "A comprehensive look at Boruto: Naruto Next Generations filler episodes, the mechanics of Studio Pierrot adaptations, and how the upcoming Two Blue Vortex sequel aims to reshape the anime's production model.",
+    "body": [
+      {
+        "h": "The Challenge of Filler in Boruto",
+        "p": [
+          "Boruto: Naruto Next Generations stands as one of the most heavily debated spin-off series in modern anime history, largely due to its extensive volume of non-canon material. Operating as a sequel to the iconic Naruto franchise, the story follows Boruto Uzumaki as he navigates a changing ninja world alongside descendants of familiar characters. Because the original narrative was adapted from a monthly manga publication schedule, Studio Pierrot routinely encountered the problem of catching up too quickly to the source material.",
+          "To prevent overtaking the manga, the production team resorted to inserting frequent side stories and extended arcs. While similar to methods used during Naruto: Shippuden and Bleach, the sheer volume of extra content created a production crunch. This structural necessity ultimately led to fluctuating animation standards and questionable narrative choices that impacted the show's overall reputation among viewers."
+        ]
+      },
+      {
+        "h": "Essential Arcs Versus Skips",
+        "p": [
+          "Not all non-canon segments in the series were universally detrimental, as the anime occasionally used side episodes to flesh out supporting cast members and expand the lore. Specific blocks like the Academy Entrance Arc and the Genin Mission Arc provided valuable background for establishing new characters and demonstrating teamwork among the younger generation. Furthermore, arcs focusing on figures like Mitsuki and Jugo offered engaging battles and character insights that resonated with followers of the franchise.",
+          "Conversely, many other stretches failed to capture viewer interest and were widely designated as skippable content. Segments such as the Byakuya Gang Arc, the Chocho Arc, and the Kawaki Himawari Academy Arc did little to advance the overarching plot. Identifying these varying narrative tiers helps audiences navigate the 293 total episodes more efficiently."
+        ]
+      },
+      {
+        "h": "Understanding the Statistics",
+        "p": [
+          "The sheer proportion of non-canon material in Boruto remains a defining characteristic of its broadcast run. Out of its 293 total episodes, approximately 206 are classified as filler, accounting for roughly 70 percent of the entire run. This ratio stands significantly higher than its predecessors, where Naruto Shippuden contained about 41 percent filler across 500 episodes, and Bleach maintained roughly 45 percent.",
+          "This high percentage highlights the logistical pressures placed on studios producing year-round, continuous weekly television. Without extended breaks between broadcasting blocks, creators had limited options to maintain a safe distance from the monthly manga chapters authored by Masashi Kishimoto and illustrated by Mikio Ikemoto."
+        ]
+      },
+      {
+        "h": "The Status of the 2015 Film",
+        "p": [
+          "Before the television broadcast adapted the Versus Momoshiki Arc, the franchise released Boruto: Naruto the Movie in 2015. While the cinematic release featured stellar animation and memorable set pieces like the Parent and Child Rasengan defeating Momoshiki, its status within the official continuity remains nuanced. Subsequent manga chapters and television episodes significantly expanded the narrative and altered key elements.",
+          "Crucially, the serialized adaptation introduced the Karma seal, which stores Momoshiki's spirit within Boruto and broadens the mythology of the Otsutsuki clan. Consequently, while the film remains an entertaining watch, it is considered non-essential for understanding the deeper lore established in the ongoing written and animated chapters."
+        ]
+      },
+      {
+        "h": "Shifting Toward a Seasonal Model",
+        "p": [
+          "Following the conclusion of the first television run in March 2023, Studio Pierrot announced plans to adapt the time-skip sequel manga, Boruto: Two Blue Vortex. Crucially, the studio is expected to transition away from continuous year-round broadcasting in favor of a seasonal release model. This structural change mirrors the production approaches used for successful modern titles like Demon Slayer and Bleach: Thousand-Year Blood War.",
+          "By adopting a seasonal format, the creative team gains the necessary breathing room to prioritize visual quality, tighter pacing, and consistent storytelling. With the Two Blue Vortex manga already maintaining a substantial lead in chapters, the upcoming adaptation is positioned to avoid the severe production crunches that plagued its predecessor."
+        ]
+      },
+      {
+        "h": "Broader Franchise Developments",
+        "p": [
+          "Excitement surrounding the broader ninja universe was further amplified during New York Comic Con 2026 with the announcement of Project Rasengan. This initiative outlines a production roadmap for upcoming releases, including a collaboration with the Ninku franchise to deliver promised anniversary episodes. Additionally, plans for an all-new manga sequel by Masashi Kishimoto set during an earlier timeline have generated considerable discussion.",
+          "Although specific broadcast updates regarding the return of the Boruto anime have remained sparse following these announcements, the structured approach to franchise planning signals a positive direction. Fans remain hopeful that these strategic adjustments will successfully honor the legacy built by the original series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Boruto: Naruto Next Generations is widely noted for its high volume of non-canon episodes, with roughly 70 percent of its run consisting of filler content due to its weekly production schedule. As Studio Pierrot prepares to adapt the Two Blue Vortex manga, the studio is shifting toward a seasonal release model to resolve past pacing and animation issues. Alongside broader franchise announcements at New York Comic Con 2026, these changes aim to establish a more streamlined future for the beloved ninja universe."
+        ]
+      }
+    ],
+    "facts": [
+      "Boruto: Naruto Next Generations has a total of 293 episodes.",
+      "There are 206 filler episodes in Boruto, making up 70 percent of the series.",
+      "Naruto Shippuden had around 41 percent filler across 500 episodes.",
+      "Bleach had about 45 percent filler episodes.",
+      "Boruto: Naruto the Movie was released in 2015.",
+      "The first part of the Boruto anime concluded in March 2023.",
+      "Studio Pierrot announced plans to adapt the Boruto: Two Blue Vortex manga.",
+      "Project Rasengan was announced at New York Comic Con 2026."
+    ],
+    "entities": {
+      "people": [
+        "Zakaria Ali",
+        "Evan D. Mullicane",
+        "J.R. Waugh",
+        "Vanessa Piña",
+        "Masashi Kishimoto",
+        "Mikio Ikemoto",
+        "Momoshiki",
+        "Jugo",
+        "Chocho",
+        "Mitsuki",
+        "Konohamaru",
+        "Himawari",
+        "Kawaki"
+      ],
+      "titles": [
+        "Boruto: Naruto Next Generations",
+        "Naruto",
+        "Naruto: Shippuden",
+        "Bleach",
+        "Boruto: Two Blue Vortex",
+        "Bleach: Thousand-Year Blood War",
+        "Boruto: Naruto the Movie",
+        "Demon Slayer",
+        "Black Clover",
+        "Ninku"
+      ]
+    },
+    "keywords": [
+      "Boruto filler list",
+      "Boruto Two Blue Vortex",
+      "Studio Pierrot Boruto anime",
+      "Project Rasengan Naruto"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/boruto-anime-filler-arcs-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Navigating the Boruto Filler Landscape and the Future of the Ninja Franchise",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:30:19 GMT"
+  },
+  "1vifw4y": {
+    "id": "1vifw4y",
+    "type": "news",
+    "headline": "Why Disney's Hit Fantasy Series Outshines Other Adaptations",
+    "dek": "As anticipation builds for upcoming fantasy projects, Disney+ continues to dominate the streaming landscape with its acclaimed adaptation of Rick Riordan's popular book series.",
+    "body": [
+      {
+        "h": "The Current Landscape of Fantasy Television",
+        "p": [
+          "While much of the public conversation centers on upcoming projects like the new HBO Harry Potter series, streaming platforms already host some remarkable literary translations. The upcoming wizarding project carries notable baggage due to the involvement of author J.K. Rowling as executive producer, alongside debates over whether a television adaptation is necessary so soon after the beloved film franchise.",
+          "In contrast, the Disney+ platform has cultivated a massive fantasy hit that sidesteps these particular hurdles. By delivering a faithful yet fresh retelling of a celebrated literary universe, the platform has established a gold standard for bringing page-turners to the small screen."
+        ]
+      },
+      {
+        "h": "A Successful Do-Over for Demigods",
+        "p": [
+          "The journey of bringing Rick Riordan's fictional world to live-action has faced historical hurdles. The initial film franchise attempt struggled to connect with audiences and was ultimately discontinued after releasing only two installments, leaving fans eager for a proper adaptation.",
+          "The television reboot offered a welcome second chance. Co-created by Riordan and Jonathan E. Steinberg, the series follows a young demigod discovering his heritage as the son of Poseidon and undertaking a high-stakes quest to prevent a divine conflict among Greek deities."
+        ]
+      },
+      {
+        "h": "Striking the Right Balance with Source Material",
+        "p": [
+          "Adapting popular intellectual property presents a delicate challenge for creators. Straying too far from the text risks alienating the established fan base, while adhering too rigidly can compromise the pacing and originality of the visual medium.",
+          "This adaptation finds the ideal middle ground by honoring the core narrative while utilizing a structure where each season covers one book. This format allows the story room to breathe and flesh out its fictional universe far beyond the constraints of a two-hour feature film."
+        ]
+      },
+      {
+        "h": "Author Involvement and Authentic Casting",
+        "p": [
+          "Having the original creator directly involved at the helm has proven to be a vital advantage for the production. Because the author famously distanced himself from the earlier cinematic adaptations, his active participation ensures the television project maintains narrative integrity.",
+          "Furthermore, casting actors who match the ages of the characters from the books right from the start establishes immediate authenticity. Small expansions to supporting characters also enrich the viewing experience without contradicting the source material."
+        ]
+      },
+      {
+        "h": "Critical Acclaim and Rising Stakes",
+        "p": [
+          "The trajectory of the series has reached new heights with the recent rollout of its third season, which adapts The Titan's Curse. Both critics and viewers have lauded this latest chapter for elevating the narrative stakes and embracing a slightly darker tone.",
+          "Critical reception across the board has remained exceptionally strong, maintaining high percentage scores on review aggregators. This consistent praise points toward a bright future for the continuing adventures on Disney+."
+        ]
+      },
+      {
+        "h": "Comparisons to Other Fantasy Adaptations",
+        "p": [
+          "The success of this demigod adventure mirrors past triumphs like the His Dark Materials series, which similarly found its footing after a previous cinematic attempt stumbled. That production successfully adapted Philip Pullman's trilogy with active input from the author.",
+          "Conversely, other genre projects have faltered by ignoring creator input or aging up characters unnecessarily for romance subplots. These missteps often result in muted audience reception and premature cancellations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney+ has established a leading fantasy television adaptation based on Rick Riordan's books, contrasting with upcoming projects like HBO's Harry Potter series. The show has achieved critical acclaim and strong audience scores across multiple seasons by maintaining close author involvement and faithful storytelling."
+        ]
+      }
+    ],
+    "facts": [
+      "Percy Jackson and the Olympians streams on Disney+.",
+      "Rick Riordan and Jonathan E. Steinberg co-created the television series.",
+      "Walker Scobell stars as Percy Jackson, starting at 12 years old in season 1.",
+      "Toby Stephens plays Poseidon.",
+      "Virginia Kull plays Sally Jackson.",
+      "Charlie Bushnell plays Luke.",
+      "Season 3 adapts The Titan's Curse."
+    ],
+    "entities": {
+      "people": [
+        "Liz Hersey",
+        "J.K. Rowling",
+        "Rick Riordan",
+        "Jonathan E. Steinberg",
+        "Walker Scobell",
+        "Toby Stephens",
+        "Virginia Kull",
+        "Charlie Bushnell",
+        "Philip Pullman",
+        "Robert Jordan",
+        "Brandon Sanderson",
+        "Michael Dante DiMartino",
+        "Bryan Konietzko"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Percy Jackson and the Olympians",
+        "The Titan's Curse",
+        "His Dark Materials",
+        "The Golden Compass",
+        "Fate: The Winx Saga",
+        "The Wheel of Time"
+      ]
+    },
+    "keywords": [
+      "Percy Jackson and the Olympians",
+      "Rick Riordan",
+      "Walker Scobell",
+      "Disney plus fantasy adaptation"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/albus-dumbledore-john-lithgow-and-other-hogwarts-professors-in-harry-potter-tv-series.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Disney's Hit Fantasy Series Outshines Other Adaptations",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 21:00:18 GMT"
+  },
+  "1jyd7b5": {
+    "id": "1jyd7b5",
+    "type": "news",
+    "headline": "Idris Elba's Survival Thriller Above the Below Sets Unfortunate Box Office Record",
+    "dek": "The sci-fi action thriller Above the Below, co-directed by and starring Idris Elba, has recorded the lowest opening-weekend per-theater average of the actor's career.",
+    "body": [
+      {
+        "h": "Opening Weekend Struggles",
+        "p": [
+          "The sci-fi survival thriller Above the Below experienced a remarkably challenging debut at the domestic box office. During its opening weekend, the film brought in an estimated $400,000 across 811 domestic theaters, landing in 20th place overall.",
+          "This performance resulted in a per-theater average of just $493, marking a troubling start for the ambitious project. The numbers reflect a difficult opening period as the feature begins its theatrical run."
+        ]
+      },
+      {
+        "h": "Record-Breaking Lows for Idris Elba",
+        "p": [
+          "The modest opening weekend figures have translated into an unwanted career milestone for leading man and co-director Idris Elba. The per-theater average of $493 stands as the lowest opening-weekend per-theater average recorded in Elba's film career.",
+          "Furthermore, this statistic places the release among historical domestic box office metrics, ranking as the 186th-lowest debut per-theater average in history and the 15th-lowest among new releases in the year 2026."
+        ]
+      },
+      {
+        "h": "Comparison With Other Releases",
+        "p": [
+          "In addition to setting individual lows, the feature struggled to keep pace with several other new theatrical entries playing in significantly fewer locations. For instance, the Indian thriller Vrushakarma brought in $1.7 million from 355 locations.",
+          "Similarly, the Andrew Scott-led Elsinore collected $720,000 across 488 theaters, while Martin McDonagh's Wild Horse Nine pulled in $600,000 from just 500 locations, all outperforming the Elba-led project despite its wider theatrical footprint."
+        ]
+      },
+      {
+        "h": "Premise and Critical Reception",
+        "p": [
+          "Co-directed by Idris Elba and Martin Owen, Above the Below follows three astronauts fighting for survival after a disastrous return to Earth leaves their spacecraft sinking into the ocean. The cast features Elba alongside Caitlin FitzGerald and Hero Fiennes Tiffin.",
+          "Despite combining elements of space exploration and underwater survival, the film has struggled to win over reviewers. It currently holds a 29% critics' score on Rotten Tomatoes, accompanied by an average rating of four out of ten."
+        ]
+      },
+      {
+        "h": "Production Budget and Future Outlook",
+        "p": [
+          "The survival thriller was produced on a relatively modest budget of approximately $10 million. However, the underwhelming opening weekend leaves the project with considerable financial ground to make up during its remaining theatrical window.",
+          "With competition at the domestic box office projected to intensify significantly over the Christmas period, the directorial effort faces a challenging path forward as it attempts to recover its production costs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Idris Elba's sci-fi action thriller Above the Below suffered a disappointing opening weekend at the domestic box office, grossing $400,000 from 811 theaters. The performance set an unfortunate career low for Elba with a per-theater average of $493, while also facing negative critical reception and strong competition from other new releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Idris Elba co-directed Above the Below with Martin Owen.",
+      "Above the Below grossed an estimated $400,000 from 811 domestic theaters during its opening weekend.",
+      "The film finished in 20th place at the domestic box office with a per-theater average of $493.",
+      "Above the Below holds a 29% critics' score on Rotten Tomatoes with an average rating of 4 out of 10.",
+      "The film has a production budget of around $10 million.",
+      "Vrushakarma grossed $1.7 million from 355 locations.",
+      "Elsinore earned $720,000 from 488 theaters.",
+      "Wild Horse Nine grossed $600,000 from 500 locations."
+    ],
+    "entities": {
+      "people": [
+        "Idris Elba",
+        "Martin Owen",
+        "Caitlin FitzGerald",
+        "Hero Fiennes Tiffin",
+        "Andrew Scott",
+        "Martin McDonagh",
+        "Elizabeth Morris",
+        "Matt Mitchell",
+        "Vicki Sargent",
+        "Gina Carter",
+        "Matt Williams",
+        "Isla Jackson-Ritchie",
+        "Pascal Degove"
+      ],
+      "titles": [
+        "Above the Below",
+        "Yardie",
+        "Three Thousand Years of Longing",
+        "The Gunman",
+        "Cats",
+        "Beast",
+        "The Mountain Between Us",
+        "The Dark Tower",
+        "Vrushakarma",
+        "Elsinore",
+        "Wild Horse Nine",
+        "Gravity",
+        "The Abyss"
+      ]
+    },
+    "keywords": [
+      "Above the Below",
+      "Idris Elba Above the Below",
+      "Above the Below box office",
+      "Martin Owen Above the Below"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/above-the-below-idris-elba-caitlin-fitzgerald-hero-fiennes-tiffin.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Idris Elba's Survival Thriller Above the Below Sets Unfortunate Box Office Record",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:34:30 GMT"
   }
 };
