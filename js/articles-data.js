@@ -362234,5 +362234,397 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 16:01:07 +0530"
+  },
+  "1vxtn6o": {
+    "id": "1vxtn6o",
+    "type": "news",
+    "headline": "Vijay Sethupathi's Train Earns Rs 2.13 Crore on Day 3, Trails Behind Baththa at the Box Office",
+    "dek": "Actor Vijay Sethupathi's crime thriller Train brought in Rs 2.13 crore on its third day in theatres, lagging behind Balaji Tharaneetharan's Baththa which secured higher collections and better audience occupancy.",
+    "body": [
+      {
+        "h": "Sunday Box Office Performance for Train",
+        "p": [
+          "The Vijay Sethupathi-starrer Train recorded a collection of Rs 2.13 crore in India net on its third day in cinemas. This figure brought the crime thriller's cumulative three-day domestic net total to Rs 6.28 crore, alongside an overall India gross standing at Rs 7.30 crore."
+        ]
+      },
+      {
+        "h": "Comparison with Saturday Earnings and Opening Weekend Trend",
+        "p": [
+          "The Sunday figures represented a modest 3.2 percent decline compared to the movie's Saturday earnings of Rs 2.20 crore. Earlier, the film had launched in theatres with an opening day collection of Rs 1.95 crore before experiencing a 12.8 percent growth on its second day."
+        ]
+      },
+      {
+        "h": "Screen Count and Theatre Occupancy",
+        "p": [
+          "During its third day of release, the Mysskin-directed project was distributed across 1,731 shows, which elevated its cumulative screening count to 5,370 shows over the opening three days. In terms of viewer turnout, the feature registered roughly 25 percent overall Tamil occupancy on Sunday."
+        ]
+      },
+      {
+        "h": "Performance of Baththa at the Box Office",
+        "p": [
+          "Concurrently, the Balaji Tharaneetharan directorial Baththa pulled ahead by generating Rs 2.75 crore India net and Rs 3.20 crore gross on its comparable third day. This performance surpassed Train's Sunday revenue by Rs 62 lakh, pushing its three-day domestic net total to Rs 6.95 crore and its gross to Rs 8.08 crore."
+        ]
+      },
+      {
+        "h": "Occupancy Advantages for Baththa",
+        "p": [
+          "Despite running across a lower count of 1,222 shows on its third day, Baththa secured a robust 45 percent theatre occupancy, marking a 1.9 percent rise from its second-day numbers. The project demonstrated stronger viewer turnout relative to its screen distribution compared to its competitor."
+        ]
+      },
+      {
+        "h": "Overview of Both Feature Films",
+        "p": [
+          "Baththa, which arrived in cinemas earlier on October 1, 2026, prior to its Netflix premiere on October 29, earned acclaim from critics and audiences for its emotional narrative and a 1980s gangster setting featuring Vijay Sethupathi alongside young co-star Sai Prithviraj. Meanwhile, Train represents Mysskin's latest directorial venture, presenting a crime thriller narrative about a detective investigating murders during a perilous train journey, supported by an ensemble cast featuring Nassar, Shruti Haasan, Yugi Sethu, Narain, KS Ravikumar, Sampath Raj, and Kalaiyarasan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vijay Sethupathi's crime thriller Train collected Rs 2.13 crore on its third day in theatres, reaching a three-day India net total of Rs 6.28 crore. The film trailed behind Balaji Tharaneetharan's Baththa, which secured higher Sunday earnings and superior theatre occupancy."
+        ]
+      }
+    ],
+    "facts": [
+      "Train collected Rs 2.13 crore on Day 3",
+      "Train's three-day India net total is Rs 6.28 crore",
+      "Baththa earned Rs 2.75 crore on its third day",
+      "Train was released in theatres on December 4, 2026",
+      "Baththa was released in theatres on October 1, 2026",
+      "Train India gross collection stands at Rs 7.30 crore"
+    ],
+    "entities": {
+      "people": [
+        "Vijay Sethupathi",
+        "Mysskin",
+        "Balaji Tharaneetharan",
+        "Sai Prithviraj",
+        "Nassar",
+        "Shruti Haasan",
+        "Yugi Sethu",
+        "Narain",
+        "KS Ravikumar",
+        "Sampath Raj",
+        "Kalaiyarasan"
+      ],
+      "titles": [
+        "Train",
+        "Baththa",
+        "Gandhi Talks"
+      ]
+    },
+    "keywords": [
+      "Train box office",
+      "Vijay Sethupathi Train",
+      "Baththa film",
+      "Mysskin Train movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156625207,thumbsize-562639,width-1280,height-720,resizemode-75/156625207.jpg",
+        "caption": "Vijay Sethupathi's Train Earns Rs 2.13 Crore on Day 3, Trails Behind Baththa at the Box Office",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T12:52:32Z"
+  },
+  "1nslvus": {
+    "id": "1nslvus",
+    "type": "news",
+    "headline": "Sony Unveils First Official Trailer For Spider-Man: Beyond the Spider-Verse",
+    "dek": "The final chapter of the animated trilogy receives its first official preview from Sony Pictures Animation, showcasing the continuation of Miles Morales' journey through the multiverse.",
+    "body": [
+      {
+        "h": "The First Official Trailer Release",
+        "p": [
+          "Sony has officially shared the inaugural preview for the highly awaited animated sequel Spider-Man: Beyond the Spider-Verse. The newly released footage offers audiences a combination of a recap summarizing previous events and fresh glimpses into the concluding narrative of the trilogy.",
+          "The promotional video highlights the ongoing multiversal struggles faced by the protagonist. Viewers are given a look at what awaits the central characters when the film arrives in cinemas next summer."
+        ]
+      },
+      {
+        "h": "Continuing the Story From Across the Spider-Verse",
+        "p": [
+          "The upcoming motion picture picks up directly after the conclusion of Spider-Man: Across the Spider-Verse released in 2023. In this installment, Miles Morales remains trapped and operating on the run within an alternate reality while striving to protect his family.",
+          "The narrative explores the aftermath of vast multiversal expansion seen previously. Miles must confront various complications, including encountering a darker alternative version of himself known as The Prowler."
+        ]
+      },
+      {
+        "h": "Voice Cast and Characters",
+        "p": [
+          "A star-studded voice ensemble returns for the trilogy conclusion. Shameik Moore leads the cast as both Miles Morales and The Prowler.",
+          "Additional voice talent featured in the project includes Brian Tyree Henry, Oscar Isaac, Hailee Steinfeld, Jharrel Jerome, Luna Lauren Vélez, Mahershala Ali, and Jason Schwartzman. They are joined by Jake Johnson, Nicolas Cage, and Karan Soni."
+        ]
+      },
+      {
+        "h": "Behind the Scenes and Directorial Debut",
+        "p": [
+          "The production is crafted by Sony Pictures Animation. The project is co-directed by Bob Persichetti and Justin K. Thompson, marking feature directorial debuts for both veteran animation filmmakers.",
+          "Phil Lord and Christopher Miller return to write the screenplay alongside David Callaham. Lord and Miller also serve as producers alongside Amy Pascal, Avi Arad, and Jinko Gotoh."
+        ]
+      },
+      {
+        "h": "Production Delays and Scheduling",
+        "p": [
+          "Producers and writers Phil Lord and Christopher Miller previously postponed the release date from an earlier schedule to the summer of 2027. This decision allowed the creative team additional time to refine the project properly.",
+          "Sony has scheduled the worldwide theatrical release of the movie for June 18th, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sony has released the first official trailer for Spider-Man: Beyond the Spider-Verse, which continues the narrative directly from the 2023 film. The animated sequel is scheduled to debut in theaters worldwide on June 18, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Sony released the first official trailer for Spider-Man: Beyond the Spider-Verse on December 7, 2026.",
+      "The film is scheduled to release in theaters worldwide on June 18th, 2027.",
+      "Shameik Moore voices Miles Morales and The Prowler.",
+      "The film is co-directed by Bob Persichetti and Justin K. Thompson.",
+      "Phil Lord and Christopher Miller wrote the screenplay and produced the film alongside Amy Pascal, Avi Arad, and Jinko Gotoh."
+    ],
+    "entities": {
+      "people": [
+        "Alex Billington",
+        "Shameik Moore",
+        "Brian Tyree Henry",
+        "Oscar Isaac",
+        "Hailee Steinfeld",
+        "Jharrel Jerome",
+        "Luna Lauren Vélez",
+        "Mahershala Ali",
+        "Jason Schwartzman",
+        "Jake Johnson",
+        "Nicolas Cage",
+        "Karan Soni",
+        "Bob Persichetti",
+        "Justin K. Thompson",
+        "Phil Lord",
+        "Christopher Miller",
+        "David Callaham",
+        "Amy Pascal",
+        "Avi Arad",
+        "Jinko Gotoh"
+      ],
+      "titles": [
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse",
+        "Puss in Boots",
+        "The Little Prince",
+        "A Shaun the Sheep Movie: Farmageddon",
+        "The Emoji Movie",
+        "Smurfs: The Lost Village",
+        "Mortal Kombat",
+        "Shang-Chi",
+        "The Expendables 4",
+        "Masters of the Universe"
+      ]
+    },
+    "keywords": [
+      "Spider-Man: Beyond the Spider-Verse",
+      "Spider-Man Across the Spider-Verse",
+      "Shameik Moore",
+      "Sony Pictures Animation"
+    ],
+    "images": [
+      {
+        "url": "https://media2.firstshowing.net/firstshowing/img18/beyondspiderversetrailer1maintw.jpg",
+        "caption": "Sony Unveils First Official Trailer For Spider-Man: Beyond the Spider-Verse",
+        "source": "FirstShowing.net"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 12:19:24 +0000"
+  },
+  "1iybi8w": {
+    "id": "1iybi8w",
+    "type": "news",
+    "headline": "Mimi Chakraborty Marries Siddhartha Dutta in a Traditional Bengali Ceremony",
+    "dek": "Bengali actress and former Member of Parliament Mimi Chakraborty has tied the knot with Siddhartha Dutta, sharing stunning pictures of her traditional bridal look on social media.",
+    "body": [
+      {
+        "h": "A New Chapter Begins",
+        "p": [
+          "Bengali actress and former Lok Sabha MP Mimi Chakraborty has embarked on a brand-new chapter in her personal life. She recently tied the knot with Siddhartha Dutta, delighting her admirers by sharing gorgeous glimpses of the celebration on social media.",
+          "The newlywed couple has been receiving an overwhelming amount of love and admiration from fans across various platforms. The newly released photographs capture the joy, romance, and cultural depth of their special day."
+        ]
+      },
+      {
+        "h": "Traditional Red Banarasi Saree",
+        "p": [
+          "For her wedding ensemble, Mimi opted for a classic red Banarasi saree adorned with rich golden embroidery and intricate designs. The attire featured detailed jari and zardozi craftsmanship running throughout the fabric.",
+          "The matching blouse incorporated traditional paisley threadwork patterns that beautifully elevated the entire bridal appearance. The deep red shade gave her the quintessential look of a traditional Bengali bride."
+        ]
+      },
+      {
+        "h": "Century-Old Family Tradition",
+        "p": [
+          "The wedding also honored a cherished family tradition passed down through generations. Reports indicate that the traditional wooden platform, known as the peeri, used during the ceremony was more than a hundred years old.",
+          "Mimi's mother and other female relatives had also used this very same wooden chowki for their respective weddings. The actress proudly carried forward this meaningful family custom."
+        ]
+      },
+      {
+        "h": "Authentic Bengali Bridal Adornments",
+        "p": [
+          "Mimi's bridal styling was steeped in cultural authenticity, highlighted by the intricate sandalwood design meticulously drawn on her forehead. She also wore a traditional shola pith headgear called a topor, which featured artistic motifs of peacocks and fish.",
+          "Completing the classic aesthetic, she wore heavy gold jewelry, a prominent traditional nose ring, and the mandatory white conch shell and red coral bangles known as sakha-pola."
+        ]
+      },
+      {
+        "h": "Heartwarming Wedding Rituals",
+        "p": [
+          "The ceremony featured sacred customs including the emotional sindoor dan ritual, where Siddhartha applied vermillion to her parting line. Both partners wore radiant smiles as they completed the traditional rites together.",
+          "Several shared photographs captured the pair holding hands and exchanging affectionate glances. Their natural chemistry and evident happiness deeply resonated with followers online."
+        ]
+      },
+      {
+        "h": "From Miss to Mrs",
+        "p": [
+          "Before hosting the traditional celebration in Kalimpong, Mimi and Siddhartha legally registered their marriage in Kolkata on November 26th in the presence of close family members and friends.",
+          "Following the wedding, Mimi posted the pictures on Instagram accompanied by the caption 'From Miss to Mrs'. Notably, her husband Siddhartha Dutta also updated his surname to Dutta Chakraborty."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actress and former MP Mimi Chakraborty married Siddhartha Dutta following a registered marriage in Kolkata on November 26 and a traditional ceremony in Kalimpong. Sharing her wedding photos on Instagram with the caption 'From Miss to Mrs', she stunned fans in a red Banarasi saree, gold jewelry, and authentic Bengali bridal accessories."
+        ]
+      }
+    ],
+    "facts": [
+      "Mimi Chakraborty married Siddhartha Dutta",
+      "The couple registered their marriage in Kolkata on November 26",
+      "The traditional wedding ceremony took place in Kalimpong",
+      "Siddhartha Dutta changed his surname to Dutta Chakraborty",
+      "The wedding wooden platform peeri was over 100 years old"
+    ],
+    "entities": {
+      "people": [
+        "Mimi Chakraborty",
+        "Siddhartha Dutta"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Mimi Chakraborty",
+      "Siddhartha Dutta",
+      "Mimi Chakraborty wedding",
+      "Mimi Chakraborty bridal look"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b158d0eac59f-mimi-chakraborty-bridal-look-062757552-16x9.jpg",
+        "caption": "Mimi Chakraborty Marries Siddhartha Dutta in a Traditional Bengali Ceremony",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T12:52:32Z"
+  },
+  "1m35ill": {
+    "id": "1m35ill",
+    "type": "news",
+    "headline": "Dr. Hassan, Only Murders in London, and Maxton Hall Season 3 Head Into a Packed December OTT Lineup",
+    "dek": "The second week of December features an extensive array of high-profile streaming premieres, ranging from Nawazuddin Siddiqui's medical drama Dr. Hassan to returning favorites like Only Murders in London and Maxton Hall.",
+    "body": [
+      {
+        "h": "Diverse Slate Arrives Across Major Platforms",
+        "p": [
+          "The second week of December brings one of the busiest digital streaming line-ups of the month, offering thrillers, documentaries, comedies, sports, and returning fan favorites across major platforms. Viewers seeking variety will find a strong selection catering to different tastes, from international mysteries to long-awaited final seasons.",
+          "The slate is especially robust for fans of scripted dramas and unscripted specials alike. Major subscription services have stacked their calendars with high-profile titles designed to capture global audiences throughout the mid-December window."
+        ]
+      },
+      {
+        "h": "Indian Adaptations and Local Highlights",
+        "p": [
+          "For Indian viewers, the most anticipated attraction is Dr. Hassan, streaming on JioHotstar. Nawazuddin Siddiqui stars as Dr. Imraan Hassan, an abrasive and brilliant diagnostic specialist in the official Indian adaptation of House. The role showcases intellect and sharp sarcasm rather than warmth.",
+          "Dia Mirza appears alongside Siddiqui as Dr. Palak Jain, serving as a key counterweight to the protagonist's unconventional methods. Meanwhile, SonyLIV contributes the Malayalam investigative thriller Aaram, featuring Saiju Kurup as CI Anto Eapen as he untangles suspicious deaths and institutional resistance."
+        ]
+      },
+      {
+        "h": "Returning Favorites and Mystery Shifts",
+        "p": [
+          "Only Murders in London arrives on JioHotstar, relocating characters Charles, Oliver, and Mabel from the Arconia into a British mystery setting for its sixth season. Steve Martin, Martin Short, and Selena Gomez return alongside familiar faces like Meryl Streep and Tina Fey.",
+          "Prime Video brings the final chapter of Maxton Hall, with its third season following Ruby Bell as she tries to protect her Oxford dream alongside James Beaufort. The characters must confront enduring family secrets and damaged friendships."
+        ]
+      },
+      {
+        "h": "Global Comedies and Dark Thrillers",
+        "p": [
+          "Netflix adds several high-profile original films and series, including Bad Day, a frantic comedy starring Cameron Diaz as a mother whose journey to her daughter's soccer game collapses into chaos. The platform also hosts How to Make a Killing, featuring Glen Powell as a disowned heir who targets his wealthy relatives.",
+          "International offerings include the Polish historical drama The Riot, the Swedish buddy-cop thriller Permafrost, and the Spanish thriller Proxies. Each brings distinct regional storytelling and high-stakes tension to the mid-December calendar."
+        ]
+      },
+      {
+        "h": "Documentaries and Live Sports Events",
+        "p": [
+          "Non-fiction programming stands out with several deep-dive biographical and historical documentaries. Netflix presents The Baddest Speechwriter of All about Dr. Clarence B. Jones, along with an exploration of artist Jean-Michel Basquiat and an eight-part dramatisation of the JonBenét Ramsey case.",
+          "Apple TV adds Timberlake, a four-part docuseries directed by Fisher Stevens that chronicles Justin Timberlake's life and career. Additionally, Netflix hosts live sports entertainment with the boxing event featuring Tyson Fury and Anthony Joshua from Cardiff's Principality Stadium."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The second week of December features an extensive streaming lineup anchored by high-profile releases like Dr. Hassan, Only Murders in London, and Maxton Hall Season 3. Platforms such as Netflix, JioHotstar, and Prime Video deliver a diverse mixture of medical dramas, true-crime docuseries, comedies, and live sports."
+        ]
+      }
+    ],
+    "facts": [
+      "The second week of December brings a busy OTT line-up across major platforms.",
+      "Dr. Hassan is the official Indian adaptation of House, starring Nawazuddin Siddiqui as Dr. Imraan Hassan.",
+      "Only Murders in London Season 6 premieres on December 8 on JioHotstar.",
+      "Maxton Hall Season 3 premieres on December 9 on Prime Video.",
+      "Netflix streams the boxing event Fury vs. Joshua live on December 11 from Cardiff's Principality Stadium."
+    ],
+    "entities": {
+      "people": [
+        "Nawazuddin Siddiqui",
+        "Cameron Diaz",
+        "Glen Powell",
+        "Steve Martin",
+        "Martin Short",
+        "Selena Gomez",
+        "Meryl Streep",
+        "Tina Fey",
+        "Harriet Herbig-Matten",
+        "Damian Hardung",
+        "Dia Mirza",
+        "Saiju Kurup",
+        "Tyson Fury",
+        "Anthony Joshua",
+        "Justin Timberlake"
+      ],
+      "titles": [
+        "Dr. Hassan",
+        "House",
+        "Only Murders in London",
+        "Maxton Hall",
+        "The Baddest Speechwriter of All",
+        "The Riot",
+        "Permafrost",
+        "The Murder of JonBenét Ramsey",
+        "Aaram",
+        "Bad Day",
+        "Fury vs. Joshua",
+        "How to Make a Killing",
+        "In Waves",
+        "Jean-Michel Basquiat",
+        "Proxies",
+        "Tantara",
+        "Timberlake"
+      ]
+    },
+    "keywords": [
+      "Dr Hassan OTT release",
+      "Nawazuddin Siddiqui Dr Hassan",
+      "Only Murders in London Season 6",
+      "Maxton Hall Season 3",
+      "OTT releases this week December"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ottreleasesfeature-72521796646227.jpg",
+        "caption": "Dr. Hassan, Only Murders in London, and Maxton Hall Season 3 Head Into a Packed December OTT Lineup",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:57:24 +0530"
   }
 };

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T12:51:06Z",
-    "run_id": "47651522182",
-    "status": "success",
-    "checked": {
-     "candidates": 218,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Harry Potter & Lord Voldemort Are Actually Cousins & J.K. Rowling Hid A Surprising Family Connection",
-      "Vrushakarma vs Alias Rukmini North America Box Office: Naga Chaitanya Takes 262% Lead Over Nithiin On Opening Day",
-      "Samantha Ruth Prabhu shares adorable glimpse of 17-day-old son Dev",
-      "FDA licence suspensions: Maharashtra FDA suspends five Mumbai eateries",
-      "Daniel Roebuck refutes Chris Columbus’ son’s claims that the director contacted him and apologized",
-      "Humour is a kind of superpower: British Indian actor Meera Syal",
-      "I Binged Every Season Of Reacher (So Far) This Year, And I Have Notes",
-      "9 Most Perfect Sitcoms of the Last 50 Years, Ranked",
-      "‘Young Sheldon’ Spin-Off Officially Sets Final Episode of 2026",
-      "9 'The Far Side' Comics That Are Funnier the Longer You Look at Them",
-      "25 Years Later, ‘Band of Brothers’ Reveals 50 Hours of Cut Footage",
-      "All 6 Episodes of Apple TV’s Twisty Miniseries Are Perfect From Start to Finish",
-      "Netflix's 'The Gilded Age' Replacement Officially Sets Winter Release Date",
-      "5 Fantasy Books Under 200 Pages You’ll Want To Read Again and Again",
-      "‘In Waves’ Creator Reveals How One Promise Turned a Real-Life Love Story Into a Netflix Movie",
-      "Dove Cameron Officially Joins Netflix’s Steamy ‘Yellowstone’ Replacement for Season 3",
-      "NBC’s 6-Part Fantasy Is So Good, Even Its Worst Episodes Are Better Than Most in the Genre",
-      "Mark Wahlberg & Lauren Cohan's 94-Minute Military Action Thriller Shoots Onto New Free Streaming Home",
-      "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Officially Coming To Free Streaming",
-      "Ridley Scott's Prometheus-Like Sci-Fi Series Is Closer To Blade Runner Than Alien"
-     ],
-     "updated": [],
-     "count": 211,
-     "detail": "218 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T13:51:50Z",
     "run_id": "47657317127",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "307 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T13:52:20Z",
-    "run_id": "47657317127",
+    "run_at": "2026-12-07T12:51:46Z",
+    "run_id": "47824219305",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 253,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Sanjay Leela Bhansali’s Love & War Teaser Reportedly Set for December 9 Release",
-      "Oscar Predictions 2027: Precursors Shake Up the Race as 'Possible Love' and 'I Play Rocky' Surge",
-      "Tracker Season 4 Fall Finale Airs at a Revised Time Tonight Ahead of Winter Break",
-      "Denis Villeneuve Expresses Disappointment Over Box Office Clash Between Dune: Part Three and Avengers: Doomsday"
+      "OTT Releases This Week (Dec 8-Dec 14): Dr Hassan To Maxton Hall Season 3; What's New To Watch Online",
+      "'Spider-Man: Beyond Spider-Verse' trailer: Miles Morales is 'trapped in a universe' with Prowler",
+      "Season 2 Trailer: Trailer introduces Shruti Haasan; premieres on Prime Video Dec 17, 2026",
+      "Chinmayi Sripada, Varun Grover question CBFC over Ambedkar cuts in ‘Makkal Kaavalan’",
+      "‘Hunger Games: Sunrise on the Reaping’ earns $500 million at the global box office",
+      "Vijay Sethupathi faces heat over slavery-themed blazer on Bigg Boss Tamil 10",
+      "The Greatest Book of Every Decade in the 20th Century",
+      "6 Must-Watch Miniseries That Are Nearly Perfect",
+      "10 Worst Changes the 'Dune' Movies Made From the Books, Ranked",
+      "‘The Rings of Power’ Officially Dethrones Ridley Scott’s Latest Sci-Fi Series on Prime Video",
+      "6 Elite Fantasy Books That Come Close to Harry Potter",
+      "The Best Spider-Man Trilogy of All-Time Officially Debuts First Trailer",
+      "Richard Madden’s New Netflix Thriller Is Officially the Worst-Reviewed Series of His Career",
+      "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon",
+      "Must Watch Trailer for 'Spider-Man: Beyond the Spider-Verse' Sequel",
+      "Magic: The Gathering's New Set Officially Marks End Of An Era",
+      "Angela Bassett's Epic New Fantasy Movie Releases On Digital This Week",
+      "Guy Ritchie’s MobLand Season 3 Set Photos Confirm New Character With Global Icon",
+      "Marvel Boss Confirms Whether Avengers: Secret Wars Release Date Is Delayed After Filming Setback",
+      "YouTube Overtakes Free-to-Air Broadcasters Across Europe’s Five Biggest Markets, New Study Says"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 238,
+     "detail": "244 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T12:52:33Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi's Train Earns Rs 2.13 Crore on Day 3, Trails Behind Baththa at the Box Office",
+      "Sony Unveils First Official Trailer For Spider-Man: Beyond the Spider-Verse",
+      "Mimi Chakraborty Marries Siddhartha Dutta in a Traditional Bengali Ceremony",
+      "Dr. Hassan, Only Murders in London, and Maxton Hall Season 3 Head Into a Packed December OTT Lineup"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T12:51:47Z",
-    "run_id": "47651522182",
-    "status": "success",
-    "checked": {
-     "candidates": 562,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 559, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 571, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T12:51:49Z",
-    "run_id": "47651522182",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T12:52:33Z",
+    "run_id": "47824219305",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 574,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 571, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2415,27 +2398,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T12:51:47Z",
-    "run_id": "47651522182",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T12:55:40Z",
+    "run_id": "47824219305",
     "status": "success",
     "checked": {
-     "candidates": 826,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2849,19 +2831,27 @@
      "detail": "+0 new rows, 8 updated rows, 788 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T12:55:37Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": {
+     "candidates": 833,
+     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 788 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3098,32 +3088,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:01:14Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Sanjay Leela Bhansali’s Love & War Teaser Reportedly Set for December 9 Release",
-      "Oscar Predictions 2027: Precursors Shake Up the Race as 'Possible Love' and 'I Play Rocky' Surge",
-      "Tracker Season 4 Fall Finale Airs at a Revised Time Tonight Ahead of Winter Break",
-      "Denis Villeneuve Expresses Disappointment Over Box Office Clash Between Dune: Part Three and Avengers: Doomsday"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3643,19 +3620,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T12:55:38Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi's Train Earns Rs 2.13 Crore on Day 3, Trails Behind Baththa at the Box Office",
+      "Sony Unveils First Official Trailer For Spider-Man: Beyond the Spider-Verse",
+      "Mimi Chakraborty Marries Siddhartha Dutta in a Traditional Bengali Ceremony",
+      "Dr. Hassan, Only Murders in London, and Maxton Hall Season 3 Head Into a Packed December OTT Lineup"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3927,19 +3917,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4254,31 +4244,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T12:51:46Z",
-    "run_id": "47651522182",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 211 still unprocessed; today by category: movies 9/6, tv_dramas 8/4, episodes 0/2, box_office 12/6, celebrities_events 14/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Celebrities Shine On The Red Carpet For Day 2 Of The 2026 Asia Artist Awards",
-      "Samantha Ruth Prabhu Offers a Tender Glimpse Into Motherhood With Newborn Son Dev",
-      "Why NBC's Six-Season Fantasy Series Grimm Remains a Rewatchable Gem",
-      "Director R Balki Clarifies Stand After Rumors Surface About Rule Violations During Hampi Shoot"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4774,19 +4752,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T12:52:31Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 238 still unprocessed; today by category: movies 3/6, tv_dramas 8/4, episodes 0/2, box_office 10/6, celebrities_events 12/5, upcoming_releases 7/4, ott_streaming 4/4, trailers 3/3, awards 3/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Vijay Sethupathi's Train Earns Rs 2.13 Crore on Day 3, Trails Behind Baththa at the Box Office",
+      "Sony Unveils First Official Trailer For Spider-Man: Beyond the Spider-Verse",
+      "Mimi Chakraborty Marries Siddhartha Dutta in a Traditional Bengali Ceremony",
+      "Dr. Hassan, Only Murders in London, and Maxton Hall Season 3 Head Into a Packed December OTT Lineup"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5100,24 +5090,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 431,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5452,24 +5437,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 19,
+     "count": 392,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5809,19 +5794,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6066,19 +6056,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 77,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6313,19 +6308,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6611,19 +6606,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6864,19 +6859,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7106,19 +7101,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7367,6 +7362,16 @@
     "category": "Trending News",
     "run_at": "2026-12-07T11:58:40Z",
     "run_id": "47814054483",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7911,16 +7916,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-06T14:01:23Z",
     "run_id": "47657317127",
     "status": "skipped",
@@ -8157,19 +8152,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T12:51:58Z",
-    "run_id": "47651522182",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8399,8 +8394,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T12:55:50Z",
+    "run_id": "47824219305",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-07T11:58:40Z"
+ "updated_at": "2026-12-07T12:55:50Z"
 }
