@@ -359483,5 +359483,433 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 04:00:18 GMT"
+  },
+  "1s8d6x6": {
+    "id": "1s8d6x6",
+    "type": "news",
+    "headline": "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+    "dek": "The highly anticipated multi-timeline adventure starring Mahesh Babu and directed by SS Rajamouli is reportedly eyeing an August 2027 theatrical premiere, allowing additional time for complex visual effects production.",
+    "body": [
+      {
+        "h": "Revised Theatrical Timeline",
+        "p": [
+          "SS Rajamouli's upcoming directorial venture Varanasi has generated massive anticipation as one of the major cinematic projects scheduled for 2027. Originally slated to hit cinema halls on April 7, 2027, the project has faced speculation regarding its arrival schedule over recent weeks. Industry insiders indicate that the creative team requires extended time to finalize the intricate visual effects involved in the production."
+        ]
+      },
+      {
+        "h": "Targeting August 2027",
+        "p": [
+          "Recent industry discussions point toward a newly locked theatrical window in August 2027 for the ambitious venture. Reports suggest that the makers have zeroed in on August 12, 2027, as the revised date, though an official announcement from the production team remains pending. This adjustment grants the director nearly four additional months to complete necessary technical preparations and post-production work."
+        ]
+      },
+      {
+        "h": "Independence Day Advantage",
+        "p": [
+          "The newly reported target date could offer distinct commercial benefits, placing the film strategically during the extended holiday period surrounding Independence Day. Because August 12 falls on a Thursday, the feature would secure a four-day opening weekend concluding on Sunday, August 15. Furthermore, the inclusion of Raksha Bandhan on Tuesday, August 17, could provide an extra boost to opening week numbers across multiple markets, especially in North India."
+        ]
+      },
+      {
+        "h": "Clash and Industry Impact",
+        "p": [
+          "The Independence Day release window was previously claimed by Kartik Aaryan's Captain India, which holds an August 13 arrival slot. Given the massive box office weight that SS Rajamouli carries following his previous blockbusters Baahubali 2 and RRR, this potential scheduling shift might prompt other competing filmmakers to re-evaluate their release strategies for the same timeframe."
+        ]
+      },
+      {
+        "h": "Shifting Summer Dynamics",
+        "p": [
+          "Conversely, vacating the initial April slot could open up theatrical space for other major productions targeting the lucrative summer season. The early April window typically features several regional New Year holidays, meaning that the absence of a large-scale multilingual project like Varanasi could free up considerable screen capacity for alternative titles."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "Varanasi stands out as a sprawling, globetrotting adventure that moves across multiple timelines, marking the maiden creative partnership between Mahesh Babu and SS Rajamouli. The production also features prominent performances by Priyanka Chopra Jonas and Prithviraj Sukumaran, with musical compositions handled by MM Keeravani. The film is planned as a major multilingual release utilizing premium theatrical formats."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "SS Rajamouli's Varanasi is reportedly shifting from its initial April 2027 release to a new August 2027 theatrical window to allow more time for visual effects work. The project stars Mahesh Babu alongside Priyanka Chopra Jonas and Prithviraj Sukumaran, and is expected to target the Independence Day holiday weekend."
+        ]
+      }
+    ],
+    "facts": [
+      "SS Rajamouli is the director of Varanasi.",
+      "Mahesh Babu stars in Varanasi.",
+      "The film was originally scheduled for release on April 7, 2027.",
+      "The revised target release date is reported as August 12, 2027.",
+      "Independence Day falls on Sunday, August 15, 2027.",
+      "Raksha Bandhan falls on Tuesday, August 17, 2027.",
+      "Kartik Aaryan's Captain India is scheduled for August 13, 2027.",
+      "Priyanka Chopra Jonas and Prithviraj Sukumaran star in the film.",
+      "MM Keeravani is the music composer for Varanasi."
+    ],
+    "entities": {
+      "people": [
+        "SS Rajamouli",
+        "Mahesh Babu",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran",
+        "Kartik Aaryan",
+        "MM Keeravani"
+      ],
+      "titles": [
+        "Varanasi",
+        "Captain India",
+        "Baahubali 2",
+        "RRR"
+      ]
+    },
+    "keywords": [
+      "Varanasi film release date",
+      "SS Rajamouli Varanasi",
+      "Mahesh Babu Varanasi movie",
+      "Varanasi August 2027"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028945.jpg",
+        "caption": "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:27:16 +0000"
+  },
+  "1gkdzdu": {
+    "id": "1gkdzdu",
+    "type": "news",
+    "headline": "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+    "dek": "Telugu star Ram Pothineni has announced the title and first glimpse of his directorial debut, a psychological action thriller featuring Riteish Deshmukh and Jackie Shroff, slated for a summer 2027 theatrical release.",
+    "body": [
+      {
+        "h": "Announcing the Directorial Debut",
+        "p": [
+          "Telugu cinema star Ram Pothineni has officially revealed the title of his upcoming directorial debut as 'Eka Vrika – The Story of a Lone Wolf.'",
+          "The project is structured as a psychological action thriller in which Pothineni not only takes the directorial reins and writes the screenplay, but also plays the lead role of a fearless character who marches to the beat of his own drum."
+        ]
+      },
+      {
+        "h": "Evolution of the Project",
+        "p": [
+          "The feature was initially announced on Pothineni's birthday, May 15, under the working title 'RAPO23' as it marks his twenty-third film appearance.",
+          "At that early stage, the character was named Veera and the release was anticipated for December 2026, though the schedule has since been adjusted to a summer 2027 theatrical arrival."
+        ]
+      },
+      {
+        "h": "Expanding Ensemble Cast",
+        "p": [
+          "Alongside Pothineni, the film boasts a prominent supporting lineup including Riteish Deshmukh and Jackie Shroff.",
+          "Samyuktha Menon has additionally been brought on board as the female lead, while Deshmukh joined the production on location in Hyderabad during October for what marks his very first Telugu-language film role."
+        ]
+      },
+      {
+        "h": "Behind the Scenes Talent",
+        "p": [
+          "A dedicated technical crew supports Pothineni's vision behind the camera, featuring cinematography by S. Thirunavukkarasu and an original musical score composed by Sam C.S.",
+          "Production duties are being handled by Krishna Pothineni operating under the banner of RAPO Cinematics."
+        ]
+      },
+      {
+        "h": "The Filmmaker's Perspective",
+        "p": [
+          "Discussing his motivations for the venture, Pothineni explained that his primary goal was simply to craft a compelling action film that an enthusiast of the genre would thoroughly enjoy experiencing on the big screen.",
+          "He acknowledged that balancing the dual responsibilities of acting and directing proved to be a demanding undertaking, yet he ultimately found the process thoroughly enjoyable."
+        ]
+      },
+      {
+        "h": "Pothineni's Career Context",
+        "p": [
+          "Pothineni established his career following his screen debut in the 2006 feature 'Devadasu,' which earned him a Filmfare award for best male debut in the South Indian category, followed by a major breakthrough in the action-comedy 'Ready.'",
+          "His filmography further includes Puri Jagannadh's 'iSmart Shankar' along with its subsequent 2024 sequel 'Double iSmart,' plus his most recent starring vehicle 'Andhra King Taluka' where he also contributed as a lyricist and playback singer."
+        ]
+      },
+      {
+        "h": "Future Projects and Collaborations",
+        "p": [
+          "Beyond his directorial project, Pothineni is lined up to make his Tamil-language film debut in 'Dharman,' starring alongside superstar Rajinikanth.",
+          "That collaborative feature is directed by Ashwath Marimuthu and produced by actor-filmmaker Kamal Haasan through Raaj Kamal Films International."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Telugu cinema star Ram Pothineni has announced the title and first look for his psychological action thriller directorial debut, 'Eka Vrika – The Story of a Lone Wolf,' scheduled for a summer 2027 theatrical release. The film features an expanded cast including Riteish Deshmukh, Jackie Shroff, and Samyuktha Menon, with production managed by Krishna Pothineni under RAPO Cinematics."
+        ]
+      }
+    ],
+    "facts": [
+      "Ram Pothineni revealed the title 'Eka Vrika – The Story of a Lone Wolf'",
+      "The film is a psychological action thriller scheduled for summer 2027",
+      "Riteish Deshmukh and Jackie Shroff star in the film",
+      "The project was initially announced on May 15 as 'RAPO23'",
+      "Samyuktha Menon is the female lead",
+      "Riteish Deshmukh joined the Hyderabad shoot in October",
+      "S. Thirunavukkarasu is the cinematographer and Sam C.S. provides the score",
+      "Krishna Pothineni produces through RAPO Cinematics",
+      "Ram Pothineni made his screen debut in 2006's 'Devadasu'",
+      "Other notable films include 'Ready', 'iSmart Shankar', 'Double iSmart', and 'Andhra King Taluka'",
+      "Pothineni is set to star in 'Dharman' directed by Ashwath Marimuthu and produced by Kamal Haasan"
+    ],
+    "entities": {
+      "people": [
+        "Ram Pothineni",
+        "Riteish Deshmukh",
+        "Jackie Shroff",
+        "Samyuktha Menon",
+        "S. Thirunavukkarasu",
+        "Sam C.S.",
+        "Krishna Pothineni",
+        "Puri Jagannadh",
+        "Rajinikanth",
+        "Ashwath Marimuthu",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Eka Vrika – The Story of a Lone Wolf",
+        "RAPO23",
+        "Devadasu",
+        "Ready",
+        "iSmart Shankar",
+        "Double iSmart",
+        "Andhra King Taluka",
+        "Dharman"
+      ]
+    },
+    "keywords": [
+      "Ram Pothineni",
+      "Eka Vrika The Story of a Lone Wolf",
+      "Riteish Deshmukh",
+      "RAPO Cinematics",
+      "Jackie Shroff"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Eka-Vrika-first-look.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:37:00 +0000"
+  },
+  "1kmqree": {
+    "id": "1kmqree",
+    "type": "news",
+    "headline": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+    "dek": "Marvel Studios releases the lead single for Avengers: Doomsday featuring Grammy-nominated vocalist Sienna Spiro interpreting a 1962 classic.",
+    "body": [
+      {
+        "h": "Sienna Spiro's Fresh Take on a 1962 Classic",
+        "p": [
+          "Marvel Studios has officially rolled out Sienna Spiro's rendition of the 1962 Skeeter Davis classic, 'The End of the World'. Released alongside a dedicated music video, the track serves as the primary promotional single for the forthcoming superhero film.",
+          "The Grammy-nominated vocalist brings a haunting yet modern interpretation to the iconic track, seamlessly integrating it into the thematic tone of the upcoming blockbuster."
+        ]
+      },
+      {
+        "h": "Production Credits and Soundtrack Rollout",
+        "p": [
+          "Behind the scenes, the musical arrangement features notable industry talents. Production on the song was handled by Omer Fedi, while Larry Gold took charge of the string arrangements.",
+          "This single acts as a precursor to the full musical album. The complete soundtrack, incorporating Alan Silvestri's original score, is scheduled to drop via Hollywood Records."
+        ]
+      },
+      {
+        "h": "Directorial Leadership and Production Team",
+        "p": [
+          "The cinematic venture is helmed by the filmmaking duo Anthony and Joe Russo. Their direction brings a heightened scale to the narrative.",
+          "On the production front, the movie is backed by major studio figures including Kevin Feige, Louis D'Esposito, and Jonathan Schwartz, steering the expansive Marvel Cinematic Universe forward."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Narrative Teasers",
+        "p": [
+          "Recent promotional material has given fans a clearer look at the narrative direction. A previously dropped trailer featured the Fantastic Four locating an individual who once bore the mantle of Captain America to issue a severe warning regarding a major threat.",
+          "The feature boasts an ensemble cast starring Robert Downey Jr., Chris Evans, Chris Hemsworth, and Pedro Pascal, anchoring the high-profile project."
+        ]
+      },
+      {
+        "h": "Indian Theatrical Release Schedule",
+        "p": [
+          "Audiences in India can catch the film in theaters starting December 17, 2026, granting local fans an early look a day ahead of the official United States premiere.",
+          "To cater to the diverse regional audience base across the country, the feature is slated to release in English, Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "Box Office Context of Prior Releases",
+        "p": [
+          "Examining past box office figures for key talent highlights the massive commercial pull of these releases. Robert Downey Jr.'s past entries set high benchmarks in the region.",
+          "For instance, Avengers: Endgame opened to a staggering 53.60 crores net in India on its way to a lifetime net collection of 373.05 crores, while Oppenheimer pulled in 131.73 crores net."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios has released Sienna Spiro's rendition of 'The End of the World' as the lead single for Avengers: Doomsday, complete with an official music video. Directed by Anthony and Joe Russo, the film is scheduled to hit Indian cinemas in multiple languages on December 17, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Sienna Spiro recorded 'The End of the World'",
+      "The song is a cover of Skeeter Davis's 1962 classic",
+      "Omer Fedi produced the song",
+      "Larry Gold handled the strings",
+      "The full album with Alan Silvestri's original score releases on December 11 through Hollywood Records",
+      "The film is directed by Anthony and Joe Russo",
+      "The film is produced by Kevin Feige, Louis D'Esposito, and Jonathan Schwartz",
+      "The film releases in India on December 17, 2026",
+      "The film releases in English, Hindi, Tamil, and Telugu",
+      "The cast includes Robert Downey Jr., Chris Evans, Chris Hemsworth, and Pedro Pascal",
+      "Avengers: Endgame collected 53.60 crores net on its opening day and 373.05 crores lifetime net in India",
+      "Oppenheimer minted 131.73 crores net in India"
+    ],
+    "entities": {
+      "people": [
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Anthony Russo",
+        "Joe Russo",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Omer Fedi",
+        "Larry Gold",
+        "Alan Silvestri",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers Endgame",
+        "Oppenheimer"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday song",
+      "Sienna Spiro The End of the World",
+      "Avengers Doomsday release date",
+      "Robert Downey Jr Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028944.jpg",
+        "caption": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:17:51 +0000"
+  },
+  "nj91xt": {
+    "id": "nj91xt",
+    "type": "news",
+    "headline": "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale",
+    "dek": "Uditi Singh has been evicted from Bigg Boss 20 following a surprise double elimination during Episode 92, which saw Karan Johar step in as host.",
+    "body": [
+      {
+        "h": "Surprise Double Elimination Ahead Of The Semi-Final",
+        "p": [
+          "Bigg Boss 20 is fast approaching its grand finale, heightening tensions among the remaining contestants inside the house. During Episode 92's Weekend Ka Vaar, a surprise double elimination was announced by the makers.",
+          "With the reality show nearing its conclusion, the unexpected twist shook the housemates. Following the recent exit of actress Mahhi Vij after the family week, Uditi Singh became the latest contestant to leave."
+        ]
+      },
+      {
+        "h": "Karan Johar Takes Over Hosting Duties",
+        "p": [
+          "The Weekend Ka Vaar episode saw a notable change at the helm as filmmaker and presenter Karan Johar stepped in to host. Regular host Salman Khan was unavailable due to his professional commitments for Maatrubhumi: May War Rest In Peace.",
+          "Karan Johar managed the proceedings of the weekend episode and revealed the dramatic double elimination twist, which ultimately resulted in Uditi exiting the house through the tunnel."
+        ]
+      },
+      {
+        "h": "Top Seven Finalists Remain",
+        "p": [
+          "Following the departures of Mahhi Vij and Uditi Singh, the competition has narrowed down significantly. A total of seven contestants now remain in the running for the trophy.",
+          "The remaining top seven housemates comprise Aamrapali Dubey, ScoutOP, Yung DSA, Qazi Touqueer, Arishfa Khan, and Gullu aka Kushal Tanwar."
+        ]
+      },
+      {
+        "h": "Controversy Surrounding Remarks On Qazi Touqueer",
+        "p": [
+          "Uditi's final days in the house were marked by significant controversy stemming from her comments about fellow contestant Qazi Touqueer. During the family week, Qazi had asked Uditi to make tea for him using her pretty hands, a remark that made her uncomfortable.",
+          "Rather than addressing it directly with him initially, she discussed her discomfort with Mahhi and Aamrapali in the kitchen. When Mahhi relayed this to Qazi, he grew deeply upset that she had spoken behind his back, creating a rift between them."
+        ]
+      },
+      {
+        "h": "Stalk, Mock Or Block Task And Final Stance",
+        "p": [
+          "The friction reached a head during the Stalk, Mock Or Block task held shortly before her exit. Uditi made it clear that her friendship with Qazi was completely done and dusted, stating she had no intentions of sorting things out.",
+          "She also faced accusations from Mahhi and Aamrapali of trying to manufacture an issue for footage in the final days of the show. An emotional Uditi broke down in tears and swore on her pet dog Laila that she had no such motives."
+        ]
+      },
+      {
+        "h": "Emotional Exit And Final Goodbyes",
+        "p": [
+          "Despite the intense arguments and backlash from other contestants, Uditi was noted by some for maintaining her dignity throughout her time on the show, which also featured a heavily discussed clash with Rhiti Tiwari.",
+          "As she prepared to leave through the tunnel, she shared an emotional farewell with her best friend inside the house, Arishfa Khan, expressing excitement about reuniting with her pet."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Uditi Singh was eliminated from Bigg Boss 20 in a surprise double elimination during Episode 92, hosted by Karan Johar in place of Salman Khan. Her exit followed a controversy involving Qazi Touqueer and left seven contestants in the house ahead of the finale."
+        ]
+      }
+    ],
+    "facts": [
+      "Episode number is 92",
+      "Air date is Dec 6, 2026",
+      "Uditi Singh was evicted in a surprise double elimination",
+      "Karan Johar hosted Weekend Ka Vaar",
+      "Salman Khan was busy with Maatrubhumi: May War Rest In Peace",
+      "Mahhi Vij was eliminated earlier",
+      "Top seven contestants are Aamrapali Dubey, ScoutOP, Yung DSA, Qazi Touqueer, Arishfa Khan, and Gullu aka Kushal Tanwar"
+    ],
+    "entities": {
+      "people": [
+        "Uditi Singh",
+        "Simran Khan",
+        "Karan Johar",
+        "Salman Khan",
+        "Mahhi Vij",
+        "Aamrapali Dubey",
+        "ScoutOP",
+        "Yung DSA",
+        "Qazi Touqueer",
+        "Arishfa Khan",
+        "Gullu aka Kushal Tanwar",
+        "Karan Wahi",
+        "Rhiti Tiwari",
+        "Shraddha Kapoor",
+        "Vijay Sethupathi",
+        "Haarsh Limbachiyaa",
+        "Vivek Oberoi",
+        "Fadnavis",
+        "Nick Kyrgios",
+        "Satya Nadella",
+        "Bhuvan Bam",
+        "Sreerama Chandra"
+      ],
+      "titles": [
+        "Bigg Boss",
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Train",
+        "Baththa",
+        "Malang",
+        "Dhindora 2"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Uditi Singh eviction",
+      "Uditi Singh Qazi Touqueer controversy",
+      "Bigg Boss 20 Episode 92",
+      "Karan Johar Bigg Boss 20 host"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156624051,thumbsize-356933,width-1280,height-720,resizemode-75/156624051.jpg",
+        "caption": "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T05:52:21Z"
   }
 };

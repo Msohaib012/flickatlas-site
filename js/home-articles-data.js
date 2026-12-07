@@ -34,6 +34,186 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 09:50:31 +0200"
   },
+  "nj91xt": {
+    "id": "nj91xt",
+    "type": "news",
+    "headline": "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale",
+    "dek": "Uditi Singh has been evicted from Bigg Boss 20 following a surprise double elimination during Episode 92, which saw Karan Johar step in as host.",
+    "entities": {
+      "people": [
+        "Uditi Singh",
+        "Simran Khan",
+        "Karan Johar",
+        "Salman Khan",
+        "Mahhi Vij",
+        "Aamrapali Dubey",
+        "ScoutOP",
+        "Yung DSA",
+        "Qazi Touqueer",
+        "Arishfa Khan",
+        "Gullu aka Kushal Tanwar",
+        "Karan Wahi",
+        "Rhiti Tiwari",
+        "Shraddha Kapoor",
+        "Vijay Sethupathi",
+        "Haarsh Limbachiyaa",
+        "Vivek Oberoi",
+        "Fadnavis",
+        "Nick Kyrgios",
+        "Satya Nadella",
+        "Bhuvan Bam",
+        "Sreerama Chandra"
+      ],
+      "titles": [
+        "Bigg Boss",
+        "Maatrubhumi: May War Rest In Peace",
+        "Eetha",
+        "Train",
+        "Baththa",
+        "Malang",
+        "Dhindora 2"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Uditi Singh eviction",
+      "Uditi Singh Qazi Touqueer controversy",
+      "Bigg Boss 20 Episode 92",
+      "Karan Johar Bigg Boss 20 host"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156624051,thumbsize-356933,width-1280,height-720,resizemode-75/156624051.jpg",
+        "caption": "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T05:52:21Z"
+  },
+  "1gkdzdu": {
+    "id": "1gkdzdu",
+    "type": "news",
+    "headline": "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+    "dek": "Telugu star Ram Pothineni has announced the title and first glimpse of his directorial debut, a psychological action thriller featuring Riteish Deshmukh and Jackie Shroff, slated for a summer 2027 theatrical release.",
+    "entities": {
+      "people": [
+        "Ram Pothineni",
+        "Riteish Deshmukh",
+        "Jackie Shroff",
+        "Samyuktha Menon",
+        "S. Thirunavukkarasu",
+        "Sam C.S.",
+        "Krishna Pothineni",
+        "Puri Jagannadh",
+        "Rajinikanth",
+        "Ashwath Marimuthu",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Eka Vrika – The Story of a Lone Wolf",
+        "RAPO23",
+        "Devadasu",
+        "Ready",
+        "iSmart Shankar",
+        "Double iSmart",
+        "Andhra King Taluka",
+        "Dharman"
+      ]
+    },
+    "keywords": [
+      "Ram Pothineni",
+      "Eka Vrika The Story of a Lone Wolf",
+      "Riteish Deshmukh",
+      "RAPO Cinematics",
+      "Jackie Shroff"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Eka-Vrika-first-look.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+        "source": "Variety"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:37:00 +0000"
+  },
+  "1s8d6x6": {
+    "id": "1s8d6x6",
+    "type": "news",
+    "headline": "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+    "dek": "The highly anticipated multi-timeline adventure starring Mahesh Babu and directed by SS Rajamouli is reportedly eyeing an August 2027 theatrical premiere, allowing additional time for complex visual effects production.",
+    "entities": {
+      "people": [
+        "SS Rajamouli",
+        "Mahesh Babu",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran",
+        "Kartik Aaryan",
+        "MM Keeravani"
+      ],
+      "titles": [
+        "Varanasi",
+        "Captain India",
+        "Baahubali 2",
+        "RRR"
+      ]
+    },
+    "keywords": [
+      "Varanasi film release date",
+      "SS Rajamouli Varanasi",
+      "Mahesh Babu Varanasi movie",
+      "Varanasi August 2027"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028945.jpg",
+        "caption": "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:27:16 +0000"
+  },
+  "1kmqree": {
+    "id": "1kmqree",
+    "type": "news",
+    "headline": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+    "dek": "Marvel Studios releases the lead single for Avengers: Doomsday featuring Grammy-nominated vocalist Sienna Spiro interpreting a 1962 classic.",
+    "entities": {
+      "people": [
+        "Sienna Spiro",
+        "Skeeter Davis",
+        "Anthony Russo",
+        "Joe Russo",
+        "Kevin Feige",
+        "Louis D'Esposito",
+        "Jonathan Schwartz",
+        "Omer Fedi",
+        "Larry Gold",
+        "Alan Silvestri",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers Endgame",
+        "Oppenheimer"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday song",
+      "Sienna Spiro The End of the World",
+      "Avengers Doomsday release date",
+      "Robert Downey Jr Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028944.jpg",
+        "caption": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 05:17:51 +0000"
+  },
   "10y6qce": {
     "id": "10y6qce",
     "type": "news",
@@ -4702,258 +4882,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T00:52:40Z"
   },
-  "st1c62": {
-    "id": "st1c62",
-    "type": "news",
-    "headline": "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
-    "dek": "As the Marvel Cinematic Universe approaches Avengers: Doomsday, a comprehensive look back at the franchise covers everything from the original Avengers and Thanos to the Multiverse Saga.",
-    "entities": {
-      "people": [
-        "Arpita Sarkar",
-        "Bryan Singer",
-        "Patrick Stewart",
-        "Ian McKellen",
-        "Hugh Jackman",
-        "Halle Berry",
-        "Famke Janssen",
-        "James Marsden",
-        "Rebecca Romijn",
-        "Alan Cumming",
-        "Chris Evans",
-        "Steve Rogers",
-        "Hayley Atwell",
-        "Peggy Carter",
-        "Sebastian Stan",
-        "Bucky Barnes",
-        "Robert Downey Jr",
-        "Chris Hemsworth",
-        "Mark Ruffalo",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Tom Hiddleston",
-        "Joss Whedon",
-        "Josh Brolin",
-        "Thanos",
-        "Benedict Cumberbatch",
-        "Chadwick Boseman",
-        "Tom Holland",
-        "Tony Stark",
-        "Natasha Romanoff",
-        "Sam Wilson",
-        "Owen Wilson",
-        "Sophia Di Martino",
-        "Jonathan Majors",
-        "Sylvie",
-        "Tobey Maguire",
-        "Andrew Garfield",
-        "Zendaya",
-        "Jacob Batalon",
-        "Willem Dafoe",
-        "Alfred Molina",
-        "Jamie Foxx",
-        "Stephen Strange",
-        "Elizabeth Olsen",
-        "Wanda Maximoff",
-        "Xochitl Gomez",
-        "America Chavez",
-        "Simu Liu",
-        "Wenwu",
-        "Tony Leung",
-        "Awkwafina",
-        "Wong",
-        "Bruce Banner",
-        "Captain Marvel",
-        "Letitia Wright",
-        "Shuri",
-        "Namor",
-        "Tenor Huerta Mejía",
-        "Angela Bassett",
-        "Lupita Nyong'o",
-        "Danai Gurira",
-        "Winston Duke",
-        "Paul Rudd",
-        "Evangeline Lilly",
-        "Scott Lang",
-        "Hope van Dyne",
-        "Kathryn Newton",
-        "Cassie Lang",
-        "Ryan Reynolds",
-        "Wade Wilson",
-        "Anthony Mackie",
-        "Thaddeus Ross",
-        "Harrison Ford",
-        "Danny Ramirez",
-        "Joaquin Torres",
-        "Florence Pugh",
-        "Yelena Belova",
-        "David Harbour",
-        "Wyatt Russell",
-        "Hannah John-Kamen",
-        "Olga Kurylenko",
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Reed Ri"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers: Endgame",
-        "X-Men",
-        "X2: X-Men United",
-        "Captain America The First Avenger",
-        "The Avengers",
-        "Avengers: Infinity War",
-        "Loki",
-        "Spider-Man: No Way Home",
-        "Doctor Strange In The Multiverse Of Madness",
-        "Shang-Chi And The Legend Of The Ten Rings",
-        "Black Panther: Wakanda Forever",
-        "Ant-Man And The Wasp: Quantumania",
-        "Deadpool Wolverine",
-        "Captain America: Brave New World",
-        "Thunderbolts",
-        "The Fantastic Four: First Steps"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "MCU recap",
-      "Multiverse Saga",
-      "Avengers Endgame",
-      "Marvel Cinematic Universe"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156618873,thumbsize-370053,width-1280,height-720,resizemode-75/156618873.jpg",
-        "caption": "Marvel Cinematic Universe Recap Before Avengers Doomsday: Essential Films, Events, and Multiverse Developments",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T00:52:40Z"
-  },
-  "ra1ytn": {
-    "id": "ra1ytn",
-    "type": "news",
-    "headline": "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman",
-    "dek": "The star of Taylor Sheridan's upcoming crime series Frisco King shares his enthusiasm for crossing over with Landman and Lioness.",
-    "entities": {
-      "people": [
-        "Samuel L. Jackson",
-        "Taylor Sheridan",
-        "Sylvester Stallone",
-        "Tommy Lee Jones",
-        "Michael Friedman",
-        "Christina Alexandra Voros",
-        "Asa Germann",
-        "Teddy Kai Caster",
-        "Keith Lilah Pate London"
-      ],
-      "titles": [
-        "Frisco King",
-        "Tulsa King",
-        "Landman",
-        "Lioness",
-        "Yellowstone"
-      ]
-    },
-    "keywords": [
-      "Frisco King",
-      "Samuel L. Jackson",
-      "Taylor Sheridan",
-      "Landman",
-      "Frisco King release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/samuel-l-jackson-as-russell-lee-washington-jr-in-frisco-king-episode-1-season-1-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Samuel L. Jackson Discusses Potential Crossover Between Frisco King and Landman",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 00:47:35 GMT"
-  },
-  "ow2khu": {
-    "id": "ow2khu",
-    "type": "news",
-    "headline": "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
-    "dek": "The upcoming Marvel superhero film Avengers Doomsday has surpassed the Rs 110 crore milestone in pre-sales across India ahead of its cinematic release, setting new box office benchmarks.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Chris Evans",
-        "Ranveer Singh",
-        "Aditya Dhar",
-        "Tom Holland",
-        "Sumit Kadel",
-        "Anthony Russo",
-        "Joe Russo",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Florence Pugh",
-        "Channing Tatum",
-        "Simu Liu",
-        "Tom Hiddleston",
-        "James Marsden",
-        "Sebastian Stan",
-        "Ian McKellen",
-        "Patrick Stewart"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dhurandhar",
-        "Avengers: Endgame",
-        "Spider-Man: Brand New Day",
-        "Dhurandhar: The Revenge"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday advance booking",
-      "Avengers Doomsday India box office",
-      "Robert Downey Jr Doctor Doom",
-      "Avengers Doomsday collection"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136491581,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Avengers Doomsday Crosses Rs 110 Crore in Advance Bookings in India",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T05:59:11+05:30"
-  },
-  "v0m1km": {
-    "id": "v0m1km",
-    "type": "news",
-    "headline": "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
-    "dek": "The highly anticipated prequel series from Prime Video has revealed its official debut timeline, alongside a brand new trailer and complete main cast lineup.",
-    "entities": {
-      "people": [
-        "Soldier Boy",
-        "Stormfront",
-        "Clara Vought"
-      ],
-      "titles": [
-        "The Boys",
-        "Vought Rising"
-      ]
-    },
-    "keywords": [
-      "Vought Rising",
-      "The Boys prequel series",
-      "Prime Video Vought Rising",
-      "Vought Rising release date",
-      "Soldier Boy Stormfront Vought Rising"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/vought-rising-update.jpg",
-        "caption": "Prime Video Announces Premiere Date and Full Cast for The Boys Prequel Series Vought Rising",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 00:04:16 +0000"
-  },
   "1yobmv": {
     "id": "1yobmv",
     "type": "news",
@@ -5283,6 +5211,35 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-04T15:00:15Z"
+  },
+  "ubniai": {
+    "id": "ubniai",
+    "type": "news",
+    "headline": "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs",
+    "dek": "Entertainment giant Walt Disney Company shakes up its board of directors, naming former retail executive Doug McMillon as Bob Iger exits and Maria Elena Lagomasino concludes her tenure.",
+    "entities": {
+      "people": [
+        "Doug McMillon",
+        "Bob Iger",
+        "Maria Elena Lagomasino",
+        "James Gorman"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Doug McMillon Disney board",
+      "Bob Iger Disney exit",
+      "Maria Elena Lagomasino Disney",
+      "Walmart CEO Doug McMillon"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Doug-McMillon-Bob-Iger.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Disney Appoints Former Walmart Chief Doug McMillon to Board as Bob Iger Departs",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 21:22:37 +0000"
   },
   "tvkhnw": {
     "id": "tvkhnw",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T06:51:36Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 196,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Shri Ram Janmabhoomi First Look Out: Anupam Kher’s Film Gets A 2027 Release Date",
-      "Alias Rukmini Box Office: Recovers Just 11% Of Its Budget In 2 Days!",
-      "Violent Night 2 North America Box Office: David Harbour’s Sequel Struggles To Find Christmas Cheer With Just $3M+ Opening Day",
-      "Vrushakarma Box Office: Needs More Than 21.6 Crore To Enter Naga Chaitanya’s Top 5 Highest Grossers In India",
-      "Harry Potter: What Happens To Luna Lovegood After Leaving Hogwarts?",
-      "Allu Arjun enjoys ‘Sweet Sunday’ with wife Sneha and children",
-      "Salman Khan reveals family tradition of sharing meals with household staff",
-      "Salman Khan, Shah Rukh Khan and Amitabh Bachchan's Mumbai homes under tighter security",
-      "Atlee plans to bring brothers Suriya and Karthi together for a film",
-      "‘The Man with the Bag’ director Adam Shankman talks about working with Arnold Schwarzenegger",
-      "Why Tharun Moorthy turned down 'Manjummel Boys'",
-      "Who is ‘Alias Rukmini’ actor Aafiya Sayed?",
-      "Diljit Dosanjh backs Sunidhi Chauhan on equal rules for Indian, international artistes over song restrictions, performs Patiala Peg at Lucknow concert",
-      "Sparsh Shrivastava reveals he nearly fainted while shooting for Naga Chaitanya's Vrushakarma, says he choked himself to create character's voice",
-      "Mahhi Vij gets evicted from Bigg Boss 20 just two weeks before the grand finale, expresses gratitude to fans",
-      "Diljit Dosanjh claims bias against Indian artistes over alcohol songs: ‘Sirf apne upar fatwa jaari’",
-      "Jo Bachay Hain Sang Samait Lo first reviews: Fawad Khan show like Karan Johar films, say netizens",
-      "Shah Rukh-Kareena's Daddy Cool goes global, plays during Barcelona football match",
-      "Ramayana box office Day 31: Just Rs 1.85 crore away from Rs 1,900 crore",
-      "Prime Video's 100-Episode Space Sci-Fi Epic Delivers A Masterclass In Adventure & Worldbuilding"
-     ],
-     "updated": [],
-     "count": 190,
-     "detail": "192 stories, 0 duplicates removed, 4 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T07:51:53Z",
     "run_id": "47624829941",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "216 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T07:52:15Z",
-    "run_id": "47624829941",
+    "run_at": "2026-12-07T05:51:45Z",
+    "run_id": "47759265077",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 220,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "AR Rahman Faces Copyright Complaint Over 'Jai Jai Ram' From 'Ramayana: Rise of a Legend'",
-      "Vaibhav Starrer 'Manikanda' Directed by Vishnu Sasi Shankar Gets Official Release Date",
-      "Ghost In The Shell Official Tabletop RPG Announces May 2027 Release Date",
-      "Kiara Advani Showcases Baby Bump in Pink Gown at Udaipur Airport Alongside Sidharth Malhotra"
+      "Yeh Rishta Kya Kehlata Hai Written Update December 7: Maira Rejects Akshara’s Saree, Abhira Gets Upset - TWIST",
+      "Vrushakarma VFX Row: Karthik Varma Confirms AI Use In Interval Sequence; Says CGI Would Have Hike The Cost",
+      "Vrushakarma Box Office Collection Day 3: Naga Chaitanya's Film Hits ₹42 Cr Worldwide, India Net Nears ₹30 Cr",
+      "Maatrubhumi Box Office Day 3: Salman's Film Fails To Earn 25Cr In Weekend; KRK Calls It 'Super Duper Disaster'",
+      "Avengers Doomsday: Could The Makers Be Hiding A Major Sentry Twist Behind Doctor Doom’s Unmasking Scene With Magneto?",
+      "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks A New Theatrical Release Date",
+      "Avengers: Doomsday Song 'The End of the World' By Sienna Spiro Out With Music Video",
+      "Sharib Hashmi's wife Nasreen recalls 8-year cancer battle",
+      "Which celebrities are attending the 2026 Abu Dhabi Grand Prix?",
+      "Mrunal recalls changing in a car, doing make-up before auditions",
+      "Letitia Wright says she wants to ‘desperately’ reveal her scene partner on 'Doomsday,' but she cannot",
+      "Amitabh Bachchan called Rajesh Pillai after watching 'Traffic'",
+      "KATSEYE member Lara Raj apologises after calling Bharatnatyam a type of 'Bollywood dance'",
+      "Ambedkar muted, controversy amplified: Inside the Makkal Kaavalan censor row",
+      "One drop of blood, an army of demons. The terrifying legend of Mahakali's Raktbeej",
+      "Avengers Doomsday advance booking: Rs 123 crore and return of a box-office monster",
+      "Forget ‘Landman,’ Billy Bob Thornton’s 135-Minute Thriller 'Sling Blade' Is His Greatest Masterclass",
+      "Forget Bond, This 4-Season Spy Drama Is Even Better Than Its Modern Remake",
+      "Young & Restless Spoilers for What Happens This Week (December 7-11)?",
+      "Home Alone Director’s Firing Controversy Takes an Awkward New Turn"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 219,
+     "detail": "220 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T05:52:22Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+      "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+      "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+      "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T06:52:55Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 562,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 559, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,26 +1891,27 @@
      "detail": "now 567, coming 3"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T06:53:46Z",
-    "run_id": "47619913527",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T05:52:22Z",
+    "run_id": "47759265077",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 570,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 567, coming 3"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2405,27 +2388,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T06:03:04Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "ubniai",
+      "1qw6gyn",
+      "i9nnu0"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:53:41Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 825,
-     "detail": "718 collected staging rows from readers; 267 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 785 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2839,19 +2825,27 @@
      "detail": "+0 new rows, 8 updated rows, 788 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T06:03:00Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 832,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 788 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3088,32 +3082,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T08:01:53Z",
-    "run_id": "47624829941",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Ghost In The Shell Official Tabletop RPG Announces May 2027 Release Date",
-      "Kiara Advani Showcases Baby Bump in Pink Gown at Udaipur Airport Alongside Sidharth Malhotra",
-      "AR Rahman Faces Copyright Complaint Over 'Jai Jai Ram' From 'Ramayana: Rise of a Legend'",
-      "Vaibhav Starrer 'Manikanda' Directed by Vishnu Sasi Shankar Gets Official Release Date"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3633,19 +3614,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T06:03:03Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+      "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+      "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale",
+      "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3917,65 +3911,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T06:52:05Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 520,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 46,
-      "pk_movies": 14
-     },
-     "picked": 20,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Unfinished (1861737)",
-      "Sacred Jewel (258862)",
-      "Gift (302987)",
-      "Karry Wang’s Concert: The Tide, Endlessly (1855273)",
-      "Jagun Jagun 2 (War of Warriors) (1860352)",
-      "APC Doomsday (1842347)",
-      "VIVANT (1653140)",
-      "THIS SYMPHONY MAY CONTAIN HOPE. (1832527)",
-      "Gods Don't Give Gifts (1736335)",
-      "Il Rumore del Vento (1830826)",
-      "Christmas with Snoop (1843420)",
-      "TOESTAAN. (1829362)",
-      "How to Kill Your Family On Christmas (1540678)",
-      "Mulherzinha (1826992)",
-      "The Pelicot Trial (1847688)",
-      "Concert Season (1826278)",
-      "NOWHERE-MAN (1817789)",
-      "Noelle Nomads (1773275)",
-      "Scales (1722170)",
-      "A Very Evergreen Christmas (1702318)"
-     ],
-     "updated": [],
-     "count": 20
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4245,31 +4193,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:52:54Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 190 still unprocessed; today by category: movies 5/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Sparsh Shrivastava Choked Himself to Shape His Voice for Vrushakarma",
-      "Jake Gyllenhaal Reveals First Poster and Release Date for 'Road House 2' at CCXP",
-      "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
-      "Shah Rukh Khan and Kareena Kapoor Khan song Daddy Cool from King echoes at Barcelona football match"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4765,19 +4701,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T05:52:21Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 219 still unprocessed; today by category: movies 2/6, tv_dramas 4/4, episodes 0/2, box_office 7/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 1/4, trailers 1/3, awards 3/2, music_ost 1/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "SS Rajamouli and Mahesh Babu's Varanasi Reportedly Locks August 2027 Release Window",
+      "Ram Pothineni Unveils Title and First Look for Directorial Debut 'Eka Vrika – The Story of a Lone Wolf'",
+      "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
+      "Uditi Singh Evicted From Bigg Boss 20 In Surprise Double Elimination Ahead Of Finale"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5084,24 +5032,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T05:53:40Z",
+    "run_id": "47759265077",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 74,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 414,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5436,24 +5386,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 46,
+     "count": 428,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5793,24 +5743,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 76,
+     "count": 19,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6055,24 +6005,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6298,6 +6243,16 @@
     "category": "Stats / Health",
     "run_at": "2026-12-07T04:54:31Z",
     "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -6308,69 +6263,6 @@
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T06:52:35Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 50,
-     "valid": 49,
-     "failed": 1,
-     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Borderline (1851607)",
-      "The Watch Dealer (1843394)",
-      "One with the Blood (1839699)",
-      "Eén Grote Familie: De Kerstfilm (1829158)",
-      "Twice Midnight (1827657)",
-      "PITS (1819915)",
-      "Le Pape en France, au cœur d’un voyage historique (1816846)",
-      "Mirror of the Evening (1791594)",
-      "Uptown Rascal (1783652)",
-      "An Angel in My Stocking (1773280)",
-      "PARTY ! (1721472)",
-      "Christmas by the Spoonful (1682440)",
-      "Belleville Beats (1602350)",
-      "The Magnificent Raiders of Dimension War One (797716)",
-      "Catching the Beetlejorse (1852438)",
-      "Fentanyl & Co. - Die globale Bedrohung durch synthetische Drogen (1854562)",
-      "Water of the Sea (1753323)",
-      "Egret is a Black Monster (1571970)",
-      "西游记之真假美猴王 (1839745)",
-      "Home and Away (1839407)",
-      "We, the Weapon (1836598)",
-      "Chasing Impossible: The Full Story of Lost Ratones (1829144)",
-      "Kamusta, Mahal? (1829142)",
-      "featherCOVER (1828898)",
-      "If We Were a Tale (1823677)",
-      "Fête comme chez vous (1822383)",
-      "Gofrodita (1821216)",
-      "L'Île et elles (1820539)",
-      "It's A Girl Thang (1820210)",
-      "Purgatory: Birth (1816983)",
-      "THE COVER GIRL (1816698)",
-      "Las cinco calaveras (1857055)",
-      "A Grand Biltmore Christmas (1602653)",
-      "Dao of the Bizarre Immortal (261305)",
-      "Maatrubhumi:  May War Rest in Peace (1475768)",
-      "Bokshi (718833)",
-      "Hello Kadhal (1596658)",
-      "Mr. Jack (1847946)",
-      "All the Love Our Hearts Carry (233732)",
-      "Eetha (1489396)",
-      "Vrushakarma (1395627)",
-      "The Knife Still Walks (1846354)",
-      "Alias Rukmini (1713050)"
-     ],
-     "count": 43
-    },
-    "reason": null
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
     "run_at": "2026-12-06T08:02:03Z",
     "run_id": "47624829941",
     "status": "skipped",
@@ -6597,19 +6489,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6850,19 +6742,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7092,19 +6984,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7357,32 +7249,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-05T06:54:05Z",
-    "run_id": "47491006504",
-    "status": "success",
-    "checked": {
-     "candidates": 653,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 19; attempt cooldown deferred: 634"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Aakasamlo Oka Tara (1322273)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 15
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7892,24 +7771,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-07T05:52:46Z",
+    "run_id": "47759265077",
+    "status": "success",
+    "checked": {
+     "candidates": 660,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 645"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 259,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8144,19 +8030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T06:53:57Z",
-    "run_id": "47619913527",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8386,8 +8272,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T06:03:12Z",
+    "run_id": "47759265077",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-07T04:54:31Z"
+ "updated_at": "2026-12-07T06:03:12Z"
 }
