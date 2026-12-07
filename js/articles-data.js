@@ -360328,5 +360328,341 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 11:40:06 +0530"
+  },
+  "1x29q49": {
+    "id": "1x29q49",
+    "type": "news",
+    "headline": "Nawazuddin Siddiqui Reveals Decision to Work Less and Return to Artistic Cinema",
+    "dek": "Actor Nawazuddin Siddiqui opens up about his choice to slow down his career pace, focusing on selective artistic roles, and discusses his upcoming web series Dr Hassan.",
+    "body": [
+      {
+        "h": "A Shift in Career Pace",
+        "p": [
+          "Renowned actor Nawazuddin Siddiqui has decided to intentionally reduce his workload and take on fewer projects moving forward. Unlike his previous routine of maintaining a high volume of work every single year, the actor has only a single release scheduled for 2026, which is the upcoming web series Dr Hassan.",
+          "This notable slowdown is a deliberate choice driven by a renewed focus on project selection. Siddiqui has resolved to be far more selective about the scripts he accepts, prioritizing personal creative satisfaction over commercial frequency."
+        ]
+      },
+      {
+        "h": "Reflecting on Past Choices",
+        "p": [
+          "Explaining his thought process, the actor admitted that there was a period in the past where he accepted various projects without carefully evaluating their quality. He realized that this approach caused him to stray from the original artistic goals that brought him into the film industry.",
+          "He emphasized that his primary motivation is now personal peace and artistic fulfillment rather than accumulating fame or money. By ensuring he only takes on work that aligns with his personal standards, he aims to stay true to his initial aspirations."
+        ]
+      },
+      {
+        "h": "Navigating Commercial Cinema",
+        "p": [
+          "Throughout his career, actors known for artistic depth often face criticism when they experiment with commercial cinema. Siddiqui addressed past commercial ventures like his role in the 2022 film Heropanti 2, viewing them simply as different forms of acting where he still strived to deliver.",
+          "In Heropanti 2, he portrayed a villain with a distinct feminine touch, attempting to bring something unconventional to a commercial setup. Although the film did not succeed at the box office, he noted the industry reality that public perception often ties an actor's success directly to a film's overall box office performance rather than individual effort."
+        ]
+      },
+      {
+        "h": "Stepping into Dr Hassan",
+        "p": [
+          "Turning his attention to current projects, Siddiqui is set to star in Dr Hassan, which is the official Indian adaptation of the popular American television show House MD. In the series, he portrays a quirky physician characterized by a distinct lack of traditional bedside manners.",
+          "The actor expressed a strong fondness for playing blunt, unpredictable, and absurd characters. He finds joy in disrupting straight scenes with unexpected quirks, noting that while delivering a standard performance can be straightforward, executing unusual and risky acting choices presents a stimulating challenge."
+        ]
+      },
+      {
+        "h": "Working Alongside Dia Mirza Rekhi",
+        "p": [
+          "The upcoming adaptation also features Dia Mirza Rekhi alongside Siddiqui, establishing a compelling dynamic between their respective characters. While the two do not play romantic partners in the narrative, Siddiqui hinted that audiences might occasionally perceive a subtle spark between them.",
+          "He described their on-screen relationship as one where her character deeply admires his talent and professional genius. According to Siddiqui, navigating this delicate dynamic was handled brilliantly by his co-star."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Nawazuddin Siddiqui has announced his decision to work less and focus exclusively on artistic cinema, limiting his 2026 releases to the upcoming web series Dr Hassan. Reflecting on past commercial projects like Heropanti 2, he emphasized prioritizing personal creative satisfaction over commercial volume. In his new series, an Indian adaptation of House MD co-starring Dia Mirza Rekhi, he plays a quirky and blunt doctor."
+        ]
+      }
+    ],
+    "facts": [
+      "Nawazuddin Siddiqui has only one release in 2026, the web series Dr Hassan.",
+      "Heropanti 2 was released in 2022.",
+      "Dr Hassan is the official Indian adaptation of the American show House MD.",
+      "Dia Mirza Rekhi co-stars in Dr Hassan."
+    ],
+    "entities": {
+      "people": [
+        "Nawazuddin Siddiqui",
+        "Dia Mirza Rekhi"
+      ],
+      "titles": [
+        "Dr Hassan",
+        "Heropanti 2",
+        "House MD"
+      ]
+    },
+    "keywords": [
+      "Nawazuddin Siddiqui",
+      "Dr Hassan",
+      "Heropanti 2",
+      "Dia Mirza Rekhi"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/nawazuddin_siddiqui_C_VhnSnqrlA_1796621106573_1796621121239_oE9k_1796621121401_ek01_86fc263a-4f5b-4626-89c1-65e6fcca9128_AQbd.jpg",
+        "caption": "Nawazuddin Siddiqui Reveals Decision to Work Less and Return to Artistic Cinema",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 10:56:52 +0530"
+  },
+  "9m1iro": {
+    "id": "9m1iro",
+    "type": "news",
+    "headline": "India Dismisses Pakistan's Accusations Regarding Balochistan Incident",
+    "dek": "New Delhi strongly refutes claims connecting it to the assault in Balochistan, advising Islamabad to focus on domestic challenges.",
+    "body": [
+      {
+        "h": "Official Rejection from New Delhi",
+        "p": [
+          "The Indian government has strongly pushed back against accusations from Islamabad attempting to tie New Delhi to a violent assault in Balochistan. Terming the claims entirely unfounded, authorities urged the neighboring country to cease external blame games and confront its own domestic shortcomings.",
+          "A formal statement released by the Ministry of External Affairs emphasized that such tactics have repeatedly failed to hide governing failures. Officials reiterated that pointing fingers at external actors will not resolve structural problems within the country."
+        ]
+      },
+      {
+        "h": "Background of the Balochistan Attack",
+        "p": [
+          "The diplomatic exchange follows a major security breach targeting the Reko Diq mining project camp situated in the Balochistan province. Official disclosures from the government confirmed that a total of eight individuals lost their lives during the violent episode, consisting of five local citizens and three foreign workers.",
+          "The site involved in the incident is operated by Barrick, a Canadian mining company. The assault immediately brought intense scrutiny to the security apparatus surrounding major industrial and resource extraction projects operating within the region."
+        ]
+      },
+      {
+        "h": "Hostage Crisis and Security Operation",
+        "p": [
+          "Following the initial breach, security forces initiated a combined hostage rescue and clearance mission spearheaded by the Pakistan Army. Official accounts indicate that over one thousand workers trapped inside the camp were successfully secured and safely evacuated.",
+          "During the ensuing exchange of gunfire, all seven assailants were neutralized by security personnel. Authorities confirmed that one military soldier also sacrificed his life during the clearance operation."
+        ]
+      },
+      {
+        "h": "Militant Group Claims Responsibility",
+        "p": [
+          "Responsibility for the raid on the industrial camp was claimed by the Balochistan Liberation Front. Prior to the final clearance, the organization issued a strict ultimatum threatening the lives of foreign captives if military forces kept advancing toward their holding areas.",
+          "International concern intensified after foreign governments confirmed that citizens hailing from Australia and South Africa were among those caught in the hostage situation within the Chagai district."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "New Delhi has formally rejected Islamabad's accusations regarding the Balochistan attack, labeling the claims as baseless attempts to cover up domestic failures. The incident involved an assault on the Reko Diq mining project camp that left eight people dead before security forces neutralized the attackers."
+        ]
+      }
+    ],
+    "facts": [
+      "Three foreign employees and five Pakistani nationals died in the attack.",
+      "The attack targeted the Reko Diq mining project camp in Balochistan.",
+      "The Ministry of External Affairs issued the statement rejecting Pakistan's allegations.",
+      "More than 1,000 employees were secured and evacuated from the camp.",
+      "All seven attackers were killed during the operation.",
+      "A Pakistani soldier lost his life in the exchange of fire.",
+      "The Balochistan Liberation Front claimed responsibility for the attack.",
+      "The project is operated by Canadian mining company Barrick.",
+      "Australia and South Africa confirmed their citizens were among the hostages in the Chagai district."
+    ],
+    "entities": {
+      "people": [],
+      "titles": []
+    },
+    "keywords": [
+      "Balochistan attack",
+      "India rejects allegations",
+      "Reko Diq mining project",
+      "Balochistan Liberation Front"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/06/8763-untitled-design-82.png",
+        "caption": "India Dismisses Pakistan's Accusations Regarding Balochistan Incident",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T07:51:45Z"
+  },
+  "aupkkk": {
+    "id": "aupkkk",
+    "type": "news",
+    "headline": "Beyond Comedy: The Hidden Writing Career of Haarsh Limbachiyaa in Bollywood",
+    "dek": "While known primarily as a reality show host and comedian married to Bharti Singh, Haarsh Limbachiyaa has quietly contributed to notable Bollywood projects, including penning hit song lyrics and film dialogues.",
+    "body": [
+      {
+        "h": "The Surprise Netflix Reveal",
+        "p": [
+          "Audiences recently experienced a wave of surprise when Netflix India highlighted a lesser-known fact about the romantic musical era of Bollywood. It was revealed that the soulful title track of the movie Malang, a song that has remained a chart-topper and a fan favorite for years, features lyrics penned by none other than television personality Haarsh Limbachiyaa. While fans largely recognize Haarsh for his comedic timing and reality television hosting appearances alongside his wife Bharti Singh, this revelation cast a spotlight on his established yet understated creative writing background in the Hindi film industry."
+        ]
+      },
+      {
+        "h": "Collaborating on Malang",
+        "p": [
+          "The title track of Malang became a major rage among listeners who grew up consuming romantic melodies curated by director Mohit Suri. Haarsh did not craft the track entirely on his own; he co-wrote the lyrics alongside Kunaal Vermaa. The song managed to strike a profound emotional chord with listeners, maintaining its popularity long after the movie's theatrical run. The recent surge in attention prompted many fans to revisit the track, marveling at how a prominent comedic persona successfully contributed to one of Bollywood's most celebrated modern romantic anthems."
+        ]
+      },
+      {
+        "h": "Dipping Into Film Dialogues",
+        "p": [
+          "In addition to contributing lyrics for romantic tracks, Haarsh has also tested his writing prowess in feature film screenplays and dialogue writing. Before transitioning fully into television content production and hosting obligations, he served as a dialogue writer for the political biographical drama PM Narendra Modi. The biographical feature film centered on India's Prime Minister and was brought to the big screen under the direction of Omung Kumar in 2019, featuring actor Vivek Oberoi in the lead role. Haarsh shared writing credits on the project alongside Vivek Oberoi and Anirudh Chawla."
+        ]
+      },
+      {
+        "h": "Social Media Reaction and Fan Surprise",
+        "p": [
+          "Following the widespread discussion regarding his contribution to Malang, Haarsh took to Instagram to post a video addressing the sudden wave of appreciation. Expressing amusement at the renewed interest six years after the song initially released, he thanked fans for the love. Bharti Singh joined him in the video, noting how incredible the ongoing response felt. Their elder son, Laksh, charmingly echoed his parents' sentiments on camera. Haarsh humorously pointed out that because people primarily associate him with comedy, they expressed genuine shock upon discovering his lyricist credentials."
+        ]
+      },
+      {
+        "h": "Television Journey and Production Work",
+        "p": [
+          "Before making waves for his behind-the-scenes writing talents, Haarsh built a substantial career in the Indian television sector as both a producer and a contestant. His television resume features participation and production involvement across several popular reality formats, such as Comedy Circus, Indian Game Show, Khatra Khatra Khatra, India's Best Dancer, and Fear Factor: Khatron Ke Khiladi. These ventures cemented his status as a familiar face in households across the country, often overshadowing his early beginnings as a scriptwriter."
+        ]
+      },
+      {
+        "h": "Personal Life and Family",
+        "p": [
+          "Haarsh's personal life is deeply intertwined with his professional beginnings in the entertainment industry. He first crossed paths with fellow comedian and performer Bharti Singh on the sets of Comedy Circus in Mumbai, where she worked as a performer and he was employed as a scriptwriter. Their professional association blossomed into romance, eventually leading to a wedding celebration in Goa on December 3, 2017. The couple has since expanded their family with the arrival of two sons, Laksh and Yashveer, born in 2022 and 2025 respectively."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Television personality Haarsh Limbachiyaa has drawn fresh attention after Netflix India revealed he co-wrote the popular title track of the movie Malang alongside Kunaal Vermaa. Beyond his work in music, Haarsh previously contributed as a dialogue writer for the 2019 Vivek Oberoi biopic PM Narendra Modi alongside co-writers Vivek Oberoi and Anirudh Chawla. He and his wife Bharti Singh reacted to the renewed public appreciation on social media, highlighting a writing career that predates his rise as a prominent comedian and reality show host."
+        ]
+      }
+    ],
+    "facts": [
+      "Haarsh Limbachiyaa co-wrote the title track of Malang with Kunaal Vermaa.",
+      "PM Narendra Modi released in theatres in 2019 and was directed by Omung Kumar.",
+      "Haarsh Limbachiyaa co-wrote PM Narendra Modi alongside Vivek Oberoi and Anirudh Chawla.",
+      "Haarsh and Bharti Singh tied the knot in Goa on December 3, 2017.",
+      "The couple has two sons named Laksh and Yashveer, born in 2022 and 2025."
+    ],
+    "entities": {
+      "people": [
+        "Haarsh Limbachiyaa",
+        "Bharti Singh",
+        "Vivek Oberoi",
+        "Mohit Suri",
+        "Kunaal Vermaa",
+        "Omung Kumar",
+        "Anirudh Chawla",
+        "Laksh",
+        "Yashveer"
+      ],
+      "titles": [
+        "Malang",
+        "PM Narendra Modi",
+        "Comedy Circus",
+        "Indian Game Show",
+        "Khatra Khatra Khatra",
+        "India's Best Dancer",
+        "Fear Factor: Khatron Ke Khiladi"
+      ]
+    },
+    "keywords": [
+      "Haarsh Limbachiyaa Malang",
+      "Haarsh Limbachiyaa writer",
+      "PM Narendra Modi dialogue writer",
+      "Haarsh Limbachiyaa Bharti Singh"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156625210,thumbsize-382270,width-1280,height-720,resizemode-75/156625210.jpg",
+        "caption": "Beyond Comedy: The Hidden Writing Career of Haarsh Limbachiyaa in Bollywood",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T07:51:45Z"
+  },
+  "1abrh5b": {
+    "id": "1abrh5b",
+    "type": "news",
+    "headline": "Disney+ Drops First Stills for Vampire Mystery Series 'Portraits of Delusion' Starring Suzy and Kim Seon Ho",
+    "dek": "The highly anticipated streaming drama set in 1935 Gyeongseong shares a first look at its main cast ahead of its January premiere.",
+    "body": [
+      {
+        "h": "First Official Stills Revealed",
+        "p": [
+          "Disney+ has officially given audiences their very first glimpse at the upcoming vampire mystery series 'Portraits of Delusion'. Released on December 7, 2026, the newly published images offer a thorough look into the eerie atmosphere and captivating character dynamics of the show.",
+          "The drama places its central focus on a fateful encounter between a reclusive hotel owner and an artist hired to capture her likeness. As the narrative unfolds, viewers will be pulled into a web of suspense, historical intrigue, and supernatural elements."
+        ]
+      },
+      {
+        "h": "A Mysterious Encounter in 1935 Gyeongseong",
+        "p": [
+          "The story is historically anchored in Gyeongseong during the year 1935. Painter Yoon Yi Ho accepts a high-stakes commission to paint a portrait of Song Jung Hwa, a woman who has successfully hidden herself away from the public eye for more than fifty whole years.",
+          "Song Jung Hwa holds the title of owner of the Nammun Hotel and is famously recognized as the ultimate beauty of Gyeongseong. Her prolonged absence from society has sparked countless speculative rumors and deep suspicions, especially since she appears completely untouched by the passage of time."
+        ]
+      },
+      {
+        "h": "Unraveling Secrets and Danger",
+        "p": [
+          "The newly unveiled promotional photographs also highlight the perilous atmosphere surrounding the main characters. One particular shot depicts the artist Yoon Yi Ho navigating a dark alleyway while tightly gripping a firearm.",
+          "In addition to the central duo, actor Heo Joon Ho joins the cast as Bayarma. Described as a ruthless yaksha hunter, his sharp and piercing gaze upon arriving at the garden of Song Jung Hwa introduces an entirely new layer of danger and mystery."
+        ]
+      },
+      {
+        "h": "Source Material and Global Popularity",
+        "p": [
+          "The streaming series draws its creative foundation from a hit webtoon that achieved immense popularity prior to its screen adaptation. By June 2026, the original webtoon had successfully accumulated a staggering 77 million views globally alongside a phenomenal 9.97 rating.",
+          "The immense fanbase generated by the webtoon has naturally translated into exceptionally high expectations for the television adaptation. Fans of the original artwork are eager to see how the suspenseful narrative translates to live-action television."
+        ]
+      },
+      {
+        "h": "Creative Leadership and Direction",
+        "p": [
+          "Creative control over the project rests in the hands of Han Jae Rim, who took on the demanding dual responsibilities of writing and directing the series. His vision dictates the distinct visual aesthetic and moody tone seen in the initial promotional stills.",
+          "The combination of a celebrated director and a powerhouse cast has positioned the project as one of the most talked-about streaming titles heading into the new year."
+        ]
+      },
+      {
+        "h": "Release Details and Platform",
+        "p": [
+          "Subscribers to Disney+ will not have to wait much longer to dive into the mystery, as the streaming platform has scheduled the official series premiere for January 6, 2027.",
+          "As the release date approaches, anticipation continues to build around how the dark supernatural narrative will unfold across the episodes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney+ released the first stills for the vampire mystery series 'Portraits of Delusion' on December 7, 2026, starring Suzy and Kim Seon Ho. Set in 1935 Gyeongseong, the drama is written and directed by Han Jae Rim, based on a popular webtoon, and is scheduled to premiere on January 6, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Disney+ released the first stills of 'Portraits of Delusion' on December 7, 2026.",
+      "The series is set in Gyeongseong in 1935.",
+      "Kim Seon Ho plays painter Yoon Yi Ho.",
+      "Suzy plays Song Jung Hwa, owner of the Nammun Hotel.",
+      "Song Jung Hwa has not shown herself to the world for more than half a century.",
+      "Heo Joon Ho appears as Bayarma, a yaksha hunter.",
+      "The original webtoon recorded a 9.97 rating and 77 million global views as of June 2026.",
+      "The series is written and directed by Han Jae Rim.",
+      "'Portraits of Delusion' premieres on Disney+ on January 6, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Suzy",
+        "Kim Seon Ho",
+        "Heo Joon Ho",
+        "Han Jae Rim"
+      ],
+      "titles": [
+        "Portraits of Delusion"
+      ]
+    },
+    "keywords": [
+      "Portraits of Delusion",
+      "Suzy Kim Seon Ho",
+      "Portraits of Delusion Disney+",
+      "Portraits of Delusion webtoon"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Arr2EP_2d.jpg",
+        "caption": "Disney+ Drops First Stills for Vampire Mystery Series 'Portraits of Delusion' Starring Suzy and Kim Seon Ho",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 06:24:27 +0000"
   }
 };
