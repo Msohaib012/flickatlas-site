@@ -1,6 +1,6 @@
 {
  "bucket": "30",
- "count": 68,
+ "count": 67,
  "titles": {
   "movie:1024530": {
    "backdrop_path": "/navvd9bBMuBYbQzKaWKifCw6wsU.jpg",
@@ -7991,123 +7991,6 @@
    "type": "tv",
    "vote_average": 7.2,
    "vote_count": 21
-  },
-  "tv:303630": {
-   "backdrop_path": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-   "budget": 0,
-   "cast": [
-    {
-     "c": "Michael Price",
-     "n": "Mike Colter"
-    },
-    {
-     "c": "Olivia Siffre",
-     "n": "Rachel Keller"
-    },
-    {
-     "c": "Christy Palladino",
-     "n": "Ella Stiller"
-    },
-    {
-     "c": "Vikram Malhotra",
-     "n": "Nik Dodani"
-    },
-    {
-     "c": "Natalia Boutella",
-     "n": "Busy Philipps"
-    },
-    {
-     "c": "Nichole E. Ferebee",
-     "n": "Renée Elise Goldsberry"
-    }
-   ],
-   "catalogue": true,
-   "catalogue_stage": 1,
-   "categories": [
-    "catalogue"
-   ],
-   "certification": "TV-14",
-   "channel": "CBS",
-   "created_by": [
-    "Robert King",
-    "Michelle King"
-   ],
-   "director": [],
-   "episode_run_time": [],
-   "first_air_date": "2026-10-08",
-   "genres": [
-    "Drama"
-   ],
-   "id": 303630,
-   "industry": "world",
-   "networks": [
-    "CBS"
-   ],
-   "number_of_episodes": 7,
-   "number_of_seasons": 1,
-   "origin_country": [
-    "US"
-   ],
-   "original_language": "en",
-   "overview": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
-   "popularity": 19.7171,
-   "poster_path": "/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-   "production_countries": [
-    "US"
-   ],
-   "providers": [
-    {
-     "name": "JioHotstar"
-    },
-    {
-     "name": "fuboTV"
-    },
-    {
-     "name": "Paramount Plus Premium"
-    },
-    {
-     "name": "Paramount Plus Essential"
-    },
-    {
-     "name": "Paramount Plus Apple TV channel"
-    },
-    {
-     "name": "Paramount+ Amazon Channel"
-    }
-   ],
-   "providers_wtw": [
-    {
-     "kind": "flatrate",
-     "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
-     "name": "JioHotstar",
-     "region": "IN"
-    }
-   ],
-   "published_at": "2026-11-14",
-   "revenue": 0,
-   "seasons": [
-    {
-     "air_date": "2026-10-08",
-     "episode_count": 11,
-     "name": "Season 1",
-     "season_number": 1
-    }
-   ],
-   "source": "catalogue",
-   "spoken_languages": [
-    "en"
-   ],
-   "status": "Returning Series",
-   "tagline": "",
-   "title": "Cupertino",
-   "trailer": {
-    "key": "GMQXI9SP7T0",
-    "name": "Official Trailer",
-    "site": "YouTube"
-   },
-   "type": "tv",
-   "vote_average": 5.72,
-   "vote_count": 25
   },
   "tv:304530": {
    "backdrop_path": "/z0HHrV0t1NsnrHJK6dbkJbIu2Nb.jpg",
