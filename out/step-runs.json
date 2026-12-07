@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T05:51:52Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": {
-     "candidates": 250,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Box Office Day 31: Ranbir Kapoor Is Still 95.15 Crore Away From Hattrick HGOTY Record – Ultimate Throne Amongst Millennial Actors!",
-      "Eetha vs Maatrubhumi Box Office: Shraddha Kapoor Starrer Beats Salman Khan's War Drama With Massive Jump on Day 2",
-      "Editor Ruben Posts #TrailerTime Tease On X Ahead Of Shah Rukh Khan's King Release",
-      "Shraddha Kapoor Thanks Audience For Eetha Response, Says 'Audience Is God'",
-      "Mammootty And Adoor Gopalakrishnan's 'Padayaatra' To Release In Theatres On January 8, 2027",
-      "Who was Rajashree? 'Karuthamma' actress passes away at 49",
-      "Denis Villeneuve says he’s thinking about casting Florence Pugh in the next James Bond film",
-      "Shraddha calls Eetha it her career’s finest work",
-      "Mimi Chakraborty shares new pictures from Bengali wedding with Siddhartha Dutta Chakraborty",
-      "Aniesh Reddy and Anaswara Rajan starrer ‘Itllu Arjuna’ OTT details",
-      "'Eetha' Writer Kshitij Patwardhan praises Shraddha Kapoor's dedication",
-      "Sequel Development: Hirani reportedly shifts to Akshay Kumar film",
-      "Priyanka poses with her hunky 'Bluefly' co-stars - PIC",
-      "Karan Johar says 'Woke voices would be against' Kareena's Poo today",
-      "Will 'Ramayana' be Nitesh Tiwari's second Rs 2,000 cr blockbuster?",
-      "Javed Akhtar asks Gautam Gambhir to ‘apologise or resign’ over remarks on Sunil Gavaskar, compares insult to national flag disrespect",
-      "Kashmera Shah recalls ‘big fight’ with Sunita Ahuja, credits Laughter Chefs makers for helping them reconcile",
-      "Shraddha Kapoor calls Eetha her career's best film, reveals the scene that made her emotional",
-      "Apologise or resign: Javed Akhtar blasts Gautam Gambhir for insulting Gavaskar",
-      "The Violent, Hilarious Coen Brothers Movie That Changed Their Careers Forever"
-     ],
-     "updated": [],
-     "count": 235,
-     "detail": "246 stories, 2 duplicates removed, 4 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T06:51:36Z",
     "run_id": "47619913527",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "227 stories, 19 duplicates removed, 81 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T06:52:55Z",
-    "run_id": "47619913527",
+    "run_at": "2026-12-07T04:51:42Z",
+    "run_id": "47752050030",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 223,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Sparsh Shrivastava Choked Himself to Shape His Voice for Vrushakarma",
-      "Jake Gyllenhaal Reveals First Poster and Release Date for 'Road House 2' at CCXP",
-      "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
-      "Shah Rukh Khan and Kareena Kapoor Khan song Daddy Cool from King echoes at Barcelona football match"
+      "EXCLUSIVE: How is Tiger Shroff coping after the firing incident? Choreographer and close friend Rahul Shetty breaks silence: “I am sure if anybody faced it, usse dhakka toh lagega hi but now he’s completely fine”",
+      "SCOOP: Dhurandhar and Dhurandhar The Revenge expected to re-release with NEVER-BEFORE-SEEN footage and exciting BTS moments",
+      "Maatrubhumi: Did You Know Salman Khan Was Trained By 'President's Bodyguard' For The War Drama?",
+      "Robert Downey Jr agrees with fan’s praise for wife Susan Downey; exchange goes viral",
+      "Avengers Doomsday advance booking crosses  ₹100 crore 11 days before release, Marvel film set for bigger opening than Ramayana, Dhurandhar 2 in India",
+      "After doubting he’d sing again, tenor Brian Jagde takes on ‘Otello’ at La Scala’s gala season-opener",
+      "Javed Akhtar calls Aamir Khan most script-savvy Khan, says he has attempted more variations than Salman Khan and Shah Rukh Khan",
+      "Gaza documentary NAZA, denounced by Israel but feted worldwide, becomes available online for free; directors want Israelis to watch it",
+      "10 Elite Thriller Books That Are Perfect From Start to Finish",
+      "5 Greatest HBO Miniseries That Are Worth Watching Over and Over, Ranked",
+      "21 Years Later, This War Drama Is a Forgotten Christmas Masterpiece",
+      "Vought Rising Trailer Brings Back The Boys Universe in Its Bloody Glory, Sets Release Date",
+      "The Hunger Games Box Office Is Still No. 1, Doing What Only 10 Movies Could Do in 2026",
+      "Bold & Beautiful Spoilers Video: ‘I Let Fear Take Control of Me’",
+      "David Corenswet Makes Feelings Known on Superman’s Future After James Gunn’s Exit",
+      "A Time Travel Masterpiece’s New Adaptation Is The Perfect Dark Replacement",
+      "Danny McBride's 29-Episode HBO Cult Classic Masterpiece Officially Hits Netflix In 6 Days",
+      "Philip K. Dick's 10-Part Prime Video Sci-Fi Series Is Like Inception & Black Mirror Created A Show",
+      "Brand New Day's Rerelease Officially Sets Up Spider-Man & Daredevil's MCU Team-Up",
+      "12-Episode Thriller Masterpiece Has One Of The Coldest Villains In TV History"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 207,
+     "detail": "216 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T04:52:04Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
+      "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
+      "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
+      "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T05:52:29Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": {
-     "candidates": 561,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 558, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,35 +1891,27 @@
      "detail": "now 567, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T04:52:05Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": {
+     "candidates": 570,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 567, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T06:06:50Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "mx9m0u",
-      "1o0uql0",
-      "1wcjqxa",
-      "1c8xa1t",
-      "1kf8qdp",
-      "i9nnu0",
-      "8hbj4f",
-      "16oj99x"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2414,27 +2388,26 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:06:46Z",
-    "run_id": "47614987640",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T04:54:24Z",
+    "run_id": "47752050030",
     "status": "success",
     "checked": {
-     "candidates": 825,
-     "detail": "718 collected staging rows from readers; 266 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 785 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2848,19 +2821,27 @@
      "detail": "+0 new rows, 8 updated rows, 788 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T04:54:21Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": {
+     "candidates": 832,
+     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 788 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3097,32 +3078,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:53:45Z",
-    "run_id": "47619913527",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Sparsh Shrivastava Choked Himself to Shape His Voice for Vrushakarma",
-      "Jake Gyllenhaal Reveals First Poster and Release Date for 'Road House 2' at CCXP",
-      "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
-      "Shah Rukh Khan and Kareena Kapoor Khan song Daddy Cool from King echoes at Barcelona football match"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3642,19 +3610,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T04:54:23Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
+      "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
+      "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
+      "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3926,19 +3907,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4254,31 +4235,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T05:52:27Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 235 still unprocessed; today by category: movies 4/6, tv_dramas 4/4, episodes 0/2, box_office 6/6, celebrities_events 6/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
-      "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
-      "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
-      "Editor Ruben Sparks Excitement With Cryptic Social Media Hint Regarding Upcoming Shah Rukh Khan Starrer"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4774,26 +4743,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T04:52:04Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 207 still unprocessed; today by category: movies 2/6, tv_dramas 3/4, episodes 0/2, box_office 7/6, celebrities_events 3/5, upcoming_releases 0/4, ott_streaming 1/4, trailers 1/3, awards 3/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
+      "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
+      "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
+      "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T05:53:40Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": {
-     "candidates": 72,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5100,24 +5074,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 403,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5452,24 +5421,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 25,
+     "count": 400,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5809,19 +5778,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 17,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6071,19 +6045,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6318,19 +6292,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6613,19 +6587,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6866,19 +6840,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7108,19 +7082,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7373,6 +7347,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7914,16 +7898,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-06T06:53:57Z",
     "run_id": "47619913527",
     "status": "success",
@@ -8160,19 +8134,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-06T06:06:57Z",
-    "run_id": "47614987640",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8402,8 +8376,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T04:54:31Z",
+    "run_id": "47752050030",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-07T03:57:37Z"
+ "updated_at": "2026-12-07T04:54:31Z"
 }

@@ -359083,5 +359083,405 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 02:55:30 +0000"
+  },
+  "vkaxg8": {
+    "id": "vkaxg8",
+    "type": "news",
+    "headline": "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
+    "dek": "In an exclusive interview, close friend and choreographer Rahul Shetty discusses Tiger Shroff's mental state following a recent shooting incident, his award-winning directorial debut, and future film aspirations.",
+    "body": [
+      {
+        "h": "Addressing the Firing Incident and Tiger's Recovery",
+        "p": [
+          "In a recent exclusive interview, choreographer and close friend Rahul Shetty opened up about the emotional toll of a major security scare involving actor Tiger Shroff. Last year, a shocking car firing incident in Juhu on October 18 sent ripples of concern throughout the entertainment industry and across the nation.",
+          "When asked about how the star is managing his mental well-being post-incident, Shetty shared that they regularly meet up and continue to work out together. He noted that experiencing such a traumatic event naturally causes a severe initial shock, but confirmed that the actor has processed the ordeal and is currently doing completely fine."
+        ]
+      },
+      {
+        "h": "A Successful Creative Partnership in Jahaan",
+        "p": [
+          "Beyond their personal bond, Shetty and Shroff recently collaborated on a critically acclaimed project that pushed creative boundaries. Shetty transitioned into directing with the dystopian short film titled Jahaan – The Last Gift, featuring Shroff in a lead role that steered clear of his typical high-octane action sequences.",
+          "Set against the backdrop of a ruined civilization where a lone survivor seeks out pure water, the independent project earned global praise. It recently added another feather to its cap by securing the position of first runner-up in the Best Short Film category at the Dadasaheb Phalke International Film Festival Awards 2026."
+        ]
+      },
+      {
+        "h": "Exploring New Choreography Ventures",
+        "p": [
+          "Apart from his directorial accomplishments, Rahul Shetty remains deeply embedded in his core craft of choreography. He revealed that he has wrapped up a brand-new cinematic project featuring acclaimed actress Kangana Ranaut, for which he has designed five distinct musical sequences.",
+          "Shetty expressed immense enthusiasm for Ranaut's dedication to the routines, promising audiences that watching the lead actress execute his choreography will provide a thoroughly entertaining and enjoyable cinematic experience."
+        ]
+      },
+      {
+        "h": "Building RS Studios for Creative Artists",
+        "p": [
+          "The journey of establishing himself as a premier choreographer led Shetty to solve a common industry struggle by launching his very own enterprise, RS Studios. Reflecting on past challenges, he recalled frequent hurdles in securing vacant rehearsal spaces for last-minute practice sessions.",
+          "Designed to be a comprehensive hub, the newly established facility caters to diverse creative needs. Creators, influencers, yoga practitioners, and production teams can utilize the space for rehearsals, production meetings, and shooting social media content."
+        ]
+      },
+      {
+        "h": "Awe-Inspiring Ambitions of Feature Filmmaking",
+        "p": [
+          "Following in the footsteps of celebrated choreographers-turned-directors like Farah Khan, Remo D’Souza, and Ahmed Khan, Shetty harbors clear ambitions of helming a full-length feature film. He explained that taking on the short film project served as a calculated first step toward mastering the director's chair.",
+          "Currently, he is actively evaluating scripts and drafting original concepts of his own. The creator stated that he plans to take the final plunge into feature-length direction as soon as he secures the ideal script alongside a talented cast and production crew."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Choreographer and director Rahul Shetty recently provided an update on Tiger Shroff's emotional recovery following an October 18 vehicle firing incident in Juhu, confirming that the actor has bounced back after initial shock. Shetty also discussed their collaborative short film Jahaan – The Last Gift, his upcoming choreography work with Kangana Ranaut, the launch of RS Studios, and his long-term goals of directing a feature film."
+        ]
+      }
+    ],
+    "facts": [
+      "The car firing incident involving Tiger Shroff occurred in Juhu on October 18.",
+      "Jahaan – The Last Gift is directed by Rahul Shetty and stars Tiger Shroff.",
+      "Jahaan – The Last Gift won first runner-up in the Best Short Film category at the Dadasaheb Phalke International Film Festival Awards 2026.",
+      "Rahul Shetty choreographed 5 songs for a film starring Kangana Ranaut.",
+      "Rahul Shetty founded RS Studios as a rehearsal and multi-purpose space."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Rahul Shetty",
+        "Will Smith",
+        "Kangana Ranaut",
+        "Farah Khan",
+        "Remo D’Souza",
+        "Ahmed Khan"
+      ],
+      "titles": [
+        "Jahaan – The Last Gift"
+      ]
+    },
+    "keywords": [
+      "Tiger Shroff",
+      "Rahul Shetty",
+      "Jahaan The Last Gift",
+      "Kangana Ranaut choreography"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Tiger-Shroff.jpg",
+        "caption": "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 09:50:31 +0200"
+  },
+  "10y6qce": {
+    "id": "10y6qce",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
+    "dek": "Prime Video drops the first full trailer for The Boys prequel series Vought Rising, confirming a March 3, 2027 premiere date and bringing back Jensen Ackles and Aya Cash.",
+    "body": [
+      {
+        "h": "Introduction to the Prequel",
+        "p": [
+          "Prime Video has offered enthusiasts their most detailed look yet into the expanding television universe of The Boys. During a special panel event at CCXP Brazil, executives and cast members unveiled exciting footage from the highly anticipated streaming project.",
+          "The newly released promotional material signals that the upcoming television project will maintain the same uncompromised, action-heavy approach that fans of the franchise have come to expect from the streaming platform."
+        ]
+      },
+      {
+        "h": "CCXP Brazil Panel Announcements",
+        "p": [
+          "The official launch date for the new prequel series was formally announced during the Brazilian convention. Viewers can expect the program to debut on Prime Video on March 3, 2027.",
+          "Stars Jensen Ackles and Aya Cash took to the stage to present the new promotional footage themselves, generating significant excitement among convention attendees and online viewers alike."
+        ]
+      },
+      {
+        "h": "Setting the Stage in the 1950s",
+        "p": [
+          "Instead of continuing the contemporary timeline of the original series, the narrative shifts back to the 1950s. This era captures the formative years when the Vought corporation systematically built its empire into the preeminent superpower manufacturing entity.",
+          "The storyline functions as a complex murder mystery. It tracks the early exploits of Soldier Boy alongside the calculated maneuvers of Clara Vought, who operates under the name Stormfront during this period."
+        ]
+      },
+      {
+        "h": "Returning Cast and Characters",
+        "p": [
+          "Jensen Ackles reprises his role as Soldier Boy, the formidable figure from the mothership series who shares a paternal connection with Homelander. His character serves as the primary public face for Vought's emerging corporate operations.",
+          "Aya Cash returns as Clara Vought, the individual steering the push to commercialize superheroes while driving the organization's initial public relations strategies and behind-the-scenes exploits."
+        ]
+      },
+      {
+        "h": "Plot Synopsis and Human Element",
+        "p": [
+          "Official descriptions frame the project as a grisly, salacious narrative drenched in blood, sweat, and Compound V. The narrative follows a team of scrappy, outgunned humans who find themselves trapped at the center of the unfolding chaos.",
+          "These ordinary individuals attempt to track down the central figures, getting caught in dangerous circumstances governed by the early corporate maneuvers of the powerful supe enterprise."
+        ]
+      },
+      {
+        "h": "Ensemble Cast and Tone",
+        "p": [
+          "Beyond the main leads, the broader ensemble cast features Mason Dye as Bombsight, Will Hochman as Torpedo, KiKi Layne as Alice, and Jorden Myrie as Kenneth. Additional cast members include Nicolo Pasetti as Fredrick Vought, Elizabeth Posey as Private Angel, Brian J. Smith as Joe, and Ricky Staffieri as Gordy.",
+          "The project carries an official TV-MA rating, ensuring that audiences will encounter the same brand of raunchy humor, graphic violence, and unvarnished carnage found in The Boys and Gen V."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video announced at CCXP Brazil that the television prequel Vought Rising will premiere on March 3, 2027. Stars Jensen Ackles and Aya Cash debuted the first full trailer, showcasing a 1950s-set murder mystery featuring the early days of Soldier Boy and Stormfront."
+        ]
+      }
+    ],
+    "facts": [
+      "Vought Rising releases on March 3, 2027",
+      "The trailer debuted at CCXP Brazil",
+      "Jensen Ackles and Aya Cash revealed the footage on stage",
+      "Aya Cash plays Clara Vought, also known as Stormfront",
+      "The show is set in the 1950s",
+      "The show carries a TV-MA rating"
+    ],
+    "entities": {
+      "people": [
+        "Devanshi Basu",
+        "Jensen Ackles",
+        "Aya Cash",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Homelander"
+      ],
+      "titles": [
+        "The Boys",
+        "Vought Rising",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising release date",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash Stormfront Vought Rising",
+      "The Boys prequel Vought Rising trailer"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-07T100232.360.webp?resize=1200,630",
+        "caption": "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 04:35:47 +0000"
+  },
+  "17b5q2w": {
+    "id": "17b5q2w",
+    "type": "news",
+    "headline": "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
+    "dek": "Director Apoorva Lakhia reveals how decorated Army officer Colonel Barry Grewal trained Salman Khan and the cast for 10 days to achieve authentic military precision in Maatrubhumi: May War Rest in Peace.",
+    "body": [
+      {
+        "h": "Ensuring Authenticity In Maatrubhumi",
+        "p": [
+          "The makers of the war drama Maatrubhumi: May War Rest in Peace focused heavily on getting the Army setting right beyond basic uniforms and action sequences. Director Apoorva Lakhia shared that the production team brought in a decorated military officer to guide the cast on proper behaviour, discipline, and combat basics.",
+          "This level of preparation was intended to ensure that the fictional setting of the movie remained respectful to the armed forces and avoided any casual mistakes that might distract viewers familiar with actual military life."
+        ]
+      },
+      {
+        "h": "Colonel Barry Grewal Leads Training",
+        "p": [
+          "The project enlisted Colonel Barry Grewal, a decorated military officer and former President's Bodyguard, to oversee the actors. Grewal traveled to Mumbai and spent 10 days working directly with the cast during the pre-production phase of the feature.",
+          "His instructional scope went far beyond large combat sequences, touching upon fundamental physical details such as correct marching postures, saluting forms, uniform discipline, and even the proper way to tie shoelaces in a military environment."
+        ]
+      },
+      {
+        "h": "Salman Khan's Combat Preparation",
+        "p": [
+          "Lead actor Salman Khan actively participated in the rigorous preparation process ahead of filming. According to the director, Khan attended special fighting and action classes for two days to master the physical demands of his role.",
+          "The star's involvement in these specialized drills was part of a broader effort by the creators to make the action sequences and overall portrayal feel completely correct on screen."
+        ]
+      },
+      {
+        "h": "Script Review And On-Set Guidance",
+        "p": [
+          "Beyond physical training, Colonel Grewal played a direct role in evaluating the screenplay. He reviewed the script to verify that the story and its dialogue maintained proper respect for military protocols.",
+          "Furthermore, the decorated officer remained present on the actual film sets to advise the crew and actors on posture, gestures, and the specific ways characters should carry themselves while representing the institution."
+        ]
+      },
+      {
+        "h": "Openness To Corrections",
+        "p": [
+          "Lakhia noted that the entire production team remained receptive to feedback and corrections throughout the filming process. Whenever someone pointed out a potential inaccuracy, the crew made sincere attempts to alter it.",
+          "The filmmaker emphasized that this meticulous approach is part of the inherent responsibility filmmakers carry when building a narrative around a deeply respected institution."
+        ]
+      },
+      {
+        "h": "Fictional Narrative With Realistic Foundations",
+        "p": [
+          "While Maatrubhumi features a fictional story rather than a plot based on a real individual, Lakhia stressed the importance of realistic presentation because the characters belong to the Army. He compared this attention to detail to his previous work on Haseena Parkar.",
+          "In both cases, the filmmaker recognized that realistic projects demand high scrutiny because real people, families, and institutions feel a direct connection to how they are depicted."
+        ]
+      },
+      {
+        "h": "Current Theatrical Run",
+        "p": [
+          "Maatrubhumi: May War Rest in Peace is currently running in theatres for audiences. For fans of Salman Khan, the release adds another major action-heavy title to his filmography.",
+          "Meanwhile, the director's recent disclosures highlight the extensive behind-the-scenes effort required to give the movie's military backdrop a credible and authentic visual presence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Apoorva Lakhia revealed that actor Salman Khan and the cast of Maatrubhumi: May War Rest in Peace underwent specialized training led by former President's Bodyguard Colonel Barry Grewal. The decorated Army officer spent 10 days in Mumbai advising the team on military discipline, action protocols, and script accuracy while the film runs in theatres."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan stars in Maatrubhumi: May War Rest in Peace.",
+      "Apoorva Lakhia directed Maatrubhumi: May War Rest in Peace.",
+      "Colonel Barry Grewal is a decorated Army officer and former President's Bodyguard.",
+      "Colonel Barry Grewal spent 10 days in Mumbai training the cast.",
+      "Salman Khan attended two days of fighting and action classes.",
+      "Apoorva Lakhia previously directed Haseena Parkar.",
+      "The story was published on Monday, December 7, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Barry Grewal",
+        "Haseena Parkar"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Haseena Parkar"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Apoorva Lakhia film",
+      "Colonel Barry Grewal",
+      "Maatrubhumi May War Rest in Peace"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumihitorflopfeature-62901796616717.jpg",
+        "caption": "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 09:43:39 +0530"
+  },
+  "16z7tyy": {
+    "id": "16z7tyy",
+    "type": "news",
+    "headline": "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil",
+    "dek": "Freshly added scenes in the theatrical re-release of Spider-Man: Brand New Day establish a deeper connection between Peter Parker and New York's street-level heroes.",
+    "body": [
+      {
+        "h": "Theatrical Rerelease Reveals Hidden Details",
+        "p": [
+          "The recent theatrical re-release of Spider-Man: Brand New Day has introduced new footage that hints at a highly anticipated alliance within the Marvel Cinematic Universe. Set in the years following the events of Spider-Man: No Way Home, the film positions Peter Parker as a prominent vigilante operating across New York City.",
+          "Through these newly added sequences, viewers gain insight into a period where the Webslinger apparently crossed paths with other local protectors. This expansion builds upon the foundation laid by previous entries while opening up fresh storytelling possibilities for the wider franchise."
+        ]
+      },
+      {
+        "h": "Prior Encounters Between Peter Parker and Matt Murdock",
+        "p": [
+          "In 2021's Spider-Man: No Way Home, Tom Holland's Peter Parker and Charlie Cox's Matt Murdock shared the screen for the first time. However, that interaction was strictly legal, with Murdock acting as counsel after Mysterio publicly exposed the hero's secret identity.",
+          "That memorable meeting occurred before Doctor Strange cast his reality-altering spell, which caused everyone to forget Peter's existence. The new re-release footage suggests that the narrative originally intended to reveal a deeper history between the two characters operating outside the law."
+        ]
+      },
+      {
+        "h": "Night Nurse Appearance Connects Multiple Heroes",
+        "p": [
+          "One of the standout additions to the updated version features Spider-Man seeking medical attention from Claire Temple, famously known as the Night Nurse. Played by Rosario Dawson, the character previously aided several street-level heroes during the Netflix era, including Daredevil, Luke Cage, Jessica Jones, and Iron Fist.",
+          "While consulting Claire about his mutating spider DNA and difficult-to-control powers, Peter is advised to seek out a scientist instead of a nurse, which ultimately drives him to meet with Bruce Banner. This hospital sequence establishes a bridge to characters who operate in the same gritty urban environment."
+        ]
+      },
+      {
+        "h": "A Cut Line That Teased Matt Murdock",
+        "p": [
+          "An even more explicit connection was originally part of the hospital sequence when it was shared online, featuring Spider-Man asking Claire to send regards to Matt. This line served as a direct nod to an established relationship between the wall-crawler and Daredevil during the multi-year gap between films.",
+          "Ultimately, creators removed the reference to Matt Murdock from the final theatrical cut. Analysts suggest the line was pulled because it conflicted with Murdock's current imprisonment as depicted in the second season of Daredevil: Born Again."
+        ]
+      },
+      {
+        "h": "Broader Implications for New York Vigilantes",
+        "p": [
+          "Even without uttering Murdock's name aloud, Spider-Man's interaction with Claire Temple strongly implies that he has formed alliances with other local figures. When considering additional gritty operators like Frank Castle's Punisher, the web-slinger's operational circle in New York becomes much wider.",
+          "It now appears increasingly probable that Spider-Man and Daredevil crossed paths off-screen during the four-year interval. This shared history sets the stage for potential future encounters as both heroes navigate their respective trials."
+        ]
+      },
+      {
+        "h": "Potential Avenues for Future Screen Team-Ups",
+        "p": [
+          "Fans eagerly awaiting an official live-action partnership between the two heroes may not have to wait indefinitely. Potential opportunities could arise in future installments such as Spider-Man 5 or Spider-Man 6, particularly if the narratives continue to focus on dismantling organized crime in New York.",
+          "Additionally, the conclusion of Daredevil: Born Again season 3 next year could free up both Daredevil and Kingpin for larger cinematic appearances. In the meantime, the characters are slated to cross paths in the prelude comic for the second season of Your Friendly Neighborhood Spider-Man."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "New footage in the theatrical re-release of Spider-Man: Brand New Day features an appearance by Claire Temple that hints at off-screen connections between Peter Parker and Matt Murdock. Although a direct line mentioning Daredevil was cut from the final version, the addition reinforces the likelihood of a future live-action team-up within the Marvel Cinematic Universe."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: Brand New Day received a theatrical re-release in December 2026.",
+      "Charlie Cox played Matt Murdock and Tom Holland played Peter Parker in Spider-Man: No Way Home in 2021.",
+      "Rosario Dawson reprised her role as Claire Temple in the re-release footage.",
+      "Daredevil: Born Again season 2 features Matt Murdock in prison.",
+      "Spider-Man: Brand New Day is distributed by Sony Pictures and Marvel Studios."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Erdmann",
+        "Charlie Cox",
+        "Tom Holland",
+        "Mysterio",
+        "Doctor Strange",
+        "Claire Temple",
+        "Rosario Dawson",
+        "Luke Cage",
+        "Jessica Jones",
+        "Iron Fist",
+        "Bruce Banner",
+        "Matt Murdock",
+        "Frank Castle",
+        "Punisher",
+        "Kingpin",
+        "Destin Daniel Cretton",
+        "Jean Grey",
+        "Sadie Sink",
+        "Chris McKenna",
+        "Erik Sommers",
+        "Amy Pascal",
+        "Avi Arad",
+        "Kevin Feige",
+        "Rachel O'Connor",
+        "David Cain",
+        "Louis D'Esposito"
+      ],
+      "titles": [
+        "Spider-Man: (Brand New) Brand New Day",
+        "Spider-Man: Brand New Day",
+        "No Way Home",
+        "Spider-Man: No Way Home",
+        "Daredevil: Born Again",
+        "Spider-Man 5",
+        "Spider-Man 6",
+        "Your Friendly Neighborhood Spider-Man",
+        "Spider-Man: Homecoming",
+        "Spider-Man: Far From Home"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day",
+      "Spider-Man Daredevil MCU team-up",
+      "Claire Temple Spider-Man Brand New Day",
+      "Tom Holland Spider-Man Daredevil"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tom-holland-s-spider-man-taking-his-hands-to-his-head-in-spider-man-brand-new-day.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 04:00:18 GMT"
   }
 };
