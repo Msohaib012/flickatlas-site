@@ -362626,5 +362626,405 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 17:57:24 +0530"
+  },
+  "896v00": {
+    "id": "896v00",
+    "type": "news",
+    "headline": "Ahan Shetty unveils bloodied first look for upcoming action-romance film Sanki",
+    "dek": "Actor Ahan Shetty has shared the first look from his upcoming movie Sanki, featuring a bloody and intense avatar alongside co-star Medha Rana.",
+    "body": [
+      {
+        "h": "First Look Unveiled",
+        "p": [
+          "Actor Ahan Shetty has officially revealed his first look from the upcoming film Sanki, showcasing an intense and rugged appearance. The newly released motion poster presents the thirty-year-old actor in a bloodied state while standing firmly to protect his co-star, Medha Rana. The promotional material highlights the dramatic tension of the project, blending high-stakes action with a fierce romantic premise.",
+          "In the motion poster, Ahan is seen shielding Medha as she holds onto him from behind, confronting an opposing group of men. The actor also shared a poetic line on social media alongside the reveal, describing the project as a fierce and unapologetic love story where affection must be won rather than snatched or looted."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Sanki brings together a notable team of filmmakers and performers behind the camera and on screen. The film is directed by Tinu Suresh Desai and written by Gyanendra Vasudev. Alongside Ahan and Medha, the feature stars veteran filmmaker and actor Tigmanshu Dhulia and actor Dinesh Lal Yadav in significant roles.",
+          "Production responsibilities for the romantic action drama are shared by multiple companies. The project is being backed by We The People, Roaring River Productions, and Pals & Peers Entertainment."
+        ]
+      },
+      {
+        "h": "Production Schedule and Locations",
+        "p": [
+          "Filming for Sanki is currently underway in Madhya Pradesh. Production officially commenced in Bhopal last month, with the team utilizing the city as the primary backdrop for a major portion of the film.",
+          "According to industry updates, the current Bhopal schedule involves shooting extensive action sequences and musical numbers. This leg of production is scheduled to wrap up by the end of December, after which the cast and crew will travel to Mumbai for a brief filming schedule in January 2027."
+        ]
+      },
+      {
+        "h": "Release and Background",
+        "p": [
+          "Following the completion of its scheduled production phases, Sanki is slated to arrive in theatres in 2027. The film marks a swift return to the big screen for Ahan Shetty, following his recent appearance in the 2026 war drama Border 2.",
+          "This project also marks a reunion for the lead pair, as Ahan and Medha previously shared screen space in Border 2. The new feature further expands the actor's growing filmography in the action and drama genres."
+        ]
+      },
+      {
+        "h": "Ahan Shetty's Career Journey",
+        "p": [
+          "Ahan Shetty, the son of established actor Suniel Shetty, made his entry into the Bollywood film industry in 2021. His debut feature was Milan Luthria's romantic action movie Tadap, where he starred opposite Tara Sutaria in a remake of the Telugu film RX 100.",
+          "After a few years away from starring roles, Ahan returned to cinema screens in 2026 with Border 2. Directed by Anurag Singh, that war drama featured him as Lieutenant Commander Mahendra Singh Rawat alongside a prominent ensemble cast that included Sunny Deol, Varun Dhawan, and Diljit Dosanjh."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Ahan Shetty has released the first-look motion poster for his upcoming action-romance film Sanki, directed by Tinu Suresh Desai and co-starring Medha Rana. The project, which is currently filming in Bhopal before moving to Mumbai, is scheduled for a theatrical release in 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ahan Shetty is 30 years old.",
+      "The first look of Sanki was unveiled on December 7, 2026.",
+      "Sanki is directed by Tinu Suresh Desai.",
+      "Filming for Sanki began in Bhopal in November 2026.",
+      "The Bhopal schedule concludes in December 2026, followed by a Mumbai schedule in January 2027.",
+      "Sanki is scheduled for release in 2027.",
+      "Ahan Shetty made his debut in the 2021 film Tadap."
+    ],
+    "entities": {
+      "people": [
+        "Ahan Shetty",
+        "Medha Rana",
+        "Tinu Suresh Desai",
+        "Gyanendra Vasudev",
+        "Tigmanshu Dhulia",
+        "Dinesh Lal Yadav",
+        "Suniel Shetty",
+        "Milan Luthria",
+        "Tara Sutaria",
+        "Anurag Singh",
+        "Sunny Deol",
+        "Varun Dhawan",
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "Sanki",
+        "Border 2",
+        "Tadap",
+        "RX 100"
+      ]
+    },
+    "keywords": [
+      "Sanki first look",
+      "Ahan Shetty Sanki movie",
+      "Medha Rana Tinu Suresh Desai",
+      "Sanki release date 2027"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sanki-first-look-07422546-16x9_0.jpg?VersionId=NmdsRRvsKuDbdF_hMfZ9LL3owK.IlIRb",
+        "caption": "Ahan Shetty unveils bloodied first look for upcoming action-romance film Sanki",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 18:27:16 +0530"
+  },
+  "1mr2b7b": {
+    "id": "1mr2b7b",
+    "type": "news",
+    "headline": "December 2026 Set to Be a Massive Month for Movie Trailers and Teasers",
+    "dek": "Several highly anticipated films including Love and War, King, Golmaal 5, and Monster are gearing up to unveil their promotional assets in December 2026.",
+    "body": [
+      {
+        "h": "An Unprecedented Month for Promotional Assets",
+        "p": [
+          "Cinema enthusiasts have plenty to look forward to as December 2026 shapes up to be an extraordinary period for movie trailers and teasers. Major upcoming releases are preparing to roll out their promotional campaigns, offering audiences a first look at some of the biggest cinematic spectacles on the horizon.",
+          "Industry reports indicate that several tentpole films will utilize this window to capture public attention and build massive anticipation before their theatrical runs. Fans can expect a steady stream of high-profile updates throughout the month."
+        ]
+      },
+      {
+        "h": "Sanjay Leela Bhansali's Love and War Trailer Details",
+        "p": [
+          "Director Sanjay Leela Bhansali is planning a grand promotional start for his upcoming directorial venture, Love and War. Scheduled for a theatrical release on Republic Day 2027, the movie is building immense hype ahead of its arrival.",
+          "The theatrical trailer for the romantic drama is expected to debut on either December 9 or 10. The film boasts a star-studded lead cast featuring Ranbir Kapoor, Vicky Kaushal, and Alia Bhatt."
+        ]
+      },
+      {
+        "h": "Shah Rukh Khan's Action Thriller King",
+        "p": [
+          "Shah Rukh Khan's upcoming action thriller King is also on the slate for a major promotional rollout. The much-awaited trailer is slated to arrive approximately ten days prior to the film's theatrical opening.",
+          "Insiders suggest the preview will land on December 13 or 14. Viewers can anticipate high-octane action sequences paired with signature cheeky dialogues delivered by the superstar."
+        ]
+      },
+      {
+        "h": "Golmaal 5 Brings Comedy Ensemble and New Faces",
+        "p": [
+          "Director Rohit Shetty is bringing back a massive ensemble cast for the latest installment of his popular comedy franchise, Golmaal 5. The film's first theatrical trailer is scheduled to drop on December 18.",
+          "This comedy entertainer features Ajay Devgn in the lead and notably introduces Akshay Kumar into the franchise playing an antagonist role. The movie is slated to hit theaters on January 8, 2027."
+        ]
+      },
+      {
+        "h": "Salman Khan's Monster Teaser on His Birthday",
+        "p": [
+          "Adding to the festive excitement, the official teaser for Salman Khan's Monster is lined up for a December 27 release. This date coincides with the superstar's 61st birthday.",
+          "The teaser will serve as the first official promotional asset from the collaboration between Salman Khan and director Vamshi Paidipally. The project has garnered substantial social media buzz since its initial announcement."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "December 2026 is designated as a major trailer month with tentative release dates announced for several high-profile films. Promotional materials for Love and War, King, Golmaal 5, and Monster are all scheduled to drop before the year concludes."
+        ]
+      }
+    ],
+    "facts": [
+      "Love and War is slated for a theatrical release on Republic Day 2027.",
+      "The trailer for Love and War is expected on December 9 or 10, 2026.",
+      "The trailer for King is expected on December 13 or 14, 2026.",
+      "The trailer for Golmaal 5 is scheduled for December 18, 2026.",
+      "Golmaal 5 is slated to hit theaters on January 8, 2027.",
+      "The teaser for Monster is expected on December 27, 2026, coinciding with Salman Khan's 61st birthday."
+    ],
+    "entities": {
+      "people": [
+        "Mohit Dixit",
+        "Sanjay Leela Bhansali",
+        "Ranbir Kapoor",
+        "Vicky Kaushal",
+        "Alia Bhatt",
+        "Shah Rukh Khan",
+        "Rohit Shetty",
+        "Akshay Kumar",
+        "Ajay Devgn",
+        "Salman Khan",
+        "Vamshi Paidipally"
+      ],
+      "titles": [
+        "Love and War",
+        "King",
+        "Golmaal 5",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Love and War trailer",
+      "King movie Shah Rukh Khan",
+      "Golmaal 5 trailer date",
+      "Monster teaser Salman Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.pinkvilla.com/images/2026-12/1722302160_december-teaser-webp.webp",
+        "caption": "December 2026 Set to Be a Massive Month for Movie Trailers and Teasers",
+        "source": "Pinkvilla"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 15:29:10 +0530"
+  },
+  "n1soyv": {
+    "id": "n1soyv",
+    "type": "news",
+    "headline": "Weekly K-Drama Viewership Ratings Show Surging Weekend Hits and New Premieres",
+    "dek": "Television ratings for the week of November 30 to December 6, 2026, highlight the conclusion of The Perfect Lie, strong debuts for Gift and Sacred Jewel, and impressive weekend surges.",
+    "body": [
+      {
+        "h": "The Conclusion of The Perfect Lie",
+        "p": [
+          "The week of November 30 through December 6, 2026, brought major developments to the television landscape, most notably the narrative conclusion of MBC's drama series The Perfect Lie. As the show reached its final episodes, its viewership remained solid, capping off its broadcast run with consistent figures.",
+          "Over its final stretch, the program pulled in a 5.1% rating on Friday for episode 11 and a slightly higher 5.2% on Saturday for episode 12. Fans tuning in for the closure of the story helped maintain stable numbers right up to the very end of its broadcast schedule."
+        ]
+      },
+      {
+        "h": "Promising Premieres Make Their Entrance",
+        "p": [
+          "Two new titles made their formal debut during this tracking period, introducing fresh storylines to audiences. JTBC's Sacred Jewel premiered over the weekend, capturing a 3.1% rating for its first episode on Saturday and increasing to 4.5% for its second episode on Sunday.",
+          "Meanwhile, tvN launched its new series Gift, which also saw an encouraging start on the weekend. The program opened with a 3.8% rating on Saturday before jumping significantly to 6.4% on Sunday, signaling immediate interest from viewers."
+        ]
+      },
+      {
+        "h": "Weekday Lineup Maintains Steady Momentum",
+        "p": [
+          "Across the Monday-to-Thursday schedule, the majority of ongoing series managed to hold their ground without major fluctuations. ENA's Crash 2 continued its broadcast with episodes earning 3.6% on Monday and 4.4% on Tuesday.",
+          "SBS's weekday offering, Nine to Six, stayed steady as well, bringing in a 3.2% rating on Wednesday and climbing slightly to 3.6% by Thursday. Other weekday shows like What a Boss Wants on MBN and Happy Anding on tvN also maintained modest viewership figures throughout their mid-week slots."
+        ]
+      },
+      {
+        "h": "Weekend Programming Sees Notable Growth",
+        "p": [
+          "While weekdays remained stable, weekend time slots experienced exciting upward movement for several popular broadcasts. KBS's long-running weekend staple Love on the Menu continued to dominate, steadily climbing to reach 16.2% on Saturday and peaking at 17.8% on Sunday.",
+          "Fellow KBS series Sword and Silence also saw incremental growth over the weekend, moving from 4.9% on Saturday up to 5.3% by Sunday evening."
+        ]
+      },
+      {
+        "h": "Good Partner 2 Nears Milestone Figure",
+        "p": [
+          "The standout performer of the weekend schedule was SBS's Good Partner 2, which experienced a remarkable surge in viewership. Following a steady start to its run, the drama took a soaring leap forward during this particular week.",
+          "The series pulled in an impressive 10.5% on Friday for episode 5 before climbing even higher to 14.6% on Saturday for episode 6, bringing it dangerously close to the coveted 15% threshold."
+        ]
+      },
+      {
+        "h": "Looking Ahead at Upcoming Broadcasts",
+        "p": [
+          "As the weekly ratings cycle closes, networks are already preparing their upcoming schedules for the following week of December 7 through December 13. Upcoming plans feature continued runs for ongoing weekday titles alongside fresh entries in both television and streaming platforms.",
+          "Audiences can look forward to upcoming episodes of programs like Kidnap Game and Crash 2, as well as the premiere watch events for heavily anticipated titles entering the rotation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Television viewership ratings for the week of November 30 to December 6, 2026, showcased the final episodes of The Perfect Lie alongside strong opening figures for new arrivals Sacred Jewel and Gift. Weekend broadcasts saw particularly enthusiastic responses, led by massive leaps for Good Partner 2 and continued high ratings for Love on the Menu."
+        ]
+      }
+    ],
+    "facts": [
+      "The Perfect Lie concluded with episode 11 at 5.1% on December 4 and episode 12 at 5.2% on December 5.",
+      "Sacred Jewel premiered on December 5 with 3.1% and reached 4.5% on December 6.",
+      "Gift premiered on December 5 with 3.8% and rose to 6.4% on December 6.",
+      "Good Partner 2 reached 10.5% on December 4 and 14.6% on December 5.",
+      "Love on the Menu scored 16.2% on December 5 and 17.8% on December 6."
+    ],
+    "entities": {
+      "titles": [
+        "The Perfect Lie",
+        "Gift",
+        "Sacred Jewel",
+        "Nine to Six",
+        "Love on the Menu",
+        "Sword and Silence",
+        "Good Partner 2",
+        "Crash 2",
+        "Kidnap Game",
+        "What a Boss Wants",
+        "Happy Anding",
+        "Signal Part 2",
+        "Oh My Guard",
+        "Tantara",
+        "The Substitute",
+        "One-of-a-Kind Romance",
+        "Deep Confession - 183 Hz"
+      ]
+    },
+    "keywords": [
+      "The Perfect Lie",
+      "Good Partner 2",
+      "Sacred Jewel",
+      "Love on the Menu",
+      "drama viewership ratings Nov 30 Dec 6 2026"
+    ],
+    "images": [
+      {
+        "url": "http://www.dramabeans.com/wp-content/uploads/2020/05/dramaratings_3.jpg",
+        "caption": "Weekly K-Drama Viewership Ratings Show Surging Weekend Hits and New Premieres",
+        "source": "Dramabeans"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 13:00:37 +0000"
+  },
+  "tif0fw": {
+    "id": "tif0fw",
+    "type": "news",
+    "headline": "Vettuvam Teaser Unveils Pa Ranjith's Apocalyptic Sci-Fi Vision Starring Arya and Sobhita Dhulipala",
+    "dek": "The newly released teaser for Pa Ranjith's upcoming directorial Vettuvam introduces an unexpected apocalyptic twist involving a celestial collision, alongside a fierce power struggle featuring Arya and Sobhita Dhulipala.",
+    "body": [
+      {
+        "h": "Teaser Release and Initial Premise",
+        "p": [
+          "The official teaser for director Pa Ranjith's upcoming venture Vettuvam made its debut on Monday evening, immediately catching the attention of cinema enthusiasts. The preview offers an initial look into a ruthless power struggle centered around five distinct individuals.",
+          "These characters come from diverse socioeconomic backgrounds and are well-versed in traditional martial arts. Their competitive clash for dominance serves as the primary hook during the opening moments of the promotional video."
+        ]
+      },
+      {
+        "h": "Cast and Creative Team",
+        "p": [
+          "Vettuvam is spearheaded by director and producer Pa Ranjith under his banner Neelam Productions. The ambitious project boasts a diverse ensemble cast led by Arya and Sobhita Dhulipala.",
+          "The film also features performances by VR Dinesh, Shabeer Kallarakkal, Kalaiyarasan, Mime Gopi, Guru Somasundaram, John Vijay, and numerous others. Additionally, the promotional teaser is narrated by Shruti Haasan, while GV Prakash Kumar has composed the original music."
+        ]
+      },
+      {
+        "h": "Evolution Into an Apocalyptic Sci-Fi Tale",
+        "p": [
+          "While the project initially presents itself as a grounded sports drama and traditional power struggle, the narrative takes a dramatic turn before the preview concludes. Voiceover narration and visual cues hint at a much larger, sci-fi cautionary tale.",
+          "The footage showcases hand-to-hand combat alongside armed confrontations, eventually escalating into planetary peril. Background lyrics suggest an impending hunt and collapsing skies as the central conflict broadens."
+        ]
+      },
+      {
+        "h": "Celestial Collision and the New World Order",
+        "p": [
+          "The most striking sequence in the teaser involves a massive celestial object colliding directly with the moon. This impact shatters the lunar body, sending dangerous fragments hurtling toward the Earth.",
+          "The final frames of the preview strongly hint at the establishment of an entirely new world order. This apocalyptic shift explains the high stakes behind the intense battle fought by the main characters."
+        ]
+      },
+      {
+        "h": "Industry Reactions and Fan Response",
+        "p": [
+          "Following the debut of the promotional video, notable figures from the film industry shared their appreciation online. Director Venkat Prabhu praised the out-of-this-world visuals and expressed enthusiasm for experiencing the film in theaters.",
+          "Filmmaker Prithviraj Sukumaran also took to social media to highlight the massive scale of the envisioned epic battle, offering his best wishes to Pa Ranjith. Meanwhile, audiences expressed pleasant surprise at the unexpected sci-fi narrative shift."
+        ]
+      },
+      {
+        "h": "Release Window and Production Details",
+        "p": [
+          "Vettuvam is scheduled to hit the big screens for Pongal in 2027. However, the makers have not yet announced a concrete, specific calendar date for the theatrical premiere.",
+          "The expansive supporting cast features Harish Uthaman, Lizzy, Lingesh Prem Kumar, Kavitha Bharathi, Arjun, Santha Kumar, Melody, Manisha, Nimmy, Raphael, Vikram, Naveen, and Prakash, completing the large-scale production."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The newly launched teaser for Pa Ranjith's Vettuvam reveals an apocalyptic sci-fi plot disguised initially as a power struggle among five martial artists. Starring Arya and Sobhita Dhulipala with a voiceover by Shruti Haasan, the film is slated for a Pongal 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "The teaser for Vettuvam was released on Monday evening.",
+      "The teaser is 1 minute and 52 seconds long.",
+      "The film is scheduled for release for Pongal 2027.",
+      "Pa Ranjith is the director and producer under Neelam Productions.",
+      "Shruti Haasan provides the voice-over for the teaser.",
+      "GV Prakash Kumar composed the music for the film."
+    ],
+    "entities": {
+      "people": [
+        "Arya",
+        "Sobhita Dhulipala",
+        "Pa Ranjith",
+        "Shruti Haasan",
+        "VR Dinesh",
+        "Shabeer Kallarakkal",
+        "Kalaiyarasan",
+        "Mime Gopi",
+        "Guru Somasundaram",
+        "John Vijay",
+        "Sai Dheena",
+        "Anand Saami",
+        "Harish Uthaman",
+        "Lizzy",
+        "Lingesh Prem Kumar",
+        "Kavitha Bharathi",
+        "Arjun",
+        "Santha Kumar",
+        "Melody",
+        "Manisha",
+        "Nimmy",
+        "Raphael",
+        "Vikram",
+        "Naveen",
+        "Prakash",
+        "GV Prakash Kumar",
+        "Venkat Prabhu",
+        "Prithviraj Sukumaran",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Vettuvam"
+      ]
+    },
+    "keywords": [
+      "Vettuvam teaser",
+      "Pa Ranjith Vettuvam",
+      "Arya Sobhita Dhulipala film",
+      "Vettuvam Pongal 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Vettuvam_teaser_1796648281602_jbvt_1796648286780_Wz06_36802f3f-400a-46ff-9b13-70f301479f97_G0sq.jpg",
+        "caption": "Vettuvam Teaser Unveils Pa Ranjith's Apocalyptic Sci-Fi Vision Starring Arya and Sobhita Dhulipala",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 18:34:51 +0530"
   }
 };

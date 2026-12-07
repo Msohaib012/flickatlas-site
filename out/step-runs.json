@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T13:51:50Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 408,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "SCOOP: Teaser of Sanjay Leela Bhansali’s Ranbir Kapoor-Alia Bhatt-Vicky Kaushal starrer Love & War likely to be unveiled on December 9",
-      "Aakasamlo Oka Tara Kerala Box Office Collection Day 16: Dulquer Salmaan's Film Crosses ₹10 Crore",
-      "Ebenezer North America Box Office: Johnny Depp’s Film Crosses $50M, Drops Just 65.8% Despite Losing 305 Theaters",
-      "Hexed North America Box Office: Disney’s $200M Animation Crashes With A Massive 82.8% Drop, Hits Just $36M",
-      "Yeh Prem Mol Liya Worldwide Box Office: 4th Highest-Grossing Film Of Sharvari’s Career, 12 Lakh Away From Surpassing Ayushmann Khurrana’s 6th Highest Post-COVID!",
-      "Makkal Kaavalan Twitter Review: 9 Tweets to read before watching K Manikandan’s action drama film",
-      "Vrushakarma Review: Naga Chaitanya’s film impressively blends mystery and supernatural but fumbles with AI visual slops",
-      "Mysaa Producer Ajay Saipureddy Rules Out Christmas 2026 Clash With Balakrishna's Dada",
-      "Vrushakarma Director Defends AI Shots, Says Budget Would Have Risen By 2-3 Crores",
-      "Denis Villeneuve 'Deeply Disappointed' Over Dune: Part Three And Avengers: Doomsday Clash",
-      "Sanjay Leela Bhansali's 'Love & War' Teaser Likely To Release On December 9",
-      "ibrahim ali khan and sara ali khan turn up the fun radar in karan johars upcoming episodes promo 87571.html",
-      "exclusive 3 idiots 2 is not shelved source dismisses reports as baseless 87570.html",
-      "karan johar steps in to announce the latest eviction from bigg boss house 87569.html",
-      "20 day christmas marathon unwrap the magic of holiday season with these warm movies 87568.html",
-      "photos priyanka chopra jonas on set with russell crowe michael chiklis more 87567.html",
-      "maatrubhumi day 2 box office salman khans war drama has a slow start 87566.html",
-      "eetha day 2 box office shraddha kapoors film witnesses 5855 jump in collection 87565.html",
-      "exclusive samar gill says salman khan woke his chef at 4 am to get him food on maatrubhumi sets 87564.html",
-      "exclusive maatrubhumi actress tanya desai recalls salman khan telling her you were great today 87563.html"
-     ],
-     "updated": [],
-     "count": 273,
-     "detail": "282 stories, 8 duplicates removed, 126 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T14:51:08Z",
     "run_id": "47663248013",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "244 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T14:51:33Z",
-    "run_id": "47663248013",
+    "run_at": "2026-12-07T13:51:53Z",
+    "run_id": "47834970762",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 273,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
-      "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
-      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
-      "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts"
+      "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4",
+      "Eetha vs Maatrubhumi Box Office Day 4 Early Update: Shraddha’s Film Mints Twice The Number Of Salman’s Film",
+      "Ramayana Box Office Day 32: Ranbir Kapoor’s Film Lands Into Top 3 5th Sundays Of Bollywood But Hanuman Ansh’s #1 Spot Is 166% Higher!",
+      "Eetha Early Box Office Trend: Shraddha Kapoor starrer putting up strong hold on Monday, Shot at success",
+      "Spider Man Beyond the Spider Verse Trailer: Miles Morales Risks It All To Save His Father in Epic End to Trilogy",
+      "EXCLUSIVE: December 2026 is BIG TRAILER month; Love & War, King, Golmaal 5 & Monster Teaser Dates out",
+      "12 South Films To Watch in Theaters This Week: Priyadarshi’s Idupu Kayitham to Mr Bhaarath and Vijay Kumar’s Arivu",
+      "Love & War Trailer Receives U/A 16+ Certificate With a Runtime of 3 Minutes and 36 Seconds Ahead of Its January Release",
+      "Abhishek urges fans to watch 'King' before forming opinion: 'Judging film from two songs is not fair'",
+      "Lokesh Kanagaraj confirms ‘Kaithi 2’ after Allu Arjun’s ‘AA23’",
+      "‘Mr X’ director Manu Anand quits social media, says Instagram exit is ‘a goodbye’",
+      "Ella Langley breaks records with ‘Choosin Texas’",
+      "Vettuvam teaser: Arya, Sobhita Dhulipala fight 3 others to lead a new-world order in Pa Ranjith's apocalyptic cautionary tale",
+      "Abhishek Bachchan feels it is unfair to judge King from ‘two songs’ and compare it to Pathaan, says he felt bad punching Shah Rukh Khan",
+      "Salman not doing Lavani, I'm not soldier: Shraddha dismisses Eetha-Maatrubhumi clash",
+      "The journey and grassroots success of the spiritual film Hanuman Ansh",
+      "Sanki first look: A bloodied Ahan Shetty stands between Medha Rana and danger",
+      "Scarlett Johansson’s Mind-Bending Sci-Fi Thriller Officially Gets a New Streaming Release",
+      "Paramount+’s New Neo-Western Officially Beats Taylor Sheridan at His Own Game",
+      "DC’s Latest Movie Gets Removed From 3000 Theaters After Beating Supergirl"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 245,
+     "detail": "264 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T13:52:32Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ahan Shetty unveils bloodied first look for upcoming action-romance film Sanki",
+      "December 2026 Set to Be a Massive Month for Movie Trailers and Teasers",
+      "Weekly K-Drama Viewership Ratings Show Surging Weekend Hits and New Premieres",
+      "Vettuvam Teaser Unveils Pa Ranjith's Apocalyptic Sci-Fi Vision Starring Arya and Sobhita Dhulipala"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T13:52:20Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 562,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 559, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,35 +1891,27 @@
      "detail": "now 571, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T13:52:32Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 574,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 571, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T14:01:15Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "15hltr6",
-      "1c1ir9m",
-      "7cxmsj",
-      "kr0128",
-      "1tn5jls",
-      "s0kkao",
-      "ubniai",
-      "1y7vq3"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2415,27 +2389,35 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T14:08:26Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "7quvky",
+      "8esahw",
+      "1yelyuv",
+      "16q2ewr",
+      "1qqicr",
+      "u5m3c3",
+      "b0t4qq",
+      "fqzxb9"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:01:12Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 826,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2849,19 +2831,27 @@
      "detail": "+0 new rows, 8 updated rows, 788 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:08:22Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 834,
+     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 788 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3098,32 +3088,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:51:35Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
-      "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
-      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
-      "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3643,26 +3620,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:08:25Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ahan Shetty unveils bloodied first look for upcoming action-romance film Sanki",
+      "December 2026 Set to Be a Massive Month for Movie Trailers and Teasers",
+      "Weekly K-Drama Viewership Ratings Show Surging Weekend Hits and New Premieres",
+      "Vettuvam Teaser Unveils Pa Ranjith's Apocalyptic Sci-Fi Vision Starring Arya and Sobhita Dhulipala"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T13:51:53Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 19,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 5 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3927,19 +3910,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T13:51:57Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 4 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4254,31 +4244,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T13:52:19Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 273 still unprocessed; today by category: movies 9/6, tv_dramas 9/4, episodes 0/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 6/4, ott_streaming 5/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Sanjay Leela Bhansali’s Love & War Teaser Reportedly Set for December 9 Release",
-      "Oscar Predictions 2027: Precursors Shake Up the Race as 'Possible Love' and 'I Play Rocky' Surge",
-      "Tracker Season 4 Fall Finale Airs at a Revised Time Tonight Ahead of Winter Break",
-      "Denis Villeneuve Expresses Disappointment Over Box Office Clash Between Dune: Part Three and Avengers: Doomsday"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4774,26 +4752,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T13:52:31Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 4/6, tv_dramas 9/4, episodes 0/2, box_office 10/6, celebrities_events 12/5, upcoming_releases 8/4, ott_streaming 4/4, trailers 4/3, awards 3/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Ahan Shetty unveils bloodied first look for upcoming action-romance film Sanki",
+      "December 2026 Set to Be a Massive Month for Movie Trailers and Teasers",
+      "Weekly K-Drama Viewership Ratings Show Surging Weekend Hits and New Premieres",
+      "Vettuvam Teaser Unveils Pa Ranjith's Apocalyptic Sci-Fi Vision Starring Arya and Sobhita Dhulipala"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T13:53:30Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": {
-     "candidates": 73,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5100,24 +5083,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T13:53:51Z",
+    "run_id": "47834970762",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 401,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5452,24 +5437,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 400,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5809,19 +5794,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6071,19 +6061,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6318,19 +6308,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6616,19 +6606,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6869,19 +6859,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7111,19 +7101,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7376,31 +7366,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-05T13:52:34Z",
-    "run_id": "47527179749",
-    "status": "success",
-    "checked": {
-     "candidates": 652,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 638"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7910,19 +7888,31 @@
      "count": 12
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-07T13:52:56Z",
+    "run_id": "47834970762",
+    "status": "success",
+    "checked": {
+     "candidates": 661,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 15; attempt cooldown deferred: 646"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8162,19 +8152,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:01:23Z",
-    "run_id": "47657317127",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8404,8 +8394,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:08:35Z",
+    "run_id": "47834970762",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-07T12:55:50Z"
+ "updated_at": "2026-12-07T14:08:35Z"
 }
