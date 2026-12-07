@@ -32,6 +32,60 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 19:53:29 +0200"
   },
+  "1g3uqlu": {
+    "id": "1g3uqlu",
+    "type": "news",
+    "headline": "Did Rinku Singh Unfollow Shah Rukh Khan and Other Cricket Legends on Instagram Following His Wedding?",
+    "dek": "Social media is abuzz with claims that cricketer Rinku Singh has unfollowed Shah Rukh Khan, Virat Kohli, Rohit Sharma, and MS Dhoni after they reportedly missed his wedding to Samajwadi Party MP Priya Saroj.",
+    "entities": {
+      "people": [
+        "Rinku Singh",
+        "Priya Saroj",
+        "Shah Rukh Khan",
+        "Virat Kohli",
+        "Rohit Sharma",
+        "MS Dhoni",
+        "Neha Singh"
+      ],
+      "titles": [
+        "Kolkata Knight Riders"
+      ]
+    },
+    "keywords": [
+      "Rinku Singh marriage",
+      "Shah Rukh Khan Rinku Singh",
+      "Rinku Singh unfollows Shah Rukh Khan",
+      "Priya Saroj wedding"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b159c8592e70-rinku-singh-reportedly-unfollows-srk-063356555-16x9.jpg",
+        "caption": "Did Rinku Singh Unfollow Shah Rukh Khan and Other Cricket Legends on Instagram Following His Wedding?",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T15:52:35Z"
+  },
+  "p4jqfm": {
+    "id": "p4jqfm",
+    "type": "news",
+    "headline": "Mera Ghar Episode 21 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 21 aired on 2026-12-07 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/XO4HTUxB3iA/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 21",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-07T15:00:12Z"
+  },
   "1ug9rc2": {
     "id": "1ug9rc2",
     "type": "news",
@@ -168,6 +222,128 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T19:56:07+05:30"
+  },
+  "4a4xi3": {
+    "id": "4a4xi3",
+    "type": "news",
+    "headline": "Independent Powerhouse A24 Reaches Massive $5 Billion Valuation Following $400 Million Investment Round",
+    "dek": "The acclaimed studio behind major independent cinema and television hits has achieved a landmark corporate milestone through a major funding infusion.",
+    "entities": {
+      "people": [
+        "Gaurav Kapadia"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Backrooms",
+        "Moonlight",
+        "Everything Everywhere All At Once",
+        "Uncut Gems",
+        "Marty Supreme",
+        "Euphoria",
+        "Beef",
+        "Ramy"
+      ]
+    },
+    "keywords": [
+      "A24 valuation",
+      "A24 $400 million funding",
+      "Gaurav Kapadia XN",
+      "A24 box office revenue"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/09/Backrooms-Renate-Reinsve-1.jpg",
+        "caption": "Independent Powerhouse A24 Reaches Massive $5 Billion Valuation Following $400 Million Investment Round",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:20:04 +0000"
+  },
+  "1gi0yhg": {
+    "id": "1gi0yhg",
+    "type": "news",
+    "headline": "Erykah Badu and The Alchemist Transform NPR Tiny Desk with Midnight Disco Vibe",
+    "dek": "Singer Erykah Badu teamed up with producer The Alchemist for a unique nighttime NPR Tiny Desk concert featuring tracks from their joint album Before the World Blows.",
+    "entities": {
+      "people": [
+        "Erykah Badu",
+        "The Alchemist",
+        "Elton John",
+        "Gil Scott-Heron"
+      ],
+      "titles": [
+        "Before the World Blows",
+        "Crossfade",
+        "Breezy",
+        "Benny and the Jets",
+        "Witch Doctor",
+        "Didn't Cha Know",
+        "Mama's Gun",
+        "Black Box"
+      ]
+    },
+    "keywords": [
+      "Erykah Badu The Alchemist",
+      "Before the World Blows album",
+      "Erykah Badu Tiny Desk Concert",
+      "The Alchemist NPR Tiny Desk"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Erykah-badu-alchemist-npr-tiny-desk-2026-billboard-1800.jpg?w=1024",
+        "caption": "Erykah Badu and The Alchemist Transform NPR Tiny Desk with Midnight Disco Vibe",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:02:01 +0000"
+  },
+  "1f446z": {
+    "id": "1f446z",
+    "type": "news",
+    "headline": "Inside Manish Malhotra’s 60th birthday: Kajol, Raveena, Alia lead star lineup",
+    "dek": "Fashion designer Manish Malhotra celebrated his 60th birthday with a grand star-studded gathering featuring actors he has styled across three decades.",
+    "entities": {
+      "people": [
+        "Manish Malhotra",
+        "Kajol",
+        "Raveena Tandon",
+        "Shilpa Shetty",
+        "Kareena Kapoor Khan",
+        "Alia Bhatt",
+        "Kiara Advani",
+        "Karisma Kapoor",
+        "Sonali Bendre",
+        "Urmila Matondkar",
+        "Rasha Thadani",
+        "Kriti Sanon",
+        "Janhvi Kapoor",
+        "Khushi Kapoor",
+        "Sara Ali Khan",
+        "Maheep Kapoor",
+        "Gauri Khan",
+        "Riddhima Kapoor Sahni",
+        "Karan Johar",
+        "Vibhu Puri"
+      ],
+      "titles": [
+        "Gustaakh Ishq"
+      ]
+    },
+    "keywords": [
+      "Manish Malhotra",
+      "Manish Malhotra 60th birthday",
+      "Alia Bhatt Manish Malhotra birthday",
+      "Kajol Raveena Tandon Manish Malhotra",
+      "Gustaakh Ishq"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/manish-malhotra-073955147-16x9_0.jpg?VersionId=9DvkiGG5Ss6JiHQwzAi4ePrVRGgZJ0YW",
+        "caption": "Inside Manish Malhotra’s 60th birthday: Kajol, Raveena, Alia lead star lineup",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 19:17:38 +0530"
   },
   "tif0fw": {
     "id": "tif0fw",
@@ -4708,204 +4884,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 15:30:23 +0530"
   },
-  "1ejgoog": {
-    "id": "1ejgoog",
-    "type": "news",
-    "headline": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
-    "dek": "Amazon Prime Video's streaming charts see a major shakeup as the romantic drama Off Campus surpasses Alan Ritchson's Reacher to claim the top spot globally.",
-    "entities": {
-      "people": [
-        "Alan Ritchson",
-        "Matt Damon",
-        "Ben Affleck",
-        "Chris Hemsworth",
-        "Ella Bright",
-        "Belmont Cameli",
-        "Elle Kennedy",
-        "Louisa Levy",
-        "Mika Abdalla",
-        "Stephen Kalyn"
-      ],
-      "titles": [
-        "Reacher",
-        "The Rip",
-        "Project Hail Mary",
-        "Crime 101",
-        "The Lord of the Rings: The Rings of Power",
-        "Off Campus",
-        "The Boys",
-        "Fallout",
-        "Yo soy Betty, la fea"
-      ]
-    },
-    "keywords": [
-      "Off Campus Prime Video",
-      "Alan Ritchson Reacher",
-      "Off Campus season 2",
-      "Prime Video streaming success"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/reacher-season-4-alan-ritchson-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Off Campus Dethrones Reacher as Prime Video's Biggest Series of 2026",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 10:00:12 GMT"
-  },
-  "1hfiupi": {
-    "id": "1hfiupi",
-    "type": "news",
-    "headline": "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
-    "dek": "The Marvel Cinematic Universe release has already surpassed major Hollywood competitors in China pre-sales within just two days, targeting a historic opening weekend.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr",
-        "Doctor Doom"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Godzilla x Kong: The New Empire",
-        "Avatar: Fire and Ash",
-        "Spider-Man: Brand New Day",
-        "Avengers: Endgame",
-        "Avatar: The Way of Water",
-        "Fast 9",
-        "Zootopia 2",
-        "Godzilla vs Kong"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday China box office",
-      "Avengers Doomsday pre sales",
-      "Robert Downey Jr Avengers Doomsday",
-      "Avengers Doomsday release date"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/avengers-doomsday-china-box-office-crosses-15m-in-2-days-01.jpg",
-        "caption": "Avengers: Doomsday Cracks Major Pre-Sales Milestones in China Box Office",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 09:44:07 +0000"
-  },
-  "1rbd554": {
-    "id": "1rbd554",
-    "type": "news",
-    "headline": "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
-    "dek": "A brand-new mod called Darker Nights reworks the lighting in Hogwarts Legacy, turning the open-world RPG into a tense and eerie adventure.",
-    "entities": {
-      "people": [
-        "DEFAU7LT",
-        "Angharad Redden"
-      ],
-      "titles": [
-        "Hogwarts Legacy",
-        "Cyberpunk 2077",
-        "Harry Potter",
-        "Hogwarts Legacy 2"
-      ]
-    },
-    "keywords": [
-      "Hogwarts Legacy Darker Nights",
-      "Darker Night mod Hogwarts Legacy",
-      "DEFAU7LT Hogwarts Legacy mod",
-      "Hogwarts Legacy 2 development"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/hogwarts-legacy-press-kit-image-wizard-with-flame-background.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "New Hogwarts Legacy Mod Transforms The Wizarding World Into An Unsettling Experience",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 09:00:18 GMT"
-  },
-  "1uu2c3d": {
-    "id": "1uu2c3d",
-    "type": "news",
-    "headline": "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
-    "dek": "Shraddha Kapoor's recently released film Eetha has taken a strong lead over Salman Khan's Maatrubhumi at the domestic box office following a remarkable jump in ticket sales on its second day.",
-    "entities": {
-      "people": [
-        "Shraddha Kapoor",
-        "Salman Khan",
-        "Laxman Utekar"
-      ],
-      "titles": [
-        "Eetha",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha film",
-      "Maatrubhumi box office collection",
-      "Salman Khan Maatrubhumi movie"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136496244,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Eetha Box Office Collection Day 3: Shraddha Kapoor Starrer Pulls Ahead of Salman Khan's Maatrubhumi",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T13:56:29+05:30"
-  },
-  "1wi0r1u": {
-    "id": "1wi0r1u",
-    "type": "news",
-    "headline": "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
-    "dek": "Discover a curated 20-day countdown of heartwarming holiday films and series designed to ignite your festive spirit leading up to Christmas Day.",
-    "entities": {
-      "people": [
-        "Siddharth Thampi",
-        "Macaulay Culkin",
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Arnold Schwarzenegger",
-        "Jim Carrey",
-        "Austin Abrams",
-        "Midori Francis",
-        "Rowan Atkinson"
-      ],
-      "titles": [
-        "Princess Switch",
-        "Klaus",
-        "The Christmas Chronicles",
-        "The Polar Express",
-        "Elf",
-        "Home Alone",
-        "The Holiday",
-        "Love Actually",
-        "Jingle All The Way",
-        "The Holdovers",
-        "Last Christmas",
-        "A Christmas Prince",
-        "How The Grinch Stole Christmas",
-        "Scrooge",
-        "It's A Wonderful Life",
-        "Dash Lily",
-        "Man Vs Baby"
-      ]
-    },
-    "keywords": [
-      "Princess Switch 2018",
-      "The Christmas Chronicles",
-      "Home Alone Kevin McCallister",
-      "Jingle All The Way Arnold Schwarzenegger",
-      "Dash Lily short series"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/20-day-christmas-marathon-unwrap-the-magic-of-holiday-season-with-these-warm1796544690.jpg",
-        "caption": "20-Day Christmas Marathon: Unwrap The Magic Of Holiday Season With These Warm Movies",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-06T13:42:31+05:30"
-  },
   "1yobmv": {
     "id": "1yobmv",
     "type": "news",
@@ -5067,46 +5045,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
-  },
-  "u5m3c3": {
-    "id": "u5m3c3",
-    "type": "news",
-    "headline": "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
-    "dek": "Jamie Dornan stars as identical twin brothers in Netflix's upcoming six-episode British thriller miniseries, which premieres on January 1, 2027.",
-    "entities": {
-      "people": [
-        "Jamie Dornan",
-        "Mackenzie Davis",
-        "Kristofer Hivju",
-        "Danielle Forte"
-      ],
-      "titles": [
-        "The Twin",
-        "Twin",
-        "The Undertow",
-        "Fifty Shades of Grey",
-        "Robin Hood",
-        "Trolls World Tour",
-        "The Tourist",
-        "12 12 12",
-        "The Lord of the Rings: The Hunt for Gollum",
-        "Speak No Evil"
-      ]
-    },
-    "keywords": [
-      "The Twin Netflix series",
-      "Jamie Dornan The Twin",
-      "The Twin release date",
-      "Mackenzie Davis The Twin"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/thetwin-001-png-1.webp?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Reveals First Trailer for Jamie Dornan Thriller Series The Twin",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Fri, 04 Dec 2026 19:28:43 GMT"
   },
   "b0t4qq": {
     "id": "b0t4qq",
@@ -5363,6 +5301,48 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 10:16:53 GMT"
+  },
+  "1gobzij": {
+    "id": "1gobzij",
+    "type": "news",
+    "headline": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
+    "dek": "Actor Imran Khan has announced that he will be sharing news about his next project next week, marking his first social media update about his professional plans since his recent legal and immigration dispute in Mumbai.",
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Vir Das",
+        "Lekha Washington",
+        "Zayn Marie Khan",
+        "Gyanesh Kumar",
+        "Kirit Somaiya",
+        "Genelia D'Souza",
+        "Nikkhil Advani",
+        "Danish Aslam",
+        "Bhumi Pednekar",
+        "Gurfateh Pirzada",
+        "Vibha Maru"
+      ],
+      "titles": [
+        "Happy Patel: Khatarnak Jasoos",
+        "Jaane Tu... Ya Jaane Na",
+        "Katti Batti",
+        "Adhure Hum Adhure Tum"
+      ]
+    },
+    "keywords": [
+      "Imran Khan new project",
+      "Imran Khan citizenship row",
+      "Imran Khan Mumbai protest",
+      "Happy Patel Khatarnak Jasoos"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Imran_1796374477468_KaVz_1796374477675_Gq0J_0827c199-ed22-42f9-8371-8803f8552ba8_jTWO.jpg",
+        "caption": "Imran Khan Teases New Project After Citizenship Row, Says He Has Turned Fans' Love Into Something",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 14:32:38 +0530"
   },
   "tvkhnw": {
     "id": "tvkhnw",
@@ -5831,30 +5811,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-29T17:00:07Z"
-  },
-  "1lm87ta": {
-    "id": "1lm87ta",
-    "type": "news",
-    "headline": "Mohabbat Mukhtasir Episode 10 — Watch Online on HUM TV",
-    "dek": "Mohabbat Mukhtasir episode 10 aired on 2026-11-29 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Mohabbat Mukhtasir"
-      ],
-      "people": [
-        "Usama Khan",
-        "Syeda Madiha Imam",
-        "Atiqa Odho",
-        "Alyy Khan"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/N7fdPP5XqUk/hqdefault.jpg",
-        "caption": "Mohabbat Mukhtasir Episode 10",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-11-29T16:00:38Z"
   }
 };

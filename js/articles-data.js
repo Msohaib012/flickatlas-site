@@ -363420,5 +363420,431 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 14:30:19 GMT"
+  },
+  "p4jqfm": {
+    "id": "p4jqfm",
+    "type": "news",
+    "headline": "Mera Ghar Episode 21 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 21 aired on 2026-12-07 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 21 aired on 2026-12-07 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=XO4HTUxB3iA"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein khala, Maryam aur unki family aik ghar mein mulakat ke liye aati hain, jahan sab khushi se baat-cheet karte hain. Khala aur baaki sab Maryam ki taarif karte hain ke woh kitni zimmedar hai aur usne apne ghar walon ka khayal rakha hai. Phir yeh pata chalta hai ke Maryam aur Shari ki shadi ka rista tay hone wala hai. Shari aur Fariha phone par baat karte hain aur Fariha usko apni aur Maryam ki rishtey ki baat batati hai, jis par Shari thoda pareshan hota hai. Baad mein, khala, Maryam aur unki family doctor ke paas jaate hain medical test ke liye, jahan doctor kehta hai ke test results aane ke baad hi kuch confirm hoga. Ghar wapas aane ke baad khala sab ko batati hain ke test results aane mein thoda waqt lagega. Episode ke aakhir mein, Shari apne dost se milta hai aur is baat par pareshaan hota hai ke aage kya hoga, jabke Maryam bhi apne ghar mein is rishtey aur aane wale waqt ke baare mein soch kar fikarmand hoti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 21 aired on 2026-12-07.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=XO4HTUxB3iA",
+      "YouTube views: 2,240.",
+      "Episode summary added 2026-12-07."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/XO4HTUxB3iA/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 21",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-07T15:00:12Z"
+  },
+  "1f446z": {
+    "id": "1f446z",
+    "type": "news",
+    "headline": "Inside Manish Malhotra’s 60th birthday: Kajol, Raveena, Alia lead star lineup",
+    "dek": "Fashion designer Manish Malhotra celebrated his 60th birthday with a grand star-studded gathering featuring actors he has styled across three decades.",
+    "body": [
+      {
+        "h": "The Grand 60th Birthday Celebration",
+        "p": [
+          "Renowned fashion designer Manish Malhotra marked his sixtieth birthday on December 5 with a massive star-studded celebration. The gathering brought together numerous prominent figures from the Indian film industry, including top actors he has worked with and styled throughout his extensive career.",
+          "The designer took to social media to share glimpses from the event, posting a photograph that captured the immense star power present at the bash. He described the milestone celebration as an emotional and deeply humbling experience."
+        ]
+      },
+      {
+        "h": "Three Decades of Bollywood Bonds",
+        "p": [
+          "The guest list featured a formidable lineup of leading actresses from the 1990s whom Malhotra has closely collaborated with, styled, and travelled alongside for over thirty years. Among these celebrated icons were Kajol, Raveena Tandon, Shilpa Shetty, Karisma Kapoor, Sonali Bendre, and Urmila Matondkar.",
+          "These enduring relationships highlighted the designer's deep-rooted connections within Bollywood, showcasing how his professional associations have seamlessly evolved into lifelong personal bonds over three decades."
+        ]
+      },
+      {
+        "h": "Welcoming the Newer Generation",
+        "p": [
+          "In addition to 1990s stars, the party welcomed many of Bollywood's prominent younger actors. Attendees from the newer generation included Kareena Kapoor Khan, Alia Bhatt, Kiara Advani, Rasha Thadani, Kriti Sanon, Janhvi Kapoor, Khushi Kapoor, and Sara Ali Khan.",
+          "Malhotra noted a special connection with this younger cohort, mentioning that some of them are the daughters of the very actresses he styled during the earlier years of his career, bridging multiple generations under one roof."
+        ]
+      },
+      {
+        "h": "Reflections and Social Media Moments",
+        "p": [
+          "Reflecting on turning sixty, Malhotra shared a lighthearted perspective in his caption, writing that he likes to believe sixty is the new forty. He expressed immense gratitude to the universe for allowing him to continue pursuing his passion for design.",
+          "The designer also credited filmmaker Karan Johar as the director of the group photograph that captured the historic gathering of multiple generations of Bollywood royalty."
+        ]
+      },
+      {
+        "h": "Career Background and Film Ventures",
+        "p": [
+          "Manish Malhotra stands as one of India's most prominent fashion designers, having famously shaped the visual aesthetic of numerous Bollywood films while establishing a successful fashion and bridal wear label.",
+          "Beyond his formidable career in fashion, Malhotra has recently expanded his creative footprint into film production, making his debut as a producer with the project Gustaakh Ishq, directed by Vibhu Puri."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Fashion designer Manish Malhotra celebrated his 60th birthday on December 5, 2026, surrounded by numerous actors he has styled across a three-decade career. The star-studded gathering featured prominent 1990s icons alongside a newer generation of actors, with filmmaker Karan Johar capturing the commemorative group photograph."
+        ]
+      }
+    ],
+    "facts": [
+      "Manish Malhotra celebrated his 60th birthday on December 5, 2026.",
+      "Kajol, Raveena Tandon, Shilpa Shetty, Karisma Kapoor, Sonali Bendre, and Urmila Matondkar attended the celebration.",
+      "Kareena Kapoor Khan, Alia Bhatt, Kiara Advani, Rasha Thadani, Kriti Sanon, Janhvi Kapoor, Khushi Kapoor, and Sara Ali Khan were also present.",
+      "Karan Johar directed the group photograph.",
+      "Vibhu Puri directed Gustaakh Ishq, which marked Malhotra's debut as a film producer."
+    ],
+    "entities": {
+      "people": [
+        "Manish Malhotra",
+        "Kajol",
+        "Raveena Tandon",
+        "Shilpa Shetty",
+        "Kareena Kapoor Khan",
+        "Alia Bhatt",
+        "Kiara Advani",
+        "Karisma Kapoor",
+        "Sonali Bendre",
+        "Urmila Matondkar",
+        "Rasha Thadani",
+        "Kriti Sanon",
+        "Janhvi Kapoor",
+        "Khushi Kapoor",
+        "Sara Ali Khan",
+        "Maheep Kapoor",
+        "Gauri Khan",
+        "Riddhima Kapoor Sahni",
+        "Karan Johar",
+        "Vibhu Puri"
+      ],
+      "titles": [
+        "Gustaakh Ishq"
+      ]
+    },
+    "keywords": [
+      "Manish Malhotra",
+      "Manish Malhotra 60th birthday",
+      "Alia Bhatt Manish Malhotra birthday",
+      "Kajol Raveena Tandon Manish Malhotra",
+      "Gustaakh Ishq"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/manish-malhotra-073955147-16x9_0.jpg?VersionId=9DvkiGG5Ss6JiHQwzAi4ePrVRGgZJ0YW",
+        "caption": "Inside Manish Malhotra’s 60th birthday: Kajol, Raveena, Alia lead star lineup",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 19:17:38 +0530"
+  },
+  "4a4xi3": {
+    "id": "4a4xi3",
+    "type": "news",
+    "headline": "Independent Powerhouse A24 Reaches Massive $5 Billion Valuation Following $400 Million Investment Round",
+    "dek": "The acclaimed studio behind major independent cinema and television hits has achieved a landmark corporate milestone through a major funding infusion.",
+    "body": [
+      {
+        "h": "The Financial Milestone",
+        "p": [
+          "The independent entertainment studio A24 has successfully attained a monumental $5 billion valuation. This substantial growth follows a massive $400 million funding round that positions the company for further expansion.",
+          "The financial injection was spearheaded by Gaurav Kapadia through his investment firm XN. Several of the studio's pre-existing backers also contributed to this significant capital raise."
+        ]
+      },
+      {
+        "h": "Leadership and Board Changes",
+        "p": [
+          "Alongside the monetary investment, Gaurav Kapadia is stepping into a new role within the company. He will officially join the governing board of directors.",
+          "Executives at the studio expressed enthusiasm regarding the partnership. They noted that the backing from XN and their veteran partners will help empower even more artists to produce exceptional creative work."
+        ]
+      },
+      {
+        "h": "Prior Valuations and Growth",
+        "p": [
+          "This latest financial triumph marks a steep upward trajectory for the enterprise. Previously, the studio held a valuation of $3.5 billion following a 2024 funding round led by Thrive Capital.",
+          "The organization's overall revenue has more than doubled across the span of the past two years, showcasing robust financial health within the independent film ecosystem."
+        ]
+      },
+      {
+        "h": "Box Office and Output",
+        "p": [
+          "Commercially, the studio has experienced staggering success on the theatrical front. Domestic ticket sales crossed $526 million as of November 15, representing a figure more than 50 percent higher than its entire haul from the previous year.",
+          "Established originally in New York back in 2012, the enterprise has cultivated a vast catalog comprising over 200 films and 50 television series."
+        ]
+      },
+      {
+        "h": "Notable Projects and Television Plans",
+        "p": [
+          "The organization's celebrated filmography and television slate features widely recognized titles such as Moonlight, Everything Everywhere All At Once, Uncut Gems, Marty Supreme, Backrooms, You Can See Everything, Euphoria, Beef, and Ramy.",
+          "Looking ahead to the coming year, the studio maintains an aggressive release schedule with plans to launch a brand new television series nearly every single month."
+        ]
+      },
+      {
+        "h": "Diversified Ventures and Partnerships",
+        "p": [
+          "Beyond traditional film and television production, the company has heavily invested in unique ventures designed to foster creator and fan engagement. These include the acquisition of the historic Cherry Lane Theatre in New York, the introduction of the AAA24 Membership program, Half Magic, A24 Music, and an original publishing arm.",
+          "Additional corporate alliances have further expanded its reach. In June, the enterprise secured a $75 million financial investment from Google as part of an artificial intelligence research partnership, followed by a collaborative two-year agreement with Dior in September."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Independent studio A24 has secured a $5 billion valuation after raising $400 million in a funding round led by Gaurav Kapadia's investment firm XN. This financial milestone follows previous backing by Thrive Capital in 2024 and coincides with surging box office numbers and expanded artistic ventures."
+        ]
+      }
+    ],
+    "facts": [
+      "A24 valuation reached $5 billion.",
+      "Funding round raised $400 million.",
+      "Gaurav Kapadia led the funding round through investment firm XN.",
+      "A24 was previously valued at $3.5 billion in 2024 following an investment led by Thrive Capital.",
+      "A24 was founded in New York in 2012.",
+      "A24 has built a library of more than 200 films and 50 TV series.",
+      "Domestic box office exceeded $526 million as of Nov. 15.",
+      "Google invested $75 million in an AI research partnership in June.",
+      "A Dior collaboration was struck in September for a two-year partnership."
+    ],
+    "entities": {
+      "people": [
+        "Gaurav Kapadia"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Backrooms",
+        "Moonlight",
+        "Everything Everywhere All At Once",
+        "Uncut Gems",
+        "Marty Supreme",
+        "Euphoria",
+        "Beef",
+        "Ramy"
+      ]
+    },
+    "keywords": [
+      "A24 valuation",
+      "A24 $400 million funding",
+      "Gaurav Kapadia XN",
+      "A24 box office revenue"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/09/Backrooms-Renate-Reinsve-1.jpg",
+        "caption": "Independent Powerhouse A24 Reaches Massive $5 Billion Valuation Following $400 Million Investment Round",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:20:04 +0000"
+  },
+  "1g3uqlu": {
+    "id": "1g3uqlu",
+    "type": "news",
+    "headline": "Did Rinku Singh Unfollow Shah Rukh Khan and Other Cricket Legends on Instagram Following His Wedding?",
+    "dek": "Social media is abuzz with claims that cricketer Rinku Singh has unfollowed Shah Rukh Khan, Virat Kohli, Rohit Sharma, and MS Dhoni after they reportedly missed his wedding to Samajwadi Party MP Priya Saroj.",
+    "body": [
+      {
+        "h": "The Wedding Celebration in Lucknow",
+        "p": [
+          "Indian cricketer Rinku Singh and Samajwadi Party MP Priya Saroj recently celebrated their marriage in a high-profile ceremony held in Lucknow on December 4, 2026. The wedding saw the attendance of numerous politicians and sports personalities.",
+          "As a prominent player for the Kolkata Knight Riders, Rinku's marriage naturally drew immense public attention, with many fans expecting high-profile figures from the entertainment and sports worlds to join the festivities."
+        ]
+      },
+      {
+        "h": "Absence of Expected Celebrity Guests",
+        "p": [
+          "Despite being invited months in advance, several major names—most notably superstar and KKR team owner Shah Rukh Khan—were reportedly absent from the ceremony. Reports indicate that Shah Rukh had promised Rinku three years prior that he would attend his wedding.",
+          "The actor's absence, along with other notable cricketers, quickly became a major talking point across various digital platforms as fans noticed the empty seats among the expected VIP guests."
+        ]
+      },
+      {
+        "h": "Viral Rumours of Instagram Unfollowing",
+        "p": [
+          "Shortly after the wedding celebrations, screenshots circulating on platforms like X suggested that Rinku Singh had removed Shah Rukh Khan from his Instagram following list. The rumours further claimed that other icons such as Virat Kohli, Rohit Sharma, and MS Dhoni were also unfollowed.",
+          "These social media posts sparked intense debate and speculation among cricket enthusiasts regarding a potential rift between the newlywed cricketer and his mentors or teammates."
+        ]
+      },
+      {
+        "h": "Unconfirmed Online Speculation",
+        "p": [
+          "While digital users scrutinized the cricketer's social media activity, it remains unclear whether Rinku recently hit the unfollow button or if he never followed these prominent figures on the platform in the first place.",
+          "Adding a twist to the online chatter, screenshots showed that Rinku's sister, Neha Singh, continues to follow Shah Rukh Khan on Instagram, keeping the discussion alive among curious followers."
+        ]
+      },
+      {
+        "h": "Strong Bond Between Rinku and Shah Rukh",
+        "p": [
+          "The reported friction draws attention because of the previously close relationship between Rinku Singh and Shah Rukh Khan. Serving as the vice-captain for Kolkata Knight Riders, Rinku has often spoken about the superstar's immense support.",
+          "Their strong camaraderie was famously highlighted during the 2024 IPL season when KKR lifted the trophy, making the current absence and subsequent social media speculation all the more surprising to fans of the franchise."
+        ]
+      },
+      {
+        "h": "Silence from the Involved Parties",
+        "p": [
+          "As the internet continues to buzz with screenshots and theories about the alleged snub, neither Rinku Singh nor Shah Rukh Khan has issued any official statement addressing the matter.",
+          "Until either party speaks out, the true nature of their current relationship and the exact timeline of the Instagram following list remain purely speculative."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Cricketer Rinku Singh married Priya Saroj on December 4, 2026, in Lucknow, but the absence of invited high-profile figures like Shah Rukh Khan sparked internet rumors that the player unfollowed several cricket and film icons on Instagram.",
+          "Neither Rinku Singh nor Shah Rukh Khan has responded to the unverified social media claims regarding the alleged snub following the wedding."
+        ]
+      }
+    ],
+    "facts": [
+      "Rinku Singh and Priya Saroj got married on December 4, 2026",
+      "The wedding ceremony took place in Lucknow",
+      "Priya Saroj is a Samajwadi Party MP",
+      "Shah Rukh Khan promised three years ago that he would attend Rinku's wedding",
+      "Rinku Singh's sister is named Neha Singh"
+    ],
+    "entities": {
+      "people": [
+        "Rinku Singh",
+        "Priya Saroj",
+        "Shah Rukh Khan",
+        "Virat Kohli",
+        "Rohit Sharma",
+        "MS Dhoni",
+        "Neha Singh"
+      ],
+      "titles": [
+        "Kolkata Knight Riders"
+      ]
+    },
+    "keywords": [
+      "Rinku Singh marriage",
+      "Shah Rukh Khan Rinku Singh",
+      "Rinku Singh unfollows Shah Rukh Khan",
+      "Priya Saroj wedding"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b159c8592e70-rinku-singh-reportedly-unfollows-srk-063356555-16x9.jpg",
+        "caption": "Did Rinku Singh Unfollow Shah Rukh Khan and Other Cricket Legends on Instagram Following His Wedding?",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T15:52:35Z"
+  },
+  "1gi0yhg": {
+    "id": "1gi0yhg",
+    "type": "news",
+    "headline": "Erykah Badu and The Alchemist Transform NPR Tiny Desk with Midnight Disco Vibe",
+    "dek": "Singer Erykah Badu teamed up with producer The Alchemist for a unique nighttime NPR Tiny Desk concert featuring tracks from their joint album Before the World Blows.",
+    "body": [
+      {
+        "h": "A Unique Atmosphere at NPR Tiny Desk",
+        "p": [
+          "Erykah Badu is well-known for her ability to set a distinct mood, and her collaboration with producer The Alchemist brought a totally different atmosphere to the NPR Tiny Desk studios. Instead of the usual brightly lit, overstuffed bookshelves, the room was illuminated by glowing warm orange fluorescent tube lights that created a midnight disco aesthetic.",
+          "The performance was filmed specifically at night to capture the ethereal, moody vibe of their recent collaborative project. This appearance marks Badu's first time performing on the popular public radio music showcase since 2018."
+        ]
+      },
+      {
+        "h": "Opening with Crossfade",
+        "p": [
+          "Leaning heavily into material from their joint album Before the World Blows, the Dallas-born singer kicked off the set with the meditative track titled 'Crossfade'.",
+          "Positioned behind a curtain of bright yellow hair, Badu expertly operated a drum machine with her right hand while delivering soulful vocals for the six-minute jazzy opener."
+        ]
+      },
+      {
+        "h": "Transitioning to Breezy and Benny and the Jets",
+        "p": [
+          "The set seamlessly flowed into the sprightly midtempo jam 'Breezy'. During this performance, Badu removed her oversized plaid jacket to reveal a tan dress shirt, pink tie, and blue vest, heating up the room with bossa nova rhythms.",
+          "The track featured clever lyrical storytelling about a self-sufficient woman driving an electric car and incorporated a reworked chorus and signature piano line from Elton John's classic 'Benny and the Jets'."
+        ]
+      },
+      {
+        "h": "Witch Doctor and a Classic Throwback",
+        "p": [
+          "The performance marched forward with the percussive 'Witch Doctor'. Badu shook the shells around her wrists and used ululation while listing various famous sorceresses including Hermione, the Blair Witch, Salem figures, and characters from Oz.",
+          "Following this hypnotic drum jam, the set transitioned into one of her most beloved past recordings, the warm and smooth 2000 classic 'Didn't Cha Know' from the Mama's Gun album, creating a late-night basement jam feel."
+        ]
+      },
+      {
+        "h": "Closing with Black Box",
+        "p": [
+          "The five-song Tiny Desk performance concluded with the final track from Before the World Blows, a spacey jazz jam titled 'Black Box'.",
+          "This concluding piece featured a Gil Scott-Heron-like spoken word ramble focusing on modern technology and social media, highlighting how digital tools often pull people further apart instead of bringing them together."
+        ]
+      },
+      {
+        "h": "Upcoming European Tour Dates",
+        "p": [
+          "Beyond her studio performances and recent collaborations, Badu is preparing for an upcoming run of European tour dates scheduled to take place in January.",
+          "Her planned itinerary features concert stops in Milan on January 15, Paris on January 20, Sofia in Bulgaria on January 25, and Katowice in Poland on January 27."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Erykah Badu and producer The Alchemist teamed up for a nighttime NPR Tiny Desk concert featuring tracks from their joint album Before the World Blows. The performance showcased a distinct midnight disco aesthetic and included several live renditions before Badu heads out for a European tour in January."
+        ]
+      }
+    ],
+    "facts": [
+      "Erykah Badu and The Alchemist performed on NPR's Tiny Desk Concert in December 2026.",
+      "Badu's last Tiny Desk set prior to this was in 2018.",
+      "The joint album by Erykah Badu and The Alchemist is titled Before the World Blows.",
+      "The set featured tracks including Crossfade, Breezy, Witch Doctor, Didn't Cha Know, and Black Box.",
+      "Elton John's Benny and the Jets was reworked during the performance of Breezy.",
+      "The 2000 song Didn't Cha Know is from the album Mama's Gun.",
+      "European tour dates in January include Milan on Jan. 15, Paris on Jan. 20, Sofia on Jan. 25, and Katowice on Jan. 27."
+    ],
+    "entities": {
+      "people": [
+        "Erykah Badu",
+        "The Alchemist",
+        "Elton John",
+        "Gil Scott-Heron"
+      ],
+      "titles": [
+        "Before the World Blows",
+        "Crossfade",
+        "Breezy",
+        "Benny and the Jets",
+        "Witch Doctor",
+        "Didn't Cha Know",
+        "Mama's Gun",
+        "Black Box"
+      ]
+    },
+    "keywords": [
+      "Erykah Badu The Alchemist",
+      "Before the World Blows album",
+      "Erykah Badu Tiny Desk Concert",
+      "The Alchemist NPR Tiny Desk"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Erykah-badu-alchemist-npr-tiny-desk-2026-billboard-1800.jpg?w=1024",
+        "caption": "Erykah Badu and The Alchemist Transform NPR Tiny Desk with Midnight Disco Vibe",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:02:01 +0000"
   }
 };
