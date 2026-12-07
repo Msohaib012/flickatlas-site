@@ -245,8 +245,8 @@
     "outcome": "no-figure"
   },
   "1234139:30": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 198,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 199,
     "outcome": "filled"
   },
   "1234139:31": {
@@ -356,6 +356,11 @@
   },
   "1234139:52": {
     "attempted_at": "2026-12-06T01:51:30Z",
+    "attempts": 1,
+    "outcome": "no-page"
+  },
+  "1234139:53": {
+    "attempted_at": "2026-12-07T01:51:31Z",
     "attempts": 1,
     "outcome": "no-page"
   },
@@ -751,6 +756,16 @@
   },
   "1322273:15": {
     "attempted_at": "2026-12-05T06:53:40Z",
+    "attempts": 1,
+    "outcome": "filled"
+  },
+  "1322273:16": {
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 1,
+    "outcome": "filled"
+  },
+  "1322273:17": {
+    "attempted_at": "2026-12-07T01:51:31Z",
     "attempts": 1,
     "outcome": "filled"
   },
@@ -1260,33 +1275,33 @@
     "outcome": "no-figure"
   },
   "1389379:15": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1389379:16": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1389379:17": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1389379:18": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1389379:19": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1389379:20": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 286,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 287,
     "outcome": "filled"
   },
   "1389379:21": {
@@ -1331,6 +1346,11 @@
   },
   "1395627:1": {
     "attempted_at": "2026-12-06T01:51:30Z",
+    "attempts": 1,
+    "outcome": "filled"
+  },
+  "1395627:3": {
+    "attempted_at": "2026-12-07T01:51:31Z",
     "attempts": 1,
     "outcome": "filled"
   },
@@ -1528,6 +1548,11 @@
     "attempted_at": "2026-11-09T00:51:39Z",
     "attempts": 1,
     "outcome": "filled"
+  },
+  "1402181:30": {
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 1,
+    "outcome": "no-page"
   },
   "1402181:4": {
     "attempted_at": "2026-11-10T00:52:40Z",
@@ -2635,18 +2660,18 @@
     "outcome": "no-page"
   },
   "1606527:11": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1606527:12": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1606527:13": {
-    "attempted_at": "2026-12-06T23:51:14Z",
-    "attempts": 372,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 373,
     "outcome": "filled"
   },
   "1606527:14": {
@@ -2810,23 +2835,23 @@
     "outcome": "no-figure"
   },
   "1654581:15": {
-    "attempted_at": "2026-12-06T21:51:32Z",
-    "attempts": 351,
-    "outcome": "filled"
-  },
-  "1654581:18": {
-    "attempted_at": "2026-12-06T21:51:32Z",
+    "attempted_at": "2026-12-07T01:51:31Z",
     "attempts": 352,
     "outcome": "filled"
   },
+  "1654581:18": {
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 353,
+    "outcome": "filled"
+  },
   "1654581:19": {
-    "attempted_at": "2026-12-06T21:51:32Z",
-    "attempts": 356,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 357,
     "outcome": "filled"
   },
   "1654581:20": {
-    "attempted_at": "2026-12-06T21:51:32Z",
-    "attempts": 358,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 359,
     "outcome": "filled"
   },
   "1654912:1": {
@@ -3045,23 +3070,23 @@
     "outcome": "no-figure"
   },
   "1772549:5": {
-    "attempted_at": "2026-11-29T23:51:56Z",
-    "attempts": 5,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 6,
     "outcome": "no-figure"
   },
   "1772549:6": {
-    "attempted_at": "2026-11-29T23:51:56Z",
-    "attempts": 5,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 6,
     "outcome": "no-figure"
   },
   "1772549:7": {
-    "attempted_at": "2026-11-29T23:51:56Z",
-    "attempts": 5,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 6,
     "outcome": "no-figure"
   },
   "1772549:8": {
-    "attempted_at": "2026-11-29T23:51:56Z",
-    "attempts": 5,
+    "attempted_at": "2026-12-07T01:51:31Z",
+    "attempts": 6,
     "outcome": "no-figure"
   },
   "1772549:9": {
@@ -3551,6 +3576,11 @@
   },
   "656908:29": {
     "attempted_at": "2026-12-04T01:51:47Z",
+    "attempts": 1,
+    "outcome": "filled"
+  },
+  "656908:31": {
+    "attempted_at": "2026-12-07T01:51:31Z",
     "attempts": 1,
     "outcome": "filled"
   },

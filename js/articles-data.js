@@ -357893,5 +357893,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-07T05:36:25+05:30"
+  },
+  "bhqwvj": {
+    "id": "bhqwvj",
+    "type": "news",
+    "headline": "Trade Experts Discuss Whether Indian Cinema Budgets Need Containment After 2026 Releases",
+    "dek": "As the box office year of 2026 concludes, film industry experts share their insights on whether soaring movie budgets and lavish investments are truly necessary for success.",
+    "body": [
+      {
+        "h": "The Great Budget Debate of 2026",
+        "p": [
+          "The Indian film industry experienced a vibrant year at the box office in 2026, featuring everything from massive mythological spectacles to high-octane action thrillers. However, the soaring budgets associated with major productions have sparked a fierce industry debate.",
+          "While some lavishly mounted projects pushed profit margins higher, others failed to make a mark despite heavy financial backing. This disparity has led trade analysts and filmmakers to question whether containing production costs is a wise path forward."
+        ]
+      },
+      {
+        "h": "Contrasting Fortunes at the Box Office",
+        "p": [
+          "The contrast between high-budget expenditures and actual box office returns was stark throughout the year. For instance, Hanuman Ansh was produced on a modest budget of approximately Rs 2 crore and went on to earn over Rs 400 crore.",
+          "Conversely, heavily anticipated films like Toxic: A Fairytale For Grown-Ups struggled to turn a profit despite estimated budgets ranging between Rs 500 crore and Rs 1,000 crore, even utilizing international crew members for action choreography."
+        ]
+      },
+      {
+        "h": "Expert Perspectives on Subject-Driven Budgets",
+        "p": [
+          "Veteran trade analyst Taran Adarsh emphasizes that a film's subject matter dictates its financial requirements. He notes that while gloss and star power help attract audiences on opening day, content ultimately dictates long-term success.",
+          "Highlighting projects like Ramayana, Adarsh pointed out that certain ambitious visions naturally demand massive financial investments. When a filmmaker like SS Rajamouli undertakes a massive project, large budgets are allocated for visual effects and international locations."
+        ]
+      },
+      {
+        "h": "The Value of Production Scale",
+        "p": [
+          "Film distributor Akshay Rathee believes that investing in production value and visual scale enhances the theatrical experience. He argues that immersive viewing experiences encourage audiences to choose theatres over streaming or satellite options.",
+          "Rather than strict budget containment, Rathee advocates for production efficiency. He stresses that getting the best value out of money spent so that it translates effectively on the big screen is far more critical."
+        ]
+      },
+      {
+        "h": "The Importance of Strong Content",
+        "p": [
+          "Producer and business expert Girish Johar highlighted that Indian cinema has seen very healthy post-pandemic earnings, proving that audiences will visit theatres if they appreciate the content.",
+          "Johar agrees that prioritizing storytelling, scripts, and content over pure star power is essential for sustainable success, noting that poorly received films face extremely short recovery windows."
+        ]
+      },
+      {
+        "h": "Revenue Streams and Risk Management",
+        "p": [
+          "Discussing financial recovery, industry experts acknowledge that non-theatrical releases and streaming platforms now play a major role in a film's overall profitability.",
+          "Despite changing revenue streams, the underlying risks remain high. Analysts agree that preview reactions mean little until Friday morning when public word-of-mouth officially dictates a film's opening and subsequent performance."
+        ]
+      },
+      {
+        "h": "Looking Ahead to 2027",
+        "p": [
+          "As 2026 wraps up with Shah Rukh Khan's King closing the year in theatres, the industry looks forward to several major releases in 2027. Anticipated titles include Sanjay Leela Bhansali's Love And War, the mid-level project Shakti Shalini, and SS Rajamouli's Varanasi with a reported budget between Rs 1,200 crore and Rs 1,400 crore.",
+          "With films like the Dhurandhar duology finding financial success alongside controlled-budget releases like Main Vaapas Aaunga, the balance between scale and cost control remains a central theme for the future."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Trade experts in Indian cinema have weighed in on whether movie budgets should be contained following a diverse box office year in 2026. While massive investments in films like Toxic yielded mixed results, modest projects like Hanuman Ansh thrived, prompting discussions on production efficiency versus visual scale.",
+          "Industry analysts emphasize that while subjects like Ramayana justify massive spending, strong content and storytelling ultimately determine a film's long-term box office survival."
+        ]
+      }
+    ],
+    "facts": [
+      "Hanuman Ansh was mounted on a budget of approximately Rs 2 crore.",
+      "Hanuman Ansh earned over Rs 400 crore.",
+      "Toxic: A Fairytale For Grown-Ups had a budget of approximately Rs 500 crore to Rs 1,000 crore.",
+      "Mirzapur: The Movie did business of over Rs 300 crore.",
+      "SS Rajamouli's Varanasi has a reported budget of around Rs 1,200 crore to Rs 1,400 crore."
+    ],
+    "entities": {
+      "people": [
+        "Tanmayi Savadi",
+        "Kiara Advani",
+        "Yash",
+        "Taran Adarsh",
+        "SS Rajamouli",
+        "Girish Johar",
+        "Akshay Rathee",
+        "Ranveer Singh",
+        "Sanjay Leela Bhansali",
+        "Aneet Padda",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Ramayana",
+        "Toxic: A Fairytale For Grown-Ups",
+        "Hanuman Ansh",
+        "Mirzapur: The Movie",
+        "Dhurandhar: The Revenge",
+        "Main Vaapas Aaunga",
+        "Love And War",
+        "Shakti Shalini",
+        "Varanasi",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Toxic A Fairytale For Grown-Ups budget",
+      "Ramayana film budget Indian cinema",
+      "Hanuman Ansh collection",
+      "Taran Adarsh movie budgets trade experts"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623599,thumbsize-623472,width-1280,height-720,resizemode-75/156623599.jpg",
+        "caption": "Trade Experts Discuss Whether Indian Cinema Budgets Need Containment After 2026 Releases",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T01:51:30Z"
+  },
+  "1m8u7i2": {
+    "id": "1m8u7i2",
+    "type": "news",
+    "headline": "I See Buildings Fall Like Lightning Dominates 2026 British Independent Film Awards",
+    "dek": "Clio Barnard's drama took home five total wins at the Roundhouse ceremony in London, while Simon Stone's Elsinore was shut out despite leading nominations.",
+    "body": [
+      {
+        "h": "Ceremony Highlights and Venue",
+        "p": [
+          "The 2026 British Independent Film Awards concluded with a major triumph for Clio Barnard's ensemble drama. Held at the Roundhouse venue in Camden, London, the ceremony was hosted by Saturday Night Live UK personalities Emma Sidi and Jack Shep.",
+          "The event brought together prominent figures from across the industry to present trophies and celebrate independent cinema. Presenters included director and star Olivia Wilde alongside notable UK actors Frank Dillane, Gugu Mbatha-Raw, and Bella Ramsey."
+        ]
+      },
+      {
+        "h": "Major Wins for Barnard's Drama",
+        "p": [
+          "Clio Barnard's film about five childhood friends from Birmingham captured five awards in total, establishing itself as the dominant force of the evening. The feature secured the coveted prize for Best British Independent Film, while Barnard herself earned the honor for best director.",
+          "The production also capitalized on three previously announced craft achievements. These included best casting for Shaheen Baig, best editing for Maya Maffioli, and best music supervision credited to Connie Farr."
+        ]
+      },
+      {
+        "h": "Acting Categories and Standout Performances",
+        "p": [
+          "Jonathan Jules received the award for best lead performance for portraying Jamal, a young man with musical ambitions and schizophrenia, in Florid. Anna Calder-Marshall earned the best supporting performance trophy for her work in the dementia drama Queen At Sea.",
+          "Additional acting recognition went to Leisa Gwenllian, who picked up the breakthrough performance prize for Effi O Blaenau. Furthermore, the ensemble performance category was won by Tender Loving Care, featuring actors Marion Bailey, Paul Jesson, Kate O'Flynn, and Alice Bailey Johnson."
+        ]
+      },
+      {
+        "h": "Directing and Writing Recognition",
+        "p": [
+          "Billy Lumby was awarded the Douglas Hickox Award for best debut director for his film Florid. The ceremony also celebrated writing talent, with Lance Hammer taking home the best screenplay prize for Queen At Sea.",
+          "In the documentary category, Felipe Bustos Sierra's Everybody to Kenmure Street emerged victorious. Meanwhile, the international independent film prize went to Javier Ambrossi and Javier Calvo for La Bola Negra."
+        ]
+      },
+      {
+        "h": "Notable Shutouts and Nominations Leader",
+        "p": [
+          "Despite entering the evening leading all contenders with a staggering 12 nominations, Simon Stone's Elsinore left empty-handed. The project starred Andrew Scott as actor Ian Charleson while he battled AIDS during a National Theatre production of Hamlet.",
+          "The heavy nomination count ultimately did not translate into trophies, creating one of the most unexpected outcomes of the night for a heavily backed contender."
+        ]
+      },
+      {
+        "h": "Special Honors and Industry Contributors",
+        "p": [
+          "Bill Nighy was presented with the honorary Richard Harris Award for Outstanding Contribution by an Actor to British Film by Stephen Woolley. The accolade recognized Nighy's enduring impact on domestic cinema.",
+          "Additionally, the BIFA Special Jury Prize was awarded to Arts Emergency, a charity and mentoring network founded by Josie Long and Neil Griffiths, highlighting the organization's valuable community contributions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Clio Barnard's I See Buildings Fall Like Lightning led the 2026 British Independent Film Awards with five victories including Best British Independent Film and best director. Meanwhile, frontrunner Elsinore went home empty-handed despite securing twelve initial nominations at the London ceremony."
+        ]
+      }
+    ],
+    "facts": [
+      "Clio Barnard directed I See Buildings Fall Like Lightning",
+      "The 2026 British Independent Film Awards were held at the Roundhouse in Camden, London",
+      "Emma Sidi and Jack Shep hosted the ceremony",
+      "Jonathan Jules won best lead performance for Florid",
+      "Elsinore led nominations with 12 but won zero awards",
+      "Bill Nighy received the honorary Richard Harris Award"
+    ],
+    "entities": {
+      "people": [
+        "Clio Barnard",
+        "Emma Sidi",
+        "Jack Shep",
+        "Olivia Wilde",
+        "Frank Dillane",
+        "Gugu Mbatha-Raw",
+        "Bella Ramsey",
+        "Jonathan Jules",
+        "Billy Lumby",
+        "Lance Hammer",
+        "Anna Calder-Marshall",
+        "Leisa Gwenllian",
+        "Branwen Cennard",
+        "Felipe Bustos Sierra",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Simon Stone",
+        "Andrew Scott",
+        "Ian Charleson",
+        "Bill Nighy",
+        "Stephen Woolley",
+        "Josie Long",
+        "Neil Griffiths",
+        "Shaheen Baig",
+        "Maya Maffioli",
+        "Connie Farr"
+      ],
+      "titles": [
+        "I See Buildings Fall Like Lightning",
+        "Florid",
+        "Queen At Sea",
+        "Effi O Blaenau",
+        "Everybody to Kenmure Street",
+        "La Bola Negra",
+        "Elsinore",
+        "Hamlet",
+        "Tender Loving Care"
+      ]
+    },
+    "keywords": [
+      "I See Buildings Fall Like Lightning film",
+      "2026 British Independent Film Awards",
+      "Clio Barnard",
+      "Elsinore film",
+      "BIFA winners"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/i-see-buildings-fall.jpg?fit=1024%2C683&#038;ssl=1",
+        "caption": "I See Buildings Fall Like Lightning Dominates 2026 British Independent Film Awards",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 23:39:55 +0000"
+  },
+  "xmy48w": {
+    "id": "xmy48w",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Day 16 Box Office Update: Dulquer Salmaan Starrer Crosses Major Milestones",
+    "dek": "Dulquer Salmaan's Telugu drama Aakasamlo Oka Tara maintains a steady box office trajectory, pulling in strong weekend numbers on its sixteenth day in cinemas.",
+    "body": [
+      {
+        "h": "Box Office Performance On Day 16",
+        "p": [
+          "Dulquer Salmaan's Telugu drama Aakasamlo Oka Tara demonstrated notable box office resilience by bringing in Rs 92 lakh net in India on its sixteenth day in theatres. This figure represents a 17.9 percent increase compared to the collections registered on the previous day.",
+          "The steady weekend uptick demonstrates that the film continues to draw audiences even deep into its theatrical run, keeping its momentum alive despite increased competition from multiple new releases."
+        ]
+      },
+      {
+        "h": "Overall Collections And Global Reach",
+        "p": [
+          "With the latest figures added to its ledger, the film's total domestic net collection has approached the milestone of Rs 47 crore, standing currently at Rs 46.48 crore. On the global front, the feature has successfully crossed Rs 73 crore in worldwide gross earnings.",
+          "Breaking down the worldwide numbers, the domestic gross stands at Rs 53.91 crore, while overseas markets have chipped in with a solid contribution of Rs 19.75 crore, bringing the total worldwide gross to Rs 73.66 crore."
+        ]
+      },
+      {
+        "h": "Weekly Breakdown And Show Counts",
+        "p": [
+          "Reflecting on its earlier weeks, Aakasamlo Oka Tara wrapped up its first week with an India net collection of Rs 25.05 crore and a domestic gross of Rs 29.08 crore. During the second week, it earned Rs 19.73 crore net, marking a 21.2 percent decline from the opening week.",
+          "Across the first two days of its third week, the film added Rs 1.70 crore net to its tally. Throughout its theatrical journey so far, the feature has recorded a total of 33,268 shows across various screening locations."
+        ]
+      },
+      {
+        "h": "Regional Language Contributions",
+        "p": [
+          "The regional breakdown reveals that the Telugu version holds the lion's share of the domestic earnings, contributing Rs 32 crore which accounts for 68.8 percent of the total India net collection.",
+          "Meanwhile, the Malayalam version has brought in Rs 9.03 crore, making up 19.4 percent of the earnings, and the Tamil version has added Rs 5.45 crore, contributing 11.7 percent to the domestic net total."
+        ]
+      },
+      {
+        "h": "Competitive Theatrical Landscape",
+        "p": [
+          "Maintaining such numbers has required steady endurance, as the Dulquer Salmaan starrer faces stiff competition in cinemas. Rival titles currently active in the market include Dhanush and Mammootty's OM.",
+          "Additionally, the film has had to contend with newly released Telugu movies such as Vrushakarma and Alias Rukmini, yet it has managed to hold its ground and retain screen space."
+        ]
+      },
+      {
+        "h": "Cast, Crew, And Plot Background",
+        "p": [
+          "Directed by Pavan Sadineni, Aakasamlo Oka Tara is an aspirational drama scripted by the filmmaker alongside Gunnam Gangaraju and Vasanth Jurru. The movie features a prominent cast including Dulquer Salmaan, Satvika Veeravalli, Shruti Haasan, and Ruhani Sharma.",
+          "The narrative follows Kalpana, a village girl who dreams of becoming an astronaut, with Satvika making her acting debut in the role. Her ambitions receive support from Krishna, a middle-class mechanic played by Dulquer Salmaan, though circumstances eventually lead to the two getting married while her aspirations continue to drive the plot."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's Telugu drama Aakasamlo Oka Tara earned Rs 92 lakh net in India on Day 16, pushing its domestic net collection to Rs 46.48 crore and worldwide gross to Rs 73.66 crore despite competing with new releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Dulquer Salmaan's Aakasamlo Oka Tara earned Rs 92 lakh on Day 16.",
+      "The film's India net collection has reached Rs 46.48 crore.",
+      "Worldwide gross collection stands at Rs 73.66 crore.",
+      "First-week India net collection was Rs 25.05 crore.",
+      "Second-week net collection was Rs 19.73 crore.",
+      "The Telugu version contributed Rs 32 crore or 68.8 percent of India net collection.",
+      "The Malayalam version earned Rs 9.03 crore.",
+      "The Tamil version added Rs 5.45 crore.",
+      "The film has recorded a total of 33,268 shows during its theatrical run.",
+      "Aakasamlo Oka Tara is directed by Pavan Sadineni."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Dhanush",
+        "Mammootty",
+        "Pavan Sadineni",
+        "Gunnam Gangaraju",
+        "Vasanth Jurru",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "Vrushakarma",
+        "Alias Rukmini",
+        "OM"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan",
+      "Aakasamlo Oka Tara box office",
+      "Pavan Sadineni"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156620645,thumbsize-475524,width-1280,height-720,resizemode-75/156620645.jpg",
+        "caption": "Aakasamlo Oka Tara Day 16 Box Office Update: Dulquer Salmaan Starrer Crosses Major Milestones",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T01:51:30Z"
+  },
+  "1g5t8yc": {
+    "id": "1g5t8yc",
+    "type": "news",
+    "headline": "Gwyneth Paltrow Addresses Rumors Regarding Her Potential Return to the Marvel Cinematic Universe",
+    "dek": "The Oscar-winning actress recently spoke out about whether Pepper Potts will make an appearance in the upcoming blockbuster Avengers: Doomsday.",
+    "body": [
+      {
+        "h": "The Rumors Begin",
+        "p": [
+          "Speculation has recently ignited regarding Gwyneth Paltrow stepping back into the Marvel Cinematic Universe. Fans have been eagerly piecing together clues to figure out if the beloved character Pepper Potts will make a comeback in the massive ensemble project Avengers: Doomsday. This chatter stems from recent remarks made by the actress herself during a high-profile television appearance, leaving followers wondering if she will reprise her iconic role."
+        ]
+      },
+      {
+        "h": "Late Night Teases",
+        "p": [
+          "During a recent appearance on Jimmy Kimmel Live on Friday, December 4, host Jimmy Kimmel attempted to extract a direct confirmation from the star. The conversation took a playful turn when the host brought up her connection to Robert Downey Jr and questioned her direct involvement in the upcoming superhero film. Although she playfully denied making any direct admissions, her coy responses immediately heightened fan curiosity across the internet."
+        ]
+      },
+      {
+        "h": "A History of Forgetfulness",
+        "p": [
+          "The actress is famously known for being delightfully detached from the sprawling continuity of superhero franchises. Audiences fondly remember her past confusion regarding her brief cameo in Spider-Man: Homecoming, as well as her previous assertion that she had stopped appearing in the cinematic universe simply because her on-screen partner's character had passed away. Given this funny track record, interviewers and fans alike often joke that she might actually be cast in a production without realizing it."
+        ]
+      },
+      {
+        "h": "Podcast Hints and Shrugs",
+        "p": [
+          "The conversation on the talk show also touched upon hints she previously dropped on her own podcast platform titled The Goop Guide. When reminded that she had previously mentioned filming something related to the comic book franchise, she responded with playful uncertainty and a casual shrug of her shoulders. By refusing to give a definitive yes or no answer regarding whether that secret project ties into the upcoming Avengers film, she successfully kept the rumor mill spinning."
+        ]
+      },
+      {
+        "h": "Official Silence and Secrecy",
+        "p": [
+          "Despite the swirling rumors and playful interview moments, the studio has maintained its usual strict policy of secrecy. Her name has notably been absent from any officially released casting rosters for the movie. Marvel executives are notoriously guarded about their upcoming projects, routinely withholding major character reveals and surprise appearances to preserve the theatrical experience for moviegoers."
+        ]
+      },
+      {
+        "h": "Familiar Faces in New Roles",
+        "p": [
+          "The upcoming blockbuster is already generating immense excitement due to major casting shifts within the franchise. Notably, Robert Downey Jr is returning to the sprawling cinematic universe, though he will not be portraying his legendary role as Iron Man. Instead, the acclaimed actor is slated to take on the mantle of the primary antagonist, Doctor Doom, setting up a fascinating dynamic for the highly anticipated feature film."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gwyneth Paltrow addressed speculation about potentially returning to the Marvel Cinematic Universe as Pepper Potts in Avengers: Doomsday during an interview on Jimmy Kimmel Live on December 4, 2026. While she remained coy and kept her answers ambiguous, her remarks followed previous comments made on her podcast about filming a project. Although she is absent from official casting lists, rumors persist alongside the notable return of her former co-star Robert Downey Jr as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Gwyneth Paltrow is a 54-year-old Oscar-winning actress.",
+      "The interview took place on Jimmy Kimmel Live on Friday, December 4, 2026.",
+      "Gwyneth Paltrow previously stated in 2023 that she had not returned to the MCU because Iron Man died.",
+      "Robert Downey Jr is returning to the MCU to play Doctor Doom in Avengers: Doomsday."
+    ],
+    "entities": {
+      "people": [
+        "Gwyneth Paltrow",
+        "Jimmy Kimmel",
+        "Robert Downey Jr"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "The Goop Guide",
+        "Spider-Man: Homecoming"
+      ]
+    },
+    "keywords": [
+      "Gwyneth Paltrow Avengers Doomsday",
+      "Pepper Potts Marvel return",
+      "Gwyneth Paltrow Jimmy Kimmel Live",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/gwyneth-doomsday.jpg",
+        "caption": "Gwyneth Paltrow Addresses Rumors Regarding Her Potential Return to the Marvel Cinematic Universe",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 00:21:31 +0000"
   }
 };
