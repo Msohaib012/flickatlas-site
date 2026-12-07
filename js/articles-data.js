@@ -363026,5 +363026,399 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 18:34:51 +0530"
+  },
+  "1ug9rc2": {
+    "id": "1ug9rc2",
+    "type": "news",
+    "headline": "Stree 3 Set to Be the Franchise's Biggest Chapter, Targeting December 2027 Release",
+    "dek": "Producer Dinesh Vijan has announced that the script for Stree 3 is complete and production will commence once director Amar Kaushik finishes his current commitments.",
+    "body": [
+      {
+        "h": "Producer Confirms Stree 3 Script Is Ready",
+        "p": [
+          "Producer Dinesh Vijan has officially stated that the third instalment in the popular horror-comedy franchise will be the largest film in the series so far. Speaking at Agenda AajTak 2026 during a session titled Oh Stree! Tu Eetha alongside actor Shraddha Kapoor, Vijan revealed that the writing phase for the upcoming sequel has already concluded.",
+          "The creative team is currently eyeing a theatrical release for the film by December 2027. Vijan emphasized that while the production timeline aims to be swifter than the gap between the previous parts, crafting a project of this magnitude requires considerable time and meticulous effort."
+        ]
+      },
+      {
+        "h": "Patience and Organic Universe Building",
+        "p": [
+          "Addressing the audience about the deliberate wait between instalments, Vijan noted that viewers need time to miss the characters and allow the stories to settle into their homes and daily conversations. He referenced Shraddha Kapoor's sentiment that the fruit of patience is sweet, explaining that family audiences enjoy revisiting these tales across television and digital platforms.",
+          "The producer also stressed the importance of organic growth for the Maddock horror-comedy universe. He cautioned against treating franchise expansion like a factory conveyor belt with fixed four-month releases, stating that such an approach would ultimately fail without adequate creative effort."
+        ]
+      },
+      {
+        "h": "Director Amar Kaushik's Current Schedule",
+        "p": [
+          "A primary factor influencing the timeline of Stree 3 is the availability of director Amar Kaushik, who successfully helmed the first two films in the series. Kaushik is presently occupied with another major undertaking titled Mahavatar, which centers on the story of Lord Parashuram.",
+          "Vijan made it clear that the franchise cannot proceed without Kaushik at the helm. Consequently, active production on the third instalment will only begin once the director wraps up his ongoing work on Mahavatar."
+        ]
+      },
+      {
+        "h": "Scale and Ambition of the Upcoming Sequel",
+        "p": [
+          "According to the producer, Stree 3 is envisioned to surpass its predecessors significantly in terms of scale and ambition. Building upon the expanded scope of the second film, this upcoming chapter promises to deliver an unprecedented cinematic experience within the horror-comedy genre.",
+          "Vijan also reflected on the broader landscape of the industry, pointing out that recent successful films have thrived by being disruptive and avoiding underestimation of the audience's intelligence. This philosophy drives the increased preparation needed for the franchise's biggest film yet."
+        ]
+      },
+      {
+        "h": "Expanding the Maddock Horror-Comedy Universe",
+        "p": [
+          "The broader cinematic universe established by Maddock Films encompasses several distinctive titles, including Stree, Bhediya, and Munjya. Vijan highlighted that constructing such a shared world demands patience and a willingness to step away from conventional filmmaking formulas.",
+          "In addition to the core franchise, the universe continues to grow with other ventures such as Shakti Shalini, starring Anit Padda. Vijan expressed pride in this project and praised the strong wave of women-led performances currently defining their cinematic slate."
+        ]
+      },
+      {
+        "h": "Connecting With Audiences on the Ground",
+        "p": [
+          "During the discussion, Vijan also shared a heartwarming anecdote about Shraddha Kapoor visiting a theatre in Connaught Place, Delhi, to witness audience reactions to Eetha firsthand. He mentioned how returning with a smile after seeing genuine viewer love serves as the ultimate motivation for the entire production crew."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Dinesh Vijan has announced that Stree 3 will be the largest film in the horror-comedy franchise, with a completed script and a targeted release in December 2027. The project's timeline depends on director Amar Kaushik completing his work on Mahavatar, while Vijan emphasizes a deliberate, unhurried approach to expanding the Maddock cinematic universe."
+        ]
+      }
+    ],
+    "facts": [
+      "Dinesh Vijan revealed plans for Stree 3 at Agenda AajTak 2026.",
+      "The target release date for Stree 3 is December 2027.",
+      "Amar Kaushik directed the first two Stree films and is currently working on Mahavatar.",
+      "Shakti Shalini stars Anit Padda.",
+      "Shraddha Kapoor appeared alongside Dinesh Vijan at the Agenda AajTak session titled Oh Stree! Tu Eetha."
+    ],
+    "entities": {
+      "people": [
+        "Dinesh Vijan",
+        "Shraddha Kapoor",
+        "Amar Kaushik",
+        "Anit Padda",
+        "Lord Parashuram"
+      ],
+      "titles": [
+        "Stree",
+        "Stree 3",
+        "Bhediya",
+        "Munjya",
+        "Mahavatar",
+        "Shakti Shalini",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Stree 3 film",
+      "Dinesh Vijan Stree 3",
+      "Amar Kaushik Mahavatar",
+      "Shraddha Kapoor Stree",
+      "Maddock horror comedy universe"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/dinesh-vijan--stree-3-073836721-16x9_0.jpg?VersionId=POowjHzq9VYMnEILErusEt87zMLCaf70",
+        "caption": "Stree 3 Set to Be the Franchise's Biggest Chapter, Targeting December 2027 Release",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 20:09:07 +0530"
+  },
+  "wph97e": {
+    "id": "wph97e",
+    "type": "news",
+    "headline": "Tamil Nadu Minister Rajmohan Arumugam Slams CBFC Over Muting Dr BR Ambedkar's Name in 'Makkal Kaavalan'",
+    "dek": "Tamil Nadu Minister Rajmohan Arumugam has strongly criticized the Central Board of Film Certification for muting Dr BR Ambedkar's name in the newly released film 'Makkal Kaavalan', calling the decision deeply painful.",
+    "body": [
+      {
+        "h": "Minister Slams Central Board of Film Certification",
+        "p": [
+          "Tamil Nadu Minister Rajmohan Arumugam has voiced fierce opposition against the Central Board of Film Certification following recent censorship decisions. His remarks targeted the regulatory body for muting references to Dr BR Ambedkar within a major feature film.",
+          "The political figure expressed profound dismay over the erasure, asserting that silencing a historical legal luminary and social reformer sets a troubling precedent for artistic presentation in contemporary cinema."
+        ]
+      },
+      {
+        "h": "Controversy Surrounding 'Makkal Kaavalan'",
+        "p": [
+          "The controversy centers on the theatrical release 'Makkal Kaavalan', directed by Santhosh Kumar. According to project reports, censors mandated alterations requiring the protagonist's name to be muted every instance it is spoken aloud.",
+          "Furthermore, production teams were instructed to blur the name wherever it appeared visually, including specific removals from a police uniform badge and an associated character signature present in the narrative framework."
+        ]
+      },
+      {
+        "h": "Defending Artistic Expression in Cinema",
+        "p": [
+          "Addressing reporters, Minister Arumugam emphasized that motion pictures represent a vital creative medium. He noted that while censorship has historically targeted various artistic works, suppressing a prominent national figure's identity crosses a line.",
+          "He maintained that filmmakers must retain the fundamental liberty to construct authentic narratives without facing severe regulatory interference that strips away core historical references from their storytelling."
+        ]
+      },
+      {
+        "h": "Legacy Beyond Regulatory Erasure",
+        "p": [
+          "The minister stressed that administrative cuts and mandated mutes cannot diminish Dr BR Ambedkar's enduring societal influence. He argued that ideological leadership and historical stature exist far beyond the reach of film board edits.",
+          "Highlighting grassroots backing, he stated that millions of supporters continue to draw inspiration from the reformer's vision across households and communities, rendering attempts at omission ineffective."
+        ]
+      },
+      {
+        "h": "Plot and Production Background",
+        "p": [
+          "In 'Makkal Kaavalan', actor Manikandan portrays a trainee sub-inspector named Ambedkar. The dramatic premise explores themes of caste discrimination and systemic oppression embedded within institutional structures.",
+          "The feature is co-produced by Neelam Studios, headed by filmmaker Pa Ranjith. Following negotiations and initial resistance to the board's demands, the studio complied with alterations to secure its scheduled theatrical premiere."
+        ]
+      },
+      {
+        "h": "Release and Strategic Compliance",
+        "p": [
+          "Facing strict regulatory demands ahead of its premiere date, the creative team initially attempted to contest the required modifications. However, practical distribution timelines forced them to accept the mandated alterations.",
+          "The film ultimately arrived in cinema halls on December 4, carrying the heavy modifications that scrubbed the protagonist's spoken and visual name identifiers from the final cinematic cut."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tamil Nadu Minister Rajmohan Arumugam criticized the Central Board of Film Certification for muting Dr BR Ambedkar's name in the film 'Makkal Kaavalan'. The minister called the censorship deeply painful and argued that a legal luminary's legacy cannot be suppressed by altering a movie.",
+          "The Santhosh Kumar directorial stars Manikandan as a trainee sub-inspector and was co-produced by Pa Ranjith's Neelam Studios before releasing in theatres on December 4."
+        ]
+      }
+    ],
+    "facts": [
+      "Rajmohan Arumugam is a Tamil Nadu Minister.",
+      "The Central Board of Film Certification muted Dr BR Ambedkar's name in 'Makkal Kaavalan'.",
+      "'Makkal Kaavalan' was directed by Santhosh Kumar.",
+      "The film stars Manikandan as a trainee sub-inspector named Ambedkar.",
+      "'Makkal Kaavalan' is co-produced by Pa Ranjith's Neelam Studios.",
+      "The film was released in theatres on December 4, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Rajmohan Arumugam",
+        "Dr BR Ambedkar",
+        "Manikandan",
+        "Santhosh Kumar",
+        "Pa Ranjith"
+      ],
+      "titles": [
+        "Makkal Kaavalan"
+      ]
+    },
+    "keywords": [
+      "Rajmohan Arumugam Makkal Kaavalan",
+      "CBFC Ambedkar Makkal Kaavalan",
+      "Manikandan Makkal Kaavalan movie",
+      "Pa Ranjith Neelam Studios"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136532868,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Tamil Nadu Minister Rajmohan Arumugam Slams CBFC Over Muting Dr BR Ambedkar's Name in 'Makkal Kaavalan'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T19:56:07+05:30"
+  },
+  "1swgf6p": {
+    "id": "1swgf6p",
+    "type": "news",
+    "headline": "Rajkumar Hirani Extends Warm Wishes and Praise for Tiger Shroff's Upcoming Project",
+    "dek": "Renowned filmmaker Rajkumar Hirani has expressed his enthusiasm for the newly unveiled first poster of the upcoming action romance starring Tiger Shroff.",
+    "body": [
+      {
+        "h": "Introduction to the First Look",
+        "p": [
+          "The entertainment industry has been buzzing with excitement following the release of the primary promotional poster for the highly anticipated cinematic venture featuring action star Tiger Shroff. Titled Hitman: Ek Andekhi Love Story, the project immediately grabbed attention across social media platforms for its unique visual aesthetic and captivating atmosphere.",
+          "Ever since the initial marketing campaign kicked off, the promotional material has been drawing widespread appreciation from audiences and industry insiders alike. The striking imagery has successfully sparked considerable curiosity regarding the narrative and the dynamic presentation of the lead actor."
+        ]
+      },
+      {
+        "h": "Rajkumar Hirani's Public Endorsement",
+        "p": [
+          "Adding substantial weight to the early acclaim, veteran filmmaker Rajkumar Hirani publicly shared his appreciation for the project. Taking to his personal social media channels, the celebrated director posted a dedicated shoutout highlighting the striking first poster.",
+          "Hirani did not just showcase the promotional art; he also offered his sincere regards to everyone involved in bringing the feature together. His supportive message contributed significantly to the growing momentum surrounding the production."
+        ]
+      },
+      {
+        "h": "Inside the Director's Encouraging Message",
+        "p": [
+          "The digital endorsement featured a direct expression of enthusiasm from the acclaimed director. He explicitly stated his eagerness to watch the final cinematic piece once it arrives on the big screen.",
+          "Furthermore, his statement included heartfelt wishes for massive commercial success and good fortune directed at the entire creative team behind the ambitious venture. Such backing from a respected industry peer serves as a strong morale boost during the initial promotional phase."
+        ]
+      },
+      {
+        "h": "Behind the Production Collaboration",
+        "p": [
+          "The ambitious film brings together notable heavyweights from the Hindi film industry behind the scenes. It is officially presented by Bhansali Productions alongside Murad Khetani's Cine1 Studios, marking a notable collaborative effort between these major banners.",
+          "The joining of forces between these prominent production houses has elevated expectations for the scale and production quality of the project, signaling a major theatrical event in the making."
+        ]
+      },
+      {
+        "h": "Directorial and Creative Leadership",
+        "p": [
+          "At the helm of the directorial duties is Sachin B Ravi, who takes charge of guiding the cinematic vision of the narrative. His expertise is expected to blend intense action elements with the romantic undertones implied in the title.",
+          "The production responsibilities are equally shared by Murad Khetani and Bhansali Productions, ensuring a robust administrative and creative framework to support the director's artistic direction."
+        ]
+      },
+      {
+        "h": "Release Schedule and Anticipation",
+        "p": [
+          "Fans eagerly marking their calendars can anticipate the arrival of the feature in theaters in early 2027. The scheduled arrival date has been officially locked in for February 26, 2027.",
+          "With a clear timeline now established, the ongoing rollout of promotional assets like the initial poster is designed to steadily build anticipation among moviegoers over the coming months."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Celebrated filmmaker Rajkumar Hirani recently took to social media to support the first poster of the upcoming film Hitman: Ek Andekhi Love Story starring Tiger Shroff. The project is presented by Bhansali Productions and Cine1 Studios, directed by Sachin B Ravi, produced by Murad Khetani, and scheduled for a theatrical release on February 26, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Tiger Shroff stars in Hitman: Ek Andekhi Love Story",
+      "Rajkumar Hirani gave a social media shoutout to the film's first poster",
+      "The film is presented by Bhansali Productions",
+      "The film is produced by Murad Khetani's Cine1 Studios and Bhansali Productions",
+      "Sachin B Ravi is the director of the film",
+      "The film is set to release in cinemas on February 26, 2027"
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Rajkumar Hirani",
+        "Murad Khetani",
+        "Sachin B Ravi",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Hitman: Ek Andekhi Love Story"
+      ]
+    },
+    "keywords": [
+      "Hitman Ek Andekhi Love Story",
+      "Tiger Shroff Hitman film",
+      "Rajkumar Hirani Hitman poster",
+      "Bhansali Productions Cine1 Studios Hitman"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Rajkumar-hirani-wishes-to-hitman.jpeg",
+        "caption": "Rajkumar Hirani Extends Warm Wishes and Praise for Tiger Shroff's Upcoming Project",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 19:53:29 +0200"
+  },
+  "kktcls": {
+    "id": "kktcls",
+    "type": "news",
+    "headline": "Why NBC's Overlooked Time Travel Revival Deserves Another Look",
+    "dek": "Despite running for two seasons and 31 episodes, NBC's revival of a late 1980s and early 1990s classic remains one of science fiction's most forgotten reboots.",
+    "body": [
+      {
+        "h": "The Fate of Sci-Fi Reboots",
+        "p": [
+          "The science fiction genre is no stranger to revisiting past television hits, leaning heavily into changing visual styles and contemporary anxieties. While elite revivals like Battlestar Galactica and Doctor Who successfully redefined their respective universes for modern audiences, other attempts such as Galactica 1980 and Knight Rider suffered major critical flops.",
+          "However, falling into total obscurity can often prove worse than being remembered for a bad creative choice. While poorly received shows still hold a distinct place in television memory, other attempts simply vanish into the background without leaving a lasting cultural footprint."
+        ]
+      },
+      {
+        "h": "Reviving a Late 1980s Classic",
+        "p": [
+          "The NBC revival of the beloved late 1980s and early 1990s time travel property Quantum Leap stands as a prime example of an overlooked series. Spanning 31 episodes across two seasons, the show adopted the foundational premise of its predecessor while carving out its own narrative path.",
+          "Developers Steven Lilien and Bryan Wynbrandt wisely chose to bypass recasting Dr. Sam Beckett, portrayed originally by Scott Bakula. Instead, they set the revival thirty years into the future, utilizing the original series as foundational lore while centering the plot around a new protagonist."
+        ]
+      },
+      {
+        "h": "Introducing Dr. Ben Song",
+        "p": [
+          "Raymond Lee stepped into the lead role as Dr. Ben Song, a likable everyman figure comparable to the original leaper. Lee delivered a solid performance as an approachable protagonist navigating unexpected jumps into different bodies to fix past mistakes.",
+          "Despite a rocky start featuring an unwatchable pilot episode that alienated potential viewers, the narrative gradually improved. The writers incorporated serialized storytelling suited for the streaming era, anchored by an intriguing overarching mystery regarding why Ben leaped in the first place."
+        ]
+      },
+      {
+        "h": "An Expanded Ensemble and Production Hurdles",
+        "p": [
+          "Several distinct production hurdles prevented the revival from matching the heights of the original broadcast. The series stretched itself thin by moving away from a tight duo dynamic and instead ballooning into an ensemble cast of five members in season one and seven members in season two.",
+          "Additionally, the show suffered from uninspired visual aesthetics and low production values that failed to capture the cinematic framing found in the original series. External factors also heavily impacted its run, including a strike-adjusted mid-season break in season two that slashed the episode count down from twenty-two to thirteen, alongside scheduling and time-slot shifts."
+        ]
+      },
+      {
+        "h": "Chemistry and Legacy",
+        "p": [
+          "The most significant challenge for the revival involved attempting to replicate the irreplaceable chemistry shared by Dean Stockwell and Scott Bakula. The original series thrived on the emotional core between Al and Sam, a dynamic that proved nearly impossible to recreate.",
+          "While the revival attempted a fresh dynamic by making the leaper and his guide fiancés, Raymond Lee and Caitlin Bassett ultimately lacked that essential spark. Despite standout supporting work from cast members like Mason Alexander Park as Ian Wright, the series struggled to reach the same level of emotional resonance."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "NBC's two-season revival of the classic time travel property Quantum Leap brought a fresh protagonist and serialized mystery to television, yet ultimately struggled to achieve the cultural impact and chemistry of the original series. Despite featuring a likable lead performance by Raymond Lee and notable supporting work from Mason Alexander Park, the 31-episode run was hindered by an unwieldy ensemble, uneven production values, and industry-wide scheduling disruptions."
+        ]
+      }
+    ],
+    "facts": [
+      "NBC aired a 31-episode time travel series across two seasons.",
+      "The revival series originally aired between 2022 and 2024.",
+      "Steven Lilien and Bryan Wynbrandt developed the revival.",
+      "Raymond Lee starred as Dr. Ben Song.",
+      "Caitlin Bassett portrayed Addison Augustine.",
+      "Mason Alexander Park played Ian Wright.",
+      "Season two had its episode count cut from 22 to 13 due to a strike-adjusted break."
+    ],
+    "entities": {
+      "people": [
+        "Dani Kessel Odom",
+        "Damien Leone",
+        "Lucy Hale",
+        "Steven Lilien",
+        "Bryan Wynbrandt",
+        "Scott Bakula",
+        "Raymond Lee",
+        "Mason Alexander Park",
+        "Caitlin Bassett",
+        "Donald P. Bellisario",
+        "Chris Grismer",
+        "Pamela Romanowsky",
+        "Deborah Pratt",
+        "Jude Weng",
+        "Avi Youabian",
+        "Kristin Windell",
+        "David Grossman",
+        "David McWhirter",
+        "Helen Shaver",
+        "Joe Menendez",
+        "John Terlesky",
+        "Linda Mendoza",
+        "M.J. Bassett",
+        "Rachel Talalay",
+        "Silas Howard",
+        "Tessa Blake",
+        "Thor Freudenthal",
+        "Marcus Stokes",
+        "Tamika Miller",
+        "Dean Stockwell"
+      ],
+      "titles": [
+        "Doctor Who",
+        "Pluribus",
+        "The Magicians",
+        "Percy Jackson",
+        "Ponies",
+        "Lost in Space",
+        "Battlestar Galactica",
+        "Galactica 1980",
+        "Knight Rider",
+        "Quantum Leap"
+      ]
+    },
+    "keywords": [
+      "Quantum Leap reboot",
+      "Raymond Lee Quantum Leap",
+      "NBC Quantum Leap series",
+      "Quantum Leap season 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-character-in-quantum-leap-season-1-episode-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why NBC's Overlooked Time Travel Revival Deserves Another Look",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:30:19 GMT"
   }
 };

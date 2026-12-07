@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T14:51:08Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": {
-     "candidates": 273,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Aakasamlo Oka Tara Kerala Box Office Collection Day 16: Dulquer Salmaan's Film Crosses ₹10 Crore",
-      "Ebenezer North America Box Office: Johnny Depp’s Film Crosses $50M, Drops Just 65.8% Despite Losing 305 Theaters",
-      "Hexed North America Box Office: Disney’s $200M Animation Crashes With A Massive 82.8% Drop, Hits Just $36M",
-      "Yeh Prem Mol Liya Worldwide Box Office: 4th Highest-Grossing Film Of Sharvari’s Career, 12 Lakh Away From Surpassing Ayushmann Khurrana’s 6th Highest Post-COVID!",
-      "Vrushakarma Review: Naga Chaitanya’s film impressively blends mystery and supernatural but fumbles with AI visual slops",
-      "Mysaa Producer Ajay Saipureddy Rules Out Christmas 2026 Clash With Balakrishna's Dada",
-      "exclusive 3 idiots 2 is not shelved source dismisses reports as baseless 87570.html",
-      "karan johar steps in to announce the latest eviction from bigg boss house 87569.html",
-      "20 day christmas marathon unwrap the magic of holiday season with these warm movies 87568.html",
-      "photos priyanka chopra jonas on set with russell crowe michael chiklis more 87567.html",
-      "exclusive samar gill says salman khan woke his chef at 4 am to get him food on maatrubhumi sets 87564.html",
-      "exclusive maatrubhumi actress tanya desai recalls salman khan telling her you were great today 87563.html",
-      "exclusive barkha singhs thailand travel guide koh samets beaches bangkoks food scene and more 87559.html",
-      "Eggs thrown at Prakash Raj's Car: BJYM workers allegedly pelted it",
-      "Avinash and Aditi discuss intimacy coordinators",
-      "Sharvari and Sunny come together again at Udaipur bash",
-      "Kamal Haasan’s ‘Uttama Villain’ issue resurfaces after 10 years",
-      "Dermot Mulroney says he still wishes he had stayed on longer for 'Friends'",
-      "R Madhavan recalls team being nervous, ‘absolutely unsure’ before Dhurandhar's release, thanks audience for film's ‘smooth’ journey and success",
-      "Maatrubhumi box office collection day 3 (updated live): Salman Khan film shows no spike, continues to lag behind Shraddha Kapoor's Eetha"
-     ],
-     "updated": [],
-     "count": 259,
-     "detail": "273 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-06T15:51:45Z",
     "run_id": "47669363552",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "264 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-06T16:52:23Z",
-    "run_id": "47675476992",
+    "run_at": "2026-12-07T14:52:00Z",
+    "run_id": "47846696501",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 287,
+     "detail": "RSS/Atom items across 137 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
-      "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
-      "Karan Johar Steps In As Guest Host For Bigg Boss Evictions",
-      "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony"
+      "Rajkumar Hirani gives shoutout to first poster of Tiger Shroff starrer Hitman: Ek Andekhi Love Story",
+      "Apeksha Porwal to marry UnDekhi co-actor Vaarun Bhagat in an intimate Udaipur wedding on December 12",
+      "Tamil Nadu Minister slams CBFC over muting Ambedkar’s name",
+      "Sara pens note for late co-star Sushant Singh Rajput on 8th anniversary of 'Kedarnath'",
+      "Nawazuddin Siddiqui's medical drama Dr Hassan postponed, will now premiere on JioHotstar in early 2027",
+      "Nawazuddin Siddiqui's Dr Hassan release pushed from December 11 to 2027, reason not revealed",
+      "Stree 3 will be biggest film in the franchise, says producer Dinesh Vijan",
+      "Inside Manish Malhotra's 60th birthday: Kajol, Raveena, Alia lead star lineup",
+      "Anya Taylor-Joy’s Latest Dune Look Is Half Angel And Half Greek Goddess. I Can’t Stop Staring At It",
+      "I Thought It Was Impossible For Road House 2 To Have More Action Than The OG, But This Footage Is Bonkers",
+      "Brad Pitt Won An Oscar For Playing Cliff Booth The First Time Around. The Golden Globes Just Dropped A Major Snub",
+      "No Shade To The Harry Potter Movies, But I Love The Big Change The New Ron Actor Wants To Make",
+      "Prime Video’s ‘Reacher’ Meets John Wick Action Franchise Officially Returns With Bone-Crunching First Footage",
+      "Arnold Schwarzenegger Makes His Feelings Clear on Teaming up With Sylvester Stallone on Tulsa King",
+      "Straight Shot Trailer: David A.R. White, Tyrese Gibson & Dolph Lundgren Lead New Action Movie Like The Raid | Exclusive",
+      "Netflix's 10-Episode 'John Wick' Substitute Action Thriller Is Officially One of 2026's Biggest Shows",
+      "Ridley Scott's New 118-Minute Sci-Fi Action Flop Is Now the #1 Movie in the World on Streaming",
+      "Jake Gyllenhaal Is Back in Action in Knockout Trailer for Amazon Action Sequel 'Road House 2'",
+      "10 Funniest Far Side Strips That Roasted 'Peanuts,' and Other Classic Comics",
+      "Tarantino Planning Follow-up To Western Thriller Epic, Samuel L. Jackson Confirms"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 262,
+     "detail": "274 stories, 0 duplicates removed, 13 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:53:02Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Stree 3 Set to Be the Franchise's Biggest Chapter, Targeting December 2027 Release",
+      "Tamil Nadu Minister Rajmohan Arumugam Slams CBFC Over Muting Dr BR Ambedkar's Name in 'Makkal Kaavalan'",
+      "Rajkumar Hirani Extends Warm Wishes and Praise for Tiger Shroff's Upcoming Project",
+      "Why NBC's Overlooked Time Travel Revival Deserves Another Look"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-06T14:51:33Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": {
-     "candidates": 562,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 559, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,35 +1886,27 @@
      "detail": "now 571, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-07T14:53:02Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": {
+     "candidates": 574,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 571, coming 3"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-06T15:58:53Z",
-    "run_id": "47669363552",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1c1ir9m",
-      "7cxmsj",
-      "kr0128",
-      "1y9at17",
-      "s0kkao",
-      "ubniai",
-      "1h05f38",
-      "n7nby5"
-     ],
-     "updated": [],
-     "count": 8
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2410,27 +2384,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:51:34Z",
-    "run_id": "47663248013",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-07T14:53:05Z",
+    "run_id": "47846696501",
     "status": "success",
     "checked": {
-     "candidates": 826,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2844,19 +2817,27 @@
      "detail": "+0 new rows, 9 updated rows, 788 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:53:03Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": {
+     "candidates": 834,
+     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3093,32 +3074,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-06T16:54:47Z",
-    "run_id": "47675476992",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
-      "Kate McKinnon and Bowen Yang Return to Saturday Night Live to Spoof Senate Testimony",
-      "Exclusive: 3 Idiots 2 Is Not Shelved, Source Dismisses Rumours As Baseless",
-      "Karan Johar Steps In As Guest Host For Bigg Boss Evictions"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3632,19 +3600,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:53:04Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Rajkumar Hirani Extends Warm Wishes and Praise for Tiger Shroff's Upcoming Project",
+      "Why NBC's Overlooked Time Travel Revival Deserves Another Look",
+      "Stree 3 Set to Be the Franchise's Biggest Chapter, Targeting December 2027 Release",
+      "Tamil Nadu Minister Rajmohan Arumugam Slams CBFC Over Muting Dr BR Ambedkar's Name in 'Makkal Kaavalan'"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3916,19 +3897,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4243,31 +4224,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:51:32Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 259 still unprocessed; today by category: movies 10/6, tv_dramas 9/4, episodes 0/2, box_office 13/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Siddharth Anand Responds As Shah Rukh Khan Fans Grow Impatient For The King Trailer",
-      "Resident Evil Code Veronica Remake Teased for The Game Awards Ahead of 2027 Launch",
-      "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
-      "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4763,19 +4732,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:53:01Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 262 still unprocessed; today by category: movies 5/6, tv_dramas 10/4, episodes 0/2, box_office 10/6, celebrities_events 12/5, upcoming_releases 10/4, ott_streaming 4/4, trailers 4/3, awards 3/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Stree 3 Set to Be the Franchise's Biggest Chapter, Targeting December 2027 Release",
+      "Tamil Nadu Minister Rajmohan Arumugam Slams CBFC Over Muting Dr BR Ambedkar's Name in 'Makkal Kaavalan'",
+      "Rajkumar Hirani Extends Warm Wishes and Praise for Tiger Shroff's Upcoming Project",
+      "Why NBC's Overlooked Time Travel Revival Deserves Another Look"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5089,24 +5070,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 405,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5441,24 +5417,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 22,
+     "count": 394,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5798,19 +5774,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6060,19 +6041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6307,19 +6288,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6605,19 +6586,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6858,19 +6839,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7100,19 +7081,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7361,6 +7342,16 @@
     "category": "Trending News",
     "run_at": "2026-12-07T14:08:35Z",
     "run_id": "47834970762",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7905,16 +7896,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-06T15:58:59Z",
     "run_id": "47669363552",
     "status": "skipped",
@@ -8151,19 +8132,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-06T14:51:44Z",
-    "run_id": "47663248013",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8393,8 +8374,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-07T14:53:13Z",
+    "run_id": "47846696501",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-07T14:25:12Z"
+ "updated_at": "2026-12-07T14:53:13Z"
 }
