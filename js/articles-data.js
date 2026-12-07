@@ -365557,5 +365557,371 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 19:00:00 +0000"
+  },
+  "19x8tgq": {
+    "id": "19x8tgq",
+    "type": "news",
+    "headline": "Shah Rukh Khan Reportedly In Discussions With SS Rajamouli And Sukumar For Two Major Projects",
+    "dek": "Fresh industry reports indicate that Bollywood superstar Shah Rukh Khan is in active talks with prominent Telugu directors SS Rajamouli and Sukumar for potential future collaborations.",
+    "body": [
+      {
+        "h": "Potential Pan-Indian Collaborations",
+        "p": [
+          "Industry speculations suggest that superstar Shah Rukh Khan might be expanding his upcoming film slate with two massive prospective projects helmed by prominent Telugu filmmakers SS Rajamouli and Sukumar. These discussions follow the widespread anticipation surrounding his theatrical actioner King, which is scheduled for release on Christmas Eve.",
+          "While details remain preliminary, the reported meetings point toward a potential expansion into pan-Indian cinematic territory for the actor, bringing together major creative forces from both Bollywood and Tollywood."
+        ]
+      },
+      {
+        "h": "SS Rajamouli's Action-Fantasy Pitch",
+        "p": [
+          "Reports indicate that Baahubali director SS Rajamouli has pitched a grand action-fantasy drama to the actor. Both figures have previously expressed mutual admiration for each other's contributions to cinema, with Shah Rukh having praised Makkhi in 2012 and Rajamouli acknowledging Jawan in 2023.",
+          "This prospective pairing is noted by insiders as a long-overdue creative meeting between two major cinematic powerhouses known for large-scale storytelling."
+        ]
+      },
+      {
+        "h": "Sukumar's Social Crime Thriller",
+        "p": [
+          "In addition to the fantasy project, Pushpa director Sukumar is reportedly developing a dark crime thriller centered around a significant social issue. The narrative concept features a complex protagonist with grey shades.",
+          "This project would see the actor return to the morally complex character territory reminiscent of his earlier performances in films like Darr and Baazigar."
+        ]
+      },
+      {
+        "h": "Timelines And Scheduling",
+        "p": [
+          "Audiences awaiting these potential films will need to exercise patience, as neither project is expected to begin production before 2028. Both directors have heavy prior commitments keeping them occupied.",
+          "SS Rajamouli is currently filming Varanasi with Mahesh Babu, Priyanka Chopra, and Prithviraj Sukumaran until mid-2027, while Sukumar is engaged with RC17 and Pushpa 3: The Rampage."
+        ]
+      },
+      {
+        "h": "Immediate Focus On King",
+        "p": [
+          "Even as discussions for these future films progress behind the scenes, attention among moviegoers remains fixed on the imminent theatrical arrival of King on December 24. Overseas advance bookings for the actioner have already opened up.",
+          "Fans continue to track the superstar's release calendar as anticipation builds for his next major cinematic outing on the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports suggest Shah Rukh Khan is in talks with SS Rajamouli and Sukumar for an action-fantasy drama and a social crime thriller respectively. Neither film will begin production before 2028 due to the directors' prior commitments, while attention currently remains on the upcoming release of King."
+        ]
+      }
+    ],
+    "facts": [
+      "Published on Dec 7, 2026",
+      "SS Rajamouli pitched an action-fantasy drama",
+      "Sukumar is scripting a social crime thriller",
+      "King releases on December 24",
+      "SS Rajamouli is filming Varanasi until mid-2027",
+      "Varanasi stars Mahesh Babu, Priyanka Chopra, and Prithviraj Sukumaran",
+      "Sukumar has RC17 and Pushpa 3: The Rampage lined up",
+      "Projects are not expected to roll before 2028"
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "SS Rajamouli",
+        "Sukumar",
+        "Mahesh Babu",
+        "Priyanka Chopra",
+        "Prithviraj Sukumaran",
+        "Ram Charan",
+        "Khushi Mundhwa",
+        "Apoorva Lakhia"
+      ],
+      "titles": [
+        "Baahubali",
+        "Pushpa",
+        "King",
+        "Makkhi",
+        "Jawan",
+        "Darr",
+        "Baazigar",
+        "Varanasi",
+        "RC17",
+        "Pushpa 3: The Rampage",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan",
+      "SS Rajamouli",
+      "Sukumar",
+      "King film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-in-talks-with-ss-rajamouli-and-sukumar-for-two-massive-films1796643357.jpg",
+        "caption": "Shah Rukh Khan Reportedly In Discussions With SS Rajamouli And Sukumar For Two Major Projects",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-07T17:08:24+05:30"
+  },
+  "1a76mil": {
+    "id": "1a76mil",
+    "type": "news",
+    "headline": "UCLA Water Polo Star Ryder Dodd Recovers After Medical Episode During Championship Match",
+    "dek": "Twenty-year-old athlete Ryder Dodd was safely pulled from the pool following a sudden medical emergency in the final moments of the NCAA title game.",
+    "body": [
+      {
+        "h": "The Incident During the NCAA Final",
+        "p": [
+          "During the high-stakes NCAA championship match between UCLA and California on Sunday, December 6, water polo star Ryder Dodd experienced a sudden medical episode. The alarming event occurred at Canyonview Pool located in La Jolla, San Diego, with only forty remaining seconds left in the third period.",
+          "Teammates acted quickly to pull the athlete from the water. Medical personnel immediately administered poolside treatment to the twenty-year-old player before transporting him safely away from the venue on a stretcher for further medical evaluation."
+        ]
+      },
+      {
+        "h": "Reassuring Gestures and Hospital Update",
+        "p": [
+          "Despite the frightening situation, the athlete remained conscious and communicative. While being wheeled out of the arena, he offered a reassuring thumbs-up gesture to quiet the concerned crowd gathered at the venue.",
+          "Following evaluation at a local hospital, his mother, Janet Dodd, shared a positive health update via social media. She posted an image of her son resting comfortably in a hospital bed while holding the national championship trophy, assuring supporters that he was doing well."
+        ]
+      },
+      {
+        "h": "UCLA Secures Victory and Honors",
+        "p": [
+          "The Bruins maintained their focus to defeat California with a final score of 17-11. This triumph secured the university's third consecutive national championship title.",
+          "In recognition of his stellar athletic performance throughout the tournament, Ryder was honored as the Most Outstanding Player, highlighting his critical contributions to the successful program."
+        ]
+      },
+      {
+        "h": "Coach and Teammates Express Relief",
+        "p": [
+          "UCLA head coach Adam Wright expressed immense relief following the game and praised the player's dedication. According to the coach, the young athlete had been adamant before leaving the pool that his teammates return to the water to finish the match.",
+          "Brett Kay, the baseball head coach at JSerra Catholic High School where Ryder previously attended from 2022 to 2024, also visited him in the hospital and noted his characteristic competitive spirit remained completely intact."
+        ]
+      },
+      {
+        "h": "Athletic Background and Family Legacy",
+        "p": [
+          "The talented competitor has established a formidable reputation in the sport through rigorous training and discipline. Coach Wright emphasized the intense everyday work ethic that drives the player's success within the collegiate program.",
+          "The athlete's competitive drive was forged early through a game-oriented household environment alongside his older brother, Chase. Together, the brothers represented the United States on the 2024 men's Olympic water polo team in Paris, where they earned a bronze medal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "UCLA water polo player Ryder Dodd suffered a medical episode during the NCAA championship game against California on December 6, leading teammates to pull him from the pool. After receiving poolside treatment and evaluation at a local hospital, he was reported to be doing well as UCLA secured its third consecutive national title."
+        ]
+      }
+    ],
+    "facts": [
+      "Ryder Dodd is 20 years old.",
+      "The medical episode occurred on Sunday, December 6.",
+      "The NCAA championship game was played against California at Canyonview Pool in La Jolla, San Diego.",
+      "The incident happened with 40 seconds left in the third period.",
+      "UCLA won the game 17-11, securing their third consecutive national title.",
+      "Ryder was named the tournament's Most Outstanding Player.",
+      "Janet Dodd provided a hopeful health update via Instagram.",
+      "Adam Wright is the UCLA water polo coach.",
+      "Brett Kay is the JSerra Catholic High School baseball head coach where Ryder attended from 2022 to 2024.",
+      "Ryder and his older brother Chase won a bronze medal on the 2024 men's Olympic water polo team in Paris."
+    ],
+    "entities": {
+      "people": [
+        "Ryder Dodd",
+        "Janet Dodd",
+        "Adam Wright",
+        "Brett Kay",
+        "Chase Kay",
+        "Chase"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Ryder Dodd",
+      "UCLA water polo",
+      "Ryder Dodd medical episode",
+      "NCAA water polo championship"
+    ],
+    "images": [
+      {
+        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/ryder-dodd.jpg?crop=0px%2C309px%2C1600px%2C840px&#038;resize=1200%2C630&#038;quality=40&#038;strip=all",
+        "caption": "UCLA Water Polo Star Ryder Dodd Recovers After Medical Episode During Championship Match",
+        "source": "US Weekly"
+      }
+    ],
+    "published": "2026-12-07T20:52:14Z"
+  },
+  "1y7gcoi": {
+    "id": "1y7gcoi",
+    "type": "news",
+    "headline": "Eetha Box Office Collection Day 4: Shraddha Kapoor’s Biographical Drama Crosses Rs 29 Crore",
+    "dek": "Laxman Utekar’s biographical drama Eetha, starring Shraddha Kapoor, maintains steady momentum on its first Monday after an impressive opening weekend at the box office.",
+    "body": [
+      {
+        "h": "Steady First Monday Momentum",
+        "p": [
+          "Following a very successful opening weekend at cinemas, the biographical drama Eetha has entered its crucial first Monday with steady performance figures. The Laxman Utekar directorial continues to draw audiences into theatres across various regions, demonstrating that strong audience reception can successfully propel a rooted and heartfelt narrative into a major box office success.",
+          "Trade analysts and early afternoon trends indicate that the feature has maintained a stable trajectory as the work week begins. With morning and early screenings bringing in additional numbers, the title continues to draw steady footfall from moviegoers nationwide."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The theatrical journey of the film commenced on Friday, December 4, 2026, when it brought in a healthy opening day collection of Rs 6.15 crore net. Buoyed by positive word-of-mouth, the feature witnessed a sharp surge in ticket sales over the subsequent weekend.",
+          "Particularly strong momentum was observed across Maharashtra, with packed evening shows in major urban centers like Mumbai and Pune driving the collections upward. The feature jumped significantly to record Rs 9.75 crore net on Saturday, followed by a further climb to Rs 13 crore net on Sunday."
+        ]
+      },
+      {
+        "h": "Milestones and Box Office Standing",
+        "p": [
+          "The robust weekend performance pushed the three-day India net total of the feature to an impressive Rs 28.90 crore. This strong showing allowed it to outperform competing releases arriving on the exact same date, including the Salman Khan war drama titled Maatrubhumi: May War Rest in Peace.",
+          "By the afternoon of Day 4, early trends showed the addition of approximately Rs 28 lakh net through morning and early shows. This pushed the cumulative India net collection past the Rs 29.18 crore mark, while the total India gross stood near Rs 34.88 crore, with evening and night screenings expected to bolster totals further."
+        ]
+      },
+      {
+        "h": "Plot, Background, and Real-Life Inspiration",
+        "p": [
+          "The narrative of Eetha serves as a biographical drama that traces the inspiring life and struggles of legendary Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar. The project highlights the rich cultural heritage of traditional folk performance arts while shedding light on the personal triumphs and hardships faced by the iconic artist.",
+          "The production is backed by Dinesh Vijan’s Maddock Films alongside Kathputli Creations, bringing a visually rich and culturally rooted cinematic experience to the big screen under the direction of Laxman Utekar."
+        ]
+      },
+      {
+        "h": "Cast and Performances",
+        "p": [
+          "At the center of the project is Shraddha Kapoor, who delivers an acclaimed performance in the titular role of the legendary folk dancer. Critics and audiences have widely celebrated her grace, dedication, and emotional depth in bringing the historical figure to life.",
+          "Supporting the lead performance is a talented ensemble cast featuring well-known actors such as Randeep Hooda, Mohammed Zeeshan Ayyub, and Siddharth Jadhav, each contributing significantly to the dramatic weight of the biographical feature."
+        ]
+      },
+      {
+        "h": "Critical Reception and Future Outlook",
+        "p": [
+          "The critical response to the Lavani-themed drama has been notably positive, with reviewers praising both the narrative direction and the lead performances. This favorable reception has played a vital role in sustaining strong audience interest past the initial weekend phase.",
+          "Given the steady weekday trends and the positive word-of-mouth circulating among viewers, industry observers anticipate that the feature remains well-positioned for a rewarding and enduring theatrical run at the ticket window in the coming days."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Laxman Utekar's biographical drama Eetha crossed the Rs 29 crore net milestone in India by its fourth day in theatres following a strong opening weekend. Starring Shraddha Kapoor as legendary performer Vithabai Bhau Mang Narayangaonkar, the film continues to sustain steady weekday ticket sales."
+        ]
+      }
+    ],
+    "facts": [
+      "Release date: Friday, December 4, 2026",
+      "Day 1 net collection: Rs 6.15 crore",
+      "Day 2 net collection: Rs 9.75 crore",
+      "Day 3 net collection: Rs 13 crore",
+      "Three-day India net total: Rs 28.90 crore",
+      "Day 4 additional collection: Rs 28 lakh net",
+      "Cumulative India net collection: Rs 29.18 crore",
+      "Total India gross collection: Rs 34.88 crore",
+      "Director: Laxman Utekar",
+      "Lead actor: Shraddha Kapoor",
+      "Cast members: Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav",
+      "Production companies: Maddock Films, Kathputli Creations"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Salman Khan",
+        "Dinesh Vijan",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Khushi Mundhwa"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi: May War Rest in Peace"
+      ]
+    },
+    "keywords": [
+      "Eetha box office",
+      "Shraddha Kapoor Eetha",
+      "Eetha collection Day 4",
+      "Laxman Utekar Eetha film"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/eetha-box-office-collection-day-4-shraddha-kapoor-s-biographical-drama-crosses1796632612.jpg",
+        "caption": "Eetha Box Office Collection Day 4: Shraddha Kapoor’s Biographical Drama Crosses Rs 29 Crore",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-07T14:08:10+05:30"
+  },
+  "1snomjt": {
+    "id": "1snomjt",
+    "type": "news",
+    "headline": "Kanye West Reaches Settlement in Hostile Work Environment Lawsuit Ahead of Trial",
+    "dek": "A former employee who filed a lawsuit against Kanye West over wrongful termination and hostile workplace claims has reached a conditional settlement just weeks before their scheduled trial.",
+    "body": [
+      {
+        "h": "The Settlement Announcement",
+        "p": [
+          "A legal dispute involving Kanye West has taken an unexpected turn as the rapper and designer reached a last-minute settlement with a former staff member. The employee, Murphy Aficionado, had previously filed a lawsuit accusing West of maintaining a hostile work environment and engaging in frequent antisemitic tirades.",
+          "Legal representatives for Aficionado submitted a notice of settlement confirming that the entire case has been successfully resolved prior to the trial that was scheduled for the following month. Specific financial terms and conditions regarding the agreement have not been made public by either side."
+        ]
+      },
+      {
+        "h": "Details of the Original Complaint",
+        "p": [
+          "According to court documents, Aficionado was initially hired in October 2022 to work as a project manager for West's Yeezy brand. His responsibilities allegedly included relocating the Donda Academy campus to Chatsworth, California.",
+          "The complaint stated that Aficionado raised legal concerns regarding the relocation process because it reportedly lacked proper permits. He claimed that voicing these concerns ultimately led to his wrongful termination from the organization."
+        ]
+      },
+      {
+        "h": "Allegations of Bizarre Workplace Behavior",
+        "p": [
+          "Beyond the termination claims, the lawsuit contained several shocking allegations concerning West's behavior in the workplace. Aficionado asserted that the artist engaged in antisemitic rants and wore a shirt depicting a swastika.",
+          "Additional claims in the legal filings alleged that West subjected the staffer to uncomfortable situations, including ordering him to stand in a hotel room while West was with his wife, Bianca Censori, and during another instance involving a masseuse and an unnamed NFL player."
+        ]
+      },
+      {
+        "h": "Defense and Counter-Arguments from West's Legal Team",
+        "p": [
+          "West and his legal representatives strongly contested the narrative presented in the lawsuit. They argued that Aficionado was never a proper Yeezy project manager, asserting instead that he was hired part-time simply to teach engineering.",
+          "Furthermore, West's attorneys dismissed the more extreme allegations as baseless material intended for tabloid headlines rather than legitimate legal grievances. They also maintained that Aficionado's departure coincided naturally with the end of the school year rather than a targeted firing."
+        ]
+      },
+      {
+        "h": "Path to Resolution and Upcoming Hearing",
+        "p": [
+          "Despite the intense allegations and the impending court date, both parties have chosen to resolve the matter outside of the courtroom through a conditional agreement. A formal hearing is currently scheduled for March to finalize the complete dismissal of the case.",
+          "Neither West nor Aficionado's legal counsel immediately responded to requests for public comment following the filing of the settlement notice. Once the upcoming March hearing concludes, the entire legal chapter will officially be brought to a close."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Kanye West and former Yeezy staffer Murphy Aficionado have reached a conditional settlement to resolve a hostile work environment and wrongful termination lawsuit ahead of a scheduled trial. The legal complaint had involved disputed claims regarding Donda Academy, workplace behavior, and employment terms, which will now be formally dismissed following a March hearing."
+        ]
+      }
+    ],
+    "facts": [
+      "Murphy Aficionado was hired as a project manager for the Yeezy brand in October 2022.",
+      "A notice of settlement was filed last week regarding the upcoming trial.",
+      "A hearing is scheduled for March to finalize the dismissal of the case.",
+      "Kanye West's current wife is Bianca Censori."
+    ],
+    "entities": {
+      "people": [
+        "Kanye West",
+        "Murphy Aficionado",
+        "Bianca Censori"
+      ],
+      "titles": [
+        "Donda Academy",
+        "Yeezy"
+      ]
+    },
+    "keywords": [
+      "Kanye West lawsuit",
+      "Murphy Aficionado Yeezy",
+      "Kanye West hostile work environment",
+      "Donda Academy lawsuit settlement"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151336183.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Kanye West Reaches Settlement in Hostile Work Environment Lawsuit Ahead of Trial",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:50:49 -0500"
   }
 };

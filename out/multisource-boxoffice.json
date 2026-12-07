@@ -3049,9 +3049,9 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 3.2
+              "filmynewsnetwork": 3.4
             },
-            "value": 3.2
+            "value": 3.4
           },
           "shows": {
             "sources": {
@@ -3061,9 +3061,9 @@
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 125
+              "filmynewsnetwork": 130
             },
-            "value": 125
+            "value": 130
           }
         },
         "india": false
