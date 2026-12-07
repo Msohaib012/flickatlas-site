@@ -364225,5 +364225,559 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 20:48:58 +0530"
+  },
+  "1nzdcex": {
+    "id": "1nzdcex",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 5 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 5 aired on 2026-12-07 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 5 aired on 2026-12-07 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=NNAG1Nymtvc"
+        ]
+      },
+      {
+        "h": "About Tere Mere Darmiyan",
+        "p": [
+          "A new story of love, passion, and destiny is about to unfold. Some bonds are written in fate, while others are made in the heart."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Sana akelepan ka shikaar hai aur apni ami ke gale lag kar roti hai, aur kehti hai ke woh Sahir se aakhri baar baat karna chahti hai. Phir scene ghar ke dining table ka hai jahan Sahir ke ghar wale uske bare mein baat karte hain aur poochte hain ke woh kiske sath shadi karna chahta hai. Sahir yeh batata hai ke woh kisi se shadi nahi karna chahta kyunki uska dimag aur dil kharab ho chuka hai. Dusri taraf, Sana school ke bahar baithe Sahir ka intezaar kar rahi hoti hai jahan ek admi usse kehta hai ke woh kisi ka intezaar na kare kyunki jiska woh intezaar kar rahi hai woh nahi aane wala. Phir Sana ek lady se milti hai aur unse Sahir ke ghar ka pata leti hai aur unse yeh wada karti hai ke woh kisiko nahi batayegi ke yeh pata unhone diya hai. Sana Sahir ke ghar pahunchti hai jahan uske ghar wale usse Sahir ki cousin samajhte hain aur uski khatirdari karte hain. Baad mein, Sahir ki ami phone par kisi se baat kar rahi hoti hain aur unhein pata chalta hai ke Sahir ko koi aur pasand aa gayi hai, jisse unhe bohot dukh hota hai. Episode ke aakhir mein Sahir apni ami ke paas jata hai aur unse apne dil ki baat karta hai jisse unki pareshani aur barh jati hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 5 aired on 2026-12-07.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=NNAG1Nymtvc",
+      "YouTube views: 13,045.",
+      "TMDB: Tere Mere Darmiyan (id 343608).",
+      "Episode summary added 2026-12-07."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/NNAG1Nymtvc/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 5",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-07T17:00:12Z"
+  },
+  "2iinis": {
+    "id": "2iinis",
+    "type": "news",
+    "headline": "Bano Episode 54 — Watch Online on Geo TV",
+    "dek": "Bano episode 54 aired on 2026-12-07 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 54 aired on 2026-12-07 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=PSijvlHsc74"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Murtaza apni maa ke janaze par nahi ja saka, aur is baat par woh bohat dukhi aur rone lagta hai. Mehrunisa use tasalli deti hai ke sab theek ho jayega aur woh har kadam par uske sath hai, jabke Mehar yeh sab door se dekh rahi hoti hai. Murtaza jab apnay ghar wapas jata hai toh wahan Mehrunisa aur doosray log uske bachay aur uski halat ko lekar fikrmand hotay hain. Murtaza khud ko kasoorwar maanta hai ke usne Bano ke sath bura kiya aur apni maa ko khona pada. Bano apna bachay na milne ki wajha se paagalpan ki had tak dukhi hai aur uski tabiyat kharab ho jati hai. Doosri taraf, Murtaza apni ghalti ka ehsaas karta hai aur Mehar usko samjhany ki koshish karti hai ke woh aisi baatein dil par na le. Episode ke aakhir mein Murtaza kisi ko milne jata hai aur wahan kuch naye log samne aate hain, aur episode ek suspenseful mood mein khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 54 aired on 2026-12-07.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=PSijvlHsc74",
+      "YouTube views: 155,306.",
+      "Episode summary added 2026-12-07."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/PSijvlHsc74/hqdefault.jpg",
+        "caption": "Bano Episode 54",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-07T17:00:04Z"
+  },
+  "jw5qx0": {
+    "id": "jw5qx0",
+    "type": "news",
+    "headline": "Hurmat Episode 19 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 19 aired on 2026-12-07 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 19 aired on 2026-12-07 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=JjSJJHLQqmA"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein, Hurmat ka lawyer Zeeshan se baat karta hai aur kahta hai ke Hurmat ko galat phansaya gaya hai, lekin Zeeshan kehta hai ke case bohot bara hai. Farheen jail aati hai aur Hurmat se milti hai, jahan woh usey Haris aur uski shaadi ke baray mein batati hai, aur Hurmat khush hoti hai ke Haris ne uska intezaar kiya. Flashbacks mein dikhaya jata hai ke kaise Hurmat apne ex-fiancé Wajid ki family ke sath thi, aur kaise Wajid ki maa ne apne beta Wajid ki be-dhiyaani aur baad mein motorcycle accident mein maut ka zikr kiya, aur yeh bhi bataya ke wahan bhi ek aur aurat thi jiske sath galat hua tha. Jail mein, aik bohot purani inmate Hurmat ko samjhati hai ke sabar karna chahiye aur apni galtiyon par sharminda ho kar Allah se mafi mangni chahiye, aur Hurmat ko apni pehli muhabbat aur Wajid ke sath guzaray waqt ki yaad aati hai. Episode ke aakhir mein, Hurmat jail mein soch mein doobi hoti hai jabki Zeeshan apne senior officer se mil kar case ke mazeed saboot aur support ke liye baat kar raha hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 19 aired on 2026-12-07.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=JjSJJHLQqmA",
+      "YouTube views: 1,025,459.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-12-07."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/JjSJJHLQqmA/hqdefault.jpg",
+        "caption": "Hurmat Episode 19",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-07T16:00:17Z"
+  },
+  "c3fwsu": {
+    "id": "c3fwsu",
+    "type": "news",
+    "headline": "O.M: Operation Mole Crosses Rs 46 Crore Mark in Tamil Nadu and Puducherry",
+    "dek": "The Dhanush and Mammootty starrer O.M: Operation Mole has neared the end of its theatrical run, crossing Rs 46.23 crore after 17 days at the box office.",
+    "body": [
+      {
+        "h": "Box Office Milestone Achieved",
+        "p": [
+          "The collaborative feature starring Dhanush and Mammootty has officially surpassed the Rs 46 crore threshold across Tamil Nadu and Puducherry. Completing 17 days in cinemas, the spy action thriller has maintained a presence despite slowing momentum.",
+          "As reported by box office tracker Jerin Georgekutty, the combined collections for the region have touched Rs 46.23 crore. The theatrical journey is now widely believed to be entering its final stage."
+        ]
+      },
+      {
+        "h": "Regional Contribution Breakdown",
+        "p": [
+          "A closer look at the geographical distribution reveals that Tamil Nadu contributed the lion's share of the earnings, generating approximately Rs 44.75 crore by Day 17.",
+          "Meanwhile, Puducherry added a modest yet notable sum of around Rs 1.48 crore to the cumulative total. Together, these two territories form the primary box office footprint for the release."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The film began its theatrical journey with strong figures, pulling in Rs 10.29 crore on its opening day. This was followed by collections of Rs 8.18 crore on Day 2 and Rs 8.12 crore on Day 3.",
+          "However, the numbers experienced a noticeable drop starting on Day 4 with Rs 2.73 crore and Day 5 with Rs 2.45 crore, stabilizing slightly above the two crore mark over the next three days."
+        ]
+      },
+      {
+        "h": "Second Weekend and Subsequent Decline",
+        "p": [
+          "A brief resurgence occurred during the second weekend, where daily collections recorded Rs 2.26 crore on Day 9 and Rs 2.36 crore on Day 10.",
+          "From Day 11 onward, however, daily figures dropped below the Rs 1 crore mark. Earnings progressively decreased through the second week, registering Rs 95 lakh on Day 11, Rs 93 lakh on Day 12, Rs 87 lakh on Day 13, and Rs 84 lakh on Day 14."
+        ]
+      },
+      {
+        "h": "Third Week Trends",
+        "p": [
+          "The downward trajectory became even steeper upon entering the third week. The feature brought in just Rs 9 lakh on Day 15 and improved slightly to Rs 15 lakh on Day 16.",
+          "On Day 17, Sunday, December 6, the film collected approximately Rs 18 lakh. Although this showed a marginal uptick, it remained far below the robust figures seen during the opening week."
+        ]
+      },
+      {
+        "h": "Final Projected Earnings and Standing",
+        "p": [
+          "Projections suggest that the feature will wrap up its regional theatrical run around the Rs 46.50 crore range. While the numbers indicate that the project underperformed relative to initial expectations, analysts describe its position as moderately safe.",
+          "Rather than being classified as a major commercial disaster or a complete failure, the earnings have hovered closer to an estimated break-even recovery point, resulting in neither significant profit nor heavy loss."
+        ]
+      },
+      {
+        "h": "About the Production",
+        "p": [
+          "Written and directed by Rajkumar Periasamy, the movie features an ensemble cast that includes Dhanush, Mammootty, Sai Pallavi, Sreeleela, Naseeruddin Shah, and Indrans. It was brought to the screen by production banners Wunderbar Films and RTake Studios.",
+          "The project initially circulated under the working title OM Chapter 1: Udhiram - The Blood Wood before being renamed ahead of its worldwide release on November 20, 2026."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The collaborative feature O.M: Operation Mole has reached a combined box office collection of Rs 46.23 crore across Tamil Nadu and Puducherry after 17 days in theatres. Although daily figures have slowed down considerably after a strong opening week, industry trackers project a final finish near Rs 46.50 crore, placing the film in a moderately safe recovery position close to its break-even point."
+        ]
+      }
+    ],
+    "facts": [
+      "O.M: Operation Mole crossed Rs 46 crore in Tamil Nadu and Puducherry after 17 days.",
+      "Combined box office collection reached Rs 46.23 crore in 17 days.",
+      "Tamil Nadu collection accounts for Rs 44.75 crore.",
+      "Puducherry collection accounts for approximately Rs 1.48 crore.",
+      "Day 1 collection was Rs 10.29 crore.",
+      "Day 2 collection was Rs 8.18 crore.",
+      "Day 3 collection was Rs 8.12 crore.",
+      "Day 4 collection was Rs 2.73 crore.",
+      "Day 5 collection was Rs 2.45 crore.",
+      "Day 6 collection was Rs 2.19 crore.",
+      "Day 7 collection was Rs 2.12 crore.",
+      "Day 8 collection was Rs 1.52 crore.",
+      "Day 9 collection was Rs 2.26 crore.",
+      "Day 10 collection was Rs 2.36 crore.",
+      "Day 11 collection was Rs 95 lakh.",
+      "Day 12 collection was Rs 93 lakh.",
+      "Day 13 collection was Rs 87 lakh.",
+      "Day 14 collection was Rs 84 lakh.",
+      "Day 15 collection was Rs 9 lakh.",
+      "Day 16 collection was Rs 15 lakh.",
+      "Day 17 collection was Rs 18 lakh on Sunday, December 6.",
+      "Final numbers are expected to be around the Rs 46.50 crore range.",
+      "Worldwide release date was November 20, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Jerin Georgekutty",
+        "Rajkumar Periasamy",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Indrans",
+        "Sai Abhyankkar",
+        "Ezhil Arasu K",
+        "R. Kalaivanan"
+      ],
+      "titles": [
+        "O.M: Operation Mole",
+        "OM Chapter 1: Udhiram - The Blood Wood"
+      ]
+    },
+    "keywords": [
+      "OM Operation Mole box office",
+      "Dhanush Mammootty movie",
+      "OM Tamil Nadu collection",
+      "Rajkumar Periasamy film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/om-97661796663240.jpg",
+        "caption": "O.M: Operation Mole Crosses Rs 46 Crore Mark in Tamil Nadu and Puducherry",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:40:35 +0530"
+  },
+  "1mhsd4a": {
+    "id": "1mhsd4a",
+    "type": "news",
+    "headline": "The Sopranos Transitions to 4K Ultra HD on HBO Max",
+    "dek": "HBO Max upgrades the legendary crime drama series with a brand-new 4K Ultra HD streaming release, supervised by creator David Chase.",
+    "body": [
+      {
+        "h": "The Long-Awaited Streaming Upgrade",
+        "p": [
+          "Audiences and television enthusiasts can now experience a definitive visual overhaul of a critically acclaimed masterpiece. The iconic crime drama series has officially made the transition to high-definition streaming formats, bringing a pristine viewing experience to subscribers.",
+          "This update marks a significant milestone for the platform, offering a fresh way to engage with a culturally monumental production. Fans revisiting the catalog will notice a distinct visual enhancement across every available installment."
+        ]
+      },
+      {
+        "h": "Availability Across All Seasons",
+        "p": [
+          "The complete run of the television classic has received this treatment simultaneously. Every single chapter produced across the entire multi-season run is now accessible in the upgraded format.",
+          "Viewers navigating the library can immediately stream the enhanced episodes without needing to wait for a staggered rollout. The comprehensive availability ensures a seamless marathon experience for longtime fans and newcomers alike."
+        ]
+      },
+      {
+        "h": "Creative Oversight and Authenticity",
+        "p": [
+          "Maintaining the original artistic vision was a top priority during the remastering initiative. To achieve this, the original showrunner actively collaborated with the restoration team throughout the process.",
+          "His direct involvement guaranteed that the signature atmospheric lighting, gritty tone, and deliberate framing remained entirely faithful to the broadcast era. This oversight prevented any unwanted alterations to the show's distinctive cinematic identity."
+        ]
+      },
+      {
+        "h": "Historical Legacy of the Crime Drama",
+        "p": [
+          "Originally broadcast between 1999 and 2007, the acclaimed series fundamentally transformed the landscape of modern television. Its complex narrative structure and deep character studies set a gold standard for serialized storytelling.",
+          "The production famously featured memorable performances by late actor James Gandolfini as the troubled mob patriarch alongside Edie Falco as his steadfast spouse. Their powerful portrayals anchored the psychological depth that defined the groundbreaking era of prestige television."
+        ]
+      },
+      {
+        "h": "Industry Reaction and Significance",
+        "p": [
+          "Industry trade publications highlighted the rollout as a major technological achievement for modern digital archives. Bringing older prestige media up to contemporary viewing specifications remains a high priority for major subscription services.",
+          "This particular remaster stands out due to the careful attention paid to preserving the intended visual grain and texture. It bridges the gap between classic television heritage and modern home theater capabilities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "All six seasons of the legendary television series The Sopranos are now streaming in 4K Ultra HD on HBO Max. Series creator David Chase worked closely on the restoration project to ensure the original visual aesthetic and authenticity of the show remained intact."
+        ]
+      }
+    ],
+    "facts": [
+      "All six seasons of The Sopranos are now available to stream in 4K Ultra HD on HBO Max.",
+      "Series creator David Chase played a role in the restoration process.",
+      "The series originally aired from 1999 to 2007.",
+      "The story was published on December 7, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ernesto Valenzuela",
+        "David Chase",
+        "James Gandolfini",
+        "Edie Falco",
+        "Tim Van Patten",
+        "John Patterson",
+        "Alan Taylor",
+        "Jack Bender",
+        "Steve Buscemi",
+        "Daniel Attias",
+        "Andy Wolk",
+        "Danny Leiner",
+        "David Nutter",
+        "James Hayman",
+        "Lee Tamahori",
+        "Lorraine Senna",
+        "Matthew Penn",
+        "Mike Figgis",
+        "Nick Gomez",
+        "Peter Bogdanovich",
+        "Phil Abraham",
+        "Rodrigo García",
+        "Michael Imperioli",
+        "Jason Cahill",
+        "Lawrence Konner",
+        "David Flebotte",
+        "James Manos, Jr.",
+        "Salvatore Stabile",
+        "Toni Kalem",
+        "Mark Saraceni",
+        "Nick Santora"
+      ],
+      "titles": [
+        "The Sopranos",
+        "House",
+        "It's Always Sunny in Philadelphia",
+        "Blue Bloods"
+      ]
+    },
+    "keywords": [
+      "The Sopranos 4K UHD",
+      "The Sopranos HBO Max",
+      "David Chase The Sopranos",
+      "The Sopranos streaming upgrade"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/steve-buscemi-holds-a-gun-in-the-show-the-sopranos.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Sopranos Transitions to 4K Ultra HD on HBO Max",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:29:06 GMT"
+  },
+  "opd7dx": {
+    "id": "opd7dx",
+    "type": "news",
+    "headline": "Teenager in Alaska Dies in Accidental Shooting During FaceTime Call",
+    "dek": "A 19-year-old resident of Alaska tragically lost his life from an accidental gunshot wound while displaying a firearm to a friend over a video call.",
+    "body": [
+      {
+        "h": "Tragic Incident During Video Call",
+        "p": [
+          "A 19-year-old young man in Alaska suffered a fatal injury when a firearm accidentally discharged while he was on a FaceTime call with a friend. The incident occurred on the morning of November 27.",
+          "According to statements provided by his father, the discharge was entirely unintentional, and there was no desire or purpose to cause self-harm."
+        ]
+      },
+      {
+        "h": "Family Background and Upbringing",
+        "p": [
+          "The young man was one of twenty children in the family and had been adopted by his parents as a toddler. He was raised in Alaska's Matanuska-Susitna Valley and had recently graduated from school earlier in the year.",
+          "His father remembered him affectionately, highlighting his deep bond with his mother and noting that he was a devoted family member."
+        ]
+      },
+      {
+        "h": "Passions for Classic Cars and Mechanics",
+        "p": [
+          "Beyond his schooling, he was heavily interested in working with his hands and spending time in the workshop. Described as a shop kid, he shared a mutual love for classic vehicles with his father.",
+          "The two frequently worked side by side in the shop environment, where he enjoyed welding, learning new techniques, and handling different tools."
+        ]
+      },
+      {
+        "h": "Athletic Pursuits and Sports",
+        "p": [
+          "In addition to his mechanical interests, he was an active and accomplished athlete. He participated in both football and wrestling throughout his youth.",
+          "His father had the distinct privilege of coaching him in these athletic endeavors, creating memories and shared experiences that the family holds dearly following the sudden loss."
+        ]
+      },
+      {
+        "h": "Advocacy for Firearm Safety",
+        "p": [
+          "In the wake of the tragedy, the family expressed a desire to bring attention to responsible gun handling, particularly in a region where firearms are common.",
+          "The father noted that gun safety had always been a priority in their household, with all children taught to respect weapons from a young age, making the single mistake exceptionally difficult to comprehend."
+        ]
+      },
+      {
+        "h": "Personal Interests and Tributes",
+        "p": [
+          "An obituary shared by his parents highlighted his adventurous spirit, love for the outdoors, and passion for fishing. He was also known for his sense of humor and his affinity for animals, including horses, his dog, and a pet goat.",
+          "Loved ones and community members remember him fondly for his generous heart and deep affection for his brothers and mother."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 19-year-old man in Alaska died from an accidental gunshot wound on the morning of November 27 while showing a gun to a friend on FaceTime. His family remembered him as an athlete and mechanic who deeply loved his relatives, while using the tragedy to emphasize the importance of firearm safety."
+        ]
+      }
+    ],
+    "facts": [
+      "A 19-year-old man in Alaska died after accidentally shooting himself.",
+      "The incident happened on the morning of November 27.",
+      "The shooting occurred while he was showing a gun to a friend on a FaceTime call.",
+      "His father's name is Hans Deemer.",
+      "The family lived in Alaska's Matanuska-Susitna Valley.",
+      "He was one of 20 children in the family and was adopted as a toddler.",
+      "He had graduated from school earlier in the year."
+    ],
+    "entities": {
+      "people": [
+        "Nolan Deemer",
+        "Hans Deemer",
+        "Bhavya Sukheja"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nolan Deemer Alaska shooting",
+      "Alaska FaceTime gun accident",
+      "Hans Deemer statement",
+      "Matanuska-Susitna Valley shooting"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Nolan_Deemer_1796663510322_pP2m_1796663521238_1Tvc_5ca25174-bf26-47f1-b796-31cf2c6bb8aa_S5wr.jpg",
+        "caption": "Teenager in Alaska Dies in Accidental Shooting During FaceTime Call",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:54:54 +0530"
+  },
+  "ivf7n5": {
+    "id": "ivf7n5",
+    "type": "news",
+    "headline": "Elon Musk Claims Superintelligence Robots Are The Only Fix For Societal Collapse",
+    "dek": "During a late Sunday appearance on Tim Pool's show, Elon Musk argued that advanced autonomous machines are the sole path to averting severe national debt and bankruptcy.",
+    "body": [
+      {
+        "h": "The Warning From Elon Musk",
+        "p": [
+          "In a recent interview shared late Sunday, billionaire entrepreneur Elon Musk made the bold assertion that the emergence of superintelligence robots represents the single viable remedy to avert total societal collapse in the United States and various other nations.",
+          "Speaking as a guest on podcaster Tim Pool's program, Musk detailed his views on impending fiscal doom and the transformative role that advanced artificial intelligence and automation might play in the future."
+        ]
+      },
+      {
+        "h": "Discussion on Government Spending and DOGE",
+        "p": [
+          "Throughout their conversation, Musk and Pool spent significant time reviewing the former's brief tenure leading President Trump's cost-cutting initiative known as the DOGE agency.",
+          "Both Donald Trump and Musk have faced considerable criticism and pushback regarding the budget reductions enacted by DOGE during the initial months of the president's second term in office."
+        ]
+      },
+      {
+        "h": "Despair Over National Deficits",
+        "p": [
+          "During the podcast, the Tesla CEO voiced deep pessimism concerning the sheer volume of fraudulent and wasteful expenditures plaguing the U.S. government.",
+          "He estimated that this problematic spending mirrors the scale of the entire national deficit, reaching roughly $2 trillion. When Pool directly questioned if this massive fiscal dilemma could be resolved, Musk offered a blunt negative response."
+        ]
+      },
+      {
+        "h": "Demographic Pressures and Entitlements",
+        "p": [
+          "Musk elaborated that cutting government spending alone cannot possibly solve the broader structural challenges posed by an aging human population, declining birth rates across the United States, and ballooning retirement benefit costs.",
+          "He highlighted similar demographic trends already manifesting in nations like Japan, South Korea, and Hong Kong, suggesting the U.S. will inevitably experience identical struggles."
+        ]
+      },
+      {
+        "h": "The Robot Solution to Bankruptcy",
+        "p": [
+          "According to the billionaire investor, eliminating every single instance of government waste and fraud would still leave the nation vulnerable to bankruptcy driven entirely by senior citizen entitlements.",
+          "Consequently, he positioned superintelligence robots as the ultimate and indispensable technological intervention required to rescue the modern economy."
+        ]
+      },
+      {
+        "h": "Universal High Income and Future Outlook",
+        "p": [
+          "Looking ahead, Musk predicted that the deployment of future superintelligence agents backed by his investments will eventually usher in an era he calls universal high income.",
+          "He expressed his belief that ordinary individuals in the future could potentially possess vastly greater resources than he currently commands."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Elon Musk stated during an appearance on Tim Pool's show that superintelligence robots are the only solution to prevent total societal collapse and national bankruptcy. He argued that government spending cuts cannot overcome declining birth rates and senior citizen entitlements, predicting these advanced technologies will instead lead to a future of universal high income."
+        ]
+      }
+    ],
+    "facts": [
+      "Elon Musk appeared on podcaster Tim Pool's show late Sunday.",
+      "Musk estimated wasteful or fraudulent U.S. government spending is roughly $2 trillion.",
+      "Musk stated that superintelligence robots are the only solution to prevent total societal collapse and national bankruptcy.",
+      "Musk led President Trump's cost-cutting DOGE agency during the early months of the second presidential term."
+    ],
+    "entities": {
+      "people": [
+        "Elon Musk",
+        "Tim Pool",
+        "Donald Trump"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Elon Musk robots",
+      "Elon Musk Tim Pool",
+      "superintelligence robots societal collapse",
+      "Elon Musk DOGE agency"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/10/Elon-Musk-1280.jpeg",
+        "caption": "Elon Musk Claims Superintelligence Robots Are The Only Fix For Societal Collapse",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:31:07 +0000"
   }
 };

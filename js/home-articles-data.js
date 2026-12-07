@@ -32,6 +32,208 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 19:53:29 +0200"
   },
+  "ivf7n5": {
+    "id": "ivf7n5",
+    "type": "news",
+    "headline": "Elon Musk Claims Superintelligence Robots Are The Only Fix For Societal Collapse",
+    "dek": "During a late Sunday appearance on Tim Pool's show, Elon Musk argued that advanced autonomous machines are the sole path to averting severe national debt and bankruptcy.",
+    "entities": {
+      "people": [
+        "Elon Musk",
+        "Tim Pool",
+        "Donald Trump"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Elon Musk robots",
+      "Elon Musk Tim Pool",
+      "superintelligence robots societal collapse",
+      "Elon Musk DOGE agency"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/10/Elon-Musk-1280.jpeg",
+        "caption": "Elon Musk Claims Superintelligence Robots Are The Only Fix For Societal Collapse",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:31:07 +0000"
+  },
+  "1mhsd4a": {
+    "id": "1mhsd4a",
+    "type": "news",
+    "headline": "The Sopranos Transitions to 4K Ultra HD on HBO Max",
+    "dek": "HBO Max upgrades the legendary crime drama series with a brand-new 4K Ultra HD streaming release, supervised by creator David Chase.",
+    "entities": {
+      "people": [
+        "Ernesto Valenzuela",
+        "David Chase",
+        "James Gandolfini",
+        "Edie Falco",
+        "Tim Van Patten",
+        "John Patterson",
+        "Alan Taylor",
+        "Jack Bender",
+        "Steve Buscemi",
+        "Daniel Attias",
+        "Andy Wolk",
+        "Danny Leiner",
+        "David Nutter",
+        "James Hayman",
+        "Lee Tamahori",
+        "Lorraine Senna",
+        "Matthew Penn",
+        "Mike Figgis",
+        "Nick Gomez",
+        "Peter Bogdanovich",
+        "Phil Abraham",
+        "Rodrigo García",
+        "Michael Imperioli",
+        "Jason Cahill",
+        "Lawrence Konner",
+        "David Flebotte",
+        "James Manos, Jr.",
+        "Salvatore Stabile",
+        "Toni Kalem",
+        "Mark Saraceni",
+        "Nick Santora"
+      ],
+      "titles": [
+        "The Sopranos",
+        "House",
+        "It's Always Sunny in Philadelphia",
+        "Blue Bloods"
+      ]
+    },
+    "keywords": [
+      "The Sopranos 4K UHD",
+      "The Sopranos HBO Max",
+      "David Chase The Sopranos",
+      "The Sopranos streaming upgrade"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/steve-buscemi-holds-a-gun-in-the-show-the-sopranos.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Sopranos Transitions to 4K Ultra HD on HBO Max",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 17:29:06 GMT"
+  },
+  "opd7dx": {
+    "id": "opd7dx",
+    "type": "news",
+    "headline": "Teenager in Alaska Dies in Accidental Shooting During FaceTime Call",
+    "dek": "A 19-year-old resident of Alaska tragically lost his life from an accidental gunshot wound while displaying a firearm to a friend over a video call.",
+    "entities": {
+      "people": [
+        "Nolan Deemer",
+        "Hans Deemer",
+        "Bhavya Sukheja"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nolan Deemer Alaska shooting",
+      "Alaska FaceTime gun accident",
+      "Hans Deemer statement",
+      "Matanuska-Susitna Valley shooting"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Nolan_Deemer_1796663510322_pP2m_1796663521238_1Tvc_5ca25174-bf26-47f1-b796-31cf2c6bb8aa_S5wr.jpg",
+        "caption": "Teenager in Alaska Dies in Accidental Shooting During FaceTime Call",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:54:54 +0530"
+  },
+  "c3fwsu": {
+    "id": "c3fwsu",
+    "type": "news",
+    "headline": "O.M: Operation Mole Crosses Rs 46 Crore Mark in Tamil Nadu and Puducherry",
+    "dek": "The Dhanush and Mammootty starrer O.M: Operation Mole has neared the end of its theatrical run, crossing Rs 46.23 crore after 17 days at the box office.",
+    "entities": {
+      "people": [
+        "Dhanush",
+        "Mammootty",
+        "Jerin Georgekutty",
+        "Rajkumar Periasamy",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Naseeruddin Shah",
+        "Indrans",
+        "Sai Abhyankkar",
+        "Ezhil Arasu K",
+        "R. Kalaivanan"
+      ],
+      "titles": [
+        "O.M: Operation Mole",
+        "OM Chapter 1: Udhiram - The Blood Wood"
+      ]
+    },
+    "keywords": [
+      "OM Operation Mole box office",
+      "Dhanush Mammootty movie",
+      "OM Tamil Nadu collection",
+      "Rajkumar Periasamy film"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/om-97661796663240.jpg",
+        "caption": "O.M: Operation Mole Crosses Rs 46 Crore Mark in Tamil Nadu and Puducherry",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 22:40:35 +0530"
+  },
+  "1nzdcex": {
+    "id": "1nzdcex",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 5 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 5 aired on 2026-12-07 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/NNAG1Nymtvc/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 5",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-07T17:00:12Z"
+  },
+  "2iinis": {
+    "id": "2iinis",
+    "type": "news",
+    "headline": "Bano Episode 54 — Watch Online on Geo TV",
+    "dek": "Bano episode 54 aired on 2026-12-07 — watch the full episode on Geo TV.",
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/PSijvlHsc74/hqdefault.jpg",
+        "caption": "Bano Episode 54",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-07T17:00:04Z"
+  },
   "j95xiy": {
     "id": "j95xiy",
     "type": "news",
@@ -147,6 +349,32 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 21:59:40 +0530"
+  },
+  "jw5qx0": {
+    "id": "jw5qx0",
+    "type": "news",
+    "headline": "Hurmat Episode 19 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 19 aired on 2026-12-07 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/JjSJJHLQqmA/hqdefault.jpg",
+        "caption": "Hurmat Episode 19",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-07T16:00:17Z"
   },
   "1g3uqlu": {
     "id": "1g3uqlu",
@@ -4610,264 +4838,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 11:42:52 +0000"
   },
-  "1cwb7cw": {
-    "id": "1cwb7cw",
-    "type": "news",
-    "headline": "Samantha Ruth Prabhu Offers a Tender Glimpse Into Motherhood With Newborn Son Dev",
-    "dek": "The acclaimed actress shared an adorable update about her 17-day-old son Dev, capturing hearts across social media with her candid reflections on motherhood.",
-    "entities": {
-      "people": [
-        "Samantha Ruth Prabhu",
-        "Raj Nidimoru",
-        "Dev Nidimoru",
-        "Seb Wery"
-      ],
-      "titles": [
-        "Maa Inti Bangaaram",
-        "Rakt Brahmand: The Bloody Kingdom",
-        "Little Miracles"
-      ]
-    },
-    "keywords": [
-      "Samantha Ruth Prabhu son Dev",
-      "Raj Nidimoru Dev Nidimoru",
-      "Maa Inti Bangaaram",
-      "Rakt Brahmand The Bloody Kingdom"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136498842,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Samantha Ruth Prabhu Offers a Tender Glimpse Into Motherhood With Newborn Son Dev",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T16:58:17+05:30"
-  },
-  "r94dq9": {
-    "id": "r94dq9",
-    "type": "news",
-    "headline": "Maatrubhumi Worldwide Box Office Collection Day 2: Salman Khan's Film Struggles To Cross ₹25 Crore, Leads Shraddha Kapoor's Movie By A Narrow Margin",
-    "dek": "Salman Khan's war drama Maatrubhumi has had a sluggish opening weekend at the box office, barely crossing the ₹23 crore mark globally by its second day and maintaining a razor-thin lead over Shraddha Kapoor's Eetha.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Shraddha Kapoor",
-        "Chitrangada Singh",
-        "Anoop Bikram Shahi",
-        "Zeyn Shaw",
-        "Prashant Tamang",
-        "Apoorva Lakhia",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Maatrubhumi : May War Rest in Peace",
-        "Eetha",
-        "Sikandar",
-        "Kisi Ka Bhai Kisi Jaan",
-        "Teri Sexy Beauty",
-        "Madirapan"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi box office collection",
-      "Salman Khan Maatrubhumi film",
-      "Maatrubhumi day 2 collection",
-      "Maatrubhumi versus Eetha"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Salman_Maatrubumi__1796554145055_msWx_1796554145158_ueIo_c3dffc09-c54c-47f4-b520-001c788d017d_gCuA.png",
-        "caption": "Maatrubhumi Worldwide Box Office Collection Day 2: Salman Khan's Film Struggles To Cross ₹25 Crore, Leads Shraddha Kapoo",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 16:29:46 +0530"
-  },
-  "1do5ewi": {
-    "id": "1do5ewi",
-    "type": "news",
-    "headline": "Celebrities Shine On The Red Carpet For Day 2 Of The 2026 Asia Artist Awards",
-    "dek": "Popular actors and musical acts stepped out in style for the second day of the Asia Artist Awards at Kaohsiung National Stadium.",
-    "entities": {
-      "people": [
-        "Kim You Jung",
-        "Kim Jae Won",
-        "Kim Hye Yoon",
-        "Moon Sang Min",
-        "Park Ji Hoon",
-        "Byeon Woo Seok",
-        "Lee Da Hee",
-        "Lee Sang Yi",
-        "Lee Jong Won",
-        "Jang Da A",
-        "Heo Sung Tae",
-        "Hyeri",
-        "Yoon Kyung Ho",
-        "Um Mun Suk",
-        "Michieda Shunsuke",
-        "Mingi",
-        "Seonghwa",
-        "Wooyoung",
-        "Yuna",
-        "Chaeryeong",
-        "Tzuyu",
-        "Jang Won Young",
-        "Ji Chang Wook"
-      ],
-      "titles": [
-        "Asia Artist Awards"
-      ]
-    },
-    "keywords": [
-      "2026 Asia Artist Awards",
-      "Jang Won Young Asia Artist Awards",
-      "Ji Chang Wook Asia Artist Awards",
-      "Kaohsiung National Stadium event"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/06195516/aaa-2026-1.png",
-        "caption": "Celebrities Shine On The Red Carpet For Day 2 Of The 2026 Asia Artist Awards",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 10:49:36 +0000"
-  },
-  "iea09x": {
-    "id": "iea09x",
-    "type": "news",
-    "headline": "Prakash Raj Faces Egg-Throwing Incident in Telangana Following Public Seminar",
-    "dek": "Actor Prakash Raj's car was allegedly targeted with eggs in Kothagudem, Telangana, after he attended an All India Lawyers Union seminar, prompting police intervention and subsequent arrests.",
-    "entities": {
-      "people": [
-        "Prakash Raj"
-      ],
-      "titles": [
-        "Singham"
-      ]
-    },
-    "keywords": [
-      "Prakash Raj",
-      "Kothagudem",
-      "All India Lawyers Union",
-      "Prakash Raj car egg attack",
-      "Telangana seminar"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136497670,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Prakash Raj Faces Egg-Throwing Incident in Telangana Following Public Seminar",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T16:15:26+05:30"
-  },
-  "9hs96b": {
-    "id": "9hs96b",
-    "type": "news",
-    "headline": "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
-    "dek": "The actress turned heads in Germany for the press tour stop, revealing her sentimental ink while wearing a striking sand-coloured leather creation.",
-    "entities": {
-      "people": [
-        "Zendaya",
-        "Tom Holland",
-        "Jason Momoa",
-        "Florence Pugh",
-        "Timothée Chalamet",
-        "Anya Taylor-Joy",
-        "Lily Jarnryd"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Euphoria",
-        "The Odyssey",
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    "keywords": [
-      "Zendaya Tom Holland tattoo",
-      "Zendaya Dune Part Three premiere Berlin",
-      "Zendaya Mugler leather gown",
-      "Boston Tattoo Company Lily Jarnryd"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/0924b78b8356-gettyimages-2308462927.jpg",
-        "caption": "Zendaya Exhibits Matching Tom Holland Tattoo in Daring Mugler Gown at Berlin Premiere",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 10:40:30 GMT"
-  },
-  "ednhuu": {
-    "id": "ednhuu",
-    "type": "news",
-    "headline": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
-    "dek": "Actor Eum Moon Suk delivered an unexpected romantic moment during his acceptance speech at the Asia Artist Awards in Kaohsiung, Taiwan, officially asking model Kim Ha Yan to marry him.",
-    "entities": {
-      "people": [
-        "Eum Moon Suk",
-        "Kim Ha Yan",
-        "Um Tae Hwa"
-      ],
-      "titles": [
-        "Hope",
-        "Intimate Enemies",
-        "The Fiery Priest",
-        "Taxi Driver 3",
-        "A Good House to Live In"
-      ]
-    },
-    "keywords": [
-      "Eum Moon Suk",
-      "Kim Ha Yan",
-      "Asia Artist Awards 2026",
-      "The Fiery Priest"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/zvvQBP_2d.jpg",
-        "caption": "Eum Moon Suk Surprises Audience With Public Proposal to Model Kim Ha Yan at Asia Artist Awards 2026",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 10:24:47 +0000"
-  },
-  "1i8sn35": {
-    "id": "1i8sn35",
-    "type": "news",
-    "headline": "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings",
-    "dek": "Director Kartik Dandu has revealed that artificial intelligence was utilized for select portions of 'Vrushakarma', with leading man Naga Chaitanya explaining how the clever production choice slashed visual effects expenses by millions.",
-    "entities": {
-      "people": [
-        "Kartik Dandu",
-        "Naga Chaitanya",
-        "Sparsh Shrivastava",
-        "Meenakshi Chaudhary",
-        "Jayaram",
-        "Kiara Khanna"
-      ],
-      "titles": [
-        "Vrushakarma",
-        "Laapataa Ladies"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma film",
-      "Kartik Dandu Vrushakarma",
-      "Naga Chaitanya Vrushakarma",
-      "Vrushakarma AI shots"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136497753,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "‘Vrushakarma’ Director Kartik Dandu Confirms AI-Generated Shots, Naga Chaitanya Reveals Multi-Crore VFX Savings",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-06T15:51:38+05:30"
-  },
   "1yobmv": {
     "id": "1yobmv",
     "type": "news",
@@ -5286,6 +5256,35 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 04 Dec 2026 10:16:53 GMT"
   },
+  "fjivbz": {
+    "id": "fjivbz",
+    "type": "news",
+    "headline": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+    "dek": "Authorities in Mumbai and Gujarat are investigating a fresh email warning of a potential attack on veteran actor Amitabh Bachchan's residence between December 12 and December 31.",
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "Kaun Banega Crorepati 18"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Jalsa bomb threat",
+      "Mumbai Police Jalsa security",
+      "Jalsa threat email December",
+      "Amitabh Bachchan house threat"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bigbthreatfeature-38971796366361.jpg",
+        "caption": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives New Bomb Threat Email",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 04 Dec 2026 12:10:45 +0530"
+  },
   "tvkhnw": {
     "id": "tvkhnw",
     "type": "news",
@@ -5693,65 +5692,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-11-30T15:00:31Z"
-  },
-  "bs0rx9": {
-    "id": "bs0rx9",
-    "type": "news",
-    "headline": "Khushi Episode 79 — Watch Online on HUM TV",
-    "dek": "Khushi episode 79 aired on 2026-11-30 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Khushi"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/-bzjc7fIJUQ/hqdefault.jpg",
-        "caption": "Khushi Episode 79",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-11-30T15:00:12Z"
-  },
-  "1vlq595": {
-    "id": "1vlq595",
-    "type": "news",
-    "headline": "Zehar-e-Mohabbat Episode 30 — Watch Online on HUM TV",
-    "dek": "Zehar-e-Mohabbat episode 30 aired on 2026-11-29 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Zehar-e-Mohabbat"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/oivOvzzSLkM/hqdefault.jpg",
-        "caption": "Zehar-e-Mohabbat Episode 30",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-11-29T17:00:36Z"
-  },
-  "k22yw8": {
-    "id": "k22yw8",
-    "type": "news",
-    "headline": "Bano Episode 46 — Watch Online on Geo TV",
-    "dek": "Bano episode 46 aired on 2026-11-29 — watch the full episode on Geo TV.",
-    "entities": {
-      "titles": [
-        "Bano"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/LuwSQPs6M4o/hqdefault.jpg",
-        "caption": "Bano Episode 46",
-        "source": "Geo TV"
-      }
-    ],
-    "published": "2026-11-29T17:00:07Z"
   }
 };
