@@ -1,6 +1,6 @@
 {
  "bucket": "10",
- "count": 75,
+ "count": 76,
  "titles": {
   "movie:1020910": {
    "backdrop_path": "/ABuIGbnT6uQtHULIst9DiR7pyG.jpg",
@@ -5241,6 +5241,129 @@
    "type": "movie",
    "vote_average": 6.689,
    "vote_count": 351
+  },
+  "movie:427910": {
+   "backdrop_path": "/1dlJhuZMQHs0UYGrE22nKvroe6j.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Lt. Dale Hawkins",
+     "n": "Charlie Sheen"
+    },
+    {
+     "c": "Lt. James Curran",
+     "n": "Michael Biehn"
+    },
+    {
+     "c": "Claire Varrens",
+     "n": "Joanne Whalley"
+    },
+    {
+     "c": "James Leary",
+     "n": "Rick Rossovich"
+    },
+    {
+     "c": "Homer Rexer",
+     "n": "Cyril O'Reilly"
+    },
+    {
+     "c": "Floyd Dane",
+     "n": "Bill Paxton"
+    },
+    {
+     "c": "Billy Graham",
+     "n": "Dennis Haysbert"
+    },
+    {
+     "c": "Ramos",
+     "n": "Paul Sanchez"
+    },
+    {
+     "c": "Ben Shaheed",
+     "n": "Nicholas Kadi"
+    },
+    {
+     "c": "Capt. Dunne",
+     "n": "Ronald G. Joseph"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Lewis Teague"
+   ],
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "id": 427910,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "During a rescue mission, a team of Navy Seals discovers that a terrorist group has access to deadly, US-built Stinger missiles and must set out to locate and destroy them before they can be used.",
+   "popularity": 2.9984,
+   "poster_path": "/8SGNGtWDOTbbT9XsMTgfoVHGb2s.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "MGM Plus Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+     "name": "MGM Plus Amazon Channel",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-07",
+   "release_date": "1990-07-20",
+   "revenue": 25069101,
+   "runtime": 113,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Born to risk, trained to win, they're Navy Seals.",
+   "title": "Navy Seals",
+   "trailer": {
+    "key": "iNjuk2vVFyY",
+    "name": "Vinegar Syndrome Promo Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.42,
+   "vote_count": 300
   },
   "movie:429210": {
    "backdrop_path": "/96el06riGUnHRJGXxhP9StZzhFt.jpg",

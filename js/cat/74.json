@@ -1,6 +1,6 @@
 {
  "bucket": "74",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:1049574": {
    "backdrop_path": "/rSRA1p4e3laAAJflzdgtqNlx27Y.jpg",
@@ -5222,6 +5222,155 @@
    "type": "movie",
    "vote_average": 6.028,
    "vote_count": 458
+  },
+  "movie:32574": {
+   "backdrop_path": "/fy2hkQgAWj1st3FWBzqc27JlytC.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Long John Willoughby",
+     "n": "Gary Cooper"
+    },
+    {
+     "c": "Ann Mitchell",
+     "n": "Barbara Stanwyck"
+    },
+    {
+     "c": "D.B. Norton",
+     "n": "Edward Arnold"
+    },
+    {
+     "c": "The Colonel",
+     "n": "Walter Brennan"
+    },
+    {
+     "c": "Mme Mitchell",
+     "n": "Spring Byington"
+    },
+    {
+     "c": "Henry Connell",
+     "n": "James Gleason"
+    },
+    {
+     "c": "Mayor Lovett",
+     "n": "Gene Lockhart"
+    },
+    {
+     "c": "Ted Sheldon",
+     "n": "Rod La Rocque"
+    },
+    {
+     "c": "Beany",
+     "n": "Irving Bacon"
+    },
+    {
+     "c": "Bert Hansen",
+     "n": "Regis Toomey"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Frank Capra"
+   ],
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ],
+   "id": 32574,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "As a parting shot, fired reporter Ann Mitchell prints a fake letter from unemployed \"John Doe,\" who threatens suicide in protest of social ills. The paper is forced to rehire Ann and hires John Willoughby to impersonate \"Doe.\" Ann and her bosses cynically milk the story for all it's worth, until the made-up \"John Doe\" philosophy starts a whole political movement.",
+   "popularity": 1.8574,
+   "poster_path": "/dnBZbFE2OGlTGNGBVTn6t83tJtd.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Artiflix"
+    },
+    {
+     "name": "Brew"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "JustWatch TV Plus"
+    },
+    {
+     "name": "MGM+ Amazon Channel"
+    },
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "MGM Plus"
+    },
+    {
+     "name": "Fandor Amazon Channel"
+    },
+    {
+     "name": "FlixFling"
+    },
+    {
+     "name": "IndieFlix"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "IndieFlix Shorts Amazon Channel"
+    },
+    {
+     "name": "Great American Pure Flix Amazon Channel"
+    },
+    {
+     "name": "Howdy Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/hO4tZhtSJ7VrVnJusimkY3MltSx.png",
+     "name": "Artiflix",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/mwGw3KrIZxnACdeojp2a5cO41hi.png",
+     "name": "Brew",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-07",
+   "release_date": "1941-03-14",
+   "revenue": 2000000,
+   "runtime": 123,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "All America wants to meet the “Mr. Deeds” of 1941!",
+   "title": "Meet John Doe",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.332,
+   "vote_count": 300
   },
   "movie:341174": {
    "backdrop_path": "/16aJtXO6lObbBUr11IvkjB1QD1f.jpg",

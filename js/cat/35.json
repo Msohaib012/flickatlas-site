@@ -1,6 +1,6 @@
 {
  "bucket": "35",
- "count": 73,
+ "count": 74,
  "titles": {
   "movie:1001835": {
    "backdrop_path": "/3xvdNyZ9WsVJpyeGhm85fukeZz4.jpg",
@@ -6499,6 +6499,129 @@
    "type": "movie",
    "vote_average": 7.584,
    "vote_count": 9846
+  },
+  "movie:553835": {
+   "backdrop_path": "/zlpKUEE4A5LjaTmEz37pw2VZQug.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Bell Cranel (voice)",
+     "n": "Yoshitsugu Matsuoka"
+    },
+    {
+     "c": "Hestia (voice)",
+     "n": "Inori Minase"
+    },
+    {
+     "c": "Artemis (voice)",
+     "n": "Maaya Sakamoto"
+    },
+    {
+     "c": "Wallenstein Ais (voice)",
+     "n": "Saori Onishi"
+    },
+    {
+     "c": "Arde Liliruca (voice)",
+     "n": "Maaya Uchida"
+    },
+    {
+     "c": "Lion Ryu (voice)",
+     "n": "Saori Hayami"
+    },
+    {
+     "c": "Asfi Al Andromeda (voice)",
+     "n": "Ai Kayano"
+    },
+    {
+     "c": "Crozzo Welf (voice)",
+     "n": "Yoshimasa Hosoya"
+    },
+    {
+     "c": "Hermes (voice)",
+     "n": "Soma Saito"
+    },
+    {
+     "c": "Flover Syr (voice)",
+     "n": "Shizuka Ishigami"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Katsushi Sakurabi"
+   ],
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "id": 553835,
+   "industry": "world",
+   "origin_country": [
+    "JP"
+   ],
+   "original_language": "ja",
+   "overview": "The goddess Artemis has sworn to destroy a powerful monster lurking in a distant, ancient city, and she needs Bell’s help to do it. But there is more to Artemis’ quest than meets the eye, and victory will not come easily for Bell and all his friends!",
+   "popularity": 3.3899,
+   "poster_path": "/78x3RRydNXvdB8BhJAwZz42g1Q1.jpg",
+   "production_countries": [
+    "JP"
+   ],
+   "providers": [
+    {
+     "name": "Crunchyroll"
+    },
+    {
+     "name": "Crunchyroll Amazon Channel"
+    },
+    {
+     "name": "HiDive"
+    },
+    {
+     "name": "Hidive Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+     "name": "Crunchyroll",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+     "name": "Crunchyroll Amazon Channel",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-07",
+   "release_date": "2019-02-15",
+   "revenue": 338632,
+   "runtime": 82,
+   "source": "catalogue",
+   "spoken_languages": [
+    "ja"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?: Arrow of the Orion",
+   "trailer": {
+    "key": "1uNSqOdcwQI",
+    "name": "DanMachi Arrow of the Orion Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.68,
+   "vote_count": 300
   },
   "movie:605735": {
    "backdrop_path": "/4y8hoQAveC7dVwAAsJJ78Y89lh9.jpg",

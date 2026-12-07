@@ -1,6 +1,6 @@
 {
  "bucket": "62",
- "count": 80,
+ "count": 81,
  "titles": {
   "movie:1000862": {
    "backdrop_path": "/1SO3YnpeZB4kSBpv4IgT88dBiE8.jpg",
@@ -2058,6 +2058,128 @@
    "type": "movie",
    "vote_average": 8.591,
    "vote_count": 22
+  },
+  "movie:1337562": {
+   "backdrop_path": "/AbaRJXNmyLjG4tY48k2fhNNmuW4.jpg",
+   "budget": 20000000,
+   "cast": [
+    {
+     "c": "Julie",
+     "n": "Dakota Johnson"
+    },
+    {
+     "c": "Ashley",
+     "n": "Adria Arjona"
+    },
+    {
+     "c": "Carey",
+     "n": "Kyle Marvin"
+    },
+    {
+     "c": "Paul",
+     "n": "Michael Angelo Covino"
+    },
+    {
+     "c": "Matt",
+     "n": "Nicholas Braun"
+    },
+    {
+     "c": "Fede",
+     "n": "David Castañeda"
+    },
+    {
+     "c": "Brent",
+     "n": "O-T Fagbenle"
+    },
+    {
+     "c": "Jackson",
+     "n": "Charlie Gillespie"
+    },
+    {
+     "c": "Russ",
+     "n": "Simon Webster"
+    },
+    {
+     "c": "Antoneta",
+     "n": "Nahéma Ricci"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "U/A 16+",
+   "date_kind": "release",
+   "director": [
+    "Michael Angelo Covino"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": 1337562,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "After Ashley asks for a divorce, good-natured Carey runs to his friends, Julie and Paul, for support. He’s shocked to discover that the secret to their happiness is an open marriage, that is until Carey crosses the line and throws all of their relationships into chaos.",
+   "popularity": 6.618,
+   "poster_path": "/cX6MVLl99pMDUmM3XKPFN4UKB8j.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Hulu"
+    },
+    {
+     "name": "Sky Go"
+    },
+    {
+     "name": "Now TV Cinema"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-07",
+   "release_date": "2025-09-19",
+   "revenue": 3487610,
+   "runtime": 105,
+   "source": "catalogue",
+   "spoken_languages": [
+    "es",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "An unromantic comedy.",
+   "title": "Splitsville",
+   "trailer": {
+    "key": "VrdSQSLD63Q",
+    "name": "Official Redband Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.2,
+   "vote_count": 300
   },
   "movie:13562": {
    "backdrop_path": "/96cNUk1Uj8fQcmbOTnpBauUdqzC.jpg",
