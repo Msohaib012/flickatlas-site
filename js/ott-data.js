@@ -56,9 +56,37 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-05",
+      "date_kind": "release",
+      "id": 258862,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2026-12-04",
       "date_kind": "digital",
       "id": 1379537,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1860352,
       "providers": [
         {
           "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
@@ -80,14 +108,13 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-12-04",
       "date_kind": "digital",
       "id": 1519780,
       "providers": [
         {
-          "logo_path": "/ruMrSFMJBMUpzjUL3dHD647qyEF.png",
-          "name": "Disney+"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -1627,6 +1654,10 @@ window.FA_OTT = {
       "id": 1773334,
       "providers": [
         {
+          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name": "fuboTV"
+        },
+        {
           "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
           "name": "Philo"
         },
@@ -1912,6 +1943,18 @@ window.FA_OTT = {
       "date_kind": "digital",
       "id": 1368337,
       "providers": [],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-17",
+      "date_kind": "release",
+      "id": 1801870,
+      "providers": [
+        {
+          "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name": "Howdy Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {
@@ -3591,11 +3634,15 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "US",
       "date": "2026-11-02",
       "date_kind": "digital",
       "id": 1796880,
-      "providers": [],
+      "providers": [
+        {
+          "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name": "Howdy Amazon Channel"
+        }
+      ],
       "type": "movie"
     },
     {

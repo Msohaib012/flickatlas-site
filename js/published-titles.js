@@ -34997,7 +34997,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-02",
     "date_kind": "release",
     "runtime": 0,
-    "providers": []
+    "providers": [
+      {
+        "name": "Howdy Amazon Channel",
+        "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ]
   },
   "1820144": {
     "id": 1820144,
@@ -37098,7 +37105,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-17",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Howdy Amazon Channel",
+        "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1800864": {
@@ -58662,6 +58676,12 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Philo",
         "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
         "region": "US",
@@ -80016,7 +80036,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-04",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1619638": {
@@ -83244,7 +83271,20 @@ window.FA_PUBLISHED = {
     "created_by": [
       "Jung Dae-yoon"
     ],
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "302987": {
@@ -83393,7 +83433,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-04",
     "date_kind": "release",
     "runtime": 162,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1842347": {

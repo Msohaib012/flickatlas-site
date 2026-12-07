@@ -22276,7 +22276,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-09",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Howdy Amazon Channel",
+        "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-02",
     "popularity": 2.8444
   },
@@ -23642,7 +23649,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-11-10",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Howdy Amazon Channel",
+        "logo_path": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-11-17",
     "popularity": 6.044
   },
@@ -36582,6 +36596,12 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [
       {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Philo",
         "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
         "region": "US",
@@ -49403,7 +49423,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-04",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-04",
     "popularity": 4.4392
   },
@@ -51362,7 +51389,20 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-06",
     "status": "Returning Series",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "first_air_date": "2026-12-05",
     "popularity": 24.4446
   },
@@ -51443,7 +51483,14 @@ window.FA_PUBLISHED = {
     "published_at": "2026-12-06",
     "date_kind": "release",
     "status": "Released",
-    "providers": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "release_date": "2026-12-04",
     "popularity": 6.7263
   },

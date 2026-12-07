@@ -358308,5 +358308,420 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 00:21:31 +0000"
+  },
+  "w6tgdn": {
+    "id": "w6tgdn",
+    "type": "news",
+    "headline": "Ramayana Box Office: Worldwide Gross Crosses Rs 1,900 Crore on Day 32",
+    "dek": "Director Nitesh Tiwari's epic drama starring Ranbir Kapoor, Sai Pallavi, and Yash has achieved a major milestone by entering the Hindi Rs 800-crore club on its thirty-second day in theatres.",
+    "body": [
+      {
+        "h": "Global Milestone Reached",
+        "p": [
+          "The mythological epic directed by Nitesh Tiwari has achieved another major box-office milestone by surpassing Rs 1,900 crore in worldwide gross collections. Reaching this massive figure on its thirty-second day in cinemas, the film continues its remarkable theatrical run.",
+          "Trade tracker Sacnilk reported that the feature added solid numbers over its fifth weekend, pushing its cumulative global figures past the major threshold alongside its strong domestic performance."
+        ]
+      },
+      {
+        "h": "Domestic and Overseas Collections",
+        "p": [
+          "On its fifth Sunday, the movie brought in Rs 8.55 crore in nett collections across all languages in India. This took its total domestic nett earnings to Rs 1,072.45 crore, while domestic gross figures stand at Rs 1,280.45 crore.",
+          "International markets contributed an additional Rs 3 crore on Sunday alone, successfully lifting the worldwide gross total to Rs 1,911.45 crore. Furthermore, the feature witnessed a 32.6 per cent increase in domestic net collection on Day 32 compared to the preceding day."
+        ]
+      },
+      {
+        "h": "Entering the Hindi Rs 800-Crore Club",
+        "p": [
+          "A major highlight of the film's fifth weekend was entering the elite Rs 800-crore bracket for its Hindi version. Accumulating Rs 804.45 crore nett from the Hindi variant in thirty-two days, it established itself as the second-fastest Hindi film to hit the milestone.",
+          "The record for the fastest entry remains held by Aditya Dhar's Dhurandhar 2: The Revenge, which accomplished the feat in only twelve days. Meanwhile, Ramayana surpassed the previous timelines of Ranveer Singh's Dhurandhar and the Hindi-dubbed version of Allu Arjun's Pushpa 2: The Rule, both of which required thirty-eight days."
+        ]
+      },
+      {
+        "h": "Position Among All-Time Grossers",
+        "p": [
+          "Despite its rapid entry into the high-earning bracket, the film currently stands fourth on the list of all-time highest-grossing Hindi films. It trails behind Pushpa 2: The Rule by a narrow margin of Rs 7.69 crore.",
+          "Higher up the chart, Dhurandhar occupies the second position with Rs 840.20 crore, while Dhurandhar 2: The Revenge leads the rankings with Rs 1,080.76 crore in Hindi nett collections. Surpassing Pushpa 2 remains the next major domestic target for the epic."
+        ]
+      },
+      {
+        "h": "Breakdown Across Languages",
+        "p": [
+          "While the Hindi version contributes roughly seventy-five percent of the total domestic earnings, the film has sustained a healthy presence across various regional dubs. The Hindi version accounts for Rs 804.45 crore of the total domestic nett collection.",
+          "Regional contributions include Rs 86.45 crore from Kannada, Rs 62.85 crore from Malayalam, Rs 59.38 crore from Telugu, and Rs 59.32 crore from Tamil. On the thirty-second day, the Malayalam version led theatre occupancy rates on Sunday at 60.6 per cent."
+        ]
+      },
+      {
+        "h": "Theatrical Journey and Footfall",
+        "p": [
+          "Opening in theatres on November 5 with an initial India nett collection of Rs 64.85 crore, the movie scored its highest single-day collection on its first Monday with Rs 107.50 crore. Weekly figures showed steady earnings across the month, culminating in a fifth weekend addition of Rs 18.20 crore.",
+          "Throughout its thirty-two days in cinemas, the epic has drawn approximately 4.54 crore domestic footfalls. The production features an ensemble cast including Ranbir Kapoor, Sai Pallavi, Yash, Sunny Deol, Ravi Dubey, Lara Dutta, Arun Govil, and Vivek Oberoi, and is produced by Namit Malhotra."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Nitesh Tiwari's Ramayana has crossed Rs 1,900 crore in worldwide gross collections on its thirty-second day while becoming the second-fastest Hindi film to enter the Rs 800-crore domestic club. Backed by strong multi-language earnings and substantial footfall, the feature aims to overtake competing titles on the all-time highest-grossing lists."
+        ]
+      }
+    ],
+    "facts": [
+      "Worldwide gross collections crossed Rs 1,900 crore on Day 32.",
+      "The film is the second-fastest Hindi film to reach the Rs 800-crore domestic mark.",
+      "Sacnilk reported a fifth Sunday collection of Rs 8.55 crore nett across India.",
+      "Cumulative domestic nett collection stands at Rs 1,072.45 crore.",
+      "Worldwide gross reached Rs 1,911.45 crore after overseas additions.",
+      "The Hindi version earned Rs 804.45 crore nett in 32 days.",
+      "Dhurandhar 2: The Revenge reached the Rs 800-crore mark in 12 days.",
+      "Ranveer Singh's Dhurandhar and Pushpa 2: The Rule took 38 days to cross Rs 800 crore.",
+      "The film opened in theatres on November 5 with a day-one collection of Rs 64.85 crore.",
+      "First Monday collection reached Rs 107.50 crore net in India."
+    ],
+    "entities": {
+      "people": [
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Aditya Dhar",
+        "Ranveer Singh",
+        "Allu Arjun",
+        "Sunny Deol",
+        "Ravi Dubey",
+        "Lara Dutta",
+        "Arun Govil",
+        "Vivek Oberoi",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Ramayana",
+        "Ramayana: Part One",
+        "Dhurandhar 2: The Revenge",
+        "Dhurandhar",
+        "Pushpa 2: The Rule"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ranbir Kapoor Ramayana",
+      "Ramayana collection Rs 1900 crore",
+      "Nitesh Tiwari Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-box-office-day-32-072714545-16x9_0.jpeg?VersionId=BuLw9VryksN4lLlcxrnfgIHMd_VsaS0E",
+        "caption": "Ramayana Box Office: Worldwide Gross Crosses Rs 1,900 Crore on Day 32",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 07:58:16 +0530"
+  },
+  "sefui0": {
+    "id": "sefui0",
+    "type": "news",
+    "headline": "Demon Slayer: Infinity Castle Part 1 Sets Long-Awaited Blu-ray Release Date",
+    "dek": "The record-breaking animated fantasy epic is officially arriving on Blu-ray in Standard and Deluxe editions following massive theatrical and streaming success.",
+    "body": [
+      {
+        "h": "Physical Media Arrival",
+        "p": [
+          "Fans in the United States and Canada can finally secure their physical copies of the first installment in the trilogy as a Blu-ray release date has been officially locked in. The feature is scheduled to drop on February 23 in both Standard and Deluxe editions.",
+          "Pre-orders are presently open through the Crunchyroll online store and various participating retailers, allowing collectors to lock in their purchases ahead of the launch."
+        ]
+      },
+      {
+        "h": "Deluxe Edition Details",
+        "p": [
+          "The upcoming Deluxe edition set comes packed with exclusive physical and digital extras designed to appeal directly to dedicated enthusiasts of the franchise.",
+          "Purchasers will receive bespoke packaging artwork created by character designer Akira Matsushima, special collectible booklets, and compact discs featuring the original soundtrack."
+        ]
+      },
+      {
+        "h": "Exclusive Bonus Content",
+        "p": [
+          "Beyond the physical items, the Deluxe release includes a range of special video features that offer a behind-the-scenes look at the creation of the blockbuster film.",
+          "Included bonus features feature comprehensive interviews with the Japanese voice cast, an extended showcase of the global theatrical premieres, and a special featurette titled To the Journey."
+        ]
+      },
+      {
+        "h": "Box Office And Streaming Triumph",
+        "p": [
+          "The feature film previously achieved extraordinary financial milestones, racking up nearly $800 million worldwide during its theatrical run. This strong momentum bodes exceptionally well for the two upcoming sequels planned in the trilogy.",
+          "After finishing its theatrical run, the movie transitioned to streaming services, debuting on Crunchyroll in late July before making a robust Netflix premiere on September 28 where it topped the global anime film charts for October."
+        ]
+      },
+      {
+        "h": "Critical Reception",
+        "p": [
+          "Critical and audience reception for the feature has been overwhelmingly positive, highlighted by stellar scores on review aggregators.",
+          "The production achieved a 98% Tomatometer score from professional critics alongside an identical 98% Popcorn Meter rating from general audiences."
+        ]
+      },
+      {
+        "h": "Series Background And Setting",
+        "p": [
+          "The narrative follows an ensemble cast led by adolescent fighter Tanjiro Kamado as they engage in a perilous conflict against a powerful cabal of demons. The overarching story is set during Japan's Taisho era, spanning from 1912 to 1926.",
+          "This ongoing adaptation originates from a popular manga published in Weekly Shōnen Jump between 2016 and 2020. Following four television seasons, the production team shifted to a feature film trilogy to maximize the visual quality of the final arc."
+        ]
+      },
+      {
+        "h": "International Availability",
+        "p": [
+          "While North American fans have their release date confirmed, home video rollout schedules for the United Kingdom, Australia, France, Germany, and other global territories remain unannounced.",
+          "Collectors continue to value physical media options in an era of declining physical sales, ensuring that beloved franchises remain permanently accessible outside of shifting streaming libraries."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Demon Slayer: Kimetsu no Yaiba The Movie: Infinity Castle Part 1 is officially coming to Blu-ray on February 23 in Standard and Deluxe editions following its massive $790 million box office run and successful streaming debuts.",
+          "The upcoming physical releases will include special booklets, original soundtrack CDs, and exclusive cast interviews for fans across the United States and Canada."
+        ]
+      }
+    ],
+    "facts": [
+      "The film has generated nearly $800 million.",
+      "The movie premiered on Netflix on September 28.",
+      "The Blu-ray release date is February 23.",
+      "The film holds a 98% Tomatometer score and a 98% Popcorn Meter score."
+    ],
+    "entities": {
+      "people": [
+        "Tanjiro Kamado",
+        "Akira Matsushima",
+        "Haruo Sotozaki",
+        "Hikaru Kondo",
+        "Koyoharu Gotouge"
+      ],
+      "titles": [
+        "Demon Slayer: Kimetsu no Yaiba The Movie: Infinity Castle Part 1",
+        "Demon Slayer: Kimetsu no Yaiba"
+      ]
+    },
+    "keywords": [
+      "Demon Slayer Infinity Castle",
+      "Infinity Castle Blu-ray",
+      "Tanjiro Kamado",
+      "Crunchyroll Netflix anime"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/a-bird-takes-flight-down-a-fiery-corridor-in-demon-slayer-infinity-castle.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Demon Slayer: Infinity Castle Part 1 Sets Long-Awaited Blu-ray Release Date",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 02:44:22 GMT"
+  },
+  "1wjc5ly": {
+    "id": "1wjc5ly",
+    "type": "news",
+    "headline": "Avengers: Doomsday Advance Booking Nears Historic Records",
+    "dek": "Marvel's upcoming blockbuster is making waves at the ticket counters, closing in on pre-booking milestones set by previous franchise hits.",
+    "body": [
+      {
+        "h": "Global Anticipation Reaches Fever Pitch",
+        "p": [
+          "With exactly ten days remaining until its worldwide theatrical debut, Marvel enthusiasts are frantically preparing for the arrival of 'Avengers: Doomsday'.",
+          "Audiences across the globe have immersed themselves in marathons of earlier cinematic universe chapters while securing their seats well in advance."
+        ]
+      },
+      {
+        "h": "Staggering Advance Booking Figures",
+        "p": [
+          "Reports indicate that millions of passes have already been sold prior to premiere day, translating into unprecedented early revenue for the studio.",
+          "Data from tracking agencies reveals that the gross advance collection has touched massive heights across the nation."
+        ]
+      },
+      {
+        "h": "Breakdown of Collections and Sales",
+        "p": [
+          "The film has accumulated a phenomenal gross sum of Rs 122.41 crore, which stands at Rs 106.55 crore when excluding block seats.",
+          "This total is derived from approximately 22.80 lakh total tickets sold, or 19.62 lakh tickets excluding blocked inventories throughout India."
+        ]
+      },
+      {
+        "h": "Rapid Growth and Daily Surge",
+        "p": [
+          "Demonstrating immense momentum, advance earnings jumped by thirteen percent within a single day from a previous gross of Rs 108.32 crore.",
+          "Exhibitors have scheduled 32,737 total shows spanning 309 cities to accommodate the relentless demand from eager moviegoers."
+        ]
+      },
+      {
+        "h": "Language Preferences and Regional Demand",
+        "p": [
+          "The original English version of the feature dominates viewer interest, capturing the lion's share of ticket purchases and high occupancy.",
+          "Regional versions including Hindi, Tamil, and Telugu are also contributing significantly to the overall pre-sale figures as bookings continue to climb."
+        ]
+      },
+      {
+        "h": "Metropolitan Hubs Lead the Charge",
+        "p": [
+          "Major urban centers are recording the highest turnout, with the National Capital Region leading ticket sales followed closely by Mumbai and Bengaluru.",
+          "To cope with the overwhelming rush, theaters have begun introducing additional showtimes for the dates immediately following the premiere."
+        ]
+      },
+      {
+        "h": "Comparison With Past Marvel Giants",
+        "p": [
+          "The opening day pre-bookings for 'Doomsday' rank among the highest ever recorded for the superhero franchise, rivaling historic predecessors.",
+          "Industry analysts are closely watching to see if the final tallies will successfully surpass iconic predecessors like 'Avengers: Endgame' and 'Spider-Man: Brand New Day'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Advance ticket sales for 'Avengers: Doomsday' have crossed Rs 122.41 crore in gross collections across India ahead of its December theatrical release.",
+          "The massive pre-booking figures position the Marvel Cinematic Universe film to potentially challenge historical records set by earlier franchise blockbusters."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases globally in 10 days from December 7, 2026",
+      "Gross advance collection is Rs 122.41 crore including block seats",
+      "Gross advance collection is Rs 106.55 crore without block seats",
+      "Total tickets sold are approximately 22.80 lakh",
+      "Total tickets without block seats are 19.62 lakh",
+      "Previous day gross pre-booking was Rs 108.32 crore",
+      "The film has 32,737 shows planned across 309 cities",
+      "Day 1 advance booking is Rs 52.64 crore",
+      "Day 2 advance booking is Rs 25.12 crore",
+      "Day 3 advance booking is Rs 22.66 crore",
+      "Day 4 advance booking is Rs 22.00 crore",
+      "English version earnings are Rs 92.74 crore with 76% demand",
+      "Hindi version earnings are Rs 22.82 crore with 19% demand",
+      "Tamil version earnings are Rs 5.05 crore with 4% demand",
+      "Telugu version earnings are Rs 1.81 crore with 1% demand",
+      "NCR booked 2.41 lakh tickets at Rs 18.86 crore",
+      "Mumbai booked 1.45 lakh tickets at Rs 18.28 crore",
+      "Bengaluru booked 1.53 lakh tickets at Rs 16.48 crore",
+      "Avengers: Endgame earned Rs 53.55 crore on opening day",
+      "Spider-Man: Homecoming earned Rs 60.17 crore on opening day"
+    ],
+    "entities": {
+      "people": [],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day",
+        "Spider-Man: Homecoming"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Avengers Doomsday box office collection",
+      "Avengers Endgame record",
+      "Spider-Man Brand New Day pre booking"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136511892,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers: Doomsday Advance Booking Nears Historic Records",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T06:36:40+05:30"
+  },
+  "1x7wmim": {
+    "id": "1x7wmim",
+    "type": "news",
+    "headline": "Park Eun-Bin and Kim Jae-Won to Star in MBC Period Drama Dog Flowers Live in the Palace",
+    "dek": "The acclaimed actors have been confirmed as the lead pair for a new historical romance series set in an alternate Goryeo era, directed by Jung Ji-Hyun and adapted by writer Lee Hyang-Hee.",
+    "body": [
+      {
+        "h": "Star Casting Announcement",
+        "p": [
+          "Major broadcasting network MBC has officially confirmed the lead casting for its upcoming television drama series. Acclaimed performers Park Eun-Bin and Kim Jae-Won will headline the forthcoming project, bringing high anticipation from followers of Korean television dramas. The series carries the literal working title Dog Flowers Live in the Palace and promises to deliver a sweeping narrative.",
+          "The production brings together a prominent pair of leads known for their dynamic screen presence. Fans have eagerly awaited updates since the preliminary announcements regarding the main characters surfaced, and the official confirmation solidifies their roles in the upcoming historical project."
+        ]
+      },
+      {
+        "h": "Source Material and Literary Roots",
+        "p": [
+          "The narrative foundation of the television series originates from a popular novel series. The source material, titled Gungeneun Gaeggeuki Sanda, was authored by writer Yun Tae-Ru. Adapting a well-known literary work into a television format has become a prominent trend, and this adaptation aims to capture the distinct atmosphere of the original text.",
+          "Translating the written pages to the screen involves careful conceptualization by the creative team. The original book's world-building provides a rich backdrop for the television version, offering established character arcs and political intrigue that will be reinterpreted for viewers."
+        ]
+      },
+      {
+        "h": "Creative Leadership Behind the Camera",
+        "p": [
+          "Directorial duties for the MBC drama have been assigned to filmmaker Jung Ji-Hyun. The director's previous work includes the television series Dear Hyeri, bringing valuable expertise in handling complex emotional narratives and character dynamics to this historical project.",
+          "Complementing the direction, the script is penned by screenwriter Lee Hyang-Hee. Known for contributing the screenplay adaptation for Soul Mechanic, the writer is tasked with translating the intense dramatic beats and romantic tensions of the source novel into a compelling episodic structure."
+        ]
+      },
+      {
+        "h": "Setting and Fictional World",
+        "p": [
+          "The backdrop for the storyline is established within a fictionalized interpretation of the Goryeo dynasty. This alternative historical setting allows the creative team to introduce unique political conflicts and court dynamics while utilizing traditional aesthetic elements associated with the period.",
+          "Within this royal environment, the narrative explores the rigid hierarchies and power struggles that dictate daily life inside the palace walls. The distinct setting serves as a pressure cooker for the intense emotional developments shared between the main characters."
+        ]
+      },
+      {
+        "h": "Character Dynamics: Gae-Ri and Emperor Wang-Eon",
+        "p": [
+          "Park Eun-Bin takes on the role of Gae-Ri, who serves as the first concubine to the emperor. Having entered the royal residence at the tender age of eight, she has grown into a woman characterized by her intelligence, boldness, and striking beauty. Her harsh disposition inside the palace earned her the formidable nickname Dog Flower, ensuring that no one dares to challenge her recklessly. Despite her intimidating reputation, she harbors a long-standing love for the monarch and desperately desires his affection, intensifying her resolve whenever he pushes her away.",
+          "Kim Jae-Won portrays Emperor Wang-Eon, a youthful and astute sovereign possessing notable martial arts abilities. He consistently defies pressure originating from the royal court and bravely leads his military forces directly from the front lines during battles. Harbouring a determination to make the woman he truly loves his empress, he coldly rejects Gae-Ri, fueling a deep animosity between them that contrasts sharply with her persistent devotion."
+        ]
+      },
+      {
+        "h": "A Complex Love-Hate Narrative",
+        "p": [
+          "The central plot revolves around a turbulent and cruel romantic dynamic between the lead characters. The connection between the monarch and his concubine initially began as mutual loathing before briefly shifting into affection, only to eventually sour into intense hatred.",
+          "This intricate trajectory creates a bitter love-hate relationship defined by the emperor's deep-seated aversion toward Gae-Ri and her unwavering, persistent love for him. The unfolding narrative explores the emotional fallout of their entangled history within the confines of the court."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Expectations",
+        "p": [
+          "Broadcasting details indicate that the series is scheduled to air sometime next year in South Korea through MBC. As production moves forward, future updates are expected to outline additional casting details and promotional teasers.",
+          "The combination of a well-regarded cast, an experienced production crew, and an intense dramatic premise positions the project as a notable release in the upcoming television lineup for the network."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Park Eun-Bin and Kim Jae-Won have been cast in the upcoming MBC drama Dog Flowers Live in the Palace, set in a fictionalized Goryeo dynasty. Based on a novel by Yun Tae-Ru, the series is directed by Jung Ji-Hyun and written by Lee Hyang-Hee, and is scheduled to premiere next year."
+        ]
+      }
+    ],
+    "facts": [
+      "Park Eun-Bin and Kim Jae-Won are cast in the MBC drama series Dog Flowers Live in the Palace",
+      "The drama is based on the novel series Gungeneun Gaeggeuki Sanda by Yun Tae-Ru",
+      "Jung Ji-Hyun is the director of the drama",
+      "Lee Hyang-Hee is the screenwriter",
+      "The setting takes place in a fictionalized Goryeo dynasty",
+      "Gae-Ri entered the royal palace at the age of 8",
+      "Dog Flowers Live in the Palace will air sometime next year in South Korea"
+    ],
+    "entities": {
+      "people": [
+        "Park Eun-Bin",
+        "Kim Jae-Won",
+        "Yun Tae-Ru",
+        "Jung Ji-Hyun",
+        "Lee Hyang-Hee",
+        "Gae-Ri",
+        "Wang-Eon"
+      ],
+      "titles": [
+        "Dog Flowers Live in the Palace",
+        "Gungeneun Gaeggeuki Sanda",
+        "Dear Hyeri",
+        "Soul Mechanic"
+      ]
+    },
+    "keywords": [
+      "Dog Flowers Live in the Palace",
+      "Park Eun-Bin",
+      "Kim Jae-Won",
+      "Gungeneun Gaeggeuki Sanda"
+    ],
+    "images": [
+      {
+        "url": "https://blog.asianwiki.com/wp-content/uploads/2026/12/Dog-Flowers-Live-in-the-Palace-SM1.jpg",
+        "caption": "Park Eun-Bin and Kim Jae-Won to Star in MBC Period Drama Dog Flowers Live in the Palace",
+        "source": "AsianWiki"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 01:58:51 +0000"
   }
 };
