@@ -360664,5 +360664,362 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 06:24:27 +0000"
+  },
+  "1yelyuv": {
+    "id": "1yelyuv",
+    "type": "news",
+    "headline": "Supreme Court Declines Plea Over Madirapan Song From Salman Khan Film",
+    "dek": "The Supreme Court dismissed a petition challenging the restriction on exhibiting the song Madirapan from the Salman Khan war drama Maatrubhumi: May War Rest in Peace.",
+    "body": [
+      {
+        "h": "Supreme Court Rejects Plea",
+        "p": [
+          "The Supreme Court on Monday declined to entertain a petition challenging a previous high court order that restrained the screening and exhibition of a specific musical track. The song in question, titled Madirapan, originates from the Salman Khan-starrer war drama project.",
+          "A bench consisting of Justices Prashant Kumar Misra and Shree Chandrashekhar clearly stated that they were not willing to interfere with the directives issued by the lower court regarding the controversial track."
+        ]
+      },
+      {
+        "h": "Court Observations on the Military",
+        "p": [
+          "During the hearing, the judicial bench raised direct questions regarding the visual presentation of armed forces personnel in the project. The judges specifically questioned why the military was depicted in such a negative or diminished condition within the musical sequence.",
+          "The remarks highlighted judicial concerns regarding the respect and dignity afforded to soldiers in cinematic media and popular entertainment platforms."
+        ]
+      },
+      {
+        "h": "Legal Representation and Withdrawal",
+        "p": [
+          "Senior advocate Mukul Rohatgi represented the petitioner, Salman Khan Ventures Private Limited, during the proceedings before the apex court. Facing reluctance from the bench to hear the matter, the petitioner chose to withdraw the plea entirely.",
+          "Consequently, the Supreme Court officially dismissed the petition as withdrawn, leaving the prior high court restrictions intact across all screening platforms."
+        ]
+      },
+      {
+        "h": "High Court Background and PIL",
+        "p": [
+          "The legal dispute originated from an earlier order passed by the high court on December 4, which had blocked the exhibition of the Madirapan song. The court had observed that the picturisation of the track severely undermined the high regard and esteem in which soldiers are held.",
+          "Those directions were originally issued in response to a public interest litigation filed by Punditrao Dharenavar, an Associate Professor at the Post Graduate Government College based in Chandigarh."
+        ]
+      },
+      {
+        "h": "Portrayal Controversy",
+        "p": [
+          "The core of the legal challenge centered on how the musical number visually represented members of the armed forces. The public interest litigation argued that the cinematic choices in the song degraded the reputation of military personnel.",
+          "Both the high court and the Supreme Court scrutinized these elements, emphasizing the sensitivity surrounding the public depiction of national defense forces in commercial cinema."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Supreme Court refused to interfere with a high court order that restricted the exhibition of the song Madirapan from the Salman Khan war drama Maatrubhumi: May War Rest in Peace. The plea filed by Salman Khan Ventures Private Limited was withdrawn after the bench questioned the negative portrayal of soldiers in the track."
+        ]
+      }
+    ],
+    "facts": [
+      "The Supreme Court heard the matter on Monday",
+      "The bench consisted of Justices Prashant Kumar Misra and Shree Chandrashekhar",
+      "Senior advocate Mukul Rohatgi appeared for Salman Khan Ventures Private Limited",
+      "The high court order was passed on December 4",
+      "The PIL was filed by Punditrao Dharenavar, Associate Professor at Post Graduate Government College, Chandigarh"
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Prashant Kumar Misra",
+        "Shree Chandrashekhar",
+        "Mukul Rohatgi",
+        "Punditrao Dharenavar"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Madirapan"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi May War Rest in Peace",
+      "Salman Khan Madirapan song",
+      "Supreme Court Maatrubhumi plea",
+      "Punditrao Dharenavar PIL"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiwwday1feature-89261796627937.jpg",
+        "caption": "Supreme Court Declines Plea Over Madirapan Song From Salman Khan Film",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 13:07:44 +0530"
+  },
+  "1ez7xpa": {
+    "id": "1ez7xpa",
+    "type": "news",
+    "headline": "New Spider-Man: Beyond the Spider-Verse Trailer Teases Miles Morales and Prowler Team-Up",
+    "dek": "The latest footage for the upcoming animated trilogy closer offers a first look at an emotional narrative involving Miles Morales, the Prowler, and the fate of his father.",
+    "body": [
+      {
+        "h": "The Long-Awaited Trailer Drop",
+        "p": [
+          "Fans have eagerly awaited any official footage from the final installment of the animated trilogy, and the first trailer has finally arrived. The preview provides a stunning glimpse into the concluding chapter of the narrative.",
+          "Viewers are treated to a direct follow-up from the cliffhanger ending of the previous film, setting the stage for high stakes and emotional storytelling."
+        ]
+      },
+      {
+        "h": "Recapping the Multiversal Conflict",
+        "p": [
+          "For those needing a quick refresh of the storyline, the previous movie followed Miles Morales attempting to protect established canon events alongside the Spider-Society. However, everything changed when he learned that his father is fated to die at the hands of a dangerous new antagonist named Spot.",
+          "In a desperate bid to save his parent, Miles broke away and accidentally landed on an alternate Earth where an alternate version of himself masquerades as the Prowler."
+        ]
+      },
+      {
+        "h": "A Multiversal Alliance Takes Shape",
+        "p": [
+          "To help navigate his perilous multiversal predicament, Spider-Gwen steps in once again. She gathers a familiar assembly of friendly neighborhood variant heroes from the previous chapters to assist.",
+          "The newly released teaser hints at a compelling collaboration between the two distinct versions of Miles Morales, offering an emotional preview of how their dynamic will unfold."
+        ]
+      },
+      {
+        "h": "Production Updates and Fan Antics",
+        "p": [
+          "The journey to bring this final film to audiences has been extensive. Fans have spent a long time exercising patience while producers Phil Lord and Chris Miller worked behind the scenes.",
+          "Audiences even went to great lengths earlier in the year to dodge a premature trailer leak. By July, the production team confirmed that they were deeply immersed in creating the movie."
+        ]
+      },
+      {
+        "h": "Composer Reactions to Early Cuts",
+        "p": [
+          "Music plays a vital role in setting the tone, and composer Daniel Pemberton shared some insights regarding an early cut of the threequel. Speaking at a Deadline Screen and Sound event, he revealed his strong emotional response.",
+          "Pemberton noted that an early animatic version of the film moved him to tears multiple times, expressing confidence that audiences are in for a remarkable experience."
+        ]
+      },
+      {
+        "h": "Cast and Release Details",
+        "p": [
+          "The upcoming feature boasts a talented principal voice cast featuring Shameik Moore, Hailee Steinfeld, and Brian Tyree Henry reprising their respective roles.",
+          "Mark your calendars, because the picture is officially scheduled to swing into movie theaters on June 18, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly released trailer for Spider-Man: Beyond the Spider-Verse showcases an emotional team-up between Miles Morales and the alternate Prowler version of himself. Producers Phil Lord and Chris Miller have been deep in production, with composer Daniel Pemberton noting that early cuts of the film brought him to tears, leading up to its scheduled theatrical release on June 18, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: Beyond the Spider-Verse is scheduled to release on June 18, 2027.",
+      "Producers Phil Lord and Chris Miller shared that they were deep into production as of July.",
+      "Daniel Pemberton is the composer for the movie.",
+      "The cast includes Shameik Moore, Hailee Steinfeld, and Brian Tyree Henry."
+    ],
+    "entities": {
+      "people": [
+        "Miles Morales",
+        "Spider-Gwen",
+        "Phil Lord",
+        "Chris Miller",
+        "Daniel Pemberton",
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Brian Tyree Henry",
+        "Spot"
+      ],
+      "titles": [
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Beyond the Spider-Verse trailer",
+      "Miles Morales Prowler team up",
+      "Beyond the Spider-Verse release date",
+      "Phil Lord Chris Miller Spider-Man",
+      "Shameik Moore Hailee Steinfeld"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ZYjBqohyBbHQsvpsjhRDne-1920-80.jpg",
+        "caption": "New Spider-Man: Beyond the Spider-Verse Trailer Teases Miles Morales and Prowler Team-Up",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 08:50:32 +0000"
+  },
+  "hkc5qm": {
+    "id": "hkc5qm",
+    "type": "news",
+    "headline": "Anupam Kher's Shri Ram Janmabhoomi Announces Theatrical Release for January 2027",
+    "dek": "Zee Studios has scheduled the release of Shri Ram Janmabhoomi for January 22, 2027, detailing a narrative encompassing nearly five centuries of historical struggles and devotion.",
+    "body": [
+      {
+        "h": "Release Date and Production Details",
+        "p": [
+          "The upcoming film Shri Ram Janmabhoomi has officially locked its theatrical arrival for January 22, 2027. Backed by Zee Studios, the project brings to the big screen the profound faith and historical devotion centered around Ram Lalla and the sacred site in Ayodhya.",
+          "Helmed by director Kamakhya Narayan Singh, the production features an ensemble cast that includes prominent names like Ritwik Bhowmik, Sharad Kelkar, and Amruta Khanvilkar alongside veteran actor Anupam Kher."
+        ]
+      },
+      {
+        "h": "The Poster Reveal and Historical Significance",
+        "p": [
+          "The makers shared an official poster on social media to announce the release date, highlighting the extensive historical span of the subject matter. The promotional material describes a narrative covering 496 years of struggle, 76 battles, numerous sacrifices, and one of the longest legal battles in modern history.",
+          "The project is framed as a historic saga celebrating the resilience, faith, and unwavering resolve of the Hindu community, purposely timed to coincide with the Shri Ram Mandir Pran Pratishtha Diwas anniversary."
+        ]
+      },
+      {
+        "h": "Anupam Kher's Perspective on His Role",
+        "p": [
+          "Veteran actor Anupam Kher portrays the prominent figure Ashok Singhal in the feature. Reflecting on his involvement, the actor noted that the narrative left a deep emotional imprint on him throughout production.",
+          "He shared that working on the feature allowed him to connect directly with an emotion shared by millions globally, noting that his portrayal of Ashok Singhal encapsulated feelings deeply embedded within the Indian consciousness."
+        ]
+      },
+      {
+        "h": "Director's Tribute to Karsevaks",
+        "p": [
+          "Director Kamakhya Narayan Singh characterized the cinematic venture as a direct tribute to the selfless Karsevaks who participated in the historic Ram Janmabhoomi movement. He emphasized that their commitment and courage remain permanently etched in the cultural records of Bharat.",
+          "The filmmaker dedicated the entirety of the project to the indomitable spirit of the broader Hindu Samaj, aiming to honor the personal costs borne by individuals during the multi-century movement."
+        ]
+      },
+      {
+        "h": "Anupam Kher's Recent Filmography",
+        "p": [
+          "The announcement of Shri Ram Janmabhoomi follows a busy professional period for Anupam Kher, who recently lent his voice to the character of Jatayu in Nitesh Tiwari's Ramayana: Part 1, which opened in cinemas in November 2026.",
+          "Additionally, the actor appeared in Sooraj Barjatya's cinematic release Yeh Prem Mol Liya, which also debuted in theaters during late November 2026, meaning multiple projects featuring the actor continue to run concurrently."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Zee Studios has announced that Shri Ram Janmabhoomi will release in theaters on January 22, 2027, under the direction of Kamakhya Narayan Singh. The feature stars Anupam Kher as Ashok Singhal alongside a supporting cast, aiming to portray centuries of history and devotion tied to Ayodhya."
+        ]
+      }
+    ],
+    "facts": [
+      "Shri Ram Janmabhoomi releases in theatres on January 22, 2027",
+      "The film is directed by Kamakhya Narayan Singh",
+      "Anupam Kher plays the role of Ashok Singhal",
+      "The cast includes Ritwik Bhowmik, Sharad Kelkar, and Amruta Khanvilkar",
+      "The film is backed by Zee Studios"
+    ],
+    "entities": {
+      "people": [
+        "Anupam Kher",
+        "Kamakhya Narayan Singh",
+        "Ritwik Bhowmik",
+        "Sharad Kelkar",
+        "Amruta Khanvilkar",
+        "Ashok Singhal",
+        "Nitesh Tiwari",
+        "Sooraj Barjatya",
+        "Monica Yadav"
+      ],
+      "titles": [
+        "Shri Ram Janmabhoomi",
+        "Ramayana : Part 1",
+        "Yeh Prem Mol Liya"
+      ]
+    },
+    "keywords": [
+      "Shri Ram Janmabhoomi film",
+      "Anupam Kher Shri Ram Janmabhoomi",
+      "Kamakhya Narayan Singh director",
+      "Shri Ram Janmabhoomi release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Anipam_Kher_1796632231048_aFwa_1796632234978_5K3t_b14f22c1-e0e4-4a35-bb5d-cdc1babd4cdb_HP2d.jpg",
+        "caption": "Anupam Kher's Shri Ram Janmabhoomi Announces Theatrical Release for January 2027",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:07:17 +0530"
+  },
+  "mh2hf3": {
+    "id": "mh2hf3",
+    "type": "news",
+    "headline": "Spider-Man: Brand New Day Re-Release Nears $1 Billion North American Milestone",
+    "dek": "Tom Holland's blockbuster film returns to theaters, securing a solid opening weekend and closing in on a major domestic box-office record.",
+    "body": [
+      {
+        "h": "The Re-Release Strategy",
+        "p": [
+          "Ahead of the upcoming Marvel movie release titled Avengers: Doomsday, the studio decided to bring back their highly successful 2026 feature, Spider-Man: Brand New Day. The Tom Holland-led picture previously enjoyed massive global success and established itself as the leading title at the North American box office. By returning to theaters, the production aims to clear a lucrative domestic milestone that it narrowly missed during its initial theatrical run.",
+          "Directed by Destin Daniel Cretton, the feature stands as the biggest release of both the calendar year and the entire post-COVID era. Within North America, it holds the title of the all-time highest-grossing movie domestically, while also cementing its place as the largest solo superhero film globally and locally. Furthermore, it ranks as the third-highest-grossing movie worldwide, following a phenomenal theatrical run."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The feature returned to the big screen on December 4, immediately landing at #4 at the domestic box office and bringing in $1.8 million on its first day. Over the weekend, the project shifted to #5 on Saturday and Sunday, successfully accumulating an opening weekend total of $5 million for its re-release. This figure represents an impressive turnout for a theatrical return, especially considering the picture played in over 2,000 theaters across the region."
+        ]
+      },
+      {
+        "h": "Comparison With Past Re-Releases",
+        "p": [
+          "The weekend earnings for the Tom Holland vehicle mirror the performance of Spider-Man: No Way Home during its own re-release back in 2022, which played across 3,935 theaters in North America. Meanwhile, Avengers: Endgame pulled in a much larger $26.1 million during its own re-release opening weekend earlier in the year. In direct comparison, the current re-opening haul amounts to roughly 19.16% of the numbers generated by Endgame's return."
+        ]
+      },
+      {
+        "h": "Tracking The $1 Billion Goal",
+        "p": [
+          "During its original cinematic run, the feature fell just short of crossing the coveted $1 billion mark at the domestic box office. Thanks to the ongoing re-release push, the cumulative domestic total has now climbed to $964.08 million. Industry observers note that the title is expected to maintain a steady run until upcoming heavyweights like Dune 3 and Avengers: Doomsday arrive on December 18, leaving a remaining gap of $36 million to reach the ten-digit target."
+        ]
+      },
+      {
+        "h": "Plot And Cast Details",
+        "p": [
+          "The narrative centers on a forgotten Peter Parker, portrayed by Tom Holland alongside co-star Zendaya. The story follows the hero as he navigates a solitary life as a full-time Spider-Man, until mounting pressure triggers a dangerous transformation and introduces a powerful new enemy into his path. The film officially returned to cinema screens on December 4."
+        ]
+      },
+      {
+        "h": "Current Box Office Summary",
+        "p": [
+          "According to overall tallies, the domestic collection sits at $964.08 million, while international markets have added $1.56 billion. Combined, the global lifetime earnings for the project have reached an impressive $2.53 billion."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Spider-Man: Brand New Day has returned to North American theaters for a special re-release push, pulling in $5 million over its opening weekend and lifting its domestic total to $964.08 million. Directed by Destin Daniel Cretton and starring Tom Holland, the film continues its historic theatrical journey as it inches closer toward the elusive $1 billion domestic milestone ahead of upcoming December blockbusters."
+        ]
+      }
+    ],
+    "facts": [
+      "Spider-Man: Brand New Day was re-released on December 4, 2026.",
+      "The re-release earned $1.8 million on its first day.",
+      "The re-release opening weekend total came to $5 million.",
+      "The film played in over 2,000 theaters during the re-release.",
+      "Avengers: Endgame's re-release earned $26.1 million in its opening weekend.",
+      "Brand New Day's re-release earned 19.16% of Endgame's re-release total.",
+      "The domestic total for Spider-Man: Brand New Day stands at $964.08 million.",
+      "International collection stands at $1.56 billion.",
+      "Worldwide collection stands at $2.53 billion.",
+      "Dune 3 and Avengers: Doomsday are scheduled for release on December 18."
+    ],
+    "entities": {
+      "people": [
+        "Tom Holland",
+        "Destin Daniel Cretton",
+        "Zendaya",
+        "Peter Parker"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Spider-Man: No Way Home",
+        "Avengers: Endgame",
+        "Dune 3"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Brand New Day box office",
+      "Tom Holland Spider-Man Brand New Day",
+      "Spider-Man Brand New Day re-release",
+      "Spider-Man Brand New Day North America"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/spider-man-brand-new-day-box-office-re-release-adds-5-million-inches-closer-to-1-billion-domestic-01.jpg",
+        "caption": "Spider-Man: Brand New Day Re-Release Nears $1 Billion North American Milestone",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 07:32:57 +0000"
   }
 };
