@@ -361448,5 +361448,402 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 07:58:22 +0000"
+  },
+  "11f3t4t": {
+    "id": "11f3t4t",
+    "type": "news",
+    "headline": "Ahan Shetty and Medha Rana Starrer Sanki Unveils First Look and Motion Poster",
+    "dek": "The makers of the upcoming action drama Sanki have released its gripping first look and motion poster, showcasing Ahan Shetty and Medha Rana in a gritty tale of romance and explosive fight sequences.",
+    "body": [
+      {
+        "h": "The Unveiling of Sanki",
+        "p": [
+          "The entertainment industry has received its first official glimpse into the upcoming action drama Sanki, starring Ahan Shetty in the lead role alongside co-star Medha Rana. Industry reports recently confirmed that Medha Rana has been cast opposite Shetty, generating considerable curiosity among fans.",
+          "The freshly launched visual assets provide an exciting sneak peek into a project that combines high-stakes emotional drama with gritty, hard-hitting action set pieces, marking a significant new chapter for the lead actors."
+        ]
+      },
+      {
+        "h": "Visuals and Motion Poster Details",
+        "p": [
+          "The newly released motion poster offers a raw and intensely kinetic atmosphere, driven by high-octane confrontation. A bruised and bloodied lead protagonist, wearing a torn vest, takes a defiant stand against an aggressive mob.",
+          "Meanwhile, the female lead clings tightly to him for protection, emphasizing the deep vulnerability beneath the surface. Powerful dialogue and striking imagery highlight a potent blend of unbridled rage, fierce aggression, and emotional vulnerability."
+        ]
+      },
+      {
+        "h": "Production and Filming Locations",
+        "p": [
+          "Principal photography for the film officially commenced in Bhopal last month. The historic capital of Madhya Pradesh serves as the primary backdrop for the production.",
+          "The shooting schedule encompasses all major action sequences and musical numbers. The extensive Bhopal leg of filming is scheduled to conclude towards the end of December."
+        ]
+      },
+      {
+        "h": "Crew and Narrative Core",
+        "p": [
+          "Sanki is directed by filmmaker Tinu Suresh Desai and features a script penned by writer Gyanendra Vasudev. At its heart, the movie functions as a passionate love story interwoven with heavy emotional stakes and explosive combat choreography.",
+          "This project marks the first time Ahan Shetty and Medha Rana are being paired opposite each other as a romantic couple, though both actors previously featured in Border 2."
+        ]
+      },
+      {
+        "h": "Schedule Wrap and Supporting Cast",
+        "p": [
+          "Following the completion of the Madhya Pradesh schedule, the production team will transition to Mumbai for a brief final filming stint in January 2027, which will successfully wrap up the entire shoot.",
+          "Beyond the leading duo, the film boasts a robust and talented ensemble cast featuring established performers such as Tigmanshu Dhulia, Dinesh Lal Yadav, Pawan Malhotra, Rajesh Sharma, and Jatin Goswami."
+        ]
+      },
+      {
+        "h": "Makers and Release Window",
+        "p": [
+          "The action entertainer is being jointly backed by production houses We The People, Roaring River Productions, and Pals Peers Entertainment.",
+          "Audiences can expect to see the film in theaters during the summer of 2027, when it officially arrives on the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The makers of the upcoming action drama Sanki have released the official first look and motion poster, highlighting Ahan Shetty and Medha Rana in a gritty narrative directed by Tinu Suresh Desai. Principal photography is currently underway in Bhopal and is slated to wrap up in Mumbai ahead of a summer 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Ahan Shetty stars in Sanki",
+      "Medha Rana is the female lead in Sanki",
+      "Tinu Suresh Desai is the director of Sanki",
+      "Gyanendra Vasudev is the writer of Sanki",
+      "Filming for Sanki started in Bhopal last month",
+      "The Bhopal schedule ends in end-December",
+      "A short Mumbai schedule will take place in January 2027",
+      "Sanki is scheduled for release in the summer of 2027",
+      "Production companies involved are We The People, Roaring River Productions, and Pals Peers Entertainment",
+      "Both Ahan Shetty and Medha Rana were seen in Border 2"
+    ],
+    "entities": {
+      "people": [
+        "Ahan Shetty",
+        "Medha Rana",
+        "Tinu Suresh Desai",
+        "Gyanendra Vasudev",
+        "Tigmanshu Dhulia",
+        "Dinesh Lal Yadav",
+        "Pawan Malhotra",
+        "Rajesh Sharma",
+        "Jatin Goswami"
+      ],
+      "titles": [
+        "Sanki",
+        "Border 2"
+      ]
+    },
+    "keywords": [
+      "Sanki film",
+      "Ahan Shetty Sanki",
+      "Medha Rana Sanki",
+      "Tinu Suresh Desai Sanki"
+    ],
+    "images": [
+      {
+        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/Sanki-2.jpg",
+        "caption": "Ahan Shetty and Medha Rana Starrer Sanki Unveils First Look and Motion Poster",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 14:35:36 +0200"
+  },
+  "1i9as9j": {
+    "id": "1i9as9j",
+    "type": "news",
+    "headline": "Ram Pothineni Unveils Fierce Lone Wolf Avatar in Eka Vrika First Glimpse",
+    "dek": "Ram Pothineni has released the first look of his directorial debut Eka Vrika, featuring a dark neo-noir aesthetic and a star-studded cast including Riteish Deshmukh and Jackie Shroff.",
+    "body": [
+      {
+        "h": "The Grand Unveiling",
+        "p": [
+          "The entertainment industry has been abuzz following the official launch of the first promotional teaser for the upcoming project Eka Vrika. The preview introduces viewers to a striking aesthetic and establishes a brooding tone that immediately signals a departure from conventional mainstream cinema.",
+          "At the center of this initial rollout is a dramatic first look that showcases a distinctive visual style, heightening anticipation among moviegoers who track major south Indian cinema announcements."
+        ]
+      },
+      {
+        "h": "Ram Pothineni's Multidimensional Role",
+        "p": [
+          "In a major career pivot, popular actor Ram Pothineni is taking on unprecedented creative responsibilities for this project. Alongside playing the lead role, he is stepping behind the camera to make his official directorial debut while also contributing as a writer.",
+          "The teaser captures him in a raw, unvarnished appearance that embodies the persona of an independent and relentless individual, perfectly aligning with the project's subtitle emphasizing a solitary predator theme."
+        ]
+      },
+      {
+        "h": "Star-Studded Supporting Cast",
+        "p": [
+          "The newly released promotional footage also highlights prominent supporting actors who bring additional gravitas to the narrative. Riteish Deshmukh makes a striking appearance early in the sequence, establishing an intense atmosphere right from the start.",
+          "Veteran actor Jackie Shroff follows with an equally impactful presence, further solidifying an ensemble cast that bridges different segments of the broader Indian film industry."
+        ]
+      },
+      {
+        "h": "A Dark Cinematic World",
+        "p": [
+          "Early indicators from the preview point toward a psychological action thriller driven by complex characters and atmospheric tension. The narrative appears to unfold within a dark neo-noir setting defined by mystery and conflict.",
+          "Complementing the visuals is a brooding background score that amplifies the sense of isolation and unpredictability associated with the protagonist's journey through this shadowy realm."
+        ]
+      },
+      {
+        "h": "Release Window and Expectations",
+        "p": [
+          "Followers of the lead star and industry analysts have noted that the feature is scheduled to hit theaters during the summer of 2027. This timeline allows ample preparation for what is expected to be a technically ambitious production.",
+          "With multiple high-profile talents attached and a unique genre blend, the project is shaping up to be one of the most closely watched releases of its theatrical window."
+        ]
+      },
+      {
+        "h": "Significance and Legacy",
+        "p": [
+          "Transitioning from a mainstream leading man to a multi-hyphenate creator marks a pivotal juncture in Ram Pothineni's artistic career. By steering the creative direction himself, he aims to stamp his distinct vision onto a psychological action narrative.",
+          "The inclusion of respected names like Riteish Deshmukh and Jackie Shroff further elevates the production's profile, promising a cross-cultural cinematic experience when it finally premieres."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Ram Pothineni has released the first glimpse of his directorial debut Eka Vrika, subtitled The Story of a Lone Wolf, which features co-stars Riteish Deshmukh and Jackie Shroff.",
+          "The psychological action thriller showcases a dark neo-noir aesthetic and is officially scheduled for a theatrical release in the summer of 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ram Pothineni unveiled the first glimpse of Eka Vrika on December 7, 2026",
+      "The film is subtitled The Story of a Lone Wolf",
+      "The project marks Ram Pothineni's directorial debut and includes writing duties",
+      "Riteish Deshmukh and Jackie Shroff co-star in the film",
+      "The film is scheduled for a Summer 2027 release"
+    ],
+    "entities": {
+      "people": [
+        "Ram Pothineni",
+        "Riteish Deshmukh",
+        "Jackie Shroff",
+        "Yashika Goel"
+      ],
+      "titles": [
+        "Eka Vrika",
+        "Eka Vrika – The Story of a Lone Wolf",
+        "Alias Rukmini",
+        "Vrushakarma"
+      ]
+    },
+    "keywords": [
+      "Eka Vrika",
+      "Ram Pothineni",
+      "Riteish Deshmukh",
+      "Jackie Shroff",
+      "Eka Vrika first glimpse"
+    ],
+    "images": [],
+    "published": "Mon, 07 Dec 2026 08:35:00 +0000"
+  },
+  "8esahw": {
+    "id": "8esahw",
+    "type": "news",
+    "headline": "Top 5 Paramount+ Series To Binge-Watch This Week: December 7–11, 2026",
+    "dek": "Discover the best new television offerings on Paramount+ for the week of December 7 to December 11, 2026, featuring major crime dramas, military docuseries, and psychological thrillers.",
+    "body": [
+      {
+        "h": "Introduction to the Weekly Lineup",
+        "p": [
+          "Paramount+ is wrapping up its Fall 2026 streaming calendar with a robust selection of high-profile releases. Building on the momentum of successful titles like Cupertino, Avatar: Seven Havens, and MobLand season 2, the platform offers an exciting slate of viewing options.",
+          "From military docuseries to gripping true-crime adaptations and returning prestige dramas, subscribers have plenty of compelling content to explore throughout the week."
+        ]
+      },
+      {
+        "h": "The Elite: Army Rangers Military Docuseries",
+        "p": [
+          "Kicking off the weekly arrivals on Tuesday, December 8, The Elite: Army Rangers is a brand new four-part military docuseries. Narrated by three-time Emmy winner Sterling K. Brown, the production documents real-life U.S. Army soldiers over a grueling 62-day period.",
+          "Participants undergo extreme physical and mental stress during Ranger School, pushing through the Darby, Mountain, and Swamp phases in hopes of earning their coveted qualification badge and Ranger Tab."
+        ]
+      },
+      {
+        "h": "Who The Hell Is Hamish? Crime Series Adaptation",
+        "p": [
+          "Premiering on Thursday, December 10, Who the Hell is Hamish? is a six-part crime series adapted from the popular Australian true-crime podcast of the same name. Dominic Cooper stars as serial con man Hamish McLaren.",
+          "The plot follows Hamish returning to Australia after fleeing fraud schemes in Canada. He targets Bec, a divorced single mother with access to a family trust, before inconsistencies in his life story spark an intense criminal investigation."
+        ]
+      },
+      {
+        "h": "Yellowjackets Season 4 Progresses",
+        "p": [
+          "Yellowjackets continues its fourth and final season rollout on Friday, December 11, following the release of its third episode last week. The acclaimed psychological thriller maintains an impressive 91 percent Rotten Tomatoes score.",
+          "The ensemble cast features Melanie Lynskey, Elijah Wood, Sophie Thatcher, and Christina Ricci, tracing the harrowing timeline of plane crash survivors as the series builds toward its January 22, 2027 finale."
+        ]
+      },
+      {
+        "h": "Dexter: Resurrection Continues Season 2",
+        "p": [
+          "Dexter: Resurrection drops its seventh of ten season 2 episodes on Friday, December 11, leading up to a season finale on January 1, 2027. Michael C. Hall reprises his iconic role as the vigilante serial killer.",
+          "Set in New York City, the sequel series features an ensemble including Uma Thurman, Brian Cox, Krysten Ritter, and Dan Stevens, with the protagonist tracking down a notorious figure known as The New York Ripper."
+        ]
+      },
+      {
+        "h": "Tulsa King Nears Season 4 Finale",
+        "p": [
+          "Tulsa King releases the penultimate episode of its fourth season on Friday, December 11, heading toward its season 4 finale and the upcoming Frisco King spinoff starring Samuel L. Jackson.",
+          "Sylvester Stallone stars as former mafia capo Dwight Manfredi. Coming off an IMDb score of 8.0 for last week's episode, the series stands as the most-watched Paramount+ show globally with a fifth season already in development."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paramount+ highlights five major television titles for the week of December 7 through December 11, 2026, ranging from military and true-crime docuseries to returning prestige dramas. Standouts include Sylvester Stallone's Tulsa King, Michael C. Hall's Dexter: Resurrection, Yellowjackets, Who the Hell is Hamish?, and The Elite: Army Rangers."
+        ]
+      }
+    ],
+    "facts": [
+      "December 7–11, 2026",
+      "The Elite: Army Rangers premieres on Tuesday, December 8",
+      "Sterling K. Brown narrated The Elite: Army Rangers",
+      "Who the Hell is Hamish? premieres on Thursday, December 10",
+      "Dominic Cooper stars in Who the Hell is Hamish?",
+      "Yellowjackets has a 91% Rotten Tomatoes score across four seasons",
+      "Yellowjackets series finale lands on January 22, 2027",
+      "Dexter: Resurrection season 2 finale is on January 1, 2027",
+      "Tulsa King season 4 episode earned an 8.0 IMDb score"
+    ],
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "Sylvester Stallone",
+        "Sterling K. Brown",
+        "Dominic Cooper",
+        "Melanie Lynskey",
+        "Elijah Wood",
+        "Sophie Thatcher",
+        "Christina Ricci",
+        "Michael C. Hall",
+        "Uma Thurman",
+        "Brian Cox",
+        "Krysten Ritter",
+        "Dan Stevens",
+        "Samuel L. Jackson",
+        "Taylor Sheridan",
+        "Danny McBride"
+      ],
+      "titles": [
+        "Cupertino",
+        "Avatar: Seven Havens",
+        "MobLand",
+        "The Murder of JonBenét Ramsey",
+        "The Devil's Hour",
+        "The Elite: Army Rangers",
+        "Who the Hell is Hamish?",
+        "Yellowjackets",
+        "Dexter: Resurrection",
+        "Tulsa King",
+        "Frisco King"
+      ]
+    },
+    "keywords": [
+      "Tulsa King",
+      "Yellowjackets",
+      "Dexter Resurrection",
+      "Who the Hell is Hamish",
+      "The Elite Army Rangers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-6.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Top 5 Paramount+ Series To Binge-Watch This Week: December 7–11, 2026",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 09:00:19 GMT"
+  },
+  "k7byqu": {
+    "id": "k7byqu",
+    "type": "news",
+    "headline": "Chip and Joanna Gaines Enforce Strict Social Media Ban for Their Five Children Until College Age",
+    "dek": "The Magnolia Network stars opened up about their household rules, explaining why they keep their kids offline and value offline experiences over digital immersion.",
+    "body": [
+      {
+        "h": "Strict Digital Boundaries at Home",
+        "p": [
+          "Renowned television personalities Chip and Joanna Gaines have maintained a resolute stance regarding digital platforms inside their household. The famous couple strictly prohibits their five children from accessing social media networks until the summer preceding their college years, typically around the age of eighteen.",
+          "During a discussion on Daniel Lubetzky’s podcast titled 'Build or Break', the duo elaborated on the reasoning behind these heavy restrictions. They expressed deep concern that constant online exposure poses severe psychological risks to youngsters and adults alike in modern society."
+        ]
+      },
+      {
+        "h": "Concerns Over Societal Impact",
+        "p": [
+          "Elaborating on his viewpoint during the podcast appearance, fifty-two-year-old Chip pushed back against the notion that families must simply surrender to ubiquitous digital platforms. He offered a stark warning regarding the trajectory of internet culture and its influence on humanity.",
+          "The reality star stated that he believes excessive digital connectivity threatens the very foundation of society. He emphasized that the constant stream of curated information makes it increasingly difficult for individuals to discern what is truly authentic in daily life."
+        ]
+      },
+      {
+        "h": "The Value of Genuine Depth",
+        "p": [
+          "Joanna Gaines echoed her husband's sentiments by emphasizing the importance of patience, hard work, and genuine life experiences. She pointed to the years of labor that preceded their massive breakthrough on their hit HGTV program 'Fixer Upper'.",
+          "Reflecting on the timeline of their professional journey, she noted that nobody witnessed the decade of foundational work between 2003 and 2015 that paved the way for their subsequent success. She lamented that contemporary culture often encourages a shortcut to achievement without requiring the same level of personal depth."
+        ]
+      },
+      {
+        "h": "Building a Business Before Television",
+        "p": [
+          "Before the premiere of 'Fixer Upper' on HGTV in 2013, the couple spent a full decade establishing their careers in Waco, Texas. They focused on flipping residential properties near Baylor University and managing Joanna's first retail storefront, the Little Shop on Bosque.",
+          "Navigating those early entrepreneurial years required resilience, particularly while weathering the challenging economic landscape of the 2008 housing crash. Those formative experiences heavily shaped their perspective on patience and deliberate growth."
+        ]
+      },
+      {
+        "h": "Navigating Peer Pressure and Family Rules",
+        "p": [
+          "While discussing the realities of enforcing these limits, the parents acknowledged that the policy is not always easy for their children to accept. They noted that teenagers naturally desire access to popular platforms at much younger ages, such as twelve, thirteen, or fourteen.",
+          "Joanna mentioned that although their kids sometimes feel isolated because their friends have unrestricted access, they ultimately understand the protective intent behind the household rules. The family encourages alternative activities to fill their time constructively."
+        ]
+      },
+      {
+        "h": "Managing Screen Time and Inventive Play",
+        "p": [
+          "The household restrictions extend beyond social media to encompass broader electronic device usage. Historically, the family chose not to keep a conventional television inside their home to minimize passive screen consumption.",
+          "Furthermore, Joanna previously revealed that personal tablets are not distributed to individual children. Instead, the siblings share a single family iPad, which is permitted only in moderation, contingent upon the completion of daily academic homework and household chores."
+        ]
+      },
+      {
+        "h": "Encouraging Creativity Beyond Screens",
+        "p": [
+          "Limiting digital entertainment has yielded positive behavioral outcomes within the household, according to the reality stars. Joanna observed that restricting tablet games frequently inspires the children to invent their own pastimes and creative projects.",
+          "Witnessing her children build and invent things independently reinforced her belief that reducing digital distractions fosters genuine creativity and resourcefulness during their formative years."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chip and Joanna Gaines enforce a strict household rule keeping their children off social media until they reach eighteen. The couple believes constant digital exposure damages individuals and society, preferring to foster offline creativity, hard work, and authentic experiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Chip Gaines is 52 years old.",
+      "Joanna Gaines is 48 years old.",
+      "The couple has five children named Drake, Ella Rose, Duke, Emmie Kay, and Crew.",
+      "Drake is 21 years old, Ella Rose is 20, Duke is 18, Emmie Kay is 16, and Crew is 8.",
+      "Fixer Upper launched on HGTV in 2013.",
+      "The pair appeared on Daniel Lubetzky's Build or Break podcast."
+    ],
+    "entities": {
+      "people": [
+        "Chip Gaines",
+        "Joanna Gaines",
+        "Daniel Lubetzky"
+      ],
+      "titles": [
+        "Fixer Upper",
+        "Build or Break"
+      ]
+    },
+    "keywords": [
+      "Chip and Joanna Gaines",
+      "Fixer Upper",
+      "social media ban kids",
+      "Magnolia Network"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151294495.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Chip and Joanna Gaines Enforce Strict Social Media Ban for Their Five Children Until College Age",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 04:41:50 -0500"
   }
 };
