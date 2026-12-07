@@ -37,6 +37,155 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 14:35:36 +0200"
   },
+  "7quvky": {
+    "id": "7quvky",
+    "type": "news",
+    "headline": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+    "dek": "Actor Imran Khan has tendered an official apology to the Bombay High Court regarding the Leave India notice issued after his participation in an October protest in Mumbai.",
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Bombay High Court",
+      "Leave India notice Imran Khan",
+      "Imran Khan apology court hearing",
+      "Cockroach Janta Party protest Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136526592,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T16:35:31+05:30"
+  },
+  "16a73v1": {
+    "id": "16a73v1",
+    "type": "news",
+    "headline": "The Boys Prequel Series Vought Rising Sets Official Release Date and Drops First Trailer",
+    "dek": "Prime Video has announced the premiere date for the 1950s-set spin-off Vought Rising, featuring returning stars Jensen Ackles and Aya Cash.",
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Mason Dye",
+        "Will Hochman",
+        "Elizabeth Posey",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Paul Grellong",
+        "Eric Kripke"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles",
+      "Aya Cash",
+      "The Boys prequel",
+      "Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Screenshot-2026-12-07-at-10.22.10-576691f-e1796638960128.png?resize=1200%2C630",
+        "caption": "The Boys Prequel Series Vought Rising Sets Official Release Date and Drops First Trailer",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 10:54:39 GMT"
+  },
+  "1bg2vbk": {
+    "id": "1bg2vbk",
+    "type": "news",
+    "headline": "The Lord of the Rings Franchise Set for Theatrical Comeback in 2027 With The Hunt for Gollum",
+    "dek": "Over ten years after the last brand-new live-action film in the franchise, Middle-earth returns to the big screen with a new feature centered on Aragorn's pursuit of the creature.",
+    "entities": {
+      "people": [
+        "Aragorn",
+        "Sauron"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "The Lord of the Rings: The Rings of Power",
+        "Avengers: Secret Wars",
+        "The Hobbit",
+        "The Fellowship of the Ring"
+      ]
+    },
+    "keywords": [
+      "The Lord of the Rings The Hunt for Gollum",
+      "The Rings of Power Season 4",
+      "Aragorn One Ring movie",
+      "Lord of the Rings 2027 release"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/copy-of-collider-template.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Lord of the Rings Franchise Set for Theatrical Comeback in 2027 With The Hunt for Gollum",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 10:31:12 GMT"
+  },
+  "ixppbm": {
+    "id": "ixppbm",
+    "type": "news",
+    "headline": "Jeetu Kamal Announces Exit From Entertainment Industry Following Bigg Boss Bangla Controversy",
+    "dek": "Bengali actor Jeetu Kamal stated he is walking away from the industry after exiting Bigg Boss Bangla 3 just a week before the grand finale, following a dispute over refusing to call host Sourav Ganguly ‘dada’ and subsequent criticism.",
+    "entities": {
+      "people": [
+        "Jeetu Kamal",
+        "Sourav Ganguly",
+        "Srijla Guha",
+        "Rajveer Dey",
+        "Durnibar Saha",
+        "Satyajit Ray"
+      ],
+      "titles": [
+        "Bigg Boss Bangla",
+        "Bigg Boss Bangla 3",
+        "Raage Anuraage",
+        "Milon Tithi",
+        "Rangiye Diye Jao",
+        "Ardhangini",
+        "Mahapeeth Tarapith",
+        "Chirodini Tumi Je Amar",
+        "Aparajito",
+        "Adventures of Jojo",
+        "Bidrohini",
+        "Manush: Child of Destiny",
+        "Padatik",
+        "Babu Shona"
+      ]
+    },
+    "keywords": [
+      "Jeetu Kamal",
+      "Bigg Boss Bangla",
+      "Sourav Ganguly",
+      "Srijla Guha",
+      "Rajveer Dey"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/jeetu_kamal_1796636366126_c6XG_1796636366323_IwhD_8d51b288-5a8f-45b5-a82c-88b8aed3869d_XoFd.jpg",
+        "caption": "Jeetu Kamal Announces Exit From Entertainment Industry Following Bigg Boss Bangla Controversy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:01:07 +0530"
+  },
   "k7byqu": {
     "id": "k7byqu",
     "type": "news",
@@ -4738,186 +4887,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sun, 06 Dec 2026 11:57:01 +0530"
-  },
-  "bt50br": {
-    "id": "bt50br",
-    "type": "news",
-    "headline": "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
-    "dek": "Discover the acclaimed limited series on Prime Video starring Erin Doherty that blends psychological suspense, social media obsession, and dangerous identity deception.",
-    "entities": {
-      "people": [
-        "Erin Doherty",
-        "Billy Howle",
-        "Jack Farthing",
-        "Poppy Gilbert",
-        "Pippa Bennett-Warner",
-        "Greg MacArthur"
-      ],
-      "titles": [
-        "Chloe",
-        "Adolescence",
-        "Ripley",
-        "Inventing Anna",
-        "Dirty John"
-      ]
-    },
-    "keywords": [
-      "Chloe Prime Video series",
-      "Erin Doherty Chloe thriller",
-      "Chloe 2022 psychological drama",
-      "Billy Howle Chloe show"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/erin-doherty-as-becky-green-in-chloe.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Prime Video's Six-Part Psychological Thriller Chloe Offers The Ultimate Weekend Binge",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 06:16:18 GMT"
-  },
-  "1cfbuvv": {
-    "id": "1cfbuvv",
-    "type": "news",
-    "headline": "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
-    "dek": "Ranbir Kapoor's epic mythological feature Ramayana continues its strong theatrical run into its fifth week, closing in on major box office records.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Ranveer Singh"
-      ],
-      "titles": [
-        "Ramayana",
-        "Ramayana Part 1",
-        "Dhurandhar 2",
-        "Dhurandhar",
-        "Sanju",
-        "Brahmastra Part 1",
-        "Eetha",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Ramayana box office",
-      "Ranbir Kapoor Ramayana",
-      "Ramayana Day 31 collection",
-      "Ramayana vs Dhurandhar 2"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/ramayana-box-office-day-31-ranbir-kapoor-is-still-95-15-crore-away-from-hattrick-hgoty-record-ultimate-throne-amongst-millennial-actors.jpg",
-        "caption": "Ramayana Box Office Day 31: Ranbir Kapoor Starrer Nears Milestone",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 05:42:10 +0000"
-  },
-  "u7232a": {
-    "id": "u7232a",
-    "type": "news",
-    "headline": "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
-    "dek": "Fans of the Crave hit series receive thrilling news as author Rachel Reid announces that production for subsequent seasons has officially concluded.",
-    "entities": {
-      "people": [
-        "Rachel Reid",
-        "Sophie Nélisse",
-        "Jacob Tierney",
-        "Justice Smith",
-        "Charlie Gillespie",
-        "Daniel Diemer",
-        "Shaheen Jafargholi",
-        "Emily Hampshire",
-        "Edvin Ryding",
-        "Robert Naylor",
-        "Sabrina Jalees",
-        "Priyanka",
-        "Brendan Morgan",
-        "David Tomlinson",
-        "Gerry Dee",
-        "Michelle Mylett",
-        "Lauren Chan",
-        "Nick Stahl",
-        "Connor Storrie",
-        "Hudson Williams"
-      ],
-      "titles": [
-        "Heated Rivalry",
-        "Game Changer",
-        "The Long Game"
-      ]
-    },
-    "keywords": [
-      "Heated Rivalry Season 2",
-      "Rachel Reid Heated Rivalry",
-      "Heated Rivalry finished filming",
-      "Sophie Nélisse Heated Rivalry",
-      "Jacob Tierney Crave series"
-    ],
-    "images": [
-      {
-        "url": "https://deadline.com/wp-content/uploads/2025/12/Heated_Rivalry_1-2.jpg?w=1024",
-        "caption": "'Heated Rivalry' Author Shares Major Production Update as Seasons 2 and 3 Wrap Filming",
-        "source": "Deadline"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 05:25:16 +0000"
-  },
-  "4zfp1c": {
-    "id": "4zfp1c",
-    "type": "news",
-    "headline": "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
-    "dek": "The grand return of the Asia Artist Awards to Taiwan has triggered unprecedented transit milestones and surging accommodation costs.",
-    "entities": {
-      "people": [],
-      "titles": [
-        "Asia Artist Awards 2026",
-        "BTS"
-      ]
-    },
-    "keywords": [
-      "Asia Artist Awards 2026",
-      "Kaohsiung subway record",
-      "AAA 2026 Kaohsiung hotel prices",
-      "BTS concert Kaohsiung metro"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/3vvlQd_2d.jpg",
-        "caption": "Asia Artist Awards 2026 Shatters Kaohsiung Subway Records and Doubles Local Hotel Rates",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 05:24:16 +0000"
-  },
-  "1r9lh6a": {
-    "id": "1r9lh6a",
-    "type": "news",
-    "headline": "Salman Khan Production Banner Takes Legal Fight to Supreme Court Over Madirapan Song Verdict",
-    "dek": "Salman Khan Ventures Private Limited has officially approached the Supreme Court to challenge the Punjab and Haryana High Court order concerning the controversial song from the war drama Maatrubhumi.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Pandit Rao Dharenavar"
-      ],
-      "titles": [
-        "Maatrubhumi",
-        "Madirapan Karenge Saare"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Madirapan song ban",
-      "Salman Khan Supreme Court appeal",
-      "Pandit Rao Dharenavar PIL"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/05/8674-ry5.png",
-        "caption": "Salman Khan Production Banner Takes Legal Fight to Supreme Court Over Madirapan Song Verdict",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T18:51:58Z"
   },
   "1yobmv": {
     "id": "1yobmv",

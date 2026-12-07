@@ -361845,5 +361845,394 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 04:41:50 -0500"
+  },
+  "16a73v1": {
+    "id": "16a73v1",
+    "type": "news",
+    "headline": "The Boys Prequel Series Vought Rising Sets Official Release Date and Drops First Trailer",
+    "dek": "Prime Video has announced the premiere date for the 1950s-set spin-off Vought Rising, featuring returning stars Jensen Ackles and Aya Cash.",
+    "body": [
+      {
+        "h": "Release Date Confirmed for Prime Video",
+        "p": [
+          "Prime Video has officially locked in the premiere schedule for its upcoming prequel series, setting its arrival for 3 March 2027. The platform revealed the launch timing alongside an initial preview showcasing the gritty atmosphere of the new project.",
+          "The announcement comes shortly after the conclusion of the main series earlier this year, ensuring that the fictional universe will continue to expand on the streaming network without a lengthy hiatus for fans."
+        ]
+      },
+      {
+        "h": "Exploring the 1950s Origins of Vought",
+        "p": [
+          "The new narrative takes viewers back to the 1950s, diving deep into the earliest and bloodiest days of the powerful superhero conglomerate Vought. The series will explore the foundational years of the corporation and how it built its immense influence.",
+          "Audiences will see the dark beginnings of the organization's operations, highlighting a period long before the events depicted in the original flagship series."
+        ]
+      },
+      {
+        "h": "Returning Stars Lead the Cast",
+        "p": [
+          "Jensen Ackles is set to reprise his role as Soldier Boy, bringing back the morally compromised character he first portrayed in the third season of the parent show. The narrative follows his early exploits as an active superpowered individual.",
+          "Aya Cash also returns to the franchise as Clara Vought, the character who eventually transforms into the white supremacist supe known as Stormfront, whom viewers first encountered during the second season."
+        ]
+      },
+      {
+        "h": "A Twisted Murder Mystery Plot",
+        "p": [
+          "According to the official synopsis, the plot functions as a twisted murder mystery revolving around the early actions of Soldier Boy and the strategic maneuvers of Clara Vought. The storyline promises a salacious and dark adventure.",
+          "Caught in the middle of this high-stakes web are ordinary people who find themselves severely outgunned while tracking the powerful figures through a bloody environment fueled by Compound V."
+        ]
+      },
+      {
+        "h": "Expanded Ensemble Cast Revealed",
+        "p": [
+          "Alongside the main leads, the project features a substantial expanded cast portraying various figures from this historical period of the franchise. Mason Dye joins as Bombsight, while Will Hochman takes on the role of Torpedo.",
+          "Other cast members include Elizabeth Posey as Private Angel, KiKi Layne as Alice, Jorden Myrie as Kenneth, Nicolo Pasetti as Fredrick Vought, Brian J. Smith as Joe, and Ricky Staffieri as Gordy."
+        ]
+      },
+      {
+        "h": "Creative Team Behind the Scenes",
+        "p": [
+          "Behind the production, Paul Grellong leads the series as showrunner and executive producer, guiding the day-to-day creative direction of the prequel.",
+          "Additionally, the creator of the original franchise, Eric Kripke, remains involved with the universe by serving as an executive producer on the new venture."
+        ]
+      },
+      {
+        "h": "Broader Franchise Context",
+        "p": [
+          "This project represents the latest expansion within the broader universe, following other offshoots such as the college-set series Gen V, which concluded after its second run.",
+          "Fans looking forward to the new chapter can prepare by adding the upcoming title to their watchlists ahead of its scheduled launch on the streaming platform next year."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video has confirmed that the 1950s-set prequel Vought Rising will premiere on 3 March 2027, accompanied by its first trailer. The series stars returning actors Jensen Ackles and Aya Cash in a murder mystery exploring the bloody origins of the superhero conglomerate."
+        ]
+      }
+    ],
+    "facts": [
+      "Prime Video confirmed the release date as 3 March 2027",
+      "Jensen Ackles plays Soldier Boy",
+      "Aya Cash plays Clara Vought / Stormfront",
+      "Paul Grellong is showrunner and executive producer",
+      "Eric Kripke is executive producer",
+      "Mason Dye plays Bombsight",
+      "Will Hochman plays Torpedo",
+      "Elizabeth Posey plays Private Angel",
+      "KiKi Layne plays Alice",
+      "Jorden Myrie plays Kenneth",
+      "Nicolo Pasetti plays Fredrick Vought",
+      "Brian J. Smith plays Joe",
+      "Ricky Staffieri plays Gordy"
+    ],
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Mason Dye",
+        "Will Hochman",
+        "Elizabeth Posey",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Paul Grellong",
+        "Eric Kripke"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles",
+      "Aya Cash",
+      "The Boys prequel",
+      "Prime Video"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Screenshot-2026-12-07-at-10.22.10-576691f-e1796638960128.png?resize=1200%2C630",
+        "caption": "The Boys Prequel Series Vought Rising Sets Official Release Date and Drops First Trailer",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 10:54:39 GMT"
+  },
+  "7quvky": {
+    "id": "7quvky",
+    "type": "news",
+    "headline": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+    "dek": "Actor Imran Khan has tendered an official apology to the Bombay High Court regarding the Leave India notice issued after his participation in an October protest in Mumbai.",
+    "body": [
+      {
+        "h": "Formal Apology Submitted to the Court",
+        "p": [
+          "Actor Imran Khan has officially submitted an apology to the Bombay High Court in connection with the controversial Leave India notice. The directive to offer an apology came directly from the bench as part of ongoing legal proceedings.",
+          "The notice had been issued to the actor following his involvement in a public demonstration held in Mumbai on October 10. Legal representatives confirmed that the required submission has now been formally placed before the judiciary."
+        ]
+      },
+      {
+        "h": "Government Affidavit and Legal Timeline",
+        "p": [
+          "Alongside the submission of the apology, the Central Government has filed its official affidavit concerning the matter. The High Court has granted the actor a period of two weeks to properly examine and respond to the government submission.",
+          "With the legal procedures stretching forward, the interim stay protecting the actor from the Leave India notice remains fully active. Judicial proceedings will resume following the conclusion of the Christmas vacation period."
+        ]
+      },
+      {
+        "h": "Upcoming Court Schedule",
+        "p": [
+          "According to city reports detailing the progression of the case, the next official court hearing is scheduled to take place on January 4, 2027. Both legal teams will present further arguments when the session reconvenes in the new year.",
+          "The bench will continue evaluating the validity of the notice and the actor's response to the government affidavit during this upcoming appearance."
+        ]
+      },
+      {
+        "h": "Judicial Remarks on Residency",
+        "p": [
+          "During the course of the recent hearing, the Bombay High Court offered a light-hearted observation regarding the actor's long-standing presence in the country. The bench remarked that having lived in India for 42 years, he should simply be allowed to complete 43 years.",
+          "This remark highlighted the extensive duration of the actor's residency and added a moment of levity to an otherwise serious legal proceeding."
+        ]
+      },
+      {
+        "h": "Protest Context and Allegations",
+        "p": [
+          "The legal trouble began after the actor participated in a demonstration organized by the Cockroach Janta Party in Mumbai on October 10. The protest called for the resignation of Chief Election Commissioner Gyanesh Kumar over alleged irregularities linked to the Special Intensive Revision exercise.",
+          "During earlier arguments, the actor maintained that he held no formal association with any of the organizations behind the protest. His defense counsel also pointed out that the initial FIR lacked any specific allegations directly targeting him."
+        ]
+      },
+      {
+        "h": "Residency Background and Citizenship Efforts",
+        "p": [
+          "Addressing the court regarding his personal background, the actor noted that he has spent the overwhelming majority of his life residing in India, with the exception of approximately two years spent living in the United States. He also expressed his complete willingness to sign any undertaking requested by the court.",
+          "In a prior interview with India Today, the actor discussed his ongoing administrative efforts to acquire an official Indian passport. He mentioned that official proceedings were underway and expressed a strong desire to serve the country, noting that while he cannot vote without citizenship, he actively participates in voter awareness campaigns."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Imran Khan has tendered an apology to the Bombay High Court regarding a Leave India notice stemming from his participation in an October 10 protest in Mumbai. The Central Government has filed an affidavit, prompting the court to grant a two-week response window while maintaining the interim stay until the next hearing on January 4, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Imran Khan tendered an apology to the Bombay High Court.",
+      "The Leave India notice followed a protest in Mumbai on October 10.",
+      "The Central Government filed its affidavit in the matter.",
+      "The High Court granted Imran two weeks to respond to the government affidavit.",
+      "The interim stay on the notice will continue.",
+      "The next hearing is scheduled for January 4, 2027.",
+      "Imran has lived in India for 42 years.",
+      "The protest was organised by the Cockroach Janta Party.",
+      "The demonstration demanded the resignation of Chief Election Commissioner Gyanesh Kumar.",
+      "The protest was over alleged irregularities in the Special Intensive Revision exercise.",
+      "Imran spent around two years in the United States."
+    ],
+    "entities": {
+      "people": [
+        "Imran Khan",
+        "Gyanesh Kumar"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Imran Khan Bombay High Court",
+      "Leave India notice Imran Khan",
+      "Imran Khan apology court hearing",
+      "Cockroach Janta Party protest Mumbai"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136526592,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Imran Khan Submits Apology to Bombay High Court Over Leave India Notice",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T16:35:31+05:30"
+  },
+  "1bg2vbk": {
+    "id": "1bg2vbk",
+    "type": "news",
+    "headline": "The Lord of the Rings Franchise Set for Theatrical Comeback in 2027 With The Hunt for Gollum",
+    "dek": "Over ten years after the last brand-new live-action film in the franchise, Middle-earth returns to the big screen with a new feature centered on Aragorn's pursuit of the creature.",
+    "body": [
+      {
+        "h": "The Big Screen Return of Middle-earth",
+        "p": [
+          "Fans of the legendary fantasy franchise are preparing for a major cinematic comeback after more than a decade away from theaters. The beloved universe created by J.R.R. Tolkien is expanding once again with a brand-new live-action feature film. Audiences have waited over ten years for a fresh theatrical adventure set in this expansive fantasy realm.",
+          "The upcoming project aims to capture the epic scale that made the original cinematic trilogies global phenomena. With the premiere scheduled for late 2027, anticipation among enthusiasts is already building rapidly across the entertainment landscape."
+        ]
+      },
+      {
+        "h": "Release Date and Competitive Window",
+        "p": [
+          "The studio has officially slated the new picture for release on December 17, 2027. This ambitious scheduling places the premiere on the exact same calendar day as another massive blockbuster tentpole, Avengers: Secret Wars.",
+          "While industry observers hold some skepticism regarding whether the competing superhero feature will maintain its target premiere window, the fantasy project is expected to hit theaters without any scheduling obstacles."
+        ]
+      },
+      {
+        "h": "Plot and Timeline Context",
+        "p": [
+          "The narrative takes place during a specific and compelling window within the broader timeline of the legendarium. The story is set chronologically between the conclusion of the final Hobbit installment and the opening events of The Fellowship of the Ring.",
+          "During this period, the storyline follows Aragorn on a perilous journey. His primary mission is to track down the creature and secure the One Ring, ensuring it stays out of the grasp of the Dark Lord."
+        ]
+      },
+      {
+        "h": "Television Continuity on Prime Video",
+        "p": [
+          "While the cinematic universe expands back onto the big screen, the fantasy world continues to thrive concurrently on television platforms. Prime Video recently concluded the broadcast run of the third season for its high-profile streaming series.",
+          "Demonstrating strong confidence in the episodic adaptation, network executives granted an official renewal for a fourth season just hours before the third season finale aired for viewers."
+        ]
+      },
+      {
+        "h": "Production Timeline for the Small Screen",
+        "p": [
+          "Preparations for the continuation of the streaming adaptation began well ahead of the broadcast schedule. Production teams opened a dedicated writers' room for the fourth season earlier in the year to map out future arcs.",
+          "By laying down early foundational work for shooting, the production aims to commence filming by 2027. This proactive approach ensures that the television show can make its subsequent return to streaming platforms by 2028."
+        ]
+      },
+      {
+        "h": "Enduring Legacy of Tolkien Adaptation",
+        "p": [
+          "The ongoing expansion across both cinematic and episodic formats highlights the enduring cultural footprint of the source material. Generations of followers continue to engage deeply with stories originating from the Shire all the way to Mount Doom.",
+          "Whether exploring historical quests on streaming devices or anticipating high-budget theatrical releases, the fandom remains one of the most active and dedicated communities in modern entertainment history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The fantasy franchise is officially returning to theaters in December 2027 with a new live-action film focusing on Aragorn tracking down the One Ring between the events of The Hobbit and The Fellowship of the Ring. Concurrently, the streaming television series has secured an early renewal for a fourth season, ensuring new episodes will follow in 2028."
+        ]
+      }
+    ],
+    "facts": [
+      "The Lord of the Rings: The Hunt for Gollum is scheduled for release on December 17, 2027.",
+      "Prime Video renewed The Lord of the Rings: The Rings of Power for a fourth season hours before the Season 3 finale.",
+      "The upcoming movie is set between the final Hobbit movie and The Fellowship of the Ring.",
+      "The film follows Aragorn's journey to track down the One Ring and keep it from Sauron."
+    ],
+    "entities": {
+      "people": [
+        "Aragorn",
+        "Sauron"
+      ],
+      "titles": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "The Lord of the Rings: The Rings of Power",
+        "Avengers: Secret Wars",
+        "The Hobbit",
+        "The Fellowship of the Ring"
+      ]
+    },
+    "keywords": [
+      "The Lord of the Rings The Hunt for Gollum",
+      "The Rings of Power Season 4",
+      "Aragorn One Ring movie",
+      "Lord of the Rings 2027 release"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/copy-of-collider-template.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Lord of the Rings Franchise Set for Theatrical Comeback in 2027 With The Hunt for Gollum",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 10:31:12 GMT"
+  },
+  "ixppbm": {
+    "id": "ixppbm",
+    "type": "news",
+    "headline": "Jeetu Kamal Announces Exit From Entertainment Industry Following Bigg Boss Bangla Controversy",
+    "dek": "Bengali actor Jeetu Kamal stated he is walking away from the industry after exiting Bigg Boss Bangla 3 just a week before the grand finale, following a dispute over refusing to call host Sourav Ganguly ‘dada’ and subsequent criticism.",
+    "body": [
+      {
+        "h": "Unexpected Departure From Reality Television",
+        "p": [
+          "Bengali actor Jeetu Kamal captured media attention after deciding to exit the reality program Bigg Boss Bangla 3 merely a week before the show's grand finale. His sudden departure from the house followed a tense disagreement regarding the format and makers of the program, alongside his refusal to address host Sourav Ganguly by the term ‘dada’. The controversy created significant friction during his final days in the competition.",
+          "Following his exit from the house, the actor addressed his followers and critics through a video statement shared on his personal Facebook account. In the video, he not only discussed the fallout from his television appearance but also made the surprising declaration that he intends to quit the entertainment industry entirely."
+        ]
+      },
+      {
+        "h": "Apology and Personal Reflections",
+        "p": [
+          "During his video message, Jeetu took responsibility for the verbal altercations that occurred during his stint on the reality show. He mentioned that he personally reached out to Sourav Ganguly via text message to ask for forgiveness regarding his previous remarks. The actor acknowledged that he displayed a considerable amount of ego while inside the house and admitted that deciding to participate was a misstep.",
+          "He further explained that he felt heavily exhausted and targeted during his time as a contestant. According to Jeetu, his minor faults were constantly highlighted, which ultimately took a heavy toll on his mental health. Despite the negative experiences and accusations he faced, he expressed peace with his overall journey."
+        ]
+      },
+      {
+        "h": "Addressing Personal Bonds Inside the House",
+        "p": [
+          "The actor's time on the program was heavily marked by his equation with co-contestant Srijla Guha, which experienced numerous highs and lows throughout the season. In his statement, Jeetu firmly defended the authenticity of his feelings, asserting that his affection for Srijla was genuine and unconditional. He noted that he had not acted with any bad intentions and felt deeply loved by her during a time when he needed it.",
+          "Srijla managed to advance through the competition and emerged as one of the official finalists of the season. Meanwhile, Rajveer Dey was congratulated by Jeetu for ultimately winning the show, alongside top-two finalist Durnibar Saha."
+        ]
+      },
+      {
+        "h": "Decision to Leave the Industry",
+        "p": [
+          "In his public address, Jeetu made it explicitly clear that he feels he no longer belongs in the entertainment sphere. Stating that he believes he is undeserving of the industry, he announced his withdrawal from future projects while confirming that he will still fulfill his existing professional commitments.",
+          "The actor reflected that he often speaks without overthinking his words, which has occasionally landed him in controversy. Nonetheless, he expressed contentment with everything he has managed to achieve in his career up to this point."
+        ]
+      },
+      {
+        "h": "Background and Acting Career",
+        "p": [
+          "Before the reality show controversy, Jeetu established a prominent presence in Bengali television and cinema. He gained recognition for his performances in various TV shows such as Raage Anuraage, Milon Tithi, Rangiye Diye Jao, Ardhangini, Mahapeeth Tarapith, and Chirodini Tumi Je Amar.",
+          "On the film front, he is widely celebrated for portraying Aparajito Ray—a character inspired by legendary filmmaker Satyajit Ray—in the 2012 film Aparajito. His cinematic portfolio also includes roles in Adventures of Jojo, Bidrohini, Manush: Child of Destiny, Padatik, and Babu Shona."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bengali actor Jeetu Kamal announced his exit from the entertainment industry following his departure from Bigg Boss Bangla 3 just a week before the grand finale. His exit followed a dispute over refusing to call host Sourav Ganguly 'dada', after which he posted a video apologizing for his remarks and stating he will only fulfill current commitments."
+        ]
+      }
+    ],
+    "facts": [
+      "Jeetu Kamal exited Bigg Boss Bangla 3 a week before the grand finale.",
+      "The controversy involved Jeetu refusing to call host Sourav Ganguly 'dada'.",
+      "Rajveer Dey won Bigg Boss Bangla 3, with Durnibar Saha and Srijla Guha also reaching the finale stages.",
+      "Jeetu Kamal starred as Aparajito Ray in the 2022 film Aparajito."
+    ],
+    "entities": {
+      "people": [
+        "Jeetu Kamal",
+        "Sourav Ganguly",
+        "Srijla Guha",
+        "Rajveer Dey",
+        "Durnibar Saha",
+        "Satyajit Ray"
+      ],
+      "titles": [
+        "Bigg Boss Bangla",
+        "Bigg Boss Bangla 3",
+        "Raage Anuraage",
+        "Milon Tithi",
+        "Rangiye Diye Jao",
+        "Ardhangini",
+        "Mahapeeth Tarapith",
+        "Chirodini Tumi Je Amar",
+        "Aparajito",
+        "Adventures of Jojo",
+        "Bidrohini",
+        "Manush: Child of Destiny",
+        "Padatik",
+        "Babu Shona"
+      ]
+    },
+    "keywords": [
+      "Jeetu Kamal",
+      "Bigg Boss Bangla",
+      "Sourav Ganguly",
+      "Srijla Guha",
+      "Rajveer Dey"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/jeetu_kamal_1796636366126_c6XG_1796636366323_IwhD_8d51b288-5a8f-45b5-a82c-88b8aed3869d_XoFd.jpg",
+        "caption": "Jeetu Kamal Announces Exit From Entertainment Industry Following Bigg Boss Bangla Controversy",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 16:01:07 +0530"
   }
 };
