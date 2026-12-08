@@ -1,39 +1,39 @@
 {
   "connected": true,
-  "generated": "2026-12-08T22:02:34Z",
+  "generated": "2026-12-08T22:52:40Z",
   "realtime": {
-    "active_users": 5
+    "active_users": 10
   },
   "today": {
-    "users": 1,
-    "pageviews": 1,
-    "sessions": 1,
-    "avg_session_seconds": 0.0
+    "users": 5,
+    "pageviews": 5,
+    "sessions": 5,
+    "avg_session_seconds": 19.0
   },
   "last7": {
-    "users": 2210,
-    "pageviews": 2434,
-    "sessions": 2237,
-    "avg_session_seconds": 9.9
+    "users": 2242,
+    "pageviews": 2464,
+    "sessions": 2271,
+    "avg_session_seconds": 9.8
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 728,
-      "avg_time_seconds": 3.2
+      "views": 739,
+      "avg_time_seconds": 3.1
     },
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 503,
+      "views": 507,
       "avg_time_seconds": 4.6
     },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 57,
-      "avg_time_seconds": 106.9
+      "views": 58,
+      "avg_time_seconds": 103.1
     },
     {
       "path": "/ott/",
@@ -82,19 +82,19 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 2146,
-      "users": 2122
+      "sessions": 2176,
+      "users": 2151
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 88,
-      "users": 88
+      "sessions": 91,
+      "users": 91
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 7,
+      "sessions": 8,
       "users": 7
     },
     {
@@ -113,31 +113,31 @@
   "countries": [
     {
       "country": "United States",
-      "users": 470
+      "users": 473
     },
     {
       "country": "Singapore",
-      "users": 347
+      "users": 357
     },
     {
       "country": "Hong Kong",
-      "users": 275
+      "users": 280
     },
     {
       "country": "Brazil",
-      "users": 262
+      "users": 263
     },
     {
       "country": "Indonesia",
-      "users": 214
+      "users": 216
     },
     {
       "country": "China",
-      "users": 107
+      "users": 108
     },
     {
       "country": "Germany",
-      "users": 92
+      "users": 93
     },
     {
       "country": "United Kingdom",
@@ -149,17 +149,17 @@
     },
     {
       "country": "Argentina",
-      "users": 69
+      "users": 72
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 2153
+      "users": 2184
     },
     {
       "device": "mobile",
-      "users": 56
+      "users": 57
     },
     {
       "device": "tablet",

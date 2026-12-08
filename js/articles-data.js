@@ -376461,5 +376461,406 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 20:33:58 +0000"
+  },
+  "1sypyr2": {
+    "id": "1sypyr2",
+    "type": "news",
+    "headline": "AICWA Demands Special Investigation Team Probe and Enhanced Bollywood Security Following Anjali Verma Arrest",
+    "dek": "The All Indian Cine Workers Association has reached out to Maharashtra Chief Minister Devendra Fadnavis, calling for mandatory crew background checks, influencer verification, and an SIT inquiry into the recent arrest of actress Anjali Verma.",
+    "body": [
+      {
+        "h": "Immediate Concerns Over Set Safety",
+        "p": [
+          "In the wake of actress Anjali Verma getting arrested and emerging reports regarding criminal threats in Mumbai, the film industry has been shaken by severe security vulnerabilities. The All Indian Cine Workers Association took formal action by dispatching a detailed letter directly to Maharashtra Chief Minister Devendra Fadnavis.",
+          "The organization highlighted that production locations, studios, bungalows, and Film City premises remain easily accessible to outsiders. Because individuals travel nationwide for work without verified credentials, sets currently lack proper knowledge regarding who is operating around prominent actors and filmmakers."
+        ]
+      },
+      {
+        "h": "Demands for a Special Investigation Team",
+        "p": [
+          "Suresh Shyamlal Gupta, serving as the President of the AICWA, formally requested the formation of a Special Investigation Team to examine the Anjali Verma case thoroughly. The proposed probe aims to uncover any international contacts in Pakistan, identify underlying criminal syndicates, and determine potential future targets.",
+          "The association emphasized that law enforcement must look deeply into the matter from every angle to neutralize ongoing threats and apprehend any hidden conspirators working alongside or behind the arrested actress."
+        ]
+      },
+      {
+        "h": "Addressing Press Conference Vulnerabilities",
+        "p": [
+          "Beyond active production sets, the association drew significant attention to open media events and press conferences. Unidentified individuals frequently infiltrate promotional gatherings by posing as independent bloggers and digital influencers without undergoing any identity checks.",
+          "With underground groups reportedly claiming to maintain dozens of active operatives across the city, the presence of unverified strangers at celebrity events poses an alarming security risk that requires immediate institutional intervention."
+        ]
+      },
+      {
+        "h": "Mandatory Police Verification for Crews",
+        "p": [
+          "To combat the looming dangers on production grounds, the film body requested a state-mandated protocol requiring thorough police verification for every individual working on a set. This rule would apply universally to everyone from daily wage labourers to lead artists.",
+          "The proposed directive would encompass all shooting styles and locations across Maharashtra, binding channel owners, production houses, and independent vendors to strict compliance whether filming takes place indoors, outdoors, or inside private bungalows."
+        ]
+      },
+      {
+        "h": "Threats to Celebrities and Homes",
+        "p": [
+          "Adding to the urgency of the letter, reports indicate that criminal elements have conducted extensive surveillance and recce missions around the private residences of several prominent filmmakers and actors.",
+          "These alarming reconnaissance activities have generated widespread anxiety within the entertainment community, prompting urgent demands for heightened police protection to safeguard artists and their families from potential attacks."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Following the arrest of actress Anjali Verma, the All Indian Cine Workers Association has urged Maharashtra Chief Minister Devendra Fadnavis to institute a Special Investigation Team probe and tighten security across the film industry. The association's demands include mandatory police background checks for all shooting crew members, strict vetting of media influencers at press events, and enhanced protection for artists facing threats from criminal syndicates."
+        ]
+      }
+    ],
+    "facts": [
+      "Anjali Verma was arrested",
+      "AICWA wrote a letter to Maharashtra CM Devendra Fadnavis",
+      "The letter was published on December 8, 2026",
+      "Suresh Shyamlal Gupta is the President of the AICWA",
+      "Gangsters reportedly claimed to have more than 200 shooters in Mumbai"
+    ],
+    "entities": {
+      "people": [
+        "Anjali Verma",
+        "Devendra Fadnavis",
+        "Suresh Shyamlal Gupta"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Anjali Verma arrested",
+      "AICWA Demands SIT probe",
+      "Anjali Verma AICWA letter",
+      "Devendra Fadnavis Anjali Verma",
+      "Suresh Shyamlal Gupta AICWA"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9295-aicwa-ians.png",
+        "caption": "AICWA Demands Special Investigation Team Probe and Enhanced Bollywood Security Following Anjali Verma Arrest",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T22:52:30Z"
+  },
+  "1mp06ix": {
+    "id": "1mp06ix",
+    "type": "news",
+    "headline": "The Second Signal Surges to a New Peak of 5.9 Percent With Episode 3",
+    "dek": "The tvN series achieved a significant viewership bump on its second night of broadcast, drawing strong numbers despite ongoing discussions surrounding the production.",
+    "body": [
+      {
+        "h": "Ratings Milestone for Episode 3",
+        "p": [
+          "The popular television drama 'The Second Signal' achieved a remarkable milestone during its latest broadcast. According to Nielsen Korea, the third episode pulled in a nationwide rating of 5.9 percent among pay-TV households.",
+          "This latest figure marks a notable upward trajectory for the program, reflecting growing viewer engagement as the narrative progresses on its designated broadcast network."
+        ]
+      },
+      {
+        "h": "Comparison With Earlier Numbers",
+        "p": [
+          "The recent performance represents a substantial improvement from previous broadcasts. The premiere episode opened at 4.8 percent, while the second installment registered 4.6 percent nationwide.",
+          "With the third episode climbing to 5.9 percent, the show gained 1.1 points from its premiere and jumped 1.3 points compared to the second episode, bringing it near the 6 percent peak established by its predecessor in the same tvN Monday-Tuesday timeslot."
+        ]
+      },
+      {
+        "h": "Intense Plot Developments at Buhyeon Apartments",
+        "p": [
+          "On the narrative front, the milestone episode featured characters Lee Jae Han and Park Hae Young diving deep into a complex investigation. The duo looked into a mass death event located at the Buhyeon Apartments.",
+          "During their inquiries, the characters uncovered troubling evidence suggesting that a religious organization had successfully bribed prosecutors, adding heavy tension to the ongoing storyline."
+        ]
+      },
+      {
+        "h": "Casting and Production Details",
+        "p": [
+          "The series features a prominent main cast that includes Kim Hye Soo, Lee Je Hoon, and Ahn Jae Hong. Alongside them, actors Cho Jin Woong and Lee Je Hoon portray the central investigators driving the plot.",
+          "The program follows a weekly broadcast schedule, airing fresh episodes on Mondays and Tuesdays through the tvN network."
+        ]
+      },
+      {
+        "h": "Ongoing Discussions Around the Broadcast",
+        "p": [
+          "The recent viewership surge occurred concurrently with ongoing public discussions. Observers have actively debated the network's decision to air scenes featuring Cho Jin Woong without applying any edits.",
+          "Despite the external conversations surrounding the cast and production choices, audience tune-in numbers have continued to climb on the second night of the weekly lineup."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The television series 'The Second Signal' reached a new series-high rating of 5.9 percent for its third episode on December 8, 2026. The broadcast showcased an investigation into a mass death at the Buhyeon Apartments while drawing attention amid discussions regarding the uncut appearance of Cho Jin Woong."
+        ]
+      }
+    ],
+    "facts": [
+      "The Second Signal episode 3 aired on December 8, 2026",
+      "Episode 3 recorded 5.9 percent nationwide among pay-TV households",
+      "Episode 1 premiere recorded 4.8 percent",
+      "Episode 2 recorded 4.6 percent",
+      "Starring Kim Hye Soo, Lee Je Hoon, Ahn Jae Hong, Cho Jin Woong",
+      "Airs Mondays and Tuesdays on tvN"
+    ],
+    "entities": {
+      "people": [
+        "Hana",
+        "Lee Jae Han",
+        "Park Hae Young",
+        "Cho Jin Woong",
+        "Lee Je Hoon",
+        "Kim Hye Soo",
+        "Ahn Jae Hong",
+        "Li Yun Rui",
+        "Li Yi Tong",
+        "Wang An Yu",
+        "Vanda Margraf",
+        "Kim Gun Woo",
+        "Kim Jae Young",
+        "Park Min Young",
+        "Cheng Yi"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Not Just Married",
+        "Mohe Ballroom",
+        "Against The Winter",
+        "Soul Judgement of Jiu Chuan",
+        "The Judge from Hell",
+        "Nine to Six",
+        "River of No Return"
+      ]
+    },
+    "keywords": [
+      "The Second Signal",
+      "The Second Signal episode 3",
+      "Cho Jin Woong The Second Signal",
+      "Lee Je Hoon tvN drama"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/oneQBx_2d.jpg",
+        "caption": "The Second Signal Surges to a New Peak of 5.9 Percent With Episode 3",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 22:47:03 +0000"
+  },
+  "1lte1e6": {
+    "id": "1lte1e6",
+    "type": "news",
+    "headline": "Shatrughan Sinha Honours Late Icon Dharmendra on Birth Anniversary",
+    "dek": "Actor and Lok Sabha MP Shatrughan Sinha shared an emotional tribute remembering the late Bollywood legend Dharmendra on his birth anniversary.",
+    "body": [
+      {
+        "h": "An Emotional Tribute on Birth Anniversary",
+        "p": [
+          "Actor and Lok Sabha MP Shatrughan Sinha offered an emotional tribute to the late Bollywood legend Dharmendra on the occasion of his birth anniversary. Celebrating the veteran star's massive contribution to Indian cinema, Sinha reflected on their longstanding friendship.",
+          "Describing his peer as a true hero and a thorough gentleman, Sinha expressed confidence that the legendary actor will continue to rule the hearts of audiences forever."
+        ]
+      },
+      {
+        "h": "Heartfelt Message Shared Online",
+        "p": [
+          "Taking to his official X handle, Sinha posted a deeply personal message addressed to the veteran star's account. He recalled their past meetings and greeted his dear friend with warm memories.",
+          "The heartfelt post resonated deeply with fans across the country who gathered online to commemorate the birth anniversary of the iconic actor."
+        ]
+      },
+      {
+        "h": "Decades of Cinematic Collaboration",
+        "p": [
+          "Shatrughan Sinha and Dharmendra shared screen space together in numerous Hindi motion pictures spanning several different decades. Their collaborative journey kicked off with Dost and continued through notable titles like Blackmail and Jheel Ke Us Paar.",
+          "Their cinematic partnership extended into the 1980s and 1990s with projects such as Teesri Aankh, Aag Hi Aag, Loha, Zalzala, Hum Se Na Takrana, and Zulm O Sitam."
+        ]
+      },
+      {
+        "h": "A Memorable On-Screen Reunion",
+        "p": [
+          "After working together in Zulm O Sitam, directed by K. C. Bokadia, the two veteran actors maintained a gap of two decades before sharing the screen once more.",
+          "They finally reunited on the big screen in the 2018 release Yamla Pagla Deewana: Phir Se, delighting longtime fans of classic Hindi cinema."
+        ]
+      },
+      {
+        "h": "The Legacy of the He-Man of Hindi Cinema",
+        "p": [
+          "Born Dharam Singh Deol on December 8, 1935, Dharmendra built an illustrious career spanning over six decades with appearances in more than 300 films. He became widely celebrated as the He-Man of Hindi cinema.",
+          "His incredible range allowed him to excel in action, romance, drama, and comedy, cementing his status as an unforgettable cinematic icon."
+        ]
+      },
+      {
+        "h": "An Unmatched Filmography and Honours",
+        "p": [
+          "Dharmendra's remarkable filmography features timeless classics like Bandini, Haqeeqat, Anupama, Phool Aur Patthar, Satyakam, Mera Gaon Mera Desh, Seeta Aur Geeta, Sholay, and Chupke Chupke.",
+          "For his monumental contributions to the arts, he received the Padma Bhushan in 2012, the Filmfare Lifetime Achievement Award in 1997, and a National Film Award as the producer of Ghayal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor and Lok Sabha MP Shatrughan Sinha paid an emotional tribute to late Bollywood legend Dharmendra on his birth anniversary. Sinha celebrated their decades of cinematic collaboration and lifelong friendship in a heartfelt public message."
+        ]
+      }
+    ],
+    "facts": [
+      "Shatrughan Sinha is an actor and Lok Sabha MP.",
+      "Dharmendra was born on December 8, 1935, as Dharam Singh Deol.",
+      "Dharmendra passed away on November 24, 2025, at the age of 89.",
+      "Dharmendra starred in over 300 films across a six-decade career.",
+      "Dharmendra received the Padma Bhushan in 2012 and the Filmfare Lifetime Achievement Award in 1997."
+    ],
+    "entities": {
+      "people": [
+        "Shatrughan Sinha",
+        "Dharmendra",
+        "Dharam Singh Deol",
+        "K. C. Bokadia",
+        "Hema Malini"
+      ],
+      "titles": [
+        "Dost",
+        "Blackmail",
+        "Jheel Ke Us Paar",
+        "Teesri Aankh",
+        "Aag Hi Aag",
+        "Loha",
+        "Zalzala",
+        "Hum Se Na Takrana",
+        "Zulm O Sitam",
+        "Yamla Pagla Deewana: Phir Se",
+        "Bandini",
+        "Haqeeqat",
+        "Anupama",
+        "Phool Aur Patthar",
+        "Satyakam",
+        "Mera Gaon Mera Desh",
+        "Seeta Aur Geeta",
+        "Sholay",
+        "Chupke Chupke",
+        "Ghayal"
+      ]
+    },
+    "keywords": [
+      "Dharmendra birth anniversary",
+      "Shatrughan Sinha Dharmendra",
+      "Yamla Pagla Deewana Phir Se",
+      "Dharam Singh Deol"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9245-dharmendra-shatrugan-sinha.png",
+        "caption": "Shatrughan Sinha Honours Late Icon Dharmendra on Birth Anniversary",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T22:52:30Z"
+  },
+  "8bwmpw": {
+    "id": "8bwmpw",
+    "type": "news",
+    "headline": "P-Valley Season 3 Dominates Starz Charts as the Hit Series Returns for Its Final Outing",
+    "dek": "The acclaimed Southern drama starring Nicco Annan and Brandee Evans is back on Starz, quickly climbing to the number one spot in the United States following its December debut.",
+    "body": [
+      {
+        "h": "The Return of a Streaming Favorite",
+        "p": [
+          "A critically acclaimed streaming drama has made a triumphant return to the television landscape, immediately capturing the attention of audiences and dominating platform charts. The series made its long-awaited comeback with a fresh batch of episodes, quickly proving that its absence had only grown the appetite of its dedicated fanbase. Wasting no time in making its presence felt, the show surged up the rankings upon its arrival.",
+          "Viewers looking for compelling content flooded the platform to catch the latest chapter of the story. The swift ascent up the popularity charts highlights the enduring appeal of the program, which has established itself as a major player in the modern streaming ecosystem since its initial debut years ago."
+        ]
+      },
+      {
+        "h": "Inside the World of Chucalissa",
+        "p": [
+          "Set in the fictional town of Chucalissa, Mississippi, the narrative centers around a struggling strip club known as The Pynk. Operating as a workplace, a sanctuary, and a second home for its employees, the venue provides the backdrop for a gritty and authentic exploration of survival, race, sexuality, and female empowerment.",
+          "The story delves deep into the personal challenges and complicated circumstances faced by the individuals working at the establishment. By blending Southern hip-hop and rap with the intense athleticism of exotic dancing, the series paints a vivid picture of characters striving to overcome adversity while chasing the American dream."
+        ]
+      },
+      {
+        "h": "Creative Vision and Origins",
+        "p": [
+          "The unique world of the show was brought to life by playwright Katori Hall, who adapted the television series from her own original stage play. Serving as the creative force behind the project, Hall infused the narrative with sharp character-driven storytelling and an air of unpredictability.",
+          "The creative approach focuses heavily on breaking down stigmas related to race, class, and colorism. Through meticulous writing and a distinct regional flavor, the production successfully turns a specific microcosm of nightlife into a broader avenue for empathy and human connection."
+        ]
+      },
+      {
+        "h": "Chart-Topping Success on Starz",
+        "p": [
+          "Following its premiere on the network, the drama swiftly captured the number one spot in the United States on Starz. According to tracking data from FlixPatrol, the series surpassed several other prominent titles on the platform to claim the top position.",
+          "In its race to the summit, the program managed to edge past popular offerings such as Outlander: Blood of My Blood, Power, and Fightland. This rapid climb underscores the massive demand for the show and its strong positioning within the network's current lineup."
+        ]
+      },
+      {
+        "h": "Stellar Cast and Critical Acclaim",
+        "p": [
+          "Led by a talented ensemble, the series features standout performances from Nicco Annan as Uncle Clifford, Brandee Evans, Elarica Johnson, Shannon Thornton, and J. Alphonse Nicholson. Their portrayals have been central to the emotional depth and raw realism of the narrative.",
+          "Critics and audiences alike have showered the program with praise, resulting in near-perfect scores on Rotten Tomatoes. The show holds an impressive 95 percent rating from critics and a 94 percent score from viewers, uniting two groups that are frequently divided on the quality of modern television."
+        ]
+      },
+      {
+        "h": "Legacy and Final Season",
+        "p": [
+          "Throughout its run, the production has earned a reputation for innovative storytelling that consistently improves with each installment. Reviewers have highlighted its keen understanding of complex social themes, describing the overall experience as stunning and among the best television available.",
+          "As the story continues to unfold, the current run marks the final chapter for the beloved Southern drama. By the time all episodes are released, the series will conclude its remarkable journey having cemented a lasting legacy on the streaming landscape."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The acclaimed Starz drama P-Valley returned with its third and final season on December 4, quickly rising to the number one spot in the United States on the platform. Created by Katori Hall and starring actors like Nicco Annan and Brandee Evans, the series has earned near-perfect ratings from both critics and audiences alike."
+        ]
+      }
+    ],
+    "facts": [
+      "P-Valley premiered in 2020 on Starz.",
+      "Season 3 premiered on December 4.",
+      "The series is set in the fictional town of Chucalissa, Mississippi.",
+      "The show will hit 27 episodes by the time things are all said and done.",
+      "Twenty episodes are available to stream right now.",
+      "The show holds a 95% score by critics on Rotten Tomatoes.",
+      "The show holds a 94% score by viewers on Rotten Tomatoes."
+    ],
+    "entities": {
+      "people": [
+        "James Melzer",
+        "Jessica Miglio",
+        "Katori Hall",
+        "Nicco Annan",
+        "Cate Young",
+        "Barbara Brown",
+        "Millicent Shelton",
+        "Christine Swanson",
+        "Jennifer Arnold",
+        "Kimberly Peirce",
+        "Melanie Mayron",
+        "Tamra Davis",
+        "Tasha Smith",
+        "Geeta Patel",
+        "Jenée LaMarque",
+        "Pamela Romanowsky",
+        "Sydney Freeland",
+        "Karena Evans",
+        "Kemiyondo Coutinho",
+        "Nina Stiefel",
+        "Brandee Evans",
+        "Elarica Johnson",
+        "Shannon Thornton",
+        "J. Alphonse Nicholson"
+      ],
+      "titles": [
+        "Outlander: Blood of My Blood",
+        "Power",
+        "Fightland",
+        "P-Valley"
+      ]
+    },
+    "keywords": [
+      "P-Valley Season 3",
+      "Katori Hall P-Valley",
+      "P-Valley Starz",
+      "Nicco Annan P-Valley",
+      "P-Valley streaming hit"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/p-valley-4.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "P-Valley Season 3 Dominates Starz Charts as the Hit Series Returns for Its Final Outing",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 22:30:18 GMT"
   }
 };
