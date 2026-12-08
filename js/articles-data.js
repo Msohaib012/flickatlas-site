@@ -372516,5 +372516,560 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 11:31:12 GMT"
+  },
+  "mer2f4": {
+    "id": "mer2f4",
+    "type": "news",
+    "headline": "Rutba Episode 2 — Watch Online on ARY Digital",
+    "dek": "Rutba episode 2 aired on 2026-12-08 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Rutba Episode 2 aired on 2026-12-08 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=8ZnQ0AFBqv4"
+        ]
+      },
+      {
+        "h": "About Rutba",
+        "p": [
+          "A relationship built on respect. A bond meant to be protected. But what happens when the very person meant to honour it begins to forget its worth?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Hady ki ammi aur Hady apne ghar par Mahnoor ki tareef karte hain aur kehte hain ke woh kitni achhi, ziddi aur ameer gharane ki hai. Doosri taraf Mahnoor apne ghar mein apne dog Pluto aur chhutki hui parwah ke baray mein baat karti hai. Mahnoor aur Hady ke darmiyan phone par guftagu hoti hai jismein Mahnoor kehti hai ke uske walidain aur sriras wale shadi ke liye zidd kar rahe hain. Baad mein Mahnoor ke walidain aur dono behnein Hady ke gaon aate hain, jahan unka bohot shandar aur warm welcome kiya jata hai. Gaon ke ghar ka mahol dekhar Mahnoor ki ammi aur walid ko thodi hairani hoti hai, lekin sab khushi khushi milte hain. Mahnoor aur Hady ke beech gaon ke rooftop par kuch romantic baatein hoti hain jahan Hady usay gaon ki sadgi aur apni zindagi ke baray mein batata hai. Episode ke aakhir mein Hady aur Mahnoor ki shadi ki rasmein shuru hoti hain, nikah hota hai aur dono shadi ke baad kamre mein aakar ek doosre se pyar bhari baatein karte hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Rutba Episode 2 aired on 2026-12-08.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=8ZnQ0AFBqv4",
+      "YouTube views: 9,270.",
+      "TMDB: Rutba (id 337617).",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Rutba"
+      ],
+      "people": [
+        "Talha Chahour",
+        "Hiba Bukhari",
+        "Zahid Ahmed",
+        "Mehwish Hayat"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8ZnQ0AFBqv4/hqdefault.jpg",
+        "caption": "Rutba Episode 2",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-08T09:00:15Z"
+  },
+  "1s2yc2l": {
+    "id": "1s2yc2l",
+    "type": "news",
+    "headline": "Rutba Episode 1 — Watch Online on ARY Digital",
+    "dek": "Rutba episode 1 aired on 2026-12-08 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Rutba Episode 1 aired on 2026-12-08 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=DZ-ZJgR2l7k"
+        ]
+      },
+      {
+        "h": "About Rutba",
+        "p": [
+          "A relationship built on respect. A bond meant to be protected. But what happens when the very person meant to honour it begins to forget its worth?"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ka aaghaz ek masjid mein hota hai jahan Jehan Dad azaan deta hai. Jehan Dad ek aam gaon ka larka hai jisay aik naye ASP ki haisiyat se naukri milti hai. Yeh khabar uske walid aur khandan ke liye ek bara iqdam hai. Jehan Dad ki mangetar Mahnoor ek ameer baap ki beti hai. Mahnoor aur Jehan Dad ke darmiyan aik restaurant mein mulaqat hoti hai jahan wo apne pyar ka izhaar karte hain. Mahnoor apne ghar walon ko Jehan Dad ke bare mein batati hai, aur Mahnoor ke walid is rishtay ko qabul karte hain.\n\nBaad mein, Jehan Dad ke walid aur uski maan Mahnoor ke ghar jaate hain taake unka rishta pakka ho jaye. Mahnoor ke ghar wale unka ehtaram karte hain aur rishta tay ho jata hai. Jehan Dad aur Mahnoor ki khandan ke log khush hain. Episode ka ikhtitam is manzar par hota hai ke Jehan Dad aur uske walidain Mahnoor ke ghar se wapas ja rahe hain, aur bus mein safar ke doran wo sab khush hain. Mahnoor Jehan Dad ko phone karti hai aur unke darmiyan pyar bhari baat hoti hai. Episode yahin khatam hota hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Rutba Episode 1 aired on 2026-12-08.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=DZ-ZJgR2l7k",
+      "YouTube views: 21,479.",
+      "TMDB: Rutba (id 337617).",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Rutba"
+      ],
+      "people": [
+        "Talha Chahour",
+        "Hiba Bukhari",
+        "Zahid Ahmed",
+        "Mehwish Hayat"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/DZ-ZJgR2l7k/hqdefault.jpg",
+        "caption": "Rutba Episode 1",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-08T08:00:02Z"
+  },
+  "1nrp60o": {
+    "id": "1nrp60o",
+    "type": "news",
+    "headline": "Ron Wood Announces First North American Solo Tour in Thirty-Four Years",
+    "dek": "The legendary guitarist is taking his Ammo Band on a seven-show March run across the United States and Canada, featuring stops in Chicago, Toronto, and New York.",
+    "body": [
+      {
+        "h": "A Historic Return to North American Stages",
+        "p": [
+          "Rock legend Ron Wood is preparing for a major milestone by organizing his first proper solo tour across North America since 1992. The upcoming trek is scheduled for March and will encompass a total of seven performances in various cities.",
+          "The run will commence on March 11 at the Chicago Theater in Chicago. The itinerary also brings Wood to Detroit, Toronto, Syracuse, and Medford, Massachusetts, before concluding with a pair of previously announced dates at the Beacon Theatre in New York."
+        ]
+      },
+      {
+        "h": "Meet the Ammo Band",
+        "p": [
+          "For these live performances, the iconic guitarist will be accompanied by a carefully selected ensemble of musicians known as the Ammo Band. This intimate unit brings together seasoned players who share a deep musical history with Wood.",
+          "The lineup features bassist Willie Weeks, drummer Andy Newmark, keyboardist Andy Wallace, guitarist Johnny Lee Schell, and Rolling Stones background vocalist Chanel Haynes. Wood noted that he shares a longstanding relationship with Weeks and Newmark dating back to his 1974 solo record sessions."
+        ]
+      },
+      {
+        "h": "Curating the Setlist",
+        "p": [
+          "Concertgoers attending the upcoming shows can expect a diverse blend of material drawn from different eras of Wood's storied career. Recent performances in Europe and South America have successfully integrated classic Rolling Stones tracks alongside beloved Faces tunes and solo cuts.",
+          "While Wood handles the vast majority of lead vocal duties himself, Chanel Haynes steps up to take the lead on select songs, including a powerful rendition of Tina Turner's signature track. Wood's connection with Haynes blossomed after she guested with the Stones in 2023."
+        ]
+      },
+      {
+        "h": "Deep Musical Roots and Collaborations",
+        "p": [
+          "Reflecting on his bandmates, Wood expressed enthusiasm about their enduring creative synergy. Working with a much smaller unit than the massive touring apparatus of the Rolling Stones has pushed him to elevate his vocal performance.",
+          "The musician also shared that he received supportive words from fellow icon Rod Stewart, who praised his current live form and energy. Stewart expressed pride in hearing that Wood is delivering exceptional performances on stage."
+        ]
+      },
+      {
+        "h": "Future Plans and Faces Reunion",
+        "p": [
+          "Beyond the solo excursion, rumors of a new album from the legendary group Faces are steadily materializing. Wood confirmed that creative work is underway, with Stewart requesting new tracks and expressing readiness to pen the lyrics.",
+          "In addition to his musical commitments, Wood is actively balancing other creative outlets. He is currently paying attention to a major art exhibition in Germany, which includes planning a proper opening night event in Tübingen."
+        ]
+      },
+      {
+        "h": "Ticketing and Expansion Potential",
+        "p": [
+          "Fans eager to secure admission can take advantage of the artist pre-sale event utilizing the designated password. Meanwhile, the general public ticket on-sale is slated to begin shortly afterward in December.",
+          "Looking ahead, Wood remains open to the possibility of extending his travel schedule. Depending on his availability, he hopes to cast a wider net and bring his energetic live set to additional regions across America."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ron Wood is launching his first North American solo tour in thirty-four years, featuring a seven-show March run with his Ammo Band. The trek includes multiple cities and showcases a mix of Rolling Stones classics, Faces tunes, and solo material."
+        ]
+      }
+    ],
+    "facts": [
+      "Ron Wood is launching his first North American solo tour since 1992.",
+      "The tour features a seven-show run kicking off on March 11, 2027.",
+      "The opening performance takes place at the Chicago Theater in Chicago.",
+      "The tour concludes with two shows at New York's Beacon Theatre.",
+      "Intermediate stops include Detroit, Toronto, Syracuse, and Medford, Massachusetts.",
+      "The backing group is dubbed the Ammo Band.",
+      "The band includes bassist Willie Weeks, drummer Andy Newmark, keyboardist Andy Wallace, guitarist Johnny Lee Schell, and vocalist Chanel Haynes.",
+      "The public ticket on-sale begins on December 11.",
+      "The artist pre-sale password is RWAB27.",
+      "Wood's relationship with Willie Weeks and Andy Newmark dates back to his 1974 solo LP I've Got My Own Album to Do.",
+      "Chanel Haynes first guested with the Rolling Stones in 2023.",
+      "Wood is also preparing for an art exhibition with an opening night in Tübingen, Germany."
+    ],
+    "entities": {
+      "people": [
+        "Ron Wood",
+        "Andy Greene",
+        "Willie Weeks",
+        "Andy Newmark",
+        "Andy Wallace",
+        "Johnny Lee Schell",
+        "Chanel Haynes",
+        "Tina Turner",
+        "Rod Stewart",
+        "Jack White",
+        "Mariah Carey",
+        "John Legend",
+        "Lainey Wilson",
+        "Billy Joel",
+        "Jon Stewart",
+        "Jensen Huang",
+        "Mike Love",
+        "Michael Jackson",
+        "Jeanne Pruett",
+        "Jimmy Kimmel",
+        "Donald Trump",
+        "John Wayne",
+        "Taylor Swift",
+        "Julia Roberts",
+        "Emma Watson",
+        "Russell Wilson",
+        "Ciara",
+        "Breanna Stewart"
+      ],
+      "titles": [
+        "It's Only Rock 'n' Roll",
+        "Hey Negrita",
+        "Country Honk",
+        "Can't You Hear Me Knocking",
+        "Flying",
+        "Ooh La La",
+        "Stay With Me",
+        "Mysteries Me",
+        "Breathe on Me",
+        "I Can Feel The Fire",
+        "River Deep, Mountain High",
+        "Gimme Shelter",
+        "I've Got My Own Album to Do",
+        "Thriller",
+        "Satin Sheets",
+        "The Odyssey",
+        "Dune: Part Three",
+        "Harry Potter"
+      ]
+    },
+    "keywords": [
+      "Ron Wood solo tour",
+      "Ron Wood March dates",
+      "Ammo Band Ron Wood",
+      "Ron Wood North America"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/ronnie-wood-tour.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900",
+        "caption": "Ron Wood Announces First North American Solo Tour in Thirty-Four Years",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 13:04:57 +0000"
+  },
+  "dp16kd": {
+    "id": "dp16kd",
+    "type": "news",
+    "headline": "Maxton Hall Season 3 Total Episode Count and Schedule Revealed for Prime Video",
+    "dek": "Find out how many episodes Maxton Hall Season 3 will have, its release schedule on Prime Video, and what to expect from the final chapter.",
+    "body": [
+      {
+        "h": "Introduction to the Final Season",
+        "p": [
+          "The third season of the popular German romantic drama brings viewers back into the complex relationship between Ruby Bell and James Beaufort. Following the emotional hurdles of earlier chapters, fans are eager to see how the story concludes.",
+          "With the series launching on Prime Video, audiences have been seeking clarity on the exact number of installments and the release plan implemented by the platform."
+        ]
+      },
+      {
+        "h": "Plot and Book Adaptation",
+        "p": [
+          "This final installment adapts Save Us, the concluding novel in the trilogy written by author Mona Kasten. The narrative centers on Ruby Bell, whose ambitions of attending Oxford University are suddenly jeopardized after she faces suspension from Maxton Hall College.",
+          "James Beaufort remains by her side, working to prove her innocence. Together, their investigation uncovers unexpected secrets that test their bonds with friends and challenge their future together."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details",
+        "p": [
+          "Damian Hardung reprises his role as the wealthy student James Beaufort, while Harriet Herbig-Matten returns as the determined scholarship student Ruby Bell. Several familiar faces from previous instalments also make their return.",
+          "Behind the camera, Martin Schreier directs the series. The writing team is led by Ceylan Yildirim and Sandra Stöckmann, with production backed by UFA Fiction and executive producers Markus Brunnemann, Eike Adler, and Ceylan Yildirim."
+        ]
+      },
+      {
+        "h": "Total Episode Count",
+        "p": [
+          "Viewers tracking the series want to know the total length of the upcoming chapter. The final season consists of a total of six episodes.",
+          "This matches the exact episode counts of both preceding seasons, maintaining the consistent structure of the dramatic series."
+        ]
+      },
+      {
+        "h": "Release Schedule and Streaming Plan",
+        "p": [
+          "Rather than releasing all chapters at once for a binge-watching session, the platform has chosen a staggered rollout. The journey begins on Wednesday, December 9, at 1:30 PM IST with the premiere of the first two installments.",
+          "Subsequent installments will roll out over the following weeks, with the next two arriving on December 16 and the final two concluding the story on December 23."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Maxton Hall Season 3 adapts the final book of Mona Kasten's trilogy and features a total of six episodes on Prime Video. The concluding chapter utilizes a staggered weekly release schedule starting on December 9."
+        ]
+      }
+    ],
+    "facts": [
+      "Maxton Hall Season 3 has six episodes in total.",
+      "The season is based on the novel Save Us by Mona Kasten.",
+      "Damian Hardung plays James Beaufort and Harriet Herbig-Matten plays Ruby Bell.",
+      "The first two episodes premiere on Wednesday, December 9, at 1:30 PM IST.",
+      "The next two episodes premiere on December 16 and the final two arrive on December 23."
+    ],
+    "entities": {
+      "people": [
+        "Ruby Bell",
+        "James Beaufort",
+        "Mona Kasten",
+        "Damian Hardung",
+        "Harriet Herbig-Matten",
+        "Martin Schreier",
+        "Ceylan Yildirim",
+        "Sandra Stöckmann",
+        "Markus Brunnemann",
+        "Eike Adler"
+      ],
+      "titles": [
+        "Maxton Hall",
+        "Save Us"
+      ]
+    },
+    "keywords": [
+      "Maxton Hall 3",
+      "Maxton Hall Season 3 episodes",
+      "Ruby Bell James Beaufort",
+      "Prime Video Maxton Hall release"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/maxtonhall3totalepcountd-84421796736745.jpg",
+        "caption": "Maxton Hall Season 3 Total Episode Count and Schedule Revealed for Prime Video",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:05:40 +0530"
+  },
+  "11egt2r": {
+    "id": "11egt2r",
+    "type": "news",
+    "headline": "Acclaimed Electronic Music Musical The Heart Announces Broadway Run",
+    "dek": "The acclaimed musical featuring an electronic score is heading to Broadway after an off-Broadway run, bringing a unique blend of dance music and theatrical storytelling.",
+    "body": [
+      {
+        "h": "Moving to Broadway",
+        "p": [
+          "The acclaimed musical The Heart is making its way to Broadway this spring following a successful run off-Broadway. Produced by Roundabout Theatre Company, the production will take over the Gerald Schoenfeld Theatre.",
+          "Fans and theatergoers can look forward to the official opening night scheduled for March 21."
+        ]
+      },
+      {
+        "h": "Creative Team and Musical Vision",
+        "p": [
+          "The music, lyrics, and arrangements for the production were crafted by the married duo Anne Eisendrath and Ian Eisendrath. Anne brings her background as a classically trained soprano and electronic music producer performing under the moniker Anniee.",
+          "Ian's extensive industry credits feature his role as executive music producer for projects such as KPop Demon Hunters, Snow White, Only Murders in the Building, Spirited, and Lyle, Lyle, Crocodile."
+        ]
+      },
+      {
+        "h": "Plot and Dramatic Narrative",
+        "p": [
+          "Adapted from Maylis de Kerangal’s novel Réparer les vivants, the narrative unfolds over a fast-paced 24-hour window. It follows a young surfer who tragically dies in a car accident in San Diego, culminating when his heart beats inside another woman.",
+          "The storyline traces two families and a medical team racing against time in an intense organ donation journey that explores the boundaries of life, death, joy, and grief."
+        ]
+      },
+      {
+        "h": "Exploring Electronic Genres",
+        "p": [
+          "While heavily influenced by electronic dance music conventions such as drops, buildups, and breakdowns, the creators noted that EDM did not fit every single dramatic beat. The final result is an electro-pop score featuring progressive house, techno, ambient, downtempo, and trip hop.",
+          "The creative pair drew inspiration from various artists including Oklou, Fred Again.., Avicii, Charlotte de Witte, Kaskade, Imogen Heap, Tangerine Dream, Skrillex, and Justice."
+        ]
+      },
+      {
+        "h": "Off-Broadway Success and New Singles",
+        "p": [
+          "The production earned recognition as a New York Times critic's pick last October after opening off-Broadway at the Laura Pels Theater. The upcoming Broadway debut will also introduce a brand-new single titled \"Love, Where Does It Go?\" released on digital service providers.",
+          "Additionally, the creative team has hinted that official DJ remixes of the score are currently in the works for future release."
+        ]
+      },
+      {
+        "h": "Direction and Choreography",
+        "p": [
+          "The stage production is guided by Tony Award-winning director Christopher Ashley, known for his work on Come From Away. Choreography for the show is designed by Mandy Moore, whose credits include Taylor Swift’s Eras Tour and the upcoming Broadway musical Dolly: A True Original Musical.",
+          "Tickets for the upcoming Broadway run officially became available to the public starting Tuesday at noon ET."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The musical The Heart is transferring to Broadway's Gerald Schoenfeld Theatre with an official opening set for March 21. Created by Anne and Ian Eisendrath and adapted from a novel, the production utilizes an electronic music score to tell the emotional story of an organ donation."
+        ]
+      }
+    ],
+    "facts": [
+      "The Heart opens on Broadway on March 21.",
+      "The production is staged at the Gerald Schoenfeld Theatre.",
+      "The musical is produced by Roundabout Theatre Company.",
+      "Anne Eisendrath and Ian Eisendrath wrote the music, lyrics, and arrangements.",
+      "The show is adapted from Maylis de Kerangal’s novel Réparer les vivants.",
+      "The production was named a New York Times critic’s pick in October.",
+      "Tickets for the Broadway run went on sale Tuesday starting at noon ET.",
+      "Christopher Ashley directs the show and Mandy Moore handles choreography."
+    ],
+    "entities": {
+      "people": [
+        "Anne Eisendrath",
+        "Ian Eisendrath",
+        "Maylis de Kerangal",
+        "Christopher Ashley",
+        "Mandy Moore",
+        "Taylor Swift",
+        "Oklou",
+        "Fred Again..",
+        "Avicii",
+        "Charlotte de Witte",
+        "Kaskade",
+        "Imogen Heap",
+        "Tangerine Dream",
+        "Skrillex",
+        "Justice"
+      ],
+      "titles": [
+        "The Heart",
+        "Réparer les vivants",
+        "KPop Demon Hunters",
+        "Snow White",
+        "Only Murders in the Building",
+        "Spirited",
+        "Lyle, Lyle, Crocodile",
+        "Come From Away",
+        "Dolly: A True Original Musical"
+      ]
+    },
+    "keywords": [
+      "The Heart musical Broadway",
+      "Anne Eisendrath Ian Eisendrath",
+      "The Heart Roundabout Theatre Company",
+      "The Heart electronic music score"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Billboard_The-Heart.jpg?w=1024",
+        "caption": "Acclaimed Electronic Music Musical The Heart Announces Broadway Run",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 13:30:00 +0000"
+  },
+  "1gc77wu": {
+    "id": "1gc77wu",
+    "type": "news",
+    "headline": "Dulquer Salmaan Starrer Aakasamlo Oka Tara Crosses Rs 81 Crore at Worldwide Box Office on Day 19",
+    "dek": "Telugu feature Aakasamlo Oka Tara achieves a major global milestone, surpassing the Rs 81 crore gross threshold during its nineteen-day theatrical run.",
+    "body": [
+      {
+        "h": "Global Milestone Achieved",
+        "p": [
+          "The theatrical journey of the Telugu feature Aakasamlo Oka Tara has hit a major financial benchmark. According to updates shared directly by the production team, the project has officially surpassed the Rs 81 crore mark in worldwide gross collections as it progresses through its nineteenth day in cinemas.",
+          "To celebrate this achievement, the makers unveiled a special promotional poster highlighting the updated global figures. This latest financial milestone reinforces the continued appeal of the feature among theatregoers internationally since its initial rollout."
+        ]
+      },
+      {
+        "h": "Release Timeline and Theatrical Run",
+        "p": [
+          "The feature originally premiered in theatres on November 20, immediately capturing audience attention across multiple regions. As it completes nineteen days on the big screen, the title maintains a steady presence in exhibition spaces.",
+          "The ongoing theatrical run has allowed the project to steadily accumulate impressive global numbers. The official announcement regarding the Rs 81 crore milestone arrived on December 8, marking a significant update for observers tracking its commercial trajectory."
+        ]
+      },
+      {
+        "h": "Cast and Creative Leadership",
+        "p": [
+          "Dulquer Salmaan headlines the project in the primary male role, supported by Satvika Veeravalli as a lead cast member. Additionally, actress Shruti Haasan plays a notable part in the cinematic venture.",
+          "The creative vision behind the production is driven by director Pavan Sadineni. The multi-language rollout in Telugu, Tamil, and Malayalam was strategically planned to expand the reach across diverse regional audiences."
+        ]
+      },
+      {
+        "h": "Production and Banner Details",
+        "p": [
+          "Financial backing and production responsibilities were managed by Sandeep Gunnam and Ramya Gunnam. The feature was produced under the banner of Lightbox Media.",
+          "Furthermore, Swapna Cinema and Geetha Arts served as the presenting banners for the project. Their involvement brought substantial promotional strength to the multi-language theatrical release."
+        ]
+      },
+      {
+        "h": "Behind the Technical Craft",
+        "p": [
+          "An extensive technical crew contributed to the making of the project, featuring G V Prakash Kumar as the music composer. Cinematography duties were managed by Sujith Sarang to establish the visual aesthetic.",
+          "Gunnam Gangaraju penned the screenplay and writing, while the core story was conceptualized by Pavan Sadineni and Vasanth Jurru. Editing responsibilities were handled by Praveen KL to refine the final cut."
+        ]
+      },
+      {
+        "h": "Artistic and Design Department",
+        "p": [
+          "The aesthetics of the production were enhanced by production designer Shwetha Sabu Cyril and art director Vamsi Krishna G. Costume design was overseen by Pallavi Singh.",
+          "Audio elements were shaped by sound designers at Sync Cinema. Meanwhile, visual effects were executed by Eggwhite VFX, and Annapurna Studios managed the digital intermediate work."
+        ]
+      },
+      {
+        "h": "Market Performance Transparency",
+        "p": [
+          "Despite the celebration surrounding the global gross figure, the production house has kept specific details confidential. A territory-wise breakdown of the earnings has not been shared publicly.",
+          "Consequently, individual market performances remain unspecified, leaving analysts to rely on the cumulative worldwide gross total provided by the official team."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's Telugu movie Aakasamlo Oka Tara has crossed Rs 81 crore in worldwide gross box office collections by its 19th day on December 8, 2026. Directed by Pavan Sadineni and released on November 20, the film continues its theatrical run with multilingual versions across various regions."
+        ]
+      }
+    ],
+    "facts": [
+      "Aakasamlo Oka Tara crossed Rs 81 crore in worldwide gross collections.",
+      "The film completed 19 days in theatres by December 8, 2026.",
+      "The film was released in theatres on November 20, 2026.",
+      "Dulquer Salmaan and Satvika Veeravalli play the lead roles.",
+      "Shruti Haasan is part of the cast.",
+      "The film was directed by Pavan Sadineni.",
+      "Pavan Sadineni and Vasanth Jurru developed the story.",
+      "Gunnam Gangaraju wrote the screenplay.",
+      "G V Prakash Kumar composed the music.",
+      "Sujith Sarang handled cinematography.",
+      "Praveen KL is the editor.",
+      "Sandeep Gunnam and Ramya Gunnam produced the film under Lightbox Media.",
+      "Swapna Cinema and Geetha Arts presented the film."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Pavan Sadineni",
+        "Sandeep Gunnam",
+        "Ramya Gunnam",
+        "G V Prakash Kumar",
+        "Sujith Sarang",
+        "Gunnam Gangaraju",
+        "Vasanth Jurru",
+        "Praveen KL",
+        "Shwetha Sabu Cyril",
+        "Vamsi Krishna G",
+        "Pallavi Singh"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "Aakasamlo Oka Tara box office collection",
+      "Aakasamlo Oka Tara worldwide gross"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/aakasamlookatara-31931796735042.jpg",
+        "caption": "Dulquer Salmaan Starrer Aakasamlo Oka Tara Crosses Rs 81 Crore at Worldwide Box Office on Day 19",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 18:35:53 +0530"
   }
 };
