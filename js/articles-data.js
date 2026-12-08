@@ -371640,5 +371640,396 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 10:30:12 GMT"
+  },
+  "icfljb": {
+    "id": "icfljb",
+    "type": "news",
+    "headline": "Tiger Shroff, Janhvi Kapoor, and Lakshya Team Up for Dharma Productions' Lag Ja Gale, Locking an April 2027 Release",
+    "dek": "Dharma Productions has officially preponed the theatrical arrival of its upcoming romantic action venture Lag Ja Gale, starring Tiger Shroff, Janhvi Kapoor, and Lakshya under the direction of Raj Mehta.",
+    "body": [
+      {
+        "h": "A Fresh Theatrical Window for a Major Multi-Starrer",
+        "p": [
+          "The creative team behind the upcoming romantic action project Lag Ja Gale has officially updated its arrival schedule in cinemas. Initially slated to greet audiences in mid-May 2027, the movie has now been advanced by five weeks to claim an earlier slot on the calendar.",
+          "This strategic adjustment places the theatrical premiere ahead of several regional New Year celebrations falling within the month of April, potentially boosting its opening weekend footprint across multiple domestic markets."
+        ]
+      },
+      {
+        "h": "An Intriguing Triad of Lead Actors",
+        "p": [
+          "The upcoming project unites Tiger Shroff, Janhvi Kapoor, and Lakshya for the very first time on the big screen. The casting brings together distinct performance styles and emerging screen profiles under a single banner.",
+          "While Tiger Shroff is widely recognized for his extensive background in high-octane physical roles, Lakshya recently proved his capability within the action domain through his gritty performance in Kill. Janhvi Kapoor rounds out the principal cast, adding a fresh dynamic to the collaborative lineup."
+        ]
+      },
+      {
+        "h": "Director Raj Mehta Shifts Gears Into Action",
+        "p": [
+          "Filmmaker Raj Mehta takes the helm for this venture, marking a notable departure from his earlier filmography. Known primarily for crafting light-hearted family entertainers such as Good Newwz and Jugjugg Jeeyo, the director is now stepping firmly into a more intense genre.",
+          "Industry insiders have characterized the upcoming movie as a dramatic fusion of romance and vengeance, setting up a high-stakes narrative framework quite distinct from Mehta's previous comedy-drama successes."
+        ]
+      },
+      {
+        "h": "Backed by Dharma Productions",
+        "p": [
+          "The project is being mounted under the prominent banner of Dharma Productions, ensuring substantial backing and wide-scale distribution efforts. A prominent trio of industry leaders is attached to produce the feature.",
+          "The production team consists of Karan Johar, Adar Poonawalla, and Apoorva Mehta, who are overseeing the development and rollout of the romantic action entertainer as it heads toward its newly confirmed spring arrival."
+        ]
+      },
+      {
+        "h": "Building Anticipation and Future Updates",
+        "p": [
+          "As the theatrical date approaches, public curiosity remains high regarding the detailed plot points and narrative progression. The core storyline continues to be kept under wraps by the makers.",
+          "Additional promotional assets, teaser materials, and marketing campaigns are anticipated to roll out in the coming months as the production moves closer to its scheduled premiere date in the spring of 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dharma Productions has announced that Lag Ja Gale, starring Tiger Shroff, Janhvi Kapoor, and Lakshya, will now release in theaters on April 9, 2027. Directed by Raj Mehta and produced by Karan Johar, Adar Poonawalla, and Apoorva Mehta, the intense action romance was preponed from its initial May schedule."
+        ]
+      }
+    ],
+    "facts": [
+      "Tiger Shroff, Janhvi Kapoor and Lakshya star in Lag Ja Gale.",
+      "The film is directed by Raj Mehta.",
+      "Lag Ja Gale is produced by Karan Johar, Adar Poonawalla and Apoorva Mehta under Dharma Productions.",
+      "The theatrical release date is locked for April 9, 2027.",
+      "The film was previously scheduled for May 14, 2027.",
+      "The release date announcement was made on Tuesday, December 8, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Raj Mehta",
+        "Karan Johar",
+        "Adar Poonawalla",
+        "Apoorva Mehta",
+        "Taran Adarsh"
+      ],
+      "titles": [
+        "Lag Ja Gale",
+        "Good Newwz",
+        "Jugjugg Jeeyo",
+        "Kill"
+      ]
+    },
+    "keywords": [
+      "Lag Ja Gale film",
+      "Tiger Shroff Lag Ja Gale",
+      "Janhvi Kapoor Lakshya",
+      "Raj Mehta Dharma Productions"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028979.jpg",
+        "caption": "Tiger Shroff, Janhvi Kapoor, and Lakshya Team Up for Dharma Productions' Lag Ja Gale, Locking an April 2027 Release",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 10:19:04 +0000"
+  },
+  "nv3eny": {
+    "id": "nv3eny",
+    "type": "news",
+    "headline": "Food Network Announces January 2027 Lineup Featuring Guy Fieri's Flavortown Food Fight Season 2",
+    "dek": "Food Network has quietly unveiled its January 2027 schedule, bringing back four popular culinary shows, highlighted by the sophomore run of Guy Fieri’s Flavortown Food Fight.",
+    "body": [
+      {
+        "h": "The January 2027 Lineup Reveal",
+        "p": [
+          "Food Network has officially laid out its slate of programming for the beginning of January 2027. Fans of culinary competitions have plenty to look forward to as the network brings back four established shows.",
+          "Among the returning hits, one fan-favorite series is officially entering its second season, promising fresh challenges and familiar faces in the kitchen."
+        ]
+      },
+      {
+        "h": "Guy Fieri Returns With Flavortown Food Fight Season 2",
+        "p": [
+          "Leading the network's early year schedule is Guy Fieri’s Flavortown Food Fight, which has officially locked in its second season release date. The host is welcoming chefs back to his elaborate culinary universe starting in January.",
+          "The popular competition series initially debuted in March 2026. The show is known for its fictional town square setting where contestants battle across different restaurant concepts to win cash prizes."
+        ]
+      },
+      {
+        "h": "Format and Premiere Details for Flavortown",
+        "p": [
+          "Season 2 of Guy Fieri’s Flavortown Food Fight is scheduled to premiere on Wednesday, January 6, at 9 p.m. ET. Each episode features three contestants tackling cooking challenges inside themed eateries.",
+          "Successful competitors can bank up to $20,000 per episode and return to defend their title against fresh challengers. Fieri previously expressed excitement about opening up this built-out universe to audiences."
+        ]
+      },
+      {
+        "h": "Worst Cooks in America Returns for Better or for Worse",
+        "p": [
+          "Beyond the return of Flavortown, the premiere week schedule includes three additional returning titles. The slate kicks off with Worst Cooks in America: For Better or for Worse on Sunday, January 3, at 8 p.m. ET.",
+          "Chefs Jeff Mauro and Ayesha Nurdjaja step in to guide eight unmarried couples. The pairs put their kitchen skills and relationships to the test, competing for a $25,000 prize awarded to the most improved couple."
+        ]
+      },
+      {
+        "h": "Baking Championship: Next Gen Brings Young Teams",
+        "p": [
+          "Monday, January 4, at 8 p.m. ET marks the return of Baking Championship: Next Gen. Hosts Duff Goldman and Kardea Brown helm this new season featuring a fresh group of young baking teams.",
+          "The contestants consist of 12 duos made up of siblings, cousins, and best friends competing for $25,000. The season also features special celebrity appearances, including MLB star Mookie Betts and his daughter Kynlee."
+        ]
+      },
+      {
+        "h": "Restaurant Impossible: Last Call Rounds Out the Slate",
+        "p": [
+          "Rounding out the early January schedule is Restaurant Impossible: Last Call. The reboot is scheduled to air its premiere slot on Thursday, January 7, at 9 p.m. ET.",
+          "The series pairs chef Aarón Sánchez with Canadian restaurateur Jen Agg as they travel across North America to tackle failing restaurants. Viewers can also catch next-day episodes of selected shows on HBO Max."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Food Network has quietly announced its January 2027 slate, which brings back four culinary competition shows including the second season of Guy Fieri’s Flavortown Food Fight. Additional returning programming features Worst Cooks in America, Baking Championship: Next Gen, and Restaurant Impossible: Last Call."
+        ]
+      }
+    ],
+    "facts": [
+      "Food Network dropped its January 2027 lineup in December 2026.",
+      "Guy Fieri's Flavortown Food Fight Season 2 premieres Wednesday, January 6, at 9 p.m. ET.",
+      "Flavortown Food Fight originally debuted in March 2026.",
+      "Worst Cooks in America: For Better or for Worse premieres Sunday, January 3, at 8 p.m. ET.",
+      "Baking Championship: Next Gen premieres Monday, January 4, at 8 p.m. ET.",
+      "Restaurant Impossible: Last Call premieres Thursday, January 7, at 9 p.m. ET."
+    ],
+    "entities": {
+      "people": [
+        "Guy Fieri",
+        "Jeff Mauro",
+        "Ayesha Nurdjaja",
+        "Duff Goldman",
+        "Kardea Brown",
+        "Mookie Betts",
+        "Kynlee",
+        "Aarón Sánchez",
+        "Jen Agg",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Guy Fieri’s Flavortown Food Fight",
+        "Worst Cooks in America: For Better or for Worse",
+        "Baking Championship: Next Gen",
+        "Restaurant Impossible: Last Call"
+      ]
+    },
+    "keywords": [
+      "Guy Fieri Flavortown Food Fight",
+      "Food Network January 2027 lineup",
+      "Worst Cooks in America For Better or for Worse",
+      "Baking Championship Next Gen",
+      "Restaurant Impossible Last Call"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/MixCollage-08-Dec-2026-09-02-PM-9662.jpg?resize=1200,630",
+        "caption": "Food Network Announces January 2027 Lineup Featuring Guy Fieri's Flavortown Food Fight Season 2",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 10:02:59 +0000"
+  },
+  "1fyf7kg": {
+    "id": "1fyf7kg",
+    "type": "news",
+    "headline": "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
+    "dek": "Popular singer-songwriter Guru Randhawa opened up about his upcoming live concert in Delhi, creative freedom, recent controversies, and his dating life in a candid discussion.",
+    "body": [
+      {
+        "h": "Delhi Performance and Long-Term Planning",
+        "p": [
+          "Popular singer-songwriter Guru Randhawa is gearing up for a major musical milestone as he prepares to headline his upcoming live concert in New Delhi. Titled The Sirra Era Live in Concert, the high-profile musical event is scheduled to take place on December 12. Reflecting on his journey, the artist recalled his early days as a student in the national capital when the Commonwealth Games were underway. Standing outside venues at the time, he harbored a grand ambition to perform on a prominent stage in the city one day.",
+          "Bringing that long-held aspiration to fruition required extensive preparation and strategic planning. The performer revealed that he dedicated two full years to organizing the event meticulously. Having taken a deliberate hiatus of two to three years from heavy touring to focus on building a robust catalog as an independent artist, he expressed immense gratitude for the unwavering support he has received from his fan base throughout his career."
+        ]
+      },
+      {
+        "h": "Adapting to Evolving Music Trends",
+        "p": [
+          "Navigating the shifting preferences of modern audiences remains a central priority for the musician as he continues to produce new tracks. Acknowledging the inherent challenges of staying relevant in a dynamic industry, he noted that listeners' tastes change rapidly over time. He emphasized that creative evolution is essential for any artist hoping to maintain a lasting connection with their supporters.",
+          "Tracing the trajectory of his musical output, the singer pointed out how his artistic style has transitioned across various phases. From early tracks to runaway hits that became massive cultural trends, he explained that catchy songs cannot be manufactured by targeting specific demographics arbitrarily. Instead, organic connection dictates whether a piece of music resonates deeply with listeners across all age groups."
+        ]
+      },
+      {
+        "h": "Addressing Security and Safety at Live Shows",
+        "p": [
+          "With large-scale public events drawing massive crowds, security and logistical management remain paramount concerns for organizers and performers alike. Addressing questions regarding safety measures and recent security concerns surrounding fellow artists in the industry, the singer clarified his own position regarding threats. He confirmed that he has not received any such warnings himself and is entirely focused on delivering a secure and comfortable environment for attendees.",
+          "Emphasizing that his upcoming performance is designed to be family-friendly, he noted that children, women, and families are expected to attend in large numbers. Ensuring that every participant enjoys a seamless experience is his primary objective. By personally overseeing various operational aspects of the production, he aims to mitigate risks and guarantee a smooth execution of the much-anticipated live show."
+        ]
+      },
+      {
+        "h": "Navigating Backlash and Creative Freedom",
+        "p": [
+          "Creative expression and artistic liberty often face public scrutiny, a reality the singer experienced firsthand following controversies surrounding certain lyrics and track titles. Addressing the negative reactions directed at his song Fine Shit, he explained that the terminology used was purely casual slang borrowed from common online lexicon, comparable to everyday terms like dopamine.",
+          "Discussing the boundaries of artistic freedom, the performer suggested that scrutiny often comes with the territory of continuous success. He drew comparisons to international media and digital platforms, arguing that domestic artists are frequently held to disproportionate standards. Ultimately, he believes that maintaining a clear and respectful intention protects an artist from genuine wrongdoing, though he remains open to accountability when necessary."
+        ]
+      },
+      {
+        "h": "Weighing In on the Maatrubhumi Track Controversy",
+        "p": [
+          "The conversation also touched upon broader controversies within the entertainment sphere, including recent legal directives concerning specific musical compositions in cinema. Commenting on the controversy surrounding the song Madirapan from the project Maatrubhumi, the singer shared his perspective on substance references in media. He asserted that various types of themes have existed in music for centuries and are widely prevalent across the industry.",
+          "Furthermore, the vocalist expressed deep admiration and respect for the nation's soldiers and armed forces who safeguard the country daily. Drawing a distinction between cinematic representations and real-life military service, he reiterated his profound patriotism and appreciation for the sacrifices made by defense personnel to protect the nation."
+        ]
+      },
+      {
+        "h": "Insights Into Personal Life and Dating Status",
+        "p": [
+          "Beyond his professional commitments and musical endeavors, the artist offered playful hints regarding his personal life and relationship status. When questioned about his romantic life and whether someone special occupies his heart, he initially deflected the query with a musical nod before addressing the matter with a smile.",
+          "While he maintained that his primary focus remains centered entirely on his career and the rigorous preparations for his upcoming concert, he eventually offered a subtle acknowledgment. Admitting that someone special indeed exists in his life, he kept further details private to prioritize the milestone performance he has worked tirelessly to achieve."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Guru Randhawa discussed his upcoming New Delhi concert, The Sirra Era Live in Concert, scheduled for December 12 after two years of planning. He addressed industry security concerns, creative freedom regarding his songs, and shared subtle hints about his dating life during an exclusive interview."
+        ]
+      }
+    ],
+    "facts": [
+      "Guru Randhawa's Delhi concert is titled The Sirra Era Live in Concert.",
+      "The concert is scheduled to take place on December 12.",
+      "Guru Randhawa took a break of 2-3 years prior to the concert.",
+      "The song in question that faced backlash is titled Fine Shit.",
+      "The controversial track from Maatrubhumi is named Madirapan."
+    ],
+    "entities": {
+      "people": [
+        "Guru Randhawa",
+        "Diljit Dosanjh"
+      ],
+      "titles": [
+        "The Sirra Era Live in Concert",
+        "Fine Shit",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Guru Randhawa Delhi concert",
+      "The Sirra Era Live in Concert",
+      "Guru Randhawa Fine Shit",
+      "Guru Randhawa interview",
+      "Maatrubhumi song controversy"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b16b7ba7d67b-guru-randhawa-exclusive-interview-074217458-16x9.jpg",
+        "caption": "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T11:52:03Z"
+  },
+  "t67iuv": {
+    "id": "t67iuv",
+    "type": "news",
+    "headline": "The Top Ten Rock Songs of 2026 Ranked",
+    "dek": "A retrospective look at the standout rock and alternative music releases that defined the year 2026 across various global scenes.",
+    "body": [
+      {
+        "h": "Introduction to the 2026 Rock Landscape",
+        "p": [
+          "The year 2026 has proven to be a remarkable period for new music, driven by an exciting resurgence in alternative and folk rock styles. Fans of the genre have found renewed enthusiasm, observing that rock and roll continues to thrive in diverse ways.",
+          "From veteran bands tracing their roots back to the 1990s to fresh groups formed within the last couple of years, the musical output over the past twelve months has spanned a vast spectrum of creative expressions."
+        ]
+      },
+      {
+        "h": "American Football and This is Lorelai",
+        "p": [
+          "Ranking at number ten, the emo band American Football contributed the track 'Bad Moons' to their most recent self-titled studio album. The moody, ambient song explores the difficulties of growing up, leaving childhood behind, and coping with the loneliness of adulthood.",
+          "At number nine, This is Lorelai delivered 'Hey Sarah Is It Gonna Rain Forever', showcasing Nate Amos and his intricate fingerpicking. Amos constructed the piece using a pastiche of fragmented guitar riffs and lyrics accumulated over several years."
+        ]
+      },
+      {
+        "h": "Foo Fighters and Florence Road",
+        "p": [
+          "Securing the eighth spot, the Foo Fighters released their album's title track 'Your Favorite Toy' on April 24, earning a nomination for Best Rock Song at the 2027 Grammy Awards. This fast-paced, crunchy garage rock number marks their first record following the passing of drummer Taylor Hawkins.",
+          "At number seven, the all-female Irish group Florence Road from Wicklow County offered the bright indie pop-rock anthem 'Hanging Out to Dry'. The track showcases a nostalgic undertone and builds toward a cathartic final chorus."
+        ]
+      },
+      {
+        "h": "Phoebe Bridgers and Westside Cowboys",
+        "p": [
+          "Phoebe Bridgers took the sixth position with her track 'Bobby' from her album Lost Weekend. Unlike her typically melancholic output, this song captures an upbeat celebration of her relationship with comedian Bo Burnham.",
+          "At number five, Manchester-based newcomers Westside Cowboys claimed attention with 'Kick Stones (The Boys)', the lead single from their August 2026 debut album It Goes On. The group previously won Glastonbury's Emerging Talent Competition in 2025."
+        ]
+      },
+      {
+        "h": "Courtney Barnett and Fontaines D.C.",
+        "p": [
+          "Courtney Barnett secured the fourth spot with 'One Thing At A Time' from her March 2026 project Creature of Habit. The track highlights her signature deadpan delivery and stream-of-consciousness lyricism.",
+          "Placing third, Irish post-punk outfit Fontaines D.C. released 'Where is Gone?' ahead of their fourth album Dopamine Chamber. The track features a historic collaboration with Spanish singer-songwriter Rosalía alongside frontman Grian Chattan."
+        ]
+      },
+      {
+        "h": "Geese and Madra Salach",
+        "p": [
+          "Brooklyn-based rock band Geese landed at number two with their soft-rock lullaby 'Au Pays du Cocaine'. Frontman Cameron Winter delivers raw emotional intensity that drives the song toward an otherworldly crescendo.",
+          "Claiming the top spot at number one, Dublin pub scene veterans Madra Salach released 'Ribbon Factory' in October 2026. Featuring an expansive instrumental arrangement and the stirring vocals of Paul Banks, the six-piece band anticipates their debut album in January 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The music publication highlighted the top ten rock songs of 2026, featuring a diverse lineup of established bands and newly formed groups. The countdown showcased notable releases from artists such as the Foo Fighters, Phoebe Bridgers, and Madra Salach."
+        ]
+      }
+    ],
+    "facts": [
+      "The Foo Fighters released their album and title track 'Your Favorite Toy' on April 24, 2026.",
+      "The song 'Your Favorite Toy' received a nomination for Best Rock Song for the 2027 Grammy Awards.",
+      "Westside Cowboys won Glastonbury's Emerging Talent Competition in 2025.",
+      "Westside Cowboys released their debut album, It Goes On, in August 2026.",
+      "Courtney Barnett released her project Creature of Habit in March 2026.",
+      "Madra Salach released their single 'Ribbon Factory' in October 2026."
+    ],
+    "entities": {
+      "people": [
+        "Audrey Connelly",
+        "Taylor Hawkins",
+        "Dave Grohl",
+        "Lily Aron",
+        "Phoebe Bridgers",
+        "Bo Burnham",
+        "Kurt Vile",
+        "Mick Harvey",
+        "Courtney Barnett",
+        "Rosalía",
+        "Grian Chattan",
+        "Cameron Winter",
+        "Paul Banks",
+        "Nate Amos",
+        "Shawn Van Horn"
+      ],
+      "titles": [
+        "Bad Moons",
+        "Hey Sarah Is It Gonna Rain Forever",
+        "Your Favorite Toy",
+        "Hanging Out to Dry",
+        "Bobby",
+        "Lost Weekend",
+        "Kick Stones (The Boys)",
+        "It Goes On",
+        "One Thing At A Time",
+        "Creature of Habit",
+        "Where is Gone?",
+        "Dopamine Chamber",
+        "Au Pays du Cocaine",
+        "Ribbon Factory"
+      ]
+    },
+    "keywords": [
+      "Foo Fighters Your Favorite Toy",
+      "Phoebe Bridgers Bobby",
+      "Fontaines DC Where is Gone",
+      "Westside Cowboys Kick Stones",
+      "Madra Salach Ribbon Factory"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/dave-grohl-2-2000-44964937183944d5b266cb3bdd488d79-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Top Ten Rock Songs of 2026 Ranked",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 10:42:12 GMT"
   }
 };
