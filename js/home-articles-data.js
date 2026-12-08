@@ -43,6 +43,187 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 11:40:04 +0200"
   },
+  "1cg38k9": {
+    "id": "1cg38k9",
+    "type": "news",
+    "headline": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
+    "dek": "Director Kabir Khan has revealed that while a sequel to the 2015 hit Bajrangi Bhaijaan would easily attract massive digital rights offers, he and Salman Khan refuse to move forward without a compelling creative spark.",
+    "entities": {
+      "people": [
+        "Kabir Khan",
+        "Salman Khan",
+        "Faridoon Shahryar",
+        "Kareena Kapoor Khan",
+        "Nawazuddin Siddiqui",
+        "Harshaali Malhotra",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Bajrangi Bhaijaan",
+        "Bajrangi Bhaijaan 2",
+        "Maatrubhumi: May War Rest in Peace",
+        "Ek Tha Tiger",
+        "Kabul Express",
+        "New York",
+        "Antim",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Bajrangi Bhaijaan 2",
+      "Kabir Khan Salman Khan",
+      "Maatrubhumi box office",
+      "Bajrangi Bhaijaan streaming deals"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bajrangi-bhaijaan-2-082500817-16x9_0.jpg?VersionId=YcBweb1PH9IUK6v.4LurHZJekyNOmmOi",
+        "caption": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:58:52 +0530"
+  },
+  "rse5t8": {
+    "id": "rse5t8",
+    "type": "news",
+    "headline": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
+    "dek": "The singer and former X Factor star opened up about her upcoming studio projects, her Christmas panto role, and her continued charitable efforts.",
+    "entities": {
+      "people": [
+        "Alexandra Burke",
+        "Melissa Bell",
+        "Sophie Hamilton",
+        "Nick Ede",
+        "Chaka Khan",
+        "Brenda Edwards",
+        "Christopher Chung",
+        "Kylie Minogue",
+        "Darren Randolph",
+        "Tommy Blaize",
+        "HARDY",
+        "Dave Keuning",
+        "Andy Taylor"
+      ],
+      "titles": [
+        "I'm Every Woman: The Chaka Khan Musical",
+        "Sleeping Beauty",
+        "Slow Horses",
+        "Loose Women",
+        "Livin' on a Prayer",
+        "Born in the U.S.A."
+      ]
+    },
+    "keywords": [
+      "Alexandra Burke",
+      "Alexandra Burke pop comeback",
+      "Melissa Bell Foundation",
+      "Alexandra Burke music 2027"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/89a65553a71b-909.jpg",
+        "caption": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 09:23:13 GMT"
+  },
+  "1bnwesm": {
+    "id": "1bnwesm",
+    "type": "news",
+    "headline": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
+    "dek": "David Leitch's How to Rob a Bank makes its digital debut after a difficult box-office run, as Amazon MGM shifts its focus to home viewing.",
+    "entities": {
+      "people": [
+        "David Leitch",
+        "Mark Bianculli",
+        "Nicholas Hoult",
+        "Zoe Kravitz",
+        "Anna Sawai",
+        "Pete Davidson",
+        "John C. Reilly"
+      ],
+      "titles": [
+        "How to Rob a Bank",
+        "Masters of the Universe",
+        "Crime 101"
+      ]
+    },
+    "keywords": [
+      "How to Rob a Bank film",
+      "David Leitch How to Rob a Bank",
+      "Nicholas Hoult How to Rob a Bank",
+      "How to Rob a Bank digital release"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-47.jpg?resize=1200,630",
+        "caption": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 08:25:36 +0000"
+  },
+  "js2w4g": {
+    "id": "js2w4g",
+    "type": "news",
+    "headline": "Kevin Feige Confirms Marvel Studios Will Avoid AI-Generated Scripts and Performances in Films",
+    "dek": "During a press tour in Seoul for Avengers: Doomsday, Marvel chief Kevin Feige stated that the studio has no interest in utilizing artificial intelligence for writing or acting.",
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Paul Rudd",
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Letitia Wright",
+        "Winston Duke",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Channing Tatum",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "James Marsden",
+        "Kelsey Grammer",
+        "Alan Cumming",
+        "Rebecca Romijn"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Secret Invasion",
+        "X-Men"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Kevin Feige",
+      "Marvel Studios",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/SKOREA-ENTERTAINMENT-FILM-3_1796715822965_iZOr_1796715837241_jAL8_26adfec1-a116-44c3-8be8-a7450ab1e5f3_dUTN.jpg",
+        "caption": "Kevin Feige Confirms Marvel Studios Will Avoid AI-Generated Scripts and Performances in Films",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 13:37:39 +0530"
+  },
   "1rz0ux6": {
     "id": "1rz0ux6",
     "type": "news",
@@ -4726,184 +4907,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 07 Dec 2026 10:56:52 +0530"
   },
-  "1kmqree": {
-    "id": "1kmqree",
-    "type": "news",
-    "headline": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
-    "dek": "Marvel Studios releases the lead single for Avengers: Doomsday featuring Grammy-nominated vocalist Sienna Spiro interpreting a 1962 classic.",
-    "entities": {
-      "people": [
-        "Sienna Spiro",
-        "Skeeter Davis",
-        "Anthony Russo",
-        "Joe Russo",
-        "Kevin Feige",
-        "Louis D'Esposito",
-        "Jonathan Schwartz",
-        "Omer Fedi",
-        "Larry Gold",
-        "Alan Silvestri",
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Avengers Endgame",
-        "Oppenheimer"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday song",
-      "Sienna Spiro The End of the World",
-      "Avengers Doomsday release date",
-      "Robert Downey Jr Avengers Doomsday"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028944.jpg",
-        "caption": "Sienna Spiro Drops 'The End of the World' Music Video for Avengers: Doomsday",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 05:17:51 +0000"
-  },
-  "10y6qce": {
-    "id": "10y6qce",
-    "type": "news",
-    "headline": "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
-    "dek": "Prime Video drops the first full trailer for The Boys prequel series Vought Rising, confirming a March 3, 2027 premiere date and bringing back Jensen Ackles and Aya Cash.",
-    "entities": {
-      "people": [
-        "Devanshi Basu",
-        "Jensen Ackles",
-        "Aya Cash",
-        "Mason Dye",
-        "Will Hochman",
-        "KiKi Layne",
-        "Jorden Myrie",
-        "Nicolo Pasetti",
-        "Elizabeth Posey",
-        "Brian J. Smith",
-        "Ricky Staffieri",
-        "Homelander"
-      ],
-      "titles": [
-        "The Boys",
-        "Vought Rising",
-        "Gen V"
-      ]
-    },
-    "keywords": [
-      "Vought Rising release date",
-      "Jensen Ackles Vought Rising",
-      "Aya Cash Stormfront Vought Rising",
-      "The Boys prequel Vought Rising trailer"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-07T100232.360.webp?resize=1200,630",
-        "caption": "Vought Rising Trailer Unveiled at CCXP Brazil Alongside Official Release Date",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 04:35:47 +0000"
-  },
-  "17b5q2w": {
-    "id": "17b5q2w",
-    "type": "news",
-    "headline": "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
-    "dek": "Director Apoorva Lakhia reveals how decorated Army officer Colonel Barry Grewal trained Salman Khan and the cast for 10 days to achieve authentic military precision in Maatrubhumi: May War Rest in Peace.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Apoorva Lakhia",
-        "Barry Grewal",
-        "Haseena Parkar"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest in Peace",
-        "Haseena Parkar"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Maatrubhumi",
-      "Apoorva Lakhia film",
-      "Colonel Barry Grewal",
-      "Maatrubhumi May War Rest in Peace"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumihitorflopfeature-62901796616717.jpg",
-        "caption": "Salman Khan Trained Under Former President's Bodyguard For War Drama Maatrubhumi",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 09:43:39 +0530"
-  },
-  "16z7tyy": {
-    "id": "16z7tyy",
-    "type": "news",
-    "headline": "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil",
-    "dek": "Freshly added scenes in the theatrical re-release of Spider-Man: Brand New Day establish a deeper connection between Peter Parker and New York's street-level heroes.",
-    "entities": {
-      "people": [
-        "Kevin Erdmann",
-        "Charlie Cox",
-        "Tom Holland",
-        "Mysterio",
-        "Doctor Strange",
-        "Claire Temple",
-        "Rosario Dawson",
-        "Luke Cage",
-        "Jessica Jones",
-        "Iron Fist",
-        "Bruce Banner",
-        "Matt Murdock",
-        "Frank Castle",
-        "Punisher",
-        "Kingpin",
-        "Destin Daniel Cretton",
-        "Jean Grey",
-        "Sadie Sink",
-        "Chris McKenna",
-        "Erik Sommers",
-        "Amy Pascal",
-        "Avi Arad",
-        "Kevin Feige",
-        "Rachel O'Connor",
-        "David Cain",
-        "Louis D'Esposito"
-      ],
-      "titles": [
-        "Spider-Man: (Brand New) Brand New Day",
-        "Spider-Man: Brand New Day",
-        "No Way Home",
-        "Spider-Man: No Way Home",
-        "Daredevil: Born Again",
-        "Spider-Man 5",
-        "Spider-Man 6",
-        "Your Friendly Neighborhood Spider-Man",
-        "Spider-Man: Homecoming",
-        "Spider-Man: Far From Home"
-      ]
-    },
-    "keywords": [
-      "Spider-Man Brand New Day",
-      "Spider-Man Daredevil MCU team-up",
-      "Claire Temple Spider-Man Brand New Day",
-      "Tom Holland Spider-Man Daredevil"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tom-holland-s-spider-man-taking-his-hands-to-his-head-in-spider-man-brand-new-day.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Spider-Man Rerelease Footage Hints At Future MCU Team-Up With Daredevil",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 04:00:18 GMT"
-  },
   "1ovcvza": {
     "id": "1ovcvza",
     "type": "news",
@@ -5084,6 +5087,51 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 12:27:10 +0000"
   },
+  "1pqpcb": {
+    "id": "1pqpcb",
+    "type": "news",
+    "headline": "Celine Dion Fans Slam 'Shambles' Presale for BST Hyde Park Shows",
+    "dek": "Supporters eager to secure tickets for Celine Dion's upcoming London concerts faced website crashes and payment failures during the initial American Express presale.",
+    "entities": {
+      "people": [
+        "Celine Dion",
+        "Niomi Harris",
+        "Alison Boshoff",
+        "Robert Jobson",
+        "Jana Hocking",
+        "Marlyne Barrett",
+        "Timothy Busfield",
+        "Elizabeth Holmes",
+        "Billy Evans",
+        "Troy Aikman",
+        "Joe Buck",
+        "Jesse Eisenberg",
+        "Luigi Mangione",
+        "Amanda Seyfried",
+        "Nathan Fielder",
+        "Karoline Leavitt",
+        "Trump",
+        "Pope Francis",
+        "Diana",
+        "Harry",
+        "Meghan",
+        "Charles"
+      ],
+      "titles": [
+        "My Heart Will Go On",
+        "The Power of Love",
+        "Chicago Med"
+      ]
+    },
+    "keywords": [
+      "Celine Dion BST Hyde Park",
+      "Celine Dion tickets presale shambles",
+      "Celine Dion London concerts 2027",
+      "Celine Dion American Express presale"
+    ],
+    "images": [],
+    "published": "2026-12-06T04:52:18Z"
+  },
   "1yobmv": {
     "id": "1yobmv",
     "type": "news",
@@ -5245,6 +5293,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
+  },
+  "1y9at17": {
+    "id": "1y9at17",
+    "type": "news",
+    "headline": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
+    "dek": "Performer William Bailey, known as Jada Valenciaga, opens up about motion-capture filming for Rockstar Games without knowing it was for Grand Theft Auto 6.",
+    "entities": {
+      "people": [
+        "William Bailey",
+        "Jada Valenciaga",
+        "Jack Michael Taylor"
+      ],
+      "titles": [
+        "Grand Theft Auto 6"
+      ]
+    },
+    "keywords": [
+      "GTA 6",
+      "Jada Valenciaga",
+      "Rockstar Games",
+      "William Bailey"
+    ],
+    "images": [
+      {
+        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blt949ea8e16e463049/blt064cb9be8a66e77b/6b11b56d1e7448fa2cc113c8/gta.png",
+        "caption": "GTA 6 Drag Queen Details Secretive Rockstar Motion-Cap Process",
+        "source": "UNILAD"
+      }
+    ],
+    "published": "2026-12-05T09:00:01.505Z"
   },
   "1petfeb": {
     "id": "1petfeb",

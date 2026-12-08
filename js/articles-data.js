@@ -370804,5 +370804,421 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 07:28:21 +0000"
+  },
+  "js2w4g": {
+    "id": "js2w4g",
+    "type": "news",
+    "headline": "Kevin Feige Confirms Marvel Studios Will Avoid AI-Generated Scripts and Performances in Films",
+    "dek": "During a press tour in Seoul for Avengers: Doomsday, Marvel chief Kevin Feige stated that the studio has no interest in utilizing artificial intelligence for writing or acting.",
+    "body": [
+      {
+        "h": "Marvel Takes a Firm Stance Against Artificial Intelligence",
+        "p": [
+          "As discussions intensify regarding how artificial intelligence might displace traditional entertainment careers, leadership at Marvel Studios has clarified its creative boundaries. Studio president Kevin Feige addressed the industry-wide apprehension directly during promotional rounds for the upcoming blockbuster Avengers: Doomsday.",
+          "He assured audiences and industry professionals alike that Marvel has not incorporated AI into its filmmaking processes thus far and harbors no intentions of doing so for storytelling, screenplays, or actor performances."
+        ]
+      },
+      {
+        "h": "Comments Made During the Seoul Press Tour",
+        "p": [
+          "The remarks were delivered during an interview with South Korean outlet YTN while Feige was in Seoul for the press tour of Avengers: Doomsday. Acknowledging widespread anxieties that generative technologies could soon render human artists obsolete, he emphasized that Marvel completely rejects such an approach.",
+          "He reiterated that the studio maintains zero interest in relying on automated systems to write scripts, construct narratives, or generate on-screen performances."
+        ]
+      },
+      {
+        "h": "Embracing Technological Evolution Without Compromising Creativity",
+        "p": [
+          "While pushing back against generative AI, Feige acknowledged that the century-long history of motion pictures is fundamentally tied to the adoption of cutting-edge innovations. He traced a line from early silent cinema and sound implementation to color palettes, widescreen formats, 3D, and digital methods.",
+          "According to the Marvel chief, the purpose of new cinematic tools should always be to elevate the art form and offer fresh ways to tell stories. He noted that while the studio might eventually adopt technological tools if they genuinely advance the creative process, they have not yet found a suitable application."
+        ]
+      },
+      {
+        "h": "Broader Context Within Disney and Previous Controversies",
+        "p": [
+          "These recent declarations arrive as Disney, Marvel's parent corporation, continues to investigate the potential applications of artificial intelligence. Disney previously supported AI startups through its Accelerator programme, and its Disney+ television series Secret Invasion sparked considerable fan backlash over the inclusion of generative AI within its opening credits.",
+          "It is worth noting that Feige's statements specifically targeted Marvel's feature film slate rather than its serialized television productions for streaming."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble and Character Returns in Avengers: Doomsday",
+        "p": [
+          "Beyond production technology, Avengers: Doomsday is set to unite a massive roster of characters from across the entire Marvel Cinematic Universe. The narrative brings together the core Avengers alongside the New Avengers, the Fantastic Four, the Wakandans, and the Talokanil.",
+          "Additionally, the film features returning legacy actors from the original X-Men film series, including Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer, Alan Cumming, and Rebecca Romijn. Robert Downey Jr. is also set to make a dramatic return to the MCU, transitioning into the role of the primary antagonist, Doctor Doom."
+        ]
+      },
+      {
+        "h": "Direction, Cast, and Release Schedules",
+        "p": [
+          "The high-profile ensemble feature is directed by Joe and Anthony Russo. Alongside the returning and legacy stars, the extensive cast includes Chris Evans, Chris Hemsworth, Anthony Mackie, Paul Rudd, Florence Pugh, Sebastian Stan, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Letitia Wright, Winston Duke, Tom Hiddleston, Simu Liu, and Channing Tatum.",
+          "Audiences in South Korea can expect the film to open on December 16, followed by a release in Indian theatres on December 17, ahead of its broader global rollout on December 18."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Marvel Studios president Kevin Feige stated during a press tour in Seoul that the studio has no interest in using generative artificial intelligence to produce scripts or performances for its films, including Avengers: Doomsday. While acknowledging cinema's long history of embracing technological advancements, he emphasized that future tools must genuinely benefit human creators without replacing them.",
+          "The upcoming film, directed by Joe and Anthony Russo and slated for release in December, features an expansive ensemble cast and the return of Robert Downey Jr. as Doctor Doom."
+        ]
+      }
+    ],
+    "facts": [
+      "Kevin Feige is the Marvel Studios president.",
+      "Avengers: Doomsday is directed by Joe and Anthony Russo.",
+      "Robert Downey Jr. returns to the MCU as Doctor Doom.",
+      "The film opens in South Korea on December 16, in Indian theatres on December 17, and worldwide on December 18.",
+      "The 2023 Disney+ series Secret Invasion used generative AI in its opening credits."
+    ],
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Robert Downey Jr.",
+        "Joe Russo",
+        "Anthony Russo",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Anthony Mackie",
+        "Paul Rudd",
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "Letitia Wright",
+        "Winston Duke",
+        "Tom Hiddleston",
+        "Simu Liu",
+        "Channing Tatum",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "James Marsden",
+        "Kelsey Grammer",
+        "Alan Cumming",
+        "Rebecca Romijn"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Secret Invasion",
+        "X-Men"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Kevin Feige",
+      "Marvel Studios",
+      "Robert Downey Jr Doctor Doom"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/SKOREA-ENTERTAINMENT-FILM-3_1796715822965_iZOr_1796715837241_jAL8_26adfec1-a116-44c3-8be8-a7450ab1e5f3_dUTN.jpg",
+        "caption": "Kevin Feige Confirms Marvel Studios Will Avoid AI-Generated Scripts and Performances in Films",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 13:37:39 +0530"
+  },
+  "1bnwesm": {
+    "id": "1bnwesm",
+    "type": "news",
+    "headline": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
+    "dek": "David Leitch's How to Rob a Bank makes its digital debut after a difficult box-office run, as Amazon MGM shifts its focus to home viewing.",
+    "body": [
+      {
+        "h": "The Digital Transition",
+        "p": [
+          "David Leitch's latest directorial venture has officially transitioned to digital HD platforms following a difficult theatrical run. The action-comedy heist film faced steep declines in cinema attendance, prompting Amazon MGM Studios to pivot quickly toward a home viewing strategy.",
+          "Audiences can now purchase or rent the movie across digital services including Prime Video, Apple TV, and Fandango at Home. This release provides the first opportunity for home viewers to experience the feature outside of traditional theater chains."
+        ]
+      },
+      {
+        "h": "Theatrical Struggles and Box Office Run",
+        "p": [
+          "The film launched in North American theaters on November 13, 2026, following a studio decision to shift its premiere away from an original September slot. During its opening weekend, it managed to collect $5.2 million across 2,810 screens.",
+          "Momentum faded rapidly as ticket sales fell by 66.2 percent in the second weekend to reach $1.75 million. By its fourth frame, the theater count plummeted to just 75 locations, culminating in a worldwide total of $17.3 million against an estimated production budget between $40 million and $60 million."
+        ]
+      },
+      {
+        "h": "Amazon MGM's Streaming Strategy",
+        "p": [
+          "Faced with modest box-office returns, Amazon MGM is looking to home audiences to salvage the project's financial prospects. The studio has experienced similar patterns with previous releases that struggled in cinemas but found immense popularity on streaming.",
+          "For instance, Masters of the Universe secured $113.7 million against a $200 million budget before dominating the Prime Video charts for weeks. Similarly, Crime 101 grossed $72.9 million on a $90 million budget yet emerged as the platform's most-watched film of 2026."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline revolves around a crew of bank robbers who choose to broadcast their criminal activities on social media. While executing their schemes, they attempt to outmaneuver both a seasoned FBI agent and a software engineer.",
+          "Mark Bianculli penned the screenplay for the project. The studio originally moved the release from a Labor Day window to the holiday season after receiving encouraging feedback during initial test screenings."
+        ]
+      },
+      {
+        "h": "Star-Studded Ensemble Cast",
+        "p": [
+          "An ensemble cast anchors the production, featuring several recognizable names in prominent roles. Nicholas Hoult leads the lineup alongside Zoe Kravitz, Anna Sawai, Pete Davidson, and John C. Reilly.",
+          "The involvement of these performers brought considerable attention to the project, even as the theatrical exhibition numbers declined sharply during its run on the big screen."
+        ]
+      },
+      {
+        "h": "Future Streaming Availability",
+        "p": [
+          "While digital rental and purchase options are currently open, subscription-based streaming is anticipated to launch by February 2027. This timeline aligns with Amazon MGM's typical window of releasing theatrical titles on Prime Video roughly 60 to 90 days after their initial cinema debuts.",
+          "The studio remains confident that the film's second life at home will help it capture the broader audience that bypassed its theatrical exhibition."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "David Leitch's action-comedy heist film How to Rob a Bank has arrived on digital HD platforms following a disappointing theatrical run that saw it lose thousands of screens and gross $17.3 million worldwide. Amazon MGM Studios is now betting on a digital and streaming comeback via Prime Video, mirroring strategies used for previous titles."
+        ]
+      }
+    ],
+    "facts": [
+      "David Leitch directed How to Rob a Bank for Amazon MGM Studios.",
+      "The movie hit theaters on November 13, 2026.",
+      "It earned $17.3 million worldwide against a reported budget of $40 million to $60 million.",
+      "The film opened with $5.2 million from 2,810 theaters in North America.",
+      "It dropped 66.2% in its second weekend to $1.75 million and fell to 75 theaters by its fourth frame.",
+      "Masters of the Universe earned $113.7 million on a $200 million budget.",
+      "Crime 101 grossed $72.9 million against a $90 million budget.",
+      "Mark Bianculli wrote the screenplay.",
+      "The cast includes Nicholas Hoult, Zoe Kravitz, Anna Sawai, Pete Davidson, and John C. Reilly."
+    ],
+    "entities": {
+      "people": [
+        "David Leitch",
+        "Mark Bianculli",
+        "Nicholas Hoult",
+        "Zoe Kravitz",
+        "Anna Sawai",
+        "Pete Davidson",
+        "John C. Reilly"
+      ],
+      "titles": [
+        "How to Rob a Bank",
+        "Masters of the Universe",
+        "Crime 101"
+      ]
+    },
+    "keywords": [
+      "How to Rob a Bank film",
+      "David Leitch How to Rob a Bank",
+      "Nicholas Hoult How to Rob a Bank",
+      "How to Rob a Bank digital release"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-47.jpg?resize=1200,630",
+        "caption": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2,700+ Theaters",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 08:25:36 +0000"
+  },
+  "1cg38k9": {
+    "id": "1cg38k9",
+    "type": "news",
+    "headline": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
+    "dek": "Director Kabir Khan has revealed that while a sequel to the 2015 hit Bajrangi Bhaijaan would easily attract massive digital rights offers, he and Salman Khan refuse to move forward without a compelling creative spark.",
+    "body": [
+      {
+        "h": "The Temptation of Streaming Deals",
+        "p": [
+          "A potential sequel to the blockbuster 2015 drama Bajrangi Bhaijaan carries undeniable commercial weight in the film industry. According to director Kabir Khan, announcing a follow-up project would instantly trigger massive financial offers from various digital streaming platforms.",
+          "Despite the temptation of huge financial gains, the creative team maintains that monetary incentives alone do not provide a sufficient foundation for reviving such a beloved cinematic universe."
+        ]
+      },
+      {
+        "h": "Prioritizing Creative Integrity Over Quick Profits",
+        "p": [
+          "In a detailed discussion with Faridoon Shahryar, Kabir emphasized that both he and Bollywood superstar Salman Khan understand the enduring legacy of the original movie. They are firmly in agreement that any sequel must be born out of artistic necessity rather than an urge to generate life excitement or financial rewards.",
+          "Cobbling together a script just to satisfy market demands would inevitably fail to capture the authentic emotional resonance that defined the original journey of Pawan and Munni."
+        ]
+      },
+      {
+        "h": "Recalling the Original Spark",
+        "p": [
+          "The filmmaker contrasted potential forced concepts with the genuine enthusiasm that sparked the first film. When Kabir initially narrated the concept of Bajrangi Bhaijaan to Salman, the megastar literally leaped off his chair in excitement.",
+          "Because Salman is typically composed and difficult to thrill, witnessing that immediate physical reaction confirmed to the director that they had stumbled upon something truly extraordinary."
+        ]
+      },
+      {
+        "h": "Ongoing Discussions and Mutual Respect",
+        "p": [
+          "Although Kabir and Salman continue to brainstorm various film concepts, they have yet to uncover a narrative that invokes the same level of mutual excitement. The director praised Salman as a singular talent whose involvement in the right project could blow the sky apart.",
+          "Kabir also reflected on their past collaboration on Ek Tha Tiger, noting that Salman always respected the director's creative authority despite having vastly more industry experience and having completed around one hundred films."
+        ]
+      },
+      {
+        "h": "Background of a Modern Classic",
+        "p": [
+          "Released in 2015, Bajrangi Bhaijaan was directed by Kabir Khan and featured a prominent cast including Salman Khan, Kareena Kapoor Khan, Nawazuddin Siddiqui, and Harshaali Malhotra. The plot followed a devout follower of Hanuman aiding a young, lost Pakistani girl in returning safely to her mother.",
+          "The feature emerged as one of Salman's most significant box-office achievements, grossing over Rs 900 crore globally and solidifying its place in contemporary Bollywood history."
+        ]
+      },
+      {
+        "h": "Recent Box Office Context",
+        "p": [
+          "Renewed conversations about a sequel have surfaced alongside discussions surrounding Salman's latest release, the war drama Maatrubhumi: May War Rest in Peace. Directed by Apoorva Lakhia and produced under Salman Khan Films, the film depicts events loosely inspired by the 2020 India-China skirmishes.",
+          "Sacnilk data indicated that Maatrubhumi brought in Rs 2.40 crore nett in India on its first Monday, bringing its four-day domestic total to Rs 23.90 crore alongside worldwide figures reaching Rs 37.73 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Kabir Khan has clarified that Bajrangi Bhaijaan 2 will only happen if he and Salman Khan find a story that genuinely excites them, rejecting the allure of big streaming deals without the right narrative. While discussions between the two continue, no official sequel is currently in production as they prioritize the legacy of the 2015 blockbuster."
+        ]
+      }
+    ],
+    "facts": [
+      "Bajrangi Bhaijaan was released in 2015.",
+      "Bajrangi Bhaijaan earned more than Rs 900 crore worldwide.",
+      "Maatrubhumi: May War Rest in Peace collected Rs 2.40 crore nett in India on its first Monday.",
+      "Maatrubhumi has a four-day domestic nett total of Rs 23.90 crore.",
+      "Maatrubhumi worldwide gross reached Rs 37.73 crore.",
+      "Maatrubhumi is directed by Apoorva Lakhia."
+    ],
+    "entities": {
+      "people": [
+        "Kabir Khan",
+        "Salman Khan",
+        "Faridoon Shahryar",
+        "Kareena Kapoor Khan",
+        "Nawazuddin Siddiqui",
+        "Harshaali Malhotra",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Shraddha Kapoor"
+      ],
+      "titles": [
+        "Bajrangi Bhaijaan",
+        "Bajrangi Bhaijaan 2",
+        "Maatrubhumi: May War Rest in Peace",
+        "Ek Tha Tiger",
+        "Kabul Express",
+        "New York",
+        "Antim",
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Bajrangi Bhaijaan 2",
+      "Kabir Khan Salman Khan",
+      "Maatrubhumi box office",
+      "Bajrangi Bhaijaan streaming deals"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bajrangi-bhaijaan-2-082500817-16x9_0.jpg?VersionId=YcBweb1PH9IUK6v.4LurHZJekyNOmmOi",
+        "caption": "Kabir Khan Explains Why Bajrangi Bhaijaan 2 Remains on Hold Despite Lucrative Streaming Offers",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:58:52 +0530"
+  },
+  "rse5t8": {
+    "id": "rse5t8",
+    "type": "news",
+    "headline": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
+    "dek": "The singer and former X Factor star opened up about her upcoming studio projects, her Christmas panto role, and her continued charitable efforts.",
+    "body": [
+      {
+        "h": "Upcoming 2027 Music Plans",
+        "p": [
+          "Alexandra Burke has officially shared exciting news regarding her return to the music industry. The 38-year-old artist revealed that she is heading back into the recording studio at the end of January to work on new material.",
+          "She plans to release two entirely different records by the summer, including a pop album and a second secret project."
+        ]
+      },
+      {
+        "h": "Recent West End Stint",
+        "p": [
+          "Before pivoting her focus back to studio recording, Burke completed a two-month run in the London West End production of I'm Every Woman: The Chaka Khan Musical.",
+          "The demanding theatrical engagement showcased her vocal talents on stage before she transitions into her upcoming musical endeavors."
+        ]
+      },
+      {
+        "h": "Charitable Tribute to Melissa Bell",
+        "p": [
+          "During a star-studded London Christmas celebration held at the Nest bar in The Treehouse Hotel, Burke co-hosted a special event alongside TV star and philanthropist Nick Ede.",
+          "The gathering honored the memory of her late mother, former Soul II Soul vocalist Melissa Bell, through the Melissa Bell Foundation, which supports young people entering the performing arts."
+        ]
+      },
+      {
+        "h": "Philanthropy and Giving Back",
+        "p": [
+          "Reflecting on her charitable motivations, Burke emphasized the importance of using a public platform to advocate for underprivileged children and keep a parent's legacy alive.",
+          "Nick Ede also co-hosted the event to support the Style for Stroke Foundation, which he established following his own mother's passing."
+        ]
+      },
+      {
+        "h": "Star-Studded Christmas Party",
+        "p": [
+          "The festive celebration drew several notable figures, including Loose Women panellist Brenda Edwards and Slow Horses star Christopher Chung.",
+          "Attendees enjoyed drinks from brands like Kylie Minogue wines, D1 Spirit, and Singleton, while Burke concluded the evening by performing a rendition of 'Hallelujah'."
+        ]
+      },
+      {
+        "h": "Pantomime Tradition and Family Life",
+        "p": [
+          "Outside of her recording plans, Burke is currently starring in Milton Keynes as the villain Carabosse in Sleeping Beauty. She shares two young sons, aged three and four, with her fiancé, former footballer Darren Randolph.",
+          "She explained that she deliberately chooses villain roles because she loves the magic it brings to children in the audience, noting that her own sons previously watched her panto performances fifteen times."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Alexandra Burke announced her upcoming pop music comeback for 2027 while attending a charity Christmas celebration in London. The event honored her late mother, Melissa Bell, and highlighted Burke's ongoing dedication to performing arts philanthropy alongside her current pantomime run."
+        ]
+      }
+    ],
+    "facts": [
+      "Alexandra Burke is 38 years old.",
+      "She plans to enter the studio at the end of January to complete two albums for summer.",
+      "The charity event was held at the Nest bar in The Treehouse Hotel in London.",
+      "Melissa Bell was a former vocalist for Soul II Soul.",
+      "Nick Ede founded the Style for Stroke Foundation in 2018.",
+      "Alexandra Burke shares two sons, aged three and four, with her fiancé Darren Randolph."
+    ],
+    "entities": {
+      "people": [
+        "Alexandra Burke",
+        "Melissa Bell",
+        "Sophie Hamilton",
+        "Nick Ede",
+        "Chaka Khan",
+        "Brenda Edwards",
+        "Christopher Chung",
+        "Kylie Minogue",
+        "Darren Randolph",
+        "Tommy Blaize",
+        "HARDY",
+        "Dave Keuning",
+        "Andy Taylor"
+      ],
+      "titles": [
+        "I'm Every Woman: The Chaka Khan Musical",
+        "Sleeping Beauty",
+        "Slow Horses",
+        "Loose Women",
+        "Livin' on a Prayer",
+        "Born in the U.S.A."
+      ]
+    },
+    "keywords": [
+      "Alexandra Burke",
+      "Alexandra Burke pop comeback",
+      "Melissa Bell Foundation",
+      "Alexandra Burke music 2027"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/89a65553a71b-909.jpg",
+        "caption": "Alexandra Burke Announces 2027 Pop Music Comeback and Honors Her Late Mother",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 09:23:13 GMT"
   }
 };
