@@ -367187,5 +367187,365 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 23:07:52 +0000"
+  },
+  "1e00kkc": {
+    "id": "1e00kkc",
+    "type": "news",
+    "headline": "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+    "dek": "Salma Khan, mother of Bollywood icon Salman Khan, was admitted to a hospital in South Mumbai following a stone-related medical issue and is currently recuperating well after a successful procedure.",
+    "body": [
+      {
+        "h": "Hospitalization and Medical Procedure",
+        "p": [
+          "Salma Khan, the mother of Bollywood superstar Salman Khan, recently drew media attention due to a sudden hospital visit. According to reports emerging from Bollywood Hungama, she experienced a medical complication related to kidney stones.",
+          "To address the issue promptly, she was admitted to a medical facility located in South Mumbai. Hospital insiders confirmed that she underwent a minor surgical procedure, which ultimately turned out to be a complete success."
+        ]
+      },
+      {
+        "h": "Current Health Status and Recovery",
+        "p": [
+          "Following the surgery, well-wishers and family members received reassuring updates regarding her health. Sources close to the family noted that she is responding remarkably well to post-operative care.",
+          "Medical professionals are monitoring her progress closely, and she is expected to be discharged and return home within the next few days. Further specifics regarding her underlying condition have been kept private."
+        ]
+      },
+      {
+        "h": "Parallels to Salim Khan's Recent Health Scare",
+        "p": [
+          "This latest health concern within the family arrives only a short time after Salman Khan spoke candidly about another difficult medical ordeal. Previously, the actor had to navigate a stressful period during his veteran screenwriter father Salim Khan's hospital stay.",
+          "Juggling personal anxiety with professional obligations proved to be an immense test for the actor, who was simultaneously committed to rigorous film shooting schedules while frequently visiting the hospital."
+        ]
+      },
+      {
+        "h": "Balancing Personal Turmoil and Professional Duty",
+        "p": [
+          "While managing his father's medical emergency, Salman was actively filming his war drama titled 'Maatrubhumi: May War Rest in Peace'. He described the experience as emotionally taxing, requiring him to perform intense dramatic sequences while wearing a protective mask on set.",
+          "The actor reflected on the stark contrast between acting out emotional turmoil professionally and living through genuine family distress in his personal life. Despite the heavy burden, he maintained his commitment to finishing his work on the project."
+        ]
+      },
+      {
+        "h": "Current Box Office and Upcoming Projects",
+        "p": [
+          "On the cinematic front, Salman's war drama 'Maatrubhumi' is currently enjoying a strong theatrical run and drawing substantial audiences to the box office. Viewers have continued to support the film despite the challenging backdrop surrounding its lead star.",
+          "Looking ahead, the superstar is deeply immersed in production for his upcoming action film titled 'Monster'. The project features a prominent cast including Nayanthara and Arvind Swamy, with makers eyeing a theatrical release during Eid 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salma Khan was recently admitted to a South Mumbai hospital for a successful minor surgery related to a stone condition and is currently recovering well. This follows closely on the heels of Salman Khan recalling the emotional difficulties he faced while balancing his father Salim Khan's prior hospital stay with shooting his war drama 'Maatrubhumi'."
+        ]
+      }
+    ],
+    "facts": [
+      "Salma Khan underwent a minor surgery at a hospital in South Mumbai.",
+      "The medical issue was related to stones.",
+      "Salim Khan is Salman Khan's father and a veteran screenwriter.",
+      "Maatrubhumi: May War Rest in Peace is a war drama starring Salman Khan.",
+      "Monster is an upcoming action film starring Salman Khan, Nayanthara, and Arvind Swamy slated for an Eid 2027 release."
+    ],
+    "entities": {
+      "people": [
+        "Salma Khan",
+        "Salman Khan",
+        "Salim Khan",
+        "Nayanthara",
+        "Arvind Swamy"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salma Khan hospitalised",
+      "Salman Khan mother surgery",
+      "Maatrubhumi film",
+      "Salim Khan hospital"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544283,width-1280,height-720,imgsize-286782,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T04:03:03+05:30"
+  },
+  "nrr9r9": {
+    "id": "nrr9r9",
+    "type": "news",
+    "headline": "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+    "dek": "Disney's animated release Hexed experiences a major box office downturn during its second weekend, dropping significantly from its initial numbers.",
+    "body": [
+      {
+        "h": "Second Weekend Box Office Plunge",
+        "p": [
+          "The latest animated feature from Disney has encountered a substantial dip in ticket sales during its sophomore frame in cinemas. According to industry tracking from The Numbers, the picture experienced a sharp decline in domestic earnings during the December 4-6 tracking period.",
+          "This notable reduction highlights the challenges the project faces in sustaining momentum following its initial debut. Exhibitors across the country witnessed a marked decrease in audience turnout compared to its opening weekend."
+        ]
+      },
+      {
+        "h": "Comparing Opening and Current Figures",
+        "p": [
+          "During the recent weekend frame, the title brought in an estimated $7.2 million domestically. This domestic total translates to a 64 percent drop when compared against the $20.1 million generated during its initial launch.",
+          "Total domestic earnings have now climbed to approximately $41.9 million. Meanwhile, the worldwide box office cumulative total has reached approximately $85.5 million as the theatrical rollout continues."
+        ]
+      },
+      {
+        "h": "Production Background and Timeline",
+        "p": [
+          "The animated feature was brought to life on a substantial production budget reported at $200 million. It originally debuted in movie theaters on November 25, 2026.",
+          "Industry analysts note that these financial figures remain subject to change as the studio continues to distribute the feature through global theatrical channels."
+        ]
+      },
+      {
+        "h": "Voice Cast and Characters",
+        "p": [
+          "Hailee Steinfeld leads the ensemble voice cast as Billie Doe, a 16-year-old protagonist who has consistently felt isolated from her peers. Her existence transforms after unlocking latent magical abilities that transport her away from the suburbs into Hexe, a secretive realm populated by witches.",
+          "Rashida Jones portrays Alice Doe, the protective mother who follows her daughter into the mystical territory. The broader voice cast also features Jodie Foster as Queen Celeste, Walton Goggins as Beef Roger Crumbchuck, Stephen Fry as Elias Quire, and Tracey Ullman as Ms. Quill, alongside Dan Stevens, Henry Winkler, Randall Park, and Alan Tudyk."
+        ]
+      },
+      {
+        "h": "Plot Dynamics and Direction",
+        "p": [
+          "Helmed by directors Jason Hand and Fawn Veerasunthorn, the narrative follows Billie and Alice as they navigate the unpredictable landscapes of Hexe. Throughout their journey, they uncover hidden family secrets capable of disrupting the entire witch society.",
+          "The experience alters the initially strained dynamic between mother and daughter into an opportunity for mutual understanding and clarity."
+        ]
+      },
+      {
+        "h": "Critical Reception and Audience Scores",
+        "p": [
+          "Despite the recent theatrical drop, the film has earned favorable responses from both professional critics and general viewers. Review aggregates on Rotten Tomatoes indicate a 69 percent Tomatometer score alongside an 89 percent Popcornmeter rating.",
+          "The feature continues to screen in cinema locations worldwide while its box office run progresses."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Disney's animated movie Hexed experienced a 64 percent domestic box office decline during its second weekend, pulling in $7.2 million. Despite the drop and a $200 million production budget, the film maintains positive critical scores and continues its theatrical run worldwide."
+        ]
+      }
+    ],
+    "facts": [
+      "December 7, 2026",
+      "December 4-6 weekend",
+      "$7.2 million",
+      "$20.1 million",
+      "$200 million",
+      "November 25, 2026",
+      "$41.9 million",
+      "$85.5 million",
+      "69%",
+      "89%"
+    ],
+    "entities": {
+      "people": [
+        "Hailee Steinfeld",
+        "Christie D'Silva",
+        "Rashida Jones",
+        "Jodie Foster",
+        "Walton Goggins",
+        "Stephen Fry",
+        "Tracey Ullman",
+        "Dan Stevens",
+        "Henry Winkler",
+        "Randall Park",
+        "Alan Tudyk",
+        "Jason Hand",
+        "Fawn Veerasunthorn"
+      ],
+      "titles": [
+        "Hexed",
+        "Home Alone",
+        "The Batman Part II",
+        "Road House 2",
+        "Violent Night 3",
+        "Ebenezer"
+      ]
+    },
+    "keywords": [
+      "Hailee Steinfeld Hexed",
+      "Disney Hexed box office",
+      "Hexed movie release",
+      "Hexed animated film"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Hailee-Steinfelds-Disney-Movie-Takes-64-Box-Office-Hit-Despite-Theater-Expansion.jpg?resize=1200,630",
+        "caption": "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:21:09 +0000"
+  },
+  "n1e1lq": {
+    "id": "n1e1lq",
+    "type": "news",
+    "headline": "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+    "dek": "Popularly known as BC Aunty, Snehil Dixit Mehra discusses her role as Sudha Bua in the upcoming action film Gunmaster G9, her time working with Sanjay Leela Bhansali on Heeramandi, and her multi-faceted entertainment career.",
+    "body": [
+      {
+        "h": "Joining the Cast of Gunmaster G9",
+        "p": [
+          "Snehil Dixit Mehra, widely recognized by audiences for her popular persona BC Aunty, is set to appear in the upcoming project Gunmaster G9. In the film, she portrays a character named Sudha Bua, sharing screen space with notable names such as Emraan Hashmi and Genelia Deshmukh. The production is directed by Aditya Dutt and leans heavily into slick action sequences while incorporating emotional balances.",
+          "When discussing how the project came to be, Mehra revealed that the offer arrived quite late in the process. She met with the director in January, who outlined the part as a concise yet vital element for the emotional core of the narrative. Having admired Emraan Hashmi for years and having previously collaborated with Genelia Deshmukh, she made the swift decision to accept the role."
+        ]
+      },
+      {
+        "h": "Breaking Out of Casting Moulds",
+        "p": [
+          "Like many performers in the entertainment industry, Mehra has encountered the tendency of casting teams to pigeonhole actors into recognizable images. Having established strong footing in comedy, she noted how easily the industry defaults to offering similar roles repeatedly. However, she has consistently resisted letting these boundaries dictate the trajectory of her professional life.",
+          "Beyond acting, her repertoire spans writing, comedy, character creation, and directing. Each discipline allows her to view storytelling through a distinct lens. Rather than relying on a dependable formula, she prefers taking on projects that surprise viewers and provide the creative freedom to explore vulnerability, drama, and intensity."
+        ]
+      },
+      {
+        "h": "Lessons from Heeramandi and Sanjay Leela Bhansali",
+        "p": [
+          "Mehra's career journey includes significant milestones, such as her involvement in the acclaimed project Heeramandi. Working under the direction of Sanjay Leela Bhansali offered profound insights into meticulous filmmaking. She highlighted the filmmaker's extraordinary attention to detail, spanning visual storytelling, emotional resonance, music, and performance.",
+          "The experience instilled a deeper respect for the sheer scale of cinema and the immense dedication required to construct a memorable cinematic world. She learned the importance of arriving fully prepared for a role while remaining completely adaptable to the spontaneous demands of a shooting schedule."
+        ]
+      },
+      {
+        "h": "Navigating the Complexities of Comedy",
+        "p": [
+          "As a comedian and writer, Mehra brings a unique perspective to comedic timing and scene rhythm. She emphasizes that comedy is deceptively difficult to execute, noting that performers must avoid overtly signaling to the audience that they are actively attempting to be funny.",
+          "Instead of overthinking the process, she relies on spontaneity to deliver authentic comedic moments. Her background in writing provides a sturdy foundation for understanding the precise beats required to make a scene work effectively on screen."
+        ]
+      },
+      {
+        "h": "From Engineering to Entertainment",
+        "p": [
+          "Her path into the media industry was unconventional. Initially pursuing studies in engineering, her growing passion for storytelling eventually pulled her toward television, writing, and production. Each transition brought its own share of doubts and insecurities, but building an audience and seeing her characters resonate provided validation.",
+          "The creation of BC Aunty began as an observational creative experiment rooted in daily life before blossoming into a widely recognized persona. Ultimately, she believes the true turning point for any artist is learning to trust one's own instincts rather than waiting for external approval."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Snehil Dixit Mehra discusses her role as Sudha Bua in the action film Gunmaster G9 alongside Emraan Hashmi and Genelia Deshmukh. She also reflects on her career versatility, her experiences working with Sanjay Leela Bhansali on Heeramandi, and her transition from engineering to entertainment."
+        ]
+      }
+    ],
+    "facts": [
+      "Snehil Dixit Mehra plays Sudha Bua in Gunmaster G9.",
+      "Emraan Hashmi and Genelia Deshmukh star in Gunmaster G9.",
+      "Aditya Dutt is the director of Gunmaster G9.",
+      "Snehil Dixit Mehra met Director Aditya Dutt in January regarding the film.",
+      "Snehil Dixit Mehra previously worked on Heeramandi with Sanjay Leela Bhansali."
+    ],
+    "entities": {
+      "people": [
+        "Snehil Dixit Mehra",
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aditya Dutt",
+        "Sanjay Leela Bhansali",
+        "Abhishek Ranjit"
+      ],
+      "titles": [
+        "Gunmaster G9",
+        "Heeramandi",
+        "The Dirty Picture 2"
+      ]
+    },
+    "keywords": [
+      "Snehil Dixit Mehra",
+      "Gunmaster G9",
+      "Emraan Hashmi",
+      "Genelia Deshmukh",
+      "Sudha Bua"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/snehildixitmehrainterview-85291796682171.jpg",
+        "caption": "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 03:55:12 +0530"
+  },
+  "1wdb3dg": {
+    "id": "1wdb3dg",
+    "type": "news",
+    "headline": "HBO Teases an All-Star Finale for The White Lotus",
+    "dek": "HBO executive Casey Bloys shares early plans for future seasons of the hit anthology series, hinting at ecotourism for Season 5 and a reality-tv inspired all-star gathering for a potential final season.",
+    "body": [
+      {
+        "h": "Production Updates on Season 4",
+        "p": [
+          "The fourth installment of the popular resort-set anthology series has just wrapped filming in the south of France. Even though the latest batch of episodes still needs to go through the editing and delivery process before creators take a break, network executives are already looking far ahead into the future of the program.",
+          "With the recent completion of shooting, fans eagerly await any official news regarding the release timeline and upcoming location details. However, network leadership has chosen to focus public attention on the creative trajectory mapped out for subsequent years beyond the fourth season."
+        ]
+      },
+      {
+        "h": "Exploring Ecotourism in Season 5",
+        "p": [
+          "While the fifth season has not yet locked down a permanent setting, early discussions point toward a specific thematic focus. The narrative is expected to center around the concept of ecotourism, offering a fresh backdrop for the signature satirical drama that fans have come to expect from the franchise.",
+          "Specific plot details and cast configurations remain entirely unconfirmed for this proposed fifth outing. Even so, creative leadership feels confident in the direction of the storytelling as the concept continues to take shape during early development discussions."
+        ]
+      },
+      {
+        "h": "A Potential Reality-Inspired All-Star Finale",
+        "p": [
+          "Looking even further down the road, conversations have turned toward what a sixth and final season might entail. Series creator Mike White is reportedly considering drawing inspiration from reality competition formats where he has previously participated, such as Survivor and The Amazing Race.",
+          "This conceptual approach suggests a grand curtain closer that could assemble a large group of memorable characters from across the run of the show. Industry observers have likened the prospective setup to a massive crossover event featuring some of television's most difficult resort guests."
+        ]
+      },
+      {
+        "h": "Past Character Returns and Continuity",
+        "p": [
+          "The anthology format has previously allowed certain individuals to reappear across different properties within the franchise. Notable examples include Jennifer Coolidge appearing in the first two installments, alongside Natasha Rothwell featuring in the first and third seasons.",
+          "Despite these recurring appearances, previous years have primarily relied on entirely fresh ensembles set in distinct international locations. A dedicated all-star gathering would represent a significant departure from the usual casting strategy by uniting multiple storylines into one grand finale."
+        ]
+      },
+      {
+        "h": "Confidence in the Creative Vision",
+        "p": [
+          "Network executives have expressed strong trust in the creative instincts guiding the series forward. Discussions between network leadership and the show creator in France highlighted a clear passion for where the overarching narrative is heading over the next several years.",
+          "Similar to how other prominent creators develop television projects, the production team notes that clear signs emerge whenever the principal writer locks in on a definitive plan. This steady creative momentum reassures stakeholders that future seasons will maintain the high standards of the franchise."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO leadership has revealed early conceptual plans for future installments of The White Lotus following the completion of filming for the fourth season in France. Proposals include exploring ecotourism for a potential fifth season and utilizing a reality-television trope for a possible all-star sixth and final season."
+        ]
+      }
+    ],
+    "facts": [
+      "Season 4 of The White Lotus finished shooting in the south of France.",
+      "Casey Bloys spoke with The Hollywood Reporter about potential plans for Seasons 5 and 6.",
+      "Season 5 is being conceptualized around the idea of ecotourism.",
+      "Season 6 is being discussed as a potential final season inspired by Survivor and The Amazing Race.",
+      "Jennifer Coolidge appeared in Season 1 and Season 2.",
+      "Natasha Rothwell appeared in Season 1 and Season 3."
+    ],
+    "entities": {
+      "people": [
+        "Mike White",
+        "Casey Bloys",
+        "Jennifer Coolidge",
+        "Natasha Rothwell"
+      ],
+      "titles": [
+        "The White Lotus",
+        "Survivor",
+        "The Amazing Race"
+      ]
+    },
+    "keywords": [
+      "White Lotus Season 5",
+      "Casey Bloys White Lotus",
+      "Mike White White Lotus all star",
+      "White Lotus final season"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2025/06/thewhitelotus_560b2b.jpg?w=620",
+        "caption": "HBO Teases an All-Star Finale for The White Lotus",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:30:00 +0000"
   }
 };

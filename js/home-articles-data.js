@@ -117,6 +117,84 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-08T05:04:02+05:30"
   },
+  "1wdb3dg": {
+    "id": "1wdb3dg",
+    "type": "news",
+    "headline": "HBO Teases an All-Star Finale for The White Lotus",
+    "dek": "HBO executive Casey Bloys shares early plans for future seasons of the hit anthology series, hinting at ecotourism for Season 5 and a reality-tv inspired all-star gathering for a potential final season.",
+    "entities": {
+      "people": [
+        "Mike White",
+        "Casey Bloys",
+        "Jennifer Coolidge",
+        "Natasha Rothwell"
+      ],
+      "titles": [
+        "The White Lotus",
+        "Survivor",
+        "The Amazing Race"
+      ]
+    },
+    "keywords": [
+      "White Lotus Season 5",
+      "Casey Bloys White Lotus",
+      "Mike White White Lotus all star",
+      "White Lotus final season"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2025/06/thewhitelotus_560b2b.jpg?w=620",
+        "caption": "HBO Teases an All-Star Finale for The White Lotus",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:30:00 +0000"
+  },
+  "nrr9r9": {
+    "id": "nrr9r9",
+    "type": "news",
+    "headline": "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+    "dek": "Disney's animated release Hexed experiences a major box office downturn during its second weekend, dropping significantly from its initial numbers.",
+    "entities": {
+      "people": [
+        "Hailee Steinfeld",
+        "Christie D'Silva",
+        "Rashida Jones",
+        "Jodie Foster",
+        "Walton Goggins",
+        "Stephen Fry",
+        "Tracey Ullman",
+        "Dan Stevens",
+        "Henry Winkler",
+        "Randall Park",
+        "Alan Tudyk",
+        "Jason Hand",
+        "Fawn Veerasunthorn"
+      ],
+      "titles": [
+        "Hexed",
+        "Home Alone",
+        "The Batman Part II",
+        "Road House 2",
+        "Violent Night 3",
+        "Ebenezer"
+      ]
+    },
+    "keywords": [
+      "Hailee Steinfeld Hexed",
+      "Disney Hexed box office",
+      "Hexed movie release",
+      "Hexed animated film"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Hailee-Steinfelds-Disney-Movie-Takes-64-Box-Office-Hit-Despite-Theater-Expansion.jpg?resize=1200,630",
+        "caption": "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:21:09 +0000"
+  },
   "5sy19p": {
     "id": "5sy19p",
     "type": "news",
@@ -290,6 +368,75 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T22:51:49Z"
+  },
+  "1e00kkc": {
+    "id": "1e00kkc",
+    "type": "news",
+    "headline": "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+    "dek": "Salma Khan, mother of Bollywood icon Salman Khan, was admitted to a hospital in South Mumbai following a stone-related medical issue and is currently recuperating well after a successful procedure.",
+    "entities": {
+      "people": [
+        "Salma Khan",
+        "Salman Khan",
+        "Salim Khan",
+        "Nayanthara",
+        "Arvind Swamy"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salma Khan hospitalised",
+      "Salman Khan mother surgery",
+      "Maatrubhumi film",
+      "Salim Khan hospital"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544283,width-1280,height-720,imgsize-286782,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T04:03:03+05:30"
+  },
+  "n1e1lq": {
+    "id": "n1e1lq",
+    "type": "news",
+    "headline": "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+    "dek": "Popularly known as BC Aunty, Snehil Dixit Mehra discusses her role as Sudha Bua in the upcoming action film Gunmaster G9, her time working with Sanjay Leela Bhansali on Heeramandi, and her multi-faceted entertainment career.",
+    "entities": {
+      "people": [
+        "Snehil Dixit Mehra",
+        "Emraan Hashmi",
+        "Genelia Deshmukh",
+        "Aditya Dutt",
+        "Sanjay Leela Bhansali",
+        "Abhishek Ranjit"
+      ],
+      "titles": [
+        "Gunmaster G9",
+        "Heeramandi",
+        "The Dirty Picture 2"
+      ]
+    },
+    "keywords": [
+      "Snehil Dixit Mehra",
+      "Gunmaster G9",
+      "Emraan Hashmi",
+      "Genelia Deshmukh",
+      "Sudha Bua"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/snehildixitmehrainterview-85291796682171.jpg",
+        "caption": "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 03:55:12 +0530"
   },
   "fsiv4g": {
     "id": "fsiv4g",
@@ -4769,48 +4916,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sun, 06 Dec 2026 17:32:58 +0000"
   },
-  "11bvtjx": {
-    "id": "11bvtjx",
-    "type": "news",
-    "headline": "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
-    "dek": "Following their massive success on Pathaan, Shah Rukh Khan and filmmaker Siddharth Anand are joining forces for King, which promises an extensive star-studded cast and a heavily guarded guest appearance.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Kareena Kapoor",
-        "Suhana Khan",
-        "Rani Mukerji",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat",
-        "Arshad Warsi",
-        "Abhay Verma",
-        "Saurabh Shukla",
-        "Raghav Juyal",
-        "Anil Kapoor",
-        "Jackie Shroff"
-      ],
-      "titles": [
-        "Pathaan",
-        "King"
-      ]
-    },
-    "keywords": [
-      "King film",
-      "Shah Rukh Khan King",
-      "Siddharth Anand King",
-      "King release date"
-    ],
-    "images": [
-      {
-        "url": "https://stat4.bollywoodhungama.in/wp-content/uploads/2026/12/SCOOP-Shah-Rukh-Khan-and-Siddharth-Anand-gear-up-for-another-BIG-CAMEO-in-King-Box-Office-carnage-loading.jpg",
-        "caption": "Shah Rukh Khan And Siddharth Anand Plan A Major Cameo For Their Upcoming Release King",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 19:30:32 +0200"
-  },
   "1ovcvza": {
     "id": "1ovcvza",
     "type": "news",
@@ -4830,47 +4935,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T17:00:21Z"
-  },
-  "1demd4k": {
-    "id": "1demd4k",
-    "type": "news",
-    "headline": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
-    "dek": "Created by Vince Gilligan, the acclaimed sci-fi drama series Pluribus on Apple TV challenges traditional genre tropes with a uniquely peaceful yet unsettling hive-mind apocalypse.",
-    "entities": {
-      "people": [
-        "Daniel Bibby",
-        "Vince Gilligan",
-        "Carol Sturka",
-        "Rhea Seehorn",
-        "Zosia",
-        "Karolina Wydra",
-        "Adam Bernstein",
-        "Zetna Fuentes",
-        "Melissa Bernstein"
-      ],
-      "titles": [
-        "Pluribus",
-        "Breaking Bad",
-        "The X-Files",
-        "Fallout",
-        "Silo",
-        "Severance"
-      ]
-    },
-    "keywords": [
-      "Pluribus Apple TV series",
-      "Vince Gilligan Pluribus",
-      "Rhea Seehorn Carol Sturka",
-      "Pluribus sci fi show"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/movieweb-featured-image-template-2026-12-04t161231-437.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Apple TV's Nine-Episode Sci-Fi Hit Pluribus Redefines Dystopian Storytelling",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 17:00:16 GMT"
   },
   "3i6iah": {
     "id": "3i6iah",

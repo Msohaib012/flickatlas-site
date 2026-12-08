@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T00:51:59Z",
-    "run_id": "47725056417",
-    "status": "success",
-    "checked": {
-     "candidates": 248,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "BO day 3: Salman's Maatrubhumi earns Rs 21.50 crore net",
-      "'AOT' BO day 17: Dulquer Salmaan film recovered its budget?",
-      "'Vrushakarma' vs 'Alias Rukmini' BO day 3",
-      "We couldn't fight further: Makkal Kaavalan actor Manikandan on censor cuts",
-      "Netflix’s In A Holidaze Has A Major Surprise Cameo, And There’s A BTS Detail I Can't Get Over",
-      "NFL On Fox Gave Terry Bradshaw The Madden Movie Treatment (Using A Completely Different Biopic)",
-      "Netflix’s New Political Thriller Officially Surges to No. 1 After Just One Day",
-      "Michael Fassbender’s 8-Part Netflix Drama Gives ‘The Crown’ an American Spin",
-      "Brad Pitt’s Near-Perfect Survival Thriller Officially Hits a Major Streaming Milestone",
-      "One of the Greatest Western Authors Never Missed an Episode of ‘Yellowstone’",
-      "9 Greatest Animated Shows on Netflix That Are 10/10, No Notes",
-      "John Wick Officially Leaves Keanu Reeves Behind With New Movie",
-      "‘Landman’ Star Officially Takes Over Prime Video With a Holiday Romance Hit",
-      "Prime Video’s 3-Part Sci-Fi Series Fills the Void Left by ‘Outlander’",
-      "Prime Video’s Best Sci-Fi Series Officially Scores 100M Views Before Season 3 Return",
-      "Josh Lucas & Alyssa Milano in 'The Night Driver' Action Thriller Trailer",
-      "Forget 'Mobland', Apple TV's Epic New British Crime Saga Is the Perfect Replacement",
-      "8 Greatest Chuck Norris Martial Arts Movies, Ranked",
-      "Netflix's Near-Perfect 2-Part Action Epic Officially Returns to Streaming Next Month",
-      "10 Action Thrillers Better Than Guy Ritchie's 'The Gentlemen'"
-     ],
-     "updated": [],
-     "count": 241,
-     "detail": "242 stories, 0 duplicates removed, 6 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-07T01:51:08Z",
     "run_id": "47731614950",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "385 stories, 0 duplicates removed, 28 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T01:51:31Z",
-    "run_id": "47731614950",
+    "run_at": "2026-12-08T00:51:14Z",
+    "run_id": "47957364960",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 371,
+     "detail": "RSS/Atom items across 137 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "Trade Experts Discuss Whether Indian Cinema Budgets Need Containment After 2026 Releases",
-      "I See Buildings Fall Like Lightning Dominates 2026 British Independent Film Awards",
-      "Aakasamlo Oka Tara Day 16 Box Office Update: Dulquer Salmaan Starrer Crosses Major Milestones",
-      "Gwyneth Paltrow Addresses Rumors Regarding Her Potential Return to the Marvel Cinematic Universe"
+      "Gunjan Saini Reveals Why She Quit Nursing At AIIMS Bhopal To Follow Her Passion For Storytelling- EXCLUSIVE",
+      "Gunmaster G9: BC Aunty Snehil Dixit Mehra Reveals Why She Immediately Said Yes To Emraan's Film-EXCLUSIVE",
+      "Salman Khan's mother Salma Khan hospitalised: Report",
+      "Holiday Overlays Are Popular At Disney World, But One Attraction Reached A Wait Over 100 Minutes",
+      "It Makes Me Sad That A Very Harold & Kumar 3D Christmas Has Been Largely Forgotten. Here's Why",
+      "I Loved Elsinore’s Take On Hamlet (But Now I Need to See Andrew Scott’s OG Version)",
+      "Billy Bob Thornton’s Historical Series Is Officially Removed From the Streaming Top 300",
+      "'Only Murders in the Building' Season 5 Recap: What To Remember Before Hulu's Mystery Series Goes to London",
+      "3 Best Movies on Prime Video This Week (Dec 7-Dec 11)",
+      "’Reacher’s Alan Ritchson Is Officially Back at No. 1 After Dethroning a ‘Landman’ Star’s New Movie",
+      "78 Years Later, John Wayne’s Stellar Western Officially Scores a New Streaming Home",
+      "8 Best Movies About the British Royal Family",
+      "Ridley Scott’s Sci-Fi Flop Officially Lands at No. 1 on Disney+ After Being Removed from 3,000+ Theaters",
+      "Hugh Jackman’s Underrated Sci-Fi Movie Officially Returns to Netflix 15 Years Later",
+      "John Travolta Officially Joins a ‘Yellowstone’ Favorite in Gritty R-Rated Thriller",
+      "3 Forgotten Murder Mystery Books Perfect To Read in December",
+      "Home Alone’s Streaming Resurgence Can’t Overpower This Jacob Elordi Movie",
+      "X-Men: Marvel Just Issued a Major Storm Warning for New Release Fans Won’t Want to Ignore",
+      "The Batman Part II Set Video Teases Major DC Character’s Shocking Fate, Potentially Spoils Movie",
+      "Hailee Steinfeld’s Disney Movie Takes 64% Box Office Hit Despite Theater Expansion"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 350,
+     "detail": "371 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-08T00:51:35Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+      "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+      "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+      "HBO Teases an All-Star Finale for The White Lotus"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-07T00:52:30Z",
-    "run_id": "47725056417",
-    "status": "success",
-    "checked": {
-     "candidates": 567,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 564, coming 3"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1901,27 @@
      "detail": "now 573, coming 3"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-08T00:51:35Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": {
+     "candidates": 576,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 575, coming 1"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-07T02:01:12Z",
-    "run_id": "47731614950",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "flehs6",
-      "1227nx",
-      "i9nnu0"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2424,27 +2403,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T01:00:38Z",
-    "run_id": "47725056417",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-08T00:54:40Z",
+    "run_id": "47957364960",
     "status": "success",
     "checked": {
-     "candidates": 827,
-     "detail": "719 collected staging rows from readers; 267 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 6,
-     "detail": "+0 new rows, 6 updated rows, 786 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2858,19 +2836,27 @@
      "detail": "+0 new rows, 8 updated rows, 789 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T00:54:38Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": {
+     "candidates": 834,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+1 new rows, 8 updated rows, 789 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3107,32 +3093,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-07T02:01:11Z",
-    "run_id": "47731614950",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Trade Experts Discuss Whether Indian Cinema Budgets Need Containment After 2026 Releases",
-      "I See Buildings Fall Like Lightning Dominates 2026 British Independent Film Awards",
-      "Aakasamlo Oka Tara Day 16 Box Office Update: Dulquer Salmaan Starrer Crosses Major Milestones",
-      "Gwyneth Paltrow Addresses Rumors Regarding Her Potential Return to the Marvel Cinematic Universe"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,19 +3634,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-08T00:54:39Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+      "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+      "HBO Teases an All-Star Finale for The White Lotus",
+      "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3943,19 +3929,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4267,31 +4253,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-07T00:52:28Z",
-    "run_id": "47725056417",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 241 still unprocessed; today by category: movies 0/6, tv_dramas 0/4, episodes 0/2, box_office 3/6, celebrities_events 0/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Maatrubhumi Box Office Collection Day 3: Salman Khan Starrer Crosses Rs 20 Crore in India",
-      "Possible Love Dominates the 2026 Los Angeles Film Critics Association Awards",
-      "Aakasamlo Oka Tara Box Office Collection Day 17: Dulquer Salmaan Starrer Crosses Major Milestones",
-      "Vrushakarma Dominates Alias Rukmini at the Box Office on Day 3"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4797,19 +4771,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-08T00:51:34Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 350 still unprocessed; today by category: movies 0/6, tv_dramas 1/4, episodes 0/2, box_office 1/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Salma Khan Hospitalized for Minor Surgery, Recovers Successfully",
+      "Hailee Steinfeld’s Disney Animated Feature Hexed Suffers Steep Decline in Theaters",
+      "Snehil Dixit Mehra Opens Up About Joining Emraan Hashmi and Genelia Deshmukh in Gunmaster G9",
+      "HBO Teases an All-Star Finale for The White Lotus"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5123,24 +5109,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 446,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5485,19 +5466,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 360,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5837,24 +5823,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 69,
+     "count": 14,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6099,19 +6085,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 74,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6346,19 +6337,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6644,19 +6635,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6897,19 +6888,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7139,19 +7130,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7400,6 +7391,16 @@
     "category": "Trending News",
     "run_at": "2026-12-08T00:01:07Z",
     "run_id": "47948205125",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7943,16 +7944,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-07T02:01:23Z",
     "run_id": "47731614950",
     "status": "skipped",
@@ -8189,19 +8180,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-07T01:00:54Z",
-    "run_id": "47725056417",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8431,8 +8422,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-08T00:54:51Z",
+    "run_id": "47957364960",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-08T00:01:07Z"
+ "updated_at": "2026-12-08T00:54:51Z"
 }

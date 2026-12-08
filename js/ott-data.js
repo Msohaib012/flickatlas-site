@@ -2,22 +2,6 @@
 window.FA_OTT = {
   "coming": [
     {
-      "country": "US",
-      "date": "2026-12-08",
-      "date_kind": "digital",
-      "id": 1400940,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2026-12-08",
-      "date_kind": "digital",
-      "id": 791523,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "ID",
       "date": "2026-12-09",
       "date_kind": "digital",
@@ -27,6 +11,22 @@ window.FA_OTT = {
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 791523,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1400940,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "date": "2026-12-06",
       "date_kind": "release",
