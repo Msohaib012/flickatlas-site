@@ -369994,5 +369994,439 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 05:19:01 +0000"
+  },
+  "1cg449y": {
+    "id": "1cg449y",
+    "type": "news",
+    "headline": "DC's $135M Horror Hit Clayface Debuts on Digital Platforms After Successful Theatrical Run",
+    "dek": "James Watkins' R-rated body horror project Clayface arrives on digital platforms for rent and purchase, following a lucrative global box office performance.",
+    "body": [
+      {
+        "h": "Digital Release Arrival",
+        "p": [
+          "The theatrical run of DC Studios' latest horror experiment has concluded, allowing the feature to transition to home viewing platforms. Fans can now rent or purchase the film digitally across major services, including Amazon Prime Video, Apple TV, and Fandango.",
+          "Audiences utilizing Amazon Prime Video can secure a digital rental or purchase the movie directly. This rollout marks an electronic home video release rather than an inclusion in a standard subscription streaming catalog."
+        ]
+      },
+      {
+        "h": "Upcoming Physical Media Schedules",
+        "p": [
+          "Viewers preferring physical media formats will need to wait slightly longer for their preferred editions. High-definition and standard disc copies are scheduled to arrive shortly after the initial digital availability.",
+          "The 4K UHD, Blu-ray, and DVD editions of the feature are slated to hit store shelves next month. These upcoming physical releases will give collectors a chance to own the R-rated project on tangible discs."
+        ]
+      },
+      {
+        "h": "Creative Team and Cast",
+        "p": [
+          "James Watkins directed the film, operating from a screenplay penned collaboratively by Mike Flanagan and Hossein Amini. The narrative centers on Matt Hagen, a fading Hollywood star who undergoes a catastrophic experimental procedure.",
+          "Tom Rhys Harries leads the cast as the tragic central character, whose bid for physical restoration leads to horrific body-altering consequences. Supporting performances are delivered by Naomi Ackie, David Dencik, Max Minghella, and Eddie Marsan."
+        ]
+      },
+      {
+        "h": "Production Backing",
+        "p": [
+          "A prominent roster of producers steered the project from conception to completion. Matt Reeves, Lynn Harris, James Gunn, and Peter Safran headed up the production team.",
+          "The film was brought to life through the collaborative efforts of major production banners. DC Studios and 6th Idaho Productions were among the key companies involved in making the movie."
+        ]
+      },
+      {
+        "h": "Critical and Audience Reception",
+        "p": [
+          "The project resonated strongly with moviegoers, securing a solid rating on IMDb. Review aggregators also reflected positive sentiment from both professional reviewers and general audiences.",
+          "Critics on Rotten Tomatoes awarded the feature a favorable approval percentage, while viewer scores climbed even higher. Much of the acclaim highlighted the production's commitment to uncompromising R-rated body horror elements."
+        ]
+      },
+      {
+        "h": "Distinctive Style and Performances",
+        "p": [
+          "Instead of following conventional superhero tropes, the movie embraced creepy practical effects, disturbing physical transformations, and heavy amounts of gore. This bold stylistic choice helped it stand apart within the broader landscape of comic adaptations.",
+          "Tom Rhys Harries received specific praise for navigating the dramatic downfall of his character. He effectively portrayed both the arrogant former star and the devastated man stripped of everything."
+        ]
+      },
+      {
+        "h": "Box Office Triumph",
+        "p": [
+          "Built on a modest production budget, the horror feature emerged as a major commercial success worldwide. Its final global collection far exceeded its initial production costs.",
+          "Domestic theaters contributed significantly to the overall earnings, while international markets provided an equally strong financial haul. The film also established momentum early on with a robust opening week."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "DC's R-rated horror experiment Clayface is now available for digital rental or purchase following a successful theatrical run that grossed $135.9 million worldwide against a $40 million budget. Directed by James Watkins and starring Tom Rhys Harries, the film will follow its digital debut with physical 4K UHD, Blu-ray, and DVD releases."
+        ]
+      }
+    ],
+    "facts": [
+      "Clayface released on digital platforms on December 8, 2026",
+      "The 4K UHD, Blu-ray, and DVD editions release on January 12, 2027",
+      "Digital rentals cost $19.99 and purchases cost $24.99 on Prime Video",
+      "James Watkins directed the movie",
+      "Mike Flanagan and Hossein Amini wrote the script",
+      "Tom Rhys Harries stars as Matt Hagen",
+      "Naomi Ackie, David Dencik, Max Minghella, and Eddie Marsan star in the film",
+      "Matt Reeves, Lynn Harris, James Gunn, and Peter Safran produced the film",
+      "The film has an IMDb score of 7.4/10",
+      "Rotten Tomatoes critics rate the film at 77% and audiences at 94%",
+      "The film's budget was $40 million",
+      "The worldwide box office haul reached approximately $135.9 million",
+      "North American theaters contributed $67.6 million and overseas markets added $68.3 million",
+      "The opening week earned $24 million"
+    ],
+    "entities": {
+      "people": [
+        "Rishabh Shandilya",
+        "James Watkins",
+        "Mike Flanagan",
+        "Hossein Amini",
+        "Tom Rhys Harries",
+        "Matt Hagen",
+        "Naomi Ackie",
+        "David Dencik",
+        "Max Minghella",
+        "Eddie Marsan",
+        "Matt Reeves",
+        "Lynn Harris",
+        "James Gunn",
+        "Peter Safran",
+        "Craig Gillespie",
+        "Supergirl",
+        "Peter Cullen",
+        "Optimus Prime",
+        "Jacob Elordi",
+        "Hailee Steinfeld",
+        "Jake Gyllenhaal",
+        "Dave Bautista",
+        "Elwood Dalton",
+        "Arnold Schwarzenegger",
+        "Alan Ritchson"
+      ],
+      "titles": [
+        "Clayface",
+        "Home Alone",
+        "The Batman Part II",
+        "Hexed",
+        "Road House 2",
+        "Supergirl",
+        "Batman",
+        "Wonder Woman",
+        "Transformers"
+      ]
+    },
+    "keywords": [
+      "Clayface digital release",
+      "Tom Rhys Harries Clayface",
+      "James Watkins horror movie",
+      "Clayface box office collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-2026-12-08T122240.872.webp?resize=1200,630",
+        "caption": "DC's $135M Horror Hit Clayface Debuts on Digital Platforms After Successful Theatrical Run",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 07:07:56 +0000"
+  },
+  "1nkt83e": {
+    "id": "1nkt83e",
+    "type": "news",
+    "headline": "Upcoming Big-Screen Promos Secure Censor Board Approval",
+    "dek": "Promotional assets for major upcoming Hindi feature films clear certification processes ahead of their scheduled debuts, generating immense anticipation.",
+    "body": [
+      {
+        "h": "The Censor Board Clearance for Major Promos",
+        "p": [
+          "The final month of the year brings exciting developments for cinema enthusiasts as several prominent cinematic projects receive official certification for their promotional assets. Regulatory bodies have given the green light to highly anticipated previews, signaling that marketing campaigns are stepping into high gear.",
+          "Audience members eagerly tracking upcoming theatrical releases can look forward to getting substantial glimpses of several major films scheduled to arrive in cinemas soon."
+        ]
+      },
+      {
+        "h": "Love War Trailer Details and Certification",
+        "p": [
+          "The theatrical trailer for Sanjay Leela Bhansali's upcoming directorial venture successfully secured its official censor approval. The Central Board of Film Certification passed the promotional video with a U/A 16+ classification.",
+          "Records indicate that the approved preview has a total run time of three minutes and thirty-six seconds. The filmmaker serves as the writer, director, and producer for this grand cinematic project."
+        ]
+      },
+      {
+        "h": "Cast and Premise of Sanjay Leela Bhansali's Project",
+        "p": [
+          "The upcoming film unites three prominent stars of the Hindi film industry in leading roles: Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal. Industry reports indicate that the storyline centers around an intense romantic triangle set against a historical or thematic backdrop of war.",
+          "The feature is officially scheduled to land in theaters on January 21, 2027, promising a grand visual and dramatic experience for moviegoers."
+        ]
+      },
+      {
+        "h": "Akshay Kumar's Samuk Teaser Receives Clearance",
+        "p": [
+          "In addition to romantic war dramas, science-fiction survival thrillers are also making waves in the certification department. The promotional teaser for a prominent project starring Akshay Kumar secured its censor clearance well ahead of its theatrical debut.",
+          "The short promotional clip runs for one minute and eight seconds and was awarded a U/A 13+ rating by the certification board. This early approval highlights the steady progress of the sci-fi feature's promotional rollout."
+        ]
+      },
+      {
+        "h": "Behind Samuk: Crew and Ensemble Cast",
+        "p": [
+          "The alien survival thriller features a diverse ensemble cast alongside the primary lead. Performers attached to the project include Rukmini Maitra, Banita Sandhu, Viineet Kumar Siingh, Rajat Kapoor, and Swanand Kirkire.",
+          "The film is directed by Kanishk Varma and backed by Vipul Amrutlal Shah under the banner of Sunshine Pictures."
+        ]
+      },
+      {
+        "h": "Visuals and Tagline of the Sci-Fi Project",
+        "p": [
+          "Earlier promotional material featured a striking motion poster showcasing the lead actor in a rugged military-inspired appearance while gripping a rifle. The imagery highlighted an ominous silhouette resembling an extraterrestrial hand.",
+          "An accompanying promotional tagline emphasized the core conflict of the narrative by stating that the mission belongs to humans while the enemy does not."
+        ]
+      },
+      {
+        "h": "Additional December Trailers on the Horizon",
+        "p": [
+          "The current month is packed with further promotional reveals for various other high-profile cinematic ventures. The comic caper Golmaal 5 has its trailer launch slated for mid-December ahead of an early January theatrical release.",
+          "Furthermore, promotional material for the Shah Rukh Khan-starrer King is reportedly lined up for an unveiling later in the month."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Promotional assets for major Hindi films including Love War and Samuk have successfully cleared the Central Board of Film Certification. These upcoming projects feature prominent casts and varied genres ranging from intense romantic war dramas to alien survival thrillers."
+        ]
+      }
+    ],
+    "facts": [
+      "Love War trailer passed with a U/A 16+ certificate on December 7.",
+      "Love War trailer runtime is 3 minutes and 36 seconds.",
+      "Love War is scheduled to release in cinemas on January 21, 2027.",
+      "Samuk teaser secured a censor certificate on December 2.",
+      "Samuk teaser is 1 minute and 8 seconds long and passed with a U/A 13+ certificate.",
+      "Golmaal 5 trailer set to be unveiled on December 18.",
+      "Golmaal 5 scheduled to release in cinemas on January 8, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Sanjay Leela Bhansali",
+        "Akshay Kumar",
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Kanishk Varma",
+        "Vipul Amrutlal Shah",
+        "Rukmini Maitra",
+        "Banita Sandhu",
+        "Viineet Kumar Siingh",
+        "Rajat Kapoor",
+        "Swanand Kirkire",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Love War",
+        "Samuk",
+        "Golmaal 5",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Love War trailer",
+      "Samuk teaser",
+      "Sanjay Leela Bhansali Love War",
+      "Akshay Kumar Samuk"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Double-BONANZA.jpg",
+        "caption": "Upcoming Big-Screen Promos Secure Censor Board Approval",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:40:04 +0200"
+  },
+  "exmlnk": {
+    "id": "exmlnk",
+    "type": "news",
+    "headline": "Gayle King Returns to CBS Mornings and Shares Emotional Tribute Following Son-in-Law's Passing",
+    "dek": "The co-anchor stepped back in front of the cameras after a period of leave, honoring the late Virgil Miller on air.",
+    "body": [
+      {
+        "h": "Return to the Anchor Desk",
+        "p": [
+          "Gayle King made her official return to the CBS Mornings studio following a compassionate leave of absence. The 71-year-old broadcaster stepped back into her familiar role alongside fellow co-anchors Norah O'Donnell and Nate Burleson.",
+          "Her appearance marked the first time she had broadcasted live since the tragic passing of her son-in-law, Virgil Miller, who died following a courageous battle with cancer at the age of 45."
+        ]
+      },
+      {
+        "h": "A Devastating Timing",
+        "p": [
+          "Reflecting on the immense grief her household has navigated, King opened up to viewers about the painful timing of the loss. Virgil passed away just one day before Thanksgiving, a holiday period that compounded the sorrow for the entire family.",
+          "Despite the ongoing mourning process, the co-anchor expressed that she felt ready to return to her professional duties, noting a deep desire to speak publicly about a man she affectionately referred to as her favorite son-in-law."
+        ]
+      },
+      {
+        "h": "Honoring Virgil Through Color",
+        "p": [
+          "Viewers tuning into the morning broadcast noticed a subtle yet powerful sartorial choice made by the anchor. King wore a vibrant shade of blue during her return broadcast specifically to honor her late family member.",
+          "She later revealed that blue was Virgil's absolute favorite color, serving as a quiet tribute worn close to her heart throughout the morning news program."
+        ]
+      },
+      {
+        "h": "Remembering a Kind Spirit",
+        "p": [
+          "Later in the broadcast, King delivered a deeply personal tribute dedicated entirely to Virgil's memory. She shared honest reflections on grief and acceptance, noting how hard it is when heartfelt prayers do not yield the outcome a family desperately wishes for.",
+          "Describing his character, she praised him as a wonderful husband and father, highlighting his gentle demeanor, consistent kindness, and peaceful nature. She remarked that she had never heard him raise his voice, swear, or utter an unkind word about anyone."
+        ]
+      },
+      {
+        "h": "Supporting Kirby Bumpus",
+        "p": [
+          "Virgil was married to King's daughter, Kirby Bumpus, and the family has been rallying closely around her during this trying chapter. King touched upon the painful realities of household routines, such as putting up holiday decorations without him.",
+          "She acknowledged that holiday tasks like trimming the Christmas tree bring sudden waves of absence, but emphasized that the family remains united to support Kirby through every difficult moment ahead."
+        ]
+      },
+      {
+        "h": "Planning a Celebration of Life",
+        "p": [
+          "As the family looks toward memorializing Virgil, King shared that traditional sombre services are not what they envision. Instead, they plan to hold a joyful celebration of life to honor his memory.",
+          "In keeping with the commemorative theme, attendees and family members intend to wear the color blue to celebrate the vibrant life and loving spirit he shared with those around him."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Gayle King returned to her co-anchoring position on CBS Mornings alongside Norah O'Donnell and Nate Burleson after taking time off following the death of her 45-year-old son-in-law, Virgil Miller, who passed away from cancer the day before Thanksgiving. During her broadcast, King wore blue, shared an emotional tribute remembering his kind and gentle nature, and discussed how her family is supporting her daughter Kirby Bumpus while planning a celebration of life."
+        ]
+      }
+    ],
+    "facts": [
+      "Gayle King is 71 years old.",
+      "Virgil Miller died at the age of 45 following a battle with cancer.",
+      "Virgil Miller passed away the day before Thanksgiving.",
+      "Gayle King returned to CBS Mornings on Monday, December 7, alongside Norah O'Donnell and Nate Burleson.",
+      "Virgil Miller was married to Gayle King's daughter, Kirby Bumpus."
+    ],
+    "entities": {
+      "people": [
+        "Gayle King",
+        "Virgil Miller",
+        "Norah O'Donnell",
+        "Nate Burleson",
+        "Kirby Bumpus"
+      ],
+      "titles": [
+        "CBS Mornings"
+      ]
+    },
+    "keywords": [
+      "Gayle King CBS Mornings",
+      "Virgil Miller death",
+      "Kirby Bumpus husband",
+      "Gayle King son in law"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/gayle-king-returns-cbs-mornings.jpg",
+        "caption": "Gayle King Returns to CBS Mornings and Shares Emotional Tribute Following Son-in-Law's Passing",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 06:05:42 +0000"
+  },
+  "1pg6exj": {
+    "id": "1pg6exj",
+    "type": "news",
+    "headline": "Nawazuddin Siddiqui's Medical Drama 'Dr Hassan' Pushed to Early 2027 by JioHotstar",
+    "dek": "The much-awaited Indian adaptation of the American series House, starring Nawazuddin Siddiqui and directed by Rohan Sippy, has been delayed from its initial December 11 premiere.",
+    "body": [
+      {
+        "h": "Release Delay Announced",
+        "p": [
+          "The anticipated streaming premiere of the upcoming medical drama Dr Hassan has been officially postponed by JioHotstar and its creators. Initially scheduled to drop on December 11, the series will now arrive on the platform in early 2027.",
+          "Makers confirmed the change in schedule through an official statement released on December 7, citing strong interest generated by the trailer while promising a refined viewing experience for subscribers."
+        ]
+      },
+      {
+        "h": "Premise and Adaptation Context",
+        "p": [
+          "Dr Hassan is the official Indian adaptation of the acclaimed American television hit House, which starred Hugh Laurie as the titular eccentric diagnostician. The local version transports the medical narrative to a domestic setting situated around Janki Das Ruia Hospital.",
+          "The storyline follows a brilliant yet abrasive medical expert who tackles complex and perplexing health cases while frequently alienating colleagues through his unpredictable methods and sharp tongue."
+        ]
+      },
+      {
+        "h": "Cast and Production Team",
+        "p": [
+          "The series features Nawazuddin Siddiqui in the lead role of Dr Hassan, accompanied by Dia Mirza as Dr Palak Jain, the chief medical officer and a former classmate of the protagonist. Other key cast members include Smaran Sahu, Rehmat Rattan, and Jayson Thaam.",
+          "Direction is handled by Rohan Sippy, with the screenplay and adaptations crafted by Vinay Chhawal and Ketan Pedgaonkar, and dialogue penned by Virat Basoya. The project is backed by Banijay Asia producers Deepak Dhar, Rishi Negi, Rajesh Chadha, Mrinalini Jain, and Shyam Rathi, alongside executive producer Vibhas Singh Gautam."
+        ]
+      },
+      {
+        "h": "Actor's Preparation Choices",
+        "p": [
+          "During an appearance at Sahitya AajTak 2026 on November 27, Nawazuddin Siddiqui revealed that he intentionally chose not to watch the original American show House after joining the project. He wanted to avoid letting Hugh Laurie's iconic performance influence his own acting choices.",
+          "The lead actor noted that relying on his personal interpretation of the character was more important, describing Dr Hassan in three words as brutally honest, intelligent, and a genius."
+        ]
+      },
+      {
+        "h": "Handling Medical Terminology and Western Adaptations",
+        "p": [
+          "Nawazuddin also mentioned that mastering the complex medical vocabulary required for the role did not pose a significant challenge, thanks to his prior background in studying science.",
+          "Addressing criticisms regarding the adaptation of foreign television formats, the actor defended the practice by pointing out that foundational stories have crossed international borders for centuries, comparing the approach to timeless traditions seen in Shakespearean plays infused with local culture."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Original Series Legacy",
+        "p": [
+          "The narrative explores the professional and potentially romantic tension between Dr Hassan and Dia Mirza's character, Dr Palak Jain, who helps anchor the chaotic environment of the hospital.",
+          "The source inspiration, House, created by David Shore and broadcast on FOX from 2004 to 2012 across eight seasons, remains a towering benchmark in medical television history with multiple Emmy and Golden Globe accolades."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "JioHotstar has delayed the premiere of Nawazuddin Siddiqui's medical drama Dr Hassan from December 11 to early 2027. The Rohan Sippy directorial, adapted from the American series House, features Siddiqui and Dia Mirza in a hospital setting and will receive a revised release date soon."
+        ]
+      }
+    ],
+    "facts": [
+      "Dr Hassan was originally scheduled to premiere on December 11 on JioHotstar.",
+      "The series delay was announced in a statement on December 7.",
+      "The show is now slated for an early 2027 release on JioHotstar.",
+      "Nawazuddin Siddiqui spoke about the role at Sahitya AajTak 2026 on November 27.",
+      "The original American series House aired on FOX from 2004 to 2012 across eight seasons."
+    ],
+    "entities": {
+      "people": [
+        "Nawazuddin Siddiqui",
+        "Hugh Laurie",
+        "Rohan Sippy",
+        "Dia Mirza",
+        "Smaran Sahu",
+        "Rehmat Rattan",
+        "Jayson Thaam",
+        "Vinay Chhawal",
+        "Ketan Pedgaonkar",
+        "Virat Basoya",
+        "Deepak Dhar",
+        "Rishi Negi",
+        "Rajesh Chadha",
+        "Mrinalini Jain",
+        "Shyam Rathi",
+        "Vibhas Singh Gautam",
+        "David Shore"
+      ],
+      "titles": [
+        "Dr Hassan",
+        "House"
+      ]
+    },
+    "keywords": [
+      "Dr Hassan web series",
+      "Nawazuddin Siddiqui Dr Hassan",
+      "Dr Hassan release date JioHotstar",
+      "Dia Mirza Dr Palak Jain",
+      "Rohan Sippy Dr Hassan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/drhassanpostponedfeature-64471796712732.jpg",
+        "caption": "Nawazuddin Siddiqui's Medical Drama 'Dr Hassan' Pushed to Early 2027 by JioHotstar",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 12:24:23 +0530"
   }
 };
