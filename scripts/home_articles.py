@@ -71,8 +71,10 @@ HOME_LIMIT = 120
 HOME_EPISODE_LIMIT = 40
 # The homepage Drama Episodes rail's own headline test
 # (js/page-index.js epArticles): an episode post is one whose
-# headline carries "Watch on <channel>" / "Watch Online on <channel>".
-EPISODE_HEADLINE_RE = re.compile(r"watch (?:online )?on\b", re.I)
+# headline carries "Episode N — Watch on <channel>" / "Watch Online on <channel>".
+# The episode-number part is load-bearing: without it, news roundups
+# ("What to Watch on Netflix…") count as episodes (2026-12-08).
+EPISODE_HEADLINE_RE = re.compile(r"(episode\s+\d+|last\s+episode).*watch (?:online )?on\b", re.I)
 # The homepage-proven field set (see module docstring). Order here is
 # the key order written per record; fields absent from a source
 # record stay absent (never invented).
