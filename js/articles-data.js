@@ -368766,5 +368766,463 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-07T18:29:52+05:00"
+  },
+  "xowuyd": {
+    "id": "xowuyd",
+    "type": "news",
+    "headline": "Spider-Man Beyond the Spider-Verse trailer released: Miles Morales faces his darkest enemy yet",
+    "dek": "Sony Pictures has dropped the first trailer for Spider-Man: Beyond the Spider-Verse, setting up a high-stakes showdown featuring Miles Morales, his Earth-42 counterpart, and the Spider Society.",
+    "body": [
+      {
+        "h": "First Look at the Trilogy Finale",
+        "p": [
+          "Sony Pictures has officially released the initial promotional footage for Spider-Man: Beyond the Spider-Verse. As the concluding installment of the acclaimed animated trilogy, the upcoming film promises to deliver an emotionally heavy, multiverse-spanning conflict.",
+          "The newly dropped preview highlights a profoundly personal struggle for the protagonist, suggesting that his most formidable obstacle might ultimately be himself."
+        ]
+      },
+      {
+        "h": "Picking Up the Multiverse Thread",
+        "p": [
+          "Continuing the narrative threads from the 2023 release Spider-Man: Across the Spider-Verse, the story finds the main character trapped on Earth-42. Here, he encounters his alternate reality variant, the Prowler.",
+          "Unlike the hero audiences know, this alternate version never took on the mantle of Spider-Man, creating an immediate ideological and physical clash between the two counterparts."
+        ]
+      },
+      {
+        "h": "Conflict with the Spider Society",
+        "p": [
+          "The stakes escalate further when Miguel O'Hara and the Spider Society enter the fray. The preview teases Miguel attempting to recruit the Prowler by dangling the promise of Spider-Man powers.",
+          "This recruitment effort appears aimed at stopping the protagonist from rescuing his father, Jefferson Davis, placing the safety of his family and various dimensions in immense jeopardy."
+        ]
+      },
+      {
+        "h": "Allies Assemble for Rescue",
+        "p": [
+          "Fortunately, the main hero will not have to face these overwhelming odds entirely by himself. Familiar faces such as Gwen Stacy and Peter B Parker are shown assembling a team to mount a rescue mission.",
+          "These returning allies look to help him navigate a web of trust issues and confront a future that forces appear determined to keep unalterable."
+        ]
+      },
+      {
+        "h": "Visuals and Artistic Direction",
+        "p": [
+          "True to the franchise's signature aesthetic, the promotional video showcases striking visual inventiveness. The animation fluidly transitions between distinct artistic styles and dimensions.",
+          "This dynamic shift ensures that the unfolding action sequences remain visually unpredictable and engaging for viewers throughout the runtime."
+        ]
+      },
+      {
+        "h": "Production and Creative Team",
+        "p": [
+          "The feature is directed by Bob Persichetti and Justin K Thompson, working from a screenplay penned by Phil Lord, Christopher Miller, and David Callaham.",
+          "The expansive voice cast features Shameik Moore, Hailee Steinfeld, Jharrel Jerome, Oscar Isaac, Brian Tyree Henry, Jake Johnson, Mahershala Ali, Daniel Kaluuya, Nicolas Cage, John Mulaney, Karan Soni, Kimiko Glenn, and Liev Schreiber."
+        ]
+      },
+      {
+        "h": "Milestone Theatrical Release",
+        "p": [
+          "The project is scheduled to hit movie theaters on June 18, 2027, bringing a definitive end to the overarching story that kicked off with the 2018 film Spider-Man: Into the Spider-Verse.",
+          "Notably, it stands out as the very first animated feature to be filmed entirely for IMAX, positioning its upcoming theatrical run as a major cinematic event."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sony Pictures released the first trailer for the animated trilogy finale Spider-Man: Beyond the Spider-Verse on Monday, December 8, 2026. The upcoming movie, directed by Bob Persichetti and Justin K Thompson, features Miles Morales facing his Earth-42 counterpart and the Spider Society ahead of its June 18, 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Sony Pictures released the trailer on Monday, December 8, 2026.",
+      "The film is scheduled for a theatrical release on June 18, 2027.",
+      "It is the first animated feature filmed entirely for IMAX.",
+      "The film is directed by Bob Persichetti and Justin K Thompson."
+    ],
+    "entities": {
+      "people": [
+        "Miles Morales",
+        "Miguel O'Hara",
+        "Jefferson Davis",
+        "Gwen Stacy",
+        "Peter B Parker",
+        "Bob Persichetti",
+        "Justin K Thompson",
+        "Phil Lord",
+        "Christopher Miller",
+        "David Callaham",
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Jharrel Jerome",
+        "Oscar Isaac",
+        "Brian Tyree Henry",
+        "Jake Johnson",
+        "Mahershala Ali",
+        "Daniel Kaluuya",
+        "Nicolas Cage",
+        "John Mulaney",
+        "Karan Soni",
+        "Kimiko Glenn",
+        "Liev Schreiber"
+      ],
+      "titles": [
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Man: Across the Spider-Verse",
+        "Spider-Man: Into the Spider-Verse"
+      ]
+    },
+    "keywords": [
+      "Spider-Man Beyond the Spider-Verse",
+      "Miles Morales",
+      "Spider-Man Beyond the Spider-Verse trailer",
+      "Sony Pictures"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-darkest-enemy-yet-084441939-16x9_0.jpg?VersionId=9OXEzfBrUa5PmDk_9hGn_lZiG5lKALA4",
+        "caption": "Spider-Man Beyond the Spider-Verse trailer released: Miles Morales faces his darkest enemy yet",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 09:16:40 +0530"
+  },
+  "1x6onjz": {
+    "id": "1x6onjz",
+    "type": "news",
+    "headline": "Marvel Sets Concrete Production Timeline and Exact Filming Start Date for Avengers: Secret Wars",
+    "dek": "Louis D'Esposito reveals principal photography for Avengers: Secret Wars will begin on January 6, ending months of scheduling speculation.",
+    "body": [
+      {
+        "h": "Production Timeline Confirmed",
+        "p": [
+          "Marvel enthusiasts finally possess a concrete production schedule regarding one of the studio's largest upcoming motion pictures, Avengers: Secret Wars. Following weeks of ambiguity and rumors regarding potential scheduling adjustments, an official revelation has verified precisely when cameras will commence rolling on the upcoming installment of the franchise.",
+          "The confirmation arrives just in time to alleviate fan anxieties regarding potential delays. With the production window now firmly established, the anticipation surrounding the project continues to escalate rapidly across online communities and fan forums."
+        ]
+      },
+      {
+        "h": "Louis D'Esposito Reveals Start Date",
+        "p": [
+          "Producer Louis D'Esposito disclosed the official start date during a fan event held in London. He confirmed that principal photography for Avengers: Secret Wars officially kicks off on January 6, while noting that production crews are already actively preparing for the shoot ahead of that launch date.",
+          "The producer shared this important update while discussing Robert Downey Jr. and his pivotal casting as Doctor Doom. D'Esposito emphasized the magnitude of the casting decision, framing it as the cornerstone of the studio's current strategic direction."
+        ]
+      },
+      {
+        "h": "The Road to Doctor Doom",
+        "p": [
+          "Highlighting the studio's bold choices, the producer pointed directly to the monumental decision to bring back Robert Downey Jr. He noted that the studio would not be initiating production on its fortieth film without securing the actor for the iconic role.",
+          "Furthermore, he expressed immense excitement regarding the unprecedented crossover potential of the project. Specifically, he highlighted the thrilling prospect of witnessing the Avengers, the X-Men, and the Fantastic Four uniting on screen to confront Doctor Doom."
+        ]
+      },
+      {
+        "h": "Allaying Release Date Fears",
+        "p": [
+          "This major announcement effectively halts months of speculation and worry that Avengers: Secret Wars might suffer a delay pushing its theatrical debut into 2028. Prior to this revelation, Marvel Studios president Kevin Feige addressed similar concerns directly during a press conference in Seoul.",
+          "Feige informed reporters that the studio had already commenced work on Secret Wars, which is slated to arrive next year. That previous confirmation successfully locked in the scheduled December 17, 2027 release date for eager audiences worldwide."
+        ]
+      },
+      {
+        "h": "Beyond the Multiverse Saga",
+        "p": [
+          "Looking past the immediate horizon, Kevin Feige also offered intriguing hints regarding the future of the cinematic universe once the Multiverse Saga formally concludes. Among his statements, he mentioned the continuation of the Black Panther saga alongside filmmaker Ryan Coogler.",
+          "In addition, Feige officially confirmed that a brand new X-Men film is currently in active development. According to the studio president, this upcoming mutant-centric project will feature a very young cast of characters."
+        ]
+      },
+      {
+        "h": "Theatrical Schedule and Setup",
+        "p": [
+          "Avengers: Secret Wars is officially scheduled to land in theaters on December 17, 2027. This arrival comes roughly one year after its predecessor, Avengers: Doomsday, opens in cinemas on December 18, 2026.",
+          "With the filming schedule officially locked into place, supporters can readily anticipate a steady stream of additional casting announcements and plot details. Production activities are set to ramp up significantly at Pinewood Studios located in England."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Louis D'Esposito announced that principal photography for Avengers: Secret Wars will officially begin on January 6. The confirmation follows earlier reassurances from Kevin Feige regarding the December 17, 2027 release date, putting an end to rumors of a delay."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Secret Wars principal photography begins on January 6.",
+      "Louis D'Esposito revealed the filming start date during a London fan event.",
+      "Avengers: Secret Wars is scheduled to release in theaters on December 17, 2027.",
+      "Avengers: Doomsday is scheduled to release on December 18, 2026.",
+      "Kevin Feige discussed the project at the Avengers: Doomsday Seoul press conference."
+    ],
+    "entities": {
+      "people": [
+        "Devanshi Basu",
+        "Louis D'Esposito",
+        "Robert Downey Jr.",
+        "Kevin Feige",
+        "Ryan Coogler"
+      ],
+      "titles": [
+        "Avengers: Secret Wars",
+        "Avengers: Doomsday",
+        "Black Panther",
+        "X-Men",
+        "Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Avengers Secret Wars filming date",
+      "Louis D'Esposito Avengers Secret Wars",
+      "Kevin Feige Avengers Secret Wars",
+      "Avengers Secret Wars release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-34.jpg?resize=1200,630",
+        "caption": "Marvel Sets Concrete Production Timeline and Exact Filming Start Date for Avengers: Secret Wars",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 04:18:10 +0000"
+  },
+  "1aizfm3": {
+    "id": "1aizfm3",
+    "type": "news",
+    "headline": "Bollywood News Updates: Salma Khan Recovers After Surgery While Aishwarya and Abhishek Attend Manish Malhotra Birthday",
+    "dek": "Recent entertainment updates feature health news regarding Salman Khan's mother Salma Khan and stylish celebrity appearances at Manish Malhotra's sixtieth birthday celebration.",
+    "body": [
+      {
+        "h": "Entertainment Landscape in December",
+        "p": [
+          "The month of December brings a significant surge in activity across the Indian entertainment industry, engaging audiences through theatrical releases, streaming platform premieres, and high-profile celebrity gatherings. Film production teams strategically time their promotional teasers, trailers, and official announcements to capture the peak year-end audience attention.",
+          "Streaming services simultaneously curate robust slates of fresh titles tailored for holiday viewing, while digital platforms and social media channels actively amplify every public appearance, airport sighting, and fashion moment involving major stars."
+        ]
+      },
+      {
+        "h": "Salma Khan Hospitalised for Minor Procedure",
+        "p": [
+          "In notable family news from the industry, Salma Khan, mother of superstar Salman Khan, was recently admitted to a hospital in Mumbai. Medical reports indicated that she required hospitalisation due to a stone-related issue.",
+          "Following her admission, healthcare professionals performed a minor surgical procedure to address the condition. Sources close to the family confirmed that the intervention was entirely successful."
+        ]
+      },
+      {
+        "h": "Recovery and Expected Discharge",
+        "p": [
+          "Following the successful medical procedure, Salma Khan has been under observation and is currently recovering well. Medical personnel have assured well-wishers that her condition is stable.",
+          "Reports from industry publications indicate that she is expected to be discharged from the hospital and return home in the coming few days."
+        ]
+      },
+      {
+        "h": "Manish Malhotra Celebrates Sixtieth Birthday",
+        "p": [
+          "Away from medical updates, the celebrity circuit buzzed with excitement as prominent figures gathered to celebrate the sixtieth birthday of ace fashion designer Manish Malhotra. The milestone birthday party drew an elite guest list from across the film fraternity.",
+          "The celebratory evening was marked by high fashion, star-studded interactions, and notable public appearances that immediately captured the attention of entertainment media and fashion enthusiasts alike."
+        ]
+      },
+      {
+        "h": "Aishwarya Rai and Abhishek Bachchan Make a Statement",
+        "p": [
+          "Among the prominent attendees at the grand birthday bash were Aishwarya Rai and Abhishek Bachchan. The couple drew considerable attention from photographers and guests as they arrived at the venue together.",
+          "Embracing a classic aesthetic, they made a striking pair by twinning in sophisticated black ensembles, effortlessly posing alongside the birthday host, Manish Malhotra."
+        ]
+      },
+      {
+        "h": "Broader Industry Significance",
+        "p": [
+          "Public interest in celebrity health updates and high-profile social events highlights the continuous fascination fans hold for the personal lives of Bollywood icons. Events like milestone birthday bashes and family health updates dominate news cycles alongside traditional film promotions.",
+          "As the entertainment calendar progresses through December, audiences continue to follow these diverse developments closely, bridging the gap between personal star milestones and professional cinema updates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salma Khan, mother of Salman Khan, was hospitalised in Mumbai for a stone-related issue and underwent a successful minor surgery from which she is currently recovering. Meanwhile, Aishwarya Rai and Abhishek Bachchan attended Manish Malhotra's sixtieth birthday bash, where they posed together in matching black outfits."
+        ]
+      }
+    ],
+    "facts": [
+      "Salma Khan was hospitalised in Mumbai for a stone-related issue.",
+      "A minor surgery was successfully conducted for Salma Khan.",
+      "Manish Malhotra celebrated his 60th birthday.",
+      "Aishwarya Rai and Abhishek Bachchan twinned in black at Manish Malhotra's birthday bash."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Salma Khan",
+        "Aishwarya Rai",
+        "Abhishek Bachchan",
+        "Manish Malhotra"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Salma Khan health update",
+      "Salman Khan mother hospitalised",
+      "Manish Malhotra birthday bash",
+      "Aishwarya Rai Abhishek Bachchan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/entlivedec8feature-92871796701236.jpg",
+        "caption": "Bollywood News Updates: Salma Khan Recovers After Surgery While Aishwarya and Abhishek Attend Manish Malhotra Birthday",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 09:15:50 +0530"
+  },
+  "14jsbjs": {
+    "id": "14jsbjs",
+    "type": "news",
+    "headline": "Golden Globes 2027 Nominations: Biggest Snubs and Surprises",
+    "dek": "A breakdown of the unexpected omissions and shocking inclusions from the newly announced 2027 Golden Globe nominations.",
+    "body": [
+      {
+        "h": "The Evolution of the Golden Globes",
+        "p": [
+          "The Golden Globes have historically been known as a loose and festive gathering where celebrities could let loose and enjoy themselves. In recent years, however, the ceremony has evolved into a serious bellwether for Oscar prospects and an accomplishment on par with Emmy success in the television landscape.",
+          "Despite this shift toward prestige, the voting body never fails to deliver a handful of baffling decisions. The newly released slate of nominees for 2027 features a mix of celebrated achievements and head-scratching choices that have sparked industry-wide discussions."
+        ]
+      },
+      {
+        "h": "Surprises in the Film Categories",
+        "p": [
+          "Antoine Fuqua's biopic about the King of Pop stood as a massive financial winner in 2026 while remaining deeply divisive regarding its selective storytelling. Consequently, the feature was shut out of the Best Picture categories and lead actor races, though it managed to secure a spot in the Cinematic and Box Office Achievement category for Jaafar Jackson.",
+          "Meanwhile, Alejandro G. Iñárritu's ambitious satire emerged as a contender despite its commercial struggles. Nominations for Best Actor and Best Director for Tom Cruise's project signal a potential reclamation for the high-profile box-office misfire as a cult blockbuster."
+        ]
+      },
+      {
+        "h": "Television Omissions and Ensemble Snubs",
+        "p": [
+          "Liz Meriwether's television project offered striking performances, highlighted by Emmy Rossum's nomination for playing an FBI agent. However, the absence of co-stars Lola Petticrew and Quincy Tyler Bernstine felt glaring, given how the dynamic between the three women anchored the entire narrative of justice.",
+          "Similarly, the massive ensemble cast of a prominent medical drama resulted in an accidental shutout. Despite multiple cast members earning Emmy recognition previously, none of the leading women secured Golden Globe nods, passing over impactful turns from Katherine LaNasa and newcomer Sepideh Moafi."
+        ]
+      },
+      {
+        "h": "Unexpected Acting and Series Shout-Outs",
+        "p": [
+          "Olivia Colman managed to capture a Best Actress nomination for her role as a lonely fisherwoman in an adaptation of Ursula Wills' short story. Industry observers had largely anticipated a supporting category push for her work as a doctor in Elsinore, making her lead nomination a welcome surprise.",
+          "On the streaming side, Ben Whishaw earned recognition for his understated and grounded portrayal of an undercover hitman in a spy thriller. His subtle work alongside Keira Knightley stood out in a fast-paced narrative that relies heavily on audience suspension of disbelief."
+        ]
+      },
+      {
+        "h": "International Features and Financial Dramas",
+        "p": [
+          "International cinema made a strong showing as South Korean filmmaker Lee Chang-dong's work and Ryusuke Hamaguchi's latest feature crossed over from the Non-English Language category into Best Picture — Drama. Their inclusion alongside projects like The Odyssey highlights the voting body's embrace of global artistry.",
+          "In the television landscape, Ken Leung's complex work in the fourth season of a high-stakes financial series was overlooked for a Supporting Actor nod. His character's emotional trajectory through early retirement and a disgraceful return to the corporate world represented some of the finest dramatic work on television."
+        ]
+      },
+      {
+        "h": "Notable Additions and Missing Veterans",
+        "p": [
+          "Michelle Pfeiffer secured an unexpected nomination for her role as a ranch matriarch in a series created by Taylor Sheridan. The recognition arrived despite stronger buzz surrounding her multifaceted performance in another prominent screen adaptation.",
+          "Rounding out the major television categories, an acclaimed horror-comedy scored a nomination for Best TV Series — Musical or Comedy alongside nods for Matthew Rhys and Kate O'Flynn. The omission of Stephen Root in the Supporting Actor race came as a sharp surprise following his recent Emmy victory in the identical category."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2027 Golden Globe nominations have sparked widespread conversation by blending predictable prestige titles with unexpected snubs and surprises across film and television. Major projects like Michael and Digger found polarizing paths with the voting body, while standout performances from international cinema and various television ensembles experienced both unexpected recognition and notable omissions."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2027 Golden Globe nominations were announced on December 7, 2026.",
+      "Tom Cruise starred in Digger.",
+      "Jaafar Jackson starred in Antoine Fuqua's biopic about Michael Jackson.",
+      "Emmy Rossum, Lola Petticrew, and Quincy Tyler Bernstine starred in Furious.",
+      "Olivia Colman starred in an adaptation of Ursula Wills' short story 'The Wicker Husband'.",
+      "Katherine LaNasa, Sepideh Moafi, Fiona Dourif, and Taylor Dearden star in The Pitt.",
+      "Lee Chang-dong and Ryusuke Hamaguchi directed international features recognized by the Globes.",
+      "Ken Leung stars in Industry.",
+      "Michelle Pfeiffer stars in The Madison.",
+      "Stephen Root stars in Widow's Bay alongside Matthew Rhys and Kate O'Flynn.",
+      "Ben Whishaw stars in Black Doves with Keira Knightley."
+    ],
+    "entities": {
+      "people": [
+        "Maria Fontoura",
+        "David Fear",
+        "CT Jones",
+        "Katherine LaNasa",
+        "Jafar Jackson",
+        "Tom Cruise",
+        "Amy Adams",
+        "Antoine Fuqua",
+        "Michael Jackson",
+        "Jaafar Jackson",
+        "Alejandro G. Iñárritu",
+        "Liz Meriwether",
+        "Emmy Rossum",
+        "Alice Black",
+        "Lola Petticrew",
+        "Catherine",
+        "Quincy Tyler Bernstine",
+        "Nora",
+        "Ursula Wills",
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Sepideh Moafi",
+        "Fiona Dourif",
+        "Taylor Dearden",
+        "Robby",
+        "Lee Chang-dong",
+        "Ryusuke Hamaguchi",
+        "Jeon Do-yeon",
+        "Ken Leung",
+        "Eric Tao",
+        "Taylor Sheridan",
+        "Michelle Pfeiffer",
+        "Stacy Clyburn",
+        "Stephen Root",
+        "Matthew Rhys",
+        "Kate O'Flynn",
+        "Ben Whishaw",
+        "Keira Knightley",
+        "Jon Blistein",
+        "Emily Zemler",
+        "Oscar Hartzog",
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Billy Joel",
+        "Taylor Swift",
+        "Julia Roberts",
+        "Emma Watson",
+        "Breanna Stewart"
+      ],
+      "titles": [
+        "The Pitt",
+        "Michael",
+        "Digger",
+        "The Invite",
+        "Cape Fear",
+        "You Can See Everything",
+        "Furious",
+        "Wicker",
+        "The Wicker Husband",
+        "The Odyssey",
+        "Club Kid",
+        "La Bola Negra",
+        "Fjord",
+        "Possible Love",
+        "Industry",
+        "Yellowstone",
+        "Landman",
+        "The Madison",
+        "Margo’s Got Money Troubles",
+        "Widow's Bay",
+        "Black Doves",
+        "The Simpsons",
+        "Avengers",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Thriller",
+        "Wildwood"
+      ]
+    },
+    "keywords": [
+      "Golden Globes 2027 nominations",
+      "Michael biopic Golden Globes",
+      "Tom Cruise Digger Golden Globes",
+      "The Pitt Golden Globes snubs",
+      "Olivia Colman Wicker Husband"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GoldenGlobes-2026-snubs-surprises.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Golden Globes 2027 Nominations: Biggest Snubs and Surprises",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-08T04:53:10Z"
   }
 };
