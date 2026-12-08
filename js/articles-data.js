@@ -370428,5 +370428,381 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 12:24:23 +0530"
+  },
+  "1hjjb7z": {
+    "id": "1hjjb7z",
+    "type": "news",
+    "headline": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+    "dek": "Veteran actor Amitabh Bachchan has kicked off a new shooting schedule for the sequel Kalki 2, sharing behind-the-scenes photographs with co-star Prabhas on his blog.",
+    "body": [
+      {
+        "h": "The Production Kickoff",
+        "p": [
+          "Filming for the highly anticipated sequel Kalki 2 has officially commenced, featuring a short production schedule that brings its leading men back together on set. Veteran actor Amitabh Bachchan announced the start of this latest phase through updates on his personal blog.",
+          "The project brings the veteran actor right back into the futuristic universe established in the franchise's predecessor, keeping momentum high for the continuation of the story."
+        ]
+      },
+      {
+        "h": "Set Photographs and Reunions",
+        "p": [
+          "Alongside his blog announcements, Bachchan published images taken directly from the production sets, offering fans an early visual tease of the actors together. One of the shared photographs captures Bachchan wearing his recognized Ashwatthama look from the narrative.",
+          "Sitting alongside him in the captured moments is Prabhas, dressed casually in a black sweatshirt and grey trousers, conversing with the veteran star between takes."
+        ]
+      },
+      {
+        "h": "Praise From the Veteran Actor",
+        "p": [
+          "Bachchan took the opportunity to express high regard for his co-star, referring to him warmly as a stratospheric superstar. He highlighted the younger actor's grounded demeanor and overall professional work ethic despite his massive global standing.",
+          "The blog post particularly emphasized the respect and reverence Prabhas consistently shows toward his elders, alongside a steadfast dedication to his craft on set."
+        ]
+      },
+      {
+        "h": "Returning to a Sci-Fi World",
+        "p": [
+          "The upcoming project serves as a direct continuation of Kalki 2898 AD, the 2024 science-fiction feature directed by Nag Ashwin. That original installment successfully blended futuristic world-building with elements drawn from Indian mythology.",
+          "The initial film established a massive cinematic landscape, featuring a star-studded cast that also included Deepika Padukone and Kamal Haasan alongside the two main leads."
+        ]
+      },
+      {
+        "h": "Characters and Mythology",
+        "p": [
+          "In the expansive narrative of the franchise, Prabhas portrayed the character Bhairava, while Bachchan stepped into the role of the immortal warrior Ashwatthama. Bachchan's character served as a central pillar of the plot surrounding the arrival of Kalki.",
+          "The sequel is anticipated to build upon these established foundations, pushing the narrative forward while retaining the core dynamic between the immortal warrior and his fellow principal characters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amitabh Bachchan has begun a new shooting schedule for Kalki 2, sharing set photographs with Prabhas on his personal blog. The veteran actor praised Prabhas's humility and work ethic as the duo returns for the sequel to 2024's Kalki 2898 AD."
+        ]
+      }
+    ],
+    "facts": [
+      "Amitabh Bachchan began filming a short schedule for Kalki 2",
+      "Amitabh Bachchan shared set photographs with Prabhas on his personal blog",
+      "Prabhas plays Bhairava and Amitabh Bachchan plays Ashwatthama",
+      "The first film Kalki 2898 AD was released in 2024 and directed by Nag Ashwin",
+      "The original film also starred Deepika Padukone and Kamal Haasan"
+    ],
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Prabhas",
+        "Nag Ashwin",
+        "Deepika Padukone",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Kalki 2",
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Kalki 2",
+      "Prabhas Kalki 2 set photos",
+      "Kalki 2898 AD sequel",
+      "Nag Ashwin Kalki 2"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amitabh-bachchan--prabhas-083248271-16x9_0.jpg?VersionId=cP9JgG6TXcbwGCbgepTwwBxI8byJZ.Cn",
+        "caption": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 12:07:58 +0530"
+  },
+  "174pi7x": {
+    "id": "174pi7x",
+    "type": "news",
+    "headline": "Netflix Streaming Highlights: The Tourist Re-examined",
+    "dek": "An exploration of the 12-part action crime thriller that compares to Jason Bourne and Fargo.",
+    "body": [
+      {
+        "h": "Introduction to the Streaming Hidden Gem",
+        "p": [
+          "Viewers looking for an engaging television experience can turn to a 12-part action crime thriller on Netflix that combines elements of popular cinematic franchises. Released originally in 2022, this two-season series has earned recognition as a hidden gem on the streaming platform.",
+          "The production offers a distinct blend of suspense and dark humor, making it an appealing option for audiences who enjoy unpredictable plot twists throughout a narrative."
+        ]
+      },
+      {
+        "h": "Production History and Network Shifts",
+        "p": [
+          "The television project initially launched as an HBO Max original before facing challenges with low viewership after its first season. Following this period, Netflix stepped in to save the fan-favorite series and produced a second season.",
+          "Despite achieving high critical praise, the platform ultimately decided to abandon the series, leaving it with a total of two seasons and no current plans for a third continuation."
+        ]
+      },
+      {
+        "h": "Runtime and Viewing Experience",
+        "p": [
+          "Subscribers can easily stream all 12 episodes of the show on Netflix, with the complete runtime spanning 11 hours and 20 minutes. This concise length allows dedicated fans to finish the entire narrative within the span of a single week.",
+          "Across both of its seasons, the production managed to secure a remarkable 97% Rotten Tomatoes score, reflecting widespread critical acclaim for its storytelling quality."
+        ]
+      },
+      {
+        "h": "Identity Mystery and Parallels to Jason Bourne",
+        "p": [
+          "The narrative kicks off when the main protagonist, referred to as The Man, wakes up in an Australian hospital suffering from severe amnesia. He must piece together his fragmented identity while avoiding dangerous threats from individuals who possess prior knowledge of who he is.",
+          "This premise draws close comparisons to Matt Damon's titular character in The Bourne Identity. However, unlike the highly trained assassin Jason Bourne, The Man is far more vulnerable, morally ambiguous, and uncertain if he even wants to reclaim his forgotten past."
+        ]
+      },
+      {
+        "h": "Tonal Similarities to Fargo",
+        "p": [
+          "While the central mystery mirrors the identity struggles found in the Bourne series, the surrounding world and overall tone lean heavily into the style of Fargo. The supporting characters frequently display ordinary lifestyles contrasted with eccentric dark humor and chaotic criminal activity.",
+          "This infusion of dark comedy prevents the narrative from becoming an overly serious action thriller, giving the production a distinct flavor inspired by Joel and Ethan Coen's acclaimed cinematic and television universes."
+        ]
+      },
+      {
+        "h": "Critical Reception and Reviews",
+        "p": [
+          "Critics have nearly unanimously agreed that the show achieves its own unique identity despite its recognizable influences, delivering high-level suspense and comedy. Publications such as RogerEbert.com have praised the project as a great little thriller that continuously keeps viewers guessing.",
+          "Starring Jamie Dornan, the series continues to stand out on the platform as a rewarding watch for audiences seeking a balance between high-stakes action and eccentric character dynamics."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 12-part action crime thriller series on Netflix offers viewers a blend of mystery and dark comedy across its two seasons. Featuring Jamie Dornan and drawing comparisons to Jason Bourne and Fargo, the show remains available for a quick binge-watch."
+        ]
+      }
+    ],
+    "facts": [
+      "The series consists of 12 episodes across 2 seasons.",
+      "The show achieved a 97% Rotten Tomatoes score.",
+      "The total runtime for all episodes is 11 hours and 20 minutes.",
+      "Jamie Dornan stars in the series."
+    ],
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "Jamie Dornan",
+        "Matt Damon",
+        "Joel Coen",
+        "Ethan Coen",
+        "Danny McBride"
+      ],
+      "titles": [
+        "The Tourist",
+        "Jason Bourne",
+        "Fargo",
+        "The Bourne Identity"
+      ]
+    },
+    "keywords": [
+      "The Tourist Netflix",
+      "Jamie Dornan The Tourist",
+      "Netflix action crime thriller",
+      "The Tourist 12 episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-tourist-jamie-dornan-as-elliot.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Streaming Highlights: The Tourist Re-examined",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 06:16:18 GMT"
+  },
+  "rshhbr": {
+    "id": "rshhbr",
+    "type": "news",
+    "headline": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
+    "dek": "Telugu cinema's 2027 theatrical slate is drawing intense early interest, with SS Rajamouli's Varanasi closing in on one lakh interests on District even as Prabhas dominates alternative metrics.",
+    "body": [
+      {
+        "h": "The Pre-Release Landscape of 2027",
+        "p": [
+          "Telugu cinema is preparing for an exceptionally competitive theatrical calendar in 2027. Major stars like Mahesh Babu, Prabhas, Jr. NTR, and Allu Arjun are teaming up with elite commercial directors, generating heavy early anticipation.",
+          "Even though these major blockbusters are still months away from premiering in theaters, audience engagement metrics across digital ticketing platforms are already revealing fierce pre-release rivalries."
+        ]
+      },
+      {
+        "h": "District Platform Performance",
+        "p": [
+          "SS Rajamouli's upcoming directorial venture Varanasi has quickly climbed the charts, registering approximately 96,100 user interests on District as of early December. The film is steadily approaching the significant one-lakh milestone.",
+          "This impressive tally puts Varanasi well ahead of multiple high-profile competitors, including Spirit, Fauzi, Dragon, and Raaka. Its current numbers stand nearly 47 percent higher than its closest challenger on the platform."
+        ]
+      },
+      {
+        "h": "Contrasting Metrics on BookMyShow",
+        "p": [
+          "While Varanasi leads the charge on District, ticket booking trends on BookMyShow paint a completely different picture. Prabhas-starrer Spirit has pulled ahead dramatically, securing over 1.57 lakh user interests.",
+          "In comparison, Varanasi holds roughly 92,300 interests on BookMyShow. These contrasting platform behaviors highlight distinct audience demographics and leave substantial room for both films to expand their reach through marketing."
+        ]
+      },
+      {
+        "h": "Prabhas Holds Multiple Spots",
+        "p": [
+          "A notable takeaway from the early data is the commanding presence of Prabhas, who features prominently with two separate titles in the top tier. Spirit and Fauzi combined have accumulated roughly 1.05 lakh interests on District.",
+          "These projects offer the actor diverse avenues to connect with moviegoers. Spirit reunites him with Animal director Sandeep Reddy Vanga, whereas Fauzi marks a period war drama helmed by Sita Ramam director Hanu Raghavapudi."
+        ]
+      },
+      {
+        "h": "Star-Director Collaborations Drive Hype",
+        "p": [
+          "The upcoming slate is defined by unprecedented pairings between iconic pan-India leads and visionary filmmakers. SS Rajamouli returns following the global triumph of RRR, while Sandeep Reddy Vanga follows up his massive hit Animal.",
+          "Furthermore, Prashanth Neel is collaborating with Jr. NTR on Dragon, and Atlee is directing Allu Arjun in Raaka following his work on Shah Rukh Khan's Jawan."
+        ]
+      },
+      {
+        "h": "Commercial Stakes and Market Reach",
+        "p": [
+          "For lead actor Mahesh Babu, Varanasi represents a crucial chance to expand his box office footprint beyond traditional Telugu markets. Rajamouli's previous blockbusters, Baahubali 2 and RRR, both surpassed Rs 1,000 crore globally.",
+          "Trade interest reflects these massive expectations, with Varanasi's theatrical rights for Andhra Pradesh and Telangana reportedly valued at around Rs 290 crore, including Rs 125 crore for Nizam alone."
+        ]
+      },
+      {
+        "h": "Promotional Plans and Release Windows",
+        "p": [
+          "The early rankings could shift rapidly before the year concludes. The team behind Raaka has promised a first glimpse this month, and the Varanasi crew is prepping a major promotional reveal for late December.",
+          "Meanwhile, tentative release schedules see Varanasi targeting August 12, 2027, Dragon scheduled for June 11, and Spirit aiming for October 29, allowing each big-budget production breathing room."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "SS Rajamouli's Varanasi is nearing one lakh interests on District ahead of its 2027 theatrical release, outperforming several major titles while trailing Prabhas' Spirit on BookMyShow.",
+          "With massive trade valuations and high-profile star-director collaborations driving the 2027 Telugu cinema slate, upcoming December promotional campaigns are expected to reshape early audience engagement rankings."
+        ]
+      }
+    ],
+    "facts": [
+      "Varanasi has registered approximately 96,100 interests on District as of December 6, 2026.",
+      "Spirit has registered over 1.57 lakh interests on BookMyShow.",
+      "Varanasi stands at approximately 92,300 interests on BookMyShow.",
+      "Spirit and Fauzi have collectively registered approximately 1.05 lakh interests on District.",
+      "Varanasi's Andhra Pradesh and Telangana theatrical rights have been valued at around Rs 290 crore.",
+      "The Nizam theatrical rights for Varanasi are valued at Rs 125 crore.",
+      "Varanasi is targeting August 12, 2027, as its revised theatrical release date.",
+      "Dragon is scheduled for release on June 11, 2027.",
+      "Spirit is scheduled for release on October 29, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Prabhas",
+        "Jr. NTR",
+        "Allu Arjun",
+        "SS Rajamouli",
+        "Sandeep Reddy Vanga",
+        "Hanu Raghavapudi",
+        "Prashanth Neel",
+        "Atlee",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Varanasi",
+        "Spirit",
+        "Fauzi",
+        "Dragon",
+        "Raaka",
+        "Animal",
+        "Sita Ramam",
+        "RRR",
+        "Jawan",
+        "Baahubali 2"
+      ]
+    },
+    "keywords": [
+      "Varanasi film",
+      "Spirit Prabhas",
+      "Mahesh Babu Varanasi",
+      "SS Rajamouli Varanasi",
+      "Varanasi District interests"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028965.jpg",
+        "caption": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 05:41:06 +0000"
+  },
+  "1rz0ux6": {
+    "id": "1rz0ux6",
+    "type": "news",
+    "headline": "Phoebe Bridgers Explains Why She Banned Phones From Her Lost Tour",
+    "dek": "The singer revealed how writing a song for the movie Primetime inspired her strict no-phone policy for current concert dates.",
+    "body": [
+      {
+        "h": "The Phone-Free Concert Experience",
+        "p": [
+          "Phoebe Bridgers has implemented a strict no-phone policy for her ongoing Lost Tour. Attendees are required to secure their mobile devices inside Yondr pouches upon arriving at the venue.",
+          "This measure ensures that the entire audience remains entirely unplugged throughout the performance. The tour schedule extends through May 2027."
+        ]
+      },
+      {
+        "h": "Inspiration Behind the Rule",
+        "p": [
+          "The decision to ban phones stems directly from writing a song titled \"On Video\" for the movie Primetime. Working on the track made the singer reflect deeply on personal experiences with constant recording.",
+          "She noted that performing while facing an ocean of filming devices induced total panic. This realization became the catalyst for changing her live performance rules."
+        ]
+      },
+      {
+        "h": "Themes of Surveillance",
+        "p": [
+          "During an appearance on Deadline’s Crew Call podcast, Phoebe detailed the deeper meaning behind \"On Video\". She explained that the track explores the relationship between individuals and widespread surveillance.",
+          "The creative process began by examining personal history, starting from being filmed at a childhood birthday party. It then expanded to examine modern realities on stage."
+        ]
+      },
+      {
+        "h": "Tour Schedule and Album Promotion",
+        "p": [
+          "The Lost Tour serves as live promotion for her latest album, Lost Weekend, which was released earlier this year. Remaining 2026 concert stops include shows in Germany, Denmark, and Sweden.",
+          "Following a holiday break, the tour will resume in North America in February. The concert series is currently slated to conclude in Mexico in May 2027."
+        ]
+      },
+      {
+        "h": "Finding Comfort in Performance",
+        "p": [
+          "According to reports from The New York Times, Phoebe addressed the policy during a concert in September. She candidly shared that performing phone-free was the only way she could feel genuinely comfortable on stage.",
+          "The policy removes the distraction of screens and recording lights. It allows both the performer and the crowd to share a singular, uninterrupted moment."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Phoebe Bridgers instituted a strict no-phone policy utilizing Yondr pouches for her Lost Tour after writing the song \"On Video\" for the movie Primetime. The track explores themes of surveillance and helped her realize that performing without audience phones was essential for her comfort on stage."
+        ]
+      }
+    ],
+    "facts": [
+      "Phoebe Bridgers is 32 years old",
+      "The Lost Tour goes through May 2027",
+      "Fans lock their phones in Yondr pouches upon arrival",
+      "Phoebe spoke about the decision in September to The New York Times",
+      "The song \"On Video\" was written for the movie Primetime",
+      "Phoebe spoke on Deadline’s Crew Call podcast",
+      "Lost Weekend is her latest album released earlier in the year",
+      "Remaining 2026 tour stops include Germany, Denmark, and Sweden",
+      "Shows resume in North America in February and end in Mexico in May"
+    ],
+    "entities": {
+      "people": [
+        "Phoebe Bridgers"
+      ],
+      "titles": [
+        "Primetime",
+        "Lost Tour",
+        "On Video",
+        "Lost Weekend"
+      ]
+    },
+    "keywords": [
+      "Phoebe Bridgers Lost Tour",
+      "Phoebe Bridgers phone ban",
+      "Primetime movie On Video",
+      "Lost Weekend album"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/phoebe-phones.jpg",
+        "caption": "Phoebe Bridgers Explains Why She Banned Phones From Her Lost Tour",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 07:28:21 +0000"
   }
 };

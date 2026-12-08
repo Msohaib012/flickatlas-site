@@ -43,6 +43,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 11:40:04 +0200"
   },
+  "1rz0ux6": {
+    "id": "1rz0ux6",
+    "type": "news",
+    "headline": "Phoebe Bridgers Explains Why She Banned Phones From Her Lost Tour",
+    "dek": "The singer revealed how writing a song for the movie Primetime inspired her strict no-phone policy for current concert dates.",
+    "entities": {
+      "people": [
+        "Phoebe Bridgers"
+      ],
+      "titles": [
+        "Primetime",
+        "Lost Tour",
+        "On Video",
+        "Lost Weekend"
+      ]
+    },
+    "keywords": [
+      "Phoebe Bridgers Lost Tour",
+      "Phoebe Bridgers phone ban",
+      "Primetime movie On Video",
+      "Lost Weekend album"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/phoebe-phones.jpg",
+        "caption": "Phoebe Bridgers Explains Why She Banned Phones From Her Lost Tour",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 07:28:21 +0000"
+  },
   "1cg449y": {
     "id": "1cg449y",
     "type": "news",
@@ -149,6 +180,75 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 12:24:23 +0530"
   },
+  "1hjjb7z": {
+    "id": "1hjjb7z",
+    "type": "news",
+    "headline": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+    "dek": "Veteran actor Amitabh Bachchan has kicked off a new shooting schedule for the sequel Kalki 2, sharing behind-the-scenes photographs with co-star Prabhas on his blog.",
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Prabhas",
+        "Nag Ashwin",
+        "Deepika Padukone",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Kalki 2",
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Kalki 2",
+      "Prabhas Kalki 2 set photos",
+      "Kalki 2898 AD sequel",
+      "Nag Ashwin Kalki 2"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amitabh-bachchan--prabhas-083248271-16x9_0.jpg?VersionId=cP9JgG6TXcbwGCbgepTwwBxI8byJZ.Cn",
+        "caption": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 12:07:58 +0530"
+  },
+  "174pi7x": {
+    "id": "174pi7x",
+    "type": "news",
+    "headline": "Netflix Streaming Highlights: The Tourist Re-examined",
+    "dek": "An exploration of the 12-part action crime thriller that compares to Jason Bourne and Fargo.",
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "Jamie Dornan",
+        "Matt Damon",
+        "Joel Coen",
+        "Ethan Coen",
+        "Danny McBride"
+      ],
+      "titles": [
+        "The Tourist",
+        "Jason Bourne",
+        "Fargo",
+        "The Bourne Identity"
+      ]
+    },
+    "keywords": [
+      "The Tourist Netflix",
+      "Jamie Dornan The Tourist",
+      "Netflix action crime thriller",
+      "The Tourist 12 episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-tourist-jamie-dornan-as-elliot.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Streaming Highlights: The Tourist Re-examined",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 06:16:18 GMT"
+  },
   "exmlnk": {
     "id": "exmlnk",
     "type": "news",
@@ -180,6 +280,53 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 06:05:42 +0000"
+  },
+  "rshhbr": {
+    "id": "rshhbr",
+    "type": "news",
+    "headline": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
+    "dek": "Telugu cinema's 2027 theatrical slate is drawing intense early interest, with SS Rajamouli's Varanasi closing in on one lakh interests on District even as Prabhas dominates alternative metrics.",
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Prabhas",
+        "Jr. NTR",
+        "Allu Arjun",
+        "SS Rajamouli",
+        "Sandeep Reddy Vanga",
+        "Hanu Raghavapudi",
+        "Prashanth Neel",
+        "Atlee",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Varanasi",
+        "Spirit",
+        "Fauzi",
+        "Dragon",
+        "Raaka",
+        "Animal",
+        "Sita Ramam",
+        "RRR",
+        "Jawan",
+        "Baahubali 2"
+      ]
+    },
+    "keywords": [
+      "Varanasi film",
+      "Spirit Prabhas",
+      "Mahesh Babu Varanasi",
+      "SS Rajamouli Varanasi",
+      "Varanasi District interests"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028965.jpg",
+        "caption": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 05:41:06 +0000"
   },
   "mzxj4b": {
     "id": "mzxj4b",
@@ -4756,153 +4903,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 04:00:18 GMT"
-  },
-  "1g3k76r": {
-    "id": "1g3k76r",
-    "type": "news",
-    "headline": "Sanjay Leela Bhansali's Love And War Teaser Reportedly Set for December 9 Release",
-    "dek": "Fans of Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal will reportedly get their first video glimpse of Sanjay Leela Bhansali's upcoming period drama Love And War on December 9, 2026.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Vicky Kaushal",
-        "Sanjay Leela Bhansali",
-        "Raj Kapoor"
-      ],
-      "titles": [
-        "Love And War",
-        "Ramayana: Part One",
-        "Sangam"
-      ]
-    },
-    "keywords": [
-      "Love And War",
-      "Ranbir Kapoor Love And War",
-      "Sanjay Leela Bhansali Love And War",
-      "Love And War teaser date"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156623781,thumbsize-612861,width-1280,height-720,resizemode-75/156623781.jpg",
-        "caption": "Sanjay Leela Bhansali's Love And War Teaser Reportedly Set for December 9 Release",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-07T03:52:31Z"
-  },
-  "1t41w8s": {
-    "id": "1t41w8s",
-    "type": "news",
-    "headline": "Ranveer Singh and Rashmika Mandanna Meet at Abu Dhabi Grand Prix",
-    "dek": "Indian actors Ranveer Singh and Rashmika Mandanna crossed paths at the Yas Marina Circuit, sparking fan demands for their on-screen collaboration.",
-    "entities": {
-      "people": [
-        "Ranveer Singh",
-        "Rashmika Mandanna",
-        "Max Verstappen",
-        "Oscar Piastri",
-        "Kimi Antonelli",
-        "Kim Kardashian",
-        "Irina Shayk",
-        "Alessandra Ambrosio",
-        "J Balvin",
-        "Jai Mehta",
-        "Kalyani Priyadarshan",
-        "Hamza Ali Mazari",
-        "Jaskirat Singh Rangi",
-        "Tanmayi Savadi"
-      ],
-      "titles": [
-        "Mysaa",
-        "Pralay",
-        "Maa Kasam Films",
-        "Dhurandhar: The Revenge"
-      ]
-    },
-    "keywords": [
-      "Ranveer Singh Rashmika Mandanna",
-      "Abu Dhabi Grand Prix 2026",
-      "Rashmika Mandanna Mysaa",
-      "Ranveer Singh Pralay"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156624944,thumbsize-361901,width-1280,height-720,resizemode-75/156624944.jpg",
-        "caption": "Ranveer Singh and Rashmika Mandanna Meet at Abu Dhabi Grand Prix",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-07T03:52:31Z"
-  },
-  "16q2ewr": {
-    "id": "16q2ewr",
-    "type": "news",
-    "headline": "Los Angeles Film Critics Association Names 'Possible Love' Best Film of 2026",
-    "dek": "Lee Chang-dong's film claims the top honor from LAFCA, while other major precursors spread the wealth across a competitive award season.",
-    "entities": {
-      "people": [
-        "Lee Chang-dong",
-        "Ryusuke Hamaguchi",
-        "Oh Jung-mi"
-      ],
-      "titles": [
-        "Possible Love",
-        "All of a Sudden",
-        "You Can See Everything",
-        "Project Hail Mary",
-        "Anora",
-        "The Brutalist",
-        "Wicked"
-      ]
-    },
-    "keywords": [
-      "Possible Love film",
-      "Los Angeles Film Critics Association",
-      "Lee Chang-dong Possible Love",
-      "All of a Sudden Ryusuke Hamaguchi"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/06223824/PossibleLove1.jpg",
-        "caption": "Los Angeles Film Critics Association Names 'Possible Love' Best Film of 2026",
-        "source": "The Playlist"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 03:49:06 +0000"
-  },
-  "g376e0": {
-    "id": "g376e0",
-    "type": "news",
-    "headline": "Minhyun and Kim Hye-Yoon Confirmed as Leads for New tvN Series Yi-Seob's Romance",
-    "dek": "The upcoming South Korean television series will feature Minhyun and Kim Hye-Yoon navigating a workplace romance.",
-    "entities": {
-      "people": [
-        "Minhyun",
-        "Kim Hye-Yoon",
-        "Tae Yi-Seob",
-        "Kang Min-Keong",
-        "Lee Jong-Suk",
-        "Tae Jun-Seob"
-      ],
-      "titles": [
-        "Yi-Seob's Romance"
-      ]
-    },
-    "keywords": [
-      "Yi-Seob's Romance",
-      "Minhyun",
-      "Kim Hye-Yoon",
-      "tvN drama"
-    ],
-    "images": [
-      {
-        "url": "https://blog.asianwiki.com/wp-content/uploads/2026/12/Yi-Seobs-Romance-SM1.jpg",
-        "caption": "Minhyun and Kim Hye-Yoon Confirmed as Leads for New tvN Series Yi-Seob's Romance",
-        "source": "AsianWiki"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 02:55:30 +0000"
   },
   "1ovcvza": {
     "id": "1ovcvza",
