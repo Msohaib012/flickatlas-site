@@ -375690,5 +375690,398 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-08T19:53:34Z"
+  },
+  "15f1x7o": {
+    "id": "15f1x7o",
+    "type": "news",
+    "headline": "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Race",
+    "dek": "The latest episode of Bigg Boss 20 brought intense drama as Kanika Mann and Aamrapali Dubey engaged in a fierce argument during the Ticket to Finale task, while ScoutOP made a controversial elimination decision that left Arishfa Khan infuriated.",
+    "body": [
+      {
+        "h": "The Intense Ticket to Finale Task Heats Up",
+        "p": [
+          "The reality show Bigg Boss 20 has entered a critical phase with its ongoing Ticket to Finale task, driving intense competition among the remaining housemates. The stakes are higher than ever as participants fight for safety and supremacy, leading to frayed tempers and high-voltage emotional showdowns across the house.",
+          "As the multi-tiered challenge progressed through its latest rounds, participants were forced to take on various roles to outwit each other. The atmosphere shifted dramatically as the demands of the task began to pit close competitors against one another in unexpected ways."
+        ]
+      },
+      {
+        "h": "Kanika Mann and Aamrapali Dubey's Heated Exchange",
+        "p": [
+          "A major highlight of the recent episode was a fierce verbal altercation between Kanika Mann and Aamrapali Dubey. Although Kanika initially maintained composure while taking on a floor manager role assigned by Aamrapali and Yung DSA, harsh remarks from the setup eventually triggered a massive fallout between the two women.",
+          "Kanika grew particularly miffed over accusations that she was manufacturing a fake narrative regarding ScoutOP amid the Love Gill controversy. The argument escalated quickly as past grievances and alliance dynamics were brought into question, creating a deep rift between the contestants."
+        ]
+      },
+      {
+        "h": "Rule Violation Accusations and Personal Jabs",
+        "p": [
+          "During their heated phone interaction within the task, Kanika struck back at Aamrapali by accusing her of discussing house nominations, which is considered a severe violation of the show's rules. Kanika dismissed her rival as a non-existent contestant and questioned her loyalties, further claiming that Aamrapali held deep jealousy regarding her bond with ScoutOP.",
+          "The war of words grew increasingly personal as Kanika declared that Aamrapali was not even worth conversing with. This prompted a sharp retaliation from Aamrapali, who criticized Kanika's demeanor and accused her of exhibiting major ego issues, superiority complexes, and a general lack of basic manners."
+        ]
+      },
+      {
+        "h": "Sales Pitch and Marketing Strategies",
+        "p": [
+          "Earlier in the episode, the task required creative sales pitches where Gullu, also known as Kushal Tanwar, and Kanika Mann faced off as rival salespeople. Kanika notably utilized the infamous house stand previously used by Qazi Touqeer, rebranding it as the Kanika Stand and styling herself as Standika to successfully convince ScoutOP.",
+          "In a rather humorous twist of events, Gullu was tasked with marketing a pair of kachchas, pitching the item as an ideal choice for suspicious or disloyal partners. Despite the eccentric marketing pitch aimed at ScoutOP, the gamer ultimately favored Kanika's managerial approach."
+        ]
+      },
+      {
+        "h": "ScoutOP Eliminates Arishfa Khan",
+        "p": [
+          "Meanwhile, the first round of the Ticket to Finale race concluded with a major turning point when ScoutOP was granted the sole authority to eliminate one contestant from the running. Since no participant had hung up during the specific phase, the gamer had to make a tough call that drastically impacted the game.",
+          "ScoutOP ultimately decided to remove Arishfa Khan from the Ticket to Finale race. The unexpected verdict left Arishfa completely stunned and deeply resentful of the decision."
+        ]
+      },
+      {
+        "h": "Arishfa's Furious Reaction to Her Ousting",
+        "p": [
+          "An infuriated Arishfa made no effort to hide her anger following ScoutOP's announcement, openly confronting the gamer and labeling his decision completely unfair. She launched a verbal tirade against him, questioning his mental faculties and accusing him of harboring personal animosity toward her.",
+          "Despite ScoutOP's attempts to defend his strategic choice, Arishfa flat-out refused to accept his reasoning. She argued that he had squandered a massive opportunity given to him by the game, cementing a fresh rivalry inside the house."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 94 of Bigg Boss 20 featured an intense Ticket to Finale task marked by a bitter clash between Kanika Mann and Aamrapali Dubey over accusations of rule violations and personal behavior. Additionally, ScoutOP's decision to remove Arishfa Khan from the finale race sparked heavy outrage and confrontation from the eliminated contestant."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 is currently running its Ticket to Finale task.",
+      "Kanika Mann and Aamrapali Dubey got into a heated clash during the episode.",
+      "ScoutOP eliminated Arishfa Khan from the Ticket to Finale race.",
+      "Aamrapali Dubey and Yung DSA previously took on roles as floor managers.",
+      "Gullu aka Kushal Tanwar and Kanika Mann took on the role of salespeople in the second round."
+    ],
+    "entities": {
+      "people": [
+        "Kanika Mann",
+        "Aamrapali Dubey",
+        "ScoutOP",
+        "Arishfa Khan",
+        "Yung DSA",
+        "Kushal Tanwar",
+        "Qazi Touqeer",
+        "Love Gill",
+        "Salman Khan"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Naagin"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20",
+      "Kanika Mann",
+      "Aamrapali Dubey",
+      "ScoutOP",
+      "Arishfa Khan"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156636825,thumbsize-361635,width-1280,height-720,resizemode-75/156636825.jpg",
+        "caption": "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Ra",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T20:52:48Z"
+  },
+  "1p7tcal": {
+    "id": "1p7tcal",
+    "type": "news",
+    "headline": "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
+    "dek": "A breakdown of the Netflix weekly top 10 rankings from November 30 to December 6, 2026, featuring major debuts like Trinity and Pride and Prejudice alongside holiday hits.",
+    "body": [
+      {
+        "h": "Introduction to the Weekly Rankings",
+        "p": [
+          "The weekly roundup of Netflix top 10 rankings covering November 30 to December 6, 2026, revealed a clear disconnect between critical reception and audience viewing habits. While some high-profile titles struggled with reviews, others managed strong debuts on the platform.",
+          "The period saw notable movements across both the English TV and film lists, featuring major premieres, returning seasons, and seasonal favorites."
+        ]
+      },
+      {
+        "h": "Trinity Takes the Top Spot Amid Heavy Criticism",
+        "p": [
+          "Jed Mercurio's Trinity secured the No. 1 position on the English TV list, drawing 13.5 million views. The series reached the top 10 in 90 countries and topped the charts in 74 of them.",
+          "Despite its strong viewership, the show received brutal reviews and currently sits at a 14 percent score on Rotten Tomatoes. The series also benefited from a short runtime, with seven episodes totaling around four hours."
+        ]
+      },
+      {
+        "h": "Pride and Prejudice Debuts Strongly as a Limited Series",
+        "p": [
+          "Netflix's latest adaptation of Jane Austen's classic, Pride and Prejudice, opened in the No. 2 spot on the English TV list with 7 million views. The six-part limited series stars Emma Corrin and Jack Lowden as Elizabeth Bennet and Mr. Darcy.",
+          "The cast also features Olivia Colman, Rufus Sewell, Freya Mavor, and Daryl McCormack. This opening marks a respectable start compared to previous literary adaptations on the streaming platform."
+        ]
+      },
+      {
+        "h": "The Hunting Wives Season 2 Passes the Test",
+        "p": [
+          "The second season of The Hunting Wives climbed to No. 3 on the English TV list, growing 57 percent in its second week from 4.2 million to 6.6 million views. It reached the top 10 in 48 countries.",
+          "After 11 days, season 2 reached 10.8 million views, matching the trajectory of season 1. Meanwhile, season 1 re-entered the global top 10 at No. 5 with 4.6 million views due to a patchy regional rollout."
+        ]
+      },
+      {
+        "h": "In a Holidaze Leads the Christmas Film Pack",
+        "p": [
+          "In a Holidaze debuted at the top of the English film list with 15.1 million views. Directed by Tiffany Paulsen, the holiday romance stars Maddie Ziegler and Graham Phillips alongside Rob Lowe, Patton Oswalt, and Jackie Sandler.",
+          "The film arrived on a Wednesday, placing it right in the middle of the pack for holiday releases, just behind Hot Frosty and ahead of several other festive titles."
+        ]
+      },
+      {
+        "h": "Steps Sees a Steep Decline in Week Three",
+        "p": [
+          "The animated film Steps fell to 8.0 million views in its third week, marking a 61 percent drop from its 20.5 million peak in week two. This brings its three-week total to 39.9 million views.",
+          "Despite the steep fall-off, its first three weeks remain strong compared to other recent Netflix original animated films, trailing behind titles like The Sea Beast and KPop Demon Hunters."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Netflix top 10 rankings for the week of November 30 to December 6, 2026, highlighted strong viewership for contentious titles like Trinity and steady performances from Pride and Prejudice and The Hunting Wives. Meanwhile, seasonal holiday films like In a Holidaze secured top spots on the film charts despite mixed critical alignment."
+        ]
+      }
+    ],
+    "facts": [
+      "The tracking period covers November 30 to December 6, 2026.",
+      "Trinity secured No. 1 on the English TV list with 13.5 million views.",
+      "Trinity reached the top 10 in 90 countries and topped the charts in 74 of them.",
+      "Trinity holds a 14% Rotten Tomatoes score.",
+      "Pride and Prejudice premiered in the No. 2 spot on the English TV list with 7 million views.",
+      "Emma Corrin and Jack Lowden star in Pride and Prejudice.",
+      "The Hunting Wives season 2 grew 57% in its second week to 6.6 million views.",
+      "In a Holidaze debuted at the top of the English film list with 15.1 million views.",
+      "Maddie Ziegler and Graham Phillips star in In a Holidaze.",
+      "Steps fell to 8.0 million views in its third week, bringing its total to 39.9 million views."
+    ],
+    "entities": {
+      "people": [
+        "Jed Mercurio",
+        "Emma Corrin",
+        "Jack Lowden",
+        "Olivia Colman",
+        "Rufus Sewell",
+        "Freya Mavor",
+        "Daryl McCormack",
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Tiffany Paulsen"
+      ],
+      "titles": [
+        "Trinity",
+        "Pride and Prejudice",
+        "The Hunting Wives",
+        "In a Holidaze",
+        "Steps",
+        "Bodyguard",
+        "Line of Duty",
+        "Persuasion",
+        "One Day",
+        "Baby Reindeer",
+        "Hot Frosty",
+        "The Sea Beast",
+        "KPop Demon Hunters"
+      ]
+    },
+    "keywords": [
+      "Trinity Netflix top 10",
+      "Pride and Prejudice series Netflix",
+      "The Hunting Wives season 2",
+      "In a Holidaze Netflix movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/netflix-top-10s-trinity-pride-and-prejudice.jpg",
+        "caption": "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
+        "source": "What's on Netflix"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:47:49 +0000"
+  },
+  "8pctek": {
+    "id": "8pctek",
+    "type": "news",
+    "headline": "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production",
+    "dek": "Director Rohit Shetty has officially concluded production on Golmaal 5, featuring Ajay Devgn and a newly expanded ensemble including Akshay Kumar, with the trailer arriving on December 18.",
+    "body": [
+      {
+        "h": "Production Wrap and Trailer Date",
+        "p": [
+          "The production phase for the highly anticipated comedy feature Golmaal 5 has officially concluded, bringing joy to enthusiasts of the long-running cinematic series. Filmmaker Rohit Shetty used digital platforms to share a video compilation featuring memorable lines alongside previews of the upcoming project. The visual announcement confirmed that the promotional trailer for the movie will debut globally on December 18.",
+          "With the filming schedule officially finished, the creative team is entering the final promotional stretch leading up to the theatrical rollout. The director expressed enthusiasm for the upcoming distribution window, noting that the project is locked and ready for audiences to experience in cinemas very soon."
+        ]
+      },
+      {
+        "h": "Akshay Kumar Joins the Ensemble",
+        "p": [
+          "A major highlight of this fifth chapter is the inclusion of superstar Akshay Kumar into the established comedy universe. He joins returning core members Ajay Devgn, Kunal Kemmu, Tusshar Kapoor, Arshad Warsi, Shreyas Talpade, and Sharman Joshi. Promotional materials have already offered a look at Kumar adopting a bald aesthetic for his specific role.",
+          "The addition of a fresh high-profile face alongside the traditional crew has substantially elevated interest. Observers are keen to witness how the dynamic unfolds when the new cast member integrates with the veteran performers known for their trademark slapstick execution."
+        ]
+      },
+      {
+        "h": "Theatrical Launch and Cinema Attachments",
+        "p": [
+          "Plans are underway to host a major promotional gathering in Mumbai to unveil the preview footage, which will reportedly feature the entire principal cast. Following this public rollout, the promotional clip is scheduled to play in theaters alongside Shah Rukh Khan's movie King during the festive December period.",
+          "Reports indicate that the director personally reached out to Shah Rukh Khan regarding the theatrical pairing, receiving an affirmative response from the superstar. This collaboration is expected to elevate the excitement levels for moviegoers visiting cinemas over the holiday season."
+        ]
+      },
+      {
+        "h": "Franchise Legacy and History",
+        "p": [
+          "The comedic series originated with the release of Golmaal: Fun Unlimited in 2006 under the direction of Rohit Shetty. The initial success paved the way for subsequent chapters including Golmaal Returns in 2008, Golmaal 3 in 2010, and Golmaal Again in 2017. Each iteration has cultivated a dedicated following through chaotic humor and eccentric character portrayals.",
+          "Over the years, the brand has firmly established itself as a staple of commercial Hindi cinema. The fifth instalment aims to honor this legacy by retaining the core formula while scaling up the production elements and casting scale."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Schedule",
+        "p": [
+          "Audiences will not have to wait much longer to experience the full feature, as the theatrical release is locked in for January 8, 2027. The timing positions the comedy as a major early-year attraction for box office observers and general ticket buyers alike.",
+          "As the countdown continues, the promotional campaign is shifting into high gear with the impending trailer drop. The project stands as one of the most visible upcoming titles in the entertainment landscape as it prepares for its early January arrival."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Rohit Shetty has wrapped up shooting for Golmaal 5, starring Ajay Devgn and Akshay Kumar, and announced that the trailer will be released on December 18. The film is scheduled to hit theaters on January 8, 2027, with its promotional trailer also slated to screen alongside Shah Rukh Khan's King in December."
+        ]
+      }
+    ],
+    "facts": [
+      "Rohit Shetty wrapped up shooting for Golmaal 5.",
+      "The trailer of Golmaal 5 is set to release on December 18.",
+      "The film stars Ajay Devgn and Akshay Kumar alongside Kunal Kemmu, Tusshar Kapoor, Arshad Warsi, Shreyas Talpade, and Sharman Joshi.",
+      "Golmaal 5 is scheduled to release in theatres on January 8, 2027.",
+      "The Golmaal franchise began with Golmaal: Fun Unlimited in 2006, followed by Golmaal Returns in 2008, Golmaal 3 in 2010, and Golmaal Again in 2017.",
+      "The trailer will be shown in cinemas along with Shah Rukh Khan's King."
+    ],
+    "entities": {
+      "people": [
+        "Rohit Shetty",
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Kunal Kemmu",
+        "Tusshar Kapoor",
+        "Arshad Warsi",
+        "Shreyas Talpade",
+        "Sharman Joshi",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "King",
+        "Golmaal: Fun Unlimited",
+        "Golmaal Returns",
+        "Golmaal 3",
+        "Golmaal Again"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5 trailer release",
+      "Rohit Shetty Golmaal 5",
+      "Akshay Kumar Golmaal 5",
+      "Ajay Devgn Golmaal 5",
+      "Golmaal 5 release date"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156636199,thumbsize-583875,width-1280,height-720,resizemode-75/156636199.jpg",
+        "caption": "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T20:52:48Z"
+  },
+  "5bfspt": {
+    "id": "5bfspt",
+    "type": "news",
+    "headline": "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window",
+    "dek": "Dharma Productions has locked an April 2027 theatrical release date for its upcoming action entertainer, bringing together Tiger Shroff, Janhvi Kapoor, and Lakshya for the very first time.",
+    "body": [
+      {
+        "h": "Release Schedule Confirmed",
+        "p": [
+          "The makers of the upcoming multilingual project have officially locked in the theatrical arrival of their high-profile multi-starrer. Audiences can expect the film to hit silver screens during the summer season of 2027.",
+          "Specifically, the production banner has circled April 9, 2027, as the official premiere date, setting up a major box office run during the lucrative summer holiday period."
+        ]
+      },
+      {
+        "h": "Production Banner And Direction",
+        "p": [
+          "The upcoming cinematic venture is heavily backed by Karan Johar's prominent banner, Dharma Productions, ensuring a grand scale and high production values.",
+          "At the helm of the project is director Raj Mehta, who is guiding the narrative and bringing together a fresh primary cast combination."
+        ]
+      },
+      {
+        "h": "Star-Studded Lead Cast",
+        "p": [
+          "The movie boasts a prominent ensemble cast featuring Tiger Shroff alongside popular actors Janhvi Kapoor and Lakshya.",
+          "This project officially marks the first time these three performers are sharing screen space together in a major motion picture."
+        ]
+      },
+      {
+        "h": "Plot And Genre Details",
+        "p": [
+          "While specific plotlines remain heavily guarded by the studio, industry insiders describe the feature as a revenge-action entertainer built around a classic love triangle dynamic.",
+          "Reports indicate that Tiger Shroff and Lakshya will portray characters stationed on opposing ends of a conflict, featuring heavy action sequences, while Janhvi Kapoor's role is expected to anchor the emotional core."
+        ]
+      },
+      {
+        "h": "Tiger Shroff's 2027 Lineup",
+        "p": [
+          "The newly announced summer arrival adds to an extraordinarily busy year for Tiger Shroff, who has two major theatrical releases locked in for the first half of 2027.",
+          "Before the April release, the actor is scheduled to headline Hitman: Ek Andekhi Love Story, which opens in theatres earlier that year on February 26."
+        ]
+      },
+      {
+        "h": "Return To Sets Following Incident",
+        "p": [
+          "The release date announcement follows a challenging period for Tiger Shroff, who recently returned to active filming after being sidelined by a security incident in Mumbai.",
+          "After resuming work in November following a shooting scare involving his vehicle in Juhu, the actor successfully wrapped up a Pune shooting schedule for this project alongside Janhvi Kapoor."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dharma Productions has officially scheduled the theatrical release of the action entertainer Lag Ja Gale for April 9, 2027. Directed by Raj Mehta, the multi-starrer brings together Tiger Shroff, Janhvi Kapoor, and Lakshya for their first on-screen collaboration."
+        ]
+      }
+    ],
+    "facts": [
+      "Lag Ja Gale will release in theatres on April 9, 2027.",
+      "The film is backed by Dharma Productions and directed by Raj Mehta.",
+      "Tiger Shroff, Janhvi Kapoor, and Lakshya star in the film.",
+      "Tiger Shroff's other 2027 film, Hitman: Ek Andekhi Love Story, releases on February 26, 2027.",
+      "A shooting incident involving Tiger Shroff's car took place in Juhu on October 18, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Karan Johar",
+        "Raj Mehta"
+      ],
+      "titles": [
+        "Lag Ja Gale",
+        "Hitman: Ek Andekhi Love Story"
+      ]
+    },
+    "keywords": [
+      "Lag Ja Gale film",
+      "Tiger Shroff Lag Ja Gale",
+      "Janhvi Kapoor Lakshya movie",
+      "Dharma Productions April 2027",
+      "Raj Mehta upcoming movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156635662,thumbsize-75104,width-1280,height-720,resizemode-75/156635662.jpg",
+        "caption": "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T20:52:48Z"
   }
 };

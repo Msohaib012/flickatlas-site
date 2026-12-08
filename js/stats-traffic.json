@@ -1,8 +1,8 @@
 {
   "connected": true,
-  "generated": "2026-12-08T20:32:54Z",
+  "generated": "2026-12-08T20:55:20Z",
   "realtime": {
-    "active_users": 9
+    "active_users": 5
   },
   "today": {
     "users": 0,
@@ -11,10 +11,10 @@
     "avg_session_seconds": 0
   },
   "last7": {
-    "users": 2059,
-    "pageviews": 2301,
-    "sessions": 2084,
-    "avg_session_seconds": 10.3
+    "users": 2101,
+    "pageviews": 2340,
+    "sessions": 2127,
+    "avg_session_seconds": 10.2
   },
   "top_pages": [
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 2012,
-      "users": 1989
+      "sessions": 2052,
+      "users": 2028
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 70,
-      "users": 70
+      "sessions": 73,
+      "users": 73
     },
     {
       "source": "google",
@@ -113,23 +113,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 463
+      "users": 464
     },
     {
       "country": "Singapore",
-      "users": 309
+      "users": 315
     },
     {
       "country": "Brazil",
-      "users": 251
+      "users": 253
     },
     {
       "country": "Hong Kong",
-      "users": 227
+      "users": 240
     },
     {
       "country": "Indonesia",
-      "users": 176
+      "users": 192
     },
     {
       "country": "China",
@@ -145,17 +145,17 @@
     },
     {
       "country": "Vietnam",
-      "users": 75
+      "users": 76
     },
     {
       "country": "Argentina",
-      "users": 63
+      "users": 64
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 2002
+      "users": 2044
     },
     {
       "device": "mobile",

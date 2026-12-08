@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T20:51:23Z",
-    "run_id": "47916019566",
-    "status": "success",
-    "checked": {
-     "candidates": 411,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "article exclusive it was much easier to handle fame says indian idol season 1 star amit sana recalling his journey 3164085",
-      "article karnataka high court grants 5 day interim bail to actress pavithra gowda in renukaswamy murder case for brothers wedding 3164171",
-      "article latest ott releases this week december 7 to december 13 2026 what to watch on netflix zee5 more 3164072",
-      "article sc declines to interfere with hc order on madirapan song from salman khans maatrubhumi 3164103",
-      "article sourav joshis younger brother kunali pushes grandfather into pool influencer issues apology 3164157",
-      "article apoorva lakhia opens up on online abuse over salman khans maatrubhumi 3164138",
-      "article exclusive ramayanas namit malhotra on how this rs 4000 crore epic broke hollywoods budget barrier redefined indian vfx 3164129",
-      "article imran khan tenders apology before bombay high court in leave india notice case 3164137",
-      "article kala hiran producer amit jani receives death threat on social media over salman khan files police complaint 3164105",
-      "article former the ring actor david dorfman questions nvidia ceo jensen huang in us house china committee hearing 3164162",
-      "article cbfc clarifies modifications in tamil film makkal kaavalan denies censoring dr br ambedkars name 3164119",
-      "article call me bae season 2 trailer ananya panday leads a fun dramatic entertainer shruti haasan joins the club 3164109",
-      "article indias gps free kal strike drone 1000 km range ai navigation and export deal with oman 3164176",
-      "article hockey india league 2027 auction manpreet singh yibbi jansen emerge as costliest buys harmanpreet singh agustina gorzelany remain top earners overall 3164174",
-      "article bcci to meet ipl stakeholders in goa on eve of 2027 season auction 3164177",
-      "article indian football league 2026 27 chanmari fc edge league leaders nagaland united 3 2 in hornbill clash 3164175",
-      "article vaibhav sooryavanshi calls on home minister amit shah in delhi 3164178",
-      "photo gallery yearender 2026 vedika pinto mohitt maalik mihir ahuja vaibhav tatwawadi 7 biggest breakthrough performers 3225174",
-      "video delimitation bill assam and bihar become first states to ratify 132nd constitution amendment bill 3225172",
-      "video delimitation bill rohini acharya questions rjd s double standards on delimitation bill passed 3225173"
-     ],
-     "updated": [],
-     "count": 316,
-     "detail": "349 stories, 0 duplicates removed, 62 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-07T21:51:49Z",
     "run_id": "47927408306",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "288 stories, 4 duplicates removed, 214 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T20:52:15Z",
-    "run_id": "47916019566",
+    "run_at": "2026-12-08T20:52:12Z",
+    "run_id": "48158352296",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 324,
+     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
     },
     "changed": {
      "added": [
-      "Shah Rukh Khan Reportedly In Discussions With SS Rajamouli And Sukumar For Two Major Projects",
-      "UCLA Water Polo Star Ryder Dodd Recovers After Medical Episode During Championship Match",
-      "Eetha Box Office Collection Day 4: Shraddha Kapoor’s Biographical Drama Crosses Rs 29 Crore",
-      "Kanye West Reaches Settlement in Hostile Work Environment Lawsuit Ahead of Trial"
+      "Pink files for divorce from Carey Hart after nearly 21 years of marriage",
+      "I Can't Believe Riley Green Handing Over A Cowboy Hat Had Me This Emotional During This Week's The Voice",
+      "8 Best Mystery Books of the 1990s, Ranked",
+      "Star Wars Officially Announces a Major New Crossover for Its 50th Anniversary",
+      "Guy Ritchie Officially Sets Release Date for Next Thriller",
+      "The 5 Greatest Dark Fantasy Books of the Last 15 Years, Ranked",
+      "Denis Villeneuve Addresses a Potential Franchise First for Robert Pattinson’s James Bond",
+      "‘Dutton Ranch’ Star’s Action Thriller Officially Sets Netflix Streaming Debut",
+      "Beloved Baywatch Star Who Just Joined OnlyFans Wasn’t Asked to Return for Fox’s Reboot Show",
+      "‘Made Me Tear Up’: Sam Neill Fans Are Emotionally Overwhelmed by Godzilla x Kong: Supernova Trailer",
+      "Nova Director Gives Casting Update for MCU Movie, Reveals What Richard Ryder Needs to Have",
+      "‘Worse Than MODOK’: Harry Potter Trailer Has Fans Are Very Divided About Peeves’ First Look",
+      "Amber Midthunder Gets Her John  Wick-Like Action Movie in Painter Trailer With Walton Goggins",
+      "Why Richard Rider’s Nova Movie Will Be Completely Different From MCU X-Men’s Reboot",
+      "Sam Raimi’s New Horror Video Game Movie Gets Big Update, Beloved Director Joins Project",
+      "Barack & Michelle Obama Are Turning Bizarre Xbox Video Game Into a TV Show, Details Here",
+      "Nova Director Describes Tone for New MCU Movie, Release Date Window Teased",
+      "8 Classic '80s Kids Shows That Aged Like Fine Wine",
+      "Sue Storm’s Ruthless Avengers: Doomsday Transformation Teased By Vanessa Kirby",
+      "Sonic The Hedgehog 4 Release Officially Makes Franchise History After 6 Years"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 280,
+     "detail": "300 stories, 0 duplicates removed, 24 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-08T20:52:49Z",
+    "run_id": "48158352296",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Race",
+      "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
+      "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production",
+      "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-07T21:52:37Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 576,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 573, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 600, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-07T20:59:36Z",
-    "run_id": "47916019566",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-08T20:52:49Z",
+    "run_id": "48158352296",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 602,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 600, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2435,27 +2418,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T20:59:33Z",
-    "run_id": "47916019566",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-08T20:55:11Z",
+    "run_id": "48158352296",
     "status": "success",
     "checked": {
-     "candidates": 834,
-     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 8,
-     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2869,19 +2851,27 @@
      "detail": "+0 new rows, 9 updated rows, 794 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T20:55:10Z",
+    "run_id": "48158352296",
+    "status": "success",
+    "checked": {
+     "candidates": 841,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,32 +3108,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-07T20:59:35Z",
-    "run_id": "47916019566",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "UCLA Water Polo Star Ryder Dodd Recovers After Medical Episode During Championship Match",
-      "Kanye West Reaches Settlement in Hostile Work Environment Lawsuit Ahead of Trial",
-      "Shah Rukh Khan Reportedly In Discussions With SS Rajamouli And Sukumar For Two Major Projects",
-      "Eetha Box Office Collection Day 4: Shraddha Kapoor’s Biographical Drama Crosses Rs 29 Crore"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3679,19 +3656,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-08T20:55:11Z",
+    "run_id": "48158352296",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window",
+      "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Race",
+      "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
+      "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3967,19 +3957,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4296,31 +4286,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-07T20:52:13Z",
-    "run_id": "47916019566",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 316 still unprocessed; today by category: movies 6/6, tv_dramas 10/4, episodes 0/2, box_office 15/6, celebrities_events 20/5, upcoming_releases 11/4, ott_streaming 6/4, trailers 5/3, awards 5/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Reportedly In Discussions With SS Rajamouli And Sukumar For Two Major Projects",
-      "UCLA Water Polo Star Ryder Dodd Recovers After Medical Episode During Championship Match",
-      "Eetha Box Office Collection Day 4: Shraddha Kapoor’s Biographical Drama Crosses Rs 29 Crore",
-      "Kanye West Reaches Settlement in Hostile Work Environment Lawsuit Ahead of Trial"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4826,19 +4804,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-08T20:52:48Z",
+    "run_id": "48158352296",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 280 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 0/2, box_office 14/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 13/4, trailers 4/3, awards 3/2, music_ost 3/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Race",
+      "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
+      "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production",
+      "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5152,24 +5142,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 366,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5509,24 +5494,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5871,19 +5851,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 18,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6133,19 +6118,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6380,19 +6365,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6678,19 +6663,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6931,19 +6916,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7173,19 +7158,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7434,6 +7419,16 @@
     "category": "Trending News",
     "run_at": "2026-12-08T20:32:55Z",
     "run_id": "48146793280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7978,16 +7973,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-07T22:02:32Z",
     "run_id": "47927408306",
     "status": "skipped",
@@ -8224,19 +8209,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-07T20:59:45Z",
-    "run_id": "47916019566",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8466,8 +8451,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-08T20:55:21Z",
+    "run_id": "48158352296",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-08T20:32:55Z"
+ "updated_at": "2026-12-08T20:55:21Z"
 }
