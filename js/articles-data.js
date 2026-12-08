@@ -372031,5 +372031,490 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 10:42:12 GMT"
+  },
+  "1fgt3e2": {
+    "id": "1fgt3e2",
+    "type": "news",
+    "headline": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
+    "dek": "The Malayalam mystery thriller Bouma, starring Dileesh Pothen and Sagar Surya, is officially heading to Netflix for its digital debut in multiple languages.",
+    "body": [
+      {
+        "h": "Digital Debut Announcement",
+        "p": [
+          "The Malayalam mystery thriller Bouma is officially preparing for its digital debut following its run on the big screen last month. Movie enthusiasts who missed the opportunity to catch the feature in theaters can now look forward to streaming it from the comfort of their homes.",
+          "The announcement has generated considerable excitement among fans of regional suspense cinema, particularly those tracking the transition of theatrical releases to major subscription streaming libraries."
+        ]
+      },
+      {
+        "h": "Plot and Narrative Premise",
+        "p": [
+          "The storyline centers on a struggling singer who decides to travel toward an estate carrying profound memories of her past. Although the location feels familiar to her, she struggles to recall the specific events linked to it, creating an immediate sense of unease.",
+          "As she spends more time at the property, the line separating her current reality from forgotten memories begins to blur. Concurrently, a police investigation into several missing women takes a surprising turn when evidence leads directly to the same estate, intertwining the singer's personal journey with a larger criminal mystery."
+        ]
+      },
+      {
+        "h": "Cast and Principal Performances",
+        "p": [
+          "Dileesh Pothen and Sagar Surya take the lead in this suspenseful feature, anchoring the narrative with prominent performances. Their presence is complemented by a diverse ensemble cast.",
+          "The supporting roster features recognized names such as Revathy Sharma, Vineeth, Aditi Balan, Lena, Mokksha, Vijay Babu, and Madhupal, contributing to the dramatic depth of the mystery."
+        ]
+      },
+      {
+        "h": "Production and Creative Team",
+        "p": [
+          "Behind the camera, the film was written and directed by Rejin S Babu, while the underlying story concept was developed by Dony S Kadamanitta. The project was backed by producer Bassam Kadhiyar, with Danish KA functioning as the executive director.",
+          "The technical execution relied on cinematographer Sharan Velayudhan and editor Sooraj ES. Musical composition was handled by Christo Xavier, and production design was managed by Appunni Sajan alongside art director Sibin Varghese."
+        ]
+      },
+      {
+        "h": "Technical and Support Crews",
+        "p": [
+          "Several other key technical departments worked together to shape the eerie atmosphere of the film. Kalai Kingson directed the action and stunts, while Jayadevan Chakkadath managed sound design and Rajakrishnan AR oversaw the final mix.",
+          "Additionally, Liju Prabhakar directed the DI process, Rony Vellathooval managed makeup design, and Gopika Unnikrishnan was responsible for creating the character costumes."
+        ]
+      },
+      {
+        "h": "Streaming Platform and Languages",
+        "p": [
+          "Netflix confirmed that the suspense feature will arrive on its platform on December 10, 2026. This digital release aims to reach audiences outside the primary theatrical market.",
+          "To maximize accessibility, the streaming version will be made available across multiple language options, including Malayalam, Hindi, Tamil, Telugu, and Kannada."
+        ]
+      },
+      {
+        "h": "Significance and Audience Reach",
+        "p": [
+          "The arrival of the film on a global streaming service highlights the growing reach of Malayalam cinema across diverse linguistic territories. Viewers across India will have the opportunity to engage with the intricate plot and regional storytelling.",
+          "This digital availability ensures that the suspenseful narrative and technical achievements of the crew reach a much broader spectator base than was possible during the theatrical run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Malayalam mystery thriller Bouma, featuring Dileesh Pothen and Sagar Surya, is scheduled to premiere on Netflix on December 10, 2026. The film follows a singer whose return to a familiar estate coincides with a police investigation, and it will stream in Malayalam, Hindi, Tamil, Telugu, and Kannada."
+        ]
+      }
+    ],
+    "facts": [
+      "Bouma released in theatres on November 12, 2026",
+      "Bouma is set to arrive on Netflix on December 10, 2026",
+      "Dileesh Pothen and Sagar Surya headline the film",
+      "Rejin S Babu wrote and directed Bouma",
+      "Dony S Kadamanitta is credited with the story",
+      "Bassam Kadhiyar produced the film",
+      "Danish KA served as executive producer",
+      "Sharan Velayudhan is the cinematographer",
+      "Sooraj ES is the editor",
+      "Christo Xavier composed the music",
+      "The film will stream in Malayalam, Hindi, Tamil, Telugu and Kannada"
+    ],
+    "entities": {
+      "people": [
+        "Dileesh Pothen",
+        "Sagar Surya",
+        "Revathy Sharma",
+        "Vineeth",
+        "Aditi Balan",
+        "Lena",
+        "Mokksha",
+        "Vijay Babu",
+        "Madhupal",
+        "Rejin S Babu",
+        "Dony S Kadamanitta",
+        "Bassam Kadhiyar",
+        "Danish KA",
+        "Sharan Velayudhan",
+        "Sooraj ES",
+        "Christo Xavier",
+        "Appunni Sajan",
+        "Sibin Varghese",
+        "Kalai Kingson",
+        "Jayadevan Chakkadath",
+        "Rajakrishnan AR",
+        "Liju Prabhakar",
+        "Rony Vellathooval",
+        "Gopika Unnikrishnan"
+      ],
+      "titles": [
+        "Bouma"
+      ]
+    },
+    "keywords": [
+      "Bouma OTT release date",
+      "Bouma Netflix release date",
+      "Dileesh Pothen Sagar Surya movie",
+      "Bouma Malayalam mystery thriller"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bouma-37641796728586.jpg",
+        "caption": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:47:28 +0530"
+  },
+  "1s4gfkf": {
+    "id": "1s4gfkf",
+    "type": "news",
+    "headline": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
+    "dek": "From classic Hollywood romances and family animations to festive slashers, Prime Video features a wide-ranging collection of seasonal movies to explore.",
+    "body": [
+      {
+        "h": "Exploring Festive Selections on Prime Video",
+        "p": [
+          "As the holiday season gets fully underway in December, viewers often search for fresh viewing options to add some seasonal sparkle to their routine. The Prime Video library provides a wide and varied assortment of festive films, ranging from feel-good family favorites to unexpected holiday slashers. Whether audiences want to revisit time-honored classics or discover under-the-radar releases, the streaming platform houses choices suited for every mood.",
+          "With so many titles available, selecting the right movie can be overwhelming. This curated overview highlights notable films currently accessible on the platform, spanning multiple decades, genres, and styles of holiday storytelling."
+        ]
+      },
+      {
+        "h": "Classic Romances and Mid-2000s Favorites",
+        "p": [
+          "Billy Wilder's iconic romantic comedy The Apartment stands out as a masterpiece worth revisiting, blending sharp writing with Jack Lemmon's memorable performance as an insurance clerk mixed up in his bosses' affairs. Although purists might debate its strict Christmas credentials, its winter setting makes it a warm watch on cold nights.",
+          "For those seeking beloved ensemble rom-coms from the 2000s, titles like The Family Stone and The Holiday offer familiar comforts. The Family Stone features a starry cast including Diane Keaton and Sarah Jessica Parker navigating awkward family dynamics in a New England town, while Nancy Meyers's The Holiday presents a delightful home-swap story starring Cameron Diaz, Kate Winslet, Jude Law, and Jack Black."
+        ]
+      },
+      {
+        "h": "Sentimental Hits and Musical Charles Dickens Adaptations",
+        "p": [
+          "Last Christmas pairs Emilia Clarke and Henry Golding in a sentimental romantic comedy inspired by the classic Wham! song and George Michael's catalog. Despite leaning into festive clichés and a polarizing plot twist, it serves up a generous slice of holiday cheese.",
+          "Charles Dickens's timeless yarn A Christmas Carol has seen numerous cinematic retellings, and the 1970 musical version titled Scrooge is streaming on Prime Video. Starring Albert Finney as Ebenezer Scrooge alongside Alec Guinness and Roy Kinnear, this musical rendition offers a distinct take on the classic literary source material."
+        ]
+      },
+      {
+        "h": "Family Animations and Modern Prime Originals",
+        "p": [
+          "Arthur Christmas brings animated charm via Aardman, featuring a voice cast that includes James McAvoy as Santa's eager son Arthur alongside Hugh Laurie, Bill Nighy, Imelda Staunton, and Jim Broadbent. The story follows an emergency mission to deliver a missed present using high-tech operations.",
+          "Recent streaming additions include The Man with the Bag, which pairs Arnold Schwarzenegger as Father Christmas with Alan Ritchson's character Vance and Awkwafina's rogue elf Swizzle. Meanwhile, comedies like Your Christmas or Mine? starring Asa Butterfield and Cora Kirk bring British charm and family mix-ups to the platform."
+        ]
+      },
+      {
+        "h": "Ensemble Dramas and Holiday Fantasies",
+        "p": [
+          "Richard Curtis's Love Actually remains a December staple for many viewers, following multiple interconnected couples in London through heartbreak, romance, and holiday spirit with an all-star cast featuring Hugh Grant, Emma Thompson, Keira Knightley, and Colin Firth.",
+          "Stepping back further into cinema history, 1947's fantasy romantic comedy The Bishop's Wife stars Cary Grant as an angel assisting a struggling bishop played by David Niven. This film later inspired the 1996 remake The Preacher's Wife, featuring Denzel Washington and Whitney Houston."
+        ]
+      },
+      {
+        "h": "Ghost Stories, Slashers, and Unique Holiday Alternatives",
+        "p": [
+          "For those looking for a spooky alternative, The Amazing Mr Blunden offers a classic family Christmas ghost story directed by Lionel Jeffries, involving children moving into a historic mansion and encountering time travel. Conversely, the 1980s slasher Silent Night, Deadly Night provides zero holiday cheer with its controversial tale of a young boy traumatized by a killer in a Santa suit.",
+          "Additional modern alternatives include the animated feature Merry Little Batman, which follows Bruce Wayne's son Damian protecting Gotham City on Christmas Eve, and Michael Showalter's Oh. What. Fun, featuring Michelle Pfeiffer as a matriarch whose extended family leaves her behind during holiday preparations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Prime Video offers a diverse array of Christmas films ranging from Billy Wilder classics to modern streaming originals and festive slashers. Viewers can choose from a wide selection of family animations, romantic comedies, and holiday traditions available on the platform."
+        ]
+      }
+    ],
+    "facts": [
+      "The Apartment stars Jack Lemmon and was directed by Billy Wilder.",
+      "The Baltimorons stars Michael Strassner and Liz Larsen, and was directed by Jay Duplass.",
+      "The Family Stone features Diane Keaton, Sarah Jessica Parker, Claire Danes, and Rachel McAdams.",
+      "Last Christmas was written by Emma Thompson and directed by Paul Feig, starring Emilia Clarke and Henry Golding.",
+      "Scrooge is a 1970 musical adaptation starring Albert Finney, Alec Guinness, and Roy Kinnear.",
+      "Arthur Christmas is co-produced by Aardman and features James McAvoy and Jim Broadbent.",
+      "The Man with the Bag stars Arnold Schwarzenegger, Awkwafina, and Alan Ritchson.",
+      "Love Actually was written and directed by Richard Curtis and released in 2003.",
+      "The Bishop's Wife is a 1947 film starring Cary Grant and David Niven, adapted from Robert Nathan's novel.",
+      "The Holiday is a 2006 film directed by Nancy Meyers, starring Kate Winslet, Cameron Diaz, Jack Black, and Jude Law.",
+      "The Amazing Mr Blunden was directed by Lionel Jeffries and adapted from Antonia Barber's novel The Ghosts.",
+      "Silent Night, Deadly Night is a controversial 1980s slasher film.",
+      "Merry Little Batman was released in 2023 and stars Yonas Kibreab as Damian Wayne.",
+      "Oh. What. Fun was directed by Michael Showalter and stars Michelle Pfeiffer.",
+      "Your Christmas or Mine? stars Asa Butterfield and Cora Kirk."
+    ],
+    "entities": {
+      "people": [
+        "Patrick Cremona",
+        "Billy Wilder",
+        "Jack Lemmon",
+        "Jay Duplass",
+        "Michael Strassner",
+        "Liz Larsen",
+        "Diane Keaton",
+        "Sarah Jessica Parker",
+        "Claire Danes",
+        "Rachel McAdams",
+        "Emma Thompson",
+        "Paul Feig",
+        "Emilia Clarke",
+        "Henry Golding",
+        "George Michael",
+        "Charles Dickens",
+        "Alastair Sim",
+        "Michael Caine",
+        "Albert Finney",
+        "Alec Guinness",
+        "Roy Kinnear",
+        "James McAvoy",
+        "Hugh Laurie",
+        "Bill Nighy",
+        "Imelda Staunton",
+        "Jim Broadbent",
+        "Arnold Schwarzenegger",
+        "Swizzle",
+        "Awkwafina",
+        "Alan Ritchson",
+        "Hugh Grant",
+        "Martine McCutcheon",
+        "Keira Knightley",
+        "Alan Rickman",
+        "Colin Firth",
+        "Richard Curtis",
+        "Cary Grant",
+        "David Niven",
+        "Robert Nathan",
+        "Denzel Washington",
+        "Courtney B Vance",
+        "Whitney Houston",
+        "Kate Winslet",
+        "Jack Black",
+        "Cameron Diaz",
+        "Jude Law",
+        "Nancy Meyers",
+        "Lionel Jeffries",
+        "Antonia Barber",
+        "Laurence Naismith",
+        "Yonas Kibreab",
+        "Michelle Pfeiffer",
+        "Felicity Jones",
+        "Chloë Grace Moretz",
+        "Denis Leary",
+        "Dominic Sessa",
+        "Jason Schwartzman",
+        "Michael Showalter",
+        "Asa Butterfield",
+        "Cora Kirk",
+        "Daniel Mays",
+        "Harriet Walter",
+        "David Bradley"
+      ],
+      "titles": [
+        "The Apartment",
+        "Arthur Christmas",
+        "The Baltimorons",
+        "The Family Stone",
+        "Last Christmas",
+        "Scrooge",
+        "A Christmas Carol",
+        "Christmas Karma",
+        "The Man with the Bag",
+        "Love Actually",
+        "Four Weddings and a Funeral",
+        "Notting Hill",
+        "That Christmas",
+        "The Bishop's Wife",
+        "The Preacher's Wife",
+        "The Holiday",
+        "The Amazing Mr Blunden",
+        "The Railway Children",
+        "The Ghosts",
+        "Silent Night, Deadly Night",
+        "Merry Little Batman",
+        "Oh. What. Fun",
+        "Your Christmas or Mine?",
+        "Sex Education"
+      ]
+    },
+    "keywords": [
+      "The Apartment Prime Video",
+      "Best Christmas films on Prime Video",
+      "Arthur Christmas streaming",
+      "Love Actually holiday movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2020/12/Arthur-Christmas-fb79274.jpg?resize=1200%2C630",
+        "caption": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:00:34 GMT"
+  },
+  "nw7bkd": {
+    "id": "nw7bkd",
+    "type": "news",
+    "headline": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
+    "dek": "Audience enthusiasm for a follow-up to the hit film grows after its digital release, with viewers pointing to Tovino Thomas and the open-ended finale.",
+    "body": [
+      {
+        "h": "Digital Release Revives Conversation",
+        "p": [
+          "A strong theatrical run does not always translate into renewed online discourse, but Suriya's recent film has successfully defied that trend. Following its arrival on Netflix, the project has recaptured the attention of movie enthusiasts who are eager to discuss its narrative choices and unconventional style. Much of the new wave of commentary centers on the possibility of an ongoing story.",
+          "The digital premiere has successfully introduced the feature to a much broader demographic across the country. While its initial theatrical distribution was primarily confined to specific regional markets, the streaming version offers multiple language options that allow new viewer segments to engage with the plot and characters for the first time."
+        ]
+      },
+      {
+        "h": "Rising Demand for a Follow-Up",
+        "p": [
+          "Discussions regarding a prospective second instalment have gained substantial momentum since the title became available for streaming. Viewers have taken to social platforms to advocate for a continuation, pointing to specific narrative threads left unresolved during the conclusion of the original feature.",
+          "The open-ended nature of the climax has naturally fueled speculation about where the story might go next. Rather than wrapping up every single plotline, the storytelling leaves room for future exploration, prompting fans to demand further chapters from the creators."
+        ]
+      },
+      {
+        "h": "Tovino Thomas Emerges as a Focal Point",
+        "p": [
+          "Among the various elements driving the clamor for a continuation, the performance of Tovino Thomas stands out prominently. Despite having a relatively limited amount of screen time in the initial production, the actor has captured the imagination of the audience.",
+          "His portrayal of Victor established a compelling psychological duel with the law enforcement character played by Suriya. The unique dynamic between the two figures has become a major talking point among fans who wish to see a more expanded confrontation in a subsequent project."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Strategic Advantage",
+        "p": [
+          "What makes the conflict between the two characters particularly intriguing is the specific tactical edge held by Victor. By possessing awareness of the protagonist's failing eyesight, the character possesses a distinct upper hand that alters traditional heroic dynamics.",
+          "Furthermore, the character's successful evasion of authorities during the concluding sequences sets up an ideal premise for a future narrative. Instead of replicating the investigative formula of the first outing, a prospective sequel could pivot entirely into a game of cat-and-mouse."
+        ]
+      },
+      {
+        "h": "Cross-Regional Commercial Appeal",
+        "p": [
+          "The potential pairing of Suriya and Tovino Thomas in more prominent, equal roles also presents a compelling commercial prospect. The original feature already demonstrated strong pull in different territories, proving that cross-industry casting holds immense viability.",
+          "Securing impressive box office figures in regions like Kerala despite originating from a different industry highlights the existing cross-regional fanbase. A follow-up uniting these prominent stars could naturally capitalize on this established multi-market appeal."
+        ]
+      },
+      {
+        "h": "Director's Stance on Open Endings",
+        "p": [
+          "Despite the fervent fan campaigns and digital discussions, the creative team has offered a realistic perspective on future instalments. The filmmaker behind the project has previously noted that open conclusions are often designed to imply ongoing lives rather than serve as direct confirmations of upcoming sequels.",
+          "Similar audience reactions were observed with another popular directorial venture from the same creator, yet official announcements remain measured. Currently, only one specific project from the director's filmography has an officially confirmed follow-up in development."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Suriya's film Scene has sparked fresh demands for a sequel following its Netflix debut on December 4, 2026. Viewers and fans have highlighted Tovino Thomas's character Victor as a primary catalyst for a potential second part.",
+          "While the streaming release has expanded the film's linguistic reach and propelled it to the top of daily charts, the director has clarified that no sequel has been officially announced."
+        ]
+      }
+    ],
+    "facts": [
+      "Scene released on Netflix on December 4, 2026.",
+      "Scene secured the No. 1 position on Netflix India's daily movie chart on December 7, 2026.",
+      "Tovino Thomas plays the character Victor.",
+      "Suriya plays DSP Inbaraj.",
+      "The film collected over Rs 31 crore gross in Kerala during its theatrical run."
+    ],
+    "entities": {
+      "people": [
+        "Suriya",
+        "Tovino Thomas",
+        "Jithu Madhavan",
+        "Naslen",
+        "Fahadh Faasil"
+      ],
+      "titles": [
+        "Scene",
+        "Aavesham",
+        "Romancham 2"
+      ]
+    },
+    "keywords": [
+      "Scene Netflix debut",
+      "Suriya Scene film",
+      "Tovino Thomas Scene 2",
+      "Jithu Madhavan Scene"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028985.jpg",
+        "caption": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:37:10 +0000"
+  },
+  "zb8prn": {
+    "id": "zb8prn",
+    "type": "news",
+    "headline": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
+    "dek": "The latest installment in the long-running comedy franchise crosses a major financial threshold, while the sixth Hunger Games film maintains its dominant position at the box office.",
+    "body": [
+      {
+        "h": "Box Office Leadership Continues",
+        "p": [
+          "The opening weekend of the December box office schedule has concluded with no shifts at the peak of the rankings. The Hunger Games: Sunrise on the Reaping maintains its position as the North American box office champion for a third consecutive weekend, adding another $21 million to its totals.",
+          "This latest weekend haul helps the sixth entry in the popular franchise push past the $500 million threshold globally. Having broken records during its initial week in theaters, the movie continues its strong run and approaches ranking among the top ten highest-grossing worldwide titles of the year."
+        ]
+      },
+      {
+        "h": "Focker-in-Law Reaches New Milestone",
+        "p": [
+          "While the latest Hunger Games feature holds firm at the top, other cinematic entries are hitting their own financial checkpoints. Focker-in-Law, representing the fourth film in the comedic Fockers franchise, has spent two weeks in theatrical release.",
+          "The production has encountered difficulties in achieving its anticipated financial impact. Operating with a reported production budget of $90 million, the return of this chaotic family faced high expectations upon its debut."
+        ]
+      },
+      {
+        "h": "Global Collections and Targets",
+        "p": [
+          "Over the past weekend, Focker-in-Law officially crossed the $75 million mark in worldwide ticket sales. Despite this progress, the comedy remains a significant distance away from its targeted $180 million goal.",
+          "Industry observers note that closing the gap to reach this specific financial summit appears increasingly challenging for the film as its theatrical run progresses."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The comedy features a notable ensemble cast that includes Robert De Niro, Ben Stiller, Owen Wilson, Teri Polo, Blythe Danner, Skyler Gisondo, and Beanie Feldstein.",
+          "Additionally, the film stars Ariana Grande, marking her next major Hollywood project following the substantial success she achieved with the acclaimed Wicked movies."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The storyline centers around Henry Focker as he makes plans to marry his strong-willed life coach girlfriend, Olivia. Complications arise when his father, Greg, develops suspicions despite receiving a warm welcome from the family.",
+          "Greg's subsequent efforts to expose Olivia ignite a rivalry that quickly plunges a planned family weekend into complete chaos."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Hunger Games: Sunrise on the Reaping secured the top box office spot for a third consecutive weekend by adding $21 million, bringing its worldwide total past $500 million. Meanwhile, the comedy sequel Focker-in-Law surpassed $75 million globally after two weeks in theaters, though it remains below its $180 million goal against a $90 million production budget."
+        ]
+      }
+    ],
+    "facts": [
+      "The Hunger Games: Sunrise on the Reaping is the North American box office champion for a third weekend in a row.",
+      "The Hunger Games: Sunrise on the Reaping added $21 million over the weekend.",
+      "The sixth installment in the Hunger Games franchise passed the $500 million mark worldwide.",
+      "Focker-in-Law is the fourth film in the Fockers franchise.",
+      "Focker-in-Law has a reported production budget of $90 million.",
+      "Focker-In-Law officially surpassed the $75 million mark worldwide after two weeks in theaters.",
+      "Focker-In-Law has a target goal of $180 million.",
+      "Robert De Niro, Ben Stiller, Owen Wilson, Teri Polo, Blythe Danner, Skyler Gisondo, and Beanie Feldstein star in Focker-In-Law.",
+      "Ariana Grande stars in Focker-In-Law following the Wicked movies."
+    ],
+    "entities": {
+      "people": [
+        "Ariana Grande",
+        "Robert De Niro",
+        "Ben Stiller",
+        "Owen Wilson",
+        "Teri Polo",
+        "Blythe Danner",
+        "Skyler Gisondo",
+        "Beanie Feldstein",
+        "Jake Hodges"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "Focker-in-Law",
+        "Wicked"
+      ]
+    },
+    "keywords": [
+      "Focker-in-Law box office",
+      "Ariana Grande Focker-in-Law",
+      "The Hunger Games Sunrise on the Reaping",
+      "Fockers franchise fourth film"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/ariana-grande.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:31:12 GMT"
   }
 };

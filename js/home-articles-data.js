@@ -32,6 +32,242 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-08T11:52:03Z"
   },
+  "nw7bkd": {
+    "id": "nw7bkd",
+    "type": "news",
+    "headline": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
+    "dek": "Audience enthusiasm for a follow-up to the hit film grows after its digital release, with viewers pointing to Tovino Thomas and the open-ended finale.",
+    "entities": {
+      "people": [
+        "Suriya",
+        "Tovino Thomas",
+        "Jithu Madhavan",
+        "Naslen",
+        "Fahadh Faasil"
+      ],
+      "titles": [
+        "Scene",
+        "Aavesham",
+        "Romancham 2"
+      ]
+    },
+    "keywords": [
+      "Scene Netflix debut",
+      "Suriya Scene film",
+      "Tovino Thomas Scene 2",
+      "Jithu Madhavan Scene"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028985.jpg",
+        "caption": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:37:10 +0000"
+  },
+  "zb8prn": {
+    "id": "zb8prn",
+    "type": "news",
+    "headline": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
+    "dek": "The latest installment in the long-running comedy franchise crosses a major financial threshold, while the sixth Hunger Games film maintains its dominant position at the box office.",
+    "entities": {
+      "people": [
+        "Ariana Grande",
+        "Robert De Niro",
+        "Ben Stiller",
+        "Owen Wilson",
+        "Teri Polo",
+        "Blythe Danner",
+        "Skyler Gisondo",
+        "Beanie Feldstein",
+        "Jake Hodges"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "Focker-in-Law",
+        "Wicked"
+      ]
+    },
+    "keywords": [
+      "Focker-in-Law box office",
+      "Ariana Grande Focker-in-Law",
+      "The Hunger Games Sunrise on the Reaping",
+      "Fockers franchise fourth film"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/ariana-grande.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:31:12 GMT"
+  },
+  "1fgt3e2": {
+    "id": "1fgt3e2",
+    "type": "news",
+    "headline": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
+    "dek": "The Malayalam mystery thriller Bouma, starring Dileesh Pothen and Sagar Surya, is officially heading to Netflix for its digital debut in multiple languages.",
+    "entities": {
+      "people": [
+        "Dileesh Pothen",
+        "Sagar Surya",
+        "Revathy Sharma",
+        "Vineeth",
+        "Aditi Balan",
+        "Lena",
+        "Mokksha",
+        "Vijay Babu",
+        "Madhupal",
+        "Rejin S Babu",
+        "Dony S Kadamanitta",
+        "Bassam Kadhiyar",
+        "Danish KA",
+        "Sharan Velayudhan",
+        "Sooraj ES",
+        "Christo Xavier",
+        "Appunni Sajan",
+        "Sibin Varghese",
+        "Kalai Kingson",
+        "Jayadevan Chakkadath",
+        "Rajakrishnan AR",
+        "Liju Prabhakar",
+        "Rony Vellathooval",
+        "Gopika Unnikrishnan"
+      ],
+      "titles": [
+        "Bouma"
+      ]
+    },
+    "keywords": [
+      "Bouma OTT release date",
+      "Bouma Netflix release date",
+      "Dileesh Pothen Sagar Surya movie",
+      "Bouma Malayalam mystery thriller"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/bouma-37641796728586.jpg",
+        "caption": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:47:28 +0530"
+  },
+  "1s4gfkf": {
+    "id": "1s4gfkf",
+    "type": "news",
+    "headline": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
+    "dek": "From classic Hollywood romances and family animations to festive slashers, Prime Video features a wide-ranging collection of seasonal movies to explore.",
+    "entities": {
+      "people": [
+        "Patrick Cremona",
+        "Billy Wilder",
+        "Jack Lemmon",
+        "Jay Duplass",
+        "Michael Strassner",
+        "Liz Larsen",
+        "Diane Keaton",
+        "Sarah Jessica Parker",
+        "Claire Danes",
+        "Rachel McAdams",
+        "Emma Thompson",
+        "Paul Feig",
+        "Emilia Clarke",
+        "Henry Golding",
+        "George Michael",
+        "Charles Dickens",
+        "Alastair Sim",
+        "Michael Caine",
+        "Albert Finney",
+        "Alec Guinness",
+        "Roy Kinnear",
+        "James McAvoy",
+        "Hugh Laurie",
+        "Bill Nighy",
+        "Imelda Staunton",
+        "Jim Broadbent",
+        "Arnold Schwarzenegger",
+        "Swizzle",
+        "Awkwafina",
+        "Alan Ritchson",
+        "Hugh Grant",
+        "Martine McCutcheon",
+        "Keira Knightley",
+        "Alan Rickman",
+        "Colin Firth",
+        "Richard Curtis",
+        "Cary Grant",
+        "David Niven",
+        "Robert Nathan",
+        "Denzel Washington",
+        "Courtney B Vance",
+        "Whitney Houston",
+        "Kate Winslet",
+        "Jack Black",
+        "Cameron Diaz",
+        "Jude Law",
+        "Nancy Meyers",
+        "Lionel Jeffries",
+        "Antonia Barber",
+        "Laurence Naismith",
+        "Yonas Kibreab",
+        "Michelle Pfeiffer",
+        "Felicity Jones",
+        "Chloë Grace Moretz",
+        "Denis Leary",
+        "Dominic Sessa",
+        "Jason Schwartzman",
+        "Michael Showalter",
+        "Asa Butterfield",
+        "Cora Kirk",
+        "Daniel Mays",
+        "Harriet Walter",
+        "David Bradley"
+      ],
+      "titles": [
+        "The Apartment",
+        "Arthur Christmas",
+        "The Baltimorons",
+        "The Family Stone",
+        "Last Christmas",
+        "Scrooge",
+        "A Christmas Carol",
+        "Christmas Karma",
+        "The Man with the Bag",
+        "Love Actually",
+        "Four Weddings and a Funeral",
+        "Notting Hill",
+        "That Christmas",
+        "The Bishop's Wife",
+        "The Preacher's Wife",
+        "The Holiday",
+        "The Amazing Mr Blunden",
+        "The Railway Children",
+        "The Ghosts",
+        "Silent Night, Deadly Night",
+        "Merry Little Batman",
+        "Oh. What. Fun",
+        "Your Christmas or Mine?",
+        "Sex Education"
+      ]
+    },
+    "keywords": [
+      "The Apartment Prime Video",
+      "Best Christmas films on Prime Video",
+      "Arthur Christmas streaming",
+      "Love Actually holiday movie"
+    ],
+    "images": [
+      {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/3/2020/12/Arthur-Christmas-fb79274.jpg?resize=1200%2C630",
+        "caption": "Prime Video Offers Diverse Festive Film Lineup for the Holiday Season",
+        "source": "Radio Times"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 11:00:34 GMT"
+  },
   "14lfvfr": {
     "id": "14lfvfr",
     "type": "news",
@@ -4755,158 +4991,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T07:51:45Z"
-  },
-  "vkaxg8": {
-    "id": "vkaxg8",
-    "type": "news",
-    "headline": "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
-    "dek": "In an exclusive interview, close friend and choreographer Rahul Shetty discusses Tiger Shroff's mental state following a recent shooting incident, his award-winning directorial debut, and future film aspirations.",
-    "entities": {
-      "people": [
-        "Tiger Shroff",
-        "Rahul Shetty",
-        "Will Smith",
-        "Kangana Ranaut",
-        "Farah Khan",
-        "Remo D’Souza",
-        "Ahmed Khan"
-      ],
-      "titles": [
-        "Jahaan – The Last Gift"
-      ]
-    },
-    "keywords": [
-      "Tiger Shroff",
-      "Rahul Shetty",
-      "Jahaan The Last Gift",
-      "Kangana Ranaut choreography"
-    ],
-    "images": [
-      {
-        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Tiger-Shroff.jpg",
-        "caption": "Choreographer Rahul Shetty Opens Up About Tiger Shroff's Recovery After Firing Incident",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 09:50:31 +0200"
-  },
-  "1yelyuv": {
-    "id": "1yelyuv",
-    "type": "news",
-    "headline": "Supreme Court Declines Plea Over Madirapan Song From Salman Khan Film",
-    "dek": "The Supreme Court dismissed a petition challenging the restriction on exhibiting the song Madirapan from the Salman Khan war drama Maatrubhumi: May War Rest in Peace.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Prashant Kumar Misra",
-        "Shree Chandrashekhar",
-        "Mukul Rohatgi",
-        "Punditrao Dharenavar"
-      ],
-      "titles": [
-        "Maatrubhumi: May War Rest in Peace",
-        "Madirapan"
-      ]
-    },
-    "keywords": [
-      "Maatrubhumi May War Rest in Peace",
-      "Salman Khan Madirapan song",
-      "Supreme Court Maatrubhumi plea",
-      "Punditrao Dharenavar PIL"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/maatrubhumiwwday1feature-89261796627937.jpg",
-        "caption": "Supreme Court Declines Plea Over Madirapan Song From Salman Khan Film",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 13:07:44 +0530"
-  },
-  "mh2hf3": {
-    "id": "mh2hf3",
-    "type": "news",
-    "headline": "Spider-Man: Brand New Day Re-Release Nears $1 Billion North American Milestone",
-    "dek": "Tom Holland's blockbuster film returns to theaters, securing a solid opening weekend and closing in on a major domestic box-office record.",
-    "entities": {
-      "people": [
-        "Tom Holland",
-        "Destin Daniel Cretton",
-        "Zendaya",
-        "Peter Parker"
-      ],
-      "titles": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday",
-        "Spider-Man: No Way Home",
-        "Avengers: Endgame",
-        "Dune 3"
-      ]
-    },
-    "keywords": [
-      "Spider-Man Brand New Day box office",
-      "Tom Holland Spider-Man Brand New Day",
-      "Spider-Man Brand New Day re-release",
-      "Spider-Man Brand New Day North America"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/spider-man-brand-new-day-box-office-re-release-adds-5-million-inches-closer-to-1-billion-domestic-01.jpg",
-        "caption": "Spider-Man: Brand New Day Re-Release Nears $1 Billion North American Milestone",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Mon, 07 Dec 2026 07:32:57 +0000"
-  },
-  "1vojhtm": {
-    "id": "1vojhtm",
-    "type": "news",
-    "headline": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
-    "dek": "Celebrated fashion designer Manish Malhotra brought together generations of Bollywood stars for a massive group photo on his milestone birthday in Mumbai, with filmmaker Karan Johar capturing the moment.",
-    "entities": {
-      "people": [
-        "Manish Malhotra",
-        "Karan Johar",
-        "Kajol",
-        "Urmila Matondkar",
-        "Alia Bhatt",
-        "Kareena Kapoor Khan",
-        "Kiara Advani",
-        "Janhvi Kapoor",
-        "Sara Ali Khan",
-        "Karisma Kapoor",
-        "Raveena Tandon",
-        "Sonali Bendre",
-        "Shilpa Shetty",
-        "Kriti Sanon",
-        "Alizeh",
-        "Rasha Thadani",
-        "Shanaya Kapoor",
-        "Khushi Kapoor",
-        "Sridevi",
-        "Ekta Kapoor",
-        "Juhi Chawla",
-        "Sidharth Malhotra"
-      ],
-      "titles": [
-        "Swarg",
-        "Rangeela"
-      ]
-    },
-    "keywords": [
-      "Manish Malhotra birthday",
-      "Manish Malhotra 60th birthday",
-      "Alia Bhatt Kareena Kapoor Manish Malhotra photo",
-      "Manish Malhotra Bollywood actresses photo"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156624225,thumbsize-1474877,width-1280,height-720,resizemode-75/156624225.jpg",
-        "caption": "Alia Bhatt, Kareena Kapoor, and More Pose for Epic Photo at Manish Malhotra's 60th Birthday Bash",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-07T06:53:47Z"
   },
   "1ovcvza": {
     "id": "1ovcvza",
