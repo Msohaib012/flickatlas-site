@@ -1,6 +1,6 @@
 {
  "bucket": "76",
- "count": 78,
+ "count": 79,
  "titles": {
   "movie:1005776": {
    "d": "V/H/S/99 (2022): Horror/Thriller film. Story: A thirsty teenager's home video leads to a series of… See cast and TMDB rating 5.8/10.",
@@ -1877,6 +1877,54 @@
    "t": "La Voz en La Estática (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1833976": {
+   "d": "Cercasi n°1 (2026): Drama film. See cast and release date 15 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/3dAsEph5jl6zNv3Kgasgzt1P4yQ.jpg",
+   "industry": "world",
+   "k": "Cercasi n°1, Cercasi n°1 movie, Cercasi n°1 cast, Cercasi n°1 story, Cercasi n°1 box office collection, Cercasi n°1 budget, Cercasi n°1 review, Cercasi n°1 rating, Cercasi n°1 release date, Cercasi n°1 Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Ruggero Guarino"
+     },
+     {
+      "@type": "Person",
+      "name": "Gabriel Frate"
+     },
+     {
+      "@type": "Person",
+      "name": "Pietro Gottardi"
+     }
+    ],
+    "description": "Cercasi n°1 (2026): Drama film. See cast and release date 15 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Pietro Molinari"
+     }
+    ],
+    "genre": [
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/3dAsEph5jl6zNv3Kgasgzt1P4yQ.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1833976",
+    "name": "Cercasi n°1",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-15"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1833976"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Cercasi n°1 (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Pietro Molinari</li><li>Genres: Drama</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ruggero Guarino as il ragazzo</li><li>Gabriel Frate as il manager</li><li>Pietro Gottardi as il candidato</li></ul>\n</article>",
+   "t": "Cercasi n°1 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1847976": {
    "d": "Love Cocktail (2026) is a film. See cast and release date 11 December 2026.",
    "img": "https://image.tmdb.org/t/p/w500/mALY9XgfWcqoAclEOIrIxv0ebER.jpg",
@@ -1987,7 +2035,7 @@
    },
    "modified": "",
    "published": "2026-12-01",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Eight Ball (2026)</h1>\n<p class=\"ssr-lead\">A cocky young pool player risks his father&#x27;s approval, forcing him to choose between his father or the game he was born to play.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 10 minutes</li><li>Director: Jorge Gonzalez, Caitlyn Casalins</li><li>Genres: Drama, Comedy</li><li>Original language: English</li><li>Budget: $850</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Brandon J. Vargas as Mick Ramirez</li><li>Andre Anthony Rivera as Valentin Ramirez</li><li>Matthew Rodriguez as Tom Newman</li><li>Raphael Gabai as Joey Briggs</li><li>Mauricio Arias as Pool Player</li><li>Ayden Koolman as Pool Player</li><li>Victoria Bravo as Pool Player</li><li>Caitlyn Casalins as Pool Player</li><li>Lorena Caballero as Pool Player</li><li>Gabriela Aguilar as Pool Player</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Eight Ball (2026)</h1>\n<p class=\"ssr-lead\">A cocky young pool player risks his father&#x27;s approval, forcing him to choose between his father or the game he was born to play.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 10 minutes</li><li>Director: Jorge Gonzalez, Caitlyn Casalins</li><li>Genres: Drama, Comedy</li><li>Original language: English</li><li>Budget: $850</li></ul>\n<h2>Top cast</h2>\n<ul><li>Brandon J. Vargas as Mick Ramirez</li><li>Andre Anthony Rivera as Valentin Ramirez</li><li>Matthew Rodriguez as Tom Newman</li><li>Raphael Gabai as Joey Briggs</li><li>Mauricio Arias as Pool Player</li><li>Ayden Koolman as Pool Player</li><li>Victoria Bravo as Pool Player</li><li>Caitlyn Casalins as Pool Player</li><li>Lorena Caballero as Pool Player</li><li>Gabriela Aguilar as Pool Player</li></ul>\n</article>",
    "t": "Eight Ball (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },

@@ -2,15 +2,111 @@
 window.FA_OTT = {
   "coming": [
     {
-      "country": "ID",
+      "country": "AU",
       "date": "2026-12-09",
       "date_kind": "digital",
-      "id": 1807299,
+      "id": 1758069,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-20",
+      "date_kind": "digital",
+      "id": 1773280,
       "providers": [],
       "type": "movie"
     }
   ],
   "now": [
+    {
+      "country": "US",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1810582,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1839802,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1759126,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1827051,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1822398,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1760540,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1822409,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1827053,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1854439,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1827032,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "ID",
+      "date": "2026-12-08",
+      "date_kind": "digital",
+      "id": 1807299,
+      "providers": [],
+      "type": "movie"
+    },
     {
       "country": "US",
       "date": "2026-12-08",
@@ -28,6 +124,40 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "US",
+      "date": "2026-12-07",
+      "date_kind": "digital",
+      "id": 1794619,
+      "providers": [
+        {
+          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name": "Hulu"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "JP",
+      "date": "2026-12-07",
+      "date_kind": "digital",
+      "id": 1788143,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-07",
+      "date_kind": "digital",
+      "id": 1695466,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "date": "2026-12-06",
       "date_kind": "release",
       "id": 1682440,
@@ -41,6 +171,38 @@ window.FA_OTT = {
           "name": "Great American Pure Flix Amazon Channel"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-06",
+      "date_kind": "digital",
+      "id": 1829158,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-06",
+      "date_kind": "digital",
+      "id": 1851607,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-06",
+      "date_kind": "digital",
+      "id": 1721472,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-06",
+      "date_kind": "digital",
+      "id": 1854562,
+      "providers": [],
       "type": "movie"
     },
     {
@@ -1153,12 +1315,7 @@ window.FA_OTT = {
       "date": "2026-11-27",
       "date_kind": "digital",
       "id": 1831438,
-      "providers": [
-        {
-          "logo_path": "/ruMrSFMJBMUpzjUL3dHD647qyEF.png",
-          "name": "Disney+"
-        }
-      ],
+      "providers": [],
       "type": "movie"
     },
     {
@@ -3235,12 +3392,7 @@ window.FA_OTT = {
       "date": "2026-11-06",
       "date_kind": "digital",
       "id": 1815736,
-      "providers": [
-        {
-          "logo_path": "/ruMrSFMJBMUpzjUL3dHD647qyEF.png",
-          "name": "Disney+"
-        }
-      ],
+      "providers": [],
       "type": "movie"
     },
     {
@@ -5618,6 +5770,14 @@ window.FA_OTT = {
           "name": "Amazon Prime Video with Ads"
         }
       ],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-06-05",
+      "date_kind": "digital",
+      "id": 1709152,
+      "providers": [],
       "type": "movie"
     },
     {

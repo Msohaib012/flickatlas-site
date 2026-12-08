@@ -1,6 +1,6 @@
 {
  "bucket": "02",
- "count": 83,
+ "count": 84,
  "titles": {
   "movie:10002": {
    "d": "Mona Lisa (1986): Crime/Drama film. Story: George is a small-time crook just out of prison who… See cast, TMDB rating 6.9/10, and release date 13 June 1986.",
@@ -1327,7 +1327,7 @@
    "year": "2026"
   },
   "movie:1787902": {
-   "d": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and release date 8 December 2026.",
+   "d": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and TMDB rating 8.0/10.",
    "img": "https://image.tmdb.org/t/p/w780/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
    "industry": "world",
    "k": "Clinical Vampirism, Clinical Vampirism movie, Clinical Vampirism cast, Clinical Vampirism story, Clinical Vampirism box office collection, Clinical Vampirism budget, Clinical Vampirism review, Clinical Vampirism rating, Clinical Vampirism release date, Clinical Vampirism Comedy, Clinical Vampirism Drama, international movies, FlickAtlas",
@@ -1356,7 +1356,14 @@
       "name": "Harriet Hedger"
      }
     ],
-    "description": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and release date 8 December 2026.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 8.0,
+     "worstRating": 0
+    },
+    "description": "Clinical Vampirism (2026): Comedy/Drama film. Story: In the midst of uncertainty, Patrick visits a… See cast and TMDB rating 8.0/10.",
     "director": [
      {
       "@type": "Person",
@@ -1379,7 +1386,7 @@
    },
    "modified": "",
    "published": "2026-12-01",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Clinical Vampirism (2026)</h1>\n<p class=\"ssr-lead\">In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 9 minutes</li><li>Director: Nick Mills</li><li>Genres: Comedy, Drama</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Australia</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Lachlan Bell as Patrick</li><li>Ryan Crabtree as James</li><li>Joseph Galea as Luke</li><li>Ava Pritchard as Lisa</li><li>Harriet Hedger as Karen</li><li>ZT Jackson as Paul</li><li>Alex Turk as Support Group Member</li><li>Simon Galvin as Support Group Member</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Clinical Vampirism (2026)</h1>\n<p class=\"ssr-lead\">In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 9 minutes</li><li>Director: Nick Mills</li><li>Genres: Comedy, Drama</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: Australia</li><li>TMDB rating: 8.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Lachlan Bell as Patrick</li><li>Ryan Crabtree as James</li><li>Joseph Galea as Luke</li><li>Ava Pritchard as Lisa</li><li>Harriet Hedger as Karen</li><li>ZT Jackson as Paul</li><li>Alex Turk as Support Group Member</li><li>Simon Galvin as Support Group Member</li></ul>\n</article>",
    "t": "Clinical Vampirism (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
@@ -1523,8 +1530,64 @@
    },
    "modified": "",
    "published": "2026-12-01",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Wickham (2026)</h1>\n<p class=\"ssr-lead\">On an isolated family farm, sixteen-year-old Liam is forced to confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test of obedience, masculinity and the future of the Wickham name.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 7 minutes</li><li>Director: Jarred Dilernia</li><li>Genres: Drama, Thriller</li><li>Original language: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Conor Weir as Liam Wickham</li><li>Joshua Jaeger as Adrien Wickham</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Wickham (2026)</h1>\n<p class=\"ssr-lead\">On an isolated family farm, sixteen-year-old Liam is forced to confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test of obedience, masculinity and the future of the Wickham name.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 December 2026</li><li>Runtime: 7 minutes</li><li>Director: Jarred Dilernia</li><li>Genres: Drama, Thriller</li><li>Original language: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Conor Weir as Liam Wickham</li><li>Joshua Jaeger as Adrien Wickham</li></ul>\n</article>",
    "t": "Wickham (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1841602": {
+   "d": "L'Ultimo Tiziano (2026): Documentary film. See cast and release date 15 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/bZLr4fF1htH2QE5AIOPVPmx8uMi.jpg",
+   "industry": "world",
+   "k": "L'Ultimo Tiziano, L'Ultimo Tiziano movie, L'Ultimo Tiziano cast, L'Ultimo Tiziano story, L'Ultimo Tiziano box office collection, L'Ultimo Tiziano budget, L'Ultimo Tiziano review, L'Ultimo Tiziano rating, L'Ultimo Tiziano release date, L'Ultimo Tiziano Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Toni Servillo"
+     },
+     {
+      "@type": "Person",
+      "name": "Marina Abramović"
+     },
+     {
+      "@type": "Person",
+      "name": "Jenny Saville"
+     },
+     {
+      "@type": "Person",
+      "name": "Massimo Cacciari"
+     },
+     {
+      "@type": "Person",
+      "name": "Miguel Falomir"
+     }
+    ],
+    "description": "L'Ultimo Tiziano (2026): Documentary film. See cast and release date 15 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Valeria Parisi"
+     }
+    ],
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/bZLr4fF1htH2QE5AIOPVPmx8uMi.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1841602",
+    "name": "L'Ultimo Tiziano",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-15"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1841602"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>L&#x27;Ultimo Tiziano (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Valeria Parisi</li><li>Genres: Documentary</li><li>Original language: IT</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Toni Servillo</li><li>Marina Abramović</li><li>Jenny Saville</li><li>Massimo Cacciari</li><li>Miguel Falomir</li><li>David Quammen</li></ul>\n</article>",
+   "t": "L'Ultimo Tiziano (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:2": {

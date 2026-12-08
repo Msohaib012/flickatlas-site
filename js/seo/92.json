@@ -1,6 +1,6 @@
 {
  "bucket": "92",
- "count": 79,
+ "count": 80,
  "titles": {
   "movie:1008392": {
    "d": "The Blackening (2023): Horror/Comedy film. Story: Seven black friends go away for the weekend, only to… See cast, budget $5M, and TMDB rating 5.8/10.",
@@ -1527,6 +1527,40 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Fox (2026)</h1>\n<p class=\"ssr-lead\">An off-hand confession about ‘helping a fox’ turns a tipsy date night into a claustrophobic reckoning of mercy, reason, and the terrifying impossibility of knowing another person.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 November 2026</li><li>Director: Mika Ōgai</li><li>Original language: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Florence Guy as Harriet</li><li>Jamie Myers as Billy</li></ul>\n</article>",
    "t": "Fox (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1760892": {
+   "d": "Knight and the Snail (2026): Adventure film. Story: A handmade medieval paper puppet short film. See cast and release date 15 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/tGIaxofXnM0r9QQdO8GCz81oh1J.jpg",
+   "industry": "world",
+   "k": "Knight and the Snail, Knight and the Snail movie, Knight and the Snail cast, Knight and the Snail story, Knight and the Snail box office collection, Knight and the Snail budget, Knight and the Snail review, Knight and the Snail rating, Knight and the Snail release date, Knight and the Snail Adventure, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "Knight and the Snail (2026): Adventure film. Story: A handmade medieval paper puppet short film. See cast and release date 15 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Julian Curi"
+     }
+    ],
+    "genre": [
+     "Adventure"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/tGIaxofXnM0r9QQdO8GCz81oh1J.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1760892",
+    "name": "Knight and the Snail",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-15"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1760892"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Knight and the Snail (2026)</h1>\n<p class=\"ssr-lead\">A handmade medieval paper puppet short film</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Julian Curi</li><li>Genres: Adventure</li><li>Original language: English</li><li>Status: In Production</li></ul>\n</article>",
+   "t": "Knight and the Snail (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:17792": {

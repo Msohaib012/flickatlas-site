@@ -1,6 +1,6 @@
 {
  "bucket": "62",
- "count": 104,
+ "count": 106,
  "titles": {
   "movie:1000862": {
    "d": "The Good Teacher (2024): Drama/Thriller film. Story: Julien, a young teacher, is wrongfully accused of… See cast and TMDB rating 6.4/10.",
@@ -2066,6 +2066,62 @@
    "t": "Edward Scissorhands (1992) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1992"
   },
+  "movie:1620662": {
+   "d": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast and release date 15 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+   "industry": "world",
+   "k": "The Champs, The Champs movie, The Champs cast, The Champs story, The Champs box office collection, The Champs budget, The Champs review, The Champs rating, The Champs release date, The Champs Comedy, The Champs Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Alessandro Gassmann"
+     },
+     {
+      "@type": "Person",
+      "name": "Anna Ferzetti"
+     },
+     {
+      "@type": "Person",
+      "name": "Giuseppe Gandini"
+     },
+     {
+      "@type": "Person",
+      "name": "Francesco Brandi"
+     },
+     {
+      "@type": "Person",
+      "name": "Flaminia Pricolo"
+     }
+    ],
+    "description": "The Champs (2026): Comedy/Drama film. Story: A stubborn and hotheaded minor league basketball… See cast and release date 15 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Jacopo Bonvicini"
+     }
+    ],
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1620662",
+    "name": "The Champs",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-15"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1620662"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Champs (2026)</h1>\n<p class=\"ssr-lead\">A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Director: Jacopo Bonvicini</li><li>Genres: Comedy, Drama</li><li>Certification: NC16</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Alessandro Gassmann</li><li>Anna Ferzetti</li><li>Giuseppe Gandini</li><li>Francesco Brandi</li><li>Flaminia Pricolo</li><li>Giordano Capparucci</li><li>Massimiliano Rodolfo</li><li>Carlo di Bartolomeo</li><li>Arturo Gabbriellini</li><li>Betti Pedrazzi</li></ul>\n</article>",
+   "t": "The Champs (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1625362": {
    "d": "Holy Wood Dust (2026): Documentary film. Story: Every winter, millions of fir trees are chopped down… See cast and release date 23 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/rqYZdzjP2BPCwX1AUS0lOH0UWmk.jpg",
@@ -2979,6 +3035,35 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Fentanyl &amp; Co. - Die globale Bedrohung durch synthetische Drogen (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 December 2026</li><li>Director: Michael Müller</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: German</li><li>Spoken languages: German</li><li>Production countries: Germany</li></ul>\n</article>",
    "t": "Fentanyl & Co. - Die globale Bedrohung durch synthetische Drogen (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1865762": {
+   "d": "Fabrice Luchini lit Victor Hugo (2026): Comedy/Drama film. See cast and release date 15 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w780/7PPOUcOjOY8Kx9pZ9bS4ojD2TAu.jpg",
+   "industry": "world",
+   "k": "Fabrice Luchini lit Victor Hugo, Fabrice Luchini lit Victor Hugo movie, Fabrice Luchini lit Victor Hugo cast, Fabrice Luchini lit Victor Hugo story, Fabrice Luchini lit Victor Hugo box office collection, Fabrice Luchini lit Victor Hugo budget, Fabrice Luchini lit Victor Hugo review, Fabrice Luchini lit Victor Hugo rating, Fabrice Luchini lit Victor Hugo release date, Fabrice Luchini lit Victor Hugo Comedy, Fabrice Luchini lit Victor Hugo Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "Fabrice Luchini lit Victor Hugo (2026): Comedy/Drama film. See cast and release date 15 December 2026.",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/7PPOUcOjOY8Kx9pZ9bS4ojD2TAu.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1865762",
+    "name": "Fabrice Luchini lit Victor Hugo",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-15"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1865762"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Fabrice Luchini lit Victor Hugo (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 15 December 2026</li><li>Genres: Comedy, Drama</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>Status: Post Production</li></ul>\n</article>",
+   "t": "Fabrice Luchini lit Victor Hugo (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:194662": {

@@ -71612,13 +71612,13 @@ window.FA_PUBLISHED = {
     "id": 1851607,
     "type": "movie",
     "title": "Borderline",
-    "poster_path": "/niDkf2rIGLkCaI8cxeBJkYGpKDg.jpg",
-    "backdrop_path": "/qCKvxv9pa4s4PYFqCcSalQ2O11f.jpg",
+    "poster_path": "/mrckhKoL7ziPK2L9L6CtUGqNuWu.jpg",
+    "backdrop_path": "/kDHpywsyUpi8ioFHsFZuZQOqyBX.jpg",
     "vote_average": 6.0,
     "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.9618,
+    "popularity": 1.0521,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -71701,7 +71701,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "In The Watch Dealer (2026), Dana Dawud constructs a meta-documentary theatre film that interweaves interviews conducted by Yeva Bazhen with an anonymous man known as “The Watch Dealer,” who has attended the Cannes Film Festival since the 1990s, situating his testimony within the festival’s history of cinematic transgression, controversy, and violence. Through reenactments drawn from Peter Weiss’s autobiography and Marat/Sade, archival interviews with Gaspar Noé following the 2002 premiere of Irreversible, and reflections from Monica Bellucci, the film explores revolution, revenge, collective and individual violence, and the possibilities of remaining human in history’s darkest moments.",
     "industry": "world",
-    "popularity": 0.369,
+    "popularity": 0.3828,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -71744,7 +71744,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Behind-the-scenes documentary for the making of Iron Lung.",
     "industry": "world",
-    "popularity": 0.3149,
+    "popularity": 0.3577,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -73081,7 +73081,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A reclusive boy experiences an ominous vision of an angel as he grows weary from juggling his academic and work life.",
     "industry": "world",
-    "popularity": 0.1742,
+    "popularity": 0.2843,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -73217,7 +73217,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "SixTONES first stadium tour, MILESixTONES, held to commemorate the group's sixth anniversary since debut. This release features the group's performance at Yanmar Stadium Nagai and is available exclusively on Netflix.",
     "industry": "world",
-    "popularity": 0.3366,
+    "popularity": 0.5908,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -73377,7 +73377,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.07,
+    "popularity": 0.1081,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -73415,11 +73415,11 @@ window.FA_PUBLISHED = {
     "title": "Το Άδειο Θρανίο: Σιωπή Ή Δράση?",
     "poster_path": "/f1aRjdpk0hsbDgW0CVwbLoQ0njx.jpg",
     "backdrop_path": "/tnFMkxpBLvXPEA9YUyZBUpkyXkU.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 10.0,
+    "vote_count": 1,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0783,
+    "popularity": 0.4469,
     "original_language": "el",
     "origin_country": [
       "GR"
@@ -73501,7 +73501,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1319,
+    "popularity": 0.13,
     "original_language": "es",
     "origin_country": [
       "ES",
@@ -73823,7 +73823,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3257,
+    "popularity": 0.3902,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -73984,7 +73984,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A painting experience",
     "industry": "world",
-    "popularity": 0.4619,
+    "popularity": 0.4997,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74672,7 +74672,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A cocky young pool player risks his father's approval, forcing him to choose between his father or the game he was born to play.",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.4094,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74690,7 +74690,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -74710,7 +74710,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2135,
+    "popularity": 0.229,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -74729,7 +74729,7 @@ window.FA_PUBLISHED = {
       "War"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -74753,7 +74753,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After Ryann leaves religion, she must go back to what ended it all and save the Young Shepherds’ youth group leader, Lila, from herself.",
     "industry": "world",
-    "popularity": 0.1164,
+    "popularity": 0.262,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74764,17 +74764,19 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-01",
     "source": "tmdb",
-    "budget": 3,
+    "budget": 3000,
     "revenue": 0,
     "genres": [
       "Drama"
     ],
     "tagline": "Welcome to the Good Shepards.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "en"
+    ],
     "certification": "",
     "release_date": "2026-12-08",
     "date_kind": "festival",
@@ -74792,7 +74794,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young boy who’s a few coins short of buying some candy starts chasing a girl who’s out collecting lost coins.",
     "industry": "world",
-    "popularity": 0.1616,
+    "popularity": 0.8024,
     "original_language": "en",
     "origin_country": [
       "IS"
@@ -74811,7 +74813,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IS"
     ],
@@ -74833,7 +74835,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1009,
+    "popularity": 0.1418,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -74850,7 +74852,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "MX"
     ],
@@ -74874,7 +74876,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Through fragmented journal entries, we get a glimpse into the mind of Ivory Mollusk leading up to the day they decide to run away.",
     "industry": "world",
-    "popularity": 0.1116,
+    "popularity": 0.1466,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74889,7 +74891,7 @@ window.FA_PUBLISHED = {
     "revenue": 2000,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -74909,7 +74911,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1436,
+    "popularity": 0.3979,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -74927,7 +74929,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "KR"
     ],
@@ -74951,7 +74953,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "On an isolated family farm, sixteen-year-old Liam is forced to  confront the brutal realities of the life his father expects him to inherit. When his beloved working dog kills a lamb, Adrien insists that Liam must take responsibility. The lesson quickly becomes a violent test  of obedience, masculinity and the future of the Wickham name.",
     "industry": "world",
-    "popularity": 0.2771,
+    "popularity": 0.7596,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -74969,7 +74971,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -74989,7 +74991,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "3.5 million travelers use the New York subway system every day. Briefcase wielding city workers share their morning rides with peddlers, street musicians, the down and out, pickpockets, and drug addicts. This film explores the underground world in all its diversity, from the frenetic rush hour traffic to the eerie solitude of early morning runs. Besides those who merely use the subway as transportation, there are those who work there, those who live there, and those who commit crimes there.",
     "industry": "world",
-    "popularity": 0.1727,
+    "popularity": 0.133,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75029,7 +75031,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "72 hours after her mother disappears, a young girl watches her father descend into madness after he comes across a strange egg in their chicken coop.",
     "industry": "world",
-    "popularity": 0.0876,
+    "popularity": 0.1259,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75062,12 +75064,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Tranny Jackass",
     "poster_path": "/91ceyAzWS8ghFRuDagVkNEHr3q0.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/iYhUfhbCxrm6kDrOz75hRJKWR4d.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "An all-trans group of friends engaging in some of the signature Jackass antics, putting their bodies through a series of physical stunts, gags and pranks.",
     "industry": "world",
-    "popularity": 0.1652,
+    "popularity": 0.2189,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75082,12 +75084,12 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "It Looks Just As Stupid When You Do It.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
-    "certification": "",
+    "certification": "R",
     "release_date": "2026-12-08",
-    "date_kind": "festival",
+    "date_kind": "release",
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
@@ -75102,7 +75104,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Ella, a deaf culinary student, desires to be a drummer.",
     "industry": "world",
-    "popularity": 0.1087,
+    "popularity": 0.2787,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75120,7 +75122,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75140,7 +75142,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "All across Australia, a silent revolution is speeding through bike lanes and sidewalks. E-bikes and e-scooters promise freedom and a greener future, but as their numbers surge, so do the risks. Through the eyes of riders, both enthusiasts and people who have had a crash bad enough to quit riding for good.",
     "industry": "world",
-    "popularity": 0.3197,
+    "popularity": 0.7114,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75157,7 +75159,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75177,7 +75179,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A boys trip gets out of hand when Gus finds himself questioning how far he’ll go to belong.",
     "industry": "world",
-    "popularity": 0.1184,
+    "popularity": 0.2044,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75195,7 +75197,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "Go On, Man Up",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75215,7 +75217,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Hanif, an ordinary motorcycle taxi driver who does not use technology like mobile apps, is also a second-year university student struggling to cover his tuition fees. How can he get by in life without technology?",
     "industry": "world",
-    "popularity": 0.0493,
+    "popularity": 0.1418,
     "original_language": "id",
     "origin_country": [
       "ID"
@@ -75232,7 +75234,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ID"
     ],
@@ -75254,7 +75256,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "River struggles to navigate his friendships due to his special ability.",
     "industry": "world",
-    "popularity": 0.1124,
+    "popularity": 0.3596,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75269,7 +75271,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "With great power comes a great pain in the ass",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75289,7 +75291,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When Bucke realises he’s $100 short, he frantically searches for a way to make the money back.",
     "industry": "world",
-    "popularity": 0.3001,
+    "popularity": 0.4699,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75307,7 +75309,7 @@ window.FA_PUBLISHED = {
       "Adventure"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75327,7 +75329,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Recalling a seven-decade career as a prolific TV producer and director, George Schlatter created Rowan & Martin’s Laugh-In, the groundbreaking comedy variety hour that launched on NBC in 1968.",
     "industry": "world",
-    "popularity": 1.3013,
+    "popularity": 1.0106,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75349,7 +75351,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -75373,7 +75375,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A struggling artist stuck in stagnation is a dreamer, however their dreams are always clouded. If they wish to clear the sky, an unforgettable dream may be the first step in overcoming their clouded mind, for every cloud has it’s Silver Lining.",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.159,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75388,7 +75390,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "Remember me, won’t you?",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75410,7 +75412,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An intern accidentally kills his boss' child while babysitting. During his quest to hide the body, he discovers a dark secret about the child's origin.",
     "industry": "world",
-    "popularity": 0.2584,
+    "popularity": 0.2293,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75427,7 +75429,7 @@ window.FA_PUBLISHED = {
       "Science Fiction"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75573,7 +75575,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Tony and Theresa go on a first date",
     "industry": "world",
-    "popularity": 0.1965,
+    "popularity": 0.3302,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75608,7 +75610,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A documentary crew follows up-and-coming singer Evan Wolki and producer Fletcher Stone through the week leading up to the release of Evan’s debut album.",
     "industry": "world",
-    "popularity": 0.0116,
+    "popularity": 0.155,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75623,7 +75625,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "How far are you willing to go for perfection?",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75641,11 +75643,11 @@ window.FA_PUBLISHED = {
     "title": "Clinical Vampirism",
     "poster_path": "/f4bi9wsYzIjjoKE1tIU9UJehRjH.jpg",
     "backdrop_path": "/imwts1ZWQ4b0nPIUvJTDg6x51s7.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 8.0,
+    "vote_count": 1,
     "overview": "In the midst of uncertainty, Patrick visits a community center support group for help and guidance, although his situation is quite unheard of.",
     "industry": "world",
-    "popularity": 0.0939,
+    "popularity": 0.2512,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75663,7 +75665,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -75687,7 +75689,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Two agents are given a daring mission by their boss that entails boobytraps, antics and glizzys. Will they survive?",
     "industry": "world",
-    "popularity": 0.0135,
+    "popularity": 0.0969,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75706,7 +75708,7 @@ window.FA_PUBLISHED = {
       "Adventure"
     ],
     "tagline": "Boobytraps, antics and glizzys",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75728,7 +75730,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Eve is drowning in the grief of her friend, unable to accept her death; she tries anything she can to forget; however, her face is on every stranger on the street. Desperate to see her just one last time, she does anything she can to bring her back.",
     "industry": "world",
-    "popularity": 0.0188,
+    "popularity": 0.0998,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75745,7 +75747,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "I Am Still Awake",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75767,7 +75769,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The nervous victim of a house robbery comes forward to track down the culprit. Not to worry, Robert Ludo is on the case! Actually… Maybe do worry…",
     "industry": "world",
-    "popularity": 0.0305,
+    "popularity": 0.1041,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75785,7 +75787,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "The mysteries won’t solve themselves. Neither will he.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75807,7 +75809,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Detective Marlene Morgan investigates 3 women, who suddenly disappeared without a trace.",
     "industry": "world",
-    "popularity": 0.1646,
+    "popularity": 0.3552,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75826,7 +75828,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -75846,7 +75848,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After her break-up, on the day of her grandmothers funeral, Avery receives a brooch that allows her to travel through time.",
     "industry": "world",
-    "popularity": 0.3061,
+    "popularity": 0.4404,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -75865,8 +75867,8 @@ window.FA_PUBLISHED = {
       "Fantasy",
       "Adventure"
     ],
-    "tagline": "all the time in the world, where will you go?",
-    "status": "Post Production",
+    "tagline": "can you control your story?",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75888,7 +75890,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Sidha, a simple-hearted man, faces comic misunderstandings, love, and family conflict as his innocence is challenged by harsh realities.",
     "industry": "bollywood",
-    "popularity": 0.0546,
+    "popularity": 0.7434,
     "original_language": "pa",
     "origin_country": [
       "IN"
@@ -75903,7 +75905,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "pa"
@@ -75925,7 +75927,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A Woman in her 30s named Marissa who always stresses out about doing the paper work which she hates the most. She seeks for help and randomly talks to a talking piece of paper and things turn out of shape.",
     "industry": "world",
-    "popularity": 0.0835,
+    "popularity": 0.1144,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -75944,7 +75946,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -75966,7 +75968,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1658,
+    "popularity": 0.2816,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -75984,7 +75986,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "BR"
     ],
@@ -76008,7 +76010,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Caught between a pro bono murder investigation and a law school reunion, Mike Leonardo reconnects with classmates for a weekend to celebrate the past. But when buried secrets surface the reunion curdles into something far more dangerous.",
     "industry": "world",
-    "popularity": 0.68,
+    "popularity": 1.2402,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -76025,7 +76027,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "Sometimes the Choices We Make...Unmake Us.",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -76047,7 +76049,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A tour guide's unexpected journey back home forces him to fix his relationship with his daughter, who he finds pregnant.",
     "industry": "world",
-    "popularity": 0.0326,
+    "popularity": 0.175,
     "original_language": "en",
     "origin_country": [
       "UG"
@@ -76086,7 +76088,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.502,
+    "popularity": 0.435,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -76103,7 +76105,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "ES"
     ],
@@ -76121,13 +76123,13 @@ window.FA_PUBLISHED = {
     "id": 1698841,
     "type": "movie",
     "title": "Till Death Do Us Part",
-    "poster_path": "/bGQKgldefltJtNrwgQYLYMCo0zC.jpg",
+    "poster_path": "/33SZ0eXN2lbADd48glQwIHC8sgm.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "A husband suspects that his wife is having an affair and goes through extreme lengths to try and see if he's right.",
     "industry": "world",
-    "popularity": 0.0228,
+    "popularity": 0.2017,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -76145,7 +76147,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "Marriage is easy. It's learning who your spouse is that's hard.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -76153,7 +76155,7 @@ window.FA_PUBLISHED = {
     "certification": "M",
     "release_date": "2026-12-08",
     "date_kind": "festival",
-    "runtime": 0,
+    "runtime": 14,
     "providers": [],
     "providers_wtw": []
   },
@@ -77821,7 +77823,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After her father is killed by a time traveler, a girl takes the time machine and rewinds the clock to save him.",
     "industry": "world",
-    "popularity": 0.1036,
+    "popularity": 0.6783,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -77839,13 +77841,13 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
     "release_date": "2026-12-08",
     "date_kind": "festival",
-    "runtime": 9,
+    "runtime": 8,
     "providers": [],
     "providers_wtw": []
   },
@@ -86344,6 +86346,807 @@ window.FA_PUBLISHED = {
       }
     ],
     "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "337372": {
+    "id": 337372,
+    "type": "tv",
+    "title": "Esref Tek",
+    "poster_path": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+    "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "industry": "world",
+    "popularity": 34.0679,
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "trailer": {
+      "key": "McbQb0OTFLI",
+      "name": "Resmi Fragman | Eşref Tek | Prime Video Türkiye",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action & Adventure",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [
+      "tr"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-15",
+    "networks": [
+      "Prime Video"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Prime Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-15",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Ethem Özışık"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1865762": {
+    "id": 1865762,
+    "type": "movie",
+    "title": "Fabrice Luchini lit Victor Hugo",
+    "poster_path": "/rPKz2Ke5w43O6bHiUC25q3ROjpw.jpg",
+    "backdrop_path": "/7PPOUcOjOY8Kx9pZ9bS4ojD2TAu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.097,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1863391": {
+    "id": 1863391,
+    "type": "movie",
+    "title": "La basket, histoires secrètes d'un objet culte",
+    "poster_path": "/vPszZI9IvtHLYo4rPHQBoLhPT8j.jpg",
+    "backdrop_path": "/dYtMIbQJnuopeDf0vQOZfNrIaWk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0582,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "TP",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1861806": {
+    "id": 1861806,
+    "type": "movie",
+    "title": "Kúma",
+    "poster_path": "/yWEyVCd5EEFngMOB6YzYUSJXuOC.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "We delve into the memories, gestures, and expressions that keep our culture alive—a powerful encounter between generations and forms of knowledge, brought to life through the experiences of Cida, with her wisdom in the kitchen; Lion, with the power of rap; and Antonico, with the traditions of the old guard of samba.",
+    "industry": "world",
+    "popularity": 0.2787,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 175,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "History"
+    ],
+    "tagline": "The griots of our lives",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1859634": {
+    "id": 1859634,
+    "type": "movie",
+    "title": "Un quart de siècle d'Appendices",
+    "poster_path": "/oJvL5RfTzAdi1n56FAeOYzSkHQX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A humorous, wacky, strangely touching… and above all essential documentary, celebrating 25 years of the Quebec comedy group Les Appendices.",
+    "industry": "world",
+    "popularity": 0.4636,
+    "original_language": "fr",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 60,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1858473": {
+    "id": 1858473,
+    "type": "movie",
+    "title": "Aita : 80 ans pour retrouver son père",
+    "poster_path": "/f2WkujijxjQRwt0JB1BhHaytbCV.jpg",
+    "backdrop_path": "/16tDalE5aF0qCNrXVIueLba98Yo.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.4998,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1858313": {
+    "id": 1858313,
+    "type": "movie",
+    "title": "A Simple Act: Restoring Hardknott Forest",
+    "poster_path": "/1M5xotHU9RspMCbIj52LbQxZI3.jpg",
+    "backdrop_path": "/biOExPliLdQKrlG5oh3Xcgs4hhl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Feature documentary following a year in the life of an ambitious woodland restoration project in the Duddon Valley, in England's Lake District National Park. Once planted as a commercial conifer forest, Hardknott is now being transformed into native woodland through the combined efforts of volunteers, researchers from the University of Leeds, Forestry England and the local community.",
+    "industry": "world",
+    "popularity": 0.1302,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1841602": {
+    "id": 1841602,
+    "type": "movie",
+    "title": "L'Ultimo Tiziano",
+    "poster_path": "/bZLr4fF1htH2QE5AIOPVPmx8uMi.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.192,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1833976": {
+    "id": 1833976,
+    "type": "movie",
+    "title": "Cercasi n°1",
+    "poster_path": "/3dAsEph5jl6zNv3Kgasgzt1P4yQ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0576,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1812061": {
+    "id": 1812061,
+    "type": "movie",
+    "title": "True to the Game: Quadir's Redemption",
+    "poster_path": "/rB7gt1YwQ8ebtbMrFIkXPwqk5AK.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+    "industry": "world",
+    "popularity": 1.2037,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1804312": {
+    "id": 1804312,
+    "type": "movie",
+    "title": "Remnant",
+    "poster_path": "/jesVabRx8GWXOgugX3gVHY8cSNK.jpg",
+    "backdrop_path": "/k0qz8rW7CAf7znHibsUDHQ1FyPi.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Struggling with guilt following the death of his brother Owen, Tyler finds himself unable to accept his loss. But when Owen mysteriously returns, what initially seems like a second chance soon becomes something far more unsettling. As his brother's behaviour grows increasingly unnatural, Tyler is forced to confront the disturbing reality of his grief and the painful truth that some things are better left behind.",
+    "industry": "world",
+    "popularity": 0.2458,
+    "original_language": "en",
+    "origin_country": [
+      "IE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 2000,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "tagline": "Some things are harder to bury than others.",
+    "status": "Post Production",
+    "production_countries": [
+      "IE"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 22,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1795580": {
+    "id": 1795580,
+    "type": "movie",
+    "title": "SLEEPLESS: A Music Film",
+    "poster_path": "/oSLdUDgjMLKvFV96eIz7wncAp67.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2573,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 5,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Music",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt",
+      "en"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1761050": {
+    "id": 1761050,
+    "type": "movie",
+    "title": "5 - The Time Called Arashi -",
+    "poster_path": "/eEXFBWG5F6fOwQjekuCZTNMKVOG.jpg",
+    "backdrop_path": "/hXXZCC2tdjmf6ikrmoBaj0cIdJ8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.8094,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "t0d2CxpElPo",
+      "name": "Prime Original 『5 -嵐という時間-』 ティザー映像",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1760892": {
+    "id": 1760892,
+    "type": "movie",
+    "title": "Knight and the Snail",
+    "poster_path": "/354fHSuQiekigtciy7O63NaqAbK.jpg",
+    "backdrop_path": "/tGIaxofXnM0r9QQdO8GCz81oh1J.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A handmade medieval paper puppet short film",
+    "industry": "world",
+    "popularity": 0.7156,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1694225": {
+    "id": 1694225,
+    "type": "movie",
+    "title": "Parallel",
+    "poster_path": "/wEb7c2FkioN9VTg7yOM07PpWGTa.jpg",
+    "backdrop_path": "/5H7dvs3X3UcoC7DgJr6uQrzkPf3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "An eleven-year-old boy discovers a secret project that completely shatters his understanding of reality. He must race to uncover the truth before the forces behind the operation alter his life forever.",
+    "industry": "world",
+    "popularity": 0.609,
+    "original_language": "en",
+    "origin_country": [
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 750,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tagline": "Not a reflection.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1620662": {
+    "id": 1620662,
+    "type": "movie",
+    "title": "The Champs",
+    "poster_path": "/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+    "backdrop_path": "/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+    "industry": "world",
+    "popularity": 0.8678,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "NC16",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1570795": {
+    "id": 1570795,
+    "type": "movie",
+    "title": "El Mago que se Olvidó de Hablar",
+    "poster_path": "/ca62CGVhpz3Ms2mgvV5w09JxGDa.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.0804,
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1450457": {
+    "id": 1450457,
+    "type": "movie",
+    "title": "Lex Julia",
+    "poster_path": "/lqd7WfdWtPgLlXyG3mPcBdXlvQd.jpg",
+    "backdrop_path": "/fK1ow66IZRzONspS1zICvGwBSMR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
+    "industry": "world",
+    "popularity": 0.5015,
+    "original_language": "fi",
+    "origin_country": [
+      "FI"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tagline": "Nothing happened. It's all in your head.",
+    "status": "Released",
+    "production_countries": [
+      "FI",
+      "EE",
+      "SE",
+      "PL"
+    ],
+    "spoken_languages": [
+      "sv",
+      "en"
+    ],
+    "certification": "K-12",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 97,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1413403": {
+    "id": 1413403,
+    "type": "movie",
+    "title": "Playing War",
+    "poster_path": "/kCMNvgaMBHsHcNoog3SqBNjv058.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In war, people's lives are at stake; in this world, people are the object of a child's whim, which can lead many to break their worldview... literally.",
+    "industry": "world",
+    "popularity": 0.1798,
+    "original_language": "es",
+    "origin_country": [
+      "CL"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "War"
+    ],
+    "tagline": "Greens vs Yellows",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 0,
     "providers": [],
     "providers_wtw": []
   }
