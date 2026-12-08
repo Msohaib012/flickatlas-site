@@ -1,74 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-09",
-   "fetch_new": 2111,
-   "gemini_drafts": 96,
-   "published_today": 138,
-   "posts_total": 1834,
-   "approved": null,
-   "rejected": null,
-   "per_category": {
-    "Box Office": 196,
-    "Awards": 46,
-    "Trailers": 51,
-    "Music / OST": 153,
-    "Episodes": 161,
-    "Upcoming releases": 40,
-    "OTT / Streaming": 154,
-    "TV & Dramas": 88,
-    "Celebrity news & events": 215,
-    "Movies": 5082,
-    "Entertainment viral": 17
-   },
-   "hours_fetch": {
-    "0": 45,
-    "2": 42,
-    "4": 113,
-    "5": 0,
-    "6": 60,
-    "8": 142,
-    "9": 45,
-    "10": 0,
-    "12": 208,
-    "13": 138,
-    "14": 73,
-    "15": 0,
-    "16": 180,
-    "17": 102,
-    "18": 198,
-    "19": 0,
-    "21": 425,
-    "23": 340
-   },
-   "hours_gemini": {
-    "0": 4,
-    "1": 4,
-    "2": 4,
-    "3": 4,
-    "4": 4,
-    "5": 4,
-    "6": 4,
-    "7": 4,
-    "8": 4,
-    "9": 4,
-    "10": 4,
-    "11": 4,
-    "12": 4,
-    "13": 4,
-    "14": 4,
-    "15": 4,
-    "16": 4,
-    "17": 4,
-    "18": 4,
-    "19": 4,
-    "20": 4,
-    "21": 4,
-    "22": 4,
-    "23": 4
-   }
-  },
-  {
    "date": "2026-11-10",
    "fetch_new": 2277,
    "gemini_drafts": 96,
@@ -1904,6 +1836,34 @@
     "22": 4,
     "23": 4
    }
+  },
+  {
+   "date": "2026-12-09",
+   "fetch_new": 144,
+   "gemini_drafts": 4,
+   "published_today": null,
+   "posts_total": 5808,
+   "approved": null,
+   "rejected": null,
+   "per_category": {
+    "Box Office": 6,
+    "Awards": 6,
+    "Trailers": 16,
+    "Music / OST": 11,
+    "Episodes": 3,
+    "Upcoming releases": 4,
+    "OTT / Streaming": 5,
+    "TV & Dramas": 2,
+    "Celebrity news & events": 15,
+    "Movies": 210,
+    "Entertainment viral": 0
+   },
+   "hours_fetch": {
+    "1": 144
+   },
+   "hours_gemini": {
+    "0": 4
+   }
   }
  ],
  "heatmap": {
@@ -1935,7 +1895,7 @@
   },
   "2": {
    "0": 570,
-   "1": 694,
+   "1": 838,
    "2": 317,
    "3": 902,
    "4": 26,
@@ -2091,8 +2051,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "b69d38d85272874b62db9b04b0e3f0afe974a7ee",
-  "last_gemini_generated": "2026-12-08T18:53:30Z"
+  "last_report_hash": "9d84e4f394a8c26e348c7abe3d88e3f406e3a84b",
+  "last_gemini_generated": "2026-12-08T19:53:34Z"
  },
- "updated_at": "2026-12-08T18:53:49Z"
+ "updated_at": "2026-12-08T20:32:55Z"
 }

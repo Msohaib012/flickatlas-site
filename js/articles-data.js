@@ -375273,5 +375273,422 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 23:32:24 +0530"
+  },
+  "tw1pqu": {
+    "id": "tw1pqu",
+    "type": "news",
+    "headline": "Frank Miller, Legendary Creator Behind Batman: The Dark Knight Returns and Sin City, Passes Away at 69",
+    "dek": "Renowned American author, artist, and filmmaker Frank Miller, who redefined modern superheroes with iconic works like Batman: The Dark Knight Returns, Sin City, and 300, has died at the age of 69.",
+    "body": [
+      {
+        "h": "Passing of a Comic Book Visionary",
+        "p": [
+          "The global community of comic books and storytelling is mourning the loss of one of its most influential figures. Frank Miller, the acclaimed American writer, artist, and filmmaker, passed away at the age of 69.",
+          "According to reports from NBC News, Miller drew his final breath on Sunday, December 6. The news of his passing was officially made public on December 8, sending shockwaves through the entertainment and publishing worlds."
+        ]
+      },
+      {
+        "h": "Redefining the Dark Knight",
+        "p": [
+          "When people think of Frank Miller, the seminal four-part comic series Batman: The Dark Knight Returns immediately comes to mind. Released in 1986, this groundbreaking narrative presented Bruce Wayne in an entirely new, grittier light.",
+          "In this acclaimed story, Batman is depicted as an aging superhero who reemerges from a prolonged retirement to protect Gotham City. Miller imbued the character with a severe, darker persona that fundamentally transformed public perception and modern comic book storytelling."
+        ]
+      },
+      {
+        "h": "Expanding Horizons with Sin City and 300",
+        "p": [
+          "Miller's artistic impact extended far beyond Gotham, encompassing legendary creations like Sin City and 300. Sin City introduced readers to a visceral underworld defined by crime, violence, and heavy shadows, establishing a striking visual aesthetic.",
+          "This unique graphic novel inspired a 2005 cinematic adaptation co-directed by Miller and Robert Rodriguez, followed by a 2007 film version of 300 directed by Zack Snyder. Both adaptations achieved widespread international acclaim and cemented Miller's cinematic legacy."
+        ]
+      },
+      {
+        "h": "Shaping Marvel Icons Like Daredevil and Elektra",
+        "p": [
+          "Earlier in his illustrious career, Frank Miller left an indelible mark on Marvel's superhero roster through his remarkable work on Daredevil between 1979 and 1983.",
+          "During this productive tenure, he conceptualized and developed Elektra, an enduring character who became a prominent fixture within the comic book universe. Other notable contributions from his portfolio include Ronin, Batman: Year One, and The Dark Knight Strikes Again."
+        ]
+      },
+      {
+        "h": "Honors and Industry Recognition",
+        "p": [
+          "Throughout his decades-long career, Miller received numerous prestigious accolades honoring his immense contributions to the medium of comics and graphic literature.",
+          "In 2015, his lifetime of creative achievements was formally celebrated when he was inducted into the Will Eisner Award Hall of Fame, recognizing his lasting influence on generations of artists and writers."
+        ]
+      },
+      {
+        "h": "Reflections From Family and Colleagues",
+        "p": [
+          "Following his death, family members and industry peers shared heartfelt tributes honoring his life and legacy. His brother, Steve Miller, recalled watching a shy, sensitive child transform into a powerful voice in storytelling through sheer imagination.",
+          "Steve noted that Frank decided to become a storyteller at the age of five, arriving in New York at 19 and realizing his life ambitions by age 26. Additionally, Frank Miller Ink CEO Silene Thomas praised his enduring artistic influence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Celebrated comic book creator, author, and filmmaker Frank Miller has died at the age of 69 after passing away on December 6. Renowned for revolutionizing characters like Batman with The Dark Knight Returns, Sin City, and Daredevil, Miller leaves behind a monumental legacy in both illustration and cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "Frank Miller died at the age of 69 on Sunday, December 6.",
+      "The news of Frank Miller's passing was reported on December 8.",
+      "Batman: The Dark Knight Returns was released in 1986.",
+      "Frank Miller worked on Marvel's Daredevil between 1979 and 1983.",
+      "Frank Miller was inducted into the Will Eisner Award Hall of Fame in 2015."
+    ],
+    "entities": {
+      "people": [
+        "Frank Miller",
+        "Bruce Wayne",
+        "Robert Rodriguez",
+        "Zack Snyder",
+        "Steve Miller",
+        "Silene Thomas"
+      ],
+      "titles": [
+        "Batman: The Dark Knight Returns",
+        "Sin City",
+        "Sin City: A Dame to Kill For",
+        "300",
+        "Daredevil",
+        "Elektra",
+        "Ronin",
+        "Batman: Year One",
+        "The Dark Knight Strikes Again"
+      ]
+    },
+    "keywords": [
+      "Frank Miller",
+      "Batman The Dark Knight Returns",
+      "Sin City Frank Miller",
+      "Frank Miller passes away"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b183eea319a6-frank-miller-081702117-16x9.png",
+        "caption": "Frank Miller, Legendary Creator Behind Batman: The Dark Knight Returns and Sin City, Passes Away at 69",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T19:53:34Z"
+  },
+  "revz39": {
+    "id": "revz39",
+    "type": "news",
+    "headline": "Fire Country and Sheriff Country Set Their Year-End Finales and Upcoming 2026 Return Dates",
+    "dek": "CBS prepares for the holidays by scheduling the midseason finales for its hit procedural dramas, while mapping out return dates for the new year.",
+    "body": [
+      {
+        "h": "Holiday Season Wind-Down Across Major Networks",
+        "p": [
+          "Major television networks are rapidly winding down their scripted programming slates as the year nears its conclusion. Broadcasters like NBC, ABC, and CBS have begun broadcasting their fall finales, with several programs adopting shortened episode orders. While fans may find shorter runs unusual, networks have carefully staggered their schedules to ensure continuous viewing options well into the upcoming months.",
+          "Programs such as NCIS: Origins and Fire Country have utilized split scheduling techniques. This approach prevents prolonged content droughts and keeps audiences engaged during the holiday hiatus before standard broadcasting resumes in the new year."
+        ]
+      },
+      {
+        "h": "Upcoming Finales for Fire Country and Sheriff Country",
+        "p": [
+          "Following a brief hiatus, Fire Country and its companion series, Sheriff Country, are scheduled to return ahead of their respective midseason finales. The upcoming episodes promise high-stakes drama and significant narrative turning points for the characters inhabiting Edgewater and the surrounding community.",
+          "The storytelling ramps up significantly as both series prepare to wrap up their initial batches of winter episodes. Viewers can expect intense emotional conflicts and dangerous physical predicaments before the shows take their scheduled breaks."
+        ]
+      },
+      {
+        "h": "Station 42 Faces New Dangers",
+        "p": [
+          "In Fire Country Season 5, Episode 7, titled \"Fight the Future,\" the crew of Station 42 responds to a harrowing emergency involving a man buried beneath debris in a frozen industrial accident. Simultaneously, Sharon encounters a deeply stressful predicament that forces her to seek assistance from her estranged half-sister, Mickey.",
+          "As the narrative progresses toward the December 18 finale titled \"Let It Burn,\" Station 42 confronts severe repercussions. A perilous ultimatum jeopardizes everything the station stands for, compelling Bode and Manny to confront an agonizing dilemma that places the entire future of Edgewater in jeopardy."
+        ]
+      },
+      {
+        "h": "Mickey Fox Investigates High-Stakes Cases",
+        "p": [
+          "Over on Sheriff Country Season 2, Episode 7, \"Stand Your Ground,\" Mickey and her department investigate a brutal assault that shakes the local populace. The investigation becomes increasingly complex due to rising public scrutiny and controversial new technology threatening to stall the proceedings, while Cassidy confronts painful memories from her personal history.",
+          "Subsequent December episodes introduce further friction. In an episode titled \"Justice Delayed,\" a domestic abuse survivor emerges as the primary suspect in a baffling murder, forcing Mickey to balance external political pressure and conflicting loyalties as Cassidy strives to uncover the objective truth."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Winter Return Plans",
+        "p": [
+          "Following the conclusion of these holiday episodes on December 18, the broader Fire Country television universe will resume broadcasting on January 8. Fire Country will subsequently air the final five installments of its 13-episode season, culminating in a season finale on February 5.",
+          "Concurrently, Sheriff Country Season 2 will persist with its scheduled broadcast block. Later in February, the series will shift its standard time slot to accommodate the premiere of a brand-new network drama titled Einstein."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "CBS is currently scheduling the midseason finales for Fire Country and Sheriff Country ahead of the holiday break, featuring high-tension plots for characters like Bode, Sharon, and Mickey. After these year-end episodes air on December 18, both shows will return to television screens in January 2026 to conclude their current storylines and introduce new scheduling shifts."
+        ]
+      }
+    ],
+    "facts": [
+      "Fire Country and Sheriff Country return before midseason finales on December 18.",
+      "Fire Country Season 5, Episode 7 is titled Fight the Future.",
+      "Sheriff Country Season 2, Episode 7 is titled Stand Your Ground.",
+      "Fire Country returns on January 8 after the holiday break.",
+      "The Fire Country season finale airs on February 5.",
+      "Sheriff Country moves to 9 pm on February 12 to make room for Einstein."
+    ],
+    "entities": {
+      "people": [
+        "Denis Kimathi",
+        "Sharon",
+        "Mickey",
+        "Cassidy",
+        "Max Thieriot",
+        "Kevin Alejandro",
+        "Manny",
+        "Justin Hartley",
+        "Fiona Rene",
+        "Eric Graise",
+        "Jensen Ackles"
+      ],
+      "titles": [
+        "Fire Country",
+        "Sheriff Country",
+        "R.J. Decker",
+        "NCIS: Origins",
+        "Tracker",
+        "Marshals",
+        "NCIS",
+        "Supernatural",
+        "This Is Us",
+        "Einstein"
+      ]
+    },
+    "keywords": [
+      "Fire Country",
+      "Sheriff Country",
+      "Fire Country final episodes",
+      "CBS winter finales"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/3230848_ficy_s5_0715b2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Fire Country and Sheriff Country Set Their Year-End Finales and Upcoming 2026 Return Dates",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:31:13 GMT"
+  },
+  "7wie0c": {
+    "id": "7wie0c",
+    "type": "news",
+    "headline": "Netflix Sci-Fi Mystery The Signal Continues to Draw Viewers Years After Release",
+    "dek": "Discover how the four-part German miniseries created by Nadine Gottmann and Sebastian Hilger captured global audiences with its grounded family mystery.",
+    "body": [
+      {
+        "h": "Global Streaming Dominance",
+        "p": [
+          "Netflix has increasingly brought multicultural productions into the spotlight, achieving massive global reach with international titles. Shows such as Squid Game from South Korea and Who Killed Sara? from Mexico set staggering viewership milestones upon their initial releases.",
+          "In March 2024, the German science fiction miniseries The Signal claimed the top spot on Netflix’s global non-English TV chart. Proving its lasting appeal, the program pulled in 3.8 million hours watched during the first half of 2026."
+        ]
+      },
+      {
+        "h": "A Concise Narrative Format",
+        "p": [
+          "What makes the achievement of The Signal particularly notable is its tight, compact structure. The entire miniseries spans only four episodes from start to finish.",
+          "Rather than stretching its plot across multiple seasons, the production packs an intricate story filled with unexpected twists into a brief runtime, demonstrating that the science fiction genre can be effectively reinvented in short formats."
+        ]
+      },
+      {
+        "h": "Blending Epic Scope With Personal Stakes",
+        "p": [
+          "The overarching mystery of the series explores a timeless existential question about whether humanity is alone in the universe. While the narrative deals with vast cosmic themes, it keeps the core experience deeply personal.",
+          "Instead of focusing solely on abstract space exploration, the plot anchors its grand ambitions around a single domestic unit. This approach helps the wider-scope adventure maintain a grounded and emotional feeling for viewers."
+        ]
+      },
+      {
+        "h": "Meet the Central Family",
+        "p": [
+          "At the heart of the turbulence is an astronaut named Paula, alongside her husband Sven and their young daughter Charlie. The family's stable dynamic is completely upended when Paula decides to embark on a momentous space mission.",
+          "Paula's ambitions take her literally out of this world as she chases answers in the cosmos. Meanwhile, Sven remains on Earth, experiencing an internal struggle as he tries to support his wife while serving as the primary pillar for their daughter."
+        ]
+      },
+      {
+        "h": "Character Dynamics and Significance",
+        "p": [
+          "Young Charlie acts as a crucial narrative bridge, blending traits from both of her parents. Her presence highlights the emotional fallout experienced by the family left behind on Earth.",
+          "The series serves as a testament to creative storytelling, leaving a lasting message for its audience long after the final credits roll on its fourth episode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The German sci-fi miniseries The Signal, created by Nadine Gottmann and Sebastian Hilger, originally topped Netflix's global non-English TV chart in March 2024. Spanning only four episodes, the show continues to pull in millions of viewing hours years later by blending cosmic mystery with the grounded story of an astronaut and her family."
+        ]
+      }
+    ],
+    "facts": [
+      "The Signal is a German sci-fi series created by Nadine Gottmann and Sebastian Hilger.",
+      "The miniseries consists of 4 episodes.",
+      "The show topped Netflix's global non-English TV chart in March 2024.",
+      "The series logged 3.8 million hours watched in the first half of 2026.",
+      "Paula is played by Peri Baumeister.",
+      "Sven is played by Florian David Fitz.",
+      "Charlie is played by Yuna Bennett."
+    ],
+    "entities": {
+      "people": [
+        "Mauricio Cueto",
+        "Nadine Gottmann",
+        "Sebastian Hilger",
+        "Peri Baumeister",
+        "Florian David Fitz",
+        "Yuna Bennett"
+      ],
+      "titles": [
+        "The Signal",
+        "Squid Game",
+        "Who Killed Sara?"
+      ]
+    },
+    "keywords": [
+      "The Signal Netflix",
+      "Nadine Gottmann Sebastian Hilger",
+      "The Signal miniseries",
+      "Peri Baumeister The Signal"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/the_signal_sven.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Sci-Fi Mystery The Signal Continues to Draw Viewers Years After Release",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:44:12 GMT"
+  },
+  "wnxtd": {
+    "id": "wnxtd",
+    "type": "news",
+    "headline": "The 84th Golden Globe Awards Unveils Nominations List for Upcoming Ceremony",
+    "dek": "Christopher Nolan's latest epic, The Odyssey, alongside The Invite and Beef, has secured leading nominations for the upcoming 84th Golden Globe Awards ceremony.",
+    "body": [
+      {
+        "h": "Leading Contenders Lead the Pack",
+        "p": [
+          "The 84th Golden Globe Awards have officially announced their slate of nominees, drawing significant attention to several prominent titles across film and television. Leading the overall film categories is Christopher Nolan's newest epic project, which garnered substantial recognition including Best Picture and Best Director nominations for Nolan himself. Alongside it, the feature titled The Invite dominated the Motion Picture Musical or Comedy categories by pulling in seven total nominations.",
+          "On the television front, the acclaimed series Beef emerged as a major powerhouse by securing five nominations. This includes a prominent nod for Best Television Limited Series, alongside multiple individual acting acknowledgments for its core cast members, highlighting the strong competitive spirit of this year's entertainment landscape."
+        ]
+      },
+      {
+        "h": "Major Film Categories and Contenders",
+        "p": [
+          "Christopher Nolan's leading epic pulled in numerous prestigious nods, with key acting recognitions going to performers like Matt Damon, John Leguizamo, Anne Hathaway, and Samantha Morton. Meanwhile, The Invite established its comedy dominance with Olivia Wilde receiving dual nominations for both directing and starring in the feature. Her fellow cast members Seth Rogen, Edward Norton, and Penélope Cruz also earned individual acting nods for their work in the project.",
+          "Another standout contender in the film field is the Spanish drama titled La Bola Negra, which similarly gathered seven nominations. Its impressive showing includes spots for Best Motion Picture Drama and Best Motion Picture Non-English Language, plus directing recognition for Javier Ambrossi and Javier Calvo, a supporting acting nod for Guitarricadelafuente, and an original song nomination for the track 'La Nieve'."
+        ]
+      },
+      {
+        "h": "Television Drama and Comedy Showcases",
+        "p": [
+          "Television drama races feature fierce competition, with The Diplomat leading its specific category with four nominations. Meanwhile, the series titled The Pitt aims to defend its previous successes from the prior awards cycle, competing in the primary drama series category alongside titles such as Carrie, Furious, A Knight of Seven Kingdoms, and Slow Horses.",
+          "In the comedy and musical television sectors, series like The Bear, Hacks, and Margo's Got Money Troubles each picked up three nominations. Additionally, Widow's Bay secured a strong presence with three nominations following prior recognition at the Emmys, setting up a competitive category alongside returning favorites and new contenders."
+        ]
+      },
+      {
+        "h": "Limited Series and Anthology Highlights",
+        "p": [
+          "The limited series categories featured heavy competition with projects like East of Eden and DTF St. Louis each earning four nominations. These nods highlighted performances from stars such as Florence Pugh, Christopher Abbott, Hoon Lee, David Harbor, Linda Cardellini, and Jason Bateman.",
+          "Additional recognized entries rounding out the Best Television Limited Series field include Bait, Half Man, and Love Story: John F. Kennedy Jr. Carolyn Bessette, showcasing a diverse array of storytelling formats and compelling character studies recognized by the voting body."
+        ]
+      },
+      {
+        "h": "Ceremony Details and Hosting Information",
+        "p": [
+          "The upcoming 84th Golden Globe Awards ceremony is scheduled to take place in January, specifically slated for January 10. The event will see the return of Nikki Glaser as the master of ceremonies, hosting the prominent gala for the third consecutive year.",
+          "Production for the annual Hollywood event is handled by Dick Clark Productions, an entity owned jointly by Eldridge Industries and Penske Media Corporation, the latter of which also serves as the parent company of Rolling Stone."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 84th Golden Globe Awards announced its complete list of nominees for the upcoming ceremony scheduled for January. Projects like The Odyssey, The Invite, and Beef secured leading positions across the film and television categories."
+        ]
+      }
+    ],
+    "facts": [
+      "The 84th Golden Globe Awards will take place in January on January 10.",
+      "Nikki Glaser will return as host for the third year in a row.",
+      "The Odyssey and The Invite lead the film nominees.",
+      "Beef notched five nominations including Best Television Limited Series."
+    ],
+    "entities": {
+      "people": [
+        "Jon Blistein",
+        "Olivia Wilde",
+        "Matt Damon",
+        "Oscar Isaac",
+        "Christopher Nolan",
+        "John Leguizamo",
+        "Anne Hathaway",
+        "Samantha Morton",
+        "Seth Rogen",
+        "Edward Norton",
+        "Penélope Cruz",
+        "Carey Mulligan",
+        "Charles Melton",
+        "Cailee Spaeny",
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Hoon Lee",
+        "David Harbor",
+        "Linda Cardellini",
+        "Jason Bateman",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Guitarricadelafuente",
+        "Noah Wyle",
+        "Kate O'Flynn",
+        "Matthew Rhys",
+        "Nikki Glaser"
+      ],
+      "titles": [
+        "The Invite",
+        "The Odyssey",
+        "Beef",
+        "East of Eden",
+        "DTF St. Louis",
+        "The Diplomat",
+        "The Bear",
+        "Hacks",
+        "Margo's Got Money Troubles",
+        "Bait",
+        "Half Man",
+        "Love Story: John F. Kennedy Jr. Carolyn Bessette",
+        "La Bola Negra",
+        "All of a Sudden",
+        "Club Kid",
+        "Fjord",
+        "Possible Love",
+        "The Debut",
+        "I Play Rocky",
+        "Obsession",
+        "Project Hail Mary",
+        "Wild Horse Nine",
+        "The Pitt",
+        "Carrie",
+        "Furious",
+        "A Knight of Seven Kingdoms",
+        "Slow Horses",
+        "The Studio",
+        "Widow's Bay",
+        "Spider-Noir",
+        "Only Murders in the Building"
+      ]
+    },
+    "keywords": [
+      "Golden Globe Awards",
+      "The Odyssey film",
+      "The Invite movie",
+      "Beef TV series",
+      "84th Golden Globes"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/golden-globes-split.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900",
+        "caption": "The 84th Golden Globe Awards Unveils Nominations List for Upcoming Ceremony",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-08T19:53:34Z"
   }
 };
