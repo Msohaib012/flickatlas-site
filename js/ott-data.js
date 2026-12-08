@@ -5088,6 +5088,22 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-10-05",
+      "date_kind": "release",
+      "id": 335790,
+      "providers": [
+        {
+          "logo_path": "/1743zXk6Hn0afaarNtp6bXVMlsT.png",
+          "name": "HiDive"
+        },
+        {
+          "logo_path": "/63UDiSB2rJAEUaxUXTNZbGNnjRm.png",
+          "name": "Hidive Amazon Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "country": "US",
       "date": "2026-10-05",
       "date_kind": "digital",
@@ -7443,6 +7459,22 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2021-08-31",
+      "date_kind": "release",
+      "id": 107113,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        },
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2021-01-08",
       "date_kind": "release",
       "id": 96677,
@@ -7554,6 +7586,30 @@ window.FA_OTT = {
         {
           "logo_path": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png",
           "name": "Shahid VIP"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "2016-01-22",
+      "date_kind": "release",
+      "id": 64840,
+      "providers": [
+        {
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        },
+        {
+          "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+          "name": "Tencent Video"
         }
       ],
       "type": "tv"
@@ -7674,6 +7730,22 @@ window.FA_OTT = {
         {
           "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
           "name": "HBO Max"
+        }
+      ],
+      "type": "tv"
+    },
+    {
+      "date": "1989-12-17",
+      "date_kind": "release",
+      "id": 456,
+      "providers": [
+        {
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
+        },
+        {
+          "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+          "name": "VI movies and tv"
         }
       ],
       "type": "tv"

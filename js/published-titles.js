@@ -87149,5 +87149,1221 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1555766": {
+    "id": 1555766,
+    "type": "movie",
+    "title": "Pabbar",
+    "poster_path": "/xNkIzfXVSy1yt4pynu5bEbPHibc.jpg",
+    "backdrop_path": "/A1vdy3y3b2dBanvwGHfwR19rzQJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.507,
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": {
+      "key": "2s10M4gg3cA",
+      "name": "Pabbar - Official Trailer | Dheeren, Amrutha Prem | Bharath GB |  Sandeep Sunkad",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "certification": "UA",
+    "release_date": "2026-12-11",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1867447": {
+    "id": 1867447,
+    "type": "movie",
+    "title": "Amaya vs. The Devil",
+    "poster_path": "/vFxeoFBaWUicn5ZQsFgRyvUU6q3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Amaya (\\|/∆/|\\∆y∆) reflects on the labor, bureaucracy and encounters that have shaped his experience as an immigrant to the United States. Grounded in intimate testimony and reenactment, Amaya vs. the Devil is a hybrid documentary film that examines the meaning of home and interrogates the forces that refuse to see the complexity of our identities, from immigration officers to the Devil.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "US",
+      "CL"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "festival",
+    "runtime": 14,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "304083": {
+    "id": 304083,
+    "type": "tv",
+    "title": "Live in This Moment",
+    "poster_path": "/fXAGZeLTiFPr5a1aOoXQrZE2bkM.jpg",
+    "backdrop_path": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "Five women from diverse backgrounds gain new life insights through navigating challenges.",
+    "industry": "world",
+    "popularity": 26.8511,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-03",
+    "networks": [
+      "Tencent Video"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 30,
+    "channel": "Tencent Video",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 30,
+        "air_date": "2026-12-03",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1862684": {
+    "id": 1862684,
+    "type": "movie",
+    "title": "SCHATZI",
+    "poster_path": "/qbyjI460ICRvpcwS2Xba1ftHPHv.jpg",
+    "backdrop_path": "/gAtkyagEeFa0gsGxobHjIBuEYe4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mara is a young woman whose encounter with Eshad, a man she meets through a dating app, leads to an unexpected revelation hidden within the photographs she develops in her darkroom.",
+    "industry": "world",
+    "popularity": 0.453,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 543,
+    "revenue": 0,
+    "genres": [
+      "Romance"
+    ],
+    "tagline": "Some Things Are Better Left Undeveloped.",
+    "status": "In Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1750185": {
+    "id": 1750185,
+    "type": "movie",
+    "title": "Quarantine",
+    "poster_path": "/cM4KXwQQp5PvvBdmhh3gs72I1TS.jpg",
+    "backdrop_path": "/zU5mgGqboOrEWI0qpXmfk7EwVZ6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film follows a May 1st protest in Paris, from the intensity of collective struggle to the quiet return to the suburbs. Between a day of political resistance and a simple public holiday, it explores what remains of collective action once the crowd disperses.",
+    "industry": "world",
+    "popularity": 0.204,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "The protest ends. The day goes on.",
+    "status": "Post Production",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "festival",
+    "runtime": 13,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "926382": {
+    "id": 926382,
+    "type": "movie",
+    "title": "Cheer Bloody Murder",
+    "poster_path": "/uNRTwFqQTjvk159vqMlGBBuaiyt.jpg",
+    "backdrop_path": "/x4J8LJcQOzzpLIyK0oy3UlcrMED.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Cheerleaders attending a cheer camp are stalked by a masked murder.",
+    "industry": "world",
+    "popularity": 1.0492,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "2YhsJ5DR5Y0",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "Cheer for your life.",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "R",
+    "release_date": "2026-12-15",
+    "date_kind": "release",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1866539": {
+    "id": 1866539,
+    "type": "movie",
+    "title": "Manzanita Lane",
+    "poster_path": "/8Alj2hW97qpqNBYuMX3FRyyFoW8.jpg",
+    "backdrop_path": "/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The observation inside a retarded teenagers head of what he wishes he could've done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.",
+    "industry": "world",
+    "popularity": 0.0582,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Comedy",
+      "Thriller",
+      "Crime",
+      "Mystery"
+    ],
+    "tagline": "HE MUST PAY FOR HIS ACTIONS",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "R",
+    "release_date": "2026-12-14",
+    "date_kind": "release",
+    "runtime": 23,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1862776": {
+    "id": 1862776,
+    "type": "movie",
+    "title": "NATURE MORTE",
+    "poster_path": "/cVw44qAICeuDHqiijfMn7G72Fhp.jpg",
+    "backdrop_path": "/h8Ae7ZqK5axQOAKdLDfiE9GlQs6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3171,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Planned",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "NR",
+    "release_date": "2026-12-14",
+    "date_kind": "festival",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "231620": {
+    "id": 231620,
+    "type": "tv",
+    "title": "Natural High",
+    "poster_path": "/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
+    "backdrop_path": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+    "vote_average": 6.7,
+    "vote_count": 7,
+    "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
+    "industry": "world",
+    "popularity": 57.3967,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Reality",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "16",
+    "first_air_date": "2023-08-13",
+    "networks": [
+      "Tencent Video"
+    ],
+    "number_of_seasons": 4,
+    "number_of_episodes": 124,
+    "channel": "Tencent Video",
+    "episode_run_time": [
+      75
+    ],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 207,
+        "air_date": "2023-07-30",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 20,
+        "air_date": "2023-08-13",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 20,
+        "air_date": "2024-10-26",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 47,
+        "air_date": "2025-10-25",
+        "name": "Season 3"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 37,
+        "air_date": "2026-10-10",
+        "name": "Season 4"
+      }
+    ],
+    "created_by": [
+      "Shen Teng"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "107113": {
+    "id": 107113,
+    "type": "tv",
+    "title": "Only Murders in the Building",
+    "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+    "vote_average": 8.4,
+    "vote_count": 2365,
+    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+    "industry": "world",
+    "popularity": 84.1744,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Crime"
+    ],
+    "tagline": "The building always wins.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U/A 16+",
+    "first_air_date": "2021-08-31",
+    "networks": [
+      "Hulu"
+    ],
+    "number_of_seasons": 6,
+    "number_of_episodes": 60,
+    "channel": "Hulu",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 10,
+        "air_date": "2021-08-31",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 10,
+        "air_date": "2022-06-28",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 10,
+        "air_date": "2023-08-07",
+        "name": "Season 3"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 10,
+        "air_date": "2024-08-27",
+        "name": "Season 4"
+      },
+      {
+        "season_number": 5,
+        "episode_count": 10,
+        "air_date": "2025-09-09",
+        "name": "Season 5"
+      },
+      {
+        "season_number": 6,
+        "episode_count": 10,
+        "air_date": "2026-12-08",
+        "name": "Only Murders in London"
+      }
+    ],
+    "created_by": [
+      "Steve Martin",
+      "John Hoffman"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "64840": {
+    "id": 64840,
+    "type": "tv",
+    "title": "Signal",
+    "poster_path": "/dE7Jl562E1BZoiLmr21IUwtAn16.jpg",
+    "backdrop_path": "/rKIHnXtAbzrq6Cpu4Nh2HWMaV7h.jpg",
+    "vote_average": 8.1,
+    "vote_count": 214,
+    "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+    "industry": "world",
+    "popularity": 32.0215,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": {
+      "key": "JnX9ctyNrAI",
+      "name": "[#시그널]  6분 하이라이트!",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "tagline": "There are those who are born monsters, but there are also those who are made into monsters by people.",
+    "status": "Returning Series",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2016-01-22",
+    "networks": [
+      "tvN"
+    ],
+    "number_of_seasons": 2,
+    "number_of_episodes": 24,
+    "channel": "tvN",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 3,
+        "air_date": "2016-01-22",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 16,
+        "air_date": "2016-01-22",
+        "name": "Signal"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 8,
+        "air_date": "2026-12-07",
+        "name": "Signal Part 2"
+      }
+    ],
+    "created_by": [
+      "Kim Eun-hee",
+      "Kim Won-suk"
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "456": {
+    "id": 456,
+    "type": "tv",
+    "title": "The Simpsons",
+    "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+    "backdrop_path": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+    "vote_average": 8.03,
+    "vote_count": 11231,
+    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+    "industry": "world",
+    "popularity": 1280.5899,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "_jgYEYERYFQ",
+      "name": "32 Seasons | The Simpsons | Disney+",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "tagline": "Just a product of society that's lost its good manners.",
+    "status": "Returning Series",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "U/A 13+",
+    "first_air_date": "1989-12-17",
+    "networks": [
+      "FOX"
+    ],
+    "number_of_seasons": 38,
+    "number_of_episodes": 816,
+    "channel": "FOX",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 82,
+        "air_date": "1987-04-19",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 13,
+        "air_date": "1989-12-17",
+        "name": "Season 1"
+      },
+      {
+        "season_number": 2,
+        "episode_count": 22,
+        "air_date": "1990-10-11",
+        "name": "Season 2"
+      },
+      {
+        "season_number": 3,
+        "episode_count": 24,
+        "air_date": "1991-09-19",
+        "name": "Season 3"
+      },
+      {
+        "season_number": 4,
+        "episode_count": 22,
+        "air_date": "1992-09-24",
+        "name": "Season 4"
+      },
+      {
+        "season_number": 5,
+        "episode_count": 22,
+        "air_date": "1993-09-30",
+        "name": "Season 5"
+      },
+      {
+        "season_number": 6,
+        "episode_count": 25,
+        "air_date": "1994-09-04",
+        "name": "Season 6"
+      },
+      {
+        "season_number": 7,
+        "episode_count": 25,
+        "air_date": "1995-09-17",
+        "name": "Season 7"
+      },
+      {
+        "season_number": 8,
+        "episode_count": 25,
+        "air_date": "1996-10-27",
+        "name": "Season 8"
+      },
+      {
+        "season_number": 9,
+        "episode_count": 25,
+        "air_date": "1997-09-21",
+        "name": "Season 9"
+      },
+      {
+        "season_number": 10,
+        "episode_count": 23,
+        "air_date": "1998-08-23",
+        "name": "Season 10"
+      },
+      {
+        "season_number": 11,
+        "episode_count": 22,
+        "air_date": "1999-09-26",
+        "name": "Season 11"
+      },
+      {
+        "season_number": 12,
+        "episode_count": 21,
+        "air_date": "2000-11-01",
+        "name": "Season 12"
+      },
+      {
+        "season_number": 13,
+        "episode_count": 22,
+        "air_date": "2001-11-06",
+        "name": "Season 13"
+      },
+      {
+        "season_number": 14,
+        "episode_count": 22,
+        "air_date": "2002-11-03",
+        "name": "Season 14"
+      },
+      {
+        "season_number": 15,
+        "episode_count": 22,
+        "air_date": "2003-11-02",
+        "name": "Season 15"
+      },
+      {
+        "season_number": 16,
+        "episode_count": 21,
+        "air_date": "2004-11-07",
+        "name": "Season 16"
+      },
+      {
+        "season_number": 17,
+        "episode_count": 22,
+        "air_date": "2005-09-11",
+        "name": "Season 17"
+      },
+      {
+        "season_number": 18,
+        "episode_count": 22,
+        "air_date": "2006-09-10",
+        "name": "Season 18"
+      },
+      {
+        "season_number": 19,
+        "episode_count": 20,
+        "air_date": "2007-09-23",
+        "name": "Season 19"
+      },
+      {
+        "season_number": 20,
+        "episode_count": 21,
+        "air_date": "2008-09-28",
+        "name": "Season 20"
+      },
+      {
+        "season_number": 21,
+        "episode_count": 23,
+        "air_date": "2009-09-27",
+        "name": "Season 21"
+      },
+      {
+        "season_number": 22,
+        "episode_count": 22,
+        "air_date": "2010-09-26",
+        "name": "Season 22"
+      },
+      {
+        "season_number": 23,
+        "episode_count": 22,
+        "air_date": "2011-09-25",
+        "name": "Season 23"
+      },
+      {
+        "season_number": 24,
+        "episode_count": 22,
+        "air_date": "2012-09-30",
+        "name": "Season 24"
+      },
+      {
+        "season_number": 25,
+        "episode_count": 22,
+        "air_date": "2013-09-29",
+        "name": "Season 25"
+      },
+      {
+        "season_number": 26,
+        "episode_count": 22,
+        "air_date": "2014-09-28",
+        "name": "Season 26"
+      },
+      {
+        "season_number": 27,
+        "episode_count": 22,
+        "air_date": "2015-09-27",
+        "name": "Season 27"
+      },
+      {
+        "season_number": 28,
+        "episode_count": 22,
+        "air_date": "2016-09-25",
+        "name": "Season 28"
+      },
+      {
+        "season_number": 29,
+        "episode_count": 21,
+        "air_date": "2017-10-01",
+        "name": "Season 29"
+      },
+      {
+        "season_number": 30,
+        "episode_count": 23,
+        "air_date": "2018-09-30",
+        "name": "Season 30"
+      },
+      {
+        "season_number": 31,
+        "episode_count": 22,
+        "air_date": "2019-09-29",
+        "name": "Season 31"
+      },
+      {
+        "season_number": 32,
+        "episode_count": 22,
+        "air_date": "2020-09-27",
+        "name": "Season 32"
+      },
+      {
+        "season_number": 33,
+        "episode_count": 22,
+        "air_date": "2021-09-26",
+        "name": "Season 33"
+      },
+      {
+        "season_number": 34,
+        "episode_count": 22,
+        "air_date": "2022-09-25",
+        "name": "Season 34"
+      },
+      {
+        "season_number": 35,
+        "episode_count": 18,
+        "air_date": "2023-10-01",
+        "name": "Season 35"
+      },
+      {
+        "season_number": 36,
+        "episode_count": 18,
+        "air_date": "2024-09-29",
+        "name": "Season 36"
+      },
+      {
+        "season_number": 37,
+        "episode_count": 15,
+        "air_date": "2025-09-28",
+        "name": "Season 37"
+      },
+      {
+        "season_number": 38,
+        "episode_count": 15,
+        "air_date": "2026-09-27",
+        "name": "Season 38"
+      }
+    ],
+    "created_by": [
+      "Matt Groening"
+    ],
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1792972": {
+    "id": 1792972,
+    "type": "movie",
+    "title": "The Godawan",
+    "poster_path": "/vx2TRwMpbrWqhrGdcRV01RSsyO8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Resurrection of the great Indian Bustard shown by stop motion film created with blue pottery.",
+    "industry": "bollywood",
+    "popularity": 0.2232,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-10-04",
+    "date_kind": "release",
+    "runtime": 4,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "344868": {
+    "id": 344868,
+    "type": "tv",
+    "title": "Suraag 2.0",
+    "poster_path": "/cKscOb7I7ujHFqGbwOeAFoMtgd0.jpg",
+    "backdrop_path": "/eKnLwt7WCns0DoAy1RPOpo64B1I.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Inspector Shaurya Shastri, son of Inspector Bharat, continues his father's unfinished battle against crime, conspiracies and corruption while navigating a world where enemies may be hidden among those close to him.",
+    "industry": "bollywood",
+    "popularity": 0.052,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-21",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 52,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 52,
+        "air_date": "2026-09-21",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Gautam Adhikari",
+      "Markand Adhikari"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "335790": {
+    "id": 335790,
+    "type": "tv",
+    "title": "I'm Dating a Dark Summoner",
+    "poster_path": "/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
+    "backdrop_path": "/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
+    "vote_average": 8.4,
+    "vote_count": 18,
+    "overview": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
+    "industry": "world",
+    "popularity": 23.8369,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "18",
+    "first_air_date": "2026-10-05",
+    "networks": [
+      "AT-X",
+      "TOKYO MX"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "AT-X",
+    "episode_run_time": [
+      12
+    ],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 10,
+        "air_date": "2026-10-05",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 12,
+        "air_date": "2026-10-05",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "HiDive",
+        "logo_path": "/1743zXk6Hn0afaarNtp6bXVMlsT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hidive Amazon Channel",
+        "logo_path": "/63UDiSB2rJAEUaxUXTNZbGNnjRm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "HiDive",
+        "logo_path": "/1743zXk6Hn0afaarNtp6bXVMlsT.png",
+        "region": "US",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Hidive Amazon Channel",
+        "logo_path": "/63UDiSB2rJAEUaxUXTNZbGNnjRm.png",
+        "region": "US",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1796220": {
+    "id": 1796220,
+    "type": "movie",
+    "title": "Tsugi",
+    "poster_path": "/fCBtMMqz5DRVMUo7kOxsiy1rKx0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A mystery thriller that starts with a disappearance but ends with mind bending twists.",
+    "industry": "bollywood",
+    "popularity": 0.1319,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-08",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller",
+      "Science Fiction",
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2026-10-03",
+    "date_kind": "release",
+    "runtime": 39,
+    "providers": [],
+    "providers_wtw": []
   }
 };

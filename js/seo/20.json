@@ -1,6 +1,6 @@
 {
  "bucket": "20",
- "count": 91,
+ "count": 93,
  "titles": {
   "movie:10020": {
    "d": "Beauty and the Beast (1991): Romance/Family film. Story: Follow the adventures of Belle, a bright young woman… See cast, budget $25M, and TMDB rating 7.7/10.",
@@ -2451,6 +2451,56 @@
    "t": "The Fool (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1796220": {
+   "d": "Tsugi (2026): Drama/Mystery film. Story: A mystery thriller that starts with a disappearance… See cast and release date 3 October 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/fCBtMMqz5DRVMUo7kOxsiy1rKx0.jpg",
+   "industry": "bollywood",
+   "k": "Tsugi, Tsugi movie, Tsugi cast, Tsugi story, Tsugi box office collection, Tsugi budget, Tsugi review, Tsugi rating, Tsugi release date, Tsugi Drama, Tsugi Mystery, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Ayush Pandit"
+     },
+     {
+      "@type": "Person",
+      "name": "Anmol Pandit"
+     },
+     {
+      "@type": "Person",
+      "name": "Kanchan Wanchoo Sharma"
+     }
+    ],
+    "description": "Tsugi (2026): Drama/Mystery film. Story: A mystery thriller that starts with a disappearance… See cast and release date 3 October 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Ayush Pandit"
+     }
+    ],
+    "duration": "PT39M",
+    "genre": [
+     "Drama",
+     "Mystery"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/fCBtMMqz5DRVMUo7kOxsiy1rKx0.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1796220",
+    "name": "Tsugi",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-10-03"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1796220"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Tsugi (2026)</h1>\n<p class=\"ssr-lead\">A mystery thriller that starts with a disappearance but ends with mind bending twists.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 3 October 2026</li><li>Runtime: 39 minutes</li><li>Director: Ayush Pandit</li><li>Genres: Drama, Mystery, Thriller, Science Fiction, Horror</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ayush Pandit</li><li>Anmol Pandit</li><li>Kanchan Wanchoo Sharma</li></ul>\n</article>",
+   "t": "Tsugi (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
   "movie:1803220": {
    "d": "Mr. Ibrahim's House (2026): Comedy film. See cast and release date 26 November 2026.",
    "img": "https://image.tmdb.org/t/p/w780/qE0NwoRLd9WMTSXkKmkiIT63LIp.jpg",
@@ -4702,6 +4752,68 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Twin Peaks (1990)</h1>\n<p class=\"ssr-lead\">The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.</p>\n<h2>Key facts</h2>\n<ul><li>First air date: 8 April 1990</li><li>Seasons: 3 · Episodes: 48</li><li>Created by: Mark Frost, David Lynch</li><li>Genres: Drama, Mystery</li><li>Tagline: It is happening again.</li><li>Certification: A</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Network: ABC, Showtime</li><li>TMDB rating: 8.3/10 (2763 votes)</li><li>Status: Ended</li></ul>\n<h2>Top cast</h2>\n<ul><li>Kyle MacLachlan as Dale Cooper / Dougie Jones</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Streaming: MUBI, MUBI Amazon Channel</li></ul>\n<h2>Seasons</h2>\n<ul><li>Specials (130 episodes, 8 December 1989)</li><li>Season 1 (8 episodes, 8 April 1990)</li><li>Season 2 (22 episodes, 30 September 1990)</li><li>Season 3 (18 episodes, 21 May 2017)</li></ul>\n</article>",
    "t": "Twin Peaks (1990) — Seasons, Episodes, Cast & Story | FlickAtlas",
    "year": "1990"
+  },
+  "tv:231620": {
+   "d": "Natural High (2023) is a Reality and Comedy TV series. Explore its story: Come and join Shen Teng and his friends as they step…, cast, and 4 seasons.",
+   "img": "https://image.tmdb.org/t/p/w780/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+   "industry": "world",
+   "k": "Natural High, Natural High TV series, Natural High cast, Natural High story, Natural High seasons, Natural High episodes, Natural High season 4, Natural High 124 episodes, Natural High first air date, Natural High Reality, Natural High Comedy, World Cinema TV series, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "TVSeries",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Shen Teng"
+     },
+     {
+      "@type": "Person",
+      "name": "Bai Jingting"
+     },
+     {
+      "@type": "Person",
+      "name": "Jia Bing"
+     },
+     {
+      "@type": "Person",
+      "name": "Hu Xianxu"
+     },
+     {
+      "@type": "Person",
+      "name": "Fan Chengcheng"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 7,
+     "ratingValue": 6.7,
+     "worstRating": 0
+    },
+    "description": "Natural High (2023) is a Reality and Comedy TV series. Explore its story: Come and join Shen Teng and his friends as they step…, cast, and 4 seasons.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Wang Hailong"
+     }
+    ],
+    "genre": [
+     "Reality",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/show?id=231620",
+    "name": "Natural High",
+    "numberOfEpisodes": 124,
+    "numberOfSeasons": 4,
+    "startDate": "2023-08-13",
+    "url": "https://flickatlas.co.uk/show?id=231620"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Natural High (2023)</h1>\n<p class=\"ssr-lead\">Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.</p>\n<h2>Key facts</h2>\n<ul><li>First air date: 13 August 2023</li><li>Seasons: 4 · Episodes: 124</li><li>Created by: Shen Teng</li><li>Director: Wang Hailong</li><li>Genres: Reality, Comedy</li><li>Certification: 16</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: China</li><li>Network: Tencent Video</li><li>Episode runtime: 75 minutes</li><li>TMDB rating: 6.7/10 (7 votes)</li><li>Status: Returning Series</li></ul>\n<h2>Top cast</h2>\n<ul><li>Shen Teng</li><li>Bai Jingting</li><li>Jia Bing</li><li>Hu Xianxu</li><li>Fan Chengcheng</li><li>Johnny Huang</li><li>Wang Churan</li></ul>\n<h2>Seasons</h2>\n<ul><li>Specials (207 episodes, 30 July 2023)</li><li>Season 1 (20 episodes, 13 August 2023)</li><li>Season 2 (20 episodes, 26 October 2024)</li><li>Season 3 (47 episodes, 25 October 2025)</li><li>Season 4 (37 episodes, 10 October 2026)</li></ul>\n</article>",
+   "t": "Natural High (2023) — Seasons, Episodes, Cast & Story | FlickAtlas",
+   "year": "2023"
   },
   "tv:250220": {
    "d": "The Miniature Wife (2026) is a Drama and Comedy TV series. Explore its story: Lindy and Les, a married writer and scientist, are…, cast, and 1 season.",

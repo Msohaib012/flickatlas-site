@@ -53663,5 +53663,479 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2026-12-15",
     "popularity": 0.1798
+  },
+  "1555766": {
+    "id": 1555766,
+    "type": "movie",
+    "title": "Pabbar",
+    "poster_path": "/xNkIzfXVSy1yt4pynu5bEbPHibc.jpg",
+    "backdrop_path": "/A1vdy3y3b2dBanvwGHfwR19rzQJ.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "kn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "kn"
+    ],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-11",
+    "popularity": 0.507
+  },
+  "1867447": {
+    "id": 1867447,
+    "type": "movie",
+    "title": "Amaya vs. The Devil",
+    "poster_path": "/vFxeoFBaWUicn5ZQsFgRyvUU6q3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Amaya (\\|/∆/|\\∆y∆) reflects on the labor, bureaucracy and encounters that have shaped his experience as an immigrant to the United States. Grounded in intimate testimony and reenactment, Amaya vs. the Devil is a hybrid documentary film that examines the meaning of home and interrogates the forces that refuse to see the complexity of our identities, from immigration officers to the Devil.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US",
+      "CL"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-08",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-15",
+    "popularity": 0
+  },
+  "304083": {
+    "id": 304083,
+    "type": "tv",
+    "title": "Live in This Moment",
+    "poster_path": "/fXAGZeLTiFPr5a1aOoXQrZE2bkM.jpg",
+    "backdrop_path": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "overview": "Five women from diverse backgrounds gain new life insights through navigating challenges.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-03",
+    "popularity": 26.8511
+  },
+  "1862684": {
+    "id": 1862684,
+    "type": "movie",
+    "title": "SCHATZI",
+    "poster_path": "/qbyjI460ICRvpcwS2Xba1ftHPHv.jpg",
+    "backdrop_path": "/gAtkyagEeFa0gsGxobHjIBuEYe4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mara is a young woman whose encounter with Eshad, a man she meets through a dating app, leads to an unexpected revelation hidden within the photographs she develops in her darkroom.",
+    "industry": "world",
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-15",
+    "popularity": 0.453
+  },
+  "1750185": {
+    "id": 1750185,
+    "type": "movie",
+    "title": "Quarantine",
+    "poster_path": "/cM4KXwQQp5PvvBdmhh3gs72I1TS.jpg",
+    "backdrop_path": "/zU5mgGqboOrEWI0qpXmfk7EwVZ6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film follows a May 1st protest in Paris, from the intensity of collective struggle to the quiet return to the suburbs. Between a day of political resistance and a simple public holiday, it explores what remains of collective action once the crowd disperses.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-08",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-15",
+    "popularity": 0.204
+  },
+  "926382": {
+    "id": 926382,
+    "type": "movie",
+    "title": "Cheer Bloody Murder",
+    "poster_path": "/uNRTwFqQTjvk159vqMlGBBuaiyt.jpg",
+    "backdrop_path": "/x4J8LJcQOzzpLIyK0oy3UlcrMED.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Cheerleaders attending a cheer camp are stalked by a masked murder.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2026-12-15",
+    "popularity": 1.0492
+  },
+  "1866539": {
+    "id": 1866539,
+    "type": "movie",
+    "title": "Manzanita Lane",
+    "poster_path": "/8Alj2hW97qpqNBYuMX3FRyyFoW8.jpg",
+    "backdrop_path": "/wZkSpM7B0b0zBDxHl2JVDzaRZm2.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The observation inside a retarded teenagers head of what he wishes he could've done better in his life. He remininces about his horrific actions he has done previously but something gets in the way, a man with a mission and that mission...is to kill him.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.0582
+  },
+  "1862776": {
+    "id": 1862776,
+    "type": "movie",
+    "title": "NATURE MORTE",
+    "poster_path": "/cVw44qAICeuDHqiijfMn7G72Fhp.jpg",
+    "backdrop_path": "/h8Ae7ZqK5axQOAKdLDfiE9GlQs6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-08",
+    "date_kind": "festival",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2026-12-14",
+    "popularity": 0.3171
+  },
+  "231620": {
+    "id": 231620,
+    "type": "tv",
+    "title": "Natural High",
+    "poster_path": "/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
+    "backdrop_path": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+    "vote_average": 6.7,
+    "vote_count": 7,
+    "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2023-08-13",
+    "popularity": 57.3967
+  },
+  "107113": {
+    "id": 107113,
+    "type": "tv",
+    "title": "Only Murders in the Building",
+    "poster_path": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+    "vote_average": 8.4,
+    "vote_count": 2365,
+    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2021-08-31",
+    "popularity": 84.1744
+  },
+  "64840": {
+    "id": 64840,
+    "type": "tv",
+    "title": "Signal",
+    "poster_path": "/dE7Jl562E1BZoiLmr21IUwtAn16.jpg",
+    "backdrop_path": "/rKIHnXtAbzrq6Cpu4Nh2HWMaV7h.jpg",
+    "vote_average": 8.1,
+    "vote_count": 214,
+    "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Tencent Video",
+        "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2016-01-22",
+    "popularity": 32.0215
+  },
+  "456": {
+    "id": 456,
+    "type": "tv",
+    "title": "The Simpsons",
+    "poster_path": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+    "backdrop_path": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+    "vote_average": 8.03,
+    "vote_count": 11231,
+    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "VI movies and tv",
+        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "1989-12-17",
+    "popularity": 1280.5899
+  },
+  "1792972": {
+    "id": 1792972,
+    "type": "movie",
+    "title": "The Godawan",
+    "poster_path": "/vx2TRwMpbrWqhrGdcRV01RSsyO8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Resurrection of the great Indian Bustard shown by stop motion film created with blue pottery.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-04",
+    "popularity": 0.2232
+  },
+  "344868": {
+    "id": 344868,
+    "type": "tv",
+    "title": "Suraag 2.0",
+    "poster_path": "/cKscOb7I7ujHFqGbwOeAFoMtgd0.jpg",
+    "backdrop_path": "/eKnLwt7WCns0DoAy1RPOpo64B1I.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Inspector Shaurya Shastri, son of Inspector Bharat, continues his father's unfinished battle against crime, conspiracies and corruption while navigating a world where enemies may be hidden among those close to him.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Ended",
+    "providers": [],
+    "first_air_date": "2026-09-21",
+    "popularity": 0.052
+  },
+  "335790": {
+    "id": 335790,
+    "type": "tv",
+    "title": "I'm Dating a Dark Summoner",
+    "poster_path": "/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
+    "backdrop_path": "/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
+    "vote_average": 8.4,
+    "vote_count": 18,
+    "overview": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-08",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "HiDive",
+        "logo_path": "/1743zXk6Hn0afaarNtp6bXVMlsT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hidive Amazon Channel",
+        "logo_path": "/63UDiSB2rJAEUaxUXTNZbGNnjRm.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2026-10-05",
+    "popularity": 23.8369
+  },
+  "1796220": {
+    "id": 1796220,
+    "type": "movie",
+    "title": "Tsugi",
+    "poster_path": "/fCBtMMqz5DRVMUo7kOxsiy1rKx0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A mystery thriller that starts with a disappearance but ends with mind bending twists.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2026-12-08",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-10-03",
+    "popularity": 0.1319
   }
 };

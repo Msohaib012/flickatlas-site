@@ -374823,5 +374823,455 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 16:15:19 GMT"
+  },
+  "1ajhs4u": {
+    "id": "1ajhs4u",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Surpasses Rs 460 Crore in South Indian Territories by Day 33",
+    "dek": "Ranbir Kapoor and Yash's mythological epic continues its historic run, dominating regional box office markets and nearing the Rs 475 crore milestone.",
+    "body": [
+      {
+        "h": "Strong Regional Performance",
+        "p": [
+          "Ramayana: Part 1 continues to post impressive box office figures across key southern markets in India. The cinematic adaptation has maintained steady momentum in its theatrical run, driven by strong audience support.",
+          "Data shared by tracker Jerin Georgekutty highlights the film's consistent financial progress across multiple southern states."
+        ]
+      },
+      {
+        "h": "Territorial Breakdown of Collections",
+        "p": [
+          "By the conclusion of its thirty-third day in theaters, the movie accumulated a combined total of Rs 460.62 crore across Karnataka, Kerala, Tamil Nadu, Telangana, and Andhra Pradesh.",
+          "Karnataka stands as the primary revenue generator for the production, contributing nearly two hundred crore rupees to the overall regional tally. Kerala and Tamil Nadu follow as the next strongest markets, while Telangana and Andhra Pradesh have further bolstered the cumulative earnings."
+        ]
+      },
+      {
+        "h": "Milestones and Ongoing Run",
+        "p": [
+          "Having already crossed the Rs 450 crore threshold within its first month, the project is presently advancing toward a Rs 475 crore milestone.",
+          "The theatrical run remains active on its thirty-fourth day, with continuous ticket sales suggesting sustained interest from regional audiences."
+        ]
+      },
+      {
+        "h": "Comparison With Other Non-South Releases",
+        "p": [
+          "In the category of non-south Indian language films releasing in these territories, the fantasy drama holds the leading position. Its figures place it well ahead of other prominent Hindi and Hollywood titles tracked in the region.",
+          "Competitors in this specific category include Dhurandhar 2, Avatar 2, Brand New Day, and Jawan, all of which trail behind the primary title's collections."
+        ]
+      },
+      {
+        "h": "Overall Regional Standings",
+        "p": [
+          "When evaluated against all-time highest-grossing films in the southern territories regardless of language origin, the production occupies a competitive standing among regional blockbusters.",
+          "Titles such as Baahubali 2, RRR, Pushpa 2, KGF: Chapter 2, and Jailer 2 lead the absolute top tier, while the project positions itself competitively alongside contemporary hits like Kantara Chapter 1 and Kalki 2898 AD."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Background",
+        "p": [
+          "Directed by Nitesh Tiwari, the feature draws inspiration from Valmiki's epic narrative. The leading roles feature Ranbir Kapoor as Rama and Yash as Ravana, alongside a supporting ensemble including Sai Pallavi, Ravi Dubey, and Sunny Deol.",
+          "The project is backed by producers Namit Malhotra and Yash, featuring musical collaborations by Hans Zimmer and A R Rahman."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 has crossed Rs 460.62 crore across five South Indian states by its thirty-third day in theaters, led heavily by collections in Karnataka. The film currently stands as the highest-grossing non-South Indian release in these territories as it moves toward the Rs 475 crore milestone."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 collected Rs 460.62 crore across five South Indian states in 33 days.",
+      "Karnataka contributed Rs 198.92 crore to the total.",
+      "Kerala contributed Rs 88.01 crore to the total.",
+      "Tamil Nadu contributed Rs 79.64 crore to the total.",
+      "Telangana contributed Rs 59.92 crore to the total.",
+      "Andhra Pradesh contributed Rs 34.13 crore to the total.",
+      "The film was released worldwide on November 5, 2026.",
+      "Nitesh Tiwari directed the film."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Jerin Georgekutty",
+        "Nitesh Tiwari",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Sunny Deol",
+        "Namit Malhotra",
+        "Hans Zimmer",
+        "A R Rahman",
+        "Shridhar Raghavan",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Dhurandhar 2",
+        "Avatar 2",
+        "Brand New Day",
+        "Jawan",
+        "Dhurandhar",
+        "Pathaan",
+        "Animal",
+        "Avengers: Endgame",
+        "Spider-Man: No Way Home",
+        "The Odyssey",
+        "Avatar 3",
+        "Dangal",
+        "Avengers Infinity War",
+        "Baahubali 2",
+        "RRR",
+        "Pushpa 2",
+        "KGF: Chapter 2",
+        "Jailer 2",
+        "Kantara Chapter 1",
+        "Kalki 2898 AD",
+        "Jailer",
+        "Leo",
+        "Baahubali"
+      ]
+    },
+    "keywords": [
+      "Ramayana box office",
+      "Ramayana Part 1 collections",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana South India collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ramayana1-28161796754533.jpg",
+        "caption": "Ramayana: Part 1 Surpasses Rs 460 Crore in South Indian Territories by Day 33",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:59:34 +0530"
+  },
+  "1ukpksq": {
+    "id": "1ukpksq",
+    "type": "news",
+    "headline": "Dulquer Salmaan's Aakasamlo Oka Tara Crosses Rs 11 Crore at Kerala Box Office on Day 19",
+    "dek": "The Telugu romantic drama starring Dulquer Salmaan reaches a major milestone in Kerala, establishing itself as the actor's second-highest-grossing non-Malayalam release in the state.",
+    "body": [
+      {
+        "h": "The Box Office Milestone",
+        "p": [
+          "Dulquer Salmaan's Telugu movie Aakasamlo Oka Tara has officially crossed the Rs 11 crore gross milestone at the Kerala box office on its 19th day in cinemas. Recent statistics provided by box office tracker Jerin Georgekutty reveal that the feature film successfully pushed past this figure on Tuesday, December 8.",
+          "Prior to this update, the tracking data showed that the production had accumulated a total of Rs 10.98 crore across its first 18 days of theatrical screening. Although the precise earnings for Day 19 were not formally detailed, crossing the latest financial threshold marks a fresh achievement for the project's run in the region."
+        ]
+      },
+      {
+        "h": "Opening Weekend and Peak Earnings",
+        "p": [
+          "The theatrical journey began in Kerala with an opening day collection of Rs 59 lakh. Business saw an immediate positive shift on Day 2, climbing to Rs 1.13 crore.",
+          "The momentum peaked on the third day when the feature brought in Rs 1.63 crore, establishing the highest single-day collection recorded for the title in the state to date. Earnings moderated slightly over the next couple of days, recording Rs 98 lakh on Day 4 and Rs 92 lakh on Day 5, before easing down to Rs 77 lakh on Day 6 and Rs 60 lakh on Day 7."
+        ]
+      },
+      {
+        "h": "Second Weekend Resurgence",
+        "p": [
+          "Entering its second weekend, the feature experienced renewed attention from regional audiences. Daily earnings registered Rs 58 lakh on Day 8, followed by an increase to Rs 85 lakh on Day 9.",
+          "The upward trend continued into Day 10 with a collection of Rs 96 lakh. Following this weekend boost, daily receipts fell below the Rs 50 lakh mark starting from Day 11, bringing in identical figures of Rs 32 lakh for both Day 11 and Day 12, alongside Rs 18 lakh on Day 13 and Rs 25 lakh on Day 14."
+        ]
+      },
+      {
+        "h": "Third Week Performance",
+        "p": [
+          "During the third week, the film maintained steady, modest numbers. Collections stood at Rs 17 lakh on Day 15, rising to Rs 26 lakh on Day 16, and reaching Rs 35 lakh on Day 17.",
+          "As the third week concluded, the daily figure was recorded at Rs 12 lakh on Day 18, setting the stage for the cumulative total to surpass the Rs 11 crore milestone by the following day."
+        ]
+      },
+      {
+        "h": "Legacy and Records in Kerala",
+        "p": [
+          "Beyond crossing the Rs 11 crore milestone, the venture has achieved a notable placement in Dulquer Salmaan's regional career statistics. Tracking data confirms that the movie now stands as the actor's second-highest-grossing non-Malayalam release in Kerala.",
+          "It trails only Lucky Baskhar in this specific category, underscoring the strong fanbase and consistent drawing power the lead actor commands outside his native industry."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Release Details",
+        "p": [
+          "Directed by Pavan Sadineni, Aakasamlo Oka Tara features Dulquer Salmaan and Satvika Veeravalli in the primary lead roles, alongside Shruti Haasan in the cast. The story was crafted by Pavan Sadineni and Vasanth Jurru, with the screenplay written by Gunnam Gangaraju.",
+          "The project was produced by Sandeep Gunnam and Ramya Gunnam under Lightbox Media, with Swapna Cinema and Geetha Arts serving as presenters. Music composition was handled by G V Prakash Kumar, cinematography by Sujith Sarang, and editing by Praveen KL. The feature debuted in theatres on November 20, 2026, across Telugu, Malayalam, and Tamil languages."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's Telugu movie Aakasamlo Oka Tara crossed the Rs 11 crore gross mark at the Kerala box office on its 19th day in theatres. The milestone follows an eighteen-day collection total of Rs 10.98 crore, making the feature the actor's second-highest-grossing non-Malayalam release in the state behind Lucky Baskhar."
+        ]
+      }
+    ],
+    "facts": [
+      "Dulquer Salmaan's Aakasamlo Oka Tara crossed the Rs 11 crore mark at the Kerala box office on its 19th day on December 8, 2026.",
+      "The 18-day cumulative collection stood at Rs 10.98 crore.",
+      "Day 1 collection in Kerala was Rs 59 lakh.",
+      "Day 2 collection was Rs 1.13 crore.",
+      "Day 3 collection was Rs 1.63 crore.",
+      "Day 4 collection was Rs 98 lakh.",
+      "Day 5 collection was Rs 92 lakh.",
+      "Day 6 collection was Rs 77 lakh.",
+      "Day 7 collection was Rs 60 lakh.",
+      "Day 8 collection was Rs 58 lakh.",
+      "Day 9 collection was Rs 85 lakh.",
+      "Day 10 collection was Rs 96 lakh.",
+      "Day 11 collection was Rs 32 lakh.",
+      "Day 12 collection was Rs 32 lakh.",
+      "Day 13 collection was Rs 18 lakh.",
+      "Day 14 collection was Rs 25 lakh.",
+      "Day 15 collection was Rs 17 lakh.",
+      "Day 16 collection was Rs 26 lakh.",
+      "Day 17 collection was Rs 35 lakh.",
+      "Day 18 collection was Rs 12 lakh.",
+      "The film was released on November 20, 2026.",
+      "Pavan Sadineni directed the film."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Jerin Georgekutty",
+        "Pavan Sadineni",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Sandeep Gunnam",
+        "Ramya Gunnam",
+        "G V Prakash Kumar",
+        "Sujith Sarang",
+        "Gunnam Gangaraju",
+        "Vasanth Jurru",
+        "Praveen KL"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara",
+        "Lucky Baskhar"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara Kerala box office",
+      "Dulquer Salmaan Aakasamlo Oka Tara",
+      "AOT film box office collection",
+      "Lucky Baskhar Dulquer Salmaan"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/aakasamlookatara-13401796753802.jpg",
+        "caption": "Dulquer Salmaan's Aakasamlo Oka Tara Crosses Rs 11 Crore at Kerala Box Office on Day 19",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:47:27 +0530"
+  },
+  "zbe7ad": {
+    "id": "zbe7ad",
+    "type": "news",
+    "headline": "Leonard Nimoy's Son Celebrates Hanukkah With A Clever Star Trek Tribute",
+    "dek": "Adam Nimoy honors the holidays with a special display featuring his father Leonard Nimoy's iconic character and a clever nod to original series uniforms.",
+    "body": [
+      {
+        "h": "A Festive Tribute From Adam Nimoy",
+        "p": [
+          "As the holiday season gets underway, fans are finding unique ways to celebrate. While many traditional viewers focus on standard Christmas movies, others are turning their attention toward Hanukkah celebrations.",
+          "Adam Nimoy, son of the late legendary actor Leonard Nimoy, recently shared a wonderful tribute that quickly caught the attention of the sci-fi community. His creative social media post brought plenty of joy to followers of the classic franchise."
+        ]
+      },
+      {
+        "h": "Starfleet Colors And A Spock Action Figure",
+        "p": [
+          "The focal point of Adam's post was a carefully arranged menorah. The display featured candles that matched the distinct uniform colors of every major Starfleet division from the original series.",
+          "To top off the festive arrangement, he placed an action figure of one of the franchise's most beloved characters right alongside the candles. The creative touch even included a tiny birthday candle held in the figure's hand."
+        ]
+      },
+      {
+        "h": "Reflecting On A Bitterweet Period",
+        "p": [
+          "This lighthearted holiday moment arrives during a bittersweet season for the sci-fi community. Recent months have seen the passing of notable franchise icons including Patrick Stewart and Walter Koenig.",
+          "Because of these recent losses, seeing such a warm and affectionate post from the child of one of the original series' best stars provided a welcome source of comfort for devoted followers."
+        ]
+      },
+      {
+        "h": "The Origins Of The Famous Hand Salute",
+        "p": [
+          "Spock serves as an ideal mascot for Hanukkah due to the real-world history behind his most famous gesture. Leonard Nimoy famously improvised the iconic hand salute based on a traditional Hebrew blessing.",
+          "The gesture was adapted from the shin hand sign used by the priests of Aaron. Over the decades, the greeting of peace transformed into a universal symbol embraced by fans around the globe."
+        ]
+      },
+      {
+        "h": "Gene Roddenberry And Franchise Religion",
+        "p": [
+          "The inclusion of Hebrew religious roots into the series is particularly fascinating given the stance of co-creator Gene Roddenberry. As an avowed atheist, Roddenberry typically worked hard to avoid religious themes during the early days of production.",
+          "As the decades progressed, the overarching franchise eventually relaxed these restrictions. Later iterations began to prominently highlight both alien belief systems and the personal faiths of human Starfleet officers."
+        ]
+      },
+      {
+        "h": "Absence Of Holiday Specials In The Original Series",
+        "p": [
+          "Despite having multiple individuals on the bridge who shared the faith, including William Shatner and Walter Koenig alongside Leonard Nimoy, the original show never featured a dedicated Hanukkah special.",
+          "In fact, explicit holiday celebrations were extremely rare across the entire production. References to Christmas only appeared in passing dialogue and during a memorable sequence in Star_Trek:_Generations."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Adam Nimoy celebrated the holidays by sharing a photo of a menorah decorated with Starfleet uniform colors and a Spock action figure. The post delighted fans during a bittersweet time for the franchise while highlighting the real-world Hebrew origins of the iconic Vulcan salute."
+        ]
+      }
+    ],
+    "facts": [
+      "Adam Nimoy is the son of Leonard Nimoy.",
+      "Leonard Nimoy improvised the famous hand gesture based on the shin hand gesture used by the priests of Aaron.",
+      "Gene Roddenberry was an atheist who worked to avoid touching on religion in the original series.",
+      "William Shatner, Walter Koenig, and Leonard Nimoy were part of the faith.",
+      "A famous Christmas scene appeared in Star_Trek:_Generations."
+    ],
+    "entities": {
+      "people": [
+        "Adam Nimoy",
+        "Leonard Nimoy",
+        "Patrick Stewart",
+        "Walter Koenig",
+        "Gene Roddenberry",
+        "William Shatner"
+      ],
+      "titles": [
+        "Star Trek",
+        "Star_Trek:_Generations"
+      ]
+    },
+    "keywords": [
+      "Adam Nimoy",
+      "Leonard Nimoy",
+      "Star Trek",
+      "Spock"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/tkCr5zPEvHKPrWT6yc3XLk-2000-80.jpg",
+        "caption": "Leonard Nimoy's Son Celebrates Hanukkah With A Clever Star Trek Tribute",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 18:15:31 +0000"
+  },
+  "14lvpch": {
+    "id": "14lvpch",
+    "type": "news",
+    "headline": "Malayalam Crime Thriller 'Aaram' Sets December Digital Premiere on Sony LIV",
+    "dek": "Saiju Kurup and Siddique-starrer psychological suspense drama Aaram is heading to digital streaming after its September theatrical run.",
+    "body": [
+      {
+        "h": "Digital Premiere Announced",
+        "p": [
+          "The Malayalam crime thriller Aaram has officially locked its digital release date. Viewers who missed the theatrical run can stream the movie online starting December 11, 2026. The film will make its digital debut on the popular streaming platform Sony LIV.",
+          "This online premiere arrives less than three months after the feature first debuted in cinemas. The announcement brings the suspense drama directly to home audiences looking for regional thrillers."
+        ]
+      },
+      {
+        "h": "Plot and Genre",
+        "p": [
+          "Aaram is a crime drama and psychological suspense thriller centered on a unique police officer. The narrative explores a complex murder mystery intertwined with intense personal challenges.",
+          "The story follows an honest law enforcement officer caught between professional duties and his own conscience. As institutional pressure mounts, he faces difficult decisions that put his integrity to a severe test."
+        ]
+      },
+      {
+        "h": "Character Conflict and Moral Dilemmas",
+        "p": [
+          "The core conflict of the film revolves around the protagonist's struggle with guilt, fear, and high-stakes choices. Operating within a rigid system, his decisions carry grave consequences with little room for escape.",
+          "His persistent effort to stand by personal principles despite immense pressure drives the narrative forward. The plot highlights the heavy toll that standing up for truth takes on an individual."
+        ]
+      },
+      {
+        "h": "Cast and Performances",
+        "p": [
+          "The movie features prominent Malayalam actors Saiju Kurup and Siddique in lead roles. Their performances anchor the tense atmosphere of the psychological thriller.",
+          "A diverse supporting cast complements the lead actors, including Askar Ali, Sudheesh, Anju Kurian, Shaheen Siddique, Gokulan, Manoj K U, Erik Adam, Meera Vasudev, and Surabhi Santosh. Additional supporting performances are delivered by Appunni Sasi, Harith Vijayakrishnan, and Ajith Koshi."
+        ]
+      },
+      {
+        "h": "Direction and Production Team",
+        "p": [
+          "Rajeesh Parameswaran has directed the film, bringing the psychological suspense script to life. The screenplay and story were written by Vishnu Ramachandran.",
+          "Dr. Junais Babu and Good Hope served as producers for the feature. Rovaan Entertainments managed theatrical distribution through Goodfellas Release."
+        ]
+      },
+      {
+        "h": "Technical Craft and Crew",
+        "p": [
+          "The visual aesthetic of Aaram was shaped by director of photography Jithu Damodar and editor V Saajan. Production design was handled by Babu Pillai, while Nikesh Narayan served as production controller.",
+          "Costume design and makeup were managed by Sujith Mattannur and Manoj Kiranraj, respectively. The technical crew also included colorist Selvin Varghese of Sapthaa Vision and sound mixer Ajith A George of South Studios."
+        ]
+      },
+      {
+        "h": "Music and Action Sequences",
+        "p": [
+          "The musical score for the thriller was composed by Rohit Gopalakrishnan. Lyricists Kaithapram, Jis Joy, and Joe Paul contributed the words for the film's songs.",
+          "Action sequences were coordinated by stunt choreographer Robin Tom. Dance choreography was managed by Sreejith of Dance City."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Malayalam crime drama Aaram, starring Saiju Kurup and Siddique, is scheduled to begin streaming on Sony LIV on December 11, 2026. Directed by Rajeesh Parameswaran, the psychological suspense thriller originally premiered in theaters on September 25, 2026."
+        ]
+      }
+    ],
+    "facts": [
+      "Aaram is a Malayalam crime drama and psychological suspense thriller.",
+      "Saiju Kurup and Siddique play prominent roles in the film.",
+      "Rajeesh Parameswaran directed the film.",
+      "Vishnu Ramachandran wrote the screenplay.",
+      "Aaram was released in theatres on September 25, 2026.",
+      "The film will begin streaming on Sony LIV from December 11, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Saiju Kurup",
+        "Siddique",
+        "Askar Ali",
+        "Sudheesh",
+        "Anju Kurian",
+        "Shaheen Siddique",
+        "Gokulan",
+        "Manoj K U",
+        "Erik Adam",
+        "Meera Vasudev",
+        "Surabhi Santosh",
+        "Appunni Sasi",
+        "Harith Vijayakrishnan",
+        "Ajith Koshi",
+        "Rajeesh Parameswaran",
+        "Vishnu Ramachandran",
+        "Dr. Junais Babu",
+        "Jithu Damodar",
+        "V Saajan",
+        "Rohit Gopalakrishnan",
+        "Babu Pillai",
+        "Nikesh Narayan",
+        "Sujith Mattannur",
+        "Manoj Kiranraj",
+        "Kaithapram",
+        "Jis Joy",
+        "Joe Paul",
+        "Robin Tom",
+        "Sreejith",
+        "Ajith A George",
+        "Selvin Varghese"
+      ],
+      "titles": [
+        "Aaram"
+      ]
+    },
+    "keywords": [
+      "Aaram OTT release date",
+      "Aaram Sony LIV",
+      "Saiju Kurup Siddique movie",
+      "Malayalam crime thriller Aaram"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/aaram-63921796752897.jpg",
+        "caption": "Malayalam Crime Thriller 'Aaram' Sets December Digital Premiere on Sony LIV",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 23:32:24 +0530"
   }
 };
