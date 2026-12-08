@@ -371220,5 +371220,425 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 09:23:13 GMT"
+  },
+  "14lfvfr": {
+    "id": "14lfvfr",
+    "type": "news",
+    "headline": "Stree 3 Screenplay Finished But Release Pushed to 2028, Confirms Producer Dinesh Vijan",
+    "dek": "Producer Dinesh Vijan has revealed that the script for Stree 3 is complete, though the much-awaited third instalment will likely arrive in 2028 instead of its previously scheduled 2027 window.",
+    "body": [
+      {
+        "h": "Script Finished For The Third Instalment",
+        "p": [
+          "Producer Dinesh Vijan has officially confirmed that the writing process for Stree 3 has wrapped up successfully. The team behind the popular franchise has completed the screenplay, marking a major milestone in the development of the upcoming cinematic chapter.",
+          "Despite finishing the script, the makers have opted to dedicate extra time to production and polishing. This deliberate approach ensures that the creative vision matches the high expectations set by the previous blockbusters."
+        ]
+      },
+      {
+        "h": "Revised Release Timeline Slated For 2028",
+        "p": [
+          "Audiences will need to exercise a bit more patience as the theatrical arrival of Stree 3 has experienced a slight delay. Originally penciled in for an August 13, 2027 release date, the film is now projected to hit cinemas in 2028.",
+          "While the schedule has shifted, Vijan noted that the interim period between the second and third movies might still feel shorter than the extensive hiatus fans experienced between the opening film and its sequel."
+        ]
+      },
+      {
+        "h": "Scaling Up To Be The Biggest Film In The Franchise",
+        "p": [
+          "Vijan emphasized that Stree 3 will be considerably larger in scope and ambition than its predecessors. He described the project as potentially the biggest film within the entire cinematic series.",
+          "Because of this massive scale, the production team requires adequate time to execute their plans properly. The producer indicated that avoiding a rushed process is crucial to maintaining the quality of the universe."
+        ]
+      },
+      {
+        "h": "The Evolution Of A Cultural Phenomenon",
+        "p": [
+          "The Stree franchise has successfully transcended traditional theatrical boundaries to become a staple of everyday conversations. Viewers continue to engage with the movies across television broadcasts and digital streaming services.",
+          "Allowing audiences enough time to miss the beloved characters helps keep the franchise relevant and fresh. Vijan believes this strategic breathing room is essential for sustaining long-term excitement."
+        ]
+      },
+      {
+        "h": "Returning Cast And Interconnected Universe",
+        "p": [
+          "Led by prominent stars Rajkummar Rao and Shraddha Kapoor, the franchise has carved out a formidable reputation in Hindi cinema. Their blend of humor, supernatural thrills, and memorable performances anchors the series.",
+          "Both lead actors are expected to reprise their roles for the third instalment. Furthermore, the film may feature crossover additions from other titles residing within the studio's expanding supernatural universe."
+        ]
+      },
+      {
+        "h": "Updates On Shakti Shalini And Female-Led Stories",
+        "p": [
+          "In addition to the main franchise update, Vijan spoke about Shakti Shalini, another upcoming project tied to the same interconnected cinematic universe. That film features Aneet Padda in the lead role.",
+          "The producer highlighted the increasing prominence of female-led narratives within the industry. He underscored the importance of allowing individual stories sufficient time to carve out their own distinct identities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Producer Dinesh Vijan has announced the completion of the Stree 3 screenplay, though its release has moved from August 2027 to a projected 2028 premiere. The makers plan to use the extra time to craft the largest film in the franchise, which will feature returning stars Rajkummar Rao and Shraddha Kapoor alongside connections to projects like Shakti Shalini."
+        ]
+      }
+    ],
+    "facts": [
+      "Dinesh Vijan confirmed the completion of the Stree 3 screenplay.",
+      "Stree 3 is now expected to release in 2028.",
+      "The film was originally slated for August 13, 2027.",
+      "Rajkummar Rao and Shraddha Kapoor lead the Stree franchise.",
+      "Aneet Padda stars in Shakti Shalini."
+    ],
+    "entities": {
+      "people": [
+        "Dinesh Vijan",
+        "Shraddha Kapoor",
+        "Rajkummar Rao",
+        "Aneet Padda",
+        "Soumyabrata Gupta"
+      ],
+      "titles": [
+        "Stree 3",
+        "Stree",
+        "Shakti Shalini"
+      ]
+    },
+    "keywords": [
+      "Stree 3",
+      "Dinesh Vijan",
+      "Shraddha Kapoor",
+      "Rajkummar Rao",
+      "Shakti Shalini"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156632703,thumbsize-78158,width-1280,height-720,resizemode-75/156632703.jpg",
+        "caption": "Stree 3 Screenplay Finished But Release Pushed to 2028, Confirms Producer Dinesh Vijan",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T10:52:47Z"
+  },
+  "1cf8xv2": {
+    "id": "1cf8xv2",
+    "type": "news",
+    "headline": "U.K. Parliament Lays Out Regulations to Bar Under-16s From Social Media Accounts Starting in May",
+    "dek": "New legislation in the United Kingdom targets endless scrolling feeds and engagement tools, setting strict age verification rules for platforms like YouTube, TikTok, and Instagram.",
+    "body": [
+      {
+        "h": "The New Social Media Restrictions for British Teens",
+        "p": [
+          "Britain has introduced new regulations to bar individuals under the age of 16 from holding accounts on major social media platforms. The rules were officially laid before the U.K. parliament on Tuesday and are scheduled to take effect starting May 26, 2027.",
+          "The government expects the restrictions to cover prominent digital services such as YouTube, TikTok, Instagram, Snapchat, Facebook, X, Reddit, Threads, and Twitch. Additionally, Discord and Pinterest were included on the expected list for the first time."
+        ]
+      },
+      {
+        "h": "Regulatory Oversight and Platform Criteria",
+        "p": [
+          "Ofcom, the designated online safety regulator for the U.K., will publish the definitive list of large services covered by the policy no later than May 7, 2027. Individual services must determine their own coverage status, and the largest platforms are required to flag themselves to the regulator by April 29.",
+          "The regulations specifically target services featuring content posted by other users combined with endless scrolling feeds, engagement tools like visible like counts, disappearing stories, algorithmic recommendations, and prominent user interaction methods. Platforms falling under these criteria will be forced to implement robust age verification mechanisms."
+        ]
+      },
+      {
+        "h": "Exemptions and Permitted Digital Services",
+        "p": [
+          "Not all online applications and websites fall under the scope of the new legislation. Services built primarily for messaging, online gaming, audio streaming, e-commerce, education, health, professional networking, navigation, or online encyclopedias are entirely exempt from the ban.",
+          "Because of these exemptions, under-16s retain the freedom to continue using popular online platforms such as Spotify, Duolingo, Strava, and Lego Play without facing restrictions."
+        ]
+      },
+      {
+        "h": "Penalties for Non-Compliance and Government Backing",
+        "p": [
+          "Companies that fail to comply with the new rules once May arrives will face formal Ofcom investigations. Penalties for violations include severe fines of up to £18 million, equivalent to $24 million, or 10% of qualifying worldwide revenue, whichever amount happens to be higher.",
+          "To support these expanded enforcement duties, the regulator's budget will increase by £20 million, which is $27 million, next year, funded entirely through industry fees. Prime Minister Andy Burnham and Secretary of State for Digital, Culture, Media and Sport Lisa Nandy both emphasized that tech giants must be held accountable for user safety."
+        ]
+      },
+      {
+        "h": "Upcoming Additional Measures and Curfews",
+        "p": [
+          "A second set of regulations is planned for introduction no later than May 2027. These additional rules will place strict limits on under-16s talking to strangers and livestreaming across any service offering those functions, unless companies can prove the risks are handled safely.",
+          "Furthermore, teenagers aged 16 and 17 will encounter overnight curfews and have autoplay switched off by default, though they retain the choice to switch both features back on. Platforms will also be blocked from evading the rules by offering infinite feeds to users who have not signed in."
+        ]
+      },
+      {
+        "h": "Investments in Youth Services and Offline Activities",
+        "p": [
+          "Alongside digital restrictions, the government is channeling funds into offline engagement for young people. This includes the £450 million Youth Matters Fund, translating to $608 million, aimed at supporting youth services, recruiting 1,000 youth workers, and opening up to 250 youth hubs.",
+          "An additional £106 million, or $143 million, launched last month through the Every Child Can initiative, is designed to expand access to recreational activities for disadvantaged young people."
+        ]
+      },
+      {
+        "h": "Global Context and International Approaches",
+        "p": [
+          "Britain is joining an expanding international movement to restrict youth access to social media. Australia implemented a similar ban covering under-16s on platforms like YouTube, TikTok, Instagram, and Twitch starting December 10, 2025, while Indonesia, Malaysia, Turkey, and the Indian state of Karnataka have introduced various forms of age-based restrictions.",
+          "European nations have experienced a more varied path, with France's Constitutional Council striking down a parliament-approved ban for under-15s, Denmark drafting legislation targeting a July 2027 start date, and the European Commission proposing the EU Kids Act."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The U.K. parliament has laid out regulations to bar under-16s from social media accounts starting May 26, 2027, targeting platforms with endless scrolling feeds and engagement tools like YouTube, TikTok, and Instagram. Companies that fail to comply face strict Ofcom investigations and massive financial penalties, while the government simultaneously invests in offline youth services and coordinates with global regulatory trends."
+        ]
+      }
+    ],
+    "facts": [
+      "Regulations were laid before the U.K. parliament on Tuesday.",
+      "The ban on under-16s holding social media accounts starts on May 26, 2027.",
+      "Ofcom will publish the definitive list of covered services by May 7, 2027.",
+      "The largest services must flag themselves to the regulator by April 29.",
+      "Fines for non-compliance can reach up to £18 million ($24 million) or 10% of qualifying worldwide revenue.",
+      "Ofcom's budget will rise by £20 million ($27 million) next year.",
+      "The Youth Matters Fund totals £450 million ($608 million).",
+      "The Every Child Can initiative launched £106 million ($143 million).",
+      "Australia barred under-16s from platforms on December 10, 2025."
+    ],
+    "entities": {
+      "people": [
+        "Naman Ramachandran",
+        "Andy Burnham",
+        "Lisa Nandy",
+        "Emmanuel Macron",
+        "Gavin Newsom",
+        "Tom Cruise",
+        "Ron Howard",
+        "Taylor Sheridan",
+        "Sean Astin",
+        "Jeremy Renner",
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Haerin",
+        "Hyein",
+        "Minji",
+        "Hanni",
+        "Sylvester Stallone",
+        "Anthony Ippolito",
+        "Jensen Huang",
+        "Inde Navarrette",
+        "John Leguizamo",
+        "Homer",
+        "Raye",
+        "Beyoncé",
+        "David Ellison",
+        "Ben Affleck",
+        "Andrew Wallenstein"
+      ],
+      "titles": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "Euphoria",
+        "Dune 3",
+        "GTA 6",
+        "The Odyssey",
+        "Beef",
+        "The Simpsons Movie 2",
+        "Avengers: Doomsday",
+        "The Simpsons vs. The Future",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "UK social media ban under 16s",
+      "Ofcom social media regulations",
+      "UK teen social media restrictions May",
+      "YouTube TikTok Instagram UK ban"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/Social-Media.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "U.K. Parliament Lays Out Regulations to Bar Under-16s From Social Media Accounts Starting in May",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 10:10:30 +0000"
+  },
+  "1k7r78r": {
+    "id": "1k7r78r",
+    "type": "news",
+    "headline": "Bigg Boss 20 Ep 93: Yung DSA and Aamrapali Dubey Target Kanika Mann in Ticket To Finale Task",
+    "dek": "Episode 93 of Bigg Boss 20 brought intense drama as housemates competed in the Ticket To Finale task, featuring sharp critiques against Kanika Mann and a surprising admission of bias from ScoutOP.",
+    "body": [
+      {
+        "h": "The Grand Finale Approaches",
+        "p": [
+          "As the grand finale of Bigg Boss 20 draws closer, the tension within the house has reached an all-time high. Housemates are on alert, preparing for high-stakes challenges that could secure their path to the end of the season.",
+          "To ramp up the competition, Bigg Boss introduced the Ticket To Finale task. Contestants were tasked with naming the individual they felt was least deserving of holding the ticket."
+        ]
+      },
+      {
+        "h": "Gullu Eliminated From The Task",
+        "p": [
+          "With ScoutOP rendered ineligible to win the ticket and sitting out of the race, other contestants made their choices. Aamrapalli Dubey, Arishfa Khan, and Yung DSA all named Gullu, also known as Kushal Tanwar, as the least deserving contestant in the house.",
+          "Meanwhile, Kanika Mann and Qazi Touqeer chose each other. Having received the most votes from his fellow housemates, Gullu was ultimately eliminated from the task."
+        ]
+      },
+      {
+        "h": "Marketing Desk Challenges",
+        "p": [
+          "The remaining contestants gathered at the BB Marketing desk where ScoutOP served as the chairman, while Gullu was also allowed to participate. Scout kicked off the proceedings by calling Qazi to the desk and handing him a pink toilet seat to sell.",
+          "Qazi embraced his known antics, going all out to promote the unusual item. He even performed a special promotional song featuring the lyrics, Pink pot, pink pot for all the beautiful girls."
+        ]
+      },
+      {
+        "h": "Yung DSA Sells Pacifiers And Wins",
+        "p": [
+          "Scout next called upon Yung DSA to sell pacifiers. Yung blended humor with salesmanship, cracking jokes while showcasing his ability to market the products effectively.",
+          "Impressed by his performance, Scout praised Yung for his aura and charisma. Yung won this round of the task and was subsequently appointed as the floor manager."
+        ]
+      },
+      {
+        "h": "Yung And Aamrapali Roast Kanika Mann",
+        "p": [
+          "Stepping into his role as floor manager, Yung called Kanika Mann to his desk and accused her of hypocrisy. He questioned her constant talk about standing for things and challenged her comments regarding his game plan.",
+          "The rapper further called out her naklipana and judgmental nature, accusing her of overacting. He claimed that Love Gill was more deserving of the spot than Kanika, while other contestants had to agree and say yes to avoid elimination."
+        ]
+      },
+      {
+        "h": "Scout Admits To Being Biased",
+        "p": [
+          "Later in the task, Arishfa was given a lauki to market, while Amrapali was handed a BB jhaadu. Scout declared Amrapali the winner, and she proceeded to take several potshots at Kanika.",
+          "Scout later openly admitted that he had been biased during the task, acknowledging that Arishfa was the best performer. He defended his actions by asking if people would not support their own people, stating plainly that he was biased."
+        ]
+      },
+      {
+        "h": "Aftermath And Arguments",
+        "p": [
+          "Following the task, Kanika discussed the remarks made against her and the infamous yellow sofa with Gullu. Visibly angry, she even confronted Scout about Amrapali's remarks, leading to a heated argument between them.",
+          "Meanwhile, Qazi appeared miffed with Scout for choosing Yung over him, hinting that his loyalty always stayed with his parivaar. The upcoming episode promises further conflict with a war of words between Kanika and Yung."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Episode 93 of Bigg Boss 20 featured the Ticket To Finale task where housemates voted Gullu out of the challenge. During the marketing desk segment, Yung DSA and Aamrapali Dubey targeted Kanika Mann with sharp criticism while ScoutOP admitted to being biased in favor of his supporters."
+        ]
+      }
+    ],
+    "facts": [
+      "Bigg Boss 20 Ep 93 aired around December 7, 2026.",
+      "Yung DSA and Aamrapali Dubey targeted Kanika Mann during the Ticket To Finale task.",
+      "ScoutOP admitted to being biased during the task.",
+      "Gullu aka Kushal Tanwar received the most votes and was eliminated from the task."
+    ],
+    "entities": {
+      "people": [
+        "Simran Khan",
+        "Yung DSA",
+        "Aamrapali Dubey",
+        "Kanika Mann",
+        "ScoutOP",
+        "Arishfa Khan",
+        "Kushal Tanwar",
+        "Qazi Touqeer",
+        "Love Gill"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Bigg Boss 20 Ep 93",
+      "Yung DSA Kanika Mann",
+      "Ticket To Finale task",
+      "ScoutOP Bigg Boss"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156631071,thumbsize-388478,width-1280,height-720,resizemode-75/156631071.jpg",
+        "caption": "Bigg Boss 20 Ep 93: Yung DSA and Aamrapali Dubey Target Kanika Mann in Ticket To Finale Task",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T10:52:47Z"
+  },
+  "1rgd9t1": {
+    "id": "1rgd9t1",
+    "type": "news",
+    "headline": "Tommy Lee Jones Directed Western Finds New Life on Netflix Streaming Charts",
+    "dek": "Decades after its initial theatrical release and critical acclaim, The Three Burials of Melquiades Estrada captures renewed attention from modern audiences on Netflix.",
+    "body": [
+      {
+        "h": "A Surprising Streaming Renaissance",
+        "p": [
+          "More than twenty years after its initial premiere, Tommy Lee Jones' acclaimed Western feature has managed to capture the attention of digital audiences. The film has officially entered the conversation on modern streaming platforms, proving that compelling storytelling can find a second wind long after its theatrical run concluded. Viewers are discovering or revisiting the gritty narrative, demonstrating an enduring appetite for classic Western tales delivered with raw authenticity.",
+          "The recent surge in viewership highlights how digital platforms continue to breathe life into older cinematic works. By making these titles easily accessible to a global audience, services like Netflix allow masterpieces from previous decades to find entirely new generations of admirers who may have missed them during their original theatrical releases."
+        ]
+      },
+      {
+        "h": "Plot and Context in West Texas",
+        "p": [
+          "Set against the stark and unforgiving backdrop of West Texas, the story follows a determined protagonist seeking justice for a tragic death. The narrative explores themes of personal accountability and moral codes when institutional systems fail to provide adequate answers. Much like other notable Western narratives exploring the region's complex landscape, the film delves into the heavy price of upholding personal vengeance and righteousness.",
+          "The atmosphere of the film resonates strongly with fans of gritty cinematic dramas. It presents a world where characters must navigate deep moral grey areas, relying on their own definitions of right and wrong rather than depending on distant authorities to resolve conflicts."
+        ]
+      },
+      {
+        "h": "A Milestone Directorial Debut",
+        "p": [
+          "While Tommy Lee Jones had previously directed projects for television, this feature marked his very first time stepping behind the camera for a theatrical film. His transition from celebrated actor to director was met with immediate recognition, establishing his capability to helm a major cinematic production with distinct visual and emotional depth.",
+          "His distinct vision brought a raw realism to the screen, capturing the harsh realities of the American frontier. The project solidified his status not only as a formidable screen presence but also as a talented filmmaker capable of guiding complex dramatic narratives from the director's chair."
+        ]
+      },
+      {
+        "h": "Cannes Film Festival Success",
+        "p": [
+          "The production's journey began with significant critical acclaim on the international film festival circuit. Following its debut, the project earned prestigious accolades at the Cannes Film Festival, bringing home major honors that highlighted both its powerful performances and its tightly crafted script.",
+          "Tommy Lee Jones was awarded the prize for Best Actor for his compelling portrayal in the lead role. Additionally, writer Guillermo Arriaga received recognition for crafting the intricate and emotionally resonant screenplay that drove the narrative forward."
+        ]
+      },
+      {
+        "h": "Box Office History and Limited Distribution",
+        "p": [
+          "Despite its critical triumphs and festival recognition, the film's original theatrical run was notably restricted. During its time in cinemas across North America, it was never screened in more than 356 theaters simultaneously, limiting its initial commercial reach.",
+          "According to financial tracking data, the feature accumulated approximately $13.45 million globally against a reported production budget of $15 million. Domestic audiences contributed roughly $5 million of that worldwide total, showing that its commercial footprint during its theatrical window was relatively modest compared to wide studio releases."
+        ]
+      },
+      {
+        "h": "Climbing the Streaming Ranks",
+        "p": [
+          "The recent digital resurgence became evident when the movie debuted on Netflix on December 1. According to metrics from StreamRank, the Western feature successfully cracked the United States Top 10 streaming chart by December 3.",
+          "Continuing its upward trajectory, the film climbed to the seventh position on the streaming service's Saturday charts and maintained a strong presence in the Top 10 through Sunday, sharing space with other popular gritty content such as Cole Hauser's Panama."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Tommy Lee Jones' 2005 directorial debut, The Three Burials of Melquiades Estrada, has climbed into the Netflix US Top 10 streaming charts after arriving on the platform on December 1. The film originally grossed $13.45 million worldwide on a $15 million budget and earned Cannes Film Festival awards for Jones and writer Guillermo Arriaga before finding its recent renewed audience."
+        ]
+      }
+    ],
+    "facts": [
+      "The Three Burials of Melquiades Estrada was released on Netflix on December 1.",
+      "The film entered the US Top 10 streaming charts on December 3.",
+      "The movie reached seventh place on the streaming chart on Saturday and remained in the Top 10 on Sunday.",
+      "The film grossed $13.45 million worldwide on a reported budget of $15 million.",
+      "Domestic audiences contributed $5 million to the box office total.",
+      "The movie was shown in no more than 356 theaters in North America.",
+      "Tommy Lee Jones won Best Actor at the Cannes Film Festival for the film.",
+      "Guillermo Arriaga won the award for Best Screenplay at the Cannes Film Festival."
+    ],
+    "entities": {
+      "people": [
+        "Tommy Lee Jones",
+        "Guillermo Arriaga",
+        "Cole Hauser"
+      ],
+      "titles": [
+        "The Three Burials of Melquiades Estrada",
+        "Panama",
+        "No Country for Old Men",
+        "Babel",
+        "Yellowstone",
+        "Landman",
+        "Tulsa King",
+        "Mayor of Kingstown"
+      ]
+    },
+    "keywords": [
+      "The Three Burials of Melquiades Estrada",
+      "Tommy Lee Jones Netflix Western",
+      "The Three Burials of Melquiades Estrada streaming",
+      "Guillermo Arriaga Cannes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/new-netflix-logo-symbol.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Tommy Lee Jones Directed Western Finds New Life on Netflix Streaming Charts",
+        "source": "Collider"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 10:30:12 GMT"
   }
 };
