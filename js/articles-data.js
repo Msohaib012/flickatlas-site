@@ -373071,5 +373071,408 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 18:35:53 +0530"
+  },
+  "12dd6x7": {
+    "id": "12dd6x7",
+    "type": "news",
+    "headline": "Sharmila Tagore Celebrates 82nd Birthday with Family Including Saif and Kareena",
+    "dek": "Veteran actor Sharmila Tagore marked her 82nd birthday surrounded by her children and grandchildren, with family members sharing heartwarming pictures of the intimate home celebration.",
+    "body": [
+      {
+        "h": "An Intimate Family Celebration",
+        "p": [
+          "Veteran actor Sharmila Tagore recently celebrated her 82nd birthday in the company of her close family members. The milestone occasion was marked by an intimate home gathering featuring balloons and a birthday cake.",
+          "Her children came together to make the day special, ensuring that multiple generations of the family were present to honour the revered star on her special day."
+        ]
+      },
+      {
+        "h": "Children and Grandchildren Gather",
+        "p": [
+          "Soha Ali Khan, Saif Ali Khan, and Saba Pataudi were all present to ring in their mother's birthday. Daughter-in-law Kareena Kapoor also joined the joyous celebrations at home.",
+          "Several of Sharmila's grandchildren were spotted at the gathering, including Taimur, Jeh, Inaaya Naumi Kemmu, and Ibrahim Ali Khan, adding to the festive atmosphere."
+        ]
+      },
+      {
+        "h": "Social Media Tributes from Family",
+        "p": [
+          "Soha Ali Khan took to social media to share glimpses of the festivities, posting photographs of herself alongside her siblings and Kareena Kapoor, as well as pictures of the birthday girl cutting her cake.",
+          "Saba Pataudi also shared moments from the celebration, referring to Sharmila as the captain of their ship and noting the presence of the grandchildren, while mentioning that Sara Ali Khan missed the party."
+        ]
+      },
+      {
+        "h": "Wishes from Kareena Kapoor and Peers",
+        "p": [
+          "Kareena Kapoor posted a monochrome portrait of her mother-in-law on Instagram earlier in the day to convey her birthday wishes, calling her the most gorgeous mother-in-law.",
+          "The post drew warm comments and birthday greetings from various figures in the film fraternity, including Rhea Kapoor and Malaika Arora."
+        ]
+      },
+      {
+        "h": "Recent Film Work of the Family",
+        "p": [
+          "Sharmila Tagore's recent work includes a role as a home minister in her son-in-law Kunal Kemmu's second directorial venture, Vibe, following her appearance in the Bengali film Puratawn.",
+          "Saif Ali Khan appeared in the Netflix project Kartavya and Priyadarshan's Haiwaan this year, and Kareena Kapoor starred in Meghna Gulzar's Daayra alongside Prithviraj Sukumaran."
+        ]
+      },
+      {
+        "h": "Upcoming Projects for the Family",
+        "p": [
+          "Saif Ali Khan has several projects lined up, including Hum Hindustani and an upcoming film directed by Ritesh Batra.",
+          "Kareena Kapoor is set to feature in a special number titled Daddy Cool in Siddharth Anand's King, while Soha Ali Khan has a film titled Bridge in her lineup."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Veteran actor Sharmila Tagore celebrated her 82nd birthday with her children and grandchildren at an intimate home gathering. Family members shared pictures and social media tributes to mark the occasion, highlighting the presence of several family members alongside warm wishes from the film industry."
+        ]
+      }
+    ],
+    "facts": [
+      "Sharmila Tagore turned 82 on December 8",
+      "Saif Ali Khan, Soha Ali Khan, Saba Pataudi, and Kareena Kapoor attended the birthday gathering",
+      "Grandchildren present included Taimur, Jeh, Inaaya Naumi Kemmu, and Ibrahim Ali Khan",
+      "Sara Ali Khan missed the birthday party",
+      "Sharmila Tagore starred in Vibe and Puratawn",
+      "Saif Ali Khan starred in Kartavya and Haiwaan",
+      "Kareena Kapoor starred in Daayra"
+    ],
+    "entities": {
+      "people": [
+        "Sharmila Tagore",
+        "Soha Ali Khan",
+        "Saif Ali Khan",
+        "Saba Pataudi",
+        "Kareena Kapoor",
+        "Inaaya Naumi Kemmu",
+        "Taimur",
+        "Jeh",
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Kunal Kemmu",
+        "Priyadarshan",
+        "Akshay Kumar",
+        "Meghna Gulzar",
+        "Prithviraj Sukumaran",
+        "Siddharth Anand",
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Rhea Kapoor",
+        "Malaika Arora",
+        "Ritesh Batra"
+      ],
+      "titles": [
+        "Vibe",
+        "Puratawn",
+        "Kartavya",
+        "Haiwaan",
+        "Hum Hindustani",
+        "Daayra",
+        "Daddy Cool",
+        "King",
+        "Chhorii 2",
+        "Bridge"
+      ]
+    },
+    "keywords": [
+      "Sharmila Tagore 82nd birthday",
+      "Sharmila Tagore birthday pictures",
+      "Soha Ali Khan Instagram Sharmila Tagore",
+      "Kareena Kapoor birthday wish Sharmila Tagore",
+      "Saif Ali Khan family celebration"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/Sharmila_Tagore_birthday_1796735144662_b9IX_1796735160385_z6Ki_75caa096-406e-4240-ab0e-6649290151c4_mqT7.jpg",
+        "caption": "Sharmila Tagore Celebrates 82nd Birthday with Family Including Saif and Kareena",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:49:10 +0530"
+  },
+  "1wf7ytt": {
+    "id": "1wf7ytt",
+    "type": "news",
+    "headline": "Dan Buettner Returns To National Geographic With New Docuseries The Blue Zones Evolution",
+    "dek": "Longevity expert Dan Buettner brings his research on healthy aging to National Geographic with an early 2027 docuseries premiere tied to his upcoming publication.",
+    "body": [
+      {
+        "h": "Early 2027 Premiere Announced",
+        "p": [
+          "National Geographic has officially scheduled the release of a brand-new docuseries featuring longevity expert and author Dan Buettner. Titled The Blue Zones Evolution, the upcoming production is set to air its premiere episode on January 1 at 7/8c.",
+          "Following its initial broadcast on National Geographic, the series will become available for streaming on both Hulu and Disney+. This multi-platform rollout ensures wide accessibility for audiences interested in health and wellness content."
+        ]
+      },
+      {
+        "h": "Tied To A New Publication",
+        "p": [
+          "The television project coincides directly with the release of Buettner's latest written work. The accompanying publication is titled The Blue Zones Evolution: Ten New Lessons For Living Your Longest Life In Full Health.",
+          "Both the book and the docuseries share a unified theme focused on discovering and understanding healthy aging locales around the world. The dual release strategy is designed to offer readers and viewers a comprehensive look into longevity studies."
+        ]
+      },
+      {
+        "h": "Exclusive Clip And First Look",
+        "p": [
+          "Ahead of the formal television premiere, audiences received an exclusive preview of the project. A special clip released by ScreenRant showcases Buettner as he investigates specific regions known for exceptional human longevity.",
+          "This sneak peek provides a glimpse into the investigative approach Buettner utilizes. Viewers can observe firsthand how the author engages with communities that boast high concentrations of healthy, long-living individuals."
+        ]
+      },
+      {
+        "h": "Focus On Healthy Aging Locales",
+        "p": [
+          "The core premise of The Blue Zones Evolution centers on exploring populations where people live remarkably long and vibrant lives. Buettner's ongoing research digs into the lifestyle habits, diets, and social structures of these unique regions.",
+          "By examining these geographic hotspots, the project aims to distill actionable lessons for a global audience. The focus remains on translating traditional community practices into modern strategies for maintaining full health."
+        ]
+      },
+      {
+        "h": "Expanding The Blue Zones Brand",
+        "p": [
+          "This upcoming National Geographic docuseries marks another major milestone in Buettner's media career. Building on previous explorations of longevity, this project seeks to update and expand upon prior lessons.",
+          "The partnership with National Geographic, Hulu, and Disney+ places the new content on major platforms. It underscores the continued public interest in lifestyle and wellness documentaries."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Longevity expert Dan Buettner is bringing a new docuseries titled The Blue Zones Evolution to National Geographic, Hulu, and Disney+. Scheduled to premiere on January 1 at 7/8c, the project coincides with the release of his new book detailing lessons for living a long and healthy life."
+        ]
+      }
+    ],
+    "facts": [
+      "Dan Buettner's new docuseries is titled The Blue Zones Evolution",
+      "The docuseries premieres on January 1 at 7/8c on National Geographic",
+      "The project will stream on Hulu and Disney+",
+      "The accompanying book is titled The Blue Zones Evolution: Ten New Lessons For Living Your Longest Life In Full Health",
+      "An exclusive clip of the series was presented by Tatiana Hullender for ScreenRant on December 8, 2026"
+    ],
+    "entities": {
+      "people": [
+        "Dan Buettner",
+        "Tatiana Hullender"
+      ],
+      "titles": [
+        "The Blue Zones Evolution",
+        "The Blue Zones Evolution: Ten New Lessons For Living Your Longest Life In Full Health"
+      ]
+    },
+    "keywords": [
+      "Dan Buettner The Blue Zones Evolution",
+      "The Blue Zones Evolution National Geographic",
+      "Dan Buettner new book 2027",
+      "The Blue Zones Evolution release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dan-buettner-in-the-blue-zones-evolution.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Dan Buettner Returns To National Geographic With New Docuseries The Blue Zones Evolution",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:30:19 GMT"
+  },
+  "trojjw": {
+    "id": "trojjw",
+    "type": "news",
+    "headline": "Jayasurya Starrer Mayan Crosses Rs 40 Crore Globally",
+    "dek": "The Malayalam supernatural mystery thriller Mayan: Chapter 1 - Beyond The Shadows has reached a major milestone during its first week in theatres.",
+    "body": [
+      {
+        "h": "Worldwide Box Office Milestone",
+        "p": [
+          "The Malayalam film Mayan: Chapter 1 - Beyond The Shadows has officially crossed the Rs 40 crore mark at the worldwide box office. This latest development highlights a strong opening week performance for the supernatural mystery thriller in cinemas.",
+          "Industry tracker AB George shared the collection update via social media on Tuesday afternoon, confirming that the movie had successfully powered past the significant forty crore milestone globally."
+        ]
+      },
+      {
+        "h": "Theatrical Run and Timeline",
+        "p": [
+          "The feature film originally opened in theatres on December 3, marking the commencement of its theatrical journey. With Day 6 currently underway, the newly reported figures provide a clear indication of how the picture is sustaining momentum during its initial release frame.",
+          "While the worldwide gross collection has been officially updated, a detailed segregation distinguishing domestic earnings from overseas receipts is yet to be released by industry sources."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Directed by Jithin K Jose, the narrative follows a supernatural mystery thriller framework set within contemporary society. The story centers on an unusual criminal case involving a clandestine network of reverse worshippers operating in darker social circles.",
+          "Actor Jayasurya leads the cast as Sub-Inspector Jeyson Valavath, a dedicated police officer tasked with navigating the baffling circumstances and perilous encounters tied to the ongoing investigation."
+        ]
+      },
+      {
+        "h": "Cast and Character Lineup",
+        "p": [
+          "Alongside the lead protagonist played by Jayasurya, the film features an extensive ensemble cast including Nyla Usha and Aiswarya Raj. Their respective roles contribute heavily to the unfolding mystery of the central plot.",
+          "Other notable performers appearing in important supporting characters include Gibin Gopinath, Aarsha Chandini Baiju, Niranjana Anoop, and Vijay Babu."
+        ]
+      },
+      {
+        "h": "Production and Creative Team",
+        "p": [
+          "The film has been produced under the banner of Rajeev Govindan, bringing together a seasoned technical crew to execute its supernatural aesthetic. The screenplay was collaboratively written by Raffi and director Jithin K Jose, with Sreekhil Sreenivasan credited as the co-writer.",
+          "Visuals and auditory elements are shaped by cinematographer Faisal Ali and music composer Mujeeb Majeed. Editing duties were managed by Praveen Prabhakar, while Sunil Das served as the production designer."
+        ]
+      },
+      {
+        "h": "Technical Craft and Distribution",
+        "p": [
+          "The project also utilized specialized talent across various departments, featuring costume designs by Sameera Saneesh and Saritha Jayasurya. Action choreography was handled by PC Stunts, and sound design was directed by Kishan Mohan of Sapthaa Records.",
+          "For theatrical distribution, Century Films managed the release across domestic markets in India, whereas Home Screen Entertainments took charge of overseeing the overseas exhibition strategy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Malayalam supernatural mystery thriller Mayan: Chapter 1 - Beyond The Shadows, starring Jayasurya and directed by Jithin K Jose, has surpassed the Rs 40 crore mark worldwide during its opening week. Industry tracker AB George confirmed the milestone on Tuesday, December 8, 2026, as the film runs through its sixth day in theatres."
+        ]
+      }
+    ],
+    "facts": [
+      "Mayan Chapter 1 Beyond The Shadows was released in theatres on December 3.",
+      "The film crossed the Rs 40 crore mark at the worldwide box office.",
+      "AB George shared the box office update on Tuesday afternoon, December 8, 2026.",
+      "Jayasurya plays SI Jeyson Valavath in the film.",
+      "Jithin K Jose is the director and co-writer of the movie."
+    ],
+    "entities": {
+      "people": [
+        "Jayasurya",
+        "AB George",
+        "Jithin K Jose",
+        "Nyla Usha",
+        "Aiswarya Raj",
+        "Gibin Gopinath",
+        "Aarsha Chandini Baiju",
+        "Niranjana Anoop",
+        "Vijay Babu",
+        "Rajeev Govindan",
+        "Raffi",
+        "Sreekhil Sreenivasan",
+        "Faisal Ali",
+        "Praveen Prabhakar",
+        "Mujeeb Majeed",
+        "Sunil Das",
+        "Sameera Saneesh",
+        "Saritha Jayasurya",
+        "Kishan Mohan"
+      ],
+      "titles": [
+        "Mayan: Chapter 1 - Beyond The Shadows",
+        "Mayan"
+      ]
+    },
+    "keywords": [
+      "Mayan box office collection",
+      "Jayasurya Mayan film",
+      "Mayan Chapter 1 Beyond The Shadows",
+      "Jithin K Jose director"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/mayan-87091796739799.jpg",
+        "caption": "Jayasurya Starrer Mayan Crosses Rs 40 Crore Globally",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:54:16 +0530"
+  },
+  "d6sfpz": {
+    "id": "d6sfpz",
+    "type": "news",
+    "headline": "Jon Bernthal and Tessa Thompson Shine in Netflix's Hit Thriller Miniseries His Hers",
+    "dek": "A closer look at the six-episode mystery thriller His Hers, starring Jon Bernthal and Tessa Thompson, which achieved massive viewership numbers on Netflix following its early 2026 release.",
+    "body": [
+      {
+        "h": "Introduction to the Smash Hit Thriller",
+        "p": [
+          "Jon Bernthal has built a reputation for portraying tough, emotionally guarded characters across television. From his memorable roles as Shane Walsh in The Walking Dead to Frank Castle in Daredevil and its spin-offs, and even his appearance in FX and Hulu's The Bear, the actor commands attention onscreen.",
+          "However, his performance in a six-episode Netflix thriller stands out as a defining achievement. The series blends gripping plot twists with deep character development, putting a fresh spin on familiar genre tropes and captivating audiences worldwide."
+        ]
+      },
+      {
+        "h": "Record-Breaking Viewership on Netflix",
+        "p": [
+          "The miniseries, titled His Hers, made its official debut on Netflix on January 8, 2026. Since its release, the show quickly captured the attention of streaming audiences, becoming a major talking point.",
+          "According to reports from Variety, the thriller accumulated an impressive 98.2 million views during its first 91 days on the platform, reaching this milestone by April 9, 2026, and cementing its status as a major streaming success."
+        ]
+      },
+      {
+        "h": "A Perfectly Structured Mystery Formula",
+        "p": [
+          "His Hers delivers a masterclass in mystery storytelling through its fast-paced six-episode structure. The narrative follows a reliable yet elevated formula where a crime is introduced, fascinating characters emerge, and carefully placed twists lead up to a game-changing conclusion.",
+          "The opening scene immediately sets the tone by introducing the murder victim, Rachel, played by Jamie Tisdale, in Dahlonega, Georgia. Subsequent episodes steadily unpack vital background details and connections."
+        ]
+      },
+      {
+        "h": "Complex Characters and Marital Tension",
+        "p": [
+          "At the center of the story are two main characters who happen to be husband and wife rather than standard detective partners. Jack, played by Jon Bernthal, and Anna, portrayed by Tessa Thompson, are navigating a strained relationship while grieving a disturbing loss.",
+          "Their personal uncertainty about whether they will permanently separate or find a way back to each other adds high emotional stakes to the ongoing murder investigation, making it difficult to determine who might be innocent or guilty."
+        ]
+      },
+      {
+        "h": "Jon Bernthal's Nuanced Portrayal of Jack",
+        "p": [
+          "Bernthal's portrayal of Jack avoids standard tropes, placing him somewhere between a powerful law enforcement figure and a broken husband struggling to function. Through his character arc, the miniseries explores the endless and difficult grieving process.",
+          "The actor manages to convey profound shock and devastation in nearly every scene, while also lending the character a grounded sense of humor and warmth that acknowledges reality without erasing his trauma."
+        ]
+      },
+      {
+        "h": "Themes and Memorable Story Beats",
+        "p": [
+          "Beyond the central mystery of what happened to Rachel, His Hers examines broader themes such as trauma, pregnancy, and parenthood. The backdrop of broadcast journalism adds a unique texture to the small-town setting.",
+          "Episodes two and three flesh out Anna's direct connection to the murder victim, while the end of episode five delivers a stunning revelation that leaves viewers genuinely surprised before the unforgettable final episode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The six-episode Netflix thriller His Hers, starring Jon Bernthal and Tessa Thompson, has become a massive viewing phenomenon since its January 2026 premiere. The series achieved 98.2 million views within its first 91 days on the platform, driven by its intricate mystery and strong character work."
+        ]
+      }
+    ],
+    "facts": [
+      "Jon Bernthal stars as Jack in His Hers",
+      "Tessa Thompson stars as Anna in His Hers",
+      "His Hers was released on Netflix on January 8, 2026",
+      "The miniseries received 98.2 million views by April 9, 2026",
+      "The show runs for six episodes",
+      "Jamie Tisdale plays the murder victim Rachel",
+      "The story is set in Dahlonega, Georgia"
+    ],
+    "entities": {
+      "people": [
+        "Jon Bernthal",
+        "Tessa Thompson",
+        "Jamie Tisdale",
+        "Anja Marquardt",
+        "Tori Sampson"
+      ],
+      "titles": [
+        "His Hers",
+        "The Walking Dead",
+        "Daredevil",
+        "The Bear",
+        "Mob City",
+        "We Own This City",
+        "Goosebumps",
+        "Are You Afraid of the Dark?",
+        "Dawson's Creek",
+        "My So-Called Life"
+      ]
+    },
+    "keywords": [
+      "His Hers Netflix",
+      "Jon Bernthal His Hers",
+      "Tessa Thompson His Hers",
+      "His Hers release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/jon-bernthal-his-and-hers.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jon Bernthal and Tessa Thompson Shine in Netflix's Hit Thriller Miniseries His Hers",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:00:18 GMT"
   }
 };
