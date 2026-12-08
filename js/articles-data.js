@@ -373474,5 +373474,423 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 14:00:18 GMT"
+  },
+  "12ki0yl": {
+    "id": "12ki0yl",
+    "type": "news",
+    "headline": "Mera Ghar Episode 22 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 22 aired on 2026-12-08 — watch the full episode on ARY Digital.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Mera Ghar Episode 22 aired on 2026-12-08 on ARY Digital. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=Q-RfOTsVXqs"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Huma aur Farhinda baith kar ghar ka kaam kar rahi hoti hain aur baat karte hain ke Junaid aur Huraain ki shadi ke bare mein kisi ne kuch nahi bataya. Farhinda pareshan hoti hai ke Junaid ne usko kyu nahi bataya. Phir hum dekhte hain ke Junaid aur Huraain ki mulaqat hoti hai jahan Huraain gusse mein hoti hai aur Junaid se kehti hai ke usko chor de kyunke unki shadi ki baat nahi ho sakti, lekin Junaid zabardasti usse baat karta hai. Farhinda apne ghar par pareshan baithi hoti hai jab Junaid ghar aata hai aur usko khana khilata hai, jahan woh Junaid se Huraain ke bare mein baat karti hai. Farhinda Junaid se kehti hai ke agar woh Huraain se mohabbat karta hai aur usko shadi karni hai toh woh khud Huraain ke ghar jayegi aur uski ruksati karwa ke layegi. Junaid pehle mana karta hai lekin Farhinda kehti hai ke woh apne bete ki har khwahish poori karegi aur Junaid ko manane ki koshish karti hai. Episode ke aakhirt mein Farhinda ye faisla karti hai ke woh agle din Huraain ke ghar jayegi aur shadi ki baat pakki karegi, jisse Junaid aur Huraain ki kahani aage badhti hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Mera Ghar Episode 22 aired on 2026-12-08.",
+      "Channel: ARY Digital.",
+      "Watch the full episode: https://www.youtube.com/watch?v=Q-RfOTsVXqs",
+      "YouTube views: 2,937.",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/Q-RfOTsVXqs/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 22",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-08T15:00:08Z"
+  },
+  "1va86t": {
+    "id": "1va86t",
+    "type": "news",
+    "headline": "Salman Khan Commits To Another Movie With Chitrangda Singh During Live Event Call",
+    "dek": "During a lively session at Agenda AajTak 2026, Chitrangda Singh placed a surprise phone call to her co-star Salman Khan, securing a public promise for a future cinematic collaboration.",
+    "body": [
+      {
+        "h": "The Surprise Stage Call",
+        "p": [
+          "A lighthearted and memorable moment unfolded during the Agenda AajTak 2026 event when actor Chitrangda Singh decided to connect with her co-star Salman Khan directly from the stage. Placing the Bollywood superstar on speakerphone in front of an audience, she brought him into the live discussion for an impromptu interaction.",
+          "The playful exchange quickly captured the attention of attendees and media alike, shifting the focus toward their dynamic off-screen camaraderie and mutual respect. The spontaneous phone call turned out to be one of the most talked-about highlights of her appearance at the conclave."
+        ]
+      },
+      {
+        "h": "A Public Guarantee For Future Projects",
+        "p": [
+          "As the conversation progressed on national television, Chitrangda posed questions regarding their professional future together. Salman humorously acknowledged that she was putting him on the spot by asking for a formal commitment in front of a live audience and cameras.",
+          "Despite the public spotlight, the actor readily gave his word. He assured her with absolute certainty that they would definitely team up for another project very soon, praising her exceptional work ethic and skills as a scene partner."
+        ]
+      },
+      {
+        "h": "Praise For An Amazing Co-Star",
+        "p": [
+          "During the live phone exchange, Salman did not hold back in expressing his admiration for Chitrangda. He emphasized that she is a fantastic professional and a genuinely wonderful person to work alongside on set.",
+          "Although the specific details regarding titles, timelines, or official announcements for this upcoming venture were kept under wraps, his strong endorsement underscored the positive working relationship they share."
+        ]
+      },
+      {
+        "h": "Behind The Scenes Of Monster",
+        "p": [
+          "Interestingly, the unexpected phone interruption caught Salman right in the middle of his busy professional schedule. The actor was actively filming his upcoming movie Monster when the call came through from the event.",
+          "This glimpse into his hectic workday highlighted his willingness to take a brief pause to support his co-star and participate in the interactive convention segment."
+        ]
+      },
+      {
+        "h": "Insights Into Maatrubhumi",
+        "p": [
+          "The conversation naturally tied back to their current creative partnership in the upcoming film Maatrubhumi: May War Rest In Peace, which is directed by Apoorva Lakhia. Chitrangda spoke extensively about the project during her session at the event.",
+          "She shared details about the narrative theme, noting that the movie delves deeply into the heavy human cost of warfare and portrays the difficult lives of soldiers balancing national duty with personal ties."
+        ]
+      },
+      {
+        "h": "A Different Shade Of Stardom",
+        "p": [
+          "Chitrangda also shed light on Salman's creative influence on the production, revealing that he was the driving force behind the film's distinct anti-war tagline. Furthermore, she discussed how he chose to move away from his typical larger-than-life cinematic persona.",
+          "In Maatrubhumi, the superstar steps into a role that showcases a much more vulnerable and grounded side of a soldier, offering audiences a refreshing shift in his onscreen portrayal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan gave a public assurance on national television to collaborate with his Maatrubhumi co-star Chitrangda Singh again during her appearance at Agenda AajTak 2026. While busy shooting for Monster, Salman answered her spontaneous phone call and enthusiastically promised another project together in the near future."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan promised to work with Chitrangda Singh again on national television during Agenda AajTak 2026.",
+      "Chitrangda Singh called Salman Khan on stage and put him on speaker.",
+      "Salman was busy shooting for his upcoming film Monster when he took the call.",
+      "Chitrangda and Salman share screen space in Maatrubhumi: May War Rest In Peace.",
+      "Maatrubhumi: May War Rest In Peace is directed by Apoorva Lakhia.",
+      "Salman Khan coined the phrase 'May War Rest In Peace'."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Chitrangda Singh",
+        "Apoorva Lakhia"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest In Peace",
+        "Monster"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Chitrangda Singh",
+      "Agenda AajTak 2026",
+      "Maatrubhumi May War Rest In Peace",
+      "Monster film"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/salman-khan--chitrangda-singh-085012252-16x9_0.jpg?VersionId=bUBnhV6Dlzn6iKRQzSnaNxC5dM_r.rBm",
+        "caption": "Salman Khan Commits To Another Movie With Chitrangda Singh During Live Event Call",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 19:44:50 +0530"
+  },
+  "tf831z": {
+    "id": "tf831z",
+    "type": "news",
+    "headline": "Below Deck Season 13 Episode 9 Delivers Locker-Room Toxicity and Workplace Humiliation",
+    "dek": "A charter of aggressive male guests emboldens Matt to publicly demean Kaylee, casting a dark cloud over the latest Below Deck outing while interior stews clash behind the scenes.",
+    "body": [
+      {
+        "h": "A Frustrating Shift in Tone",
+        "p": [
+          "The latest installment of Below Deck Season 13, titled 'Smoke and Mirrors,' highlights a troubling ongoing trend within the reality television franchise. Rather than focusing purely on the mechanics of luxury yacht charter work, recent episodes have leaned heavily into aggressive masculine energy and problematic behavior from crew members.",
+          "While lighthearted interactions between certain crewmates usually anchor the viewing experience, the toxic actions of specific personnel have overshadowed the lighter moments, leaving many viewers wishing for a return to charismatic crews and entertaining guest antics."
+        ]
+      },
+      {
+        "h": "Romance and Delusion on the Sundeck",
+        "p": [
+          "The episode begins with some initial optimism as Alex and Sen bond during a pleasant dinner date, discussing their past romantic histories. Hoping to mimic this connection, Matt sets up a sundeck date for Kaylee featuring wine, charcuterie, and an M&M heart display.",
+          "Despite Matt making it clear that he lacks the emotional capacity for a serious commitment, Kaylee convinces herself that his transparency is a mark of respect. Her willingness to overlook red flags and long-distance hurdles sets the stage for heartbreak later in the charter."
+        ]
+      },
+      {
+        "h": "The Motivational Guests and Anchor Trouble",
+        "p": [
+          "The charter brings aboard a group of very athletic, bro-y guests led by motivational speaker Erik Rock. Their manosphere-adjacent aesthetic and love for physical challenges immediately appeal to Matt, who eagerly joins them for ice-bath challenges and outdoor competitions.",
+          "This eagerness to impress the visitors soon compromises Matt's professional duties. Distracted by a guest while hauling anchor, he fails to communicate effectively with Captain Kerry, causing the boat to drift dangerously close to a nearby island and prompting a stern debrief in the wheelhouse."
+        ]
+      },
+      {
+        "h": "Public Humiliation and Cruel Revelations",
+        "p": [
+          "The situation deteriorates further when Matt takes guests wakeboarding and shares explicit details about his intimate life with Kaylee. Not only does he label her clingy, but he also brags about their recent encounter on the sundeck just before the charter began.",
+          "Matt then casually reveals to Kaylee in the crew mess that he told the entire group, wearing a grin and completely lacking remorse. The charter guests compound the disrespect later by calling Kaylee by the wrong name and dropping heavy hints about her private life before she leaves the table in tears."
+        ]
+      },
+      {
+        "h": "Captain Kerry Reacts and Interior Tensions Rise",
+        "p": [
+          "Devastated by the realization that strangers are laughing about her private life, Kaylee confides in Rainbeau while struggling to compose herself. Although James dismisses her emotional response by attributing it to her period, Kaylee bypasses the deck crew and reports the incident directly to Captain Kerry.",
+          "Kerry is visibly furious upon learning how Matt behaved, expressing a strong desire to fire him on the spot. Meanwhile, down below, interior stews Rosa and Rainbeau continue to butt heads over linens and welcome towels, while Fraser struggles to manage the conflicting personalities without letting the team implode."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Season 13 Episode 9 of Below Deck focuses on a charter led by Erik Rock that brings out the worst in bosun Matt. Matt humiliates Kaylee by discussing their private life with the guests, prompting Captain Kerry to consider firing him while interior stews Rosa and Rainbeau continue their ongoing workplace conflicts."
+        ]
+      }
+    ],
+    "facts": [
+      "Season 13 Episode 9 is titled Smoke and Mirrors",
+      "Erik Rock is a motivational speaker and podcast host who comes aboard as a charter guest",
+      "Matt shares details about his sundeck encounter with Kaylee to the guests while wakeboarding",
+      "Captain Kerry considers firing Matt after Kaylee reports the incident"
+    ],
+    "entities": {
+      "people": [
+        "Matt",
+        "Kaylee",
+        "Alex",
+        "Sen",
+        "Kerry",
+        "Rosa",
+        "Erik Rock",
+        "James",
+        "Rainbeau",
+        "Fraser",
+        "Randy",
+        "Shal",
+        "Moe"
+      ],
+      "titles": [
+        "Below Deck",
+        "Smoke and Mirrors"
+      ]
+    },
+    "keywords": [
+      "Below Deck Season 13 Episode 9",
+      "Below Deck Smoke and Mirrors recap",
+      "Matt Kaylee Below Deck drama",
+      "Erik Rock Below Deck charter"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/456/b75/f8543ce8a2b881d58d0039e2630fd5a546-belowdeck9.1x.rsocial.w1200.png",
+        "caption": "Below Deck Season 13 Episode 9 Delivers Locker-Room Toxicity and Workplace Humiliation",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-08T02:02:48.596Z"
+  },
+  "4bnwfv": {
+    "id": "4bnwfv",
+    "type": "news",
+    "headline": "Tanish Mahendru Explores Character Dynamics and Emotional Core in Tum Dena Saath Mera 2",
+    "dek": "Actor Tanish Mahendru opens up about portraying the stylish Kabir Khanna, working with producers Prateek Sharma and Parth Shah, and why the television drama's focus on companionship will resonate deeply with viewers.",
+    "body": [
+      {
+        "h": "Introduction to the Second Season",
+        "p": [
+          "The return of the television drama franchise brings fresh narratives centered around human connections. Actors and crew members have begun sharing insights into what viewers can expect from the upcoming episodes.",
+          "The project expands on themes of relationships, family ties, and loyalty through an expanded cast and carefully crafted character arcs."
+        ]
+      },
+      {
+        "h": "Tanish Mahendru Steps Into Kabir Khanna's Shoes",
+        "p": [
+          "Actor Tanish Mahendru joins the ensemble of the television series to portray Kabir Khanna. Described as a wealthy, attractive, and confident young man, the character enjoys living life on his own terms.",
+          "Alongside his flamboyant and slightly flirtatious personality, Kabir brings layered dynamics to the screen, particularly through his interactions with other members of the ensemble."
+        ]
+      },
+      {
+        "h": "Portraying Shabir Ahluwalia's Younger Brother",
+        "p": [
+          "A central element of Kabir's narrative involves his familial connection to the character played by Shabir Ahluwalia. The actor takes on the role of the older brother in this dynamic.",
+          "The sibling relationship serves as one of the focal points for character development, highlighting contrasting personalities and mutual bonds within the household."
+        ]
+      },
+      {
+        "h": "The Emotional Foundation of the Title",
+        "p": [
+          "Discussing the significance of the show's title, Tanish Mahendru emphasizes that true togetherness extends beyond happy occasions. It represents standing by loved ones through difficult times.",
+          "The narrative explores trust, love, and intuitive understanding, aiming to strike a chord with audiences across multiple generations."
+        ]
+      },
+      {
+        "h": "Collaboration With Studio LSD",
+        "p": [
+          "The production of the series is spearheaded by Prateek Sharma and Parth Shah under the banner of Studio LSD. The actors have expressed great appreciation for the creators' clear vision and passion.",
+          "Working alongside a dedicated production team has provided a motivating environment for the cast to deliver their best performances for the television audience."
+        ]
+      },
+      {
+        "h": "Cast Chemistry and Multilayered Drama",
+        "p": [
+          "According to the cast, the project benefits from a talented group of performers and a passionate behind-the-scenes crew. The storyline blends romance, family drama, and complex human emotions.",
+          "Every character within the ensemble contributes a distinct perspective to the overall narrative, enriching the viewing experience."
+        ]
+      },
+      {
+        "h": "Message to the Viewers",
+        "p": [
+          "As the series prepares to captivate television audiences, the cast has expressed gratitude for the ongoing support. The team hopes viewers will embrace Kabir and the rest of the family as warmly as the actors enjoyed creating them.",
+          "Fans are encouraged to follow the emotional journey unfold on screen as the new season progresses."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Tanish Mahendru discusses his role as Kabir Khanna in the television drama Tum Dena Saath Mera 2, produced by Prateek Sharma and Parth Shah's Studio LSD. He highlights the show's emotional depth, family bonds, and his dynamic on screen alongside co-star Shabir Ahluwalia."
+        ]
+      }
+    ],
+    "facts": [
+      "Tanish Mahendru plays Kabir Khanna in Tum Dena Saath Mera 2.",
+      "Kabir Khanna is the younger brother of the character played by Shabir Ahluwalia.",
+      "The show is produced by Prateek Sharma and Parth Shah under Studio LSD.",
+      "The story was published on Tuesday, December 8, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Tanish Mahendru",
+        "Shabir Ahluwalia",
+        "Prateek Sharma",
+        "Parth Shah",
+        "Aakash Kumar",
+        "Sriti Jha"
+      ],
+      "titles": [
+        "Tum Dena Saath Mera 2"
+      ]
+    },
+    "keywords": [
+      "Tum Dena Saath Mera 2",
+      "Tanish Mahendru",
+      "Shabir Ahluwalia",
+      "Prateek Sharma",
+      "Studio LSD"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/tanishmahendrutumdenasaathmera2d1-91301796738168.jpg",
+        "caption": "Tanish Mahendru Explores Character Dynamics and Emotional Core in Tum Dena Saath Mera 2",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:00:17 +0530"
+  },
+  "hp4git": {
+    "id": "hp4git",
+    "type": "news",
+    "headline": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
+    "dek": "The Korean septet's 2026 reunion tour grossed $586.3 million and sold nearly three million tickets during the chart year, breaking previous historical records.",
+    "body": [
+      {
+        "h": "The 2026 Reunion and Chart Dominance",
+        "p": [
+          "In 2026, the renowned Korean group BTS marked a major reunion for both its members and their global fan base. According to figures submitted to Billboard Boxscore, the septet achieved monumental commercial success during the 2026 chart year, which extended through September 30. During this period, the group sold just under three million tickets and generated a massive gross of $586.3 million.",
+          "This exceptional financial milestone represents the largest year-end gross recorded in Boxscore history for any musical act. By capturing the No. 1 spot on the year-end Top Tours chart, BTS finished ahead of major multi-genre artists including Bad Bunny, The Weeknd, Usher, Chris Brown, and Lady Gaga."
+        ]
+      },
+      {
+        "h": "Surpassing Historical Benchmarks",
+        "p": [
+          "The $586.3 million tally allowed BTS to eclipse previous historical records, surpassing Beyoncé's 2023 gross of $570.5 million. This achievement marks the first time BTS has claimed the top position on the year-end Top Tours tally, improving upon their previous personal best of No. 3 in 2019.",
+          "Back in 2019, the group made history as the highest-ranking non-English-performing act on the chart. Although Bad Bunny subsequently surpassed that high point in 2022, BTS reclaimed the spotlight in 2026 to lead a new generation of headliners."
+        ]
+      },
+      {
+        "h": "Tour Logistics and Performance Scale",
+        "p": [
+          "The record-breaking numbers were accomplished across a remarkably condensed timeframe. BTS performed a total of 48 shows in less than five months during the tracking period, averaging $12.2 million and roughly 61,800 tickets per individual performance.",
+          "The routing included seven concerts in Asia, 10 in Europe, and 31 across North America, spanning the United States, Canada, and Mexico. Every market on the itinerary hosted at least two shows, with each of the 20 visited cities exceeding $10 million in revenue."
+        ]
+      },
+      {
+        "h": "Regional Variations and Major Stops",
+        "p": [
+          "Interestingly, the lowest-grossing engagements took place in the group's native South Korea. Concerts in Busan on June 12-13 and Goyang on April 9-10 and 12 brought in $13.6 million and $16.9 million respectively, largely due to significantly lower ticket pricing compared to Western markets, though each location still drew over 100,000 attendees.",
+          "Conversely, Los Angeles and Las Vegas emerged as the most lucrative stops on the itinerary. Each of these four-night runs generated more than $50 million in gross revenue."
+        ]
+      },
+      {
+        "h": "Continued Momentum and Extended Leg",
+        "p": [
+          "Following the official year-end cutoff date, the ARIRANG World Tour continued its profitable run through subsequent months. October added another $169.5 million and 852,000 tickets sold across 14 nights in South America.",
+          "Three additional dates in Taiwan during November further elevated the tour's cumulative statistics, pushing total gross and attendance to $777.4 million and nearly four million tickets across its first 65 shows."
+        ]
+      },
+      {
+        "h": "Album Tie-In and Global Impact",
+        "p": [
+          "The massive live outing serves as support for the group's namesake album, ARIRANG. The release previously propelled BTS to the top of the Billboard Hot 100 with the track SWIM and the Billboard 200 with the album itself.",
+          "During the same week, the act achieved the historic feat of monopolizing the top 10 and top 13 spots on the Billboard Global Excl. U.S. chart, driven by strong chart performances in countries like Japan, Germany, Brazil, and Australia."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "BTS achieved a record-breaking year in 2026 with their reunion and the ARIRANG World Tour, grossing $586.3 million during the Billboard Boxscore chart year to claim the top spot on the Top Tours ranking. Performing 48 shows during the tracking period, the group surpassed previous historical benchmarks set by artists like Beyoncé while supporting their chart-topping album release."
+        ]
+      }
+    ],
+    "facts": [
+      "BTS grossed $586.3 million in the 2026 chart year through September 30.",
+      "The group sold just under three million tickets during the tracking period.",
+      "BTS played 48 shows in less than five months during the tracking period.",
+      "The tour included seven concerts in Asia, 10 in Europe, and 31 in North America.",
+      "Concerts in Busan on June 12-13 earned $13.6 million.",
+      "Concerts in Goyang on April 9-10 and 12 earned $16.9 million."
+    ],
+    "entities": {
+      "people": [
+        "Jin",
+        "Jimin",
+        "Suga",
+        "Jung Kook",
+        "V",
+        "j-hope",
+        "RM",
+        "Bad Bunny",
+        "Beyoncé",
+        "Taylor Swift",
+        "The Weeknd",
+        "Usher",
+        "Chris Brown",
+        "Lady Gaga"
+      ],
+      "titles": [
+        "ARIRANG",
+        "SWIM"
+      ]
+    },
+    "keywords": [
+      "BTS ARIRANG World Tour",
+      "BTS Billboard Boxscore 2026",
+      "BTS tour gross $586.3 million",
+      "BTS Top Tours chart"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/2296012565-e1796311506335.jpg?w=1024",
+        "caption": "BTS Sets All-Time Touring Records With ARIRANG World Tour on Billboard Boxscore Charts",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 14:26:12 +0000"
   }
 };
