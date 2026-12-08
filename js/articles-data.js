@@ -367547,5 +367547,459 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 23:30:00 +0000"
+  },
+  "hpklpd": {
+    "id": "hpklpd",
+    "type": "news",
+    "headline": "Ramayana: Rise of a Legend Crosses 1,074 Crore Net in India After 33 Days in Theatres",
+    "dek": "The mythological epic featuring Ranbir Kapoor and Yash experiences a slowdown on its thirty-third day, yet continues to climb steadily toward higher milestones internationally and domestically.",
+    "body": [
+      {
+        "h": "Box Office Slowdown on Day 33",
+        "p": [
+          "The mythological drama Ramayana: Rise of a Legend experienced a significant dip in ticket sales across India during its thirty-third day in cinemas. Exhibiting a typical weekday deceleration after more than a month on the big screen, the feature brought in modest figures across thousands of screenings nationwide.",
+          "The project was exhibited across 3,640 shows spanning five distinct linguistic versions on Monday. Industry trackers noted that the daily figures dropped noticeably compared to the preceding weekend performance, reflecting the natural tapering of audience turnout as the theatrical run progresses into its fifth week."
+        ]
+      },
+      {
+        "h": "Language-Wise Contribution Across India",
+        "p": [
+          "The Hindi version remained the primary driver of the domestic box office, contributing the lion's share of the day's total earnings through thousands of dedicated screenings. The remaining collections were divided among regional language adaptations, keeping the film relevant across different states.",
+          "Regional sectors such as Malayalam, Tamil, Kannada, and Telugu also maintained steady occupancy rates among remaining ticket buyers. Thousands of admissions were recorded across these linguistic circuits, demonstrating a pan-Indian footprint even in the fifth week of exhibition."
+        ]
+      },
+      {
+        "h": "Surpassing Major Domestic Milestones",
+        "p": [
+          "With the inclusion of the latest weekday figures, the cumulative domestic net collection for the feature surpassed a monumental threshold in the Indian market. The overall gross earnings within the country have likewise advanced significantly since the opening weekend.",
+          "The Hindi belt commands the vast majority of the total domestic earnings, while the regional iterations collectively contribute the remainder. Total ticket sales throughout the entire theatrical run have accumulated millions of individual admissions since the premiere."
+        ]
+      },
+      {
+        "h": "Global Gross and International Reach",
+        "p": [
+          "Beyond domestic borders, the cinematic venture continued to draw audiences in overseas territories. International markets added further momentum to the worldwide gross tally, solidifying the production's massive financial footprint.",
+          "Combined figures from domestic and international markets have pushed the worldwide gross revenue closer to the two-thousand-crore mark. Overseas earnings have steadily accumulated through international screenings over the course of the multi-week run."
+        ]
+      },
+      {
+        "h": "Weekly Progression and Historical Trajectory",
+        "p": [
+          "The feature launched with an exceptional opening week, setting a high benchmark before experiencing standard percentage drops in subsequent weeks. Each passing week saw moderate adjustments in total receipts as the film transitioned from major multiplexes to smaller runs.",
+          "During the ongoing fifth week, the feature added respectable totals between days thirty and thirty-three. This sustained run follows a sequential decline from earlier weeks, demonstrating long-term endurance at the ticket counters."
+        ]
+      },
+      {
+        "h": "International Appreciation and Upcoming Releases",
+        "p": [
+          "In addition to box office figures, the project gained diplomatic attention from international representatives. A spokesperson for the Chinese Embassy in India highlighted the universal themes of duty and family found within the story.",
+          "Indications suggest that the adaptation could soon make its way to mainland Chinese cinemas early next year. Such an expansion would introduce the mythological saga to an even wider demographic outside traditional overseas markets."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Details",
+        "p": [
+          "The grand cinematic adaptation is guided by director Nitesh Tiwari and backed by producer Namit Malhotra. The ambitious storytelling brings together prominent stars in iconic mythological roles, shaping a multi-part franchise.",
+          "Ranbir Kapoor embodies Lord Rama, Sai Pallavi portrays Sita, and Yash stars as Ravana in the first instalment of the planned two-part epic franchise, capturing widespread attention across the entertainment industry."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Rise of a Legend collected Rs 2.45 cr net in India on its thirty-third day, bringing its total domestic net past Rs 1,074.90 cr. The Ranbir Kapoor and Yash starrer also received praise from a Chinese Embassy spokesperson, hinting at a potential release in mainland China next year."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranbir Kapoor and Yash starrer collects Rs 2.45 cr on day 33",
+      "India net reaches Rs 1,074.90 cr",
+      "Film released in 5 language versions across 3,640 shows on Monday",
+      "Domestic gross earnings reached Rs 1,283.36 cr",
+      "Worldwide gross collection climbed to Rs 1,915.36 cr",
+      "Directed by Nitesh Tiwari and produced by Namit Malhotra",
+      "Cast includes Ranbir Kapoor as Lord Rama, Sai Pallavi as Sita, and Yash as Ravana"
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Yu Jing",
+        "Nitesh Tiwari",
+        "Namit Malhotra",
+        "Sai Pallavi"
+      ],
+      "titles": [
+        "Ramayana: Rise of a Legend",
+        "Ramayana Part I"
+      ]
+    },
+    "keywords": [
+      "Ramayana Rise of a Legend box office",
+      "Ramayana Day 33 collection",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana India net collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544841,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ramayana: Rise of a Legend Crosses 1,074 Crore Net in India After 33 Days in Theatres",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T05:47:24+05:30"
+  },
+  "1vdgfjv": {
+    "id": "1vdgfjv",
+    "type": "news",
+    "headline": "'Coyote vs. Acme' Secures Golden Globe Nomination After Overcoming Warner Bros Axing",
+    "dek": "The hybrid animated feature 'Coyote vs. Acme' continues its triumphant journey with a Golden Globe nomination for Best Animated Feature, following its rescue by Ketchup Entertainment.",
+    "body": [
+      {
+        "h": "A Major Awards Season Milestone",
+        "p": [
+          "The hybrid animated feature Coyote vs. Acme has secured a significant achievement by earning a Golden Globe nomination for Best Animated Feature. This recognition marks the third major accolades season milestone for the film, following its selection as Best Animated Film by the New York Film Critics Circle alongside three additional nominations from the Critics Choice Awards for Best Animated Film, Best Comedy, and Best VFX team.",
+          "The project's journey to awards contention is particularly notable given its tumultuous history with major studios. Having previously faced cancellation by Warner Bros under the administration of David Zaslav, the film has successfully shifted public perception from a troubled write-off to an acclaimed theatrical contender."
+        ]
+      },
+      {
+        "h": "Rescue by Ketchup Entertainment",
+        "p": [
+          "The revival of Coyote vs. Acme was spearheaded by Ketchup Entertainment, led by CEO Gareth West, who acquired the global rights for $50M. This strategic move rescued the completed Looney Tunes hybrid movie from becoming a $30M tax write-off under the previous studio management.",
+          "Ketchup Entertainment ultimately launched the feature during the penultimate weekend of summer, specifically on August 28-30. Despite industry skepticism regarding the release window, the picture achieved a strong $15.9M opening, setting a new record for the independent distributor with an efficient marketing spend pegged around $10M."
+        ]
+      },
+      {
+        "h": "Global Box Office Triumph",
+        "p": [
+          "In addition to critical recognition, Coyote vs. Acme has proven to be a commercial success, grossing over $124M at the global box office. This financial performance outpaced notable competitors such as Tom Cruise's Digger, which pulled in $54M worldwide.",
+          "The commercial success vindicated the original projections established during the film's greenlight phase under Toby Emmerich's administration at Warner Bros, where producers anticipated a worldwide return exceeding $200M against an initial budget of approximately $70M."
+        ]
+      },
+      {
+        "h": "Production Background and Talent",
+        "p": [
+          "The development of Coyote vs. Acme began in mid-2020, featuring a screenplay by Oscar-nominated writer Samy Burch, who boarded the project that year to work alongside producer Chris DeFaria and director Dave Green. The hybrid format combined extensive hand-drawn animation with live-action sequences shot over a 40-day period in 2023 in Albuquerque, New Mexico.",
+          "The live-action cast featured prominent actors including John Cena, Will Forte, P.J. Byrne, Lana Condor, Luis Guzman, and Martha Kelly. Meanwhile, the vocal performances were anchored by Eric Bauza, whose sudden passing on October 25 added a poignant layer to the film's ongoing success."
+        ]
+      },
+      {
+        "h": "Overcoming Corporate Obstacles",
+        "p": [
+          "The original leadership under David Zaslav had shelved Coyote vs. Acme alongside the DC movie Batgirl, citing concerns that marketing expenditures would be too high to achieve profitability. However, producers argued that the release would have driven supplementary business units like consumer products and television spinoffs.",
+          "Before finalizing its deal with Ketchup Entertainment, the film attracted interest from Paramount and Netflix. Although Paramount initially sought a partnership for a release, complications regarding intellectual property distribution rights led to the final arrangement with Ketchup."
+        ]
+      },
+      {
+        "h": "Analog Craftsmanship and Themes",
+        "p": [
+          "Voters and audiences have heavily responded to the analog nature of Coyote vs. Acme, particularly during an era dominated by artificial intelligence concerns and corporate mergers. Producer Chris DeFaria emphasized the immense sweat and dedication poured into the production by the animators to bring the classic characters to life.",
+          "The narrative itself reflects an underdog struggle of the little guy versus corporate entities, mirroring the real-life trials the production overcame to reach the silver screen."
+        ]
+      },
+      {
+        "h": "Competitive Golden Globe Field",
+        "p": [
+          "In the animated feature category at the Golden Globes, Coyote vs. Acme faces off against a robust slate of contenders. The competing titles include Laika's Wildwood, Sony Pictures Classics' Iron Boy, Netflix's Ray Gunn, IFC's Tangles, and Disney/Pixar's Toy Story 5.",
+          "The recognition has brought immense satisfaction to the creative team, who spent the past year proving that Warner Bros' initial assessment of the movie's quality was entirely inaccurate."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Coyote vs. Acme has secured a Golden Globe nomination for Best Animated Feature following its rescue by Ketchup Entertainment from a Warner Bros tax write-off. The hybrid film has grossed over $124M globally and earned multiple accolades, vindicating its creators after a tumultuous studio shelving."
+        ]
+      }
+    ],
+    "facts": [
+      "Coyote vs. Acme grossed over $124M at the global box office.",
+      "Ketchup Entertainment acquired global rights for $50M.",
+      "Eric Bauza passed away suddenly on October 25.",
+      "The live-action portion was shot over 40 days in 2023 in Albuquerque, NM.",
+      "The film opened to $15.9M on the weekend of August 28-30."
+    ],
+    "entities": {
+      "people": [
+        "Anthony D'Alessandro",
+        "David Zaslav",
+        "Tom Cruise",
+        "Navarrette",
+        "Gareth West",
+        "Eric Bauza",
+        "Daffy Duck",
+        "Toby Emmerich",
+        "Chris DeFaria",
+        "Samy Burch",
+        "Dave Green",
+        "John Cena",
+        "Will Forte",
+        "P.J. Byrne",
+        "Lana Candor",
+        "Luis Guzman",
+        "Martha Kelly",
+        "Barbie",
+        "Pete Hammond",
+        "Cliff Booth",
+        "Zendaya",
+        "Timothée Chalamet",
+        "Anya Taylor-Joy",
+        "Emmy Rossum",
+        "Kate O’Flynn",
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Noah Reid",
+        "Jesse Lee Soffer",
+        "Francesca Gardiner",
+        "J.K. Rowling",
+        "Marlyne Barrett",
+        "Holly Robinson Peete",
+        "Steven Weber",
+        "Sophia Ali",
+        "Zac Efron",
+        "Michelle Randolph",
+        "Hannah Waddingham",
+        "Carrie Coon",
+        "Bertha"
+      ],
+      "titles": [
+        "Coyote Vs. Acme",
+        "Obsession",
+        "X-Men",
+        "Digger",
+        "Furious",
+        "Ted Lasso",
+        "I Play Rocky",
+        "Space Jam: A New Legacy",
+        "Barbie",
+        "Spider-Man: Brand New Day",
+        "Weapons",
+        "Wildwood",
+        "Iron Boy",
+        "Ray Gunn",
+        "Tangles",
+        "Toy Story 5",
+        "Harry Potter",
+        "Sheriff Country",
+        "Edgewater Medical",
+        "Strike Force",
+        "Chicago Med",
+        "Landman",
+        "Winter Games",
+        "The Gilded Age",
+        "Widow’s Bay",
+        "Tender Loving Care"
+      ]
+    },
+    "keywords": [
+      "Coyote vs Acme film",
+      "Ketchup Entertainment Coyote vs Acme",
+      "Coyote vs Acme Golden Globe nomination",
+      "Chris DeFaria Coyote vs Acme"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/MCDCOVS_EC008.jpg?w=1024",
+        "caption": "'Coyote vs. Acme' Secures Golden Globe Nomination After Overcoming Warner Bros Axing",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 00:23:39 +0000"
+  },
+  "nz3nyk": {
+    "id": "nz3nyk",
+    "type": "news",
+    "headline": "'Eetha' Box Office Collection Day 4: Shraddha Kapoor's Film Sees Significant Weekday Drop",
+    "dek": "Shraddha Kapoor's biographical musical drama 'Eetha' experienced a 53.8% decline in earnings on its first Monday, collecting Rs 6 crore in India net.",
+    "body": [
+      {
+        "h": "First Monday Box Office Performance",
+        "p": [
+          "Shraddha Kapoor starrer 'Eetha' faced its initial weekday hurdle at the box office on Monday, December 7, recording a noticeable decline in collections. The biographical musical drama brought in Rs 6 crore in India net on its fourth day in theaters.",
+          "This figure represented a sharp 53.8% drop compared to its earnings on Sunday, when the feature pulled in Rs 13 crore. Following this downward adjustment, the film's total India net collection after four days reached Rs 34.90 crore."
+        ]
+      },
+      {
+        "h": "Strong Opening Weekend Context",
+        "p": [
+          "The recent dip follows a steady and upward trajectory during the film's opening weekend. 'Eetha' launched into theaters on December 4, starting its box office run with an India net collection of Rs 6.15 crore on Friday.",
+          "Momentum built over the weekend as Saturday earnings surged by 58.5% to reach Rs 9.75 crore. The upward trend continued into Sunday with a further 33.3% increase, establishing a solid foundation before encountering the predictable weekday slowdown."
+        ]
+      },
+      {
+        "h": "Domestic and International Totals",
+        "p": [
+          "In addition to its domestic net figures, the film's total domestic gross scaled to Rs 41.63 crore by the end of Monday. The fourth-day collection alone contributed a daily India gross of Rs 7.08 crore to that cumulative total.",
+          "Overseas markets also added to the overall revenue, with the film pulling in an extra Rs 1 crore internationally on Monday. This pushed the total international gross to Rs 6 crore, bringing the worldwide gross collection to Rs 47.63 crore."
+        ]
+      },
+      {
+        "h": "Screen Counts and Occupancy Metrics",
+        "p": [
+          "Exhibition metrics on Monday reflected the broader cooling off of ticket sales across the country. 'Eetha' was screened across 8,033 shows nationwide, averaging an earning of Rs 7,469 per show.",
+          "Overall audience occupancy across all screenings dropped to 20% on Monday, down from 33% on Sunday. By comparison, the film had opened with a modest 16% occupancy rate on its release Friday."
+        ]
+      },
+      {
+        "h": "Language Versions and Show Timings",
+        "p": [
+          "A breakdown of the Hindi 2D version indicated an overall occupancy of 17.54% on its fourth day. Viewer turnout varied notably depending on the time of day, favoring evening and night slots.",
+          "Night shows registered the highest occupancy at 23.69%, closely followed by evening screenings at 20.54%. Afternoon shows drew 16.08% occupancy, while morning screenings recorded the lowest turnout at 9.85%."
+        ]
+      },
+      {
+        "h": "Biographical Subject and Creative Team",
+        "p": [
+          "Directed by Laxman Utekar, 'Eetha' places lead actor Shraddha Kapoor at the center of a narrative inspired by traditional performance culture. The movie chronicles the life of Vithabai Narayangaonkar, a revered icon of Maharashtra's folk theatre.",
+          "The storyline traces Vithabai's progression from modest beginnings to widespread acclaim as a master of Lavani and Tamasha. Through this biographical framework, the film highlights the historical and cultural weight of these regional artistic traditions."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's biographical musical drama 'Eetha' experienced a 53.8% drop in box office earnings on its first Monday, collecting Rs 6 crore in India net. Despite the weekday decline following a strong opening weekend, the film's cumulative worldwide gross reached Rs 47.63 crore."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha released on December 4, 2026",
+      "Monday collection on December 7, 2026 was Rs 6 crore",
+      "Sunday collection was Rs 13 crore",
+      "Four-day India net collection is Rs 34.90 crore",
+      "Domestic gross has reached Rs 41.63 crore",
+      "Worldwide gross collection stands at Rs 47.63 crore",
+      "Friday opening collection was Rs 6.15 crore",
+      "Saturday collection was Rs 9.75 crore",
+      "Directed by Laxman Utekar",
+      "Shraddha Kapoor plays Vithabai Narayangaonkar"
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Vithabai Narayangaonkar"
+      ],
+      "titles": [
+        "Eetha"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 4 collection",
+      "Vithabai Narayangaonkar movie"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136545181,width-1280,height-720,imgsize-428614,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "'Eetha' Box Office Collection Day 4: Shraddha Kapoor's Film Sees Significant Weekday Drop",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T06:39:12+05:30"
+  },
+  "1wy2upa": {
+    "id": "1wy2upa",
+    "type": "news",
+    "headline": "Indie Hit Wicker Surpasses $25 Million at Domestic Box Office",
+    "dek": "Black Bear's fantasy comedic romance Wicker reaches major box office milestones, driven by creative marketing and strong word of mouth.",
+    "body": [
+      {
+        "h": "Domestic Box Office Milestone",
+        "p": [
+          "The breakout indie feature Wicker has successfully crossed the $25 million threshold at the domestic box office. In the seven weeks following its initial release in domestic theaters, the fantasy comedic romance has accumulated a worldwide gross exceeding $42.7 million.",
+          "This commercial achievement marks an important milestone for Black Bear, the company that launched its domestic theatrical distribution arm just over twelve months ago."
+        ]
+      },
+      {
+        "h": "Global Expansion and Future Markets",
+        "p": [
+          "While the film has already achieved significant financial success domestically and globally, its theatrical run is far from finished. Wicker still has 24 international markets scheduled for release, with Black Bear managing overseas distribution directly.",
+          "The studio credits a combination of word of mouth, social media attention, and unconventional promotional campaigns for helping the feature connect with audiences."
+        ]
+      },
+      {
+        "h": "Unconventional Promotional Campaign",
+        "p": [
+          "Black Bear utilized creative marketing strategies to build anticipation, including a partnership with audio erotica platform Quinn. The collaboration featured Alexander Skarsgård narrating a short story set within the universe of the film.",
+          "Additionally, promotional efforts included special screenings accompanied by Q and A sessions hosted by filmmakers and artists such as Emerald Fennell, Molly Gordon, Alana Haim, Megan Amram, and Dean Fleischer Camp."
+        ]
+      },
+      {
+        "h": "Critical Recognition and Awards",
+        "p": [
+          "Beyond its commercial success, Wicker has started to gather recognition from major awards bodies. Olivia Colman earned a Golden Globe nomination for her performance in the film.",
+          "The project also secured a nomination for best screenplay at the Film Independent Spirit Awards, alongside Critics Choice Awards nods for hair and makeup and costume design."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Source Material",
+        "p": [
+          "Directed by Eleanor Wilson and Alex Huston Fischer, Wicker is adapted from Ursula Wills’ short story titled The Wicker Husband. The narrative follows an isolated fisherwoman who orders a husband built by a local basketmaker.",
+          "The star-studded cast features Oscar winner Olivia Colman, Peter Dinklage as the basketmaker, and Alexander Skarsgård as the titular wicker husband who causes a stir in the village."
+        ]
+      },
+      {
+        "h": "Festival Origins and Format Success",
+        "p": [
+          "The feature first premiered at Sundance, where it was met with a double standing ovation. It later enjoyed a strong theatrical run in the 4DX format, ranking among the format's top ten films over a 52-week period.",
+          "The film also benefited from organic social media engagement involving various brands and cultural institutions, ranging from Encyclopedia Britannica to the New York Public Library."
+        ]
+      },
+      {
+        "h": "Future Collaborations",
+        "p": [
+          "Building on the momentum of Wicker, Black Bear is planning to re-team with directors Wilson and Fischer. The upcoming project is titled The Repossession, a horror comedy scripted by five-time Emmy nominee Megan Amram.",
+          "Executive representatives at Black Bear expressed gratitude to exhibition partners and fans, affectionately known as Basketheads, for supporting original filmmaking."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Black Bear's indie feature Wicker has surpassed $25 million at the domestic box office and over $42.7 million worldwide in seven weeks. The fantasy comedic romance starring Olivia Colman, Alexander Skarsgård, and Peter Dinklage has also earned multiple awards nominations and has 24 international markets left to open."
+        ]
+      }
+    ],
+    "facts": [
+      "Wicker has crossed $25 million at the domestic box office.",
+      "The film has grossed more than $42.7 million worldwide in seven weeks.",
+      "Olivia Colman received a Golden Globe nomination.",
+      "The film was nominated for best screenplay at the Film Independent Spirit Awards.",
+      "The film earned Critics Choice Awards nominations for hair and makeup and costume design.",
+      "Black Bear established its domestic theatrical distribution operation just over a year ago."
+    ],
+    "entities": {
+      "people": [
+        "Olivia Colman",
+        "Alexander Skarsgård",
+        "Peter Dinklage",
+        "Emerald Fennell",
+        "Molly Gordon",
+        "Alana Haim",
+        "Megan Amram",
+        "Dean Fleischer Camp",
+        "David Spitz",
+        "Eleanor Wilson",
+        "Alex Huston Fischer",
+        "Ursula Wills"
+      ],
+      "titles": [
+        "Wicker",
+        "The Wicker Husband",
+        "The Repossession"
+      ]
+    },
+    "keywords": [
+      "Wicker film",
+      "Olivia Colman Wicker",
+      "Alexander Skarsgard Wicker",
+      "Black Bear Wicker box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/10/THEWRAPSTAFF-18.jpg",
+        "caption": "Indie Hit Wicker Surpasses $25 Million at Domestic Box Office",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 00:08:59 +0000"
   }
 };

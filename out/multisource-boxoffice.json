@@ -14790,6 +14790,35 @@
           }
         },
         "india": false
+      },
+      "4": {
+        "date": "2026-12-07",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 20.0
+            },
+            "value": 20.0
+          },
+          "overseas": {
+            "crore": 1.0,
+            "currency": "USD",
+            "date": "2026-12-07",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 1.0
+            },
+            "value": 105652
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 8033
+            },
+            "value": 8033
+          }
+        },
+        "india": false
       }
     },
     "1496785": {
@@ -25256,6 +25285,64 @@
               "overseas-backfill": 3449
             },
             "value": 3449
+          }
+        },
+        "india": false
+      },
+      "32": {
+        "date": "2026-12-07",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 44.7
+            },
+            "value": 44.7
+          },
+          "overseas": {
+            "crore": 3.0,
+            "currency": "USD",
+            "date": "2026-12-07",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 3.0
+            },
+            "value": 316957
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 3608
+            },
+            "value": 3608
+          }
+        },
+        "india": false
+      },
+      "33": {
+        "date": "2026-12-07",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 15.1
+            },
+            "value": 15.1
+          },
+          "overseas": {
+            "crore": 1.0,
+            "currency": "USD",
+            "date": "2026-12-07",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 1.0
+            },
+            "value": 105652
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 3640
+            },
+            "value": 3640
           }
         },
         "india": false
