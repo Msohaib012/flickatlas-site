@@ -5182,7 +5182,7 @@ window.FA_DAYWISE = {
     {
       "date": "2026-12-07",
       "day": "Day 33",
-      "collection": 258848,
+      "collection": 43317,
       "overseas": 105652,
       "shows": 3640,
       "occupancy": 15.1

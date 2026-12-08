@@ -374249,5 +374249,579 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 15:55:55 +0000"
+  },
+  "jl7zro": {
+    "id": "jl7zro",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 6 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 6 aired on 2026-12-08 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Tere Mere Darmiyan Episode 6 aired on 2026-12-08 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=jeMswmXuyOY"
+        ]
+      },
+      {
+        "h": "About Tere Mere Darmiyan",
+        "p": [
+          "A new story of love, passion, and destiny is about to unfold. Some bonds are written in fate, while others are made in the heart."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode ki shuruat mein Sana ki shadi ki tayariyan chal rahi hoti hain aur daadi baqi sab ko shadi ki tarikh aur rasmon ke bare mein batati hain. Phir shadi ka din aata hai jahan Sahir aur Sana ka Nikah hota hai aur sab log dua mangte hain. Shadi ke baad Sana aur Sahir apne kamre mein aate hain jahan Sahir ko phone aane par jana padta hai kyunki uski Amma ki tabiyat achanak kharab ho jati hai aur unhein hospital le jana padta hai. Agle din, Sahir ka bhai aur bhabhi Sana ke ghar nashta lekar aate hain jahan daadi unke aane ki der se narazgi ka izhar karti hain. Baad mein, jab Sana aur Sahir car mein salon ja rahe hote hain, to Sana apni khushi aur excitement ka izhar karti hai. Episode ke aakhir mein daadi ko ek unknown number se phone aata hai aur Berira roti hui unse baat karti hai jisse daadi pareshan ho jati hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Tere Mere Darmiyan Episode 6 aired on 2026-12-08.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=jeMswmXuyOY",
+      "YouTube views: 18,507.",
+      "TMDB: Tere Mere Darmiyan (id 343608).",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/jeMswmXuyOY/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 6",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-08T17:00:28Z"
+  },
+  "1x38fdw": {
+    "id": "1x38fdw",
+    "type": "news",
+    "headline": "Bano Episode 55 — Watch Online on Geo TV",
+    "dek": "Bano episode 55 aired on 2026-12-08 — watch the full episode on Geo TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Bano Episode 55 aired on 2026-12-08 on Geo TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=ufPaGE4B-L0"
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Shariyar aur Murtaza ke beech jhagda shuru hota hai jab Murtaza Bano ko apne sath le kar aata hai aur usay Shahab bhai se maafi mangwanay ki koshish karta hai. Shahab bhai aatay hain aur batatay hain kay Nusrat khala ka inteqal ho gaya hai, jis par Shariyar sakht sadma mein chala jata hai aur apni maa ki yaad mein rone lagta hai. Shariyar ko realize hota hai kay usnay apni maa aur Bano ki zindagiyan kharab kar di hain, woh Bano se maafi mangta hai. Dusri taraf, Bano ek psychiatric doctor se milti hai aur apne bachay ke baray mein baat karti hai, jahan doctor kehti hai kay uska bacha zinda nahi hai. Shariyar jab ghar aakar dekhta hai kay bacha nahi hai, toh Bano gusse aur dukh mein us par baras parti hai aur usay dhakka de kar kamray se nikal deti hai. Episode aik emotional aur tense scene par khatam hota hai jahan Bano aur Shariyar dono apnay dukh mein alag aur pareshan hain."
+        ]
+      }
+    ],
+    "facts": [
+      "Bano Episode 55 aired on 2026-12-08.",
+      "Channel: Geo TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=ufPaGE4B-L0",
+      "YouTube views: 168,205.",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Bano"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/ufPaGE4B-L0/hqdefault.jpg",
+        "caption": "Bano Episode 55",
+        "source": "Geo TV"
+      }
+    ],
+    "published": "2026-12-08T17:00:19Z"
+  },
+  "1dnk0x": {
+    "id": "1dnk0x",
+    "type": "news",
+    "headline": "Hurmat Episode 20 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 20 aired on 2026-12-08 — watch the full episode on HUM TV.",
+    "body": [
+      {
+        "h": "Episode Details",
+        "p": [
+          "Hurmat Episode 20 aired on 2026-12-08 on HUM TV. The full episode is available on the channel's official YouTube page.",
+          "Watch the full episode here: https://www.youtube.com/watch?v=rSM8TC6gwE0"
+        ]
+      },
+      {
+        "h": "About Hurmat",
+        "p": [
+          "Hurmat follows the journey of a bright and ambitious young woman trapped under strict family and societal restrictions. Raised in a highly conservative household, her choices are entirely controlled by her authoritarian father, who initially forbids her from pursuing higher education. When a supportive uncle steps in to help her enroll in a university, she moves to a modern city, catching a glimpse of a world beyond her boundaries and finding a new sense of independence. However, her life takes a darker, more complex turn as she falls for a classmate, throwing her into a turbulent storm of intense family conflicts, hidden secrets, betrayal, and high-stakes legal battles."
+        ]
+      },
+      {
+        "h": "Episode Summary",
+        "p": [
+          "Is episode mein Tabish aur Kainat ki मुलाकात jail mein hoti hai jahan Kainat Tabish ko apni shadi ki tayariyon ke baare mein batati hai aur kehti hai ke woh kuch arse ke liye usey bhool jaye aur apni shadi par focus karey. Tabish hairan hota hai aur kehti hai ke woh aur Haris wahin ruk kar case larenge, lekin Kainat sakht mana karti hai. Baad mein, Tabish ek naye lawyer, Barrister Kaleem Ashraf, ko case deta hai aur court mein unhein introduce karta hai jahan judge case ki sunwai weekly basis par karne ka faisla karta hai. Jail ke andar, Kainat ko ek purani qaidi, Yasmeen, samjhati hai ke azaadi ki umeed kabhi nahi chorni chahiye aur waqt ke sath sab theek ho jata hai. Aakhir mein, Kainat ko uski shadi ka card milta hai jo usey khushi aur umeed deta hai."
+        ]
+      }
+    ],
+    "facts": [
+      "Hurmat Episode 20 aired on 2026-12-08.",
+      "Channel: HUM TV.",
+      "Watch the full episode: https://www.youtube.com/watch?v=rSM8TC6gwE0",
+      "YouTube views: 1,094,901.",
+      "TMDB: Hurmat (id 337670).",
+      "Episode summary added 2026-12-08."
+    ],
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/rSM8TC6gwE0/hqdefault.jpg",
+        "caption": "Hurmat Episode 20",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-08T16:00:25Z"
+  },
+  "8z0th2": {
+    "id": "8z0th2",
+    "type": "news",
+    "headline": "Anupam Mittal Invites Young Entrepreneurs to Shark Tank India Season 6",
+    "dek": "Shark Tank India judge Anupam Mittal recently hosted four children on the set of the upcoming season, including an eight-year-old running three businesses.",
+    "body": [
+      {
+        "h": "Meeting the Young Entrepreneurs",
+        "p": [
+          "Shark Tank India judge and investor Anupam Mittal recently welcomed four young aspiring entrepreneurs to spend a day on the sets of the reality show's upcoming sixth season. Among the children invited was an eight-year-old who already manages three businesses and a 13-year-old who is preparing to launch her own bakery.",
+          "The visit offered the young minds an opportunity to interact with an established investor and discuss their early ventures. Anupam shared photographs and details of the visit across his social media platforms on Monday, capturing significant attention from viewers and fans of the business reality series."
+        ]
+      },
+      {
+        "h": "Anupam Mittal's Childhood Beginnings",
+        "p": [
+          "Reflecting on his interaction with the children, Anupam drew comparisons to his own introduction to commerce. He recalled starting his first business venture at the age of 13 by selling comic books, though he noted that his childhood motivations stemmed mostly from opportunism and boredom rather than the focused ambition seen in today's youth.",
+          "The entrepreneur expressed admiration for the clear purpose and conviction displayed by the young founders. He noted that unlike his own early experiences, these children possess a distinct hunger to build and create from a very early age."
+        ]
+      },
+      {
+        "h": "Emphasizing Practical Education",
+        "p": [
+          "During his interaction, the investor highlighted the shifting landscape of education in the age of artificial intelligence. He pointed out the value of encouraging children to learn practical skills, such as earning their first hundred rupees, rather than focusing exclusively on academic coaching and high test scores.",
+          "His remarks resonated with many followers who advocate for fostering practical business acumen early in life. Anupam emphasized that nurturing young talent and allowing them the freedom to explore enterprise is crucial for future innovation."
+        ]
+      },
+      {
+        "h": "Anupam Mittal's Tenure on the Show",
+        "p": [
+          "As the founder of Shaadi.com and People Group, Anupam has been an integral part of Shark Tank India since its inception in December 2021. He served as a judge through all previous seasons and remains one of the prominent regular figures on the panel.",
+          "His continuous presence alongside other veteran investors has established him as a core member of the reality show's judging panel, connecting foundational startup wisdom with the aspirations of new founders."
+        ]
+      },
+      {
+        "h": "What to Expect in Season 6",
+        "p": [
+          "Shark Tank India Season 6 is currently in production, bringing back several familiar faces alongside new additions to the judging panel. Returning sharks include Aman Gupta, Namita Thapar, Ritesh Agarwal, and Kunal Bahl, joined by new investors like Aarti Gill and Kitty Agarwal.",
+          "The upcoming season will also feature new hosting duties taken over by Sahil Khattar. Additionally, the show will introduce special segments including a Content Creators Special and a Young Founders Special tailored for budding entrepreneurs aged six to 15."
+        ]
+      },
+      {
+        "h": "Streaming and Broadcast Details",
+        "p": [
+          "The new season of the business reality series will be available for audiences to stream on SonyLIV and broadcast on Sony Entertainment Television. While production and promotional rollouts are currently underway, the makers have yet to announce an official premiere date.",
+          "With special episodes dedicated to young minds and digital content creators, the upcoming season aims to broaden its appeal and highlight diverse forms of entrepreneurship across the country."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shark Tank India judge Anupam Mittal hosted four young entrepreneurs, including an eight-year-old with three businesses, on the set of Season 6. He reflected on starting his own business at 13 and emphasized the importance of practical financial education for children."
+        ]
+      }
+    ],
+    "facts": [
+      "Anupam Mittal invited four children to the Shark Tank India Season 6 set",
+      "One child was eight years old and ran three businesses",
+      "Another child was 13 and preparing to launch a bakery",
+      "Anupam Mittal started selling comic books at age 13",
+      "Anupam Mittal has been on Shark Tank India since December 2021",
+      "Shark Tank India Season 6 will air on Sony Entertainment Television and stream on SonyLIV"
+    ],
+    "entities": {
+      "people": [
+        "Anupam Mittal",
+        "Aman Gupta",
+        "Namita Thapar",
+        "Ritesh Agarwal",
+        "Kunal Bahl",
+        "Aarti Gill",
+        "Kitty Agarwal",
+        "Sahil Khattar"
+      ],
+      "titles": [
+        "Shark Tank India",
+        "Shark Tank India Season 6",
+        "Shaadi.com"
+      ]
+    },
+    "keywords": [
+      "Anupam Mittal Shark Tank India",
+      "Shark Tank India Season 6",
+      "Anupam Mittal young entrepreneurs",
+      "Shark Tank India young founders"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/shark-tanki.jpg",
+        "caption": "Anupam Mittal Invites Young Entrepreneurs to Shark Tank India Season 6",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:17:07 +0000"
+  },
+  "1jy58a3": {
+    "id": "1jy58a3",
+    "type": "news",
+    "headline": "An Underrated Crime Thriller Series Is Leaving Netflix Soon",
+    "dek": "Fans of dark crime shows and serial killer thrillers are running out of time to stream The Following on Netflix before it departs in early 2027.",
+    "body": [
+      {
+        "h": "The Streaming Landscape for Crime Thrillers",
+        "p": [
+          "The contemporary streaming ecosystem offers an abundance of thrilling content, with Netflix establishing itself as a premier destination for crime narratives that delve into humanity's darkest impulses. Whether drawing from real-life events or spinning entirely fictional yarns, these gripping tales consistently draw audiences searching for their next major binge-watching experience.",
+          "While acclaimed programs such as Mindhunter and Hannibal frequently dominate discussions and spark fervent campaigns for revival, numerous other entries in the genre tend to fly under the radar. One particular three-season production relies on stark tension and atmospheric dread rather than cheap cinematic tricks to deliver its impact."
+        ]
+      },
+      {
+        "h": "Plot and Premise of The Following",
+        "p": [
+          "The series in question is The Following, a 45-episode crime thriller broadcast on Fox between 2013 and 2015, featuring Kevin Bacon in the lead role. Bacon portrays Ryan Hardy, a retired federal investigator pulled back into active duty following the prison escape of notorious mastermind Joe Carroll, played by James Purefoy.",
+          "Carroll successfully coordinates an extensive network of devoted disciples whose mutual obsession with Edgar Allan Poe drives them to execute a sequence of elaborate homicides. This premise inverted the conventional cat-and-mouse dynamic by introducing a villain whose reach extended far beyond his prison cell."
+        ]
+      },
+      {
+        "h": "Pushing Boundaries on Network Television",
+        "p": [
+          "Upon its initial premiere in January 2013, the show immediately generated significant buzz. Few broadcast television projects at the time dared to embrace such intense levels of graphic violence and unconventional storytelling, consciously distancing itself from standard network conventions.",
+          "A steady stream of unexpected narrative pivots and inventive sequences transformed the weekly broadcast into essential viewing for audiences weary of predictable formulas. The production continually challenged boundaries throughout its run on Fox."
+        ]
+      },
+      {
+        "h": "Connections to the Scream Franchise",
+        "p": [
+          "The project was conceived by Kevin Williamson, the acclaimed screenwriter behind prominent properties such as Scream, Dawson's Creek, I Know What You Did Last Summer, and The Vampire Diaries. During the late 1990s while the original Scream momentum continued, Williamson drafted an early treatment for a third installment in that cinematic universe.",
+          "Although that third film ultimately pursued an alternative creative direction leaving the draft shelved, Williamson later repurposed those concepts while developing a new television property during the golden era of television that also produced 24, Lost, and Prison Break."
+        ]
+      },
+      {
+        "h": "Evolution and Eventual Cancellation",
+        "p": [
+          "Stepping into the role of showrunner, Williamson contributed scripts while shaping a narrative where numerous antagonists emerged unpredictably, pushing the story into increasingly erratic territories. The criminal-mastermind concept was elevated to extreme levels under Carroll's pervasive influence.",
+          "Despite mixed critical reception and plotlines that eventually led to the show's ultimate cancellation, the project remained consistently ambitious in its reimagining of traditional serial killer tropes across its three broadcast seasons."
+        ]
+      },
+      {
+        "h": "Urgent Departure From Netflix",
+        "p": [
+          "Audiences hoping to revisit the 45 episodes or discover the intense cat-and-mouse dynamics for the first time still have an opportunity to stream the program on Netflix. However, this viewing window is rapidly closing.",
+          "The streaming platform is set to remove the complete three-season series on January 2, 2027, making the current period the final opportunity to experience one of the darker genre entries from that television era."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 45-episode crime thriller series The Following, starring Kevin Bacon and created by Kevin Williamson, is scheduled to depart Netflix on January 2, 2027. Originally airing on Fox from 2013 to 2015, the show follows a former FBI agent tracking a charismatic serial killer with literary inspirations."
+        ]
+      }
+    ],
+    "facts": [
+      "The Following aired on Fox between 2013 and 2015.",
+      "The series ran for 45 episodes across three seasons.",
+      "Kevin Bacon stars as former FBI agent Ryan Hardy.",
+      "James Purefoy plays serial killer Joe Carroll.",
+      "The show was created by Kevin Williamson.",
+      "The Following leaves Netflix on January 2, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Federico Furzan",
+        "Kevin Bacon",
+        "James Purefoy",
+        "Kevin Williamson"
+      ],
+      "titles": [
+        "Mindhunter",
+        "Hannibal",
+        "The Following",
+        "Scream",
+        "Dawson's Creek",
+        "I Know What You Did Last Summer",
+        "The Vampire Diaries",
+        "Scream 3",
+        "24",
+        "Lost",
+        "Prison Break"
+      ]
+    },
+    "keywords": [
+      "The Following Netflix",
+      "Kevin Bacon The Following",
+      "The Following departure date",
+      "Kevin Williamson series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/max-in-the-series-the-following.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "An Underrated Crime Thriller Series Is Leaving Netflix Soon",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:30:18 GMT"
+  },
+  "1i04jjd": {
+    "id": "1i04jjd",
+    "type": "news",
+    "headline": "Ramayana: Part 1 Eyes 90 Crore Milestone at Kerala Box Office on Day 34",
+    "dek": "Ranbir Kapoor and Yash starrer Ramayana: Part 1 continues its steady theatrical journey in Kerala, eyeing the prestigious 90 crore gross milestone after completing over a month in cinemas.",
+    "body": [
+      {
+        "h": "Theatrical Run and Latest Figures",
+        "p": [
+          "The theatrical journey of Ramayana: Part 1 in Kerala continues to draw attention as the film approaches a major financial milestone. Over thirty-three days of continuous exhibition across cinema halls, the feature has managed to compile a substantial combined gross collection in the region.",
+          "Box office tracking provided by Jerin Georgekutty places the cumulative gross figures for the Nitesh Tiwari directorial at a notable level, keeping interest high among industry observers and trade analysts tracking its regional performance."
+        ]
+      },
+      {
+        "h": "Fifth Monday Performance",
+        "p": [
+          "Even as the theatrical run extends well past its initial release window, the movie managed to pull audiences into theatres on its fifth Monday. The single-day performance contributed a notable sum to its overall state tally.",
+          "This continued ticket sales momentum on a weekday demonstrates the holding power of the epic drama in local markets, helping the production inch closer to its next major financial goal."
+        ]
+      },
+      {
+        "h": "Day 34 Projections",
+        "p": [
+          "As the feature enters its thirty-fourth day in cinemas, projections indicate another consistent day of box office receipts in the state. Tracking estimates suggest a modest yet steady addition to the cumulative total.",
+          "If these anticipated figures materialize during the daily run, the regional gross will edge significantly closer to the 88.5 crore threshold, setting the stage for subsequent jumps in the coming days."
+        ]
+      },
+      {
+        "h": "The Road to 90 Crores and Rankings",
+        "p": [
+          "The primary target for the makers and distributors in the region remains the 90 crore gross milestone. Achieving this figure would not only mark a major commercial victory but also improve its standing in the state rankings.",
+          "Currently, the film holds a prominent position within the upper tier of regional performers, though it needs a bit more distance covered to break into the absolute highest positions."
+        ]
+      },
+      {
+        "h": "Kerala Box Office Landscape",
+        "p": [
+          "The competitive landscape of the state's highest-grossing films features several strong titles ahead of the Ranbir Kapoor starrer. Productions such as Bethlehem Kudumba Unit, Vaazha 2, and Lokah Chapter 1 occupy the top positions on the all-time chart.",
+          "Other notable features preceding it include Thudarum, Drishyam 3, and 2018, while films like Empuraan and Pulimurugan trail closely behind, showcasing a dynamic box office environment."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Background",
+        "p": [
+          "Directed by Nitesh Tiwari, the cinematic adaptation of the epic features an extensive ensemble cast. Ranbir Kapoor takes on the role of Rama, while Yash stars as Ravana in his Hindi film debut.",
+          "The production also features Sai Pallavi as Sita, Ravi Dubey as Lakshman, and Sunny Deol as Hanuman, with music scored by Hans Zimmer and A.R. Rahman, and production handled by Namit Malhotra and Yash."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana: Part 1 continues its theatrical run in Kerala, accumulating 88.01 crore gross by its 33rd day and eyeing the 90 crore milestone. Directed by Nitesh Tiwari and starring Ranbir Kapoor and Yash, the film aims to secure a spot among the state's top-tier grossers."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana: Part 1 completed 33 days in cinemas on December 7, 2026.",
+      "The film accumulated 88.01 crore in combined gross collections in Kerala after 33 days.",
+      "On Day 33, the film collected 41 lakh gross in Kerala.",
+      "Day 34 of the film falls on Tuesday, December 8, 2026.",
+      "Jerin Georgekutty estimated a collection between 35 lakh and 40 lakh gross for Day 34.",
+      "Drishyam 3 occupies the fifth position with a Kerala gross of 90.10 crore.",
+      "2018 is placed at 89.65 crore.",
+      "Bethlehem Kudumba Unit leads the Kerala box office rankings with 155.50 crore.",
+      "Vaazha 2 follows with 129.55 crore.",
+      "Lokah Chapter 1 holds the third position with 121.90 crore.",
+      "Thudarum occupies fourth place with 118.90 crore.",
+      "Empuraan has 86.30 crore.",
+      "Pulimurugan has 85.10 crore.",
+      "Ramayana: Part 1 was released worldwide on November 5, 2026."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Jerin Georgekutty",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Sunny Deol",
+        "Anupam Kher",
+        "Kajal Aggarwal",
+        "Rakul Preet Singh",
+        "Vivek Oberoi",
+        "Kunal Kapoor",
+        "Arun Govil",
+        "Lara Dutta",
+        "Namit Malhotra",
+        "Hans Zimmer",
+        "A. R. Rahman"
+      ],
+      "titles": [
+        "Ramayana: Part 1",
+        "Ramayana",
+        "RamayanaMovie",
+        "RamayanaPart1",
+        "RamayanaPartOne",
+        "Drishyam 3",
+        "2018",
+        "Bethlehem Kudumba Unit",
+        "Vaazha 2",
+        "Lokah Chapter 1",
+        "Thudarum",
+        "Empuraan",
+        "Pulimurugan"
+      ]
+    },
+    "keywords": [
+      "Ramayana Kerala box office",
+      "Ramayana Part 1 collection",
+      "Ranbir Kapoor Yash Ramayana",
+      "Ramayana Nitesh Tiwari",
+      "Ramayana 90 crore target"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/ramayana-77991796745608.jpg",
+        "caption": "Ramayana: Part 1 Eyes 90 Crore Milestone at Kerala Box Office on Day 34",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 21:30:44 +0530"
+  },
+  "6znr9n": {
+    "id": "6znr9n",
+    "type": "news",
+    "headline": "CBS Television Series CIA Sets Up A Major Turning Point For Its Second Season",
+    "dek": "As the CBS drama reaches its mid-season finale, the storyline involving Bill, Colin, and Vincente takes a dramatic turn with the CIA closing in.",
+    "body": [
+      {
+        "h": "Mid-Season Finale Shifts The Narrative",
+        "p": [
+          "The television series CIA approaches its mid-season finale, bringing a critical juncture for the ongoing storyline.",
+          "While a significant portion of the recent episode focused on exploring Nikki's past, the closing moments introduced a major shift as Bill decided to hand Vincente over to the FBI."
+        ]
+      },
+      {
+        "h": "Colin And Bill's Core Dynamic",
+        "p": [
+          "Colin stood alongside Bill during this pivotal decision, despite the severe trouble they both face for keeping Vincente locked up as a hostage.",
+          "The collaborative partnership between Bill and Colin remains a central anchor and a key appeal for viewers following the show."
+        ]
+      },
+      {
+        "h": "The Lights Go Out And The CIA Arrives",
+        "p": [
+          "Before the handcuffs could be removed from Vincente, the building's lights suddenly went out, signaling that Bill had finally been located.",
+          "Although Vincente muttered that they had found him, the preview for the upcoming episode titled Mercy confirms that the actual CIA has tracked down Bill's whereabouts."
+        ]
+      },
+      {
+        "h": "Culmination Of The Vincente Arc",
+        "p": [
+          "The narrative arc involving Bill and Vincente has spanned nearly half of the season, taking a somewhat measured pace while other team issues were addressed.",
+          "The series now appears ready to accelerate this plotline, leading into a situation where Bill and Colin find themselves on the run from the CIA, potentially with Vincente in tow."
+        ]
+      },
+      {
+        "h": "Loyalties Tested Across The Team",
+        "p": [
+          "This unfolding scenario places Nikki in a difficult position given her proven loyalty to her people, raising questions about how much assistance she can provide to Bill and Colin.",
+          "Meanwhile, Olivia previously assigned Gina to investigate Bill's movements without disclosing her target, setting up a crisis of loyalty when Gina realizes her role in the situation."
+        ]
+      },
+      {
+        "h": "Consequences And Future Potential",
+        "p": [
+          "The impending clash between the fusion team and Olivia's faction will test allegiances and determine the trajectory of the remainder of the season.",
+          "If the series successfully navigates the fallout from these events without rushing into a standard case-of-the-week format, the resulting drama could strengthen team dynamics and bolster prospects for a third season renewal."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The CBS television drama CIA approaches its mid-season finale as Bill decides to surrender Vincente to the FBI alongside Colin. However, the arrival of the CIA forces the characters into a high-stakes confrontation that will test team loyalties and shape the remainder of the season."
+        ]
+      }
+    ],
+    "facts": [
+      "CIA season 2, episode 9 is the penultimate episode before the mid-season finale.",
+      "Episode 10 of CIA season 2 is titled Mercy.",
+      "There are 12 episodes to come after the mid-season break.",
+      "Tom Ellis plays Hart Hoxton and Nick Gehlfuss plays Bill Goodman in the series."
+    ],
+    "entities": {
+      "people": [
+        "Misty Layne",
+        "Bill",
+        "Vincente",
+        "Colin",
+        "Nikki",
+        "Olivia",
+        "Gina",
+        "Tom Ellis",
+        "Nick Gehlfuss",
+        "Charles Baker",
+        "Mark Schafer",
+        "Spencer Pazer",
+        "Mike Weiss",
+        "Warren Leight",
+        "David Hudgins",
+        "Eriq La Salle",
+        "Dick Wolf"
+      ],
+      "titles": [
+        "CIA",
+        "Mercy",
+        "Power",
+        "Power Book",
+        "Outlast",
+        "Dateline"
+      ]
+    },
+    "keywords": [
+      "CIA TV series",
+      "CIA season 2 episode 9",
+      "Tom Ellis CIA show",
+      "Nick Gehlfuss Bill Goodman"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/tom-ellis-colin-looking-intently-at-someone-while-sitting-down-in-cia-season-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "CBS Television Series CIA Sets Up A Major Turning Point For Its Second Season",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:15:19 GMT"
   }
 };
