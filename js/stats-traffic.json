@@ -1,19 +1,19 @@
 {
   "connected": true,
-  "generated": "2026-12-08T02:09:08Z",
+  "generated": "2026-12-08T03:08:02Z",
   "realtime": {
     "active_users": 0
   },
   "today": {
     "users": 8,
-    "pageviews": 8,
-    "sessions": 8,
-    "avg_session_seconds": 3.4
+    "pageviews": 9,
+    "sessions": 9,
+    "avg_session_seconds": 3.8
   },
   "last7": {
     "users": 1826,
-    "pageviews": 2070,
-    "sessions": 1853,
+    "pageviews": 2071,
+    "sessions": 1854,
     "avg_session_seconds": 10.7
   },
   "top_pages": [
@@ -82,7 +82,7 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1801,
+      "sessions": 1802,
       "users": 1775
     },
     {

@@ -368001,5 +368001,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 00:08:59 +0000"
+  },
+  "l86fns": {
+    "id": "l86fns",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
+    "dek": "Dulquer Salmaan's Telugu drama 'Aakasamlo Oka Tara' faces a sharp weekday drop in domestic earnings on Day 18, while maintaining a strong global footprint.",
+    "body": [
+      {
+        "h": "Domestic Collections and Monday Drop",
+        "p": [
+          "Dulquer Salmaan's film 'Aakasamlo Oka Tara' encountered a notable deceleration in its domestic box office earnings at the start of the week. On its eighteenth day in theaters, the movie pulled in Rs 48 lakh net within India, pushing the cumulative domestic net total to Rs 49.40 crore. Meanwhile, the overall gross collection in the country advanced to Rs 57.29 crore.",
+          "According to tracking data from Sacnilk, this recent collection reflects a sharp 74.2% reduction when measured against Sunday's earnings of Rs 1.86 crore. Across the nation, the feature was exhibited through 687 total screenings during the day, averaging roughly Rs 6,987 per show."
+        ]
+      },
+      {
+        "h": "Global Reach and Overseas Earnings",
+        "p": [
+          "Even with the slowdown observed in domestic markets, the feature continued to pull healthy numbers from international territories. Overseas audiences contributed an estimated Rs 20.25 crore in gross revenues to the overall tally.",
+          "When combined with Indian figures, the worldwide gross earnings for 'Aakasamlo Oka Tara' climbed to a substantial Rs 77.54 crore. International markets presently constitute approximately 26.3% of the global business, while domestic territories account for the remaining 73.7%."
+        ]
+      },
+      {
+        "h": "Weekly Performance Trajectory",
+        "p": [
+          "The theatrical journey of the film began with a robust opening week, during which it secured Rs 25.05 crore net domestically. Following this initial momentum, the second week added another Rs 19.73 crore, marking a 21.2% decline from the opening seven-day span.",
+          "During the period bridging Days 15 and 18, the production managed to accumulate an additional Rs 4.62 crore in domestic net collections. Industry observers note that the upcoming days will prove critical in evaluating the movie's capacity to sustain its current box office pace."
+        ]
+      },
+      {
+        "h": "Language-Wise Contribution Breakdown",
+        "p": [
+          "Language distribution figures highlight that the Telugu version remains the primary engine driving domestic revenues. The Telugu language track has amassed Rs 33.77 crore in net collections, representing 68.4% of the total domestic business.",
+          "The Malayalam version stands second, contributing Rs 9.63 crore or 19.5% of the domestic earnings. Meanwhile, Tamil language screenings have generated Rs 6 crore, making up the remaining 12.1% across a total of 35,405 shows played throughout its run."
+        ]
+      },
+      {
+        "h": "Theater Occupancy Rates",
+        "p": [
+          "Audience turnout on Monday varied across different time slots for the Telugu 2D version. Morning screenings opened with an occupancy rate of 6.77%, which improved during the afternoon shows to 11.62%.",
+          "Evening occupancy dipped slightly to 6.62% before climbing to its peak of 13.46% during the night screenings. Overall, the aggregate occupancy across all 687 shows on Monday settled at 18%."
+        ]
+      },
+      {
+        "h": "Plot and Cast Background",
+        "p": [
+          "Directed to center around the dreams of an ambitious young woman from a remote village, 'Aakasamlo Oka Tara' chronicles her relentless pursuit of becoming an astronaut. Despite confronting widespread skepticism and multiple obstacles, she perseveres toward her goal with the support of a middle-class man who enters her life.",
+          "Dulquer Salmaan leads the cast in a pivotal role alongside Satvika Veeravalli, Shruthi Haasan, and Ruhani Sharma. The feature previously earned a favorable 3.5-star rating from ETimes critics."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Dulquer Salmaan's 'Aakasamlo Oka Tara' reached a worldwide gross collection of Rs 77.54 crore by Day 18, despite experiencing a 74.2% drop in Monday domestic earnings. The Telugu version continues to lead the film's box office performance in India while international markets provide steady supplementary revenue."
+        ]
+      }
+    ],
+    "facts": [
+      "Dulquer Salmaan's 'Aakasamlo Oka Tara' collected Rs 48 lakh net in India on Day 18.",
+      "Cumulative domestic net earnings reached Rs 49.40 cr.",
+      "India gross collection reached Rs 57.29 cr.",
+      "Sunday collection was Rs 1.86 cr.",
+      "Overseas gross collections stand at Rs 20.25 cr.",
+      "Worldwide gross earnings reached Rs 77.54 cr.",
+      "First week net collection was Rs 25.05 cr.",
+      "Second week net collection was Rs 19.73 cr.",
+      "Telugu version net collection is Rs 33.77 cr.",
+      "Malayalam version net collection is Rs 9.63 cr.",
+      "Tamil screenings generated Rs 6 cr.",
+      "Total shows registered across the run is 35,405."
+    ],
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruthi Haasan",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan",
+      "Aakasamlo Oka Tara box office",
+      "Aakasamlo Oka Tara collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136545061,width-1280,height-720,imgsize-214290,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T06:22:17+05:30"
+  },
+  "1h46j6w": {
+    "id": "1h46j6w",
+    "type": "news",
+    "headline": "Vrushakarma Experiences Weekday Slowness With a 62.2% Monday Drop While O.M: Operation Mole Crosses Rs 135 Crore",
+    "dek": "Naga Chaitanya's latest Telugu release Vrushakarma records a steep decline on its first Monday, whereas Dhanush and Mammootty's O.M: Operation Mole continues a strong theatrical run past its eighteenth day.",
+    "body": [
+      {
+        "h": "Vrushakarma Faces First Monday Dip",
+        "p": [
+          "Naga Chaitanya's latest cinematic venture, Vrushakarma, experienced a notable deceleration at the box office as it entered its first Monday. Following an encouraging opening weekend, the Telugu feature recorded a collection of Rs 3.65 crore net across domestic markets on its fourth day.",
+          "This latest single-day figure brings the film's cumulative domestic net earnings to a total of Rs 31 crore. The numbers reflect a substantial 62.2% decline when contrasted with the impressive Rs 9.65 crore generated on the preceding Sunday."
+        ]
+      },
+      {
+        "h": "Language Contribution and Screen Occupancy",
+        "p": [
+          "The theatrical run of Vrushakarma is overwhelmingly driven by its Telugu version, which accounted for Rs 3.62 crore of Monday's domestic earnings across 2,463 shows. Meanwhile, the Tamil language version brought in an additional Rs 3 lakh from 82 screenings, contributing to a total of 2,545 active shows for the day.",
+          "Occupancy tracking revealed varied engagement throughout Monday across the Telugu screenings. Morning shows started off with a 15.23% occupancy rate, which gradually improved during the afternoon and evening to register 20.92% and 20.69% respectively, before peaking during the night shows at 25.77%."
+        ]
+      },
+      {
+        "h": "Four-Day Domestic and Global Totals",
+        "p": [
+          "Tracing back to its theatrical launch, Vrushakarma opened with Rs 8.85 crore on Friday, held steady on Saturday, and witnessed a 9% surge on Sunday. These early figures built a foundation that propelled its cumulative India net total to Rs 31 crore and domestic gross to Rs 36 crore by the close of Day 4.",
+          "In addition to domestic traction, international territories chipped in with Rs 75 lakh on its fourth day, lifting the cumulative overseas gross to Rs 10.95 crore. Consequently, the worldwide gross collection has reached Rs 46.95 crore, with the domestic market representing 76.7% of the global earnings."
+        ]
+      },
+      {
+        "h": "Regional Dominance Across States",
+        "p": [
+          "Geographically, the states of Andhra Pradesh and Telangana remained the primary catalysts for the regional performance of Vrushakarma on Monday. Together, they generated Rs 3.75 crore in gross earnings, accounting for 89.3% of the day's tracked domestic gross.",
+          "Other territories also contributed modestly to the day's tallies, with Karnataka adding Rs 35 lakh, Tamil Nadu contributing Rs 7 lakh, and remaining Indian regions bringing in an extra Rs 3 lakh to complete the tracked gross."
+        ]
+      },
+      {
+        "h": "O.M: Operation Mole Crosses Rs 135 Crore Milestone",
+        "p": [
+          "In parallel, the Tamil spy action thriller O.M: Operation Mole, starring Dhanush and Mammootty, has maintained a much larger cumulative collection over its extended run. Across eighteen days in cinemas, the film has amassed a worldwide gross exceeding Rs 135 crore.",
+          "The film's domestic metrics include an India net collection of Rs 85.22 crore and a domestic gross of Rs 98.74 crore. Overseas markets have provided a robust contribution of Rs 36.30 crore, representing roughly 26.9% of its total global revenue."
+        ]
+      },
+      {
+        "h": "Longer Theatrical Journey and Background",
+        "p": [
+          "While Vrushakarma continues to navigate its opening week in theatres, O.M: Operation Mole has successfully completed over two weeks on the big screen. On its eighteenth day, the spy thriller brought in Rs 22 lakh, marking a 42.1% drop from its previous day's earnings.",
+          "Written and directed by Rajkumar Periasamy, O.M: Operation Mole features a prominent cast including Dhanush, Mammootty, and Sai Pallavi. Industry sources note that all reported box office figures remain approximate and subject to future studio updates."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Naga Chaitanya's Vrushakarma saw a 62.2% drop in collections on its first Monday, reaching a cumulative domestic net of Rs 31 crore and a global gross of Rs 46.95 crore by day four. Meanwhile, the Dhanush and Mammootty starrer O.M: Operation Mole crossed Rs 135.04 crore in worldwide gross earnings over its eighteen-day theatrical run."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma collected Rs 3.65 cr net in India on Day 4.",
+      "Vrushakarma cumulative domestic net earnings reached Rs 31 cr.",
+      "Vrushakarma Sunday earnings were Rs 9.65 cr.",
+      "Vrushakarma opened on Friday with Rs 8.85 cr.",
+      "Vrushakarma worldwide gross collection reached Rs 46.95 cr.",
+      "O.M: Operation Mole has accumulated Rs 135.04 cr in gross earnings across 18 days.",
+      "O.M: Operation Mole India net collection stands at Rs 85.22 cr."
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Rajkumar Periasamy"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "O.M: Operation Mole"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office",
+      "Naga Chaitanya Vrushakarma",
+      "OM Operation Mole box office",
+      "Dhanush OM Operation Mole"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544832,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vrushakarma Experiences Weekday Slowness With a 62.2% Monday Drop While O.M: Operation Mole Crosses Rs 135 Crore",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T05:46:08+05:30"
+  },
+  "1h27kt7": {
+    "id": "1h27kt7",
+    "type": "news",
+    "headline": "Maatrubhumi vs Eetha Day 4 Box Office: Shraddha Kapoor's Film Holds Steady While Salman Khan's War Drama Slips",
+    "dek": "Shraddha Kapoor's musical drama Eetha maintains its lead over Salman Khan's war drama Maatrubhumi after four days in theatres, crossing the Rs 30 crore nett mark in India.",
+    "body": [
+      {
+        "h": "The Box Office Clash Enters Weekdays",
+        "p": [
+          "The first Monday at the box office delivered contrasting results for the major theatrical clash between Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi. Following a solid opening weekend, Eetha managed to sustain a steady performance, whereas Maatrubhumi experienced a noticeable decline as it transitioned into the weekday phase.",
+          "With four full days completed in cinemas, Eetha has successfully widened its lead over its competitor, cementing its position at the forefront of this box office race."
+        ]
+      },
+      {
+        "h": "Eetha's Day 4 Performance and Collections",
+        "p": [
+          "According to tracking data from Sacnilk, the musical drama added Rs 6 crore nett to its domestic earnings on Monday. This collection was generated across 8,033 shows, averaging out to Rs 7,469 per show, representing a 53.8 percent decrease from its Sunday high of Rs 13 crore.",
+          "The film's four-day domestic nett total has now reached Rs 34.90 crore, while its India gross stands at Rs 41.63 crore. Additionally, an overseas gross addition of Rs 1 crore brought its international total to Rs 6 crore, pushing the worldwide gross to Rs 47.63 crore."
+        ]
+      },
+      {
+        "h": "Eetha's Opening Trajectory and Comparisons",
+        "p": [
+          "Directed by Laxman Utekar, Eetha started its box office journey with an opening day collection of Rs 6.15 crore on Friday before gaining momentum over the weekend with Rs 9.75 crore on Saturday and Rs 13 crore on Sunday. The retention of audience interest on Monday kept its numbers close to its opening day figures.",
+          "Despite this steady performance, the film's figures remain distinct from the monumental early runs of previous ventures associated with its director and lead actor. Laxman Utekar's previous film Chhaava accumulated Rs 140.50 crore in its first four days in 2025, and Shraddha Kapoor's Stree 2 brought in Rs 191.45 crore over the same timeframe."
+        ]
+      },
+      {
+        "h": "Maatrubhumi Struggles on First Monday",
+        "p": [
+          "Salman Khan's war drama Maatrubhumi encountered a difficult first Monday at the box office, collecting Rs 2.40 crore nett from 8,193 shows with an average of Rs 2,929 per show. This reduced haul brought its domestic nett total to 23.90 crore and its India gross to 28.38 crore.",
+          "The film added another Rs 75 lakh internationally on its fourth day, elevating its overseas gross to Rs 9.35 crore and its cumulative worldwide gross collection to Rs 37.73 crore."
+        ]
+      },
+      {
+        "h": "Maatrubhumi's Opening Weekend and Background",
+        "p": [
+          "Titled Maatrubhumi: May War Rest In Peace, the film opened at Rs 6.75 crore on Friday, marking Salman Khan's second-lowest opening-day figure following his past film Antim. Modest weekend growth saw it collect Rs 7 crore on Saturday and peak at Rs 7.75 crore on Sunday, which remains its best single-day gross.",
+          "Directed by Apoorva Lakhia and produced under Salman Khan Films, the war drama features an ensemble cast including Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang. The narrative draws inspiration from the 2020 India-China skirmishes along the Line of Actual Control involving the 16 Bihar Regiment."
+        ]
+      },
+      {
+        "h": "Cast and Crew Details for Eetha",
+        "p": [
+          "On the other side of the marquee, Eetha features Shraddha Kapoor portraying Vithabai Bhau Gaonkar, a tamasha and lavani artiste inspired by Vithabai Bhau Mang Narayangaonkar. The project is backed by co-producers Laxman Utekar, Dinesh Vijan, and Karishma Sharma under Maddock Films and Kathputli Creations.",
+          "The film's supporting and ensemble cast includes prominent names such as Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi, contributing to the musical drama's theatrical run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shraddha Kapoor's Eetha and Salman Khan's Maatrubhumi completed four days at the box office with contrasting weekday results on Monday. Eetha held onto a solid audience base to cross the Rs 30 crore domestic nett threshold, while Maatrubhumi experienced a sharp decline in its collections."
+        ]
+      }
+    ],
+    "facts": [
+      "Shraddha Kapoor's Eetha collected Rs 6 crore nett in India on Monday.",
+      "Eetha's four-day domestic total reached Rs 34.90 crore nett.",
+      "Eetha's Monday earnings came from 8,033 shows with an average of Rs 7,469 per show.",
+      "Eetha dropped 53.8 per cent from Sunday's Rs 13 crore.",
+      "Eetha's India gross collection stands at Rs 41.63 crore.",
+      "Eetha's overseas gross reached Rs 6 crore, with a worldwide gross of Rs 47.63 crore.",
+      "Eetha opened at Rs 6.15 crore on Friday, collected Rs 9.75 crore on Saturday, and Rs 13 crore on Sunday.",
+      "Laxman Utekar's Chhaava collected Rs 140.50 crore in its first four days in 2025.",
+      "Shraddha's Stree 2 earned Rs 191.45 crore over the same four-day period.",
+      "Salman Khan's Maatrubhumi collected Rs 2.40 crore nett on Monday from 8,193 shows.",
+      "Maatrubhumi's India gross reached Rs 28.38 crore and domestic nett stands at Rs 23.90 crore.",
+      "Maatrubhumi earned Rs 75 lakh overseas on day four, taking overseas gross to Rs 9.35 crore and worldwide gross to Rs 37.73 crore.",
+      "Maatrubhumi opened at Rs 6.75 crore on Friday, collected Rs 7 crore on Saturday, and Rs 7.75 crore on Sunday."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Anisha Rao",
+        "Laxman Utekar",
+        "Vicky Kaushal",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Vithabai Bhau Gaonkar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace",
+        "Antim",
+        "Chhaava",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Eetha box office day 4",
+      "Maatrubhumi vs Eetha",
+      "Salman Khan Maatrubhumi collection",
+      "Shraddha Kapoor Eetha earnings"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/maatrubhumi-vs-eetha-box-office-082235940-16x9_0.jpg?VersionId=aVumXq626tNKn1hGDFruHVfF4iQ3CuTu",
+        "caption": "Maatrubhumi vs Eetha Day 4 Box Office: Shraddha Kapoor's Film Holds Steady While Salman Khan's War Drama Slips",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 06:02:35 +0530"
+  },
+  "du2p12": {
+    "id": "du2p12",
+    "type": "news",
+    "headline": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
+    "dek": "ARY Digital has released the official promo for episode 19 of the hit television drama Rutba, featuring a star-studded cast and intense plot developments.",
+    "body": [
+      {
+        "h": "Introduction to the Latest Promo",
+        "p": [
+          "The television landscape continues to buzz with excitement as new promotional material emerges for ongoing series. ARY Digital HD has officially shared a fresh promotional clip for the nineteenth episode of their popular television drama series.",
+          "Fans of the show have eagerly awaited further insights into how the storyline will progress, making these periodic promotional releases major talking points across digital platforms."
+        ]
+      },
+      {
+        "h": "Plot Overview and Narrative Direction",
+        "p": [
+          "The overarching narrative centers around a dedicated police officer named Hadi. His life undergoes a dramatic shift following a professional posting to an unfamiliar area, where complex obstacles and influential figures await him.",
+          "As the story unfolds across episodes, viewers are taken through a web of personal and professional challenges that test the central character's resolve and integrity in unpredictable ways."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Performances",
+        "p": [
+          "The production boasts an impressive ensemble cast featuring several prominent names from the television industry. Talha Chahour steps into the role of the focal police officer, Hadi.",
+          "Other notable cast members include Mehwish Hayat portraying Shehnaz, Hiba Bukhari as Mahnoor, and Zahid Ahmed playing the character of Meer, alongside Saif Ali Khan and a supportive roster of actors."
+        ]
+      },
+      {
+        "h": "Creative Minds Behind the Screen",
+        "p": [
+          "Behind the compelling narrative are notable creative forces known for delivering engaging television content. The story and dialogue have been penned by acclaimed writer Umera Ahmed.",
+          "Directorial duties are handled by Haseeb Hasan, whose vision brings the complex character dynamics and dramatic tensions of the script vividly to life on screen."
+        ]
+      },
+      {
+        "h": "Broadcasting Schedule and Viewing Options",
+        "p": [
+          "Audience members can catch regular broadcasts of the series on television screens every Monday and Tuesday evening. The scheduled airtime is set for 8:00 PM.",
+          "For viewers wishing to catch up on missed instalments or access promotional content, additional viewing options are available through digital platforms and dedicated mobile applications."
+        ]
+      },
+      {
+        "h": "Platform Context and Digital Reach",
+        "p": [
+          "The series airs on ARY Digital HD, recognized as a major platform for television entertainment. The channel consistently hosts popular serials featuring relatable stories and original sound tracks.",
+          "Digital distribution through dedicated streaming apps and online channels allows followers to stay connected with their favorite characters and weekly releases seamlessly."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "ARY Digital released the promotional video for episode 19 of the television drama Rutba. The series features performances by Talha Chahour, Mehwish Hayat, Hiba Bukhari, and Zahid Ahmed under the direction of Haseeb Hasan."
+        ]
+      }
+    ],
+    "facts": [
+      "Rutba Episode 19 promo was released by ARY Digital",
+      "The drama stars Talha Chahour as Hadi",
+      "Mehwish Hayat plays Shehnaz in the series",
+      "Hiba Bukhari plays Mahnoor in the series",
+      "Zahid Ahmed plays Meer in the series",
+      "Umera Ahmed is the writer of the drama",
+      "Haseeb Hasan is the director of the drama",
+      "The show airs on Monday and Tuesday at 8:00 PM on ARY Digital HD"
+    ],
+    "entities": {
+      "people": [
+        "Hiba Bukhari",
+        "Talha Chahour",
+        "Zahid Ahmed",
+        "Mehwish Hayat",
+        "Saif Ali Khan",
+        "Umera Ahmed",
+        "Haseeb Hasan"
+      ],
+      "titles": [
+        "Rutba",
+        "Rutba Episode 19"
+      ]
+    },
+    "keywords": [
+      "Rutba Episode 19",
+      "Talha Chahour Hadi",
+      "Mehwish Hayat Rutba",
+      "ARY Digital drama Rutba",
+      "Hiba Bukhari Zahid Ahmed"
+    ],
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/2kZz_ypX20A/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLAnsQ6ok-zU9v20U8dMmuWKdKXQ5Q",
+        "caption": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
+        "source": "ARY Digital HD (YouTube)"
+      }
+    ],
+    "published": "2026-12-08T01:00:26+00:00"
   }
 };

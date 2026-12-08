@@ -20228,12 +20228,6 @@ window.FA_PUBLISHED = {
     "runtime": 84,
     "providers": [
       {
-        "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-        "region": "US",
-        "type": "flatrate"
-      },
-      {
         "name": "Pure Flix",
         "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
         "region": "US",
@@ -38746,7 +38740,14 @@ window.FA_PUBLISHED = {
     "release_date": "2026-11-18",
     "date_kind": "release",
     "runtime": 95,
-    "providers": [],
+    "providers": [
+      {
+        "name": "TCM",
+        "logo_path": "/7LA3wg2A01nyV3PCLN01WNOVhcT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1814908": {
@@ -39905,12 +39906,6 @@ window.FA_PUBLISHED = {
       {
         "name": "Crunchyroll",
         "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
-        "region": "IN",
-        "type": "flatrate"
-      },
-      {
-        "name": "Sony Liv",
-        "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
         "region": "IN",
         "type": "flatrate"
       },
@@ -60889,6 +60884,12 @@ window.FA_PUBLISHED = {
         "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
         "region": "US",
         "type": "flatrate"
+      },
+      {
+        "name": "HBO Max",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "region": "US",
+        "type": "flatrate"
       }
     ],
     "providers_wtw": [
@@ -81553,7 +81554,32 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-05",
     "date_kind": "release",
     "runtime": 0,
-    "providers": [],
+    "providers": [
+      {
+        "name": "fuboTV",
+        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Amazon Channel",
+        "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark+ Apple TV channel",
+        "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Hallmark TV Amazon Channel",
+        "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1858173": {

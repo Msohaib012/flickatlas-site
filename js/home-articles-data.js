@@ -30,6 +30,124 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-08T06:39:12+05:30"
   },
+  "du2p12": {
+    "id": "du2p12",
+    "type": "news",
+    "headline": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
+    "dek": "ARY Digital has released the official promo for episode 19 of the hit television drama Rutba, featuring a star-studded cast and intense plot developments.",
+    "entities": {
+      "people": [
+        "Hiba Bukhari",
+        "Talha Chahour",
+        "Zahid Ahmed",
+        "Mehwish Hayat",
+        "Saif Ali Khan",
+        "Umera Ahmed",
+        "Haseeb Hasan"
+      ],
+      "titles": [
+        "Rutba",
+        "Rutba Episode 19"
+      ]
+    },
+    "keywords": [
+      "Rutba Episode 19",
+      "Talha Chahour Hadi",
+      "Mehwish Hayat Rutba",
+      "ARY Digital drama Rutba",
+      "Hiba Bukhari Zahid Ahmed"
+    ],
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/2kZz_ypX20A/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLAnsQ6ok-zU9v20U8dMmuWKdKXQ5Q",
+        "caption": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
+        "source": "ARY Digital HD (YouTube)"
+      }
+    ],
+    "published": "2026-12-08T01:00:26+00:00"
+  },
+  "l86fns": {
+    "id": "l86fns",
+    "type": "news",
+    "headline": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
+    "dek": "Dulquer Salmaan's Telugu drama 'Aakasamlo Oka Tara' faces a sharp weekday drop in domestic earnings on Day 18, while maintaining a strong global footprint.",
+    "entities": {
+      "people": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruthi Haasan",
+        "Ruhani Sharma"
+      ],
+      "titles": [
+        "Aakasamlo Oka Tara"
+      ]
+    },
+    "keywords": [
+      "Aakasamlo Oka Tara",
+      "Dulquer Salmaan",
+      "Aakasamlo Oka Tara box office",
+      "Aakasamlo Oka Tara collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136545061,width-1280,height-720,imgsize-214290,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T06:22:17+05:30"
+  },
+  "1h27kt7": {
+    "id": "1h27kt7",
+    "type": "news",
+    "headline": "Maatrubhumi vs Eetha Day 4 Box Office: Shraddha Kapoor's Film Holds Steady While Salman Khan's War Drama Slips",
+    "dek": "Shraddha Kapoor's musical drama Eetha maintains its lead over Salman Khan's war drama Maatrubhumi after four days in theatres, crossing the Rs 30 crore nett mark in India.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Salman Khan",
+        "Anisha Rao",
+        "Laxman Utekar",
+        "Vicky Kaushal",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Vithabai Bhau Gaonkar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Dinesh Vijan",
+        "Karishma Sharma",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace",
+        "Antim",
+        "Chhaava",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Eetha box office day 4",
+      "Maatrubhumi vs Eetha",
+      "Salman Khan Maatrubhumi collection",
+      "Shraddha Kapoor Eetha earnings"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/maatrubhumi-vs-eetha-box-office-082235940-16x9_0.jpg?VersionId=aVumXq626tNKn1hGDFruHVfF4iQ3CuTu",
+        "caption": "Maatrubhumi vs Eetha Day 4 Box Office: Shraddha Kapoor's Film Holds Steady While Salman Khan's War Drama Slips",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 06:02:35 +0530"
+  },
   "1vdgfjv": {
     "id": "1vdgfjv",
     "type": "news",
@@ -155,6 +273,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T05:47:24+05:30"
+  },
+  "1h46j6w": {
+    "id": "1h46j6w",
+    "type": "news",
+    "headline": "Vrushakarma Experiences Weekday Slowness With a 62.2% Monday Drop While O.M: Operation Mole Crosses Rs 135 Crore",
+    "dek": "Naga Chaitanya's latest Telugu release Vrushakarma records a steep decline on its first Monday, whereas Dhanush and Mammootty's O.M: Operation Mole continues a strong theatrical run past its eighteenth day.",
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Rajkumar Periasamy"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "O.M: Operation Mole"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma box office",
+      "Naga Chaitanya Vrushakarma",
+      "OM Operation Mole box office",
+      "Dhanush OM Operation Mole"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544832,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Vrushakarma Experiences Weekday Slowness With a 62.2% Monday Drop While O.M: Operation Mole Crosses Rs 135 Crore",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T05:46:08+05:30"
   },
   "1wy2upa": {
     "id": "1wy2upa",
@@ -4780,174 +4931,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 07 Dec 2026 00:17:53 +0530"
-  },
-  "93nv1q": {
-    "id": "93nv1q",
-    "type": "news",
-    "headline": "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
-    "dek": "Director Shawn Levy reveals that a much-discussed moment in the Star Wars: Starfighter teaser trailer was improvised on set by Ryan Gosling.",
-    "entities": {
-      "people": [
-        "Ryan Gosling",
-        "Shawn Levy",
-        "Jonathan Tropper",
-        "Flynn Gray",
-        "Matt Smith",
-        "Mia Goth",
-        "Amy Adams",
-        "Dave Bautista",
-        "Aaron Pierre",
-        "Daniel Ings",
-        "Jamael Westman",
-        "Simon Bird",
-        "Kathleen Kennedy"
-      ],
-      "titles": [
-        "Star Wars: Starfighter",
-        "Star Wars",
-        "The Rise of Skywalker",
-        "The Last Jedi",
-        "Ghost Rider",
-        "Deadpool and Wolverine"
-      ]
-    },
-    "keywords": [
-      "Star Wars Starfighter trailer",
-      "Ryan Gosling Kade Auberon",
-      "Shawn Levy Star Wars",
-      "Star Wars Starfighter viral moment"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/star-wars-starfighter-ryan-gosling-kade-auberon-thumbnail.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Ryan Gosling's Viral Pants-Grab in Star Wars: Starfighter Was Unscripted",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 18:47:04 GMT"
-  },
-  "16xzdsw": {
-    "id": "16xzdsw",
-    "type": "news",
-    "headline": "Pedro Pascal and Olivia Wilde's Behemoth Faces Steep Climb to Profitability After Weak Opening",
-    "dek": "The R-rated comedy-drama starring Pedro Pascal and Olivia Wilde opened below expectations at the domestic box office, bringing in $1.1 million on its opening day.",
-    "entities": {
-      "people": [
-        "Pedro Pascal",
-        "Olivia Wilde",
-        "Alex Serian"
-      ],
-      "titles": [
-        "Behemoth",
-        "Wild Horse Nine",
-        "Star Wars: The Mandalorian and Grogu"
-      ]
-    },
-    "keywords": [
-      "Behemoth box office",
-      "Pedro Pascal Behemoth",
-      "Olivia Wilde Behemoth",
-      "Behemoth film budget"
-    ],
-    "images": [],
-    "published": "Sun, 06 Dec 2026 18:21:58 +0000"
-  },
-  "1usqtyh": {
-    "id": "1usqtyh",
-    "type": "news",
-    "headline": "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
-    "dek": "Arjun Das and Sanchana Natarajan's Tamil psychological crime thriller John Doe is reportedly heading to Netflix following its theatrical run.",
-    "entities": {
-      "people": [
-        "Arjun Das",
-        "Sanchana Natarajan",
-        "Madhumita",
-        "Srishti",
-        "Anupama Kumar",
-        "Archana Chandhoke",
-        "Badava Gopi",
-        "Zaara Vineet Chandhoke",
-        "Niirav S",
-        "Nicholas Chevaillier",
-        "Prasad Devineni",
-        "Shobu Yarlagadda",
-        "Kishore Kedari",
-        "Sowmya Sharma",
-        "Mujeeb Majeed",
-        "Preetha Jayaraman ISC",
-        "Vijay Venkataramanan",
-        "Ashwini Kale",
-        "Priya Karan",
-        "Priya Harie",
-        "Dinesh Subbarayan",
-        "Action Sandhosh",
-        "Athul Krishna S",
-        "Sinoy Joseph",
-        "Prasath Somasekar",
-        "Mesala Ramarao"
-      ],
-      "titles": [
-        "John Doe"
-      ]
-    },
-    "keywords": [
-      "John Doe film",
-      "Arjun Doe OTT release",
-      "John Doe Netflix",
-      "Sanchana Natarajan John Doe",
-      "Madhumita film"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/johndoe-75721796581018.jpg",
-        "caption": "John Doe OTT Release Date And Streaming Details: Everything You Need To Know",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 23:47:40 +0530"
-  },
-  "1u8tbc0": {
-    "id": "1u8tbc0",
-    "type": "news",
-    "headline": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
-    "dek": "Jayasurya's supernatural thriller Mayan: Chapter 1 - Beyond The Shadows is nearing the 35 crore worldwide milestone by the end of its opening weekend, driven by steady box office numbers.",
-    "entities": {
-      "people": [
-        "Jayasurya",
-        "AB George",
-        "Jithin K. Jose",
-        "Nyla Usha",
-        "Aiswarya Raj",
-        "Gibin Gopinath",
-        "Aarsha Chandini Baiju",
-        "Niranjana Anoop",
-        "Vijay Babu",
-        "Raffi",
-        "Sreekhil Sreenivasan",
-        "Rajeev Govindan",
-        "Faisal Ali",
-        "Praveen Prabhakar",
-        "Mujeeb Majeed"
-      ],
-      "titles": [
-        "Mayan: Chapter 1 - Beyond The Shadows",
-        "Aadu 3"
-      ]
-    },
-    "keywords": [
-      "Mayan Chapter 1 Beyond The Shadows",
-      "Jayasurya Mayan movie collection",
-      "Mayan box office collection",
-      "Jithin K Jose film"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/mayan-20581796580235.jpg",
-        "caption": "Mayan Box Office Collection Day 4 Prediction: Jayasurya Film Eyes 35 Crore Worldwide Opening Weekend",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 06 Dec 2026 23:35:52 +0530"
   },
   "1ovcvza": {
     "id": "1ovcvza",
