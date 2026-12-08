@@ -376083,5 +376083,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-08T20:52:48Z"
+  },
+  "140c7lg": {
+    "id": "140c7lg",
+    "type": "news",
+    "headline": "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
+    "dek": "The much-awaited Hindi adaptation of the international series House has been pushed past its initial December 11 premiere date, with makers promising an early 2027 release on JioHotstar.",
+    "body": [
+      {
+        "h": "Release Postponed to 2027",
+        "p": [
+          "Fans awaiting the streaming debut of the upcoming drama Dr. Hassan will have to exercise patience following a sudden schedule change. Initially locked in for a December 11 premiere, the project has now been shifted to next year. Production teams have opted to hold back the launch due to unforeseen circumstances.",
+          "While an exact new calendar date has not been finalized, the platform has assured viewers that an update will follow soon. The team expressed gratitude for the enthusiastic reception the promotional trailer has received so far from eager audiences."
+        ]
+      },
+      {
+        "h": "Streaming Platform and Production Details",
+        "p": [
+          "Viewers will be able to stream the episodic drama exclusively on JioHotstar once it arrives. The backing comes from Banijay Asia, which serves as the primary production banner responsible for bringing the project to life.",
+          "The project holds significant weight within the streaming landscape as a high-profile localized adaptation. Production houses involved have maintained that the extra time before the 2027 launch window will ensure the final cut meets high standards."
+        ]
+      },
+      {
+        "h": "Connection to the Original International Series",
+        "p": [
+          "The narrative framework of the show is directly modeled after the acclaimed international television property House. Created originally by David Shore, that globally recognized medical drama served as the blueprint for this new Hindi version.",
+          "Adapting the core concept required translating the intricate medical puzzles and cynical protagonist dynamic into an authentic setting. The creative team has retained the institutional backdrop while tailoring character arcs for local audiences."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "The storyline unfolds within a busy hospital environment centered around the brilliant title character. Portrayed by Nawazuddin Siddiqui, Dr. Hassan possesses an extraordinary gift for diagnosing rare and complex medical conditions that baffle other practitioners.",
+          "Despite his genius, his unconventional methods and erratic temperament create friction with his peers. His unpredictable daily conduct ensures that working alongside him remains a constant challenge for the medical staff."
+        ]
+      },
+      {
+        "h": "Key Cast Members",
+        "p": [
+          "Nawazuddin Siddiqui leads the cast in the demanding title role, bringing his signature intensity to the diagnostic genius. Opposite him, Dia Mirza steps into the shoes of Dr. Palak Jain, serving as the Chief Medical Officer of Janki Das Ruia Hospital.",
+          "The fictional medical facility also features Dr. Palak Jain and Dr. Hassan sharing history as former college classmates. Supporting performances come from Smaran Sahu, Rehmat Rattan, and Jason Tham in crucial supporting capacities."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The upcoming JioHotstar streaming series Dr. Hassan, starring Nawazuddin Siddiqui and Dia Mirza, has had its December 11 release postponed to early 2027 due to unforeseen circumstances. Produced by Banijay Asia, the show is a Hindi adaptation of David Shore's international series House and features an ensemble cast including Smaran Sahu, Rehmat Rattan, and Jason Tham."
+        ]
+      }
+    ],
+    "facts": [
+      "Dr Hassan is a Hindi adaptation of the international series House created by David Shore.",
+      "The show was initially scheduled to premiere on December 11.",
+      "The release has been postponed to early 2027.",
+      "The series will stream on JioHotstar.",
+      "Nawazuddin Siddiqui plays Dr Hassan.",
+      "Dia Mirza plays Dr Palak Jain, Chief Medical Officer of Janki Das Ruia Hospital.",
+      "Smaran Sahu, Rehmat Rattan and Jason Tham star in important roles.",
+      "The series is produced by Banijay Asia."
+    ],
+    "entities": {
+      "people": [
+        "Nawazuddin Siddiqui",
+        "Dia Mirza",
+        "David Shore",
+        "Smaran Sahu",
+        "Rehmat Rattan",
+        "Jason Tham"
+      ],
+      "titles": [
+        "Dr Hassan",
+        "House"
+      ]
+    },
+    "keywords": [
+      "Dr Hassan",
+      "Nawazuddin Siddiqui Dr Hassan",
+      "Dia Mirza Dr Hassan",
+      "Dr Hassan release date",
+      "Banijay Asia Dr Hassan"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9222-drhassan.jpg",
+        "caption": "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T21:51:49Z"
+  },
+  "1kx1cc0": {
+    "id": "1kx1cc0",
+    "type": "news",
+    "headline": "Comic Book Legend Frank Miller Passes Away at Age 69",
+    "dek": "The visionary writer and artist behind landmark graphic novels such as Sin City, 300, and The Dark Knight Returns has died at the age of 69.",
+    "body": [
+      {
+        "h": "The Loss of a Comic Book Pioneer",
+        "p": [
+          "The entertainment world is mourning the loss of Frank Miller, the acclaimed comic book creator, writer, and artist whose gritty aesthetic redefined the medium. Miller passed away at the age of 69, leaving behind an indelible legacy that spanned across multiple decades and shaped modern pop culture in profound ways.",
+          "Known for his uncompromising storytelling and stark artistic style, Miller made massive contributions to major publishers like Marvel and DC. His passing marks the end of an era for fans of sequential art, particularly those who grew up reading his groundbreaking works during the bronze and modern ages of comic books."
+        ]
+      },
+      {
+        "h": "Defining Masterpieces and Graphic Novels",
+        "p": [
+          "Among his most celebrated creations are the noir-soaked universe of Sin City and the historical epic 300. Both graphic novel franchises achieved massive commercial and critical acclaim, eventually crossing over into the cinematic realm through high-profile film adaptations.",
+          "In addition to his creator-owned titles, Miller penned the critically acclaimed Batman comic The Dark Knight Returns. This iconic narrative completely revitalized the Caped Crusader, shifting him away from campy interpretations and cementing a darker, more psychological tone that influences superhero media to this day."
+        ]
+      },
+      {
+        "h": "Transforming Marvel's Daredevil Universe",
+        "p": [
+          "During his celebrated run writing Marvel's Daredevil, Miller fundamentally transformed the blind hero's mythology. He expanded the character's rogue gallery and narrative depth by introducing the deadly mercenary Elektra and the shadowy assassin syndicate known as the Hand.",
+          "He also created Carmine Falcone, a prominent crime boss within broader urban crime tales who later became a vital fixture in modern adaptations, including appearing on the silver screen portrayed by actor John Turturro."
+        ]
+      },
+      {
+        "h": "Venturing Into Film and Screenwriting",
+        "p": [
+          "Miller's creative talents extended far beyond the printed page into Hollywood and filmmaking. He contributed directly to the science-fiction genre by writing the screenplays for both RoboCop 2 and RoboCop 3.",
+          "Demonstrating his directorial ambitions, he stepped behind the camera to helm the 2008 feature film The Spirit, adapted from the classic comic strip by Will Eisner. Later on, he also collaborated closely with filmmaker Robert Rodriguez to co-direct the theatrical sequel Sin City: A Dame to Kill For."
+        ]
+      },
+      {
+        "h": "Television Projects and Streaming Work",
+        "p": [
+          "In his later career, the legendary creator brought his unique visual storytelling to the television and streaming space. He co-created the Netflix fantasy drama series Cursed alongside Tom Wheeler.",
+          "The television project adapted the comic book they had previously worked on together, offering viewers a fresh, alternative take on traditional Arthurian legend through a darker fantasy lens."
+        ]
+      },
+      {
+        "h": "Tributes From Collaborators and Peers",
+        "p": [
+          "Following the news of his death, numerous industry icons, directors, and longtime collaborators took to social media and public statements to honor his memory. Filmmaker Robert Rodriguez expressed deep sorrow, recalling their close partnership and describing Miller not only as a mentor and co-director but as a cherished friend.",
+          "Director Zack Snyder also shared a heartfelt tribute on Instagram, praising his late friend as a monumental inspiration and calling him arguably the greatest comic book creator of all time."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Comic book writer and artist Frank Miller has died at the age of 69, leaving behind a legendary career that included creating Sin City, 300, and The Dark Knight Returns. Peers and collaborators such as Robert Rodriguez and Zack Snyder shared emotional tributes celebrating his profound influence on comics and cinema."
+        ]
+      }
+    ],
+    "facts": [
+      "Frank Miller died at age 69.",
+      "Frank Miller created Sin City, 300, and Batman: The Dark Knight Returns.",
+      "He wrote RoboCop 2 and RoboCop 3.",
+      "He directed the 2008 film The Spirit.",
+      "He co-directed A Dame to Kill For in 2014 with Robert Rodriguez.",
+      "He created Elektra, the Hand, and Carmine Falcone."
+    ],
+    "entities": {
+      "people": [
+        "Frank Miller",
+        "Robert Rodriguez",
+        "Zack Snyder",
+        "John Turturro",
+        "Matt Reeves",
+        "Will Eisner",
+        "Tom Wheeler",
+        "Michael Caine",
+        "Christopher Nolan"
+      ],
+      "titles": [
+        "Sin City",
+        "300",
+        "Batman: The Dark Knight Returns",
+        "Daredevil",
+        "The Batman",
+        "RoboCop 2",
+        "RoboCop 3",
+        "The Spirit",
+        "Cursed",
+        "A Dame to Kill For",
+        "Daredevil: Born Again",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Frank Miller",
+      "Sin City creator Frank Miller",
+      "Frank Miller comic books",
+      "The Dark Knight Returns"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/bcHBAsW3yhTSvX7SAhxcfL-1920-80.jpg",
+        "caption": "Comic Book Legend Frank Miller Passes Away at Age 69",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:10:13 +0000"
+  },
+  "xe6ivv": {
+    "id": "xe6ivv",
+    "type": "news",
+    "headline": "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
+    "dek": "Indian actor Ranveer Singh made an appearance in Brazilian footballer Neymar Jr's exclusive social media post from the 2026 Formula 1 Abu Dhabi Grand Prix.",
+    "body": [
+      {
+        "h": "The Formula 1 Abu Dhabi Grand Prix Gathering",
+        "p": [
+          "The Yas Marina Circuit recently hosted the F1 season finale, drawing an incredible array of prominent personalities from sports, music, and cinema. The high-profile weekend brought together global figures for an unforgettable sporting spectacle.",
+          "Among the attendees was Indian actor Ranveer Singh, who rubbed shoulders with international icons during the crowded weekend event."
+        ]
+      },
+      {
+        "h": "Neymar Jr's Instagram Photo Dump",
+        "p": [
+          "Brazilian footballer Neymar Jr documented his eventful weekend by sharing a series of pictures on Instagram. His post captured the vibrant atmosphere of the season finale and his interactions with various stars.",
+          "One of the standout images included in the footballer's carousel featured Ranveer Singh. Neymar kept the accompanying caption brief and straightforward, simply writing, \"F1 with friends\"."
+        ]
+      },
+      {
+        "h": "Ranveer Singh's Role as Brand Ambassador",
+        "p": [
+          "Ranveer Singh attended the grand sporting event in an official capacity as well. The popular actor serves as the brand ambassador for Experience Abu Dhabi.",
+          "His presence underscored the region's appeal as a premier destination for international sports and entertainment spectacles."
+        ]
+      },
+      {
+        "h": "An International Guest List",
+        "p": [
+          "The star-studded gathering was packed with celebrated names from across different industries. Attendees spotted at the circuit included reality television star Kim Kardashian and renowned singer J Balvin.",
+          "Hollywood was also well-represented at the venue with actors Matt Damon and Orlando Bloom in attendance. Additionally, Indian cricketer Shubman Gill was seen enjoying the weekend festivities."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Ventures",
+        "p": [
+          "Beyond his appearances at global sporting events, Ranveer Singh is preparing for upcoming theatrical releases. His acclaimed films from the 'Dhurandhar' franchise are officially heading back to the big screen.",
+          "Both installments are scheduled to return to theatres in March 2027, giving fans another opportunity to experience the cinematic blockbusters."
+        ]
+      },
+      {
+        "h": "Legacy of the Dhurandhar Franchise",
+        "p": [
+          "The first instalment of 'Dhurandhar', directed by Aditya Dhar, originally premiered in December 2025. It went on to capture the box office and earned the title of India's highest-grossing film of that year.",
+          "Its continuation, titled 'Dhurandhar: The Revenge', followed shortly after in March 2026. The makers recently announced that both features will re-release in cinemas on 19th March 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ranveer Singh was featured in Brazilian footballer Neymar Jr's Instagram photo dump from the 2026 Formula 1 Abu Dhabi Grand Prix, where the actor attended as the brand ambassador for Experience Abu Dhabi alongside other global stars. Meanwhile, the makers of his blockbuster 'Dhurandhar' franchise announced that both the original film and its sequel will return to theatres in March 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ranveer Singh attended the 2026 Formula 1 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+      "Neymar Jr shared a photo dump on Instagram featuring Ranveer Singh with the caption 'F1 with friends'.",
+      "Ranveer Singh serves as the brand ambassador for Experience Abu Dhabi.",
+      "Other attendees included Kim Kardashian, J Balvin, Matt Damon, Orlando Bloom, and Shubman Gill.",
+      "The first 'Dhurandhar' film released in December 2025 and was India's highest-grossing film of the year.",
+      "The sequel 'Dhurandhar: The Revenge' released in March 2026.",
+      "Both 'Dhurandhar' films are scheduled for a re-release on 19th March 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Neymar Jr",
+        "Kim Kardashian",
+        "J Balvin",
+        "Matt Damon",
+        "Orlando Bloom",
+        "Shubman Gill",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ranveer Singh Neymar Jr",
+      "Formula 1 Abu Dhabi Grand Prix",
+      "Experience Abu Dhabi brand ambassador",
+      "Dhurandhar re-release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9226-ranveer-singh-neymar-jr.jpg",
+        "caption": "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T21:51:49Z"
+  },
+  "tzu79": {
+    "id": "tzu79",
+    "type": "news",
+    "headline": "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover",
+    "dek": "Wizards of the Coast and Lucasfilm announce a major collaboration that will bring Star Wars to both tabletop and Magic: The Gathering Arena starting in 2027.",
+    "body": [
+      {
+        "h": "A Galaxy Far, Far Away Arrives in Card Form",
+        "p": [
+          "Magic: The Gathering is heading into a legendary science-fiction universe through a fresh multiyear partnership deal formed between Wizards of the Coast and Lucasfilm. This collaboration will officially integrate the iconic Star Wars property into the popular tabletop trading card game.",
+          "Fans can expect the crossover to span multiple formats, bridging two of the most enduring and massive communities in both entertainment and gaming."
+        ]
+      },
+      {
+        "h": "Tabletop and Digital Platforms Included",
+        "p": [
+          "The upcoming Star Wars cards will not be restricted to physical formats alone. Wizards of the Coast and Lucasfilm have confirmed that the content is slated to arrive on both the traditional tabletop trading card game and the digital platform Magic: The Gathering Arena.",
+          "This dual-platform rollout is specifically designed to bring players together whether they prefer building decks at a kitchen table, competing locally at hobby shops, or battling opponents online."
+        ]
+      },
+      {
+        "h": "Part of the Universes Beyond Initiative",
+        "p": [
+          "This exciting crossover falls squarely under Magic's Universes Beyond label, a specialized product line dedicated to incorporating beloved third-party intellectual properties into the core trading card game mechanics.",
+          "Recent entries into the Universes Beyond family have featured collaborations with prominent franchises such as Star Trek, Marvel characters and titles, Avatar: The Last Airbender, The Lord of the Rings, The Hobbit, Sonic the Hedgehog, and Final Fantasy."
+        ]
+      },
+      {
+        "h": "Timing with the 50th Anniversary",
+        "p": [
+          "The initial crossover set is officially scheduled to hit shelves and digital screens in the year 2027. This launch window neatly coincides with the broader global celebration of the 50th anniversary of Star Wars.",
+          "Additional operational and product details regarding the partnership are expected to be announced by the companies early next year."
+        ]
+      },
+      {
+        "h": "Dungeons & Dragons Connection",
+        "p": [
+          "This new agreement marks another major crossover milestone for properties owned by Disney and managed by Wizards of the Coast. Earlier this year, Dungeons & Dragons revealed its own separate partnership with Star Wars.",
+          "That collaboration involved creating a specialized version of the tabletop roleplaying game based entirely on the Disney-owned science-fiction universe."
+        ]
+      },
+      {
+        "h": "Creative Leadership Perspective",
+        "p": [
+          "Aaron Forsythe, the senior vice president of game design for Magic: The Gathering, shared insights on the nostalgic weight of the project. He noted that for five decades, Star Wars has successfully united people through a shared narrative.",
+          "Forsythe and his design team grew up watching the films and have approached the upcoming card sets with the exact same level of care that Lucasfilm has maintained for the franchise over the last fifty years."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Wizards of the Coast and Lucasfilm have established a multiyear partnership to bring Star Wars to Magic: The Gathering and Magic: The Gathering Arena starting in 2027. The crossover sets will launch as part of the Universes Beyond line to coincide with the 50th anniversary of the Star Wars franchise."
+        ]
+      }
+    ],
+    "facts": [
+      "The partnership was announced on December 8, 2026.",
+      "The first crossover set will be released in 2027.",
+      "Star Wars will celebrate its 50th anniversary in 2027.",
+      "Aaron Forsythe is the senior vice president of game design for Magic: The Gathering."
+    ],
+    "entities": {
+      "people": [
+        "Aaron Forsythe",
+        "Jennifer Maas"
+      ],
+      "titles": [
+        "Magic: The Gathering",
+        "Star Wars",
+        "Dungeons Dragons",
+        "Avatar: The Last Airbender",
+        "The Lord of the Rings",
+        "The Hobbit"
+      ]
+    },
+    "keywords": [
+      "Magic The Gathering Star Wars",
+      "Star Wars Magic set 2027",
+      "Wizards of the Coast Star Wars",
+      "Aaron Forsythe Magic"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2024/09/star-wars-a-new-hope-James-Earl-Jones.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover",
+        "source": "Variety"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:33:58 +0000"
   }
 };

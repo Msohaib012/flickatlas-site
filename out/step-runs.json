@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T21:51:49Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 464,
-     "detail": "RSS/Atom items across 137 sources; 10 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20: Kanika Mann Slams Yung DSA For 'Sadele Paani' Comment, Says 'Teri Tarah Neeche Nahi Gir Sakti'",
-      "Bigg Boss 20 Ticket To Finale: Gullu Exposes Scout's Bias Towards Yung, Amrapali, Slams Yung- What Happened?",
-      "Amid Scott Pelley’s Bari Weiss Criticisms, He Shared A Different Take On His 60 Minutes Co-Workers",
-      "Druski’s New Netflix Show Is About Megachurch Pastors. One Of Them Is Not Happy In Real Life",
-      "Florence Pugh Is Already Having To Movie Hop As She Debuts Epic Doomsday Look Right After Dune",
-      "MGK Is Reportedly ‘Obsessed’ With Dakota Johnson, But His Pals Say It’s Giving Megan Fox",
-      "10 Horror Books That Are Bangers From Start to Finish",
-      "3 Elite Netflix Series to Binge This Week (Dec 7-11)",
-      "The No. 1 Movie of 2026 Is Still Topping Box Office Charts 6 Months After Release",
-      "Denzel Washington’s Forgotten Boxing Masterpiece Officially Finds a New Streaming Home",
-      "‘The Gilded Age’ Meets ‘Bridgerton’ in Netflix’s Newest 8-Part Period Drama",
-      "Mark Wahlberg’s New Crime Movie Officially Removed From Nearly 3,000 Theaters in 1 Month",
-      "The 10 Best Games of 2026, Ranked",
-      "‘Chicago P.D.’ Star Jesse Lee Soffer Officially Returns to TV in New Crime Thriller",
-      "New Brad Pitt Movie Suffers 58% Box Office Drop in Second Week Despite IMAX Push",
-      "Doctor Doom Turns Latveria Against the Avengers With a Bold Message Ahead of Doomsday",
-      "Halle Berry’s Ex Alleges Troubling Thanksgiving Incident Amid Custody Battle",
-      "GTA 6 Chapter 2 Easter Egg Has Fans Speculating About GTA 7’s Setting",
-      "Guillermo del Toro Gives Completely Honest Reaction to Golden Globes’ Best Animation Nominations",
-      "Samuel L. Jackson Perfectly Homages His Iconic Spike Lee Character for a Major Announcement"
-     ],
-     "updated": [],
-     "count": 387,
-     "detail": "407 stories, 1 duplicates removed, 57 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-07T22:51:14Z",
     "run_id": "47938300471",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "300 stories, 0 duplicates removed, 24 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-07T21:52:37Z",
-    "run_id": "47927408306",
+    "run_at": "2026-12-08T21:51:18Z",
+    "run_id": "48169712220",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 384,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "‘Marshals’ Season 2, Episode 9 Recap: Kayce and Shelby Reach a Turning Point in Mid-Season Finale",
-      "Navigating the Boruto Filler Landscape and the Future of the Ninja Franchise",
-      "Why Disney's Hit Fantasy Series Outshines Other Adaptations",
-      "Idris Elba's Survival Thriller Above the Below Sets Unfortunate Box Office Record"
+      "article anjali verma arrested aicwa demands sit probe heightened bollywood security and background checks for crew and influencers 3164270",
+      "article dharmendra birth anniversary shatrughan sinha pays emotional tribute 3164223",
+      "article ranveer singh joins brazilian footballer neymar jrs formula 1 photo dump featuring kim kardashian j balvin and more 3164204",
+      "article rashmika mandanna turns heads at the abu dhabi grand prix finale in a chic head to toe gucci ensemble 3164273",
+      "article salman khans mother salma khan admitted to mumbai hospital report 3164220",
+      "article veteran actor manoj kumar bhatia passes away cintaa and sudhaa chandran pay heartfelt tributes 3164278",
+      "article exclusive maatrubhumi star heera sohal shares behind the scenes details about salman khan he makes sure everyone has eaten 3164227",
+      "article love war ranbir kapoor alia bhatt and vicky kaushal drop special its showtime creative 3164274",
+      "article salman khan hits back at online critics alleges people are paying for this trolling over maatrubhumi criticism 3164254",
+      "article dialogue of the day from hoppers you fight for whats right 3164172",
+      "article vettuvam teaser out sobhita dhulipala opens up on her fierce avatar as rathi 3164260",
+      "article dr hassan starring nawazuddin siddiqui dia mirza pushed for 2027 release date postponed 3164200",
+      "article chennai tiger t 37 evades 100 hour search nsg commandos deployed as tigerror grips city 3164280",
+      "article lord ram has set evms for us akhilesh yadav after visiting ayodhya ram temple 3164282",
+      "article dan thy passes away from leukaemia at 23 experts explain why blood cancer can strike young adults and early red flags to watch 3164240",
+      "article indian football league 2026 27 10 men real kashmir fc stun gokulam kerala fc 3164281",
+      "article marco jansens ipl withdrawal is an individual decision not a trend shai hope 3164283",
+      "photo gallery ahead of love war 6 times sanjay leela bhansali created magic on the big screen devdas padmaavat bajirao mastani gangubai kathiawadi alia bhatt ranbir kapoor vicky kaushal 3225233",
+      "video bihar news lalu prasad yadav rabri devi decline z security amid cross voting row tejashwi yadav 3225208",
+      "video delimitation bill should have apologised rohini acharya slams tejashwi over rjd mps cross voting 3225202"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 276,
+     "detail": "306 stories, 0 duplicates removed, 78 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,45 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-08T21:51:50Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
+      "Comic Book Legend Frank Miller Passes Away at Age 69",
+      "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
+      "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-07T22:51:50Z",
-    "run_id": "47938300471",
-    "status": "success",
-    "checked": {
-     "candidates": 576,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 573, coming 3"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-07T23:52:16Z",
-    "run_id": "47948205125",
-    "status": "success",
-    "checked": {
-     "candidates": 576,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 573, coming 3"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,30 +1888,45 @@
      "detail": "now 600, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-08T21:51:52Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 602,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 600, coming 2"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-08T21:51:52Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 602,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 600, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-07T22:02:22Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "8p5r4k",
-      "c54fkw",
-      "1ihh8wi"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2435,27 +2414,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-08T22:02:24Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "15f1x7o",
+      "5jou9g",
+      "xowuyd",
+      "fk7few",
+      "1nslvus",
+      "sy6mla",
+      "bzl49r"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T22:02:19Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 834,
-     "detail": "719 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 8,
-     "detail": "+0 new rows, 8 updated rows, 789 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2869,19 +2855,27 @@
      "detail": "+0 new rows, 9 updated rows, 794 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T22:02:21Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 841,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,32 +3112,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-07T22:02:21Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "‘Marshals’ Season 2, Episode 9 Recap: Kayce and Shelby Reach a Turning Point in Mid-Season Finale",
-      "Navigating the Boruto Filler Landscape and the Future of the Ninja Franchise",
-      "Why Disney's Hit Fantasy Series Outshines Other Adaptations",
-      "Idris Elba's Survival Thriller Above the Below Sets Unfortunate Box Office Record"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3679,19 +3660,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-08T22:02:23Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
+      "Comic Book Legend Frank Miller Passes Away at Age 69",
+      "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
+      "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3967,19 +3961,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4296,31 +4290,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-07T21:52:36Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 8,
-     "detail": "news queue items drafted this run; 387 still unprocessed; today by category: movies 6/6, tv_dramas 13/4, episodes 0/2, box_office 16/6, celebrities_events 20/5, upcoming_releases 11/4, ott_streaming 6/4, trailers 5/3, awards 5/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "‘Marshals’ Season 2, Episode 9 Recap: Kayce and Shelby Reach a Turning Point in Mid-Season Finale",
-      "Navigating the Boruto Filler Landscape and the Future of the Ninja Franchise",
-      "Why Disney's Hit Fantasy Series Outshines Other Adaptations",
-      "Idris Elba's Survival Thriller Above the Below Sets Unfortunate Box Office Record"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4826,26 +4808,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-08T21:51:49Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 276 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 0/2, box_office 14/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 14/4, trailers 4/3, awards 3/2, music_ost 3/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
+      "Comic Book Legend Frank Miller Passes Away at Age 69",
+      "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
+      "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-07T21:54:31Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": {
-     "candidates": 75,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5152,24 +5139,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-08T21:53:05Z",
+    "run_id": "48169712220",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 75,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 422,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5504,24 +5493,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5866,19 +5850,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 26,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6128,19 +6117,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6375,19 +6364,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6673,19 +6662,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6926,19 +6915,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7168,19 +7157,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7433,31 +7422,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-06T21:51:55Z",
-    "run_id": "47706363033",
-    "status": "success",
-    "checked": {
-     "candidates": 658,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 644"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7967,19 +7944,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-08T21:52:11Z",
+    "run_id": "48169712220",
+    "status": "success",
+    "checked": {
+     "candidates": 667,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 653"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8219,19 +8208,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-07T22:02:32Z",
-    "run_id": "47927408306",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8461,8 +8450,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-08T22:02:35Z",
+    "run_id": "48169712220",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-08T20:55:21Z"
+ "updated_at": "2026-12-08T22:02:35Z"
 }
