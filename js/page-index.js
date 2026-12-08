@@ -316,7 +316,7 @@
         if (hd.release_date) stats.push(["Release Date", UI.fmtDate(hd.release_date)]);
         stats.push(["Status", hd.release_date && hd.release_date <= today && hd.date_kind !== "festival" ? "Now in Cinemas" : "Coming Soon"]);
       }
-      const synText = (hd.overview || "").slice(0, 200) + ((hd.overview || "").length > 200 ? "\u2026" : "");
+      const synText = (hd.overview || "").slice(0, 200) + ((hd.overview || "").length > 200 ? "…" : "");
       /* Inline display styles (fix round 2, Bug A): slide visibility must
          NOT depend on the stylesheet alone — a stale cached CSS file left
          every slide visible at once on the user's phone. The inline style
@@ -1328,8 +1328,9 @@
     let epDramaOptions = [];
     const buildEpRail = () => {
     if (window.FA_HOME_ARTICLES || window.FA_ARTICLES) HOME_ARTICLES = window.FA_HOME_ARTICLES || window.FA_ARTICLES || {};
+    /* Episode-number gate (2026-12-08): episode posts are "<Drama> Episode N — Watch Online on <channel>". The watch-on test alone also matches news roundups ("What to Watch on Netflix…"), which then fail-open into the rail. */
     const epArticles = Object.values(HOME_ARTICLES)
-      .filter(a => a && a.id && /watch (?:online )?on\b/i.test(a.headline || "") && a.published)
+      .filter(a => a && a.id && /watch (?:online )?on\b/i.test(a.headline || "") && /(?:episode\s+\d+|last\s+episode)/i.test(a.headline || "") && a.published)
       .sort((a, b) => (Date.parse(b.published || "") || 0) - (Date.parse(a.published || "") || 0) || String(a.id || "").localeCompare(String(b.id || "")));
     /* On-airing filter (user order 2026-10-27): an episode stays only
        when its drama is airing (latest tracked episode within 7 days
@@ -1696,10 +1697,10 @@
       const lh = parseFloat(cs.lineHeight) || (parseFloat(cs.fontSize) || 16) * 1.55;
       const maxH = lh * 2 + 2;
       if (el.scrollHeight <= maxH) return;
-      const words = full.replace(/\u2026$/, "").trim().split(/\s+/);
+      const words = full.replace(/…$/, "").trim().split(/\s+/);
       while (words.length > 1) {
         words.pop();
-        el.textContent = words.join(" ") + "\u2026";
+        el.textContent = words.join(" ") + "…";
         if (el.scrollHeight <= maxH) break;
       }
     };
