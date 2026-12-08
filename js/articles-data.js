@@ -373892,5 +373892,362 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 14:26:12 +0000"
+  },
+  "kmp52q": {
+    "id": "kmp52q",
+    "type": "news",
+    "headline": "Ravi Kishan Shares Details About His Python Role in 'Naagzilla'",
+    "dek": "Actor Ravi Kishan shares details about his upcoming quirky creature comedy 'Naagzilla', revealing he plays a giant python opposite Kartik Aaryan.",
+    "body": [
+      {
+        "h": "Unveiling the Creature Comedy",
+        "p": [
+          "Actor Ravi Kishan has recently shared fresh details about his involvement in the quirky upcoming movie titled 'Naagzilla'. During a session at Agenda AajTak 2026, the actor spoke about his work on the project while discussing his broader career trajectory.",
+          "The film is positioned as a creature comedy deeply rooted in Indian folklore, bringing an unusual premise to the Hindi film industry. It promises to blend humor with mythical elements in an innovative format."
+        ]
+      },
+      {
+        "h": "Reptilian Roles and Shape-Shifters",
+        "p": [
+          "Elaborating on his specific part in the narrative, Ravi Kishan revealed that he portrays a giant python who shares the screen with Kartik Aaryan. Both actors play shape-shifting snakes, known as icchadhari snakes, within the universe of the film.",
+          "The actor offered a small glimpse into his character's setup, mentioning that his python runs a spa before stopping himself from revealing further plot details. The dynamic between the two reptile characters forms a core part of the comedy."
+        ]
+      },
+      {
+        "h": "Typecasting and Unconventional Characters",
+        "p": [
+          "Reflecting on the types of offers he receives from filmmakers, Ravi Kishan noted that conventional characters rarely come his way. He humorously stated that he exclusively takes on crazy films and that standard roles are never pitched to him.",
+          "According to the actor, industry creators often approach him when a character is too difficult for anyone else to pull off. These challenging assignments have defined a significant portion of his recent filmography."
+        ]
+      },
+      {
+        "h": "Production Backing and Creative Team",
+        "p": [
+          "'Naagzilla' is being brought to life under the production banners of Karan Johar and Mahaveer Jain, who are backing the massive project. The involvement of these prominent producers underscores the scale of the comedy.",
+          "In the director's chair is Mrighdeep Singh Lamba, who is steering the folklore-inspired narrative. Kartik Aaryan anchors the project as a shape-shifting snake named Preyamvadeshwar Pyare Chand, alongside Ravi Kishan's python."
+        ]
+      },
+      {
+        "h": "Shift in Theatrical Release Date",
+        "p": [
+          "Audiences anticipating the arrival of the creature feature will have to wait a bit longer than originally planned. The makers decided to move away from their initial theatrical window.",
+          "The project was previously scheduled to premiere on August 14, 2026, targeting the Independence Day weekend. However, the release has now been rescheduled to February 12, 2027, just ahead of the Valentine's Day weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor Ravi Kishan revealed details about his role as a giant python opposite Kartik Aaryan's snake character in the upcoming creature comedy 'Naagzilla'. Directed by Mrighdeep Singh Lamba and produced by Karan Johar and Mahaveer Jain, the folklore-inspired film has been rescheduled for a theatrical release on February 12, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Ravi Kishan plays a giant python in Naagzilla.",
+      "Kartik Aaryan plays a snake named Preyamvadeshwar Pyare Chand in Naagzilla.",
+      "Naagzilla is produced by Karan Johar and Mahaveer Jain.",
+      "Naagzilla is directed by Mrighdeep Singh Lamba.",
+      "Naagzilla was previously planned for August 14, 2026.",
+      "Naagzilla is now releasing on February 12, 2027."
+    ],
+    "entities": {
+      "people": [
+        "Ravi Kishan",
+        "Kartik Aaryan",
+        "Karan Johar",
+        "Mahaveer Jain",
+        "Mrighdeep Singh Lamba"
+      ],
+      "titles": [
+        "Naagzilla",
+        "Khosla Ka Ghosla 2"
+      ]
+    },
+    "keywords": [
+      "Naagzilla movie",
+      "Ravi Kishan Naagzilla",
+      "Kartik Aaryan snake",
+      "Naagzilla release date"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136567786,width-1280,height-720,imgsize-670964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ravi Kishan Shares Details About His Python Role in 'Naagzilla'",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T21:50:59+05:30"
+  },
+  "12z2ts4": {
+    "id": "12z2ts4",
+    "type": "news",
+    "headline": "New Harry Potter Series Trailer Spotlights Peeves and Dumbledore's Mystery",
+    "dek": "The latest promotional clip for HBO's upcoming Harry Potter adaptation teases the long-awaited arrival of a book-exclusive poltergeist and raises intriguing questions about Hogwarts' headmaster.",
+    "body": [
+      {
+        "h": "Countdown to Hogwarts Begins with a Fresh Trailer",
+        "p": [
+          "HBO is steadily ramping up excitement for its upcoming book-to-screen adaptation of the Wizarding World by releasing daily treats ahead of the premiere. As part of the promotional buildup, a brand new trailer has arrived to give fans an extended look at the magical halls of Hogwarts.",
+          "The footage highlights foundational characters like Harry, Ron, and Hermione as they embark on another term at the iconic school of witchcraft and wizardry."
+        ]
+      },
+      {
+        "h": "Peeves Makes His Live-Action Debut",
+        "p": [
+          "One of the most exciting reveals in the recent promotional footage is the official appearance of Peeves. Although the chaotic poltergeist was a staple of the original novels by J.K. Rowling, he was famously omitted from the feature film adaptations entirely.",
+          "Actor Peter Serafinowicz takes on the role of the mischievous spirit for the television project, and his brief appearance in the trailer suggests he will bring plenty of trouble to the castle."
+        ]
+      },
+      {
+        "h": "Intriguing Magic Involving Dumbledore and McGonagall",
+        "p": [
+          "Beyond the introduction of the poltergeist, the trailer showcases a mysterious scene between Professor Dumbledore and Professor McGonagall. Dumbledore is seen operating an unusual magical device that triggers a surge of energy and blows out nearby lights.",
+          "This curious moment has sparked speculation about whether the headmaster is searching for evidence regarding Voldemort's potential return or investigating an entirely different magical phenomenon."
+        ]
+      },
+      {
+        "h": "A Tense Exchange About Harry's Future",
+        "p": [
+          "The teaser also features a dramatic conversation between the two senior professors. Dumbledore gravely informs McGonagall that 'he will come for Harry,' prompting a shocked and emotional reaction from her.",
+          "McGonagall responds with intense disbelief, telling Dumbledore that he has lied to her for a decade and that the situation puts everyone at great risk."
+        ]
+      },
+      {
+        "h": "Straying From Past Adaptations",
+        "p": [
+          "This latest preview confirms that the television series is willing to diverge from both the feature films and the source text in certain narrative ways. Longtime fans who have experienced the previous media multiple times are likely to appreciate the fresh perspectives offered.",
+          "Rather than sticking rigidly to the cinematic blueprints, the upcoming show aims to expand the scope and delve into storylines that were previously left unexplored."
+        ]
+      },
+      {
+        "h": "Release Schedule and Streaming Details",
+        "p": [
+          "The first season, formally titled Harry Potter and the Philosopher's Stone, is scheduled to launch with a special two-episode premiere. Viewers can watch the debut episodes on television or stream them via HBO Max.",
+          "Following the Christmas Day launch, subsequent episodes of Season 1 will air and become available for streaming on a weekly basis on Sundays."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A newly released trailer for the upcoming HBO Harry Potter television series provides the first look at the book-exclusive poltergeist Peeves, played by Peter Serafinowicz. The footage also teases a mysterious magical device used by Dumbledore and a tense exchange with McGonagall ahead of the show's two-episode premiere on December 25."
+        ]
+      }
+    ],
+    "facts": [
+      "The new Harry Potter series will premiere its first two episodes on December 25.",
+      "Peter Serafinowicz plays the poltergeist Peeves in the TV show.",
+      "Subsequent episodes of Harry Potter Season 1 will air and stream on Sundays after the premiere.",
+      "The television adaptation will be available to stream for those with an HBO Max subscription."
+    ],
+    "entities": {
+      "people": [
+        "Peter Serafinowicz",
+        "J.K. Rowling",
+        "Harry",
+        "Ron",
+        "Hermione",
+        "Dumbledore",
+        "McGonagall",
+        "Voldemort"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter series trailer",
+      "Peeves Peter Serafinowicz",
+      "Harry Potter HBO Max",
+      "Harry Potter Season 1 release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/ttJPpMN6AT2D3iq33LaKch-2000-80.jpg",
+        "caption": "New Harry Potter Series Trailer Spotlights Peeves and Dumbledore's Mystery",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 16:45:44 +0000"
+  },
+  "elkvda": {
+    "id": "elkvda",
+    "type": "news",
+    "headline": "Chitrangda Singh Calls Salman Khan on Stage, Secures Film Commitment During Live Phone Call",
+    "dek": "During a lively appearance, actress Chitrangda Singh connected with superstar Salman Khan over the phone on stage, securing a firm promise for a future cinematic collaboration.",
+    "body": [
+      {
+        "h": "An Unexpected Call on Stage",
+        "p": [
+          "Bollywood actress Chitrangda Singh treated audiences to a memorable and playful moment when she decided to dial superstar Salman Khan directly while standing on stage at Agenda AajTak 2026. Putting the call on speaker, she engaged the actor in front of a live audience and national television viewers.",
+          "The light-hearted exchange quickly captured public attention as the impromptu conversation turned toward the possibility of a professional reunion between the two well-known film personalities."
+        ]
+      },
+      {
+        "h": "Securing a Public Promise",
+        "p": [
+          "When Chitrangda Singh asked the superstar on stage about sharing screen space with her again, Salman acknowledged that she was effectively pinning him down to a promise on live television. He readily affirmed that he would indeed collaborate with her once more and very soon.",
+          "To reassure her and the audience of his sincerity, the actor emphatically declared that there was a one thousand per cent chance they would work together again, praising her as a fantastic and exceptionally hard-working co-star."
+        ]
+      },
+      {
+        "h": "Filming From the Sets of 'Monster'",
+        "p": [
+          "Adding to the excitement of the moment, Salman Khan answered the call while he was actively busy filming his upcoming cinematic venture titled 'Monster'. Despite his busy shooting schedule on location, the actor took the time to participate in the playful public interaction.",
+          "While the phone call generated immense enthusiasm among fans and attendees alike, the superstar did not disclose any specific timeline or reveal which upcoming project might feature their next joint appearance."
+        ]
+      },
+      {
+        "h": "Collaborating on 'Maatrubhumi'",
+        "p": [
+          "The duo's upcoming professional association stems from their work together in the drama 'Maatrubhumi: May War Rest In Peace', which is directed by filmmaker Apoorva Lakhia. The narrative explores the heavy emotional burdens carried by soldiers caught between personal ties and national duty.",
+          "Speaking about the collaborative process behind the film, Chitrangda highlighted Salman's significant creative influence on the project, noting how his vision helped shape its core anti-war message and emotional tone."
+        ]
+      },
+      {
+        "h": "Shaping the Anti-War Vision",
+        "p": [
+          "According to the actress, Salman Khan personally conceived the impactful phrase 'May War Rest In Peace', which serves to encapsulate the powerful anti-war sentiment that the creators intended to project through the movie.",
+          "Furthermore, Chitrangda pointed out that the superstar deliberately chose to portray a softer, more vulnerable dimension of a soldier rather than relying solely on the larger-than-life action hero archetype that audiences typically associate with him."
+        ]
+      },
+      {
+        "h": "Public and Media Reaction",
+        "p": [
+          "The spontaneous phone exchange rapidly became one of the most talked-about highlights from the event, sparking widespread discussions across entertainment platforms and social media circles.",
+          "Fans of both actors expressed delight at the camaraderie displayed on stage, eagerly anticipating official announcements regarding the pair's newly promised cinematic venture."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Chitrangda Singh called Salman Khan on stage during an event and secured his public commitment to work together again on a future film. The superstar answered the call from the sets of 'Monster' and praised her work ethic, while the two previously collaborated on Apoorva Lakhia's 'Maatrubhumi: May War Rest In Peace'."
+        ]
+      }
+    ],
+    "facts": [
+      "Chitrangda Singh called Salman Khan on stage at Agenda AajTak 2026.",
+      "Salman Khan answered the call from the sets of 'Monster'.",
+      "Salman Khan stated that there is a 1,000 per cent chance they will work together again.",
+      "The two actors star together in 'Maatrubhumi: May War Rest In Peace'.",
+      "'Maatrubhumi' is directed by Apoorva Lakhia.",
+      "Salman Khan coined the phrase 'May War Rest In Peace'."
+    ],
+    "entities": {
+      "people": [
+        "Chitrangda Singh",
+        "Salman Khan",
+        "Apoorva Lakhia"
+      ],
+      "titles": [
+        "Monster",
+        "Maatrubhumi",
+        "Maatrubhumi: May War Rest In Peace"
+      ]
+    },
+    "keywords": [
+      "Chitrangda Singh Salman Khan",
+      "Salman Khan Monster film",
+      "Maatrubhumi May War Rest In Peace",
+      "Apoorva Lakhia Maatrubhumi"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136567207,width-1280,height-720,imgsize-546412,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Chitrangda Singh Calls Salman Khan on Stage, Secures Film Commitment During Live Phone Call",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T21:33:47+05:30"
+  },
+  "lc6925": {
+    "id": "lc6925",
+    "type": "news",
+    "headline": "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal",
+    "dek": "The acclaimed filmmaker sheds light on the dramatic final moments of his latest feature and whether Pedro Pascal's character will ever reconnect with his secret daughter.",
+    "body": [
+      {
+        "h": "Unpacking The Dramatic Final Moments",
+        "p": [
+          "The theatrical release of the feature film Behemoth! has sparked plenty of audience discussions following its ambiguous conclusion. Directed by Tony Gilroy, the 127-minute narrative dives deep into the intricate backstory of its protagonist, a talented cellist portrayed by Pedro Pascal. Throughout the runtime, viewers learn that the lead character is secretly the biological father of a young musical prodigy named Viviana.",
+          "Rather than altering her worldview or disrupting her life, the protagonist ultimately chooses to withhold the truth about his identity. This bittersweet decision leaves audiences questioning the long-term emotional fallout of the narrative and what lies ahead for the characters once the credits roll."
+        ]
+      },
+      {
+        "h": "The Director Weighs In On A Potential Reunion",
+        "p": [
+          "In a recent discussion regarding the project, filmmaker Tony Gilroy addressed whether the father and daughter might ever cross paths again in the future. The director noted that Viviana's mother passed away rather precipitously, leaving the door open for unexpected developments down the road. Because medical science and genetic testing continue to advance, a future screening or DNA test could potentially uncover the hidden truth.",
+          "While Gilroy has not firmly committed to a definitive answer regarding a future reunion, he acknowledged that the possibility remains open. When pressed about a potential follow-up story where the truth comes to light, the director playfully entertained the idea of exploring that path."
+        ]
+      },
+      {
+        "h": "Behind The Music And Performances",
+        "p": [
+          "Bringing the musical elements of the story to life required significant dedication from the cast. In order to authentically portray a skilled instrumentalist, lead actor Pedro Pascal underwent rigorous preparation to learn how to play the cello for the role. This commitment added an extra layer of realism to his performance as a troubled musician confronting his past.",
+          "Alongside Pascal, the supporting cast features Alexa Swinton in the role of Viviana, bringing a youthful intensity to the dynamic between the characters. The emotional weight of their unspoken connection serves as the dramatic anchor for the entire project."
+        ]
+      },
+      {
+        "h": "Navigating Awards Season Buzz",
+        "p": [
+          "As the film continues its theatrical run, it has begun turning heads during the current awards circuit. Pedro Pascal's compelling performance has earned notable recognition, standing out alongside the picture's celebrated musical score and original song contributions.",
+          "Industry observers are watching closely to see how the project fares across upcoming ceremonies. The combination of strong lead work and Gilroy's seasoned direction has positioned the release as a notable player in the ongoing race."
+        ]
+      },
+      {
+        "h": "The Significance Of Letting Go",
+        "p": [
+          "The choice to keep paternity a secret rather than forcing an immediate confrontation provides a unique emotional resolution. By walking away, the protagonist protects the young prodigy from unnecessary turmoil, allowing her to continue her musical journey without sudden disruption.",
+          "This restraint gives the story a poignant quality that resonates with viewers long after leaving the auditorium. It balances personal regret with an act of quiet selflessness."
+        ]
+      },
+      {
+        "h": "Context Within The 2026 Release Slate",
+        "p": [
+          "Arriving amidst a crowded cinematic landscape that includes major blockbusters, this dramatic feature carves out its own distinct space. While massive superhero spectacles dominate headlines, smaller character-driven works continue to find appreciative audiences in theaters.",
+          "The project stands as a testament to the creative partnership between Gilroy and his leading man, offering a grounded narrative experience for moviegoers seeking intense dramatic storytelling."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Director Tony Gilroy has offered insight into the ambiguous ending of his dramatic feature, explaining that a future truth reveal remains possible through modern genetic testing. The project, starring Pedro Pascal as a cellist who quietly hides his paternity from a young prodigy played by Alexa Swinton, is currently playing in theaters as part of the 2026 release lineup while gathering awards season attention."
+        ]
+      }
+    ],
+    "facts": [
+      "Behemoth! has a 127-minute runtime.",
+      "Pedro Pascal plays an acclaimed cellist who learns to play the instrument for the role.",
+      "Alexa Swinton plays Viviana.",
+      "Tony Gilroy directed the film.",
+      "The film is part of the 2026 movie release list."
+    ],
+    "entities": {
+      "people": [
+        "Tony Gilroy",
+        "Pedro Pascal",
+        "Alexa Swinton",
+        "Jeff McCob"
+      ],
+      "titles": [
+        "Behemoth!",
+        "Andor",
+        "And Just Like That",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Behemoth! film",
+      "Tony Gilroy Behemoth!",
+      "Pedro Pascal Behemoth!",
+      "Alexa Swinton Viviana"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/oZeswvUzhpMCYaVa58objg-2000-80.jpg",
+        "caption": "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 15:55:55 +0000"
   }
 };
