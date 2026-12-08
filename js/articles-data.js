@@ -366782,5 +366782,410 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-07T22:51:49Z"
+  },
+  "bfgtku": {
+    "id": "bfgtku",
+    "type": "news",
+    "headline": "Golden Globes 2027 Nominations: The Odyssey Leads the Field While Ramayana Misses Out",
+    "dek": "Christopher Nolan's Homer epic dominates the 84th Golden Globe nominations with nine nods, whereas Nitesh Tiwari's Ramayana fails to secure a spot.",
+    "body": [
+      {
+        "h": "The Odyssey Dominates the Field",
+        "p": [
+          "Christopher Nolan's massive three-hour Homer epic, The Odyssey, emerged as the runaway front-runner for the 84th Golden Globes, securing a total of nine nominations. Released by Universal Pictures, the film flexed its early awards-season muscle by landing nods for best motion picture (drama), director, score, and notable acting recognitions for Matt Damon, John Leguizamo, Anne Hathaway, and Samantha Morton.",
+          "The picture's dominant showing cements its status as a major Oscar contender. Alongside Nolan's direction and the performances of its star-studded cast, Ludwig Göransson's musical score also earned widespread praise from the voting body of international journalists."
+        ]
+      },
+      {
+        "h": "Strong Showings for International and Independent Films",
+        "p": [
+          "While Hollywood blockbusters made their presence felt, international and independent projects carved out significant space across the major categories. Javier Ambrossi and Javier Calvo's Spanish queer historical drama La Bola Negra picked up seven nominations, positioning itself as Netflix's top awards contender following its acquisition out of the Cannes Film Festival.",
+          "Olivia Wilde's sex comedy The Invite matched that tally with seven nods, earning acting recognitions for Wilde, Penelope Cruz, and Seth Rogen. Meanwhile, Ryusuke Hamaguchi's tender three-hour Japanese drama All of a Sudden walked away with five nominations, including best picture (drama) and acting nods for Virginie Efira and Tao Okamoto."
+        ]
+      },
+      {
+        "h": "Ramayana Fails to Make the Cut",
+        "p": [
+          "Namit Malhotra’s ambitious epic project Ramayana was completely shut out from the final list of nominations at the 84th Golden Globe Awards. Directed by Nitesh Tiwari and starring Ranbir Kapoor, Sai Pallavi, and Yash, the high-profile feature had been submitted for consideration in both the Best Motion Picture – Drama and Best Motion Picture – Non-English Language categories.",
+          "This latest exclusion follows closely on the heels of another setback for the international campaign, as the film similarly missed out on final nominations at the Critics Choice Awards despite making initial shortlists in visual effects and stunt design categories."
+        ]
+      },
+      {
+        "h": "Television Categories Led by Beef",
+        "p": [
+          "In the television arena, Netflix's anthology series Beef took the lead with five nominations for its second season. Other strong contenders in the limited and anthology categories included Netflix's East of Eden and HBO's dark comedy DTF St. Louis, which secured four nominations each.",
+          "Meanwhile, series like Slow Horses and Widow’s Bay also made their presence known by landing three nominations apiece, highlighting a competitive landscape across streaming platforms and traditional networks alike."
+        ]
+      },
+      {
+        "h": "Surprise Comebacks and Notable Snubs",
+        "p": [
+          "The nominations also offered a mix of unexpected comebacks and notable exclusions. Alejandro G. Iñárritu earned a best director nomination for Digger, a big-budget film that had been heavily criticized by reviewers and struggled heavily at the box office, offering the project an unexpected awards-season lifeline alongside a nomination for Tom Cruise.",
+          "Conversely, blockbusters like Michael Jackson's estate-authorized biopic Michael were largely shut out, save for a solitary nod in the cinematic and box office achievement category. A24 led all film studios with 18 total nominations, whereas Netflix topped the television side with 19."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Christopher Nolan's The Odyssey dominated the 84th Golden Globe nominations with nine nods, while Namit Malhotra's Ramayana missed out on a nomination entirely. Netflix's Beef led the television categories with five nominations ahead of the ceremony airing January 10 on CBS."
+        ]
+      }
+    ],
+    "facts": [
+      "Christopher Nolan's The Odyssey received nine nominations for the 84th Golden Globes.",
+      "The 84th Golden Globe Awards ceremony will air on January 10 on CBS.",
+      "Namit Malhotra's Ramayana failed to secure any nominations.",
+      "Netflix's Beef led the television categories with five nominations for its second season.",
+      "La Bola Negra and The Invite each received seven nominations."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Matt Damon",
+        "John Leguizamo",
+        "Anne Hathaway",
+        "Samantha Morton",
+        "Robert Pattinson",
+        "Chris Hansen",
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Olivia Wilde",
+        "Penelope Cruz",
+        "Seth Rogen",
+        "Tom Cruise",
+        "Taylor Swift",
+        "Zendaya",
+        "Alejandro G. Iñárritu",
+        "Curry Barker",
+        "Inde Navarrette",
+        "Jordan Firstman",
+        "Ryusuke Hamaguchi",
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Jesse Eisenberg",
+        "Martin McDonagh",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "John Malkovich",
+        "Sam Rockwell",
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "Michael Jackson",
+        "Namit Malhotra",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
+      "titles": [
+        "The Odyssey",
+        "La Bola Negra",
+        "The Invite",
+        "Digger",
+        "Toy Story 5",
+        "The Drama",
+        "Obsession",
+        "Fjord",
+        "Possible Love",
+        "All of a Sudden",
+        "Club Kid",
+        "The Debut",
+        "Wild Horse Nine",
+        "Project Hail Mary",
+        "Rose",
+        "Fatherland",
+        "Michael",
+        "Beef",
+        "East of Eden",
+        "DTF St. Louis",
+        "Slow Horses",
+        "Widow's Bay",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "The Odyssey Golden Globes",
+      "Ramayana Golden Globes",
+      "Beef season 2 nominations",
+      "84th Golden Globes nominees"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136544355,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Golden Globes 2027 Nominations: The Odyssey Leads the Field While Ramayana Misses Out",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T05:04:02+05:30"
+  },
+  "163x89g": {
+    "id": "163x89g",
+    "type": "news",
+    "headline": "The Second Signal Debuts Strong on tvN with Solid Premiere Ratings",
+    "dek": "The highly anticipated series The Second Signal launched its broadcast run on December 7, 2026, pulling in respectable nationwide viewership numbers for its first two episodes on tvN.",
+    "body": [
+      {
+        "h": "The Premiere Broadcast",
+        "p": [
+          "The television landscape welcomed a major new arrival as The Second Signal officially rolled out its premiere episodes. Airing back-to-back on December 7, 2026, the broadcast captured the attention of audiences tuning in through pay-TV households across the nation.",
+          "Nielsen Korea data revealed that the very first episode secured a 4.8 percent rating. This was followed closely by the second episode, which maintained steady engagement by recording a 4.6 percent rating nationwide."
+        ]
+      },
+      {
+        "h": "Comparing Slot Predecessors",
+        "p": [
+          "Placing these initial figures into context reveals how the new show stacks up against the previous occupant of the same tvN Monday-Tuesday time slot. The preceding drama managed a slightly higher start, pulling in a 5.6 percent premiere and concluding its run with a 5.9 percent finale.",
+          "While the new series opened roughly 1 point below those specific benchmarks, its steady retention across the first two hours demonstrates a solid baseline of viewer interest right out of the gate."
+        ]
+      },
+      {
+        "h": "The Legacy of the Original Signal",
+        "p": [
+          "The arrival of this new installment carries substantial weight given the immense footprint left by its predecessor. The original Signal famously dominated television screens back in 2016, building momentum until it achieved a remarkable 12.5 percent rating for its finale.",
+          "That historic performance established a towering legacy within the genre, creating immense curiosity surrounding how the latest expansion of the franchise would fare with contemporary audiences."
+        ]
+      },
+      {
+        "h": "Stellar Cast Leading the Charge",
+        "p": [
+          "A major driving force behind the attention on the new series is its powerhouse principal cast. The ensemble features acclaimed actors Kim Hye Soo, Lee Je Hoon, and Ahn Jae Hong anchoring the narrative.",
+          "Their involvement has generated significant enthusiasm among drama fans, bringing recognized talent back to the small screen for this high-profile network project."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Platform",
+        "p": [
+          "Viewers looking to follow the unfolding mystery can catch new installments on a consistent weekly basis. The program airs regularly on Mondays and Tuesdays.",
+          "The series is broadcast through tvN, serving as a key anchor for the network's early week primetime lineup throughout its run."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Second Signal premiered on tvN on December 7, 2026, with nationwide Nielsen Korea ratings of 4.8 percent and 4.6 percent for its first two episodes. Starring Kim Hye Soo, Lee Je Hoon, and Ahn Jae Hong, the show airs on Mondays and Tuesdays following the legacy of the original 2016 series."
+        ]
+      }
+    ],
+    "facts": [
+      "The Second Signal premiered on December 7, 2026.",
+      "Episode 1 recorded a nationwide rating of 4.8 percent.",
+      "Episode 2 recorded a nationwide rating of 4.6 percent.",
+      "The previous tvN Monday-Tuesday drama had a 5.6 percent premiere and a 5.9 percent finale.",
+      "The original Signal ended with 12.5 percent in 2016.",
+      "The cast includes Kim Hye Soo, Lee Je Hoon, and Ahn Jae Hong.",
+      "The series airs on Mondays and Tuesdays on tvN."
+    ],
+    "entities": {
+      "people": [
+        "Kim Hye Soo",
+        "Lee Je Hoon",
+        "Ahn Jae Hong",
+        "Hana",
+        "Kim Jong Soo",
+        "Kim Gun Woo",
+        "Kim Jae Young",
+        "Park Min Young",
+        "Yu Shu Xin",
+        "Zhang Yun Long",
+        "Cheng Yi"
+      ],
+      "titles": [
+        "The Second Signal",
+        "Signal",
+        "Crash Season 2",
+        "Soul Judgement of Jiu Chuan",
+        "The Judge from Hell Season 2",
+        "Nine to Six",
+        "Yunchu's Vengeance",
+        "River of No Return"
+      ]
+    },
+    "keywords": [
+      "The Second Signal",
+      "Kim Hye Soo",
+      "Lee Je Hoon",
+      "Ahn Jae Hong",
+      "The Second Signal premiere ratings"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/Kn5bp0_2d.jpg",
+        "caption": "The Second Signal Debuts Strong on tvN with Solid Premiere Ratings",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:04:31 +0000"
+  },
+  "1nz7x5": {
+    "id": "1nz7x5",
+    "type": "news",
+    "headline": "Kala Hiran Producer Amit Jani Files Police Complaint After Receiving Instagram Death Threat Over Salman Khan Project",
+    "dek": "Film producer Amit Jani approaches Meerut police following an alarming Instagram threat linked to his upcoming movie Kala Hiran: The Battle for Legacy.",
+    "body": [
+      {
+        "h": "The Threat Received on Instagram",
+        "p": [
+          "Film producer Amit Jani recently encountered a disturbing online message on his social media account regarding his upcoming cinematic project. An unidentified user sent a threatening direct message via Instagram messenger warning the filmmaker about his public statements concerning Bollywood actor Salman Khan.",
+          "The sender explicitly told the producer that his security arrangements were compromised and claimed that he would not survive past December 23, utilizing a menacing phrase referencing a well-known character associated with the actor."
+        ]
+      },
+      {
+        "h": "Formal Police Complaint in Meerut",
+        "p": [
+          "In response to the intimidation, Amit Jani took immediate legal action by approaching law enforcement authorities. On Sunday, he formally registered a complaint regarding the incident.",
+          "The filmmaker submitted a written application to the Meerut police detailing the nature of the online warning, requesting local authorities to trace the internet protocol address of the culprit, register an official case, and execute an arrest."
+        ]
+      },
+      {
+        "h": "Context of Kala Hiran: The Battle for Legacy",
+        "p": [
+          "The controversy centers around the upcoming feature titled Kala Hiran: The Battle for Legacy, which has drawn considerable public attention and placed the producer in a high-profile legal dispute.",
+          "The film is reportedly inspired by the historical 1998 wildlife poaching controversy involving the blackbuck, as well as the deep-rooted wildlife conservation legacy upheld by the Bishnoi community."
+        ]
+      },
+      {
+        "h": "Producer Clarifies Film Stand",
+        "p": [
+          "Amid mounting tensions and public debate, Amit Jani has consistently clarified the artistic scope and inspiration behind his controversial motion picture.",
+          "The producer has firmly maintained that the cinematic work is not a biopic about Salman Khan. Instead, he asserts that the narrative draws from documented occurrences already existing within the public domain, focusing primarily on the Bishnoi community."
+        ]
+      },
+      {
+        "h": "Broader Security Concerns and Terrorist Links",
+        "p": [
+          "Beyond the recent Instagram message, Amit Jani expressed deeper anxieties regarding the ongoing safety of his household. He alleged that he and his relatives have previously been targeted by external extremist elements.",
+          "According to the producer, threats allegedly originating from terrorist Shahzad Bhatti supporting Salman Khan have prompted extreme distress, leading him to consider selling his residence and relocating out of fear."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Film producer Amit Jani filed a formal police complaint in Meerut after receiving a severe death threat on Instagram over his project Kala Hiran: The Battle for Legacy. The controversial film draws inspiration from the 1998 blackbuck poaching controversy and the Bishnoi community, prompting ongoing security concerns for the filmmaker."
+        ]
+      }
+    ],
+    "facts": [
+      "Film producer Amit Jani filed a complaint with Meerut police on Sunday, December 7, 2026.",
+      "The Instagram threat warned Amit Jani that he would not be alive after December 23.",
+      "The film in question is titled Kala Hiran: The Battle for Legacy.",
+      "The movie is reportedly inspired by the 1998 blackbuck poaching controversy and the Bishnoi community.",
+      "Amit Jani alleged previous threats from terrorist Shahzad Bhatti in favor of Salman Khan."
+    ],
+    "entities": {
+      "people": [
+        "Amit Jani",
+        "Salman Khan",
+        "Shahzad Bhatti"
+      ],
+      "titles": [
+        "Kala Hiran: The Battle for Legacy",
+        "Kick",
+        "Maatrubhumi"
+      ]
+    },
+    "keywords": [
+      "Amit Jani",
+      "Kala Hiran The Battle for Legacy",
+      "Salman Khan",
+      "Meerut police"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/07/8791-salman-khan-ians.png",
+        "caption": "Kala Hiran Producer Amit Jani Files Police Complaint After Receiving Instagram Death Threat Over Salman Khan Project",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-07T23:52:16Z"
+  },
+  "5sy19p": {
+    "id": "5sy19p",
+    "type": "news",
+    "headline": "Crash Season 2 Episode 7 Ratings Drop",
+    "dek": "Crash Season 2 experienced a decline in viewership with its seventh episode, falling back into the three percent range according to Nielsen Korea data.",
+    "body": [
+      {
+        "h": "Latest Viewership Statistics",
+        "p": [
+          "The television series Crash Season 2 saw its audience numbers pull back during the broadcast of its seventh episode. Nielsen Korea reported that the latest installment achieved a nationwide rating of 3.6 percent among pay-TV households.",
+          "This metric indicates a temporary cooling in viewership as the program moves further into its scheduled broadcast run on the ENA network."
+        ]
+      },
+      {
+        "h": "Comparison With Previous Episodes",
+        "p": [
+          "The drop follows closely behind a strong performance for the sixth episode, which previously matched the show's top-tier numbers by hitting a series-high rating of 4.4 percent nationwide.",
+          "With the recent 3.6 percent figure for episode 7, the program experienced a notable decrease of 0.8 points compared to the high watermark achieved just prior."
+        ]
+      },
+      {
+        "h": "Broadcasting Schedule and Network",
+        "p": [
+          "Viewers follow the ongoing narrative of Crash Season 2 through its regular weekly transmissions. The program is broadcast consistently across the start of the week on Mondays and Tuesdays.",
+          "The project continues to air through the ENA network, maintaining its established timeslot for followers of the drama series."
+        ]
+      },
+      {
+        "h": "Historical Rating Trajectory",
+        "p": [
+          "A review of the audience metrics across the run reveals fluctuating engagement levels. The premiere episode opened the season with a modest 2.8 percent nationwide.",
+          "Subsequent weeks saw numbers rise to 3.7 percent for the second chapter, followed by alternating patterns including another 3.6 percent reading for episode 3 and a previous peak of 4.4 percent for episode 4 before stabilizing again."
+        ]
+      },
+      {
+        "h": "Context Within the Season",
+        "p": [
+          "The series, formally titled Crash Season 2: Fury Road, continues to navigate its overarching plotlines while drawing varied viewer responses from week to week.",
+          "While dipping back into the three percent tier highlights a slight contraction in the active audience base, the show retains a steady presence on pay-TV channels."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Crash Season 2 recorded a nationwide pay-TV rating of 3.6 percent for its seventh episode, which aired on December 7. This result marks a 0.8 point decrease from the series-high 4.4 percent achieved by the previous episode."
+        ]
+      }
+    ],
+    "facts": [
+      "Crash Season 2 episode 7 aired on December 7, 2026",
+      "Episode 7 recorded 3.6 percent nationwide among pay-TV households",
+      "Episode 6 recorded a series-high 4.4 percent",
+      "Episode 1 premiere recorded 2.8 percent",
+      "Episode 2 recorded 3.7 percent",
+      "Episode 3 recorded 3.6 percent",
+      "Episode 4 recorded 4.4 percent",
+      "Episode 5 recorded 3.6 percent",
+      "Crash Season 2 airs Mondays and Tuesdays on ENA"
+    ],
+    "entities": {
+      "people": [
+        "Hana",
+        "Kwak Sun Young"
+      ],
+      "titles": [
+        "Crash Season 2",
+        "Crash Season 2: Fury Road",
+        "The Second Signal",
+        "Soul Judgement of Jiu Chuan",
+        "The Judge from Hell Season 2",
+        "Nine to Six",
+        "Yunchu's Vengeance",
+        "River of No Return"
+      ]
+    },
+    "keywords": [
+      "Crash Season 2",
+      "Crash Season 2 ratings",
+      "Crash Season 2 episode 7",
+      "ENA K-drama ratings"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/zvnOBW_2d.jpg",
+        "caption": "Crash Season 2 Episode 7 Ratings Drop",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 23:07:52 +0000"
   }
 };
