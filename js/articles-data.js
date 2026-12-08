@@ -369224,5 +369224,399 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-08T04:53:10Z"
+  },
+  "1kv05la": {
+    "id": "1kv05la",
+    "type": "news",
+    "headline": "Golden Globes 2027 Nominations Announced: The Odyssey Dominates With Nine Nods",
+    "dek": "Christopher Nolan's epic film secures the top spot for the 84th Golden Globe Awards, while Tom Cruise marks his long-awaited return to the contenders circle.",
+    "body": [
+      {
+        "h": "The Frontrunner Emerges",
+        "p": [
+          "The official announcements for the 84th Golden Globe Awards took place on December 7, 2026, officially opening a high-stakes awards season that will culminate with the main ceremony in January 2027. Leading the pack across the film categories is Christopher Nolan's highly anticipated picture, which pulled in an impressive total of nine nominations.",
+          "Close behind the frontrunner are Olivia Wilde's feature and a prominent international entry, both of which secured seven nominations each to establish themselves as formidable competitors in the upcoming races."
+        ]
+      },
+      {
+        "h": "Top Contenders in Drama Categories",
+        "p": [
+          "In the premier race for Best Motion Picture – Drama, the leading title will face off against several acclaimed features, including powerful international entries and competing dramatic projects.",
+          "The acting categories in the drama division feature heavy-hitting talent, with prominent names earning recognition for their leading performances on screen."
+        ]
+      },
+      {
+        "h": "Comedy and Musical Contenders",
+        "p": [
+          "The race for the best musical or comedy picture brings together a diverse lineup of films, showcasing varied storytelling and energetic performances.",
+          "Meanwhile, individual acting categories in this section highlight popular stars and acclaimed performers competing for top honors."
+        ]
+      },
+      {
+        "h": "Tom Cruise Returns to the Race",
+        "p": [
+          "Among the most notable talking points from the announcement is the inclusion of Tom Cruise, who secured a Best Actor nomination for his work in Digger despite the project receiving a mixed overall response from audiences and critics.",
+          "This recognition marks a significant milestone as it represents his first acting nomination at the Golden Globes since 2009. Years prior, in May 2021, the actor had notably returned all three of his previous trophies in protest against the organization's past controversies regarding diversity and ethical standards."
+        ]
+      },
+      {
+        "h": "Historic Feats and Notable Snubs",
+        "p": [
+          "Olivia Wilde achieved a remarkable milestone by landing nominations for both best actress and best director for her work on the same film. This dual recognition places her in an elite group as the first woman to achieve this feat since Barbra Streisand accomplished it with Yentl.",
+          "Despite these triumphs, the announcement also brought notable disappointments. A major sci-fi franchise installment secured only a single nomination for its original score, while other high-profile projects and veteran stars were left entirely off the final ballot."
+        ]
+      },
+      {
+        "h": "Television and Additional Categories",
+        "p": [
+          "Beyond feature films, the nominations extended to television series, limited series, and streaming projects, highlighting outstanding performances across drama and comedy formats on the small screen.",
+          "Additional categories acknowledged accomplishments in animation, non-English language cinema, screenwriting, original scores, and original songs, reflecting a broad spectrum of creative excellence."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 84th Golden Globe Awards nominations were officially revealed, with Christopher Nolan's film taking the lead with nine total nods ahead of the upcoming January 2027 ceremony. Notable highlights included Tom Cruise securing his first acting nomination with the organization since 2009 and historic dual recognition for director and star Olivia Wilde."
+        ]
+      }
+    ],
+    "facts": [
+      "The 84th Golden Globe Awards nominations were announced on December 7, 2026.",
+      "The main ceremony is scheduled for January 2027.",
+      "Christopher Nolan's The Odyssey led the film categories with nine nominations.",
+      "Tom Cruise received a Best Actor nomination for Digger.",
+      "Tom Cruise returned his three previous Golden Globe trophies in May 2021."
+    ],
+    "entities": {
+      "people": [
+        "Christopher Nolan",
+        "Olivia Wilde",
+        "Tom Cruise",
+        "Barbra Streisand"
+      ],
+      "titles": [
+        "The Odyssey",
+        "The Invite",
+        "La Bola Negra",
+        "Digger",
+        "Yentl",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "Golden Globes 2027",
+      "The Odyssey film",
+      "Tom Cruise Digger",
+      "Olivia Wilde The Invite",
+      "Christopher Nolan The Odyssey"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/golden-globes-2027-the-odyssey-leads-with-nine-nominations-tom-cruise-returns1796701041.jpg",
+        "caption": "Golden Globes 2027 Nominations Announced: The Odyssey Dominates With Nine Nods",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-08T09:13:24+05:30"
+  },
+  "trsimb": {
+    "id": "trsimb",
+    "type": "news",
+    "headline": "Harrison Ford Shares Candid Thoughts on Retirement and Career Longevity",
+    "dek": "The legendary actor opens up about why he has no plans to step away from the entertainment industry anytime soon.",
+    "body": [
+      {
+        "h": "The Reality of Retirement",
+        "p": [
+          "Harrison Ford has made it clear that stepping away from the entertainment industry is not on his immediate horizon. When questioned about his future in acting, the veteran performer offered a definitive perspective on when he might finally stop working.",
+          "Instead of setting a timeline for departure, the actor joked that his working days will conclude permanently only when he is no longer around. For now, he remains fully committed to his craft and continues to take on prominent television and film projects."
+        ]
+      },
+      {
+        "h": "Appearance at the Paley Honors",
+        "p": [
+          "The remarks were shared during a major public appearance at The Paley Center’s 2026 Paley Honors Fall Gala. Industry peers and fans gathered at the event to celebrate his decades-long contributions to cinema and television.",
+          "At the gala, organizers formally recognized the actor by presenting him with the title of Legendary Actor. The accolade highlighted his enduring impact on popular culture across multiple generations of storytelling."
+        ]
+      },
+      {
+        "h": "A Historic Career Span",
+        "p": [
+          "The actor's professional journey in front of the camera stretches back several decades. His earliest credited film appearance occurred in the 1966 feature Dead Heat on a Merry-Go-Round, marking the quiet beginning of a massive Hollywood footprint.",
+          "Over the ensuing years, he has appeared in more than 80 different film and television productions. His massive filmography features some of the most recognizable characters and franchises in entertainment history."
+        ]
+      },
+      {
+        "h": "The Breakthrough as Han Solo",
+        "p": [
+          "Global superstardom arrived in 1977 when the actor secured his iconic breakout role as Han Solo in the original Star Wars film. The blockbuster success instantly catapulted him to international fame.",
+          "That defining franchise role laid the foundation for an extraordinary career trajectory. It allowed him to headline numerous other critically acclaimed and commercially successful cinematic projects over the next five decades."
+        ]
+      },
+      {
+        "h": "Recent Television Ventures",
+        "p": [
+          "In addition to his cinematic legacy, the veteran star has embraced high-profile television roles in recent years. He previously delivered a memorable performance in Taylor Sheridan’s television drama series 1923.",
+          "Currently, he holds a central role as a series regular on the Apple TV+ comedy series Shrinking. In the show, he portrays the senior therapist character Dr. Paul Rhoades alongside a talented ensemble cast."
+        ]
+      },
+      {
+        "h": "Appreciation for the Work",
+        "p": [
+          "Reflecting on his daily routine, the actor admitted that he feels a deep sense of sentimentality toward his profession every single day. He noted that stepping onto a set still brings him genuine fulfillment.",
+          "He expressed sincere admiration for the collaborative nature of television production, praising both his fellow cast members and the creative writers who craft the scripts for Shrinking."
+        ]
+      },
+      {
+        "h": "Future Projects and Production",
+        "p": [
+          "Production momentum on his current television series remains exceptionally strong as the creative team looks ahead. Filming for the fourth season of Shrinking officially wrapped earlier this year.",
+          "Fans of the acclaimed comedy series can anticipate the upcoming fourth season to premiere on Apple TV+ in the year 2027, continuing the journey of his therapist character."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Harrison Ford stated at the 2026 Paley Honors Fall Gala that he plans to keep acting until he passes away. The 84-year-old actor, known for roles in Star Wars and Shrinking, expressed a daily appreciation for his job and colleagues."
+        ]
+      }
+    ],
+    "facts": [
+      "Harrison Ford is 84 years old",
+      "His first known role was in the 1966 movie Dead Heat on a Merry-Go-Round",
+      "He got his big break as Han Solo in Star Wars in 1977",
+      "He has starred or appeared in over 80 TV shows and movies",
+      "He starred in Taylor Sheridan's 1923",
+      "He is a series regular on Apple TV's Shrinking as Dr. Paul Rhoades",
+      "Shrinking is returning for a fourth season in 2027",
+      "He was honored as a Legendary Actor at The Paley Center’s 2026 Paley Honors Fall Gala"
+    ],
+    "entities": {
+      "people": [
+        "Harrison Ford",
+        "Taylor Sheridan",
+        "Dr. Paul Rhoades",
+        "Han Solo"
+      ],
+      "titles": [
+        "Dead Heat on a Merry-Go-Round",
+        "Star Wars",
+        "1923",
+        "Shrinking"
+      ]
+    },
+    "keywords": [
+      "Harrison Ford retirement",
+      "Harrison Ford Shrinking",
+      "Paley Honors Fall Gala",
+      "Harrison Ford acting career"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/harrison-retire.jpg",
+        "caption": "Harrison Ford Shares Candid Thoughts on Retirement and Career Longevity",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 05:10:31 +0000"
+  },
+  "l11zn2": {
+    "id": "l11zn2",
+    "type": "news",
+    "headline": "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend",
+    "dek": "Naga Chaitanya's Vrushakarma has shattered previous benchmarks in North America, hauling in an impressive opening weekend that easily outpaces his past projects.",
+    "body": [
+      {
+        "h": "Introduction to the North American Milestone",
+        "p": [
+          "Naga Chaitanya's latest cinematic venture, Vrushakarma, has generated immense enthusiasm among international audiences. Following its arrival in theaters, the movie immediately displayed formidable momentum across both domestic territories and overseas markets. Within North America specifically, the feature accomplished a major financial milestone during its opening weekend, proving the immense popularity of Telugu cinema abroad.",
+          "The theatrical release arrived with considerable anticipation, capitalizing on the robust market presence of its lead star. Observers noted that the overseas audience turnout exceeded expectations right from the start, setting the stage for a historic theatrical run in the region."
+        ]
+      },
+      {
+        "h": "Opening Figures and Premiere Collections",
+        "p": [
+          "The journey began officially on December 4, when the title premiered to an enthusiastic reception. Enthusiastic crowds ensured that the premiere screenings alone accounted for a stellar $300K in ticket sales. Building upon that early momentum, the feature continued to pull audiences into theaters over the next few days.",
+          "By the culmination of its first weekend, the cumulative earnings crossed the significant $800K threshold. Industry trackers confirmed that reaching this height represented a first-time achievement for the leading actor within this specific overseas territory during an opening frame."
+        ]
+      },
+      {
+        "h": "Day-Wise Breakdown of the Weekend",
+        "p": [
+          "A closer look at the daily earnings reveals a steady performance across the initial three days. Day 1 set the benchmark high by generating $500K, a figure that includes the early premiere earnings collected prior to the formal opening day.",
+          "As the weekend progressed into its second and third days, the numbers adjusted naturally. Day 2 added another $215K to the tally, while Day 3 contributed $112K, bringing the grand total for the opening weekend to a remarkable $827K."
+        ]
+      },
+      {
+        "h": "Surpassing Past Records",
+        "p": [
+          "The phenomenal performance of Vrushakarma allowed it to comfortably eclipse the opening weekend records of Naga Chaitanya's previous starrer, Thandel. That earlier project had managed a respectable 3-day opening weekend of $679K in North America, eventually concluding its regional theatrical run with $848K overall.",
+          "With only a small gap remaining, industry analysts pointed out that the new release was poised to surpass Thandel's entire lifetime collection in the region as early as its first Monday in cinemas."
+        ]
+      },
+      {
+        "h": "Ranking Among Top Opening Weekends",
+        "p": [
+          "The stellar North American debut has reshaped the actor's personal bests in the overseas market. Vrushakarma now holds the number one spot among Naga Chaitanya's top opening weekends in the region with its $827K haul.",
+          "It is followed by Thandel in second place with $679K, while the film Majili occupies the third position with a solid $650K opening weekend performance."
+        ]
+      },
+      {
+        "h": "Cast, Crew, and Production Background",
+        "p": [
+          "Beyond the box office figures, Vrushakarma holds a special place in the actor's filmography as his 24th outing in a lead role. Principal photography kicked off across locations in Hyderabad and Rajasthan back in 2025.",
+          "The project features an ensemble cast including Meenakshi Chaudhary, Jayaram, Sparsh Shrivastava, Raghu Mukherjee, Satya, and Zarina Wahab. Creative responsibilities were handled by B. Ajaneesh Loknath for music, Ragul D. Herian for cinematography, and Navin Nooli for editing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Vrushakarma has achieved a historic opening weekend in North America by collecting $827K, driven by a strong premiere showing on December 4. This performance surpasses the previous bests held by the star's earlier projects like Thandel and Majili. The film stands as Naga Chaitanya's 24th movie as a lead actor, featuring a notable ensemble cast and crew."
+        ]
+      }
+    ],
+    "facts": [
+      "Vrushakarma released on December 4, 2026",
+      "Opening weekend total in North America reached $827K",
+      "Premiere collections stood at $300K",
+      "Day 1 collection including premieres was $500K",
+      "Day 2 collection was $215K",
+      "Day 3 collection was $112K",
+      "Thandel opening weekend collection was $679K",
+      "Thandel lifetime collection in North America was $848K",
+      "Majili opening weekend collection was $650K",
+      "Vrushakarma is Naga Chaitanya's 24th film as a lead actor",
+      "Production began in Hyderabad and Rajasthan in 2025"
+    ],
+    "entities": {
+      "people": [
+        "Naga Chaitanya",
+        "Meenakshi Chaudhary",
+        "Jayaram",
+        "Sparsh Shrivastava",
+        "Raghu Mukherjee",
+        "Satya",
+        "Zarina Wahab",
+        "B. Ajaneesh Loknath",
+        "Ragul D. Herian",
+        "Navin Nooli"
+      ],
+      "titles": [
+        "Vrushakarma",
+        "Thandel",
+        "Majili"
+      ]
+    },
+    "keywords": [
+      "Vrushakarma North America box office",
+      "Naga Chaitanya Vrushakarma collection",
+      "Vrushakarma opening weekend",
+      "Thandel box office comparison"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/vrushakarma-north-america-box-office-naga-chaitanya-beats-his-own-thandel-record-with-827k-opening-01.jpg",
+        "caption": "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 05:21:47 +0000"
+  },
+  "zqfpon": {
+    "id": "zqfpon",
+    "type": "news",
+    "headline": "Shah Rukh Khan's 'King' to Carry 'Golmaal 5' Trailer in Theatres",
+    "dek": "Rohit Shetty is reportedly planning to attach the theatrical trailer of 'Golmaal 5' to prints of Shah Rukh Khan's upcoming action film 'King', following a grand promotional launch in Mumbai.",
+    "body": [
+      {
+        "h": "The Proposed Theatrical Tie-Up",
+        "p": [
+          "Reports indicate that Shah Rukh Khan's upcoming action-heavy feature 'King' will serve as a prominent cinematic vehicle for promoting 'Golmaal 5'. The creative team behind the comedy sequel has reportedly arranged to have its theatrical preview attached directly to the prints of the action entertainer.",
+          "This strategic distribution footprint is intended to span across cinema halls throughout India. By securing a slot with one of the most anticipated December releases, the comedy franchise aims to maximize its exposure among diverse moviegoers."
+        ]
+      },
+      {
+        "h": "Behind the Agreement",
+        "p": [
+          "Filmmaker Rohit Shetty reportedly reached out to Shah Rukh Khan with the promotional proposal, receiving a favorable response. Sources close to the development note that the superstar graciously accepted the request to feature the comedy trailer alongside his movie.",
+          "While neither production banner has issued an official statement confirming the arrangement, industry insiders suggest that this collaboration will bridge two distinct commercial film franchises through synchronized theatrical marketing."
+        ]
+      },
+      {
+        "h": "Grand Mumbai Trailer Launch Event",
+        "p": [
+          "Prior to its theatrical rollout, Rohit Shetty is organizing a high-profile promotional event in Mumbai to officially unveil the 'Golmaal 5' preview. The gathering is tentatively planned for around December 20, though the exact calendar date remains subject to final confirmation.",
+          "The filmmaker intends to assemble the principal cast members for this milestone occasion. Attendees are expected to include Ajay Devgn, Akshay Kumar, Kunal Kemmu, Tusshar Kapoor, Arshad Warsi, Shreyas Talpade, and Sharman Joshi, marking the digital debut of the trailer before it hits cinemas."
+        ]
+      },
+      {
+        "h": "Distribution to Shah Rukh Khan's Office",
+        "p": [
+          "Following the grand unveiling in Mumbai, the logistics of the campaign will shift toward physical and digital print integration. According to reports, the approved theatrical version of the preview will be dispatched directly to Shah Rukh Khan's office.",
+          "From there, the promotional reel will be seamlessly embedded into screening prints of 'King' nationwide. This method ensures that audiences across multiple regions and demographics will encounter the comedy sequel upon its arrival on the big screen."
+        ]
+      },
+      {
+        "h": "Release Timelines and Schedules",
+        "p": [
+          "The promotional window is closely tied to the respective release calendars of both motion pictures. Siddharth Anand has directed 'King', which is slated for a worldwide theatrical premiere on December 24, 2026, coinciding with Christmas Eve.",
+          "On the other hand, Rohit Shetty is returning to helm 'Golmaal 5', which is scheduled to open in theatres a few weeks later on January 8, 2027. This timeline grants the comedy venture a valuable sampling window during the peak holiday box office season."
+        ]
+      },
+      {
+        "h": "Franchise History and Context",
+        "p": [
+          "The 'Golmaal' series holds a long-standing legacy in Bollywood, having officially commenced with the release of 'Golmaal: Fun Unlimited' in 2006. Directed by Rohit Shetty, that foundational comedy featured a core ensemble including Ajay Devgn, Sharman Joshi, Rimi Sen, Arshad Warsi, and Tusshar Kapoor.",
+          "The upcoming fifth installment aims to expand this established cinematic universe by blending familiar faces from previous chapters with new additions like Akshay Kumar, maintaining the comedic tone that defined the earlier entries."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Reports indicate that the theatrical trailer for 'Golmaal 5' will be attached to prints of Shah Rukh Khan's 'King' across India. Additionally, Rohit Shetty is planning a grand Mumbai launch event with the star-studded cast prior to the film's January release."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan's 'King' releases in cinemas on December 24, 2026.",
+      "'Golmaal 5' is scheduled to release in theatres on January 8, 2027.",
+      "Rohit Shetty plans to host a trailer launch event around December 20 in Mumbai.",
+      "Siddharth Anand directed 'King'."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Rohit Shetty",
+        "Ajay Devgn",
+        "Akshay Kumar",
+        "Kunal Kemmu",
+        "Tusshar Kapoor",
+        "Arshad Warsi",
+        "Shreyas Talpade",
+        "Sharman Joshi",
+        "Siddharth Anand",
+        "Rimi Sen"
+      ],
+      "titles": [
+        "King",
+        "Golmaal 5",
+        "Golmaal: Fun Unlimited"
+      ]
+    },
+    "keywords": [
+      "King movie trailer",
+      "Golmaal 5 theatrical trailer",
+      "Shah Rukh Khan King",
+      "Rohit Shetty Golmaal 5",
+      "Ajay Devgn King Golmaal"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136548526,width-1280,height-720,imgsize-310824,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Shah Rukh Khan's 'King' to Carry 'Golmaal 5' Trailer in Theatres",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-08T10:34:47+05:30"
   }
 };
