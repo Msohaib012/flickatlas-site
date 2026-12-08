@@ -1,6 +1,6 @@
 {
  "bucket": "42",
- "count": 73,
+ "count": 74,
  "titles": {
   "movie:10342": {
    "backdrop_path": "/i64i2v5EvY0qmpUkyKs5cSOwdGG.jpg",
@@ -2379,6 +2379,114 @@
    "type": "movie",
    "vote_average": 5.174,
    "vote_count": 43
+  },
+  "movie:14242": {
+   "backdrop_path": "/bdSZ5SutGPvFPpRKZNcF1au6owe.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Filmmaker",
+     "n": "Mark Borchardt"
+    },
+    {
+     "c": "Friend / Musician",
+     "n": "Mike Schank"
+    },
+    {
+     "c": "Actor in 'Coven'",
+     "n": "Tom Schimmels"
+    },
+    {
+     "c": "Mark's Mom",
+     "n": "Monica Borchardt"
+    },
+    {
+     "c": "Mark's Brother",
+     "n": "Alex Borchardt"
+    },
+    {
+     "c": "Mark's Brother",
+     "n": "Chris Borchardt"
+    },
+    {
+     "c": "Friend / Associate Producer",
+     "n": "Ken Keen"
+    },
+    {
+     "c": "Casting Director",
+     "n": "Matt Weisman"
+    },
+    {
+     "c": "Mark's Uncle / Executive Producer",
+     "n": "Bill Borchardt"
+    },
+    {
+     "c": "Mark's Dad",
+     "n": "Cliff Borchardt"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Chris Smith"
+   ],
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "id": 14242,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "American Movie documents the story of filmmaker Mark Borchardt, his mission, and his dream. Spanning over two years of intense struggle with his film Coven, his family, financial decline, and spiritual crisis, American Movie is a portrayal of ambition, obsession, excess, and one man's quest for the American Dream.",
+   "popularity": 1.7537,
+   "poster_path": "/y8dJgWr1HeW0RRxwANDWvgIXdsF.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-08",
+   "release_date": "1999-11-05",
+   "revenue": 1165795,
+   "runtime": 104,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "American Movie",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.542,
+   "vote_count": 300
   },
   "movie:1433842": {
    "backdrop_path": "/dFdFQaffaBNBNM5hzinc6Q0oWDZ.jpg",

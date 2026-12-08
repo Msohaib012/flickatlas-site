@@ -1,6 +1,6 @@
 {
  "bucket": "42",
- "count": 97,
+ "count": 98,
  "titles": {
   "movie:10342": {
    "d": "Teaching Mrs. Tingle (1999): Comedy/Thriller film. Story: A bright high-school senior has her impending status… See cast, budget $13M, and TMDB rating 5.5/10.",
@@ -1364,6 +1364,70 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>L&#x27;Infiltrée (2026)</h1>\n<p class=\"ssr-lead\">To fulfill his dream of becoming a secret agent, Maxime has to become... Lupita!</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 11 February 2026</li><li>Runtime: 95 minutes</li><li>Director: Ahmed Sylla</li><li>Genres: Comedy</li><li>Tagline: She is the man for the job!</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 5.2/10 (43 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Ahmed Sylla as Maxime / Lupita</li><li>Michèle Laroque as Commissaire Mercier</li><li>Amaury de Crayencour as Lieutenant Duval</li><li>Kaaris as Tonton</li><li>Ichem Bougheraba as Samy</li><li>Cindy Bruna as Mobayé</li><li>Sandra Parfait as Sonja Kalam</li><li>Mariama Gueye as Karine Lombra</li><li>Quentin Morlaas</li><li>Laminé Ba</li></ul>\n</article>",
    "t": "L'Infiltrée (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:14242": {
+   "d": "American Movie (1999): Documentary/Comedy film. Story: American Movie documents the story of filmmaker Mark… See cast and TMDB rating 7.5/10.",
+   "img": "https://image.tmdb.org/t/p/w780/bdSZ5SutGPvFPpRKZNcF1au6owe.jpg",
+   "industry": "world",
+   "k": "American Movie, American Movie movie, American Movie cast, American Movie story, American Movie box office collection, American Movie budget, American Movie review, American Movie rating, American Movie release date, American Movie Documentary, American Movie Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Mark Borchardt"
+     },
+     {
+      "@type": "Person",
+      "name": "Mike Schank"
+     },
+     {
+      "@type": "Person",
+      "name": "Tom Schimmels"
+     },
+     {
+      "@type": "Person",
+      "name": "Monica Borchardt"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Borchardt"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 300,
+     "ratingValue": 7.5,
+     "worstRating": 0
+    },
+    "description": "American Movie (1999): Documentary/Comedy film. Story: American Movie documents the story of filmmaker Mark… See cast and TMDB rating 7.5/10.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Chris Smith"
+     }
+    ],
+    "duration": "PT104M",
+    "genre": [
+     "Documentary",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/bdSZ5SutGPvFPpRKZNcF1au6owe.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=14242",
+    "name": "American Movie",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "1999-11-05"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=14242"
+   },
+   "modified": "",
+   "published": "2026-12-08",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>American Movie (1999)</h1>\n<p class=\"ssr-lead\">American Movie documents the story of filmmaker Mark Borchardt, his mission, and his dream. Spanning over two years of intense struggle with his film Coven, his family, financial decline, and spiritual crisis, American Movie is a portrayal of ambition, obsession, excess, and one man&#x27;s quest for the American Dream.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 5 November 1999</li><li>Runtime: 104 minutes</li><li>Director: Chris Smith</li><li>Genres: Documentary, Comedy</li><li>Certification: R</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>TMDB rating: 7.5/10 (300 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Mark Borchardt as Filmmaker</li><li>Mike Schank as Friend / Musician</li><li>Tom Schimmels as Actor in &#x27;Coven&#x27;</li><li>Monica Borchardt as Mark&#x27;s Mom</li><li>Alex Borchardt as Mark&#x27;s Brother</li><li>Chris Borchardt as Mark&#x27;s Brother</li><li>Ken Keen as Friend / Associate Producer</li><li>Matt Weisman as Casting Director</li><li>Bill Borchardt as Mark&#x27;s Uncle / Executive Producer</li><li>Cliff Borchardt as Mark&#x27;s Dad</li></ul>\n<h2>Where to Watch</h2>\n<ul><li>Rent: YouTube, Amazon Video</li><li>Buy: YouTube</li></ul>\n</article>",
+   "t": "American Movie (1999) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "1999"
   },
   "movie:1433842": {
    "d": "Relationship Goals (2026): Romance/Comedy film. Story: When TV producer Leah Caldwell aims to become the… See cast and TMDB rating 6.3/10.",

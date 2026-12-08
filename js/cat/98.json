@@ -1,6 +1,6 @@
 {
  "bucket": "98",
- "count": 77,
+ "count": 78,
  "titles": {
   "movie:1061798": {
    "backdrop_path": "/gZDF8oChSplhdwTCjFR1SHwKw8s.jpg",
@@ -6629,6 +6629,121 @@
    "type": "movie",
    "vote_average": 6.698,
    "vote_count": 496
+  },
+  "movie:510298": {
+   "backdrop_path": "/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+   "budget": 8000000,
+   "cast": [
+    {
+     "c": "Jean Seberg",
+     "n": "Kristen Stewart"
+    },
+    {
+     "c": "Jack Solomon",
+     "n": "Jack O'Connell"
+    },
+    {
+     "c": "Hakim Jamal",
+     "n": "Anthony Mackie"
+    },
+    {
+     "c": "Linette Solomon",
+     "n": "Margaret Qualley"
+    },
+    {
+     "c": "Dorothy Jamal",
+     "n": "Zazie Beetz"
+    },
+    {
+     "c": "Romain Gary",
+     "n": "Yvan Attal"
+    },
+    {
+     "c": "Walt Breckman",
+     "n": "Stephen Root"
+    },
+    {
+     "c": "Frank Ellroy",
+     "n": "Colm Meaney"
+    },
+    {
+     "c": "Carl Kowalski",
+     "n": "Vince Vaughn"
+    },
+    {
+     "c": "Jenny Kowalski",
+     "n": "Jade Pettyjohn"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "14",
+   "date_kind": "release",
+   "director": [
+    "Benedict Andrews"
+   ],
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "id": 510298,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "An ambitious young FBI agent is assigned to investigate iconic actress Jean Seberg when she becomes embroiled in the tumultuous civil rights movement in late 1960s Los Angeles.",
+   "popularity": 2.6383,
+   "poster_path": "/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+   "production_countries": [
+    "US",
+    "GB"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-08",
+   "release_date": "2020-01-10",
+   "revenue": 592565,
+   "runtime": 103,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "Actress. Activist. Adversary.",
+   "title": "Seberg",
+   "trailer": {
+    "key": "Tck5EBUTeoc",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 5.88,
+   "vote_count": 300
   },
   "movie:522098": {
    "backdrop_path": "/n4NKnzaLwGhBMNjYQTLhPVpE8je.jpg",

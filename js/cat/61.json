@@ -1,6 +1,6 @@
 {
  "bucket": "61",
- "count": 70,
+ "count": 71,
  "titles": {
   "movie:10361": {
    "backdrop_path": "/lhiLBuFJcRC0wkjsj04vfAfZWPm.jpg",
@@ -788,6 +788,211 @@
    "type": "movie",
    "vote_average": 6.8,
    "vote_count": 411
+  },
+  "movie:13561": {
+   "backdrop_path": "/6zogcLM0wuJdSrKNxie0lRv8KmE.jpg",
+   "budget": 190000,
+   "cast": [
+    {
+     "c": "Christopher S. Hawley",
+     "n": "Chris Sharp"
+    },
+    {
+     "c": "Macon",
+     "n": "Macon Blair"
+    },
+    {
+     "c": "Lexi",
+     "n": "Stacy Rock"
+    },
+    {
+     "c": "Sky",
+     "n": "Skei Saulnier"
+    },
+    {
+     "c": "Paul",
+     "n": "Paul Goldblatt"
+    },
+    {
+     "c": "Bill",
+     "n": "William Lacey"
+    },
+    {
+     "c": "Alexander",
+     "n": "Alex Barnett"
+    },
+    {
+     "c": "Zycho",
+     "n": "Bill Tangradi"
+    },
+    {
+     "c": "Cicero",
+     "n": "Beau Sia"
+    },
+    {
+     "c": "Party Doorman",
+     "n": "Michael Clomegah"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "18A",
+   "date_kind": "release",
+   "director": [
+    "Jeremy Saulnier"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "id": 13561,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "A random invitation to a Halloween party leads a man into the hands of a rogue collective sparking a bloodbath of mishap, mayhem and hilarity.",
+   "popularity": 1.0924,
+   "poster_path": "/gzwNjaoamQ8WMuD62WTfu7NWoA1.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "fuboTV"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "Magnolia Selects Amazon Channel"
+    },
+    {
+     "name": "Monsters and Nightmares Amazon Channel"
+    },
+    {
+     "name": "Warriors and Gangsters Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+     "name": "fuboTV",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/jGDWtSHBVsAAwJbLONwxR0SquXf.png",
+     "name": "Magnolia Selects Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/pcSzaYgwXvQaoPYqtrPXu6nrEdW.png",
+     "name": "Monsters and Nightmares Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tYRiW2QvjPtCbBhRVYFUyyfApVl.png",
+     "name": "Warriors and Gangsters Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+     "name": "FlixFling",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+     "name": "FlixFling",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-08",
+   "release_date": "2007-10-12",
+   "revenue": 0,
+   "runtime": 79,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Everybody Dies...",
+   "title": "Murder Party",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.605,
+   "vote_count": 300
   },
   "movie:1375161": {
    "backdrop_path": "/1b0wNCRLYT3mGwvHyTEbqOk98Ix.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "19",
- "count": 64,
+ "count": 65,
  "titles": {
   "movie:10019": {
    "backdrop_path": "/rbYlmgMV96GcvTe700peiTH5JcS.jpg",
@@ -3612,6 +3612,136 @@
    "type": "movie",
    "vote_average": 7.2,
    "vote_count": 308
+  },
+  "movie:379019": {
+   "backdrop_path": "/4cLREFehvpNXBLrfVC4hMLJ0cu4.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Saliya Kahawatte",
+     "n": "Kostja Ullmann"
+    },
+    {
+     "c": "Laura",
+     "n": "Anna Maria Mühe"
+    },
+    {
+     "c": "Max",
+     "n": "Jacob Matschenz"
+    },
+    {
+     "c": "Lehrer Döngen",
+     "n": "Ludger Pistor"
+    },
+    {
+     "c": "Küchenchef Krohn",
+     "n": "Michael Grimm"
+    },
+    {
+     "c": "Augenarzt",
+     "n": "Uwe Preuss"
+    },
+    {
+     "c": "Kleinschmidt",
+     "n": "Johann von Bülow"
+    },
+    {
+     "c": "Fried",
+     "n": "Alexander Held"
+    },
+    {
+     "c": "Herr Kolditz",
+     "n": "Herbert Forthuber"
+    },
+    {
+     "c": "Sheela",
+     "n": "Nilam Farooq"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "6",
+   "date_kind": "release",
+   "director": [
+    "Marc Rothemund"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "id": 379019,
+   "industry": "world",
+   "origin_country": [
+    "DE"
+   ],
+   "original_language": "de",
+   "overview": "An ambitious young man struggles to achieve his dream of becoming an employee in a Munich luxury hotel despite being strongly visually impaired.",
+   "popularity": 2.0138,
+   "poster_path": "/mCzny6egV7NPV7bR6rOzYpZg41F.jpg",
+   "production_countries": [
+    "DE"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "GB"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "GB"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+     "name": "Apple TV Store",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+     "name": "Amazon Video",
+     "region": "GB"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+     "name": "YouTube",
+     "region": "GB"
+    }
+   ],
+   "published_at": "2026-12-08",
+   "release_date": "2017-01-26",
+   "revenue": 0,
+   "runtime": 111,
+   "source": "catalogue",
+   "spoken_languages": [
+    "de"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "My Blind Date with Life",
+   "trailer": {
+    "key": "sop4qVw2AI0",
+    "name": "MY BLIND DATE WITH LIFE - English Trailer - German Comedy",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.518,
+   "vote_count": 300
   },
   "movie:40619": {
    "backdrop_path": "/i05QKKn8GqAdmQSeAztxhuqN6dt.jpg",
