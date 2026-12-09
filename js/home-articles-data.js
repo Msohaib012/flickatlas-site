@@ -25,6 +25,179 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "Wed, 09 Dec 2026 09:00:00 EST"
   },
+  "rjv6dn": {
+    "id": "rjv6dn",
+    "type": "news",
+    "headline": "Filmfare OTT Awards 2026 Nominations Revealed",
+    "dek": "The official list of nominees for the upcoming Filmfare OTT Awards has been unveiled, showcasing leading series and web films vying for top honors.",
+    "entities": {
+      "people": [
+        "Aryan Khan",
+        "Diljit Dosanjh",
+        "Honey Trehan",
+        "Ambrish Verma",
+        "Nikkhil Advani",
+        "Bobby Deol",
+        "Anil Kapoor",
+        "Manoj Bajpayee",
+        "Madhuri Dixit",
+        "Huma Qureshi",
+        "Shefali Shah"
+      ],
+      "titles": [
+        "The Ba***ds of Bollywood",
+        "Satluj",
+        "Raakh",
+        "Kohrra: Season 2",
+        "Ikka",
+        "Maa Behen",
+        "Freedom At Midnight: Season 2",
+        "Made In India: A Titan Story",
+        "Musafir Cafe",
+        "Real Kashmir Football Club",
+        "Subedaar",
+        "System",
+        "Glory",
+        "Matka King"
+      ]
+    },
+    "keywords": [
+      "Filmfare OTT Awards 2026",
+      "The Ba***ds of Bollywood",
+      "Aryan Khan",
+      "Satluj",
+      "Diljit Dosanjh"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Filmfare_OTT_awards_1796818218612_SYOw_1796818235791_6H4y_26e5b212-971f-4a0b-b9d6-01b5b9a261ee_fMId.jpg",
+        "caption": "Filmfare OTT Awards 2026 Nominations Revealed",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:00:25 +0530"
+  },
+  "802efj": {
+    "id": "802efj",
+    "type": "news",
+    "headline": "Coronation Street Unveils Who Uncovers Ruby Dobbs' Pregnancy Secret in Early ITVX Release",
+    "dek": "Recent episodes of Coronation Street available early on ITVX and YouTube show Ross Wilkes discovering Ruby Dobbs' pregnancy secret.",
+    "entities": {
+      "people": [
+        "Ruby Dobbs",
+        "Hope",
+        "Ross Wilkes",
+        "Fiz",
+        "Tyrone",
+        "Tracy"
+      ],
+      "titles": [
+        "Coronation Street",
+        "Legends"
+      ]
+    },
+    "keywords": [
+      "Coronation Street Ruby pregnancy",
+      "Ross Wilkes Coronation Street",
+      "Ruby Dobbs Hope Coronation Street",
+      "Coronation Street ITVX spoilers"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/220a6860-eee5-43c9-a940-3c9011963233.jpg?crop=0.850xw:0.757xh;0,0.0578xh&amp;resize=1200:*",
+        "caption": "Coronation Street Unveils Who Uncovers Ruby Dobbs' Pregnancy Secret in Early ITVX Release",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:02:00 +0000"
+  },
+  "1t911wb": {
+    "id": "1t911wb",
+    "type": "news",
+    "headline": "King Box Office: Shah Rukh Khan Targets A Historic Feat With A Potential 50 Crore Net Opening",
+    "dek": "Shah Rukh Khan is gearing up for his return to the big screen with King, targeting a potential third 50 crore net opening at the Indian box office.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Hrithik Roshan",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Pathaan",
+        "Jawan",
+        "Animal",
+        "Ramayana",
+        "War",
+        "War 2",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Shah Rukh Khan King box office",
+      "King 50 crore opening",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/king-box-office-shah-rukh-khan-targets-a-historic-feat-with-a-potential-50-crore-net-opening.jpg",
+        "caption": "King Box Office: Shah Rukh Khan Targets A Historic Feat With A Potential 50 Crore Net Opening",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:01:40 +0000"
+  },
+  "k8wi5s": {
+    "id": "k8wi5s",
+    "type": "news",
+    "headline": "Colin Donnell Reflects on His Seven-Year Chicago Med Comeback",
+    "dek": "After being away from the NBC medical drama for seven years, Colin Donnell shares his initial apprehensions about stepping back into his iconic role and how his character has transformed.",
+    "entities": {
+      "people": [
+        "Colin Donnell",
+        "S. Epatha Merkerson",
+        "Allan MacDonald",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Chicago Med",
+        "Chicago Fire",
+        "Chicago P.D.",
+        "Star Wars: Return of the Jedi",
+        "Encanto",
+        "Scream 8"
+      ]
+    },
+    "keywords": [
+      "Colin Donnell Chicago Med",
+      "Chicago Med season return",
+      "Dr Connor Rhodes comeback",
+      "Allan MacDonald Chicago Med"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/MixCollage-09-Dec-2026-04-36-PM-1690.jpg?resize=1200,630",
+        "caption": "Colin Donnell Reflects on His Seven-Year Chicago Med Comeback",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:00:00 +0000"
+  },
   "1cyjfew": {
     "id": "1cyjfew",
     "type": "news",
@@ -4867,153 +5040,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 07:07:56 +0000"
-  },
-  "1pg6exj": {
-    "id": "1pg6exj",
-    "type": "news",
-    "headline": "Nawazuddin Siddiqui's Medical Drama 'Dr Hassan' Pushed to Early 2027 by JioHotstar",
-    "dek": "The much-awaited Indian adaptation of the American series House, starring Nawazuddin Siddiqui and directed by Rohan Sippy, has been delayed from its initial December 11 premiere.",
-    "entities": {
-      "people": [
-        "Nawazuddin Siddiqui",
-        "Hugh Laurie",
-        "Rohan Sippy",
-        "Dia Mirza",
-        "Smaran Sahu",
-        "Rehmat Rattan",
-        "Jayson Thaam",
-        "Vinay Chhawal",
-        "Ketan Pedgaonkar",
-        "Virat Basoya",
-        "Deepak Dhar",
-        "Rishi Negi",
-        "Rajesh Chadha",
-        "Mrinalini Jain",
-        "Shyam Rathi",
-        "Vibhas Singh Gautam",
-        "David Shore"
-      ],
-      "titles": [
-        "Dr Hassan",
-        "House"
-      ]
-    },
-    "keywords": [
-      "Dr Hassan web series",
-      "Nawazuddin Siddiqui Dr Hassan",
-      "Dr Hassan release date JioHotstar",
-      "Dia Mirza Dr Palak Jain",
-      "Rohan Sippy Dr Hassan"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/drhassanpostponedfeature-64471796712732.jpg",
-        "caption": "Nawazuddin Siddiqui's Medical Drama 'Dr Hassan' Pushed to Early 2027 by JioHotstar",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 12:24:23 +0530"
-  },
-  "1hjjb7z": {
-    "id": "1hjjb7z",
-    "type": "news",
-    "headline": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
-    "dek": "Veteran actor Amitabh Bachchan has kicked off a new shooting schedule for the sequel Kalki 2, sharing behind-the-scenes photographs with co-star Prabhas on his blog.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Prabhas",
-        "Nag Ashwin",
-        "Deepika Padukone",
-        "Kamal Haasan"
-      ],
-      "titles": [
-        "Kalki 2",
-        "Kalki 2898 AD"
-      ]
-    },
-    "keywords": [
-      "Amitabh Bachchan Kalki 2",
-      "Prabhas Kalki 2 set photos",
-      "Kalki 2898 AD sequel",
-      "Nag Ashwin Kalki 2"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amitabh-bachchan--prabhas-083248271-16x9_0.jpg?VersionId=cP9JgG6TXcbwGCbgepTwwBxI8byJZ.Cn",
-        "caption": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 12:07:58 +0530"
-  },
-  "174pi7x": {
-    "id": "174pi7x",
-    "type": "news",
-    "headline": "Netflix Streaming Highlights: The Tourist Re-examined",
-    "dek": "An exploration of the 12-part action crime thriller that compares to Jason Bourne and Fargo.",
-    "entities": {
-      "people": [
-        "Greg MacArthur",
-        "Jamie Dornan",
-        "Matt Damon",
-        "Joel Coen",
-        "Ethan Coen",
-        "Danny McBride"
-      ],
-      "titles": [
-        "The Tourist",
-        "Jason Bourne",
-        "Fargo",
-        "The Bourne Identity"
-      ]
-    },
-    "keywords": [
-      "The Tourist Netflix",
-      "Jamie Dornan The Tourist",
-      "Netflix action crime thriller",
-      "The Tourist 12 episodes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-tourist-jamie-dornan-as-elliot.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Streaming Highlights: The Tourist Re-examined",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 06:16:18 GMT"
-  },
-  "exmlnk": {
-    "id": "exmlnk",
-    "type": "news",
-    "headline": "Gayle King Returns to CBS Mornings and Shares Emotional Tribute Following Son-in-Law's Passing",
-    "dek": "The co-anchor stepped back in front of the cameras after a period of leave, honoring the late Virgil Miller on air.",
-    "entities": {
-      "people": [
-        "Gayle King",
-        "Virgil Miller",
-        "Norah O'Donnell",
-        "Nate Burleson",
-        "Kirby Bumpus"
-      ],
-      "titles": [
-        "CBS Mornings"
-      ]
-    },
-    "keywords": [
-      "Gayle King CBS Mornings",
-      "Virgil Miller death",
-      "Kirby Bumpus husband",
-      "Gayle King son in law"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/gayle-king-returns-cbs-mornings.jpg",
-        "caption": "Gayle King Returns to CBS Mornings and Shares Emotional Tribute Following Son-in-Law's Passing",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 06:05:42 +0000"
   },
   "mzxj4b": {
     "id": "mzxj4b",

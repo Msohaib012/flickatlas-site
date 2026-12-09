@@ -382001,5 +382001,392 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "Wed, 09 Dec 2026 07:02:38 +0000"
+  },
+  "rjv6dn": {
+    "id": "rjv6dn",
+    "type": "news",
+    "headline": "Filmfare OTT Awards 2026 Nominations Revealed",
+    "dek": "The official list of nominees for the upcoming Filmfare OTT Awards has been unveiled, showcasing leading series and web films vying for top honors.",
+    "body": [
+      {
+        "h": "Announcement of the 2026 Nominees",
+        "p": [
+          "The complete roster of nominations for the Filmfare OTT Awards has officially been made public. Entertainment enthusiasts and industry followers now have a clear picture of which digital series and original films have secured a spot in the competitive categories for the current year.",
+          "Announced on a Wednesday, the release of these nominations builds anticipation ahead of the main awards ceremony scheduled for later in the month on December 17. The diverse lineup reflects the expanding scale and diverse storytelling found across various streaming platforms."
+        ]
+      },
+      {
+        "h": "Leading Contenders in Series Categories",
+        "p": [
+          "Topping the charts in the web series division is Aryan Khan's directorial debut, which pulled off an impressive total of 19 nominations. The project has quickly become a major talking point across multiple categories, highlighting significant industry recognition for its cast and crew.",
+          "Other notable series making waves in the top categories include returning favorites and fresh episodic content such as Freedom At Midnight: Season 2, Kohrra: Season 2, Made In India: A Titan Story, Musafir Cafe, Raakh, and Real Kashmir Football Club."
+        ]
+      },
+      {
+        "h": "Standout Figures and Feature Films",
+        "p": [
+          "In the realm of web original films, Honey Trehan's controversial project starring Diljit Dosanjh secured an impressive 15 nominations. The film stands alongside other prominent contenders in the feature category, including Ikka, Maa Behen, Raat Akeli Hai: The Bansal Murders, Subedaar, and System.",
+          "Performers and directors across these cinematic releases received heavy nods, bringing further attention to the strong performances delivered on digital formats throughout the qualifying period."
+        ]
+      },
+      {
+        "h": "Directorial and Acting Nominations",
+        "p": [
+          "The directing categories feature a mix of seasoned filmmakers and fresh directorial voices. Nominees for best series director include Aryan Khan, Nikkhil Advani, and Ambrish Verma, alongside collaborative directorial teams behind popular streaming projects.",
+          "In the acting departments, numerous recognized stars earned nods across drama and comedy genres. Performers such as Diljit Dosanjh, Anil Kapoor, Manoj Bajpayee, and Bobby Deol feature prominently in the actor categories, alongside leading female talents like Madhuri Dixit, Huma Qureshi, and Shefali Shah."
+        ]
+      },
+      {
+        "h": "Music and Technical Recognition",
+        "p": [
+          "Beyond storytelling and performances, the nominations also celebrate outstanding musical contributions to streaming content. Original series music albums, lyricists, and playback singers received substantial recognition across various platforms.",
+          "Composers and vocalists associated with projects like Glory, Matka King, and Musafir Cafe join the musical contenders from major web original films to round out the comprehensive list of nominees."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Filmfare OTT Awards nominations have been officially released ahead of the upcoming December 17 ceremony. Standouts include Aryan Khan's directorial debut with 19 nominations and Diljit Dosanjh's film securing 15."
+        ]
+      }
+    ],
+    "facts": [
+      "The Filmfare OTT Awards 2026 nominations were released on Wednesday.",
+      "The awards ceremony is scheduled for December 17.",
+      "Aryan Khan's The Ba***ds of Bollywood received 19 nominations.",
+      "Honey Trehan's film Satluj, starring Diljit Dosanjh, received 15 nominations."
+    ],
+    "entities": {
+      "people": [
+        "Aryan Khan",
+        "Diljit Dosanjh",
+        "Honey Trehan",
+        "Ambrish Verma",
+        "Nikkhil Advani",
+        "Bobby Deol",
+        "Anil Kapoor",
+        "Manoj Bajpayee",
+        "Madhuri Dixit",
+        "Huma Qureshi",
+        "Shefali Shah"
+      ],
+      "titles": [
+        "The Ba***ds of Bollywood",
+        "Satluj",
+        "Raakh",
+        "Kohrra: Season 2",
+        "Ikka",
+        "Maa Behen",
+        "Freedom At Midnight: Season 2",
+        "Made In India: A Titan Story",
+        "Musafir Cafe",
+        "Real Kashmir Football Club",
+        "Subedaar",
+        "System",
+        "Glory",
+        "Matka King"
+      ]
+    },
+    "keywords": [
+      "Filmfare OTT Awards 2026",
+      "The Ba***ds of Bollywood",
+      "Aryan Khan",
+      "Satluj",
+      "Diljit Dosanjh"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Filmfare_OTT_awards_1796818218612_SYOw_1796818235791_6H4y_26e5b212-971f-4a0b-b9d6-01b5b9a261ee_fMId.jpg",
+        "caption": "Filmfare OTT Awards 2026 Nominations Revealed",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:00:25 +0530"
+  },
+  "k8wi5s": {
+    "id": "k8wi5s",
+    "type": "news",
+    "headline": "Colin Donnell Reflects on His Seven-Year Chicago Med Comeback",
+    "dek": "After being away from the NBC medical drama for seven years, Colin Donnell shares his initial apprehensions about stepping back into his iconic role and how his character has transformed.",
+    "body": [
+      {
+        "h": "The Long-Awaited Return",
+        "p": [
+          "Viewers of the hit medical drama Chicago Med are in for a treat as a beloved former cast member makes a dramatic return to the screen. After an absence lasting seven full years, actor Colin Donnell is stepping back into the halls of Gaffney Chicago Medical Center. The performer is reprising his famous role as Dr. Connor Rhodes, sparking immense excitement among loyal followers of the NBC series who have missed the character since his emotional departure.",
+          "This comeback marks a significant milestone for the program, reconnecting current storylines with the roots of the show. Fans have eagerly anticipated seeing Dr. Rhodes interact with the modern medical team, bridging a multi-season gap and bringing back a familiar energy that defined the earlier years of the broadcast."
+        ]
+      },
+      {
+        "h": "Unexpected Nerves Before the Shoot",
+        "p": [
+          "Despite his deep history with the program, Donnell has admitted that returning to the set was not entirely stress-free. The actor confessed that he experienced a surprising amount of anxiety about rejoining the production after such a lengthy time away. Re-entering an environment with so much personal and professional history brought a unique set of emotional hurdles.",
+          "Describing his mindset prior to day one, the performer noted a sense of trepidation about how much the workplace had evolved during his absence. Walking back into familiar territory after nearly a decade can be daunting, even for a seasoned professional who spent years mastering the fictional medical profession."
+        ]
+      },
+      {
+        "h": "Finding Comfort in Familiar Details",
+        "p": [
+          "Fortunately, those initial jitters evaporated almost as soon as the actor arrived at the studio. The moment Donnell walked into his assigned dressing room and spotted his authentic medical scrubs hanging inside, his anxiety transformed into an immediate sense of comfort.",
+          "Comparing the experience to coming back to a long-lost home, the star felt a tremendous wave of relief wash over him. That simple, tangible detail grounded him instantly, allowing the past seven years to melt away and helping him reconnect with the rhythm of portraying Dr. Rhodes."
+        ]
+      },
+      {
+        "h": "A High-Stakes Return Storyline",
+        "p": [
+          "The narrative surrounding the character's re-emergence kicks off in a two-episode arc beginning on a Wednesday. The plot brings Dr. Rhodes back into the hospital fold to handle a complex and demanding medical situation involving a young patient who requires a particularly risky procedure.",
+          "Hospital leadership plays a direct role in his reinstatement, as Sharon Goodwin, portrayed by S. Epatha Merkerson, calls upon the skilled physician to lend his expertise. Following this multi-episode kickoff, the character is also scheduled to appear in the upcoming midseason premiere on January 6."
+        ]
+      },
+      {
+        "h": "Behind-The-Scenes Planning",
+        "p": [
+          "Showrunner Allan MacDonald revealed that this reunion was not a spur-of-the-moment decision. The creative team had been quietly mapping out the logistics of bringing the original cast member back for quite some time before making the formal pitch.",
+          "Since taking over the showrunner position during season 10 in 2024, MacDonald made it a primary goal to reintegrate foundational figures from the past. When the planning phase concluded, the necessary phone call was made to see if Donnell was ready to rejoin the medical team."
+        ]
+      },
+      {
+        "h": "Character Growth and Evolution",
+        "p": [
+          "When Dr. Rhodes originally exited during season 5 in 2019, his departure was marred by heavy trauma. In the years since, the fictional surgeon took on the prestigious role of head of cardiothoracic surgery at the Mayo Clinic, indicating substantial professional advancement.",
+          "Donnell expressed appreciation that the writers took care to mirror his own aging and life experience in the character's progression. Both the actor and the medical professional have changed significantly since 2019, resulting in a mature version of Dr. Rhodes returning to television."
+        ]
+      },
+      {
+        "h": "Humbled by Fan Devotion",
+        "p": [
+          "Knowing that audiences still care deeply about his character has been a deeply moving experience for the actor. Donnell shared that he feels profoundly humbled by the lasting impact Dr. Rhodes has left on the viewership throughout the years.",
+          "The midseason finale featuring this anticipated return broadcasts on a Wednesday at 8 p.m. ET/PT on NBC, offering fans a chance to witness the emotional reunion firsthand and celebrate a major milestone in the show's history."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Colin Donnell is returning to Chicago Med as Dr. Connor Rhodes after a seven-year absence, appearing in a two-episode arc starting Wednesday and a midseason premiere on January 6. Although the actor felt initial nerves about stepping back on set, those feelings quickly vanished, and showrunner Allan MacDonald noted the comeback was a priority since taking over in season 2024."
+        ]
+      }
+    ],
+    "facts": [
+      "Colin Donnell returns to Chicago Med after a seven-year absence.",
+      "Dr. Connor Rhodes departed during season 5 in 2019.",
+      "Allan MacDonald took over as showrunner during season 10 in 2024.",
+      "Sharon Goodwin is played by S. Epatha Merkerson.",
+      "The midseason premiere is set for January 6.",
+      "The midseason finale airs Wednesday at 8 p.m. ET/PT on NBC."
+    ],
+    "entities": {
+      "people": [
+        "Colin Donnell",
+        "S. Epatha Merkerson",
+        "Allan MacDonald",
+        "Vritti Johar"
+      ],
+      "titles": [
+        "Chicago Med",
+        "Chicago Fire",
+        "Chicago P.D.",
+        "Star Wars: Return of the Jedi",
+        "Encanto",
+        "Scream 8"
+      ]
+    },
+    "keywords": [
+      "Colin Donnell Chicago Med",
+      "Chicago Med season return",
+      "Dr Connor Rhodes comeback",
+      "Allan MacDonald Chicago Med"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/MixCollage-09-Dec-2026-04-36-PM-1690.jpg?resize=1200,630",
+        "caption": "Colin Donnell Reflects on His Seven-Year Chicago Med Comeback",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:00:00 +0000"
+  },
+  "1t911wb": {
+    "id": "1t911wb",
+    "type": "news",
+    "headline": "King Box Office: Shah Rukh Khan Targets A Historic Feat With A Potential 50 Crore Net Opening",
+    "dek": "Shah Rukh Khan is gearing up for his return to the big screen with King, targeting a potential third 50 crore net opening at the Indian box office.",
+    "body": [
+      {
+        "h": "Anticipation For The Upcoming Action Film",
+        "p": [
+          "The year 2026 is approaching its conclusion with significant excitement surrounding the upcoming Bollywood film King. Scheduled to arrive in cinemas on December 24, the magnum opus marks the return of superstar Shah Rukh Khan to the silver screen following his previous film Dunki.",
+          "Market observers and box office enthusiasts are projecting immense figures for the release. Given the considerable enthusiasm in the air, the production is widely anticipated to secure a massive start upon hitting theaters across the country."
+        ]
+      },
+      {
+        "h": "Past Box Office Milestones In The Post-COVID Era",
+        "p": [
+          "Ever since the post-pandemic period, Shah Rukh Khan has re-established his dominance at the box office. His action-packed vehicle Pathaan set a major precedent by collecting 57 crore net on its opening day, marking his very first venture into the fifty-crore club on day one.",
+          "This achievement was subsequently surpassed by Jawan, which pulled off an extraordinary opening day collection of 75 crore net. These milestones have laid a strong foundation of expectation for his upcoming cinematic outings."
+        ]
+      },
+      {
+        "h": "Chasing An Unprecedented Record",
+        "p": [
+          "As the release date approaches, Shah Rukh Khan has the opportunity to make history at the Indian box office. Currently, no leading Bollywood star has managed to secure three separate fifty-crore net opening days in their career.",
+          "Other prominent actors share the current record with two such openers each. Ranbir Kapoor achieved this feat with Animal and Ramayana, while Hrithik Roshan accomplished it through War and War 2."
+        ]
+      },
+      {
+        "h": "Navigating The Competitive Release Window",
+        "p": [
+          "The theatrical landscape leading up to the release features notable competition. A week prior to the arrival of the Bollywood project, Hollywood's Avengers: Doomsday is projected to generate massive revenue and maintain strong momentum into its second week.",
+          "Despite the presence of heavy-duty international competition, industry projections indicate that the domestic action spectacle will carve out its own space and comfortably reach the coveted opening day target."
+        ]
+      },
+      {
+        "h": "Creative Team And Star-Studded Cast",
+        "p": [
+          "The project brings together the winning combination of Shah Rukh Khan and director Siddharth Anand following their successful collaboration on Pathaan. Production duties are handled by Gauri Khan and Mamta Anand under the banners of Red Chillies Entertainment and Marflix Pictures.",
+          "The extensive ensemble cast features Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Jackie Shroff, Arshad Warsi, Raghav Juyal, and Abhay Verma, adding significant star power to the venture."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan is aiming for a historic third fifty-crore net opening in India with his upcoming action film King, releasing on December 24, 2026. Directed by Siddharth Anand, the project brings together a prominent ensemble cast and positions the superstar to surpass existing records held by contemporary actors."
+        ]
+      }
+    ],
+    "facts": [
+      "King is scheduled to release on December 24, 2026.",
+      "Shah Rukh Khan previously delivered a 57 crore net opening day with Pathaan.",
+      "Jawan earned 75 crore net on its first day.",
+      "Ranbir Kapoor has two 50 crore net openers with Animal and Ramayana.",
+      "Hrithik Roshan has two 50 crore net openers with War and War 2.",
+      "King is directed by Siddharth Anand and produced by Gauri Khan and Mamta Anand."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Hrithik Roshan",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Pathaan",
+        "Jawan",
+        "Animal",
+        "Ramayana",
+        "War",
+        "War 2",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Shah Rukh Khan King box office",
+      "King 50 crore opening",
+      "Siddharth Anand King"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/king-box-office-shah-rukh-khan-targets-a-historic-feat-with-a-potential-50-crore-net-opening.jpg",
+        "caption": "King Box Office: Shah Rukh Khan Targets A Historic Feat With A Potential 50 Crore Net Opening",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:01:40 +0000"
+  },
+  "802efj": {
+    "id": "802efj",
+    "type": "news",
+    "headline": "Coronation Street Unveils Who Uncovers Ruby Dobbs' Pregnancy Secret in Early ITVX Release",
+    "dek": "Recent episodes of Coronation Street available early on ITVX and YouTube show Ross Wilkes discovering Ruby Dobbs' pregnancy secret.",
+    "body": [
+      {
+        "h": "Early Release Reveals New Developments",
+        "p": [
+          "Viewers following Coronation Street on ITVX and YouTube gained early access to dramatic scenes involving Ruby Dobbs following the revelation of her pregnancy. While the Tuesday installment disclosed that Ruby was expecting a child, the Wednesday episode pushed the storyline further as another character uncovered the confidential information.",
+          "The unfolding plot details how the young character navigated her situation alongside Hope, keeping the identity of the father under wraps for the time being. This early drop gave dedicated fans an advance look at the tension building on the cobbles before the official television broadcast on ITV1."
+        ]
+      },
+      {
+        "h": "An Accidental Encounter With Ross Wilkes",
+        "p": [
+          "As Ruby and Hope ventured out after discussing the pregnancy, they crossed paths with the scheming Ross Wilkes. Known for targeting Fiz, Ross immediately sensed that something was amiss when he noticed guilty expressions on both teenagers' faces.",
+          "His suspicions deepened further when he encountered them waiting at a bus stop and offered them a lift to school. Their refusal to accept the ride convinced Ross that the pair were attempting to conceal a significant secret from everyone else."
+        ]
+      },
+      {
+        "h": "Tailed to the Appointment",
+        "p": [
+          "Refusing to let the matter drop, Ross followed the girls in his vehicle as they made their way toward their destination for an abortion appointment. He eventually revealed his presence inside the building just before Ruby was scheduled to attend her appointment.",
+          "Cornered by the villainous character, Ruby and Hope made desperate pleas for him to keep the information from Tyrone and Fiz. Ross seemingly agreed to protect their secret and even offered to call the school to cover for them, though his true intentions remained deeply uncertain."
+        ]
+      },
+      {
+        "h": "A Date at the Rovers and Hidden Motives",
+        "p": [
+          "Following the encounter at the clinic, Ross headed over to the Rovers for a date with Tracy, though his attention remained entirely elsewhere. He received communications from both Hope and Ruby, offering reassurance that their secret would remain safe.",
+          "However, as Ruby walked upstairs, Ross wore a distinct smirk and chuckled quietly to himself. This reaction strongly hinted that the villain intended to leverage the sensitive information to his own advantage in upcoming episodes."
+        ]
+      },
+      {
+        "h": "Broadcasting Schedule and Streaming Availability",
+        "p": [
+          "Coronation Street continues to broadcast regular episodes on weeknights at 8.30pm on ITV1. Fans looking to catch the drama ahead of schedule can stream episodes early via platforms like ITVX.",
+          "The soap opera frequently utilizes digital platforms to offer early sneak peeks, allowing audiences to engage with major plot developments like the Ruby Dobbs storyline before the traditional television airing."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Coronation Street spoilers revealed through early ITVX and YouTube episodes show Ross Wilkes discovering that Ruby Dobbs is pregnant. After tailing the teenagers to their appointment, Ross agreed to keep the secret from Tyrone and Fiz, but his suspicious smirk suggests he plans to use the information to his advantage."
+        ]
+      }
+    ],
+    "facts": [
+      "Coronation Street episode aired on Wednesday 9 December",
+      "Ruby Dobbs was revealed to be pregnant during Tuesday 8 December episode",
+      "Ross Wilkes discovers Ruby Dobbs' pregnancy",
+      "Coronation Street airs on weeknights at 8.30pm on ITV1"
+    ],
+    "entities": {
+      "people": [
+        "Ruby Dobbs",
+        "Hope",
+        "Ross Wilkes",
+        "Fiz",
+        "Tyrone",
+        "Tracy"
+      ],
+      "titles": [
+        "Coronation Street",
+        "Legends"
+      ]
+    },
+    "keywords": [
+      "Coronation Street Ruby pregnancy",
+      "Ross Wilkes Coronation Street",
+      "Ruby Dobbs Hope Coronation Street",
+      "Coronation Street ITVX spoilers"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/220a6860-eee5-43c9-a940-3c9011963233.jpg?crop=0.850xw:0.757xh;0,0.0578xh&amp;resize=1200:*",
+        "caption": "Coronation Street Unveils Who Uncovers Ruby Dobbs' Pregnancy Secret in Early ITVX Release",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:02:00 +0000"
   }
 };

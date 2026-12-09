@@ -3106,21 +3106,21 @@
         "extras": {
           "occupancy": {
             "sources": {
-              "filmynewsnetwork": 6.1
+              "filmynewsnetwork": 5.4
             },
-            "value": 6.1
+            "value": 5.4
           },
           "shows": {
             "sources": {
-              "filmynewsnetwork": 12
+              "filmynewsnetwork": 16
             },
-            "value": 12
+            "value": 16
           },
           "tickets": {
             "sources": {
-              "filmynewsnetwork": 62
+              "filmynewsnetwork": 79
             },
-            "value": 62
+            "value": 79
           }
         },
         "india": false
