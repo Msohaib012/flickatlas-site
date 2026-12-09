@@ -385651,5 +385651,399 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 18:37:43 +0000"
+  },
+  "1y77osc": {
+    "id": "1y77osc",
+    "type": "news",
+    "headline": "Jesse Eisenberg Returns with 'The Debut', a Comic Community Theater Fairy Tale Starring Julianne Moore",
+    "dek": "Jesse Eisenberg's third directorial feature is a lovingly comic fable exploring the anxieties, eccentricities, and unexpected passions of community theater.",
+    "body": [
+      {
+        "h": "Introduction to The Debut",
+        "p": [
+          "Julianne Moore stars as Mona Friedman, a New Jersey housewife who unexpectedly decides to audition for a musical in Jesse Eisenberg's third feature film, titled The Debut.",
+          "Opening in select theaters on Friday, the film serves as a lovingly comic fable about the theater world and the eccentric personalities drawn to stage productions."
+        ]
+      },
+      {
+        "h": "Mona Friedman's Unlikely Audition",
+        "p": [
+          "Mona is a wallflower in her daily life who decides to try out for the part of Miss Danielle, an apartment complex superintendent in a play called Nosy Neighbors, after noticing a supermarket flyer.",
+          "Having never acted and without any formal singing experience since her preteen church choir days, Mona auditions right after Bernadette Peters, leaving director Jerry Blankenbuehler unimpressed by her timid mouse-like voice."
+        ]
+      },
+      {
+        "h": "Stepping Into the Role",
+        "p": [
+          "After Serena Cherry, the initial choice for Miss Danielle, drops out of the production, the part defaults to Mona Friedman as the sole remaining person who auditioned.",
+          "The film's fictional world possesses a heightened, artificially theatrical atmosphere with a surreal quality that sits somewhere between the distinct styles of Frank Oz and David Lynch."
+        ]
+      },
+      {
+        "h": "Behind the Director's Vision",
+        "p": [
+          "Jerry Blankenbuehler runs his community theater productions as though they were high-stakes Broadway shows, pushing actors like Mona to reach greater emotional depths.",
+          "Director Jesse Eisenberg has noted that the film is somewhat autobiographical, reflecting the intense terror he experienced as a young kid doing what he loved."
+        ]
+      },
+      {
+        "h": "Character Transformation and Music",
+        "p": [
+          "Emboldened by honest feedback from Jerry, Mona throws herself into her character with erratic methods, uncovering a loud, booming rage and passion she had long buried beneath a prim exterior.",
+          "In addition to directing and appearing in a small supporting role, Jesse Eisenberg wrote all the original songs for Nosy Neighbors, including Miss Danielle's standout anthem titled This City May Have Chewed Me Up."
+        ]
+      },
+      {
+        "h": "A Stacked Ensemble Cast",
+        "p": [
+          "The feature boasts an impressive ensemble of theater talents and vocalists, featuring Halle Bailey as the lead of the play alongside co-star Colton Ryan.",
+          "Other notable cast members include Bonnie Milligan as a fellow theater participant, K. Todd Freeman as the pianist, and supporting performances by Paul Giamatti."
+        ]
+      },
+      {
+        "h": "Rating and Reception",
+        "p": [
+          "Released by A24 in select theaters on Friday, The Debut carries a running time of 105 minutes and earned a rating of three and a half stars out of four.",
+          "The Motion Picture Association rated the film R due to brief drug use, sexual references, and language."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Jesse Eisenberg's third feature film, The Debut, follows a suburban housewife who unexpectedly lands a community theater role and undergoes a transformative emotional journey.",
+          "Distributed by A24 and starring Julianne Moore alongside an ensemble cast, the film explores the theatrical anxieties and passions of its characters."
+        ]
+      }
+    ],
+    "facts": [
+      "Julianne Moore stars as Mona Friedman",
+      "Jesse Eisenberg is the director of the film",
+      "The film is titled The Debut",
+      "The film opens in select theaters on Friday",
+      "The play within the film is called Nosy Neighbors",
+      "The character Mona auditions to play is Miss Danielle",
+      "Jerry Blankenbuehler is the director of the play",
+      "Bernadette Peters auditioned right before Mona",
+      "Serena Cherry originally won the part before dropping out",
+      "Jesse Eisenberg wrote all the songs for Nosy Neighbors",
+      "The song title is This City May Have Chewed Me Up",
+      "The cast includes Halle Bailey, Colton Ryan, Bonnie Milligan, and K. Todd Freeman",
+      "The film is an A24 release",
+      "The film is rated R by the Motion Picture Association",
+      "The running time is 105 minutes"
+    ],
+    "entities": {
+      "people": [
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Jerry Blankenbuehler",
+        "Bernadette Peters",
+        "Serena Cherry",
+        "Paul Giamatti",
+        "Halle Bailey",
+        "Colton Ryan",
+        "Bonnie Milligan",
+        "K. Todd Freeman"
+      ],
+      "titles": [
+        "The Debut",
+        "Nosy Neighbors",
+        "This City May Have Chewed Me Up",
+        "Little Shop of Horrors",
+        "Mulholland Drive"
+      ]
+    },
+    "keywords": [
+      "The Debut film",
+      "Jesse Eisenberg The Debut",
+      "Julianne Moore The Debut",
+      "Nosy Neighbors musical"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood1_1753008085297_1753008115348.jpeg",
+        "caption": "Jesse Eisenberg Returns with 'The Debut', a Comic Community Theater Fairy Tale Starring Julianne Moore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 01:40:07 +0530"
+  },
+  "hqxqd5": {
+    "id": "hqxqd5",
+    "type": "news",
+    "headline": "Owen Wilson And Rhea Seehorn Break Down The Major Relationship Twist In Stick Season 2",
+    "dek": "The stars of the Apple TV golf series dissect Pryce and Amanda's shocking romantic development in Episode 7, titled Bogey Nights.",
+    "body": [
+      {
+        "h": "The Turning Point In Episode Seven",
+        "p": [
+          "The seventh episode of Stick Season 2 introduces a major shift in the dynamic between Pryce Cahill and Amanda. Titled Bogey Nights, the episode features a wedding setting where emotions run high and a long-simmering romance hits an unexpected wall. During the celebration for Pryce's ex-wife Amber-Linn and her new partner Ben, Amanda opens up and confesses her love to Pryce. Rather than reciprocating her feelings, Pryce remains completely silent, leaving the romantic momentum abruptly stalled.",
+          "This stunned silence serves as a catalyst for Amanda to step away from both the festive gathering and the developing romance. The moment takes place after the pair spent time cheerfully serving drinks together at the bar, heightening the contrast between their playful connection and the sudden emotional shutdown. Rhea Seehorn's character immediately recognizes the rejection as her cue to exit."
+        ]
+      },
+      {
+        "h": "Understanding Pryce's Self-Sabotage",
+        "p": [
+          "Owen Wilson admitted he initially questioned why his character would hold back his true feelings when it seemed so simple to respond in kind. However, the actor realized that introducing this sudden wrench into the narrative fits Pryce's flawed psychological profile perfectly. Seehorn echoed this sentiment, noting that self-sabotage is practically second nature to Pryce whenever things are going well.",
+          "This pattern of behavior was actually anticipated by Amanda early on in Episode 3. Having known Pryce since childhood, she coined a specific term for his self-destructive tendencies: The Boog, comparing it to the Boogeyman. Whenever a positive outcome approaches, Pryce tends to invent mental hurdles that jeopardize his own happiness."
+        ]
+      },
+      {
+        "h": "Directorial Choices And Subtext",
+        "p": [
+          "The heavy breakup sequence benefited greatly from the direction of Silver Tree. Seehorn praised the creative choice to let the scene rely heavily on subtext rather than over-explaining the emotions through dialogue. Much of the narrative weight is carried by what remains unsaid between the two central figures.",
+          "This pivotal romantic development follows a slow-burn buildup that began when Amanda stepped in as Pryce's golf coach. Her original mission was simply to whip him back into shape so he could qualify for the U.S. Open. However, old chemistry dating back to Pryce's teenage years—when he was coached by Amanda's father Butch—finally boiled over into a kiss at the conclusion of Episode 6."
+        ]
+      },
+      {
+        "h": "A Twofold Challenge For Pryce",
+        "p": [
+          "Wilson views his character's journey this season as a dual obstacle course involving physical hurdles and deep psychological roadblocks. On one side, Pryce has to battle his age and physical limitations to compete in golf's ultimate tournament. On the other side, he must confront deep mental barriers that dictate his everyday life and relationships.",
+          "The timing of this emotional fallout is particularly tragic because Pryce has otherwise made significant strides in his personal life. He successfully qualified for the U.S. Open and even officiated Amber-Linn's wedding, proving he can step up for the people he cares about. Furthermore, Amber-Linn and Amanda finally resolved their past animosity through a candid bonding moment in the restroom."
+        ]
+      },
+      {
+        "h": "Found Family Themes And Real-Life Parallels",
+        "p": [
+          "The wedding sequence heavily emphasizes the show's core focus on found family, panning across supporting characters such as Elena, Mitts, Santi, and Clark. To prepare for the wedding-officiating scenes, Wilson drew on his own real-life experience presiding over a friend's ceremony in Hawaii, which helped him conquer a fear of public speaking. Around the time of filming in October, Seehorn also drew comparisons to Tobey Maguire officiating Jennifer Meyer's wedding.",
+          "Despite the heartbreaking split between Pryce and Amanda, all hope is not lost for the troubled golfer. The episode concludes on a note of potential recovery as Pryce decides to return to therapy."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "In the seventh episode of Stick Season 2, titled Bogey Nights, Amanda confesses her love to Pryce during a wedding celebration, only to be met with silence and a sudden breakup. The stars discuss how this self-sabotaging behavior ties into Pryce's lifelong pattern of psychological hurdles despite his recent successes on and off the golf course. Ultimately, the episode leaves room for potential healing as Pryce heads back to therapy."
+        ]
+      }
+    ],
+    "facts": [
+      "Stick Season 2 Episode 7 is titled Bogey Nights",
+      "Owen Wilson plays Pryce Cahill",
+      "Rhea Seehorn plays Amanda",
+      "Judy Greer plays Amber-Linn",
+      "Donavon Stinson plays Ben",
+      "Rex Linn plays Butch",
+      "Mariana Treviño plays Elena",
+      "Marc Maron plays Mitts",
+      "Peter Dager plays Santi",
+      "Timothy Olyphant plays Clark",
+      "Silver Tree directed the episode"
+    ],
+    "entities": {
+      "people": [
+        "Owen Wilson",
+        "Rhea Seehorn",
+        "Judy Greer",
+        "Donavon Stinson",
+        "Rex Linn",
+        "Silver Tree",
+        "Mariana Treviño",
+        "Marc Maron",
+        "Peter Dager",
+        "Timothy Olyphant",
+        "Jason Keller",
+        "Tobey Maguire",
+        "Jennifer Meyer"
+      ],
+      "titles": [
+        "Stick"
+      ]
+    },
+    "keywords": [
+      "Stick Season 2 Episode 7",
+      "Owen Wilson Stick Apple TV",
+      "Rhea Seehorn Amanda Pryce",
+      "Stick golf series"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/Stick_Photo_020706.jpg?w=1024",
+        "caption": "Owen Wilson And Rhea Seehorn Break Down The Major Relationship Twist In Stick Season 2",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 19:12:59 +0000"
+  },
+  "16b1p5f": {
+    "id": "16b1p5f",
+    "type": "news",
+    "headline": "CBFC Reverses Decision on Makkal Kaavalan to Restore Ambethkar Name",
+    "dek": "The Central Board of Film Certification has agreed to restore the protagonist's name in Manikandan's Makkal Kaavalan following widespread outrage and political debate.",
+    "body": [
+      {
+        "h": "CBFC Decision Reversal",
+        "p": [
+          "The makers of the Tamil social drama Makkal Kaavalan announced that the Central Board of Film Certification has reversed its directive. The board agreed to restore the protagonist's name, Ambethkar, in the film following days of intensive discussion.",
+          "This announcement came five days after the movie originally hit theatres on December 4. The theatrical release had occurred amid widespread public outrage over the censoring of the lead character's name in dialogues and on his police uniform name badge."
+        ]
+      },
+      {
+        "h": "Makers and Cast Welcome the Change",
+        "p": [
+          "In a joint statement, filmmaker Pa Ranjith's Neelam Studios, Birla Studios, actor K Manikandan, director Santhosh Kumar, and other members of the cast and crew welcomed the board's decision. They expressed relief that the erasure of the name would be reversed.",
+          "The cop drama starring South star Manikandan had been at the centre of an intense national conversation. The film's team thanked audiences for their solidarity and steadfast support throughout the duration of the controversy."
+        ]
+      },
+      {
+        "h": "CBFC Defense and Revision",
+        "p": [
+          "The censor board had previously stated that muting the protagonist's name did not amount to censorship. Instead, they described it as an appropriate modification given the revered national stature of Dr Babasaheb Ambedkar.",
+          "The board added that the filmmaker had approached them seeking a revision after the movie's release. A Revising Committee chaired by a board member had originally recommended the modification to protect the dignity and honour of the national icon."
+        ]
+      },
+      {
+        "h": "Creative Choices Behind the Muting",
+        "p": [
+          "Explaining why they chose to mute the name rather than rename the trainee sub-inspector character played by Manikandan, the makers stated that calling him by any other name was unthinkable.",
+          "The team noted that filmmakers are frequently forced to negotiate between artistic convictions and economic realities. They emphasized that the fundamental freedom to tell a story should never depend on a filmmaker's financial ability to defend it."
+        ]
+      },
+      {
+        "h": "Political Outrage in Tamil Nadu",
+        "p": [
+          "The censor board's earlier action had drawn sharp condemnation from political parties across Tamil Nadu. Tamil Nadu School Education Minister A Rajmohan pointed out that never in history had there been an instance where Ambedkar's name was muted.",
+          "Additionally, Tamil Nadu Congress president B Manickam Tagore termed the directive a severe overreach of authority. He alleged that the autonomous body had become a political puppet of the BJP government, actively throttling the freedom of expression."
+        ]
+      },
+      {
+        "h": "Cast, Crew and Thematic Focus",
+        "p": [
+          "Makkal Kaavalan explores complex themes such as caste discrimination, identity erasure, and systemic oppression. The narrative centers on the fictional protagonist, S Ambedkar.",
+          "Aside from Manikandan, the film stars Divya Sripada, Vaagai Chandrasekar, A Venkatesh, Sabumon, and Unnimaya Prasad. The music for the social drama was composed by Nivas K Prasanna."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Central Board of Film Certification has agreed to restore the protagonist's name, Ambethkar, in the Tamil film Makkal Kaavalan after initial modifications sparked widespread political outrage. The makers and cast welcomed the reversal of the decision, which follows intense public discussions surrounding the censorship of the lead character's name."
+        ]
+      }
+    ],
+    "facts": [
+      "The makers of Makkal Kaavalan announced the CBFC decision on Wednesday, December 9.",
+      "The film hit theatres on December 4.",
+      "The protagonist's name in the film is Ambethkar.",
+      "The film stars K Manikandan as a trainee sub-inspector.",
+      "Tamil Nadu School Education Minister A Rajmohan and Tamil Nadu Congress president B Manickam Tagore condemned the earlier directive."
+    ],
+    "entities": {
+      "people": [
+        "Pa Ranjith",
+        "K Manikandan",
+        "Santhosh Kumar",
+        "A Rajmohan",
+        "B Manickam Tagore",
+        "Divya Sripada",
+        "Vaagai Chandrasekar",
+        "A Venkatesh",
+        "Sabumon",
+        "Unnimaya Prasad",
+        "Nivas K Prasanna",
+        "Dr Babasaheb Ambedkar"
+      ],
+      "titles": [
+        "Makkal Kaavalan"
+      ]
+    },
+    "keywords": [
+      "Makkal Kaavalan",
+      "Manikandan",
+      "Ambethkar",
+      "CBFC"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/makkalkaavalan-62021796847628.jpg",
+        "caption": "CBFC Reverses Decision on Makkal Kaavalan to Restore Ambethkar Name",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 01:51:39 +0530"
+  },
+  "1sc563d": {
+    "id": "1sc563d",
+    "type": "news",
+    "headline": "Paramount Pictures Secures Major Multi-Year Partnership With Leonardo DiCaprio and Appian Way",
+    "dek": "Paramount Pictures closes out the year by signing a landmark long-term agreement with Leonardo DiCaprio and his production company Appian Way, covering both theatrical films and television development.",
+    "body": [
+      {
+        "h": "The Landmark Partnership Announcement",
+        "p": [
+          "As the year nears its conclusion, Paramount Pictures has officially established a major strategic partnership with acclaimed actor Leonardo DiCaprio and his production banner, Appian Way. This high-profile alliance serves as a definitive statement of intent for the studio as it looks to strengthen its upcoming theatrical distribution lineup and secure a robust foundation for future projects.",
+          "By aligning itself with one of the most recognizable and bankable stars in the industry, Paramount is positioning its cinematic slate for considerable mainstream and critical appeal. The agreement guarantees that the studio will remain heavily invested in developing major motion pictures that can attract audiences on a global scale."
+        ]
+      },
+      {
+        "h": "Scope of the Theatrical and Television Agreement",
+        "p": [
+          "The multi-faceted pact entails that Leonardo DiCaprio will take on starring roles across Paramount films of varying scales, ranging from intimate, character-driven prestige dramas to massive, big-screen event pictures. Additionally, the arrangement includes a first-look deal that spans Appian Way's entire scripted film slate as well as its expanding television portfolio.",
+          "This dual-format approach ensures a steady pipeline of diverse creative content for the studio. It allows Paramount to tap into both high-end theatrical releases and episodic small-screen formats under the guidance of an established and successful production house."
+        ]
+      },
+      {
+        "h": "Appian Way's Storied Cinematic Legacy",
+        "p": [
+          "Appian Way has built a formidable reputation in Hollywood by championing complex, daring storytelling and giving visionary artists a distinct voice. The banner is recognized behind numerous critically acclaimed and commercially successful films, including The Wolf of Wall Street, The Departed, Shutter Island, Titanic, and One Battle After Another.",
+          "Beyond producing blockbuster features, the company maintains strong collaborative ties with some of the industry's most sought-after filmmakers and writers. Its network of creative partners includes acclaimed directors like Martin Scorsese and Alejandro G. Iñárritu, alongside respected screenwriters such as Eric Roth, John Logan, and Terence Winter."
+        ]
+      },
+      {
+        "h": "Studio Leadership Perspectives",
+        "p": [
+          "Skydance Motion Picture Group Co-Chairs Josh Greenstein and Dana Goldberg expressed immense enthusiasm regarding the collaboration, highlighting DiCaprio's generational impact as an artist. They emphasized that the studio aims to provide Appian Way with the necessary canvas and platform to pursue their most ambitious creative visions.",
+          "In a joint statement, Leonardo DiCaprio and Appian Way President of Production Jennifer Davisson reflected on the shared philosophy driving the venture. They noted that Paramount shares their foundational belief in nurturing bold storytelling and expressed excitement about creating new opportunities for artists across both big and small screens."
+        ]
+      },
+      {
+        "h": "Industry Significance and Future Outlook",
+        "p": [
+          "For cinephiles and industry observers tracking the shifting landscape of modern entertainment, this long-term alignment represents a partnership of significant weight. It demonstrates how traditional major studios continue to rely on top-tier talent and established creative houses to anchor their future slates and deliver larger-than-life theatrical experiences.",
+          "As the entertainment industry navigates ongoing changes, alliances of this caliber underline the enduring value of star power combined with proven production pedigree. Paramount and Appian Way are poised to remain central players in shaping the future of cinematic storytelling."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Paramount Pictures has finalized a long-term partnership with Leonardo DiCaprio and Appian Way covering both theatrical films and television projects. The deal establishes a first-look arrangement for Appian Way's scripted slate while ensuring DiCaprio will star in Paramount features of varying scales."
+        ]
+      }
+    ],
+    "facts": [
+      "Paramount Pictures entered a long-term partnership with Leonardo DiCaprio and Appian Way.",
+      "Appian Way is the banner behind films such as The Wolf of Wall Street, The Departed, Shutter Island, Titanic, and One Battle After Another.",
+      "The agreement includes a first-look deal spanning Appian Way's scripted film slate and television portfolio.",
+      "Josh Greenstein and Dana Goldberg are the Skydance Motion Picture Group Co-Chairs.",
+      "Jennifer Davisson is the President of Production at Appian Way.",
+      "Appian Way has worked with filmmakers Martin Scorsese and Alejandro G. Iñárritu, and writers Eric Roth, John Logan, and Terence Winter."
+    ],
+    "entities": {
+      "people": [
+        "Leonardo DiCaprio",
+        "Steve Seigh",
+        "Martin Scorsese",
+        "Alejandro G. Iñárritu",
+        "Eric Roth",
+        "John Logan",
+        "Terence Winter",
+        "Josh Greenstein",
+        "Dana Goldberg",
+        "Jennifer Davisson"
+      ],
+      "titles": [
+        "The Wolf of Wall Street",
+        "The Departed",
+        "Shutter Island",
+        "Titanic",
+        "One Battle After Another"
+      ]
+    },
+    "keywords": [
+      "Leonardo DiCaprio",
+      "Paramount Pictures",
+      "Appian Way",
+      "The Wolf of Wall Street"
+    ],
+    "images": [],
+    "published": "Wed, 09 Dec 2026 20:07:58 +0000"
   }
 };
