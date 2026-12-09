@@ -377267,5 +377267,384 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 23:37:27 +0000"
+  },
+  "xy3786": {
+    "id": "xy3786",
+    "type": "news",
+    "headline": "Avengers: Doomsday Star Robert Downey Jr Faces Social Media Scrutiny Over Viral Video Involving Simu Liu",
+    "dek": "A widely circulated clip from a promotional event for Avengers: Doomsday has sparked online debates and racism allegations against Robert Downey Jr after he appeared to walk past Simu Liu without greeting him, though ardent supporters quickly rushed to his defense.",
+    "body": [
+      {
+        "h": "The Viral Video Controversy",
+        "p": [
+          "Hollywood star Robert Downey Jr has landed in a fresh controversy on social media following the emergence of a viral video clip. The actor, who is headlining the upcoming blockbuster Avengers: Doomsday, faced unexpected racism allegations after the footage appeared to show him walking right past co-star Simu Liu at a promotional gathering without offering a greeting.",
+          "The short clip quickly captured the attention of internet users across various platforms. In the video, Downey is observed warmly hugging several other colleagues from the ensemble cast as he navigates the crowded space. However, as he passes by Liu, the situation takes an awkward turn that immediately caught the eyes of observant viewers."
+        ]
+      },
+      {
+        "h": "Reactions and Online Backlash",
+        "p": [
+          "As the footage spread rapidly across social networks, it triggered intense reactions and fierce debates among movie enthusiasts. One user expressed visible frustration online, questioning the interaction and pointing out that Liu appeared to be the sole Asian actor present at the recent press conference for the fifth Avengers installment.",
+          "Observers scrutinized body language in the clip, noting that Liu seemed to briefly initiate a gesture of acknowledgment before retracting it when Downey failed to stop. This moment led critics to question whether the alleged snub stemmed from personal friction or unconscious racial bias, igniting a broader conversation about representation on major press tours."
+        ]
+      },
+      {
+        "h": "Parallels Drawn to Past Incidents",
+        "p": [
+          "The current online discussion quickly prompted critics and curious users to revisit previous high-profile events involving the celebrated actor. Specifically, detractors recalled the 2024 Academy Awards ceremony, where Downey faced similar online backlash for appearing to bypass Ke Huy Quan while walking up to accept his Best Supporting Actor trophy.",
+          "However, just like the current online debate, the viral buzz surrounding that particular Oscars moment did not provide the complete picture. Subsequent reports, backstage photographs, and additional footage later confirmed that Downey and Quan shared warm handshakes, hugs, and poses together away from the immediate gaze of the stage cameras."
+        ]
+      },
+      {
+        "h": "Fans Rally in Defense",
+        "p": [
+          "In response to the mounting accusations and criticism, loyal fans of Robert Downey Jr swiftly came to his defense by highlighting his past public statements. Supporters shared various archival clips showing the leading actor openly praising Simu Liu and acknowledging his significant contributions to the ongoing narrative of the Marvel Cinematic Universe.",
+          "Fans emphasized that the actor has historically shown appreciation for his diverse co-stars and the cultural milestones achieved within the franchise, suggesting that the viral video captured a fleeting moment of distraction rather than any intentional disrespect toward his fellow cast member."
+        ]
+      },
+      {
+        "h": "Previous Praise at Promotional Events",
+        "p": [
+          "Adding weight to the defense, supporters pointed back to earlier promotional appearances, such as an event in Brazil where Downey explicitly praised the work of his peers. During that presentation, he highlighted how pivotal films and performances have shaped the trajectory of the sprawling cinematic universe.",
+          "On that occasion, Downey specifically singled out Liu's work in Shang-Chi and the Legend of the Ten Rings, praising it as one of the most important cinematic entries the studio has ever produced. He also lauded the contributions of other prominent actors like Anthony Mackie, Letitia Wright, and Pedro Pascal."
+        ]
+      },
+      {
+        "h": "Massive Box Office Momentum",
+        "p": [
+          "This latest social media storm unfolds against the backdrop of immense commercial anticipation for the film itself. Avengers: Doomsday is currently generating enormous buzz and securing record-breaking numbers at the box office well ahead of its official theatrical release date.",
+          "Financial figures highlight the unprecedented scale of the opening, with advance bookings crossing the remarkable Rs 140 crore milestone within India alone. Simultaneously, international ticket sales have surged past the USD 300 million mark globally."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Robert Downey Jr faced accusations of racism on social media after a viral video from an Avengers: Doomsday event appeared to show him ignoring Simu Liu. While critics questioned the interaction and recalled past awards show moments, fans defended the actor by highlighting his previous public praise for Liu's work in the Marvel Cinematic Universe amid massive global box office momentum for the film."
+        ]
+      }
+    ],
+    "facts": [
+      "Robert Downey Jr leads the upcoming film Avengers: Doomsday.",
+      "A viral video from a promotional event appeared to show Downey ignoring co-star Simu Liu.",
+      "Downey won a Best Supporting Actor award at the 2024 Oscars.",
+      "Downey previously praised Simu Liu's work in Shang-Chi and the Legend_of the Ten Rings at a promotional event in Brazil.",
+      "Advance bookings for Avengers: Doomsday crossed the Rs 140 crore mark in India.",
+      "International ticket sales for Avengers: Doomsday surpassed the USD 300 million mark."
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Simu Liu",
+        "Sebastian Stan",
+        "Ke Huy Quan",
+        "Anthony Mackie",
+        "Letitia Wright",
+        "Pedro Pascal"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Shang-Chi and the Legend of the Ten Rings",
+        "Black Panther",
+        "The Fantastic Four"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Robert Downey Jr Simu Liu",
+      "Robert Downey Jr racism allegations",
+      "Avengers Doomsday box office"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136576183,width-1280,height-720,imgsize-399390,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers: Doomsday Star Robert Downey Jr Faces Social Media Scrutiny Over Viral Video Involving Simu Liu",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T04:09:22+05:30"
+  },
+  "1r64c06": {
+    "id": "1r64c06",
+    "type": "news",
+    "headline": "Timothee Chalamet Gives Playful Response When Asked About Kylie Jenner's Favorite Meal",
+    "dek": "The actor kept things under wraps while promoting his latest sci-fi blockbuster in Paris, offering a cheeky reply before opening up about his own dinner plans.",
+    "body": [
+      {
+        "h": "A Cryptic Red Carpet Remark",
+        "p": [
+          "TimothÃ©e Chalamet offered a mischievous two-word reply when questioned about his girlfriend Kylie Jenner's culinary preferences during a recent promotional stop. The 30-year-old performer was interacting with admirers and press in the French capital for the launch of his new feature film.",
+          "Caught on camera and shared widely online, an interviewer inquired directly about the favorite dish of the 29-year-old reality star and beauty mogul. Rather than offering specifics, Chalamet flashed a wide grin and declared the information to be top secret."
+        ]
+      },
+      {
+        "h": "Promoting a Major Sci-Fi Sequel",
+        "p": [
+          "The lighthearted exchange took place on Monday at the premiere of Dune: Part Three. Chalamet stars as the lead in the sprawling cinematic continuation, bringing massive crowds and heavy media attention to the red carpet event.",
+          "Although Jenner did not join him for the overseas appearance, the pair had made headlines just days earlier with a high-profile, affectionate outing at the Hollywood screening of the very same franchise installment."
+        ]
+      },
+      {
+        "h": "Steak and French Dining in Paris",
+        "p": [
+          "Pressed further by reporters about his own mealtime favorites, the Oscar-nominated actor maintained a playful demeanor. He noted that his preferences shift daily depending on his mood and schedule.",
+          "When asked what he felt like eating on that particular afternoon, Chalamet revealed that he had visited a well-known local steak-frites establishment. Describing the experience in French, he simply called the meal delicious."
+        ]
+      },
+      {
+        "h": "Red Carpet Cheer Despite Award Snubs",
+        "p": [
+          "The lighthearted red carpet banter came on the heels of some disappointing professional news for the actor. Earlier that same morning, the nominations for the upcoming Golden Globe Awards were announced, and Chalamet was notably left off the ballot for his work in Dune: Part Three.",
+          "Despite being overlooked by the voting body for his latest sci-fi role—and having previously earned acclaim for his performance in Marty Supreme—the screen star remained visibly upbeat and cheerful throughout his promotional duties in Europe."
+        ]
+      },
+      {
+        "h": "Recent Low-Profile Hollywood Appearances",
+        "p": [
+          "Before traveling abroad, Chalamet was spotted alongside Jenner during her arrival at the TCL Chinese Theater in Los Angeles. Eschewing the traditional red carpet stroll, she made a quiet entrance through a parking area wearing a form-fitting gray dress.",
+          "The celebration continued at a private afterparty where the couple was seen sharing affectionate moments, including a gentle kiss on the cheek and recording lighthearted videos together."
+        ]
+      },
+      {
+        "h": "A Growing Hollywood Bromance",
+        "p": [
+          "Aside from his relationship with Jenner, Chalamet has spent recent weeks strengthening a close bond with fellow actor Jacob Elordi. Elordi is currently linked to Jenner's supermodel sister, Kendall Jenner.",
+          "Sources close to the family revealed that the two actors grew exceptionally close during awards season and even spent the Thanksgiving holiday celebrating alongside the extended Kardashian-Jenner family, with insiders praising how well the two couples get along."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "TimothÃ©e Chalamet responded with a playful top secret comment when asked about Kylie Jenner's favorite meal during a promotional event in Paris for Dune: Part Three. Despite recent awards snubs and maintaining a cryptic stance on his girlfriend's culinary tastes, the actor shared details of his own steak dinner and his recent outings with the family."
+        ]
+      }
+    ],
+    "facts": [
+      "TimothÃ©e Chalamet is 30 years old.",
+      "Kylie Jenner is 29 years old.",
+      "The event took place in Paris on a Monday.",
+      "The film being promoted was Dune: Part Three.",
+      "Jacob Elordi is 29 years old.",
+      "Kendall Jenner is 31 years old."
+    ],
+    "entities": {
+      "people": [
+        "TimothÃ©e Chalamet",
+        "Kylie Jenner",
+        "Jacob Elordi",
+        "Kendall Jenner",
+        "Kris Jenner",
+        "Caitlyn Jenner",
+        "Steven Spielberg",
+        "Michael B Jordan",
+        "Sean Penn",
+        "Lewis Hamilton",
+        "Travis Barker"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Marty Supreme",
+        "Frankenstein"
+      ]
+    },
+    "keywords": [
+      "Timothee Chalamet Kylie Jenner",
+      "Timothee Chalamet Dune Part Three",
+      "Kylie Jenner favorite meal",
+      "Timothee Chalamet Paris premiere"
+    ],
+    "images": [],
+    "published": "2026-12-09T00:52:06Z"
+  },
+  "1tl1uxg": {
+    "id": "1tl1uxg",
+    "type": "news",
+    "headline": "Vettuvam Teaser Unveils Sobhita Dhulipala's Fierce New Avatar",
+    "dek": "Sobhita Dhulipala opens up about her rigorous martial arts training and intense physical transformation to play Rathi in Pa. Ranjith's apocalyptic action drama Vettuvam.",
+    "body": [
+      {
+        "h": "Teaser Release Builds Anticipation",
+        "p": [
+          "The makers of the upcoming Tamil action drama Vettuvam have officially released its highly anticipated teaser, offering viewers a striking look into a sweeping apocalyptic universe. Directed by acclaimed filmmaker Pa. Ranjith, the project is steadily building massive buzz ahead of its scheduled worldwide theatrical release during Pongal 2027.",
+          "The newly unveiled footage showcases a grim and intense narrative world driven by deep-seated conflicts and dangerous rivalries. By plunging audiences straight into its futuristic setting, the teaser expands upon the story's expansive scope."
+        ]
+      },
+      {
+        "h": "A Multi-Timeline Narrative Universe",
+        "p": [
+          "Vettuvam is structured across three distinct timelines encompassing the past, the present, and the future. Earlier promotional material established the broad scale of this universe, but the recent teaser focuses heavily on themes of human existence, survival, and fierce power struggles.",
+          "The complex setting creates an environment where rival groups clash, setting the stage for high-octane sequences and a gritty cinematic experience when the film arrives in cinemas."
+        ]
+      },
+      {
+        "h": "Sobhita Dhulipala Transforms Into Rathi",
+        "p": [
+          "One of the standout elements of the promotional video is Sobhita Dhulipala in a striking and unapologetic role as Rathi. The actress stepped far outside her comfort zone to deliver a physically demanding, action-oriented performance that highlights strength and agility.",
+          "Reflecting on her character transformation, Sobhita shared that the project allowed her to explore a completely different physicality. She noted that Rathi commands her space with absolute confidence, requiring a fierce presence that translates directly into how she fights and holds her ground."
+        ]
+      },
+      {
+        "h": "Rigorous Traditional Martial Arts Training",
+        "p": [
+          "To achieve the necessary level of physical strength and stamina, the actress underwent intense training in traditional Indian martial art forms. This preparation included learning Adimurai, Mallakhamba, and Surul.",
+          "Sobhita explained that she wanted to bring her own fighting spirit out into the world of the film, describing the demanding physical journey as an experience that fundamentally changed her as an artist."
+        ]
+      },
+      {
+        "h": "Praise for Director Pa. Ranjith and Co-Stars",
+        "p": [
+          "The actress expressed deep gratitude toward director Pa. Ranjith for encouraging her to embrace the uninhibited and instinctive nature of her character. She credited the filmmaker with providing an enriching collaborative environment on set.",
+          "She also gave a massive shout-out to her co-stars, noting that working closely with the supportive cast made the physically grueling shoot a thoroughly fun and memorable experience."
+        ]
+      },
+      {
+        "h": "An Ensemble Cast of Talented Performers",
+        "p": [
+          "Vettuvam features a powerhouse ensemble cast sharing the screen alongside Sobhita Dhulipala. The prominent lineup includes Arya, Ve. Ra. Dinesh, Shabeer Kallarakkal, and Kalaiyarasan.",
+          "Additional key cast members contributing to the dense narrative universe include Mime Gopi, Guru Somasundaram, John Vijay, Sai Dheena, Anand Saami, Harish Uthaman, and Lizzy."
+        ]
+      },
+      {
+        "h": "Authentic Action Choreography",
+        "p": [
+          "A defining characteristic of Vettuvam is its commitment to raw action choreography. By incorporating traditional martial arts like Adimurai and Mallakhamba into the combat scenes, the production aims for a high degree of physical authenticity.",
+          "The dedicated training undertaken by the performers promises a visceral and gritty cinematic experience for audiences when the movie hits the big screen during Pongal 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The teaser for Pa. Ranjith's upcoming Tamil action drama Vettuvam has officially dropped, showcasing an apocalyptic multi-timeline universe and setting the stage for its worldwide theatrical release during Pongal 2027. Actress Sobhita Dhulipala opened up about her intensive training in traditional martial arts like Adimurai and Mallakhamba to portray her fierce character Rathi alongside a talented ensemble cast."
+        ]
+      }
+    ],
+    "facts": [
+      "Vettuvam is written and directed by Pa. Ranjith.",
+      "The film is an apocalyptic action drama set across three timelines.",
+      "The theatrical release is scheduled for Pongal 2027.",
+      "Sobhita Dhulipala plays the character Rathi.",
+      "Sobhita trained in traditional martial arts including Adi Murai, Mallakhamba, and Surul.",
+      "The cast includes Arya, Ve. Ra. Dinesh, Shabeer Kallarakkal, and Kalaiyarasan."
+    ],
+    "entities": {
+      "people": [
+        "Sobhita Dhulipala",
+        "Pa. Ranjith",
+        "Arya",
+        "Ve. Ra. Dinesh",
+        "Shabeer Kallarakkal",
+        "Kalaiyarasan",
+        "Mime Gopi",
+        "Guru Somasundaram",
+        "John Vijay",
+        "Sai Dheena",
+        "Anand Saami",
+        "Harish Uthaman",
+        "Lizzy"
+      ],
+      "titles": [
+        "Vettuvam",
+        "Made in Heaven",
+        "Ponniyin Selvan"
+      ]
+    },
+    "keywords": [
+      "Vettuvam teaser",
+      "Sobhita Dhulipala Rathi",
+      "Pa Ranjith Vettuvam",
+      "Vettuvam release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9285-vettunam.png",
+        "caption": "Vettuvam Teaser Unveils Sobhita Dhulipala's Fierce New Avatar",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T00:52:06Z"
+  },
+  "5ctdgt": {
+    "id": "5ctdgt",
+    "type": "news",
+    "headline": "Chennai Tiger T-37 Evades 100-Hour Search as NSG Commandos Deployed and 'Tigerror' Grips City",
+    "dek": "A 12-year-old tiger named T-37 that escaped from Chennai's Vandalur Zoo has triggered a massive search operation, drawing in forest teams, special commandos, and NSG personnel while inspiring a wave of viral internet memes.",
+    "body": [
+      {
+        "h": "The Escape and Elusive Search",
+        "p": [
+          "A 12-year-old tiger designated as T-37 has managed to evade capture for nearly 100 hours following its escape from Chennai's Vandalur Zoo on December 5. The animal was spotted late on December 7 near the Vandalur-Kelambakkam Road close to the facility, but quickly vanished into a nearby forest before authorities could secure it.",
+          "The prolonged elusiveness of the animal has triggered an intensive multi-agency search operation. Teams from the forest department, Tamil Nadu special commandos, and even NSG personnel requested by the state government have been deployed to track down the big cat."
+        ]
+      },
+      {
+        "h": "Public Safety and Precautionary Measures",
+        "p": [
+          "Authorities have implemented heightened security measures in and around Vandalur due to the animal's dangerous history. In August of this year, the same tiger attacked and killed two workers at a coffee plantation in the Gudalur division of Nilgiris district.",
+          "As a precaution, schools and colleges in the Vandalur block have been shut down. Furthermore, traffic has been halted on the Vandalur-Kelambakkam Road and other areas where the tiger was last sighted, with vehicles being redirected to alternative routes while residents are advised to stay indoors."
+        ]
+      },
+      {
+        "h": "Search Operations and Field Strategy",
+        "p": [
+          "The ground search has expanded significantly, currently utilizing 25 field teams, including four special combing teams tracking footprints through dense bushes and forests. Drones are actively deployed overhead to scan the terrain for the animal.",
+          "The tiger's previous capture in September—following injuries that included a broken canine tooth and a leg injury—may have made it exceptionally cautious around cages and tranquilliser guns, helping it successfully evade detection equipment and search teams."
+        ]
+      },
+      {
+        "h": "Tiger Intelligence and Behavior",
+        "p": [
+          "Analysis conducted during a television programme highlighted the formidable intelligence and survival instincts of tigers. A tiger's brain is approximately 16 percent larger than that of a leopard, lion, or jaguar, weighing around 300 grams, with short-term memory lasting roughly 30 times longer than that of humans.",
+          "Additionally, tigers possess solitary survival habits, remembering routes, human faces, scents, vehicle sounds, and potential threats. Their ability to imitate prey calls like sambar deer and approach from downwind angles adds to the challenge of tracking them."
+        ]
+      },
+      {
+        "h": "Physical Condition and Previous Capture",
+        "p": [
+          "When T-37 was captured in September due to its injuries, it managed to evade forest department teams for nearly a month despite its physical ailments. Authorities believe the animal is currently healthier than it was during that previous encounter.",
+          "Its current physical fitness combined with its cautious behavior in the wild continues to test the patience and strategy of the extensive search teams combing the region."
+        ]
+      },
+      {
+        "h": "Social Media Reaction and Trend-Jacking",
+        "p": [
+          "While the animal's presence has caused anxiety for local residents, its escape has transformed it into an internet sensation. A meme trend kicked off after Chennai Police shared a post featuring the tiger wearing black sunglasses with a humorous safety message.",
+          "The post unleashed a flood of memes and moment marketing campaigns by businesses, with content ranging from jokes about high auto fares in Chennai and dental clinic visits to the tiger escaping because its girlfriend was moved to another zoo. These memes have garnered lakhs of views, with combined figures reaching into crores."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A 12-year-old tiger named T-37 escaped from Chennai's Vandalur Zoo on December 5 and has eluded a massive search operation involving forest teams, special commandos, and NSG personnel for nearly 100 hours. While local authorities have closed educational institutions, restricted traffic, and warned residents due to the animal's history of fatal attacks, the incident has simultaneously sparked a massive viral meme wave and moment marketing trend across social media."
+        ]
+      }
+    ],
+    "facts": [
+      "A 12-year-old tiger identified as T-37 escaped from Chennai's Vandalur Zoo on December 5, 2026.",
+      "The tiger has evaded a search operation for nearly 100 hours as of December 8, 2026.",
+      "The tiger previously attacked and killed two workers at a coffee plantation in the Gudalur division of Nilgiris district in August 2026.",
+      "The tiger was previously captured in September 2026 while injured with a broken canine tooth and a leg injury.",
+      "The search operation involves 25 field teams, including four special combing teams, drones, and NSG commandos."
+    ],
+    "entities": {
+      "people": [
+        "Rahul Sinha"
+      ],
+      "titles": [
+        "DNA"
+      ]
+    },
+    "keywords": [
+      "Chennai Tiger T-37",
+      "Vandalur Zoo tiger escape",
+      "T-37 tiger search NSG",
+      "Chennai tiger memes"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9305-mixcollage-24-oct-2026-10-48-pm-6686.jpg",
+        "caption": "Chennai Tiger T-37 Evades 100-Hour Search as NSG Commandos Deployed and 'Tigerror' Grips City",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T00:52:06Z"
   }
 };
