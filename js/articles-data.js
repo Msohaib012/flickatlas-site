@@ -378060,5 +378060,411 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 00:52:02 +0000"
+  },
+  "1fz5hru": {
+    "id": "1fz5hru",
+    "type": "news",
+    "headline": "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal Share Mysterious 'It’s Showtime' Teaser for Love War",
+    "dek": "The lead trio of Sanjay Leela Bhansali's upcoming wartime drama Love War has generated massive online buzz by releasing a signed promotional creative, fueling expectations for an imminent trailer launch ahead of its January 2027 theatrical release.",
+    "body": [
+      {
+        "h": "The Mysterious Teaser Reveal",
+        "p": [
+          "Excitement among film enthusiasts has reached new heights as the main cast of the much-awaited feature Love War shared a special promotional graphic online. The image features the simple yet striking message, 'It’s Showtime…' alongside the personal signatures of the three lead actors, instantly capturing the attention of followers across social media platforms.",
+          "This unique promotional tactic has successfully amplified public interest in the project. By giving fans a tangible piece of memorabilia featuring the actors' actual autographs, the team has managed to build an intense wave of anticipation while keeping major plot points securely under wraps."
+        ]
+      },
+      {
+        "h": "Cast and Director Collaboration",
+        "p": [
+          "The project brings together three of the most celebrated contemporary performers in the film industry under the visionary direction of acclaimed filmmaker Sanjay Leela Bhansali. The union of Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal in a single frame represents a monumental casting coup that has made the production one of the most eagerly anticipated cinematic endeavors on the horizon.",
+          "Each actor brings a distinct screen presence and massive dedicated following to the venture. Their collaborative promotion of the recent graphic underscores the high level of personal investment and enthusiasm the stars hold for this grand cinematic spectacle."
+        ]
+      },
+      {
+        "h": "Imminent Trailer and Certification Buzz",
+        "p": [
+          "The timing of the signed graphic's release has aligned perfectly with heavy industry speculation regarding a promotional rollout. Reports indicate that the movie's theatrical trailer has successfully cleared Central Board of Film Certification formalities, paving the way for an official public debut.",
+          "Industry insiders and eager fans have been tracking potential release windows closely, with widespread chatter suggesting the official video preview could drop around December 9 or 10. The fresh promotional drop has only served to solidify expectations that a major marketing push is right around the corner."
+        ]
+      },
+      {
+        "h": "Plot Premise and Character Dynamics",
+        "p": [
+          "Set against a turbulent wartime backdrop, the narrative explores a complex and emotionally charged love triangle. The storyline is expected to delve deeply into intense themes of romance, testing friendships, military conflict, and heavy personal sacrifice.",
+          "According to ongoing industry reports, Ranbir Kapoor and Vicky Kaushal will step into the uniforms of military officers, with strong buzz indicating they portray Indian Air Force pilots. Their professional duties and personal loyalties are rumored to become heavily entangled with the central character portrayed by Alia Bhatt."
+        ]
+      },
+      {
+        "h": "Public Debate and Cinematic Comparisons",
+        "p": [
+          "The premise of a wartime romantic entanglement involving two servicemen and a central heroine has already triggered lively discussions across online communities. Film enthusiasts on platforms like Reddit's r/bollywood have actively debated the thematic direction of the project.",
+          "Discussions have ranged from analyzing whether the narrative will draw stylistic or structural inspiration from classic cinematic love triangles such as Sangam and Pearl Harbor, to speculating on how the director will infuse his signature grandeur into a fresh emotional trajectory."
+        ]
+      },
+      {
+        "h": "Global Theatrical Release Schedule",
+        "p": [
+          "The feature is locked in for a major worldwide theatrical distribution window, giving fans a definitive date to mark on their calendars. The global premiere has been scheduled for January 21, 2027.",
+          "To ensure a massive reach across different territories, the production is slated to hit cinema screens in multiple languages. Audiences can look forward to experiencing the epic drama in Hindi, Tamil, and Telugu."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lead stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal recently shared a signed 'It’s Showtime' creative for Sanjay Leela Bhansali's upcoming wartime drama Love War, fueling immense fan excitement ahead of its rumored trailer launch. The film, which centers on a complex love triangle involving military officers, is scheduled for a grand worldwide theatrical release in Hindi, Tamil, and Telugu on January 21, 2027."
+        ]
+      }
+    ],
+    "facts": [
+      "Love War is directed by Sanjay Leela Bhansali.",
+      "The lead stars of Love War are Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
+      "The actors shared a signed creative reading 'It’s Showtime…'.",
+      "The film's theatrical trailer has reportedly cleared Central Board of Film Certification formalities.",
+      "The trailer launch was rumored for December 9 or 10.",
+      "Ranbir Kapoor and Vicky Kaushal reportedly portray military officers, specifically Indian Air Force pilots.",
+      "Love War is slated for a worldwide theatrical release on January 21, 2027.",
+      "The film will release in Hindi, Tamil, and Telugu."
+    ],
+    "entities": {
+      "people": [
+        "Ranbir Kapoor",
+        "Alia Bhatt",
+        "Vicky Kaushal",
+        "Sanjay Leela Bhansali"
+      ],
+      "titles": [
+        "Love War",
+        "Sangam",
+        "Pearl Harbor"
+      ]
+    },
+    "keywords": [
+      "Love War film",
+      "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+      "Sanjay Leela Bhansali Love War",
+      "Love War trailer release date"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9299-love-and-war.png",
+        "caption": "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal Share Mysterious 'It’s Showtime' Teaser for Love War",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T02:52:20Z"
+  },
+  "12rgv1w": {
+    "id": "12rgv1w",
+    "type": "news",
+    "headline": "HBO Releases Final Trailer for Harry Potter and the Philosopher’s Stone Series Ahead of Christmas Day Premiere",
+    "dek": "HBO Max has unveiled the final preview for its upcoming small-screen adaptation of Harry Potter and the Philosopher’s Stone, arriving this Christmas morning with a two-episode premiere event.",
+    "body": [
+      {
+        "h": "The Final Preview Arrives",
+        "p": [
+          "HBO Max has officially delivered the last promotional trailer for its highly anticipated television adaptation of Harry Potter and the Philosopher’s Stone. This final look gives audiences a glimpse into the magical world before the series debuts globally on Christmas Day.",
+          "Fans can finally evaluate how this small-screen translation captures the nostalgic charm of the original story while introducing a completely refreshed aesthetic under television production standards."
+        ]
+      },
+      {
+        "h": "Creative Leadership",
+        "p": [
+          "The ambitious adaptation is helmed by director Mark Mylod, well known for his work on The Menu. His direction sets the atmospheric tone for this episodic journey through Hogwarts.",
+          "The series aims to dive deeper into the source material than the feature films could manage, utilizing the extended runtime of television to explore the beloved books more thoroughly."
+        ]
+      },
+      {
+        "h": "A Brand New Cast Takes the Stage",
+        "p": [
+          "Stepping into the iconic robes of the famous trio are Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley, leading an entirely fresh generation of young talent.",
+          "They are joined by a distinguished roster of veteran actors, including John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape, and Nick Frost as Rubeus Hagrid."
+        ]
+      },
+      {
+        "h": "Expanding the Wizarding World Ensemble",
+        "p": [
+          "The expansive supporting cast features Lox Pratt as Draco Malfoy, Rory Wilmot as Neville Longbottom, Leo Earley as Seamus Finnigan, Elijah Oshin as Dean Thomas, and Warwick Davis returning to the fold as Filius Flitwick.",
+          "Other notable castings include Daniel Rigby and Bel Powley as the Dursleys, Johnny Flynn as Lucius Malfoy, Bertie Carvel as Cornelius Fudge, and Anton Lesser as Garrick Ollivander."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The official synopsis highlights Harry's ordinary upbringing under the care of his aunt and uncle, where he is told nothing extraordinary about himself until a mysterious acceptance letter arrives.",
+          "Once inside the enchanted walls of Hogwarts School of Witchcraft and Wizardry, Harry uncovers hidden magic, builds deep friendships, and prepares to face dark secrets and the darkest wizard of all."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "The streaming event kicks off with a two-episode premiere on Christmas morning, exclusively available on HBO Max for subscribers worldwide.",
+          "This launch marks a major milestone for the franchise as it transitions from blockbuster cinema back to a serialized television format."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO Max has released the final trailer for its upcoming television series adaptation of Harry Potter and the Philosopher’s Stone ahead of its two-episode Christmas morning premiere. Directed by Mark Mylod, the series introduces a brand new cast including Dominic McLaughlin, John Lithgow, and Paapa Essiedu to bring the beloved magical universe back to the small screen."
+        ]
+      }
+    ],
+    "facts": [
+      "The series premieres on Christmas Day.",
+      "The adaptation is directed by Mark Mylod.",
+      "Dominic McLaughlin stars as Harry Potter.",
+      "Arabella Stanton stars as Hermione Granger.",
+      "Alastair Stout stars as Ron Weasley.",
+      "John Lithgow plays Albus Dumbledore.",
+      "The premiere event consists of two episodes."
+    ],
+    "entities": {
+      "people": [
+        "Mark Mylod",
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "John Lithgow",
+        "Janet McTeer",
+        "Paapa Essiedu",
+        "Nick Frost",
+        "Rory Wilmot",
+        "Lox Pratt",
+        "Leo Earley",
+        "Elijah Oshin",
+        "Tristan Harland",
+        "Gabriel Harland",
+        "Ruari Spooner",
+        "Alessia Leoni",
+        "Sienna Moosah",
+        "Finn Stephens",
+        "William Nash",
+        "Warwick Davis",
+        "Sirine Saba",
+        "Daniel Rigby",
+        "Bel Powley",
+        "Paul Whitehouse",
+        "Johnny Flynn",
+        "Bertie Carvel",
+        "Luke Thallon",
+        "Katherine Parkinson",
+        "Amos Kitson",
+        "Gracie Cochrane",
+        "Richard Durden",
+        "Louise Brealey",
+        "Bríd Brennan",
+        "Leigh Gill",
+        "Anton Lesser"
+      ],
+      "titles": [
+        "Harry Potter and the Philosopher’s Stone",
+        "The Menu"
+      ]
+    },
+    "keywords": [
+      "Harry Potter and the Philosophers Stone",
+      "Mark Mylod Harry Potter",
+      "Dominic McLaughlin Harry Potter",
+      "HBO Max Harry Potter series"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Harry-Potter-trailer-1.jpg",
+        "caption": "HBO Releases Final Trailer for Harry Potter and the Philosopher’s Stone Series Ahead of Christmas Day Premiere",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 02:05:11 +0000"
+  },
+  "as3rw": {
+    "id": "as3rw",
+    "type": "news",
+    "headline": "Ramayana Outperforms Dhurandhar 2 Across Most of South India Despite Telugu Lag",
+    "dek": "While Ranbir Kapoor and Yash's Ramayana has established a strong lead over Dhurandhar 2 across several southern states, Andhra Pradesh and Telangana remain the exception in a fascinating 2026 box-office showdown.",
+    "body": [
+      {
+        "h": "The South Indian Box-Office Battle",
+        "p": [
+          "The theatrical clash between two of India's biggest cinematic releases has drawn intense scrutiny from trade analysts and movie enthusiasts alike. While Ranveer Singh's action-heavy venture dominated domestic circuits, the mythological epic directed by Nitesh Tiwari carved out a formidable reputation in the southern region.",
+          "Across five major southern states, the Tiwari directorial accumulated an impressive total, comfortably outpacing its rival in multiple territories despite unique regional variations that kept the race competitive."
+        ]
+      },
+      {
+        "h": "Dominating Karnataka, Kerala, and Tamil Nadu",
+        "p": [
+          "Karnataka emerged as the top-performing southern territory for the Ranbir Kapoor-Yash starrer, bringing in substantial revenues that left its competitor trailing behind by nearly forty-seven crore rupees.",
+          "Meanwhile, Kerala provided an unexpected turning point for the epic, recording massive figures that far surpassed expectations and allowed it to overtake the Telugu states to become the film's second-biggest regional market in the south."
+        ]
+      },
+      {
+        "h": "The Telugu States Advantage",
+        "p": [
+          "Despite the broader regional success, Andhra Pradesh and Telangana remained the sole southern stronghold where the Ranveer Singh-starrer maintained its lead, drawing higher overall territory collections.",
+          "Although the mythological venture enjoyed a promising opening week in the Telugu market, a noticeable second-week decline allowed the rival film to secure its footing in the region."
+        ]
+      },
+      {
+        "h": "Language Versions Versus Territory Business",
+        "p": [
+          "A closer look at regional linguistics highlights a distinct separation between individual language earnings and overall territorial performance. The Telugu-language version of the epic surpassed its rival's lifetime Telugu nett collections.",
+          "However, combined screenings across multiple languages in Andhra Pradesh and Telangana meant that territory-wide totals still favored the action-packed rival release."
+        ]
+      },
+      {
+        "h": "Global Reach and Overseas Strength",
+        "p": [
+          "On a worldwide scale, the Nitesh Tiwari film secured a comfortable lead after completing thirty-three days in theaters, crossing impressive milestone figures globally.",
+          "An exceptionally strong international performance, driven by significant overseas gross earnings, made up for domestic shortfalls and pushed the epic ahead in the worldwide financial contest."
+        ]
+      },
+      {
+        "h": "Domestic Dominance and Hindi Markets",
+        "p": [
+          "In contrast to its global lead, the domestic Indian market favored the action-heavy competitor, which maintained a significantly higher overall nett collection within the country.",
+          "The Hindi version of the Ranveer Singh vehicle set a towering benchmark by crossing massive financial milestones rapidly, whereas its counterpart relied on a more distributed contribution from regional dubbed versions."
+        ]
+      },
+      {
+        "h": "Footfalls and Revenue Per Ticket",
+        "p": [
+          "Audience engagement data revealed that the mythological epic actually drew a higher estimated number of admissions in India compared to its rival, translating to millions of individual theatergoers.",
+          "Despite attracting fewer total footfalls, the competing action film achieved a higher average gross revenue per admission, reflecting differing ticket pricing structures and regional market dynamics."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ramayana has outperformed Dhurandhar 2 across most of South India, securing strong numbers in Karnataka, Kerala, and Tamil Nadu while trailing behind in Andhra Pradesh and Telangana. Although the action-heavy rival maintains an advantage in domestic and Hindi-language collections, the mythological epic holds the worldwide lead thanks to superior overseas earnings and higher overall ticket sales in India."
+        ]
+      }
+    ],
+    "facts": [
+      "Ramayana collected approximately Rs 438.25 crore across five southern states.",
+      "Dhurandhar 2 collected approximately Rs 300 crore-plus across the five southern states.",
+      "Ramayana reached an estimated Rs 1,915.36 crore worldwide after 33 days.",
+      "Dhurandhar 2 achieved a lifetime worldwide gross of Rs 1,813.39 crore.",
+      "Karnataka contributed Rs 188.45 crore gross to Ramayana.",
+      "Kerala contributed Rs 87.04 crore gross to Ramayana."
+    ],
+    "entities": {
+      "people": [
+        "Ranveer Singh",
+        "Ranbir Kapoor",
+        "Yash",
+        "Nitesh Tiwari",
+        "Aditya Dhar",
+        "Janani K"
+      ],
+      "titles": [
+        "Ramayana",
+        "Dhurandhar 2: The Revenge"
+      ]
+    },
+    "keywords": [
+      "Ramayana film box office",
+      "Dhurandhar 2 South India collection",
+      "Ramayana versus Dhurandhar 2",
+      "Ranbir Kapoor Yash Ramayana"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-south-indias-dhurandhar-094717822-16x9_0.png?VersionId=wtsgbD0j6L4SQ2k3IpCUVJib_Ko9p3T3",
+        "caption": "Ramayana Outperforms Dhurandhar 2 Across Most of South India Despite Telugu Lag",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 07:24:07 +0530"
+  },
+  "1s2mlka": {
+    "id": "1s2mlka",
+    "type": "news",
+    "headline": "Lee Do Hyun and Jeon So Nee Confirmed to Lead Upcoming MBC Crime-Action Comedy Series",
+    "dek": "The acclaimed actors have officially signed on to star in the new MBC drama titled Destroyer of Destruction, scheduled for a 2027 premiere.",
+    "body": [
+      {
+        "h": "Official Casting Announcement",
+        "p": [
+          "MBC has officially confirmed the primary lead actors for its upcoming television project. Viewers can look forward to seeing Lee Do Hyun and Jeon So Nee share the screen together in an exciting new venture.",
+          "The network released the official casting news, generating immediate interest among fans of both talented performers."
+        ]
+      },
+      {
+        "h": "Premise and Genre of the Show",
+        "p": [
+          "The forthcoming television series is described as a crime-action comedy. The narrative centers around an elite hitman who spent ten years operating within organized crime before transitioning to a police witness protection unit under mysterious circumstances.",
+          "Utilizing his own unconventional methods, the protagonist takes on the responsibility of safeguarding victims from various threats."
+        ]
+      },
+      {
+        "h": "Lee Do Hyun's Character Details",
+        "p": [
+          "Lee Do Hyun takes on the role of Hwang Cheon Gi, a detective assigned to the personal protection team who harbors a hidden past. He was formerly an ace assassin in the underworld before transitioning into his current law enforcement role overnight.",
+          "Characterized by a blunt demeanor and unpredictable actions, Hwang targets perpetrators with imaginative and rule-breaking methods."
+        ]
+      },
+      {
+        "h": "Jeon So Nee's Character Details",
+        "p": [
+          "Jeon So Nee portrays Lieutenant Oh Seung Bin, a dedicated police officer who remains deeply committed to safeguarding victims. Despite facing workplace complacency and colleague laziness, she steadfastly adheres to her principles.",
+          "Her life takes a turn when the problematic detective Hwang Cheon Gi enters the scene, prompting her latent destructive instincts to begin awakening."
+        ]
+      },
+      {
+        "h": "Production Team Insights",
+        "p": [
+          "The production team highlighted the unique dynamic between the two main characters, emphasizing the unpredictable cooperation between a detective who understands criminals deeply and an officer devoted to victims.",
+          "They noted that the narrative addresses crimes that standard laws and principles fail to stop, promising a cathartic viewing experience for the audience."
+        ]
+      },
+      {
+        "h": "Release Timeline and Previous Works",
+        "p": [
+          "Destroyer of Destruction has been slated to premiere in the year 2027.",
+          "Fans waiting for the release can watch Lee Do Hyun in Youth of May or catch Jeon So Nee in Our Blooming Youth."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "MBC announced on December 9, 2026, that Lee Do Hyun and Jeon So Nee will star in the upcoming crime-action comedy drama Destroyer of Destruction. The series, scheduled to premiere in 2027, features Lee as a former hitman turned protection detective and Jeon as a dedicated police lieutenant."
+        ]
+      }
+    ],
+    "facts": [
+      "Lee Do Hyun and Jeon So Nee are confirmed to star in the new drama Destroyer of Destruction.",
+      "The casting announcement was officially made by MBC on December 9, 2026.",
+      "The series is a crime-action comedy about a former elite hitman in a witness protection unit.",
+      "Lee Do Hyun plays detective Hwang Cheon Gi.",
+      "Jeon So Nee plays Lieutenant Oh Seung Bin.",
+      "The drama is slated to premiere in 2027."
+    ],
+    "entities": {
+      "people": [
+        "Lee Do Hyun",
+        "Jeon So Nee",
+        "Hwang Cheon Gi",
+        "Oh Seung Bin",
+        "S Kim"
+      ],
+      "titles": [
+        "Destroyer of Destruction",
+        "Youth of May",
+        "Our Blooming Youth"
+      ]
+    },
+    "keywords": [
+      "Destroyer of Destruction drama",
+      "Lee Do Hyun Destroyer of Destruction",
+      "Jeon So Nee new drama",
+      "MBC Destroyer of Destruction 2027"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/09104319/lee-do-hyun-jeon-so-nee.jpg",
+        "caption": "Lee Do Hyun and Jeon So Nee Confirmed to Lead Upcoming MBC Crime-Action Comedy Series",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 01:55:17 +0000"
   }
 };

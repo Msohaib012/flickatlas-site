@@ -1623,6 +1623,10 @@ window.FA_OTT = {
         {
           "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
           "name": "Apple TV"
+        },
+        {
+          "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name": "Apple TV Amazon Channel"
         }
       ],
       "type": "movie"
@@ -1701,8 +1705,8 @@ window.FA_OTT = {
       "id": 1764131,
       "providers": [
         {
-          "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-          "name": "HBO Max"
+          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -1825,8 +1829,8 @@ window.FA_OTT = {
       "id": 1829270,
       "providers": [
         {
-          "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-          "name": "Netflix Standard with Ads"
+          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name": "Netflix"
         }
       ],
       "type": "movie"
@@ -2004,10 +2008,6 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1650093,
       "providers": [
-        {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-          "name": "fuboTV"
-        },
         {
           "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
           "name": "Pure Flix"
@@ -2329,6 +2329,14 @@ window.FA_OTT = {
       "date_kind": "release",
       "id": 1771047,
       "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        },
         {
           "logo_path": "/qwAX5rtMm8JVnbGFASKhmRY8hXp.png",
           "name": "Passionflix Amazon Channel"

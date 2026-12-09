@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T02:51:11Z",
-    "run_id": "47974057280",
-    "status": "success",
-    "checked": {
-     "candidates": 385,
-     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Kiccha Sudeep Opens Up About Joining Politics: Whenever Things Are Meant To Happen, They Will",
-      "'Alias Rukmini' vs 'Train' BO day 4: Nithiin's film stays ahead",
-      "'Aakasamlo Oka Tara' BO day 18",
-      "'Vrushakarma' BO day 4 vs 'O.M': Naga Chaitanya's film sees 62.2% fall",
-      "Rani Mukerji gets emotional remembering late mother Krishna Mukerji, says parents were her biggest cheerleaders",
-      "Esha Deol says sister Ahana shies away from limelight, works as a counselor for mental health and addiction",
-      "Actor Kani Kusruti flags caste bias in Malayalam cinema, credits women's film body",
-      "Maatrubhumi vs Eetha Day 4: Shraddha film scores, Salman's slips on first Monday",
-      "Sorry Will Ferrell, Elf Star Says One Of The Movie’s Best Scenes Could Have Been ‘Really Creepy’",
-      "So Wait, What Is Behemoth? Director Tony Gilroy Explains The Plot Of The Film Within The Film",
-      "DWTS’ Rylee Arnold Gets Real About Making Finale With Connor Wood (Despite His Lack Of Experience)",
-      "Netflix Officially Removes All 5 Seasons of One of the Greatest Historical Action Series Ever Made",
-      "'High Potential' Has Failed To Solve Its Biggest Problem for 2 Seasons",
-      "After James Gunn’s DC Exit, This 6-Season DC Show Is Flying Into Apple TV’s Top 10",
-      "‘VisionQuest’ Officially Dominates Disney+ For 2 Solid Months After Release",
-      "Disney’s 3-Part Fantasy Series Becomes No. 1 Series Worldwide Ahead of Finale",
-      "Gerard Butler’s R-Rated Action Thriller Officially Gets a Major Upgrade This Week",
-      "5 Greatest Sci-Fi Shows With Fewer Than 30 Episodes",
-      "Henry Cavill's 42-Year-Old Sci-Fi Reboot Will Replace 'Transformers' In 2027",
-      "It's the End of an Era For 'MobLand' as Season 3 Officially Drops 5 Major Characters"
-     ],
-     "updated": [],
-     "count": 365,
-     "detail": "385 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T03:47:00Z",
     "run_id": "47980992307",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "318 stories, 0 duplicates removed, 9 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T03:48:25Z",
-    "run_id": "47980992307",
+    "run_at": "2026-12-09T02:51:57Z",
+    "run_id": "48216259500",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 272,
+     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Lee Bo Young and Yoon Kye Sang in Discussions to Lead New Drama The Split",
-      "Ram Charan and Vaibhav Sooryavanshi Viral Meeting in New Delhi Captivates Fans",
-      "Thor's Pivotal Speech in Avengers: Doomsday Was Penned Just Before Shooting",
-      "Pakistani Supplement Brand Biolife Earns Fastest Growing Brand Honor"
+      "Manoj Kumar Bhatia Death: Dhamaal Actor Passes Away; Sudha Chandran & Vindu Dara Singh Pay Tribute",
+      "Dharmendra Birth Anniversary | Hema Remembers Late Actor On His 91st Birth Anniversary: The Void Remains",
+      "Maxton Hall 3 Episode 1-2 Release Time Today: When & Where To Watch Maxton Hall Season 3 Eps Online? DEETS",
+      "Taylor Swift's fans convinced she is pregnant with first child - PICS",
+      "Reese Witherspoon's $18M Nashville estate gets decked up for a 'Southern Christmas'",
+      "When a face reader warned Sonakshi Sinha about her Bollywood career",
+      "Cindy Crawford says she is shattered, asks for privacy in moving statement on son Presley Gerber's death: ‘I will never be the old Cindy’",
+      "Will the real Bhumi Pednekar please stand up? Paparazzi mistake sister Samiksha for actor, follow her at airport in hilarious mix-up",
+      "Harry Potter and the Philosopher's Stone final trailer establishes Harry's celeb status at Hogwarts, introduces fan-favourite Peeves in screen debut",
+      "Ramayana is South India's Dhurandhar, except in Telugu: Inside the Rs 438-crore haul",
+      "TV’s Most Offensive Sitcom Is Officially a 500-Day Streaming Juggernaut",
+      "Alan Ritchson’s 4-Part Series Is Officially Impossible to Beat",
+      "Jason Statham’s $1.5 Billion Action Blockbuster Officially Returns to Streaming",
+      "’Star Trek’s 22-Episode Sequel Series Just Complicated Kirk’s Timeline",
+      "Billy Bob Thornton’s Psychological Crime Thriller Officially Returns to Streaming",
+      "Netflix’s 2-Part Crime Thriller Is Officially the Most-Watched Series on Streaming Right Now",
+      "8 Action Movies We Actually Want to See a Remake Of",
+      "Godzilla’s Monsterverse Officially Replaces Ghidorah After 7 Years",
+      "8 Dungeons & Dragons Characters Who Deserve To Be In HBO’s Live-Action Baldur’s Gate",
+      "9 New Sci-Fi Books That Need TV Adaptations Immediately"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 264,
+     "detail": "264 stories, 0 duplicates removed, 8 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,45 +1462,32 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T02:52:21Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal Share Mysterious 'It’s Showtime' Teaser for Love War",
+      "HBO Releases Final Trailer for Harry Potter and the Philosopher’s Stone Series Ahead of Christmas Day Premiere",
+      "Ramayana Outperforms Dhurandhar 2 Across Most of South India Despite Telugu Lag",
+      "Lee Do Hyun and Jeon So Nee Confirmed to Lead Upcoming MBC Crime-Action Comedy Series"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "+4 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T04:53:11Z",
-    "run_id": "47989616902",
-    "status": "success",
-    "checked": {
-     "candidates": 578,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 577, coming 1"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T05:55:32Z",
-    "run_id": "47997394319",
-    "status": "success",
-    "checked": {
-     "candidates": 578,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 577, coming 1"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,34 +1883,45 @@
      "detail": "now 601, coming 1"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T03:52:39Z",
-    "run_id": "47980992307",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T03:00:55Z",
+    "run_id": "48216259500",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
-     "added": [
-      "fk7few",
-      "1h6qcwi",
-      "k7byqu",
-      "nj91xt",
-      "11jll9s",
-      "c54fkw",
-      "1q47jwy"
-     ],
+     "added": [],
      "updated": [],
-     "count": 7
+     "count": 0,
+     "detail": "now 606, coming 0"
     },
     "reason": null
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T03:00:55Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 606,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 606, coming 0"
+    },
+    "reason": "no-new-data"
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2427,27 +2402,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T03:07:53Z",
-    "run_id": "47974057280",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T03:00:58Z",
+    "run_id": "48216259500",
     "status": "success",
     "checked": {
-     "candidates": 837,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 8,
-     "detail": "+0 new rows, 8 updated rows, 793 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2861,19 +2835,27 @@
      "detail": "+0 new rows, 10 updated rows, 794 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T03:00:55Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 843,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 795 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3110,32 +3092,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T03:52:38Z",
-    "run_id": "47980992307",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Lee Bo Young and Yoon Kye Sang in Discussions to Lead New Drama The Split",
-      "Thor's Pivotal Speech in Avengers: Doomsday Was Penned Just Before Shooting",
-      "Ram Charan and Vaibhav Sooryavanshi Viral Meeting in New Delhi Captivates Fans",
-      "Pakistani Supplement Brand Biolife Earns Fastest Growing Brand Honor"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3666,19 +3635,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T03:00:57Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal Share Mysterious 'It’s Showtime' Teaser for Love War",
+      "HBO Releases Final Trailer for Harry Potter and the Philosopher’s Stone Series Ahead of Christmas Day Premiere",
+      "Ramayana Outperforms Dhurandhar 2 Across Most of South India Despite Telugu Lag",
+      "Lee Do Hyun and Jeon So Nee Confirmed to Lead Upcoming MBC Crime-Action Comedy Series"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3954,19 +3936,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4283,31 +4265,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T02:53:13Z",
-    "run_id": "47974057280",
-    "status": "success",
-    "checked": {
-     "candidates": 9,
-     "detail": "news queue items drafted this run; 365 still unprocessed; today by category: movies 1/6, tv_dramas 2/4, episodes 0/2, box_office 7/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 0/4, trailers 0/3, awards 0/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
-      "Vrushakarma Experiences Weekday Slowness With a 62.2% Monday Drop While O.M: Operation Mole Crosses Rs 135 Crore",
-      "Maatrubhumi vs Eetha Day 4 Box Office: Shraddha Kapoor's Film Holds Steady While Salman Khan's War Drama Slips",
-      "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4813,19 +4783,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T02:52:20Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 264 still unprocessed; today by category: movies 1/6, tv_dramas 1/4, episodes 0/2, box_office 2/6, celebrities_events 2/5, upcoming_releases 2/4, ott_streaming 0/4, trailers 3/3, awards 0/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal Share Mysterious 'It’s Showtime' Teaser for Love War",
+      "HBO Releases Final Trailer for Harry Potter and the Philosopher’s Stone Series Ahead of Christmas Day Premiere",
+      "Ramayana Outperforms Dhurandhar 2 Across Most of South India Despite Telugu Lag",
+      "Lee Do Hyun and Jeon So Nee Confirmed to Lead Upcoming MBC Crime-Action Comedy Series"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5139,24 +5121,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 399,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5481,24 +5458,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 7,
+     "count": 406,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5843,19 +5820,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 25,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6105,19 +6087,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6352,19 +6334,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6650,33 +6632,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-08T03:02:52Z",
-    "run_id": "47974057280",
-    "status": "success",
-    "checked": {
-     "candidates": 1434,
-     "processed": 1434,
-     "succeeded": 1434,
-     "failed": 0,
-     "already_have_providers": 406,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1434
-    },
-    "reason": null
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-08T03:52:51Z",
     "run_id": "47980992307",
     "status": "skipped",
@@ -6903,22 +6874,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T03:00:47Z",
+    "run_id": "48216259500",
+    "status": "success",
+    "checked": {
+     "candidates": 1456,
+     "processed": 1456,
+     "succeeded": 1456,
+     "failed": 0,
+     "already_have_providers": 419,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 1456
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-08T03:52:51Z",
     "run_id": "47980992307",
     "status": "success",
@@ -7145,19 +7127,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7406,6 +7388,16 @@
     "category": "Trending News",
     "run_at": "2026-12-09T02:01:55Z",
     "run_id": "48208194111",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7949,16 +7941,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-08T03:52:51Z",
     "run_id": "47980992307",
     "status": "skipped",
@@ -8195,19 +8177,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T03:08:03Z",
-    "run_id": "47974057280",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8437,8 +8419,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T03:01:07Z",
+    "run_id": "48216259500",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-09T02:29:22Z"
+ "updated_at": "2026-12-09T03:01:07Z"
 }
