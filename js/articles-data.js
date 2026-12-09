@@ -386045,5 +386045,422 @@ window.FA_ARTICLES = {
     ],
     "images": [],
     "published": "Wed, 09 Dec 2026 20:07:58 +0000"
+  },
+  "13q0kyv": {
+    "id": "13q0kyv",
+    "type": "news",
+    "headline": "Spaceballs: The New One Trailer Brings Back Rick Moranis and Parodies Sci-Fi Hits",
+    "dek": "The first teaser for Spaceballs: The New One features the return of Rick Moranis to the screen alongside meta sci-fi gags and original cast members.",
+    "body": [
+      {
+        "h": "The Return of a Comedy Icon",
+        "p": [
+          "The first teaser trailer for Spaceballs: The New One marks the official unretirement of beloved actor Rick Moranis. After stepping away from Hollywood for nearly thirty years, the Canadian comedy legend reprises his famous role as Dark Helmet in the upcoming sequel to Mel Brooks's classic 1987 sci-fi parody.",
+          "His return brings back the classic comedic energy that fans remember from the original film, offering the first piece of live-action dialogue from Moranis since his appearance in the 1997 movie Honey, We Shrunk Ourselves."
+        ]
+      },
+      {
+        "h": "Cast Reunions and New Additions",
+        "p": [
+          "The long-awaited project is written, produced, and co-starred in by Josh Gad, who brings together a mix of surviving original cast members and fresh talent. Bill Pullman returns to the fold, alongside his son Lewis Pullman, while Daphne Zuniga and Mel Brooks also rejoin the ensemble.",
+          "New faces joining the universe include Keke Palmer taking on a Rey-like warrior role named Destiny as the love interest to Prince Starburst, with Anthony Carrigan and Rowan Witt rounding out the expanding cast."
+        ]
+      },
+      {
+        "h": "Honoring a Late Legend",
+        "p": [
+          "The sequel also aims to pay tribute to the late John Candy, who famously portrayed the mawg sidekick Barf in the original picture. Candy's children, Chris and Jennifer Candy, shared that Gad reached out to discuss how the production intends to honor their father's memory.",
+          "According to behind-the-scenes discussions, the upcoming feature will incorporate plenty of nods to Barf and his unique canine-human heritage, ensuring the character's legacy remains alive in the new installment."
+        ]
+      },
+      {
+        "h": "Targeting Four Decades of Sci-Fi",
+        "p": [
+          "With nearly forty years passing since the original release, the creative team has plenty of recent pop culture material to lampoon. The two-minute teaser takes aim at modern cinematic giants, incorporating jokes that span across Star Wars prequels and sequels, the Dune franchise, and James Cameron's massive Avatar films.",
+          "One standout gag in the teaser features Dark Helmet and his associate Colonel Sandurz running into an unexpected and towering Na'vi inside an intergalactic restroom."
+        ]
+      },
+      {
+        "h": "Meta Humor and Studio Origins",
+        "p": [
+          "Earlier preview footage shown at CinemaCon leaned heavily into meta-humor about modern Hollywood studio mergers and acquisitions, poking fun at corporate buyouts. While those specific corporate jokes were trimmed from the first official public trailer, the narrative leans heavily into self-aware comedy.",
+          "The plot kicks off when characters activate a literal reboot button, pushing the story forward into a new age of intergalactic spoofing distributed by Amazon MGM."
+        ]
+      },
+      {
+        "h": "Release Timing and Legacy",
+        "p": [
+          "The sequel is scheduled to land in movie theaters on April 23, arriving during a major anniversary year for the genre it parodies. This release timing aligns with the fiftieth anniversary celebrations of the original Star Wars, which features a theatrical rerelease of the 1977 cut.",
+          "The original film established itself as an essential companion piece for generations of fans waiting for more stories from a galaxy far, far away, fulfilling Yogurt's prophetic joke about a sequel titled The Quest for More Money."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The first trailer for Spaceballs: The New One confirms the long-awaited return of Rick Moranis as Dark Helmet in the sequel written and produced by Josh Gad. Set for an April theatrical release, the film blends returning legacy cast members with new stars to spoof decades of modern science fiction franchises."
+        ]
+      }
+    ],
+    "facts": [
+      "Spaceballs: The New One releases in theaters on April 23.",
+      "Rick Moranis returns to reprise his role as Dark Helmet.",
+      "Josh Gad wrote, produced, and co-starred in the film.",
+      "Original cast members returning include Bill Pullman, Lewis Pullman, Daphne Zuniga, and Mel Brooks.",
+      "New cast members include Keke Palmer, Anthony Carrigan, and Rowan Witt.",
+      "The original Spaceballs was released in 1987."
+    ],
+    "entities": {
+      "people": [
+        "Rick Moranis",
+        "Mel Brooks",
+        "Josh Gad",
+        "Bill Pullman",
+        "Lewis Pullman",
+        "Daphne Zuniga",
+        "John Candy",
+        "Chris Candy",
+        "Jennifer Candy",
+        "George Wyner",
+        "James Cameron",
+        "Keke Palmer",
+        "Anthony Carrigan",
+        "Rowan Witt",
+        "George Lucas"
+      ],
+      "titles": [
+        "Spaceballs: The New One",
+        "Spaceballs",
+        "Honey, We Shrunk Ourselves",
+        "Star Wars",
+        "Dune",
+        "Avatar",
+        "Star Wars: Starfighter"
+      ]
+    },
+    "keywords": [
+      "Spaceballs The New One",
+      "Rick Moranis Spaceballs",
+      "Josh Gad Spaceballs sequel",
+      "Spaceballs 2 trailer release date"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2025/04/Moranis-Spaceballs.png?w=650",
+        "caption": "Spaceballs: The New One Trailer Brings Back Rick Moranis and Parodies Sci-Fi Hits",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 19:55:49 +0000"
+  },
+  "1c8wwbr": {
+    "id": "1c8wwbr",
+    "type": "news",
+    "headline": "Farah Khan Celebrates 22nd Wedding Anniversary with Shirish Kunder",
+    "dek": "Choreographer and filmmaker Farah Khan marked her 22nd wedding anniversary with Shirish Kunder by sharing heartfelt, unseen photographs and a touching note on social media.",
+    "body": [
+      {
+        "h": "Celebrating 22 Years Together",
+        "p": [
+          "December 9 marks a very special occasion for renowned Bollywood choreographer and filmmaker Farah Khan. On this day, she commemorates two decades and two years of marriage with her husband, Shirish Kunder. The couple officially tied the knot on December 9, 2004.",
+          "As they reached their twenty-second milestone, Farah chose to celebrate the day by reflecting on their journey together. She shared a series of unseen throwback pictures and candid moments with her followers, capturing their long-lasting bond."
+        ]
+      },
+      {
+        "h": "A Look Through Unseen Photographs",
+        "p": [
+          "The collection of shared images offered fans a warm glimpse into the couple's personal life. The first throwback photograph shows Farah smiling and posing comfortably in her husband's arms.",
+          "Another memorable photo features the couple holding their children when they were babies. The pictures highlight a strong partnership built over many years of shared experiences and family life."
+        ]
+      },
+      {
+        "h": "Farah Khan's Emotional Message",
+        "p": [
+          "Accompanying the nostalgic pictures was a deeply personal and touching caption written by Farah. She expressed that public displays of affection or internet validation hold no real value in a mature relationship.",
+          "She noted that walking hand-in-hand on red carpets or commenting on each other's online posts is entirely unnecessary for measuring true dedication and love between partners."
+        ]
+      },
+      {
+        "h": "The Practical Realities of Partnership",
+        "p": [
+          "Expanding on her heartfelt note, Farah highlighted the everyday, practical ways her husband supports her. She praised Shirish for being a dependable presence during important family milestones, such as getting their children settled in college.",
+          "She also lightheartedly thanked him for helping her whenever she makes mistakes, figuring out technical issues like downloading programs, and consistently replacing the batteries in her TV remote."
+        ]
+      },
+      {
+        "h": "Family Life and Children",
+        "p": [
+          "Following their wedding in December 2004, Farah and Shirish expanded their family. They welcomed three children into their lives via surrogacy.",
+          "Today, the couple enjoys a happy and fulfilling family life together, balancing their respective careers in the entertainment industry with raising their children."
+        ]
+      },
+      {
+        "h": "Reactions from the Film Industry",
+        "p": [
+          "The anniversary post quickly gained attention across social media platforms, capturing the interest of fans and industry peers alike. The emotional tribute resonated warmly with many online users.",
+          "Several prominent Bollywood celebrities joined in to extend their best wishes to the couple. Among those who congratulated Farah and Shirish were Shilpa Shetty, Malaika Arora, and Gauahar Khan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Filmmaker and choreographer Farah Khan celebrated her 22nd wedding anniversary with husband Shirish Kunder on December 9, 2026, sharing emotional photos and a heartfelt note on social media. The couple, who married on December 9, 2004, and share three children welcomed via surrogacy, received warm wishes from industry colleagues including Shilpa Shetty, Malaika Arora, and Gauahar Khan."
+        ]
+      }
+    ],
+    "facts": [
+      "Farah Khan and Shirish Kunder celebrated their 22nd wedding anniversary on December 9, 2026.",
+      "The couple got married on December 9, 2004.",
+      "They have three children welcomed via surrogacy.",
+      "Celebrities who wished them include Shilpa Shetty, Malaika Arora, and Gauahar Khan."
+    ],
+    "entities": {
+      "people": [
+        "Farah Khan",
+        "Shirish Kunder",
+        "Shilpa Shetty",
+        "Malaika Arora",
+        "Gauahar Khan"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Farah Khan wedding anniversary",
+      "Shirish Kunder",
+      "Farah Khan children",
+      "Farah Khan husband"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b190f2dcf023-farah-khan-22nd-marriage-anniversary-091956857-16x9.jpg",
+        "caption": "Farah Khan Celebrates 22nd Wedding Anniversary with Shirish Kunder",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T21:51:47Z"
+  },
+  "s76j0k": {
+    "id": "s76j0k",
+    "type": "news",
+    "headline": "Dune 3 UK Premiere Brings Timothée Chalamet, Zendaya, and Robert Pattinson to London",
+    "dek": "Director Denis Villeneuve and his star-studded cast took over Leicester Square to launch the final chapter of the epic sci-fi trilogy.",
+    "body": [
+      {
+        "h": "Leicester Square Transformation",
+        "p": [
+          "The third installment of the cinematic space saga transformed the heart of London into an otherworldly destination for its regional debut. Leicester Square welcomed crowds with a special desert-inspired sandy walkway designed to mimic the unforgiving landscapes of Arrakis.",
+          "The high-profile gathering marked a major milestone for the concluding film in the celebrated trilogy helmed by director Denis Villeneuve. Fans lined the barriers despite the chilly weather to catch a glimpse of the expanding universe coming to life."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew Arrivals",
+        "p": [
+          "A-list talent dominated the red carpet event, led by franchise mainstays Timothée Chalamet and Zendaya. Chalamet received enthusiastic cheers from supporters as he signed autographs and posed for photographs, maintaining his tradition of deep fan engagement.",
+          "They were joined by returning favorites and high-profile franchise newcomers, including Anya Taylor-Joy, Florence Pugh, Jason Momoa, and Robert Pattinson. Key creative forces also walked the carpet, featuring Legendary Entertainment CEO Josh Grode, producers Mary Parent, Cale Boyter, and Tanya Lapointe, alongside famed composer Hans Zimmer."
+        ]
+      },
+      {
+        "h": "Family Debut and Literary Foundations",
+        "p": [
+          "Among the notable family appearances on the carpet was Jason Momoa accompanied by his son Nakoa Wolf Momoa. The younger Momoa makes his feature film debut within the concluding chapter in the role of Leto Atreides II.",
+          "The narrative itself draws directly from the writings of original author Frank Herbert, specifically serving as a screen adaptation of the book Dune Messiah. Denis Villeneuve collaborated closely with Brian K. Vaughan to bring the complex literary universe to the screen."
+        ]
+      },
+      {
+        "h": "A Darker Evolution for Paul Atreides",
+        "p": [
+          "The storyline of the final installment jumps forward nearly two decades after the events of the previous film. Having united the Fremen and taken over Arrakis, Paul Atreides now rules as a ruthless emperor dealing with the heavy consequences of absolute power.",
+          "Timothée Chalamet noted that his character arrives at the beginning of the movie with heightened blood pressure and hardened human perspectives. Haunted by visions and targeted by conspiracies, the monarch must navigate looming rebellions and threats."
+        ]
+      },
+      {
+        "h": "Robert Pattinson Enters the Franchise",
+        "p": [
+          "New James Bond star Robert Pattinson joins the massive ensemble cast as Scytale, functioning as the key antagonist of the narrative. Described as a shapeshifting and conspiring force, the character is artificially created in a lab as a cog in a machine.",
+          "Pattinson expressed deep enthusiasm for joining the project, noting that the tone and style of the universe align with his personal tastes. As his character embodies various individuals, he develops a simulation of consciousness and a sense of morality."
+        ]
+      },
+      {
+        "h": "Screening and Award Season Context",
+        "p": [
+          "Following the carpet festivities, the team moved inside to present the feature to the audience in a preferred Imax theater setting. Villeneuve praised the venue as one of his absolute favorite cinematic presentation spaces in the world.",
+          "The celebration arrived shortly after the production faced a surprising lack of recognition from the Golden Globes nominations. Despite missing out there, industry forecasts point toward robust financial prospects and immense fan enthusiasm."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The UK premiere of Dune: Part Three brought major stars like Timothée Chalamet, Zendaya, and Robert Pattinson to London's Leicester Square for a desert-themed red carpet event. Directed by Denis Villeneuve, the final chapter adapts Frank Herbert's book and explores a hardened Paul Atreides nearly twenty years after seizing control of the Imperium."
+        ]
+      }
+    ],
+    "facts": [
+      "December 9, 2026",
+      "Timothee Chalamet",
+      "Zendaya",
+      "Robert Pattinson",
+      "Denis Villeneuve",
+      "Frank Herbert",
+      "Jason Momoa",
+      "Florence Pugh",
+      "Rebecca Ferguson",
+      "Isaach de Bankole",
+      "Charlotte Rampling",
+      "Anya Taylor-Joy",
+      "Javier Bardem",
+      "Nakoa Wolf Momoa",
+      "Josh Grode",
+      "Mary Parent",
+      "Cale Boyter",
+      "Tanya Lapointe",
+      "Hans Zimmer",
+      "Brian K. Vaughan",
+      "Shaddam IV",
+      "Leto Atreides II",
+      "Scytale",
+      "Chani",
+      "Paul Atreides"
+    ],
+    "entities": {
+      "people": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Robert Pattinson",
+        "Denis Villeneuve",
+        "Frank Herbert",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy",
+        "Javier Bardem",
+        "Nakoa Wolf Momoa",
+        "Ida Brooke",
+        "Josh Grode",
+        "Mary Parent",
+        "Cale Boyter",
+        "Tanya Lapointe",
+        "Hans Zimmer",
+        "Brian K. Vaughan",
+        "Shaddam IV",
+        "Gris Jordana",
+        "Pawel Pawlikowski"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune 3",
+        "Dune Messiah",
+        "La Bola Negra",
+        "Fatherland",
+        "Spider-Man: Brand New Day",
+        "The Batman",
+        "Batman: Dark Knight Returns",
+        "Sin City",
+        "300",
+        "Harry Potter",
+        "The White Lotus",
+        "The Bride"
+      ]
+    },
+    "keywords": [
+      "Dune 3 London premiere",
+      "Timothee Chalamet Dune Part Three",
+      "Robert Pattinson Scytale Dune",
+      "Denis Villeneuve Dune movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Zendaya-Robert-Pattinson-and-Timothee-Chalamet-Dune-UK-Split-Getty-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Dune 3 UK Premiere Brings Timothée Chalamet, Zendaya, and Robert Pattinson to London",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 20:22:27 +0000"
+  },
+  "1jl1c": {
+    "id": "1jl1c",
+    "type": "news",
+    "headline": "When Shah Rukh Khan Shocked Gauri's Family With a Wedding Day Prank About a Burqa and Name Change",
+    "dek": "Recalling their 1991 wedding, Shah Rukh Khan once shared how a lighthearted joke about Gauri wearing a burqa and changing her name to Ayesha briefly stunned her relatives.",
+    "body": [
+      {
+        "h": "An Iconic Partnership",
+        "p": [
+          "Shah Rukh Khan and Gauri are widely recognized as one of the most prominent power couples in the entertainment industry. Having tied the knot in 1991, they have built a life together and raised three children. Over the decades, their enduring relationship has continued to capture the public imagination, making them fan favorites across generations.",
+          "While their bond is celebrated today, the journey to their wedding involved navigating different religious backgrounds. Gauri's parents initially held some anxieties regarding the interfaith union, although Shah Rukh's charm ultimately won over everyone."
+        ]
+      },
+      {
+        "h": "Winning Over the Family",
+        "p": [
+          "Persuading Gauri's family to agree to the marriage presented a notable challenge for the actor. Different religious upbringings meant that her relatives harbored reservations about how the partnership would unfold.",
+          "Despite initial family tensions, affection and understanding prevailed. Shah Rukh bridged the gap with his engaging personality, ensuring that cultural and religious differences never became a barrier between them."
+        ]
+      },
+      {
+        "h": "The Wedding Day Prank",
+        "p": [
+          "The tension culminated in a humorous moment on the actual wedding day. During an older interview with Farida Jalal, Shah Rukh recounted how he noticed Gauri's family sitting together and whispering anxiously in Punjabi about whether the groom would require their daughter to convert.",
+          "Overhearing their concerns about whether Gauri would change her religion, the actor decided to lighten the mood with a playful jest, telling Gauri to put on a burqa and prepare for namaz."
+        ]
+      },
+      {
+        "h": "A Brief Moment of Shock",
+        "p": [
+          "The actor's sudden declaration left the gathered family members completely stunned. He further joked that Gauri would remain confined to the house wearing a burqa and that her name would henceforth be changed to Ayesha.",
+          "For a brief window of time, the relatives stared at him in disbelief, wondering if a conversion had already taken place. The shock quickly dissolved, however, as everyone realized it was entirely a joke."
+        ]
+      },
+      {
+        "h": "Hiding the Real Name Earlier",
+        "p": [
+          "The wedding day humor was not the first instance of playful deception surrounding their relationship. In a past appearance on a show hosted by Abu Jani and Sandeep Khosla, Gauri revealed that she had initially disguised Shah Rukh's identity from her parents.",
+          "In her younger days, Gauri referred to him as 'Abhinav' to her family so they would believe she was dating a Hindu boy. Looking back, she has fondly characterized that strategy as a childish act."
+        ]
+      },
+      {
+        "h": "A Secular Household",
+        "p": [
+          "Years after the wedding pranks and initial worries, Shah Rukh and Gauri maintain a household rooted in a secular approach. Both Hindu and Muslim festivals, including Eid, Diwali, and Ganpati celebrations, are joyfully observed under their roof.",
+          "The couple has consistently prioritized mutual respect, ensuring that religious differences never interfere with their family life or happiness."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Shah Rukh Khan once shared a humorous anecdote from his 1991 wedding day where he playfully told Gauri's family that she would wear a burqa and change her name to Ayesha. Although the joke initially shocked the relatives, they quickly realized it was just a prank. Today, the couple shares a happily married life with a secular household that celebrates multiple festivals."
+        ]
+      }
+    ],
+    "facts": [
+      "Shah Rukh Khan and Gauri got married in 1991.",
+      "The couple has three children.",
+      "Shah Rukh Khan shared the wedding day prank story during an interview with Farida Jalal.",
+      "Gauri previously revealed on a show hosted by Abu Jani and Sandeep Khosla that she once told her parents Shah Rukh's name was Abhinav."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Gauri",
+        "Farida Jalal",
+        "Abu Jani",
+        "Sandeep Khosla"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Shah Rukh Khan Gauri wedding",
+      "Shah Rukh Khan burqa prank",
+      "Shah Rukh Khan Farida Jalal interview",
+      "Gauri Khan Abhinav name"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b191c7e47588-shahrukh-khan-gauri-091645612-16x9.jpg",
+        "caption": "When Shah Rukh Khan Shocked Gauri's Family With a Wedding Day Prank About a Burqa and Name Change",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T21:51:47Z"
   }
 };
