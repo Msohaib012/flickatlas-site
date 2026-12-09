@@ -380835,5 +380835,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 13:10:34 +0530"
+  },
+  "1qzwtje": {
+    "id": "1qzwtje",
+    "type": "news",
+    "headline": "Salman Khan Addresses Paid Trolling Amid Mixed Reviews and Box Office Figures for Maatrubhumi",
+    "dek": "Bollywood superstar Salman Khan speaks out against financially backed social media campaigns targeting his recent war drama Maatrubhumi, while addressing critiques of his acting performance and sharing insights on box office performance.",
+    "body": [
+      {
+        "h": "Addressing Paid Trolling Allegations",
+        "p": [
+          "Bollywood icon Salman Khan has openly criticized the presence of financially backed online hate following mixed to negative reactions directed at his latest cinematic venture. In a recent interview, the prominent actor pointed out that certain individuals accept financial compensation from producers specifically to disparage rival projects on digital platforms.",
+          "The leading star cautioned that these tactics would ultimately backfire on the participants. While acknowledging that he occasionally monitors online conversations, he maintained that the negative commentary fails to disrupt him personally, though he advised critics against crossing ethical lines."
+        ]
+      },
+      {
+        "h": "Reactions to Performance Criticism",
+        "p": [
+          "In addition to addressing general online backlash, the actor responded directly to specific claims accusing him of delivering an overacted performance in the war-themed picture. Critics and audiences have expressed varied opinions regarding his portrayal on screen since the feature debuted in cinemas.",
+          "Comparing current reactions to past experiences, the celebrity also defended his previous work in the 2025 release Sikandar. During that earlier run, audiences noted that his character appeared detached throughout the narrative, which ultimately impacted its commercial performance in theaters."
+        ]
+      },
+      {
+        "h": "Opening Figures and Commercial Run of Sikandar",
+        "p": [
+          "Reflecting on the commercial journey of his previous film Sikandar, industry records show the project began its theatrical run with twenty-six crores net on opening day. Despite the initial momentum, the lifetime domestic collections concluded at one hundred ten point thirty-six crores net, leading to a commercial verdict of a flop in India.",
+          "The comparison highlights the shifting box office dynamics that major Bollywood releases face in contemporary cinema markets. Industry analysts closely monitor these trajectories as audience preferences continue to evolve across different storytelling formats."
+        ]
+      },
+      {
+        "h": "The Theatrical Debut of Maatrubhumi",
+        "p": [
+          "Directed by Apoorva Lakhia, the war drama Maatrubhumi arrived in theaters on Friday, December 4, 2026. The feature recorded a modest opening day collection of six point seventy-five crores net within the domestic market.",
+          "This opening figure fell below the performance of his earlier movie Kisi Ka Bhai Kisi Ki Jaan, which had secured thirteen point fifty crores net on its first day when it released back in 2023. The ensemble cast of the current project also features supporting performances from Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma."
+        ]
+      },
+      {
+        "h": "Current Box Office Collection Metrics",
+        "p": [
+          "As the theatrical run progresses, the film has accumulated twenty-six point thirty-five crores net, equating to thirty-one point fifteen crores gross in India. Meanwhile, the worldwide cumulative gross stands at forty-one point twenty-five crores.",
+          "Industry trackers note that the ultimate financial success of the production will depend entirely on how strongly ticket sales hold up during the upcoming weekdays. Distributors and exhibitors continue to watch theater occupancy rates very closely."
+        ]
+      },
+      {
+        "h": "Wider Industry Context and Legal Hurdles",
+        "p": [
+          "The journey of the war drama to the big screen encountered multiple hurdles prior to and following its premiere. Creative restrictions and release challenges have frequently been highlighted by members of the production team as the film navigated its way to audiences.",
+          "In related developments, legal scrutiny has also affected promotional materials associated with the project. Notably, an interim court order resulted in the removal of the song video titled 'Madirapan' from YouTube following judicial proceedings involving higher courts."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Bollywood star Salman Khan recently spoke out against paid internet trolling directed at his latest theatrical release, Maatrubhumi. While addressing critiques of his acting, the actor discussed box office comparisons involving his past films Sikandar and Kisi Ka Bhai Kisi Ki Jaan. The project, directed by Apoorva Lakhia and co-starring Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma, continues its theatrical run amid ongoing industry scrutiny."
+        ]
+      }
+    ],
+    "facts": [
+      "Salman Khan spoke to Variety India about paid trolling and his acting in Maatrubhumi.",
+      "Maatrubhumi was directed by Apoorva Lakhia and released on Friday, December 4, 2026.",
+      "Sikandar opened with 26.00 crores net and ended its run at 110.36 crores net as a flop.",
+      "Maatrubhumi took a low start with 6.75 crores net on its opening day.",
+      "Kisi Ka Bhai Kisi Ki Jaan opened at 13.50 crores net in 2023.",
+      "Maatrubhumi stars Ankur Bhatia, Zeyn Shaw, and Yashpal Sharma.",
+      "Maatrubhumi has collected 26.35 crores net (31.15 crores gross) in India, with a worldwide cume of 41.25 crores gross."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Apoorva Lakhia",
+        "Ankur Bhatia",
+        "Zeyn Shaw",
+        "Yashpal Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi",
+        "Sikandar",
+        "Kisi Ka Bhai Kisi Ki Jaan"
+      ]
+    },
+    "keywords": [
+      "Salman Khan Maatrubhumi",
+      "Maatrubhumi box office collection",
+      "Salman Khan paid trolling",
+      "Apoorva Lakhia Maatrubhumi film"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029001.jpg",
+        "caption": "Salman Khan Addresses Paid Trolling Amid Mixed Reviews and Box Office Figures for Maatrubhumi",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 08:52:13 +0000"
+  },
+  "15z5yly": {
+    "id": "15z5yly",
+    "type": "news",
+    "headline": "AI-Generated Microdrama 'My Boyfriend Is a Black Cat' Sets Global NetShort Premiere",
+    "dek": "Conceived in Singapore and produced using generative AI tools, the Korean-language romantic fantasy series heads to NetShort in January 2027.",
+    "body": [
+      {
+        "h": "Introduction to the AI Microdrama",
+        "p": [
+          "A novel romantic fantasy comedy titled 'My Boyfriend Is a Black Cat' is scheduled for a worldwide release on the microdrama platform NetShort in January 2027. Conceived as a Korean-language series, the project was created entirely through generative artificial intelligence tools.",
+          "The project was officially unveiled during the AIGCXCHANGE event at the Asia TV Forum Market in Singapore. It stood out as one of five distinct industry collaborations announced at the specialized AI content zone."
+        ]
+      },
+      {
+        "h": "Plot and Character Dynamics",
+        "p": [
+          "The story is set in Seoul and revolves around Kang Yeong-heun, a webtoon artist residing in a small half-underground dwelling in the Mapo district. After facing her 99th rejection from editorial teams, she impulsively kisses her grumpy stray black cat in search of better fortune.",
+          "The feline transforms into Shim Mook, a leading young screen actor who had mysteriously vanished three months prior after being cursed by an elderly noodle stall vendor. Bound by feline rules, he shifts back into human form whenever Kang experiences her menstrual period and pays her a substantial daily fee to remain hidden."
+        ]
+      },
+      {
+        "h": "Format and Episode Structure",
+        "p": [
+          "Designed specifically for vertical mobile viewing, the series spans over 50 episodes. Each installment runs between 90 seconds and two minutes in duration.",
+          "The narrative incorporates multiple key figures in Kang's life, including her best friend, a childhood friend who works as an editor, and a charming local veterinarian who complicates the protagonist's daily routine."
+        ]
+      },
+      {
+        "h": "Production and Technological Approach",
+        "p": [
+          "The foundational concept was developed by August Pictures through internal AI and agile story incubation workshops led by filmmaker Gavin Lim. This project marks the independent Singapore company's first venture into AI-generated television drama.",
+          "MO2 Media handled the technical production using its dedicated AI platform. Generative AI technology managed visual development, character and scene design, video generation, and Korean-language voice work, though human writers, directors, and editors retained ultimate creative control."
+        ]
+      },
+      {
+        "h": "Partnerships and Leadership",
+        "p": [
+          "YoyWow Space served as co-producer and provided executive leadership, while Visify took on distribution duties. August Pictures founder Chow Wai Thong acted as executive producer alongside YoyWow Space's Edmund Ooi and MO2 Media CEO Mandy Jiang.",
+          "The broader industry event featured partnerships and panel discussions with numerous technology and media firms, highlighting the growing intersection of artificial intelligence and professional storytelling in the Asian market."
+        ]
+      },
+      {
+        "h": "Platform Context and Industry Impact",
+        "p": [
+          "NetShort launched in September 2024 and currently distributes content in more than 17 languages across over 170 countries. Analytics from Sensor Tower placed the application second in in-app revenue among non-Chinese microdrama apps.",
+          "The wider AIGCXCHANGE event drew nearly 30 companies to discuss content ownership, distribution channels, and the changing landscape of digital entertainment production for global audiences."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Korean-language AI-generated romantic fantasy series 'My Boyfriend Is a Black Cat' will launch globally on NetShort in January 2027 following its unveiling at Singapore's Asia TV Forum Market. Produced through a collaboration between August Pictures, MO2 Media, and YoyWow Space, the vertical microdrama utilizes generative artificial intelligence for its visual and audio development while maintaining human creative oversight."
+        ]
+      }
+    ],
+    "facts": [
+      "My Boyfriend Is a Black Cat is a Korean-language romantic fantasy comedy series.",
+      "The series will launch worldwide on NetShort in January 2027.",
+      "The project was unveiled at AIGCXCHANGE @ ATF in Singapore.",
+      "The story is set in Seoul's Mapo district.",
+      "The main character is webtoon artist Kang Yeong-heun.",
+      "The cat is Shim Mook, a missing young screen actor cursed by a roadside noodle stall owner.",
+      "The series runs to more than 50 episodes of roughly 90 seconds to two minutes each.",
+      "August Pictures was launched by Chow Wai Thong in 2007.",
+      "NetShort launched in September 2024."
+    ],
+    "entities": {
+      "people": [
+        "Naman Ramachandran",
+        "Kang Yeong-heun",
+        "Shim Mook",
+        "Gavin Lim",
+        "Chow Wai Thong",
+        "Edmund Ooi",
+        "Mandy Jiang",
+        "Andrew Wallenstein",
+        "David Ellison",
+        "Ron Howard",
+        "Taylor Sheridan",
+        "Sean Astin",
+        "Jeremy Renner",
+        "Taylor Swift",
+        "Cindy Crawford",
+        "Presley Gerber",
+        "Tom Cruise",
+        "Jesse Eisenberg",
+        "Maggie Gyllenhaal",
+        "Inde Navarrette",
+        "John Leguizamo",
+        "Andrew Garfield",
+        "Sam Altman",
+        "David Fincher",
+        "Ben Affleck"
+      ],
+      "titles": [
+        "My Boyfriend Is a Black Cat",
+        "Sheriff Country",
+        "NCIS: Origins",
+        "Snow in Midsummer",
+        "Rail Life Story",
+        "Emily in Paris",
+        "Demon Slayer",
+        "Cyberpunk: Edgerunners 2",
+        "GTA 6",
+        "Digger",
+        "The Bride",
+        "The Social Network",
+        "Where Is My Husband!",
+        "La Bola Negra"
+      ]
+    },
+    "keywords": [
+      "My Boyfriend Is a Black Cat",
+      "NetShort AI microdrama",
+      "August Pictures AI series",
+      "My Boyfriend Is a Black Cat release date"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "AI-Generated Microdrama 'My Boyfriend Is a Black Cat' Sets Global NetShort Premiere",
+        "source": "Variety"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 08:53:27 +0000"
+  },
+  "1mwyadg": {
+    "id": "1mwyadg",
+    "type": "news",
+    "headline": "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
+    "dek": "Telugu actor Ram Charan opens up about his dynamic with his superstar father Chiranjeevi, discussing how the veteran actor handles box office outcomes and maintains his legendary career consistency.",
+    "body": [
+      {
+        "h": "A Unique Father-Son Dynamic",
+        "p": [
+          "Actor Ram Charan recently spoke candidly about his personal and professional relationship with his father, Tollywood icon Chiranjeevi. Rather than relying solely on familial comfort, the younger star revealed that his legendary father views him through the lens of a professional peer rather than just his child.",
+          "Having a towering cinematic figure at home provides unique opportunities for mentorship, but Chiranjeevi ensures that the guidance is rooted in industry standards. This distinct approach keeps the household grounded while pushing both actors to continually evaluate their craft."
+        ]
+      },
+      {
+        "h": "Reactions to Cinematic Success and Setbacks",
+        "p": [
+          "Discussing how the veteran actor processes the varying fortunes of his son's film career, Ram Charan explained that failures are met with a practical silence. Instead of dwelling on a project that underperforms at the box office, Chiranjeevi quickly pivots attention toward the future.",
+          "When a film succeeds, however, the dynamic shifts into an analytical review. The megastar takes time to dissect the specific elements and reasons that resonated with audiences, turning positive outcomes into valuable lessons for future projects."
+        ]
+      },
+      {
+        "h": "Learning the Value of Consistency",
+        "p": [
+          "One of the primary traits Ram Charan hopes to emulate from his father is his remarkable work ethic and steady consistency. Even after spending decades in the entertainment industry, Chiranjeevi maintains a strict and unwavering daily routine.",
+          "Observing this relentless dedication firsthand has left a lasting impression on the younger actor. He noted that his father's genuine enthusiasm for standing in front of the camera remains undiminished over the years."
+        ]
+      },
+      {
+        "h": "A Lifetime in Telugu Cinema",
+        "p": [
+          "Chiranjeevi made his official acting debut in 1978, eventually building a legacy as one of the preeminent stars of Telugu cinema. His career spans massive commercial milestones and a staggering filmography that few actors can rival.",
+          "This extensive background allows him to offer insights forged through decades of industry evolution. His ability to stay relevant and active serves as a benchmark for younger generations entering the film business."
+        ]
+      },
+      {
+        "h": "Current Projects and Future Releases",
+        "p": [
+          "Looking ahead, the veteran actor is currently occupied with his 158th cinematic venture, titled 'Kaaka'. Directed by Bobby Kolli, the film is eagerly anticipated by fans and is scheduled for a Sankranti release.",
+          "Meanwhile, Ram Charan recently appeared in the sports drama 'Peddi' and is preparing for his next venture. He is collaborating with director Sukumar for a project tentatively titled 'RC17'."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ram Charan discussed his relationship with his father Chiranjeevi, revealing that the veteran actor treats him like a competitor and maintains a strict daily work ethic. The actor also shared how his father reacts to his cinematic successes and failures, alongside updates on their respective upcoming film projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Chiranjeevi made his acting debut in 1978.",
+      "Chiranjeevi is working on his 158th film titled 'Kaaka' directed by Bobby Kolli.",
+      "'Kaaka' is set for a Sankranti release.",
+      "Ram Charan was last seen in the sports drama 'Peddi'.",
+      "Ram Charan's next project is tentatively titled 'RC17' with director Sukumar."
+    ],
+    "entities": {
+      "people": [
+        "Ram Charan",
+        "Chiranjeevi",
+        "Bobby Kolli",
+        "Sukumar"
+      ],
+      "titles": [
+        "Kaaka",
+        "Peddi",
+        "RC17",
+        "RRR",
+        "Pushpa"
+      ]
+    },
+    "keywords": [
+      "Ram Charan",
+      "Chiranjeevi",
+      "Kaaka movie",
+      "Peddi film"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136585921,width-1280,height-720,imgsize-111653,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Ram Charan Shares Insights on Father Chiranjeevi Treating Him Like a Competitor",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T13:53:58+05:30"
+  },
+  "1crexot": {
+    "id": "1crexot",
+    "type": "news",
+    "headline": "Red Velvet Member Wendy Joins Boom and Jang Min Ho on Pyeonstorang to Enjoy Farm Fresh Vegetables",
+    "dek": "K-pop star Wendy of Red Velvet appears on the popular variety program Pyeonstorang alongside cast members Boom and Jang Min Ho.",
+    "body": [
+      {
+        "h": "Appearance on Pyeonstorang",
+        "p": [
+          "Wendy, a prominent member of the well-known K-pop girl group Red Velvet, made an exciting appearance on the television program Pyeonstorang. Her participation brought immense joy and vibrant energy to the set as she interacted with the fellow cast members.",
+          "The variety show is widely celebrated for featuring musical artists, actors, and entertainers who share their culinary creations and daily lives with viewers."
+        ]
+      },
+      {
+        "h": "Joining Boom and Jang Min Ho",
+        "p": [
+          "During her time on the broadcast, Wendy was joined by notable personalities Boom and Jang Min Ho. The trio created a lively atmosphere on screen, engaging in cheerful conversations and lighthearted moments.",
+          "The dynamic between Wendy, Boom, and Jang Min Ho provided plenty of entertainment for fans of the program who tune in weekly to watch the celebrity interactions."
+        ]
+      },
+      {
+        "h": "Enjoying Fresh Farm Vegetables",
+        "p": [
+          "A major highlight of Wendy's guest appearance involved tasting and eating farm-fresh vegetables directly from the source. The singer enthusiastically partook in the rustic meal, delighting the other participants with her appetite.",
+          "The wholesome food segment emphasized natural, home-grown ingredients, aligning with the culinary themes that Pyeonstorang is famous for showcasing."
+        ]
+      },
+      {
+        "h": "Background of the Variety Program",
+        "p": [
+          "Pyeonstorang has established itself as a staple entertainment show where stars showcase their cooking skills and compete with unique recipes. Guest appearances by popular idols like Wendy always generate significant buzz online.",
+          "The show consistently invites beloved celebrities to share personal stories, favorite foods, and memorable experiences with the audience."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Significance",
+        "p": [
+          "Followers of Red Velvet and general viewers quickly reacted to the broadcast, sharing clips and commentary across digital platforms. Wendy's charming personality on the show reinforced her strong rapport with variety audiences.",
+          "Such television outings allow music artists to display different facets of their talents outside of their standard idol promotions and concert stages."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Red Velvet singer Wendy appeared on the television program Pyeonstorang alongside Boom and Jang Min Ho. During the broadcast, the group enjoyed eating farm-fresh vegetables together on the show."
+        ]
+      }
+    ],
+    "facts": [
+      "Wendy is a member of Red Velvet.",
+      "Wendy appeared on Pyeonstorang.",
+      "Boom and Jang Min Ho appeared with Wendy.",
+      "The segment featured farm-fresh vegetables."
+    ],
+    "entities": {
+      "people": [
+        "Wendy",
+        "Boom",
+        "Jang Min Ho"
+      ],
+      "titles": [
+        "Pyeonstorang",
+        "Red Velvet"
+      ]
+    },
+    "keywords": [
+      "Wendy Pyeonstorang",
+      "Red Velvet Wendy",
+      "Boom Jang Min Ho",
+      "Wendy farm vegetables"
+    ],
+    "images": [],
+    "published": "Wed, 09 Dec 2026 09:00:00 EST"
   }
 };
