@@ -89267,5 +89267,564 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1775689": {
+    "id": 1775689,
+    "type": "movie",
+    "title": "Domestic Circus",
+    "poster_path": "/5gKzsevYA8YZKzclqD3QcMsUuIp.jpg",
+    "backdrop_path": "/vimmbMLeBsDoFLBNWfVmvTGEH4n.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Domestic Circus: A seemingly small argument between a married couple over the sale of their flat sets off a chain of events that reverberates through the lives of various individuals, illustrating the profound interconnectedness of our actions.",
+    "industry": "bollywood",
+    "popularity": 0.1288,
+    "original_language": "ml",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ml",
+      "hi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 92,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1779922": {
+    "id": 1779922,
+    "type": "movie",
+    "title": "Tarian Iblis",
+    "poster_path": "/1Ukb9W1dkdhwJvTTgzVJoXFfYGt.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In an effort to change his family’s fate, a father named Bima makes a black magic pact that brings instant wealth. However, that prosperity comes at a high price when their relatives begin dying under mysterious circumstances. His daughter, Kirana, slowly realizes that the wealth they’ve been enjoying comes from the blood sacrifice of their own family, and that the curse now flows through their bloodline. Haunted by supernatural forces demanding fulfillment of the pact, Kirana—with the help of her older brother Galang and two friends—embarks on a perilous journey to break the pact. They are faced with a final choice: loyalty to their family or risking their own lives.",
+    "industry": "world",
+    "popularity": 0.363,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "13+",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 80,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1552053": {
+    "id": 1552053,
+    "type": "movie",
+    "title": "Nighthawks",
+    "poster_path": "/dZOWZKj8HjXgVSelDXfhXYTv4U0.jpg",
+    "backdrop_path": "/10rNJlPS9P8SgiE6owsvjgQowaR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.2297,
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "certification": "15",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 61,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1527278": {
+    "id": 1527278,
+    "type": "movie",
+    "title": "Classe Libre",
+    "poster_path": "/ipUkp91g69pvnPmzX6vTZXCZFlO.jpg",
+    "backdrop_path": "/97UlTQkvAKZTSyLFlOxhvNgLswd.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "They're in their twenties and want to become actors. For two years, sixteen aspiring actors have performed, laughed, and struggled together. Now they're preparing for their final show before venturing into the unknown, dreaming of the the same future as their predecessors.",
+    "industry": "world",
+    "popularity": 0.1584,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 93,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1061821": {
+    "id": 1061821,
+    "type": "movie",
+    "title": "Viva Carmen",
+    "poster_path": "/iQi9sswCkXsaY30eG3eMZj93hqC.jpg",
+    "backdrop_path": "/ouMmBgmmKOBmUrg710D785ZWCGG.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "1845, Seville, a pulsating town of sailors and small-time crooks. Teenage Salvador, assistant to the gifted knife grinder Antonio, encounters a captivating young gypsy woman, Carmen. Her stunning beauty and independent spirit set the town abuzz, but Antonio's mystical ability to glimpse the future in sharpened blades foretells a tragic fate for Carmen at the hands of a soldier, José. With unwavering resolve, Salvador musters an eclectic band of misfit street kids, led by the spirited Belén, to challenge the unyielding threads of destiny and protect Carmen from inevitable doom.",
+    "industry": "world",
+    "popularity": 1.8392,
+    "original_language": "fr",
+    "origin_country": [
+      "FI",
+      "FR",
+      "ES"
+    ],
+    "trailer": {
+      "key": "BMBvGNsw6sE",
+      "name": "VIVA CARMEN Trailer | TIFF 2026",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Music",
+      "Drama",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "FI",
+      "FR",
+      "ES"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "NR",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 91,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1025407": {
+    "id": 1025407,
+    "type": "movie",
+    "title": "Six Months in a Pink and Blue Building",
+    "poster_path": "/lyLZDgacnDkTFWIkWr9iiASLb4z.jpg",
+    "backdrop_path": "/tvd38hTtDf9VzWlApQI2ANtwXK3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Mexico City, early 90s. The day Bruno turns 11, his growing feelings for his best friend Vladimir clash with the sudden announcement that his father has HIV. Like in salsa songs, his family tries to sing and dance their pain away. Thirty years later, Bruno films and reimagine the memory of what he could not quite perceive as a child.",
+    "industry": "world",
+    "popularity": 1.365,
+    "original_language": "es",
+    "origin_country": [
+      "MX",
+      "BR",
+      "DK"
+    ],
+    "trailer": {
+      "key": "GS1vVztjkGM",
+      "name": "Official Trailet",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "MX",
+      "BR",
+      "DK"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "21+",
+    "release_date": "2026-12-16",
+    "date_kind": "release",
+    "runtime": 105,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1870605": {
+    "id": 1870605,
+    "type": "movie",
+    "title": "Vodka Jelly",
+    "poster_path": "/1lvv8u5Qm6jqkrJTSwnnVVcl5Ib.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Through dreamy flashbacks and thoughtful narration, Amelia reminisces about her late friend Ellis, feeling regret and yearning. In the present, she navigates her current relationships, finding solace in shared grief and catharsis from confrontations with past friends.",
+    "industry": "world",
+    "popularity": 0.0194,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 4700,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "Love is a risk, but never a waste",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-15",
+    "date_kind": "festival",
+    "runtime": 9,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1288438": {
+    "id": 1288438,
+    "type": "movie",
+    "title": "Godzilla x Kong: Supernova",
+    "poster_path": "/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+    "backdrop_path": "/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+    "industry": "world",
+    "popularity": 25.4091,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "7-H5jiGZeTM",
+      "name": "Official Teaser Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tagline": "All reigns must end.",
+    "status": "Post Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-03-26",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1787802": {
+    "id": 1787802,
+    "type": "movie",
+    "title": "Madhur Virli: Casual - Tea",
+    "poster_path": "/bYCdDjNR4cTOO053RdDazZdZ4iF.jpg",
+    "backdrop_path": null,
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "3rd comedy special of Madhur Virli.",
+    "industry": "bollywood",
+    "popularity": 0.1324,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-10-03",
+    "date_kind": "release",
+    "runtime": 98,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "335678": {
+    "id": 335678,
+    "type": "tv",
+    "title": "Bandbudh aur Budbak 2.0",
+    "poster_path": "/vPHqIs9NC4uWzqviSTZ7ZkZpzEV.jpg",
+    "backdrop_path": "/tHHwXZr3bCMHUjtbJFjOuHHJ8Wq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Badri and Budhdeb turn modern school life into nonstop fun, chaos and adventure.",
+    "industry": "bollywood",
+    "popularity": 1.0017,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Kids"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "first_air_date": "2026-09-18",
+    "networks": [
+      "ZEE5"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 9,
+    "channel": "ZEE5",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 9,
+        "air_date": "2026-09-18",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Aashish Mall",
+      "Avinash Walzade"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1772825": {
+    "id": 1772825,
+    "type": "movie",
+    "title": "Peter Rebello",
+    "poster_path": "/fV5oT4oOh4plJt44RtmBa5DviJk.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.0633,
+    "original_language": "hi",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 4174,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2026-10-02",
+    "date_kind": "release",
+    "runtime": 160,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1640396": {
+    "id": 1640396,
+    "type": "movie",
+    "title": "Prem Keetanu",
+    "poster_path": "/xUJ69TRKkK2teOmzzL6YUkVie0V.jpg",
+    "backdrop_path": "/kFLbvQ7ZmBo4eZHk4FmA9PEWuk8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
+    "industry": "bollywood",
+    "popularity": 1.933,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-09",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "U/A 16+",
+    "release_date": "2026-10-02",
+    "date_kind": "release",
+    "runtime": 138,
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "region": "IN",
+        "kind": "flatrate"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "region": "IN",
+        "kind": "rent"
+      }
+    ]
   }
 };

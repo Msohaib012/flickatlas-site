@@ -5228,6 +5228,22 @@ window.FA_OTT = {
     {
       "date": "2026-10-02",
       "date_kind": "release",
+      "id": 1640396,
+      "providers": [
+        {
+          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name": "Amazon Prime Video"
+        },
+        {
+          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name": "Amazon Prime Video with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-10-02",
+      "date_kind": "release",
       "id": 922673,
       "providers": [
         {

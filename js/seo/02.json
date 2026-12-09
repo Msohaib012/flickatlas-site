@@ -1,6 +1,6 @@
 {
  "bucket": "02",
- "count": 84,
+ "count": 85,
  "titles": {
   "movie:10002": {
    "d": "Mona Lisa (1986): Crime/Drama film. Story: George is a small-time crook just out of prison who… See cast, TMDB rating 6.9/10, and release date 13 June 1986.",
@@ -1324,6 +1324,45 @@
    "published": "2026-11-04",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Jean Gabin - La guerre, c&#x27;est pas du cinéma (2026)</h1>\n<p class=\"ssr-lead\">From Hollywood and Marlene Dietrich to the battles of the 2nd Armored Division, the seldom-known tale of monumental French actor Jean Gabin during the war.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 2 November 2026</li><li>Runtime: 61 minutes</li><li>Director: Patrick Jeudy</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Frédéric Pierrot as Narrator (voice over)</li><li>Jean Gabin as Self (archive footage)</li><li>Marlene Dietrich as Self (archive footage)</li></ul>\n</article>",
    "t": "Jean Gabin - La guerre, c'est pas du cinéma (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1787802": {
+   "d": "Madhur Virli: Casual - Tea (2026) is a film. Story: 3rd comedy special of Madhur Virli. See cast, TMDB rating 8.0/10, and release date 3 October 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/bYCdDjNR4cTOO053RdDazZdZ4iF.jpg",
+   "industry": "bollywood",
+   "k": "Madhur Virli: Casual - Tea, Madhur Virli: Casual - Tea movie, Madhur Virli: Casual - Tea cast, Madhur Virli: Casual - Tea story, Madhur Virli: Casual - Tea box office collection, Madhur Virli: Casual - Tea budget, Madhur Virli: Casual - Tea review, Madhur Virli: Casual - Tea rating, Madhur Virli: Casual - Tea release date, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Madhur Virli"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 1,
+     "ratingValue": 8.0,
+     "worstRating": 0
+    },
+    "description": "Madhur Virli: Casual - Tea (2026) is a film. Story: 3rd comedy special of Madhur Virli. See cast, TMDB rating 8.0/10, and release date 3 October 2026.",
+    "duration": "PT98M",
+    "image": "https://image.tmdb.org/t/p/w500/bYCdDjNR4cTOO053RdDazZdZ4iF.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1787802",
+    "name": "Madhur Virli: Casual - Tea",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-10-03"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1787802"
+   },
+   "modified": "",
+   "published": "2026-12-09",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Madhur Virli: Casual - Tea (2026)</h1>\n<p class=\"ssr-lead\">3rd comedy special of Madhur Virli.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 3 October 2026</li><li>Runtime: 98 minutes</li><li>Original language: Hindi</li><li>TMDB rating: 8.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Madhur Virli</li></ul>\n</article>",
+   "t": "Madhur Virli: Casual - Tea (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1787902": {

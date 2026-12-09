@@ -384857,5 +384857,417 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T12:01:32+05:30"
+  },
+  "qjpqcx": {
+    "id": "qjpqcx",
+    "type": "news",
+    "headline": "B-Grade Studio The Asylum to Release Mockbuster 'Doomsday Avengers' in India Just Day After Marvel's Blockbuster",
+    "dek": "Lionsgate Play India is set to release the low-budget rip-off Doomsday Avengers on December 18, cleverly timing its digital debut right after Marvel's massive theatrical event.",
+    "body": [
+      {
+        "h": "An Unexpected Streaming Rivalry",
+        "p": [
+          "While cinephiles eagerly anticipate the theatrical arrival of Marvel's high-profile blockbuster Avengers: Doomsday, a completely different kind of cinematic clash is quietly brewing on streaming platforms. Lionsgate Play India has officially scheduled an upcoming digital release that has caught social media completely off guard. Titled Doomsday Avengers, the feature is slated to drop on December 18, merely twenty-four hours after the Marvel tentpole hits Indian screens on December 17.",
+          "The announcement immediately set social media alight, turning Lionsgate's promotional Instagram post into a hub of humorous commentary and baffled queries. Fans flocked to the comment section to share jokes about parallel timelines and tongue-in-cheek prayers for Marvel's box-office dominance against this unexpected challenger. Despite sharing a strikingly similar title, the two projects occupy completely opposite ends of the filmmaking spectrum."
+        ]
+      },
+      {
+        "h": "Plot and Premise of the Mockbuster",
+        "p": [
+          "Viewers expecting a crossover with Earth's mightiest heroes will find an entirely unrelated narrative waiting for them. Instead of battling Doctor Doom across fractured multiverses, the characters in Doomsday Avengers face a much more ancient and mythological threat. The official synopsis details a vengeful and furious Zeus who attempts to wipe out humanity, forcing various deities and divine entities from different global pantheons to set aside their historical grievances and unite to protect the planet.",
+          "Promotional material and trailers indicate a heavy reliance on generative AI tools, showcasing a chaotic aesthetic where Zeus absorbs a divine energy source known as the 'god-spark' from earthbound deities. Unlike the predominantly homogeneous casts of typical Hollywood blockbusters, this low-budget alternative boasts a visibly diverse lineup of gods and goddesses rallying together to thwart the ultimate celestial villain."
+        ]
+      },
+      {
+        "h": "The Legacy and Formula of The Asylum",
+        "p": [
+          "Behind this peculiar release is The Asylum, a studio infamous for specializing in low-budget, campy rip-offs of major Hollywood productions. Founded in 1997, the company has successfully distributed over five hundred films tailored for various streaming and cable platforms. Their business model relies on a simple formula: identify an impending blockbuster, quickly produce a film with a soundalike title or parallel subject matter, and distribute it while public interest and search volume are at their peak.",
+          "Over the decades, this strategy has given birth to notorious titles like Transmorphers, Top Gunner, and American Warships. The studio's unique production methods and quick turnaround times were recently highlighted in a documentary titled Mockbuster, which follows a novice director navigating the frantic, limited-resource environment of the B-grade film factory."
+        ]
+      },
+      {
+        "h": "A History of Mimicking Marvel",
+        "p": [
+          "This is far from the first time The Asylum has attempted to capitalize on the cultural footprint of the Marvel Cinematic Universe. When Marvel released Avengers: Age of Ultron back in 2015, the low-budget studio promptly pushed out a fairytale-themed adventure titled Avengers Grimm. They later returned to the well with a sequel named Avengers Grimm: Time Wars to coincide with subsequent Marvel event releases.",
+          "By carefully toeing the line between homage and exploitation, the studio manages to capture audience curiosity without infringing on strict proprietary boundaries. Their latest offering follows this exact playbook, bringing Doomsday Avengers to international audiences after its initial United States theatrical run on December 4."
+        ]
+      },
+      {
+        "h": "Navigating Copyrights and Legal Loopholes",
+        "p": [
+          "The obvious question surrounding these releases is why major entertainment conglomerates like Disney and Marvel do not pursue legal action against the studio. Industry experts note that as long as a mockbuster avoids direct character connections, trademarked storylines, or explicit associations with copyrighted superheroes, it generally falls into a safe gray area. Furthermore, words like 'Doomsday' exist in the public domain and belong to no single studio.",
+          "However, this strategy does not always shield the company from legal repercussions. In 2012, Warner Bros. successfully slapped The Asylum with a federal restraining order over their hobbit-themed feature, forcing a last-minute title change to Clash of the Empires before it could finally clear for distribution."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Lionsgate Play India is releasing the low-budget mockbuster Doomsday Avengers on December 18, arriving just one day after Marvel's Avengers: Doomsday premieres in India on December 17. Produced by The Asylum, the film swaps Doctor Doom for a vengeful Zeus and utilizes a diverse pantheon of deities instead of traditional superheroes. Despite sharing a similar title, the project operates entirely independently from Marvel, navigating public domain guidelines to capitalize on upcoming blockbuster buzz."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases in India on 17 December",
+      "Doomsday Avengers releases on Lionsgate Play India on 18 December",
+      "Doomsday Avengers had a theatrical release in the US on 4 December",
+      "The Asylum has released more than 500 films since its inception in 1997",
+      "Warner Bros. took The Asylum to federal court over the 2012 film Age of the Hobbits",
+      "Avengers Grimm released near the release of Avengers: Age of Ultron in 2015"
+    ],
+    "entities": {
+      "people": [
+        "Yaman Dev",
+        "Anthony Frith",
+        "Tom Cruise"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Doomsday Avengers",
+        "Top Gun",
+        "Top Gunner",
+        "Transmorphers",
+        "Transformers",
+        "The Odyssey",
+        "Sinister Squad",
+        "Suicide Squad",
+        "Immortal Combat",
+        "War of the Worlds Extinction",
+        "America is Sinking",
+        "Jurassic Domination",
+        "Titanic Rises",
+        "Mockbuster",
+        "Avengers Age of Ultron",
+        "Avengers Grimm",
+        "Avengers Grimm: Time Wars",
+        "Age of the Hobbits",
+        "Clash of the Empires"
+      ]
+    },
+    "keywords": [
+      "Doomsday Avengers",
+      "Lionsgate Play India",
+      "The Asylum mockbuster",
+      "Avengers Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/doomsday-avengers.jpg",
+        "caption": "B-Grade Studio The Asylum to Release Mockbuster 'Doomsday Avengers' in India Just Day After Marvel's Blockbuster",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:30:36 +0000"
+  },
+  "1a92s5p": {
+    "id": "1a92s5p",
+    "type": "news",
+    "headline": "Rick Moranis and Bill Pullman Return in Spaceballs: The New One Trailer",
+    "dek": "Amazon MGM Studios has released the first trailer for Spaceballs: The New One, featuring the return of Rick Moranis as Dark Helmet and Bill Pullman as Lone Star.",
+    "body": [
+      {
+        "h": "The Return of a Sci-Fi Comedy Classic",
+        "p": [
+          "Amazon MGM Studios has surprised audiences by dropping the official trailer for Spaceballs: The New One, bringing back a beloved comedy universe after four decades. The upcoming project serves as a follow-up to the original movie, poking fun at modern cinematic franchises.",
+          "The newly released footage takes direct aim at major blockbuster properties, specifically parodying elements found in recent Star Wars sequels, Dune, and Avatar."
+        ]
+      },
+      {
+        "h": "Behind the Camera and Writing Team",
+        "p": [
+          "The creative team behind this long-awaited sequel features a blend of original talent and fresh voices. Mel Brooks co-wrote the screenplay alongside Josh Gad, Dan Hernandez, and Benji Samit.",
+          "Directorial duties have been handed over to Josh Greenbaum, best known for directing Barb and Star Go to Vista Del Mar, taking over the helm from Mel Brooks."
+        ]
+      },
+      {
+        "h": "Iconic Cast Members Come Back",
+        "p": [
+          "Fans of the original film will see several familiar faces reprise their classic roles. Rick Moranis makes his long-awaited return to the big screen as Dark Helmet, alongside a newly-ripped Yogurt.",
+          "In addition to Moranis, Bill Pullman returns to reprise his role as Lone Star, reuniting with his former co-stars for the first time in forty years."
+        ]
+      },
+      {
+        "h": "An Expanded Ensemble Cast",
+        "p": [
+          "Alongside the returning veterans, the film boasts a star-studded ensemble cast. Josh Gad, Keke Palmer, and Lewis Pullman join the lineup of talent.",
+          "The production also features performances from Anthony Carrigan, George Wyner, and Daphne Zuniga."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "Set forty years after the events of the first film, the galaxy faces a new and unoriginal threat. With Lone Starr currently in hiding and Queen Vespa sitting on the throne, the Schwartz is now restricted to premium subscribers.",
+          "The fate of the universe rests on Prince Starburst and a palace advisor named Destiny. The duo must track down legacy characters like Lone Starr and Yogurt while navigating endless reboots and spinoff setups."
+        ]
+      },
+      {
+        "h": "Release Details",
+        "p": [
+          "Audiences won't have to wait too much longer to experience the comedy on the big screen. The film is scheduled to arrive exclusively in theaters on April 23, 2027."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Amazon MGM Studios has released the trailer for Spaceballs: The New One, a comedy sequel arriving forty years after the original film. Written by Mel Brooks, Josh Gad, Dan Hernandez, and Benji Samit and directed by Josh Greenbaum, the movie features returning stars Rick Moranis and Bill Pullman ahead of its April 23, 2027 theatrical release."
+        ]
+      }
+    ],
+    "facts": [
+      "Spaceballs: The New One is written by Mel Brooks, Josh Gad, Dan Hernandez, and Benji Samit",
+      "Josh Greenbaum is the director",
+      "Rick Moranis returns as Dark Helmet and Yogurt",
+      "Bill Pullman returns as Lone Star",
+      "Cast includes Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, and Daphne Zuniga",
+      "The film releases in theaters on April 23, 2027"
+    ],
+    "entities": {
+      "people": [
+        "Rick Moranis",
+        "Mel Brooks",
+        "Josh Gad",
+        "Dan Hernandez",
+        "Benji Samit",
+        "Josh Greenbaum",
+        "Bill Pullman",
+        "Keke Palmer",
+        "Lewis Pullman",
+        "Anthony Carrigan",
+        "George Wyner",
+        "Daphne Zuniga"
+      ],
+      "titles": [
+        "Spaceballs: The New One",
+        "Spaceballs",
+        "Barb and Star Go to Vista Del Mar",
+        "Star Wars",
+        "Dune",
+        "Avatar"
+      ]
+    },
+    "keywords": [
+      "Spaceballs: The New One",
+      "Rick Moranis Dark Helmet",
+      "Spaceballs trailer",
+      "Bill Pullman Lone Star"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.flickeringmyth.com/wp-content/uploads/2026/12/Spaceballs-The-New-One-trailer.jpg",
+        "caption": "Rick Moranis and Bill Pullman Return in Spaceballs: The New One Trailer",
+        "source": "Flickering Myth"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:49:15 +0000"
+  },
+  "4vpdnh": {
+    "id": "4vpdnh",
+    "type": "news",
+    "headline": "Actor K Manikandan Discusses Censorship Hurdles Faced by Tamil Film Makkal Kaavalan",
+    "dek": "Lead actor K Manikandan opens up about the Central Board of Film Certification delaying approval and requesting alterations to the protagonist's name in Makkal Kaavalan.",
+    "body": [
+      {
+        "h": "Censorship Challenges Faced By The Film",
+        "p": [
+          "The Tamil cinema industry recently encountered significant censorship hurdles regarding the release of the movie Makkal Kaavalan. The Central Board of Film Certification delayed granting approval for the project, placing the creators in a difficult position as they navigated administrative roadblocks.",
+          "At the core of the issue were official demands to alter the name of the main character. To bypass prolonged legal complications, the production unit ultimately decided to mute the spoken name Ambedkar and visually obscure the uniform badge."
+        ]
+      },
+      {
+        "h": "Navigating Administrative Roadblocks",
+        "p": [
+          "Facing strict directives from certification authorities, the team behind Makkal Kaavalan had to make immediate compromises to ensure the project could move forward. Muting audio references and blurring visual insignia prevented further regulatory standoffs.",
+          "These hasty adjustments allowed the picture to clear certification hurdles, though it meant altering the original artistic vision temporarily to avoid any potential legal fallout."
+        ]
+      },
+      {
+        "h": "Audience Reception and Public Support",
+        "p": [
+          "Despite the enforced modifications and post-production changes, viewers connected deeply with the feature upon its release. The emotional core and narrative resonated strongly with moviegoers across Tamil Nadu.",
+          "Moreover, substantial public and political backing has since materialized around the project. This grassroots support has provided the makers with renewed momentum following their initial struggles with the censorship board."
+        ]
+      },
+      {
+        "h": "Plans for an Uncut Re-Release",
+        "p": [
+          "Encouraged by widespread public backing and political support, the creative team is now preparing to distribute an uncut version of the movie. This forthcoming edition will restore the protagonist's original name and uniform badge.",
+          "The decision to issue a restored cut marks a victory for the creators, who initially had to compromise their vision to satisfy regulatory requirements before bringing the feature to theaters."
+        ]
+      },
+      {
+        "h": "Context and Background of the Project",
+        "p": [
+          "Actor K Manikandan recently shed light on these behind-the-scenes struggles during a public discussion, detailing the arduous journey of getting the feature approved. His comments brought wider attention to the complexities of the certification process in regional cinema.",
+          "Such hurdles underscore the delicate balance filmmakers must strike when dealing with sensitive historical or social identities within their cinematic narratives."
+        ]
+      },
+      {
+        "h": "Significance of the Controversy",
+        "p": [
+          "The situation surrounding Makkal Kaavalan highlights ongoing debates regarding creative freedom and regulatory oversight in the entertainment industry. The decision to mute specific references ignited discussions among artists and audiences alike.",
+          "As regional productions continue to push boundaries, controversies involving character names and symbolic imagery remain a focal point of cultural and political discourse in the film community."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Actor K Manikandan discussed the censorship challenges faced by the Tamil film Makkal Kaavalan, where the Central Board of Film Certification delayed approval and demanded changes to the lead character's name. Despite muting the name Ambedkar and blurring the uniform badge to avoid legal issues, the team plans to release an uncut version following strong public and political backing."
+        ]
+      }
+    ],
+    "facts": [
+      "Actor K Manikandan spoke about censorship challenges for Makkal Kaavalan on Dec 10, 2026.",
+      "The Central Board of Film Certification delayed approval and demanded changes to the lead character's name.",
+      "The team muted the name Ambedkar and blurred the uniform badge.",
+      "An uncut version with the original name and badge is planned for release due to public and political backing."
+    ],
+    "entities": {
+      "people": [
+        "K Manikandan"
+      ],
+      "titles": [
+        "Makkal Kaavalan"
+      ]
+    },
+    "keywords": [
+      "K Manikandan",
+      "Makkal Kaavalan",
+      "Makkal Kaavalan censorship",
+      "K Manikandan Makkal Kaavalan"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/video/202612/makkalkaavalancensorship-s0-original-sixteen-to-nine.jpg?VersionId=x6HBkDNbUIcMQBr1bpOvPso_Xbtq.kea",
+        "caption": "Actor K Manikandan Discusses Censorship Hurdles Faced by Tamil Film Makkal Kaavalan",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 10 Dec 2026 00:08:26 +0530"
+  },
+  "ykrowq": {
+    "id": "ykrowq",
+    "type": "news",
+    "headline": "Sundance Film Festival Unveils 2027 Lineup for Boulder Debut",
+    "dek": "The Sundance Institute has announced its feature films and episodic projects for the upcoming 2027 festival, marking the first edition held in Boulder, Colorado.",
+    "body": [
+      {
+        "h": "A New Chapter in Boulder",
+        "p": [
+          "The Sundance Institute officially revealed its selection of 107 feature films and nine episodic projects for the upcoming festival season. This marks a historic transition as the event establishes its brand-new home in Boulder, Colorado.",
+          "Festival organizers have scheduled the main events to run from January 21 through January 31. Attendees will experience a robust schedule featuring world premieres, panels, and interactive industry talks."
+        ]
+      },
+      {
+        "h": "Star-Studded Premieres and Creators",
+        "p": [
+          "The 2027 roster boasts projects from notable cinematic voices including Werner Herzog, Lin-Manuel Miranda, Craig Zobel, and Julius Onah. Audiences can also anticipate work from directors Danny Philippou and Michael Philippou.",
+          "The acting talent attached to these diverse projects includes prominent names such as Marianne Jean-Baptiste, Amy Sedaris, Yura Borisov, and Olivia Cooke. Additional star power comes from Shira Haas, Guy Pearce, and Kelvin Harrison Jr."
+        ]
+      },
+      {
+        "h": "Episodic Highlights and Special Showcases",
+        "p": [
+          "Episodic programming highlights include early world premieres from the second season of I Love LA and the documentary Calvin Klein: Inside Out. Another major episodic draw is Up to No Good, which features Glenn Close both starring and serving as an executive producer.",
+          "World premieres will take place compactly from January 21 to January 26, ensuring that early festivalgoers are the first to witness these new creative endeavors before general screenings continue throughout the remainder of the schedule."
+        ]
+      },
+      {
+        "h": "Digital Accessibility Across the United States",
+        "p": [
+          "Expanding beyond the physical venue in Colorado, the festival ensures nationwide access through online streaming options. A carefully curated selection of the 2027 lineup will become accessible to audiences anywhere in the United States.",
+          "This virtual component runs from Thursday, January 28, through Sunday, January 31, allowing home viewers to participate in the excitement of the festival during its final days."
+        ]
+      },
+      {
+        "h": "Legacy Programming and Special Honorees",
+        "p": [
+          "The annual event also honors industry veterans through its Legacy program, co-presented by Letterboxd. Confirmed attendees for this archival retrospective include acclaimed filmmakers like Justin Lin, Stacy Peralta, and Julie Taymor.",
+          "Additional directors participating in the legacy and restoration screenings comprise Patricia Cardoso, Tom Kalin, and Alfonso Cuarón, celebrating significant contributions to independent cinema history."
+        ]
+      },
+      {
+        "h": "Festivities and Gala Recognition",
+        "p": [
+          "The fundraising gala celebrating the Boulder debut features actor Stanley Tucci as the official emcee. Several distinguished creators will receive special recognition during the celebratory opening events.",
+          "Honorees for the gala include Jesse Eisenberg receiving the Trailblazer Award and Gina Prince-Bythewood accepting the Robert Redford Luminary Award. Beth de Araújo and Dawn Porter are also slated for Vanguard Awards in fiction and nonfiction categories."
+        ]
+      },
+      {
+        "h": "Diverse Slate in Competition",
+        "p": [
+          "The U.S. Dramatic and Documentary competitions showcase a wide spectrum of independent voices tackling contemporary themes, historical puzzles, and personal dramas. Projects range from intimate character studies to sweeping international documentaries.",
+          "These competitive slates continue Sundance's tradition of launching conversation-starting independent cinema, offering audiences a first look at emerging storytelling talents."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Sundance Institute announced its 107 feature films and nine episodic projects for the 2027 festival, which marks its inaugural move to Boulder, Colorado. Running from January 21 to January 31, the event features major creators, star-studded casts, and hybrid online access for viewers across the United States."
+        ]
+      }
+    ],
+    "facts": [
+      "The 2027 Sundance Film Festival takes place from January 21 to January 31.",
+      "The festival features 107 feature films and nine episodic projects.",
+      "The event marks the inaugural edition in its new home of Boulder, Colorado.",
+      "World premieres will be held from Thursday, January 21, to Tuesday, January 26.",
+      "Online viewing for U.S. audiences is available from Thursday, January 28, to Sunday, January 31.",
+      "Stanley Tucci serves as the emcee for the fundraising gala.",
+      "Jesse Eisenberg receives the Trailblazer Award.",
+      "Gina Prince-Bythewood receives the Robert Redford Luminary Award."
+    ],
+    "entities": {
+      "people": [
+        "Werner Herzog",
+        "Lin-Manuel Miranda",
+        "Craig Zobel",
+        "Julius Onah",
+        "Danny Philippou",
+        "Michael Philippou",
+        "Marianne Jean-Baptiste",
+        "Amy Sedaris",
+        "Yura Borisov",
+        "Olivia Cooke",
+        "Shira Haas",
+        "Guy Pearce",
+        "Kelvin Harrison, Jr.",
+        "Glenn Close",
+        "Justin Lin",
+        "Stacy Peralta",
+        "Julie Taymor",
+        "Patricia Cardoso",
+        "Tom Kalin",
+        "Alfonso Cuarón",
+        "Stanley Tucci",
+        "Jesse Eisenberg",
+        "Gina Prince-Bythewood",
+        "Beth de Araújo",
+        "Dawn Porter"
+      ],
+      "titles": [
+        "I Love LA",
+        "Calvin Klein: Inside Out",
+        "Up to No Good",
+        "Better Luck Tomorrow",
+        "Dogtown and Z-Boys",
+        "Fool’s Fire",
+        "Real Women Have Curves",
+        "Swoon",
+        "Y tu mamá también"
+      ]
+    },
+    "keywords": [
+      "2027 Sundance Film Festival",
+      "Boulder Sundance lineup",
+      "Werner Herzog Sundance 2027",
+      "Lin-Manuel Miranda Sundance"
+    ],
+    "images": [
+      {
+        "url": "https://i0.wp.com/awardswatch.com/wp-content/uploads/2026/12/2027-Sundance-Film-Festival-Features-and-Episodic-Program-Announcement-Header-Image-scaled.png?fit=3000%2C1267&#038;ssl=1",
+        "caption": "Sundance Film Festival Unveils 2027 Lineup for Boulder Debut",
+        "source": "AwardsWatch"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:15:26 +0000"
   }
 };
