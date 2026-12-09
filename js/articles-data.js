@@ -380021,5 +380021,384 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 10:43:27 +0200"
+  },
+  "16vutf3": {
+    "id": "16vutf3",
+    "type": "news",
+    "headline": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
+    "dek": "Former podcast host Sofia Franklyn has closed a massive $2 million movie deal with Netflix to adapt her bestselling memoir, 'Daddy Issues.'",
+    "body": [
+      {
+        "h": "The Netflix Movie Deal",
+        "p": [
+          "Former Call Her Daddy host Sofia Franklyn has secured a major film adaptation for her bestselling memoir, Daddy Issues. Netflix and Franklyn officially confirmed the acquisition through a shared social media announcement this morning.",
+          "According to reports from Deadline, the streaming giant acquired the rights for a reported $2 million. This positions the purchase as one of the largest book-to-film deals Netflix has ever executed."
+        ]
+      },
+      {
+        "h": "Contents of the Memoir",
+        "p": [
+          "Published just last month, Daddy Issues is a wide-ranging autobiographical book. The memoir explores various phases of Franklyn’s life, starting from her childhood in Utah up to her failed career as an analyst at Morgan Stanley.",
+          "The most talked-about portions of the book focus heavily on the creation and rapid rise of the hit show Call Her Daddy. It also chronicles her complicated relationship with co-creator Alex Cooper and the highly publicized split that left Cooper running the podcast alone."
+        ]
+      },
+      {
+        "h": "Franklyn's Perspective on Writing",
+        "p": [
+          "In an interview with Rolling Stone earlier this year, Franklyn shared that deciding to pen the memoir was a path she chose completely on her own terms. She noted that she arrived at the decision after a period of intense personal reflection.",
+          "Reflecting on the fallout of her past experiences, Franklyn explained that she felt she needed to grow up and strip away her ego as much as humanly possible following the turbulent events of six years prior."
+        ]
+      },
+      {
+        "h": "Production Plans and Crew",
+        "p": [
+          "Alongside securing the film adaptation, Sofia Franklyn is set to take on a hands-on role as a producer for the upcoming project. Her involvement ensures her direct creative voice will guide the cinematic translation of her life story.",
+          "As of now, decisions regarding who will write, direct, and star in the Daddy Issues film are still pending. Announcements for the creative team and main cast are expected to be made in the coming months."
+        ]
+      },
+      {
+        "h": "Current Production Status",
+        "p": [
+          "Fans eagerly awaiting the film will have to exercise patience, as Netflix has not yet established a formal production schedule. Additionally, no official release date has been shared by the streaming network.",
+          "Because the project is still in its earliest developmental phases, pre-production tasks are expected to take up the immediate future before cameras finally begin rolling."
+        ]
+      },
+      {
+        "h": "Industry Significance and Leadership",
+        "p": [
+          "Beyond the personal milestone for Franklyn, the Daddy Issues movie carries notable industry-side importance. It marks the very first Netflix deal struck by industry veterans Michael De Luca and Pam Abdy.",
+          "The pair recently operated as film heads at Warner Bros., where they oversaw projects like One Battle After Another, Sinners, and Weapons before being let go following Skydance's acquisition of Warner Bros."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Sofia Franklyn's bestselling memoir Daddy Issues is officially becoming a Netflix movie following a reported $2 million rights acquisition. Franklyn will serve as a producer on the adaptation, which also marks the first Netflix deal for newly arrived executives Michael De Luca and Pam Abdy."
+        ]
+      }
+    ],
+    "facts": [
+      "Sofia Franklyn secured a movie deal for her memoir Daddy Issues.",
+      "Netflix and Franklyn confirmed the news via social media on December 8, 2026.",
+      "Netflix acquired the rights for a reported $2 million.",
+      "Daddy Issues was published in November 2026.",
+      "The book covers Franklyn's childhood in Utah, her time as a Morgan Stanley analyst, and the creation of Call Her Daddy with Alex Cooper.",
+      "Franklyn will serve as a producer on the film adaptation.",
+      "Michael De Luca and Pam Abdy made their first Netflix deal with this project."
+    ],
+    "entities": {
+      "people": [
+        "Sofia Franklyn",
+        "Alex Cooper",
+        "Michael De Luca",
+        "Pam Abdy",
+        "Jon Blistein"
+      ],
+      "titles": [
+        "Daddy Issues",
+        "Call Her Daddy",
+        "One Battle After Another",
+        "Sinners",
+        "Weapons"
+      ]
+    },
+    "keywords": [
+      "Sofia Franklyn Daddy Issues memoir",
+      "Daddy Issues Netflix movie",
+      "Sofia Franklyn Netflix deal",
+      "Call Her Daddy memoir film"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2304553278.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-09T07:53:09Z"
+  },
+  "v7900a": {
+    "id": "v7900a",
+    "type": "news",
+    "headline": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
+    "dek": "Salma Khan, mother of Bollywood actor Salman Khan, was admitted to a hospital in South Mumbai for a stone-related condition and has successfully undergone a minor surgical procedure.",
+    "body": [
+      {
+        "h": "Hospitalisation and Medical Procedure",
+        "p": [
+          "Salma Khan, the mother of Bollywood superstar Salman Khan, was recently admitted to a medical facility in South Mumbai. Reports indicate that her hospitalisation was prompted by a stone-related health complication.",
+          "Following her admission, she underwent a minor surgical procedure to address the issue. Sources close to the development note that the operation went smoothly without any complications."
+        ]
+      },
+      {
+        "h": "Recovery and Expected Discharge",
+        "p": [
+          "Medical updates reveal that Salma Khan is responding very positively to the ongoing medical care. Her health is steadily improving following the successful intervention.",
+          "She is currently under observation and is anticipated to be discharged from the South Mumbai hospital within the next few days. Comprehensive medical details remain private, and an official statement from the family has not yet been issued."
+        ]
+      },
+      {
+        "h": "A Close Maternal Bond",
+        "p": [
+          "Bollywood star Salman Khan has consistently expressed profound affection and admiration for his mother. In a previous interaction with Filmfare, the actor openly identified as a \"mama's boy.\"",
+          "He has frequently described Salma as the finest blessing in his life. He fondly remembers clinging to the edge of her saree and following her around constantly throughout his childhood."
+        ]
+      },
+      {
+        "h": "Family Moments on Mother's Day",
+        "p": [
+          "Earlier in the year, Salman shared a heartwarming compilation of family photographs on Mother's Day. The post celebrated both Salma and veteran actress Helen, whom his father Salim Khan married in 1981.",
+          "The social media tribute featured a nostalgic blend of vintage childhood memories alongside recent snapshots capturing quiet moments shared with both maternal figures in his life."
+        ]
+      },
+      {
+        "h": "Recent Cinematic Releases",
+        "p": [
+          "On the professional front, Salman Khan's latest film appearance was in Maatrubhumi: May War Rest in Peace. The movie, directed by Apoorva Lakhia and co-starring Chitrangda Singh, originally carried the working title Battle of Galwa and arrived in cinemas on December 4, 2026."
+        ]
+      },
+      {
+        "h": "Upcoming Professional Ventures",
+        "p": [
+          "Looking toward the future, the actor is preparing to collaborate with director Vamshi Paidipally and producer Dil Raju. The upcoming high-octane action project will also feature Nayanthara.",
+          "Currently bearing the tentative title SVC63, this forthcoming venture is scheduled for a theatrical premiere during the Eid 2027 festival weekend."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salma Khan, mother of actor Salman Khan, was admitted to a South Mumbai hospital for a stone-related health issue and underwent a successful minor surgery. She is recovering well and expected to be discharged soon, while official family statements remain awaited."
+        ]
+      }
+    ],
+    "facts": [
+      "Salma Khan was admitted to a South Mumbai hospital for a stone-related health issue",
+      "Salma Khan underwent a successful minor surgery",
+      "Salma Khan is expected to be discharged within the next few days",
+      "Salim Khan married veteran actress Helen in 1981",
+      "Salman Khan starred in Maatrubhumi: May War Rest in Peace, released on December 4, 2026",
+      "Maatrubhumi: May War Rest in Peace was directed by Apoorva Lakhia and co-stars Chitrangda Singh",
+      "SVC63 is slated for theatrical release on Eid 2027"
+    ],
+    "entities": {
+      "people": [
+        "Salma Khan",
+        "Salman Khan",
+        "Helen",
+        "Salim Khan",
+        "Apoorva Lakhia",
+        "Chitrangda Singh",
+        "Vamshi Paidipally",
+        "Dil Raju",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwa",
+        "SVC63"
+      ]
+    },
+    "keywords": [
+      "Salma Khan hospitalised",
+      "Salman Khan mother health",
+      "Salma Khan Mumbai hospital",
+      "Maatrubhumi May War Rest in Peace"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9243-salman-khan-salma-khan.png",
+        "caption": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T07:53:09Z"
+  },
+  "17vj1xq": {
+    "id": "17vj1xq",
+    "type": "news",
+    "headline": "Classic 1990s Disaster Blockbuster Now Streaming on Amazon Prime",
+    "dek": "The iconic weather-chasing feature film that defined a generation of cinematic thrills is currently accessible for digital viewing on Amazon Prime Video.",
+    "body": [
+      {
+        "h": "The Return of a Nineties Phenomenon",
+        "p": [
+          "Audiences seeking high-octane thrills can now stream a celebrated 1990s box-office smash directly on Amazon Prime Video. The picture has long held a reputation as an exhilarating spectacle, capturing the sheer terror and awe of violent weather events.",
+          "With its arrival on the popular streaming platform, both long-time admirers and newcomers have the opportunity to experience the high-velocity storm chasing adventures from the comfort of their living rooms."
+        ]
+      },
+      {
+        "h": "Plot and Premise",
+        "p": [
+          "The narrative centers around Dr. Jo Harding, a dedicated meteorologist obsessed with tornadoes, who leads an eclectic group of storm chasers through a series of ferocious tempests.",
+          "Her estranged husband, Bill Harding, arrives with his new fiancée to finalize their divorce papers. However, he is inevitably drawn back into the chaos, competing against both dangerous weather and a rival research team to deploy a pioneering experimental device."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The movie is led by acclaimed actors Helen Hunt and Bill Paxton, whose undeniable on-screen chemistry anchors the chaotic narrative.",
+          "Directed by Jan de Bont, the ensemble cast also features notable performances from Jamie Gertz, Cary Elwes, and the late Philip Seymour Hoffman."
+        ]
+      },
+      {
+        "h": "Global Impact and Accolades",
+        "p": [
+          "Upon its initial theatrical run, the blockbuster grossed an impressive $494 million globally, proving to be a massive commercial success.",
+          "It also received critical recognition, earning two Academy Award nominations and securing a BAFTA trophy, in addition to eventually inspiring a follow-up feature titled Twisters in 2024."
+        ]
+      },
+      {
+        "h": "Cinematic Legacy and Technology",
+        "p": [
+          "Beyond its financial success, the production helped revolutionize large-scale computer-generated imagery within the film industry, blending digital effects with practical stunts, real wreckage, and powerful jet-engine wind gusts.",
+          "This visual approach defined the lavish natural-disaster genre of the late twentieth century, sparking a wave of similar catastrophe movies in the years that followed."
+        ]
+      },
+      {
+        "h": "Audience Nostalgia and Appeal",
+        "p": [
+          "Decades after its debut, the feature continues to resonate deeply with viewers, frequently cited as a cherished childhood staple and the ultimate companion for a relaxed viewing day.",
+          "Fans continue to praise its relentless pacing, escalating set pieces, and the engaging dynamic between its lead performers, making it a title viewers can revisit endlessly."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 1996 disaster hit starring Helen Hunt and Bill Paxton is currently streaming on Amazon Prime Video after grossing nearly half a billion dollars worldwide during its original run. Directed by Jan de Bont, the film remains a celebrated touchstone of 1990s cinema and continues to captivate audiences with its enduring action sequences."
+        ]
+      }
+    ],
+    "facts": [
+      "Twister was released in 1996.",
+      "The film grossed more than $494 million globally.",
+      "It received two Oscar nominations and secured a BAFTA.",
+      "A follow-up film titled Twisters was released in 2024.",
+      "The film is directed by Jan de Bont.",
+      "Helen Hunt and Bill Paxton star in the leading roles."
+    ],
+    "entities": {
+      "people": [
+        "Maria Letícia Gomes",
+        "Helen Hunt",
+        "Bill Paxton",
+        "Jamie Gertz",
+        "Cary Elwes",
+        "Philip Seymour Hoffman",
+        "Jan de Bont"
+      ],
+      "titles": [
+        "Twister",
+        "Dante's Peak",
+        "Volcano",
+        "Deep Impact",
+        "Armageddon",
+        "Twisters"
+      ]
+    },
+    "keywords": [
+      "Twister",
+      "Amazon Prime",
+      "Helen Hunt",
+      "Bill Paxton",
+      "Jan de Bont"
+    ],
+    "images": [],
+    "published": "Wed, 9 Dec 2026 07:00:00 +0000"
+  },
+  "kirszh": {
+    "id": "kirszh",
+    "type": "news",
+    "headline": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
+    "dek": "The Telugu Film Industry Employees Federation has officially revoked the ban on choreographer Jani Master following an apology from his wife and dancers' association president Sumalatha.",
+    "body": [
+      {
+        "h": "Ban Revoked for Jani Master",
+        "p": [
+          "Choreographer Jani Master is permitted to resume his work in cinema after the Telugu Film Industry Employees Federation decided to withdraw the ban previously placed upon him. This development comes in the wake of a mediated resolution regarding an ongoing conflict between the Tollywood Dancers Association and the broader Film Federation.",
+          "The decision to restore his professional standing was reached during a meeting that brought together key industry representatives. Members of the Telugu Film Chamber, the Producers' Council, and the Film Federation sat down to review the situation and finalise the terms of the reconciliation."
+        ]
+      },
+      {
+        "h": "Sumalatha Issues Public Apology",
+        "p": [
+          "The turning point in the dispute occurred when Sumalatha, who serves as the president of the Tollywood Dancers Association and is Jani Master's wife, stepped forward to offer a formal apology to industry leaders. During a press conference, she acknowledged that she had made errors in judgment and acted without heeding the guidance of the Federation.",
+          "Sumalatha expressed regret for rushing into decisions and mentioned that she had been swayed by external influences. Her apology was directed toward Federation president Vallabhaneni Anil, secretary Lanka Prasad, and representatives from all twenty-four affiliated unions, effectively bringing an end to a prolonged period of friction."
+        ]
+      },
+      {
+        "h": "Commitment to Future Collaboration",
+        "p": [
+          "Accepting the apology, Federation leadership agreed to move past the disagreement, while Sumalatha pledged to work cooperatively with the organisation moving forward. She noted that her primary aim for the remainder of her tenure is to support the development of the union and ensure a stable environment for its members.",
+          "Emphasising the need for internal harmony, Sumalatha remarked that disputes should ideally be resolved through calm dialogue rather than escalating into public conflicts. She acknowledged that the friction had caused unnecessary difficulties for many individuals within the association."
+        ]
+      },
+      {
+        "h": "Terms of the Resolution",
+        "p": [
+          "As part of the settlement, legal cases and disputes that had been registered between the conflicting factions will be withdrawn, along with the suspension of any union members. Leaders from the Producers Council, including Tummala Prasanna Kumar, stressed the importance of addressing grievances internally.",
+          "With all conditions met, the Film Federation confirmed that restrictions on Jani Master have been completely removed, allowing him to accept new choreography projects across the film industry without hindrance."
+        ]
+      },
+      {
+        "h": "Tenure and Oversight",
+        "p": [
+          "Addressing questions concerning her leadership role, Sumalatha confirmed that she will continue to serve as the president of the association for the final eleven to twelve months of her term. The current elected office-bearers will also remain in their respective positions.",
+          "To ensure smooth operations, the Film Federation will maintain oversight of the union's activities for the remainder of the term. Sumalatha also extended an apology to the media for any disruptions caused during the height of the dispute."
+        ]
+      },
+      {
+        "h": "Background on Jani Master and Sumalatha",
+        "p": [
+          "Jani Master, whose legal name is Shaik Jani Basha, is a prominent dance choreographer who has worked extensively across Telugu, Tamil, Kannada, and Hindi cinema. His repertoire includes popular tracks such as Butta Bomma from Ala Vaikunthapurramuloo, Rowdy Baby from Maari 2, and Oo Antava from Pushpa: The Rise.",
+          "Sumalatha, also known as Ayesha, assumed leadership of the Tollywood Dancers and Dance Directors Association after securing a victory in the election held in December 2025. Her ongoing term continues to navigate internal union matters alongside industry oversight."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The ban on choreographer Jani Master has been officially lifted after his wife, dancers' association president Sumalatha, apologised to Telugu film industry leaders and agreed to resolve ongoing union disputes. Industry representatives accepted the apology, allowing legal cases to be withdrawn and enabling Jani Master to return to his professional work while the Federation oversees association activities."
+        ]
+      }
+    ],
+    "facts": [
+      "The ban on Jani Master was revoked following an apology by his wife Sumalatha.",
+      "Sumalatha is the president of the Tollywood Dancers Association.",
+      "Federation president Vallabhaneni Anil and secretary Lanka Prasad accepted the apology.",
+      "Jani Master's real name is Shaik Jani Basha.",
+      "Sumalatha took office as association president after winning elections in December 2025."
+    ],
+    "entities": {
+      "people": [
+        "Jani Master",
+        "Sumalatha",
+        "Vallabhaneni Anil",
+        "Lanka Prasad",
+        "Tummala Prasanna Kumar",
+        "Shaik Jani Basha",
+        "Ayesha"
+      ],
+      "titles": [
+        "Ala Vaikunthapurramuloo",
+        "Maari 2",
+        "Pushpa: The Rise",
+        "Jailer",
+        "Varisu",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Jani Master ban revoked",
+      "Sumalatha Telugu Film Industry Employees Federation",
+      "Jani Master choreography work",
+      "Tollywood Dancers Association dispute"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Jani_Master_1796800292287_DZkt_1796800292447_Urkk_5b1eae19-ea76-4fa3-ad1a-798b2ac4233b_ctjt.jpg",
+        "caption": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:41:46 +0530"
   }
 };

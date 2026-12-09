@@ -76,6 +76,153 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 10:03:25 +0200"
   },
+  "16vutf3": {
+    "id": "16vutf3",
+    "type": "news",
+    "headline": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
+    "dek": "Former podcast host Sofia Franklyn has closed a massive $2 million movie deal with Netflix to adapt her bestselling memoir, 'Daddy Issues.'",
+    "entities": {
+      "people": [
+        "Sofia Franklyn",
+        "Alex Cooper",
+        "Michael De Luca",
+        "Pam Abdy",
+        "Jon Blistein"
+      ],
+      "titles": [
+        "Daddy Issues",
+        "Call Her Daddy",
+        "One Battle After Another",
+        "Sinners",
+        "Weapons"
+      ]
+    },
+    "keywords": [
+      "Sofia Franklyn Daddy Issues memoir",
+      "Daddy Issues Netflix movie",
+      "Sofia Franklyn Netflix deal",
+      "Call Her Daddy memoir film"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2304553278.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Sofia Franklyn’s Bestselling Memoir 'Daddy Issues' Headed to Netflix in Major Film Deal",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-09T07:53:09Z"
+  },
+  "v7900a": {
+    "id": "v7900a",
+    "type": "news",
+    "headline": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
+    "dek": "Salma Khan, mother of Bollywood actor Salman Khan, was admitted to a hospital in South Mumbai for a stone-related condition and has successfully undergone a minor surgical procedure.",
+    "entities": {
+      "people": [
+        "Salma Khan",
+        "Salman Khan",
+        "Helen",
+        "Salim Khan",
+        "Apoorva Lakhia",
+        "Chitrangda Singh",
+        "Vamshi Paidipally",
+        "Dil Raju",
+        "Nayanthara"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Battle of Galwa",
+        "SVC63"
+      ]
+    },
+    "keywords": [
+      "Salma Khan hospitalised",
+      "Salman Khan mother health",
+      "Salma Khan Mumbai hospital",
+      "Maatrubhumi May War Rest in Peace"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/08/9243-salman-khan-salma-khan.png",
+        "caption": "Salman Khan's Mother Salma Khan Hospitalised in South Mumbai for Stone-Related Treatment",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T07:53:09Z"
+  },
+  "kirszh": {
+    "id": "kirszh",
+    "type": "news",
+    "headline": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
+    "dek": "The Telugu Film Industry Employees Federation has officially revoked the ban on choreographer Jani Master following an apology from his wife and dancers' association president Sumalatha.",
+    "entities": {
+      "people": [
+        "Jani Master",
+        "Sumalatha",
+        "Vallabhaneni Anil",
+        "Lanka Prasad",
+        "Tummala Prasanna Kumar",
+        "Shaik Jani Basha",
+        "Ayesha"
+      ],
+      "titles": [
+        "Ala Vaikunthapurramuloo",
+        "Maari 2",
+        "Pushpa: The Rise",
+        "Jailer",
+        "Varisu",
+        "Stree 2"
+      ]
+    },
+    "keywords": [
+      "Jani Master ban revoked",
+      "Sumalatha Telugu Film Industry Employees Federation",
+      "Jani Master choreography work",
+      "Tollywood Dancers Association dispute"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Jani_Master_1796800292287_DZkt_1796800292447_Urkk_5b1eae19-ea76-4fa3-ad1a-798b2ac4233b_ctjt.jpg",
+        "caption": "Choreographer Jani Master's Ban Lifted After Wife Sumalatha Apologises to Telugu Industry Leaders",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:41:46 +0530"
+  },
+  "17vj1xq": {
+    "id": "17vj1xq",
+    "type": "news",
+    "headline": "Classic 1990s Disaster Blockbuster Now Streaming on Amazon Prime",
+    "dek": "The iconic weather-chasing feature film that defined a generation of cinematic thrills is currently accessible for digital viewing on Amazon Prime Video.",
+    "entities": {
+      "people": [
+        "Maria Letícia Gomes",
+        "Helen Hunt",
+        "Bill Paxton",
+        "Jamie Gertz",
+        "Cary Elwes",
+        "Philip Seymour Hoffman",
+        "Jan de Bont"
+      ],
+      "titles": [
+        "Twister",
+        "Dante's Peak",
+        "Volcano",
+        "Deep Impact",
+        "Armageddon",
+        "Twisters"
+      ]
+    },
+    "keywords": [
+      "Twister",
+      "Amazon Prime",
+      "Helen Hunt",
+      "Bill Paxton",
+      "Jan de Bont"
+    ],
+    "images": [],
+    "published": "Wed, 9 Dec 2026 07:00:00 +0000"
+  },
   "hobxzd": {
     "id": "hobxzd",
     "type": "news",
@@ -4854,144 +5001,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-08T07:53:20+05:30"
   },
-  "tf831z": {
-    "id": "tf831z",
-    "type": "news",
-    "headline": "Below Deck Season 13 Episode 9 Delivers Locker-Room Toxicity and Workplace Humiliation",
-    "dek": "A charter of aggressive male guests emboldens Matt to publicly demean Kaylee, casting a dark cloud over the latest Below Deck outing while interior stews clash behind the scenes.",
-    "entities": {
-      "people": [
-        "Matt",
-        "Kaylee",
-        "Alex",
-        "Sen",
-        "Kerry",
-        "Rosa",
-        "Erik Rock",
-        "James",
-        "Rainbeau",
-        "Fraser",
-        "Randy",
-        "Shal",
-        "Moe"
-      ],
-      "titles": [
-        "Below Deck",
-        "Smoke and Mirrors"
-      ]
-    },
-    "keywords": [
-      "Below Deck Season 13 Episode 9",
-      "Below Deck Smoke and Mirrors recap",
-      "Matt Kaylee Below Deck drama",
-      "Erik Rock Below Deck charter"
-    ],
-    "images": [
-      {
-        "url": "https://pyxis.nymag.com/v1/imgs/456/b75/f8543ce8a2b881d58d0039e2630fd5a546-belowdeck9.1x.rsocial.w1200.png",
-        "caption": "Below Deck Season 13 Episode 9 Delivers Locker-Room Toxicity and Workplace Humiliation",
-        "source": "Vulture"
-      }
-    ],
-    "published": "2026-12-08T02:02:48.596Z"
-  },
-  "nz3nyk": {
-    "id": "nz3nyk",
-    "type": "news",
-    "headline": "'Eetha' Box Office Collection Day 4: Shraddha Kapoor's Film Sees Significant Weekday Drop",
-    "dek": "Shraddha Kapoor's biographical musical drama 'Eetha' experienced a 53.8% decline in earnings on its first Monday, collecting Rs 6 crore in India net.",
-    "entities": {
-      "people": [
-        "Shraddha Kapoor",
-        "Laxman Utekar",
-        "Vithabai Narayangaonkar"
-      ],
-      "titles": [
-        "Eetha"
-      ]
-    },
-    "keywords": [
-      "Eetha box office collection",
-      "Shraddha Kapoor Eetha film",
-      "Eetha day 4 collection",
-      "Vithabai Narayangaonkar movie"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136545181,width-1280,height-720,imgsize-428614,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "'Eetha' Box Office Collection Day 4: Shraddha Kapoor's Film Sees Significant Weekday Drop",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T06:39:12+05:30"
-  },
-  "du2p12": {
-    "id": "du2p12",
-    "type": "news",
-    "headline": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
-    "dek": "ARY Digital has released the official promo for episode 19 of the hit television drama Rutba, featuring a star-studded cast and intense plot developments.",
-    "entities": {
-      "people": [
-        "Hiba Bukhari",
-        "Talha Chahour",
-        "Zahid Ahmed",
-        "Mehwish Hayat",
-        "Saif Ali Khan",
-        "Umera Ahmed",
-        "Haseeb Hasan"
-      ],
-      "titles": [
-        "Rutba",
-        "Rutba Episode 19"
-      ]
-    },
-    "keywords": [
-      "Rutba Episode 19",
-      "Talha Chahour Hadi",
-      "Mehwish Hayat Rutba",
-      "ARY Digital drama Rutba",
-      "Hiba Bukhari Zahid Ahmed"
-    ],
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/2kZz_ypX20A/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&amp;rs=AOn4CLAnsQ6ok-zU9v20U8dMmuWKdKXQ5Q",
-        "caption": "Rutba Episode 19 Promo Drops Highlighting New Dramatic Twists",
-        "source": "ARY Digital HD (YouTube)"
-      }
-    ],
-    "published": "2026-12-08T01:00:26+00:00"
-  },
-  "l86fns": {
-    "id": "l86fns",
-    "type": "news",
-    "headline": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
-    "dek": "Dulquer Salmaan's Telugu drama 'Aakasamlo Oka Tara' faces a sharp weekday drop in domestic earnings on Day 18, while maintaining a strong global footprint.",
-    "entities": {
-      "people": [
-        "Dulquer Salmaan",
-        "Satvika Veeravalli",
-        "Shruthi Haasan",
-        "Ruhani Sharma"
-      ],
-      "titles": [
-        "Aakasamlo Oka Tara"
-      ]
-    },
-    "keywords": [
-      "Aakasamlo Oka Tara",
-      "Dulquer Salmaan",
-      "Aakasamlo Oka Tara box office",
-      "Aakasamlo Oka Tara collection"
-    ],
-    "images": [
-      {
-        "url": "https://static.toiimg.com/thumb/msid-136545061,width-1280,height-720,imgsize-214290,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "caption": "Aakasamlo Oka Tara Box Office Day 18: Dulquer Salmaan's Film Hits Rs 77.54 Crore Worldwide Despite Monday Dip",
-        "source": "Times of India — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T06:22:17+05:30"
-  },
   "1nzdcex": {
     "id": "1nzdcex",
     "type": "news",
@@ -5083,6 +5092,60 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-07T15:00:12Z"
+  },
+  "8esahw": {
+    "id": "8esahw",
+    "type": "news",
+    "headline": "Top 5 Paramount+ Series To Binge-Watch This Week: December 7–11, 2026",
+    "dek": "Discover the best new television offerings on Paramount+ for the week of December 7 to December 11, 2026, featuring major crime dramas, military docuseries, and psychological thrillers.",
+    "entities": {
+      "people": [
+        "Greg MacArthur",
+        "Sylvester Stallone",
+        "Sterling K. Brown",
+        "Dominic Cooper",
+        "Melanie Lynskey",
+        "Elijah Wood",
+        "Sophie Thatcher",
+        "Christina Ricci",
+        "Michael C. Hall",
+        "Uma Thurman",
+        "Brian Cox",
+        "Krysten Ritter",
+        "Dan Stevens",
+        "Samuel L. Jackson",
+        "Taylor Sheridan",
+        "Danny McBride"
+      ],
+      "titles": [
+        "Cupertino",
+        "Avatar: Seven Havens",
+        "MobLand",
+        "The Murder of JonBenét Ramsey",
+        "The Devil's Hour",
+        "The Elite: Army Rangers",
+        "Who the Hell is Hamish?",
+        "Yellowjackets",
+        "Dexter: Resurrection",
+        "Tulsa King",
+        "Frisco King"
+      ]
+    },
+    "keywords": [
+      "Tulsa King",
+      "Yellowjackets",
+      "Dexter Resurrection",
+      "Who the Hell is Hamish",
+      "The Elite Army Rangers"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-6.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Top 5 Paramount+ Series To Binge-Watch This Week: December 7–11, 2026",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Mon, 07 Dec 2026 09:00:19 GMT"
   },
   "1ovcvza": {
     "id": "1ovcvza",
@@ -5193,6 +5256,49 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
+  },
+  "1lww0ki": {
+    "id": "1lww0ki",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+    "dek": "Amazon Prime Video has announced the official release date and unveiled the first trailer for Vought Rising, a 1950s-set prequel series starring Jensen Ackles and Aya Cash.",
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Paul Grellong",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Homelander",
+        "Starlight"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "The Boys Presents: Diabolical",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash Stormfront",
+      "The Boys prequel series"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623070,thumbsize-1189414,width-1280,height-720,resizemode-75/156623070.jpg",
+        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
   },
   "1yobmv": {
     "id": "1yobmv",
@@ -5355,38 +5461,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
-  },
-  "1o0uql0": {
-    "id": "1o0uql0",
-    "type": "news",
-    "headline": "New Cyberpunk 2077 Board Game Slated for Release Before the End of 2027",
-    "dek": "CD Projekt Red confirms expansion of the Cyberpunk franchise with an upcoming tabletop board game launching ahead of 2027, alongside ongoing development for Cyberpunk 2 sequel.",
-    "entities": {
-      "people": [
-        "Patrick Gibson"
-      ],
-      "titles": [
-        "Cyberpunk 2077",
-        "The Witcher 4",
-        "Grand Theft Auto VI",
-        "007 First Light",
-        "Cyberpunk 2077: The Board Game"
-      ]
-    },
-    "keywords": [
-      "Cyberpunk 2077 board game",
-      "CD Projekt Red Cyberpunk 2",
-      "The Witcher 4 release date",
-      "Grand Theft Auto VI"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/cyberpunk-2077.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "New Cyberpunk 2077 Board Game Slated for Release Before the End of 2027",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 12:30:12 GMT"
   },
   "1petfeb": {
     "id": "1petfeb",
@@ -5589,71 +5663,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 04 Dec 2026 03:33:56 +0000"
-  },
-  "1q47jwy": {
-    "id": "1q47jwy",
-    "type": "news",
-    "headline": "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
-    "dek": "Sony Pictures' upcoming sequel Jumanji: Open World hits box office tracking with projections between $45 million and $47 million, gearing up for a festive season launch.",
-    "entities": {
-      "people": [
-        "Ryan Gajewski",
-        "Karen Gillan",
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Alex Wolff",
-        "Jake Kasdan",
-        "Matt Tolmach",
-        "Dany Garcia",
-        "Hiram Garcia",
-        "Jeff Pinkner",
-        "Scott Rosenberg",
-        "Robin Williams",
-        "Chris Van Allsburg",
-        "Stephen Broussard",
-        "Jonathan Schwartz",
-        "Siena Agudong",
-        "Yvette Nicole Brown",
-        "Michael Caine",
-        "Woody Allen",
-        "Rihanna",
-        "Borys Kit",
-        "Aaron Couch"
-      ],
-      "titles": [
-        "Jumanji: Open World",
-        "Jumanji: Welcome to the Jungle",
-        "Jumanji",
-        "Disclosure Day",
-        "Cupertino",
-        "Cliff Booth",
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Werwulf",
-        "Mr. Irrelevant",
-        "The Angry Birds Movie 3",
-        "Carrie",
-        "Sidelined",
-        "Extraction 3",
-        "Bliss",
-        "Club Kid"
-      ]
-    },
-    "keywords": [
-      "Jumanji Open World",
-      "Jake Kasdan Jumanji sequel",
-      "Jumanji Open World box office tracking",
-      "Dwayne Johnson Jumanji Open World"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/L1050980-Edit-2-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
-        "caption": "Jumanji: Open World Eyes $45 Million Opening Weekend Ahead of Christmas Release",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 21:26:28 +0000"
   },
   "tvkhnw": {
     "id": "tvkhnw",
