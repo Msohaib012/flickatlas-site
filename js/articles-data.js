@@ -383997,5 +383997,397 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 20:10:00 +0530"
+  },
+  "wxvli0": {
+    "id": "wxvli0",
+    "type": "news",
+    "headline": "Eetha Box Office Day 6: Shraddha Kapoor Film Crosses ₹47 Crore While Leading Maatrubhumi",
+    "dek": "Laxman Utekar's Eetha experienced a mid-week dip on day six but successfully pushed past ₹47 crore at the domestic box office, maintaining a strong lead over Salman Khan's Maatrubhumi.",
+    "body": [
+      {
+        "h": "Mid-Week Collections and Domestic Total",
+        "p": [
+          "Laxman Utekar's directorial venture Eetha experienced a slight mid-week slowdown on its sixth day in theatres. According to the trade website Sacnilk, the Shraddha Kapoor starrer pulled in ₹5.52 crore net on Wednesday.",
+          "This latest addition brings the movie's cumulative domestic total to ₹47.52 crore. The film witnessed this dip following a notable spike on Tuesday, where it had collected ₹7.25 crore."
+        ]
+      },
+      {
+        "h": "Clash with Maatrubhumi",
+        "p": [
+          "Released on December 4, Eetha has been locked in a box office clash with Apoorva Lakhia's war drama Maatrubhumi, which features Salman Khan. Despite the mid-week cooling off, Eetha has consistently stayed ahead of its competitor.",
+          "On the same Wednesday, Maatrubhumi brought in ₹1.55 crore, bringing its own six-day domestic total to ₹28.05 crore."
+        ]
+      },
+      {
+        "h": "Opening Weekend Performance",
+        "p": [
+          "The film began its theatrical run with an opening-day collection of ₹6 crore on December 4. Momentum built significantly over the first weekend, as the feature brought in ₹9.75 crore on Saturday followed by ₹13 crore on Sunday.",
+          "The weekday trend started steady when Monday's figures matched the opening day exactly at ₹6 crore, setting the stage for its steady march toward the ₹50 crore milestone."
+        ]
+      },
+      {
+        "h": "Comparison with Past Projects",
+        "p": [
+          "Even though Eetha is outperforming its direct theatrical rival Maatrubhumi, its numbers are trailing behind previous works by director Laxman Utekar and lead star Shraddha Kapoor.",
+          "For perspective, past projects like Chhaava had accumulated ₹197.75 crore by its sixth day, while Stree 2 reached a massive ₹255.35 crore in the same timeframe."
+        ]
+      },
+      {
+        "h": "Character Inspiration and Cast",
+        "p": [
+          "In Eetha, Shraddha Kapoor stars as Vithabai Bhau Gaonkar, a character directly inspired by the legendary tamasha and lavani artiste Vithabai Bhau Mang Narayangaonkar.",
+          "The supporting cast features Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, and Anant Joshi. On the global front, the movie grossed ₹57 crore worldwide in its first five days."
+        ]
+      },
+      {
+        "h": "Addressing Clash Rumors",
+        "p": [
+          "Shraddha Kapoor recently spoke to India Today and dismissed notions of an intense rivalry between her film and Maatrubhumi. She pointed out that Salman Khan does not perform Lavani in his film, just as she does not play a soldier, attributing the clash talk to clickbait.",
+          "She further noted that India's expansive market with approximately 9,000 screens and 52 Fridays easily accommodates multiple concurrent releases. Notably, before the release, Salman Khan had personally called Shraddha to apologise about the scheduling clash."
+        ]
+      },
+      {
+        "h": "Upcoming Theatrical Landscape",
+        "p": [
+          "With no major new competition scheduled until later in the month when Shah Rukh Khan's King, Avengers: Doomsday, and Dune 3 arrive in theatres, the sustainability of both Eetha and Maatrubhumi remains to be seen.",
+          "Maddock Films is backing the theatrical run as both titles attempt to maximize their audience before the heavy hitters of December land on the big screen."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Laxman Utekar's Eetha, starring Shraddha Kapoor as a lavani artiste, crossed the ₹47 crore mark on its sixth day after collecting ₹5.52 crore on Wednesday. The film continues to maintain a box office lead over Salman Khan's Maatrubhumi despite a mid-week dip.",
+          "While addressing media talk of a rivalry, Kapoor emphasized the vast capacity of the Indian box office, as both films look toward the upcoming arrival of titles like King, Avengers: Doomsday, and Dune 3."
+        ]
+      }
+    ],
+    "facts": [
+      "Eetha was released on December 4, 2026.",
+      "Day 6 Wednesday collection was ₹5.52 crore net.",
+      "Total domestic collection after six days reached ₹47.52 crore.",
+      "Day 5 Tuesday collection was ₹7.25 crore.",
+      "Maatrubhumi collected ₹1.55 crore on Wednesday with a six-day total of ₹28.05 crore.",
+      "Opening day collection was ₹6 crore.",
+      "Saturday collection was ₹9.75 crore.",
+      "Sunday collection was ₹13 crore.",
+      "Monday collection was ₹6 crore.",
+      "Chhaava collected ₹197.75 crore in six days.",
+      "Stree collected ₹255.35 crore in six days.",
+      "Worldwide gross reached ₹57 crore in five days."
+    ],
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Vithabai Bhau Gaonkar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Shah Rukh Khan",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Chhaava",
+        "Stree",
+        "Stree 2",
+        "King",
+        "Avengers: Doomsday",
+        "Dune 3"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 6 collection",
+      "Eetha and Maatrubhumi box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Eetha_day_6_1796831225690_6PiS_1796831233237_xi19_7a7a168b-c4ea-46b7-90c6-c5e5607e1336_OEn2.jpg",
+        "caption": "Eetha Box Office Day 6: Shraddha Kapoor Film Crosses ₹47 Crore While Leading Maatrubhumi",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 22:10:41 +0530"
+  },
+  "11ki2pq": {
+    "id": "11ki2pq",
+    "type": "news",
+    "headline": "Nia Liston: The Merciless Maiden Complete Global Release and Episode Breakdown",
+    "dek": "A comprehensive guide to the Fall 2026 fantasy anime series Nia Liston: The Merciless Maiden, covering its international streaming schedules, unique premise, and a detailed breakdown of episodes one through nine.",
+    "body": [
+      {
+        "h": "Introduction to the Fall 2026 Fantasy Series",
+        "p": [
+          "Nia Liston: The Merciless Maiden has emerged as one of the most unexpected breakout titles of the Fall 2026 anime season. The narrative centers on a legendary, undefeated warrior who passes away wishing only for a formidable challenge, only to have her soul magically transferred into a sickly noble child.",
+          "The production made its official broadcast debut in Japan on October 6, 2026. Organizers have scheduled the complete broadcast to run for two consecutive cours, totaling twenty-five episodes of high-stakes martial arts action and fantasy worldbuilding."
+        ]
+      },
+      {
+        "h": "Global Streaming and International Platforms",
+        "p": [
+          "International fans seeking official viewing options can find the series distributed across specific regional streaming services. HIDIVE serves as the exclusive international home for viewers residing in the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.",
+          "Additional regional providers include Animation Digital Network handling distribution across France and select European territories. Meanwhile, audiences located in India can watch the program through Amazon Prime Video via the Anime Times channel."
+        ]
+      },
+      {
+        "h": "Broadcast Schedule and Time Zones",
+        "p": [
+          "The release schedule is synchronized with the primary Japanese television broadcast on TOKYO MX, which airs every Tuesday at 9:25 PM JST. International streaming platforms typically make the simulcast available shortly after.",
+          "The standard HIDIVE simulcast drops episodes at 8:55 AM EDT or 12:55 PM UTC on Tuesdays. Because daylight saving time changes happen at different times around the globe, local release hours can occasionally shift by an hour."
+        ]
+      },
+      {
+        "h": "The Premise and the Magivision Tech",
+        "p": [
+          "Before her demise, the legendary warrior successfully slew a deity but remained unsatisfied by a lack of worthy adversaries. A desperate noble family hires a hooded mage to perform the forbidden Law of Return ritual, placing her soul into a four-year-old girl named Nia Liston who suffers from a severe respiratory condition.",
+          "Upon waking, the warrior channels her innate Ki to cure the physical illness and maintain the child's distinctive snow-white hair. To repay the family for their medical debts, she dives into Magivision, a magical broadcast technology, with the ultimate dream of hosting a massive global martial arts tournament."
+        ]
+      },
+      {
+        "h": "Early Episodes and Academy Arc",
+        "p": [
+          "The premiere episodes quickly establish Nia's overwhelming combat abilities and her charm during television broadcasts. By episode four, a six-year-old Nia enrolls at Altoire Academy, where she crosses paths with fellow Magivision stars Princess Hildetaura Altoire and Reliared Silver.",
+          "The narrative shifts toward academy life and collaborative project meetings designed to expand the reach of Magivision. Although the student-run martial arts tournament proves too peaceful for Nia's battle-hungry nature, it leads her directly toward an underground fighting ring."
+        ]
+      },
+      {
+        "h": "Underground Arena and Dramatic Climax",
+        "p": [
+          "In later episodes, Nia infiltrates the Umbral Arena disguised under magical hair dye, accompanied by her school martial arts instructor. The stakes rise dramatically when her loyal maid Rinokis has her arm severed by a swordsman wielding a cursed artifact during a covert match.",
+          "Nia steps in to neutralize the threat using unconventional methods, ultimately healing Rinokis by combining medical magic with her own spiritual Ki. This intense confrontation deepens their emotional bonds and sets the stage for the remainder of the season."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nia Liston: The Merciless Maiden is a Fall 2026 fantasy anime following a reincarnated warrior who uses a magical broadcasting medium called Magivision to find worthy opponents. The series broadcasts weekly on Tuesdays through regional providers like HIDIVE, bringing twenty-five episodes of martial arts action to global audiences."
+        ]
+      }
+    ],
+    "facts": [
+      "Nia Liston: The Merciless Maiden premiered in Japan on October 6, 2026.",
+      "The series runs for two consecutive cours consisting of 25 episodes.",
+      "HIDIVE is the exclusive international streaming home for the United States, Canada, the United Kingdom, Ireland, Australia, and New Zealand.",
+      "In India, Anime Times streams the series on Amazon Prime Video.",
+      "The Japanese broadcast airs on TOKYO MX at 9:25 PM JST on Tuesdays."
+    ],
+    "entities": {
+      "people": [
+        "Sougata Nandi",
+        "Sharro White",
+        "Rinokis Funk",
+        "Anzel",
+        "Hildetaura Altoire",
+        "Reliared Silver",
+        "Gandolf",
+        "Asuma"
+      ],
+      "titles": [
+        "Nia Liston: The Merciless Maiden"
+      ]
+    },
+    "keywords": [
+      "Nia Liston The Merciless Maiden",
+      "Nia Liston anime release schedule",
+      "where to watch Nia Liston",
+      "Nia Liston episodes recap"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/The_Cold_Sato-san_is_Only_Sweet_to_Me-1.webp",
+        "caption": "Nia Liston: The Merciless Maiden Complete Global Release and Episode Breakdown",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 16:30:04 +0000"
+  },
+  "10x6dt6": {
+    "id": "10x6dt6",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 6: Salman Khan Starrer Crawls Past ₹28 Crore",
+    "dek": "Helmed by Apoorva Lakhia, Salman Khan's Maatrubhumi: May War Rest in Peace continues to struggle at the box office amid tough competition from Eetha.",
+    "body": [
+      {
+        "h": "Box Office Struggles",
+        "p": [
+          "Salman Khan's theatrical release, Maatrubhumi: May War Rest in Peace, continues to face a challenging run at the ticket windows. Despite taking an initial lead over Shraddha Kapoor's competing release, Eetha, on its opening day, the film has largely failed to demonstrate notable growth since its premiere.",
+          "Following a steep 67% decline on its first Monday, where it brought in only ₹2.50 crore, the project managed brief stability on its fifth day. However, its momentum remains subdued as weekday numbers continue to stay low."
+        ]
+      },
+      {
+        "h": "Day 6 Collection Figures",
+        "p": [
+          "On its sixth day in theatres, Maatrubhumi added ₹1.55 crore to its domestic haul. This brings the feature's cumulative box office earnings to a total of ₹28.05 crore.",
+          "In contrast, rival film Eetha secured ₹5.52 crore on its sixth day, pushing its own domestic total well past ₹47.52 crore. Consequently, Salman Khan's feature is earning roughly one-third of what its competitor is pulling in daily."
+        ]
+      },
+      {
+        "h": "Comparison With Past Releases",
+        "p": [
+          "Given the star power attached to the project, these collection figures have proven to be quite disappointing. Industry tracking suggests the film may struggle to surpass the lifetime domestic earnings of Antim: The Final Truth, which currently stands as the actor's lowest-grossing release at ₹39.57 crore.",
+          "The theatrical journey is expected to get even more difficult with upcoming releases. The Hollywood title Avengers: Doomsday is slated to debut the following week and has already generated substantial audience anticipation."
+        ]
+      },
+      {
+        "h": "Premise and Cast",
+        "p": [
+          "Directed by Apoorva Lakhia, Maatrubhumi draws creative inspiration from the 2020 Galwan Valley military clash between India and China. The narrative follows Col. Sandeep, played by Salman Khan, who is on leave spending time with his family when border tensions prompt him to return to active duty.",
+          "Alongside Salman Khan, the feature stars Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw, and Prashant Tamang in supporting roles."
+        ]
+      },
+      {
+        "h": "Addressing Online Criticism",
+        "p": [
+          "Following the launch of the project's official trailer, Salman Khan faced public criticism on social media platforms concerning his performance and perceived overacting. Addressing the backlash in an interview with Variety India, the actor noted that the negative commentary does not bother him.",
+          "He remarked on the industry dynamics of paid trolling, stating that individuals accepting money to praise one production while disparaging another would eventually face consequences. He emphasized that the profession should focus on appreciation rather than orchestrated tear-downs."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Salman Khan's film Maatrubhumi has crossed ₹28 crore at the box office by its sixth day while facing heavy competition from Shraddha Kapoor's Eetha. Directed by Apoorva Lakhia, the feature is struggling to maintain momentum and may fall short of the actor's previous low-grossing projects."
+        ]
+      }
+    ],
+    "facts": [
+      "Maatrubhumi was released in theatres on December 4, 2026.",
+      "The film collected ₹2.50 crore on its first Monday.",
+      "On day 6, Maatrubhumi collected ₹1.55 crore.",
+      "The total collection of Maatrubhumi stands at ₹28.05 crore.",
+      "Eetha collected ₹5.52 crore on its sixth day.",
+      "Eetha's domestic haul crossed ₹47.52 crore.",
+      "Antim: The Final Truth collected ₹39.57 crore.",
+      "The film is inspired by the 2020 Galwan Valley clash."
+    ],
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Antim: The Final Truth",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi film",
+      "Maatrubhumi day 6 collection",
+      "Shraddha Kapoor Eetha collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Screenshot_1796822172747_laE8_1796822173021_ONaz_775634e9-1520-4aee-9abd-dcf5c49ad51f_T0xS.png",
+        "caption": "Maatrubhumi Box Office Collection Day 6: Salman Khan Starrer Crawls Past ₹28 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 22:08:45 +0530"
+  },
+  "62ptqe": {
+    "id": "62ptqe",
+    "type": "news",
+    "headline": "Behind the Scenes of the DCU Batman Tug-of-War Over Robert Pattinson",
+    "dek": "Fresh reporting reveals that DC Studios leadership pushed to incorporate Robert Pattinson into their universe, meeting firm pushback from filmmaker Matt Reeves.",
+    "body": [
+      {
+        "h": "The Studio Deal Extension",
+        "p": [
+          "Recent industry developments highlight that filmmaker and producer Matt Reeves has extended his creative partnership with Warner Bros. Following the expiration of his previous agreement back in 2025, Reeves has successfully locked in a brand-new three-year first-look agreement.",
+          "This contract continuation arrives alongside major structural transitions at the studio level, notably following the takeover by David Ellison and Skydance. It solidifies Reeves' ongoing presence at the studio via his production banner, known as 6th Idaho."
+        ]
+      },
+      {
+        "h": "The DCU Integration Attempt",
+        "p": [
+          "Amidst the studio negotiations, fascinating details have emerged regarding parallel creative ambitions from the upper ranks of DC Studios. Key leadership figures James Gunn and Peter Safran reportedly initiated efforts to secure Robert Pattinson as the foundational Batman for their overarching cinematic universe.",
+          "Under this proposed strategy, the existing films and related television expansions—including the prominent spinoff series 'The Penguin'—would have been retroactively absorbed into the mainline DCU canon."
+        ]
+      },
+      {
+        "h": "Matt Reeves Resists the Push",
+        "p": [
+          "The creative ambitions of the studio heads did not go unopposed, leading to what industry insiders have characterized as a subtle behind-the-scenes tug-of-war. Matt Reeves strongly resisted efforts to merge his distinct franchise vision into the broader shared universe framework.",
+          "Both Reeves and leading actor Robert Pattinson have previously maintained a distinct creative stance regarding their corner of the franchise, keeping it safely separated from other superhero continuity obligations."
+        ]
+      },
+      {
+        "h": "Unpacking the Reporting",
+        "p": [
+          "The initial revelation of this creative friction surfaced through prominent trade reporting by The Hollywood Reporter. While the primary focus of their coverage centered on Reeves re-upping his studio production arrangement, the detail concerning the Batman franchise negotiations quickly captured widespread attention.",
+          "The friction highlights the complex balancing act major studios face when trying to unify sprawling comic book properties while preserving the specific visions of individual auteurs."
+        ]
+      },
+      {
+        "h": "Implications for the Bat-Verse",
+        "p": [
+          "By maintaining his creative independence, Reeves ensures that his unique stylistic approach to Gotham City remains uncompromised by broader cinematic universe crossovers. Fans of the darker, standalone noir aesthetic can breathe a sigh of relief knowing the current trajectory remains intact.",
+          "At the same time, the attempt by DC Studios underscores a desire to streamline their superhero offerings under a single cohesive banner, even if key creative partners prefer to chart their own course."
+        ]
+      },
+      {
+        "h": "Looking Forward at Warner Bros.",
+        "p": [
+          "With the three-year first-look deal now firmly in place, Matt Reeves and his 6th Idaho banner have a clear runway for future projects under the Warner Bros. and Skydance umbrella. The resolution of this behind-the-scenes discussion clarifies how distinct storytelling arms will operate moving forward.",
+          "As the studio landscape continues to shift under new leadership, the relationship between independent auteur-driven visions and interconnected franchises will remain a primary point of interest for industry observers."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Matt Reeves has extended his first-look deal with Warner Bros. for another three years following the studio's takeover by David Ellison's Skydance. Reports reveal that DC Studios heads James Gunn and Peter Safran attempted to make Robert Pattinson the mainline DCU Batman, but Reeves resisted the push."
+        ]
+      }
+    ],
+    "facts": [
+      "Matt Reeves signed a new three-year first-look deal with Warner Bros.",
+      "The previous studio deal expired in 2025.",
+      "David Ellison's Skydance took over Warner Bros.",
+      "James Gunn and Peter Safran attempted to get Robert Pattinson as the DCU Batman.",
+      "The reporting comes from The Hollywood Reporter.",
+      "Matt Reeves' production banner is called 6th Idaho."
+    ],
+    "entities": {
+      "people": [
+        "Matt Reeves",
+        "David Ellison",
+        "James Gunn",
+        "Peter Safran",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "The Penguin"
+      ]
+    },
+    "keywords": [
+      "Matt Reeves Warner Bros deal",
+      "Robert Pattinson DCU Batman",
+      "James Gunn Peter Safran Batman",
+      "The Penguin DCU canon"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/09035846/GUNN-SAFRAN_ROBERT-PATTINSON_DCU-BATMAN_MATT-REEVES_DC-STUDIOS_WB_.jpg",
+        "caption": "Behind the Scenes of the DCU Batman Tug-of-War Over Robert Pattinson",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 16:41:24 +0000"
   }
 };

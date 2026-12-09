@@ -66,6 +66,158 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 09 Dec 2026 18:53:25 +0200"
   },
+  "62ptqe": {
+    "id": "62ptqe",
+    "type": "news",
+    "headline": "Behind the Scenes of the DCU Batman Tug-of-War Over Robert Pattinson",
+    "dek": "Fresh reporting reveals that DC Studios leadership pushed to incorporate Robert Pattinson into their universe, meeting firm pushback from filmmaker Matt Reeves.",
+    "entities": {
+      "people": [
+        "Matt Reeves",
+        "David Ellison",
+        "James Gunn",
+        "Peter Safran",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "The Penguin"
+      ]
+    },
+    "keywords": [
+      "Matt Reeves Warner Bros deal",
+      "Robert Pattinson DCU Batman",
+      "James Gunn Peter Safran Batman",
+      "The Penguin DCU canon"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.theplaylist.net/wp-content/uploads/2026/12/09035846/GUNN-SAFRAN_ROBERT-PATTINSON_DCU-BATMAN_MATT-REEVES_DC-STUDIOS_WB_.jpg",
+        "caption": "Behind the Scenes of the DCU Batman Tug-of-War Over Robert Pattinson",
+        "source": "The Playlist"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 16:41:24 +0000"
+  },
+  "wxvli0": {
+    "id": "wxvli0",
+    "type": "news",
+    "headline": "Eetha Box Office Day 6: Shraddha Kapoor Film Crosses ₹47 Crore While Leading Maatrubhumi",
+    "dek": "Laxman Utekar's Eetha experienced a mid-week dip on day six but successfully pushed past ₹47 crore at the domestic box office, maintaining a strong lead over Salman Khan's Maatrubhumi.",
+    "entities": {
+      "people": [
+        "Shraddha Kapoor",
+        "Laxman Utekar",
+        "Apoorva Lakhia",
+        "Salman Khan",
+        "Vithabai Bhau Gaonkar",
+        "Vithabai Bhau Mang Narayangaonkar",
+        "Randeep Hooda",
+        "Mohammed Zeeshan Ayyub",
+        "Siddharth Jadhav",
+        "Ishtiyak Khan",
+        "Anant Joshi",
+        "Shah Rukh Khan",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Eetha",
+        "Maatrubhumi",
+        "Chhaava",
+        "Stree",
+        "Stree 2",
+        "King",
+        "Avengers: Doomsday",
+        "Dune 3"
+      ]
+    },
+    "keywords": [
+      "Eetha box office collection",
+      "Shraddha Kapoor Eetha film",
+      "Eetha day 6 collection",
+      "Eetha and Maatrubhumi box office"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Eetha_day_6_1796831225690_6PiS_1796831233237_xi19_7a7a168b-c4ea-46b7-90c6-c5e5607e1336_OEn2.jpg",
+        "caption": "Eetha Box Office Day 6: Shraddha Kapoor Film Crosses ₹47 Crore While Leading Maatrubhumi",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 22:10:41 +0530"
+  },
+  "10x6dt6": {
+    "id": "10x6dt6",
+    "type": "news",
+    "headline": "Maatrubhumi Box Office Collection Day 6: Salman Khan Starrer Crawls Past ₹28 Crore",
+    "dek": "Helmed by Apoorva Lakhia, Salman Khan's Maatrubhumi: May War Rest in Peace continues to struggle at the box office amid tough competition from Eetha.",
+    "entities": {
+      "people": [
+        "Salman Khan",
+        "Shraddha Kapoor",
+        "Apoorva Lakhia",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Zeyn Shaw",
+        "Prashant Tamang",
+        "Riya Sharma"
+      ],
+      "titles": [
+        "Maatrubhumi: May War Rest in Peace",
+        "Eetha",
+        "Antim: The Final Truth",
+        "Avengers: Doomsday"
+      ]
+    },
+    "keywords": [
+      "Maatrubhumi box office collection",
+      "Salman Khan Maatrubhumi film",
+      "Maatrubhumi day 6 collection",
+      "Shraddha Kapoor Eetha collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/Screenshot_1796822172747_laE8_1796822173021_ONaz_775634e9-1520-4aee-9abd-dcf5c49ad51f_T0xS.png",
+        "caption": "Maatrubhumi Box Office Collection Day 6: Salman Khan Starrer Crawls Past ₹28 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 22:08:45 +0530"
+  },
+  "11ki2pq": {
+    "id": "11ki2pq",
+    "type": "news",
+    "headline": "Nia Liston: The Merciless Maiden Complete Global Release and Episode Breakdown",
+    "dek": "A comprehensive guide to the Fall 2026 fantasy anime series Nia Liston: The Merciless Maiden, covering its international streaming schedules, unique premise, and a detailed breakdown of episodes one through nine.",
+    "entities": {
+      "people": [
+        "Sougata Nandi",
+        "Sharro White",
+        "Rinokis Funk",
+        "Anzel",
+        "Hildetaura Altoire",
+        "Reliared Silver",
+        "Gandolf",
+        "Asuma"
+      ],
+      "titles": [
+        "Nia Liston: The Merciless Maiden"
+      ]
+    },
+    "keywords": [
+      "Nia Liston The Merciless Maiden",
+      "Nia Liston anime release schedule",
+      "where to watch Nia Liston",
+      "Nia Liston episodes recap"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/10/The_Cold_Sato-san_is_Only_Sweet_to_Me-1.webp",
+        "caption": "Nia Liston: The Merciless Maiden Complete Global Release and Episode Breakdown",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 16:30:04 +0000"
+  },
   "1jbsd5y": {
     "id": "1jbsd5y",
     "type": "news",
@@ -4740,161 +4892,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 13:04:57 +0000"
   },
-  "1fyf7kg": {
-    "id": "1fyf7kg",
-    "type": "news",
-    "headline": "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
-    "dek": "Popular singer-songwriter Guru Randhawa opened up about his upcoming live concert in Delhi, creative freedom, recent controversies, and his dating life in a candid discussion.",
-    "entities": {
-      "people": [
-        "Guru Randhawa",
-        "Diljit Dosanjh"
-      ],
-      "titles": [
-        "The Sirra Era Live in Concert",
-        "Fine Shit",
-        "Maatrubhumi"
-      ]
-    },
-    "keywords": [
-      "Guru Randhawa Delhi concert",
-      "The Sirra Era Live in Concert",
-      "Guru Randhawa Fine Shit",
-      "Guru Randhawa interview",
-      "Maatrubhumi song controversy"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b16b7ba7d67b-guru-randhawa-exclusive-interview-074217458-16x9.jpg",
-        "caption": "Guru Randhawa Talks Delhi Concert, Song Controversies, and Personal Life in Exclusive Interview",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-08T11:52:03Z"
-  },
-  "nw7bkd": {
-    "id": "nw7bkd",
-    "type": "news",
-    "headline": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
-    "dek": "Audience enthusiasm for a follow-up to the hit film grows after its digital release, with viewers pointing to Tovino Thomas and the open-ended finale.",
-    "entities": {
-      "people": [
-        "Suriya",
-        "Tovino Thomas",
-        "Jithu Madhavan",
-        "Naslen",
-        "Fahadh Faasil"
-      ],
-      "titles": [
-        "Scene",
-        "Aavesham",
-        "Romancham 2"
-      ]
-    },
-    "keywords": [
-      "Scene Netflix debut",
-      "Suriya Scene film",
-      "Tovino Thomas Scene 2",
-      "Jithu Madhavan Scene"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028985.jpg",
-        "caption": "Suriya's Scene Ignites Sequel Speculation Online Following Its Netflix Premiere",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 11:37:10 +0000"
-  },
-  "zb8prn": {
-    "id": "zb8prn",
-    "type": "news",
-    "headline": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
-    "dek": "The latest installment in the long-running comedy franchise crosses a major financial threshold, while the sixth Hunger Games film maintains its dominant position at the box office.",
-    "entities": {
-      "people": [
-        "Ariana Grande",
-        "Robert De Niro",
-        "Ben Stiller",
-        "Owen Wilson",
-        "Teri Polo",
-        "Blythe Danner",
-        "Skyler Gisondo",
-        "Beanie Feldstein",
-        "Jake Hodges"
-      ],
-      "titles": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "Focker-in-Law",
-        "Wicked"
-      ]
-    },
-    "keywords": [
-      "Focker-in-Law box office",
-      "Ariana Grande Focker-in-Law",
-      "The Hunger Games Sunrise on the Reaping",
-      "Fockers franchise fourth film"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/ariana-grande.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Ariana Grande's Focker-in-Law Surpasses $75 Million Globally While The Hunger Games Leads Box Office",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 11:31:12 GMT"
-  },
-  "1fgt3e2": {
-    "id": "1fgt3e2",
-    "type": "news",
-    "headline": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
-    "dek": "The Malayalam mystery thriller Bouma, starring Dileesh Pothen and Sagar Surya, is officially heading to Netflix for its digital debut in multiple languages.",
-    "entities": {
-      "people": [
-        "Dileesh Pothen",
-        "Sagar Surya",
-        "Revathy Sharma",
-        "Vineeth",
-        "Aditi Balan",
-        "Lena",
-        "Mokksha",
-        "Vijay Babu",
-        "Madhupal",
-        "Rejin S Babu",
-        "Dony S Kadamanitta",
-        "Bassam Kadhiyar",
-        "Danish KA",
-        "Sharan Velayudhan",
-        "Sooraj ES",
-        "Christo Xavier",
-        "Appunni Sajan",
-        "Sibin Varghese",
-        "Kalai Kingson",
-        "Jayadevan Chakkadath",
-        "Rajakrishnan AR",
-        "Liju Prabhakar",
-        "Rony Vellathooval",
-        "Gopika Unnikrishnan"
-      ],
-      "titles": [
-        "Bouma"
-      ]
-    },
-    "keywords": [
-      "Bouma OTT release date",
-      "Bouma Netflix release date",
-      "Dileesh Pothen Sagar Surya movie",
-      "Bouma Malayalam mystery thriller"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/bouma-37641796728586.jpg",
-        "caption": "Malayalam Mystery Thriller Bouma Sets Digital Premiere on Netflix Following Theatrical Run",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 16:47:28 +0530"
-  },
   "mer2f4": {
     "id": "mer2f4",
     "type": "news",
@@ -4944,6 +4941,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T08:00:02Z"
+  },
+  "1hjjb7z": {
+    "id": "1hjjb7z",
+    "type": "news",
+    "headline": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+    "dek": "Veteran actor Amitabh Bachchan has kicked off a new shooting schedule for the sequel Kalki 2, sharing behind-the-scenes photographs with co-star Prabhas on his blog.",
+    "entities": {
+      "people": [
+        "Amitabh Bachchan",
+        "Prabhas",
+        "Nag Ashwin",
+        "Deepika Padukone",
+        "Kamal Haasan"
+      ],
+      "titles": [
+        "Kalki 2",
+        "Kalki 2898 AD"
+      ]
+    },
+    "keywords": [
+      "Amitabh Bachchan Kalki 2",
+      "Prabhas Kalki 2 set photos",
+      "Kalki 2898 AD sequel",
+      "Nag Ashwin Kalki 2"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amitabh-bachchan--prabhas-083248271-16x9_0.jpg?VersionId=cP9JgG6TXcbwGCbgepTwwBxI8byJZ.Cn",
+        "caption": "Amitabh Bachchan Begins Filming Kalki 2 and Shares Photos With Prabhas",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 12:07:58 +0530"
   },
   "1nzdcex": {
     "id": "1nzdcex",
@@ -5147,57 +5177,39 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T15:00:27Z"
   },
-  "716slr": {
-    "id": "716slr",
+  "19d5jrf": {
+    "id": "19d5jrf",
     "type": "news",
-    "headline": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
-    "dek": "After facing a difficult theatrical run marred by an accidental online leak, Jason Statham's 95-minute action film Mutiny has officially climbed to the No. 1 spot on Starz.",
+    "headline": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
+    "dek": "Telugu superstar Prabhas confessed that a massive culinary surprise from megastar Amitabh Bachchan derailed his strict diet.",
     "entities": {
       "people": [
-        "Jason Statham",
-        "Annabelle Wallis",
-        "Keanu Reeves",
-        "David Leitch",
-        "Guy Ritchie",
-        "Jean-François Richet",
-        "J.P. Davis",
-        "Lindsay Michel",
-        "Marc Butan"
+        "Prabhas",
+        "Amitabh Bachchan",
+        "Nag Ashwin",
+        "Kamal Haasan",
+        "Deepika Padukone",
+        "Shobana",
+        "Disha Patani"
       ],
       "titles": [
-        "Mutiny",
-        "The Beekeeper",
-        "A Working Man",
-        "John Wick",
-        "Die Hard",
-        "Michael",
-        "Furious 7",
-        "In the Grey",
-        "Unexpected Christmas",
-        "Splash City",
-        "A Richer Christmas",
-        "Oscar Shaw",
-        "Ted",
-        "Alarum",
-        "The Beekeeper 2",
-        "Jason Statham Stole My Bike",
-        "Viva La Madness"
+        "Kalki 2898 AD"
       ]
     },
     "keywords": [
-      "Mutiny film",
-      "Jason Statham Mutiny",
-      "Mutiny Starz streaming",
-      "The Beekeeper 2"
+      "Prabhas",
+      "Amitabh Bachchan",
+      "Kalki 2898 AD",
+      "Nag Ashwin"
     ],
     "images": [
       {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/mutiny_8fxeco-1.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
-        "source": "MovieWeb"
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/05/8643-etert.png",
+        "caption": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
+        "source": "Zee News — Entertainment"
       }
     ],
-    "published": "Sun, 06 Dec 2026 13:00:17 GMT"
+    "published": "2026-12-05T18:51:58Z"
   },
   "1yobmv": {
     "id": "1yobmv",
@@ -5360,50 +5372,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
-  },
-  "1se6qwt": {
-    "id": "1se6qwt",
-    "type": "news",
-    "headline": "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere",
-    "dek": "An exclusive new image from the upcoming action sequel shows Jason Statham returning to his roots, while details emerge regarding new cast members and plot elements.",
-    "entities": {
-      "people": [
-        "Jason Statham",
-        "Timo Tjahjanto",
-        "David Ayer",
-        "Jeremy Irons",
-        "Emmy Raver-Lampman",
-        "Bobby Naderi",
-        "Jemma Redgrave",
-        "Kurt Wimmer",
-        "Zak Penn",
-        "Josh Hutcherson",
-        "Pom Klementieff",
-        "Yara Shahidi",
-        "Adam Copeland",
-        "Chris Long"
-      ],
-      "titles": [
-        "The Beekeeper",
-        "The Beekeeper 2",
-        "Guardians of the Galaxy",
-        "Grown-ish"
-      ]
-    },
-    "keywords": [
-      "The Beekeeper 2 Jason Statham first look",
-      "Jason Statham The Beekeeper sequel",
-      "The Beekeeper 2 theatrical premiere",
-      "The Beekeeper 2 image"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/z-4.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Jason Statham's The Beekeeper 2 Unveils First-Look Image Ahead of 2027 Theatrical Premiere",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 00:45:00 GMT"
   },
   "1petfeb": {
     "id": "1petfeb",
@@ -5664,6 +5632,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-03T15:00:00Z"
+  },
+  "lqcu32": {
+    "id": "lqcu32",
+    "type": "news",
+    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
+    "entities": {
+      "people": [
+        "Kim Kardashian",
+        "Princess Diana",
+        "King Charles",
+        "Queen Camilla",
+        "Christina Stambolian"
+      ],
+      "titles": [
+        "The Good Buy"
+      ]
+    },
+    "keywords": [
+      "Kim Kardashian Princess Diana revenge dress",
+      "Princess Diana revenge dress auction",
+      "Kim Kardashian Sotheby auction",
+      "Christina Stambolian dress"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
+        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",

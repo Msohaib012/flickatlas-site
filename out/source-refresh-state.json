@@ -17,10 +17,10 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-09T12:54:39Z",
-   "last_run": "2026-12-09T12:54:39Z",
+   "last_attempt_at": "2026-12-09T16:57:51Z",
+   "last_run": "2026-12-09T16:57:51Z",
    "last_status": "success",
-   "last_success": "2026-12-09T12:54:39Z",
+   "last_success": "2026-12-09T16:57:51Z",
    "consecutive_failures": 0,
    "detail": "validated 252 rows; 1 staging files changed"
   },
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-09T14:03:59Z"
+ "updated_at": "2026-12-09T16:57:51Z"
 }
