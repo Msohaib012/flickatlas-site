@@ -379643,5 +379643,383 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 10:06:05 +0530"
+  },
+  "hobxzd": {
+    "id": "hobxzd",
+    "type": "news",
+    "headline": "Avengers: Doomsday Smashes Box Office Records With Massive India Pre-Sales",
+    "dek": "Marvel Studios' upcoming blockbuster has already crossed the 100 crore mark in India through advance bookings alone, outperforming previous franchise entries before its theatrical premiere.",
+    "body": [
+      {
+        "h": "Unprecedented Advance Bookings",
+        "p": [
+          "Marvel Studios is witnessing a phenomenal response from Indian audiences for its upcoming superhero feature. Even before the theatrical premiere takes place, ticket windows across the country have recorded historic numbers driven entirely by pre-release reservations.",
+          "The massive wave of ticket purchases highlights the tremendous anticipation surrounding the latest chapter of the Marvel Cinematic Universe among moviegoers in the region."
+        ]
+      },
+      {
+        "h": "Milestone Collection Figures",
+        "p": [
+          "The upcoming crossover event has accumulated a massive gross collection alongside a staggering net collection through advance bookings for the opening weekend. Millions of admissions have been secured across tens of thousands of scheduled screenings nationwide.",
+          "This exceptional momentum has rapidly pushed the feature past the elite hundred crore threshold well ahead of its official debut date."
+        ]
+      },
+      {
+        "h": "Surpassing Past MCU Milestones",
+        "p": [
+          "With these extraordinary pre-release figures, the film has comfortably beaten the entire lifetime theatrical earnings of earlier franchise releases. It has notably climbed past previous benchmarks, securing a prominent position among high-earning Hollywood properties in the country.",
+          "The achievement reflects a growing appetite for large-scale cinematic spectacles among domestic fans."
+        ]
+      },
+      {
+        "h": "Regional Dominance and Occupancy",
+        "p": [
+          "Key metropolitan regions and states have emerged as major contributors to the record-breaking figures, accounting for a significant portion of the total advance earnings. Major urban centres continue to report high demand.",
+          "Meanwhile, southern territories have experienced immense excitement, registering numerous completely sold-out screenings across major cities."
+        ]
+      },
+      {
+        "h": "Standing Among Franchise Heavyweights",
+        "p": [
+          "The pre-sales tally places the upcoming release firmly on the list of top-performing superhero features within the territory. It currently positions itself just behind several celebrated predecessor titles.",
+          "Industry observers note that the trajectory points toward even greater heights once general admissions open alongside the official theatrical rollout."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has crossed the 100 crore mark in India through weekend advance sales alone, becoming the 8th MCU film to enter the 100 crore club.",
+          "Directed by Anthony and Joe Russo and starring Robert Downey Jr., the film surpassed the lifetime collection of Thor: Love and Thunder during its pre-sales period."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday earned 130.03 crore gross and 110.19 crore net in India weekend pre-sales.",
+      "The film sold 2.53 million tickets across 40,000 shows in India.",
+      "The Average Ticket Price was Rs 510.",
+      "Maharashtra, Delhi-NCR, and Karnataka contributed 65.28 crore (50.20%) of the advance gross.",
+      "Tamil Nadu registered 558 houseful shows, with 409 in Chennai.",
+      "Telangana registered 198 houseful shows, all in Hyderabad.",
+      "The film surpassed the lifetime collection of Thor: Love and Thunder by 8.74 crore.",
+      "The film is directed by Anthony and Joe Russo and stars Robert Downey Jr. as Doctor Doom."
+    ],
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr."
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Thor: Love and Thunder",
+        "Spider-Man: Far From Home",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Avengers: Infinity War",
+        "Spider-Man: No Way Home",
+        "Deadpool & Wolverine",
+        "Doctor Strange in the Multiverse of Madness",
+        "Captain Marvel"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday India box office",
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr Doctor Doom",
+      "Anthony and Joe Russo film"
+    ],
+    "images": [
+      {
+        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/box-office-avengers-doomsday-surpasses-total-lifetime-of-thor-love-and-thunder-with-its-india-weekend-pre-sales-01.jpg",
+        "caption": "Avengers: Doomsday Smashes Box Office Records With Massive India Pre-Sales",
+        "source": "Koimoi"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 05:47:02 +0000"
+  },
+  "cjlj3l": {
+    "id": "cjlj3l",
+    "type": "news",
+    "headline": "Finola Hughes Praises General Hospital Co-Star Braedyn Bruner",
+    "dek": "General Hospital veteran Finola Hughes opens up about her deep admiration for young on-screen granddaughter Braedyn Bruner.",
+    "body": [
+      {
+        "h": "Praise for the Younger Cast",
+        "p": [
+          "General Hospital star Finola Hughes recently expressed deep appreciation for the younger performers working on the long-running daytime drama series. During an interview with SoapSteph's Daytime Dish, the veteran actress made it clear that she is completely obsessed with the rising talent on the set.",
+          "Hughes noted that all of the newer and younger cast members are exceptionally lovely individuals whom she genuinely adores. Her remarks highlighted a warm and supportive environment behind the scenes of the iconic television soap."
+        ]
+      },
+      {
+        "h": "Spotlighting On-Screen Granddaughter Braedyn Bruner",
+        "p": [
+          "Among the many young performers, Hughes reserved special praise for Braedyn Bruner, the actress who portrays her on-screen granddaughter, Emma. Hughes recalled being instantly struck by Bruner during the initial audition process and immediately championing her casting to executive producer Frank Valentini.",
+          "The seasoned actress emphasized that Bruner has continuously grown from strength to strength as a performer since joining the show. According to Hughes, the young star brings impressive specificity, strong thoughts, and great comedic timing to every single line she delivers."
+        ]
+      },
+      {
+        "h": "A Combination of Talent and Beauty",
+        "p": [
+          "Hughes highlighted how multiple distinct qualities converge in Bruner to create a truly remarkable screen presence. She pointed out that Bruner possesses strong line delivery, natural comedic timing, and striking physical beauty all at once.",
+          "The combination of these traits makes for a uniquely strong talent in the daytime television landscape. Hughes expressed full confidence that the young actress will go on to accomplish fantastic work in her career."
+        ]
+      },
+      {
+        "h": "Bruner Reflects on Working With Hughes",
+        "p": [
+          "In her own 2025 interview with Soap Opera Digest, Braedyn Bruner shared her perspective on what it means to share screen space with an experienced mentor like Finola Hughes. Bruner described the opportunity as the absolute biggest gift she could have ever asked for since her initial screen test.",
+          "The young actress emphasized that their strong working relationship extends far beyond the cameras. She noted that they share remarkably similar personalities and mutually appreciate each other's quick-witted senses of humor."
+        ]
+      },
+      {
+        "h": "Guidance on and off the Screen",
+        "p": [
+          "Because she is relatively new to the demanding world of daytime soaps, Bruner frequently relies on Hughes for professional guidance. Whether she needs clarification on scene history or technical advice about framing and movement in wide shots, Bruner knows she can always turn to her co-star.",
+          "Bruner praised Hughes for never hesitating to provide straight, honest answers and helpful assistance. Describing the veteran actress as the greatest person on the planet, Bruner expressed deep gratitude for her unwavering support."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "General Hospital star Finola Hughes recently shared high praise for young co-star Braedyn Bruner, who portrays her on-screen granddaughter Emma. Bruner reciprocated the admiration, highlighting how valuable Hughes's guidance and mentorship have been as she navigates her early career in daytime television."
+        ]
+      }
+    ],
+    "facts": [
+      "Finola Hughes is 67 years old.",
+      "Braedyn Bruner plays Emma on General Hospital.",
+      "Frank Valentini is the executive producer of General Hospital.",
+      "Finola Hughes gave an interview to SoapSteph's Daytime Dish.",
+      "Braedyn Bruner gave an interview to Soap Opera Digest in 2025."
+    ],
+    "entities": {
+      "people": [
+        "Finola Hughes",
+        "Braedyn Bruner",
+        "Frank Valentini"
+      ],
+      "titles": [
+        "General Hospital"
+      ]
+    },
+    "keywords": [
+      "Finola Hughes",
+      "Braedyn Bruner",
+      "General Hospital Emma",
+      "Finola Hughes Braedyn Bruner"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-57.jpg?resize=1200,630",
+        "caption": "Finola Hughes Praises General Hospital Co-Star Braedyn Bruner",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 05:19:10 +0000"
+  },
+  "1as7xpl": {
+    "id": "1as7xpl",
+    "type": "news",
+    "headline": "Avengers: Doomsday and King Set to Take 2026 Tally to 30 Films in India's Rs 100 Crore Net Club",
+    "dek": "A comprehensive five-year analysis of India's Rs 100 crore net club reveals changing box office trends, revenue concentration, and the potential impact of major December theatrical releases.",
+    "body": [
+      {
+        "h": "The State of the 2026 Box Office",
+        "p": [
+          "As the film industry continues its post-pandemic evolution, the year 2026 is poised to set a major benchmark in domestic theatrical performance. With highly anticipated blockbusters still awaiting release, the period highlights how commercial recovery has progressed significantly since the disruptions of earlier years.",
+          "Data compiled through December 8 indicates that 1,393 films have hit Indian cinemas this year, encompassing 1,254 domestic productions and 139 foreign titles. Together, these releases have accumulated a total of Rs 12,571.96 crore net at the domestic box office."
+        ]
+      },
+      {
+        "h": "Evolution of the Rs 100 Crore Net Club",
+        "p": [
+          "The journey of films entering the elite Rs 100 crore net club has fluctuated since 2022, when blockbusters like KGF Chapter 2 and RRR helped anchor the recovery. Subsequent years saw varying membership counts, ranging from 17 films in 2022 up to 27 films in 2025.",
+          "Currently, 2026 has recorded 28 films crossing the Rs 100 crore net threshold. With upcoming releases like Avengers: Doomsday and Shah Rukh Khan's King yet to premiere, the year is on track to become the first post-pandemic period to see 30 films achieve this milestone."
+        ]
+      },
+      {
+        "h": "Comparing Collections Across Recent Years",
+        "p": [
+          "A larger membership club does not automatically guarantee higher cumulative revenue. For instance, 2025 featured four more club members than 2023, yet generated lower overall combined theatrical returns because a vast majority of its club entries lingered below the Rs 200 crore net mark.",
+          "In contrast, 2026 has already generated 11 films exceeding Rs 200 crore net. This indicates that the current year's revenue expansion stems primarily from the sheer scale of business driven by top-tier performers rather than a mere inflation in club headcounts."
+        ]
+      },
+      {
+        "h": "Revenue Concentration Among Top Earners",
+        "p": [
+          "The distribution of wealth across the Indian box office underscores how heavily the market relies on a tiny fraction of its total releases. Only about 2% of all 2026 films have managed to enter the Rs 100 crore club, yet this select group commands roughly 62% of the entire domestic revenue.",
+          "Major titles such as Dhurandhar 2: The Revenge, starring Ranveer Singh, and Namit Malhotra's Ramayana have played an outsized role. Their combined collection of Rs 2,227.30 crore accounts for nearly 18% of the total box office earnings recorded across all releases this year."
+        ]
+      },
+      {
+        "h": "Regional Industry Contributions",
+        "p": [
+          "While Bollywood maintains a powerful presence at the upper echelons of the box office, South Indian cinema contributes heavily to the broader expansion of the Rs 100 crore club. Regional industries including Kollywood, Tollywood, Mollywood, and Sandalwood account for 16 of the 28 milestone-crossing films in 2026.",
+          "Malayalam cinema's steady rise is particularly prominent, maintaining its representation through titles like Bethlehem Kudumba Unit, Vaazha 2, and Drishyam 3 following earlier successes such as Manjummel Boys and L2: Empuraan."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Indian domestic box office in 2026 is approaching a landmark total of 30 films entering the Rs 100 crore net club, bolstered by upcoming blockbusters like Avengers: Doomsday and King. While a small fraction of high-grossing titles commands the majority of overall revenue, diverse contributions from Bollywood and various South Indian industries continue to shape the post-pandemic landscape."
+        ]
+      }
+    ],
+    "facts": [
+      "A total of 1,393 films were released in India in 2026 through December 8.",
+      "The 2026 releases generated Rs 12,571.96 crore net at the domestic box office.",
+      "Dhurandhar 2: The Revenge and Ramayana achieved a combined India net collection of Rs 2,227.30 crore.",
+      "Bollywood accounts for 10 films and Rs 4,146.72 crore in the 2026 Rs 100 crore club.",
+      "Kollywood accounts for 6 films and Rs 1,252.80 crore in the 2026 Rs 100 crore club.",
+      "Tollywood accounts for 5 films and Rs 924.74 crore in the 2026 Rs 100 crore club.",
+      "Mollywood accounts for 3 films and Rs 404.98 crore in the 2026 Rs 100 crore club.",
+      "Sandalwood accounts for 2 films and Rs 366.94 crore in the 2026 Rs 100 crore club.",
+      "Hollywood accounts for 2 films and Rs 698.12 crore in the 2026 Rs 100 crore club."
+    ],
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Ranveer Singh",
+        "Namit Malhotra"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "King",
+        "KGF Chapter 2",
+        "RRR",
+        "Jawan",
+        "Animal",
+        "Pathaan",
+        "Gadar 2",
+        "Pushpa 2: The Rule",
+        "Dhurandhar 2: The Revenge",
+        "Ramayana",
+        "Manjummel Boys",
+        "Lokah: Chapter 1 - Chandra",
+        "Thudarum",
+        "L2: Empuraan",
+        "Bethlehem Kudumba Unit",
+        "Vaazha 2",
+        "Drishyam 3",
+        "Avengers: Endgame",
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Shah Rukh Khan King film",
+      "India 100 crore net club",
+      "Dhurandhar 2 The Revenge collection",
+      "Ramayana box office 2026"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000028992.jpg",
+        "caption": "Avengers: Doomsday and King Set to Take 2026 Tally to 30 Films in India's Rs 100 Crore Net Club",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 05:12:44 +0000"
+  },
+  "1gtn6dy": {
+    "id": "1gtn6dy",
+    "type": "news",
+    "headline": "Release Date Reshuffle: Varanasi Pushed Back As Lag Ja Gale Moves Forward",
+    "dek": "A major scheduling shift in the 2027 cinema calendar sees the Mahesh Babu starrer delayed, while Tiger Shroff's upcoming film secures an early April slot, averting a high-profile box office clash with Rajkummar Rao.",
+    "body": [
+      {
+        "h": "The 2027 Release Calendar Upheaval",
+        "p": [
+          "The cinematic calendar for the year 2027 has experienced a significant restructuring following adjustments made by major production houses. Initially, the much-anticipated grand mass entertainer Varanasi had locked in a theatrical arrival date of April 7, 2027, generating immense excitement among fans. However, industry murmurs over recent weeks suggested that the ambitious project might struggle to meet that specific deadline.",
+          "Recent developments have confirmed these speculations, as insiders revealed that Varanasi will indeed vacate its April slot. This postponement has instantly triggered a domino effect across the distribution landscape, prompting other filmmakers to reassess their own strategic planning and secure alternative windows for their respective cinematic projects."
+        ]
+      },
+      {
+        "h": "Lag Ja Gale Takes Advantage Of Open Window",
+        "p": [
+          "Sensing an opportunity from the sudden vacancy, the creative team behind Lag Ja Gale swiftly revised their distribution timeline. Originally slated to hit silver screens on May 14, 2027, the movie has now been preponed to April 9, 2027.",
+          "According to production sources, the decision to shift dates came after learning about the delay of Varanasi. By moving into the second week of April, the team behind Lag Ja Gale identified a clear path forward with minimal direct competition during that specific timeframe."
+        ]
+      },
+      {
+        "h": "Star Power And Creative Leadership",
+        "p": [
+          "Lag Ja Gale boasts an appealing ensemble cast featuring Tiger Shroff alongside Janhvi Kapoor and Lakshya. The youthful energy of the lead actors is expected to draw substantial crowds during the early spring theatrical window.",
+          "Behind the camera, the film is guided by director Raj Mehta, widely recognized for his work on commercial entertainers like Good Newwz released in 2019 and JugJugg Jeeyo released in 2022. Production duties are handled by a prominent team consisting of Karan Johar, Adar Poonawalla, and Apoorva Mehta."
+        ]
+      },
+      {
+        "h": "Strategic Holiday Advantages In April",
+        "p": [
+          "Choosing the second week of April offers distinct operational advantages for the theatrical run of Lag Ja Gale. The timing aligns closely with the beginning of the summer holiday season across various regions of the country, naturally boosting family audiences.",
+          "Furthermore, the following week features a cluster of strategic weekday holidays, including Ambedkar Jayanti and Baisakhi on Wednesday, April 14, followed by Ram Navami on Thursday, April 15. These consecutive holidays provide an extended weekend effect that can significantly enhance box office figures."
+        ]
+      },
+      {
+        "h": "Averted Box Office Conflict With Sourav Ganguly Biopic",
+        "p": [
+          "Originally, the mid-May theatrical slot chosen by Lag Ja Gale was also designated for the arrival of Dada: The Sourav Ganguly Story. That biographical drama stars Rajkummar Rao in the role of the legendary Indian cricket captain.",
+          "By moving up to April, Lag Ja Gale has successfully averted a direct box office collision with the sports drama. Industry analysts note that both films now stand a much better chance of achieving healthy business without cannibalizing each other's opening collections."
+        ]
+      },
+      {
+        "h": "Future Outlook For Varanasi",
+        "p": [
+          "While Varanasi has stepped back from its original spring date, the project remains a high-priority title for its makers. Insiders indicate that the team is currently eyeing August 12 to coincide with the lucrative Independence Day festive week.",
+          "A final internal decision regarding the revised date is expected shortly, which will be followed by an official announcement from the production camp detailing when audiences can finally experience the Mahesh Babu and Priyanka Chopra Jonas starrer in cinemas."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The 2027 film calendar has experienced a major shake-up as Varanasi vacates its April 7 release date. Capitalizing on the open schedule, the makers of Lag Ja Gale have preponed their film to April 9 to leverage upcoming summer holidays and festive weekdays.",
+          "This strategic adjustment successfully avoids a simultaneous box office confrontation with the Rajkummar Rao sports drama, while the delayed Varanasi project contemplates an alternative premiere during the Independence Day week."
+        ]
+      }
+    ],
+    "facts": [
+      "Varanasi was initially announced for release on April 7, 2027.",
+      "Lag Ja Gale was originally scheduled for May 14, 2027, and moved to April 9, 2027.",
+      "Lag Ja Gale stars Tiger Shroff, Janhvi Kapoor, and Lakshya.",
+      "Lag Ja Gale is directed by Raj Mehta and produced by Karan Johar, Adar Poonawalla, and Apoorva Mehta.",
+      "Holidays in the week following April 9 include Ambedkar Jayanti and Baisakhi on April 14, and Ram Navami on April 15.",
+      "Dada: The Sourav Ganguly Story features Rajkummar Rao as Sourav Ganguly."
+    ],
+    "entities": {
+      "people": [
+        "Mahesh Babu",
+        "Priyanka Chopra Jonas",
+        "Tiger Shroff",
+        "Janhvi Kapoor",
+        "Lakshya",
+        "Raj Mehta",
+        "Karan Johar",
+        "Adar Poonawalla",
+        "Apoorva Mehta",
+        "Sourav Ganguly",
+        "Rajkummar Rao"
+      ],
+      "titles": [
+        "Varanasi",
+        "Lag Ja Gale",
+        "Good Newwz",
+        "JugJugg Jeeyo",
+        "Dada: The Sourav Ganguly Story"
+      ]
+    },
+    "keywords": [
+      "Lag Ja Gale film",
+      "Varanasi movie release date",
+      "Tiger Shroff Lag Ja Gale",
+      "Rajkummar Rao Sourav Ganguly biopic"
+    ],
+    "images": [
+      {
+        "url": "https://media5.bollywoodhungama.in/wp-content/uploads/2026/12/Lag-Ja-Gale.jpg",
+        "caption": "Release Date Reshuffle: Varanasi Pushed Back As Lag Ja Gale Moves Forward",
+        "source": "Bollywood Hungama"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 10:43:27 +0200"
   }
 };

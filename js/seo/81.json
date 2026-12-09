@@ -1,6 +1,6 @@
 {
  "bucket": "81",
- "count": 85,
+ "count": 86,
  "titles": {
   "movie:1000081": {
    "d": "Sentinelle (2023): Action/Comedy film. Story: François Sentinelle has two lives. By day, he is the… See cast, budget $5M, and TMDB rating 5.3/10.",
@@ -1794,6 +1794,63 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>How to Dance (2026)</h1>\n<p class=\"ssr-lead\">When every movement is watched, the body finds new ways to express truth and resistance beyond language.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 9 December 2026</li><li>Runtime: 10 minutes</li><li>Director: Aileen Ye</li><li>Tagline: A dance manifesto, under surveillance.</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: NL, United Kingdom</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jordan Achiano</li></ul>\n</article>",
    "t": "How to Dance (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1614481": {
+   "d": "Danger (2026): Thriller/Fantasy film. Story: Simon, a disillusioned developer, carries a secret… See cast, budget $467.0k, and release date 16 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg",
+   "industry": "world",
+   "k": "Danger, Danger movie, Danger cast, Danger story, Danger box office collection, Danger budget, Danger review, Danger rating, Danger release date, Danger Thriller, Danger Fantasy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Stéphane Bak"
+     },
+     {
+      "@type": "Person",
+      "name": "Frederick Wiseman"
+     },
+     {
+      "@type": "Person",
+      "name": "Mathilde Ollivier"
+     },
+     {
+      "@type": "Person",
+      "name": "Grégoire Colin"
+     },
+     {
+      "@type": "Person",
+      "name": "Baptiste Carrion-Weiss"
+     }
+    ],
+    "description": "Danger (2026): Thriller/Fantasy film. Story: Simon, a disillusioned developer, carries a secret… See cast, budget $467.0k, and release date 16 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Nicolas Saada"
+     }
+    ],
+    "duration": "PT62M",
+    "genre": [
+     "Thriller",
+     "Fantasy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/A5MjyJwP9PrfqlHw5iKUWykQyOn.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1614481",
+    "name": "Danger",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-16"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1614481"
+   },
+   "modified": "",
+   "published": "2026-12-09",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Danger (2026)</h1>\n<p class=\"ssr-lead\">Simon, a disillusioned developer, carries a secret that could dismantle modern society: a code capable of remote neural hijacking. Hunted by his former architects, he seeks sanctuary within the echoing halls of the Musée d’Orsay—one of Paris’s final &quot;safe zones&quot; in a world of total digital surveillance. There, among the relics of the past, he must join a clandestine resistance to protect the future of human autonomy.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 16 December 2026</li><li>Runtime: 62 minutes</li><li>Director: Nicolas Saada</li><li>Genres: Thriller, Fantasy</li><li>Original language: French</li><li>Spoken languages: English, French</li><li>Production countries: France</li><li>Budget: $467.0k</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Stéphane Bak as Simon</li><li>Frederick Wiseman as Peter</li><li>Mathilde Ollivier as Anna</li><li>Grégoire Colin as Forbin</li><li>Baptiste Carrion-Weiss</li><li>Dimitri Doré</li></ul>\n</article>",
+   "t": "Danger (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1632181": {
