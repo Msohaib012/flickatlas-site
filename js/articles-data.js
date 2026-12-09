@@ -380400,5 +380400,440 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 12:41:46 +0530"
+  },
+  "1ow2vju": {
+    "id": "1ow2vju",
+    "type": "news",
+    "headline": "Frank Miller, Legendary Comic Book Creator of Batman and Sin City, Passes Away at 69",
+    "dek": "The acclaimed writer and artist behind groundbreaking graphic novels such as The Dark Knight Returns and 300 has died at the age of 69 in New York.",
+    "body": [
+      {
+        "h": "The Passing of a Legend",
+        "p": [
+          "Acclaimed comic book writer and artist Frank Miller has passed away at the age of 69. Known for his monumental contributions to the medium, his death marks the end of an era for graphic storytelling.",
+          "The announcement of his passing was shared publicly by his older brother, Steve Miller, along with Silenn Thomas, who serves as the CEO of Frank Miller Ink."
+        ]
+      },
+      {
+        "h": "Cause of Death and Location",
+        "p": [
+          "According to an official press release, the legendary creator passed away on Sunday at a hospital located in New York. Reports confirm that his death was caused by atherosclerotic cardiovascular disease.",
+          "In the wake of his passing, his family has asked that supporters refrain from sending flowers. Instead, they have requested that donations be made in his honor to the Hero Initiative and the Central Park Conservancy."
+        ]
+      },
+      {
+        "h": "Tributes and Final Services",
+        "p": [
+          "Reflecting on his passing, Steve Miller expressed profound sadness on behalf of the family regarding the loss of the legendary creator.",
+          "Silenn Thomas also shared a statement honoring Miller's creative journey and emphasizing her dedication to preserving his vast artistic legacy for future generations."
+        ]
+      },
+      {
+        "h": "Early Career and Marvel Roots",
+        "p": [
+          "Born in Maryland in the year 1957, Miller first entered the comic book industry working with Marvel. He initially started as an artist on Daredevil in 1979 before taking over writing duties by 1981.",
+          "During his early tenure, he made a lasting impact on the publication and also co-created the popular character Elektra."
+        ]
+      },
+      {
+        "h": "Redefining Batman and Graphic Novels",
+        "p": [
+          "Miller famously reshaped the landscape of superhero comics with his acclaimed 1986 miniseries Batman: The Dark Knight Returns. He also expanded the character's mythos through projects like Batman: Year One.",
+          "Beyond his work with Gotham's protector, his diverse bibliography includes visionary titles such as the neo-noir series Sin City, the miniseries Ronin, and the historical graphic novel 300."
+        ]
+      },
+      {
+        "h": "Hollywood Contributions and Memoir",
+        "p": [
+          "The impact of Miller's stories extended far beyond printed pages into Hollywood cinema. His graphic novel 300 was adapted into a 2006 film directed by Zack Snyder.",
+          "In addition, Miller co-wrote the screenplays for RoboCop 2 and RoboCop 3, and co-directed both Sin City and Sin City: A Dame to Kill For alongside Robert Rodriguez. Earlier this year in July, his memoir Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling was published."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Acclaimed comic book writer and artist Frank Miller has passed away in New York at the age of 69 due to atherosclerotic cardiovascular disease. Remembered for iconic works like The Dark Knight Returns, Sin City, and 300, his death was confirmed by his brother Steve Miller and CEO Silenn Thomas."
+        ]
+      }
+    ],
+    "facts": [
+      "Frank Miller died at the age of 69.",
+      "His death occurred on Sunday in a New York hospital due to atherosclerotic cardiovascular disease.",
+      "He was born in Maryland in 1957.",
+      "He started working on Marvel's Daredevil as an artist in 1979 and became a writer for it in 1981.",
+      "Batman: The Dark Knight Returns was released as a miniseries in 1986.",
+      "The film adaptation of 300 was directed by Zack Snyder in 2006.",
+      "His memoir Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling was published in July."
+    ],
+    "entities": {
+      "people": [
+        "Frank Miller",
+        "Steve Miller",
+        "Silenn Thomas",
+        "Zack Snyder",
+        "Robert Rodriguez"
+      ],
+      "titles": [
+        "Batman: The Dark Knight Returns",
+        "Sin City",
+        "300",
+        "Daredevil",
+        "Elektra",
+        "Batman: Year One",
+        "Ronin",
+        "RoboCop 2",
+        "RoboCop 3",
+        "Sin City: A Dame to Kill For",
+        "Push the Wall: My Life, Writing, Drawing, and the Art of Storytelling"
+      ]
+    },
+    "keywords": [
+      "Frank Miller",
+      "Batman The Dark Knight Returns",
+      "Sin City",
+      "Frank Miller death",
+      "300 comic creator"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood1_1753008085297_1753008115348.jpeg",
+        "caption": "Frank Miller, Legendary Comic Book Creator of Batman and Sin City, Passes Away at 69",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 12:09:48 +0530"
+  },
+  "1ual5c2": {
+    "id": "1ual5c2",
+    "type": "news",
+    "headline": "Harry Potter Fans Express Thrill as HBO Drops Final Trailer for Upcoming TV Adaption",
+    "dek": "HBO has unveiled the concluding preview for the new Harry Potter and the Philosopher's Stone television series, driving fans into a frenzy ahead of its Christmas Day premiere.",
+    "body": [
+      {
+        "h": "The Final Preview Arrives",
+        "p": [
+          "Audiences around the world have been given a sweeping final look at the highly anticipated television adaptation heading to screens this month. HBO officially dropped the final trailer for the upcoming episodic project, sending waves of excitement across global fan communities who have eagerly tracked every development of the production.",
+          "The promotional footage arrived on Tuesday, December 8, setting the stage for a major festive viewing event. With the premiere date fast approaching, this comprehensive look at the series has heightened expectations for how the beloved magical universe will be translated into a serialized format."
+        ]
+      },
+      {
+        "h": "Christmas Day Premiere Countdown",
+        "p": [
+          "The wait for enthusiasts of the magical franchise is nearly over, with the debut scheduled to arrive in just over two weeks. Specifically, the new adaptation of Harry Potter and the Philosopher's Stone is set to land on December 25, turning the holiday into a major event for television viewers.",
+          "The timing of the release has amplified the celebratory mood among supporters, many of whom have taken to social media to express their eagerness. Tuning in on Christmas Day will mark a brand-new beginning for the iconic storytelling legacy."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Chills",
+        "p": [
+          "Following the debut of the final promotional clip, supporters everywhere shared an overwhelming sense of nostalgia and anticipation. Many viewers reported experiencing literal chills while watching the fresh footage unfold, praising the atmospheric tone established by the network.",
+          "The intense positive response demonstrates the enduring power of the source material. Dedicated followers of the wizarding world have signaled that they cannot wait to dive back into the halls of Hogwarts through this fresh episodic lens."
+        ]
+      },
+      {
+        "h": "Introducing Peeves the Poltergeist",
+        "p": [
+          "One of the most notable reveals in the final trailer was the long-awaited inclusion of a beloved mischievous entity from the books. The footage offered viewers their very first glimpse of Peeves the Poltergeist causing chaos within the magical academy.",
+          "The notorious troublemaker was notably omitted from the cinematic adaptations released years ago, making his presence in this television version a major talking point for purists of the original novels."
+        ]
+      },
+      {
+        "h": "Voice Cast and Production Details",
+        "p": [
+          "Bringing the troublesome spirit to life requires distinct vocal talent, and the production has tapped a well-known performer for the role. Peter Serafinowicz has been cast to voice Peeves, lending his comedic and dramatic timing to the chaotic character.",
+          "This casting choice adds another layer of excitement for television enthusiasts tracking the creative direction of the project. The involvement of seasoned talent highlights the ambition behind HBO's episodic adaptation."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "HBO released the final trailer for the upcoming Harry Potter and the Philosopher's Stone television series on December 8, ahead of its December 25 premiere. The preview gave fans chills and offered a first look at Peeves the Poltergeist, voiced by Peter Serafinowicz, a character missing from the original films."
+        ]
+      }
+    ],
+    "facts": [
+      "HBO released the final trailer for Harry Potter and the Philosopher's Stone on Tuesday, December 8.",
+      "The new TV series is set to premiere on December 25.",
+      "Peter Serafinowicz voices Peeves the Poltergeist in the series.",
+      "Peeves the Poltergeist was omitted from the original film adaptation."
+    ],
+    "entities": {
+      "people": [
+        "Chiara Fiorillo",
+        "Peter Serafinowicz"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter trailer HBO series",
+      "Harry Potter and the Philosopher's Stone",
+      "Peter Serafinowicz Peeves",
+      "HBO Harry Potter release date"
+    ],
+    "images": [],
+    "published": "2026-12-09T08:51:51Z"
+  },
+  "1jha3hd": {
+    "id": "1jha3hd",
+    "type": "news",
+    "headline": "Sunny Deol's Suryaa Teaser Faces Fresh Hurdle As MP High Court Restrains YouTube Release Till Censor Certification",
+    "dek": "The Madhya Pradesh High Court has restrained the release of the teaser for Sunny Deol's Suryaa on YouTube until it receives censor certification, following objections from the Indian Medical Association.",
+    "body": [
+      {
+        "h": "Madhya Pradesh High Court Intervention",
+        "p": [
+          "The upcoming film Suryaa has encountered a fresh legal obstacle after the Madhya Pradesh High Court issued an order restraining the broadcasting of its promotional teaser on YouTube. The restriction will remain in place until the project secures formal certification from the Central Board of Film Certification.",
+          "The judicial directive emerged following a petition filed by the Madhya Pradesh branch of the Indian Medical Association. The medical body raised significant concerns regarding the manner in which medical professionals are portrayed in the promotional material."
+        ]
+      },
+      {
+        "h": "Objections From Medical Associations",
+        "p": [
+          "Representatives of the Indian Medical Association argued before the court that the cinematic depiction casts the medical profession in an unfavorable light. They expressed worries that this portrayal could damage the reputation of healthcare workers among the general public.",
+          "Furthermore, the petitioners emphasized that promotional content should not be circulated prior to obtaining proper clearance under Section 5B of the Cinematograph Act, 1952, which outlines the parameters for film certification."
+        ]
+      },
+      {
+        "h": "Court Observations And Interim Measures",
+        "p": [
+          "A Division Bench comprising Chief Justice Alpesh Y Kogje and Justice Vivek Jain heard the arguments and ordered the concerned YouTube channel to halt the airing of the teaser. The judges noted that stopping the promotional video is appropriate while the certifying authority evaluates the matter.",
+          "The court clarified that this decision serves as an interim measure and does not constitute a definitive final ruling on the complaints lodged by the medical association."
+        ]
+      },
+      {
+        "h": "Legal Scrutiny Across Multiple States",
+        "p": [
+          "This development is part of a broader wave of legal scrutiny confronting the film across different regions. In November, the Rajasthan High Court similarly specified that the project could not be shown on social media or other forums without a valid certificate under the Cinematograph Act.",
+          "Parallel objections were also raised by practicing doctors in the Delhi High Court. During those proceedings, the filmmakers offered an undertaking to incorporate a specific disclaimer stating that the movie is a work of fiction and an adaptation of the Malayalam film Joseph."
+        ]
+      },
+      {
+        "h": "Theatrical Release Postponed",
+        "p": [
+          "Due to the ongoing certification process and legal hurdles, the theatrical premiere of the movie has experienced delays. The film was originally slated to reach cinemas on November 20 before the current obstacles arose.",
+          "The case is slated for its next hearing on January 4, 2027, with official notices having been issued to both the Union government and the Madhya Pradesh government."
+        ]
+      },
+      {
+        "h": "Cast And Crew Background",
+        "p": [
+          "The film is directed by M Padmakumar and features a prominent cast led by Sunny Deol. Alongside the lead actor, the project stars Ravi Kishan and Pragya Jaiswal in significant roles.",
+          "Ant Se Aarambh Tak serves as the subtitle for the feature, which draws its creative origins from a previous Malayalam language cinematic release."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Madhya Pradesh High Court has issued an interim restraint on the YouTube release of the Suryaa teaser until the film obtains CBFC certification. This follows legal objections from the Indian Medical Association regarding the negative portrayal of doctors, adding to previous challenges the film has faced in other courts."
+        ]
+      }
+    ],
+    "facts": [
+      "Sunny Deol stars in Suryaa",
+      "The Madhya Pradesh High Court restrained the YouTube release of the Suryaa teaser",
+      "The order was passed by Chief Justice Alpesh Y Kogje and Justice Vivek Jain",
+      "The case will be heard again on January 4, 2027",
+      "Suryaa was originally scheduled to release in cinemas on November 20",
+      "M Padmakumar is the director of the film",
+      "Ravi Kishan and Pragya Jaiswal star alongside Sunny Deol",
+      "The film is an adaptation of the Malayalam film Joseph"
+    ],
+    "entities": {
+      "people": [
+        "Sunny Deol",
+        "Alpesh Y Kogje",
+        "Vivek Jain",
+        "M Padmakumar",
+        "Ravi Kishan",
+        "Pragya Jaiswal"
+      ],
+      "titles": [
+        "Suryaa",
+        "Suryaa: Ant Se Aarambh Tak",
+        "Joseph"
+      ]
+    },
+    "keywords": [
+      "Sunny Deol Suryaa",
+      "Suryaa teaser MP High Court",
+      "Suryaa censor certification",
+      "Suryaa Ant Se Aarambh Tak"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156636582,thumbsize-75683,width-1280,height-720,resizemode-75/156636582.jpg",
+        "caption": "Sunny Deol's Suryaa Teaser Faces Fresh Hurdle As MP High Court Restrains YouTube Release Till Censor Certification",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T08:51:51Z"
+  },
+  "wbjwy7": {
+    "id": "wbjwy7",
+    "type": "news",
+    "headline": "Barack Obama Releases His 18 Favorite Films of 2026 With Streaming Details",
+    "dek": "Former US President Barack Obama has shared his annual list of favorite movies, highlighting a diverse mix of Hollywood blockbusters, indie projects, international features, and documentaries.",
+    "body": [
+      {
+        "h": "The Annual Tradition Returns",
+        "p": [
+          "Former US President Barack Obama has released his much-anticipated annual list of favorite films, giving cinema enthusiasts a curated watchlist spanning multiple genres and countries. Posted on X, the selection for the year includes 18 distinct titles ranging from grand studio spectacles to intimate independent dramas.",
+          "The list invites viewers to explore his top picks while also welcoming suggestions for any titles he might have overlooked. This year's choices cover a broad spectrum of storytelling, incorporating science fiction, historical adaptations, deep-dive documentaries, and international festival favorites."
+        ]
+      },
+      {
+        "h": "Steven Spielberg and Christopher Nolan Blockbusters",
+        "p": [
+          "Major Hollywood productions feature prominently among the recommendations, led by Steven Spielberg's science-fiction thriller Disclosure Day. Starring Emily Blunt and Josh O'Connor, the movie secured a theatrical release in India and is accessible on streaming platforms as well as digital rental services. The production also holds a lighthearted distinction, as Spielberg revealed that Obama made a unique visit to the set.",
+          "Christopher Nolan's adaptation of The Odyssey also made the cut, bringing Homer's ancient Greek epic to the big screen with an ensemble cast featuring Matt Damon, Anne Hathaway, and Zendaya. Meanwhile, Ryan Gosling's space adventure Project Hail Mary, directed by Phil Lord and Christopher Miller and based on Andy Weir's novel, rounds out the major science-fiction spectacles on the former president's roster."
+        ]
+      },
+      {
+        "h": "Documentaries and Real-Life Inspirations",
+        "p": [
+          "Documentaries and biographical dramas grounded in real-world events form a significant part of the compilation. Lance Oppenheim and Nathan Fielder's You Can See Everything examines the high-profile corporate scandal surrounding Theranos founder Elizabeth Holmes.",
+          "Other notable real-life stories include William and David Greaves' Once Upon a Time in Harlem, which explores the Harlem Renaissance, and Matt Johnson's biographical drama Tony, featuring Dominic Sessa as a young Anthony Bourdain before his rise as a prominent culinary figure."
+        ]
+      },
+      {
+        "h": "Independent Dramas and Dark Comedies",
+        "p": [
+          "Independent cinema and dark comedies receive substantial representation through acclaimed festival titles. Beth de Arajo's psychological drama Josephine, starring Channing Tatum and Gemma Chan, earned top honors at the Sundance Film Festival prior to its theatrical debut.",
+          "James Gray's period crime drama Paper Tiger, Alshea Harris's dark comedy thriller Is God Is, Steven Soderbergh's black comedy The Christophers, and Jordan Firstman's dramedy Club Kid further diversify the selection with complex characters and multi-generational casts."
+        ]
+      },
+      {
+        "h": "International Cinema Highlights",
+        "p": [
+          "Global cinema features prominently through works from acclaimed international directors. Japanese filmmaker Ryusuke Hamaguchi contributes All of a Sudden, continuing his strong presence following previous cinematic achievements.",
+          "Polish director Pawe Pawlikowski's Fatherland concludes his trilogy following Ida and Cold War, while Sophy Romvari's Blue Heron and South Korean director Lee Chang-dong's Possible Love round out the international offerings, with the latter having secured the Grand Jury Prize at the Venice International Film Festival."
+        ]
+      },
+      {
+        "h": "Festival Favorites and Notable Mentions",
+        "p": [
+          "Additional selections highlight strong performances and festival debuts from around the world. Simon Stone's biographical drama Elsinore features Andrew Scott portraying Scottish stage actor Ian Charleson alongside Olivia Colman.",
+          "Mike Leigh's British dramedy Tender Loving Care, which premiered at the Telluride Film Festival, completes the extensive list of 18 films recommended for viewers looking to expand their cinematic horizons."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Former US President Barack Obama shared his annual list of 18 favorite films on X, showcasing a diverse selection of Hollywood blockbusters, independent dramas, documentaries, and international cinema. The curated lineup highlights prominent directors and actors while providing audiences with streaming and theatrical availability details for each featured title."
+        ]
+      }
+    ],
+    "facts": [
+      "Barack Obama shared his list of 18 favorite films of 2026 on December 8.",
+      "Disclosure Day was released in Indian cinemas on June 12 and on JioHotstar on October 12.",
+      "The Odyssey was released in Indian cinemas on July 17.",
+      "Project Hail Mary was released in Indian cinemas on March 20.",
+      "You Can See Everything was released in theatres on November 27.",
+      "Tony released in theatres on August 27.",
+      "Josephine released in theatres on December 4.",
+      "Paper Tiger had an Indian theatrical release on November 27.",
+      "Club Kid is scheduled to release in Indian cinemas on December 11."
+    ],
+    "entities": {
+      "people": [
+        "Barack Obama",
+        "Steven Spielberg",
+        "Emily Blunt",
+        "Josh O'Connor",
+        "Michelle Obama",
+        "Christopher Nolan",
+        "Matt Damon",
+        "Anne Hathaway",
+        "Tom Holland",
+        "Robert Pattinson",
+        "Zendaya",
+        "Charlize Theron",
+        "Himesh Patel",
+        "Ryan Gosling",
+        "Phil Lord",
+        "Christopher Miller",
+        "Andy Weir",
+        "Lance Oppenheim",
+        "Nathan Fielder",
+        "Elizabeth Holmes",
+        "Amanda Seyfried",
+        "William Greaves",
+        "David Greaves",
+        "Matt Johnson",
+        "Dominic Sessa",
+        "Anthony Bourdain",
+        "Beth de Arajo",
+        "Channing Tatum",
+        "Gemma Chan",
+        "James Gray",
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller",
+        "Alshea Harris",
+        "Steven Soderbergh",
+        "Ian McKellen",
+        "Michaela Coel",
+        "Jordan Firstman",
+        "Ryusuke Hamaguchi",
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Pawe Pawlikowski",
+        "Sandra Hller",
+        "Sophy Romvari",
+        "Lee Chang-dong",
+        "Jeon Do-yeon",
+        "Sul Kyung-gu",
+        "Andrew Scott",
+        "Simon Stone",
+        "Ian Charleson",
+        "Olivia Colman",
+        "Mike Leigh"
+      ],
+      "titles": [
+        "Disclosure Day",
+        "The Odyssey",
+        "West Side Story",
+        "The Fabelmans",
+        "Oppenheimer",
+        "Project Hail Mary",
+        "You Can See Everything",
+        "The Dropout",
+        "Once Upon a Time in Harlem",
+        "Tony",
+        "Josephine",
+        "Paper Tiger",
+        "Is God Is",
+        "The Christophers",
+        "Club Kid",
+        "All of a Sudden",
+        "Drive My Car",
+        "Fatherland",
+        "Ida",
+        "Cold War",
+        "Blue Heron",
+        "Possible Love",
+        "Poetry",
+        "Burning",
+        "Elsinore",
+        "Tender Loving Care"
+      ]
+    },
+    "keywords": [
+      "Barack Obama favorite films 2026",
+      "Disclosure Day streaming options",
+      "Christopher Nolan The Odyssey",
+      "Project Hail Mary film streaming"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/barack-obama-095702850-16x9_0.jpg?VersionId=3nb6DxQ0HA3L4d4TdGtIRVs3Y32ai7er",
+        "caption": "Barack Obama Releases His 18 Favorite Films of 2026 With Streaming Details",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 13:10:34 +0530"
   }
 };
