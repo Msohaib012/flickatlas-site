@@ -25,6 +25,59 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "Wed, 09 Dec 2026 09:00:00 EST"
   },
+  "1cyjfew": {
+    "id": "1cyjfew",
+    "type": "news",
+    "headline": "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
+    "dek": "As Navjot Kaur Sidhu announces her political comeback in the upcoming assembly elections, public interest surges back to her fascinating romance and marriage with former cricketer and politician Navjot Singh Sidhu.",
+    "entities": {
+      "people": [
+        "Navjot Singh Sidhu",
+        "Navjot Kaur Sidhu",
+        "Kapil Sharma"
+      ],
+      "titles": [
+        "The Kapil Sharma Show"
+      ]
+    },
+    "keywords": [
+      "Navjot Kaur Sidhu",
+      "Navjot Singh Sidhu",
+      "Navjot Kaur Amritsar election",
+      "Navjot Singh Sidhu love story"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b18ed5b29077-navjot-singh-sidhu-wife-navjot-kaur-sidhu-amritsar-095537868-16x9.jpg",
+        "caption": "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T11:52:14Z"
+  },
+  "g8z6a6": {
+    "id": "g8z6a6",
+    "type": "news",
+    "headline": "Ella Rutherford Seeks Tattoo Removal Just One Day After Bitter Split From GK Barry",
+    "dek": "Millwall Lionesses footballer Ella Rutherford has wasted no time addressing her breakup with internet personality Grace Keeling, publicly joking about laser removal for their matching ink.",
+    "entities": {
+      "people": [
+        "Ella Rutherford",
+        "Grace Keeling"
+      ],
+      "titles": [
+        "Saving Grace"
+      ]
+    },
+    "keywords": [
+      "Ella Rutherford",
+      "GK Barry",
+      "Grace Keeling",
+      "Ella Rutherford GK Barry split"
+    ],
+    "images": [],
+    "published": "2026-12-09T11:52:14Z"
+  },
   "1c4j04z": {
     "id": "1c4j04z",
     "type": "news",
@@ -635,6 +688,75 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 12:41:46 +0530"
+  },
+  "10jobtx": {
+    "id": "10jobtx",
+    "type": "news",
+    "headline": "Dhurandhar 2, Ramayana and Hanuman Ansh Lead IMDb’s Most Popular Indian Movies of 2026",
+    "dek": "Aditya Dhar's spy thriller Dhurandhar 2: The Revenge has claimed the top spot on IMDb's list of most popular Indian movies for 2026, followed by Nitesh Tiwari's Ramayana: Part 1 and Vishal Chaturvedi's indie devotional drama Hanuman Ansh.",
+    "entities": {
+      "people": [
+        "Aditya Dhar",
+        "Ranveer Singh",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Vishal Chaturvedi",
+        "Shobhinaw Satyaa",
+        "Neem Karoli Baba",
+        "Suriya",
+        "RJ Balaji",
+        "Venky Atluri",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "SJ Suryah",
+        "Vidya Balan",
+        "Hrithik Roshan",
+        "Mohanlal",
+        "Girish AD",
+        "Nivin Pauly",
+        "Mamitha Baiju",
+        "Imtiaz Ali",
+        "Naseeruddin Shah",
+        "Diljit Dosanjh",
+        "Vedang Raina",
+        "Sharvari",
+        "Gurmeet Singh",
+        "Pankaj Tripathi",
+        "Ali Fazal",
+        "Divyenndu",
+        "Rasika Dugal",
+        "Shweta Tripathi",
+        "Jitendra Kumar",
+        "Ravi Kishan",
+        "Homi Adajania",
+        "Shahid Kapoor",
+        "Kriti Sanon",
+        "Rashmika Mandanna"
+      ],
+      "titles": [
+        "Dhurandhar 2: The Revenge",
+        "Ramayana: Part 1",
+        "Hanuman Ansh",
+        "Karuppu",
+        "Vishwanath & Sons",
+        "Jailer 2",
+        "Bethlehem Kudumba Unit",
+        "Main Vaapas Aaunga",
+        "Mirzapur: The Movie",
+        "Cocktail 2"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar 2",
+      "Ramayana Part 1",
+      "Hanuman Ansh",
+      "IMDb most popular Indian movies 2026",
+      "Suriya Karuppu"
+    ],
+    "images": [],
+    "published": "Wed, 09 Dec 2026 07:02:38 +0000"
   },
   "17vj1xq": {
     "id": "17vj1xq",
@@ -2414,6 +2536,51 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 20:33:58 +0000"
+  },
+  "lnaf7y": {
+    "id": "lnaf7y",
+    "type": "news",
+    "headline": "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
+    "dek": "Ticket sales across mainland China have plummeted significantly through the year, recording historic lows during autumn months while the industry looks ahead to upcoming tentpole releases.",
+    "entities": {
+      "people": [
+        "Silvia Wong",
+        "Chen Sicheng",
+        "Han Han",
+        "Wen Muye",
+        "Stephan Chow",
+        "Christopher Nolan",
+        "Han Yan"
+      ],
+      "titles": [
+        "Once Upon A Time In The Middle East",
+        "Traces Of Justice",
+        "Pegasus 3",
+        "Kung Fu Soccer",
+        "The Odyssey",
+        "V",
+        "Resident Evil",
+        "The Hunger Games: Sunrise On The Reaping",
+        "Clayface",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "China box office 2026",
+      "Traces Of Justice film",
+      "Avengers Doomsday China release",
+      "Pegasus 3 box office"
+    ],
+    "images": [
+      {
+        "url": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/1/3/1494113_onceuponatimeinthemiddleeaststill4_231308.jpeg",
+        "caption": "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
+        "source": "Screen Daily"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:27:00 GMT"
   },
   "1kx1cc0": {
     "id": "1kx1cc0",
@@ -4848,53 +5015,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 08 Dec 2026 06:05:42 +0000"
   },
-  "rshhbr": {
-    "id": "rshhbr",
-    "type": "news",
-    "headline": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
-    "dek": "Telugu cinema's 2027 theatrical slate is drawing intense early interest, with SS Rajamouli's Varanasi closing in on one lakh interests on District even as Prabhas dominates alternative metrics.",
-    "entities": {
-      "people": [
-        "Mahesh Babu",
-        "Prabhas",
-        "Jr. NTR",
-        "Allu Arjun",
-        "SS Rajamouli",
-        "Sandeep Reddy Vanga",
-        "Hanu Raghavapudi",
-        "Prashanth Neel",
-        "Atlee",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Varanasi",
-        "Spirit",
-        "Fauzi",
-        "Dragon",
-        "Raaka",
-        "Animal",
-        "Sita Ramam",
-        "RRR",
-        "Jawan",
-        "Baahubali 2"
-      ]
-    },
-    "keywords": [
-      "Varanasi film",
-      "Spirit Prabhas",
-      "Mahesh Babu Varanasi",
-      "SS Rajamouli Varanasi",
-      "Varanasi District interests"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028965.jpg",
-        "caption": "Mahesh Babu Starrer Varanasi Nears Milestone on District While Prabhas Leads on BookMyShow",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 05:41:06 +0000"
-  },
   "mzxj4b": {
     "id": "mzxj4b",
     "type": "news",
@@ -4932,91 +5052,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 08 Dec 2026 05:41:04 +0000"
-  },
-  "5jou9g": {
-    "id": "5jou9g",
-    "type": "news",
-    "headline": "Robert Downey Jr., Pedro Pascal, and Ensemble Cast Gather for Avengers: Doomsday Fan Event in London",
-    "dek": "Marvel's promotional campaign for the upcoming superhero spectacle reached the UK as major cast members convened at Olympia in London.",
-    "entities": {
-      "people": [
-        "Robert Downey Jr.",
-        "Pedro Pascal",
-        "Florence Pugh",
-        "Joseph Russo",
-        "Channing Tatum",
-        "Letitia Wright",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Vanessa Kirby",
-        "James Marsden",
-        "Sebastian Stan",
-        "Hannah John-Kamen",
-        "Susan Downey"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Fantastic Four: First Steps",
-        "Avengers End Game",
-        "Oppenheimer",
-        "Dolittle",
-        "Avengers Endgame: Encore"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday London event",
-      "Robert Downey Jr Avengers Doomsday",
-      "Pedro Pascal Golden Globe nomination",
-      "Florence Pugh Dune Part Three"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000028962.jpg",
-        "caption": "Robert Downey Jr., Pedro Pascal, and Ensemble Cast Gather for Avengers: Doomsday Fan Event in London",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 05:22:28 +0000"
-  },
-  "l11zn2": {
-    "id": "l11zn2",
-    "type": "news",
-    "headline": "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend",
-    "dek": "Naga Chaitanya's Vrushakarma has shattered previous benchmarks in North America, hauling in an impressive opening weekend that easily outpaces his past projects.",
-    "entities": {
-      "people": [
-        "Naga Chaitanya",
-        "Meenakshi Chaudhary",
-        "Jayaram",
-        "Sparsh Shrivastava",
-        "Raghu Mukherjee",
-        "Satya",
-        "Zarina Wahab",
-        "B. Ajaneesh Loknath",
-        "Ragul D. Herian",
-        "Navin Nooli"
-      ],
-      "titles": [
-        "Vrushakarma",
-        "Thandel",
-        "Majili"
-      ]
-    },
-    "keywords": [
-      "Vrushakarma North America box office",
-      "Naga Chaitanya Vrushakarma collection",
-      "Vrushakarma opening weekend",
-      "Thandel box office comparison"
-    ],
-    "images": [
-      {
-        "url": "https://www.koimoi.com/wp-content/new-galleries/2026/12/vrushakarma-north-america-box-office-naga-chaitanya-beats-his-own-thandel-record-with-827k-opening-01.jpg",
-        "caption": "Vrushakarma North America Box Office: Creates History For Naga Chaitanya With A Record-Breaking Opening Weekend",
-        "source": "Koimoi"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 05:21:47 +0000"
   },
   "1nzdcex": {
     "id": "1nzdcex",
@@ -5273,6 +5308,101 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
+  },
+  "1lww0ki": {
+    "id": "1lww0ki",
+    "type": "news",
+    "headline": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+    "dek": "Amazon Prime Video has announced the official release date and unveiled the first trailer for Vought Rising, a 1950s-set prequel series starring Jensen Ackles and Aya Cash.",
+    "entities": {
+      "people": [
+        "Jensen Ackles",
+        "Aya Cash",
+        "Paul Grellong",
+        "Mason Dye",
+        "Will Hochman",
+        "KiKi Layne",
+        "Jorden Myrie",
+        "Nicolo Pasetti",
+        "Elizabeth Posey",
+        "Brian J. Smith",
+        "Ricky Staffieri",
+        "Homelander",
+        "Starlight"
+      ],
+      "titles": [
+        "Vought Rising",
+        "The Boys",
+        "The Boys Presents: Diabolical",
+        "Gen V"
+      ]
+    },
+    "keywords": [
+      "Vought Rising",
+      "Jensen Ackles Vought Rising",
+      "Aya Cash Stormfront",
+      "The Boys prequel series"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156623070,thumbsize-1189414,width-1280,height-720,resizemode-75/156623070.jpg",
+        "caption": "Vought Rising Trailer Unveiled: Jensen Ackles and Aya Cash Reveal The Boys Prequel Series Details",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2026-12-06T14:51:33Z"
+  },
+  "716slr": {
+    "id": "716slr",
+    "type": "news",
+    "headline": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+    "dek": "After facing a difficult theatrical run marred by an accidental online leak, Jason Statham's 95-minute action film Mutiny has officially climbed to the No. 1 spot on Starz.",
+    "entities": {
+      "people": [
+        "Jason Statham",
+        "Annabelle Wallis",
+        "Keanu Reeves",
+        "David Leitch",
+        "Guy Ritchie",
+        "Jean-François Richet",
+        "J.P. Davis",
+        "Lindsay Michel",
+        "Marc Butan"
+      ],
+      "titles": [
+        "Mutiny",
+        "The Beekeeper",
+        "A Working Man",
+        "John Wick",
+        "Die Hard",
+        "Michael",
+        "Furious 7",
+        "In the Grey",
+        "Unexpected Christmas",
+        "Splash City",
+        "A Richer Christmas",
+        "Oscar Shaw",
+        "Ted",
+        "Alarum",
+        "The Beekeeper 2",
+        "Jason Statham Stole My Bike",
+        "Viva La Madness"
+      ]
+    },
+    "keywords": [
+      "Mutiny film",
+      "Jason Statham Mutiny",
+      "Mutiny Starz streaming",
+      "The Beekeeper 2"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/mutiny_8fxeco-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Jason Statham's Action Thriller Mutiny Finds New Life Atop Streaming Charts",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 13:00:17 GMT"
   },
   "1yobmv": {
     "id": "1yobmv",

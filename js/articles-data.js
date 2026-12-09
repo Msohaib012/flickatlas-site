@@ -381602,5 +381602,404 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T02:01:57.973Z"
+  },
+  "g8z6a6": {
+    "id": "g8z6a6",
+    "type": "news",
+    "headline": "Ella Rutherford Seeks Tattoo Removal Just One Day After Bitter Split From GK Barry",
+    "dek": "Millwall Lionesses footballer Ella Rutherford has wasted no time addressing her breakup with internet personality Grace Keeling, publicly joking about laser removal for their matching ink.",
+    "body": [
+      {
+        "h": "A Swift Turn of Events After the Split",
+        "p": [
+          "Footballer Ella Rutherford has wasted very little time following the termination of her relationship with internet personality Grace Keeling, better known as GK Barry. Just hours after confirming the breakup to the public, the Millwall Lionesses player took to Instagram to tease plans for removing a matching tattoo that served as a tribute to their romance.",
+          "Posting a series of images featuring a face filter, the 26-year-old athlete asked her followers for recommendations on laser removal services in Southeast London. She also playfully queried whether a cover-up might be the more practical route for handling the permanent ink, signaling a swift and determined effort to move on from the chapter."
+        ]
+      },
+      {
+        "h": "The Origin of the '444' Matching Tattoos",
+        "p": [
+          "The permanent body art in question was originally unveiled in December 2024, when Ella and Grace celebrated their bond by getting matching '444' tattoos on their hands and wrists respectively. At the time, the gesture was steeped in romantic significance, tied closely to numerology and travel experiences.",
+          "Grace had previously explained on her podcast, Saving Grace, that the number sequence repeatedly caught her attention while travelling to Australia. Interpreted as an angel number signifying being in the right place with the right person, the numerical motif became a permanent fixture of their relationship until the recent fallout."
+        ]
+      },
+      {
+        "h": "A Scathing Statement on Fame and Social Media",
+        "p": [
+          "Alongside her lighthearted remarks regarding tattoo removal, Ella shared a much more serious and critical statement regarding the nature of their public life. Pinned to her Instagram profile, she addressed the split head-on, stating clearly that she refused to be the subject of further public speculation or a public relations stunt.",
+          "Reflecting on the preceding years, the athlete didn't hold back in her condemnation of the digital landscape. She asserted that social media, fame, and financial pursuits ultimately serve as roots for negativity, noting that she entered the romance innocently without anticipating the pressures that would accompany their public profiles."
+        ]
+      },
+      {
+        "h": "Reflecting on Origins and Surrey Living",
+        "p": [
+          "The former couple initially crossed paths after connecting via Instagram in 2024, leading to a swift romance that saw them move in together in Surrey. Grace had previously spoken candidly about her initial apprehensions regarding the relationship, admitting she felt terrified about dating a woman after coming out, yet ultimately viewed the union as a positive step.",
+          "Despite the sudden deterioration of the romance, the partnership had previously been characterized by talk of a long-term future. The pair spent over two years together, with their shared domestic life and public outings frequently drawing significant attention from fans and followers across digital platforms."
+        ]
+      },
+      {
+        "h": "Previous Marriage Discussions and Proposals",
+        "p": [
+          "Prior to the bitter conclusion of their time together, both individuals had discussed prospective wedding plans and marriage proposals in various interviews. Grace had previously mentioned intentions to orchestrate a destination proposal, noting that she faced a fun challenge given Ella's intuitive nature and difficulty with surprises.",
+          "Conversations around engagement also highlighted their dynamic, with Grace recalling how Ella frequently asked about proposal timelines. While logistics such as destination scouting were occasionally mentioned in media appearances, those future plans have now been completely derailed by the sudden separation."
+        ]
+      },
+      {
+        "h": "Recent Sponsorships and Public Profiles",
+        "p": [
+          "The high-profile breakup arrives shortly after a notable professional crossover between the two personalities. In November, Millwall announced that Grace had become the official back-of-shirt sponsor for the women's team, with her branding making its debut during a Women's FA Cup fixture.",
+          "In addition to her presence in women's football through Ella's athletic career, Grace's public profile has grown significantly through panellist roles and podcasting ventures. The convergence of their respective professional worlds only added to the public shock surrounding the speed and nature of the split."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Ella Rutherford has announced her separation from partner Grace Keeling, known as GK Barry, accompanied by a critical statement regarding social media pressures. Immediately following the split, the footballer posted online to inquire about laser removal for their matching '444' tattoos."
+        ]
+      }
+    ],
+    "facts": [
+      "Ella Rutherford is 26 years old.",
+      "Grace Keeling is 27 years old.",
+      "The couple got matching tattoos in December 2024.",
+      "Millwall announced Grace Keeling as a back-of-shirt sponsor on November 13.",
+      "Ella Rutherford plays for the Millwall Lionesses."
+    ],
+    "entities": {
+      "people": [
+        "Ella Rutherford",
+        "Grace Keeling"
+      ],
+      "titles": [
+        "Saving Grace"
+      ]
+    },
+    "keywords": [
+      "Ella Rutherford",
+      "GK Barry",
+      "Grace Keeling",
+      "Ella Rutherford GK Barry split"
+    ],
+    "images": [],
+    "published": "2026-12-09T11:52:14Z"
+  },
+  "1cyjfew": {
+    "id": "1cyjfew",
+    "type": "news",
+    "headline": "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
+    "dek": "As Navjot Kaur Sidhu announces her political comeback in the upcoming assembly elections, public interest surges back to her fascinating romance and marriage with former cricketer and politician Navjot Singh Sidhu.",
+    "body": [
+      {
+        "h": "Introduction to the Political Comeback",
+        "p": [
+          "The political landscape of Punjab has once again turned its attention toward the Sidhu family as a fresh electoral chapter begins to unfold. While Navjot Singh Sidhu is widely recognized for his prominent presence in regional politics, his signature poetry, and his television appearances, his wife has stepped firmly into the spotlight. Navjot Kaur Sidhu has officially declared her intention to contest the upcoming assembly elections, creating a fresh wave of discussions across political circles.",
+          "This surprising announcement has quickly shifted the narrative from routine political updates to a broader conversation about the couple's long-standing partnership. As she prepares to re-enter the electoral arena, followers and analysts alike are reflecting on how their personal journey has mirrored the twists and turns of their public lives."
+        ]
+      },
+      {
+        "h": "The Choice of Constituency and Party Strategy",
+        "p": [
+          "In her latest electoral announcement, Navjot Kaur Sidhu has firmly established her political roots by naming 'Amritsar East' as her targeted constituency. Having served the region previously, she aims to utilize her prior grassroots connection to anchor her campaign for the upcoming polls.",
+          "However, a significant element of suspense remains regarding which political banner she will choose to represent. She has indicated that her allegiance will lie with a party that demonstrates a clear vision for the progress of Punjab alongside a clean and transparent administrative agenda, leaving her exact party affiliation open for future revelation."
+        ]
+      },
+      {
+        "h": "The Cinematic Romance Beginnings",
+        "p": [
+          "Beyond current political developments, the announcement has triggered widespread nostalgia regarding the remarkable love story shared by the couple. Their romance famously resembles a classic cinematic script, complete with persistent pursuit and unexpected hurdles that eventually led to a lifelong commitment.",
+          "During a past appearance on a popular television program hosted by Kapil Sharma, Navjot Kaur shared the origins of their relationship. While she was pursuing her MBBS degree at a medical college in Patiala, Navjot Singh Sidhu caught sight of her and instantly became captivated by her presence."
+        ]
+      },
+      {
+        "h": "Hours of Waiting Under the Sun",
+        "p": [
+          "The early days of their courtship were defined by extraordinary dedication on the part of the former cricketer. To catch even a fleeting glimpse of her, he would stand outside her residence for hours enduring harsh weather conditions, including intense afternoon sunlight.",
+          "Initially, Navjot Kaur paid little attention to these persistent gestures and offered no immediate encouragement. Yet, the sheer intensity of his devotion and unyielding affection ultimately melted her initial resistance, paving the way for a deep mutual bond."
+        ]
+      },
+      {
+        "h": "The Astrological Condition for Marriage",
+        "p": [
+          "When the relationship naturally progressed toward marriage, an unusual hurdle emerged from the groom's side. Navjot Singh Sidhu laid down a specific precondition, stating that he would only proceed with the wedding if their traditional horoscopes matched completely.",
+          "Given her background as a medical professional, Navjot Kaur placed very little faith in traditional astrological practices. Nevertheless, her determination to marry him superseded her skepticism, and she willingly agreed to the matching process."
+        ]
+      },
+      {
+        "h": "A Rare Astrological Alignment",
+        "p": [
+          "To the surprise of many, the astrological evaluation yielded a remarkably rare and perfect outcome. All thirty-six traditional gunas aligned seamlessly between their horoscopes, creating a moment that felt almost like a cinematic miracle.",
+          "With family consent secured following this auspicious matching, the couple entered into matrimony. Decades later, they continue to share a stable and enduring partnership that remains frequently discussed in public domains."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Navjot Kaur Sidhu has announced her return to electoral politics with plans to contest from Amritsar East in the upcoming assembly elections while keeping her party affiliation under wraps. This political development has brought renewed attention to her romance with Navjot Singh Sidhu, which began during her MBBS days in Patiala and featured hours of waiting and a rare thirty-six guna horoscope match. Together, their personal history and current political ambitions continue to captivate public interest across Punjab."
+        ]
+      }
+    ],
+    "facts": [
+      "Navjot Kaur Sidhu announced her political comeback and intention to contest the upcoming assembly elections.",
+      "Her targeted constituency for the elections is Amritsar East.",
+      "Navjot Kaur Sidhu studied MBBS at a medical college in Patiala.",
+      "All 36 gunas matched between the horoscopes of Navjot Singh Sidhu and Navjot Kaur Sidhu before their marriage."
+    ],
+    "entities": {
+      "people": [
+        "Navjot Singh Sidhu",
+        "Navjot Kaur Sidhu",
+        "Kapil Sharma"
+      ],
+      "titles": [
+        "The Kapil Sharma Show"
+      ]
+    },
+    "keywords": [
+      "Navjot Kaur Sidhu",
+      "Navjot Singh Sidhu",
+      "Navjot Kaur Amritsar election",
+      "Navjot Singh Sidhu love story"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b18ed5b29077-navjot-singh-sidhu-wife-navjot-kaur-sidhu-amritsar-095537868-16x9.jpg",
+        "caption": "Navjot Singh Sidhu and Navjot Kaur Sidhu's Remarkable Love Story and Political Return",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T11:52:14Z"
+  },
+  "lnaf7y": {
+    "id": "lnaf7y",
+    "type": "news",
+    "headline": "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
+    "dek": "Ticket sales across mainland China have plummeted significantly through the year, recording historic lows during autumn months while the industry looks ahead to upcoming tentpole releases.",
+    "body": [
+      {
+        "h": "Steep Decline in Nationwide Ticket Sales",
+        "p": [
+          "The Chinese film market has experienced a dramatic downturn, with total ticket sales dropping by nearly 40 percent year-on-year to reach $4.85bn. Sluggish performance has persisted across multiple months, pointing toward a notably weaker annual gross for the territory compared to previous cycles.",
+          "The slump became especially pronounced during traditionally lucrative periods. The October National Day holiday brought in only $173.9m, marking a 36.5 percent drop relative to the same timeframe in the preceding year."
+        ]
+      },
+      {
+        "h": "Record Lows Across Autumn Weeks",
+        "p": [
+          "Weekly box office numbers hovered below the low RMB200m mark for seven consecutive weeks spanning weeks 42 to 48 of the year. The downward trend deepened significantly when weekly takings dipped to $29.7m between October 19 and 25.",
+          "The market touched its lowest point of the year during the week of November 30 to December 6, pulling in a mere $23.6m. Monthly figures for October and November slumped to $305.4m and $107m respectively, registering the lowest monthly grosses seen in over a decade."
+        ]
+      },
+      {
+        "h": "Absence of Major Local and International Hits",
+        "p": [
+          "The current deficit stems largely from a distinct lack of major blockbuster momentum. Since the August release of the summer tentpole Once Upon A Time In The Middle East, no domestic or international picture has managed to cross the RMB1bn threshold.",
+          "While Chen Sicheng's crime thriller Traces Of Justice dominated the National Day holiday and held strong through November as a holdover, its cumulative takings of $119.1m pale in comparison to earlier powerhouse releases from the calendar year."
+        ]
+      },
+      {
+        "h": "Top Grossing Titles of the Year",
+        "p": [
+          "Despite the recent drought, earlier months boasted formidable commercial successes. Han Han's Chinese New Year release Pegasus 3 leads the annual charts with $659.7m, followed closely by Wen Muye's Once Upon A Time In The Middle East at $361.2m and Stephan Chow's Kung Fu Soccer at $350m.",
+          "Other notable performers keeping theaters afloat during sparse weeks include international and local titles such as Resident Evil, which accumulated $86.4m, alongside Spider-Man: Brand New Day and Han Yan's crime thriller V."
+        ]
+      },
+      {
+        "h": "Upcoming Releases Offer Hope for Recovery",
+        "p": [
+          "Exhibitors are placing their hopes on incoming high-profile Hollywood titles to revitalize ticket sales before the year concludes. Strong advance ticket sales have already materialized for Avengers: Doomsday, which secured $19.4m in pre-sales ahead of its mid-December mainland premiere.",
+          "Additionally, Denis Villeneuve's Dune: Part Three is officially scheduled to debut on December 31, providing a final opportunity for the theatrical market to close the wide gap against last year's figures."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "China's 2026 box office has fallen by nearly 40 percent to $4.85bn due to prolonged sluggish ticket sales and a notable lack of recent blockbusters crossing the RMB1bn mark since August. Although autumn months recorded historic lows, the industry anticipates a late-year resurgence driven by strong pre-sales for upcoming tentpoles like Avengers: Doomsday and Dune: Part Three."
+        ]
+      }
+    ],
+    "facts": [
+      "China's 2026 box office is down nearly 40% to $4.85bn (RMB32.49bn) as of December 6",
+      "National Day holiday took $173.9m (RMB1.165bn) from October 1-7, down 36.5%",
+      "Traces Of Justice earned $119.1m (RMB798m) as of December 6",
+      "Pegasus 3 grossed $659.7m (RMB4.42bn)",
+      "Once Upon A Time In The Middle East grossed $361.2m (RMB2.42bn)",
+      "Kung Fu Soccer grossed $350m (RMB2.345bn)",
+      "V grossed $100.1m (RMB671m)",
+      "Resident Evil grossed $86.4m (RMB579m)",
+      "Spider-Man: Brand New Day grossed $236.7m (RMB1.586bn)",
+      "Avengers: Doomsday earned $19.4m (RMB130m) from pre-sale tickets and opens on December 16"
+    ],
+    "entities": {
+      "people": [
+        "Silvia Wong",
+        "Chen Sicheng",
+        "Han Han",
+        "Wen Muye",
+        "Stephan Chow",
+        "Christopher Nolan",
+        "Han Yan"
+      ],
+      "titles": [
+        "Once Upon A Time In The Middle East",
+        "Traces Of Justice",
+        "Pegasus 3",
+        "Kung Fu Soccer",
+        "The Odyssey",
+        "V",
+        "Resident Evil",
+        "The Hunger Games: Sunrise On The Reaping",
+        "Clayface",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "China box office 2026",
+      "Traces Of Justice film",
+      "Avengers Doomsday China release",
+      "Pegasus 3 box office"
+    ],
+    "images": [
+      {
+        "url": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/1/3/1494113_onceuponatimeinthemiddleeaststill4_231308.jpeg",
+        "caption": "China's 2026 Box Office Slumps Nearly 40 Percent Amid Severe Drought of Blockbuster Releases",
+        "source": "Screen Daily"
+      }
+    ],
+    "published": "Tue, 08 Dec 2026 20:27:00 GMT"
+  },
+  "10jobtx": {
+    "id": "10jobtx",
+    "type": "news",
+    "headline": "Dhurandhar 2, Ramayana and Hanuman Ansh Lead IMDb’s Most Popular Indian Movies of 2026",
+    "dek": "Aditya Dhar's spy thriller Dhurandhar 2: The Revenge has claimed the top spot on IMDb's list of most popular Indian movies for 2026, followed by Nitesh Tiwari's Ramayana: Part 1 and Vishal Chaturvedi's indie devotional drama Hanuman Ansh.",
+    "body": [
+      {
+        "h": "The Reign of Dhurandhar 2",
+        "p": [
+          "Aditya Dhar’s spy thriller Dhurandhar 2: The Revenge captured the top spot on IMDb’s most popular Indian movies list for 2026. Starring Ranveer Singh, the film secured its place in history by becoming the highest-grossing Bollywood movie of all time at the domestic box office.",
+          "The project benefited from strong momentum following its predecessor, which debuted on December 5, 2025. Following its theatrical run in March 2026 and subsequent streaming releases with an extended cut on Netflix India and JioHotstar, the sequel cemented its massive popularity."
+        ]
+      },
+      {
+        "h": "Epic Success for Ramayana",
+        "p": [
+          "Securing the second spot on IMDb's rankings is Nitesh Tiwari’s epic film adaptation, Ramayana: Part 1. The movie features Ranbir Kapoor as Rama, Sai Pallavi as Sita, and Yash as Ravana.",
+          "Released in cinemas, the cinematic adaptation rapidly climbed the financial charts to become the second-highest-grossing Bollywood film of all time, entering the exclusive Rs 1,000 crore club at the domestic box office."
+        ]
+      },
+      {
+        "h": "The Phenomenon of Hanuman Ansh",
+        "p": [
+          "Spiritual themes resonated strongly this year, helping Vishal Chaturvedi’s devotional drama Hanuman Ansh secure the third position on the IMDb list. The indie film featured Shobhinaw Satyaa as the revered spiritual guru Neem Karoli Baba.",
+          "Built on a modest budget of Rs 2 crore, the devotional feature achieved an extraordinary box-office run by grossing Rs 343 crore domestically, picking up tremendous momentum by its third weekend."
+        ]
+      },
+      {
+        "h": "Suriya’s Dominance and Tamil Cinema",
+        "p": [
+          "Tamil cinema made a formidable showing, with actor Suriya emerging as the most recurrent star on the popular movies list. His projects included RJ Balaji’s action fantasy Karuppu at number four and Venky Atluri’s romantic comedy Vishwanath & Sons.",
+          "Fellow Tamil superstar Rajinikanth also featured at the ninth spot with Nelson Dilipkumar’s blockbuster action comedy Jailer 2, which also starred SJ Suryah, Vidya Balan, Hrithik Roshan, and Mohanlal."
+        ]
+      },
+      {
+        "h": "Notable Underdogs and Regional Hits",
+        "p": [
+          "Malayalam cinema secured a spot on the list thanks to Girish AD’s romantic comedy Bethlehem Kudumba Unit, starring Nivin Pauly and Mamitha Baiju, which collected Rs 165 crore on a Rs 25 crore budget. Bollywood underdogs also made their mark.",
+          "Imtiaz Ali’s romantic drama Main Vaapas Aaunga claimed the fifth spot with a domestic collection of Rs 65 crore, while Gurmeet Singh’s crime thriller film adaptation, Mirzapur: The Movie, brought in Rs 230 crore."
+        ]
+      },
+      {
+        "h": "The Counterpart Outlier",
+        "p": [
+          "Despite the overwhelming success stories, the list also featured a commercial misstep in Homi Adajania’s romantic comedy Cocktail 2. The sequel starred Shahid Kapoor, Kriti Sanon, and Rashmika Mandanna.",
+          "Produced on a budget of around Rs 150 crore, the film served as the sole box-office failure on the list, managing a domestic collection of Rs 96 crore."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "IMDb released its list of the most popular Indian movies of 2026, headed by Dhurandhar 2: The Revenge, Ramayana: Part 1, and Hanuman Ansh. The year was characterized by historic box-office runs, strong regional cinema performances, and surprise indie hits."
+        ]
+      }
+    ],
+    "facts": [
+      "Dhurandhar 2: The Revenge is directed by Aditya Dhar and stars Ranveer Singh.",
+      "Dhurandhar 2 grossed over Rs 1,375 crore at the domestic box office.",
+      "Ramayana: Part 1 is directed by Nitesh Tiwari and stars Ranbir Kapoor, Sai Pallavi, and Yash.",
+      "Hanuman Ansh is directed by Vishal Chaturvedi and stars Shobhinaw Satyaa as Neem Karoli Baba.",
+      "Hanuman Ansh was made on a budget of Rs 2 crore and collected Rs 343 crore.",
+      "Karuppu is directed by RJ Balaji and starred Suriya, grossing over Rs 198 crore.",
+      "Vishwanath & Sons is directed by Venky Atluri and starred Suriya, grossing over Rs 122 crore.",
+      "Jailer 2 is directed by Nelson Dilipkumar and starred Rajinikanth, SJ Suryah, Vidya Balan, Hrithik Roshan, and Mohanlal.",
+      "Bethlehem Kudumba Unit is directed by Girish AD and stars Nivin Pauly and Mamitha Baiju.",
+      "Main Vaapas Aaunga is directed by Imtiaz Ali and stars Naseeruddin Shah, Diljit Dosanjh, Vedang Raina, and Sharvari.",
+      "Mirzapur: The Movie is directed by Gurmeet Singh and stars Pankaj Tripathi, Ali Fazal, Divyenndu, Rasika Dugal, Shweta Tripathi, Jitendra Kumar, and Ravi Kishan.",
+      "Cocktail 2 is directed by Homi Adajania and stars Shahid Kapoor, Kriti Sanon, and Rashmika Mandanna."
+    ],
+    "entities": {
+      "people": [
+        "Aditya Dhar",
+        "Ranveer Singh",
+        "Nitesh Tiwari",
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash",
+        "Vishal Chaturvedi",
+        "Shobhinaw Satyaa",
+        "Neem Karoli Baba",
+        "Suriya",
+        "RJ Balaji",
+        "Venky Atluri",
+        "Rajinikanth",
+        "Nelson Dilipkumar",
+        "SJ Suryah",
+        "Vidya Balan",
+        "Hrithik Roshan",
+        "Mohanlal",
+        "Girish AD",
+        "Nivin Pauly",
+        "Mamitha Baiju",
+        "Imtiaz Ali",
+        "Naseeruddin Shah",
+        "Diljit Dosanjh",
+        "Vedang Raina",
+        "Sharvari",
+        "Gurmeet Singh",
+        "Pankaj Tripathi",
+        "Ali Fazal",
+        "Divyenndu",
+        "Rasika Dugal",
+        "Shweta Tripathi",
+        "Jitendra Kumar",
+        "Ravi Kishan",
+        "Homi Adajania",
+        "Shahid Kapoor",
+        "Kriti Sanon",
+        "Rashmika Mandanna"
+      ],
+      "titles": [
+        "Dhurandhar 2: The Revenge",
+        "Ramayana: Part 1",
+        "Hanuman Ansh",
+        "Karuppu",
+        "Vishwanath & Sons",
+        "Jailer 2",
+        "Bethlehem Kudumba Unit",
+        "Main Vaapas Aaunga",
+        "Mirzapur: The Movie",
+        "Cocktail 2"
+      ]
+    },
+    "keywords": [
+      "Dhurandhar 2",
+      "Ramayana Part 1",
+      "Hanuman Ansh",
+      "IMDb most popular Indian movies 2026",
+      "Suriya Karuppu"
+    ],
+    "images": [],
+    "published": "Wed, 09 Dec 2026 07:02:38 +0000"
   }
 };
