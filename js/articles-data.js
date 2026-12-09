@@ -377646,5 +377646,419 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "2026-12-09T00:52:06Z"
+  },
+  "woov71": {
+    "id": "woov71",
+    "type": "news",
+    "headline": "Avengers: Doomsday Advance Booking Crosses Rs 140 Crore in India Ahead of Release",
+    "dek": "Robert Downey Jr.'s upcoming Marvel blockbuster is shattering records in advance ticket sales across India, positioning itself for a historic opening day haul.",
+    "body": [
+      {
+        "h": "Phenomenal Advance Booking Numbers",
+        "p": [
+          "With just eight days remaining until its global theatrical release, the highly anticipated superhero feature Avengers: Doomsday continues to dominate ticket counters across the Indian market. The film has officially crossed the monumental milestone of Rs 140 crore in overall advance bookings, leaving trade analysts astonished by the sheer scale of the pre-release demand.",
+          "Current statistics from trade trackers indicate that total gross ticket sales have reached Rs 141.20 crore when factoring in blocked seats. Even when examining figures strictly without blocked seats, the collection stands at an impressive Rs 124.10 crore, proving that audience interest is widespread and deeply entrenched."
+        ]
+      },
+      {
+        "h": "Massive Ticket Sales and Daily Momentum",
+        "p": [
+          "The sheer volume of tickets sold reflects unprecedented excitement for the Marvel Cinematic Universe entry. Approximately 27.76 lakh tickets have been purchased nationwide including blocked seats, while the ticket count without blocked seats rests at 24.22 lakh.",
+          "Demonstrating that momentum is only accelerating as premiere day approaches, the blockbuster added another Rs 10.79 crore directly to its advance booking ledger on December 8 alone. This rush mirrors the frantic energy surrounding major franchise films as fans scramble to secure seats for opening week."
+        ]
+      },
+      {
+        "h": "Projected Opening Day Record",
+        "p": [
+          "Trade projections indicate that Avengers: Doomsday is firmly on track to capture one of the largest opening day hauls ever witnessed for a Hollywood release in India. The estimated Day 1 gross stands at Rs 61.90 crore with blocked seats included, and Rs 56.09 crore when those seats are excluded.",
+          "Because these figures are accumulating more than a week before the actual premiere date of December 17, industry experts believe the opening day metrics will climb even higher before the first screenings begin."
+        ]
+      },
+      {
+        "h": "Surpassing Previous Hollywood and Indian Benchmarks",
+        "p": [
+          "The film's pre-sales velocity has already allowed it to comfortably eclipse the opening day numbers of prior major releases. Its advance booking trajectory has overtaken the opening day gross of Spider-Man: Brand New Day, which previously collected roughly Rs 72.44 crore gross or an estimated Rs 60.60 crore net.",
+          "Furthermore, comparisons based on current booking trajectories place the Marvel title ahead of the opening day collections recorded by several massive domestic blockbusters, including Jawan and Jailer 2."
+        ]
+      },
+      {
+        "h": "Climbing India's All-Time Opening Rankings",
+        "p": [
+          "Driven by its soaring pre-release performance, Avengers: Doomsday has firmly broken into the top 20 list of India's highest opening day collections. At present, its projected Day 1 haul places it comfortably in the 19th position, trailing closely behind Drishyam, which secured Rs 62 crore on its opening day.",
+          "With more than a week still left on the clock, the feature holds significant potential to ascend further up the leaderboard. If current booking rates persist, the movie could surpass popular titles such as Animal and Ramayana."
+        ]
+      },
+      {
+        "h": "Extended Weekend Projections and Language Contributions",
+        "p": [
+          "Beyond its stellar opening day, the project is tracking toward a remarkably robust extended opening weekend. Following a Day 1 gross exceeding Rs 60 crore, subsequent days two, three, and four are each anticipated to hover near the Rs 30 crore threshold.",
+          "Breaking down the collections by language, the English-language version is leading the charge by a massive margin. It has generated an estimated Rs 103 crore, accounting for roughly 73 percent of total advance sales. Meanwhile, the Hindi version contributed Rs 29.02 crore, while the Tamil and Telugu editions brought in Rs 6.11 crore and Rs 3.08 crore respectively."
+        ]
+      },
+      {
+        "h": "Stellar Cast and MCU Context",
+        "p": [
+          "The extraordinary hype surrounding the feature is heavily tied to its monumental casting choices, most notably marking the return of Robert Downey Jr. to the Marvel Cinematic Universe. Instead of his iconic heroic persona, Downey takes on a villainous mantle as the formidable antagonist Victor von Doom.",
+          "The ensemble cast also features the return of Chris Evans, Chris Hemsworth, Tom Hiddleston, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Ian McKellen, and Patrick Stewart, creating a massive cross-generational crossover event."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Avengers: Doomsday has crossed Rs 140 crore in Indian advance bookings ahead of its December 17 release, fueled by strong English-language ticket sales and high ticket volumes. The Robert Downey Jr. starrer is projected to achieve a massive opening day exceeding Rs 60 crore, outperforming previous benchmarks set by films like Spider-Man: Brand New Day, Jawan, and Jailer 2."
+        ]
+      }
+    ],
+    "facts": [
+      "Avengers: Doomsday releases on December 17",
+      "Advance bookings crossed Rs 140 crore in India",
+      "Total gross from advance ticket sales stands at Rs 141.20 crore with blocked seats",
+      "Collection without blocked seats is Rs 124.10 crore",
+      "Total tickets sold is approximately 27.76 lakh with blocked seats and 24.22 lakh without",
+      "Added Rs 10.79 crore on December 8 alone",
+      "Projected Day 1 gross is Rs 61.90 crore with blocked seats and Rs 56.09 crore without",
+      "Spider-Man: Brand New Day collected around Rs 72.44 crore gross or Rs 60.60 crore net",
+      "English version accounts for Rs 103 crore or 73 percent of total advance collections",
+      "Hindi version contributed Rs 29.02 crore",
+      "Tamil version collected Rs 6.11 crore",
+      "Telugu version collected Rs 3.08 crore",
+      "Robert Downey Jr. returns to the MCU as Victor von Doom"
+    ],
+    "entities": {
+      "people": [
+        "Robert Downey Jr",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Tom Hiddleston",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Ian McKellen",
+        "Patrick Stewart"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Jawan",
+        "Jailer 2",
+        "Spider-Man: Brand New Day",
+        "Drishyam",
+        "Animal",
+        "Ramayana"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday advance booking",
+      "Robert Downey Jr Avengers Doomsday",
+      "Avengers Doomsday box office India",
+      "Avengers Doomsday Day 1 collection"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136576789,width-1280,height-720,imgsize-218735,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Avengers: Doomsday Advance Booking Crosses Rs 140 Crore in India Ahead of Release",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T06:11:10+05:30"
+  },
+  "1yh1jls": {
+    "id": "1yh1jls",
+    "type": "news",
+    "headline": "Harry Potter and the Philosopher's Stone final trailer drops first look of Lord Voldemort; series set for December 25 release",
+    "dek": "The final trailer for the eight-episode season of the new streaming adaptation has been released by HBO, offering a comprehensive look at Hogwarts and a glimpse of Lord Voldemort ahead of the December 25 premiere.",
+    "body": [
+      {
+        "h": "Final Trailer Release and Major Preview",
+        "p": [
+          "The final promotional preview for the upcoming eight-episode television season has officially debuted, generating excitement across digital platforms. HBO distributed the footage through their primary official channels, giving audiences an extensive look at the magical adaptation before its scheduled launch.",
+          "The preview transports viewers straight into the heart of the wizarding universe, starting from the iconic Platform 9 and Three-Quarters aboard the Hogwarts Express. It highlights essential elements of the foundational story, reminding longtime enthusiasts and newcomers alike of the journey ahead."
+        ]
+      },
+      {
+        "h": "Recreating Iconic Wizarding World Moments",
+        "p": [
+          "The newly released footage brings numerous beloved scenes from the books directly to the screen. Viewers can spot classroom lessons, festive holiday celebrations, and magical artifacts such as the Mirror of Erised.",
+          "Additionally, the clip features early tensions between the young protagonist and Professor Snape, alongside Headmaster Dumbledore issuing warnings about the restricted third-floor corridor and the lingering secrets of the titular stone."
+        ]
+      },
+      {
+        "h": "First Look at Lord Voldemort and Muggle Family",
+        "p": [
+          "Beyond the everyday classroom routines of the school, the promotional clip introduces notable expansions to the narrative. It provides brief appearances of Hermione's Muggle parents, grounding the magical adventure in the ordinary world.",
+          "Most notably, the video delivers the very first look at the dark wizard Lord Voldemort, establishing an ominous presence that hangs over the entire narrative arc of friendship, courage, and discovery."
+        ]
+      },
+      {
+        "h": "Fan Reactions and Social Media Comparisons",
+        "p": [
+          "Following the debut of the final preview, supporters flooded online platforms with reactions and discussions. Many internet users began sharing animated comparison graphics, contrasting the aesthetics of the original 2001 film adaptation with the visual style of the upcoming television project.",
+          "These online exchanges highlight the deep nostalgia surrounding the property as well as intense curiosity about how the fresh episodic format will handle familiar plot points."
+        ]
+      },
+      {
+        "h": "Episode Schedule and Release Plan",
+        "p": [
+          "The streaming schedule maps out a steady rollout for the eight-installment season over the winter months. The first two parts are set to arrive concurrently on Friday, December 25, kicking off the holiday viewing window.",
+          "Subsequent installments will drop on Sunday evenings, moving through January and concluding with the eighth and final episode scheduled for Sunday, February 7."
+        ]
+      },
+      {
+        "h": "Logline and Central Premise",
+        "p": [
+          "According to the official logline, the narrative begins with an ordinary orphan raised by his Aunt Petunia, who insists there is nothing unusual about him. Everything changes when an unexpected letter of admission arrives from a hidden academy.",
+          "Stepping through the enchanted barriers of the school introduces the boy to a hidden realm of magic and lifelong friendships, while forcing him to gather his bravery to face the darkest wizard of all."
+        ]
+      },
+      {
+        "h": "Star-Studded Cast and Crew",
+        "p": [
+          "The adaptation features a notable ensemble cast bringing the beloved characters to life. Dominic McLaughlin steps into the role of the titular hero, supported by Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley.",
+          "The faculty members and mentors are portrayed by seasoned performers, including John Lithgow as the headmaster, Janet McTeer as the deputy headmistress, and Paapa Essiedu as the stern potions master, among other supporting actors."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The final trailer for the upcoming eight-episode adaptation has been released by HBO, showcasing classic settings, an initial glimpse of Lord Voldemort, and the confirmed holiday release date. The series is scheduled to begin streaming on December 25 with a detailed weekly schedule extending into early February."
+        ]
+      }
+    ],
+    "facts": [
+      "The series consists of eight episodes.",
+      "The first two episodes release on Friday, December 25, 2026.",
+      "The final episode airs on Sunday, February 7, 2027.",
+      "Dominic McLaughlin stars as Harry Potter.",
+      "Arabella Stanton plays Hermione Granger.",
+      "Alastair Stout plays Ron Weasley.",
+      "John Lithgow plays Albus Dumbledore.",
+      "Janet McTeer plays Minerva McGonagall.",
+      "Paapa Essiedu plays Severus Snape."
+    ],
+    "entities": {
+      "people": [
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "John Lithgow",
+        "Janet McTeer",
+        "Paapa Essiedu",
+        "Lord Voldemort"
+      ],
+      "titles": [
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    "keywords": [
+      "Harry Potter and the Philosopher's Stone series",
+      "Harry Potter HBO trailer Voldemort",
+      "Dominic McLaughlin Harry Potter cast",
+      "Harry Potter episode schedule December 25"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136577151,width-1280,height-720,imgsize-84256,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Harry Potter and the Philosopher's Stone final trailer drops first look of Lord Voldemort; series set for December 25 re",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T07:01:02+05:30"
+  },
+  "127hnlx": {
+    "id": "127hnlx",
+    "type": "news",
+    "headline": "Nathan Fielder Crowned Time Magazine's 2026 Entertainer of the Year Following 'You Can See Everything' Success",
+    "dek": "The Canadian comedian and filmmaker has earned the prestigious title after co-directing the buzzy documentary following Elizabeth Holmes prior to her prison sentence.",
+    "body": [
+      {
+        "h": "The 2026 Entertainer of the Year",
+        "p": [
+          "Nathan Fielder has been named Time magazine's Entertainer of the Year for 2026. This recognition caps off a monumental year for the Canadian writer, producer, and comedian, driven largely by the release of his widely discussed documentary.",
+          "The distinction places Fielder in a lineage of notable recent honorees. Past recipients of the Time designation include Leonardo DiCaprio in 2025, girl group Blackpink in 2022, pop star Olivia Rodrigo in 2021, K-pop sensation BTS in 2020, and singer Lizzo in 2019."
+        ]
+      },
+      {
+        "h": "The Documentary That Defined the Year",
+        "p": [
+          "Fielder's major achievement in 2026 was co-directing the documentary You Can See Everything alongside Lance Oppenheim. The project follows Elizabeth Holmes during the final days leading up to her serving an 11-year prison sentence.",
+          "According to Time's cover story, Fielder's unique creative output has managed to restore a sense of wonder among audiences. The profile notes that his work highlights human peculiarity in an era where viewers are typically unfazed by elaborate visual tricks onscreen."
+        ]
+      },
+      {
+        "h": "Secrecy and Festival Premiere",
+        "p": [
+          "Before its debut, You Can See Everything was shrouded in intense secrecy. Production on the project originally began back in 2023, with virtually no one outside the production seeing the finished film prior to its official premiere.",
+          "The documentary finally broke cover in September at the Telluride Film Festival, where it immediately garnered significant attention. Shortly after, an online teaser offered viewers a glimpse of the intense exchanges between Fielder and the former Theranos founder."
+        ]
+      },
+      {
+        "h": "Box Office Triumph and Commercial Reach",
+        "p": [
+          "Following its festival debut, the A24 documentary transitioned to a theatrical release the following month. It quickly overperformed expectations to become a major box office success.",
+          "To date, the film has generated over $125 million globally. Its strong commercial performance has also sparked conversations regarding its potential prospects with Academy Award voters."
+        ]
+      },
+      {
+        "h": "Fielder's Distinctive Career Trajectory",
+        "p": [
+          "Fielder first became widely recognized for his signature deadpan and awkward persona beginning with his 2013 series Nathan for You. That comedic foundation established the unsettling, reality-bending style he continues to employ.",
+          "In recent years, his portfolio has expanded significantly into complex television projects. He has served as a star, director, and writer for Showtime's The Curse as well as HBO's critically acclaimed series The Rehearsal."
+        ]
+      },
+      {
+        "h": "Broader Context and Accolades",
+        "p": [
+          "Alongside Fielder's recognition, Time also announced other major cultural honorees for the year. Most notably, musician Bad Bunny was named the publication's Icon of the Year for 2026.",
+          "The dual announcements highlight a shifting landscape in entertainment where boundary-pushing documentary filmmaking and global musical dominance are commanding top-tier cultural prestige."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Nathan Fielder has been selected as Time magazine's Entertainer of the Year for 2026 following the massive success of his documentary You Can See Everything. Co-directed with Lance Oppenheim, the A24 film chronicled Elizabeth Holmes and surpassed $125 million at the box office after premiering at the Telluride Film Festival."
+        ]
+      }
+    ],
+    "facts": [
+      "Nathan Fielder was named Time magazine's Entertainer of the Year for 2026.",
+      "You Can See Everything was co-directed by Nathan Fielder and Lance Oppenheim.",
+      "The documentary follows Elizabeth Holmes before she serves an 11-year prison sentence.",
+      "Production on the documentary began in 2023.",
+      "The film premiered at the Telluride Film Festival in September.",
+      "The A24 film has generated over $125M at the box office to date.",
+      "Bad Bunny was named Time's Icon of the Year for 2026.",
+      "Nathan for You premiered in 2013."
+    ],
+    "entities": {
+      "people": [
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Elizabeth Holmes",
+        "Leonardo DiCaprio",
+        "Olivia Rodrigo",
+        "Lizzo",
+        "Bad Bunny"
+      ],
+      "titles": [
+        "You Can See Everything",
+        "Nathan for You",
+        "The Curse",
+        "The Rehearsal"
+      ]
+    },
+    "keywords": [
+      "Nathan Fielder",
+      "You Can See Everything",
+      "Time Entertainer of the Year",
+      "Elizabeth Holmes documentary"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/nathan-fielder-time-icon-of-the-year.jpg?w=1024",
+        "caption": "Nathan Fielder Crowned Time Magazine's 2026 Entertainer of the Year Following 'You Can See Everything' Success",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 01:48:40 +0000"
+  },
+  "onlqfo": {
+    "id": "onlqfo",
+    "type": "news",
+    "headline": "Movies Releasing This Week (Dec 8-14, 2026)",
+    "dek": "Discover the latest theatrical premieres, high-profile large-format re-releases, and streaming additions arriving between December 8 and December 14, 2026.",
+    "body": [
+      {
+        "h": "Theatrical Highlights of the Week",
+        "p": [
+          "The week spanning December 8 to December 14, 2026, features a varied slate of cinematic offerings, headlined by a significant wide release from Angel Studios. Alongside brand new arrivals, several major blockbusters from earlier in the year are making their way back to premium large-format screens.",
+          "Audiences heading to cinemas will find a mix of fresh historical drama, limited independent features, and nostalgic trips back to some of the year's biggest box office successes."
+        ]
+      },
+      {
+        "h": "Zero A.D.: The Birth of Christ",
+        "p": [
+          "Angel Studios is bringing 'Zero A.D.: The Birth of Christ' to wide release on December 11. Directed by Alejandro Monteverde, the biblical epic features Jim Caviezel in the role of King Herod.",
+          "The project was initially scheduled for a Christmas Day debut before moving up by two weeks, allowing the film to secure a clear window for faith-based audiences ahead of the crowded holiday season."
+        ]
+      },
+      {
+        "h": "The Odyssey Theatrical Re-Release",
+        "p": [
+          "Christopher Nolan's 'The Odyssey' is returning to approximately 1,000 North American screens on December 11, including IMAX and IMAX 70mm formats. Originally debuting on July 17, 2026, the film has amassed a worldwide gross of $1.80 billion.",
+          "This comeback follows its home-video and Premium VOD launch on November 17, capitalizing on ongoing demand for premium large-format presentations."
+        ]
+      },
+      {
+        "h": "Project Hail Mary Returns to IMAX",
+        "p": [
+          "Amazon MGM's 'Project Hail Mary', starring Ryan Gosling, is also heading back to theaters on December 11 in IMAX and select 70mm engagements. The adaptation previously opened in March 2026 and crossed $685 million globally.",
+          "The simultaneous return of both major blockbusters highlights a growing industry trend of utilizing fresh marketing pushes to extend a successful film's theatrical afterlife."
+        ]
+      },
+      {
+        "h": "Limited and Event Screenings",
+        "p": [
+          "Bleecker Street's event-cinema division is rolling out 'George Michael: The Faith Tour' on December 11 in a limited capacity. The concert documentary was constructed from a 14-camera 35mm shoot capturing the artist's 1988 performances in Paris.",
+          "Additionally, A24 is launching 'The Debut' in limited theaters on December 11, adhering to their traditional platform-release strategy before evaluating wider expansion based on specialty ticket sales and critical reception."
+        ]
+      },
+      {
+        "h": "New Additions on Streaming Platforms",
+        "p": [
+          "For viewers choosing to stay at home, subscription services are premiering notable titles early in the week. Netflix adds 'The Baddest Speechwriter of All' on December 8, a documentary focusing on Dr. Clarence B. Jones, who served as Martin Luther King Jr.'s lawyer and speechwriter.",
+          "On Prime Video, 'Maxton Hall: The World Between Us' returns for its third season on December 9, continuing the popular drama series."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The week of December 8 to December 14, 2026, introduces new theatrical titles like 'Zero A.D.: The Birth of Christ' while bringing back blockbuster re-releases such as 'The Odyssey' and 'Project Hail Mary'. Meanwhile, streaming services expand their libraries with new documentary and series content."
+        ]
+      }
+    ],
+    "facts": [
+      "Zero A.D.: The Birth of Christ releases wide on December 11",
+      "The Odyssey originally opened on July 17, 2026",
+      "The Odyssey has grossed $1.80 billion worldwide",
+      "Project Hail Mary originally opened in March 2026",
+      "Project Hail Mary has grossed more than $685 million worldwide",
+      "The Baddest Speechwriter of All lands on Netflix on December 8",
+      "Maxton Hall: The World Between Us returns for season 3 on December 9"
+    ],
+    "entities": {
+      "people": [
+        "Alejandro Monteverde",
+        "Jim Caviezel",
+        "Christopher Nolan",
+        "Ryan Gosling",
+        "George Michael",
+        "Clarence B. Jones",
+        "Martin Luther King Jr."
+      ],
+      "titles": [
+        "Zero A.D.: The Birth of Christ",
+        "The Odyssey",
+        "Project Hail Mary",
+        "George Michael: The Faith Tour",
+        "The Debut",
+        "The Baddest Speechwriter of All",
+        "Maxton Hall: The World Between Us"
+      ]
+    },
+    "keywords": [
+      "Zero A.D. The Birth of Christ",
+      "The Odyssey re-release IMAX",
+      "Project Hail Mary return",
+      "Maxton Hall season 3",
+      "The Baddest Speechwriter of All"
+    ],
+    "images": [
+      {
+        "url": "https://showpulp.com/wp-content/uploads/2026/10/empty-cinema.jpg",
+        "caption": "Movies Releasing This Week (Dec 8-14, 2026)",
+        "source": "ShowPulp"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 00:52:02 +0000"
   }
 };
