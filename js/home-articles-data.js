@@ -72,6 +72,89 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 10 Dec 2026 00:08:26 +0530"
   },
+  "46b9fx": {
+    "id": "46b9fx",
+    "type": "news",
+    "headline": "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
+    "dek": "The late Princess of Wales' famous black evening dress shattered estimates at a New York City auction, fetching a historic sum.",
+    "entities": {
+      "people": [
+        "Princess Diana",
+        "King Charles",
+        "Kim Kardashian",
+        "Briege Mackenzie",
+        "Graeme Mackenzie"
+      ],
+      "titles": [
+        "The Good Buy"
+      ]
+    },
+    "keywords": [
+      "Princess Diana revenge dress auction",
+      "Princess Diana dress sold 7.2 million",
+      "Sotheby's Princess Diana dress",
+      "Christina Stambolian dress buyer"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/revenge-dress-auction-princess-diana.jpg",
+        "caption": "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:37:43 +0000"
+  },
+  "ndr9z9": {
+    "id": "ndr9z9",
+    "type": "news",
+    "headline": "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+    "dek": "Explore the festive history of television's most famous dysfunctional animated family through every holiday-themed outing across more than thirty seasons.",
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "Zach Moser",
+        "Homer",
+        "Marge",
+        "Bart",
+        "Lisa",
+        "Gary Coleman",
+        "Principal Skinner",
+        "Ned Flanders",
+        "Grampa Simpson",
+        "Gil Gunderson"
+      ],
+      "titles": [
+        "The Simpsons",
+        "The Tracey Ullman Show",
+        "Simpson Xmas",
+        "Simpsons Roasting On An Open Fire",
+        "Marge Be Not Proud",
+        "Miracle On Evergreen Terrace",
+        "Grift Of The Magi",
+        "Skinner's Sense Of Snow",
+        "She Of Little Faith",
+        "Tis The Fifteenth Season",
+        "Simpsons Christmas Stories",
+        "Kill Gil, Volumes I II",
+        "A Christmas Carol",
+        "How the Grinch Stole Christmas"
+      ]
+    },
+    "keywords": [
+      "The Simpsons Christmas episodes",
+      "Simpsons Roasting On An Open Fire",
+      "The Tracey Ullman Show Simpson Xmas",
+      "Marge Be Not Proud"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-simpsons_wnbygm-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:30:22 GMT"
+  },
   "ykrowq": {
     "id": "ykrowq",
     "type": "news",
@@ -131,6 +214,73 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 18:15:26 +0000"
+  },
+  "cvbwwz": {
+    "id": "cvbwwz",
+    "type": "news",
+    "headline": "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+    "dek": "As the Thai BL series Fool In Love approaches its final episodes, viewers eagerly await Episode 19 while navigating missing previews and novel spoilers.",
+    "entities": {
+      "people": [
+        "Bank Artit",
+        "Copter Nuntapong",
+        "Shui Qian Cheng",
+        "Ing",
+        "Yok",
+        "Itt",
+        "Singha",
+        "Leo"
+      ],
+      "titles": [
+        "Fool In Love",
+        "My Beloved Fool"
+      ]
+    },
+    "keywords": [
+      "Fool In Love episode 19",
+      "Bank Artit Copter Nuntapong",
+      "Fool In Love iQIYI release date",
+      "My Beloved Fool novel"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-09t193229-036-14791796824955.jpg",
+        "caption": "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 23:45:13 +0530"
+  },
+  "dexd67": {
+    "id": "dexd67",
+    "type": "news",
+    "headline": "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+    "dek": "Law enforcement agencies in Mumbai are on high alert after roughly thirty live rounds of ammunition were found discarded just a short distance from actor Tiger Shroff's residence.",
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Sumit",
+        "Kunal",
+        "Radha",
+        "Babita",
+        "Lawrence Bishnoi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Tiger Shroff Bandra cartridges",
+      "Tiger Shroff security news",
+      "Lawrence Bishnoi gang Mumbai police",
+      "Tiger Shroff firing case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136602508,width-1280,height-720,imgsize-357356,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T23:41:24+05:30"
   },
   "13re5wk": {
     "id": "13re5wk",
@@ -4717,40 +4867,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-08T16:00:25Z"
   },
-  "lc6925": {
-    "id": "lc6925",
-    "type": "news",
-    "headline": "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal",
-    "dek": "The acclaimed filmmaker sheds light on the dramatic final moments of his latest feature and whether Pedro Pascal's character will ever reconnect with his secret daughter.",
-    "entities": {
-      "people": [
-        "Tony Gilroy",
-        "Pedro Pascal",
-        "Alexa Swinton",
-        "Jeff McCob"
-      ],
-      "titles": [
-        "Behemoth!",
-        "Andor",
-        "And Just Like That",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Behemoth! film",
-      "Tony Gilroy Behemoth!",
-      "Pedro Pascal Behemoth!",
-      "Alexa Swinton Viviana"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/oZeswvUzhpMCYaVa58objg-2000-80.jpg",
-        "caption": "Tony Gilroy Breaks Down The Ambiguous Conclusion Of Behemoth! And Potential Paternity Reveal",
-        "source": "CinemaBlend"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 15:55:55 +0000"
-  },
   "12ki0yl": {
     "id": "12ki0yl",
     "type": "news",
@@ -4770,36 +4886,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-08T15:00:08Z"
-  },
-  "1wf7ytt": {
-    "id": "1wf7ytt",
-    "type": "news",
-    "headline": "Dan Buettner Returns To National Geographic With New Docuseries The Blue Zones Evolution",
-    "dek": "Longevity expert Dan Buettner brings his research on healthy aging to National Geographic with an early 2027 docuseries premiere tied to his upcoming publication.",
-    "entities": {
-      "people": [
-        "Dan Buettner",
-        "Tatiana Hullender"
-      ],
-      "titles": [
-        "The Blue Zones Evolution",
-        "The Blue Zones Evolution: Ten New Lessons For Living Your Longest Life In Full Health"
-      ]
-    },
-    "keywords": [
-      "Dan Buettner The Blue Zones Evolution",
-      "The Blue Zones Evolution National Geographic",
-      "Dan Buettner new book 2027",
-      "The Blue Zones Evolution release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dan-buettner-in-the-blue-zones-evolution.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Dan Buettner Returns To National Geographic With New Docuseries The Blue Zones Evolution",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Tue, 08 Dec 2026 14:30:19 GMT"
   },
   "12dd6x7": {
     "id": "12dd6x7",
@@ -5130,6 +5216,41 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-06T17:00:10Z"
   },
+  "987up3": {
+    "id": "987up3",
+    "type": "news",
+    "headline": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+    "dek": "The long-running network crime drama continues to pull massive numbers on streaming platforms, easily competing with newer episodic releases more than twenty years after its premiere.",
+    "entities": {
+      "people": [
+        "Emily Wickersham",
+        "Wilmer Valderamma",
+        "Mark Harmon",
+        "Sean Murray"
+      ],
+      "titles": [
+        "NCIS",
+        "Grey's Anatomy",
+        "Black Doves",
+        "The Good Daughter",
+        "NCIS: Origins"
+      ]
+    },
+    "keywords": [
+      "NCIS",
+      "NCIS streaming ratings",
+      "Nielsen streaming chart NCIS",
+      "NCIS November viewing minutes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/ncis-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Paramount's Flagship Military Procedural Reaches Over One Billion Streaming Views",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sun, 06 Dec 2026 16:15:13 GMT"
+  },
   "1k6yfa4": {
     "id": "1k6yfa4",
     "type": "news",
@@ -5199,40 +5320,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-06T15:00:27Z"
-  },
-  "19d5jrf": {
-    "id": "19d5jrf",
-    "type": "news",
-    "headline": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
-    "dek": "Telugu superstar Prabhas confessed that a massive culinary surprise from megastar Amitabh Bachchan derailed his strict diet.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Amitabh Bachchan",
-        "Nag Ashwin",
-        "Kamal Haasan",
-        "Deepika Padukone",
-        "Shobana",
-        "Disha Patani"
-      ],
-      "titles": [
-        "Kalki 2898 AD"
-      ]
-    },
-    "keywords": [
-      "Prabhas",
-      "Amitabh Bachchan",
-      "Kalki 2898 AD",
-      "Nag Ashwin"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/05/8643-etert.png",
-        "caption": "Prabhas Admits He Overate After Receiving 60 Varieties of Food From Amitabh Bachchan",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-05T18:51:58Z"
   },
   "1yobmv": {
     "id": "1yobmv",
@@ -5395,40 +5482,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-05T15:00:22Z"
-  },
-  "km7h42": {
-    "id": "km7h42",
-    "type": "news",
-    "headline": "Campus Beats: Grand Finale OTT Release Date Announced by Prime Video",
-    "dek": "The final chapter of the youth-centric dance drama series is set to premiere on December 9, bringing back the core cast for the ultimate conclusion.",
-    "entities": {
-      "people": [
-        "Shantanu Maheshwari",
-        "Shruti Sinha",
-        "Palki Malhotra",
-        "Paras Kalnawat",
-        "Sahaj Singh",
-        "Niyati Fatnani"
-      ],
-      "titles": [
-        "Campus Beats",
-        "Campus Beats: Grand Finale"
-      ]
-    },
-    "keywords": [
-      "Campus Beats Grand Finale",
-      "Shantanu Maheshwari Campus Beats",
-      "Shruti Sinha Netra Naina",
-      "Palki Malhotra Banijay Asia"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/campusbeatsfinale-44041796416378.jpg",
-        "caption": "Campus Beats: Grand Finale OTT Release Date Announced by Prime Video",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sat, 05 Dec 2026 02:06:50 +0530"
   },
   "1petfeb": {
     "id": "1petfeb",
@@ -5689,38 +5742,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-03T15:00:00Z"
-  },
-  "lqcu32": {
-    "id": "lqcu32",
-    "type": "news",
-    "headline": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-    "dek": "Kim Kardashian has addressed swirling internet speculation regarding whether she intends to purchase Princess Diana's famous Christina Stambolian dress at an upcoming Sotheby's auction.",
-    "entities": {
-      "people": [
-        "Kim Kardashian",
-        "Princess Diana",
-        "King Charles",
-        "Queen Camilla",
-        "Christina Stambolian"
-      ],
-      "titles": [
-        "The Good Buy"
-      ]
-    },
-    "keywords": [
-      "Kim Kardashian Princess Diana revenge dress",
-      "Princess Diana revenge dress auction",
-      "Kim Kardashian Sotheby auction",
-      "Christina Stambolian dress"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/kim-kardashian-princess-diana-dress.jpg",
-        "caption": "Kim Kardashian Addresses Viral Rumors About Bidding on Princess Diana's Iconic Revenge Dress",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Thu, 03 Dec 2026 07:48:54 +0000"
   },
   "1x9i1yc": {
     "id": "1x9i1yc",

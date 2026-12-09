@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T20:52:12Z",
-    "run_id": "48158352296",
-    "status": "success",
-    "checked": {
-     "candidates": 324,
-     "detail": "RSS/Atom items across 137 sources; 3 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Pink files for divorce from Carey Hart after nearly 21 years of marriage",
-      "I Can't Believe Riley Green Handing Over A Cowboy Hat Had Me This Emotional During This Week's The Voice",
-      "8 Best Mystery Books of the 1990s, Ranked",
-      "Star Wars Officially Announces a Major New Crossover for Its 50th Anniversary",
-      "Guy Ritchie Officially Sets Release Date for Next Thriller",
-      "The 5 Greatest Dark Fantasy Books of the Last 15 Years, Ranked",
-      "Denis Villeneuve Addresses a Potential Franchise First for Robert Pattinson’s James Bond",
-      "‘Dutton Ranch’ Star’s Action Thriller Officially Sets Netflix Streaming Debut",
-      "Beloved Baywatch Star Who Just Joined OnlyFans Wasn’t Asked to Return for Fox’s Reboot Show",
-      "‘Made Me Tear Up’: Sam Neill Fans Are Emotionally Overwhelmed by Godzilla x Kong: Supernova Trailer",
-      "Nova Director Gives Casting Update for MCU Movie, Reveals What Richard Ryder Needs to Have",
-      "‘Worse Than MODOK’: Harry Potter Trailer Has Fans Are Very Divided About Peeves’ First Look",
-      "Amber Midthunder Gets Her John  Wick-Like Action Movie in Painter Trailer With Walton Goggins",
-      "Why Richard Rider’s Nova Movie Will Be Completely Different From MCU X-Men’s Reboot",
-      "Sam Raimi’s New Horror Video Game Movie Gets Big Update, Beloved Director Joins Project",
-      "Barack & Michelle Obama Are Turning Bizarre Xbox Video Game Into a TV Show, Details Here",
-      "Nova Director Describes Tone for New MCU Movie, Release Date Window Teased",
-      "8 Classic '80s Kids Shows That Aged Like Fine Wine",
-      "Sue Storm’s Ruthless Avengers: Doomsday Transformation Teased By Vanessa Kirby",
-      "Sonic The Hedgehog 4 Release Officially Makes Franchise History After 6 Years"
-     ],
-     "updated": [],
-     "count": 280,
-     "detail": "300 stories, 0 duplicates removed, 24 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-08T21:51:18Z",
     "run_id": "48169712220",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "360 stories, 0 duplicates removed, 6 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-08T21:51:50Z",
-    "run_id": "48169712220",
+    "run_at": "2026-12-09T19:51:11Z",
+    "run_id": "48390630521",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 345,
+     "detail": "RSS/Atom items across 137 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
-      "Comic Book Legend Frank Miller Passes Away at Age 69",
-      "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
-      "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover"
+      "Fool In Love Episode 19 Release Date, Platform: Are Singha & Leo Lovers? Fans Demand Preview Ahead Of Finale",
+      "Nagarjuna Akkineni and producer Dil Raju to work for the first time? Find out",
+      "Tiger Shroff's Bandra neighbourhood on ALERT, live cartridges found dumped near his home",
+      "Karan apologises to Ibrahim for his rocky start in Bollywood and 'Nadaaniyan' and 'Sarzameen'",
+      "Fred again.. treats Mumbai with one more show; brings rapper Bamboy on stage",
+      "Makkal Kaavalan makers on CBFC’s U-turn on film: ‘It’s the people’s response’",
+      "Ibrahim Ali Khan lost 70 percent hearing when he was 4 days old: ‘It was really bad’",
+      "Makkal Kaavalan wins censorship battle as CBFC restores Ambedkar’s name in the film",
+      "Aishwarya Rai questioned Bollywood for supporting Salman Khan, says Prahlad Kakkar: ‘He’s so wrong’",
+      "Veteran actor BS Saroja dies at 101",
+      "Ram Charan on what keeps father Chiranjeevi going at 71: ‘He treats me like competition’",
+      "Before Bigg Boss 20, Qazi Touqeer was evicted from a reality show where players paid taxes",
+      "Bhumi Pednekar’s sister Samiksha gets mistaken for actor by paparazzi at Mumbai airport; watch",
+      "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
+      "Farah Khan celebrates anniversary with Shirish Kunder, answers detractors: ‘Force behind our family’",
+      "Panchayat Season 5: When did our beloved Sachiv ji become so difficult to like?",
+      "Actor SJ Suryah’s car collides with two-wheeler in Chennai, elderly woman sustains head injury",
+      "Christopher Nolan’s Unhinged When It Comes To Uggs. Emily Blunt Told Matt Damon How She Trolled Him",
+      "Savannah Chrisley Gets Real About Why She’s Having Her Wedding At Trump’s Mar-A-Lago",
+      "People Still Asking Pro Golfer Charley Hull Why She Defended Sydney Sweeney's Risquè ‘Just Sports’ Ad"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 335,
+     "detail": "345 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-09T19:52:04Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-08T21:51:52Z",
-    "run_id": "48169712220",
-    "status": "success",
-    "checked": {
-     "candidates": 602,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 600, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,34 +1901,27 @@
      "detail": "now 607, coming 0"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-09T19:52:04Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 607,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 607, coming 0"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-08T22:02:24Z",
-    "run_id": "48169712220",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "15f1x7o",
-      "5jou9g",
-      "xowuyd",
-      "fk7few",
-      "1nslvus",
-      "sy6mla",
-      "bzl49r"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2439,27 +2414,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-09T20:31:57Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "46b9fx",
+      "ykrowq",
+      "1kejy3u",
+      "5xkng5",
+      "12dd6x7",
+      "1hjjb7z",
+      "1usqtyh",
+      "987up3"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T20:55:10Z",
-    "run_id": "48158352296",
-    "status": "success",
-    "checked": {
-     "candidates": 841,
-     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 9,
-     "detail": "+0 new rows, 9 updated rows, 794 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2873,19 +2856,27 @@
      "detail": "+0 new rows, 9 updated rows, 796 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T19:52:04Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 845,
+     "detail": "720 collected staging rows from readers; 268 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 9,
+     "detail": "+0 new rows, 9 updated rows, 796 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3115,32 +3106,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-09T20:31:54Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 1702,
+     "detail": "released movies without a review; Tavily searches: 1968"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-08T22:02:23Z",
-    "run_id": "48169712220",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Nawazuddin Siddiqui and Dia Mirza Starrer Dr. Hassan Delayed Until 2027",
-      "Comic Book Legend Frank Miller Passes Away at Age 69",
-      "Ranveer Singh Features in Neymar Jr's Star-Studded Formula 1 Photo Dump Alongside Global Icons",
-      "Magic: The Gathering and Star Wars Form Multiyear Partnership for 2027 Crossover"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3670,19 +3655,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-09T20:31:56Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
+      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3943,19 +3941,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-09T19:51:15Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 19,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 10 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4269,31 +4274,19 @@
      "count": 12
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-08T20:52:48Z",
-    "run_id": "48158352296",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 280 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 0/2, box_office 14/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 13/4, trailers 4/3, awards 3/2, music_ost 3/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Bigg Boss 20 Episode 94: Kanika Mann and Aamrapali Dubey Clash, ScoutOP Eliminates Arishfa Khan From Ticket To Finale Race",
-      "Netflix Top 10s: Trinity Claims No. 1 Despite Brutal Reviews While Pride and Prejudice and The Hunting Wives Impress",
-      "Golmaal 5 Trailer Announcement: Rohit Shetty Confirms December 18 Release After Wrapping Up Production",
-      "Tiger Shroff, Janhvi Kapoor And Lakshya Starrer Lag Ja Gale Sets Summer 2027 Theatrical Window"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4799,19 +4792,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-09T19:52:03Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 335 still unprocessed; today by category: movies 10/6, tv_dramas 15/4, episodes 0/2, box_office 13/6, celebrities_events 19/5, upcoming_releases 8/4, ott_streaming 6/4, trailers 6/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+      "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+      "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+      "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5125,19 +5130,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5437,24 +5442,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 18,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5799,19 +5799,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 56,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6061,19 +6066,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6308,19 +6313,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6608,19 +6613,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6861,19 +6866,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7103,19 +7108,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7364,6 +7369,16 @@
     "category": "Trending News",
     "run_at": "2026-12-09T18:57:46Z",
     "run_id": "48378696553",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7909,16 +7924,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-08T22:02:35Z",
     "run_id": "48169712220",
     "status": "skipped",
@@ -8155,19 +8160,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-08T20:55:21Z",
-    "run_id": "48158352296",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8397,8 +8402,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-09T20:32:08Z",
+    "run_id": "48390630521",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-09T18:57:46Z"
+ "updated_at": "2026-12-09T20:32:08Z"
 }

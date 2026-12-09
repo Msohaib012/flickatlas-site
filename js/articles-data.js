@@ -385269,5 +385269,387 @@ window.FA_ARTICLES = {
       }
     ],
     "published": "Wed, 09 Dec 2026 18:15:26 +0000"
+  },
+  "cvbwwz": {
+    "id": "cvbwwz",
+    "type": "news",
+    "headline": "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+    "dek": "As the Thai BL series Fool In Love approaches its final episodes, viewers eagerly await Episode 19 while navigating missing previews and novel spoilers.",
+    "body": [
+      {
+        "h": "Approaching The Finale",
+        "p": [
+          "The popular Thai BL series Fool In Love is rapidly nearing its dramatic conclusion, leaving enthusiasts counting down the remaining installments. With just two chapters left before the series wraps up, excitement across the global audience has reached a fever pitch. Followers are closely tracking every twist as the narrative hurtles toward its final showdown.",
+          "The current plot developments center heavily on the central characters Ing and Yok, whose post-breakup phase continues to grow increasingly volatile. High-stakes confrontations, business complications, and the looming danger of underground boxing have placed viewers completely on edge regarding the ultimate fate of the beloved pair."
+        ]
+      },
+      {
+        "h": "Where To Watch Episode 19",
+        "p": [
+          "For audiences wondering about access, the upcoming instalment is scheduled to premiere exclusively on iQIYI. Viewers located in India and various other regions can conveniently stream the latest release directly on the platform complete with English subtitles.",
+          "The timing of the release has created significant discussion online as fans prepare for the newest developments. With streaming details locked in, followers across international markets are readying themselves for the penultimate chapter of the drama."
+        ]
+      },
+      {
+        "h": "Missing Previews Cause Panic",
+        "p": [
+          "A major talking point ahead of the broadcast involves the unexpected absence of a teaser or trailer for the forthcoming instalment. Typically, the production team provides a brief preview or select spoilers at the conclusion of each chapter to tease upcoming events.",
+          "However, the previous instalment wrapped up without offering any glimpse into what comes next. This unusual move has left followers restless, prompting many to flood social media channels with demands for a preview and expressing anxious speculation about Ing screaming for Yok."
+        ]
+      },
+      {
+        "h": "Starring Cast And Characters",
+        "p": [
+          "The series features Bank Artit and Copter Nuntapong in the primary starring roles, bringing Ing and Yok to life with intense emotional performances. Their on-screen chemistry has successfully captivated a massive following across international fandoms.",
+          "Beyond the central couple, the supporting dynamics involving characters like Itt and Singha have added substantial peril to the plot. The dangerous collaboration aiming to target Yok has injected high-octane suspense into the unfolding story."
+        ]
+      },
+      {
+        "h": "Novel Background And Adaptations",
+        "p": [
+          "The television drama is adapted from Shui Qian Cheng's web novel titled My Beloved Fool, which provides deeper context for the various character relationships. This literary background has recently sparked intense curiosity regarding the connection between Singha and Leo.",
+          "In the original source material, the two characters are portrayed as adopted brothers, with Singha harboring romantic feelings for Leo. While the television adaptation has primarily maintained a strictly brotherly framing, subtle hints have kept fans theorizing about the true nature of their bond."
+        ]
+      },
+      {
+        "h": "Unrealized Spin-off History",
+        "p": [
+          "Discussions surrounding the original novel have also brought attention to a previously planned spin-off dedicated entirely to Singha and Leo. According to background details, a separate book for the pair was considered before being ultimately shelved due to strict censorship regulations surrounding taboo themes.",
+          "Despite these off-screen hurdles, viewers continue to analyze whether the television adaptation will dare to explore any of these complicated relationship nuances before the series officially concludes."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The Thai BL series Fool In Love is nearing its finale with Episode 19 releasing on iQIYI amidst high anticipation and a lack of official previews. Fans are actively discussing the fate of characters Ing and Yok, alongside novel-based background details concerning Singha and Leo."
+        ]
+      }
+    ],
+    "facts": [
+      "Fool In Love is a Thai BL series.",
+      "Episode 19 is scheduled to release on Thursday, December 10, 2026.",
+      "The series stars Bank Artit as Ing and Copter Nuntapong as Yok.",
+      "The drama streams exclusively on iQIYI with English subtitles.",
+      "The show is based on Shui Qian Cheng's web novel My Beloved Fool."
+    ],
+    "entities": {
+      "people": [
+        "Bank Artit",
+        "Copter Nuntapong",
+        "Shui Qian Cheng",
+        "Ing",
+        "Yok",
+        "Itt",
+        "Singha",
+        "Leo"
+      ],
+      "titles": [
+        "Fool In Love",
+        "My Beloved Fool"
+      ]
+    },
+    "keywords": [
+      "Fool In Love episode 19",
+      "Bank Artit Copter Nuntapong",
+      "Fool In Love iQIYI release date",
+      "My Beloved Fool novel"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-09t193229-036-14791796824955.jpg",
+        "caption": "Fool In Love Episode 19 Release Date, Platform, And Fan Reactions",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 23:45:13 +0530"
+  },
+  "ndr9z9": {
+    "id": "ndr9z9",
+    "type": "news",
+    "headline": "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+    "dek": "Explore the festive history of television's most famous dysfunctional animated family through every holiday-themed outing across more than thirty seasons.",
+    "body": [
+      {
+        "h": "The Earliest Holiday Origins",
+        "p": [
+          "Before the animated sitcom became a global television phenomenon, the very first glimpse of a Simpson family Christmas appeared during the show's era on The Tracey Ullman Show. Titled Simpson Xmas, this short sketch from Season 3, Episode 5 serves as a retelling of the classic poem 'Twas the Night Before Christmas with a distinct Springfield twist. Bart narrates the short, detailing his mischievous early attempts to open his presents before the proper holiday morning.",
+          "Although it does not count as part of the official prime-time series run, this brief animated short established the early character dynamics and foundational humor that would soon carry over into a record-breaking broadcast legacy. Fans looking at the complete timeline of the family's holiday celebrations often start with this primitive look at Homer, Marge, and the children."
+        ]
+      },
+      {
+        "h": "Kicking Off the Prime-Time Legacy",
+        "p": [
+          "The historic prime-time run of the show officially began with its first full holiday special, Simpsons Roasting On An Open Fire, which aired as Season 1, Episode 1. When Homer and Marge face unexpected financial trouble just before the holidays, Homer secretly takes a job as a mall Santa Claus to make ends meet. While the animation and character designs of Season 1 feel vastly different to modern audiences, the episode immediately establishes the unique charm and heart of the series.",
+          "Beyond the irreverent comedy, the story delivers a deeply satisfying emotional core by introducing the beloved family pet, Santa's Little Helper. It proved that the animated comedy could balance edgy jokes with genuine sentimentality, setting a high standard for all future holiday outings."
+        ]
+      },
+      {
+        "h": "Mischief, Misbehavior, and Holiday Guilt",
+        "p": [
+          "Trouble and holiday disruption become a recurring theme as the series progresses through the years. In Marge Be Not Proud from Season 7, Episode 11, Bart finds himself at the center of a family controversy after shoplifting a video game right before Christmas. Marge begins to feel she has lost touch with her eldest son, leaving Bart carrying a heavy burden of guilt throughout the season.",
+          "A similar disaster strikes in Miracle On Evergreen Terrace from Season 9, Episode 10, when Bart's attempts to sneak an early look at his gifts result in all the presents being accidentally destroyed. When he fabricates a story about a burglar, the entire town rallies to support the family, leading to unique comedic commentary on flawed traditions."
+        ]
+      },
+      {
+        "h": "Consumerism, School Snow-Ins, and Religion",
+        "p": [
+          "The series frequently tackles broader cultural themes during the winter season, such as runaway commercialism in Grift Of The Magi from Season 11, Episode 9. After an elementary school shutdown, a toy company takes over to use the children in manufacturing the ultimate Christmas toy, Funzo, featuring a memorable cameo by Gary Coleman.",
+          "Winter adventures also take unexpected turns in episodes like Skinner's Sense of Snow from Season 12, Episode 8, where Principal Skinner and his students get snowed into the school on the final day before break. Later, She of Little Faith from Season 13, Episode 6 explores Lisa's spiritual journey into Buddhism and Marge's attempts to draw her back using the festive season."
+        ]
+      },
+      {
+        "h": "Redemption Tales and Holiday Anthologies",
+        "p": [
+          "Classic holiday literary tropes get the signature Springfield treatment in 'Tis the Fifteenth Season from Season 15, Episode 7, where a selfishly purchased gift drives Homer to reform and become the nicest man in town. This narrative mirrors classic tales like A Christmas Carol and How the Grinch Stole Christmas while sparking hilarious envy from Ned Flanders.",
+          "Anthology storytelling also brings festive cheer in Simpsons Christmas Stories from Season 17, Episode 9. This special presents three distinct segments involving a retelling of the birth of Jesus, a World War II story featuring Grampa Simpson, and a musical rendition of the Nutcracker."
+        ]
+      },
+      {
+        "h": "Unwelcome Houseguests and Festivities",
+        "p": [
+          "Holiday hospitality is tested to its absolute limits in Kill Gil, Volumes I & II from Season 18, Episode 9. After Springfield's perennial sadsack Gil Gunderson loses his job, Marge invites him over for their family holiday celebrations, only for him to drastically overstay his welcome.",
+          "While Gil is often a great source of humor in small doses, putting him at the center of a holiday narrative proved to be a challenging spotlight that tested the patience of both the fictional family and the viewing audience."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "The long history of holiday specials on The Simpsons showcases a diverse array of festive adventures, from early shorts on The Tracey Ullman Show to iconic prime-time episodes like the series premiere. These seasonal outings blend irreverent humor with family heart, tackling everything from shoplifting and commercialism to anthology stories and unwelcome houseguests across more than thirty seasons."
+        ]
+      }
+    ],
+    "facts": [
+      "The Simpsons has over 30 seasons of episodes.",
+      "Simpson Xmas is from The Tracey Ullman Show, Season 3, Episode 5.",
+      "Simpsons Roasting On An Open Fire is Season 1, Episode 1 of The Simpsons.",
+      "Marge Be Not Proud is Season 7, Episode 11.",
+      "Miracle On Evergreen Terrace is Season 9, Episode 10.",
+      "Grift Of The Magi is Season 11, Episode 9.",
+      "Skinner's Sense Of Snow is Season 12, Episode 8.",
+      "She Of Little Faith is Season 13, Episode 6.",
+      "Tis The Fifteenth Season is Season 15, Episode 7.",
+      "Simpsons Christmas Stories is Season 17, Episode 9.",
+      "Kill Gil, Volumes I II is Season 18, Episode 9."
+    ],
+    "entities": {
+      "people": [
+        "Cathal Gunning",
+        "Zach Moser",
+        "Homer",
+        "Marge",
+        "Bart",
+        "Lisa",
+        "Gary Coleman",
+        "Principal Skinner",
+        "Ned Flanders",
+        "Grampa Simpson",
+        "Gil Gunderson"
+      ],
+      "titles": [
+        "The Simpsons",
+        "The Tracey Ullman Show",
+        "Simpson Xmas",
+        "Simpsons Roasting On An Open Fire",
+        "Marge Be Not Proud",
+        "Miracle On Evergreen Terrace",
+        "Grift Of The Magi",
+        "Skinner's Sense Of Snow",
+        "She Of Little Faith",
+        "Tis The Fifteenth Season",
+        "Simpsons Christmas Stories",
+        "Kill Gil, Volumes I II",
+        "A Christmas Carol",
+        "How the Grinch Stole Christmas"
+      ]
+    },
+    "keywords": [
+      "The Simpsons Christmas episodes",
+      "Simpsons Roasting On An Open Fire",
+      "The Tracey Ullman Show Simpson Xmas",
+      "Marge Be Not Proud"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-simpsons_wnbygm-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "A Complete Chronological Guide to Every Christmas Episode of The Simpsons",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:30:22 GMT"
+  },
+  "dexd67": {
+    "id": "dexd67",
+    "type": "news",
+    "headline": "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+    "dek": "Law enforcement agencies in Mumbai are on high alert after roughly thirty live rounds of ammunition were found discarded just a short distance from actor Tiger Shroff's residence.",
+    "body": [
+      {
+        "h": "Discovery of Ammunition in Bandra",
+        "p": [
+          "Local inhabitants in the Carter Road neighbourhood of Mumbai recently stumbled upon a concerning cache of ammunition. Approximately twenty-five to thirty live cartridges were located lying together near a sand pile.",
+          "The discovery site is situated merely a few hundred metres away from the residential property belonging to Bollywood actor Tiger Shroff. Given that Carter Road is a prominent locality housing several notable film personalities, the find quickly generated significant unease among residents and local authorities alike."
+        ]
+      },
+      {
+        "h": "Condition and Details of the Recovered Rounds",
+        "p": [
+          "Initial reports indicate that the recovered stockpile exhibits signs of age and exposure. Several of the individual rounds appeared broken, while many others were heavily coated in rust.",
+          "According to the available details, all of the discovered ammunition has been identified as .32 calibre. Security agencies have taken note of the specific calibre and location as they evaluate the potential implications of the discarded material."
+        ]
+      },
+      {
+        "h": "Ongoing Investigation Into Previous Firing Incidents",
+        "p": [
+          "This unsettling discovery arrives while the Mumbai Police are actively conducting an ongoing investigation into a previous firing case linked to Tiger Shroff. Authorities have been probing various angles concerning threats directed at prominent figures within the film industry.",
+          "Although security forces are thoroughly examining the newly found cartridges, officials have stated that there is no confirmed connection yet between this ammunition stash and the active shooting probe."
+        ]
+      },
+      {
+        "h": "Involvement of Organised Crime Syndicates",
+        "p": [
+          "The broader legal proceedings surrounding the actor have seen major developments regarding alleged organised crime links. Police have asserted that members of the Lawrence Bishnoi gang were involved in a wider criminal plot targeting high-profile names.",
+          "Investigators claim that the actor was selected as a potential target in an effort by the syndicate to expand its reach, generate fear, and extract money through extortion. The ongoing probe has pointed towards a coordinated network spanning across multiple cities, including both Mumbai and Delhi."
+        ]
+      },
+      {
+        "h": "Application of Strict Legal Measures",
+        "p": [
+          "In response to the gravity of the threats and the suspected organised crime syndicate connections, law enforcement escalated the legal framework of the case. In October, authorities applied the stringent Maharashtra Control of Organised Crime Act against all individuals arrested in the matter.",
+          "The case had initially been registered under the Bharatiya Nyaya Sanhita and the Arms Act on October 19. Officials accelerated the pace of the investigation due to the severe nature of the allegations."
+        ]
+      },
+      {
+        "h": "Arrests and Police Custody",
+        "p": [
+          "As part of the multi-state operation, law enforcement teams tracked down and apprehended several suspects connected to the wider conspiracy. Four individuals, specifically named as Sumit, Kunal, Radha, and Babita, were taken into custody across Delhi and Haryana.",
+          "Following their arrests, these suspects were placed under police custody until October 28 as investigators continued to gather evidence and trace the origins of the weapons involved in the broader plot."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "A collection of twenty-five to thirty rusted .32 calibre live cartridges was found near a sand pile on Carter Road in Mumbai, a short distance from actor Tiger Shroff's residence. This discovery coincides with an active police investigation involving the Lawrence Bishnoi gang, under which stringent MCOCA charges were applied and four suspects were arrested in October."
+        ]
+      }
+    ],
+    "facts": [
+      "25 to 30 live cartridges were found dumped near Carter Road in Bandra, Mumbai.",
+      "The recovered ammunition is of .32 calibre.",
+      "The case was first filed under the BNS and the Arms Act on October 19.",
+      "The Maharashtra Control of Organised Crime Act was invoked against the accused in October.",
+      "Four accused named Sumit, Kunal, Radha and Babita were arrested in Delhi and Haryana and sent to police custody until October 28."
+    ],
+    "entities": {
+      "people": [
+        "Tiger Shroff",
+        "Sumit",
+        "Kunal",
+        "Radha",
+        "Babita",
+        "Lawrence Bishnoi"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Tiger Shroff Bandra cartridges",
+      "Tiger Shroff security news",
+      "Lawrence Bishnoi gang Mumbai police",
+      "Tiger Shroff firing case"
+    ],
+    "images": [
+      {
+        "url": "https://static.toiimg.com/thumb/msid-136602508,width-1280,height-720,imgsize-357356,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "caption": "Live Cartridges Discovered Near Tiger Shroff's Bandra Home Raising Security Concerns",
+        "source": "Times of India — Entertainment"
+      }
+    ],
+    "published": "2026-12-09T23:41:24+05:30"
+  },
+  "46b9fx": {
+    "id": "46b9fx",
+    "type": "news",
+    "headline": "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
+    "dek": "The late Princess of Wales' famous black evening dress shattered estimates at a New York City auction, fetching a historic sum.",
+    "body": [
+      {
+        "h": "Historic Auction Sale",
+        "p": [
+          "The late Princess of Wales commanded massive attention at a recent Sotheby's event in New York City, where her famous black gown changed hands. The hammer price reached $5.8 million, but once all auction house fees were added to the final tally, the total cost for the winning bidder climbed to nearly $7.2 million."
+        ]
+      },
+      {
+        "h": "Shattering Pre-Sale Estimates",
+        "p": [
+          "Before the bidding commenced, experts and auction runners anticipated a much lower figure for the garment. Reuters noted that initial pre-sale projections pegged the value of the attire between $150,000 and $300,000, making the final sale a staggering multiplication of those early expectations."
+        ]
+      },
+      {
+        "h": "Breaking Records",
+        "p": [
+          "The extraordinary transaction secured a spot in the history books for the late royal. It officially became the most expensive item previously belonging to her to ever cross the auction block, while also establishing a brand-new world auction record for any single fashion garment."
+        ]
+      },
+      {
+        "h": "Mystery Buyer and Kim Kardashian's Interest",
+        "p": [
+          "While the individual or group behind the winning bid remains anonymous, Sotheby's confirmed that an institution purchased the garment with plans to preserve its historical weight. Ahead of the event, reality television personality Kim Kardashian mentioned on Harper's Bazaar's The Good Buy podcast that the outfit was a fashion piece she would love to own, though she clarified she would not be bidding."
+        ]
+      },
+      {
+        "h": "Origins of the Revenge Dress",
+        "p": [
+          "The garment gained its famous moniker due to the timing of its debut. Princess Diana selected the off-the-shoulder Christina Stambolian design for a fundraising gala hosted at the Serpentine Gallery in London on June 29, 1994, which coincided with the exact night her estranged husband, King Charles, confessed to infidelity in a televised interview."
+        ]
+      },
+      {
+        "h": "Previous Owners and Charitable Causes",
+        "p": [
+          "The late royal originally commissioned the clothing item in 1991. She later sold the piece during a charity auction in 1997, just months before her passing, where a Scottish couple named Briege and Graeme Mackenzie acquired it for £39,098. Decades later, a portion of the funds raised from this latest sale will support the Royal Edinburgh Hospital through the NHS Lothian Charity."
+        ]
+      },
+      {
+        "h": "News Overview",
+        "p": [
+          "Princess Diana's famous black evening dress sold at a New York City auction for $5.8 million, totaling nearly $7.2 million with fees included. The historic sale far exceeded initial expectations and set a new world record for a fashion garment at auction."
+        ]
+      }
+    ],
+    "facts": [
+      "Sold for $5.8 million hammer price at a Sotheby's auction",
+      "Total cost reached nearly $7.2 million with auction house fees",
+      "Auction took place on Wednesday, December 9 in New York City",
+      "Originally estimated to sell between $150,000 and $300,000",
+      "Purchased by an anonymous institution intending to preserve its historical significance",
+      "Originally worn on June 29, 1994, at the Serpentine Gallery in London",
+      "Designed by Christina Stambolian and commissioned in 1991",
+      "Previously auctioned by Diana for charity in 1997 and bought by Briege and Graeme Mackenzie for £39,098",
+      "A portion of proceeds will benefit the Royal Edinburgh Hospital through the NHS Lothian Charity"
+    ],
+    "entities": {
+      "people": [
+        "Princess Diana",
+        "King Charles",
+        "Kim Kardashian",
+        "Briege Mackenzie",
+        "Graeme Mackenzie"
+      ],
+      "titles": [
+        "The Good Buy"
+      ]
+    },
+    "keywords": [
+      "Princess Diana revenge dress auction",
+      "Princess Diana dress sold 7.2 million",
+      "Sotheby's Princess Diana dress",
+      "Christina Stambolian dress buyer"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/revenge-dress-auction-princess-diana.jpg",
+        "caption": "Princess Diana's Iconic 'Revenge Dress' Sells for Record $7.2 Million at Auction",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Wed, 09 Dec 2026 18:37:43 +0000"
   }
 };

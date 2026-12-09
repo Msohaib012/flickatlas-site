@@ -1,8 +1,875 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-09T18:05:25.546963Z",
+ "checked_at": "2026-12-09T20:31:55.523759Z",
  "status": "ok",
  "items": [
+  {
+   "q": "diomande",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Pep Guardiola names Messi and Ronaldo’s two successors",
+     "url": "https://beninwebtv.bj/en/pep-guardiola-names-messi-and-ronaldos-two-successors/"
+    },
+    {
+     "title": "Luis Figo backs Real Madrid and Barcelona wingers to lead football’s next generation: ‘They will take the throne from Ronaldo and Messi’",
+     "url": "https://sports.yahoo.com/soccer/articles/luis-figo-backs-real-madrid-124500943.html"
+    },
+    {
+     "title": "Luis Figo names Lamine Yamal and Real Madrid youngster as Messi and Ronaldo successors: 'No longer just promising talents'",
+     "url": "https://barcauniversal.com/luis-figo-names-lamine-yamal-and-real-madrid-youngster-as-messi-and-ronaldo-successors-no-longer-just-promising-talents/"
+    }
+   ]
+  },
+  {
+   "q": "paramount+",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "'Coyote vs. Acme' Sets Streaming Date With Paramount+: Here's When",
+     "url": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/"
+    },
+    {
+     "title": "‘Coyote vs. Acme’ Continues Its Rise Through the Juggernaut of Awards Season",
+     "url": "https://www.indiewire.com/awards/results/coyote-vs-acme-awards-season-wins-nominations-golden-globes-1235233662/"
+    },
+    {
+     "title": "Rescued Looney Tunes Movie With 96% RT Score Sets Streaming Release Date",
+     "url": "https://www.cbr.com/coyote-vs-acme-paramount-plus-streaming-release-date/"
+    }
+   ]
+  },
+  {
+   "q": "real madrid",
+   "traffic": "50000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Arsenal, el terror del Real Madrid en Champions",
+     "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617337/arsenal-vs-real-madrid-champions-balance-historico"
+    },
+    {
+     "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+     "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/"
+    },
+    {
+     "title": "Arteta pide a 60,011 fans del Arsenal recrear la magia de su estadio contra el Real Madrid",
+     "url": "https://es-us.noticias.yahoo.com/deportes/arteta-pide-60-011-fans-195454838.html"
+    }
+   ]
+  },
+  {
+   "q": "cesar chavez",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
+     "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html"
+    },
+    {
+     "title": "Riverside panel considers new names for Cesar Chavez Community Center, sends 2 options to City Council",
+     "url": "https://www.sbsun.com/2026/12/09/riverside-panel-considers-new-names-for-cesar-chavez-community-center-sends-2-options-to-city-council/"
+    },
+    {
+     "title": "Dallas advances effort to rename César Chávez Boulevard",
+     "url": "https://www.nbcdfw.com/news/local/cesar-chavez-renanaming-effort-advances-in-dallas/4113965/"
+    }
+   ]
+  },
+  {
+   "q": "yan diomandé",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Une gestion nouvelle pour Mbappé, au bord de la surutilisation et de la blessure : «Nous avons forcé avec Kylian»",
+     "url": "https://www.lequipe.fr/Football/Article/Une-gestion-nouvelle-pour-kylian-mbappe-au-bord-de-la-surutilisation-et-de-la-blessure-nous-avons-force-avec-kylian/1749412"
+    },
+    {
+     "title": "\"Arsène avait vu que c'était un champion\" : Mbappé et Arsenal, si près, si loin...",
+     "url": "https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-arsenal-real-madrid-2016-puis-2017-kylian-mbappe-et-les-gunners-si-pres-si-loin_sto23362746/story.shtml"
+    },
+    {
+     "title": "Sanction immédiate après l'épisode de San Mamés ? Mourinho écarte Vinicius du onze pour le choc face à Arsenal",
+     "url": "https://fr.news.yahoo.com/sport/sanction-imm%C3%A9diate-apr%C3%A8s-l%C3%A9pisode-san-190707875.html"
+    }
+   ]
+  },
+  {
+   "q": "vix",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "The 'VIX' just did something it hasn't done in 40 years",
+     "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+    },
+    {
+     "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
+     "url": "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-154407815.html"
+    },
+    {
+     "title": "Into the inferno: Can stocks break out of purgatory?",
+     "url": "https://www.foxbusiness.com/video/6409289629112"
+    }
+   ]
+  },
+  {
+   "q": "real",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": []
+  },
+  {
+   "q": "champions league schedule",
+   "traffic": "10000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "For Manchester United, Premier League survival trumps European nights",
+     "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino"
+    },
+    {
+     "title": "Man United 1 RB Leipzig 1 – Mount and Zirkzee shine, but how did Leipzig only score once? - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7837458/2026/12/08/man-united-champions-league-result-analysis-leipzig-mount/"
+    },
+    {
+     "title": "Pochettino: Coaches love this type of player",
+     "url": "https://www.manutd.com/en/news/mauricio-pochettino-coaches-love-this-type-of-player"
+    }
+   ]
+  },
+  {
+   "q": "mbappe",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+     "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal"
+    },
+    {
+     "title": "Real Madrid squad list against Arsenal",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026"
+    },
+    {
+     "title": "Are Real Madrid Guilty of Overworking Kylian Mbappe?",
+     "url": "https://www.si.com/soccer/real-madrid-guilty-overworking-kylian-mbappe"
+    }
+   ]
+  },
+  {
+   "q": "video privacy protection act",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+     "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/"
+    },
+    {
+     "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html"
+    },
+    {
+     "title": "Supreme Court rules man can sue website for disclosing video-watching history",
+     "url": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/"
+    }
+   ]
+  },
+  {
+   "q": "ucl",
+   "traffic": "100000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Arsenal vs Real Madrid LIVE! Champions League lineups, match updates, news, score and analysis | Football News",
+     "url": "https://www.skysports.com/football/live-blog/13621995/arsenal-vs-real-madrid-live-champions-league-lineups-match-updates-news-score-and-analysis"
+    },
+    {
+     "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league"
+    },
+    {
+     "title": "Preview: Arsenal v Real Madrid",
+     "url": "https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB"
+    }
+   ]
+  },
+  {
+   "q": "real madrid games",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Sin Mbappé en el once: el plan de Mourinho para asaltar el Emirates",
+     "url": "https://onefootball.com/es/noticias/sin-mbappe-en-el-once-el-plan-de-mourinho-para-asaltar-el-emirates-43927477"
+    },
+    {
+     "title": "Lesionados y sancionados del partido entre el Arsenal y el Real Madrid",
+     "url": "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-arsenal-y-el-real-madrid-09-12-2026"
+    },
+    {
+     "title": "El Real Madrid recupera a Kylian Mbappé y Antonio Rüdiger ante el Arsenal",
+     "url": "https://www.mundiario.com/deportes/kylian-mbappe-antonio-rudiger-viajan-londres-enfrentar-arsenal/20261208225659457394.html"
+    }
+   ]
+  },
+  {
+   "q": "football",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Texas high school football playoff predictions: 2026 state semifinals",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/texas-high-school-football-playoff-185458917.html"
+    },
+    {
+     "title": "Over a dozen DFW-area programs remain in contention ahead of UIL High School Football State Championships",
+     "url": "https://cw33.com/so-sports/over-a-dozen-dfw-area-programs-remain-in-contention-ahead-of-uil-high-school-football-state-championships/"
+    },
+    {
+     "title": "The High school football playoffs are down to the state semi-final rounds.",
+     "url": "https://www.click2houston.com/video/sports/2026/12/08/the-high-school-football-playoffs-are-down-to-the-state-semi-final-rounds/"
+    }
+   ]
+  },
+  {
+   "q": "srinagar weather",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Heavy snowfall and freezing temperatures create icy landscapes in Kashmir valley - India Today",
+     "url": "https://www.indiatoday.in/india/video/heavy-snowfall-aftermath-and-freezing-temperatures-in-kashmir-valleys-gugaldara-area-ytvd-3057616-2026-12-09"
+    },
+    {
+     "title": "‘Two-day rain, snow spell from tomorrow’",
+     "url": "https://risingkashmir.com/top-stories/two-day-rain-snow-spell-from-tomorrow-12878660"
+    },
+    {
+     "title": "Snow clearance operations launched to restore interstate highway connectivity in Doda, J&K",
+     "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/snow-clearance-operations-launched-to-restore-interstate-highway-connectivity-in-doda-jk/136527567"
+    }
+   ]
+  },
+  {
+   "q": "real madrid",
+   "traffic": "10000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Polémica, análisis y reacciones del Arsenal - Real Madrid de Champions League",
+     "url": "https://as.com/futbol/champions/polemica-analisis-y-reacciones-del-arsenal-real-madrid-de-champions-league-f202612-d/"
+    },
+    {
+     "title": "Kylian Mbappé y Bernardo Silva apuntan al once del Real Madrid en Londres",
+     "url": "https://www.mundiario.com/deportes/mourinho-entendio-bernardo-titular-vini-banquillo-arsenal/20261209175737457549.html"
+    },
+    {
+     "title": "Arteta pide a 60,011 fans del Arsenal recrear la magia de su estadio contra el Real Madrid",
+     "url": "https://es-us.noticias.yahoo.com/deportes/arteta-pide-60-011-fans-195454838.html"
+    }
+   ]
+  },
+  {
+   "q": "kylian mbappé",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+     "url": "https://www.espn.in/football/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal"
+    },
+    {
+     "title": "Real Madrid squad list against Arsenal",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026"
+    },
+    {
+     "title": "Real Madrid announce squad for Champions League match against Arsenal",
+     "url": "https://www.managingmadrid.com/116415/real-madrid-announce-squad-for-champions-league-match-against-arsenal"
+    }
+   ]
+  },
+  {
+   "q": "dean huijsen",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Can Mourinho avoid a nightmare? Bilbao know where to hurt Real Madrid",
+     "url": "https://www.goal.com/en-in/news/can-mourinho-avoid-a-nightmare-bilbao-know-where-to-hurt-real-madrid/blt36d2874dac6d97e5"
+    },
+    {
+     "title": "Athletic Club vs Real Madrid LIVE streaming, TV channel, kick-off time & where to watch LaLiga 2026-27",
+     "url": "https://khelnow.com/football/athletic-club-vs-real-madrid-where-to-watch-laliga-202612"
+    },
+    {
+     "title": "Athletic Club vs Real Madrid predictions: Guler to star in an away win",
+     "url": "https://www.goal.com/en-in/betting/tips/athletic-club-vs-real-madrid-predictions-06-12-2026/A%3Abltd61436c0faeb80e3"
+    }
+   ]
+  },
+  {
+   "q": "arda güler",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "9 Aralık'ta canlı futbol maçları: Ho Chi Minh Şehri Polisi zirve için mücadele ediyor, Arsenal ile Real Madrid karşı karşıya geliyor.",
+     "url": "https://www.vietnam.vn/tr/truc-tiep-bong-da-ngay-9-12-ca-tp-ho-chi-minh-tranh-ngoi-dau-arsenal-dai-chien-real-madrid"
+    },
+    {
+     "title": "Süper maçın kadroları açıklandı, Mbappe ilk 11'de.",
+     "url": "https://www.koha.net/tr/futboll/publikohen-formacionet-e-superndeshjes-mbappe-titullar"
+    },
+    {
+     "title": "Real Madrid otobüsü Londra’da otel duvarına çarptı",
+     "url": "https://operativmm.az/tr/post/real-madrid-otobusu-londrada-otel-duvarina-carpti/91324"
+    }
+   ]
+  },
+  {
+   "q": "david raya",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Arsenal news: David Raya awaits medical clearance to face Man City in Premier League",
+     "url": "https://www.bbc.com/sport/football/articles/cwdd1mvgv188o"
+    },
+    {
+     "title": "Premier League news live updates: Press conference latest and injury news ahead of this weekend’s fixtures",
+     "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-live-updates/Qvu3GoT9KLNS/"
+    },
+    {
+     "title": "Arteta on whether Raya or Saka will be fit to face Man City",
+     "url": "https://www.arsenal.com/news/arteta-on-whether-raya-or-saka-will-be-fit-to-face-man-city-aeVRG0h6htqQ"
+    }
+   ]
+  },
+  {
+   "q": "myles lewis-skelly",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Champions League talking points: Arsenal must turn to Myles Lewis-Skelly and can Liverpool's Bradley Barcola make amends for his Chelsea red?",
+     "url": "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red"
+    },
+    {
+     "title": "Arsenal made a mistake with £75m Guimaraes. Here's what they got wrong",
+     "url": "https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html"
+    },
+    {
+     "title": "Mikel Arteta must reach the same Myles Lewis-Skelly realisation as Arsenal fans",
+     "url": "https://paininthearsenal.com/mikel-arteta-must-reach-the-same-myles-lewis-skelly-realisation-as-arsenal-fans"
+    }
+   ]
+  },
+  {
+   "q": "martin ødegaard",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Odegaard reflects on being a teen star at Real Madrid",
+     "url": "https://www.arsenal.com/news/odegaard-reflects-on-being-a-teen-star-at-real-madrid-a6KU64c0s4NN"
+    },
+    {
+     "title": "Arsenal: Redknapp slams Arteta for wasting £60m star after Tottenham draw",
+     "url": "https://www.football365.com/news/arsenal-redknapp-slams-arteta-wasting-eze-tottenham"
+    },
+    {
+     "title": "Paul Scholes says Mikel Arteta stifling £67.5m Arsenal star: ‘Give him a bit of freedom’",
+     "url": "https://www.teamtalk.com/arsenal/paul-scholes-eberechi-eze-martin-odegaard-arsenal-verdict"
+    }
+   ]
+  },
+  {
+   "q": "odegaard",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Injury update: Who will be fit to face Spurs?",
+     "url": "https://www.arsenal.com/news/injury-update-who-will-be-fit-to-face-spurs-agNiu2S4AQKa"
+    },
+    {
+     "title": "Zubimendi back in training ahead of Real Madrid clash",
+     "url": "https://arseblog.news/2026/12/zubimendi-back-in-training-ahead-of-real-madrid-clash/"
+    },
+    {
+     "title": "Arsenal injury update: Odegaard, Saka, Zubimendi latest return dates",
+     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-odegaard-saka-zubimendi-latest-news-return-dates-b1307905.html"
+    }
+   ]
+  },
+  {
+   "q": "dean huijsen",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
+     "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
+    },
+    {
+     "title": "'A shame the last chance didn't go in!' - Thibaut Courtois hails 10-man Real Madrid grit and sends confident message before Arsenal clash",
+     "url": "https://www.goal.com/en-gb/news/thibaut-courtois-real-madrid-athletic-club-arsenal-champions-league/blt8aea4ee0b2d1ca9a"
+    },
+    {
+     "title": "'Mathematics is mathematics' - Jose Mourinho refuses to concede Liga title race despite Real Madrid slipping up against Athletic Club",
+     "url": "https://uk.sports.yahoo.com/news/mathematics-mathematics-jose-mourinho-refuses-100115040.html"
+    }
+   ]
+  },
+  {
+   "q": "cucurella",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Cucurella: \"We’re going all out to stay unbeaten\"",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/cucurella-08-12-2026"
+    },
+    {
+     "title": "Marc Cucurella makes Arsenal claim ahead of Real Madrid clash",
+     "url": "https://metro.co.uk/2026/12/09/marc-cucurella-makes-arsenal-claim-ahead-real-madrid-clash-29843081/"
+    },
+    {
+     "title": "Marc Cucurella on defending Arsenal’s set pieces: “We’ve worked on it well”",
+     "url": "https://www.managingmadrid.com/real-madrid-cf-europe/116425/marc-cucurella-on-defending-arsenals-set-pieces-weve-worked-on-it-well"
+    }
+   ]
+  },
+  {
+   "q": "trey nyoni",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Trey Nyoni signs new long-term Liverpool contract",
+     "url": "https://www.liverpoolfc.com/news/trey-nyoni-signs-new-long-term-liverpool-contract"
+    },
+    {
+     "title": "Trey Nyoni signs Liverpool contract, sources say Rio Ngumoha in talks over deal",
+     "url": "https://www.espn.co.uk/football/story/_/id/50684392/trey-nyoni-liverpool-ngumoha"
+    },
+    {
+     "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live"
+    }
+   ]
+  },
+  {
+   "q": "canli mac izle",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "LASK - Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda? Şifresiz mi?",
+     "url": "https://www.cumhuriyet.com.tr/spor/lask-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2563304"
+    },
+    {
+     "title": "Emre Belözoğlu: Tek başıma kalsam da onlara güveneceğim",
+     "url": "https://www.sozcu.com.tr/emre-belozoglu-tek-basima-kalsam-da-onlara-guvenecegim-p387921"
+    },
+    {
+     "title": "ŞAMPİYONLAR LİGİ FENERBAHÇE PUAN DURUMU | Fenerbahçe UEFA Şampiyonlar Ligi'nde kaçıncı sırada, kaç puanı var? İşte Fenerbahçe'nin kalan maçları...",
+     "url": "https://www.milliyet.com.tr/galeri/fenerbahce-sampiyonlar-ligi-puan-durumu-fenerbahce-sampiyonlar-liginde-kacinci-sirada-puani-kac-7717898"
+    }
+   ]
+  },
+  {
+   "q": "كورة لايف",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "تشكيل الزوراء ضد قطر بالجولة الخامسة من دوري أبطال الخليج للأندية 2026/2027",
+     "url": "https://twaslnews1.twaslnews.com/9212264/"
+    },
+    {
+     "title": "اليوم.. لقاء مرتقب للزوراء أمام قطر القطري",
+     "url": "https://alsabaah.iq/143006-.html"
+    },
+    {
+     "title": "قطر يفوز على الزوراء في عقر داره بهدف وحيد",
+     "url": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D9%82%D8%B7%D8%B1-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-%D8%B9%D9%82%D8%B1-%D8%AF%D8%A7%D8%B1%D9%87-%D8%A8%D9%87%D8%AF%D9%81-%D9%88%D8%AD%D9%8A%D8%AF"
+    }
+   ]
+  },
+  {
+   "q": "arsenal",
+   "traffic": "50000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Arsenal vs Real Madrid LIVE! Champions League lineups, match updates, news, score and analysis | Football News",
+     "url": "https://www.skysports.com/football/live-blog/13621995/arsenal-vs-real-madrid-live-champions-league-lineups-match-updates-news-score-and-analysis"
+    },
+    {
+     "title": "Arsenal v Real Madrid LIVE - UEFA Champions League latest as Kylian Mbappe and Jude Bellingham start with Myles Lewis-Skelly in for Gunners",
+     "url": "https://www.tntsports.co.uk/football/champions-league/2026-2027/arsenal-real-madrid_mtc21878495/live-commentary.shtml"
+    },
+    {
+     "title": "Preview: Arsenal v Real Madrid",
+     "url": "https://www.arsenal.com/news/preview-arsenal-v-real-madrid-apfXu4E5BWgB"
+    }
+   ]
+  },
+  {
+   "q": "real madrid",
+   "traffic": "10000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+     "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/"
+    },
+    {
+     "title": "Arteta, con MARCA: \"Perder la final de la pasada Champions me dejó tocado\"",
+     "url": "https://www.marca.com/futbol/champions-league/2026/12/09/arteta-marca-perder-final-pasada-champions-me-dejo-tocado.html"
+    },
+    {
+     "title": "Estadísticas del Arsenal - Real Madrid de la jornada 6 de la Champions",
+     "url": "https://www.abc.es/deportes/real-madrid/estadisticas-arsenal-real-madrid-jornada-champions-20261209184945-di.html"
+    }
+   ]
+  },
+  {
+   "q": "mary berry",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Princess of Wales decks the halls with Mary Berry at wreath workshop",
+     "url": "https://www.telegraph.co.uk/royal-family/2026/12/09/princess-of-wales-mary-berry-wreath-making-christmas/"
+    },
+    {
+     "title": "Princess of Wales visits families supported by hardship charities",
+     "url": "https://www.bbc.com/news/articles/c804w222zp00o"
+    },
+    {
+     "title": "Kate Middleton Introduces Mary Berry To A Different Kind Of (Posh) Spice",
+     "url": "https://www.vogue.co.uk/article/kate-middleton-mary-berry-victoria-beckham"
+    }
+   ]
+  },
+  {
+   "q": "lask vs fenerbahçe",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Football Live Scores: LASK vs Fenerbahce, UEFA Champions League, 2026-27 | Nine Wide World of Sports",
+     "url": "https://www.nine.com.au/sport/football/live-scores/lask-v-fenerbahce/chlg/194056"
+    },
+    {
+     "title": "LASK vs Fenerbahçe live today: Who is showing the match on TV and online?",
+     "url": "https://www.goal.com/en-au/news/lask-vs-fenerbahce-live-today-who-is-showing-the-match-on-tv-and-online/blt2407016fac964924"
+    },
+    {
+     "title": "Lask Linz vs Fenerbahce - Prediction, where to watch, kick-off time and line-ups 09-12-2026",
+     "url": "https://onefootball.com/en/betting/predictions/lask-linz-vs-fenerbahce-09-12-2026"
+    }
+   ]
+  },
+  {
+   "q": "southampton vs burnley",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T20:10:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "How to follow Saints vs Burnley",
+     "url": "https://www.southamptonfc.com/en/news/article/how-to-follow-saints-vs-burnley-2627"
+    },
+    {
+     "title": "Downes out for 'couple of months' with foot injury",
+     "url": "https://malaysia.news.yahoo.com/downes-couple-months-foot-injury-110626116.html"
+    },
+    {
+     "title": "Burnley striker dilemma at Southampton as Celestini weighs Vardy recall",
+     "url": "https://m.dongqiudi.com/en/news/376213"
+    }
+   ]
+  },
+  {
+   "q": "real madrid",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
+     "url": "https://www.espn.com.au/football/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid"
+    },
+    {
+     "title": "Champions League Matchday 6 2026: Tips & Predictions",
+     "url": "https://www.ladbrokes.com.au/blog/2026/12/07/champions-league-matchday-6-predictions/"
+    },
+    {
+     "title": "UEFA Champions League Predictions & Tips for Matchday 6 - Best Value Bets & Player Props",
+     "url": "https://www.bets.com.au/soccer/uefa-champions-league/uefa-champions-league-predictions-tips-for-matchday-6-20261208-0005/"
+    }
+   ]
+  },
+  {
+   "q": "champions league standings",
+   "traffic": "5000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T20:00:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Barcelona 2-1 Man City (9 Dec, 2026) Game Analysis",
+     "url": "https://www.espn.com.au/football/report/_/gameId/401915285"
+    },
+    {
+     "title": "Barcelona 2-1 Manchester City: UEFA Champions League – as it happened",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions"
+    },
+    {
+     "title": "'We deserved something more from the game!' - Enzo Maresca insists Man City were unlucky in 2-1 Champions League defeat at Barcelona",
+     "url": "https://www.goal.com/en-au/news/enzo-maresca-man-city-unlucky-champions-league-defeat-barcelona/bltc87ea61af468e16d"
+    }
+   ]
+  },
+  {
+   "q": "fury vs joshua",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Fury vs Joshua: Press conference marked by chaos and old arguments",
+     "url": "https://www.bbc.com/sport/boxing/articles/cq39g23vx3d8o"
+    },
+    {
+     "title": "‘A big sausage is what you are’: Fury v Joshua press conference descends into farce",
+     "url": "https://www.theguardian.com/sport/2026/dec/09/boxing-tyson-fury-anthony-joshua-press-conference-farce-big-sausage"
+    },
+    {
+     "title": "David Haye: Tyson Fury and Anthony Joshua should retire after their fight",
+     "url": "https://www.espn.com.au/boxing/story/_/id/50732710/david-haye-tyson-fury-anthony-joshua"
+    }
+   ]
+  },
+  {
+   "q": "s and p 500",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:50:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Move Over, AI: This Healthcare ETF Has Dwarfed the S&P 500's Return in 2026",
+     "url": "https://www.nasdaq.com/articles/move-over-ai-healthcare-etf-has-dwarfed-sp-500s-return-2026"
+    },
+    {
+     "title": "Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.",
+     "url": "https://www.fool.com/investing/2026/12/01/looking-for-a-sector-thats-less-volatile-than-energy-and-tech-try-this-one/"
+    },
+    {
+     "title": "Move Over, AI: This Healthcare ETF Has Dwarfed the S&P 500's Return in 2026",
+     "url": "https://www.fool.com/investing/2026/12/09/move-over-ai-this-healthcare-etf-has-dwarfed-the-s-and-p-500s-return-in-2026/"
+    }
+   ]
+  },
+  {
+   "q": "dortmund vs inter",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:40:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Borussia Dortmund vs Inter Milan: UEFA Champions League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cw5y16m62pmgt"
+    },
+    {
+     "title": "Comment Thread: Dortmund Host Reigning Serie A Champions Inter",
+     "url": "https://sports.yahoo.com/soccer/articles/thread-dortmund-host-reigning-serie-193056233.html"
+    },
+    {
+     "title": "Beier back in Dortmund squad, Sabitzer out vs Inter",
+     "url": "https://www.tufutbolero.com/en/news/beier-back-in-dortmund-squad-sabitzer-out-vs-inter-813b58"
+    }
+   ]
+  },
+  {
+   "q": "aud usd",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:40:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Borrowers should budget for a tough year in 2027",
+     "url": "https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848"
+    },
+    {
+     "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
+     "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250"
+    },
+    {
+     "title": "Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/hold-the-festive-cheer-on-the-rbas-interest-rates-decision-theres-more-work-to-be-done-to-tackle-inflation"
+    }
+   ]
+  },
+  {
+   "q": "ucl",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:30:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
+     "url": "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller"
+    },
+    {
+     "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
+     "url": "https://www.espn.com.au/football/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic"
+    },
+    {
+     "title": "Slavia put 5 past Bayern in Germany!",
+     "url": "https://www.adelaidenow.com.au/sport/football/slavia-put-5-past-bayern-in-germany/video/962c40c10b11a9626fec4114ea4cbf35"
+    }
+   ]
+  },
+  {
+   "q": "psv vs atlético",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-09T19:30:00Z",
+   "observed_at": "2026-12-09T20:31:55.523759Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "PSV vs Atlético Madrid: UEFA Champions League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cxvg2vlv0rpgt"
+    },
+    {
+     "title": "Atletico Madrid ready to face PSV in Champions League clash",
+     "url": "https://onefootball.com/en/video/atletico-madrid-ready-to-face-psv-in-champions-league-clash-3NFGsNxhTdKC3Fhx711wNs4ZXwL"
+    },
+    {
+     "title": "How will Atlético line up at PSV in crucial Champions League clash?",
+     "url": "https://www.intothecalderon.com/previews/30612/psv-eindhoven-atletico-de-madrid-preview-team-news-and-prediction"
+    }
+   ]
+  },
   {
    "q": "bill gates",
    "traffic": "2000+",
@@ -1320,886 +2187,6 @@
     {
      "title": "चांदी आज ₹1600 सस्ती, ₹1.55 लाख पर आई: सोना 265 रुपए घटकर ₹1.28 लाख का हुआ, कैरेट के हिसाब से देखें कीमत",
      "url": "https://www.bhaskar.com/g/business/news/gold-silver-price-today-india-rate-drop-update-139933306.html"
-    }
-   ]
-  },
-  {
-   "q": "raf fairford",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:40:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Four arrested near RAF base face no further action",
-     "url": "https://www.bbc.com/news/articles/c6702vg5qp59o"
-    },
-    {
-     "title": "UK police say no action will be taken against four of the men arrested near RAF Fairford",
-     "url": "https://www.timesofisrael.com/liveblog_entry/uk-police-say-no-action-will-be-taken-against-four-of-the-men-arrested-near-raf-fairford/"
-    },
-    {
-     "title": "UK Finds Some Suspects in RAF Fairford Plot Were Duped By Iran",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-09/uk-finds-some-suspects-in-raf-fairford-plot-were-duped-by-iran"
-    }
-   ]
-  },
-  {
-   "q": "palmeiras vs toluca",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:30:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Palmeiras vs Toluca: FIFA Intercontinental Cup stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cq8j4xyxp791t"
-    },
-    {
-     "title": "What is the Derby of the Americas?",
-     "url": "https://www.besoccer.com/new/what-is-the-derby-of-the-americas-1446248"
-    },
-    {
-     "title": "Copa Libertadores winners Palmeiras accidentally leave top scorer Flaco Lopez behind at hotel before luxury charter flight to Intercontinental Cup",
-     "url": "https://www.livescore.com/en/news/football/more/copa-libertadores-winners-palmeiras-accidentally-leave-top-scorer-flaco-lopez-behind-at-hotel-before-luxury-charter-flight-to-intercontinental-cup-goal/"
-    }
-   ]
-  },
-  {
-   "q": "playstation wrapped 2026",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:30:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-     "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
-    },
-    {
-     "title": "PlayStation’s 2026 Wrap-Up is available now",
-     "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/playstations-2026-wrap-up-is-available-now/"
-    },
-    {
-     "title": "PlayStation’s Answer to Spotify Wrapped Officially Drops This Week",
-     "url": "https://www.polygon.com/playstation-wrap-up-2026-december-10/"
-    }
-   ]
-  },
-  {
-   "q": "death",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:20:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Other vehicles were targeted with missiles before fatal bus attack, court told",
-     "url": "https://www.itv.com/news/2026-12-09/other-vehicles-were-targeted-with-missiles-before-fatal-bus-attack-court-told"
-    },
-    {
-     "title": "Three charged with murder of woman killed by brick",
-     "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo"
-    },
-    {
-     "title": "Woman sadly dies following Thornaby incident",
-     "url": "https://www.cleveland.police.uk/news/cleveland/news/2026/december/woman-sadly-dies-following-thornaby-incident/"
-    }
-   ]
-  },
-  {
-   "q": "flood",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:20:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "More than 10,000 homes built on flood-risk land this year",
-     "url": "https://www.bbc.com/news/articles/c6eq41p88n0eo"
-    },
-    {
-     "title": "Could these £200m defences stop Leeds flooding?",
-     "url": "https://www.bbc.co.uk/news/videos/cqly4pe5zgzpo"
-    },
-    {
-     "title": "Flood insurance crisis: Thousands of high-risk homes left without a safety net | ITV News",
-     "url": "https://www.itv.com/news/2026-12-06/flood-insurance-crisis-thousands-of-high-risk-homes-left-without-a-safety-net"
-    }
-   ]
-  },
-  {
-   "q": "when is fury vs joshua",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:20:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Live updates from press conference ahead of Tyson Fury vs Anthony Joshua",
-     "url": "https://www.skysports.com/boxing/live-blog/13621857/tyson-fury-vs-anthony-joshua-press-conference-live-updates-ahead-of-all-british-heavyweight-clash-at-principality-stadium-in-cardiff"
-    },
-    {
-     "title": "David Haye believes it will be a career-defining fight for both Anthony Joshua and Tyson Fury",
-     "url": "https://www.skysports.com/boxing/video/13621928/david-haye-believes-it-will-be-a-career-defining-fight-for-both-aj-and-fury"
-    },
-    {
-     "title": "Excitement across Cardiff as city braces for long-awaited Fury v Joshua title fight",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/09/cardiff-anthony-joshua-tyson-fury-fight-boxing"
-    }
-   ]
-  },
-  {
-   "q": "the diplomat",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:20:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "U.S. lawmakers crack down on smuggled chips, but China already has a loophole to use Nvidia hardware through data centers on American soil",
-     "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/"
-    },
-    {
-     "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
-     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
-    },
-    {
-     "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
-    }
-   ]
-  },
-  {
-   "q": "leigh francis hospital",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:10:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Leigh Francis ‘so embarrassed’ by emotional I’m a Celebrity exit",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/leigh-francis-im-a-celebrity-b3098791.html"
-    },
-    {
-     "title": "I'm A Celebrity's Leigh Francis rushed to hospital in ambulance before show wrap party",
-     "url": "https://metro.co.uk/2026/12/09/im-a-celebritys-leigh-francis-rushed-hospital-ambulance-show-wrap-party-29842357/"
-    },
-    {
-     "title": "Leigh Francis reveals he broke VERY strict I'm A Celebrity rule",
-     "url": "https://www.thesun.co.uk/tv/41305936/leigh-francis-breaks-im-celeb-rule-bushtucker-trial-hack/"
-    }
-   ]
-  },
-  {
-   "q": "playstation wrapped",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:10:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
-    },
-    {
-     "title": "PS Plus 2026 in Review: Were the 39 games worth it?",
-     "url": "https://www.playstationinfo.de/en/2026/11/27/ps-plus-2026-in-our-major-year-in-review-and-for-many-players-the-question-of-whether-to-renew-is-now-front-and-center/"
-    },
-    {
-     "title": "PlayStation Plus Officially Adds 2002 PS2 Masterpiece",
-     "url": "https://opencritic.com/news/41073/playstation-plus-officially-adds-2002-ps2-masterpiece"
-    }
-   ]
-  },
-  {
-   "q": "a12 traffic",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T16:10:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "A12 crash and collapsed manhole cause lengthy delays",
-     "url": "https://www.eadt.co.uk/news/26797228.a12-northbound-delays-crash-emergency-repairs/"
-    },
-    {
-     "title": "A12 update after multi-vehicle crash shut road near Brentwood",
-     "url": "https://www.essexlive.news/news/essex-news/a12-update-after-multi-vehicle-11272422"
-    },
-    {
-     "title": "Police update after four car crash on major route in south Essex",
-     "url": "https://uk.news.yahoo.com/police-four-car-crash-major-075657759.html"
-    }
-   ]
-  },
-  {
-   "q": "anthony joshua",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-09T12:20:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Tyson Fury vs. Anthony Joshua press conference LIVE: Latest updates as heavyweights face off",
-     "url": "https://www.espn.com.au/boxing/story/_/id/50663303/tyson-fury-anthony-joshua-press-conference-live-updates"
-    },
-    {
-     "title": "Tyson Fury vs. Anthony Joshua: 16 numbers to know before Friday's title fight",
-     "url": "https://www.espn.com.au/boxing/story/_/id/50721966/fury-joshua-boxing-numbers-data"
-    },
-    {
-     "title": "'Fury's biggest fight was overcoming his demons' - Warren",
-     "url": "https://www.bbc.com/sport/boxing/articles/c51k9vvdj98mo"
-    }
-   ]
-  },
-  {
-   "q": "joe myles cfmeu",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-09T12:10:00Z",
-   "observed_at": "2026-12-09T17:01:07.451670Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Former union chief paid more than $250k for 'less than a year's work', royal commission hears",
-     "url": "https://www.abc.net.au/news/2026-12-09/vic-royal-commission-joe-myles-makes-first-appearance/107480716"
-    },
-    {
-     "title": "‘Blank cheque’: Ex-CFMEU boss Joe Myles scored $282,000 for cosmetic work, inquiry told",
-     "url": "https://www.theaustralian.com.au/nation/exrail-boss-admits-jacinta-allans-office-could-have-warned-contractors-over-cfmeu-dispute/news-story/3ec16d2f62c391957df19d1a0b2a10a0"
-    },
-    {
-     "title": "Big Build royal commission LIVE updates: CFMEU former boss Joe Myles gives evidence, government expands inquiry’s scope",
-     "url": "https://www.theage.com.au/national/victoria/big-build-royal-commission-live-updates-government-expands-inquiry-s-scope-as-examination-of-cfmeu-conduct-continues-20261209-p61kxu.html"
-    }
-   ]
-  },
-  {
-   "q": "matt brock",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-     "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator"
-    },
-    {
-     "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-     "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates"
-    },
-    {
-     "title": "Rodriguez will evaluate portal process: 'Let's try to be more accurate'",
-     "url": "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/"
-    }
-   ]
-  },
-  {
-   "q": "musk confirms gates shorting tesla",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html"
-    },
-    {
-     "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
-     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/"
-    },
-    {
-     "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
-     "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/"
-    }
-   ]
-  },
-  {
-   "q": "ua875",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
-     "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/"
-    },
-    {
-     "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
-     "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/"
-    },
-    {
-     "title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue",
-     "url": "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7"
-    }
-   ]
-  },
-  {
-   "q": "bitcoin near me",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Why is bitcoin plunging? Experts explain",
-     "url": "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836"
-    },
-    {
-     "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
-     "url": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html"
-    },
-    {
-     "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-     "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
-    }
-   ]
-  },
-  {
-   "q": "gme",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss",
-     "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/"
-    },
-    {
-     "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
-    },
-    {
-     "title": "GameStop dumps $329 million in bitcoin after buying at much higher prices",
-     "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
-    }
-   ]
-  },
-  {
-   "q": "bitcoins near me",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Goodbye Bitcoin, Glad That I Never Knew You (Cryptocurrency:BTC-USD)",
-     "url": "https://seekingalpha.com/article/4975728-goodbye-bitcoin-glad-that-i-never-knew-you"
-    },
-    {
-     "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/saylor-walks-back-lost-coins-133558503.html"
-    },
-    {
-     "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat"
-    }
-   ]
-  },
-  {
-   "q": "omaha weather",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:30:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Passing rain and snow showers possible across Nebraska on Wednesday",
-     "url": "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/"
-    },
-    {
-     "title": "Rain chances increase late Wednesday in Omaha area",
-     "url": "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692"
-    },
-    {
-     "title": "BEAUTIFUL Tuesday Before Winds Return",
-     "url": "https://www.klkntv.com/beautiful-tuesday-before-winds-return/"
-    }
-   ]
-  },
-  {
-   "q": "new covid variant pj 2.1",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:30:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The New Covid Variant PJ.2.1 Appeared In A Single Evolutionary Leap",
-     "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/"
-    },
-    {
-     "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant",
-     "url": "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/"
-    },
-    {
-     "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-     "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
-    }
-   ]
-  },
-  {
-   "q": "des bishop",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:20:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Beloved NY teacher struck and killed by LIRR train",
-     "url": "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/"
-    },
-    {
-     "title": "Michael Bishop, brother of comedian Des Bishop, killed by train in New York",
-     "url": "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/"
-    },
-    {
-     "title": "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks",
-     "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g"
-    }
-   ]
-  },
-  {
-   "q": "renaissance",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-09T14:20:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Renaissance Festival returns to Kerrville in 2027",
-     "url": "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027"
-    },
-    {
-     "title": "Valley Renaissance Project aims to boost school, community pride with art",
-     "url": "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/"
-    },
-    {
-     "title": "Renaissance to mark its four decades with concert, biography, album",
-     "url": "https://www.newagebd.net/post/music/326042/renaissance-to-mark-its-four-decades-with-concert-biography-album"
-    }
-   ]
-  },
-  {
-   "q": "म्यूचुअल फंड",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "म्यूचुअल फंड में नॉमिनी नहीं है तो किसे मिलेगा पैसा? समझिए सरकार का नियम",
-     "url": "https://hindi.moneycontrol.com/news/your-money/mutual-fund-nominee-rules-what-happens-to-your-investment-if-you-have-no-nominee-2483783.html"
-    },
-    {
-     "title": "बैंक खाते में नॉमिनी का नाम है, फिर भी अटक सकता है परिवार का पैसा: जानिए नियम का वो पेंच जो ज्यादातर लोग नहीं जानते",
-     "url": "https://hindi.economictimes.com/wealth/personal-finance/bank-account-nominee-vs-legal-heir-rules-why-family-faces-trouble/articleshow/136580959.cms"
-    },
-    {
-     "title": "Investor की मौत के बाद परिवार को कैसे मिलेगा PPF और Mutual Fund का पैसा?",
-     "url": "https://www.zeebiz.com/hindi/videos/jeb-jaroorat-zindagi/how-family-can-claim-ppf-elss-and-mutual-fund-after-investors-death-269544"
-    }
-   ]
-  },
-  {
-   "q": "tim seifert",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://www.cricbuzz.com/player-match-performance/match/175380/player/1447373/batting"
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://www.cricbuzz.com/player-match-performance/match/175380/player/18987/batting"
-    },
-    {
-     "title": "Cricket match highlights | MIE vs SW, 20th Match, International League T20 2026",
-     "url": "https://www.cricbuzz.com/cricket-match-highlights/175380/mie-vs-sw-20th-match-international-league-t20-2026"
-    }
-   ]
-  },
-  {
-   "q": "fed rate decision",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Stocks gain ahead of Fed decision as chip stocks bounce: Live updates",
-     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
-    },
-    {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-    },
-    {
-     "title": "Global stocks steady ahead of Fed, AI jitters persist",
-     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
-    }
-   ]
-  },
-  {
-   "q": "fabrizio romano",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T15:00:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Transfer news LIVE: De Bruyne wants January exit, Man Utd & AC Milan eye Udogie",
-     "url": "https://www.transfermarkt.com/transfer-news-live-de-bruyne-wants-january-exit-man-utd-amp-ac-milan-eye-udogie/view/news/445145"
-    },
-    {
-     "title": "Inside De Bruyne’s Napoli nightmare, from Wag's exit wish to fiery team-mate row",
-     "url": "https://www.thesun.co.uk/sport/41304198/kevin-de-bruyne-wife-napoli-man-city-transfer-news/"
-    },
-    {
-     "title": "Kevin De Bruyne agrees in principle with PSV; Napoli ask €5m",
-     "url": "https://www.tufutbolero.com/en/news/kevin-de-bruyne-agrees-in-principle-with-psv-napoli-ask-5m-a854fc"
-    }
-   ]
-  },
-  {
-   "q": "moto",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T15:00:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Moto G Power 2027 emerges in listing - GSMArena.com news",
-     "url": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php"
-    },
-    {
-     "title": "Motorola Moto G Power (2027): Leak reveals fresh design with fabric back",
-     "url": "https://www.notebookcheck.net/Motorola-Moto-G-Power-2027-Leak-reveals-fresh-design-with-fabric-back.1472023.0.html"
-    },
-    {
-     "title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
-     "url": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277/"
-    }
-   ]
-  },
-  {
-   "q": "james vince",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Cricket match player highlights | DCP vs SW, 23rd Match, International League T20 2026",
-     "url": "https://m.cricbuzz.com/player-match-highlights/175403/2/9983/batting"
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://m.cricbuzz.com/player-match-performance/match/175403/player/9443/batting?inningsId=2"
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://m.cricbuzz.com/player-match-performance/match/175403/player/15452/bowling?inningsId=2"
-    }
-   ]
-  },
-  {
-   "q": "रक्षा मंत्रालय",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "कोस्ट गार्ड के 32 डोर्नियर विमानों को मिलेगी नई ताकत, 650 करोड़ में लगेगा आधुनिक EO/IR सिस्टम",
-     "url": "https://www.aajtak.in/defence-news/story/india-coast-guard-32-dornier-aircraft-upgraded-eoir-system-hal-650-crore-contract-rptc-2718152-2026-12-09"
-    },
-    {
-     "title": "डिफेंस PSU कंपनी को मिला बड़ा ऑर्डर, रक्षा मंत्रालय ने किया ₹650 करोड़ की डील; 32 ICG डोर्नियर विमानों को करेगी अपग्रेड",
-     "url": "https://www.zeebiz.com/hindi/companies/mod-inks-rs-650-crore-contract-with-hal-for-upgraded-electro-optical-infra-red-system-on-32-icg-dornier-aircraft-269788"
-    },
-    {
-     "title": "भारत की समुद्री सुरक्षा होगी और मजबूत, 2 डोर्नियर विमानों को मिलेंगे अपग्रेडेड इंफ्रारेड सिस्टम; सरकार की H",
-     "url": "https://www.indiatv.in/paisa/business/india-s-maritime-security-set-for-a-major-boost-as-government-signs-big-deal-with-hal-to-upgrade-infrared-systems-in-32-dornier-aircraft-2026-12-09-1258895"
-    }
-   ]
-  },
-  {
-   "q": "ind vs nepal",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://m.cricbuzz.com/player-match-performance/match/177152/player/11158/batting?inningsId=2"
-    },
-    {
-     "title": "INDA vs NEP, 4th Match, Group B, ACC Men's Asia Cup Rising Stars 2026 - Player Highlights",
-     "url": "https://www.cricbuzz.com/player-match-highlights/177152/2/24729/bowling"
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://www.cricbuzz.com/player-match-performance/match/177152/player/15396/bowling?inningsId=1"
-    }
-   ]
-  },
-  {
-   "q": "பேட் கம்மின்ஸ்",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "1,024-ல் ஒருமுறை மட்டுமே நடக்கும் அதிசயம்... 65 ஆண்டுகால சாதனையை முறியடித்த கம்மின்ஸ்",
-     "url": "https://www.dailythanthi.com/sports/cricket/cummins-breaks-65-year-record-wins-10-consecutive-tosses-in-test-cricket"
-    },
-    {
-     "title": "பாட் கம்மின்ஸ் உலக சாதனை.. உலக டெஸ்ட் சாம்பியன்ஷிப்பில் ஒரே கேப்டன் என பெருமை",
-     "url": "https://tamil.mykhel.com/cricket/pat-cummins-creates-history-became-first-captain-in-world-test-championship-to-achieve-milestone-128579.html"
-    },
-    {
-     "title": "“ஆஸி. அணியை விடாப்பிடியாக இம்சிக்கிறது பந்தை சேதப்படுத்திய விவகாரம்” - ரிக்கி பாண்டிங் வேதனை",
-     "url": "https://www.hindutamil.in/news/sports/ball-tampering-issue-haunts-australian-cricket-team-says-ricky-ponting"
-    }
-   ]
-  },
-  {
-   "q": "ispl live score",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Chennai Singams beat Tiigers of Kolkata in ISPL opener",
-     "url": "https://theprint.in/sport/chennai-singams-beat-tiigers-of-kolkata-in-ispl-opener/3119496/"
-    },
-    {
-     "title": "Goa CM Pramod Sawant invites cricket fans to watch ISPL Season 4",
-     "url": "https://timesofindia.indiatimes.com/short-videos/briefs/goa-cm-pramod-sawant-invites-cricket-fans-to-watch-ispl-season-4/videoshow/136531200.cms"
-    },
-    {
-     "title": "Ajay Devgn's son Yug joins father as he interacts with Suriya and Hrithik Roshan at ISPL Season 4 opening ceremony in Goa; fans say 'All legend in one frame'",
-     "url": "https://www.moneycontrol.com/entertainment/ajay-devgn-s-son-yug-joins-father-as-he-interacts-with-suriya-and-hrithik-roshan-at-ispl-season-4-opening-ceremong-in-goa-fans-say-all-legend-in-one-frame-article-14098067.html"
-    }
-   ]
-  },
-  {
-   "q": "andrew tate",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "US judge signals Tate brothers are unlikely to be released from jail",
-     "url": "https://www.reuters.com/legal/government/tate-brothers-due-us-court-they-seek-release-jail-2026-11-30/"
-    },
-    {
-     "title": "Dubai Documents Raise Questions Over Tates’ Claims in Court About Ownership of Luxury Hypercars",
-     "url": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars"
-    },
-    {
-     "title": "Andrew Tate & Tristan Tate: What’s Next for Manosphere Influencers Amid Sex Crime Charges",
-     "url": "https://www.oxygen.com/videos/andrew-tate-tristan-tate-whats-next-for-manosphere-influencers-amid-sex-crime-charges"
-    }
-   ]
-  },
-  {
-   "q": "world darts championship 2027",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "World Darts Championship 2027: Schedule, draw, prize money, dates, more",
-     "url": "https://www.espn.co.uk/darts/story/_/id/50135614/world-darts-championship-2026-2027-results-schedule"
-    },
-    {
-     "title": "Luke Littler 'wanted someone different' after being drawn against Christian Kist at World Darts Championship",
-     "url": "https://www.skysports.com/darts/news/13618528/luke-littler-wanted-someone-different-after-being-drawn-against-christian-kist-at-world-darts-championship"
-    },
-    {
-     "title": "World Darts Championship 2027: Full schedule, dates, start times, Sky Sports presenters and how to watch Luke Littler at Alexandra Palace",
-     "url": "https://skygroup.sky/en-gb/article/world-darts-championship-2027-full-schedule-dates-start-times-sky-sports-presenters-and-how-to-watch-luke-littler-at-alexandra-palace"
-    }
-   ]
-  },
-  {
-   "q": "hadestown tour cast announced",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T15:10:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Exclusive: Hadestown UK and Ireland tour announces casting",
-     "url": "https://www.whatsonstage.com/news/exclusive-hadestown-uk-and-ireland-tour-announces-casting_1739342/"
-    },
-    {
-     "title": "Hadestown tour cast announced ahead of Belfast run at the Grand Opera House",
-     "url": "https://lovebelfast.co.uk/hadestown-uk-ireland-tour-cast-belfast-grand-opera-house/"
-    },
-    {
-     "title": "Full cast and creative team announced for UK & Ireland tour of HADESTOWN",
-     "url": "https://www.westendbestfriend.co.uk/news/full-cast-creative-team-uk-ireland-tour-hadestown"
-    }
-   ]
-  },
-  {
-   "q": "premier league darts 2027",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Premier League Darts increased to 10 players with new format revealed",
-     "url": "https://www.skysports.com/darts/news/13621876/premier-league-darts-increased-to-10-players-with-new-format-revealed"
-    },
-    {
-     "title": "Premier League Darts expands to 10 players with rotating 2027 format",
-     "url": "https://www.espn.co.uk/darts/story/_/id/50731210/2027-premier-league-darts-schedule"
-    },
-    {
-     "title": "Luke Littler to miss three Premier League nights under new format",
-     "url": "https://www.warringtonguardian.co.uk/sport/latest_sport/26802690.luke-littler-miss-three-premier-league-nights-2027/"
-    }
-   ]
-  },
-  {
-   "q": "charlotte caslick",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T14:50:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Aussie star Caslick '100% open' to Red Roses switch",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o"
-    },
-    {
-     "title": "Roosters recruit wanted to stay in rugby and have a family. RA didn’t offer her a contract",
-     "url": "https://www.smh.com.au/sport/rugby-union/roosters-recruit-wanted-to-stay-in-rugby-and-have-a-family-ra-didn-t-offer-her-a-contract-20261209-p61kyg.html"
-    },
-    {
-     "title": "Sydney Roosters sign Sevens superstar Charlotte Caslick",
-     "url": "https://www.adelaidenow.com.au/sport/nrl/sydney-roosters-sign-sevens-superstar-charlotte-caslick/video/24d2bb5b99734ad724994e7dd0ba461f"
-    }
-   ]
-  },
-  {
-   "q": "tom pidcock",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T14:40:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Pidcock supports cycling strike over continued safety issues after Tarling death",
-     "url": "https://www.theguardian.com/sport/2026/dec/09/tom-pidcock-supports-cycling-strike-safety-issues-fin-tarling-death"
-    },
-    {
-     "title": "'It’s just the same s*** all the time' – Tom Pidcock warns of strike action if safety isn't improved in road racing",
-     "url": "https://www.cyclingweekly.com/racing/tom-pidcock-warns-of-strike-action-if-safety-isnt-improved-in-road-racing"
-    },
-    {
-     "title": "Pidcock supports cycling strike over continued safety issues after Tarling death",
-     "url": "https://www.inkl.com/news/pidcock-supports-cycling-strike-over-continued-safety-issues-after-tarling-death"
-    }
-   ]
-  },
-  {
-   "q": "grimsby telegraph",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T14:30:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Click here to view the tribute page for Jill Mary Anona TURRELL",
-     "url": "https://funeral-notices.co.uk/notice/turrell/5326516"
-    },
-    {
-     "title": "Grimsby and Scunthorpe Families Announce Six Funerals",
-     "url": "https://demokratis.co.id/en/grimsby-scunthorpe-funeral-announcements"
-    },
-    {
-     "title": "Death notices and funeral announcements from the Grimsby and Scunthorpe Telegraph - December 9, 2026",
-     "url": "https://www.grimsbytelegraph.co.uk/news/grimsby-news/death-notices-funeral-announcements-grimsby-11266529"
-    }
-   ]
-  },
-  {
-   "q": "rest and be thankful",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-09T14:20:00Z",
-   "observed_at": "2026-12-09T15:31:27.468179Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "300-tonne boulder detonated at Rest and Be Thankful",
-     "url": "https://www.bbc.com/news/videos/c8r4gp70e9vzo"
-    },
-    {
-     "title": "REST AND BE THANKFUL BLAST FURTHER DELAYED BY HILL FOG",
-     "url": "https://www.bearscot.com/rest-and-be-thankful-blast-further-delayed-by-hill-fog/"
-    },
-    {
-     "title": "Argyll left in limbo as Scotland's most notorious road remains shut",
-     "url": "https://www.heraldscotland.com/news/26796297.a83-rest-thankful-minister-gives-no-date-solution/"
     }
    ]
   }
